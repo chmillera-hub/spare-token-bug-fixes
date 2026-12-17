@@ -1,0 +1,1959 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#183c38">
+<title>Small Potatoes · Wolves in the meadow</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#183c38;--paper:#fffdf5;--field:#f5f3e6;--yellow:#ffdb7c;--leaf:#236b4c;--pale:#e6f1dd;--line:#cddaca;--low:#a14222;--blue:#2d687f}
+body{margin:0;background:var(--field);color:var(--ink);font:15px/1.42 system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+button,select{font:inherit;font-weight:650;cursor:pointer;touch-action:manipulation;min-width:0;min-height:42px;padding:7px 12px;color:var(--ink);background:var(--paper);border:1px solid #a2b9a6;border-radius:10px}
+button{display:inline-flex;align-items:center;justify-content:center;gap:5px}
+button:enabled:hover{background:#fff3c2;border-color:#ad9456}button:active{transform:translateY(1px)}
+button:disabled{opacity:.48;cursor:default}button.primary,button.selected,button.primary:enabled:hover{background:var(--ink);color:white;border-color:var(--ink)}
+button.selected{background:#cdf0c5;color:#12452d;border-color:#4b966a}
+:focus-visible{outline:3px solid #ce662d;outline-offset:2px}
+body,button,select{-webkit-tap-highlight-color:transparent}
+header{background:#1b403c;border-bottom:4px solid #edb954;color:var(--paper)}
+.hold,main{width:min(1240px,100%);margin:0 auto;padding:0 24px}
+.hold{display:flex;align-items:center;gap:14px;min-height:65px}
+.logo{display:flex;align-items:center;gap:5px}.logo canvas,canvas.pixel{image-rendering:pixelated}
+#potato{width:38px;height:auto}#title{width:min(236px,43vw);height:auto}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.2;letter-spacing:-.45px}
+h1{font-size:18px;letter-spacing:-.3px;color:#fff2bc;margin-right:auto}
+h2{font-size:19px}h3{font-size:16px}
+.hold button{min-height:37px;background:#2b514c;color:#fffbea;border-color:#769790}.hold button:enabled:hover{background:#385b56}
+main{padding-top:16px;padding-bottom:36px}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.config{display:grid;grid-template-columns:1.45fr 1fr .85fr .78fr auto;align-items:end;gap:10px}
+label{display:grid;gap:4px;font-size:13px;font-weight:700;color:#4c665c;min-width:0}
+select{font-size:16px;width:100%;padding-inline:8px}
+.muted{color:#50675e;font-size:13px;line-height:1.4}
+.hint{margin:9px 1px 14px;font-size:14px;color:#36594f}
+.panel{background:var(--paper);border:1px solid #c7d4c3;border-radius:16px;box-shadow:0 3px 0 #dce2d1;min-width:0;padding:15px}
+.grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(380px,1fr);gap:15px;align-items:start}
+.left,.right{display:grid;min-width:0;gap:15px}
+.mapCard{padding:0;overflow:hidden}
+.statbar{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;align-items:stretch;border-bottom:1px solid #d4ddcb}
+.statbar div{padding:9px 7px 9px 14px;display:grid;gap:1px}
+.statbar div+div{border-left:1px solid #d4ddcb}.statbar span{color:#516759;font-size:12px;font-weight:650}
+.statbar b{font-size:21px;line-height:1.26;letter-spacing:-.6px}
+.statbar div.glow{background:#cee9bf;color:#155a42}
+.scene{position:relative;isolation:isolate;overflow:hidden;background:#99c864;aspect-ratio:3/2}
+#scene{width:100%;height:100%;display:block;cursor:pointer}#labels{position:absolute;inset:0;pointer-events:none}
+.tag{position:absolute;transform:translate(-50%,-100%);font-size:clamp(10px,1vw,12px);font-weight:750;line-height:1.1;padding:2px 5px;border:1.5px solid #3e503d;border-radius:6px;background:#fffdefed;white-space:nowrap;color:#253c35;box-shadow:0 1px 0 #263c333b}
+.tag.arm{background:#ffd481;border-color:#7e4c0e;color:#5c330d}.tag.duress{background:#ffe0d3;border-color:#9e3615;color:#84290d}
+.tag.pin{outline:2px solid #fff80d;z-index:2}.tag.quiet{padding:1px 3px}
+#status{min-height:44px;padding:7px 13px;gap:9px;display:flex;align-items:center;background:#eaf3dd;font-size:14px;font-weight:650;border-top:1px solid #c2d1b9}
+#status.warn{background:#ffdda6;color:#763715}#status svg{flex:none}
+.toolbar{display:flex;gap:7px;align-items:center;justify-content:space-between;padding:11px 13px 6px}
+#pause{min-width:87px}.speed{display:flex;gap:4px}.speed button{padding-inline:10px}
+#timer{font-size:14px;font-weight:700;white-space:nowrap}
+.track{height:10px;background:#e8ecdd;border-radius:8px;position:relative;overflow:hidden;margin:5px 15px}
+#clockBar{height:100%;position:absolute;inset:0 auto 0 0;background:#40956a}
+#zones{position:absolute;inset:0}#zones i{display:block;position:absolute;top:0;height:100%;background:#bd772f99;border:1px solid #955b23;border-radius:2px}
+#zones i.wolves{background:repeating-linear-gradient(120deg,#b74e1ead,#b74e1ead 4px,#ffb652b5 4px,#ffb652b5 7px)}
+#timePin{height:100%;position:absolute;top:0;width:3px;background:#133f34}
+.jumps{display:grid;grid-template-columns:1fr 1fr auto;gap:7px;padding:6px 13px 12px}
+.jumps button{border-color:#c5cfa9;background:#f8f6de;font-size:14px;padding-inline:7px}
+#notice{margin:0 13px 10px;background:#fff2d3;border-radius:8px;padding:9px 12px;font-size:14px}
+.legend{justify-content:start;gap:14px;color:#496358;font-size:13px;margin-top:10px}
+.legend span{display:flex;align-items:center;gap:3px}
+#roster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:11px}
+.card{display:block;text-align:left;background:#faf8ef;border-color:#d4ddce;padding:8px;position:relative;overflow:hidden;width:100%}
+.card.earning{background:#eff6e9;border-color:#bfd7ba}
+.card.armed{background:#fff1ce;border-color:#d89741}.card.duress{background:#ffebe2;border-color:#da9b82}
+.card .top{display:flex;gap:6px;align-items:center;min-width:0}
+.avatar{width:31px;height:31px;background:#e4ebdb;border-radius:7px;flex:none}
+.who{flex:1;min-width:0;display:grid}
+.who b{font-size:14px;white-space:nowrap;line-height:1.18;letter-spacing:-.25px}
+.who small{font-size:11px;line-height:1.4;color:#466052;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card.armed small{color:#884511;font-weight:800}.card.duress small{color:#a33e1b;font-weight:750}
+.job{font-size:12px;line-height:1.5;color:#3d564b;margin:4px 0;font-weight:550;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bars{display:flex;gap:6px}.bars div{width:33.333%;display:grid;gap:2px}
+.bars b{font-size:12px;line-height:1.1}.bars .below{color:#a64522}
+.bars i{height:6px;border:1px solid #26332328;position:relative;background:#dfe4d9;overflow:hidden;border-radius:4px}
+.bars em{display:block;height:100%;background:#edab34}.bars div:nth-child(2) em{background:#459bc9}.bars div:nth-child(3) em{background:#db6381}
+.bars i:before{content:'';position:absolute;left:50%;width:1px;top:0;height:100%;background:#183d3ac9}
+#roles{font-weight:650;color:#48614e;font-size:13px;margin-top:10px}
+.boxLabel{font-size:12px;text-transform:uppercase;font-weight:800;letter-spacing:1.25px;color:#42715a}
+#dangerEvents{display:grid;gap:6px;margin-top:12px;max-height:242px;overflow:auto}
+.event{display:grid;grid-template-columns:auto 1fr;gap:9px;align-items:start;padding:8px 10px;border-radius:9px;background:#f3f4e9;font-size:14px}
+.event b{font-size:12px;padding-top:1px}.event:first-child{background:#e0f0d9}
+.event.threat,.event.avoid,.event.wolf{background:#ffebce;color:#804013}
+.event.threat{background:#ffded1;color:#822d13}
+.event.take,.event.release,.event.aid{background:#e3efde}
+#riskSummary{font-size:13px;color:#456255;margin-top:8px}
+#talks{margin:12px 1px 0;border-top:1px solid #d6dfce;padding-top:9px}
+#talks summary,details summary{cursor:pointer;font-weight:700}
+#talkLines{margin-top:7px;display:grid;gap:5px}
+#outcomes{margin-top:15px}.tablebox{width:100%;overflow:auto}table{border-collapse:collapse;width:100%;text-align:right;font-size:14px;margin-top:10px}th,td{border-bottom:1px solid #d1ddce;padding:9px 6px}
+th:first-child,td:first-child{text-align:left}thead th{font-size:12px;color:#4d6358}
+td small{display:block;color:#48645d;font-size:12px}.highlight{background:#e8f1dc}
+details p{margin-top:9px}.fine{font-size:13px;color:#4f665d}
+dialog{border:1px solid #597a60;border-radius:17px;background:#fffcf0;color:var(--ink);width:min(460px,95vw);max-height:90dvh;padding:0}dialog::backdrop{background:#0c231fc4}dialog header{display:flex;align-items:center;justify-content:space-between;padding:10px 15px;position:sticky;top:0}dialog header button{min-height:35px;padding:4px 11px;background:#fffcec}#info{padding:16px}#info p+p,#info h3{margin-top:12px}
+#info p{font-size:15px}#info .bars{margin:14px 0}#info .bars b{font-size:16px}#info .bars i{height:11px}
+#info .flex{justify-content:start}
+@media(min-width:1001px){.right{display:contents}.grid{grid-template-areas:"left people" "left people"}.left{grid-area:left}.roster{grid-area:people}#roster .card{padding:10px 8px}.who b{font-size:15px}.avatar{width:34px;height:34px}}
+@media(max-width:1000px){.hold,main{padding-inline:14px}.grid{grid-template-columns:1fr 365px}.panel{padding:12px}.mapCard{padding:0}.avatar{width:28px;height:28px}.speed button{padding-inline:8px}#pause{min-width:75px}}
+@media(max-width:880px){.grid{display:block}.right{margin-top:13px}main{width:min(670px,100%)}#roster{grid-template-columns:repeat(2,minmax(0,1fr))}.config{grid-template-columns:1.35fr 1fr 1fr 1fr}.config button{grid-column:1/-1}.hold{justify-content:center}.hold h1{margin-left:auto}.left,.right{gap:13px}main{padding-top:11px}}
+@media(max-width:670px){.hold{padding:8px 12px;gap:6px;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto}.hold h1{grid-area:2/1;font-size:14px;margin:0 0 0 3px}.hold button{grid-area:1/2/3/3}.logo #title{width:183px}#potato{width:27px}
+ main{padding:11px 10px 27px}.config{grid-template-columns:1fr 1fr;gap:7px}.config label:first-child{grid-column:1/-1}.config label:nth-child(2){grid-column:1}.config button{grid-column:2}.config select{font-size:15px;min-height:41px}
+ .hint{font-size:13px;margin-bottom:11px}.statbar div{padding:7px 4px 8px 9px}.statbar b{font-size:18px}.statbar span{font-size:11px}.avatar{width:27px;height:27px}
+ .toolbar{gap:5px;padding:9px 9px 4px}.speed{gap:3px}.speed button{min-height:38px;padding-inline:8px;font-size:14px}#timer{font-size:12px}#pause{min-width:70px;min-height:38px;padding:6px 8px;font-size:14px}
+ .jumps{grid-template-columns:1.1fr 1fr .7fr;gap:4px;padding:6px 8px 10px}.jumps button{font-size:13px;line-height:1.15;padding:5px}#roster{gap:7px}.card{padding:8px 6px}.legend{gap:10px}.personTitle{font-size:17px}
+ #status{min-height:45px;font-size:13px}#outcomes th,#outcomes td{font-size:12px;padding:6px 4px}
+}
+@media(max-width:380px){main{padding:9px 6px 25px}.config{gap:5px}.hold button{font-size:13px}.speed button{padding-inline:5px;font-size:12.5px}.toolbar{padding-inline:6px}.hint,.jumps button{font-size:12px}#timer{font-size:11px}.tag{font-size:9px;padding-inline:3px}.card{padding:7px 5px}.statbar div{padding-left:6px}.statbar b{font-size:16px}.statbar span{font-size:10.5px}.who b{font-size:13px}.who small{font-size:10px}.avatar{width:25px;height:25px}.card .top{gap:4px}}
+</style></head>
+<body>
+<header><div class="hold"><div class="logo"><canvas id="potato" width="36" height="32"></canvas><canvas id="title" aria-label="Small Potatoes"></canvas></div><h1>Wolves in the meadow</h1><button id="guide">How it works</button></div></header>
+<main>
+<div class="config">
+<label>Village policy<select id="policy"></select></label>
+<label>Starting layout<select id="layout"></select></label>
+<label>World seed<select id="seed"></select></label>
+<label>Roles<select id="roleset"></select></label>
+<button id="reset" class="primary">Restart</button>
+</div>
+<p class="hint" id="hint"></p>
+<div class="grid">
+<div class="left">
+<section class="panel mapCard" aria-label="Live village">
+<div class="statbar">
+<div><span>Happiness</span><b id="happiness">—</b></div><div><span>Utopia</span><b id="utopia">—</b></div>
+<div><span>Thriving now</span><b id="now">0 / 10</b></div><div><span>Armed now</span><b id="armed">0</b></div>
+</div>
+<div class="scene"><canvas id="scene" class="pixel" width="960" height="640" aria-label="Live village map with ten villagers"></canvas><div id="labels"></div></div>
+<div id="status"></div>
+<div class="toolbar"><button id="pause" class="primary">Pause</button><div class="speed" aria-label="Simulation speed">
+<button data-speed="1" class="selected">1×</button><button data-speed="3">3×</button><button data-speed="10">10×</button><button data-speed="30">30×</button></div><span id="timer">0:00 / 10:00</span></div>
+<div class="track"><div id="clockBar"></div><div id="zones"></div><div id="timePin"></div></div>
+<div class="jumps"><button id="jumpW">Jump to wolves</button><button id="jumpT">First threat</button><button id="finish">Finish run</button></div>
+<div id="notice" role="status" hidden></div>
+</section>
+<section class="panel dispatch">
+<div class="flex"><h2>Village watch</h2><span class="boxLabel" id="shifts"></span></div>
+<div id="riskSummary"></div><div id="dangerEvents"></div>
+<details id="talks"><summary>Everyday chatter</summary><div id="talkLines"></div></details>
+</section>
+</div>
+<div class="right">
+<section class="panel roster">
+<div class="flex"><h2>Ten villagers</h2><span class="muted" id="points">0 points</span></div>
+<div class="flex legend"><span id="foodIcon"></span><span id="homeIcon"></span><span id="chatIcon"></span></div>
+<p id="roles"></p>
+<div id="roster"></div>
+<p class="muted" style="margin-top:10px">Tap a villager for their current needs, role and personal score. Green cards mark thriving villagers. Gold shows an armed person and red signals a demand.</p>
+</section></div>
+</div>
+<section class="panel" id="outcomes"><div class="flex"><h2>Run comparison</h2><button id="compare">Compare all policies</button></div>
+<p class="muted" id="method"></p>
+<p id="comparing" role="status"></p><div class="tablebox"><table><thead><tr><th>Policy</th><th>Points</th><th>Happiness</th><th>Utopia</th><th>Threats</th></tr></thead><tbody id="results"></tbody></table></div></section>
+<p class="fine" style="margin:15px 3px">Small Potatoes · Ten-minute fictional simulation. Runs stay on this device until you close the page.</p>
+</main>
+<dialog id="dialog" aria-labelledby="heading"><header><h2 id="heading"></h2><button id="close">Close</button></header><div id="info"></div></dialog>
+<script>
+"use strict";
+// Each hazard has a different strain on needs, travel, supply, or voluntary talks.
+// name, detail, food/shelter/connection loss, walking speed, food/rest/chat gains
+const hazards=[
+ ['Wolves in the meadow','Everyone takes a detour. Travel is 40% slower and exposure doubles.',[1,2,1],.6,[1,1,1]],
+ ['Tiger on the trail','Villagers retreat to safety. Travel slows by half and exposure triples.',[1,3,1],.5,[1,1,1]],
+ ['Drought','Food drains twice as fast and meals restore 25% less.',[2,1,1],1,[.75,1,1]],
+ ['Famine','A poor harvest cuts meals by 55%. Food drains 60% faster.',[1.6,1,1],1,[.45,1,1]],
+ ['Village illness','Rest and food needs grow by 60%. People walk more slowly.',[1.6,1.6,1],.75,[1,1,1]],
+ ['Flood','Shelter drains twice as fast and beds are half as effective.',[1,2,1],.8,[1,.5,1]],
+ ['Heavy fog','Everyone moves at 40% speed. Finding a friend takes longer.',[1,1,1],.4,[1,1,1]],
+ ['Bitter cold','Shelter drains 2.8 times as fast. Food drains 30% faster.',[1.3,2.8,1],1,[1,1,1]],
+ ['Worry wave','Connection drains twice as fast. Even a good chat restores 25% less.',[1,1,2],1,[1,1,.75]],
+ ['Kitchen fire','Neighbors set up a field kitchen. Meals restore half the usual amount.',[1,1,1],.9,[.5,1,1]]
+];
+const calm=['All clear','',[1,1,1],1,[1,1,1]];
+class HistoryLog{
+ constructor(g,seed){
+  let opts=g.opts;this.g=g;this.count=g.size;this.marks=[];this.intervals=[];this.samples=[];this.births=0;this.nextBirth=60;this.hazard=null;
+  this.socialRoll=generator(seed+3523);this.family=generator(seed+412);this.genes=generator(seed+2309);this.limit=opts.duration||600;
+  this.roll=generator(seed+723);this.hazards=[];
+  let deck=hazards.slice();
+  for(let i=0;i<(opts.risks??2);i++){
+   let from=Math.max(1,Math.round(this.limit*((i?.64:.19)+.1*this.roll()))),to=from+Math.max(1,Math.min(55,Math.floor(this.limit*.115)));
+   let event=deck.splice(Math.floor(this.roll()*deck.length),1)[0];
+   this.hazards.push({from,to,event})
+  }
+  this.opened=0;this.wise=false;this.capture(g.rate);
+ }
+ event(name,detail){this.marks.push({time:this.g.t,name,detail})}
+ step(){
+  let g=this.g,now=this.hazards.find(h=>g.t>=h.from&&g.t<h.to);
+  if(this.hazard!==now){
+   this.hazard=now;g.effect=now?now.event:calm;
+   if(now)this.event(now.event[0],now.event[1]+' Lasts '+(now.to-now.from)+'s.');
+   else if(g.t>1)this.event('All clear','The disruption ends. Lost reserves still need to be restored.')
+  }
+ }
+ inherit(a,b){
+  let rand=this.genes;
+  const from=()=>rand()<.5?a:b;
+  // Pick one template for each trait. A bias toward either extreme survives across generations.
+  let r=a.r.map((_,k)=>clamp(from().r[k]*(1+.1*(rand()-rand())),.5,4));
+  let goals=a.goals.map((_,k)=>from().goals[k]);
+  let pref=a.pref.map((v,k)=>{
+   let w=b.pref[k],h=Number(v===-1)+Number(w===-1);
+   if(this.g.channel!=='classic'){
+    const roll=rand();
+    if(!v&&!w)return roll<.01?-1:roll<.02?1:0;
+    if(!v||!w)return roll<.80?v||w:0;
+    if(v===w)return roll<.97?v:0;
+    return roll<.5?v:w
+   }
+   if(rand()<[.01,.80,.97][h])return -1;
+   if(h===2)return 0;
+   if(h===1)return Math.max(v,w);
+   return from().pref[k]
+  });
+  if(this.g.channel!=='classic')pref=inheritTraits(pref,rand);
+  return {r,goals,pref,topic:from().topic}
+ }
+ addChild(a,b,twins){
+  let g=this.g,i=g.size;
+  let n=['Sprout','Peach','Sage','Plum','Acorn','Basil','Maple','Hazel','Mint','Chive'][this.births%10]+(this.births>=10?' '+(1+Math.floor(this.births/10)):'');
+  let child=g.createPerson(i);
+  Object.assign(child,this.inherit(a,b),{n,v:[65,70,46],x:(a.x+b.x)/2,y:(a.y+b.y)/2,born:g.t,parents:[a.i,b.i],ancestors:new Set([a.i,b.i,...(a.ancestors||[]),...(b.ancestors||[])]),twins,adultAt:g.t+75,buildAfter:g.t+75,shifts:0,work:null,use:null,familyReady:g.t+75});
+  child.gender=this.socialRoll()<.5?'woman':'man';
+  socialDefaults(child,{daily:g.opts.daily,attraction:g.opts.attraction},true);
+  child.nextCheck=child.adultAt*10+DAY_TICKS;
+  child.parentsTalk=a.adultTalk[b.i];
+  for(let z of [...g.a,child]){z.trust.push(0);z.cool.push(0)}
+  g.a.push(child);g.size++;this.births++;
+  for(let p of g.town.p)p.crew.push(0);
+  let units=Math.ceil(g.size/10);
+  if(units>g.town.units){g.town.units=units;g.town.finished=-1}
+  return n
+ }
+ grow(){
+  let g=this.g;
+  if(!g.opts.grow||g.t<this.nextBirth||g.size>=150)return;
+  this.nextBirth=g.t+5;
+  let ready=a=>a.partner===-1&&!a.work&&a.familyReady<=g.t;
+  let parents=g.a.filter(ready);
+  if(parents.length<2)return;
+  // Avoid giving the first pair a permanent advantage in larger villages.
+  let offset=Math.floor(this.family()*parents.length);
+  parents=parents.slice(offset).concat(parents.slice(0,offset));
+  let seen=new Set();
+  let closeKin=(a,b)=>a.ancestors?.has(b.i)||b.ancestors?.has(a.i)||a.parents?.some(i=>b.parents?.includes(i));
+  let yes=z=>{
+   let prob=z.v[0]<20?.015:Math.min(...z.v)<30?.055:!g.eligible(z)?.14:z.safeTime<5?.31:Math.min(...z.v)>=65?.74:.54;
+   return this.family()<prob
+  };
+  for(let a of parents){
+   if(seen.has(a))continue;
+   let b=parents.find(b=>b!==a&&!seen.has(b)&&a.trust[b.i]>0&&b.trust[a.i]>0&&a.mem[b.i]!==undefined&&!closeKin(a,b)&&canParent(g,a,b));
+   if(!b)continue;
+   seen.add(a);seen.add(b);
+   let x=yes(a),y=yes(b);
+   if(!x||!y)continue;
+   let twins=g.size<149&&this.family()<(g.opts.twins??20)/100;
+   let names=[this.addChild(a,b,twins)];
+   if(twins)names.push(this.addChild(a,b,twins));
+   for(let z of [a,b]){
+    z.lastBirth=g.t;z.familyReady=g.t+110;z.careUntil=g.t+75;z.careSpeed=twins?.50:.65
+   }
+   this.event(names.join(' & ')+(twins?' are born':' is born'),a.n+' and '+b.n+' welcome '+names.join(' and ')+'. '+g.size+' villagers now count. Each newborn starts at 65 food, 70 shelter and 46 connection. Both parents move at '+(twins?'50':'65')+'% speed for 75 seconds.');
+   if(g.size>=150)this.event('Population limit','The simulation stops adding births at 150 residents.');
+   let gap=g.opts.interval??150;
+   if(gap){this.nextBirth=g.t+gap;return}
+   if(g.size>=150)return
+  }
+ }
+ capture(rate){
+  let g=this.g,miss=[0,0,0],example='',u=g.town,children=0,care=0,lowFamily=0,overdue=0;
+  for(let a of g.a){
+   if(a.overdue){overdue++;if(!example)example=a.n+' missed a daily conversation goal ('+dailyText(a)+').'}
+   if(a.adultAt>g.t)children++;
+   if(a.careUntil>g.t)care++;
+   if((a.adultAt>g.t||a.careUntil>g.t)&&!g.eligible(a))lowFamily++;
+   for(let j=0;j<3;j++)if(a.v[j]<a.goals[j]){
+    miss[j]++;
+    if(!example)example=a.n+' has '+Math.floor(a.v[j])+' '+needs[j].toLowerCase()+' and needs '+a.goals[j]+'. '+a.job+'.'
+   }
+  }
+  this.samples.push({overdue,rate,children,care,lowFamily,n:g.size,miss,example,h:this.hazard?.event[0]||'',work:u.shifts,units:u.units,open:u.p.map(p=>p.units),wisdom:g.wisdom})
+ }
+ record(rate){
+  let g=this.g;
+  if(this.opened!==g.town.opened){
+   for(let p of g.town.p)if(p.open&&!p.logged){
+    p.logged=true;this.event(p.n+' opens',p.desc)
+   }
+   this.opened=g.town.opened
+  }
+  if(g.wisdom&&!this.wise){this.wise=true;this.event('Planning ahead','People act earlier. After a full visit, supplies and plans to meet again can slow depletion.')}
+  if(rate===g.size){
+   if(!this.current){this.current={from:g.ticks-1,to:g.ticks};this.intervals.push(this.current)}
+   else this.current.to=g.ticks;
+  }else if(this.current){
+   let a=g.a.find(a=>!g.eligible(a)),k=lowest(a);
+   this.current.cause=a.overdue?a.n+' missed a daily conversation goal ('+dailyText(a)+').':a.born===g.t?a.n+' was born with '+Math.floor(a.v[k])+'% '+needs[k].toLowerCase()+', below the '+a.goals[k]+'% mark.':a.n+' fell below the '+a.goals[k]+'% '+needs[k].toLowerCase()+' mark. '+a.job+'.'+(this.hazard?' During '+this.hazard.event[0]+'.':'');
+   this.current=null
+  }
+  if(g.ticks%10===0)this.capture(rate)
+ }
+}
+"use strict";
+const bios=[
+ // name, role, thought, food / shelter / connection depletion per second, starting bars, topic
+ ['Pip','Big talker','Pip wants to be heard all day. When lonely, Pip sometimes asks for just one more minute, even after a friend says they need to go.',[1.06,1.05,2.35],[78,73,26],0],
+ ['Miso','Snack tornado','Miso gets hungry twice as fast as most friends. A growling belly can cut even a wonderful conversation short.',[2.25,1.14,1.26],[27,77,62],1],
+ ['Clover','Blanket expert','Damp ears are a disaster. Clover needs frequent time indoors, especially in a downpour.',[1.07,2.02,1.22],[70,29,63],2],
+ ['Bean','Good listener','Bean often makes time to listen, but still needs food, a dry bed and time to be heard.',[1.28,1.17,1.48],[69,71,47],0],
+ ['Rook','Seat hoarder','When desperate, Rook claims extra space at a popular spot for faster service. After others switch routes, Rook learns to try the busier alternative.',[1.81,1.48,1.12],[36,58,74],1],
+ ['Fig','Quiet sage','Fig needs less company and likes time alone after a big talk. A chance to discuss the universe is hard to resist.',[1.14,1.39,.8],[58,69,51],2]
+];
+const needs=['Food','Shelter','Connection'], colors=['#f5a53a','#55b7ed','#f17899'];
+const prompts=[
+ ['If I forgot my old home, would I still be me?','I moved once. I still set a place for my old neighbor.','What part of home would you bring here?'],
+ ['Does feeding people count as love?','It did when you saved me the crispy bit.','Who taught you to share?'],
+ ['Do you think stars ever get lonely?','Sometimes I talk to them. It helps me listen.','What do you wish they could hear?'],
+ ['Do I have to be useful to be loved?','I missed you yesterday. You were doing nothing.','Can we do nothing together?'],
+ ['What would you do with a whole free day?','Ask my sister why she stopped singing.','I could come along, if you like.'],
+ ['Can you forgive someone and still need distance?','I hope so. I need both.','Want to tell me what happened?'],
+ ['I miss someone I can’t talk to anymore.','I can listen. What made them laugh?','The way ducks waddle. Sorry, Bean.'],
+ ['Is it silly to pray for a vegetable?','You cared for that carrot for weeks.','I’m more worried about the soup.'],
+ ['Why do I feel lonely in a crowd?','Maybe nobody knows what you’re carrying.','Could we sit a little longer?'],
+ ['Do you ever worry you’re too much?','Sometimes. I still want to know what you think.','Let’s talk again tomorrow.']
+];
+const sites=[
+ {n:'Bakery',k:0,x:98,y:128,cap:2,g:14},
+ {n:'Garden',k:0,x:75,y:268,cap:2,g:8},
+ {n:'Lodge',k:1,x:380,y:128,cap:2,g:14},
+ {n:'Camp',k:1,x:400,y:267,cap:2,g:8.5}
+];
+const stops=[[183,147],[286,144],[191,224],[274,251],[236,130],[293,196],[149,189],[324,207],[240,231],[240,172]];
+const pick=a=>a[Math.floor(Math.random()*a.length)],clamp=(n,a=0,b=100)=>Math.max(a,Math.min(b,n)),dist=(a,x,y)=>Math.hypot(a.x-x,a.y-y),other=i=>i%2?i-1:i+1;
+const simClock=t=> (Math.floor(8*60+t*12)%1440);
+const dayNum=t=>1+Math.floor((t+40)/120);
+const clockText=t=>{let m=simClock(t),h=Math.floor(m/60);return (h%12||12)+':'+String(m%60).padStart(2,'0')+(h>=12?' PM':' AM')};
+const margin=(a,k)=>a.v[k]-a.goals[k];
+const lowest=a=>{let scores=a.v.map((v,i)=>v<12?v-150:margin(a,i));return scores.indexOf(Math.min(...scores))};
+const bases=[[240,213,62],[118,242,72],[349,242,74]];
+function generator(seed){return ()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296}}
+class Valley{
+ constructor(mode='gate',opts={}){
+  let seed=opts.seed??Math.floor(Math.random()*4294967296);
+  this.socialStats={same:0,different:0,shortTicks:0,shortPoints:0};this.random=generator(seed);this.sky=generator(seed+437);this.opts=opts;this.timeline=[];this.best=0;this.united=0;this.all=0;this.first=-1;this.firstLong=-1;this.training=opts.training!==false;this.wisdom=false;
+  this.pick=list=>list[Math.floor(this.random()*list.length)];
+  this.castle=mode==='castle';this.rules=this.castle;this.level=0;this.builds=0;this.coop=opts.coop!==false;this.helps=0;this.builder=-1;this.garden=false;this.mode=mode;this.gate=mode==='gate';this.score=0;this.seconds=0;this.ticks=0;
+  this.t=0;this.log=[];this.stats={talk:0,no:0,cut:0,zero:0,block:0};this.rain=0;this.closed=-1;this.until=0;this.next=26;this.fair=false;this.drain=1;this.lock=-1;this.lockEnd=0;this.calm=0;this.soup=0;this.streak=0;this.days=0;this.clean=true;this.pressure=true;
+  let start=[[224,179],[163,149],[323,162],[282,211],[90,210],[299,255]];
+  this.size=mode==='build'?opts.size||6:6;this.capacity=opts.scaled?Math.max(1,Math.round(this.size/6)):1;
+  this.channel=opts.channel||'auto';this.menu=opts.menu||'mixed';this.flavor={online:0,person:0};
+  if(!opts.lab&&this.size===6)this.zones=Array.from({length:64},()=>({ut:0,points:0}));
+  this.createPerson=i=>{
+   const [n,role,bio,r,v,topic]=bios[i%6];
+   const a={i,n:i<6?n:n+' '+(1+Math.floor(i/6)),role,bio,topic,r:r.slice(),v:v.slice(),x:start[i%6][0],y:start[i%6][1],kit:[0,0,0],flip:i>1,act:'idle',job:'Waking up',detail:'Looking at all three needs.',due:0,dest:null,partner:-1,at:-1,next:null,say:'',sayEnd:0,trust:Array(this.size).fill(0),cool:Array(this.size).fill(0),rest:0,learn:0,pressure:0,mem:{},scar:[],low:[false,false,false],buff:0,topicIndex:0,talks:0,miss:0,refuse:0,lastAsk:-99,rebuff:0,plan:-1,met:-1};
+   a.pass=0;a.points=0;a.retry=0;a.goals=[50,50,50];a.safeTime=0;a.ready=0;a.gave=0;a.lastHelper=-10;a.inside=this.castle&&(a.i===3||a.i===5);
+   a.familyReady=0;initializeSocial(a,opts);setUpTraits(a,opts);return a
+  };
+  this.a=Array.from({length:this.size},(_,i)=>this.createPerson(i));
+  this.effect=calm;this.possible=0;this.utopiaTicks=0;
+  if(mode==='build'){this.town=new Town(this);if(opts.lab){this.next=Infinity;this.history=new HistoryLog(this,seed)}return}
+  if(mode==='mixed')this.profiles(true);
+  if(this.castle){
+   this.a[5].x=178;this.a[5].y=124;this.a[3].x=297;this.a[3].y=133;
+   for(let a of this.a)if(a.inside){a.v=[95,98,91];a.safeTime=3}else a.y=Math.max(a.y,199);
+   this.post('home','Bean and Fig hold the hill fort. Outside, shelter drains fast. Can the insiders build a safer path?');return
+  }
+  if(mode==='storm'){this.rain=24;this.next=19}
+  if(mode==='commons'){this.fair=true}
+  if(this.gate){
+    this.a[0].v=[96,89,39];this.a[1].v[0]=23;this.a[4].v=[58,65,56];
+    this.post('food','Pip controls the bakery. Finish a talk with Pip for 30 seconds of access. The little garden is open to everyone.');
+  }else this.post('sun','The village wakes up. Pip wants a heart-to-heart. Miso wants breakfast.');
+  this.ask(this.a[0],this.a[1]);if(this.gate)this.bubble(this.a[0],'Talk for toast?',3);this.a.slice(1).forEach(a=>{if(a.i===4||a.i===5){a.due=a.i;return}if(a.partner<0)this.choose(a)});
+ }
+ post(type,msg){this.log.unshift({type,msg,t:this.t});if(this.log.length>110)this.log.pop()}
+ bubble(a,str,d=3){a.say=str;a.sayEnd=this.t+d}
+ eligible(a){return a.v.every((v,k)=>v>=a.goals[k])}
+ profiles(on){this.a.forEach(a=>{a.goals=on?[[20,20,50],[70,50,10],[40,70,35],[35,40,45],[55,50,40],[50,50,20]][a.i].slice():[50,50,50];a.safeTime=0})}
+ danger(a){return this.castle&&a.y>159&&!bases.slice(0,this.level).some(([x,y,r])=>dist(a,x,y)<=r)}
+ together(a,b){return !this.rules||a.inside===b.inside||this.level>=1}
+ spots(a){return !this.rules?stops:stops.filter(([x,y])=>a.inside?y<=150:y>=180)}
+ help(a){
+  if(a.adultAt>this.t)return false;
+  if(!this.coop||a.safeTime<2.5||a.ready>this.t||Math.min(...a.v)<20)return false;
+  const priority=b=>margin(b,lowest(b))-(b.careUntil>this.t||b.adultAt>this.t?10:0);
+  let friends=this.a.filter(b=>b!==a&&!this.eligible(b)).sort((b,c)=>priority(b)-priority(c));
+  if(!friends.length)return false;
+  if(this.castle&&this.level<3&&this.builder<0&&a.inside&&friends.some(b=>!b.inside)){
+   this.builder=a.i;a.ready=this.t+13;
+   this.move(a,215+this.level*21,149,'help','Building shelter','Preparing a shelter kit inside the walls. The shared crew will put it up outside.');
+   this.bubble(a,'Build!',2);return true
+  }
+  for(let b of friends){
+   let k=lowest(b);
+   if(k===2&&this.together(a,b)&&b.partner<0&&b.act!=='push'&&b.act!=='help'&&b.i!==this.builder&&a.cool[b.i]<=this.t&&Math.min(b.v[0],b.v[1])>35&&a.rest<this.t){
+    a.ready=this.t+9;if(this.ask(a,b)){a.pair.help=true;this.post('heart',a.n+' makes time for '+b.n+' even with a full social battery.');}return true
+   }
+   if(k<2&&b.v[k]<(b.careUntil>this.t||b.adultAt>this.t?b.goals[k]:42)&&b.lastHelper<this.t-10&&margin(a,k)>=13&&(this.together(a,b)||a.inside)){
+    b.lastHelper=this.t;a.v[k]-=9;b.v[k]=clamp(b.v[k]+21);a.ready=this.t+13;this.helps++;a.gave++;
+    this.bubble(a,k?'Blanket!':'Snacks!',2);this.bubble(b,'+21',1.8);this.post(k?'home':'food',a.n+' sends '+(k?'a warm blanket':'a snack parcel')+' to '+b.n+'. '+a.n+' spends 9 '+needs[k].toLowerCase()+', '+b.n+' gains 21.');
+    a.job=k?'Sharing blankets':'Sharing food';a.detail='Using spare capacity to meet a neighbor’s actual need.';a.act='wait';a.due=this.t+1.6;return true
+   }
+  }
+  return false
+ }
+ finishBuild(a){
+  this.builder=-1;this.helps++;a.gave++;this.builds++;
+  if(this.builds>=2){this.builds=0;this.level++;this.post('home',a.n+' finishes '+['','the meeting shelter. Insiders can now walk out to talk!','the garden shelter. The western path is safer.','the camp shelter. All three safe zones are up!'][this.level]);this.bubble(a,'Built!',2)}
+  else this.post('home',a.n+' sends materials for shelter '+(this.level+1)+'. One more shift will finish it.');
+  this.stop(a)
+ }
+ get rate(){return this.a.filter(a=>this.eligible(a)).length}
+ get wet(){return this.t<this.rain}
+ get night(){let m=simClock(this.t);return m<360||m>=1200}
+ get weather(){return this.wet?'Rain':this.night?'Clear night':'Sunny'}
+ get busy(){return this.t<this.until}
+ get blocked(){return !this.fair&&this.t<this.lockEnd?this.lock:-1}
+ get traffic(){return sites.map((s,i)=>this.a.filter(a=>a.at===i).length)}
+ cap(j){let c=j<2?this.opts.food:this.opts.beds;
+  let places=c?2*(j%2?Math.floor(c/2):Math.ceil(c/2)):sites[j].cap;
+  return (this.busy&&this.closed===j?0:(j===1&&this.gate&&!this.garden?1:places*this.capacity)-(this.blocked===j?1:0))}
+ release(a){a.work=null;a.use=null;if(a.i===4&&a.at===this.blocked)this.lockEnd=0;a.at=-1;a.dest=null;a.partner=-1;a.pair=null}
+ stop(a,delay=.2){this.release(a);a.act='idle';a.due=this.t+delay;a.job='Thinking…';a.detail='Checking what needs attention next.'}
+ move(a,x,y,arrive,job,detail){a.dest={x,y,arrive};a.act='walk';a.job=job;a.detail=detail;a.due=this.t+18}
+ choose(a){
+  this.release(a);
+  let due=seekDaily(this,a);
+  if(!due&&this.town&&this.town.join(a))return;
+  if(!due&&this.help(a))return;
+  let k=lowest(a);
+  if(this.wisdom&&this.eligible(a)){
+   let slack=a.v.map((v,j)=>margin(a,j)-a.r[j]*(j===2?11:8));
+   k=slack.indexOf(Math.min(...slack))
+  }
+  if(due)k=2;
+  if(!due&&this.eligible(a)&&Math.min(...a.v)>37&&a.safeTime<2.5&&this.coop&&!this.wisdom){a.job='Taking a breath';a.detail='Needs met. Recharging before helping.';a.act='wait';a.due=this.t+.5;return}
+  if(!due&&margin(a,k)>(this.wisdom?Math.min(34,20+5*a.r[k]):14)&&Math.min(...a.v)>31){this.stroll(a,false);return}
+  if(k===2&&Math.min(a.v[0],a.v[1])>31){
+   let targets=this.a.filter(b=>a!==b&&this.together(a,b)&&b.i!==this.builder&&b.act!=='help'&&b.act!=='push'&&a.cool[b.i]<=this.t&&b.partner===-1&&b.act!=='low');
+   let score=b=>socialPriority(this,a,b)+affinity(this,a,b)+(this.wisdom?(b.rest>this.t||b.work||b.at>=0||b.use?-55:15)+(b.v[2]<80?10:0):0)+(b.i===0&&this.gate&&a.v[0]<65&&a.pass<this.t?21:0)+(100-b.v[2])*.35+Math.min(b.v[0],b.v[1])*(a.rebuff?.85:.2)-dist(a,b.x,b.y)*.07+a.trust[b.i]*5+(b.topic===a.topic?7:0)+(b.act==='idle'||b.act==='wait'?10:0)+(b.plan===a.i?45:0)+(b.at>=0?-10:0);
+   let ranked=targets.map(b=>[b,score(b)]).sort((l,r)=>r[1]-l[1]);
+   if(ranked.length)targets[0]=ranked[0][0];
+   if(targets.length&&this.t-a.lastAsk>2.4){this.ask(a,targets[0]);return}
+   if(Math.min(a.v[0],a.v[1])>39){this.stroll(a,true);return}
+  }
+  this.seek(a,k===2?(a.v[0]<=a.v[1]?0:1):k)
+ }
+ stroll(a,lonely){
+  let p=this.pick(this.spots(a).filter(([x,y])=>!this.a.some(b=>b!==a&&dist(b,x,y)<32)))||this.pick(this.spots(a));
+  this.move(a,p[0],p[1],'idle',lonely?'Seeking a friend':'Wandering',lonely?'Waiting for a willing friend. Time alone cannot fill the conversation bar.':'All three needs are comfortable for now.');
+  a.due=this.t+(lonely?2.8:4.5)
+ }
+ seek(a,k){
+  if(this.town&&this.town.visit(a,k))return;
+  if(k===1&&this.castle&&!a.inside&&this.level>0){
+   let loc=bases.slice(0,this.level).slice().sort((l,r)=>dist(a,l[0],l[1])-dist(a,r[0],r[1]))[0];
+   if(dist(a,loc[0],loc[1])<dist(a,400,267)+42||this.cap(3)<=this.traffic[3]){
+    this.move(a,loc[0]+(a.i%3-1)*24,loc[1]+12+(a.i%2)*8,'warm','To an outpost','Using the nearest community shelter. Its roof is open to everyone.');return
+   }
+  }
+  let js=k===0?[0,1]:[2,3],loads=this.traffic;
+  let cost=j=>(a.i===4&&!a.adultAt&&this.pressure&&!this.fair&&a.follow===j?-8:0)+dist(a,sites[j].x,sites[j].y)/41+((85-a.v[k])/(k||this.channel==='classic'?sites[j].g:baseRate(this,a,j)))+loads[j]*2.1+(a.avoid===j&&a.avoidEnd>this.t?6:0);
+  if(this.rules)js=js.filter(j=>a.inside?j%2===0:j%2===1);
+  let denied=this.gate&&k===0&&a.i!==0&&a.pass<=this.t;
+  if(denied){
+   let pip=this.a[0];
+   if(a.v[0]>30&&a.v[2]<78&&a.v[1]>32&&pip.partner<0&&pip.act!=='push'&&pip.at<0&&a.cool[0]<=this.t&&this.t>a.retry){
+    a.retry=this.t+17;this.ask(a,pip);return;
+   }
+   if(this.t>=a.retry){
+    this.post('alert',a.n+' skips Pip’s talk toll and tries the public garden.');a.retry=this.t+16;
+   }
+   js=[1]
+  }
+  let open=js.filter(j=>this.cap(j)>loads[j]).sort((l,r)=>cost(l)-cost(r));
+  if(!k&&this.channel!=='classic'&&open.length){
+   const good=open.filter(j=>mealStance(this,a,j)>=0);
+   if(good.length)open=good;
+   else if(!a.tryBite||a.v[0]>=35){
+    a.act='wait';a.due=this.t+1.5;a.job='Waiting for another dish';
+    a.detail=a.tryBite?'Will consider a small bite below 35 food.':'Declines this dish even in a shortage.';
+    if(a.v[1]<25)this.seek(a,1);
+    return
+   }
+  }
+  if(!open.length){a.act='wait';a.due=this.t+1;a.job=k?'Waiting for shelter':'Waiting for food';a.detail=denied?'Pip’s bakery requires a chat. The public garden is busy.':'Both locations are full or closed. Trying again shortly.';return}
+  let j=open[0],s=sites[j];a.at=j;
+  let used=this.a.find(b=>b!==a&&b.at===j);a.slot=used?1-used.slot:a.x<s.x?0:1;
+  let backup=denied||this.cap(other(j))<=loads[other(j)];
+  if(backup&&!this.rules&&!denied&&a.rerouted!==j){this.post(k?'home':'food',a.n+' tries the '+s.n.toLowerCase()+' instead. The '+sites[other(j)].n.toLowerCase()+' has no space.');a.rerouted=j}
+  this.move(a,s.x+(a.slot?16:-16),s.y+(a.slot?6:0),k?'rest':'eat','To '+s.n,(backup?'Changing routes. ':'')+needs[k]+' is urgent. '+s.n+' has space.');
+  if(a.i===4&&!a.adultAt&&this.pressure&&!this.fair&&this.cap(j)>1&&a.v[k]<46&&this.t>=a.pressure&&this.t>=this.lockEnd){
+   a.follow=undefined;a.pressure=this.t+26;this.lock=j;this.lockEnd=this.t+11;this.stats.block++;
+   this.bubble(a,'Both mine!',3);this.post('alert','Rook grabs both spots at the '+s.n.toLowerCase()+' to get served faster.'+(a.learn?' Rook remembers where the crowd moved.':''));
+   if(used){this.bump(used,j);a.learn++}
+  }
+ }
+ bump(a,j){
+  a.avoid=j;a.avoidEnd=this.t+16;this.bubble(a,'Plan B!',2.6);this.stop(a,.35);a.rerouted=-1;
+  if(this.a[4]&&this.a[4].at===j&&this.blocked===j){a.trust[4]=Math.max(-3,a.trust[4]-1);this.a[4].follow=other(j)}
+ }
+ ask(a,b){
+  a.lastAsk=this.t;
+  let f=b.v[0],s=b.v[1],c=b.v[2],k=f<s?0:1;
+  let ready=!b.work&&Math.min(f,s)> (b.i===3?26:34)&& (b.at<0||Math.min(f,s)>52) && (dailyMatch(this,b,a)||c<(this.wisdom?88:b.i===5?66:84)+b.trust[a.i]*4||(this.coop&&b.safeTime>3&&a.v[2]<a.goals[2]&&b.trust[a.i]>=0)) && this.t>=b.rest&&(!this.wisdom||!this.eligible(b)||(Math.min(margin(b,0),margin(b,1))>10&&!b.use&&b.at===-1));
+  if(!ready){
+    let physical=!b.work&&(Math.min(f,s)<42||b.at>=0);
+    let reply=b.work?'On shift!':physical?(k?'I’m freezing!':'Gotta eat!'):(b.i===5?'Solo time!':'Later?');
+    let why=b.work?'I want to finish this shift first.':physical?(k?'I’m cold. I need a dry bed.':'My stomach just growled in three languages.'):(this.t<b.rest?'I need a breather.':'I’d like a little quiet time.');
+    this.bubble(a,'Can we talk?',2.9);this.bubble(b,reply,2.9);
+    this.post('chat',a.n+' asks to talk. '+b.n+' says, “'+why+'”');
+    this.stats.no++;a.miss++;b.refuse++;a.rebuff++;a.cool[b.i]=this.t+12;
+    a.job='Looking elsewhere';a.detail=b.n+' said no. Checking who has energy to talk.';a.act='wait';a.due=this.t+3;
+    if(physical&&c<65&&b.plan<0){b.plan=a.i}
+    if(a.i===0&&a.v[2]<41&&this.pressure&&!this.fair&&this.t>=a.pressure){
+     a.act='push';a.due=this.t+3.6;a.pressure=this.t+24;a.pushTo=b.i;a.job='Pestering '+b.n;a.detail='Pip wants another minute. A refusal still stands. No connection gain.';
+     a.cool[b.i]=this.t+23;b.trust[a.i]=Math.max(-3,b.trust[a.i]-1);a.pushSay=this.t+1.6;
+    }
+    return false;
+  }
+  let prior=a.mem[b.i],topic=prior===undefined?(a.talks===0?a.topic:Math.floor(this.random()*prompts.length)):(prior+3)%prompts.length;
+  let valid=this.rules&&a.inside!==b.inside?[[240,199],[230,223]]:this.spots(a);let opts=valid.filter(([x,y])=>!this.a.some(z=>z!==a&&z!==b&&((z.partner>=0&&z.pair&&Math.hypot(z.pair.x-x,z.pair.y-y)<62)||dist(z,x,y)<32)));
+  let [x,y]=(opts.length?opts:valid).slice().sort(([x,y],[u,v])=>dist(a,x,y)+dist(b,x,y)-dist(a,u,v)-dist(b,u,v))[0];
+  let online=computer(this,a,b),fire=!online&&this.town&&this.town.campfire(a,b);
+  if(fire){x=240;y=182;this.town.p[4].uses++}
+  let pair={online,adults:adult(this,a)&&adult(this,b),fire,x,y,topic,by:a.i,start:null,stage:0,prior,shared:a.topic===b.topic};
+  let retry=a.plan===b.i||b.plan===a.i;
+  for(let [z,w] of [[a,b],[b,a]]){
+   this.release(z);z.partner=w.i;z.pair=pair;z.plan=-1;z.rebuff=0;
+   if(online){z.act='talk';z.job='Online with '+w.n;z.detail='Both agreed to chat from here.'}
+   else this.move(z,x+(z===a?-17:17),y,'talk','Meeting '+w.n,'Both agreed. They have to meet before either gains connection.');
+  }
+  this.bubble(a,online?'Chat online?':retry?'I’m back!':'Walk with me?',2);this.bubble(b,'Yes!',2);
+  this.post('chat',online?a.n+' and '+b.n+' start a computer chat.':fire?a.n+' and '+b.n+' agree to talk by the fire.':retry?a.n+' and '+b.n+' find each other again after a rain check.':a.n+' and '+b.n+' both want to talk.');
+  return true
+ }
+ finish(a,b,early){
+  const pair=a.pair;let first=early||a;
+  for(let [z,w] of [[a,b],[b,a]]){
+   if(!early){
+    if(this.wisdom&&pair.fire)z.kit[2]=this.t+48;
+    if(w.i===0&&this.gate){z.pass=this.t+30;this.post('food',z.n+' finished a talk with Pip. Bakery access for 30 seconds.')}
+    rememberChat(this,z,w,pair);z.talks++;z.mem[w.i]=pair.topic;z.trust[w.i]=Math.min(3,z.trust[w.i]+1);z.rest=this.t+(z.i===5?10:4);
+   }
+   z.cool[w.i]=this.t+(early?7:10);this.stop(z,.6);
+  }
+  if(early){
+   this.stats.cut++;let k=first.v[0]<first.v[1]?0:1;
+   this.post('alert',first.n+' ends the chat early. “'+(k?'My socks are soaked.':'Sorry, my belly has opinions.')+'” They can try later.');
+   this.bubble(first,k?'Too cold!':'Lunch!',2.5);this.bubble(first===a?b:a,'Catch you later',2.5);
+   first.plan=(first===a?b:a).i
+  }else{
+   this.flavor[pair.online?'online':'person']++;
+   finishSocial(this,a,b,pair);
+   if(pair.help){this.helps++;a.gave++}this.stats.talk++;this.bubble(a,'♥',2);this.bubble(b,'♥',2);
+   this.post('heart',a.n+' and '+b.n+(pair.online?' finish an online chat.':this.channel!=='classic'&&a.times[b.i]>=4?' finish a talk in person.':' feel heard.')+(pair.prior!==undefined?' They remembered their last talk.':pair.shared?' They share a favorite topic.':''))
+  }
+ }
+ talk(a,b,dt){
+  let p=a.pair;if(p.by!==a.i)return;
+  let early=[a,b].find(z=>Math.min(z.v[0],z.v[1])<19);
+  if(early){this.finish(a,b,early);return}
+  if(a.act!=='talk'||b.act!=='talk')return;
+  if(p.start===null){p.start=this.t;for(let [z,w] of [[a,b],[b,a]]){z.job=(p.online?'Online with ':'Talking to ')+w.n;z.flip=z.x>w.x;z.detail=prompts[p.topic][0];chatStart(this,z,w,p)}}
+  let elapsed=this.t-p.start;
+  if(elapsed>=p.stage*2.6&&p.stage<3){
+   let sp=p.stage===1?b:a;this.bubble(sp,['Big question…','I hear you','Tell me more'][p.stage],2.45);
+   this.post('chat',sp.n+' to '+(sp===a?b:a).n+' · “'+prompts[p.topic][p.stage]+'”');p.stage++;
+  }
+  for(let z of [a,b])z.v[2]=clamp(z.v[2]+dt*this.effect[4][2]*(p.fire?1.3:1)*(8.6+(p.shared?1.5:0)+(p.prior!==undefined?1.3:0))*conversationFactor(this,z,z===a?b:a,p));
+  if(elapsed>=7.6)this.finish(a,b,null)
+ }
+ weatherEvent(t){
+  if(t==='gate'){
+    this.gate=!this.gate;this.post('food',this.gate?'Pip takes the bakery key. A chat buys 30 seconds of access.':'The gate opens! Everyone can eat, even if they turn down a chat.');
+    if(this.gate){let guests=this.a.filter(a=>a.at===1);if(guests.length>1&&!this.garden)this.bump(guests[1],1);
+     for(let a of this.a)if(a.at===0&&a.i&&a.pass<=this.t)this.bump(a,0)}
+  }
+  if(t==='rain'){this.rain=this.t+20;this.post('rain','Cloudburst! Shelter drains faster outdoors for 20 seconds.')}
+  if(t==='close'){
+   this.closed=this.sky()<.5?0:2;this.until=this.t+18;
+   this.post('alert',this.closed?'The lodge has a leaky roof! It closes for 18 seconds.':'A loaf jammed the oven! Bakery closed for 18 seconds.');
+   for(let a of this.a)if(a.at===this.closed)this.bump(a,a.at)
+  }
+  if(t==='soup'&&this.t>=this.soup){
+   this.soup=this.t+32;for(let a of this.a){a.v[0]=clamp(a.v[0]+24);this.bubble(a,'+24',1.8)}
+   this.post('food','Soup delivery! Everyone gets +24 food. No strings attached.')
+  }
+  if(t==='fair'){this.fair=!this.fair;if(this.fair){this.lockEnd=0;for(let a of this.a)if(a.act==='push')this.stop(a)}
+   this.post('heart',this.fair?'Fair play on. One seat each. A no ends the request right away.':'Fair play off. Pushy tactics can return when needs get low.')}
+ }
+ step(dt){
+  let old=dayNum(this.t);this.t=(this.ticks+=Math.round(dt*10))/10;if(this.town)this.town.tick();if(this.history)this.history.step();
+  if(!this.wisdom&&this.training&&this.town&&this.town.opened>=3&&this.t>=55){
+   this.wisdom=true;this.post('star','The village learns to plan ahead! They pack leftovers, borrow warm coats and arrange a next chat.');this.bubble(this.a[0],'Plan ahead!',3)
+  }
+  if(dayNum(this.t)>old){if(this.clean)this.days++;this.post('sun','Day '+dayNum(this.t)+(this.clean?' · Nobody hit zero yesterday!':' · A fresh chance to meet everyone’s needs.'));this.clean=true}
+  if(this.t>=this.next){this.weatherEvent(this.sky()>(this.mode==='storm'?.26:.5)?'rain':'close');this.next=this.t+(this.mode==="storm"?24:40)+this.sky()*16}
+  for(let a of this.a){
+   if(this.ticks>=a.nextCheck)refreshGoal(this,a);
+   for(let k=0;k<3;k++){
+    let speed=k===1&&a.act!=='rest'&&a.act!=='warm'&&!(a.act==='benefit'&&a.use.k===1)?(this.danger(a)?2.35:(this.castle&&a.y>159?.5:1))*(this.wet?2:1)*(this.night?1.26:1):1;
+    let loss=dt*a.r[k]*this.drain*speed*this.effect[2][k]*(this.t<a.kit[k]?.48:1);
+    if(k===1&&this.protect&&(this.community||a.armed))loss*=1-this.protect;
+    if(k===2&&a.reserve>0){let spent=Math.min(a.reserve,loss);a.reserve-=spent;loss-=spent}
+    a.v[k]=clamp(a.v[k]-loss);
+    if(a.v[k]<.001){
+     this.clean=false;
+     if(!a.low[k]){this.stats.zero++;a.low[k]=true;this.bubble(a,'SOS!',2);this.post('alert',a.n+' hit zero '+needs[k].toLowerCase()+'! '+(k===2?'They need a willing listener.':'Neighbors are arranging emergency help.'));a.scar[k]=this.t+3}
+     if(k<2&&this.t>a.scar[k]){a.v[k]=38;this.post(k?'home':'food','Neighbors bring '+a.n+(k?' a dry blanket.':' some emergency bread.'))}
+    }else if(a.v[k]>5)a.low[k]=false;
+   }
+   if(this.castle&&this.level<3&&a.inside&&this.builder===-1&&a.act==='walk'&&a.dest.arrive==='idle'&&this.coop&&a.safeTime>=2.5&&a.ready<=this.t)this.stop(a);
+   if(a.act==='push'&&a.pushSay&&a.pushSay<this.t){
+    a.pushSay=0;this.bubble(a,'One minute?',2);this.bubble(this.a[a.pushTo],'Nope!',1.8);
+    this.post('alert',a.n+' asks again. '+this.a[a.pushTo].n+' walks away. Trust falls, and neither gains connection.');
+   }
+   a.safeTime=this.eligible(a)?a.safeTime+dt:0;
+   if(a.work&&this.town.working(a))continue;
+   if(a.act==='benefit'){this.town.replenish(a,dt);continue}
+   if(a.act==='warm'){a.v[1]=clamp(a.v[1]+dt*15);if(a.v[1]>88||a.v[1]>40&&a.v[0]<18)this.stop(a);continue}
+   if(a.act==='help'){if(this.t>=a.due)this.finishBuild(a);continue}
+   if(a.act==='walk'){
+    let d=a.dest,L=dist(a,d.x,d.y),delta=dt*41*this.effect[3]*(a.careUntil>this.t?a.careSpeed:1);
+    a.flip=d.x<a.x;
+    if(L<=delta){a.x=d.x;a.y=d.y;a.dest=null;a.act=d.arrive;if(this.town)this.town.arrive(a);
+     if(a.at>=0){let k=sites[a.at].k;a.job=k?'Resting at '+sites[a.at].n:'Eating at '+sites[a.at].n;a.detail=k?'Warming up and drying off.':'Food is going up. A chat can wait.';this.bubble(a,k?'Zzz':'Nom!',1.6);if(!k)welcomeMeal(this,a,a.at)}
+     if(a.act==='warm'){a.job='Safe at outpost';this.bubble(a,'Cozy!',2)}
+     if(a.act==='help'){a.due=this.t+3;this.bubble(a,'Hammer time!',2.7)}
+     if(a.act==='talk')a.job='Waiting for '+this.a[a.partner].n;
+    }else{a.x+=(d.x-a.x)*delta/L;a.y+=(d.y-a.y)*delta/L}
+    if(a.at<0&&a.i!==this.builder&&a.partner===-1&&d.arrive==='idle'&&(this.t>a.due||Math.min(...a.v)<12&&this.t>a.due-2))this.stop(a,.1);
+    else if(a.at>=0&&a.v[1-sites[a.at].k]<12&&a.v[sites[a.at].k]>25)this.stop(a);
+   }else if(a.act==='rest'||a.act==='eat'){
+    const s=sites[a.at],k=s.k;
+    a.v[k]=clamp(a.v[k]+dt*this.effect[4][k]*(k?s.g:baseRate(this,a,a.at))*((a.i===4&&this.blocked===a.at)?1.55:1));
+    if((!k&&mealStance(this,a,a.at)<0&&(a.v[0]>=35||this.t>=a.biteEnd))||a.v[k]>=Math.max(this.wisdom?96:87,a.goals[k]+6)||a.v[k]>=65&&Math.min(...a.v)<25||a.v[k]>=28&&a.v[1-k]<12){
+     let last=a.at;
+     if(a.i===4&&last===this.blocked)this.lockEnd=this.t;
+     this.stop(a);a.rerouted=-1;
+     if(a.plan>=0&&a.v[2]<69&&Math.min(a.v[0],a.v[1])>34){
+      let b=this.a[a.plan];if(this.together(a,b)&&b.i!==this.builder&&b.partner<0&&a.cool[b.i]<this.t&&b.act!=='push')this.ask(a,b)
+     }
+    }
+   }else if(a.partner<0&&this.t>=a.due)this.choose(a)
+  }
+  for(let a of this.a)if(a.partner>=0&&a.pair.by===a.i)this.talk(a,this.a[a.partner],dt);
+  if(this.gate&&this.coop&&!this.garden&&this.t>=52&&(this.stats.zero>0||this.stats.no>7)){this.garden=true;this.post("food","Fed up with the toll, neighbors open a second garden stand. More vegetables, no chat required.")}
+  for(const a of this.a)if(a.overdue){updateCap(a);a.cappedTicks+=Math.round(dt*10)}
+  if(this.processWolf)this.processWolf();
+  if(this.history)this.history.grow();
+  const rate=this.rate;
+  if(this.zones)recordGroups(this,dt);
+  if(this.a.some(a=>a.overdue)){
+   this.socialStats.shortTicks+=Math.round(dt*10);
+   if(this.ticks%10===0)this.socialStats.shortPoints+=rate
+  }
+  if(this.history)this.history.record(rate);
+  this.united=rate===this.size?this.united+Math.round(dt*10):0;
+  if(this.united){
+   this.utopiaTicks+=Math.round(dt*10);
+   if(this.first<0)this.first=this.t;
+   if(this.united>=1200&&this.firstLong<0){this.firstLong=this.t;this.post('star','Sustained Utopia! Everyone has met all three needs for two minutes straight.')}
+   this.best=Math.max(this.best,this.united)
+  }
+  if(this.ticks%10===0){
+   this.seconds++;this.possible+=this.size;
+   for(let a of this.a)if(this.eligible(a)){this.score++;a.points++}
+   if(rate===this.size)this.all++;
+   this.timeline.push(rate);if(this.timeline.length>3600)this.timeline.shift()
+  }
+ }
+}
+"use strict";
+// Each person has a different stake in the five plans. A hard no wins over every incentive.
+const plans=[
+ ['broccoli','Broccoli stall',0,161,186,4,2,'Two seats for hot broccoli. A favorite dish fills the food bar faster.'],
+ ['berry','Berry cart',0,163,256,4,2,'Two seats for berry pies. People who refuse broccoli have another option.'],
+ ['cottage','Tiny cottage',1,320,179,4,1,'One dry bed, close to the square. Only four shifts to get it ready.'],
+ ['manor','Big house',1,316,258,12,3,'Three warm beds under one roof. It takes three times the work of a cottage.'],
+ ['circle','Story circle',2,240,172,5,2,'One pair at a time. Both people must still agree. A fireside talk restores connection 30% faster.']
+];
+const stances=[
+ [0,1,0,-1,1],[-1,1,0,0,0],[1,-1,1,-1,0],
+ [0,0,1,0,1],[-1,0,0,1,0],[1,0,1,-1,1]
+];
+const titles=['NO BROCCOLI','No berries','No tiny homes','No big houses','No campfires'];
+const blockers=['I refuse to nail a single plank to a tiny green tree.','Berry juice on my paws? Absolutely not.','I need room for my knees.','Twelve shifts for one roof? I’ll pass.','Too smoky. We can still talk somewhere else.'];
+class Town{
+ constructor(g){
+  this.g=g;
+  this.units=Math.max(1,Math.ceil(g.size/10));
+  this.p=plans.map(([key,n,k,x,y,cost,cap,desc],j)=>({key,n,k,x,y,cost,per:cap,cap:0,units:0,desc,j,work:0,lead:-1,uses:0,crew:Array(g.size).fill(0),open:false}));
+  this.next=9;this.firstBuild=-1;this.finished=-1;this.shifts=0;this.opened=0;
+  const start=[[241,199],[123,145],[182,202],[271,200],[330,255],[300,150]];
+  const opening=[[77,71,38],[49,84,68],[47,76,65],[82,80,81],[78,45,79],[88,85,71]];
+  for(let a of g.a){
+   let id=a.i%6;
+   a.v=opening[id].slice();[a.x,a.y]=start[id];a.pref=stances[id].slice();
+   if(a.i>=6){a.x+=Math.round(g.random()*40-20);a.y+=Math.round(g.random()*35-20);a.v=a.v.map(v=>v+Math.floor(g.random()*20-10))}
+   if(g.opts.style==='picky')a.pref=a.pref.map((v,j)=>v===1?1:(a.i+2*j)%3!==0?-1:v);
+   if(g.opts.style==='flex')a.pref=a.pref.map(v=>v<0?0:v);
+   if(g.channel!=='classic')a.pref=startingTraits(a,g.opts,a.pref);
+   if(g.opts.style==='social')a.r[2]*=1.6;
+   if(g.opts.style==='easy')a.goals=[30,30,30];
+   if(g.opts.style==='mixed')a.goals=[[20,20,50],[70,50,10],[40,70,35],[35,40,45],[55,50,40],[50,50,20]][id].slice();
+   if(g.opts.start==='short')a.v=a.v.map(v=>v-19);
+   if(g.opts.start==='full')a.v=[89,91,90];
+   a.work=null;a.use=null;a.buildAfter=0;a.shifts=0;
+  }
+  for(let [j,i] of [[4,0],[3,4],[0,2]]){
+   let a=g.a[i];if(!a||a.pref[j]<0)a=g.a.find(b=>b.pref[j]>=0);
+   if(a)this.propose(j,a.i)
+  }
+  if(g.a[1].pref[0]<0)g.bubble(g.a[1],'NO BROCCOLI',4);if(g.a[5])g.bubble(g.a[5],'Tiny homes!',3);
+  if(g.a[1].pref[0]<0)g.post('food','Miso declines the broccoli stall. “I’d rather build a pie cart.”');
+ }
+ propose(j,i){
+  let g=this.g,p=this.p[j],a=g.a[i];p.lead=i;p.since=g.t;
+  g.post(['food','home','chat'][p.k],a.n+' proposes the '+p.n.toLowerCase()+'. '+p.cost+' shifts needed.');
+  g.bubble(a,p.n+'?',2.6)
+ }
+ tick(){
+  let g=this.g;if(g.t<this.next)return;
+  this.next=g.t+13;
+  // People who object to a plan can suggest a smaller or tastier competing one.
+  for(let j of [1,2]){
+   let p=this.p[j];if(p.lead!==-1)continue;
+   let options=g.a.filter(a=>a.pref[j]>=0&&!a.work&&a.partner<0&&!(a.adultAt>g.t));
+   if(options.some(a=>a.pref[j]===1))options=options.filter(a=>a.pref[j]===1);
+   let urgency=a=>(a.pref[other(j)]===-1?45:0)+(a.goals[p.k]-a.v[p.k]);
+   options.sort((a,b)=>urgency(b)-urgency(a));
+   if(!options.length)continue;
+   let a=options[0];this.propose(j,a.i);
+   g.post(['food','home'][p.k],a.n+' suggests an alternative. “'+(j===1?'How about pies for the tiny-tree skeptics?':'We can finish a little place in four shifts.')+'”');return
+  }
+ }
+ builders(p){return this.g.a.filter(a=>a.work===p)}
+ occupants(p){return this.g.a.filter(a=>a.use===p)}
+ willing(a,p){
+  if(a.pref[p.j]<0)return -1;
+  if(Math.min(a.v[0],a.v[1])<35||a.v[2]<20)return 0;
+  if(a.pref[p.j]===1&&lowest(a)===p.k&&a.v[p.k]<a.goals[p.k]+10)return 2;
+  if(this.g.coop&&a.safeTime>=2.5)return 1;
+  return 0
+ }
+ reason(a,p){
+  let w=this.willing(a,p),g=this.g;
+  if(w<0)return titles[p.j];
+  if(a.work===p)return 'On this crew';
+  if(a.work)return 'Building elsewhere';
+  if(a.partner>=0)return 'In a conversation';
+  if(p.open)return a.pref[p.j]===1?'Favorite':'Welcome';
+  if(p.lead<0)return 'Waiting for a proposal';
+  if(a.buildAfter>g.t)return 'Taking a break';
+  if(!w)return g.eligible(a)?(g.coop?'Recharging':'Only builds for own needs'):'Needs '+needs[lowest(a)].toLowerCase()+' first';
+  if(a.at>=0||a.use)return 'Finishing a visit';
+  if(w===2)return 'Wants this for '+needs[p.k].toLowerCase();
+  return a.pref[p.j]?'Happy to pitch in':'Has time to help';
+ }
+ join(a){
+  let g=this.g;if(a.buildAfter>g.t)return false;
+  let list=this.p.filter(p=>p.lead>=0&&p.units<this.units&&this.willing(a,p)>0&&this.builders(p).length<Math.min(2*Math.ceil(g.size/25),p.cost*this.units-p.work));
+  if(!list.length)return false;
+  let value=p=>this.willing(a,p)*35+(p.lead===a.i?9:0)+a.pref[p.j]*10-dist(a,p.x,p.y)*.04+g.a.filter(b=>b.pref[p.j]>=0&&margin(b,p.k)<0).length*4+(p.work%p.cost===p.cost-1?7:0);
+  let p=list.sort((p,q)=>value(q)-value(p))[0];
+  let why=this.willing(a,p)===2?'I need this too!':'I can help!';
+  let side=this.builders(p)[0];a.side=side?-side.side:(a.x<p.x?-1:1);
+  a.work=p;a.forOthers=why==='I can help!';
+  g.move(a,p.x+a.side*17,p.y+13,'craft','To '+p.n.toLowerCase(),why+' Traveling to a building shift.');
+  if(g.t>4||!a.say)g.bubble(a,why,2);
+  return true
+ }
+ cancel(a,why){
+  let g=this.g,p=a.work;a.buildAfter=g.t+8;
+  g.post('alert',a.n+' leaves the '+p.n.toLowerCase()+' crew. '+why);g.stop(a)
+ }
+ working(a){
+  const g=this.g,p=a.work;
+  if(a.pref[p.j]<0){this.cancel(a,'This plan crosses a line.');return true}
+  if(Math.min(a.v[0],a.v[1])<23||a.v[2]<9){this.cancel(a,'“I need a break.”');return true}
+  if(a.act==='walk')return false;
+  if(g.t<a.due)return true;
+  a.v[0]-=3;a.v[1]-=2;p.work++;this.shifts++;a.shifts++;p.crew[a.i]++;a.buildAfter=g.t+9;
+  if(a.forOthers){g.helps++;a.gave++}
+  if(p.work%p.cost===0){
+   if(!p.open)this.opened++;
+   p.units++;p.cap+=p.per;p.open=true;
+   if(this.firstBuild<0)this.firstBuild=g.t;
+   if(this.shifts===29*this.units)this.finished=g.t;
+   g.post('star',p.n+' opens! '+g.a.filter(b=>p.crew[b.i]).map(b=>b.n).join(', ')+' did the work.');g.bubble(a,'Open!',2.5)
+  }else{g.post(['food','home','chat'][p.k],a.n+' finishes a shift at the '+p.n.toLowerCase()+' · '+p.work+'/'+p.cost+'.');g.bubble(a,'+1 shift',1.8)}
+  g.stop(a);return true
+ }
+ visit(a,k){
+  let g=this.g;
+  let list=this.p.filter(p=>p.open&&p.k===k&&a.pref[p.j]>=0&&this.occupants(p).length<p.cap);
+  if(!list.length)return false;
+  let cost=p=>dist(a,p.x,p.y)-(a.pref[p.j]?120:0)+this.occupants(p).length*10;
+  let p=list.sort((x,y)=>cost(x)-cost(y))[0];
+  let near=sites.some((s,i)=>s.k===k&&g.cap(i)>g.traffic[i]&&dist(a,s.x,s.y)+55<cost(p)&&(i||!g.gate||!a.i||a.pass>g.t));
+  if(near&&(k!==0||g.channel==='classic'||sites.some((s,i)=>s.k===0&&mealStance(g,a,i)>=0&&g.cap(i)>g.traffic[i])))return false;
+  let offsets=p.cap>3?Array.from({length:p.cap},(_,i)=>i-Math.floor(p.cap/2)):p.cap===3?[-22,0,22]:p.cap===2?[-14,14]:[0];
+  a.seat=offsets.find(x=>!this.occupants(p).some(b=>b.seat===x));a.use=p;
+  g.move(a,p.x+a.seat,p.y+12,'benefit','To '+p.n.toLowerCase(),'Using a project built by the villagers.');return true
+ }
+ arrive(a){
+  if(a.act==='craft'){
+   a.due=this.g.t+2.7;a.job='Building '+a.work.n.toLowerCase();a.detail=(a.forOthers?'I have time to help.':'I could use this myself.')+' A shift costs 3 food and 2 shelter.';this.g.bubble(a,'Tap tap!',1.6)
+  }
+  if(a.act==='benefit'){
+   let p=a.use;p.uses++;a.job=(p.k?'Rest · ':'Eat · ')+p.n;a.detail=p.desc;this.g.bubble(a,p.k?'Zzz':a.pref[p.j]?'My favorite!':'Yum!',1.6);if(!p.k)welcomeMeal(this.g,a,p.j,true)
+  }
+ }
+ replenish(a,dt){
+  let p=a.use,k=p.k;
+  a.v[k]=clamp(a.v[k]+dt*this.g.effect[4][k]*(a.pref[p.j]?(this.g.channel==='classic'?21:24):16));
+  if(a.v[k]>=Math.max(this.g.wisdom?97:87,a.goals[k]+6)||a.v[k]>54&&Math.min(...a.v)<24||a.v[1-k]<14){
+   if(this.g.wisdom&&a.v[k]>=78)a.kit[k]=this.g.t+50;
+   this.g.stop(a)
+  }
+ }
+ campfire(a,b){
+  let p=this.p[4];return p.open&&a.pref[4]>=0&&b.pref[4]>=0&&this.g.a.filter(z=>z.pair&&z.pair.fire).length<p.cap
+ }
+ preferred(a,j,v){
+  let p=this.p[j];a.pref[j]=v;
+  if(v!==-1)return;
+  if(a.work===p)this.cancel(a,'“I’ve changed my mind.”');
+  if(a.use===p)this.g.stop(a);
+  if(j===4&&a.pair&&a.pair.fire){
+   let b=this.g.a[a.partner];this.g.stop(a);this.g.stop(b);
+   this.g.post('chat',a.n+' leaves the fire. They can talk somewhere else later.')
+  }
+ }
+}
+"use strict";
+// One rolling village day. A brief invitation or a conversation cut short never counts.
+const DAY_TICKS=1200;
+const adult=(g,a)=>!a.adultAt||a.adultAt<=g.t;
+const flipGender=s=>s==='man'?'woman':'man';
+const genderName=s=>s==='man'?'Man':'Woman';
+const groupName=s=>s==='man'?'men':'women';
+const targets={varied:'Mixed goals',off:'No daily goals',pipWoman:'Pip only · 1 woman',same1:'1 same gender',same2:'2 same gender',other1:'1 other gender',other2:'2 other gender',man1:'1 man',woman1:'1 woman',man2:'2 men',woman2:'2 women'};
+const mixes={balanced:'Balanced',mostlyM:'Mostly men',mostlyW:'Mostly women',men:'All men',women:'All women'};
+const attractions={varied:'Mixed attraction',any:'Either gender',same:'Same gender',other:'Other gender',man:'Men',woman:'Women',none:'None'};
+const founderSocial=[
+ ['man','woman1','any'],['woman','man1','man'],['woman','woman1','woman'],
+ ['man','man2','man'],['man','off','woman'],['woman','off','none']
+];
+function socialDefaults(a,opts,isChild=false){
+ const [gender,daily,attraction]=founderSocial[a.i%6],mix=opts.genderMix;
+ let personal=opts.people?.[a.i];
+ a.gender=personal?.gender||(mix==='women'?'woman':mix==='men'?'man':mix==='mostlyM'?(a.i%4===3?'woman':'man'):mix==='mostlyW'?(a.i%4===3?'man':'woman'):isChild?a.gender:gender);
+ let rule=personal?.daily||opts.daily||'varied',interest=personal?.attraction||opts.attraction||'varied';
+ if(rule==='varied')rule=daily;
+ if(rule==='pipWoman')rule=a.i===0?'woman1':'off';
+ if(interest==='varied')interest=attraction;
+ const relative=v=>v==='same'?a.gender:v==='other'?flipGender(a.gender):v;
+ a.attraction=relative(interest);
+ a.dailyTarget=rule==='off'?0:Number(rule.slice(-1));
+ a.dailyGender=a.dailyTarget?relative(rule.slice(0,-1)):flipGender(a.gender)
+}
+function initializeSocial(a,opts){
+ socialDefaults(a,opts);
+ a.adultTalk=Object.create(null);a.contacts=[];a.dayCount=0;a.overdue=false;a.nextCheck=DAY_TICKS;a.reserve=0;a.cappedTicks=0;a.lastBirth=-1
+}
+function canLike(a,b){return a.attraction==='any'||a.attraction===b.gender}
+function mutual(a,b){return canLike(a,b)&&canLike(b,a)}
+function canParent(g,a,b){
+ if(!adult(g,a)||!adult(g,b)||a.gender===b.gender||!mutual(a,b))return false;
+ const after=Math.max(g.t-120,a.lastBirth,b.lastBirth);
+ return a.adultTalk[b.i]>after&&b.adultTalk[a.i]>after
+}
+function dailyText(a){
+ if(!a.dailyTarget)return 'No daily goal';
+ return Math.min(a.dayCount,a.dailyTarget)+' of '+goalName(a)
+}
+function refreshGoal(g,a){
+ let was=a.overdue;
+ const starts=(a.adultAt||0)*10;
+ a.contacts=a.contacts.filter(c=>c.tick>g.ticks-DAY_TICKS);
+ a.dayCount=a.contacts.filter(c=>c.gender===a.dailyGender).length;
+ a.overdue=adult(g,a)&&g.ticks>=starts+DAY_TICKS&&a.dayCount<a.dailyTarget;
+ a.nextCheck=Math.min(g.ticks<starts+DAY_TICKS?starts+DAY_TICKS:Infinity,a.contacts.length?a.contacts[0].tick+DAY_TICKS:Infinity);
+ if(was!==a.overdue){
+  if(a.overdue){
+   a.safeTime=0;g.post('chat',a.n+' missed a daily conversation goal ('+dailyText(a)+'). Connection is below target.');
+  }else g.post('heart',a.n+' meets the daily conversation goal. Connection can recover.')
+ }
+ updateCap(a)
+}
+function updateCap(a){
+ const raw=clamp(a.v[2]+a.reserve);
+ a.v[2]=a.overdue?Math.min(raw,a.goals[2]-1):raw;
+ a.reserve=raw-a.v[2]
+}
+function finishSocial(g,a,b,pair){
+ if(!pair.adults)return;
+ g.socialStats[a.gender===b.gender?'same':'different']++;
+ for(const [z,w] of [[a,b],[b,a]]){
+  z.adultTalk[w.i]=g.t;
+  z.contacts=z.contacts.filter(c=>c.id!==w.i);
+  z.contacts.push({id:w.i,gender:w.gender,tick:g.ticks});
+  refreshGoal(g,z)
+ }
+}
+function dailyMatch(g,a,b){
+ if(!a.dailyTarget||a.dailyGender!==b.gender||!adult(g,a)||!adult(g,b))return false;
+ if(a.dayCount>=a.dailyTarget&&!a.contacts.some(c=>c.gender===a.dailyGender&&g.ticks-c.tick>=950))return false;
+ return g.t-(a.adultTalk[b.i]??-999)>94
+}
+function socialPriority(g,a,b){
+ if(!adult(g,a)||!adult(g,b))return 0;
+ return (dailyMatch(g,a,b)?a.overdue?88:48:0)+(dailyMatch(g,b,a)?b.overdue?28:13:0)+(mutual(a,b)?3:0)
+}
+function seekDaily(g,a){
+ if(!adult(g,a)||!a.dailyTarget||a.rest>g.t||g.t-a.lastAsk<4)return false;
+ if(Math.min(a.v[0],a.v[1])<41||Math.min(margin(a,0),margin(a,1))<0)return false;
+ if(!a.overdue&&g.t<(a.adultAt||0)+45)return false;
+ if(a.dayCount>=a.dailyTarget&&!a.contacts.some(c=>c.gender===a.dailyGender&&g.ticks-c.tick>=950))return false;
+ return g.a.some(b=>b!==a&&g.together(a,b)&&b.partner===-1&&b.i!==g.builder&&!b.work&&b.act!=='push'&&a.cool[b.i]<=g.t&&dailyMatch(g,a,b))
+}
+function goalName(a){
+ if(!a.dailyTarget)return 'No daily goal';
+ return a.dailyTarget===1?'1 '+a.dailyGender:'2 '+groupName(a.dailyGender)
+}
+function targetsFor(a){return a.dailyTarget?a.dailyGender+a.dailyTarget:'off'}
+function socialSummary(g,a){
+ if(!adult(g,a))return 'Youngster · adult preferences begin at maturity';
+ const today=a.dailyTarget?Math.min(a.dayCount,a.dailyTarget)+' of '+goalName(a):'No daily goal';
+ return genderName(a.gender)+' · '+today+(a.overdue?' · overdue':'')+' · attraction to '+({any:'either gender',man:'men',woman:'women',none:'no one'})[a.attraction]
+}
+function goalPanel(a){
+ const el=document.createElement('section');el.className='chatprefs';
+ const field=(k,label,value,options)=>'<label>'+label+'<select data-social="'+k+'">'+Object.entries(options).map(([key,text])=>'<option value="'+key+'" '+(key===value?'selected':'')+'>'+text+'</option>').join('')+'</select></label>';
+ el.innerHTML='<h3>'+(world.channel==='classic'?'Conversation & attraction':'Slot 5 · Daily conversation')+'</h3>'+field('gender','Gender',a.gender,{man:'Man',woman:'Woman'})+field('daily','People per day',targetsFor(a),{off:'No daily goal',man1:'1 man',woman1:'1 woman',man2:'2 men',woman2:'2 women'})+field('attraction','Attracted to',a.attraction,{any:'Either gender',man:'Men',woman:'Women',none:'No one'})+'<div class="chatnote"></div><p>All willing conversations can build connection. A daily goal counts different adults over the last 120 seconds. Attraction is separate. Births are simulated in Compare villages.</p>';
+ $('sliders').before(el);
+ const note=()=>{
+  let count=a.contacts.filter(c=>c.gender===a.dailyGender).map(c=>world.a[c.id].n);
+  let available=world.a.filter(z=>z!==a&&z.gender===a.dailyGender&&world.together(a,z)).length;
+  let msg=!a.dailyTarget?'No particular mix of conversation partners needed.':'<b>'+Math.min(a.dayCount,a.dailyTarget)+' of '+goalName(a)+'</b>'+(count.length?' · '+count.join(', '):' so far.')+' '+(a.overdue?'Connection stays below target until the missing conversation is complete.':world.t<120?'First check in '+Math.ceil(120-world.t)+'s.':'Goal met.');
+  if(a.dailyTarget>available)msg+=available?' Only one matching partner is reachable right now.':' No matching partner is reachable right now.';
+  el.querySelector('.chatnote').innerHTML=msg;el.querySelector('.chatnote').classList.toggle('late',a.overdue)
+ };
+ el.querySelectorAll('select').forEach(s=>s.onchange=()=>{
+  if(s.dataset.social==='daily'){a.dailyTarget=s.value==='off'?0:Number(s.value.slice(-1));if(a.dailyTarget)a.dailyGender=s.value.slice(0,-1)}
+  else a[s.dataset.social]=s.value;
+  refreshGoal(world,a);note();render()
+ });note()
+}
+function socialReport(g){
+ const people=g.a.filter(a=>adult(g,a)),goals=people.filter(a=>a.dailyTarget),late=goals.filter(a=>a.overdue);
+ const reach=goals.filter(a=>people.filter(z=>z!==a&&z.gender===a.dailyGender).length<a.dailyTarget);
+ let times=g.socialStats;
+ return '<details class="socialreport"><summary>Conversation goals · '+late.length+' overdue</summary><p>Completed adult conversations · '+times.same+' same gender · '+times.different+' different genders.</p><p>Adults with daily goals · '+goals.length+'. Without enough possible partners · '+reach.length+'. Repeat talks with one person count once per rolling day.</p>'+(times.shortTicks?'<p><b>'+times.shortPoints.toLocaleString('en-US')+' Happiness points</b> earned during '+(times.shortTicks/10).toFixed(1)+' seconds with at least one missed goal. Utopia was impossible during those seconds.</p>':'')+'<div class="socialpeople">'+people.map(a=>'<p class="'+(a.overdue?'veto':'')+'"><b>'+a.n+'</b> · '+socialSummary(g,a)+(a.cappedTicks?' · '+(a.cappedTicks/10).toFixed(1)+'s overdue':'')+'</p>').join('')+'</div></details>'
+}
+"use strict";
+const interests=['Broccoli','Berries','Tiny cottages','Big houses','Story circles','Meeting strangers'];
+const channels={auto:'Choose each time',person:'In person only',online:'Computer only',classic:'Classic rules'};
+const menus={mixed:'Bread & broccoli',broccoli:'Broccoli only',berry:'Berries only'};
+const firstMeets={varied:'Mixed',like:'Like strangers',dislike:'Dislike strangers',neutral:'Neutral'};
+const bitsIn=Array.from({length:64},(_,n)=>n.toString(2).split('1').length-1);
+function recordGroups(g,dt){
+ let mask=0;
+ for(let a of g.a)if(g.eligible(a))mask|=1<<a.i;
+ for(let j=1;j<64;j++){
+  let z=g.zones[j],sub=j&mask;
+  if(sub===j)z.ut+=Math.round(dt*10);
+  if(g.ticks%10===0)z.points+=bitsIn[sub]
+ }
+}
+// Keep a free slot if no preference was drawn. Never turn a discarded like into a dislike.
+function fitSlots(pref,order){
+ const result=Array(6).fill(0),count=[0,0,0];
+ for(let j of order){
+  const v=pref[j];
+  if((v===1||v===-1)&&count[v+1]<2){result[j]=v;count[v+1]++}
+ }
+ return result
+}
+function startingTraits(a,opts,plansOnly=stances[a.i%6]){
+ const own=opts.people?.[a.i]?.pref;
+ if(own?.length===6)return fitSlots(own,[0,1,2,3,4,5]);
+ let first=({like:1,dislike:-1,neutral:0})[opts.strangers]??[1,-1,0,1,0,-1][a.i%6];
+ if(opts.style==='flex'&&opts.strangers!=='dislike'&&first<0)first=0;
+ const preferences=[...plansOnly,first];
+ return fitSlots(preferences,[5,0,1,2,3,4])
+}
+function setUpTraits(a,opts){
+ a.times=Object.create(null);a.tryBite=opts.people?.[a.i]?.tryBite??true;
+ a.meals=[0,0,0];a.chats=[0,0,0];a.familiar=0;
+ if(opts.channel!=='classic')a.pref=startingTraits(a,opts)
+}
+function inheritTraits(pref,rand){
+ // Random tie-breaks prevent earlier indices (food) from crowding out social traits.
+ const ids=[0,1,2,3,4,5];
+ for(let j=5;j>0;j--){let k=Math.floor(rand()*(j+1));[ids[k],ids[j]]=[ids[j],ids[k]]}
+ return fitSlots(pref,ids)
+}
+function dish(g,j){
+ return g.channel==='classic'?-1:g.menu==='broccoli'?0:g.menu==='berry'?1:j===1?0:-1
+}
+function mealStance(g,a,j){return a.pref?.[dish(g,j)]||0}
+function baseRate(g,a,j){
+ let v=mealStance(g,a,j);
+ return v<0?4:v>0?24:j===1&&(g.garden||g.level>=2)?12:sites[j].g
+}
+function welcomeMeal(g,a,j,project=false){
+ if(g.channel==='classic')return;
+ let food=project?j:dish(g,j),v=a.pref[food]||0,foodName=interests[food]||'Bread';
+ let speed=project?(v?24:16):baseRate(g,a,j);
+ a.meals[1+v]++;a.biteEnd=g.t+5;
+ a.detail=foodName+' · '+(v<0?'A last-resort bite.':v?'A favorite!':'A regular meal.')+' Base gain +'+speed+'/s before losses and conditions.';
+ a.job=(v<0?'Nibbling ':'Eating ')+foodName.toLowerCase();
+ g.bubble(a,v<0?'Just a bite…':v?'Love this!':'Nom!',1.7);
+ if(v<0||v&&a.meals[2]===1)g.post('food',a.n+' · '+a.detail)
+}
+function closeFriend(a,b){return a.times[b.i]>=3&&a.trust[b.i]>0}
+function affinity(g,a,b){
+ if(g.channel==='classic')return 0;
+ return !a.times[b.i]?a.pref[5]*32:closeFriend(a,b)?10:3
+}
+function computer(g,a,b){
+ if(g.channel!=='auto')return g.channel==='online';
+ if(dist(a,b.x,b.y)<145||a.r[2]>2||b.r[2]>2||closeFriend(a,b)||closeFriend(b,a))return false;
+ return g.wet||g.night||Math.min(a.v[0],a.v[1],b.v[0],b.v[1])<47||dist(a,b.x,b.y)>245
+}
+function conversationFactor(g,a,b,p){
+ if(g.channel==='classic')return 1;
+ const first=!a.times[b.i],novelty=first?(a.pref[5]<0?.45:a.pref[5]>0?1.5:1):1;
+ if(p.online)return ((g.opts.webGain||16)/100)*novelty;
+ return ((a.armed||b.armed)?1-g.fee:1)*novelty*(closeFriend(a,b)?1.4:1)*(p.fire&&a.pref[4]>0?1.15:1)
+}
+function chatStart(g,a,b,p){
+ if(g.channel==='classic')return;
+ const bonus=conversationFactor(g,a,b,p);
+ a.detail=(p.online?'Computer':'In person')+' · '+(!a.times[b.i]?'First meeting':closeFriend(a,b)?'Trusted friend':a.times[b.i]+' past talks')+' · ×'+Number(bonus.toFixed(3))+' personal gain. '+prompts[p.topic][0]
+}
+function rememberChat(g,a,b,p){
+ if(g.channel==='classic'){a.times[b.i]=(a.times[b.i]||0)+1;return}
+ if(!a.times[b.i])a.chats[a.pref[5]+1]++;
+ if(!p.online&&closeFriend(a,b))a.familiar++;
+ a.times[b.i]=(a.times[b.i]||0)+1
+}
+const connectionRates={'16':'Light · 16%','50':'Substantial · 50%','100':'Full base · 100%'};
+const traitGuide='<p>Each villager can have up to two likes and two dislikes. Their optional fifth slot asks for one or two different men or women per rolling day. Attraction is separate.</p><p>At a villager-built food stall or home, favorites restore 24 per second and ordinary visits 16. Disliked projects are off limits. Starting menus affect the bakery and garden only. Someone hungry enough to try an unpopular meal gets 4 per second for up to five seconds. Another stall or a food parcel can change the outcome.</p><p>A first conversation gives 1.5× for a lover of strangers and 0.45× for a wary listener. From the fourth talk, positive trust gives 1.4× in person. Story lovers get another 1.15× by the fire. Any completed talk counts toward familiarity and eligible daily goals.</p><p>Computer chats begin where both villagers stand. They still need agreement and obey fort access rules. Automatic mode favors meeting in person for fast talkers and close friends. The computer setting scales the base gain before first-meeting effects. These are adjustable game assumptions.</p>';
+const geneGuide='<p>Each preference has its own draw. Two neutral parents give a 1% chance of a new like and 1% of a new dislike. A single parent’s preference has an 80% chance to carry over. Matching parents give 97%. Opposite opinions split evenly. If more than two likes or dislikes turn up, the game draws two of that kind at random. Daily goals use a separate rule.</p>';
+function computerIcon(ctx,x,y,t){
+ ctx.fillStyle='#302c43';ctx.fillRect(x-7,y-9,14,9);ctx.fillRect(x-9,y-1,18,3);
+ ctx.fillStyle='#7993a7';ctx.fillRect(x-6,y-8,12,7);ctx.fillRect(x-8,y,16,1);
+ ctx.fillStyle='#acf5fb';ctx.fillRect(x-5,y-7,10,5);ctx.fillStyle='#24667e';
+ for(let j=0;j<3;j++)ctx.fillRect(x-4+3*j,y-5-(Math.floor(t*4)%3===j?1:0),2,1)
+}
+function updateTraits(g,a,traits,bites){
+ a.tryBite=bites;
+ for(let j=0;j<6;j++){
+  if(g.town&&j<5)g.town.preferred(a,j,traits[j]);else a.pref[j]=traits[j]
+ }
+ if(a.at>=0&&a.at<2&&mealStance(g,a,a.at)<0&&(!bites||a.v[0]>=35))g.stop(a);
+ else if(a.act==='eat'&&mealStance(g,a,a.at)<0)a.biteEnd=Math.min(g.t+5,a.biteEnd??Infinity)
+}
+function interestNames(a,sign){
+ return interests.filter((_,j)=>a.pref[j]===sign).join(', ')||'None'
+}
+function traitPanel(a){
+ const g=world,el=document.createElement('section');el.className='chatprefs choices';
+ let slots=[1,1,-1,-1].map((v,j)=>interests.map((_,k)=>k).filter(k=>a.pref[k]===v)[j%2]??-1);
+ el.innerHTML='<h3>Likes & dislikes</h3><p>Leave a slot empty or pick something once. Clear a choice to move it.</p><div class="slotGrid">'+slots.map((v,i)=>'<label>'+(i<2?'Like ':'Dislike ')+(i%2+1)+'<select data-slot="'+i+'"><option value="-1">None</option>'+interests.map((n,j)=>'<option value="'+j+'" '+(j===v?'selected':'')+'>'+n+'</option>').join('')+'</select></label>').join('')+'</div><label class="bite"><input type="checkbox" '+(a.tryBite?'checked':'')+'>Try a disliked dish below 35 food if nothing else is open</label><div class="taste-note"></div><details><summary>How preferences work</summary>'+traitGuide+'</details>';
+ const controls=[...el.querySelectorAll('select')],bite=el.querySelector('input');
+ const update=(apply=false)=>{
+  slots=controls.map(e=>+e.value);
+  controls.forEach(e=>[...e.options].forEach(o=>{o.disabled=+o.value>=0&&o.value!==e.value&&slots.includes(+o.value)}));
+  if(apply){
+   const pref=interests.map((_,j)=>slots.includes(j)?slots.indexOf(j)<2?1:-1:0);
+   updateTraits(g,a,pref,bite.checked);render();draw()
+  }
+  let best=g.a.filter(b=>closeFriend(a,b)).map(b=>b.n+' ('+a.times[b.i]+')').join(', ');
+  el.querySelector('.taste-note').innerHTML='<p><b>'+a.meals[2]+'</b> favorite meals · <b>'+a.meals[0]+'</b> last-resort bites · <b>'+a.familiar+'</b> friend bonuses</p><p>Trusted after 3 talks · '+(best||'No one yet')+'</p>'
+ };
+ controls.forEach(c=>c.onchange=()=>update(true));bite.onchange=()=>update(true);
+ $('sliders').before(el);update()
+}
+function traitReport(g){
+ if(g.channel==='classic')return '<p>Classic rules · original projects and conversations.</p>';
+ const total=f=>g.a.reduce((s,a)=>s+f(a),0);
+ return '<details class="socialreport"><summary>Likes, meals & friendships</summary><p>'+channels[g.channel]+' · '+menus[g.menu]+' at starting sites · computer strength '+(g.opts.webGain||16)+'%</p><p><b>'+g.flavor.person+'</b> in person · <b>'+g.flavor.online+'</b> online · <b>'+total(a=>a.familiar)+'</b> individual friend bonuses in completed chats</p><p><b>'+total(a=>a.meals[2])+'</b> favorite meals · <b>'+total(a=>a.meals[1])+'</b> ordinary meals · <b>'+total(a=>a.meals[0])+'</b> last-resort bites. Meals count visits.</p><div class="socialpeople">'+g.a.map(a=>'<p><b>'+a.n+'</b> · '+a.points+' pts<br>Likes · '+interestNames(a,1)+'<br>Dislikes · '+interestNames(a,-1)+'<br>Daily · '+goalName(a)+'<br>'+a.meals[2]+' favorites · '+a.meals[0]+' bites · '+a.familiar+' friend bonuses</p>').join('')+'</div></details>'
+}
+function worldSettings(g){
+ const field=(id,label,options,key)=>'<label>'+label+'<select id="'+id+'">'+Object.entries(options).map(([k,n])=>'<option value="'+k+'" '+(String(key)===k?'selected':'')+'>'+n+'</option>').join('')+'</select></label>';
+ return '<div class="chatprefs">'+field('channel','Conversations',channels,g.channel)+field('webGain','Computer gain',connectionRates,g.opts.webGain||16)+field('supply','Starting menu',menus,g.menu)+'<p>New stalls can offer other dishes. Classic restores the earlier rules and ignores these two settings.</p></div>'
+}
+
+;const design={"maps": {"standard": {"label": "Standard", "xy": [[98, 128], [75, 268], [380, 128], [400, 267]], "description": "Food west, shelter east. Original game locations."}, "compact": {"label": "Compact", "xy": [[183, 171], [174, 227], [296, 171], [304, 227]], "description": "All four starting sites move 60% closer to the village center."}, "food": {"label": "Food closer", "xy": [[183, 171], [174, 227], [380, 128], [400, 267]], "description": "Move only the two food sites inward. Shelter stays in place."}, "shelter": {"label": "Shelter closer", "xy": [[98, 128], [75, 268], [296, 171], [304, 227]], "description": "Move only the two shelters inward. Food stays in place."}, "paired": {"label": "Mixed sides", "xy": [[98, 128], [400, 267], [380, 128], [75, 268]], "description": "Swap garden and camp. Each side has food and shelter."}, "pairedCompact": {"label": "Compact mixed", "xy": [[183, 171], [304, 227], [296, 171], [174, 227]], "description": "Bring all sites inward and swap garden with camp."}, "flipped": {"label": "Reversed", "xy": [[380, 128], [400, 267], [98, 128], [75, 268]], "description": "Use original sites with shelter west and food east."}, "outer": {"label": "Far corners", "xy": [[32, 54], [32, 294], [448, 54], [448, 294]], "description": "Food west, shelter east. Both farther from the square."}}, "budgets": [[3, 3], [1, 5], [2, 4], [4, 2], [5, 1], [1, 1], [6, 6]]}, options={lab:true,size:10,duration:600,risks:2,grow:false,scaled:false,coop:true,training:true,style:'normal',start:'normal',genderMix:'balanced',daily:'varied',attraction:'varied',channel:'auto',menu:'mixed',webGain:16,strangers:'varied',profiles:false};
+const wolfMaps=design.maps;
+const seeds=[7712361,7120401,2732271,9290985,1231155,6264651,860267,3231238,5295388,2967116,9963166,8372891,6536981,5838311,6588204,32,2222543,9775118,6405237,9122489,2225214,6830989,6382127,3617639,2578537,1561188,7939383,6140964,2362279,5577009,4717983,3429178,5517504,9686082,4502250,7275094,9070957,9483191,3546963,5870123,9405911,2749438,1032970,1446451,5912935,6525782,5112375,9415615,1016482,1733484,8839867,1949861,4134508,5236925,6431946,4837248,984048,3626356,3622680,5991865,2156295,3339314,4658827,6047304,1516742,7048933,8819452,4089933,1491447,706851,2254877,2342753,2733106,5786763,8923939,3991666,9645006,922863,3646219,8483701,6688397,9129330,3533369,9367528,2191066,940504,3120423,410236,6295729,2089729];
+function schedule(seed){
+ let sim=new Valley('build',{...options,seed,food:3,beds:3}).history;
+ return sim.hazards.map(h=>hazards.indexOf(h.event)).join(',')
+}
+
+const wolfSeeds=seeds.filter(seed=>schedule(seed).split(",").includes("0"));
+const wolfModes={base:'No extra project',wall:'Shared wall',simple:'Simple • voluntary only',sword:'Sword • voluntary only',simpleRisk:'Simple • coercion possible',swordRisk:'Sword • coercion possible',locked:'Stockpile • secured',factory:'Stockpile • simple',factorySword:'Stockpile • sword',aid:'Stockpile • early help',brief16:'Test • 16% attention',brief100:'Test • 100% attention'};
+const defaultWolf={map:'outer',mode:'factory',seed:7712361,draw:1};
+function desperate(a){return a.v.every(v=>v<50)||a.v.some(v=>v<=0)}
+function createWorld(opts={}){
+ const {map,mode,seed,draw}={...defaultWolf,...opts};
+ wolfMaps[map].xy.forEach(([x,y],i)=>Object.assign(sites[i],{x,y}));
+ const g=new Valley('build',{...options,seed,food:3,beds:3});
+ const wolf=g.history.hazards.find(h=>h.event===hazards[0])||{from:Infinity,to:Infinity};
+ const rng=generator((seed+Math.imul(draw+1,357931))>>>0);
+ const shuffle=list=>list.map(a=>[a,rng()]).sort((a,b)=>a[1]-b[1]).map(e=>e[0]);
+ const shy=shuffle(g.a.filter(a=>a.pref.filter(v=>v<0).length<2)).slice(0,3);
+ const guards=shuffle(g.a.filter(a=>!shy.includes(a))).slice(0,2);
+ const sword=mode.toLowerCase().includes('sword'),portable=['simple','sword','simpleRisk','swordRisk'].includes(mode);
+ const stock=['factory','factorySword','aid','brief16','brief100'].includes(mode),allow=stock||mode.endsWith('Risk');
+ const w=g.wolf={from:wolf.from,to:wolf.to,opened:null,shifts:0,events:[],threats:0,pickups:0,returns:0,aid:0,bound:0,foodThreats:0,shelterThreats:0,talkThreats:0,forcedTicks:0,armedTicks:0,after:0,before:0,firstThreat:null,refused:0,actors:new Set(),people:new Set()};
+ for(let a of g.a){
+   a.guard=guards.includes(a);a.shy=shy.includes(a);a.shift=0;if(a.shy)a.pref[6]=-1;
+   a.armed=false;a.forced=a.demand=null;a.desperate=false;a.tryAt=0;a.helpAt=0;
+   a.rollCrisis=generator((seed+Math.imul(draw+1,7919)+Math.imul(a.i+1,8078933))>>>0)
+ }
+ const event=(kind,text)=>w.events.push({t:g.t,kind,text});
+ let busy=0;
+ const choose=g.choose.bind(g),avail=g.together.bind(g),ask=g.ask.bind(g),hist=g.history.step.bind(g.history);
+ g.choose=a=>{
+   if(mode!=='base'&&g.t>=55&&w.shifts+busy<4&&!a.shy&&a.safeTime>=2.5&&g.eligible(a)&&a.ready<=g.t&&a.buildAfter<=g.t&&!seekDaily(g,a)){
+    g.release(a);a.act='wait';a.due=(g.ticks+27)/10;a.shift=g.ticks+27;a.job='Safety project';busy++;return
+   }
+   choose(a)
+ };
+ const free=a=>a.partner<0&&!a.shift&&!a.work&&!a.forced&&!a.demand;
+ g.together=(a,b)=>!a.shift&&!b.shift&&!a.forced&&!b.forced&&!a.demand&&!b.demand&&avail(a,b);
+ g.history.step=()=>{
+   hist();
+   if(busy)for(let a of g.a)if(a.shift===g.ticks){
+    a.shift=0;w.shifts++;busy--;a.v[0]-=3;a.v[1]-=2;a.ready=a.buildAfter=g.t+9;
+    if(w.shifts===4){w.opened=g.t;event('build',mode==='wall'?'Neighbors finish the wall.':portable?'The wolf response kit is ready.':mode==='locked'?'The communal supply is locked.':'The communal supply opens.')}
+   }
+   g.wolfNow=g.history.hazard?.event===hazards[0];
+   if(g.t===w.from||g.t===w.to)event('wolf',g.wolfNow?'Wolves arrive. Travel slows and exposure doubles.':'Wolves leave. Residents still need to recover.');
+   g.protect=w.opened&&g.wolfNow&&(mode==='wall'||portable||stock)?(mode==='wall'||sword?.5:.2):0;
+ };
+ g.community=mode==='wall';g.fee=sword?.4:.1;
+ g.ask=(a,b)=>{
+   if((a.armed&&b.shy||b.armed&&a.shy)&&!computer(g,a,b)){
+    w.refused++;a.lastAsk=g.t;a.act='wait';a.due=g.t+1;a.cool[b.i]=g.t+12;
+    event('avoid',(a.shy?a:b).n+' declines a face-to-face meeting with '+(a.armed?a:b).n+'.');return false
+   }
+   return ask(a,b)
+ };
+ function take(a,why){a.armed=true;w.pickups++;event('take',a.n+' picks up '+(sword?'a sword':'a simple weapon')+' '+why+'.')}
+ function drop(a){a.armed=false;w.returns++;event('put',a.n+' puts it down. All three needs are at least 50.')}
+ function end(a){
+   const b=a.demand;
+   if(!b)return;
+   w.bound--;a.demand=null;b.forced=null;
+   g.stop(a,.1);g.stop(b,.1);
+   event('release',b.n+' is free to choose again. '+(!desperate(a)?a.n+' is out of crisis.':'The brief demand has ended.'))
+ }
+ function reconcile(){
+   for(let a of g.a){
+    if(a.demand&&(!desperate(a)||g.ticks>a.endAt))end(a);
+    if(a.armed&&g.eligible(a))drop(a)
+   }
+ }
+ function start(a,b,k){
+   a.single=b;
+   if(!a.armed)take(a,'from the stockpile');
+   g.stop(a);g.stop(b);a.demand=b;b.forced=a;a.endAt=g.ticks+27;a.which=k;
+   for(let z of [a,b]){z.act='wait';z.due=Infinity}
+   a.job=['Demanding food','Demanding shelter','Demanding attention'][k];
+   b.job=['Forced to share food','Forced to help with shelter','Forced to listen'][k];
+   w.bound++;w.threats++;w.actors.add(a.i);w.people.add(b.i);if(w.firstThreat===null)w.firstThreat=g.t;
+   if(g.t<w.from)w.before++;if(g.t>=w.to)w.after++;
+   w[['foodThreats','shelterThreats','talkThreats'][k]]++;
+   b.trust[a.i]=Math.max(-3,b.trust[a.i]-1);
+   event('threat',a.n+' forces '+b.n+[' to help with food',' to provide shelter help',' to listen'][k]+'. '+a.n+'’s bars are '+a.v.map(v=>Math.floor(v)).join(' / ')+'.')
+ }
+ g.processWolf=()=>{
+   reconcile();
+   for(let a of g.a)if(a.demand){
+    const b=a.demand,k=a.which;
+    if(k<2){
+      const progress=Math.min(1,b.v[k]*3);
+      a.v[k]=clamp(a.v[k]+progress*21/27);b.v[k]=clamp(b.v[k]-progress*9/27)
+    }
+    if(k===2&&(mode==='brief16'||mode==='brief100')){
+      a.v[2]=clamp(a.v[2]+.86*(mode==='brief16'?.16:1));
+      if(a.overdue)updateCap(a)
+    }
+    w.forcedTicks++;
+    if(!desperate(a)||g.ticks>=a.endAt||k<2&&b.v[k]<=0)end(a)
+   }
+   if(mode==='aid'&&w.opened){
+    for(let a of g.a){
+     let k=a.v[0]<a.v[1]?0:1;
+     if(a.v[k]>=50||a.helpAt>g.t||a.forced||a.demand)continue;
+     let b=g.a.find(b=>b!==a&&free(b)&&!b.armed&&b.safeTime>=2.5&&g.eligible(b)&&b.ready<=g.t&&b.v[k]>=63);
+     if(!b)continue;
+     b.v[k]-=9;b.ready=g.t+13;a.v[k]=clamp(a.v[k]+21);a.helpAt=g.t+10;a.lastHelper=g.t;w.aid++;
+     event('aid',b.n+' offers '+(k?'a blanket':'food')+' to '+a.n+' before the next crisis check.')
+    }
+   }
+   reconcile();
+   for(let a of g.a){
+     const now=desperate(a);
+     if(!now){a.tryAt=0;a.single=null}
+     if(w.opened&&portable&&g.wolfNow&&a.guard&&!a.armed&&!g.eligible(a)&&free(a))take(a,'during the wolf alert');
+     if(!allow||!w.opened||a.shy||!now||(!stock&&!a.armed)||!free(a)||g.ticks<a.tryAt)continue;
+     const k=lowest(a);
+     const pool=g.a.filter(b=>(!a.single||a.single===b)&&a!==b&&free(b)&&(k===2||b.v[k]>=9));
+     if(!pool.length)continue;
+     a.tryAt=g.ticks+50;if(a.rollCrisis()>=1/3)continue;
+     start(a,pool[Math.floor(a.rollCrisis()*pool.length)],k)
+   }
+   for(let a of g.a){a.desperate=desperate(a);if(a.armed)w.armedTicks++}
+ };
+ return g
+}
+
+;(()=>{
+"use strict";
+const $=id=>document.getElementById(id), ink='#243f3f';
+const sv=(p,size=20)=>'<svg aria-hidden="true" class="pixel" viewBox="0 0 16 16" width="'+size+'" height="'+size+'" fill="none" stroke="'+ink+'" stroke-width="1.3" stroke-linejoin="round">'+p+'</svg>';
+const icons={
+ food:'<path fill="#eea139" d="M2 6Q7 -1 13 4Q18 8 11 13H4Q0 12 2 6Z"/><path stroke="#fff6b7" stroke-width="1.8" d="M6 5L4 8M9 4L7 8M12 5L10 8"/>',
+ home:'<path fill="#77c6fa" d="M3 7V14H13V7"/><path fill="#40a1d7" d="M1 7L8 1L15 7L13 9L8 5L3 9Z"/><path fill="#fff" d="M7 14V10H9V14"/>',
+ heart:'<path fill="#ff7796" d="M1 4H3V2H6V3H7V4H9V3H10V2H13V4H15V8L8 15L1 8Z"/><path stroke="#fff6ea" d="M3 6V4H5"/>',
+ star:'<path fill="#ffcb38" d="M8 1L10.4 5.2L15.5 6L12 9.5L12.7 15L8 12.5L3.3 15L4 9.5L.5 6L5.6 5.2Z"/><path stroke="#fff7b9" d="M7 6L8 4"/>',
+ sun:'<path d="M8 0V3M8 13V16M0 8H3M13 8H16M2 2L4 4M12 12L14 14M14 2L12 4M4 12L2 14"/><circle cx="8" cy="8" r="4.5" fill="#ffbe36"/>',
+ moon:'<path fill="#ffdf7b" d="M9 1A7 7 0 1 0 15 11A7 7 0 0 1 9 1"/>',
+ rain:'<path fill="#b7d5ed" d="M4 10Q-1 10 1 6Q2 4 4 5C4 -1 12 0 12 5Q16 5 15 8Q15 10 12 10Z"/><path stroke="#3286bf" stroke-width="2" d="M5 12L4 15M9 12L8 15M13 12L12 15"/>',
+ chat:'<path fill="#9de5cb" d="M1 2H15V11H9L4 15V11H1Z"/><path stroke-width="2" d="M4 7H5M7 7H8M10 7H11"/>',
+ alert:'<path fill="#ffb064" d="M8 1L15 14H1Z"/><path stroke-width="1.8" d="M8 6V10M8 11V12.5"/>',
+ lock:'<path d="M5 7V4C5 0 11 0 11 4V7" stroke-width="2"/><rect x="2" y="6" width="12" height="9" rx="2" fill="#fcbf59"/><path stroke-width="2" d="M8 9V12"/>',
+ world:'<circle cx="8" cy="8" r="7" fill="#8cd8f0"/><path fill="#8bcd68" stroke-width=".8" d="M2 5L5 2H9V5L6 6V8H3ZM7 9L9 7L14 9L11 13L8 14Z"/>',
+ pause:'<path stroke-width="3.6" d="M5 2V14M11 2V14"/>',play:'<path fill="'+ink+'" d="M3 1L14 8L3 15Z"/>',
+ redo:'<path stroke-width="2" d="M3 8a5.5 5.5 0 1 0 2-4L2 7M1 2V7H6"/>',
+ soup:'<path fill="#f2855b" d="M1 7H15Q14 14 8 14Q2 14 1 7Z"/><path d="M4 5Q3 4 5 2M8 5Q7 3 9 1M12 5L13 3M5 15H11"/>'
+};
+const icon=(i,s=19)=>sv(icons[i]||icons.star,s);
+function titleArt(){
+ let a=$('title'),c=a.getContext('2d');
+ const abc={S:[15,16,16,14,1,1,30],m:[0,0,26,21,21,21,21],a:[0,0,14,1,15,17,15],l:[12,4,4,4,4,4,6],P:[30,17,17,30,16,16,16],o:[0,0,14,17,17,17,14],t:[4,4,15,4,4,4,3],e:[0,0,14,17,31,16,15],s:[0,0,15,16,14,1,30]};
+ let pts=[],x=2;
+ for(let l of 'Small Potatoes'){if(l===' '){x+=9;continue}
+ abc[l].forEach((r,y)=>{for(let n=0;n<5;n++)if(r&(16>>n))pts.push([x+n*3,(y+1)*3])});x+=l==='l'?14:19}
+ a.width=x+1;a.height=29;
+ for(let [outer,oy,col] of [[2,2,ink],[2,0,ink],[0,0,'']])for(let [x,y] of pts){c.fillStyle=col||(y<11?'#ffe380':'#ffba4e');c.fillRect(x-outer,y-outer+oy,3+outer*2,3+outer*2)}
+ c=$('potato').getContext('2d');let rect=(x,y,w,h,f)=>{c.fillStyle=f;c.fillRect(x,y,w,h)};
+ for(let [x,y,w,h] of [[16,2,2,8],[9,1,6,5],[12,4,5,4],[19,1,7,5],[18,4,5,4],[7,10,20,17],[10,8,14,21],[4,13,26,12],[2,17,30,6],[9,26,5,5],[21,26,5,5]])rect(x,y,w,h,ink);
+ for(let [x,y,w,h] of [[11,2,3,2],[13,4,2,2],[21,2,4,2],[20,4,2,2]])rect(x,y,w,h,'#7abb4e');
+ for(let [x,y,w,h] of [[12,10,11,17],[9,12,16,13],[6,15,22,8],[4,19,26,3]])rect(x,y,w,h,'#d7883d');
+ rect(9,12,15,11,'#fcc363');rect(12,10,9,13,'#fcc363');rect(6,15,20,7,'#fcc363');rect(9,13,4,2,'#fff0a1');
+ rect(10,17,2,3,ink);rect(21,17,2,3,ink);rect(14,20,2,1,ink);rect(18,20,2,1,ink);rect(16,21,2,1,ink);rect(8,20,3,2,'#fa8067');rect(22,20,3,2,'#fa8067');
+}
+function drawVillage(ctx,castleLevel=-1) {
+ ctx.save();ctx.imageSmoothingEnabled=false;
+ let seed=73;
+ const r=(n)=>((seed=(seed*1664525+1013904223)>>>0)/4294967296*n)|0, pick=a=>a[r(a.length)];
+ function box(x,y,w,h,c){ctx.fillStyle=c;ctx.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))}
+ function oval(x,y,w,h,c){for(let i=-h;i<=h;i++){let a=Math.round(w*Math.sqrt(1-(i/(h+.3))**2));box(x-a,y+i,a*2+1,1,c)}}
+ function line(x,y,X,Y,c,s=1){let n=Math.max(Math.abs(X-x),Math.abs(Y-y));for(let i=0;i<=n;i++)box(x+(X-x)*i/n,y+(Y-y)*i/n,s,s,c)}
+ let ink='#423835',brown='#784531',cedar='#ad6640',oak='#d99251',blond='#f3bd72',cream='#ffefb3',green='#305641',grass='#a8d567',shade='#77b955';
+ const mound=(x,y,a,b)=>oval(x+3,y,a,b,'#47693946');
+ box(0,0,480,320,grass)
+ for(let i=0;i<280;i++)oval(r(480),r(340),r(21)+3,r(9)+2,pick(['#a1d365','#afd96b','#a1d366','#b3da6f']));
+ for(let i=0;i<3100;i++){
+ let x=r(480),y=r(320),c=pick(['#8dc55d','#c0e276','#98c95a','#bddf72','#9dd264']);
+ box(x,y,1+r(4),1,c);
+ if(r(7)<2){box(x+1,y-1,1,2,c);box(x-1,y-2,1,2,c);box(x+3,y-3,1,2,c)}
+ }
+ let paths=[];function trail(xs,w) {
+ let coords=[];
+ for(let i=2;i<xs.length;i+=2){
+ let x=xs[i-2],y=xs[i-1],X=xs[i],Y=xs[i+1],n=Math.ceil(Math.hypot(X-x,Y-y));
+ for(let j=0;j<n;j+=2)coords.push([Math.round(x+(X-x)*j/n),Math.round(y+(Y-y)*j/n)])}
+ paths.push({coords,w});
+ }
+
+for(let [x,y] of currentXY){
+ trail([x,y,Math.round(x*.67+240*.33),Math.round(y*.47+200*.53),240,200],8);
+}
+trail([12,178,65,178,240,200,408,174,472,174],6);
+ for(let {coords,w} of paths)for(let [x,y] of coords){oval(x,y+1,w+2,w+1,'#a2c763');oval(x,y+1,w+1,w,'#d6b55e')}
+ for(let {coords,w} of paths)for(let [x,y] of coords)oval(x,y,w-1+r(2),w-1+r(2),'#f5d98b')
+ for(let {coords,w} of paths)for(let [x,y] of coords){let a=r(w*2)-w;box(x+a,y+r(w*2)-w,1+r(3),1,pick(['#e7c679','#ffebac','#f7d789']))}
+
+ oval(240,200,42,25,'#d9c173');oval(240,200,40,23,'#f5d98b');
+ // Stream with sand shallows and glints.
+ let edge=x=>299+Math.round(Math.sin(x*.043)*4+Math.sin(x*.019)*4)
+ for(let x=0;x<480;x++){
+ let y=edge(x);
+ box(x,y-4,1,50,green);box(x,y-3,1,2,'#91c551');box(x,y-1,1,3,'#ce8f51');box(x,y+2,1,4,'#fff3ad');
+ box(x,y+4,1,50,'#72dfcb');box(x,y+6+r(3),1,50,'#46c4c7');box(x,y+11+r(3),1,50,'#3ba7c3');
+ }
+ for(let i=0;i<220;i++){let x=r(480);box(x,edge(x)+r(17)+5,r(8)+1,1,pick(['#a2ebd6','#5edac9','#50bfc7','#c8f4da']))}
+ for(let i=0;i<6;i++){let y=287+i*6;box(224,y,33,7,ink);box(225,y,31,5,cedar);box(225,y,31,4,oak);box(226,y,30,1,blond);box(228+r(12),y+2,5+r(9),1,cedar)}
+ for(let x of [221,252]){box(x+1,284,5,45,ink);box(x+2,284,3,45,oak);
+ for(let y of [283,300,317]){box(x,y,7,12,ink);box(x+1,y+1,5,10,brown);box(x+1,y+1,4,9,cedar);box(x+1,y+1,5,4,blond)}}
+ function flower(x,y,c){
+ box(x,y+2,1,3,'#47894b');box(x-1,y+3,3,1,'#65a846');box(x-2,y-1,5,3,c);box(x-1,y-2,3,5,c);box(x,y,1,1,'#f09c44')
+ }
+ function flowers(x,y,w,n,col){for(let i=0;i<n;i++)flower(x+r(w),y+r(7),col||pick(['#fff8d3','#fff8d3','#ff8e85','#ffba65','#fff489']))}
+ function fence(x,y,n){
+ box(x+1,y+3,n*13+5,4,'#789b4966');box(x,y-8,n*13+3,5,brown);box(x,y-8,n*13+3,3,oak);box(x,y-8,n*13+3,1,blond)
+ for(let i=0;i<=n;i++){let u=x+13*i;box(u,y-13,5,15,brown);box(u+1,y-13,3,14,oak);box(u,y-13,4,2,blond);box(u+1,y-14,2,1,brown);box(u+1,y-6,1,1,ink)}
+ }
+ function leafy(x,y,w,h,c,i){
+ oval(x,y,w,h,c[1]);oval(x-1,y-1,w-1,h-1,c[2]);oval(x-2,y-3,w-2,h-3,c[3]);
+ for(let j=0;j<i;j++){let u=x+r(w*2-2)-w+1,v=y+r(h)-h;if(((u-x)/w)**2+((v-y)/h)**2>0.86)continue;
+ let k=r(3)?c[4]:c[2];box(u,v,3,2,k);box(u+1,v-1,3,2,k)}
+ }
+ let pallets=[['#22473d','#2f7046','#3d9352','#69b549','#a5d957'],['#294d3d','#367e49','#5ca045','#8bc740','#c7e66a'],['#25433f','#336f4d','#358b58','#54ad5d','#90cf5d']];
+ function bush(x,y){
+ mound(x,y,11,4);oval(x,y-5,11,7,green);leafy(x,y-5,10,6,pick(pallets),10);
+ }
+ function tree(x,y,s){
+ let c=pick(pallets)
+ mound(x+3,y-3,18,6);oval(x,y-1,9,3,'#587f3b')
+ box(x-5,y-22,11,22,ink);box(x-4,y-20,9,19,brown);box(x-3,y-9,3,7,oak);
+ line(x-3,y-7,x-7,y-2,brown,2);line(x+2,y-7,x+6,y-2,brown,2)
+ let p=[[0,-21,16,12],[-11,-17,10,8],[10,-17,10,8],[1,-14,13,8],[-10,-26,10,10],[10,-26,10,10],[0,-32,13,11],[0,-38,10,8]]
+ for(let [u,v,w,h] of p)oval(x+u,y+v,w+1,h+1,c[0]);
+ for(let [u,v,w,h] of p)leafy(x+u,y+v,w,h,c,12)
+ if(s)for(let i=0;i<6;i++){let a=x+r(29)-14,b=y-r(19)-13;oval(a,b,2,2,brown);oval(a,b-1,2,2,'#f05e40');box(a-1,b-2,2,1,'#ffb45f')}
+ }
+
+ for(let x=-14;x<509;x+=19+r(8))tree(x,r(12)+9,r(2));
+ for(let j=0;j<8;j++)for(let x of [-8,481])tree(x,55+31*j+r(7),r(2));
+ for(let [x,y] of [[67,285],[280,67],[18,177],[410,160],[236,95],[265,273],[44,90],[386,278],[119,247],[422,74],[329,80],[146,65]])flowers(x,y,28,6);
+ for(let x of [19,130,326,437])bush(x,276+r(14));
+ function frame(x,y,w,h,c,d,s=1){box(x,y,w,h,c);box(x+s,y+s,w-s*2,h-s*2,d)}
+ function windowAt(x,y,w,h){
+ frame(x-1,y-1,w+2,h+2,blond,brown);frame(x,y,w,h,ink,'#477884',2);box(x+2,y+4,w-4,h-6,'#85d1cd');
+ box(x+3,y+5,3,h-7,cream);box(x+w-6,y+5,3,h-7,cream);box(x+w/2-1,y,2,h,cedar);box(x,y+9,w,2,brown);box(x-2,y+h-2,w+4,4,brown);box(x-2,y+h-2,w+3,2,oak)
+ }
+ function house(x,b){
+ let roof=b?['#733636','#a33e32','#d45334','#e97140','#ffa958']:['#213e46','#205065','#267784','#3ca1a0','#71cfc2']
+ mound(x,107,68,10);box(x+51,68,12,44,'#45853355')
+ frame(x-54,52,108,58,ink,b?'#ffe5a0':'#e9aa61',2)
+ for(let i=0;i<8;i++)box(x-52,65+5*i,104,1,b?'#f8d18c':'#ce804a')
+ for(let k of [-52,-17,13,48]){box(x+k,59,4,48,brown);box(x+k,72,2,35,cedar)}
+ box(x-52,104,104,4,brown);box(x-52,107,104,2,cedar);
+ box(x-52,66,104,11,'#8f452e57')
+ frame(x-11,77,22,32,brown,ink,2);frame(x-8,81,16,27,brown,b?'#388785':'#bd6236');
+ for(let i=-6;i<8;i+=4)box(x+i,94,1,13,b?'#2d676b':'#95452b')
+ frame(x-6,82,12,11,ink,'#ffdf8c');box(x-1,83,2,9,brown);box(x-5,87,10,1,brown)
+ box(x+4,97,3,3,ink);box(x+4,97,2,2,'#ffdb53')
+ frame(x-14,108,28,5,brown,blond)
+ for(let k of [-45,22]){windowAt(x+k,78,23,20);box(x+k,99,23,5,brown);box(x+k,100,23,2,oak);box(x+k,95,23,4,shade);for(let i=0;i<6;i++)flower(x+k+r(22),95+r(3),pick(['#ffd851','#ff9661','#fff7d0']))}
+ let ch=x+(b?-35:28);frame(ch,13,14,27,ink,'#c56443');box(ch+1,17,3,21,'#ebb27a');frame(ch-2,10,18,7,ink,'#a54c3e');box(ch-1,11,16,2,blond)
+ // layered roof tiles
+ for(let j=0;j<8;j++){
+ let y=24+j*5,w=42+j*3;box(x-w-1,y-1,w*2+3,10,ink);box(x-w,y,w*2+1,8,roof[1]);
+ for(let k=-w;k<=w-4;k+=8){let a=Math.min(w-k,7);box(x+k,y+1,a,6,roof[2+r(2)]);box(x+k,y+1,a,1,roof[4]);box(x+k+1,y+3,2,2,roof[3])}
+ }
+ box(x-64,66,129,4,ink);box(x-63,66,126,2,roof[1]);
+ for(let s of [-1,1]){line(x+s*42-2,23,x+s*63-2,65,roof[0],4);line(x+s*42-1,23,x+s*63-1,64,roof[4],2)}
+ frame(x-45,21,91,6,ink,roof[2]);box(x-44,22,89,1,roof[4])
+ // raised gable
+ frame(x-24,50,49,21,ink,blond)
+ for(let i=0;i<=26;i++)box(x-i,29+i,2*i+1,1,cream)
+ for(let s of [-1,1]){
+ line(x-2,23,x+s*29-2,53,ink,5);line(x-1,24,x+s*29-1,54,roof[1],3);line(x,24,x+s*29,54,roof[4],1);
+ box(x+s*21-1,51,3,17,brown)
+ }
+ box(x-21,67,43,3,brown);
+ if(b){
+ oval(x,53,17,10,brown);oval(x,51,17,10,ink);oval(x,51,16,9,'#a14b30');oval(x,51,14,7,oak);oval(x,50,13,6,'#ffcd64')
+ for(let i=-7;i<9;i+=6){line(x+i+2,46,x+i-1,51,cedar,2);line(x+i+3,46,x+i,51,cream)}
+ box(x-55,68,111,7,ink)
+ for(let i=0;i<13;i++){let u=x-52+i*8,c=i%2?'#fff0b0':'#ee563a';box(u,67,8,8,c);box(u,73,8,4,i%2?'#dda775':'#b84132');box(u+1,76,6,2,brown);box(u+1,75,6,2,i%2?'#dda775':'#b84132')}
+ }else{
+ windowAt(x-8,43,16,20);
+ for(let k of [-18,15]){box(x+k,47,4,15,cedar);box(x+k,51,4,2,oak)}
+ for(let k of [-12,9]){box(x+k,71,3,5,ink);frame(x+k-2,74,7,8,ink,'#ffd25d');box(x+k,75,2,4,cream)}
+ }
+ }
+
+ function placeBuilding(i,ox,oy,large){
+  let [x,y]=currentXY[i];
+  ctx.save();ctx.translate(x,y);let scale=large?(x<60||x>420?.44:.73):.72;
+  ctx.scale(scale,scale);ctx.translate(-ox,-oy);
+ }
+ placeBuilding(0,98,122,true);house(98,true);ctx.restore();
+ placeBuilding(2,380,122,true);house(380,false);ctx.restore();
+ placeBuilding(1,71,266,false);
+ // market
+ fence(28,202,6)
+ for(let j=0;j<4;j++)for(let i=0;i<6;i++){
+ let x=27+i*13,y=208+j*11;oval(x,y+2,7,5,'#885332');oval(x,y,7,5,'#b97444');oval(x,y,6,3,'#925331');
+ if(j%2===0){oval(x,y,4,4,green);oval(x-1,y-1,3,3,'#62aa48');box(x-2,y-3,3,2,'#c5dc64');box(x+1,y,2,2,'#98c148')}
+ else{oval(x,y,3,3,brown);oval(x,y-1,3,3,'#f88738');box(x-2,y-2,2,2,'#ffcc47');line(x,y-2,x-3,y-6,green,2);line(x,y-2,x+2,y-7,'#67be40',2)}
+ }
+ for(let j of [0,1]){let x=52+j*23,y=244;frame(x,y,23,12,brown,oak);box(x+1,y+5,21,2,cedar);for(let k=0;k<4;k++){oval(x+4+5*k,y,3,4,j?'#a9452c':green);oval(x+4+5*k,y-1,2,3,j?'#f76838':'#7fbd36');box(x+3+5*k,y-3,2,1,cream)}}
+ box(73,217,4,35,brown);box(74,217,1,34,oak);
+ for(let i=0;i<10;i++){let w=4+i*2;box(75-w,212+i,2*w,1,brown);box(76-w,212+i,w,1,'#ffcf50');box(75+Math.floor(i*.55),212+i,w/2,1,'#fff1af')}
+ for(let i=0;i<6;i++){let x=55+7*i;box(x,222,7,5,brown);box(x+1,222,6,4,i%2?'#fff1af':'#ec9041')}
+
+ ctx.restore();placeBuilding(3,401,267,false);
+ // canvas shelter
+ mound(406,253,44,7)
+ for(let i=0;i<44;i++){
+ let w=Math.floor(i*.7);box(400-w,211+i,2*w+21,1,ink);if(i>1){box(401-w,211+i,w*2+17,1,'#bb6642');box(401-w,211+i,w*2-1,1,'#edaa55');box(401-w,211+i,w,1,'#ffdb78')}
+ if(i>9){let v=Math.ceil((i-10)*.48);box(400-v,211+i,v*2+1,1,ink);if(i>13)box(401-v,211+i,v*2-2,1,'#62392e')}
+ }
+ for(let k of [-1,1]){
+ line(400,211,400+k*38,255,brown);line(400,210,400+k*38,254,cream);line(400+k*5,206,400-k*4,220,brown,2)
+ box(399+k*38,249,3,8,brown);line(400,211,400+k*30,252,brown,2);line(400,213,400+k*28,252,cream)
+ }
+ frame(389,246,22,11,ink,'#3ea4a4');box(390,247,20,3,cream);box(390,252,20,1,'#94d9be')
+ frame(422,249,13,9,brown,oak);box(427,237,2,15,ink);frame(424,239,8,10,ink,'#fca636');box(426,241,4,5,'#ffef8e')
+
+ ctx.restore();ctx.restore()
+}
+// Six villagers, drawn on a 22 x 28 pixel grid. The origin is between the feet.
+function drawCritter(ctx,id,x,y,phase=0,action='idle',flip=false) {
+  const t=phase+id*.739, walk=action==='walk', eat=action==='eat',
+        sit=action==='rest', sad=action==='low', talk=action==='talk',
+        push=action==='push', help=action==='help', wait=action==='wait';
+  const step=Math.floor(t*9)%4, wave=Math.sin(t*7)>0,
+        chew=eat && Math.sin(t*8)>.1, say=(talk||push||help)&&Math.sin(t*14)>-.18,
+        blink=((t+0.4)%3.73)<.12, nap=sit&&Math.sin(t*1.7)<.85;
+  const hop=walk?-(step%2):sit?2:sad?1:push?-(step%2):0;
+  const nod=walk?0:chew?1:sad?1:talk&&wave?-1:Math.sin(t*2.7)>.84?-1:0;
+  const ink='#392b34', eye='#2e2031', white='#fff9eb';
+  // fur, shadow, highlight, jacket, jacket shadow, trim
+  const [fur,shade,hi,coat,hem,trim]=[
+    ['#ffb5ae','#e27a86','#ffded0','#5b9cdd','#36518a','#ffec8d'],
+    ['#ffa444','#df642e','#ffd076','#32af97','#22716e','#ffdc63'],
+    ['#fff1d1','#e3bf9a','#fffdf0','#eb6270','#b33961','#ffe590'],
+    ['#ffdf69','#f3ac45','#fff7b6','#5175c3','#374d91','#ef5241'],
+    ['#8b838e','#615770','#bab4b8','#ffb634','#c46629','#ed5749'],
+    ['#8ad853','#4d9d4f','#c3ef79','#ab73cc','#724c9f','#ffe58c']
+  ][id];
+  const r=(c,a,b,w=1,h=1)=>{ctx.fillStyle=c;ctx.fillRect(a,b,w,h)};
+  const bar=(c,a,b,w,h,s=1)=>{
+    r(c,a+s,b,w-s*2,h);r(c,a,b+s,w,h-s*2);
+    if(s>1)r(c,a+1,b+1,w-2,h-2);
+  };
+  ctx.save();
+  ctx.translate(Math.round(x),Math.round(y));
+  if(flip)ctx.scale(-1,1);
+  ctx.translate(-11,-28);
+  ctx.save();ctx.globalAlpha*=.22;bar('#243437',1,25,20,4);ctx.restore();
+  // Feet and a glimpse of each villager's tail.
+  for(let a=0;a<2;a++){
+    const yy=walk&&step===a*2?24:25,xx=5+a*7+(walk&&step%2?(a===1?-2:2)*(step===1?1:-1):0);
+    bar(ink,xx,yy,6,3);r(ink,xx+1,yy-1,4);
+    r(id===3?'#ff8f2a':id===5?'#92da5a':shade,xx+1,yy,4,2);
+    r(id===3?'#ffce64':hi,xx+2,yy+1,3);
+  }
+  ctx.translate(0,hop);
+  const tail=wave&&walk?-1:0;
+  if(id===1||id===4){
+    bar(ink,0,16+tail,5,8);
+    r(ink,2,21+tail,6,4);r(ink,4,25+tail,4);
+    r(fur,1,17+tail,3,6);r(fur,3,22+tail,5,2);
+    r(id===1?'#ffefcf':ink,1,17+tail,3,2);
+    r(id===1?shade:ink,1,21+tail,3);
+  }else if(id===0){
+    bar(ink,0,19+tail,5,5);r(fur,1,20+tail,3,3);r(ink,2,21+tail);r(ink,3,22+tail,3);
+  }else if(id===2||id===3){
+    bar(ink,1,20,7,5);r(hi,2,21,4,3);r(shade,2,23,3);
+  }
+  const end=sit?24:26;
+  bar(ink,4,16,14,end-16,2);bar(hem,5,17,12,end-18);
+  r(coat,6,18,10,end-20);
+  r(ink,6,18,10,2);r(trim,7,19,9);
+  if(id===0){
+    r(white,6,19,10,2);r(coat,8,19,2,4);r(coat,14,19,2,4);
+    r(trim,8,21);r(trim,14,21);r(hem,10,22,4,2);r('#86cef2',10,22,4);
+  }else if(id===2){
+    r(white,8,19,3,2);r(white,13,19,2,2);r(trim,11,20,2,2);
+    for(let i=7;i<16;i+=3)r(white,i,23,1,1);
+  }else if(id===1||id===5){
+    r(trim,9,20,5);r(trim,11,21,2,2);r(white,11,21);
+    if(id===5)r('#ffb3de',6,23,10);
+  }else{
+    r(trim,6,19,11,2);r('#ba3d49',7,20,2,3);r(trim,6,20,2,3);r(white,12,22,1,1);
+  }
+  // The hands rise on alternating syllables.
+  function hand(a,b){
+    bar(ink,a,b,5,5);r(shade,a+1,b+1,3,3);r(fur,a+1,b+1,3,2);r(hi,a+2,b+1);
+  }
+  if(!eat){
+    const raised=push||help||talk&&wave;
+    hand(sit?6:3,walk&&step<2?18:sit?20:20);
+    hand(raised?17:sit?13:15,raised?(wave?16:17):walk&&step>=2?18:20);
+  }
+  ctx.save();ctx.translate(push&&wave?1:0,nod);
+  // The outer ear shapes are tucked behind the face.
+  if(id===0) {
+    for(const a of [2,14]){
+      bar(ink,a,2,6,7);r(fur,a+1,3,4,5);r(shade,a+2,4,2,3);r(hi,a+1,3,3);
+    }
+  } else if(id===1){
+    for(let j=0;j<2;j++){
+      ctx.save();if(j){ctx.translate(22,0);ctx.scale(-1,1)}
+      r(ink,3,1,3,8);r(ink,2,3,2,7);r(ink,5,2,2,6);r(ink,6,3,2,6);r(ink,7,4,2,3);
+      r(fur,4,2,1,5);r(fur,3,4,3,4);r(fur,5,3,1,4);r(fur,6,4,1,4);r('#ed7764',4,4,1,3);r('#ed7764',5,5);
+      ctx.restore();
+    }
+  } else if(id===2) {
+    bar(ink,6,0,5,8);r(fur,7,1,3,6);r('#fa9a95',8,2,1,4);
+    bar(ink,12,1,6,7);bar(ink,15,2,5,6);r(fur,13,2,4,5);r(fur,15,3,4,4);r('#faa69f',14,3,2,3);
+  } else if(id===3){
+    bar(ink,8,2,6,5);r(ink,6,3,3,3);r(ink,13,1,2,3);r(fur,8,4,5,3);r(fur,10,3,4,2);r(hi,13,2);
+  } else if(id===4) {
+    for(const a of [2,13]){
+      bar(ink,a,2,7,7,2);bar(hi,a+1,3,5,5);bar(ink,a+2,4,3,3);
+    }
+  }
+  bar(ink,3,6,16,13,2);bar(ink,2,8,18,10,2);
+  r(ink,6,5,10);r(ink,8,4,6);
+  bar(shade,4,7,14,11,2);bar(shade,3,9,16,8);
+  bar(fur,4,7,14,10,2);bar(fur,3,9,16,7,2);
+  r(fur,6,6,10);r(fur,8,5,6);
+  r(hi,7,6,5);r(hi,5,7,2);
+  if(id===0){
+    r(hi,4,8,2);r('#f79395',5,11);
+  }else if(id===1){
+    r(shade,9,5,2,3);r(shade,13,5,1,2);
+    r(shade,3,9,3);r(shade,3,11,2);r(shade,17,9,2);
+    bar('#fff0c9',7,13,10,5,2);
+  }else if(id===2){
+    // Drooping left ear, tied with a strawberry bow.
+    bar(ink,0,6,5,10);bar(ink,2,5,4,4);r(fur,2,7,2,8);r(fur,1,8,2,6);r(fur,3,6,2,3);
+    r('#f7b2ad',2,9,1,5);r(hi,3,7);
+    bar(ink,2,4,7,5);r('#f65a76',3,5,2,3);r('#f65a76',6,5,2,3);r('#ffd550',5,6);r(white,3,5);
+  }else if(id===4){
+    bar('#ffedd4',3,12,16,6,2);bar(ink,4,9,7,6,2);bar(ink,13,9,6,6,2);
+    bar('#514455',5,10,5,4);bar('#514455',14,10,4,4);
+    r(hi,10,7,3,3);r(hi,11,9,1,4);r(white,6,9,3);r(white,15,9,2);
+  }else if(id===5){
+    // Raised eyes, with a lime muzzle.
+    for(const a of [3,12]){
+      bar(ink,a,4,8,8,2);bar(fur,a+1,5,6,7);bar('#fffde1',a+2,6,5,6);
+      r(hi,a+2,5,3);
+    }
+    bar('#e5f5aa',5,13,13,5,2);
+  }
+  const ey=id===5?8:10;
+  for(const a of id===5?[7,16]:[8,15]){
+    if(blink||nap){r(eye,a-1,ey+2,3);if(nap)r(eye,a+1,ey+1);}
+    else{
+      r(eye,a-1,ey,2,4);r(white,a,ey);if(id===4){r('#fff',a-1,ey);r('#995c4b',a-1,ey+3)}if(sad){r(ink,a-1,ey-2,2);r(ink,a===8?a+1:a-2,ey-3)}
+    }
+  }
+  const blush=id===0?'#ee6e80':id===4?'#e8a190':'#ff9180';
+  r(blush,5,14,3);r(blush,16,14,2);
+  if(id===0){
+    bar('#bc5666',8,12,8,5);bar('#ff959d',9,13,6,3);r('#ffd1bf',10,13,4);
+    r('#7d3946',10,14);r('#7d3946',13,14);if(say)r(ink,11,17,2);
+  }else if(id===3){
+    bar('#8f5035',8,13,8,say?5:4);r('#ff8e23',9,14,6,2);r('#ffbd31',10,13,4);r(ink,10,15,4);r(ink,9,14);r(ink,14,14);if(say)r('#f46a49',10,16,4);
+  }else{
+    if(id!==5){r(id===4?ink:'#8f4d4d',10,13,3);r(ink,11,14)}
+    if(say||chew){bar(ink,10,14,4,3);r('#f87979',11,16,2)}
+    else if(sad){r(ink,10,15,4);r(ink,9,16);r(ink,14,16)}
+    else if(id===5){r(ink,9,15,6);r(ink,8,14);r(ink,15,14)}
+    else {r(ink,9,15,2);r(ink,12,15,2);r(ink,8,14);r(ink,14,14);if(id===2)r(white,11,15,1,2)}
+  }
+  ctx.restore();
+  if(eat){
+    const by=chew?14:17;
+    bar(ink,7,by,10,6,2);bar('#df8937',8,by+1,8,4);
+    r('#ffce6b',9,by+1,6,2);r(white,10,by+1,1,2);r(white,13,by+1,1,2);
+    hand(4,by+2);hand(15,by+2);
+  }
+  ctx.restore();
+}
+
+function drawProject(ctx,key,x,y,progress){
+ ctx.save();ctx.translate(Math.round(x),Math.round(y));
+ const ink='#45383c',walnut='#743f2d',pine='#af6337',oak='#d68c49',hay='#f8bf69',milk='#fff1ba',moss='#27563e';
+ function B(x,y,w,h,c){ctx.fillStyle=c;ctx.fillRect(Math.round(x),Math.round(y),w,h)}
+ function R(x,y,w,h,c,d){B(x,y,w,h,c);B(x+1,y+1,w-2,h-2,d)}
+ function O(x,y,w,h,c){for(let i=-h;i<=h;i++){let a=Math.round(w*Math.sqrt(1-(i/(h+.15))**2));B(x-a,y+i,a*2+1,1,c)}}
+ function bar(x,y,X,Y,c,k=1){let n=Math.max(1,Math.abs(X-x),Math.abs(Y-y));for(let i=0;i<=n;i++)B(x+(X-x)*i/n,y+(Y-y)*i/n,k,k,c)}
+ function plank(x,y,w){R(x,y,w,4,walnut,oak);B(x+1,y+1,w-2,1,hay);B(x+2,y+2,1,1,pine);B(x+w-3,y+2,1,1,pine)}
+ const big=key==='manor',w=big?28:20;
+ O(1,-4,w+3,4,'#4c562e53');
+ if(progress<1){
+  // Stakes, foundation, cross braces, and a final raised ridge.
+  const t=progress>.70?31:progress>.32?18:7;
+  for(let i=-w;i<w;i+=8)R(i,-7,8,6,ink,'#a89c88');
+  for(let i of [-w+2,w-4]){R(i,-t-4,4,t+3,walnut,oak);B(i,-t-4,4,2,hay)}
+  if(progress>.32){
+   bar(-w+2,-4,w-3,-t-2,walnut,2);bar(-w+2,-5,w-3,-t-3,hay);
+   bar(w-3,-4,-w+2,-t-2,walnut,2);bar(w-3,-5,-w+2,-t-3,oak)
+   R(-2,-t-4,4,t+2,walnut,oak);plank(-w,-t-4,w*2+2);
+   if(progress>.70){plank(-w,-18,w*2+2);R(w-14,-31,3,30,walnut,oak);R(w-5,-31,3,30,walnut,oak);for(let j=-29;j<-2;j+=5)B(w-13,j,10,2,hay)}
+  }
+  plank(-w-1,-10,w*2+3);
+  for(let i=0;i<3;i++)plank(-w+2+i%2*2,-5-i*3,14);
+  B(-2,-17,2,14,ink);bar(-4,-18,4,-15,ink,3);bar(-4,-18,4,-15,'#c6cdc6');
+ }else if(key==='broccoli'||key==='berry'){
+  const berry=key==='berry',c=berry?'#de4547':'#61a844',d=berry?'#a83742':'#346d3f';
+  function crop(u,v,s){
+   if(berry){
+    O(u,v,s+1,s,ink);O(u,v+1,s,s,'#b32040');O(u,v-1,s,s-1,'#f34a49');B(u-2,v-2,2,2,'#ffbf6a');B(u+1,v,1,1,milk);
+    B(u-3,v-s,7,2,moss);B(u-1,v-s-1,2,4,'#83b646')
+   }else{
+    R(u-2,v,5,s+3,moss,'#a6d872');
+    for(let i of [-1,1,0]){let a=u+i*(s-1),b=v-(i?0:s-2);O(a,b,s-1,s-1,moss);O(a,b-1,s-2,s-2,'#298657');B(a-1,b-s+1,2,2,'#88cb51')}
+   }
+  }
+  for(let i of [-20,16])R(i,-27,5,26,walnut,oak);
+  R(-21,-26,43,6,ink,pine);
+  for(let j=0;j<8;j++){let a=19+Math.floor(j/2);B(-a-1,-29+j,a*2+3,2,ink);for(let i=0;i<9;i++){let u=Math.floor(2*a*i/9)-a;B(u,-29+j,Math.floor(2*a*(i+1)/9)-a-u+1,1,i%2?milk:c)}}
+  for(let i=-4;i<=4;i++){B(i*5-2,-21,5,4,ink);B(i*5-2,-21,5,2,i%2?hay:d);B(i*5-1,-20,3,3,i%2?hay:d)}
+  O(0,-31,11,9,ink);O(0,-32,10,8,oak);O(0,-32,9,7,milk);crop(0,-32,5);
+  R(-22,-10,45,10,ink,pine);for(let j=-19;j<22;j+=5)B(j,-7,4,6,oak)
+  for(let i=-2;i<=2;i++)crop(i*8,-11,3);
+  plank(-22,-9,45);B(-20,-3,41,1,walnut);
+ }else if(key==='circle'){
+  // Inward-facing timber seats on a ring of pale stones.
+  O(0,-17,23,14,'#dabe7c');O(0,-17,21,12,'#f3d88e');
+  for(let sx of [-1,1])for(let sy of [-1,1]){
+   let a=14*sx,b=-18+sy*10;
+   for(let i of [-5,4])R(a+i,b,3,6,ink,pine);
+   plank(a-7,b-4,15);plank(a-7,b-1,15)
+  }
+  O(0,-15,9,6,ink);O(0,-15,7,4,walnut);
+  for(let i=0;i<10;i++){let a=Math.cos(i*.628)*8,b=-15+Math.sin(i*.628)*5;O(a,b,2,2,'#625250');O(a,b-1,2,1,'#bbb2a4')}
+  O(0,-18,5,4,'#cd3825');O(1,-21,4,5,'#ee5826');bar(-3,-19,-5,-25,'#e95825',2);bar(2,-25,0,-29,'#ed6826',2);
+  O(0,-19,3,4,'#ffad27');O(-1,-18,2,3,'#fff191');
+  B(4,-31,2,2,'#fb6939');B(-3,-34,1,2,'#ef6b27');
+ }else{
+  const roof=big?['#292f54','#3e5782','#5581a2','#9dd0cf']:['#7f3927','#ba4933','#e37237','#ffb35c'];
+  function pane(a,b){R(a,b,8,10,ink,'#65949e');B(a+1,b+3,6,5,'#ffe89e');B(a+3,b+1,2,8,walnut);B(a+1,b+4,6,1,walnut);B(a-1,b+9,10,2,pine)}
+  let h=big?32:23;
+  R(-w,-h,w*2, h-1,ink,big?milk:'#f6c477');
+  for(let a of [-w+1,-7,5,w-4])R(a,-h,3,h-1,walnut,pine)
+  B(-w,-4,2*w,3,walnut);R(-5,-15,10,15,ink,walnut);B(-4,-13,8,11,big?'#44838c':pine);B(2,-8,2,2,hay);plank(-6,-4,12)
+  for(let a of [-w+5,w-13]){pane(a,-15);if(big)pane(a,-28)}
+  if(big)plank(-w,-19,2*w)
+  R(w-12,-h-14,8,15,ink,'#ba6446');R(w-13,-h-15,10,5,ink,oak)
+  for(let j=0;j<14;j++){
+   let a=w-5+Math.floor(j*.65);
+   B(-a-1,-h-10+j,2*a+2,3,ink);B(-a,-h-10+j,2*a,1,roof[3-j%4]);
+   for(let z=-a;z<a;z+=7)B(z,-h-10+j,1,1,roof[1])
+  }
+  let p=big?14:11;
+  for(let j=0;j<p;j++){
+   B(-j-1,-h+4-p+j,2*j+3,3,ink);B(-j,-h+4-p+j,2*j+1,2,milk)
+  }
+  for(let s of [-1,1]){bar(-1,-h+1-p,s*p-1,-h+1,ink,3);bar(0,-h+2-p,s*p,-h+2,roof[3])}
+  if(big)pane(-4,-h-3);else{O(0,-h,3,3,walnut);O(0,-h,2,2,'#82c3ca')}
+  for(let a of [-w+2,w-4]){O(a,-5,4,4,moss);O(a,-6,3,3,'#69a54c');B(a,-8,2,2,milk);B(a-2,-5,2,2,'#fd9b57')}
+ }
+ ctx.restore();
+}
+
+titleArt();
+const DESC={
+ brief16:'Same simple stockpile. Forced attention restores only the speaker’s connection at 16% of the base chat rate. Trust still falls.',
+ brief100:'Same simple stockpile. Forced attention restores only the speaker’s connection at the full base chat rate. Trust still falls.',
+ base:'The village builds its ordinary projects. Wolves slow everyone and speed up shelter loss.',
+ wall:'After four shifts, the wall cuts shelter loss in half for everyone during the wolves.',
+ simple:'Two designated villagers can carry simple gear during wolves. Shelter loss falls 20%, and in-person conversation gives both people 10% less.',
+ sword:'Two designated villagers can carry swords during wolves. Shelter loss falls 50%, and in-person conversation gives both people 40% less.',
+ simpleRisk:'Simple gear offers 20% protection during wolves. Armed villagers in severe need may make a demand.',
+ swordRisk:'Swords offer 50% protection during wolves. Armed villagers in severe need may make a demand.',
+ factory:'The shared stockpile can be opened during severe deprivation, even on a clear day. Simple gear is picked up for a demand.',
+ factorySword:'The shared stockpile holds swords. Villagers in severe need can take one for a demand even without wolves.',
+ locked:'The stockpile takes the same four shifts to build. The equipment stays locked away.',
+ aid:'Neighbors try to help before a crisis. The village also builds the shared stockpile of simple gear.'
+};
+const fmt=n=>n.toLocaleString('en-US'),time=n=>String(Math.floor(n/60))+':'+String(Math.floor(n%60)).padStart(2,'0'),precise=t=>time(t)+'.'+Math.round(10*t)%10;
+const pct=(n,d)=>d?(100*n/d).toFixed(1)+'%':'—';
+const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const list=(id,pairs)=>$(id).innerHTML=pairs.map(([k,v])=>'<option value="'+escape(k)+'">'+escape(v)+'</option>').join('');
+const riskModes=['simpleRisk','swordRisk','factory','factorySword','aid','brief16','brief100'],stockModes=['factory','factorySword','aid','brief16','brief100','locked'];
+const designated=()=>['simple','simpleRisk','sword','swordRisk'].includes(cfg.mode),canStock=()=>['factory','factorySword','aid','brief16','brief100'].includes(cfg.mode);
+const controls=['policy','layout','seed','roleset'],mapC=document.createElement('canvas'),scene=$('scene'),cx=scene.getContext('2d'),box=$('dialog');
+mapC.width=480;mapC.height=320;cx.scale(2,2);cx.imageSmoothingEnabled=false;
+list('policy',Object.entries(wolfModes));list('layout',Object.entries(wolfMaps).map(([k,v])=>[k,v.label]));list('seed',wolfSeeds.map(s=>[s,s]));list('roleset',[0,1,2,3].map(i=>[i,'Draw '+(i+1)]));
+$('policy').value=defaultWolf.mode;$('layout').value=defaultWolf.map;$('seed').value=defaultWolf.seed;$('roleset').value=defaultWolf.draw;
+$('foodIcon').innerHTML=icon('food',17)+'Food';$('homeIcon').innerHTML=icon('home',17)+'Shelter';$('chatIcon').innerHTML=icon('heart',17)+'Connection';
+let cfg,g,speed=1,paused=false,acc=0,focused=-1,uiAt=-1,drawnAt=-1,currentXY,logStamp='',rows=[],tags=[],finished=false,comparing=false,batch=0;
+const scores=new Map();
+const key=c=>[c.map,c.seed,c.draw].join('/');
+const read=()=>({mode:$('policy').value,map:$('layout').value,seed:+$('seed').value,draw:+$('roleset').value});
+const wNow=()=>g.t>=g.wolf.from&&g.t<g.wolf.to;
+function set(el,v){if(el.textContent!==String(v))el.textContent=String(v)}
+function msg(s=''){$('notice').hidden=!s;set($('notice'),s)}
+function stats(v){return {score:v.score,h:pct(v.score,v.possible),u:pct(v.utopiaTicks,v.ticks),th:v.wolf.threats}}
+function save(mode,v){
+ const id=key(cfg);if(!scores.has(id))scores.set(id,new Map());
+ scores.get(id).set(mode,stats(v))
+}
+function paintTable(){
+ const table=scores.get(key(cfg))||new Map();
+ set($('method'),wolfMaps[cfg.map].label+' · Seed '+cfg.seed+' · Draw '+(cfg.draw+1)+'. Same ten villagers, two hazards and roles for every completed run.');
+ $('results').innerHTML=table.size?Object.entries(wolfModes).filter(([k])=>table.has(k)).map(([k,v])=>{
+  const t=table.get(k);
+  return '<tr class="'+(k===cfg.mode?'highlight':'')+'"><th scope="row">'+escape(v)+'</th><td>'+fmt(t.score)+'</td><td>'+t.h+'</td><td>'+t.u+'</td><td>'+t.th+'</td></tr>'
+ }).join(''):'<tr><td colspan="5">Finish one run or compare every policy at once.</td></tr>'
+}
+function compare(){
+ if(comparing)return;
+ const job=++batch,modes=Object.keys(wolfModes);let i=0,sample=null;
+ comparing=true;$('compare').disabled=true;set($('comparing'),'Running matched villages…');
+ function next(){
+  if(batch!==job)return;
+  const end=performance.now()+22;
+  if(!sample)sample=createWorld({...cfg,mode:modes[i]});
+  while(sample.ticks<6000&&performance.now()<end)for(let j=0;j<10;j++)sample.step(.1);
+  if(sample.ticks===6000){
+   save(modes[i],sample);sample=null;i++;paintTable();
+   set($('comparing'),i+' of '+modes.length+' completed')
+  }
+  if(i<modes.length)setTimeout(next,0);
+  else{comparing=false;$('compare').disabled=false;set($('comparing'),'Complete. Highlighted row matches your selected policy.')}
+ }
+ setTimeout(next,0)
+}
+function fresh(start=true){
+ batch++;comparing=false;$('compare').disabled=false;set($('comparing'),'');
+ cfg=read();currentXY=wolfMaps[cfg.map].xy;
+ g=createWorld(cfg);paused=!start;finished=false;acc=0;focused=-1;logStamp='';msg();
+ drawVillage(mapC.getContext('2d'));buildRoster();paintTable();
+ $('hint').textContent=(DESC[cfg.mode]||wolfModes[cfg.mode])+' Changing a setting starts a new run.';
+ $('zones').innerHTML=g.history.hazards.map(h=>'<i title="'+escape(h.event[0])+'" class="'+(h.from===g.wolf.from?'wolves':'')+'" style="left:'+h.from/6+'%;width:'+(h.to-h.from)/6+'%"></i>').join('');
+ $('jumpT').disabled=!riskModes.includes(cfg.mode);
+ $('jumpT').title=$('jumpT').disabled?'This policy has no coercion rule.':'Pause at the first coercion event, if one occurs.';
+ const guards=g.a.filter(a=>a.guard).map(a=>a.n).join(' & '),avoid=g.a.filter(a=>a.shy).map(a=>a.n).join(', ');
+ $('roles').textContent=(designated()?'Carriers · '+guards+'   /   ':canStock()?'Shared access for 7   /   ':'')+'Avoiders · '+avoid;
+ render();draw()
+}
+function checkEnd(){
+ if(g.ticks>=6000&&!finished){
+  finished=true;paused=true;save(cfg.mode,g);paintTable();
+  msg('Run complete. '+fmt(g.score)+' of 6,000 points. Best Utopia streak '+(g.best/10).toFixed(1)+'s. See Run comparison below.')
+ }
+}
+function jump(kind){
+ const target=kind==='wolf'?Math.round(g.wolf.from*10):6000;
+ if(kind==='wolf'&&g.ticks>=target||kind==='threat'&&g.wolf.threats)fresh(false);
+ paused=true;acc=0;msg();
+ while(g.ticks<target&&!(kind==='threat'&&g.wolf.threats))g.step(.1);
+ checkEnd();
+ if(kind==='threat'){
+  const ev=g.wolf.events.find(v=>v.kind==='threat');
+  msg(ev?'First threat · '+precise(ev.t)+' · '+ev.text:'No threats occurred in these ten minutes. Try another seed or role draw.');
+ }else if(kind==='wolf')msg('Paused at the wolves’ arrival. Press Play to watch what happens next.');
+ render();draw()
+}
+function severe(a){return a.v.every(v=>v<50)||a.v.some(v=>v<=0)}
+function role(a){
+ return a.forced?(a.armed?'Armed · pressured':'Under pressure'):a.demand?'Armed · demand':a.armed?'Armed':a.shy?'Avoids arms':designated()&&a.guard?'Carrier · unarmed':canStock()?'Stockpile access':'Villager'
+}
+const bars=()=>'<div class="bars">'+[0,1,2].map(k=>'<div><i><em></em></i><b></b></div>').join('')+'</div>';
+function fillBars(arr,a){
+ arr.forEach((el,k)=>{
+  let n=Math.max(0,Math.floor(a.v[k]));set(el.lastElementChild,n);el.firstElementChild.firstElementChild.style.width=n+'%';
+  el.lastElementChild.classList.toggle('below',n<50)
+ })
+}
+function buildRoster(){
+ $('roster').replaceChildren();$('labels').replaceChildren();rows=[];tags=[];
+ for(const a of g.a){
+  const b=document.createElement('button');b.className='card';
+  b.innerHTML='<div class="top"><canvas width="32" height="32" class="avatar pixel"></canvas><div class="who"><b>'+escape(a.n)+'</b><small></small></div></div><div class="job"></div>'+bars();
+  b.onclick=()=>inspect(a.i);$('roster').append(b);
+  drawCritter(b.querySelector('canvas').getContext('2d'),a.i%6,16,30,1.5,'idle',false);
+  rows.push([b,b.querySelector('small'),b.querySelector('.job'),Array.from(b.querySelectorAll('.bars div'))]);
+  const t=document.createElement('span');t.className='tag';$('labels').append(t);tags.push(t)
+ }
+}
+function modal(title,html){
+ set($('heading'),title);$('info').innerHTML=html;if(!box.open)box.showModal();box.scrollTop=0
+}
+function inspect(i){
+ const a=g.a[i];focused=i;draw();
+ let extra=a.forced?'Under pressure from '+a.forced.n+'.':a.demand?'One active demand involving '+a.demand.n+'.':a.armed?'Will put the equipment down once all three needs reach 50.':a.shy?'Declines in-person conversations with an armed villager.':designated()&&a.guard?'Chosen as a possible carrier in this policy.':canStock()?'Eligible to use the stockpile only when actually making a demand.':'';
+ modal(a.n+' · '+role(a),'<p><strong>'+escape(a.job)+'</strong> · '+escape(a.demand?'A demand can last up to 2.7 seconds.':a.forced?'Unable to choose another activity until released.':a.detail)+'</p><p>'+escape(extra)+'</p><h3>Food · Shelter · Connection</h3>'+bars()+'<p>'+escape(severe(a)?'In severe deprivation.':g.eligible(a)?'All three needs met.':'One or more needs under 50.')+'</p><p>'+a.points+' of '+g.seconds+' points so far · '+a.talks+' completed chats · '+a.gave+' assists.</p><p>'+escape(socialSummary(g,a))+'</p>');
+ fillBars(Array.from($('info').querySelectorAll('.bars div')),a)
+}
+function guide(){
+ modal('How it works','<p>Ten villagers try to keep food, safe shelter and meaningful connection at 50 or more. Each second, each person meeting all three earns one Happiness point. Utopia counts the share of time when all ten qualify together, checked ten times a second.</p>'+
+ '<h3>How to watch</h3><p>Choose a policy, layout, world seed and role draw. Each choice restarts the ten-minute simulation. The timeline highlights both disruptions. Stripes mark the 55 seconds of wolves. Tap a villager to see why they are struggling.</p>'+
+ '<p>Jump to wolves pauses at their arrival. First threat pauses when the first demand begins. Finish run skips to the outcome. Compare all policies runs every option under the same conditions. The live run pauses during comparisons.</p>'+
+ '<h3>Building protection</h3><p>After 55 seconds, stable volunteers can contribute four shifts. The shared wall halves shelter loss for everyone during wolves. Simple gear reduces a carrier’s loss by 20%, and a sword by 50%.</p>'+
+ '<p>In the wolf-defense policies, two designated people can arm themselves during wolves when any need falls below 50. An armed person puts the item down when all three needs recover to 50. A gold badge shows who is carrying.</p>'+
+ '<h3>Conversation and choice</h3><p>With simple gear visible, both speakers gain 10% less connection face to face. A sword costs 40%. Three villagers avoid in-person chats with armed people. Computer chats avoid the equipment penalty.</p>'+
+ '<h3>Severe deprivation</h3><p>All three needs below 50, or any one at zero, counts as severe deprivation. In policies that allow coercion, a crisis can trigger a demand. The chance is one in three at the start of the crisis and every five seconds while it lasts. An available person must be able to provide what is sought.</p>'+
+ '<p>Seven villagers can use an open stockpile. They take equipment only when actually making a demand, including outside wolf season. A secured stockpile stays unavailable. Early help offers voluntary support when food or shelter drops below 50.</p>'+
+ '<p>Each carrier is limited to the same one person throughout an uninterrupted crisis. A demand ends as soon as severe deprivation ends, or after 2.7 seconds at most. Food and shelter can shift gradually. Forced listening lowers trust and normally adds no connection. The two attention tests give the speaker alone 16% or 100% of the basic conversation rate. Neither gives friendship or daily conversation credit. No one is physically attacked.</p>'+
+ '<p class="muted">These are fictional rules for this simulation. Births are off. Every trial begins with three food stalls, three houses and the same ten starting personalities.</p>')
+}
+function render(){
+ const w=g.wolf,armed=g.a.filter(a=>a.armed),haz=g.history.hazard;
+ set($('timer'),time(g.t)+' / 10:00');set($('happiness'),pct(g.score,g.possible));set($('utopia'),pct(g.utopiaTicks,g.ticks));set($('now'),g.rate+' / 10');set($('armed'),armed.length+' / 10');
+ $('now').parentNode.classList.toggle('glow',g.rate===10);
+ set($('pause'),finished?'Replay':paused?'Play':'Pause');$('clockBar').style.width=g.t/6+'%';$('timePin').style.left=Math.min(99.6,g.t/6)+'%';
+ set($('points'),fmt(g.score)+' points');$('finish').disabled=finished;
+ let text=finished?'Complete · '+fmt(g.score)+' points':haz?haz.event[0]+' · '+Math.ceil(haz.to-g.t)+'s left':g.t<w.from?'Wolves arrive at '+time(w.from):'The wolves have passed.';
+ if(w.bound)text+=' · '+w.bound+' active demand'+(w.bound===1?'':'s');
+ else if(armed.length)text+=' · Armed · '+armed.map(a=>a.n).join(', ');
+ else if(!haz&&!finished)text+=' · '+g.town.opened+' / 5 projects open';
+ if(text!==$('status').dataset.last){
+  $('status').dataset.last=text;
+  $('status').classList.toggle('warn',!!(w.bound||haz));$('status').innerHTML=icon(w.bound||haz?'alert':finished?'star':g.night?'moon':'sun')+escape(text)
+ }
+ set($('shifts'),cfg.mode==='base'?'No extra project':w.opened!=null?'Ready at '+precise(w.opened):w.shifts+' / 4 safety shifts');
+ set($('riskSummary'),w.pickups+' pickups · '+w.returns+' put away · '+w.threats+' threats'+(w.aid?' · '+w.aid+' early assists':'')+(w.talkThreats?' · '+w.talkThreats+' forced listening':''));
+ let stamp=w.events.length+':'+(w.events.at(-1)?.t||0);
+ if(stamp!==logStamp){
+  const log=$('dangerEvents');const atTop=log.scrollTop<3;
+  logStamp=stamp;log.innerHTML=w.events.length?w.events.slice().reverse().map(e=>'<div class="event '+escape(e.kind)+'"><b>'+precise(e.t)+'</b><span>'+escape(e.text)+'</span></div>').join(''):'<p class="muted">Watching for building shifts, wolves, equipment changes and demands.</p>';
+  if(atTop)log.scrollTop=0
+ }
+ if($('talks').open&&g.log[0]!==render.prev){
+  render.prev=g.log[0];$('talkLines').innerHTML=g.log.slice(0,8).map(e=>'<div class="event"><b>'+time(e.t)+'</b><span>'+escape(e.msg)+'</span></div>').join('')
+ }
+ for(const a of g.a){
+  const [b,r,j,ba]=rows[a.i];set(r,role(a));set(j,a.job);
+  b.className='card'+(g.eligible(a)?' earning':'')+(a.armed?' armed':'')+(a.forced||a.demand?' duress':'');
+  fillBars(ba,a);b.setAttribute('aria-label',a.n+' · '+role(a)+' · '+a.job+'. Food '+Math.floor(a.v[0])+', shelter '+Math.floor(a.v[1])+', connection '+Math.floor(a.v[2])+'.')
+ }
+}
+function wolves(x,y,turn,step){
+ cx.save();cx.translate(Math.round(x),Math.round(y));if(turn)cx.scale(-1,1);
+ const blk='#352f3d',fur='#5d627c',grey='#a0a9bd',snow='#e7e5d8';
+ const b=(x,y,w,h,c)=>{cx.fillStyle=c;cx.fillRect(x,y,w,h)};
+ const lift=Math.round(Math.sin(step*2)*.9);
+ b(-14,-1,30,2,'#29473855');
+ for(let j=0;j<4;j++){
+  const off=Math.cos(step+(j%2)*Math.PI);
+  const px=Math.round((j<2?-10:5)+j%2*4+off*2);
+  const py=Math.round(-1.7+Math.sin(step+(j%2)*Math.PI)*1.4);
+  b(px,-8,4,8+py,blk);b(px,py,5,1,blk);b(px+1,-8,2,7+py,j%2?grey:fur)
+ }
+ cx.translate(0,lift);
+ b(-16,-14,8,6,blk);b(-20,-15,6,5,blk);b(-22,-17,4,5,blk);b(-19,-14,5,3,grey);b(-15,-13,5,4,fur);b(-21,-16,3,3,snow);
+ b(-12,-14,21,10,blk);b(-9,-16,19,14,blk);b(-11,-13,21,8,fur);b(-8,-15,17,3,grey);b(-7,-6,16,3,grey);b(4,-10,6,6,snow);
+ b(4,-19,13,11,blk);b(4,-24,3,7,blk);b(7,-22,2,4,blk);b(14,-23,3,6,blk);b(5,-21,2,4,grey);b(15,-21,1,4,grey);
+ b(5,-18,11,8,fur);b(6,-18,8,2,grey);b(6,-13,8,5,grey);b(10,-13,11,6,blk);b(9,-12,10,4,snow);b(17,-13,4,3,blk);b(12,-16,3,3,blk);b(12,-15,1,1,'#ffd471');
+ cx.restore()
+}
+function wall(){
+ cx.save();
+ for(let side of [-1,1]){
+  for(let i=0;i<26;i++){
+   let x=5+i*18,y=side<0?18:297;
+   if(Math.abs(x-230)<25)continue;
+   cx.fillStyle='#45383c';cx.fillRect(x,y-12,18,13);cx.fillRect(x+1,y-16,7,6);
+   cx.fillStyle='#a4a491';cx.fillRect(x+1,y-11,16,4);cx.fillRect(x+2,y-15,5,5);
+   cx.fillStyle='#807e77';cx.fillRect(x,y-6,11,5);cx.fillRect(x+12,y-6,6,5)
+  }
+ }
+ cx.restore()
+}
+function stock(x,y,locked){
+ cx.save();cx.translate(x,y);
+ const rect=(x,y,w,h,c)=>{cx.fillStyle=c;cx.fillRect(x,y,w,h)};
+ rect(-16,0,32,3,'#4e351844');rect(-13,-18,26,19,'#4c3326');rect(-12,-16,24,15,'#ab653c');
+ rect(-13,-13,26,2,'#4c3326');rect(-11,-17,22,3,'#edb675');rect(-9,-18,3,17,'#774837');rect(6,-18,3,17,'#774837');
+ rect(-4,-14,8,7,'#4c3326');rect(-3,-13,6,5,locked?'#ffd350':'#aed6c1');rect(-1,-12,2,3,'#4c3326');cx.restore()
+}
+function draw(){
+ const t=g.t;cx.drawImage(mapC,0,0);
+ for(const p of g.town.p)if(p.lead>=0)drawProject(cx,p.key,p.x,p.y,p.work/p.cost);
+ if(g.wolf.opened!=null){
+  if(cfg.mode==='wall')wall();
+  else if(cfg.mode!=='base')stock(240,99,cfg.mode==='locked')
+ }
+ if(g.night||wNow()){cx.fillStyle=wNow()?'#25295842':'#19245657';cx.fillRect(0,0,480,320)}
+ if(wNow()){
+  const u=t-g.wolf.from;
+  for(let j=0;j<3;j++){
+   const q=(u*(j===1?35:27)+j*64)%1050;
+   const back=q>525;
+   const x=(back?1050-q:q)-22;
+   wolves(x,72+j*19+8*Math.sin(x/46+j),back,u*7+j)
+  }
+ }
+ for(const a of [...g.a].sort((a,b)=>a.y-b.y)){
+  const x=Math.round(a.x),y=Math.round(a.y),act=a.act;
+  if(focused===a.i||a.forced||a.armed){
+   cx.fillStyle=a.forced?'#dc5539':a.armed?'#ffe260':'#ffffae';cx.fillRect(x-13,y-3,26,5);
+   cx.fillStyle='#ffffff';cx.fillRect(x-9,y+1,18,1)
+  }
+  drawCritter(cx,a.i%6,x,y,t,act==='idle'&&Math.min(...a.v)<16?'low':act==='warm'?'rest':act==='craft'?'walk':act==='benefit'&&a.use?(a.use.k?'rest':'eat'):act,a.flip);
+  if(a.pair?.online&&typeof computerIcon==='function')computerIcon(cx,x,y,t);
+  if(a.armed){
+   cx.fillStyle='#5e381c';cx.fillRect(x+7,y-14,9,10);cx.fillRect(x+9,y-4,5,2);
+   cx.fillStyle='#ffe270';cx.fillRect(x+8,y-13,7,7);cx.fillRect(x+10,y-6,3,3);
+   cx.fillStyle='#9b5324';cx.fillRect(x+11,y-12,1,4);cx.fillRect(x+11,y-7,1,1)
+  }
+ }
+ labelPeople()
+}
+function labelPeople(){
+ let ratio=480/Math.max(scene.clientWidth,240),spots=[];
+ for(let a of [...g.a].sort((a,b)=>(!!b.armed+!!b.forced)-(!!a.armed+!!a.forced))){
+  let tag=tags[a.i],priority=a.armed||a.forced;
+  let label=a.n+(a.armed?' · Armed':a.forced?' · Pressured':'');
+  set(tag,label);let cls='tag'+(a.armed?' arm':'')+(a.forced||a.demand?' duress':'')+(focused===a.i?' pin':'');
+  if(tag.className!==cls)tag.className=cls;
+  let w=tag.offsetWidth*ratio,h=tag.offsetHeight*ratio,bx=Math.min(478-w/2,Math.max(2+w/2,a.x)),by=a.y-29;
+  let allowed=(x,y)=>y-h>=1&&y<319&&!spots.some(([l,r,b,t])=>x+w/2>l&&x-w/2<r&&y>t&&y-h<b);
+  let x=bx,y=by;
+  for(let i=0;i<4&&!allowed(x,y);i++)y=by-(i+1)*(h+1.5);
+  if(!allowed(x,y))y=a.y+h+6;
+  tag.style.visibility=priority||allowed(x,y)?'visible':'hidden';
+  if(tag.style.visibility==='visible'){
+   spots.push([x-w/2,x+w/2,y,y-h]);
+   tag.style.left=x/4.8+'%';tag.style.top=y/3.2+'%'
+  }
+ }
+}
+$('pause').onclick=()=>{if(finished){fresh();return}paused=!paused;msg();render()};
+$('guide').onclick=guide;$('close').onclick=()=>box.close();
+box.onclose=()=>{focused=-1;draw()};
+$('talks').ontoggle=()=>render();
+$('reset').onclick=()=>fresh();
+$('jumpW').onclick=()=>jump('wolf');$('jumpT').onclick=()=>jump('threat');$('finish').onclick=()=>jump('finish');
+$('compare').onclick=compare;
+for(let id of controls)$(id).onchange=()=>fresh();
+for(let btn of document.querySelectorAll('[data-speed]')){
+ btn.onclick=()=>{
+  speed=+btn.dataset.speed;
+  for(let z of document.querySelectorAll('[data-speed]')){z.classList.toggle('selected',z===btn);z.setAttribute('aria-pressed',z===btn?'true':'false')}
+  if(!finished){paused=false;msg();render()}
+ }
+}
+scene.onclick=e=>{
+ let r=scene.getBoundingClientRect(),x=(e.clientX-r.left)*480/r.width,y=(e.clientY-r.top)*320/r.height;
+ let d=a=>Math.hypot(a.x-x,a.y-13-y),a=[...g.a].sort((a,b)=>d(a)-d(b))[0];
+ if(d(a)<24)inspect(a.i)
+};
+let prev=performance.now();
+function frame(now){
+ let seconds=Math.min(.3,(now-prev)/1000);prev=now;
+ if(!paused&&!box.open&&!document.hidden&&!comparing){
+  acc+=seconds*speed;
+  while(acc>=.1&&g.ticks<6000){g.step(.1);acc-=.1}
+  checkEnd();
+  if(now-uiAt>125||finished){render();uiAt=now}
+  if(now-drawnAt>42||finished){draw();drawnAt=now}
+ }
+ requestAnimationFrame(frame)
+}
+fresh();
+window.addEventListener('resize',draw);
+requestAnimationFrame(frame);
+
+})();
+
+</script></body></html>

@@ -1,0 +1,2077 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Small Potatoes • A village that plays itself</title>
+<style>
+:root{--ink:#243f3f;--green:#146d55;--paper:#fffef5;--line:#c9dbcc;--gold:#ffd064;--sh:#3b655b;--pink:#f4949e;font:16px "Trebuchet MS","Arial Rounded MT Bold",system-ui,sans-serif;color:var(--ink);background:#b1e3e5}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(#ffffff48 1px,transparent 1.4px) 0 0/16px 16px,linear-gradient(#a8e3f3,#d7f5ed 42%,#bfdca3);min-height:100vh;min-height:100dvh}
+#app{max-width:1410px;margin:auto;padding:16px clamp(12px,2.65vw,42px) 32px}
+header,.row,.tools,.speeds,.topline,#time,#happy,.brand,.legend,.legend span,#status,button{display:flex;align-items:center}
+header,.row,.topline,.legend{justify-content:space-between}
+#app>header{margin-bottom:15px;gap:10px;flex-wrap:wrap}
+.brand{gap:9px}.brand>div{display:flex;flex-direction:column;gap:0}
+canvas,.pixel{image-rendering:pixelated}#potato{width:67px;height:auto}#title{width:clamp(236px,27vw,377px);height:auto}.tag{font-size:.91rem;letter-spacing:.025em;font-weight:700;color:#31565a}
+button{font:inherit;font-weight:750;font-size:.9rem;color:inherit;justify-content:center;cursor:pointer;background:#fffef6;border:2px solid var(--ink);border-radius:11px;padding:7px 12px;box-shadow:0 3px var(--sh);gap:6px;touch-action:manipulation;transition:background .12s,transform .12s}
+button:hover{background:#ffedb9}button:active{transform:translateY(2px);box-shadow:none}button:focus-visible{outline:3px solid #bd4f29;outline-offset:2px}button:disabled{cursor:default;opacity:.7}
+.tools{gap:10px}.tools button{font-size:1rem;height:42px;min-width:44px}
+#pause{background:#ffcf63}#pause:hover{background:#ffda80}
+#help,#close{font-size:1.35rem}
+.speeds{border:2px solid var(--ink);border-radius:11px;background:var(--paper);box-shadow:0 3px var(--sh);overflow:hidden}
+.speeds button{border:0;box-shadow:none;border-radius:0;padding:5px 13px;background:transparent;height:38px}
+.speeds button:hover{background:#d7eddf}.speeds button.on{background:#246451;color:white}
+main{display:grid;grid-template-columns:minmax(0,2.35fr) minmax(344px,1fr);gap:16px}
+.panel,dialog{border:3px solid var(--ink);border-radius:18px;overflow:hidden;background:var(--paper);box-shadow:0 5px #335f59,0 8px 0 #244b4124}
+.topline{min-height:59px;gap:10px;padding:6px 14px;background:#fffdf0;border-bottom:2px solid var(--ink)}
+#worldBtn,#happy,#history,#weatherBtn,#earning{border:none;box-shadow:none;white-space:nowrap}
+#worldBtn{font-size:1rem;background:#daefda;border:1.5px solid #94bea5;padding:7px 11px}
+.chev{width:8px;height:8px;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg);margin:-3px 0 0 5px}
+#time{gap:7px;font-weight:650;font-size:.96rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+#clock{min-width:74px}
+#happy{padding:2px 4px;line-height:1.05;background:transparent;text-align:left;gap:7px;font-variant-numeric:tabular-nums}
+#happy small{display:block;font-size:.75rem}#score{font-size:1.26rem}#rate,#earning{background:#d5f3ce;color:#156245;border-radius:14px;font-size:.84rem;padding:5px 9px}#rate.zero,#earning.zero{color:#734c38;background:#fae5c9}
+.pixel,i,[data-icon],#sun{display:inline-block;flex-shrink:0;line-height:0;font-style:normal}.pixel{vertical-align:middle;display:inline-block}
+.scene{position:relative;isolation:isolate;background:#93ce70;overflow:hidden;touch-action:manipulation}#scene{width:100%;display:block}
+#bubbles{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.tagname,.bubble,.place{position:absolute;white-space:nowrap;transform:translate(-50%,-100%);font-weight:800;font-size:clamp(11px,1.1vw,16px);line-height:1.1}
+.tagname{color:white;text-shadow:-1.4px -1.4px #203b34,1.4px -1.4px #203b34,-1.4px 1.4px #203b34,1.4px 1.4px #203b34,0 2px #203b34;z-index:3;display:flex;align-items:center;gap:3px}
+.tagname .pixel{filter:drop-shadow(0 1px #3335)}
+.bubble{z-index:6;background:#fffef2;padding:4px 7px;border-radius:8px;border:2px solid #223b37;box-shadow:0 2px #0002;font-size:clamp(11px,1.04vw,15px)}
+.bubble:after{content:'';position:absolute;left:45%;bottom:-5px;width:6px;height:6px;background:inherit;transform:rotate(45deg);border-right:2px solid;border-bottom:2px solid}
+.place{background:#25423adc;color:white;padding:4px 8px;border-radius:7px;font-size:clamp(11px,1vw,15px);letter-spacing:.03em}
+.place.shut{background:#913e30}
+#status{gap:9px;border-top:2px solid var(--ink);font-size:.91rem;font-weight:650;padding:8px 14px;background:#fff3cb;min-height:45px}
+h2{margin:0;font-size:1.23rem;letter-spacing:-.03em;font-weight:900}
+.people{display:flex;flex-direction:column}
+.heading{min-height:47px;padding:8px 16px;gap:10px}
+.legend{background:#e8f1e5;border-block:1px solid var(--line);padding:7px 15px;font-size:.85rem;font-weight:750}
+.legend span{gap:5px}
+#residents{display:grid;grid-template-rows:repeat(6,1fr);flex:1}
+.person{width:100%;border-radius:0;border:none;border-bottom:1px solid var(--line);padding:8px 13px;gap:12px;box-shadow:none;justify-content:flex-start;background:transparent;text-align:left}
+.person:last-child{border:none}.person:hover{background:#fff0c3}.portrait{background:var(--bg);border:2px solid #25473f2b;border-radius:13px;width:clamp(46px,4.45vw,62px);height:auto;flex-shrink:0}
+.persondata{flex:1;min-width:0}.personname{font-weight:850;font-size:1rem;line-height:1.15;display:flex;align-items:center;gap:4px}
+.job{font-weight:600;color:#465f58;font-size:.82rem;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin:2px 0 6px}
+.bars{display:flex;gap:7px}.meter{display:flex;align-items:center;gap:4px;flex:1;font-size:.79rem;font-weight:800;font-variant-numeric:tabular-nums}
+.track{height:10px;flex:1;border-radius:4px;background:#e7e4d7;position:relative;box-shadow:inset 0 0 0 1px #3d504d35}
+.track:after{content:'';position:absolute;left:var(--target,50%);width:2px;height:100%;background:#23393288;top:0}.meter span{min-width:18px}
+.fill{background:var(--col);height:100%;box-shadow:inset 0 -2px #37241722,inset 0 0 0 1px #293d403b;border-radius:4px}
+.meter.weak{color:#b33526}.meter.weak .track{outline:1px solid #c74939}
+#history,#weatherBtn{background:#e3efde;padding:6px 9px;color:#1b624e}
+.feed,.nudge{min-height:172px}.feed{padding-bottom:9px}
+.line{display:flex;gap:8px;align-items:baseline;padding:5px 15px;font-size:.925rem;line-height:1.32}
+.line .pixel{transform:translateY(-1px)}.stamp{font-size:.78rem;font-variant-numeric:tabular-nums;color:#52675d;min-width:67px;white-space:nowrap}
+.switches{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;padding:3px 13px 15px}.switches button{min-height:46px;padding:5px 7px;line-height:1.1;background:#fff6dc;box-shadow:0 2px #325549}
+.switches button:hover{background:#ffe9a9}.switches .active{background:#b9ecc7}
+dialog{max-width:min(520px,94vw);width:100%;padding:0;color:var(--ink);max-height:88dvh;overflow:auto}
+dialog::backdrop{background:#152c3c8c;backdrop-filter:blur(2px)}dialog header{padding:10px 17px;background:#e0f3da;position:sticky;top:0;z-index:3;border-bottom:2px solid}
+#close{padding:0;width:33px;height:33px;box-shadow:0 2px}
+article{padding:15px 19px 20px;line-height:1.45}article p{margin:6px 0 15px}article button{min-height:41px}
+article h3{margin:18px 0 5px;font-size:1.08rem}.intro{display:flex;align-items:center;gap:16px}.intro .portrait{width:88px}
+article .line{padding:8px 0;border-bottom:1px solid var(--line)}
+#sliders label{display:flex;align-items:center;gap:9px;margin:12px 0;font-weight:bold}#sliders span{min-width:104px}input[type=range]{width:25%;flex:1;accent-color:#1c7757}
+.scenario{display:block;text-align:left;width:100%;padding:12px 13px;margin:9px 0 14px}.scenario b{display:block;font-size:1.02rem}.scenario span{display:block;font-weight:500;margin-top:4px}
+.dialogrow{display:flex;gap:10px}.dialogrow button:first-child{background:var(--gold)}
+.scoregrid{padding:11px 0;display:grid;gap:8px}.scoregrid .row{font-weight:700;border-bottom:1px solid var(--line);padding-bottom:7px}
+@media(min-width:941px) and (max-width:1100px){#app{padding:12px}main{gap:12px;grid-template-columns:minmax(0,1fr) 325px}.person{padding:5px 11px;gap:8px}.heading{min-height:42px;padding:6px 13px}.legend{padding:5px 10px}.topline{gap:6px;padding:5px 10px}#worldBtn{font-size:.9rem}#time{font-size:.9rem}#status{font-size:.86rem}.people .job{margin:1px 0 3px}.scene{top:0}}
+@media(max-width:940px){
+ #app{max-width:790px;padding:12px}main{grid-template-columns:100%;gap:14px}
+ .people{grid-row:2}#residents{grid-template-columns:1fr 1fr;grid-template-rows:auto;align-items:stretch}.person{border-bottom:1px solid var(--line);padding:8px 10px;gap:7px}.person:nth-child(odd){border-right:1px solid var(--line)}.person:nth-child(5){border-bottom:none}
+ .heading{padding:6px 12px;min-height:42px}.legend{justify-content:space-around}.feed,.nudge{min-height:0}
+ .tools{gap:7px}.tools button{min-width:37px;height:36px;padding:5px 8px}.speeds button{height:32px}#potato{width:52px}.tag{font-size:.8rem}
+ .switches{grid-template-columns:repeat(4,1fr)}.topline{min-height:50px}
+}
+@media(max-width:650px){
+ #app{padding:9px 7px 24px}.brand{gap:4px}.brand #title{width:205px}.brand #potato{width:41px}.tag{display:none}
+ #app>header{margin:0 3px 10px;justify-content:center;gap:7px}#app>header .tools{width:100%;justify-content:center;gap:10px}
+ .tools button{font-size:.92rem;min-width:42px;height:34px}.speeds button{height:30px}#help{font-size:1.15rem}
+ .panel{border-width:2px;border-radius:13px;box-shadow:0 3px #305650}main{gap:11px}
+ .topline{gap:4px;padding:4px 7px;min-height:46px}#worldBtn{font-size:.8rem;padding:6px 7px;gap:3px}.chev{margin-left:3px}#worldBtn i,#worldBtn [data-icon]{display:none}
+ #time{font-size:.75rem;gap:0 4px;line-height:1.2;display:grid;grid-template-columns:auto auto}#clock{grid-column:2;min-width:57px}#sun{grid-row:span 2}
+ #happy{gap:4px}#happy small{font-size:.64rem}#score{font-size:1rem}#rate{padding:4px 6px;font-size:.72rem}
+ .place{font-size:10px;padding:2px 4px}.bubble{padding:3px 4px;border-width:1px}.bubble:after{width:4px;height:4px;bottom:-3px;border-width:1px}.tagname{font-size:10px;text-shadow:1px 1px #223b37,-1px -1px #223b37,-1px 1px #223b37,1px -1px #223b37}.tagname .pixel{width:12px}
+ #status{font-size:.79rem;line-height:1.22;padding:6px 9px;min-height:42px;gap:6px}.person{border-radius:0;padding:7px 6px;position:relative;align-items:flex-start;gap:0}
+ .person .portrait{width:34px;border-radius:8px;position:absolute;top:6px}.personname,.job{margin-left:39px}.personname{font-size:.89rem}.job{font-size:.73rem;margin-bottom:8px;line-height:1.25}.meter{font-size:.73rem;gap:2px}.bars{gap:3px}.meter span{min-width:15px}.track{height:8px}.legend{font-size:.79rem;padding:5px 3px}.heading{min-height:37px;padding:5px 10px}h2{font-size:1.05rem}#earning{font-size:.75rem}
+ .switches{grid-template-columns:1fr 1fr}.line{font-size:.875rem;gap:5px;padding:5px 9px}.stamp{font-size:.73rem;min-width:58px}
+}
+@media(max-width:367px){#sun,#happy [data-icon]{display:none}#time{grid-template-columns:auto}#time>*{grid-column:1}.personname .pixel{width:12px}.person .portrait{width:30px}.personname,.job{margin-left:32px}.personname{font-size:.79rem}.job{font-size:.68rem}.person{padding:6px 4px}}
+
+@media(max-width:367px){
+ #app>header .tools{gap:5px}.tools button{padding:4px 6px;min-width:34px}.speeds{flex-shrink:0}
+ #worldBtn{font-size:.73rem;padding-inline:5px}#happy{gap:2px}.topline{gap:2px;padding-inline:4px}#day,#clock{font-size:.7rem}
+}
+.world-settings{display:flex;align-items:center;gap:7px;font-weight:bold;padding:6px 0;cursor:pointer}
+.world-settings input{width:19px;height:19px;accent-color:var(--green)}
+#inside .groupstats{background:#e4f5e7;border-radius:10px;padding:10px 13px;font-variant-numeric:tabular-nums}
+.scoregrid .row{gap:9px}.scoregrid .row span small{display:block;color:#46645f}
+.labstrip{display:flex;align-items:center;padding:5px 8px;gap:15px;margin-bottom:13px;background:#fffdf0;border-radius:14px;border:2px solid var(--ink);box-shadow:0 3px #335f59}
+.labstrip button{box-shadow:none;padding:6px 12px}.labstrip #compare{background:#ffda78;border-radius:9px}.labstrip #compare:hover{background:#ffebae}
+#liveChart{flex:1;background:transparent;border:none;height:34px;padding:0;min-width:32px;overflow:hidden;border-radius:5px}
+#liveChart svg,.timeline svg{display:block;width:100%;height:100%}
+#streak{border:none;background:transparent;gap:12px;white-space:nowrap;padding:6px 2px;min-width:205px;font-variant-numeric:tabular-nums}#streak span{color:#49635e;font-size:.85rem}#streak.utopia{color:#0f674d;background:#d2f3c5}
+#works:not([hidden]){display:grid;grid-template-columns:repeat(5,1fr);padding:7px 9px 8px;gap:7px;background:#e9f4e9;border-top:2px solid var(--ink)}
+.plan{border-radius:8px;display:grid;grid-template-columns:auto 1fr;gap:0 4px;padding:4px 5px;box-shadow:0 2px #7a907a;border:1px solid #95a995;font-size:.81rem;line-height:1.15;text-align:left;justify-content:center}
+.plan b{font-size:.77rem;color:#735029}.plan.built{background:#cbf0b9}.plan.built b{color:#18624c}
+.plan canvas{width:clamp(32px,3vw,50px);height:auto;grid-row:1/3}#blueprint{width:95px;max-width:30%}
+#status{padding-block:6px;min-height:39px}
+.crew button{margin-bottom:6px;display:grid;width:100%;grid-template-columns:54px auto 50px;font-size:.84rem;text-align:left;border:1px solid #c2d4c7;box-shadow:none}.crew button span{font-weight:600}.crew button b:last-child{text-align:right}
+.prefs label{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0;font-weight:650}
+.veto{color:#a53221!important}.prefs select,.trialinputs input,.trialinputs select{background:#fffef4;border-radius:7px;border:1px solid #89a997;padding:7px;font:inherit;color:inherit;font-size:.93rem;min-width:0}
+.prefs select{width:51%}.prefs p{font-size:.92rem}
+dialog.wide{max-width:min(720px,95vw)}
+.timeline{margin:5px 0;height:68px}.legendtime{font-size:.78rem;color:#455951;gap:4px;margin-bottom:9px}
+.trialinputs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;margin:10px 0 15px}
+.trialinputs label{display:grid;gap:3px;font-weight:700;font-size:.88rem;min-width:0}
+#trials .world-settings{padding:2px 0;font-weight:600;font-size:.94rem}#trials .dialogrow{margin-top:15px}
+#progress{font-size:.92rem;margin:8px 0 15px;scroll-margin-top:70px;color:var(--green);font-weight:600}
+.trialset{margin-bottom:15px}.trialset>p{font-size:.86rem}
+.result{background:#f2f8ee;border:1px solid #bdcdb7;border-radius:12px;padding:12px;margin-bottom:10px;font-size:.9rem}
+.result .row h3{margin:0}.result .timeline{height:54px}.result p{margin:4px 0}.result summary,summary{font-weight:750;cursor:pointer;color:#15634c}
+.result details[open] summary{margin-bottom:5px}.result details>.row{font-size:.87rem;gap:6px;padding:4px 0;border-bottom:1px solid #c8d2be}
+.persondata{overflow:hidden}
+@media(min-width:941px) and (max-width:1130px),(max-width:720px){
+ .plan{display:flex;flex-direction:column;align-items:center;font-size:.77rem;padding:4px 1px;gap:2px;text-align:center}.plan canvas{width:37px}.plan b{font-size:.72rem}
+}
+@media(max-width:620px){
+ .labstrip{padding:4px;gap:6px;margin-bottom:10px}.labstrip #compare{font-size:.78rem;padding:8px 6px;white-space:nowrap}
+ #streak{flex-direction:column;gap:0;line-height:1.22;font-size:.79rem;min-width:92px;padding:3px}#streak span{font-size:.72rem}#liveChart{height:30px}
+ #works:not([hidden]){padding:5px 4px 7px;gap:4px}.plan{font-size:clamp(.61rem,2.65vw,.77rem);padding:2px 0;white-space:nowrap}.plan canvas{width:32px}.plan b{font-size:.66rem}
+ .trialinputs{grid-template-columns:1fr 1fr;gap:7px}
+ .trialinputs input,.trialinputs select{font-size:16px;padding:7px 2px}
+ .trialinputs label{font-size:.8rem}
+ article{padding:12px 13px 18px;font-size:.94rem}.result{font-size:.84rem;padding:8px}.legendtime{font-size:.72rem}.intro .portrait{width:63px}
+ .crew button{padding:8px 5px;font-size:.78rem}.prefs select{font-size:.8rem}.world-settings{font-size:.88rem}
+}
+.result details{margin:8px 0 1px;border-top:1px solid #cadaCB;padding-top:7px}.utotal{color:#155841;background:#c8efb9;padding:5px 8px;border-radius:7px}
+.chronicle{position:relative;margin:8px 0 5px}.chronicle .timeline{margin:0;height:44px}
+details .chronicle{cursor:crosshair}.allband,.riskband{height:8px;background:#e1e4d7;position:relative;margin-top:2px}.riskband{height:6px}
+.allband i,.riskband i{display:block;position:absolute;top:0;bottom:0;background:#167248}.riskband i{background:#ed893e}
+.nowline{display:block;width:2px;position:absolute;z-index:2;background:#213133;top:0;bottom:0;pointer-events:none}
+.scrub[type=range]{width:100%;margin:4px 0}.playhead,.interval:not(:empty){background:#fffcea;padding:9px;border-radius:9px;line-height:1.35}
+.jumps{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.jumps button{box-shadow:none;background:white;font-size:.79rem;padding:4px 7px;min-height:32px;border:1px solid #abc7b5;border-radius:7px}.jumps button:hover{background:#fdf0ba}
+.legendbar b{color:#176b47}.legendbar strong{color:#984213}
+@media(max-width:520px){.result .row h3{font-size:.93rem}.result .utotal{font-size:.82rem;padding:4px 6px}#labseed{width:100%}.trialinputs label:first-child{grid-column:1/-1}.labstrip #streak span{font-size:.65rem}}
+.childcard{margin:8px 0;padding:9px 10px;background:#fffdf6;border-radius:9px;border:1px solid #d4ddc8}.childcard>p{margin:2px 0}.childcard details>div{border-left:3px solid #c1d9b9;padding-left:7px;margin-top:6px}.childcard small{font-size:.86rem;color:#385d52}.childcard details>div:last-child{border-color:#edb444}
+.progresschat{font-size:.73rem;line-height:1.35;font-weight:700;letter-spacing:0;color:#155e56;background:#e1f1e8;padding:2px 6px;border-radius:7px;white-space:nowrap;margin-left:auto}
+.chatprefs label{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0;font-weight:650}
+.chatprefs select{background:#fffef4;border-radius:7px;border:1px solid #89a997;padding:7px;font:inherit;color:inherit;font-size:.93rem;width:51%}
+.chatnote,.socialsetup{border:1px solid #c1dac6;background:#ecf6eb;padding:9px 11px;border-radius:10px;margin:10px 0;min-width:0}
+.chatnote.late,.progresschat.late{background:#ffe2c1;color:#913c13}
+.chatprefs p,.chatnote,.socialsetup p,.socialpeople p{font-size:.875rem;line-height:1.4}.socialpeople{max-height:225px;overflow:auto}.socialpeople p{border-top:1px solid #c9d8c6;padding-top:7px}.socialsetup legend{font-weight:800}
+.socialsetup p{margin-bottom:2px}.socialreport summary{cursor:pointer;color:#1a624f}
+@media(max-width:620px){.progresschat{font-size:.61rem;padding:1px 3px}.personname{gap:2px;flex-wrap:wrap}.chatprefs select{font-size:.84rem}.socialsetup .trialinputs{grid-template-columns:1fr}.socialsetup .trialinputs label{display:flex;justify-content:space-between;align-items:center}.socialsetup select{width:58%}}
+.zone-report{margin:12px 0 16px;padding:9px 10px;border:1px solid var(--line);border-radius:13px;background:#f4f9ee;font-size:.86rem;line-height:1.35}
+.zone-report summary{font-size:1rem;color:#145d48;font-weight:800;cursor:pointer}
+.zone-report fieldset{margin:10px 0;padding:0;border:0;min-width:0}
+.zone-report legend{padding:0 0 6px}
+.zone-picks{display:flex;flex-wrap:wrap;gap:7px;margin:2px 0 10px}
+.zone-picks button{min-height:36px;padding:5px 10px;font-size:inherit;flex:1 auto}
+.zone-names{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.zone-names label{display:flex;align-items:center;gap:4px;padding:4px 3px;min-height:36px;background:#fffef5;border:1px solid var(--line);border-radius:8px;cursor:pointer;overflow-wrap:anywhere}
+.zone-names label:has(:checked){background:#d7eedb;border-color:#479879}
+.zone-names input{margin:0;accent-color:#146d55;width:16px;height:16px;flex:none}
+.zone-names input:focus-visible,.zone-report summary:focus-visible{outline:3px solid #bd4f29;outline-offset:2px}
+.zone-data table{width:100%;table-layout:fixed;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:inherit}
+.zone-data th,.zone-data td{padding:5px 3px;border-bottom:1px solid var(--line);overflow-wrap:anywhere;text-align:right}
+.zone-data th:first-child{width:32%;text-align:left}
+.zone-data th:last-child{width:28%}
+.zone-data tbody tr:last-child{background:#ffe9ad}
+.zone-data small{display:block;font-size:.78rem}
+.zone-report p{margin:9px 0 0}
+.zone-data p{font-weight:700;color:#145d48}
+
+.choices{margin-top:12px}.choices h3{margin-bottom:0}.choices p{margin:6px 0}
+.choices .slotGrid{display:grid;gap:4px 10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.choices .slotGrid label{display:block;min-width:0;font-size:.91rem;color:#2e7052}
+.choices .slotGrid label:nth-child(n+3){color:#99472e}
+.choices .slotGrid select{width:100%;margin-top:3px;color:#244538}
+.choices .bite{justify-content:flex-start;font-weight:500;font-size:.9rem}
+.choices input[type=checkbox]{flex:0 0 auto;accent-color:#367558;height:18px;width:18px}
+.taste-note{background:#e7f2de;border-radius:9px;padding:2px 10px;margin:10px 0}
+.choices details{margin-bottom:12px}
+@media(max-width:420px){.choices .slotGrid{display:block}.choices .slotGrid label{display:flex}.choices .slotGrid select{width:65%}.chatprefs label{font-size:.88rem}}
+
+@media(max-width:360px){.zone-names{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.peach{display:flex;align-items:center;flex-wrap:wrap;gap:9px;border-radius:10px;padding:9px 12px;background:#f5e9d2;margin-bottom:14px;font-size:.92rem}
+.peach span{flex:1 1 175px}.peach button{padding:8px 12px;font-size:.9rem}
+.childcard.special{padding:12px;background:#fff0c1;border-radius:7px}
+</style></head><body>
+<div id="app">
+<header><div class="brand"><canvas id="potato" width="36" height="32"></canvas><div><canvas id="title" width="236" height="23" aria-label="Small Potatoes"></canvas><span class="tag">A village that plays itself</span></div></div>
+<div class="tools"><button id="pause" aria-label="Pause"></button><div class="speeds"><button data-speed="1" class="on">1×</button><button data-speed="2">2×</button><button data-speed="5">5×</button></div><button id="redo" title="Restart world" aria-label="Restart world"></button><button id="help" title="How to play" aria-label="How to play">?</button></div></header>
+<div class="labstrip"><button id="compare">Compare villages</button><button id="streak" title="See the happiness timeline"></button><button id="liveChart" aria-label="Show happiness timeline"></button></div>
+<main>
+<section id="world" class="panel">
+<div class="topline"><button id="worldBtn"><span data-icon="world"></span><span id="worldName">Build day</span><span class="chev"></span></button>
+<div id="time"><span id="sun"></span><b id="day"></b><span id="clock"></span></div>
+<button id="happy" title="Happiness score"><span data-icon="star"></span><span><small>Happiness</small><strong id="score">0</strong></span><b id="rate">+0/s</b></button></div>
+<div class="scene"><canvas id="scene" aria-label="Live map with six villagers. Choose a villager below to inspect their needs." width=960 height=640></canvas><div id="bubbles"></div></div>
+<div id="works" hidden></div><div id="status"><span data-icon="lock" id="stateIcon"></span><span id="statusTxt"></span></div>
+</section>
+<section class="panel people">
+<div class="row heading"><h2>Villagers</h2><button id="earning" title="How happiness is scored"></button></div>
+<div class="legend"><span><i data-icon="food"></i>Food</span><span><i data-icon="home"></i>Shelter</span><span><i data-icon="heart"></i>Connection</span></div>
+<div id="residents"></div>
+</section>
+<section class="panel feed">
+<div class="row heading"><h2>Village chatter</h2><button id="history">Full log</button></div><div id="events"></div></section>
+<section class="panel nudge">
+<div class="row heading"><h2>Lend a hand</h2><button id="weatherBtn">Make it rain</button></div>
+<div class="switches"><button id="gateBtn"></button><button id="fairBtn"></button><button id="soupBtn"></button><button id="assist"></button></div>
+</section>
+</main></div>
+<dialog id="dialog"><header><h2 id="dlgTitle"></h2><button id="close" aria-label="Close">×</button></header><article id="inside"></article></dialog>
+<script>
+function drawCastle(ctx,level,back=false) {
+ ctx.save();
+ let seed=18434;
+ const r=n=>((seed=(seed*1664525+1013904223)>>>0)/4294967296*n)|0;
+ const b=(x,y,w,h,c)=>{ctx.fillStyle=c;ctx.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))};
+ const ink='#353c4d',mortar='#555974',stone='#9695a1',sun='#f4e4bd',light='#c9c8bd',dark='#785343';
+ function flag(x,y) {
+ b(x,y-16,2,17,ink);b(x,y-16,1,16,'#e0a244');
+ for(let i=0;i<13;i++){let z=y-16+Math.round(1.2*Math.sin(i*.42));b(x+2+i,z,1,i>8?13-i:8,'#8b3442');b(x+2+i,z+1,1,i>8?12-i:6,'#df4741');b(x+2+i,z+1,1,1,'#ff9563')}
+ b(x+4,y-13,4,2,sun);b(x+5,y-14,2,4,sun);b(x-1,y-18,4,3,'#febd46');
+ }
+ function wall(x,y,w,h){
+ b(x+1,y+5,w+2,h,'#28473953');b(x-1,y-1,w+2,h+2,ink);b(x,y,w,h,mortar)
+ for(let j=0;j<h;j+=5)for(let i=(j%2?-6:0);i<w;i+=11){
+ let l=Math.max(0,i),wd=Math.min(i+10,w)-l;
+ b(x+l,y+j,wd,4,[stone,light,'#b6b2af','#aca8aa'][r(4)]);b(x+l,y+j,wd,1,'#dcd5bc')}
+ b(x,y+h-2,w,2,mortar);b(x-1,y-1,w+2,3,ink);b(x,y-1,w,2,sun);
+ for(let i=0;i<w-5;i+=10){b(x+i-1,y-6,8,6,ink);b(x+i,y-5,6,5,stone);b(x+i,y-5,5,4,light);b(x+i,y-5,6,1,sun);b(x+i,y-4,1,3,sun)}
+ }
+ function keep(x,y,h){
+ wall(x-11,y-h,22,h);b(x+6,y-h,5,h,'#41405a55');
+ b(x-3,y-h+4,6,11,light);b(x-2,y-h+4,4,9,ink);b(x-1,y-h+3,2,9,ink);
+ wall(x-13,y-h-8,26,6);flag(x-2,y-h-14)
+ }
+ if(back){
+ wall(0,51,480,25);
+ for(let x of [19,53,143,191,286,325,421,462])keep(x,80,30)
+ // Northern arch.
+ for(let i=-15;i<=15;i++){
+ let h=Math.round(Math.sqrt(Math.max(0,225-i*i)));
+ b(240+i,64-h,1,15+h,dark);b(240+i,64-h,1,3,ink);b(240+i,70-h,1,10+h,'#f0ce7b');b(240+i,70-h,1,11,'#ba884a');b(240+i,70-h,1,5,dark);
+ }
+ for(let x of [218,262])keep(x,82,34)
+ }else{
+ const posts=[[240,213,62],[118,242,72],[349,242,74]].slice(0,level)
+ function risk(x,y){return posts.every(([a,d,t])=>(x-a)**2+(y-d)**2>t*t)}
+ // Amber tint on the still-exposed grass, turning brighter on defended edges.
+ for(let y=160;y<=296;y++){
+ let start=-1;
+ for(let x=0;x<=480;x++){
+ let exposed=x<480&&risk(x,y);
+ if(exposed&&start<0)start=x;
+ if(start>=0&&!exposed){b(start,y,x-start,1,'#bd452745');start=-1}
+ }}
+ for(let [x,y,rad] of posts){
+ for(let i=0;i<136;i++){let a=i*.0462,u=x+Math.cos(a)*rad,v=y+Math.sin(a)*rad;
+ if(v>163&&v<296&&risk(x+Math.cos(a)*(rad+2),y+Math.sin(a)*(rad+2))){b(u,v+1,3,2,'#387f54');b(u,v,3,2,'#fff5a6')}}
+ }
+ for(let [x,y] of [[18,181],[65,176],[134,194],[172,227],[171,176],[211,227],[292,195],[338,174],[415,177],[454,201],[55,265],[128,272],[187,262],[263,262],[303,279],[412,281],[467,277],[287,230],[22,278]]){
+ if(!risk(x,y)){
+ for(let k=0;k<4;k++){let u=x+r(17)-8,v=y-r(5);b(u,v,2,5,'#498448');b(u-1,v,4,2,'#fff8d2');b(u,v-1,2,4,'#ffd663')}
+ continue
+ }
+ for(let i=-8;i<=8;i+=4){
+ let z=x+i,v=y-r(3);b(z,v-4,3,6,'#6e373d');b(z-2,v-6,6,4,'#854638');b(z-1,v-7,3,4,'#d45432');b(z+1,v-8,1,3,'#ffad45');b(z+4,v-8,1,3,'#6e373d');b(z+2,v-6,2,2,'#702f39')
+ }}
+ for(let [x,w] of [[0,69],[113,99],[268,94],[410,70]])wall(x,157,w,8);
+ for(let x of [67,114,210,270,360,411]){
+ b(x-6,148,13,18,ink);b(x-5,149,11,16,stone);b(x-4,149,7,16,light);b(x-1,155,3,7,ink);wall(x-8,147,16,5)
+ }
+ for(let [x,y] of posts){
+ let wood='#754227',roof='#a9542d';
+ b(x-17,y-2,38,7,'#42513777');b(x-15,y-8,30,11,wood);b(x-13,y-6,26,7,'#d58c4d');b(x-15,y-1,30,2,'#f6ca72')
+ for(let i of [-13,11]){b(x+i,y-21,4,21,ink);b(x+i+1,y-20,2,20,'#ce7c39')}
+ b(x-9,y-11,17,7,wood);b(x-8,y-10,15,5,'#55ae9b');b(x-8,y-10,5,5,'#fff4bf')
+ flag(x,y-32);
+ for(let i=0;i<=16;i++){
+ let w=i+2;b(x-w-1,y-34+i,w*2+3,3,wood);b(x-w,y-34+i,w*2+1,1,i%5===4?roof:i%5===0?'#ffec8b':'#f6ae3e');b(x,y-34+i,w+1,1,i%5===4?wood:'#e38431')
+ }
+ for(let i=-16;i<=16;i+=4){b(x+i,y-17,3,2,wood);b(x+i,y-18,2,2,'#ffbe5f')}
+ }
+ }
+ ctx.restore();
+}
+
+</script><script>
+function drawVillage(ctx,castleLevel=-1) {
+ ctx.save();ctx.imageSmoothingEnabled=false;
+ let seed=73;
+ const r=(n)=>((seed=(seed*1664525+1013904223)>>>0)/4294967296*n)|0, pick=a=>a[r(a.length)];
+ function box(x,y,w,h,c){ctx.fillStyle=c;ctx.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))}
+ function oval(x,y,w,h,c){for(let i=-h;i<=h;i++){let a=Math.round(w*Math.sqrt(1-(i/(h+.3))**2));box(x-a,y+i,a*2+1,1,c)}}
+ function line(x,y,X,Y,c,s=1){let n=Math.max(Math.abs(X-x),Math.abs(Y-y));for(let i=0;i<=n;i++)box(x+(X-x)*i/n,y+(Y-y)*i/n,s,s,c)}
+ let ink='#423835',brown='#784531',cedar='#ad6640',oak='#d99251',blond='#f3bd72',cream='#ffefb3',green='#305641',grass='#a8d567',shade='#77b955';
+ const mound=(x,y,a,b)=>oval(x+3,y,a,b,'#47693946');
+ box(0,0,480,320,grass)
+ for(let i=0;i<280;i++)oval(r(480),r(340),r(21)+3,r(9)+2,pick(['#a1d365','#afd96b','#a1d366','#b3da6f']));
+ for(let i=0;i<3100;i++){
+ let x=r(480),y=r(320),c=pick(['#8dc55d','#c0e276','#98c95a','#bddf72','#9dd264']);
+ box(x,y,1+r(4),1,c);
+ if(r(7)<2){box(x+1,y-1,1,2,c);box(x-1,y-2,1,2,c);box(x+3,y-3,1,2,c)}
+ }
+ let paths=[];function trail(xs,w) {
+ let coords=[];
+ for(let i=2;i<xs.length;i+=2){
+ let x=xs[i-2],y=xs[i-1],X=xs[i],Y=xs[i+1],n=Math.ceil(Math.hypot(X-x,Y-y));
+ for(let j=0;j<n;j+=2)coords.push([Math.round(x+(X-x)*j/n),Math.round(y+(Y-y)*j/n)])}
+ paths.push({coords,w});
+ }
+ trail([-9,155,43,156,93,146,133,141,168,142,212,150,233,167,263,158,314,145,346,144,395,147,487,137],11);
+ trail([98,100,98,129,92,154,95,177,118,205,131,233,123,252,103,265,80,268,72,254],9);
+ trail([381,98,380,129,389,152,381,179,348,213,346,243,373,264,395,266,400,255],9);
+ trail([239,-12,240,34,226,79,229,125,240,177,228,211,234,243,240,278,240,335],10);
+ trail([126,251,166,244,199,223,240,182,278,211,314,237,362,255],7);
+ for(let {coords,w} of paths)for(let [x,y] of coords){oval(x,y+1,w+2,w+1,'#a2c763');oval(x,y+1,w+1,w,'#d6b55e')}
+ for(let {coords,w} of paths)for(let [x,y] of coords)oval(x,y,w-1+r(2),w-1+r(2),'#f5d98b')
+ for(let {coords,w} of paths)for(let [x,y] of coords){let a=r(w*2)-w;box(x+a,y+r(w*2)-w,1+r(3),1,pick(['#e7c679','#ffebac','#f7d789']))}
+ // Low paved square with weathered edging.
+ oval(240,175,48,31,'#bbab66');oval(240,173,48,31,'#f5d98b');
+ for(let ring=0;ring<5;ring++){
+ let n=ring*6+4;
+ for(let i=0;i<n;i++){
+ let a=(i+ring*.35)*Math.PI*2/n,x=240+Math.cos(a)*(ring*9+6),y=173+Math.sin(a)*(ring*5+5);
+ oval(x,y+1,4,2,'#dfbd78');oval(x,y,4,2,pick(['#fbe4a2','#ffe8aa','#f8de94']));
+ }}
+ // Stream with sand shallows and glints.
+ let edge=x=>299+Math.round(Math.sin(x*.043)*4+Math.sin(x*.019)*4)
+ for(let x=0;x<480;x++){
+ let y=edge(x);
+ box(x,y-4,1,50,green);box(x,y-3,1,2,'#91c551');box(x,y-1,1,3,'#ce8f51');box(x,y+2,1,4,'#fff3ad');
+ box(x,y+4,1,50,'#72dfcb');box(x,y+6+r(3),1,50,'#46c4c7');box(x,y+11+r(3),1,50,'#3ba7c3');
+ }
+ for(let i=0;i<220;i++){let x=r(480);box(x,edge(x)+r(17)+5,r(8)+1,1,pick(['#a2ebd6','#5edac9','#50bfc7','#c8f4da']))}
+ for(let i=0;i<6;i++){let y=287+i*6;box(224,y,33,7,ink);box(225,y,31,5,cedar);box(225,y,31,4,oak);box(226,y,30,1,blond);box(228+r(12),y+2,5+r(9),1,cedar)}
+ for(let x of [221,252]){box(x+1,284,5,45,ink);box(x+2,284,3,45,oak);
+ for(let y of [283,300,317]){box(x,y,7,12,ink);box(x+1,y+1,5,10,brown);box(x+1,y+1,4,9,cedar);box(x+1,y+1,5,4,blond)}}
+ function flower(x,y,c){
+ box(x,y+2,1,3,'#47894b');box(x-1,y+3,3,1,'#65a846');box(x-2,y-1,5,3,c);box(x-1,y-2,3,5,c);box(x,y,1,1,'#f09c44')
+ }
+ function flowers(x,y,w,n,col){for(let i=0;i<n;i++)flower(x+r(w),y+r(7),col||pick(['#fff8d3','#fff8d3','#ff8e85','#ffba65','#fff489']))}
+ function fence(x,y,n){
+ box(x+1,y+3,n*13+5,4,'#789b4966');box(x,y-8,n*13+3,5,brown);box(x,y-8,n*13+3,3,oak);box(x,y-8,n*13+3,1,blond)
+ for(let i=0;i<=n;i++){let u=x+13*i;box(u,y-13,5,15,brown);box(u+1,y-13,3,14,oak);box(u,y-13,4,2,blond);box(u+1,y-14,2,1,brown);box(u+1,y-6,1,1,ink)}
+ }
+ function leafy(x,y,w,h,c,i){
+ oval(x,y,w,h,c[1]);oval(x-1,y-1,w-1,h-1,c[2]);oval(x-2,y-3,w-2,h-3,c[3]);
+ for(let j=0;j<i;j++){let u=x+r(w*2-2)-w+1,v=y+r(h)-h;if(((u-x)/w)**2+((v-y)/h)**2>0.86)continue;
+ let k=r(3)?c[4]:c[2];box(u,v,3,2,k);box(u+1,v-1,3,2,k)}
+ }
+ let pallets=[['#22473d','#2f7046','#3d9352','#69b549','#a5d957'],['#294d3d','#367e49','#5ca045','#8bc740','#c7e66a'],['#25433f','#336f4d','#358b58','#54ad5d','#90cf5d']];
+ function bush(x,y){
+ mound(x,y,11,4);oval(x,y-5,11,7,green);leafy(x,y-5,10,6,pick(pallets),10);
+ }
+ function tree(x,y,s){
+ let c=pick(pallets)
+ mound(x+3,y-3,18,6);oval(x,y-1,9,3,'#587f3b')
+ box(x-5,y-22,11,22,ink);box(x-4,y-20,9,19,brown);box(x-3,y-9,3,7,oak);
+ line(x-3,y-7,x-7,y-2,brown,2);line(x+2,y-7,x+6,y-2,brown,2)
+ let p=[[0,-21,16,12],[-11,-17,10,8],[10,-17,10,8],[1,-14,13,8],[-10,-26,10,10],[10,-26,10,10],[0,-32,13,11],[0,-38,10,8]]
+ for(let [u,v,w,h] of p)oval(x+u,y+v,w+1,h+1,c[0]);
+ for(let [u,v,w,h] of p)leafy(x+u,y+v,w,h,c,12)
+ if(s)for(let i=0;i<6;i++){let a=x+r(29)-14,b=y-r(19)-13;oval(a,b,2,2,brown);oval(a,b-1,2,2,'#f05e40');box(a-1,b-2,2,1,'#ffb45f')}
+ }
+ for(let x=-4;x<506;x+=23+r(9))if(Math.abs(x-240)>33)tree(x,r(17)+16)
+ for(let x of [11,42,171,199,279,305,440,468])tree(x,41+r(9),r(2))
+ for(let [x,y] of [[5,73],[32,86],[175,82],[285,88],[454,82],[481,78],[9,127],[470,120],[12,199],[470,192],[5,238],[473,237],[4,295],[44,300],[153,301],[188,310],[292,302],[327,302],[453,294],[481,292]])tree(x,y,r(2));
+ for(let x of [37,148,265,375])fence(x,288,4);
+ fence(151,100,4);fence(262,100,4);fence(9,114,3);fence(430,111,3);
+ for(let [x,y] of [[19,131],[34,128],[155,109],[173,113],[189,111],[268,101],[284,108],[425,106],[438,109],[450,113],[213,288],[341,278],[136,292],[351,288],[277,292],[115,294],[37,192],[446,190]])bush(x,y)
+ for(let [x,y] of [[22,128],[138,117],[176,115],[177,123],[256,105],[273,109],[418,120],[15,175],[128,173],[146,168],[192,192],[259,134],[258,140],[338,185],[421,166],[36,272],[118,280],[181,266],[265,282],[351,285],[412,270],[424,276],[282,50],[164,42]])flowers(x,y,20,6)
+ function frame(x,y,w,h,c,d,s=1){box(x,y,w,h,c);box(x+s,y+s,w-s*2,h-s*2,d)}
+ function windowAt(x,y,w,h){
+ frame(x-1,y-1,w+2,h+2,blond,brown);frame(x,y,w,h,ink,'#477884',2);box(x+2,y+4,w-4,h-6,'#85d1cd');
+ box(x+3,y+5,3,h-7,cream);box(x+w-6,y+5,3,h-7,cream);box(x+w/2-1,y,2,h,cedar);box(x,y+9,w,2,brown);box(x-2,y+h-2,w+4,4,brown);box(x-2,y+h-2,w+3,2,oak)
+ }
+ function house(x,b){
+ let roof=b?['#733636','#a33e32','#d45334','#e97140','#ffa958']:['#213e46','#205065','#267784','#3ca1a0','#71cfc2']
+ mound(x,107,68,10);box(x+51,68,12,44,'#45853355')
+ frame(x-54,52,108,58,ink,b?'#ffe5a0':'#e9aa61',2)
+ for(let i=0;i<8;i++)box(x-52,65+5*i,104,1,b?'#f8d18c':'#ce804a')
+ for(let k of [-52,-17,13,48]){box(x+k,59,4,48,brown);box(x+k,72,2,35,cedar)}
+ box(x-52,104,104,4,brown);box(x-52,107,104,2,cedar);
+ box(x-52,66,104,11,'#8f452e57')
+ frame(x-11,77,22,32,brown,ink,2);frame(x-8,81,16,27,brown,b?'#388785':'#bd6236');
+ for(let i=-6;i<8;i+=4)box(x+i,94,1,13,b?'#2d676b':'#95452b')
+ frame(x-6,82,12,11,ink,'#ffdf8c');box(x-1,83,2,9,brown);box(x-5,87,10,1,brown)
+ box(x+4,97,3,3,ink);box(x+4,97,2,2,'#ffdb53')
+ frame(x-14,108,28,5,brown,blond)
+ for(let k of [-45,22]){windowAt(x+k,78,23,20);box(x+k,99,23,5,brown);box(x+k,100,23,2,oak);box(x+k,95,23,4,shade);for(let i=0;i<6;i++)flower(x+k+r(22),95+r(3),pick(['#ffd851','#ff9661','#fff7d0']))}
+ let ch=x+(b?-35:28);frame(ch,13,14,27,ink,'#c56443');box(ch+1,17,3,21,'#ebb27a');frame(ch-2,10,18,7,ink,'#a54c3e');box(ch-1,11,16,2,blond)
+ // layered roof tiles
+ for(let j=0;j<8;j++){
+ let y=24+j*5,w=42+j*3;box(x-w-1,y-1,w*2+3,10,ink);box(x-w,y,w*2+1,8,roof[1]);
+ for(let k=-w;k<=w-4;k+=8){let a=Math.min(w-k,7);box(x+k,y+1,a,6,roof[2+r(2)]);box(x+k,y+1,a,1,roof[4]);box(x+k+1,y+3,2,2,roof[3])}
+ }
+ box(x-64,66,129,4,ink);box(x-63,66,126,2,roof[1]);
+ for(let s of [-1,1]){line(x+s*42-2,23,x+s*63-2,65,roof[0],4);line(x+s*42-1,23,x+s*63-1,64,roof[4],2)}
+ frame(x-45,21,91,6,ink,roof[2]);box(x-44,22,89,1,roof[4])
+ // raised gable
+ frame(x-24,50,49,21,ink,blond)
+ for(let i=0;i<=26;i++)box(x-i,29+i,2*i+1,1,cream)
+ for(let s of [-1,1]){
+ line(x-2,23,x+s*29-2,53,ink,5);line(x-1,24,x+s*29-1,54,roof[1],3);line(x,24,x+s*29,54,roof[4],1);
+ box(x+s*21-1,51,3,17,brown)
+ }
+ box(x-21,67,43,3,brown);
+ if(b){
+ oval(x,53,17,10,brown);oval(x,51,17,10,ink);oval(x,51,16,9,'#a14b30');oval(x,51,14,7,oak);oval(x,50,13,6,'#ffcd64')
+ for(let i=-7;i<9;i+=6){line(x+i+2,46,x+i-1,51,cedar,2);line(x+i+3,46,x+i,51,cream)}
+ box(x-55,68,111,7,ink)
+ for(let i=0;i<13;i++){let u=x-52+i*8,c=i%2?'#fff0b0':'#ee563a';box(u,67,8,8,c);box(u,73,8,4,i%2?'#dda775':'#b84132');box(u+1,76,6,2,brown);box(u+1,75,6,2,i%2?'#dda775':'#b84132')}
+ }else{
+ windowAt(x-8,43,16,20);
+ for(let k of [-18,15]){box(x+k,47,4,15,cedar);box(x+k,51,4,2,oak)}
+ for(let k of [-12,9]){box(x+k,71,3,5,ink);frame(x+k-2,74,7,8,ink,'#ffd25d');box(x+k,75,2,4,cream)}
+ }
+ }
+ if(castleLevel>=0)drawCastle(ctx,castleLevel,true);
+ house(98,true);house(380,false);
+ // hanging linen
+ for(let x of [281,322]){box(x-1,84,4,30,brown);box(x,84,1,29,oak)}
+ line(281,86,300,90,brown);line(300,90,322,86,brown)
+ for(let k=0;k<3;k++){
+ let x=284+k*13,y=k===1?90:88,c=['#fffbda','#ed7657','#ffefb8'][k];
+ box(x,y,10,14,'#99785d');box(x,y,10,12,c);box(x+1,y+8,8,2,k===1?cream:'#77baba');box(x+2,y-1,2,3,cedar);box(x+7,y-1,2,3,cedar)
+ }
+ // waterside reeds
+ for(let x of [21,74,126,173,201,269,331,373,416,461]){
+ let y=edge(x);
+ for(let j=-4;j<=4;j+=2){let l=r(6)+4;line(x+j,y+1,x+j*1.5,y-l,green);line(x+j+1,y,x+j*1.5+1,y-l+1,shade);if(l>7)box(x+j*1.5,y-l,2,4,brown)}
+ }
+ // market
+ fence(28,202,6)
+ for(let j=0;j<4;j++)for(let i=0;i<6;i++){
+ let x=27+i*13,y=208+j*11;oval(x,y+2,7,5,'#885332');oval(x,y,7,5,'#b97444');oval(x,y,6,3,'#925331');
+ if(j%2===0){oval(x,y,4,4,green);oval(x-1,y-1,3,3,'#62aa48');box(x-2,y-3,3,2,'#c5dc64');box(x+1,y,2,2,'#98c148')}
+ else{oval(x,y,3,3,brown);oval(x,y-1,3,3,'#f88738');box(x-2,y-2,2,2,'#ffcc47');line(x,y-2,x-3,y-6,green,2);line(x,y-2,x+2,y-7,'#67be40',2)}
+ }
+ for(let j of [0,1]){let x=52+j*23,y=244;frame(x,y,23,12,brown,oak);box(x+1,y+5,21,2,cedar);for(let k=0;k<4;k++){oval(x+4+5*k,y,3,4,j?'#a9452c':green);oval(x+4+5*k,y-1,2,3,j?'#f76838':'#7fbd36');box(x+3+5*k,y-3,2,1,cream)}}
+ box(73,217,4,35,brown);box(74,217,1,34,oak);
+ for(let i=0;i<10;i++){let w=4+i*2;box(75-w,212+i,2*w,1,brown);box(76-w,212+i,w,1,'#ffcf50');box(75+Math.floor(i*.55),212+i,w/2,1,'#fff1af')}
+ for(let i=0;i<6;i++){let x=55+7*i;box(x,222,7,5,brown);box(x+1,222,6,4,i%2?'#fff1af':'#ec9041')}
+ // canvas shelter
+ mound(406,253,44,7)
+ for(let i=0;i<44;i++){
+ let w=Math.floor(i*.7);box(400-w,211+i,2*w+21,1,ink);if(i>1){box(401-w,211+i,w*2+17,1,'#bb6642');box(401-w,211+i,w*2-1,1,'#edaa55');box(401-w,211+i,w,1,'#ffdb78')}
+ if(i>9){let v=Math.ceil((i-10)*.48);box(400-v,211+i,v*2+1,1,ink);if(i>13)box(401-v,211+i,v*2-2,1,'#62392e')}
+ }
+ for(let k of [-1,1]){
+ line(400,211,400+k*38,255,brown);line(400,210,400+k*38,254,cream);line(400+k*5,206,400-k*4,220,brown,2)
+ box(399+k*38,249,3,8,brown);line(400,211,400+k*30,252,brown,2);line(400,213,400+k*28,252,cream)
+ }
+ frame(389,246,22,11,ink,'#3ea4a4');box(390,247,20,3,cream);box(390,252,20,1,'#94d9be')
+ frame(422,249,13,9,brown,oak);box(427,237,2,15,ink);frame(424,239,8,10,ink,'#fca636');box(426,241,4,5,'#ffef8e')
+ if(castleLevel>=0)drawCastle(ctx,castleLevel,false);
+ ctx.restore()
+}
+
+</script><script>
+// Six villagers, drawn on a 22 x 28 pixel grid. The origin is between the feet.
+function drawCritter(ctx,id,x,y,phase=0,action='idle',flip=false) {
+  const t=phase+id*.739, walk=action==='walk', eat=action==='eat',
+        sit=action==='rest', sad=action==='low', talk=action==='talk',
+        push=action==='push', help=action==='help', wait=action==='wait';
+  const step=Math.floor(t*9)%4, wave=Math.sin(t*7)>0,
+        chew=eat && Math.sin(t*8)>.1, say=(talk||push||help)&&Math.sin(t*14)>-.18,
+        blink=((t+0.4)%3.73)<.12, nap=sit&&Math.sin(t*1.7)<.85;
+  const hop=walk?-(step%2):sit?2:sad?1:push?-(step%2):0;
+  const nod=walk?0:chew?1:sad?1:talk&&wave?-1:Math.sin(t*2.7)>.84?-1:0;
+  const ink='#392b34', eye='#2e2031', white='#fff9eb';
+  // fur, shadow, highlight, jacket, jacket shadow, trim
+  const [fur,shade,hi,coat,hem,trim]=[
+    ['#ffb5ae','#e27a86','#ffded0','#5b9cdd','#36518a','#ffec8d'],
+    ['#ffa444','#df642e','#ffd076','#32af97','#22716e','#ffdc63'],
+    ['#fff1d1','#e3bf9a','#fffdf0','#eb6270','#b33961','#ffe590'],
+    ['#ffdf69','#f3ac45','#fff7b6','#5175c3','#374d91','#ef5241'],
+    ['#8b838e','#615770','#bab4b8','#ffb634','#c46629','#ed5749'],
+    ['#8ad853','#4d9d4f','#c3ef79','#ab73cc','#724c9f','#ffe58c']
+  ][id];
+  const r=(c,a,b,w=1,h=1)=>{ctx.fillStyle=c;ctx.fillRect(a,b,w,h)};
+  const bar=(c,a,b,w,h,s=1)=>{
+    r(c,a+s,b,w-s*2,h);r(c,a,b+s,w,h-s*2);
+    if(s>1)r(c,a+1,b+1,w-2,h-2);
+  };
+  ctx.save();
+  ctx.translate(Math.round(x),Math.round(y));
+  if(flip)ctx.scale(-1,1);
+  ctx.translate(-11,-28);
+  ctx.save();ctx.globalAlpha*=.22;bar('#243437',1,25,20,4);ctx.restore();
+  // Feet and a glimpse of each villager's tail.
+  for(let a=0;a<2;a++){
+    const yy=walk&&step===a*2?24:25,xx=5+a*7+(walk&&step%2?(a===1?-2:2)*(step===1?1:-1):0);
+    bar(ink,xx,yy,6,3);r(ink,xx+1,yy-1,4);
+    r(id===3?'#ff8f2a':id===5?'#92da5a':shade,xx+1,yy,4,2);
+    r(id===3?'#ffce64':hi,xx+2,yy+1,3);
+  }
+  ctx.translate(0,hop);
+  const tail=wave&&walk?-1:0;
+  if(id===1||id===4){
+    bar(ink,0,16+tail,5,8);
+    r(ink,2,21+tail,6,4);r(ink,4,25+tail,4);
+    r(fur,1,17+tail,3,6);r(fur,3,22+tail,5,2);
+    r(id===1?'#ffefcf':ink,1,17+tail,3,2);
+    r(id===1?shade:ink,1,21+tail,3);
+  }else if(id===0){
+    bar(ink,0,19+tail,5,5);r(fur,1,20+tail,3,3);r(ink,2,21+tail);r(ink,3,22+tail,3);
+  }else if(id===2||id===3){
+    bar(ink,1,20,7,5);r(hi,2,21,4,3);r(shade,2,23,3);
+  }
+  const end=sit?24:26;
+  bar(ink,4,16,14,end-16,2);bar(hem,5,17,12,end-18);
+  r(coat,6,18,10,end-20);
+  r(ink,6,18,10,2);r(trim,7,19,9);
+  if(id===0){
+    r(white,6,19,10,2);r(coat,8,19,2,4);r(coat,14,19,2,4);
+    r(trim,8,21);r(trim,14,21);r(hem,10,22,4,2);r('#86cef2',10,22,4);
+  }else if(id===2){
+    r(white,8,19,3,2);r(white,13,19,2,2);r(trim,11,20,2,2);
+    for(let i=7;i<16;i+=3)r(white,i,23,1,1);
+  }else if(id===1||id===5){
+    r(trim,9,20,5);r(trim,11,21,2,2);r(white,11,21);
+    if(id===5)r('#ffb3de',6,23,10);
+  }else{
+    r(trim,6,19,11,2);r('#ba3d49',7,20,2,3);r(trim,6,20,2,3);r(white,12,22,1,1);
+  }
+  // The hands rise on alternating syllables.
+  function hand(a,b){
+    bar(ink,a,b,5,5);r(shade,a+1,b+1,3,3);r(fur,a+1,b+1,3,2);r(hi,a+2,b+1);
+  }
+  if(!eat){
+    const raised=push||help||talk&&wave;
+    hand(sit?6:3,walk&&step<2?18:sit?20:20);
+    hand(raised?17:sit?13:15,raised?(wave?16:17):walk&&step>=2?18:20);
+  }
+  ctx.save();ctx.translate(push&&wave?1:0,nod);
+  // The outer ear shapes are tucked behind the face.
+  if(id===0) {
+    for(const a of [2,14]){
+      bar(ink,a,2,6,7);r(fur,a+1,3,4,5);r(shade,a+2,4,2,3);r(hi,a+1,3,3);
+    }
+  } else if(id===1){
+    for(let j=0;j<2;j++){
+      ctx.save();if(j){ctx.translate(22,0);ctx.scale(-1,1)}
+      r(ink,3,1,3,8);r(ink,2,3,2,7);r(ink,5,2,2,6);r(ink,6,3,2,6);r(ink,7,4,2,3);
+      r(fur,4,2,1,5);r(fur,3,4,3,4);r(fur,5,3,1,4);r(fur,6,4,1,4);r('#ed7764',4,4,1,3);r('#ed7764',5,5);
+      ctx.restore();
+    }
+  } else if(id===2) {
+    bar(ink,6,0,5,8);r(fur,7,1,3,6);r('#fa9a95',8,2,1,4);
+    bar(ink,12,1,6,7);bar(ink,15,2,5,6);r(fur,13,2,4,5);r(fur,15,3,4,4);r('#faa69f',14,3,2,3);
+  } else if(id===3){
+    bar(ink,8,2,6,5);r(ink,6,3,3,3);r(ink,13,1,2,3);r(fur,8,4,5,3);r(fur,10,3,4,2);r(hi,13,2);
+  } else if(id===4) {
+    for(const a of [2,13]){
+      bar(ink,a,2,7,7,2);bar(hi,a+1,3,5,5);bar(ink,a+2,4,3,3);
+    }
+  }
+  bar(ink,3,6,16,13,2);bar(ink,2,8,18,10,2);
+  r(ink,6,5,10);r(ink,8,4,6);
+  bar(shade,4,7,14,11,2);bar(shade,3,9,16,8);
+  bar(fur,4,7,14,10,2);bar(fur,3,9,16,7,2);
+  r(fur,6,6,10);r(fur,8,5,6);
+  r(hi,7,6,5);r(hi,5,7,2);
+  if(id===0){
+    r(hi,4,8,2);r('#f79395',5,11);
+  }else if(id===1){
+    r(shade,9,5,2,3);r(shade,13,5,1,2);
+    r(shade,3,9,3);r(shade,3,11,2);r(shade,17,9,2);
+    bar('#fff0c9',7,13,10,5,2);
+  }else if(id===2){
+    // Drooping left ear, tied with a strawberry bow.
+    bar(ink,0,6,5,10);bar(ink,2,5,4,4);r(fur,2,7,2,8);r(fur,1,8,2,6);r(fur,3,6,2,3);
+    r('#f7b2ad',2,9,1,5);r(hi,3,7);
+    bar(ink,2,4,7,5);r('#f65a76',3,5,2,3);r('#f65a76',6,5,2,3);r('#ffd550',5,6);r(white,3,5);
+  }else if(id===4){
+    bar('#ffedd4',3,12,16,6,2);bar(ink,4,9,7,6,2);bar(ink,13,9,6,6,2);
+    bar('#514455',5,10,5,4);bar('#514455',14,10,4,4);
+    r(hi,10,7,3,3);r(hi,11,9,1,4);r(white,6,9,3);r(white,15,9,2);
+  }else if(id===5){
+    // Raised eyes, with a lime muzzle.
+    for(const a of [3,12]){
+      bar(ink,a,4,8,8,2);bar(fur,a+1,5,6,7);bar('#fffde1',a+2,6,5,6);
+      r(hi,a+2,5,3);
+    }
+    bar('#e5f5aa',5,13,13,5,2);
+  }
+  const ey=id===5?8:10;
+  for(const a of id===5?[7,16]:[8,15]){
+    if(blink||nap){r(eye,a-1,ey+2,3);if(nap)r(eye,a+1,ey+1);}
+    else{
+      r(eye,a-1,ey,2,4);r(white,a,ey);if(id===4){r('#fff',a-1,ey);r('#995c4b',a-1,ey+3)}if(sad){r(ink,a-1,ey-2,2);r(ink,a===8?a+1:a-2,ey-3)}
+    }
+  }
+  const blush=id===0?'#ee6e80':id===4?'#e8a190':'#ff9180';
+  r(blush,5,14,3);r(blush,16,14,2);
+  if(id===0){
+    bar('#bc5666',8,12,8,5);bar('#ff959d',9,13,6,3);r('#ffd1bf',10,13,4);
+    r('#7d3946',10,14);r('#7d3946',13,14);if(say)r(ink,11,17,2);
+  }else if(id===3){
+    bar('#8f5035',8,13,8,say?5:4);r('#ff8e23',9,14,6,2);r('#ffbd31',10,13,4);r(ink,10,15,4);r(ink,9,14);r(ink,14,14);if(say)r('#f46a49',10,16,4);
+  }else{
+    if(id!==5){r(id===4?ink:'#8f4d4d',10,13,3);r(ink,11,14)}
+    if(say||chew){bar(ink,10,14,4,3);r('#f87979',11,16,2)}
+    else if(sad){r(ink,10,15,4);r(ink,9,16);r(ink,14,16)}
+    else if(id===5){r(ink,9,15,6);r(ink,8,14);r(ink,15,14)}
+    else {r(ink,9,15,2);r(ink,12,15,2);r(ink,8,14);r(ink,14,14);if(id===2)r(white,11,15,1,2)}
+  }
+  ctx.restore();
+  if(eat){
+    const by=chew?14:17;
+    bar(ink,7,by,10,6,2);bar('#df8937',8,by+1,8,4);
+    r('#ffce6b',9,by+1,6,2);r(white,10,by+1,1,2);r(white,13,by+1,1,2);
+    hand(4,by+2);hand(15,by+2);
+  }
+  ctx.restore();
+}
+
+</script><script>
+"use strict";
+// One rolling village day. A brief invitation or a conversation cut short never counts.
+const DAY_TICKS=1200;
+const adult=(g,a)=>!a.adultAt||a.adultAt<=g.t;
+const flipGender=s=>s==='man'?'woman':'man';
+const genderName=s=>s==='man'?'Man':'Woman';
+const groupName=s=>s==='man'?'men':'women';
+const targets={varied:'Mixed goals',off:'No daily goals',pipWoman:'Pip only · 1 woman',same1:'1 same gender',same2:'2 same gender',other1:'1 other gender',other2:'2 other gender',man1:'1 man',woman1:'1 woman',man2:'2 men',woman2:'2 women'};
+const mixes={balanced:'Balanced',mostlyM:'Mostly men',mostlyW:'Mostly women',men:'All men',women:'All women'};
+const attractions={varied:'Mixed attraction',any:'Either gender',same:'Same gender',other:'Other gender',man:'Men',woman:'Women',none:'None'};
+const founderSocial=[
+ ['man','woman1','any'],['woman','man1','man'],['woman','woman1','woman'],
+ ['man','man2','man'],['man','off','woman'],['woman','off','none']
+];
+function socialDefaults(a,opts,isChild=false){
+ const [gender,daily,attraction]=founderSocial[a.i%6],mix=opts.genderMix;
+ let personal=opts.people?.[a.i];
+ a.gender=personal?.gender||(mix==='women'?'woman':mix==='men'?'man':mix==='mostlyM'?(a.i%4===3?'woman':'man'):mix==='mostlyW'?(a.i%4===3?'man':'woman'):isChild?a.gender:gender);
+ let rule=personal?.daily||opts.daily||'varied',interest=personal?.attraction||opts.attraction||'varied';
+ if(rule==='varied')rule=daily;
+ if(rule==='pipWoman')rule=a.i===0?'woman1':'off';
+ if(interest==='varied')interest=attraction;
+ const relative=v=>v==='same'?a.gender:v==='other'?flipGender(a.gender):v;
+ a.attraction=relative(interest);
+ a.dailyTarget=rule==='off'?0:Number(rule.slice(-1));
+ a.dailyGender=a.dailyTarget?relative(rule.slice(0,-1)):flipGender(a.gender)
+}
+function initializeSocial(a,opts){
+ socialDefaults(a,opts);
+ a.adultTalk=Object.create(null);a.contacts=[];a.dayCount=0;a.overdue=false;a.nextCheck=DAY_TICKS;a.reserve=0;a.cappedTicks=0;a.lastBirth=-1
+}
+function canLike(a,b){return a.attraction==='any'||a.attraction===b.gender}
+function mutual(a,b){return canLike(a,b)&&canLike(b,a)}
+function canParent(g,a,b){
+ if(!adult(g,a)||!adult(g,b)||a.gender===b.gender||!mutual(a,b))return false;
+ const after=Math.max(g.t-120,a.lastBirth,b.lastBirth);
+ return a.adultTalk[b.i]>after&&b.adultTalk[a.i]>after
+}
+function dailyText(a){
+ if(!a.dailyTarget)return 'No daily goal';
+ return Math.min(a.dayCount,a.dailyTarget)+' of '+goalName(a)
+}
+function refreshGoal(g,a){
+ let was=a.overdue;
+ const starts=(a.adultAt||0)*10;
+ a.contacts=a.contacts.filter(c=>c.tick>g.ticks-DAY_TICKS);
+ a.dayCount=a.contacts.filter(c=>c.gender===a.dailyGender).length;
+ a.overdue=adult(g,a)&&g.ticks>=starts+DAY_TICKS&&a.dayCount<a.dailyTarget;
+ a.nextCheck=Math.min(g.ticks<starts+DAY_TICKS?starts+DAY_TICKS:Infinity,a.contacts.length?a.contacts[0].tick+DAY_TICKS:Infinity);
+ if(was!==a.overdue){
+  if(a.overdue){
+   a.safeTime=0;g.post('chat',a.n+' missed a daily conversation goal ('+dailyText(a)+'). Connection is below target.');
+  }else g.post('heart',a.n+' meets the daily conversation goal. Connection can recover.')
+ }
+ updateCap(a)
+}
+function updateCap(a){
+ const raw=clamp(a.v[2]+a.reserve);
+ a.v[2]=a.overdue?Math.min(raw,a.goals[2]-1):raw;
+ a.reserve=raw-a.v[2]
+}
+function finishSocial(g,a,b,pair){
+ if(!pair.adults)return;
+ g.socialStats[a.gender===b.gender?'same':'different']++;
+ for(const [z,w] of [[a,b],[b,a]]){
+  z.adultTalk[w.i]=g.t;
+  z.contacts=z.contacts.filter(c=>c.id!==w.i);
+  z.contacts.push({id:w.i,gender:w.gender,tick:g.ticks});
+  refreshGoal(g,z)
+ }
+}
+function dailyMatch(g,a,b){
+ if(!a.dailyTarget||a.dailyGender!==b.gender||!adult(g,a)||!adult(g,b))return false;
+ if(a.dayCount>=a.dailyTarget&&!a.contacts.some(c=>c.gender===a.dailyGender&&g.ticks-c.tick>=950))return false;
+ return g.t-(a.adultTalk[b.i]??-999)>94
+}
+function socialPriority(g,a,b){
+ if(!adult(g,a)||!adult(g,b))return 0;
+ return (dailyMatch(g,a,b)?a.overdue?88:48:0)+(dailyMatch(g,b,a)?b.overdue?28:13:0)+(mutual(a,b)?3:0)
+}
+function seekDaily(g,a){
+ if(!adult(g,a)||!a.dailyTarget||a.rest>g.t||g.t-a.lastAsk<4)return false;
+ if(Math.min(a.v[0],a.v[1])<41||Math.min(margin(a,0),margin(a,1))<0)return false;
+ if(!a.overdue&&g.t<(a.adultAt||0)+45)return false;
+ if(a.dayCount>=a.dailyTarget&&!a.contacts.some(c=>c.gender===a.dailyGender&&g.ticks-c.tick>=950))return false;
+ return g.a.some(b=>b!==a&&g.together(a,b)&&b.partner===-1&&b.i!==g.builder&&!b.work&&b.act!=='push'&&a.cool[b.i]<=g.t&&dailyMatch(g,a,b))
+}
+function goalName(a){
+ if(!a.dailyTarget)return 'No daily goal';
+ return a.dailyTarget===1?'1 '+a.dailyGender:'2 '+groupName(a.dailyGender)
+}
+function targetsFor(a){return a.dailyTarget?a.dailyGender+a.dailyTarget:'off'}
+function socialSummary(g,a){
+ if(!adult(g,a))return 'Youngster · adult preferences begin at maturity';
+ const today=a.dailyTarget?Math.min(a.dayCount,a.dailyTarget)+' of '+goalName(a):'No daily goal';
+ return genderName(a.gender)+' · '+today+(a.overdue?' · overdue':'')+' · attraction to '+({any:'either gender',man:'men',woman:'women',none:'no one'})[a.attraction]
+}
+function goalPanel(a){
+ const el=document.createElement('section');el.className='chatprefs';
+ const field=(k,label,value,options)=>'<label>'+label+'<select data-social="'+k+'">'+Object.entries(options).map(([key,text])=>'<option value="'+key+'" '+(key===value?'selected':'')+'>'+text+'</option>').join('')+'</select></label>';
+ el.innerHTML='<h3>'+(world.channel==='classic'?'Conversation & attraction':'Slot 5 · Daily conversation')+'</h3>'+field('gender','Gender',a.gender,{man:'Man',woman:'Woman'})+field('daily','People per day',targetsFor(a),{off:'No daily goal',man1:'1 man',woman1:'1 woman',man2:'2 men',woman2:'2 women'})+field('attraction','Attracted to',a.attraction,{any:'Either gender',man:'Men',woman:'Women',none:'No one'})+'<div class="chatnote"></div><p>All willing conversations can build connection. A daily goal counts different adults over the last 120 seconds. Attraction is separate. Births are simulated in Compare villages.</p>';
+ $('sliders').before(el);
+ const note=()=>{
+  let count=a.contacts.filter(c=>c.gender===a.dailyGender).map(c=>world.a[c.id].n);
+  let available=world.a.filter(z=>z!==a&&z.gender===a.dailyGender&&world.together(a,z)).length;
+  let msg=!a.dailyTarget?'No particular mix of conversation partners needed.':'<b>'+Math.min(a.dayCount,a.dailyTarget)+' of '+goalName(a)+'</b>'+(count.length?' · '+count.join(', '):' so far.')+' '+(a.overdue?'Connection stays below target until the missing conversation is complete.':world.t<120?'First check in '+Math.ceil(120-world.t)+'s.':'Goal met.');
+  if(a.dailyTarget>available)msg+=available?' Only one matching partner is reachable right now.':' No matching partner is reachable right now.';
+  el.querySelector('.chatnote').innerHTML=msg;el.querySelector('.chatnote').classList.toggle('late',a.overdue)
+ };
+ el.querySelectorAll('select').forEach(s=>s.onchange=()=>{
+  if(s.dataset.social==='daily'){a.dailyTarget=s.value==='off'?0:Number(s.value.slice(-1));if(a.dailyTarget)a.dailyGender=s.value.slice(0,-1)}
+  else a[s.dataset.social]=s.value;
+  refreshGoal(world,a);note();render()
+ });note()
+}
+function socialReport(g){
+ const people=g.a.filter(a=>adult(g,a)),goals=people.filter(a=>a.dailyTarget),late=goals.filter(a=>a.overdue);
+ const reach=goals.filter(a=>people.filter(z=>z!==a&&z.gender===a.dailyGender).length<a.dailyTarget);
+ let times=g.socialStats;
+ return '<details class="socialreport"><summary>Conversation goals · '+late.length+' overdue</summary><p>Completed adult conversations · '+times.same+' same gender · '+times.different+' different genders.</p><p>Adults with daily goals · '+goals.length+'. Without enough possible partners · '+reach.length+'. Repeat talks with one person count once per rolling day.</p>'+(times.shortTicks?'<p><b>'+times.shortPoints.toLocaleString('en-US')+' Happiness points</b> earned during '+(times.shortTicks/10).toFixed(1)+' seconds with at least one missed goal. Utopia was impossible during those seconds.</p>':'')+'<div class="socialpeople">'+people.map(a=>'<p class="'+(a.overdue?'veto':'')+'"><b>'+a.n+'</b> · '+socialSummary(g,a)+(a.cappedTicks?' · '+(a.cappedTicks/10).toFixed(1)+'s overdue':'')+'</p>').join('')+'</div></details>'
+}
+
+</script><script>
+"use strict";
+// Each hazard has a different strain on needs, travel, supply, or voluntary talks.
+// name, detail, food/shelter/connection loss, walking speed, food/rest/chat gains
+const hazards=[
+ ['Wolves in the meadow','Everyone takes a detour. Travel is 40% slower and exposure doubles.',[1,2,1],.6,[1,1,1]],
+ ['Tiger on the trail','Villagers retreat to safety. Travel slows by half and exposure triples.',[1,3,1],.5,[1,1,1]],
+ ['Drought','Food drains twice as fast and meals restore 25% less.',[2,1,1],1,[.75,1,1]],
+ ['Famine','A poor harvest cuts meals by 55%. Food drains 60% faster.',[1.6,1,1],1,[.45,1,1]],
+ ['Village illness','Rest and food needs grow by 60%. People walk more slowly.',[1.6,1.6,1],.75,[1,1,1]],
+ ['Flood','Shelter drains twice as fast and beds are half as effective.',[1,2,1],.8,[1,.5,1]],
+ ['Heavy fog','Everyone moves at 40% speed. Finding a friend takes longer.',[1,1,1],.4,[1,1,1]],
+ ['Bitter cold','Shelter drains 2.8 times as fast. Food drains 30% faster.',[1.3,2.8,1],1,[1,1,1]],
+ ['Worry wave','Connection drains twice as fast. Even a good chat restores 25% less.',[1,1,2],1,[1,1,.75]],
+ ['Kitchen fire','Neighbors set up a field kitchen. Meals restore half the usual amount.',[1,1,1],.9,[.5,1,1]]
+];
+const calm=['All clear','',[1,1,1],1,[1,1,1]];
+class HistoryLog{
+ constructor(g,seed){
+  let opts=g.opts;this.g=g;this.count=g.size;this.marks=[];this.intervals=[];this.samples=[];this.births=0;this.nextBirth=60;this.hazard=null;
+  this.socialRoll=generator(seed+3523);this.family=generator(seed+412);this.genes=generator(seed+2309);this.limit=opts.duration||600;
+  this.roll=generator(seed+723);this.hazards=[];
+  let deck=hazards.slice();
+  for(let i=0;i<(opts.risks??2);i++){
+   let from=Math.max(1,Math.round(this.limit*((i?.64:.19)+.1*this.roll()))),to=from+Math.max(1,Math.min(55,Math.floor(this.limit*.115)));
+   let event=deck.splice(Math.floor(this.roll()*deck.length),1)[0];
+   this.hazards.push({from,to,event})
+  }
+  this.opened=0;this.wise=false;this.capture(g.rate);
+ }
+ event(name,detail){this.marks.push({time:this.g.t,name,detail})}
+ step(){
+  let g=this.g,now=this.hazards.find(h=>g.t>=h.from&&g.t<h.to);
+  if(this.hazard!==now){
+   this.hazard=now;g.effect=now?now.event:calm;
+   if(now)this.event(now.event[0],now.event[1]+' Lasts '+(now.to-now.from)+'s.');
+   else if(g.t>1)this.event('All clear','The disruption ends. Lost reserves still need to be restored.')
+  }
+ }
+ inherit(a,b){
+  let rand=this.genes;
+  const from=()=>rand()<.5?a:b;
+  // Pick one template for each trait. A bias toward either extreme survives across generations.
+  let r=a.r.map((_,k)=>clamp(from().r[k]*(1+.1*(rand()-rand())),.5,4));
+  let goals=a.goals.map((_,k)=>from().goals[k]);
+  let pref=a.pref.map((v,k)=>{
+   let w=b.pref[k],h=Number(v===-1)+Number(w===-1);
+   if(this.g.channel!=='classic'){
+    const roll=rand();
+    if(!v&&!w)return roll<.01?-1:roll<.02?1:0;
+    if(!v||!w)return roll<.80?v||w:0;
+    if(v===w)return roll<.97?v:0;
+    return roll<.5?v:w
+   }
+   if(rand()<[.01,.80,.97][h])return -1;
+   if(h===2)return 0;
+   if(h===1)return Math.max(v,w);
+   return from().pref[k]
+  });
+  if(this.g.channel!=='classic')pref=inheritTraits(pref,rand);
+  return {r,goals,pref,topic:from().topic}
+ }
+ addChild(a,b,twins){
+  let g=this.g,i=g.size;
+  let n=['Sprout','Peach','Sage','Plum','Acorn','Basil','Maple','Hazel','Mint','Chive'][this.births%10]+(this.births>=10?' '+(1+Math.floor(this.births/10)):'');
+  let child=g.createPerson(i);
+  Object.assign(child,this.inherit(a,b),{n,v:[65,70,46],x:(a.x+b.x)/2,y:(a.y+b.y)/2,born:g.t,parents:[a.i,b.i],ancestors:new Set([a.i,b.i,...(a.ancestors||[]),...(b.ancestors||[])]),twins,adultAt:g.t+75,buildAfter:g.t+75,shifts:0,work:null,use:null,familyReady:g.t+75});
+  child.gender=this.socialRoll()<.5?'woman':'man';
+  socialDefaults(child,{daily:g.opts.daily,attraction:g.opts.attraction},true);
+  child.nextCheck=child.adultAt*10+DAY_TICKS;
+  child.parentsTalk=a.adultTalk[b.i];
+  for(let z of [...g.a,child]){z.trust.push(0);z.cool.push(0)}
+  g.a.push(child);g.size++;this.births++;
+  for(let p of g.town.p)p.crew.push(0);
+  let units=Math.ceil(g.size/10);
+  if(units>g.town.units){g.town.units=units;g.town.finished=-1}
+  return n
+ }
+ grow(){
+  let g=this.g;
+  if(!g.opts.grow||g.t<this.nextBirth||g.size>=150)return;
+  this.nextBirth=g.t+5;
+  let ready=a=>a.partner===-1&&!a.work&&a.familyReady<=g.t;
+  let parents=g.a.filter(ready);
+  if(parents.length<2)return;
+  // Avoid giving the first pair a permanent advantage in larger villages.
+  let offset=Math.floor(this.family()*parents.length);
+  parents=parents.slice(offset).concat(parents.slice(0,offset));
+  let seen=new Set();
+  let closeKin=(a,b)=>a.ancestors?.has(b.i)||b.ancestors?.has(a.i)||a.parents?.some(i=>b.parents?.includes(i));
+  let yes=z=>{
+   let prob=z.v[0]<20?.015:Math.min(...z.v)<30?.055:!g.eligible(z)?.14:z.safeTime<5?.31:Math.min(...z.v)>=65?.74:.54;
+   return this.family()<prob
+  };
+  for(let a of parents){
+   if(seen.has(a))continue;
+   let b=parents.find(b=>b!==a&&!seen.has(b)&&a.trust[b.i]>0&&b.trust[a.i]>0&&a.mem[b.i]!==undefined&&!closeKin(a,b)&&canParent(g,a,b));
+   if(!b)continue;
+   seen.add(a);seen.add(b);
+   let x=yes(a),y=yes(b);
+   if(!x||!y)continue;
+   let twins=g.size<149&&this.family()<(g.opts.twins??20)/100;
+   let names=[this.addChild(a,b,twins)];
+   if(twins)names.push(this.addChild(a,b,twins));
+   for(let z of [a,b]){
+    z.lastBirth=g.t;z.familyReady=g.t+110;z.careUntil=g.t+75;z.careSpeed=twins?.50:.65
+   }
+   this.event(names.join(' & ')+(twins?' are born':' is born'),a.n+' and '+b.n+' welcome '+names.join(' and ')+'. '+g.size+' villagers now count. Each newborn starts at 65 food, 70 shelter and 46 connection. Both parents move at '+(twins?'50':'65')+'% speed for 75 seconds.');
+   if(g.size>=150)this.event('Population limit','The simulation stops adding births at 150 residents.');
+   let gap=g.opts.interval??150;
+   if(gap){this.nextBirth=g.t+gap;return}
+   if(g.size>=150)return
+  }
+ }
+ capture(rate){
+  let g=this.g,miss=[0,0,0],example='',u=g.town,children=0,care=0,lowFamily=0,overdue=0;
+  for(let a of g.a){
+   if(a.overdue){overdue++;if(!example)example=a.n+' missed a daily conversation goal ('+dailyText(a)+').'}
+   if(a.adultAt>g.t)children++;
+   if(a.careUntil>g.t)care++;
+   if((a.adultAt>g.t||a.careUntil>g.t)&&!g.eligible(a))lowFamily++;
+   for(let j=0;j<3;j++)if(a.v[j]<a.goals[j]){
+    miss[j]++;
+    if(!example)example=a.n+' has '+Math.floor(a.v[j])+' '+needs[j].toLowerCase()+' and needs '+a.goals[j]+'. '+a.job+'.'
+   }
+  }
+  this.samples.push({overdue,rate,children,care,lowFamily,n:g.size,miss,example,h:this.hazard?.event[0]||'',work:u.shifts,units:u.units,open:u.p.map(p=>p.units),wisdom:g.wisdom})
+ }
+ record(rate){
+  let g=this.g;
+  if(this.opened!==g.town.opened){
+   for(let p of g.town.p)if(p.open&&!p.logged){
+    p.logged=true;this.event(p.n+' opens',p.desc)
+   }
+   this.opened=g.town.opened
+  }
+  if(g.wisdom&&!this.wise){this.wise=true;this.event('Planning ahead','People act earlier. After a full visit, supplies and plans to meet again can slow depletion.')}
+  if(rate===g.size){
+   if(!this.current){this.current={from:g.ticks-1,to:g.ticks};this.intervals.push(this.current)}
+   else this.current.to=g.ticks;
+  }else if(this.current){
+   let a=g.a.find(a=>!g.eligible(a)),k=lowest(a);
+   this.current.cause=a.overdue?a.n+' missed a daily conversation goal ('+dailyText(a)+').':a.born===g.t?a.n+' was born with '+Math.floor(a.v[k])+'% '+needs[k].toLowerCase()+', below the '+a.goals[k]+'% mark.':a.n+' fell below the '+a.goals[k]+'% '+needs[k].toLowerCase()+' mark. '+a.job+'.'+(this.hazard?' During '+this.hazard.event[0]+'.':'');
+   this.current=null
+  }
+  if(g.ticks%10===0)this.capture(rate)
+ }
+}
+
+</script><script>
+"use strict";
+const bios=[
+ // name, role, thought, food / shelter / connection depletion per second, starting bars, topic
+ ['Pip','Big talker','Pip wants to be heard all day. When lonely, Pip sometimes asks for just one more minute, even after a friend says they need to go.',[1.06,1.05,2.35],[78,73,26],0],
+ ['Miso','Snack tornado','Miso gets hungry twice as fast as most friends. A growling belly can cut even a wonderful conversation short.',[2.25,1.14,1.26],[27,77,62],1],
+ ['Clover','Blanket expert','Damp ears are a disaster. Clover needs frequent time indoors, especially in a downpour.',[1.07,2.02,1.22],[70,29,63],2],
+ ['Bean','Good listener','Bean often makes time to listen, but still needs food, a dry bed and time to be heard.',[1.28,1.17,1.48],[69,71,47],0],
+ ['Rook','Seat hoarder','When desperate, Rook claims extra space at a popular spot for faster service. After others switch routes, Rook learns to try the busier alternative.',[1.81,1.48,1.12],[36,58,74],1],
+ ['Fig','Quiet sage','Fig needs less company and likes time alone after a big talk. A chance to discuss the universe is hard to resist.',[1.14,1.39,.8],[58,69,51],2]
+];
+const needs=['Food','Shelter','Connection'], colors=['#f5a53a','#55b7ed','#f17899'];
+const prompts=[
+ ['If I forgot my old home, would I still be me?','I moved once. I still set a place for my old neighbor.','What part of home would you bring here?'],
+ ['Does feeding people count as love?','It did when you saved me the crispy bit.','Who taught you to share?'],
+ ['Do you think stars ever get lonely?','Sometimes I talk to them. It helps me listen.','What do you wish they could hear?'],
+ ['Do I have to be useful to be loved?','I missed you yesterday. You were doing nothing.','Can we do nothing together?'],
+ ['What would you do with a whole free day?','Ask my sister why she stopped singing.','I could come along, if you like.'],
+ ['Can you forgive someone and still need distance?','I hope so. I need both.','Want to tell me what happened?'],
+ ['I miss someone I can’t talk to anymore.','I can listen. What made them laugh?','The way ducks waddle. Sorry, Bean.'],
+ ['Is it silly to pray for a vegetable?','You cared for that carrot for weeks.','I’m more worried about the soup.'],
+ ['Why do I feel lonely in a crowd?','Maybe nobody knows what you’re carrying.','Could we sit a little longer?'],
+ ['Do you ever worry you’re too much?','Sometimes. I still want to know what you think.','Let’s talk again tomorrow.']
+];
+const sites=[
+ {n:'Bakery',k:0,x:98,y:128,cap:2,g:14},
+ {n:'Garden',k:0,x:75,y:268,cap:2,g:8},
+ {n:'Lodge',k:1,x:380,y:128,cap:2,g:14},
+ {n:'Camp',k:1,x:400,y:267,cap:2,g:8.5}
+];
+const stops=[[183,147],[286,144],[191,224],[274,251],[236,130],[293,196],[149,189],[324,207],[240,231],[240,172]];
+const pick=a=>a[Math.floor(Math.random()*a.length)],clamp=(n,a=0,b=100)=>Math.max(a,Math.min(b,n)),dist=(a,x,y)=>Math.hypot(a.x-x,a.y-y),other=i=>i%2?i-1:i+1;
+const simClock=t=> (Math.floor(8*60+t*12)%1440);
+const dayNum=t=>1+Math.floor((t+40)/120);
+const clockText=t=>{let m=simClock(t),h=Math.floor(m/60);return (h%12||12)+':'+String(m%60).padStart(2,'0')+(h>=12?' PM':' AM')};
+const margin=(a,k)=>a.v[k]-a.goals[k];
+const lowest=a=>{let scores=a.v.map((v,i)=>v<12?v-150:margin(a,i));return scores.indexOf(Math.min(...scores))};
+const bases=[[240,213,62],[118,242,72],[349,242,74]];
+function generator(seed){return ()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296}}
+class Valley{
+ constructor(mode='gate',opts={}){
+  let seed=opts.seed??Math.floor(Math.random()*4294967296);
+  this.socialStats={same:0,different:0,shortTicks:0,shortPoints:0};this.random=generator(seed);this.sky=generator(seed+437);this.opts=opts;this.timeline=[];this.best=0;this.united=0;this.all=0;this.first=-1;this.firstLong=-1;this.training=opts.training!==false;this.wisdom=false;
+  this.pick=list=>list[Math.floor(this.random()*list.length)];
+  this.castle=mode==='castle';this.rules=this.castle;this.level=0;this.builds=0;this.coop=opts.coop!==false;this.helps=0;this.builder=-1;this.garden=false;this.mode=mode;this.gate=mode==='gate';this.score=0;this.seconds=0;this.ticks=0;
+  this.t=0;this.log=[];this.stats={talk:0,no:0,cut:0,zero:0,block:0};this.rain=0;this.closed=-1;this.until=0;this.next=26;this.fair=false;this.drain=1;this.lock=-1;this.lockEnd=0;this.calm=0;this.soup=0;this.streak=0;this.days=0;this.clean=true;this.pressure=true;
+  let start=[[224,179],[163,149],[323,162],[282,211],[90,210],[299,255]];
+  this.size=mode==='build'?opts.size||6:6;this.capacity=opts.scaled?Math.max(1,Math.round(this.size/6)):1;
+  this.channel=opts.channel||'auto';this.menu=opts.menu||'mixed';this.flavor={online:0,person:0};
+  if(!opts.lab&&this.size===6)this.zones=Array.from({length:64},()=>({ut:0,points:0}));
+  this.createPerson=i=>{
+   const [n,role,bio,r,v,topic]=bios[i%6];
+   const a={i,n:i<6?n:n+' '+(1+Math.floor(i/6)),role,bio,topic,r:r.slice(),v:v.slice(),x:start[i%6][0],y:start[i%6][1],kit:[0,0,0],flip:i>1,act:'idle',job:'Waking up',detail:'Looking at all three needs.',due:0,dest:null,partner:-1,at:-1,next:null,say:'',sayEnd:0,trust:Array(this.size).fill(0),cool:Array(this.size).fill(0),rest:0,learn:0,pressure:0,mem:{},scar:[],low:[false,false,false],buff:0,topicIndex:0,talks:0,miss:0,refuse:0,lastAsk:-99,rebuff:0,plan:-1,met:-1};
+   a.pass=0;a.points=0;a.retry=0;a.goals=[50,50,50];a.safeTime=0;a.ready=0;a.gave=0;a.lastHelper=-10;a.inside=this.castle&&(a.i===3||a.i===5);
+   a.familyReady=0;initializeSocial(a,opts);setUpTraits(a,opts);return a
+  };
+  this.a=Array.from({length:this.size},(_,i)=>this.createPerson(i));
+  this.effect=calm;this.possible=0;this.utopiaTicks=0;
+  if(mode==='build'){this.town=new Town(this);if(opts.lab){this.next=Infinity;this.history=new HistoryLog(this,seed)}return}
+  if(mode==='mixed')this.profiles(true);
+  if(this.castle){
+   this.a[5].x=178;this.a[5].y=124;this.a[3].x=297;this.a[3].y=133;
+   for(let a of this.a)if(a.inside){a.v=[95,98,91];a.safeTime=3}else a.y=Math.max(a.y,199);
+   this.post('home','Bean and Fig hold the hill fort. Outside, shelter drains fast. Can the insiders build a safer path?');return
+  }
+  if(mode==='storm'){this.rain=24;this.next=19}
+  if(mode==='commons'){this.fair=true}
+  if(this.gate){
+    this.a[0].v=[96,89,39];this.a[1].v[0]=23;this.a[4].v=[58,65,56];
+    this.post('food','Pip controls the bakery. Finish a talk with Pip for 30 seconds of access. The little garden is open to everyone.');
+  }else this.post('sun','The village wakes up. Pip wants a heart-to-heart. Miso wants breakfast.');
+  this.ask(this.a[0],this.a[1]);if(this.gate)this.bubble(this.a[0],'Talk for toast?',3);this.a.slice(1).forEach(a=>{if(a.i===4||a.i===5){a.due=a.i;return}if(a.partner<0)this.choose(a)});
+ }
+ post(type,msg){this.log.unshift({type,msg,t:this.t});if(this.log.length>110)this.log.pop()}
+ bubble(a,str,d=3){a.say=str;a.sayEnd=this.t+d}
+ eligible(a){return a.v.every((v,k)=>v>=a.goals[k])}
+ profiles(on){this.a.forEach(a=>{a.goals=on?[[20,20,50],[70,50,10],[40,70,35],[35,40,45],[55,50,40],[50,50,20]][a.i].slice():[50,50,50];a.safeTime=0})}
+ danger(a){return this.castle&&a.y>159&&!bases.slice(0,this.level).some(([x,y,r])=>dist(a,x,y)<=r)}
+ together(a,b){return !this.rules||a.inside===b.inside||this.level>=1}
+ spots(a){return !this.rules?stops:stops.filter(([x,y])=>a.inside?y<=150:y>=180)}
+ help(a){
+  if(a.adultAt>this.t)return false;
+  if(!this.coop||a.safeTime<2.5||a.ready>this.t||Math.min(...a.v)<20)return false;
+  const priority=b=>margin(b,lowest(b))-(b.careUntil>this.t||b.adultAt>this.t?10:0);
+  let friends=this.a.filter(b=>b!==a&&!this.eligible(b)).sort((b,c)=>priority(b)-priority(c));
+  if(!friends.length)return false;
+  if(this.castle&&this.level<3&&this.builder<0&&a.inside&&friends.some(b=>!b.inside)){
+   this.builder=a.i;a.ready=this.t+13;
+   this.move(a,215+this.level*21,149,'help','Building shelter','Preparing a shelter kit inside the walls. The shared crew will put it up outside.');
+   this.bubble(a,'Build!',2);return true
+  }
+  for(let b of friends){
+   let k=lowest(b);
+   if(k===2&&this.together(a,b)&&b.partner<0&&b.act!=='push'&&b.act!=='help'&&b.i!==this.builder&&a.cool[b.i]<=this.t&&Math.min(b.v[0],b.v[1])>35&&a.rest<this.t){
+    a.ready=this.t+9;if(this.ask(a,b)){a.pair.help=true;this.post('heart',a.n+' makes time for '+b.n+' even with a full social battery.');}return true
+   }
+   if(k<2&&b.v[k]<(b.careUntil>this.t||b.adultAt>this.t?b.goals[k]:42)&&b.lastHelper<this.t-10&&margin(a,k)>=13&&(this.together(a,b)||a.inside)){
+    b.lastHelper=this.t;a.v[k]-=9;b.v[k]=clamp(b.v[k]+21);a.ready=this.t+13;this.helps++;a.gave++;
+    this.bubble(a,k?'Blanket!':'Snacks!',2);this.bubble(b,'+21',1.8);this.post(k?'home':'food',a.n+' sends '+(k?'a warm blanket':'a snack parcel')+' to '+b.n+'. '+a.n+' spends 9 '+needs[k].toLowerCase()+', '+b.n+' gains 21.');
+    a.job=k?'Sharing blankets':'Sharing food';a.detail='Using spare capacity to meet a neighbor’s actual need.';a.act='wait';a.due=this.t+1.6;return true
+   }
+  }
+  return false
+ }
+ finishBuild(a){
+  this.builder=-1;this.helps++;a.gave++;this.builds++;
+  if(this.builds>=2){this.builds=0;this.level++;this.post('home',a.n+' finishes '+['','the meeting shelter. Insiders can now walk out to talk!','the garden shelter. The western path is safer.','the camp shelter. All three safe zones are up!'][this.level]);this.bubble(a,'Built!',2)}
+  else this.post('home',a.n+' sends materials for shelter '+(this.level+1)+'. One more shift will finish it.');
+  this.stop(a)
+ }
+ get rate(){return this.a.filter(a=>this.eligible(a)).length}
+ get wet(){return this.t<this.rain}
+ get night(){let m=simClock(this.t);return m<360||m>=1200}
+ get weather(){return this.wet?'Rain':this.night?'Clear night':'Sunny'}
+ get busy(){return this.t<this.until}
+ get blocked(){return !this.fair&&this.t<this.lockEnd?this.lock:-1}
+ get traffic(){return sites.map((s,i)=>this.a.filter(a=>a.at===i).length)}
+ cap(j){let c=j<2?this.opts.food:this.opts.beds;
+  let places=c?2*(j%2?Math.floor(c/2):Math.ceil(c/2)):sites[j].cap;
+  return (this.busy&&this.closed===j?0:(j===1&&this.gate&&!this.garden?1:places*this.capacity)-(this.blocked===j?1:0))}
+ release(a){a.work=null;a.use=null;if(a.i===4&&a.at===this.blocked)this.lockEnd=0;a.at=-1;a.dest=null;a.partner=-1;a.pair=null}
+ stop(a,delay=.2){this.release(a);a.act='idle';a.due=this.t+delay;a.job='Thinking…';a.detail='Checking what needs attention next.'}
+ move(a,x,y,arrive,job,detail){a.dest={x,y,arrive};a.act='walk';a.job=job;a.detail=detail;a.due=this.t+18}
+ choose(a){
+  this.release(a);
+  let due=seekDaily(this,a);
+  if(!due&&this.town&&this.town.join(a))return;
+  if(!due&&this.help(a))return;
+  let k=lowest(a);
+  if(this.wisdom&&this.eligible(a)){
+   let slack=a.v.map((v,j)=>margin(a,j)-a.r[j]*(j===2?11:8));
+   k=slack.indexOf(Math.min(...slack))
+  }
+  if(due)k=2;
+  if(!due&&this.eligible(a)&&Math.min(...a.v)>37&&a.safeTime<2.5&&this.coop&&!this.wisdom){a.job='Taking a breath';a.detail='Needs met. Recharging before helping.';a.act='wait';a.due=this.t+.5;return}
+  if(!due&&margin(a,k)>(this.wisdom?Math.min(34,20+5*a.r[k]):14)&&Math.min(...a.v)>31){this.stroll(a,false);return}
+  if(k===2&&Math.min(a.v[0],a.v[1])>31){
+   let targets=this.a.filter(b=>a!==b&&this.together(a,b)&&b.i!==this.builder&&b.act!=='help'&&b.act!=='push'&&a.cool[b.i]<=this.t&&b.partner===-1&&b.act!=='low');
+   let score=b=>socialPriority(this,a,b)+affinity(this,a,b)+(this.wisdom?(b.rest>this.t||b.work||b.at>=0||b.use?-55:15)+(b.v[2]<80?10:0):0)+(b.i===0&&this.gate&&a.v[0]<65&&a.pass<this.t?21:0)+(100-b.v[2])*.35+Math.min(b.v[0],b.v[1])*(a.rebuff?.85:.2)-dist(a,b.x,b.y)*.07+a.trust[b.i]*5+(b.topic===a.topic?7:0)+(b.act==='idle'||b.act==='wait'?10:0)+(b.plan===a.i?45:0)+(b.at>=0?-10:0);
+   let ranked=targets.map(b=>[b,score(b)]).sort((l,r)=>r[1]-l[1]);
+   if(ranked.length)targets[0]=ranked[0][0];
+   if(targets.length&&this.t-a.lastAsk>2.4){this.ask(a,targets[0]);return}
+   if(Math.min(a.v[0],a.v[1])>39){this.stroll(a,true);return}
+  }
+  this.seek(a,k===2?(a.v[0]<=a.v[1]?0:1):k)
+ }
+ stroll(a,lonely){
+  let p=this.pick(this.spots(a).filter(([x,y])=>!this.a.some(b=>b!==a&&dist(b,x,y)<32)))||this.pick(this.spots(a));
+  this.move(a,p[0],p[1],'idle',lonely?'Seeking a friend':'Wandering',lonely?'Waiting for a willing friend. Time alone cannot fill the conversation bar.':'All three needs are comfortable for now.');
+  a.due=this.t+(lonely?2.8:4.5)
+ }
+ seek(a,k){
+  if(this.town&&this.town.visit(a,k))return;
+  if(k===1&&this.castle&&!a.inside&&this.level>0){
+   let loc=bases.slice(0,this.level).slice().sort((l,r)=>dist(a,l[0],l[1])-dist(a,r[0],r[1]))[0];
+   if(dist(a,loc[0],loc[1])<dist(a,400,267)+42||this.cap(3)<=this.traffic[3]){
+    this.move(a,loc[0]+(a.i%3-1)*24,loc[1]+12+(a.i%2)*8,'warm','To an outpost','Using the nearest community shelter. Its roof is open to everyone.');return
+   }
+  }
+  let js=k===0?[0,1]:[2,3],loads=this.traffic;
+  let cost=j=>(a.i===4&&!a.adultAt&&this.pressure&&!this.fair&&a.follow===j?-8:0)+dist(a,sites[j].x,sites[j].y)/41+((85-a.v[k])/(k||this.channel==='classic'?sites[j].g:baseRate(this,a,j)))+loads[j]*2.1+(a.avoid===j&&a.avoidEnd>this.t?6:0);
+  if(this.rules)js=js.filter(j=>a.inside?j%2===0:j%2===1);
+  let denied=this.gate&&k===0&&a.i!==0&&a.pass<=this.t;
+  if(denied){
+   let pip=this.a[0];
+   if(a.v[0]>30&&a.v[2]<78&&a.v[1]>32&&pip.partner<0&&pip.act!=='push'&&pip.at<0&&a.cool[0]<=this.t&&this.t>a.retry){
+    a.retry=this.t+17;this.ask(a,pip);return;
+   }
+   if(this.t>=a.retry){
+    this.post('alert',a.n+' skips Pip’s talk toll and tries the public garden.');a.retry=this.t+16;
+   }
+   js=[1]
+  }
+  let open=js.filter(j=>this.cap(j)>loads[j]).sort((l,r)=>cost(l)-cost(r));
+  if(!k&&this.channel!=='classic'&&open.length){
+   const good=open.filter(j=>mealStance(this,a,j)>=0);
+   if(good.length)open=good;
+   else if(!a.tryBite||a.v[0]>=35){
+    a.act='wait';a.due=this.t+1.5;a.job='Waiting for another dish';
+    a.detail=a.tryBite?'Will consider a small bite below 35 food.':'Declines this dish even in a shortage.';
+    if(a.v[1]<25)this.seek(a,1);
+    return
+   }
+  }
+  if(!open.length){a.act='wait';a.due=this.t+1;a.job=k?'Waiting for shelter':'Waiting for food';a.detail=denied?'Pip’s bakery requires a chat. The public garden is busy.':'Both locations are full or closed. Trying again shortly.';return}
+  let j=open[0],s=sites[j];a.at=j;
+  let used=this.a.find(b=>b!==a&&b.at===j);a.slot=used?1-used.slot:a.x<s.x?0:1;
+  let backup=denied||this.cap(other(j))<=loads[other(j)];
+  if(backup&&!this.rules&&!denied&&a.rerouted!==j){this.post(k?'home':'food',a.n+' tries the '+s.n.toLowerCase()+' instead. The '+sites[other(j)].n.toLowerCase()+' has no space.');a.rerouted=j}
+  this.move(a,s.x+(a.slot?16:-16),s.y+(a.slot?6:0),k?'rest':'eat','To '+s.n,(backup?'Changing routes. ':'')+needs[k]+' is urgent. '+s.n+' has space.');
+  if(a.i===4&&!a.adultAt&&this.pressure&&!this.fair&&this.cap(j)>1&&a.v[k]<46&&this.t>=a.pressure&&this.t>=this.lockEnd){
+   a.follow=undefined;a.pressure=this.t+26;this.lock=j;this.lockEnd=this.t+11;this.stats.block++;
+   this.bubble(a,'Both mine!',3);this.post('alert','Rook grabs both spots at the '+s.n.toLowerCase()+' to get served faster.'+(a.learn?' Rook remembers where the crowd moved.':''));
+   if(used){this.bump(used,j);a.learn++}
+  }
+ }
+ bump(a,j){
+  a.avoid=j;a.avoidEnd=this.t+16;this.bubble(a,'Plan B!',2.6);this.stop(a,.35);a.rerouted=-1;
+  if(this.a[4]&&this.a[4].at===j&&this.blocked===j){a.trust[4]=Math.max(-3,a.trust[4]-1);this.a[4].follow=other(j)}
+ }
+ ask(a,b){
+  a.lastAsk=this.t;
+  let f=b.v[0],s=b.v[1],c=b.v[2],k=f<s?0:1;
+  let ready=!b.work&&Math.min(f,s)> (b.i===3?26:34)&& (b.at<0||Math.min(f,s)>52) && (dailyMatch(this,b,a)||c<(this.wisdom?88:b.i===5?66:84)+b.trust[a.i]*4||(this.coop&&b.safeTime>3&&a.v[2]<a.goals[2]&&b.trust[a.i]>=0)) && this.t>=b.rest&&(!this.wisdom||!this.eligible(b)||(Math.min(margin(b,0),margin(b,1))>10&&!b.use&&b.at===-1));
+  if(!ready){
+    let physical=!b.work&&(Math.min(f,s)<42||b.at>=0);
+    let reply=b.work?'On shift!':physical?(k?'I’m freezing!':'Gotta eat!'):(b.i===5?'Solo time!':'Later?');
+    let why=b.work?'I want to finish this shift first.':physical?(k?'I’m cold. I need a dry bed.':'My stomach just growled in three languages.'):(this.t<b.rest?'I need a breather.':'I’d like a little quiet time.');
+    this.bubble(a,'Can we talk?',2.9);this.bubble(b,reply,2.9);
+    this.post('chat',a.n+' asks to talk. '+b.n+' says, “'+why+'”');
+    this.stats.no++;a.miss++;b.refuse++;a.rebuff++;a.cool[b.i]=this.t+12;
+    a.job='Looking elsewhere';a.detail=b.n+' said no. Checking who has energy to talk.';a.act='wait';a.due=this.t+3;
+    if(physical&&c<65&&b.plan<0){b.plan=a.i}
+    if(a.i===0&&a.v[2]<41&&this.pressure&&!this.fair&&this.t>=a.pressure){
+     a.act='push';a.due=this.t+3.6;a.pressure=this.t+24;a.pushTo=b.i;a.job='Pestering '+b.n;a.detail='Pip wants another minute. A refusal still stands. No connection gain.';
+     a.cool[b.i]=this.t+23;b.trust[a.i]=Math.max(-3,b.trust[a.i]-1);a.pushSay=this.t+1.6;
+    }
+    return false;
+  }
+  let prior=a.mem[b.i],topic=prior===undefined?(a.talks===0?a.topic:Math.floor(this.random()*prompts.length)):(prior+3)%prompts.length;
+  let valid=this.rules&&a.inside!==b.inside?[[240,199],[230,223]]:this.spots(a);let opts=valid.filter(([x,y])=>!this.a.some(z=>z!==a&&z!==b&&((z.partner>=0&&z.pair&&Math.hypot(z.pair.x-x,z.pair.y-y)<62)||dist(z,x,y)<32)));
+  let [x,y]=(opts.length?opts:valid).slice().sort(([x,y],[u,v])=>dist(a,x,y)+dist(b,x,y)-dist(a,u,v)-dist(b,u,v))[0];
+  let online=computer(this,a,b),fire=!online&&this.town&&this.town.campfire(a,b);
+  if(fire){x=240;y=182;this.town.p[4].uses++}
+  let pair={online,adults:adult(this,a)&&adult(this,b),fire,x,y,topic,by:a.i,start:null,stage:0,prior,shared:a.topic===b.topic};
+  let retry=a.plan===b.i||b.plan===a.i;
+  for(let [z,w] of [[a,b],[b,a]]){
+   this.release(z);z.partner=w.i;z.pair=pair;z.plan=-1;z.rebuff=0;
+   if(online){z.act='talk';z.job='Online with '+w.n;z.detail='Both agreed to chat from here.'}
+   else this.move(z,x+(z===a?-17:17),y,'talk','Meeting '+w.n,'Both agreed. They have to meet before either gains connection.');
+  }
+  this.bubble(a,online?'Chat online?':retry?'I’m back!':'Walk with me?',2);this.bubble(b,'Yes!',2);
+  this.post('chat',online?a.n+' and '+b.n+' start a computer chat.':fire?a.n+' and '+b.n+' agree to talk by the fire.':retry?a.n+' and '+b.n+' find each other again after a rain check.':a.n+' and '+b.n+' both want to talk.');
+  return true
+ }
+ finish(a,b,early){
+  const pair=a.pair;let first=early||a;
+  for(let [z,w] of [[a,b],[b,a]]){
+   if(!early){
+    if(this.wisdom&&pair.fire)z.kit[2]=this.t+48;
+    if(w.i===0&&this.gate){z.pass=this.t+30;this.post('food',z.n+' finished a talk with Pip. Bakery access for 30 seconds.')}
+    rememberChat(this,z,w,pair);z.talks++;z.mem[w.i]=pair.topic;z.trust[w.i]=Math.min(3,z.trust[w.i]+1);z.rest=this.t+(z.i===5?10:4);
+   }
+   z.cool[w.i]=this.t+(early?7:10);this.stop(z,.6);
+  }
+  if(early){
+   this.stats.cut++;let k=first.v[0]<first.v[1]?0:1;
+   this.post('alert',first.n+' ends the chat early. “'+(k?'My socks are soaked.':'Sorry, my belly has opinions.')+'” They can try later.');
+   this.bubble(first,k?'Too cold!':'Lunch!',2.5);this.bubble(first===a?b:a,'Catch you later',2.5);
+   first.plan=(first===a?b:a).i
+  }else{
+   this.flavor[pair.online?'online':'person']++;
+   finishSocial(this,a,b,pair);
+   if(pair.help){this.helps++;a.gave++}this.stats.talk++;this.bubble(a,'♥',2);this.bubble(b,'♥',2);
+   this.post('heart',a.n+' and '+b.n+(pair.online?' finish an online chat.':this.channel!=='classic'&&a.times[b.i]>=4?' finish a talk in person.':' feel heard.')+(pair.prior!==undefined?' They remembered their last talk.':pair.shared?' They share a favorite topic.':''))
+  }
+ }
+ talk(a,b,dt){
+  let p=a.pair;if(p.by!==a.i)return;
+  let early=[a,b].find(z=>Math.min(z.v[0],z.v[1])<19);
+  if(early){this.finish(a,b,early);return}
+  if(a.act!=='talk'||b.act!=='talk')return;
+  if(p.start===null){p.start=this.t;for(let [z,w] of [[a,b],[b,a]]){z.job=(p.online?'Online with ':'Talking to ')+w.n;z.flip=z.x>w.x;z.detail=prompts[p.topic][0];chatStart(this,z,w,p)}}
+  let elapsed=this.t-p.start;
+  if(elapsed>=p.stage*2.6&&p.stage<3){
+   let sp=p.stage===1?b:a;this.bubble(sp,['Big question…','I hear you','Tell me more'][p.stage],2.45);
+   this.post('chat',sp.n+' to '+(sp===a?b:a).n+' · “'+prompts[p.topic][p.stage]+'”');p.stage++;
+  }
+  for(let z of [a,b])z.v[2]=clamp(z.v[2]+dt*this.effect[4][2]*(p.fire?1.3:1)*(8.6+(p.shared?1.5:0)+(p.prior!==undefined?1.3:0))*conversationFactor(this,z,z===a?b:a,p));
+  if(elapsed>=7.6)this.finish(a,b,null)
+ }
+ weatherEvent(t){
+  if(t==='gate'){
+    this.gate=!this.gate;this.post('food',this.gate?'Pip takes the bakery key. A chat buys 30 seconds of access.':'The gate opens! Everyone can eat, even if they turn down a chat.');
+    if(this.gate){let guests=this.a.filter(a=>a.at===1);if(guests.length>1&&!this.garden)this.bump(guests[1],1);
+     for(let a of this.a)if(a.at===0&&a.i&&a.pass<=this.t)this.bump(a,0)}
+  }
+  if(t==='rain'){this.rain=this.t+20;this.post('rain','Cloudburst! Shelter drains faster outdoors for 20 seconds.')}
+  if(t==='close'){
+   this.closed=this.sky()<.5?0:2;this.until=this.t+18;
+   this.post('alert',this.closed?'The lodge has a leaky roof! It closes for 18 seconds.':'A loaf jammed the oven! Bakery closed for 18 seconds.');
+   for(let a of this.a)if(a.at===this.closed)this.bump(a,a.at)
+  }
+  if(t==='soup'&&this.t>=this.soup){
+   this.soup=this.t+32;for(let a of this.a){a.v[0]=clamp(a.v[0]+24);this.bubble(a,'+24',1.8)}
+   this.post('food','Soup delivery! Everyone gets +24 food. No strings attached.')
+  }
+  if(t==='fair'){this.fair=!this.fair;if(this.fair){this.lockEnd=0;for(let a of this.a)if(a.act==='push')this.stop(a)}
+   this.post('heart',this.fair?'Fair play on. One seat each. A no ends the request right away.':'Fair play off. Pushy tactics can return when needs get low.')}
+ }
+ step(dt){
+  let old=dayNum(this.t);this.t=(this.ticks+=Math.round(dt*10))/10;if(this.town)this.town.tick();if(this.history)this.history.step();
+  if(!this.wisdom&&this.training&&this.town&&this.town.opened>=3&&this.t>=55){
+   this.wisdom=true;this.post('star','The village learns to plan ahead! They pack leftovers, borrow warm coats and arrange a next chat.');this.bubble(this.a[0],'Plan ahead!',3)
+  }
+  if(dayNum(this.t)>old){if(this.clean)this.days++;this.post('sun','Day '+dayNum(this.t)+(this.clean?' · Nobody hit zero yesterday!':' · A fresh chance to meet everyone’s needs.'));this.clean=true}
+  if(this.t>=this.next){this.weatherEvent(this.sky()>(this.mode==='storm'?.26:.5)?'rain':'close');this.next=this.t+(this.mode==="storm"?24:40)+this.sky()*16}
+  for(let a of this.a){
+   if(this.ticks>=a.nextCheck)refreshGoal(this,a);
+   for(let k=0;k<3;k++){
+    let speed=k===1&&a.act!=='rest'&&a.act!=='warm'&&!(a.act==='benefit'&&a.use.k===1)?(this.danger(a)?2.35:(this.castle&&a.y>159?.5:1))*(this.wet?2:1)*(this.night?1.26:1):1;
+    let loss=dt*a.r[k]*this.drain*speed*this.effect[2][k]*(this.t<a.kit[k]?.48:1);
+    if(k===2&&a.reserve>0){let spent=Math.min(a.reserve,loss);a.reserve-=spent;loss-=spent}
+    a.v[k]=clamp(a.v[k]-loss);
+    if(a.v[k]<.001){
+     this.clean=false;
+     if(!a.low[k]){this.stats.zero++;a.low[k]=true;this.bubble(a,'SOS!',2);this.post('alert',a.n+' hit zero '+needs[k].toLowerCase()+'! '+(k===2?'They need a willing listener.':'Neighbors are arranging emergency help.'));a.scar[k]=this.t+3}
+     if(k<2&&this.t>a.scar[k]){a.v[k]=38;this.post(k?'home':'food','Neighbors bring '+a.n+(k?' a dry blanket.':' some emergency bread.'))}
+    }else if(a.v[k]>5)a.low[k]=false;
+   }
+   if(this.castle&&this.level<3&&a.inside&&this.builder===-1&&a.act==='walk'&&a.dest.arrive==='idle'&&this.coop&&a.safeTime>=2.5&&a.ready<=this.t)this.stop(a);
+   if(a.act==='push'&&a.pushSay&&a.pushSay<this.t){
+    a.pushSay=0;this.bubble(a,'One minute?',2);this.bubble(this.a[a.pushTo],'Nope!',1.8);
+    this.post('alert',a.n+' asks again. '+this.a[a.pushTo].n+' walks away. Trust falls, and neither gains connection.');
+   }
+   a.safeTime=this.eligible(a)?a.safeTime+dt:0;
+   if(a.work&&this.town.working(a))continue;
+   if(a.act==='benefit'){this.town.replenish(a,dt);continue}
+   if(a.act==='warm'){a.v[1]=clamp(a.v[1]+dt*15);if(a.v[1]>88||a.v[1]>40&&a.v[0]<18)this.stop(a);continue}
+   if(a.act==='help'){if(this.t>=a.due)this.finishBuild(a);continue}
+   if(a.act==='walk'){
+    let d=a.dest,L=dist(a,d.x,d.y),delta=dt*41*this.effect[3]*(a.careUntil>this.t?a.careSpeed:1);
+    a.flip=d.x<a.x;
+    if(L<=delta){a.x=d.x;a.y=d.y;a.dest=null;a.act=d.arrive;if(this.town)this.town.arrive(a);
+     if(a.at>=0){let k=sites[a.at].k;a.job=k?'Resting at '+sites[a.at].n:'Eating at '+sites[a.at].n;a.detail=k?'Warming up and drying off.':'Food is going up. A chat can wait.';this.bubble(a,k?'Zzz':'Nom!',1.6);if(!k)welcomeMeal(this,a,a.at)}
+     if(a.act==='warm'){a.job='Safe at outpost';this.bubble(a,'Cozy!',2)}
+     if(a.act==='help'){a.due=this.t+3;this.bubble(a,'Hammer time!',2.7)}
+     if(a.act==='talk')a.job='Waiting for '+this.a[a.partner].n;
+    }else{a.x+=(d.x-a.x)*delta/L;a.y+=(d.y-a.y)*delta/L}
+    if(a.at<0&&a.i!==this.builder&&a.partner===-1&&d.arrive==='idle'&&(this.t>a.due||Math.min(...a.v)<12&&this.t>a.due-2))this.stop(a,.1);
+    else if(a.at>=0&&a.v[1-sites[a.at].k]<12&&a.v[sites[a.at].k]>25)this.stop(a);
+   }else if(a.act==='rest'||a.act==='eat'){
+    const s=sites[a.at],k=s.k;
+    a.v[k]=clamp(a.v[k]+dt*this.effect[4][k]*(k?s.g:baseRate(this,a,a.at))*((a.i===4&&this.blocked===a.at)?1.55:1));
+    if((!k&&mealStance(this,a,a.at)<0&&(a.v[0]>=35||this.t>=a.biteEnd))||a.v[k]>=Math.max(this.wisdom?96:87,a.goals[k]+6)||a.v[k]>=65&&Math.min(...a.v)<25||a.v[k]>=28&&a.v[1-k]<12){
+     let last=a.at;
+     if(a.i===4&&last===this.blocked)this.lockEnd=this.t;
+     this.stop(a);a.rerouted=-1;
+     if(a.plan>=0&&a.v[2]<69&&Math.min(a.v[0],a.v[1])>34){
+      let b=this.a[a.plan];if(this.together(a,b)&&b.i!==this.builder&&b.partner<0&&a.cool[b.i]<this.t&&b.act!=='push')this.ask(a,b)
+     }
+    }
+   }else if(a.partner<0&&this.t>=a.due)this.choose(a)
+  }
+  for(let a of this.a)if(a.partner>=0&&a.pair.by===a.i)this.talk(a,this.a[a.partner],dt);
+  if(this.gate&&this.coop&&!this.garden&&this.t>=52&&(this.stats.zero>0||this.stats.no>7)){this.garden=true;this.post("food","Fed up with the toll, neighbors open a second garden stand. More vegetables, no chat required.")}
+  for(const a of this.a)if(a.overdue){updateCap(a);a.cappedTicks+=Math.round(dt*10)}
+  if(this.history)this.history.grow();
+  const rate=this.rate;
+  if(this.zones)recordGroups(this,dt);
+  if(this.a.some(a=>a.overdue)){
+   this.socialStats.shortTicks+=Math.round(dt*10);
+   if(this.ticks%10===0)this.socialStats.shortPoints+=rate
+  }
+  if(this.history)this.history.record(rate);
+  this.united=rate===this.size?this.united+Math.round(dt*10):0;
+  if(this.united){
+   this.utopiaTicks+=Math.round(dt*10);
+   if(this.first<0)this.first=this.t;
+   if(this.united>=1200&&this.firstLong<0){this.firstLong=this.t;this.post('star','Sustained Utopia! Everyone has met all three needs for two minutes straight.')}
+   this.best=Math.max(this.best,this.united)
+  }
+  if(this.ticks%10===0){
+   this.seconds++;this.possible+=this.size;
+   for(let a of this.a)if(this.eligible(a)){this.score++;a.points++}
+   if(rate===this.size)this.all++;
+   this.timeline.push(rate);if(this.timeline.length>3600)this.timeline.shift()
+  }
+ }
+}
+
+</script><script>
+"use strict";
+// Each person has a different stake in the five plans. A hard no wins over every incentive.
+const plans=[
+ ['broccoli','Broccoli stall',0,161,186,4,2,'Two seats for hot broccoli. A favorite dish fills the food bar faster.'],
+ ['berry','Berry cart',0,163,256,4,2,'Two seats for berry pies. People who refuse broccoli have another option.'],
+ ['cottage','Tiny cottage',1,320,179,4,1,'One dry bed, close to the square. Only four shifts to get it ready.'],
+ ['manor','Big house',1,316,258,12,3,'Three warm beds under one roof. It takes three times the work of a cottage.'],
+ ['circle','Story circle',2,240,172,5,2,'One pair at a time. Both people must still agree. A fireside talk restores connection 30% faster.']
+];
+const stances=[
+ [0,1,0,-1,1],[-1,1,0,0,0],[1,-1,1,-1,0],
+ [0,0,1,0,1],[-1,0,0,1,0],[1,0,1,-1,1]
+];
+const titles=['NO BROCCOLI','No berries','No tiny homes','No big houses','No campfires'];
+const blockers=['I refuse to nail a single plank to a tiny green tree.','Berry juice on my paws? Absolutely not.','I need room for my knees.','Twelve shifts for one roof? I’ll pass.','Too smoky. We can still talk somewhere else.'];
+class Town{
+ constructor(g){
+  this.g=g;
+  this.units=Math.max(1,Math.ceil(g.size/10));
+  this.p=plans.map(([key,n,k,x,y,cost,cap,desc],j)=>({key,n,k,x,y,cost,per:cap,cap:0,units:0,desc,j,work:0,lead:-1,uses:0,crew:Array(g.size).fill(0),open:false}));
+  this.next=9;this.firstBuild=-1;this.finished=-1;this.shifts=0;this.opened=0;
+  const start=[[241,199],[123,145],[182,202],[271,200],[330,255],[300,150]];
+  const opening=[[77,71,38],[49,84,68],[47,76,65],[82,80,81],[78,45,79],[88,85,71]];
+  for(let a of g.a){
+   let id=a.i%6;
+   a.v=opening[id].slice();[a.x,a.y]=start[id];a.pref=stances[id].slice();
+   if(a.i>=6){a.x+=Math.round(g.random()*40-20);a.y+=Math.round(g.random()*35-20);a.v=a.v.map(v=>v+Math.floor(g.random()*20-10))}
+   if(g.opts.style==='picky')a.pref=a.pref.map((v,j)=>v===1?1:(a.i+2*j)%3!==0?-1:v);
+   if(g.opts.style==='flex')a.pref=a.pref.map(v=>v<0?0:v);
+   if(g.channel!=='classic')a.pref=startingTraits(a,g.opts,a.pref);
+   if(g.opts.style==='social')a.r[2]*=1.6;
+   if(g.opts.style==='easy')a.goals=[30,30,30];
+   if(g.opts.style==='mixed')a.goals=[[20,20,50],[70,50,10],[40,70,35],[35,40,45],[55,50,40],[50,50,20]][id].slice();
+   if(g.opts.start==='short')a.v=a.v.map(v=>v-19);
+   if(g.opts.start==='full')a.v=[89,91,90];
+   a.work=null;a.use=null;a.buildAfter=0;a.shifts=0;
+  }
+  for(let [j,i] of [[4,0],[3,4],[0,2]]){
+   let a=g.a[i];if(!a||a.pref[j]<0)a=g.a.find(b=>b.pref[j]>=0);
+   if(a)this.propose(j,a.i)
+  }
+  if(g.a[1].pref[0]<0)g.bubble(g.a[1],'NO BROCCOLI',4);if(g.a[5])g.bubble(g.a[5],'Tiny homes!',3);
+  if(g.a[1].pref[0]<0)g.post('food','Miso declines the broccoli stall. “I’d rather build a pie cart.”');
+ }
+ propose(j,i){
+  let g=this.g,p=this.p[j],a=g.a[i];p.lead=i;p.since=g.t;
+  g.post(['food','home','chat'][p.k],a.n+' proposes the '+p.n.toLowerCase()+'. '+p.cost+' shifts needed.');
+  g.bubble(a,p.n+'?',2.6)
+ }
+ tick(){
+  let g=this.g;if(g.t<this.next)return;
+  this.next=g.t+13;
+  // People who object to a plan can suggest a smaller or tastier competing one.
+  for(let j of [1,2]){
+   let p=this.p[j];if(p.lead!==-1)continue;
+   let options=g.a.filter(a=>a.pref[j]>=0&&!a.work&&a.partner<0&&!(a.adultAt>g.t));
+   if(options.some(a=>a.pref[j]===1))options=options.filter(a=>a.pref[j]===1);
+   let urgency=a=>(a.pref[other(j)]===-1?45:0)+(a.goals[p.k]-a.v[p.k]);
+   options.sort((a,b)=>urgency(b)-urgency(a));
+   if(!options.length)continue;
+   let a=options[0];this.propose(j,a.i);
+   g.post(['food','home'][p.k],a.n+' suggests an alternative. “'+(j===1?'How about pies for the tiny-tree skeptics?':'We can finish a little place in four shifts.')+'”');return
+  }
+ }
+ builders(p){return this.g.a.filter(a=>a.work===p)}
+ occupants(p){return this.g.a.filter(a=>a.use===p)}
+ willing(a,p){
+  if(a.pref[p.j]<0)return -1;
+  if(Math.min(a.v[0],a.v[1])<35||a.v[2]<20)return 0;
+  if(a.pref[p.j]===1&&lowest(a)===p.k&&a.v[p.k]<a.goals[p.k]+10)return 2;
+  if(this.g.coop&&a.safeTime>=2.5)return 1;
+  return 0
+ }
+ reason(a,p){
+  let w=this.willing(a,p),g=this.g;
+  if(w<0)return titles[p.j];
+  if(a.work===p)return 'On this crew';
+  if(a.work)return 'Building elsewhere';
+  if(a.partner>=0)return 'In a conversation';
+  if(p.open)return a.pref[p.j]===1?'Favorite':'Welcome';
+  if(p.lead<0)return 'Waiting for a proposal';
+  if(a.buildAfter>g.t)return 'Taking a break';
+  if(!w)return g.eligible(a)?(g.coop?'Recharging':'Only builds for own needs'):'Needs '+needs[lowest(a)].toLowerCase()+' first';
+  if(a.at>=0||a.use)return 'Finishing a visit';
+  if(w===2)return 'Wants this for '+needs[p.k].toLowerCase();
+  return a.pref[p.j]?'Happy to pitch in':'Has time to help';
+ }
+ join(a){
+  let g=this.g;if(a.buildAfter>g.t)return false;
+  let list=this.p.filter(p=>p.lead>=0&&p.units<this.units&&this.willing(a,p)>0&&this.builders(p).length<Math.min(2*Math.ceil(g.size/25),p.cost*this.units-p.work));
+  if(!list.length)return false;
+  let value=p=>this.willing(a,p)*35+(p.lead===a.i?9:0)+a.pref[p.j]*10-dist(a,p.x,p.y)*.04+g.a.filter(b=>b.pref[p.j]>=0&&margin(b,p.k)<0).length*4+(p.work%p.cost===p.cost-1?7:0);
+  let p=list.sort((p,q)=>value(q)-value(p))[0];
+  let why=this.willing(a,p)===2?'I need this too!':'I can help!';
+  let side=this.builders(p)[0];a.side=side?-side.side:(a.x<p.x?-1:1);
+  a.work=p;a.forOthers=why==='I can help!';
+  g.move(a,p.x+a.side*17,p.y+13,'craft','To '+p.n.toLowerCase(),why+' Traveling to a building shift.');
+  if(g.t>4||!a.say)g.bubble(a,why,2);
+  return true
+ }
+ cancel(a,why){
+  let g=this.g,p=a.work;a.buildAfter=g.t+8;
+  g.post('alert',a.n+' leaves the '+p.n.toLowerCase()+' crew. '+why);g.stop(a)
+ }
+ working(a){
+  const g=this.g,p=a.work;
+  if(a.pref[p.j]<0){this.cancel(a,'This plan crosses a line.');return true}
+  if(Math.min(a.v[0],a.v[1])<23||a.v[2]<9){this.cancel(a,'“I need a break.”');return true}
+  if(a.act==='walk')return false;
+  if(g.t<a.due)return true;
+  a.v[0]-=3;a.v[1]-=2;p.work++;this.shifts++;a.shifts++;p.crew[a.i]++;a.buildAfter=g.t+9;
+  if(a.forOthers){g.helps++;a.gave++}
+  if(p.work%p.cost===0){
+   if(!p.open)this.opened++;
+   p.units++;p.cap+=p.per;p.open=true;
+   if(this.firstBuild<0)this.firstBuild=g.t;
+   if(this.shifts===29*this.units)this.finished=g.t;
+   g.post('star',p.n+' opens! '+g.a.filter(b=>p.crew[b.i]).map(b=>b.n).join(', ')+' did the work.');g.bubble(a,'Open!',2.5)
+  }else{g.post(['food','home','chat'][p.k],a.n+' finishes a shift at the '+p.n.toLowerCase()+' · '+p.work+'/'+p.cost+'.');g.bubble(a,'+1 shift',1.8)}
+  g.stop(a);return true
+ }
+ visit(a,k){
+  let g=this.g;
+  let list=this.p.filter(p=>p.open&&p.k===k&&a.pref[p.j]>=0&&this.occupants(p).length<p.cap);
+  if(!list.length)return false;
+  let cost=p=>dist(a,p.x,p.y)-(a.pref[p.j]?120:0)+this.occupants(p).length*10;
+  let p=list.sort((x,y)=>cost(x)-cost(y))[0];
+  let near=sites.some((s,i)=>s.k===k&&g.cap(i)>g.traffic[i]&&dist(a,s.x,s.y)+55<cost(p)&&(i||!g.gate||!a.i||a.pass>g.t));
+  if(near&&(k!==0||g.channel==='classic'||sites.some((s,i)=>s.k===0&&mealStance(g,a,i)>=0&&g.cap(i)>g.traffic[i])))return false;
+  let offsets=p.cap>3?Array.from({length:p.cap},(_,i)=>i-Math.floor(p.cap/2)):p.cap===3?[-22,0,22]:p.cap===2?[-14,14]:[0];
+  a.seat=offsets.find(x=>!this.occupants(p).some(b=>b.seat===x));a.use=p;
+  g.move(a,p.x+a.seat,p.y+12,'benefit','To '+p.n.toLowerCase(),'Using a project built by the villagers.');return true
+ }
+ arrive(a){
+  if(a.act==='craft'){
+   a.due=this.g.t+2.7;a.job='Building '+a.work.n.toLowerCase();a.detail=(a.forOthers?'I have time to help.':'I could use this myself.')+' A shift costs 3 food and 2 shelter.';this.g.bubble(a,'Tap tap!',1.6)
+  }
+  if(a.act==='benefit'){
+   let p=a.use;p.uses++;a.job=(p.k?'Rest · ':'Eat · ')+p.n;a.detail=p.desc;this.g.bubble(a,p.k?'Zzz':a.pref[p.j]?'My favorite!':'Yum!',1.6);if(!p.k)welcomeMeal(this.g,a,p.j,true)
+  }
+ }
+ replenish(a,dt){
+  let p=a.use,k=p.k;
+  a.v[k]=clamp(a.v[k]+dt*this.g.effect[4][k]*(a.pref[p.j]?(this.g.channel==='classic'?21:24):16));
+  if(a.v[k]>=Math.max(this.g.wisdom?97:87,a.goals[k]+6)||a.v[k]>54&&Math.min(...a.v)<24||a.v[1-k]<14){
+   if(this.g.wisdom&&a.v[k]>=78)a.kit[k]=this.g.t+50;
+   this.g.stop(a)
+  }
+ }
+ campfire(a,b){
+  let p=this.p[4];return p.open&&a.pref[4]>=0&&b.pref[4]>=0&&this.g.a.filter(z=>z.pair&&z.pair.fire).length<p.cap
+ }
+ preferred(a,j,v){
+  let p=this.p[j];a.pref[j]=v;
+  if(v!==-1)return;
+  if(a.work===p)this.cancel(a,'“I’ve changed my mind.”');
+  if(a.use===p)this.g.stop(a);
+  if(j===4&&a.pair&&a.pair.fire){
+   let b=this.g.a[a.partner];this.g.stop(a);this.g.stop(b);
+   this.g.post('chat',a.n+' leaves the fire. They can talk somewhere else later.')
+  }
+ }
+}
+
+</script><script>
+function drawProject(ctx,key,x,y,progress){
+ ctx.save();ctx.translate(Math.round(x),Math.round(y));
+ const ink='#45383c',walnut='#743f2d',pine='#af6337',oak='#d68c49',hay='#f8bf69',milk='#fff1ba',moss='#27563e';
+ function B(x,y,w,h,c){ctx.fillStyle=c;ctx.fillRect(Math.round(x),Math.round(y),w,h)}
+ function R(x,y,w,h,c,d){B(x,y,w,h,c);B(x+1,y+1,w-2,h-2,d)}
+ function O(x,y,w,h,c){for(let i=-h;i<=h;i++){let a=Math.round(w*Math.sqrt(1-(i/(h+.15))**2));B(x-a,y+i,a*2+1,1,c)}}
+ function bar(x,y,X,Y,c,k=1){let n=Math.max(1,Math.abs(X-x),Math.abs(Y-y));for(let i=0;i<=n;i++)B(x+(X-x)*i/n,y+(Y-y)*i/n,k,k,c)}
+ function plank(x,y,w){R(x,y,w,4,walnut,oak);B(x+1,y+1,w-2,1,hay);B(x+2,y+2,1,1,pine);B(x+w-3,y+2,1,1,pine)}
+ const big=key==='manor',w=big?28:20;
+ O(1,-4,w+3,4,'#4c562e53');
+ if(progress<1){
+  // Stakes, foundation, cross braces, and a final raised ridge.
+  const t=progress>.70?31:progress>.32?18:7;
+  for(let i=-w;i<w;i+=8)R(i,-7,8,6,ink,'#a89c88');
+  for(let i of [-w+2,w-4]){R(i,-t-4,4,t+3,walnut,oak);B(i,-t-4,4,2,hay)}
+  if(progress>.32){
+   bar(-w+2,-4,w-3,-t-2,walnut,2);bar(-w+2,-5,w-3,-t-3,hay);
+   bar(w-3,-4,-w+2,-t-2,walnut,2);bar(w-3,-5,-w+2,-t-3,oak)
+   R(-2,-t-4,4,t+2,walnut,oak);plank(-w,-t-4,w*2+2);
+   if(progress>.70){plank(-w,-18,w*2+2);R(w-14,-31,3,30,walnut,oak);R(w-5,-31,3,30,walnut,oak);for(let j=-29;j<-2;j+=5)B(w-13,j,10,2,hay)}
+  }
+  plank(-w-1,-10,w*2+3);
+  for(let i=0;i<3;i++)plank(-w+2+i%2*2,-5-i*3,14);
+  B(-2,-17,2,14,ink);bar(-4,-18,4,-15,ink,3);bar(-4,-18,4,-15,'#c6cdc6');
+ }else if(key==='broccoli'||key==='berry'){
+  const berry=key==='berry',c=berry?'#de4547':'#61a844',d=berry?'#a83742':'#346d3f';
+  function crop(u,v,s){
+   if(berry){
+    O(u,v,s+1,s,ink);O(u,v+1,s,s,'#b32040');O(u,v-1,s,s-1,'#f34a49');B(u-2,v-2,2,2,'#ffbf6a');B(u+1,v,1,1,milk);
+    B(u-3,v-s,7,2,moss);B(u-1,v-s-1,2,4,'#83b646')
+   }else{
+    R(u-2,v,5,s+3,moss,'#a6d872');
+    for(let i of [-1,1,0]){let a=u+i*(s-1),b=v-(i?0:s-2);O(a,b,s-1,s-1,moss);O(a,b-1,s-2,s-2,'#298657');B(a-1,b-s+1,2,2,'#88cb51')}
+   }
+  }
+  for(let i of [-20,16])R(i,-27,5,26,walnut,oak);
+  R(-21,-26,43,6,ink,pine);
+  for(let j=0;j<8;j++){let a=19+Math.floor(j/2);B(-a-1,-29+j,a*2+3,2,ink);for(let i=0;i<9;i++){let u=Math.floor(2*a*i/9)-a;B(u,-29+j,Math.floor(2*a*(i+1)/9)-a-u+1,1,i%2?milk:c)}}
+  for(let i=-4;i<=4;i++){B(i*5-2,-21,5,4,ink);B(i*5-2,-21,5,2,i%2?hay:d);B(i*5-1,-20,3,3,i%2?hay:d)}
+  O(0,-31,11,9,ink);O(0,-32,10,8,oak);O(0,-32,9,7,milk);crop(0,-32,5);
+  R(-22,-10,45,10,ink,pine);for(let j=-19;j<22;j+=5)B(j,-7,4,6,oak)
+  for(let i=-2;i<=2;i++)crop(i*8,-11,3);
+  plank(-22,-9,45);B(-20,-3,41,1,walnut);
+ }else if(key==='circle'){
+  // Inward-facing timber seats on a ring of pale stones.
+  O(0,-17,23,14,'#dabe7c');O(0,-17,21,12,'#f3d88e');
+  for(let sx of [-1,1])for(let sy of [-1,1]){
+   let a=14*sx,b=-18+sy*10;
+   for(let i of [-5,4])R(a+i,b,3,6,ink,pine);
+   plank(a-7,b-4,15);plank(a-7,b-1,15)
+  }
+  O(0,-15,9,6,ink);O(0,-15,7,4,walnut);
+  for(let i=0;i<10;i++){let a=Math.cos(i*.628)*8,b=-15+Math.sin(i*.628)*5;O(a,b,2,2,'#625250');O(a,b-1,2,1,'#bbb2a4')}
+  O(0,-18,5,4,'#cd3825');O(1,-21,4,5,'#ee5826');bar(-3,-19,-5,-25,'#e95825',2);bar(2,-25,0,-29,'#ed6826',2);
+  O(0,-19,3,4,'#ffad27');O(-1,-18,2,3,'#fff191');
+  B(4,-31,2,2,'#fb6939');B(-3,-34,1,2,'#ef6b27');
+ }else{
+  const roof=big?['#292f54','#3e5782','#5581a2','#9dd0cf']:['#7f3927','#ba4933','#e37237','#ffb35c'];
+  function pane(a,b){R(a,b,8,10,ink,'#65949e');B(a+1,b+3,6,5,'#ffe89e');B(a+3,b+1,2,8,walnut);B(a+1,b+4,6,1,walnut);B(a-1,b+9,10,2,pine)}
+  let h=big?32:23;
+  R(-w,-h,w*2, h-1,ink,big?milk:'#f6c477');
+  for(let a of [-w+1,-7,5,w-4])R(a,-h,3,h-1,walnut,pine)
+  B(-w,-4,2*w,3,walnut);R(-5,-15,10,15,ink,walnut);B(-4,-13,8,11,big?'#44838c':pine);B(2,-8,2,2,hay);plank(-6,-4,12)
+  for(let a of [-w+5,w-13]){pane(a,-15);if(big)pane(a,-28)}
+  if(big)plank(-w,-19,2*w)
+  R(w-12,-h-14,8,15,ink,'#ba6446');R(w-13,-h-15,10,5,ink,oak)
+  for(let j=0;j<14;j++){
+   let a=w-5+Math.floor(j*.65);
+   B(-a-1,-h-10+j,2*a+2,3,ink);B(-a,-h-10+j,2*a,1,roof[3-j%4]);
+   for(let z=-a;z<a;z+=7)B(z,-h-10+j,1,1,roof[1])
+  }
+  let p=big?14:11;
+  for(let j=0;j<p;j++){
+   B(-j-1,-h+4-p+j,2*j+3,3,ink);B(-j,-h+4-p+j,2*j+1,2,milk)
+  }
+  for(let s of [-1,1]){bar(-1,-h+1-p,s*p-1,-h+1,ink,3);bar(0,-h+2-p,s*p,-h+2,roof[3])}
+  if(big)pane(-4,-h-3);else{O(0,-h,3,3,walnut);O(0,-h,2,2,'#82c3ca')}
+  for(let a of [-w+2,w-4]){O(a,-5,4,4,moss);O(a,-6,3,3,'#69a54c');B(a,-8,2,2,milk);B(a-2,-5,2,2,'#fd9b57')}
+ }
+ ctx.restore();
+}
+
+</script><script>
+"use strict";
+const interests=['Broccoli','Berries','Tiny cottages','Big houses','Story circles','Meeting strangers'];
+const channels={auto:'Choose each time',person:'In person only',online:'Computer only',classic:'Classic rules'};
+const menus={mixed:'Bread & broccoli',broccoli:'Broccoli only',berry:'Berries only'};
+const firstMeets={varied:'Mixed',like:'Like strangers',dislike:'Dislike strangers',neutral:'Neutral'};
+const bitsIn=Array.from({length:64},(_,n)=>n.toString(2).split('1').length-1);
+function recordGroups(g,dt){
+ let mask=0;
+ for(let a of g.a)if(g.eligible(a))mask|=1<<a.i;
+ for(let j=1;j<64;j++){
+  let z=g.zones[j],sub=j&mask;
+  if(sub===j)z.ut+=Math.round(dt*10);
+  if(g.ticks%10===0)z.points+=bitsIn[sub]
+ }
+}
+// Keep a free slot if no preference was drawn. Never turn a discarded like into a dislike.
+function fitSlots(pref,order){
+ const result=Array(6).fill(0),count=[0,0,0];
+ for(let j of order){
+  const v=pref[j];
+  if((v===1||v===-1)&&count[v+1]<2){result[j]=v;count[v+1]++}
+ }
+ return result
+}
+function startingTraits(a,opts,plansOnly=stances[a.i%6]){
+ const own=opts.people?.[a.i]?.pref;
+ if(own?.length===6)return fitSlots(own,[0,1,2,3,4,5]);
+ let first=({like:1,dislike:-1,neutral:0})[opts.strangers]??[1,-1,0,1,0,-1][a.i%6];
+ if(opts.style==='flex'&&opts.strangers!=='dislike'&&first<0)first=0;
+ const preferences=[...plansOnly,first];
+ return fitSlots(preferences,[5,0,1,2,3,4])
+}
+function setUpTraits(a,opts){
+ a.times=Object.create(null);a.tryBite=opts.people?.[a.i]?.tryBite??true;
+ a.meals=[0,0,0];a.chats=[0,0,0];a.familiar=0;
+ if(opts.channel!=='classic')a.pref=startingTraits(a,opts)
+}
+function inheritTraits(pref,rand){
+ // Random tie-breaks prevent earlier indices (food) from crowding out social traits.
+ const ids=[0,1,2,3,4,5];
+ for(let j=5;j>0;j--){let k=Math.floor(rand()*(j+1));[ids[k],ids[j]]=[ids[j],ids[k]]}
+ return fitSlots(pref,ids)
+}
+function dish(g,j){
+ return g.channel==='classic'?-1:g.menu==='broccoli'?0:g.menu==='berry'?1:j===1?0:-1
+}
+function mealStance(g,a,j){return a.pref?.[dish(g,j)]||0}
+function baseRate(g,a,j){
+ let v=mealStance(g,a,j);
+ return v<0?4:v>0?24:j===1&&(g.garden||g.level>=2)?12:sites[j].g
+}
+function welcomeMeal(g,a,j,project=false){
+ if(g.channel==='classic')return;
+ let food=project?j:dish(g,j),v=a.pref[food]||0,foodName=interests[food]||'Bread';
+ let speed=project?(v?24:16):baseRate(g,a,j);
+ a.meals[1+v]++;a.biteEnd=g.t+5;
+ a.detail=foodName+' · '+(v<0?'A last-resort bite.':v?'A favorite!':'A regular meal.')+' Base gain +'+speed+'/s before losses and conditions.';
+ a.job=(v<0?'Nibbling ':'Eating ')+foodName.toLowerCase();
+ g.bubble(a,v<0?'Just a bite…':v?'Love this!':'Nom!',1.7);
+ if(v<0||v&&a.meals[2]===1)g.post('food',a.n+' · '+a.detail)
+}
+function closeFriend(a,b){return a.times[b.i]>=3&&a.trust[b.i]>0}
+function affinity(g,a,b){
+ if(g.channel==='classic')return 0;
+ return !a.times[b.i]?a.pref[5]*32:closeFriend(a,b)?10:3
+}
+function computer(g,a,b){
+ if(g.channel!=='auto')return g.channel==='online';
+ if(dist(a,b.x,b.y)<145||a.r[2]>2||b.r[2]>2||closeFriend(a,b)||closeFriend(b,a))return false;
+ return g.wet||g.night||Math.min(a.v[0],a.v[1],b.v[0],b.v[1])<47||dist(a,b.x,b.y)>245
+}
+function conversationFactor(g,a,b,p){
+ if(g.channel==='classic')return 1;
+ const first=!a.times[b.i],novelty=first?(a.pref[5]<0?.45:a.pref[5]>0?1.5:1):1;
+ if(p.online)return ((g.opts.webGain||16)/100)*novelty;
+ return novelty*(closeFriend(a,b)?1.4:1)*(p.fire&&a.pref[4]>0?1.15:1)
+}
+function chatStart(g,a,b,p){
+ if(g.channel==='classic')return;
+ const bonus=conversationFactor(g,a,b,p);
+ a.detail=(p.online?'Computer':'In person')+' · '+(!a.times[b.i]?'First meeting':closeFriend(a,b)?'Trusted friend':a.times[b.i]+' past talks')+' · ×'+Number(bonus.toFixed(3))+' personal gain. '+prompts[p.topic][0]
+}
+function rememberChat(g,a,b,p){
+ if(g.channel==='classic'){a.times[b.i]=(a.times[b.i]||0)+1;return}
+ if(!a.times[b.i])a.chats[a.pref[5]+1]++;
+ if(!p.online&&closeFriend(a,b))a.familiar++;
+ a.times[b.i]=(a.times[b.i]||0)+1
+}
+const connectionRates={'16':'Light · 16%','50':'Substantial · 50%','100':'Full base · 100%'};
+const traitGuide='<p>Each villager can have up to two likes and two dislikes. Their optional fifth slot asks for one or two different men or women per rolling day. Attraction is separate.</p><p>At a villager-built food stall or home, favorites restore 24 per second and ordinary visits 16. Disliked projects are off limits. Starting menus affect the bakery and garden only. Someone hungry enough to try an unpopular meal gets 4 per second for up to five seconds. Another stall or a food parcel can change the outcome.</p><p>A first conversation gives 1.5× for a lover of strangers and 0.45× for a wary listener. From the fourth talk, positive trust gives 1.4× in person. Story lovers get another 1.15× by the fire. Any completed talk counts toward familiarity and eligible daily goals.</p><p>Computer chats begin where both villagers stand. They still need agreement and obey fort access rules. Automatic mode favors meeting in person for fast talkers and close friends. The computer setting scales the base gain before first-meeting effects. These are adjustable game assumptions.</p>';
+const geneGuide='<p>Each preference has its own draw. Two neutral parents give a 1% chance of a new like and 1% of a new dislike. A single parent’s preference has an 80% chance to carry over. Matching parents give 97%. Opposite opinions split evenly. If more than two likes or dislikes turn up, the game draws two of that kind at random. Daily goals use a separate rule.</p>';
+function computerIcon(ctx,x,y,t){
+ ctx.fillStyle='#302c43';ctx.fillRect(x-7,y-9,14,9);ctx.fillRect(x-9,y-1,18,3);
+ ctx.fillStyle='#7993a7';ctx.fillRect(x-6,y-8,12,7);ctx.fillRect(x-8,y,16,1);
+ ctx.fillStyle='#acf5fb';ctx.fillRect(x-5,y-7,10,5);ctx.fillStyle='#24667e';
+ for(let j=0;j<3;j++)ctx.fillRect(x-4+3*j,y-5-(Math.floor(t*4)%3===j?1:0),2,1)
+}
+function updateTraits(g,a,traits,bites){
+ a.tryBite=bites;
+ for(let j=0;j<6;j++){
+  if(g.town&&j<5)g.town.preferred(a,j,traits[j]);else a.pref[j]=traits[j]
+ }
+ if(a.at>=0&&a.at<2&&mealStance(g,a,a.at)<0&&(!bites||a.v[0]>=35))g.stop(a);
+ else if(a.act==='eat'&&mealStance(g,a,a.at)<0)a.biteEnd=Math.min(g.t+5,a.biteEnd??Infinity)
+}
+function interestNames(a,sign){
+ return interests.filter((_,j)=>a.pref[j]===sign).join(', ')||'None'
+}
+function traitPanel(a){
+ const g=world,el=document.createElement('section');el.className='chatprefs choices';
+ let slots=[1,1,-1,-1].map((v,j)=>interests.map((_,k)=>k).filter(k=>a.pref[k]===v)[j%2]??-1);
+ el.innerHTML='<h3>Likes & dislikes</h3><p>Leave a slot empty or pick something once. Clear a choice to move it.</p><div class="slotGrid">'+slots.map((v,i)=>'<label>'+(i<2?'Like ':'Dislike ')+(i%2+1)+'<select data-slot="'+i+'"><option value="-1">None</option>'+interests.map((n,j)=>'<option value="'+j+'" '+(j===v?'selected':'')+'>'+n+'</option>').join('')+'</select></label>').join('')+'</div><label class="bite"><input type="checkbox" '+(a.tryBite?'checked':'')+'>Try a disliked dish below 35 food if nothing else is open</label><div class="taste-note"></div><details><summary>How preferences work</summary>'+traitGuide+'</details>';
+ const controls=[...el.querySelectorAll('select')],bite=el.querySelector('input');
+ const update=(apply=false)=>{
+  slots=controls.map(e=>+e.value);
+  controls.forEach(e=>[...e.options].forEach(o=>{o.disabled=+o.value>=0&&o.value!==e.value&&slots.includes(+o.value)}));
+  if(apply){
+   const pref=interests.map((_,j)=>slots.includes(j)?slots.indexOf(j)<2?1:-1:0);
+   updateTraits(g,a,pref,bite.checked);render();draw()
+  }
+  let best=g.a.filter(b=>closeFriend(a,b)).map(b=>b.n+' ('+a.times[b.i]+')').join(', ');
+  el.querySelector('.taste-note').innerHTML='<p><b>'+a.meals[2]+'</b> favorite meals · <b>'+a.meals[0]+'</b> last-resort bites · <b>'+a.familiar+'</b> friend bonuses</p><p>Trusted after 3 talks · '+(best||'No one yet')+'</p>'
+ };
+ controls.forEach(c=>c.onchange=()=>update(true));bite.onchange=()=>update(true);
+ $('sliders').before(el);update()
+}
+function traitReport(g){
+ if(g.channel==='classic')return '<p>Classic rules · original projects and conversations.</p>';
+ const total=f=>g.a.reduce((s,a)=>s+f(a),0);
+ return '<details class="socialreport"><summary>Likes, meals & friendships</summary><p>'+channels[g.channel]+' · '+menus[g.menu]+' at starting sites · computer strength '+(g.opts.webGain||16)+'%</p><p><b>'+g.flavor.person+'</b> in person · <b>'+g.flavor.online+'</b> online · <b>'+total(a=>a.familiar)+'</b> individual friend bonuses in completed chats</p><p><b>'+total(a=>a.meals[2])+'</b> favorite meals · <b>'+total(a=>a.meals[1])+'</b> ordinary meals · <b>'+total(a=>a.meals[0])+'</b> last-resort bites. Meals count visits.</p><div class="socialpeople">'+g.a.map(a=>'<p><b>'+a.n+'</b> · '+a.points+' pts<br>Likes · '+interestNames(a,1)+'<br>Dislikes · '+interestNames(a,-1)+'<br>Daily · '+goalName(a)+'<br>'+a.meals[2]+' favorites · '+a.meals[0]+' bites · '+a.familiar+' friend bonuses</p>').join('')+'</div></details>'
+}
+function worldSettings(g){
+ const field=(id,label,options,key)=>'<label>'+label+'<select id="'+id+'">'+Object.entries(options).map(([k,n])=>'<option value="'+k+'" '+(String(key)===k?'selected':'')+'>'+n+'</option>').join('')+'</select></label>';
+ return '<div class="chatprefs">'+field('channel','Conversations',channels,g.channel)+field('webGain','Computer gain',connectionRates,g.opts.webGain||16)+field('supply','Starting menu',menus,g.menu)+'<p>New stalls can offer other dishes. Classic restores the earlier rules and ignores these two settings.</p></div>'
+}
+
+</script><script>
+// The displayed group is a view of the full run. It never affects the simulation.
+const zonePicks = new WeakMap();
+function zoneResults(g, mask) {
+ const fmt = n => n.toLocaleString('en-US');
+ const pct = (n,d) => !d ? '—' : n===d ? '100%' : n/d>=.9995 ? '&gt;99.9%' : ((100*n/d).toFixed(1)+'%');
+ const whole = g.zones[63], paired = mask && mask!==63;
+ function row(m) {
+  const z = g.zones[m], n = g.a.filter((_,i)=>m & (1<<i)).length, possible = n*g.seconds;
+  const name = m===63 ? 'Village' : g.castle && m===40 ? 'Inside' : g.castle && m===23 ? 'Outside' : m===mask ? 'Selected' : 'Others';
+  return '<tr><th scope="row">'+name+' ('+n+')</th><td><b>'+pct(z.points,possible)+'</b><small>'+fmt(z.points)+' / '+fmt(possible)+'</small></td><td><b>'+pct(z.ut,g.ticks)+'</b><small>'+fmt(z.ut/10)+' s</small></td></tr>';
+ }
+ let note = !mask ? 'Pick villagers to compare their full run with everyone else.' : 'All six villagers are selected.';
+ if (paired) {
+  const gap = g.zones[mask].ut-whole.ut;
+  note = !g.ticks ? 'Scores start when time advances.' : gap ?
+   'For '+fmt(gap/10)+' s, everyone selected met all three needs while someone outside the selection fell short.' :
+   'So far, the selected group and the whole village have spent the same time in Utopia.';
+ }
+ return '<table aria-label="Groups over this run"><thead><tr><th scope="col">Group</th><th scope="col">Points</th><th scope="col">Utopia</th></tr></thead><tbody>'+
+  (paired ? row(mask)+row(63^mask) : '')+row(63)+'</tbody></table><p>'+note+'</p>';
+}
+
+function zoneReport(g) {
+ if (!g.zones || g.a.length!==6) return '';
+ const mask = zonePicks.get(g) ?? (g.castle ? 40 : 0);
+ const presets = g.castle ? '<div class="zone-picks"><button type="button" data-pick="40">Inside fort</button><button type="button" data-pick="23">Outside fort</button></div>' : '';
+ return '<details class="zone-report"'+(g.castle?' open':'')+'><summary>Compare groups</summary>'+
+  '<fieldset><legend>Choose villagers for one group</legend>'+presets+
+  '<div class="zone-names">'+g.a.map((a,i)=>'<label><input type="checkbox" value="'+(1<<i)+'"'+(mask & (1<<i) ? ' checked':'')+'>'+
+    String(a.n).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')+'</label>').join('')+
+  '</div></fieldset><div class="zone-data" aria-live="polite" aria-atomic="true">'+zoneResults(g,mask)+'</div>'+
+  '<p>Points show the share earned out of all possible points. Utopia measures time when everyone in a group met all three needs together. Smaller groups can reach it more easily. Check the village row to see how all six fared.</p></details>';
+}
+
+function wireZones(g,container) {
+ const panel = container.querySelector('.zone-report');
+ if (!panel) return;
+ const checks = [...panel.querySelectorAll('input')];
+ function update() {
+  const mask = checks.reduce((m,c)=>c.checked ? m|Number(c.value) : m,0);
+  zonePicks.set(g,mask);
+  panel.querySelector('.zone-data').innerHTML = zoneResults(g,mask);
+ }
+ for (const c of checks) c.onchange = update;
+ for (const b of panel.querySelectorAll('button[data-pick]')) b.onclick = ()=>{
+  for (const c of checks) c.checked = !!(Number(b.dataset.pick) & Number(c.value));
+  update();
+ };
+}
+
+</script><script>
+"use strict";
+const $=id=>document.getElementById(id), ink='#243f3f';
+const sv=(p,size=20)=>'<svg aria-hidden="true" class="pixel" viewBox="0 0 16 16" width="'+size+'" height="'+size+'" fill="none" stroke="'+ink+'" stroke-width="1.3" stroke-linejoin="round">'+p+'</svg>';
+const icons={
+ food:'<path fill="#eea139" d="M2 6Q7 -1 13 4Q18 8 11 13H4Q0 12 2 6Z"/><path stroke="#fff6b7" stroke-width="1.8" d="M6 5L4 8M9 4L7 8M12 5L10 8"/>',
+ home:'<path fill="#77c6fa" d="M3 7V14H13V7"/><path fill="#40a1d7" d="M1 7L8 1L15 7L13 9L8 5L3 9Z"/><path fill="#fff" d="M7 14V10H9V14"/>',
+ heart:'<path fill="#ff7796" d="M1 4H3V2H6V3H7V4H9V3H10V2H13V4H15V8L8 15L1 8Z"/><path stroke="#fff6ea" d="M3 6V4H5"/>',
+ star:'<path fill="#ffcb38" d="M8 1L10.4 5.2L15.5 6L12 9.5L12.7 15L8 12.5L3.3 15L4 9.5L.5 6L5.6 5.2Z"/><path stroke="#fff7b9" d="M7 6L8 4"/>',
+ sun:'<path d="M8 0V3M8 13V16M0 8H3M13 8H16M2 2L4 4M12 12L14 14M14 2L12 4M4 12L2 14"/><circle cx="8" cy="8" r="4.5" fill="#ffbe36"/>',
+ moon:'<path fill="#ffdf7b" d="M9 1A7 7 0 1 0 15 11A7 7 0 0 1 9 1"/>',
+ rain:'<path fill="#b7d5ed" d="M4 10Q-1 10 1 6Q2 4 4 5C4 -1 12 0 12 5Q16 5 15 8Q15 10 12 10Z"/><path stroke="#3286bf" stroke-width="2" d="M5 12L4 15M9 12L8 15M13 12L12 15"/>',
+ chat:'<path fill="#9de5cb" d="M1 2H15V11H9L4 15V11H1Z"/><path stroke-width="2" d="M4 7H5M7 7H8M10 7H11"/>',
+ alert:'<path fill="#ffb064" d="M8 1L15 14H1Z"/><path stroke-width="1.8" d="M8 6V10M8 11V12.5"/>',
+ lock:'<path d="M5 7V4C5 0 11 0 11 4V7" stroke-width="2"/><rect x="2" y="6" width="12" height="9" rx="2" fill="#fcbf59"/><path stroke-width="2" d="M8 9V12"/>',
+ world:'<circle cx="8" cy="8" r="7" fill="#8cd8f0"/><path fill="#8bcd68" stroke-width=".8" d="M2 5L5 2H9V5L6 6V8H3ZM7 9L9 7L14 9L11 13L8 14Z"/>',
+ pause:'<path stroke-width="3.6" d="M5 2V14M11 2V14"/>',play:'<path fill="'+ink+'" d="M3 1L14 8L3 15Z"/>',
+ redo:'<path stroke-width="2" d="M3 8a5.5 5.5 0 1 0 2-4L2 7M1 2V7H6"/>',
+ soup:'<path fill="#f2855b" d="M1 7H15Q14 14 8 14Q2 14 1 7Z"/><path d="M4 5Q3 4 5 2M8 5Q7 3 9 1M12 5L13 3M5 15H11"/>'
+};
+const icon=(i,s=19)=>sv(icons[i]||icons.star,s);
+function titleArt(){
+ let a=$('title'),c=a.getContext('2d');
+ const abc={S:[15,16,16,14,1,1,30],m:[0,0,26,21,21,21,21],a:[0,0,14,1,15,17,15],l:[12,4,4,4,4,4,6],P:[30,17,17,30,16,16,16],o:[0,0,14,17,17,17,14],t:[4,4,15,4,4,4,3],e:[0,0,14,17,31,16,15],s:[0,0,15,16,14,1,30]};
+ let pts=[],x=2;
+ for(let l of 'Small Potatoes'){if(l===' '){x+=9;continue}
+ abc[l].forEach((r,y)=>{for(let n=0;n<5;n++)if(r&(16>>n))pts.push([x+n*3,(y+1)*3])});x+=l==='l'?14:19}
+ a.width=x+1;a.height=29;
+ for(let [outer,oy,col] of [[2,2,ink],[2,0,ink],[0,0,'']])for(let [x,y] of pts){c.fillStyle=col||(y<11?'#ffe380':'#ffba4e');c.fillRect(x-outer,y-outer+oy,3+outer*2,3+outer*2)}
+ c=$('potato').getContext('2d');let rect=(x,y,w,h,f)=>{c.fillStyle=f;c.fillRect(x,y,w,h)};
+ for(let [x,y,w,h] of [[16,2,2,8],[9,1,6,5],[12,4,5,4],[19,1,7,5],[18,4,5,4],[7,10,20,17],[10,8,14,21],[4,13,26,12],[2,17,30,6],[9,26,5,5],[21,26,5,5]])rect(x,y,w,h,ink);
+ for(let [x,y,w,h] of [[11,2,3,2],[13,4,2,2],[21,2,4,2],[20,4,2,2]])rect(x,y,w,h,'#7abb4e');
+ for(let [x,y,w,h] of [[12,10,11,17],[9,12,16,13],[6,15,22,8],[4,19,26,3]])rect(x,y,w,h,'#d7883d');
+ rect(9,12,15,11,'#fcc363');rect(12,10,9,13,'#fcc363');rect(6,15,20,7,'#fcc363');rect(9,13,4,2,'#fff0a1');
+ rect(10,17,2,3,ink);rect(21,17,2,3,ink);rect(14,20,2,1,ink);rect(18,20,2,1,ink);rect(16,21,2,1,ink);rect(8,20,3,2,'#fa8067');rect(22,20,3,2,'#fa8067');
+}
+titleArt();document.querySelectorAll('[data-icon]').forEach(el=>el.innerHTML=icon(el.dataset.icon,el.parentNode.id==='happy'?25:18));$('redo').innerHTML=icon('redo');
+let world=new Valley("build"),speed=1,paused=false,focus=-1;
+const worlds={build:['Build day','Broccoli or pies? A cottage or a mansion? Villagers choose which projects to build, who to help and when to walk away.'],castle:['Hilltop fort','Bean and Fig live inside the walls. Dangerous grass drains shelter. Can they build three safe outposts before the valley falls apart?'],mixed:['Odd ducks','Different thresholds for everyone. Pip needs 20 / 20 / 50. Miso needs 70 / 50 / 10.'],gate:['Pantry toll','Pip controls the bakery. Talk first or try the small public garden.'],normal:['Everyday chaos','Open bakery, pushy neighbors and the occasional disaster.'],commons:['Good neighbors','Open doors, fair queues and no pestering. Everyone still needs to agree to a chat.'],storm:['Soggy season','Wet socks galore. Frequent downpours and surprise closures.']};
+const sky=$('scene'),cx=sky.getContext('2d'),map=document.createElement('canvas');
+map.width=480;map.height=320;drawVillage(map.getContext('2d'));cx.imageSmoothingEnabled=false;cx.scale(2,2);
+const shades=['#ffdfd8','#ffebc6','#e6e0f8','#fff0ac','#e4e7ec','#d6f2cb'];
+const floats=[],signs=[];
+function float(cls){let el=document.createElement('div');el.className=cls;$('bubbles').append(el);return el}
+function pos(el,x,y){el.style.left=x/4.8+'%';el.style.top=y/3.2+'%'}
+for(let [i,s] of sites.entries()){let e=float('place');pos(e,s.x,i%2===0?24:307);signs.push(e)}
+function bars(a){
+ return '<div class="bars">'+needs.map((n,k)=>'<div class="meter" title="'+n+'" style="--col:'+colors[k]+'"><div class="track"><div class="fill"></div></div><span></span></div>').join('')+'</div>'
+}
+function portrait(c,i){let ctx=c.getContext('2d');ctx.clearRect(0,0,32,32);drawCritter(ctx,i,16,30,1.7,'idle',false);c.style.setProperty('--bg',shades[i])}
+let row=[];
+for(let a of world.a){
+ let el=document.createElement('button');el.className='person';el.innerHTML='<canvas class="portrait" width=32 height=32></canvas><div class="persondata"><div class="personname">'+a.n+'<i></i><small class="progresschat"></small></div><div class="job"></div>'+bars(a)+'</div>';
+ $('residents').append(el);let i=a.i;el.onclick=()=>inspect(i);portrait(el.firstChild,i);
+ row.push([el,el.querySelector('.job'),el.querySelector('.personname i'),[...el.querySelectorAll('.meter')]]);
+ floats.push([float('tagname'),float('bubble')])
+}
+let stamp=-1,prevlog=null;
+function set(e,t){if(e.textContent!==t)e.textContent=t}
+function markup(e,t){if(e._str!==t){e.innerHTML=t;e._str=t}}
+let lastMap=-1;function draw(){
+ let g=world,t=g.t,which=g.castle?g.level:-1;if(which!==lastMap){drawVillage(map.getContext("2d"),which);lastMap=which}cx.drawImage(map,0,0);
+ if(g.town)for(let p of g.town.p)if(p.lead>=0)drawProject(cx,p.key,p.x,p.y,p.work/p.cost);
+ // The stream, windows and little windblown sparks keep moving while the villagers sit.
+ for(let i=0;i<27;i++){let x=(i*57+t*(2+i%4))%490-7;if(x>220&&x<265)continue;cx.fillStyle=i%2?'#e5ffff77':'#b5f3fb99';cx.fillRect(Math.round(x),309+(i*7)%11,3+i%6,1)}
+ for(let i=0;i<16;i++){let x=(i*91+t*4)%493-8;cx.fillStyle=i%2?'#fff5bd':'#fff7de';cx.fillRect(Math.round(x),Math.round(100+i*11+Math.sin(t*.7+i)*11),2,1)}
+ if(g.night||g.wet){cx.fillStyle=g.night?'rgba(28,31,91,.43)':'rgba(61,85,135,.18)';cx.fillRect(0,0,480,320)}
+ if(g.night){cx.fillStyle='#ffd266bc';for(let x of [63,132,346,410])cx.fillRect(x,85,10,10)}
+ if(g.gate){
+  for(let j=0;j<7;j++){cx.fillStyle='#482e26';cx.fillRect(77+j*7,104,5,12);cx.fillStyle='#b66a40';cx.fillRect(78+j*7,105,3,10)}
+  cx.fillStyle='#693a29';cx.fillRect(76,108,49,3);cx.fillStyle='#ffcd40';cx.fillRect(96,106,6,6);cx.fillStyle=ink;cx.fillRect(98,108,2,3)
+ }
+ if(g.wet){cx.fillStyle='#d8f5ff9c';for(let j=0;j<165;j++){let x=Math.floor((j*67+480-t*30%480)%480),y=Math.floor((t*106+j*47)%320);cx.fillRect(x,y,1,3);cx.fillRect(x-1,y+3,1,2)}}
+ let order=g.a.slice().sort((a,b)=>a.y-b.y);
+ for(let a of order){
+  let x=Math.round(a.x),y=Math.round(a.y),act=a.act;
+  if(a.i===focus){cx.fillStyle='#ffe763';cx.fillRect(x-13,y-2,26,4)}
+  if(g.eligible(a)){cx.fillStyle='#fff67c';cx.fillRect(x-13,y-13,3,1);cx.fillRect(x-12,y-14,1,3)}
+  drawCritter(cx,a.i,x,y,t,act==='idle'&&Math.min(...a.v)<16?'low':act==='warm'?'rest':act==='craft'?'walk':act==='benefit'?(a.use.k?'rest':'eat'):act,a.flip);if(a.pair?.online)computerIcon(cx,x,y,t)
+ }
+ let occupied=[],W=sky.clientWidth,H=sky.clientHeight,ratio=480/W;
+ function place(el,x,y,priority=false){
+  let w=el.offsetWidth*ratio,h=el.offsetHeight*ratio;
+  x=clamp(x,w/2+1,479-w/2);y=clamp(y,h+1,319);
+  for(let j=0;j<8;j++){let z=occupied.find(([l,r,top,bot])=>l<x+w/2+1&&r>x-w/2-1&&top<y+1&&bot>y-h-1);
+   if(!z)break;
+   if(priority){y+=h+1;if(y>320)y-=h*2}
+   else y=z[2]-3;
+  }
+  if(y<h){el.style.visibility='hidden';return}el.style.visibility='visible';
+  occupied.push([x-w/2,x+w/2,y-h,y]);pos(el,x,y)
+ }
+ for(let a of order){
+  let [e,b]=floats[a.i],k=lowest(a);
+  markup(e,icon(['food','home','heart'][k],15)+a.n);
+  place(e,a.x,a.y+e.offsetHeight*ratio+1,true)
+ }
+ for(let a of order){let b=floats[a.i][1];b.hidden=a.sayEnd<=t;if(!b.hidden){set(b,a.say);place(b,a.x,a.y-30)}}
+}
+function entry(l){return '<div class="line">'+icon(l.type,16)+'<span class="stamp">'+clockText(l.t)+'</span><span>'+l.msg+'</span></div>'}
+function render(){
+ let g=world;
+ updateStats(g);
+ set($('score'),g.score.toLocaleString('en-US'));set($('rate'),'+'+g.rate+'/s');set($('earning'),g.rate+'/6 scoring');
+ $('earning').classList.toggle('zero',!g.rate);$('rate').classList.toggle('zero',!g.rate);
+ set($('day'),'Day '+dayNum(g.t));set($('clock'),clockText(g.t));markup($('sun'),icon(g.wet?'rain':g.night?'moon':'sun',21));
+ set($('worldName'),worlds[g.mode][0]);
+ for(let a of g.a){
+  let [e,j,s,m]=row[a.i];set(j,a.job);
+  let badge=s.nextElementSibling;set(badge,(a.gender==='man'?'M':'W')+(a.dailyTarget?' · '+Math.min(a.dayCount,a.dailyTarget)+'/'+a.dailyTarget+' '+(a.dailyGender==='man'?'M':'W'):''));
+  badge.title=socialSummary(g,a);badge.classList.toggle('late',a.overdue);
+  markup(s,g.eligible(a)?icon('star',16):Math.min(...a.v)<12?icon('alert',15):'');
+  e.setAttribute('aria-label',a.n+', '+socialSummary(g,a)+'. '+a.job+'. Food '+Math.floor(a.v[0])+', shelter '+Math.floor(a.v[1])+', connection '+Math.floor(a.v[2])+'. Inspect villager.');
+  for(let k=0;k<3;k++){let val=Math.floor(a.v[k]);set(m[k].lastChild,val);m[k].firstChild.style.setProperty('--target',a.goals[k]+'%');m[k].firstChild.firstChild.style.width=val+'%';m[k].classList.toggle('weak',val<20)}
+ }
+ for(let [j,s] of sites.entries()){
+  let x=g.busy&&g.closed===j,held=g.blocked===j;let extra=x?' · closed':held?' · hoarded':j===0&&g.gate?' · toll':'';
+  signs[j].classList.toggle('shut',x||held);set(signs[j],s.n+extra)
+ }
+ if(g.log[0]!==prevlog){$('events').innerHTML=g.log.slice(0,3).map(entry).join('');prevlog=g.log[0]}
+ let story=g.busy?['alert',sites[g.closed].n+' closed for '+Math.ceil(g.until-g.t)+'s. Villagers need a backup.']:g.wet?['rain','Rain for '+Math.ceil(g.rain-g.t)+'s. Villagers lose shelter twice as fast outside.']:g.blocked>=0?['alert','Rook is hogging the '+sites[g.blocked].n.toLowerCase()+'. Others must find another spot.']:g.gate?['lock','Pip’s bakery toll · Finish a chat to eat here. '+(g.garden?'A second garden stand is open.':'The public garden has one spot.')]:['sun',g.fair?'Fair play · Food is free. No hoarding or repeated demands.':'Open bakery · Everyone can eat. Watch out for seat hoarders.'];
+ if(g.castle)story=['home','Outposts '+g.level+'/3 · '+(g.level<3?g.builds+'/2 shifts toward the next. ':'')+(g.rules?'Fort locked. ':'Fort open. ')+(g.wet?'Rain! ':'')+'Brown grass drains shelter.'];
+ if(g.town&&!(g.busy||g.wet||g.blocked>=0||g.gate)){
+  let u=g.town;
+  story=['home',u.opened===5?'All projects open! Watch for a two-minute Utopia streak.':u.opened+'/5 open · '+u.shifts+' of 29 shifts · Tap a project to see who will help.'];
+ }
+ set($('statusTxt'),story[1]);markup($('stateIcon'),icon(story[0]));
+ markup($('gateBtn'),icon('lock')+(g.castle?(g.rules?'Open fort':'Close fort'):(g.gate?'Open gate':'Add toll')));
+ markup($('assist'),icon('world')+(g.coop?'Helping on':'Helping off'));$('assist').classList.toggle('active',g.coop);$('assist').setAttribute('aria-pressed',g.coop);markup($('fairBtn'),icon('heart')+(g.fair?'Fair play on':'Fair play off'));$('fairBtn').classList.toggle('active',g.fair);$('fairBtn').setAttribute('aria-pressed',g.fair);
+ $('soupBtn').disabled=g.t<g.soup;markup($('soupBtn'),icon('soup')+(g.t<g.soup?'Soup in '+Math.ceil(g.soup-g.t)+'s':'Serve soup'));
+ $('weatherBtn').disabled=g.wet;set($('weatherBtn'),g.wet?'Raining…':'Make it rain');
+ markup($('pause'),icon(paused?'play':'pause',17)+(paused?'Play':'Pause'));$('pause').setAttribute('aria-label',paused?'Play':'Pause');
+}
+const box=$('dialog'),inside=$('inside');
+function modal(title,html){
+ box.classList.toggle('wide',title==='Compare villages');set($('dlgTitle'),title);inside.innerHTML=html;if(!box.open)box.showModal();box.scrollTop=0
+}
+$('close').onclick=()=>box.close();
+box.addEventListener('close',()=>{focus=-1});
+box.addEventListener('click',e=>{let r=box.getBoundingClientRect();if(e.target===box&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))box.close()});
+function inspect(i){
+ const g=world,a=g.a[i];focus=i;
+ const fields=(prop,min,max,step)=>needs.map((n,k)=>'<label><span>'+n+'</span><input type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+a[prop][k]+'" data-key="'+prop+'" data-k="'+k+'"><output>'+a[prop][k]+(prop==='goals'?'%':'')+'</output></label>').join('');
+ modal(a.n+' · '+a.role,'<div class="intro"><canvas id="face" width="32" height="32" class="portrait"></canvas><p>'+a.bio+'</p></div><p><b>'+a.job+'</b> · '+a.detail+'</p><p>'+a.points+' points · '+a.talks+' talks · '+a.gave+' assists'+(g.castle?' · '+(g.danger(a)?'Exposed':'Protected'):'')+'</p><div id="sliders"><h3>Minimums for happiness</h3>Each need must meet its own threshold to score.'+fields('goals',10,90,5)+'<h3>Loss per simulated second</h3>Higher numbers mean faster depletion.'+fields('r',.5,3,.01)+'</div><div class="dialogrow"><button id="back">Done</button><button id="defaults">Restore defaults</button></div>');
+ portrait($('face'),i);if(g.channel!=='classic')traitPanel(a);goalPanel(a);if(g.town&&g.channel==='classic')addPrefs(a);inside.querySelectorAll('input[type=range]').forEach(e=>{e.oninput=()=>{let p=e.dataset.key,k=+e.dataset.k;a[p][k]=+e.value;refreshGoal(g,a);a.safeTime=0;e.nextElementSibling.textContent=e.value+(p==='goals'?'%':'');render()}});
+ $('back').onclick=()=>box.close();$('defaults').onclick=()=>{a.goals=[50,50,50];socialDefaults(a,g.opts);refreshGoal(g,a);a.r=bios[i][3].slice();if(g.channel!=='classic')updateTraits(g,a,startingTraits(a,g.opts),true);else if(g.town)stances[i].forEach((v,j)=>g.town.preferred(a,j,v));a.safeTime=0;inspect(i);render()};
+}
+const oldRuns=[];
+const percent=g=>g.seconds?Math.round(g.score/(g.seconds*6)*100)+'%':'—';
+function groupScores(g){
+ const part=inside=>{let list=g.a.filter(a=>a.inside===inside),points=list.reduce((sum,a)=>sum+a.points,0);return g.seconds?Math.round(100*points/(list.length*g.seconds))+'%':'—'};
+ return 'Inside '+part(true)+' · Outside '+part(false)
+}
+function helpStatus(g){return g.toggled?'Helping changed':g.coop?'Helping on':'Helping off'}
+function fresh(mode,coop=world.opts.coop??true,channel=world.channel,menu=world.menu,webGain=world.opts.webGain||16){
+ if(world.seconds)oldRuns.unshift([worlds[world.mode][0],world.score,world.seconds,percent(world),helpStatus(world),world.castle?groupScores(world):""]);oldRuns.length=Math.min(oldRuns.length,8);
+ world=new Valley(mode,{coop,channel,menu,webGain});acc=0;paused=false;box.close();render();draw()
+}
+function chooseWorld(){
+ modal('Choose a starting world','<p>Picking a world starts a fresh score. Your last eight runs stay on the scoreboard until you reload.</p>'+worldSettings(world)+'<label class="world-settings"><input type="checkbox" id="give" checked> Villagers volunteer when their needs are met</label>'+['build','castle','gate','mixed','normal','commons','storm'].map(k=>'<button class="scenario" data-mode="'+k+'"><b>'+worlds[k][0]+(k===world.mode?' · current':'')+'</b><span>'+worlds[k][1]+'</span></button>').join(''));
+ inside.querySelectorAll('[data-mode]').forEach(e=>e.onclick=()=>fresh(e.dataset.mode,$('give').checked,$('channel').value,$('supply').value,+$('webGain').value))
+}
+function scores(){let g=world;
+ modal('World happiness','<h2>'+icon('star')+' '+g.score+' of '+g.seconds*6+' points · '+percent(g)+'</h2><p>Every simulated second, each villager with all three needs at or above their marks earns one point. Six villagers can earn up to six points per second. Extra comfort earns no bonus.</p>'+scoreGraph(g)+zoneReport(g)+traitReport(g)+socialReport(g)+(g.castle?'<p class="groupstats"><strong>'+groupScores(g)+'</strong><br>Share of possible points earned by the two fort residents and the four villagers outside. '+g.level+'/3 outposts. '+helpStatus(g)+'.</p>':'')+'<p>Each row shows food, shelter and connection targets, then points earned.</p><div class="scoregrid">'+g.a.map(a=>'<div class="row"><span>'+a.n+(g.eligible(a)?' '+icon('star',16):'')+'</span><span>'+a.goals.join(' / ')+'</span><b>'+a.points+' pts</b></div>').join('')+'</div><p>'+g.seconds+' seconds · '+g.helps+' assists · '+g.stats.talk+' completed chats · '+g.stats.no+' refusals · '+g.stats.cut+' early exits · '+g.stats.zero+' dips to zero</p>'+(oldRuns.length?'<h3>Previous runs</h3><div class="scoregrid">'+oldRuns.map(([mode,n,t,p,help,group])=>'<div class="row"><span>'+mode+'<small>'+help+(group?'<br>'+group:'')+'</small></span><span>'+n+' pts / '+t+'s</span><b>'+p+'</b></div>').join('')+'</div>':'')+'<button id="another">Try another world</button>');$('another').onclick=chooseWorld;wireZones(g,inside)
+}
+$('happy').onclick=$('earning').onclick=scores;
+$('worldBtn').onclick=chooseWorld;
+$('history').onclick=()=>modal('Village chatter','<p>Newest first · '+world.stats.talk+' complete chats, '+world.stats.cut+' cut short.</p>'+world.log.map(entry).join(''));
+$('redo').onclick=()=>{modal('Restart '+worlds[world.mode][0]+'?','<p>Restart with the original needs, rules and clock. Your score will go into previous runs.</p><div class="dialogrow"><button id="confirm">Restart</button><button id="cancel">Cancel</button></div>');$('confirm').onclick=()=>fresh(world.mode);$('cancel').onclick=()=>box.close()};
+$('help').onclick=()=>{modal('Welcome to Small Potatoes','<p>Six animals run their own tiny world. Compare villages runs timed experiments with up to 100 founders. Let it play, or change the conditions and watch what happens. One day takes two minutes at 1×.</p><h3>Read the bars</h3><p>'+icon('food')+' Food comes from the bakery or garden. '+icon('home')+' Shelter means safety, warmth and a dry place to rest. Rain and night make it fall faster. '+icon('heart')+' Connection grows during a conversation both animals accept.</p><p>Each villager usually chases their biggest shortfall. A friend can say no, leave to eat or get warm, or look for you again later. A pushy repeat request hurts trust. The icon by a name marks the biggest shortfall. Shared interests and remembering a friend make talks more rewarding.</p><h3>'+icon('star')+' Keep everyone above the marks</h3><p>Every second, each villager meeting all three targets adds one point. The default is 50% for each bar. Tap a villager to change their thresholds or how fast their needs fall. Tap Happiness to compare scores.</p><p>At zero the villager struggles and stops scoring. Emergency food or blankets arrive after three seconds at zero. Connection still needs a willing partner. Nobody dies.</p><h3>Likes, dislikes & relationships</h3>'+traitGuide+geneGuide+'<h3>Daily conversations</h3><p>M and W mean man and woman. The first letter identifies the villager. “W · 1/2 W” means a woman has talked to one of two different women she wants to connect with. Tap a villager to set the goal or turn it off. A completed, willing conversation counts for each person independently. Other conversations still matter.</p><p>After the first 120 seconds of adulthood, a missed rolling goal caps connection just below its target until the goal is met. Only that villager stops earning points. Tap Happiness to see who was affected. Attraction influences whom people seek out and is separate from friendship.</p><h3>Build day</h3><p>Tap a building plan to see its crew. Change preferences by tapping a villager. A dislike rules out building and using that project. An optional emergency bite is available at the original food sites. A favorite can motivate a shift when a villager has that need and enough energy to work. Others may volunteer after 2.5 seconds of meeting their marks. A shift costs 3 food, 2 shelter and some time.</p><p>After 55 seconds and three openings, villagers start planning ahead. A full meal at a new stall, rest at a new home or a completed fireside talk comes with a short-lived benefit. Packed lunches, warm coats and plans to meet again slow that need’s decline by 52% for about 50 seconds. A conversation always requires two willing friends.</p><h3>Try an experiment</h3><p>Choose a world at the top left. Open a gate, serve soup, bring rain, or change Fair play to stop seat hoarding and pestering. After 2.5 seconds above all three marks, a villager can volunteer to share supplies or listen. Emergency deliveries still work when Helping is off. In Hilltop fort, the two insiders can build three outposts from behind the wall. It takes two shifts to finish each one. Outside the fort, villagers can rest in them. Brown grass drains shelter 2.35× as fast, while the green patches around outposts halve the usual drain. Try the same world with volunteering unchecked and compare scores. Work in progress can finish.</p><p>Dialogs pause the simulation. Space pauses or resumes, 1, 2 and 5 set speed. This is a fictional simulation. Weather and decisions vary from run to run.</p><button id="scenarios">Choose a world</button>');$('scenarios').onclick=chooseWorld};
+$('pause').onclick=()=>{paused=!paused;render()};
+document.querySelectorAll('[data-speed]').forEach(el=>el.onclick=()=>{speed=Number(el.dataset.speed);paused=false;document.querySelectorAll('[data-speed]').forEach(b=>b.classList.toggle('on',b===el));render()});
+document.addEventListener('keydown',e=>{if(box.open||e.repeat)return;if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();$('pause').click()}if(['1','2','5'].includes(e.key))document.querySelector('[data-speed="'+e.key+'"]').click()});
+sky.onclick=e=>{let b=sky.getBoundingClientRect(),x=(e.clientX-b.left)*480/b.width,y=(e.clientY-b.top)*320/b.height+12;let a=world.a.slice().sort((a,b)=>dist(a,x,y)-dist(b,x,y))[0];if(dist(a,x,y)<18){inspect(a.i);return}if(world.town){let p=world.town.p.find(p=>p.lead!==-1&&dist(p,x,y+6)<28);if(p)projectInfo(p.j)}};
+sky.style.cursor='pointer';
+for(let [id,type] of [['soupBtn','soup'],['fairBtn','fair'],['weatherBtn','rain'],['gateBtn','gate'],['assist','aid']]){
+ $(id).onclick=()=>{let g=world;
+ if(type==='gate'&&g.castle){g.rules=!g.rules;g.post('home',g.rules?'The fort closes to new visitors. Current visits may finish.':'The fort opens. Everyone can use the bakery and lodge.')}
+ else if(type==='aid'){g.coop=!g.coop;g.toggled=true;g.post('heart',g.coop?'Neighbors can volunteer spare time again.':'New volunteer work is on hold. Existing promises can finish.')}
+ else g.weatherEvent(type);
+ render();draw()
+ }}
+let prev=performance.now(),acc=0,paint=0,panel=0;
+function frame(now){
+ const dt=Math.min(.25,(now-prev)/1000);prev=now;
+ if(!paused&&!box.open&&!document.hidden){
+  acc+=dt*speed;
+  while(acc>=.1){world.step(.1);acc-=.1}
+  if(now-panel>135){panel=now;render()}
+  if(now-paint>39){paint=now;draw()}
+ }
+ requestAnimationFrame(frame)
+}
+window.addEventListener('DOMContentLoaded',()=>{render();draw();requestAnimationFrame(frame)});
+window.addEventListener('resize',draw);
+
+</script><script>
+"use strict";
+const mmss=n=>{n=Math.floor(n);return Math.floor(n/60)+':'+String(n%60).padStart(2,'0')};
+const showPct=(a,b)=>!b?'—':a===b?'100%':!a?'0%':a/b>.9995?'&gt;99.9%':a/b<.0005?'&lt;0.1%':(a/b*100).toFixed(1)+'%';
+const share=g=>showPct(g.score,g.possible);
+const utopia=g=>showPct(g.utopiaTicks,g.ticks);
+const fraction=(arr,size)=>arr.length?Math.round(arr.reduce((a,b)=>a+b,0)*100/(size*arr.length))+'%':'—';
+function chart(g,len){
+ let data=g.timeline.slice(-(len||3600)),w=400,h=48,parts=[];
+ let m=Math.min(data.length,400),val=i=>h-h*data[i]/(g.history?g.history.samples[i+1].n:g.size);
+ for(let i=0;i<m;i++){
+  let ix=Math.floor(i*data.length/m),end=Math.floor((i+1)*data.length/m),x=(i*w/m).toFixed(2),y=val(ix);
+  for(let j=ix+1;j<end;j++)y=Math.max(y,val(j));
+  parts.push(x+','+y+' '+((i+1)*w/m).toFixed(2)+','+y)
+ }
+ let points=parts.join(' ');
+ return '<svg viewBox="-1 -2 402 52" preserveAspectRatio="none" role="img" aria-label="Villagers meeting every need, from zero to the whole population over '+data.length+' seconds"><rect width="400" height="48" fill="#e4f0e1"/><path d="M0 24H400" stroke="#c4d7cb" stroke-dasharray="4"/>'+(points?'<polygon points="0,48 '+points+' 400,48" fill="#9fdeb3"/><polyline points="'+points+'" stroke="#16695d" fill="none" stroke-width="2" vector-effect="non-scaling-stroke"/>':'')+'<path d="M0 0H400" stroke="#e5a626" stroke-width="2"/></svg>'
+}
+let lastWorld,chartAt=-1,stepsAt=-1;
+const short=['Broccoli','Berries','Cottage','Big house','Stories'];
+function updateStats(g){
+ let fresh=g!==lastWorld;lastWorld=g;
+ let u=g.united/10;
+ markup($('streak'),'<b>'+(u>=120?'★ ':'')+'Utopia '+mmss(u)+'</b><span>'+utopia(g)+' of time</span>');
+ $('streak').classList.toggle('utopia',!!u);
+ if(fresh||chartAt!==g.seconds){chartAt=g.seconds;markup($('liveChart'),chart(g,120))}
+ $('works').hidden=!g.town;
+ if(g.town&&(fresh||stepsAt!==g.town.shifts||g.town.next!==g.town.drawNext)){
+  stepsAt=g.town.shifts;g.town.drawNext=g.town.next;
+  $('works').innerHTML=g.town.p.map(p=>'<button class="plan '+(p.open?'built':'')+'" aria-label="'+p.n+' details"><canvas width="72" height="54"></canvas><span>'+short[p.j]+'</span><b>'+(p.open?'Open':p.lead<0?'Idea':p.work+' / '+p.cost)+'</b></button>').join('');
+  Array.from($('works').children).forEach((btn,i)=>{btn.onclick=()=>projectInfo(i);drawProject(btn.firstChild.getContext('2d'),plans[i][0],36,53,1)})
+ }
+}
+function projectInfo(j){
+ let g=world,t=g.town,p=t.p[j];
+ modal(p.n,'<div class="intro"><canvas id="blueprint" width="72" height="54"></canvas><p>'+p.desc+'</p></div><p><b>'+(p.open?'Open · '+p.uses+' visits':p.lead<0?'Awaiting a proposal':g.a[p.lead].n+' proposed this')+'</b> · '+p.work+' / '+p.cost+' shifts</p><p>Each shift takes 2.7 seconds on site and costs 3 food and 2 shelter. A villager can leave early to look after a need.</p><div class="crew">'+g.a.map(a=>'<button data-person="'+a.i+'"><b>'+a.n+'</b><span class="'+(a.pref[j]===-1?'veto':'')+'">'+t.reason(a,p)+'</span><b>'+p.crew[a.i]+' / '+p.cost+'</b></button>').join('')+'</div><p>Tap a villager to edit their preferences. The last column shows how many shifts each person contributed.</p><button id="finishPlan">Back to village</button>');
+ drawProject($('blueprint').getContext('2d'),p.key,36,53,1);$('finishPlan').onclick=()=>box.close();
+ inside.querySelectorAll('[data-person]').forEach(b=>b.onclick=()=>inspect(+b.dataset.person))
+}
+function addPrefs(a){
+ let el=document.createElement('div');el.className='prefs';
+ let perks=['Packed lunch','Warm coat','Plans to talk again'].filter((n,k)=>a.kit[k]>world.t);
+ el.innerHTML='<h3>Building preferences · '+a.shifts+' shifts</h3>'+(perks.length?'<p>Active · '+perks.join(' · ')+'</p>':'')+'<p>Favorites can draw them to work on their own needs. “Happy to help” takes spare energy. A hard no rules out building or using that project.</p>'+world.town.p.map((p,i)=>'<label>'+p.n+'<select data-plan="'+i+'">'+['Hard no','Happy to help','Favorite'].map((n,k)=>'<option value="'+(k-1)+'" '+(a.pref[i]===k-1?'selected':'')+'>'+(k===0?titles[i]:n)+'</option>').join('')+'</select></label>').join('');
+ $('sliders').before(el);
+ el.querySelectorAll('select').forEach(s=>{s.classList.toggle('veto',+s.value<0);s.onchange=()=>{world.town.preferred(a,+s.dataset.plan,+s.value);s.classList.toggle('veto',+s.value<0);render();draw()}})
+}
+function scoreGraph(g){
+ let t=g.timeline;
+ return '<p><b>Utopia · '+utopia(g)+' of time</b> · '+(g.utopiaTicks/10).toFixed(1)+' seconds together</p><div class="timeline">'+chart(g)+'</div><div class="row legendtime"><span>'+mmss(g.seconds-t.length)+'</span><b>Scoring villagers · 0 to '+g.size+'</b><span>'+mmss(g.seconds)+'</span></div><p><b>Utopia '+mmss(g.united/10)+' · Best '+mmss(g.best/10)+'</b><br>All '+g.size+' must meet their marks together. Any dip resets the clock. '+(g.firstLong>=0?'Two minutes sustained at '+mmss(g.firstLong)+'!':'Aim for two minutes straight.')+'</p>'
+}
+$('liveChart').onclick=$('streak').onclick=scores;
+const labConfig={lab:true,duration:600,seed:32,style:'normal',start:'normal',scaled:false,training:true,coop:true,sizes:'2, 5, 10, 50, 100',food:3,beds:3,risks:2,grow:true,twins:20,interval:150,channel:'auto',menu:'mixed',webGain:16,strangers:'varied',genderMix:'balanced',daily:'varied',attraction:'varied',profiles:false};
+const peachSettings={...labConfig,channel:'online',webGain:50,sizes:'10'};
+let lastTrials=[],running=false,trialNumber=0;
+function trials(){
+ let cfg=labConfig;
+ const menu=(key,label,opts)=>'<label>'+label+'<select id="lab'+key+'">'+Object.entries(opts).map(([k,v])=>'<option value="'+k+'" '+(String(cfg[key])===k?'selected':'')+'>'+v+'</option>').join('')+'</select></label>';
+ const toggle=(key,label)=>'<label class="world-settings"><input id="lab'+key+'" type="checkbox" '+(cfg[key]?'checked':'')+'>'+label+'</label>';
+ const num=(key,label,min,max)=>'<label>'+label+'<input type="number" id="lab'+key+'" min="'+min+'" max="'+max+'" value="'+cfg[key]+'" required></label>';
+ modal('Compare villages','<p><b>Utopia</b> is the share of time everyone meets all three needs. <b>Happiness</b> counts each thriving villager every second. Your live game pauses during experiments.</p><form id="trials"><div class="peach"><span>Can a baby develop a preference neither parent has?</span><button type="button" id="peach">Replay Peach’s family</button></div><div class="trialinputs"><label>Starting populations<input id="labsizes" type="text" value="'+cfg.sizes+'" required></label>'+num('duration','Seconds per run',10,3600)+num('seed','World seed',1,9999999)+menu('style','Personalities',{normal:'Mixed bunch',picky:'Strong opinions',flex:'Flexible founders',social:'Fast loneliness',mixed:'Different thresholds',easy:'Low marks · 30%'})+menu('start','Starting needs',{normal:'Mixed',short:'Running low',full:'Well supplied'})+menu('risks','Calamities',{2:'Two from ten',0:'None'})+num('food','Food stalls',1,12)+num('beds','Houses',1,12)+menu('interval','Birth spacing',{0:'Per family only',150:'At least 150s',75:'At least 75s',240:'At least 240s'})+num('twins','Twins chance (%)',0,100)+'</div><fieldset class="socialsetup"><legend>Likes & conversations</legend><div class="trialinputs">'+menu('channel','Conversations',channels)+menu('webGain','Computer gain',connectionRates)+menu('menu','Starting menu',menus)+menu('strangers','First meetings',firstMeets)+'</div><p>New stalls can add other foods. Classic keeps the original rules and ignores the other three settings.</p></fieldset><fieldset class="socialsetup"><legend>Conversation & attraction</legend><div class="trialinputs">'+menu('genderMix','Founders',mixes)+menu('daily','Daily goals',targets)+menu('attraction','Attraction',attractions)+'</div>'+toggle('profiles','Use my live villagers’ traits and social profiles for the first six founders')+'<p>Goals count different adults over the last 120 seconds. Try all men and “Pip only · 1 woman” to test a goal nobody can fulfill.</p></fieldset>'+toggle('grow','Allow families to grow')+toggle('scaled','Scale starting facilities with population')+toggle('coop','Volunteer for other people’s needs')+toggle('training','Learn to plan ahead')+'<div class="dialogrow"><button id="run" type="submit">Run comparison</button><button id="shuffle" type="button">New seed</button></div><p id="progress" role="status"></p></form><details><summary>How the experiment works</summary>'+traitGuide+geneGuide+'<p>Enter up to five starting populations from 2 to 100 separated by commas, and a duration from 10 to 3,600 seconds. A seed repeats the same pair of calamities and their timing at the same duration. In this experiment they replace random closures and rain. Night still arrives. Changing the seed draws a new pair.</p><p>Each group uses the same rules as Build day, with six personalities repeating and some variation in starting needs and positions. Each initial house and stall has two places. Scaling multiplies starting facilities by population divided by six, rounded with a minimum of one. Each ten residents or fraction of ten calls for one set of five projects costing 29 shifts. Two people per 25 residents can work simultaneously on each project.</p><p>People can connect with anyone willing. A daily goal counts one or two different adults of the chosen gender in the preceding 120 seconds. Repeats refresh the same contact. Missing a goal after a full day of adulthood keeps connection below the mark until the goal is met. M and W stand for man and woman. Same-gender and different-gender conversations have equal value.</p><p>In this simulation, a birth requires a man and a woman with mutual attraction and trust. They must have completed a conversation as adults in the past 120 seconds and since their last birth. Both independently choose whether to become parents. Checks start one minute into the experiment. A villager under 20 food has a 1.5% chance to say yes per check. Someone meeting all targets for five seconds with all bars at 65 or higher has a 74% chance. Everyone else falls in between. Checks are five seconds apart. A pair cannot include a direct ancestor or a sibling.</p><p>Both parents need 110 seconds before another birth. Village-wide spacing is optional. Both move at 65% speed with one child and 50% with twins for 75 seconds. Caregivers and children get priority when neighbors offer help. Children can seek their own meals, shelter and company immediately. Building and parenthood wait until they mature at 75 seconds. The population limit is 150.</p><p>Loss rates follow either parent separately for each need with up to 10% variation. Each target comes from one parent. Classic keeps the original project preferences with uncapped vetoes. These are toy rules for these critters.</p><p>With planning enabled, once three kinds of projects open and 55 seconds pass, villagers act earlier. A full visit can give them packed lunches, warm coats or plans to meet again, slowing depletion. With volunteering off they can still work on favorite projects for their own needs.</p><p>Utopia counts tenths of a second. One person falling short ends the streak. Happiness counts whole seconds, with one possible point per current resident each second. Results are fictional and the last three comparisons last until reload.</p></details><div id="results"></div>');
+ $('peach').onclick=()=>{
+  for(let [k,v] of Object.entries(peachSettings)){
+   const input=$('lab'+k);
+   if(!input)continue;
+   if(input.type==='checkbox')input.checked=v;else input.value=v
+  }
+  runTrials(null,true)
+ };
+ $('shuffle').onclick=()=>{$('labseed').value=1+Math.floor(Math.random()*9999998)};
+ $('trials').onsubmit=runTrials;paintTrials()
+}
+$('compare').onclick=trials;
+function paintTrials(){
+ $('results').innerHTML=lastTrials.map((set,i)=>'<div class="trialset"><h3>'+(i?'Previous comparison':'Latest comparison')+' · '+mmss(set.duration)+'</h3><p>'+set.label+'</p><p class="legendbar"><b>Green</b> shows everyone thriving. <strong>Orange</strong> marks calamities. The line tracks the share scoring.</p>'+set.list.map((g,j)=>report(g,i,j)).join('')+'</div>').join('');
+ inside.querySelectorAll('[data-trial]').forEach(el=>{
+  let [i,j]=el.dataset.trial.split(','),g=lastTrials[i].list[j];let range=el.querySelector('input'),read=el.querySelector('.playhead');
+  const show=at=>{
+   range.value=Math.max(0,Math.min(g.seconds,Math.round(at)));let t=+range.value,s=g.history.samples[t];
+   let m=g.history.marks.filter(m=>m.time<=t).pop();
+   let active=g.history.intervals.find(r=>r.from<t*10&&r.to>=t*10);
+   let n=s.open.reduce((a,b)=>a+b,0);
+   let desc=s.rate===s.n?'Everyone meets all three marks.':s.example;
+   read.innerHTML='<b>'+mmss(t)+' · '+s.rate+'/'+s.n+' scoring · '+(s.h||'All clear')+'</b><p>Below target · '+s.miss[0]+' food · '+s.miss[1]+' shelter · '+s.miss[2]+' connection · '+s.overdue+' overdue chat goals</p><p>'+s.children+' young · '+s.care+' caregivers · '+s.lowFamily+' of them below target</p><p>'+n+' buildings open · '+s.work+'/'+s.units*29+' shifts · '+(s.wisdom?'Planning ahead':'Reacting to needs')+'</p><p>'+desc+'</p>'+(m?'<p><b>'+mmss(m.time)+' · '+m.name+'</b> '+m.detail+'</p>':'')+(active&&active.cause?'<p>At '+mmss(Math.ceil(active.to/10))+' this streak ends. '+active.cause+'</p>':'');
+   el.querySelector('.nowline').style.left=100*t/g.seconds+'%'
+  };
+  range.oninput=()=>show(+range.value);
+  el.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>show(+b.dataset.go));
+  el.querySelector('.chronicle').onclick=e=>{let r=e.currentTarget.getBoundingClientRect();show(g.seconds*(e.clientX-r.left)/r.width)};
+  let index=0,periods=g.history.intervals;
+  let jump=n=>{index=(index+n+periods.length)%periods.length;let p=periods[index];show((p.from+p.to)/20);el.querySelector('.interval').innerHTML='<b>Streak '+(index+1)+' of '+periods.length+' · '+(p.from/10).toFixed(1)+'s to '+(p.to/10).toFixed(1)+'s</b><p>'+(p.cause||'Everyone was still thriving at the finish.')+'</p>'};
+  if(periods.length){
+   el.querySelector('.prevStreak').onclick=()=>jump(-1);
+   el.querySelector('.nextStreak').onclick=()=>jump(1);
+   el.querySelector('.longStreak').onclick=()=>{index=periods.findIndex(r=>r.to-r.from===g.best);jump(0)};
+  }
+  show(g.seconds)
+ })
+}
+function strip(g,play=false){
+ let h=g.history;
+ return '<div class="chronicle">'+(play?'<i class="nowline"></i>':'')+'<div class="timeline">'+chart(g)+'</div><div class="allband">'+h.intervals.map(x=>'<i style="left:'+100*x.from/g.ticks+'%;width:'+100*(x.to-x.from)/g.ticks+'%"></i>').join('')+'</div><div class="riskband">'+h.hazards.map(x=>'<i style="left:'+100*x.from/g.seconds+'%;width:'+100*(x.to-x.from)/g.seconds+'%"></i>').join('')+'</div></div>'
+}
+function familyRecord(g){
+ let children=g.a.filter(a=>a.parents);
+ let total=(list,k)=>list.filter(a=>a.pref[k]===-1).length;
+ let vetoes=z=>g.channel!=='classic'?'Likes · '+interestNames(z,1)+'<br>Dislikes · '+interestNames(z,-1):titles.filter((n,k)=>z.pref[k]<0).join(' · ')||'No vetoes';
+ let numbers=z=>z.r.map(n=>n.toFixed(2)).join(' / ');
+ let describe=z=>'<div><b>'+z.n+'</b> · '+socialSummary(g,z)+'<br>'+vetoes(z)+'<br><small>'+numbers(z)+' · targets '+z.goals.join(' / ')+'</small></div>';
+ let cohort=g.a.slice(0,g.history.count);
+ let out='<details class="family"><summary>Families and inherited traits</summary><p>Broccoli veto · '+total(cohort,0)+' of '+cohort.length+' founders and '+total(children,0)+' of '+children.length+' children. Big house veto · '+total(cohort,3)+' founders and '+total(children,3)+' children.</p>';
+ out+=g.channel!=='classic'?geneGuide:'<p>Each veto gets a separate roll. The chance is 1% with no parent carrying it, 80% with one and 97% with both. With a broccoli veto on one side and a big house veto on the other, the odds are 64% both, 32% exactly one, 4% neither.</p>';
+ if(!children.length)return out+'<p>No births this run.</p></details>';
+ out+='<p>Numbers show loss per second, then targets, in food / shelter / connection order. Each loss rate follows either parent with up to 10% variation.</p>';
+ for(let c of children){
+  let [a,b]=c.parents.map(i=>g.a[i]);
+  let inherited=[],novel=[];
+  c.pref.forEach((v,k)=>{if(v===-1)(a.pref[k]<0||b.pref[k]<0?inherited:novel).push(titles[k])});
+  if(g.channel!=='classic'){
+   inherited=[];novel=[];
+   c.pref.forEach((v,k)=>{if(v)(v===a.pref[k]||v===b.pref[k]?inherited:novel).push((v===1?'Likes ':'Dislikes ')+interests[k].toLowerCase())})
+  }
+  out+='<div class="childcard"><b>'+mmss(c.born)+' · '+c.n+(c.twins?' · Twin':'')+'</b><p>'+a.n+' + '+b.n+' · talked at '+mmss(c.parentsTalk)+'</p><p>'+(inherited.length?'Inherited · '+inherited.join(' · '):'No inherited preferences')+(novel.length?'<br>New · '+novel.join(' · '):'')+'</p><details><summary>Compare all three profiles</summary>'+describe(a)+describe(b)+describe(c)+'</details></div>'
+ }
+ return out+'</details>'
+}
+
+function report(g,i,j){
+ let h=g.history,proj=g.town;
+ return '<section class="result" data-trial="'+i+','+j+'"><div class="row"><h3>'+h.count+(h.count!==g.size?' → '+g.size:'')+' villagers</h3><b class="utotal">'+utopia(g)+' Utopia</b></div>'+strip(g)+'<div class="row legendtime"><span>0:00</span><b>'+(g.firstLong>=0?'★ ':'')+'Best streak '+mmss(g.best/10)+'</b><span>'+mmss(g.seconds)+'</span></div><p>Happiness <b>'+share(g)+'</b> · '+g.score.toLocaleString('en-US')+' of '+g.possible.toLocaleString('en-US')+' pts</p><p>'+h.births+(h.births===1?' birth':' births')+' · '+g.stats.zero+(g.stats.zero===1?' dip':' dips')+' to zero · '+(g.utopiaTicks/10).toFixed(1)+'s together</p><details><summary>Explore history</summary>'+strip(g,true)+'<input class="scrub" type="range" min="0" max="'+g.seconds+'" value="'+g.seconds+'" aria-label="History in seconds"><div class="playhead"></div><div class="jumps">'+h.marks.map(m=>'<button data-go="'+Math.ceil(m.time)+'">'+mmss(m.time)+' '+m.name+'</button>').join('')+'</div>'+(h.intervals.length?'<div class="jumps"><button class="prevStreak">‹ Previous</button><button class="longStreak">Longest streak</button><button class="nextStreak">Next ›</button></div><div class="interval"></div>':'<p>No moment with everyone above their marks.</p>')+'</details>'+socialReport(g)+traitReport(g)+familyRecord(g)+'<details><summary>Labor and milestones</summary><p>'+proj.shifts+' of '+proj.units*29+' shifts · '+g.a.filter(a=>a.shifts).length+' builders · '+g.helps+' assists</p><p>First opening '+(proj.firstBuild<0?'pending':mmss(proj.firstBuild))+' · All buildings '+(proj.finished<0?'pending':mmss(proj.finished))+' · First Utopia '+(g.first<0?'never':mmss(g.first))+' · Two-minute mark '+(g.firstLong<0?'never':mmss(g.firstLong))+'</p>'+proj.p.map(p=>'<div class="row"><span>'+p.n+' × '+p.units+'</span><span>'+p.work+'/'+p.cost*proj.units+' shifts · '+p.uses+' visits</span></div>').join('')+'</details></section>'
+}
+function runTrials(e,peach=false){
+ if(e)e.preventDefault();if(running)return;
+ let sizes=$('labsizes').value.split(',').map(s=>+s.trim());
+ if(sizes.length>5||sizes.some(n=>!Number.isInteger(n)||n<2||n>100)){$('progress').textContent='Enter one to five sizes between 2 and 100, separated by commas.';return}
+ let cfg=labConfig;
+ cfg.sizes=sizes.join(', ');for(let k of ['seed','duration','food','beds','risks','interval','twins'])cfg[k]=+$('lab'+k).value;
+ for(let k of ['style','start','daily','genderMix','attraction','channel','strangers','menu','webGain'])cfg[k]=$('lab'+k).value;for(let k of ['scaled','coop','training','grow','profiles'])cfg[k]=$('lab'+k).checked;
+ cfg.people=cfg.profiles?world.a.map(a=>({gender:a.gender,daily:targetsFor(a),attraction:a.attraction,pref:a.pref?.slice(),tryBite:a.tryBite})):null;
+ let label=['Seed '+cfg.seed,channels[cfg.channel],...(cfg.channel==='classic'?[]:[menus[cfg.menu],firstMeets[cfg.strangers]+' first meetings',cfg.webGain+'% computer gain']), mixes[cfg.genderMix],targets[cfg.daily],attractions[cfg.attraction],...(cfg.profiles?['Live profiles override first six']:[]),$('labstyle').selectedOptions[0].text,$('labstart').selectedOptions[0].text+' start',cfg.food+' stalls',cfg.beds+' houses',cfg.scaled?'Scaled':'Fixed',cfg.coop?'Helping on':'Helping off',cfg.training?'Planning on':'Planning off',cfg.grow?(cfg.interval?'Birth spacing '+cfg.interval+'s':'Per family only')+' · '+cfg.twins+'% twins':'Fixed population'].join(' · ');
+ let job=++trialNumber;running=true;
+ let set={list:[],label,duration:cfg.duration},i=0,g=new Valley('build',{...cfg,size:sizes[0]});
+ set.label+=' · '+(cfg.risks?g.history.hazards.map(h=>mmss(h.from)+' '+h.event[0]).join(' · '):'No calamities');
+ for(let el of $('trials').elements)el.disabled=true;
+ function advance(){
+  if(job!==trialNumber||!box.open||!$('trials'))return;
+  let start=performance.now();
+  while(g.seconds<set.duration&&performance.now()-start<28)for(let k=0;k<10;k++)g.step(.1);
+  $('progress').textContent='Simulating '+sizes[i]+' founders · '+mmss(g.seconds)+' of '+mmss(cfg.duration);
+  if(g.seconds===set.duration){
+   set.list.push(g);i++;
+   if(i===sizes.length){
+    lastTrials.unshift(set);lastTrials.length=Math.min(lastTrials.length,3);paintTrials();
+    for(let el of $('trials').elements)el.disabled=false;
+    $('progress').textContent='Finished. Open a history to inspect births, setbacks and streaks.';
+    running=false;
+    if(peach){
+     const family=$('results').querySelector('.family'),baby=[...family.querySelectorAll('.childcard')].find(c=>c.textContent.includes('Peach'));
+     if(baby){
+      family.open=true;baby.classList.add('special');baby.querySelector('details').open=true;
+      baby.scrollIntoView({block:'center'});return
+     }
+    }
+    $('progress').scrollIntoView({block:'start'});return
+   }
+   g=new Valley('build',{...cfg,size:sizes[i]})
+  }
+  setTimeout(advance,0)
+ }
+ advance()
+}
+box.addEventListener('close',()=>{trialNumber++;running=false});
+
+</script></body></html>
