@@ -35,6 +35,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - a-midsummer-nights-dream-i-am-your-spaniel.md
 - a-midsummer-nights-dream-kiss-me-through-the-hole.md
 - a-midsummer-nights-dream-like-to-a-double-cherry.md
+- a-midsummer-nights-dream-what-fools-these-mortals-be.md
 - a-phone-as-a-lifeline.md
 - a-public-journal-in-a-library-that-never-closes.md
 - a-workplace-that-holds-every-key.md
@@ -623,8 +624,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (53 pages):
+### Added 16 December 2026 (54 pages):
 
+- [Lord, what fools these mortals be!](a-midsummer-nights-dream-what-fools-these-mortals-be.md): Puck laughing from the trees as four enchanted lovers in A Midsummer Night's Dream act 3 scene 2 turn on each other, Hermia and Helena trading "puppet" and "painted maypole" over their heights. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the laugh that stops seeing a person, feelings changed without anyone's yes, the object and appearance pictures, the threat in the middle of the laughter, the animal picture at the end, shelter and rest, a conversation between a school counselor and an eighth grader who posted a fight, Hermia's side, a modern rewrite and a prediction with an alternative route.
 - [So Otter goes there every night and watches—on the chance](the-wind-in-the-willows-just-on-the-chance.md): Mole and Rat rowing all night to search for the lost baby otter Portly in The Wind in the Willows chapter 7, finding him asleep between the hooves of a horned Friend and Helper at dawn, forgetting the vision, and returning him to his father's lonely vigil at the ford. The page looks at the chapter through several lenses, including word by word, deep connection, the parent at the ford, the horned guardian and the animal picture, the mystical lens and the gift of forgetfulness, the lost child's waking, shelter and return, a conversation between a search volunteer and a worried father, Otter's side, a modern rewrite and a prediction with an alternative route.
 - [I dare say it is rather hard to be a rat](a-little-princess-rather-hard-to-be-a-rat.md): Sara Crewe, moved into a freezing attic and worked as a servant in A Little Princess chapter 9, befriending a rat she names Melchisedec, feeding him crumbs for his family and telling her terrified friend "He IS a person." The page looks at the chapter through several lenses, including word by word, the animal picture turned inside out, the vermin label and where it leads, food, the mystical lens, what the laughter is pointing at, shelter, a conversation between a pest control worker and a newly housed man, Melchisedec's side, a modern rewrite and a prediction with an alternative route.
 - [I meant to be so—so—hospitable](anne-of-green-gables-i-meant-to-be-so-hospitable.md): Anne Shirley serving her best friend Diana three glasses of currant wine she thinks is raspberry cordial in Anne of Green Gables chapter 16, and Diana's mother then banning the friendship and calling the orphan unfit. The page looks at the chapter through several lenses, including word by word, what the laughter is pointing at, food and hospitality, the door that slams on an orphan, laughter where care is blocked, deep connection, a conversation between a foster mother and a foster kid, Diana's side, a modern rewrite and a prediction with an alternative route.
@@ -1882,6 +1884,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [I am your spaniel](a-midsummer-nights-dream-i-am-your-spaniel.md) answers Helena's offer to be treated like a beaten dog by the man who left her, as an advice column about the unworthiness underneath and never accepting harm as the price of love.
 - [Bottom's Dream](a-midsummer-nights-dream-bottoms-dream.md): Nick Bottom the weaver waking in the wood in A Midsummer Night's Dream act 4 scene 1 after a night with a donkey's head as the beloved of the fairy queen, unable to say what his dream was. The page looks at the speech through several lenses, including word by word, food, shelter, deep connection, the weird and the gross, the line between honoring an animal and dehumanizing a person, a conversation between a retired upholsterer and a sleep technician, Peter Quince's side, a modern rewrite and a prediction with an alternative route.
 - [O kiss me through the hole of this vile wall](a-midsummer-nights-dream-kiss-me-through-the-hole.md): the workmen's play of Pyramus and Thisbe in A Midsummer Night's Dream act 5 scene 1, where a tinker plays the wall between two fathers' land and the lovers kiss through his fingers while nobles heckle. The page looks at the scene through several lenses, including word by word, the double meanings as a shield for people who are touch starved, food, shelter, the animal imagery in a noble's sneer at the workmen, a conversation between a theater director and a widowed bus driver, Flute's side, a modern rewrite and a prediction with an alternative route.
+- [Lord, what fools these mortals be!](a-midsummer-nights-dream-what-fools-these-mortals-be.md): Puck laughing from the trees as four enchanted lovers in A Midsummer Night's Dream act 3 scene 2 turn on each other, Hermia and Helena trading "puppet" and "painted maypole" over their heights. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the laugh that stops seeing a person, feelings changed without anyone's yes, the object and appearance pictures, the threat in the middle of the laughter, the animal picture at the end, shelter and rest, a conversation between a school counselor and an eighth grader who posted a fight, Hermia's side, a modern rewrite and a prediction with an alternative route.
 - [Call me a fool](much-ado-about-nothing-call-me-a-fool.md) walks through Hero's public shaming at the altar, abandoned even by her father, and the friar who believed her because he watched her face instead of listening to the powerful.
 - [Patch grief with proverbs](much-ado-about-nothing-patch-grief-with-proverbs.md): Leonato in Much Ado About Nothing act 5 scene 1 telling his brother that men speak comfort to grief they never felt and demanding no more counsel, then hearing a call for revenge, with an imagined home health aide whose son was jailed and who gets only sayings from everyone around her. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [O that he were here to write me down an ass!](much-ado-about-nothing-write-me-down-an-ass.md): the constable Dogberry in Much Ado About Nothing, wounded when a prisoner calls him an ass and wishing the insult were written down, then listing his house, his losses and his two gowns to prove his worth, along with his comic orders to the watch to let people go. The page looks at the scene through several lenses, including word by word, what each laugh is pointing at, the animal pictures, the constable who would rather let a man go, shelter, the child crying in the night, a conversation between a night stocker and a retired bus driver, Dogberry's side, a modern rewrite and a prediction with an alternative route.
@@ -2145,6 +2148,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 310: a fairy who calls heartbreak a pageant and friends who turn on each other's height:
+
+- **The onlooker who feels nothing:** in A Midsummer Night's Dream Puck calls four weeping, lost young people a "pageant" and "sport," and the page reads his famous "Lord, what fools these mortals be!" as the laugh of someone safe from the pain in front of him, while noting that Oberon makes him undo the harm.
+- **Feelings changed without a yes:** the love potion changes sleeping people's hearts with no say, and the page names the lesson that secretly changing someone's mind or body, with a potion, a drug in a drink or a steering lie, takes away their right to choose and leads to broken friendships.
+- **Bodies turned into objects:** "puppet," "painted maypole," "bead" and "acorn" shrink two friends into small lifeless things over their heights, and in the new conversation a counselor tells a student who posted a cafeteria fight for laughs to take it down and apologize, and invites all three to a pizza lunch where nobody films.
 
 ## Run 309: a father's vigil at the ford and a horned guardian who keeps a lost child safe:
 
@@ -6523,6 +6532,77 @@ Helena in A Midsummer Night's Dream grieves that loss in one of the most beautif
 In the play, the misunderstanding is untangled by morning: Hermia hadn't betrayed her at all; fairy magic had scrambled the men's hearts. Helena's lament is a gift to anyone grieving an old friendship, because it names exactly what's precious about it, the shared hours, the shared thread, before asking the only question that can save it: *is all forgot?* Often, it isn't. Someone just needs to ask out loud.
 
 Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 3, Scene 2, Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514, with a local copy in [the source texts folder](source-texts/a-midsummer-nights-dream.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/a-midsummer-nights-dream-what-fools-these-mortals-be.md
+
+# Lord, what fools these mortals be!
+
+**Emotional energy:** Giggling, chaotic and a little cruel, a mischievous fairy perched in the dark trees watching four exhausted young people in a moonlit wood scream insults about each other's height, while he claps his hands and calls the whole mess the best entertainment of the night.
+
+> PUCK. Captain of our fairy band,
+> Helena is here at hand,
+> And the youth mistook by me,
+> Pleading for a lover's fee.
+> Shall we their fond pageant see?
+> Lord, what fools these mortals be!
+
+> PUCK. Then will two at once woo one.
+> That must needs be sport alone;
+> And those things do best please me
+> That befall prepost'rously.
+
+In Shakespeare's A Midsummer Night's Dream (about 1595), four young Athenians run into an enchanted wood at night. Hermia loves Lysander, Helena loves Demetrius, and Demetrius wants Hermia. The fairy king Oberon tells his servant Puck to drip a love potion into Demetrius's eyes so he will love Helena, but Puck puts it in Lysander's eyes by mistake, and then Oberon enchants Demetrius too. Suddenly both young men are madly in love with Helena, who thinks they are mocking her, and Hermia, abandoned, turns on her oldest friend. In Act 3, Scene 2, the four of them tear into each other with insults while Puck watches and laughs. This page laughs at one of Shakespeare's wildest scenes and then asks what Puck's laughter is missing.
+
+## More lenses on one quote:
+
+> HERMIA. Puppet! Why so? Ay, that way goes the game.
+> Now I perceive that she hath made compare
+> Between our statures; she hath urg'd her height;
+
+> HERMIA. How low am I, thou painted maypole? Speak,
+> How low am I? I am not yet so low
+> But that my nails can reach unto thine eyes.
+
+**Word by word:** "Shall we their fond pageant see?" turns four young people's heartbreak into a "pageant," a show put on for an audience. "Lord, what fools these mortals be!" is Puck's famous verdict, a laugh from someone who is not mortal and will not suffer any of what the mortals feel. "That must needs be sport alone" calls two men chasing one bewildered woman a sport, and "those things do best please me / That befall prepost'rously" confesses that Puck enjoys chaos most when it is most absurd. Then the mortals turn the insults on each other's bodies: Helena calls Hermia a "puppet," Hermia shoots back "painted maypole," and Lysander, under the potion, adds "You minimus, of hind'ring knot-grass made; / You bead, you acorn."
+
+**What the laughter is pointing at:** Each laugh in the scene seems to point at a lesson worth unpacking. The two young men suddenly swearing love to the woman they ignored yesterday teaches how easily feelings can be pushed around when someone tampers with them, since the men did not choose this love; a fairy squeezed it into their eyes. Helena's insistence that everyone is mocking her teaches how a person who has been rejected for a long time can hear even sincere love as cruelty. And the height insults teach how fast a fight between people who love each other can turn to the one body feature each is most sensitive about.
+
+**The laugh that stops seeing a person:** Puck watches four people weeping, threatening each other and wandering lost in the dark, and calls it "sport" and a "pageant." Puck is not mortal, does not feel their pain and is not afraid of their tears, which is exactly the kind of safety that can make a laugh go cold. When an onlooker laughs because the people in front of him no longer feel like people whose pain counts, the laugh can slide into cruelty, and that slide is worth watching for in any crowd that cheers when others are humiliated. The scene's saving grace is that Oberon does not share Puck's delight, orders him to fix the mess, and Puck does, leading the four apart in the fog until they fall asleep and gently undoing the spell on Lysander's eyes.
+
+**Feelings changed without anyone's yes:** The love potion is the strangest thing in the play and the most troubling under the comedy. Oberon and Puck drip it into sleeping people's eyes, and when those people wake their hearts belong to whoever they see first, with no say at all. The page names the plain lesson inside the magic: when one person secretly changes another person's mind or body, whether with a potion, a drug in a drink or a lie that steers their choices, the person changed has lost the right to choose for themselves, and that loss can lead to fights, broken friendships and lasting hurt, as this scene shows in miniature. A pro-human version of the fairies would ask the mortals what they want rather than deciding for them.
+
+**The object and appearance pictures:** The insults turn each woman's body into an object. Helena calls Hermia "a puppet," a small wooden doll on strings, and Hermia calls Helena "a painted maypole," a tall wooden pole decorated for a spring dance. Lysander calls Hermia a "minimus," a "bead" and "an acorn," each word shrinking her into a tiny thing that can be stepped on or swept away. These are object pictures used the hurting way, sorting a person into something small and lifeless because of her height. Hermia hears it plainly: "she hath made compare / Between our statures; she hath urg'd her height." The joke works on stage because the actors are cast tall and short, and the pain under the joke is how a lifelong friendship can shatter on one remark about someone's size.
+
+**The threat in the middle of the laughter:** Hermia's anger peaks with "I am not yet so low / But that my nails can reach unto thine eyes," a threat to claw her friend's eyes, and Helena begs the men, "Let her not hurt me... Let her not strike me." The scene plays this for laughs, with the tiny Hermia lunging and the tall Helena hiding behind the men, but a threat to tear at someone's eyes is a threat of real injury, and the page names it plainly. The pro-human route in the middle of a fight like this is distance first, so nobody's eyes or skin are hurt, and then words: "I'm furious, I feel betrayed, and I need to understand why he left me."
+
+**The animal picture at the end:** When Puck finally undoes the spell, he sings, "Jack shall have Jill; / Nought shall go ill; / The man shall have his mare again, and all shall be well." The rhyme is a happy ending, and it also tucks an old picture inside it: a woman as a man's "mare," a horse he owns and gets back. That picture treats a person as property to be returned to her owner, which is the dangerous side of the animal picture, sorting a woman into a category of something kept and ridden. The page laughs at the sweet rhyme and swaps in a fuller ending: each person wakes, chooses whom to love with a clear head, and says so out loud.
+
+**Through shelter and rest:** By the end of the night the lovers are wrecked. Hermia says, "Never so weary, never so in woe, / Bedabbled with the dew, and torn with briers, / I can no further crawl, no further go," and she lies down on the cold ground in the dark. Four young people sleeping outdoors in a wood, scratched by thorns and wet with dew, is a funny image in a fairy comedy and a painful one in real life, since a person who ends a night of heartbreak curled on the ground outside needs a warm bed, dry clothes and someone to make sure they are safe.
+
+**A conversation between two people about Puck in the trees:** Two invented characters sit on the steps of a community center after a youth theater rehearsal, splitting a bag of pretzels. Wilhelmina Adebayo-Strand is a middle school counselor who has broken up more hallway fights than she can count, and Cassius Nakamura-Byrne is an eighth grader who filmed two friends screaming at each other in the cafeteria and posted it for laughs.
+
+**Cassius:** It got four thousand views. Everybody thought it was hilarious. One of them was calling the other one a "giraffe" and the other one called her a "garden gnome."
+
+**Wilhelmina:** That's Hermia and Helena. "Painted maypole" and "puppet." And you were Puck up in the tree going "Lord, what fools these mortals be!"
+
+**Cassius:** Puck's the funniest character in the play though.
+
+**Wilhelmina:** He is. And he's also the one who doesn't feel any of it. He's not mortal, so their tears are a show to him. The four kids in the wood are crying and lost in the dark and he's clapping. That's what I want you to notice. The four thousand people who watched your video weren't in that cafeteria. They didn't see one girl go home and cry because the whole school saw her called a garden gnome.
+
+**Cassius:** I didn't think about that.
+
+**Wilhelmina:** At least Puck fixes it. Oberon makes him go undo the mess. So here's your Oberon moment. Take the video down tonight. Then go to each of them separately and say something plain, like "I posted that and I shouldn't have, and I'm sorry. It wasn't funny for you." And here's what I can do: Thursday after school I run a lunch-in-the-library group where kids who've had a big blowup can talk it out with a counselor in the room, pizza on the table, nobody filming. I'll invite both girls, and I'll save a seat for you if you want to help put it back together.
+
+**Through Hermia's side:** Hermia ran away from home with the man she loves to escape a law that would force her to marry someone else, and in a single night she wakes alone in a dark wood, finds that her love now says "'tis no jest / That I do hate thee," and sees her oldest friend at the center of it. A guess at Hermia's view is a rush of betrayal so sudden that her mind grabs the one difference between her and Helena that anyone has ever teased her about, her height, and decides that must be the reason. Her "Little again! Nothing but low and little?" is the cry of someone who feels her whole worth shrinking in front of everyone she loves.
+
+**A modern rewrite:** Today Puck might be a person running a gossip account who slips anonymous messages to two friends to make each believe the other betrayed them, then posts their fight with the caption "LMAO mortals." A pro-human response would see the people behind the clip, refuse to share it, message each friend privately with "That account set you two up, and I'm sorry you're being laughed at," and name the person stirring the fight as the one causing the harm.
+
+**Prediction and alternative route:** A reader might predict that the four lovers would fight until someone was hurt, and instead Puck leads them apart in the fog, each following a voice they think is their rival's, until they collapse asleep and the spell is lifted. An alternative route would have Puck stop laughing when Hermia raises her nails and Helena begs not to be struck, fly down and say, "This is my fault, I put the juice in the wrong eyes, none of you chose this," so the friends could stop blaming each other at once. What really happened is that the four woke at dawn with their hearts sorted out, Lysander back with Hermia and Demetrius, still enchanted, loving Helena, and the Duke blessed both marriages, while the two friends who had called each other maypole and puppet were left to mend their friendship on their own.
+
+Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 3, Scene 2, and Act 4, Scene 1, Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514, with a local copy in [the source texts folder](source-texts/a-midsummer-nights-dream.txt).
 
 
 ---

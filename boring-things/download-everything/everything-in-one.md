@@ -2748,8 +2748,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (53 pages):
+### Added 16 December 2026 (54 pages):
 
+- [Lord, what fools these mortals be!](a-midsummer-nights-dream-what-fools-these-mortals-be.md): Puck laughing from the trees as four enchanted lovers in A Midsummer Night's Dream act 3 scene 2 turn on each other, Hermia and Helena trading "puppet" and "painted maypole" over their heights. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the laugh that stops seeing a person, feelings changed without anyone's yes, the object and appearance pictures, the threat in the middle of the laughter, the animal picture at the end, shelter and rest, a conversation between a school counselor and an eighth grader who posted a fight, Hermia's side, a modern rewrite and a prediction with an alternative route.
 - [So Otter goes there every night and watches—on the chance](the-wind-in-the-willows-just-on-the-chance.md): Mole and Rat rowing all night to search for the lost baby otter Portly in The Wind in the Willows chapter 7, finding him asleep between the hooves of a horned Friend and Helper at dawn, forgetting the vision, and returning him to his father's lonely vigil at the ford. The page looks at the chapter through several lenses, including word by word, deep connection, the parent at the ford, the horned guardian and the animal picture, the mystical lens and the gift of forgetfulness, the lost child's waking, shelter and return, a conversation between a search volunteer and a worried father, Otter's side, a modern rewrite and a prediction with an alternative route.
 - [I dare say it is rather hard to be a rat](a-little-princess-rather-hard-to-be-a-rat.md): Sara Crewe, moved into a freezing attic and worked as a servant in A Little Princess chapter 9, befriending a rat she names Melchisedec, feeding him crumbs for his family and telling her terrified friend "He IS a person." The page looks at the chapter through several lenses, including word by word, the animal picture turned inside out, the vermin label and where it leads, food, the mystical lens, what the laughter is pointing at, shelter, a conversation between a pest control worker and a newly housed man, Melchisedec's side, a modern rewrite and a prediction with an alternative route.
 - [I meant to be so—so—hospitable](anne-of-green-gables-i-meant-to-be-so-hospitable.md): Anne Shirley serving her best friend Diana three glasses of currant wine she thinks is raspberry cordial in Anne of Green Gables chapter 16, and Diana's mother then banning the friendship and calling the orphan unfit. The page looks at the chapter through several lenses, including word by word, what the laughter is pointing at, food and hospitality, the door that slams on an orphan, laughter where care is blocked, deep connection, a conversation between a foster mother and a foster kid, Diana's side, a modern rewrite and a prediction with an alternative route.
@@ -4009,6 +4010,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [I am your spaniel](a-midsummer-nights-dream-i-am-your-spaniel.md) answers Helena's offer to be treated like a beaten dog by the man who left her, as an advice column about the unworthiness underneath and never accepting harm as the price of love.
 - [Bottom's Dream](a-midsummer-nights-dream-bottoms-dream.md): Nick Bottom the weaver waking in the wood in A Midsummer Night's Dream act 4 scene 1 after a night with a donkey's head as the beloved of the fairy queen, unable to say what his dream was. The page looks at the speech through several lenses, including word by word, food, shelter, deep connection, the weird and the gross, the line between honoring an animal and dehumanizing a person, a conversation between a retired upholsterer and a sleep technician, Peter Quince's side, a modern rewrite and a prediction with an alternative route.
 - [O kiss me through the hole of this vile wall](a-midsummer-nights-dream-kiss-me-through-the-hole.md): the workmen's play of Pyramus and Thisbe in A Midsummer Night's Dream act 5 scene 1, where a tinker plays the wall between two fathers' land and the lovers kiss through his fingers while nobles heckle. The page looks at the scene through several lenses, including word by word, the double meanings as a shield for people who are touch starved, food, shelter, the animal imagery in a noble's sneer at the workmen, a conversation between a theater director and a widowed bus driver, Flute's side, a modern rewrite and a prediction with an alternative route.
+- [Lord, what fools these mortals be!](a-midsummer-nights-dream-what-fools-these-mortals-be.md): Puck laughing from the trees as four enchanted lovers in A Midsummer Night's Dream act 3 scene 2 turn on each other, Hermia and Helena trading "puppet" and "painted maypole" over their heights. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the laugh that stops seeing a person, feelings changed without anyone's yes, the object and appearance pictures, the threat in the middle of the laughter, the animal picture at the end, shelter and rest, a conversation between a school counselor and an eighth grader who posted a fight, Hermia's side, a modern rewrite and a prediction with an alternative route.
 - [Call me a fool](much-ado-about-nothing-call-me-a-fool.md) walks through Hero's public shaming at the altar, abandoned even by her father, and the friar who believed her because he watched her face instead of listening to the powerful.
 - [Patch grief with proverbs](much-ado-about-nothing-patch-grief-with-proverbs.md): Leonato in Much Ado About Nothing act 5 scene 1 telling his brother that men speak comfort to grief they never felt and demanding no more counsel, then hearing a call for revenge, with an imagined home health aide whose son was jailed and who gets only sayings from everyone around her. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [O that he were here to write me down an ass!](much-ado-about-nothing-write-me-down-an-ass.md): the constable Dogberry in Much Ado About Nothing, wounded when a prisoner calls him an ass and wishing the insult were written down, then listing his house, his losses and his two gowns to prove his worth, along with his comic orders to the watch to let people go. The page looks at the scene through several lenses, including word by word, what each laugh is pointing at, the animal pictures, the constable who would rather let a man go, shelter, the child crying in the night, a conversation between a night stocker and a retired bus driver, Dogberry's side, a modern rewrite and a prediction with an alternative route.
@@ -12051,6 +12053,28 @@ Quotes from public domain books that the AI research library revisited with a se
 > For this is the last best gift that the kindly demi-god is careful to bestow on those to whom he has revealed himself in their helping: the gift of forgetfulness.
 
 > Looking up the river, they could see Otter start up, tense and rigid, from out of the shallows where he crouched in dumb patience, and could hear his amazed and joyous bark
+
+## A Midsummer Night's Dream, by William Shakespeare, Lord, what fools these mortals be!:
+
+### Act 3, Scene 2:
+
+> PUCK. Shall we their fond pageant see?
+> Lord, what fools these mortals be!
+
+> PUCK. Then will two at once woo one.
+> That must needs be sport alone;
+> And those things do best please me
+> That befall prepost'rously.
+
+> HERMIA. How low am I, thou painted maypole? Speak,
+> How low am I? I am not yet so low
+> But that my nails can reach unto thine eyes.
+
+> HERMIA. Little again! Nothing but low and little?
+
+> PUCK. Jack shall have Jill;
+> Nought shall go ill;
+> The man shall have his mare again, and all shall be well.
 
 
 ---

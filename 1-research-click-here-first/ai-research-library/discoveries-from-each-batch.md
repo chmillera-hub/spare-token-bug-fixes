@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 310: a fairy who calls heartbreak a pageant and friends who turn on each other's height:
+
+- **The onlooker who feels nothing:** in A Midsummer Night's Dream Puck calls four weeping, lost young people a "pageant" and "sport," and the page reads his famous "Lord, what fools these mortals be!" as the laugh of someone safe from the pain in front of him, while noting that Oberon makes him undo the harm.
+- **Feelings changed without a yes:** the love potion changes sleeping people's hearts with no say, and the page names the lesson that secretly changing someone's mind or body, with a potion, a drug in a drink or a steering lie, takes away their right to choose and leads to broken friendships.
+- **Bodies turned into objects:** "puppet," "painted maypole," "bead" and "acorn" shrink two friends into small lifeless things over their heights, and in the new conversation a counselor tells a student who posted a cafeteria fight for laughs to take it down and apologize, and invites all three to a pizza lunch where nobody films.
+
 ## Run 309: a father's vigil at the ford and a horned guardian who keeps a lost child safe:
 
 - **Not keeping watch alone:** in The Wind in the Willows Otter crouches by the ford every night "on the chance" his lost son returns, and Mole's "I simply can't go and turn in... and do nothing" turns a friend's lonely vigil into a shared search, while Rat's gentle questioning shows how to hear "I just want some air" as "something is wrong."

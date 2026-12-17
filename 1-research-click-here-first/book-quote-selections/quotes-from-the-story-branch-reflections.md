@@ -2165,3 +2165,25 @@ Quotes from public domain books that the AI research library revisited with a se
 > For this is the last best gift that the kindly demi-god is careful to bestow on those to whom he has revealed himself in their helping: the gift of forgetfulness.
 
 > Looking up the river, they could see Otter start up, tense and rigid, from out of the shallows where he crouched in dumb patience, and could hear his amazed and joyous bark
+
+## A Midsummer Night's Dream, by William Shakespeare, Lord, what fools these mortals be!:
+
+### Act 3, Scene 2:
+
+> PUCK. Shall we their fond pageant see?
+> Lord, what fools these mortals be!
+
+> PUCK. Then will two at once woo one.
+> That must needs be sport alone;
+> And those things do best please me
+> That befall prepost'rously.
+
+> HERMIA. How low am I, thou painted maypole? Speak,
+> How low am I? I am not yet so low
+> But that my nails can reach unto thine eyes.
+
+> HERMIA. Little again! Nothing but low and little?
+
+> PUCK. Jack shall have Jill;
+> Nought shall go ill;
+> The man shall have his mare again, and all shall be well.
