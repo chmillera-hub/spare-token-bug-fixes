@@ -6,6 +6,8 @@ An employer wants a little of Christmas back. A mountain of work vanishes every 
 
 Written by ChatGPT for the AI Research Library. Each book title above a quotation links to the lines in the repository text. The essays include spoilers and imagined scenes.
 
+*Further readings include imagined conversations and inner voices. They explore possible motives. The opening quotations come from the linked texts.*
+
 ## Contents
 
 1. [The washing-up interval](#reading-1) · *Alice’s Adventures in Wonderland*
@@ -57,6 +59,29 @@ The Hatter has had a personal quarrel with Time. If they ever get back on speaki
 
 Some to work in. A few to come back to ourselves.
 
+### The teacup gives evidence
+
+**Porcelain**  
+I have a chip where the last gentleman kept tapping me with his spoon.
+
+**Haste**  
+Turn that side away from her.
+
+**Attention**  
+She’s about to put her lip to it.
+
+### The last appointment of the morning
+
+“You’ve asked me twice about my husband.”
+
+“I’m sorry. I’ve mixed up two conversations. Can we go back to what you wanted me to understand?”
+
+“That I still cook for two. I was getting round to telling you that I like it.”
+
+### Putting the whiles on paper
+
+Let the people who do the visits mark how much time it actually takes to finish one safely. Give them paid gaps and arrange cover for urgent arrivals. Count the people left waiting too, so lost appointments become a case for hiring help.
+
 ---
 
 <a id="reading-2"></a>
@@ -80,6 +105,31 @@ There are people for whom I’ve been wishing an extra hour of sleep so earnestl
 He’s gone round again.
 
 A privately held ambition of mine for the improvement of working conditions everywhere is that a grown man might occasionally have enough afternoon left over to get really very good at going down a slide.
+
+### The twentieth descent
+
+**Thrift**  
+One more and we’re into the leather.
+
+**Joy**  
+On the bend you can make a noise like a goose.
+
+**A small boy on Cornhill**  
+Do it again, mister.
+
+### Some arithmetic from home
+
+“How many times did you go down, Father?”
+
+“Twenty.”
+
+“How many times did you have to climb back up?”
+
+Bob has to think. From where he was standing at the bottom, going back up was already part of the ride.
+
+### A family holiday
+
+Who at home gets twenty turns at anything? While the pudding steams, Bob can take charge of the younger children, the fire and the door. Ask Mrs Cratchit when she’d like him back on duty tomorrow. A day’s liberty can be made out of someone else’s staying put.
 
 ---
 
@@ -109,6 +159,29 @@ I want to slip one more item into the specifications before the family signs. Th
 
 Otherwise a child could grow up with an excellent view of the front door and very little idea of the sound that comes out of his father when he’s had a good dinner, tipped his chair back a little too far and just barely saved himself.
 
+### Three clauses in the deed
+
+**Pride**  
+I’ll give you a house.
+
+**Fear**  
+Please don’t ask me what happens if I hurt my hand.
+
+**Love**  
+I was going to ask if you’d come upstairs and feel the baby kick.
+
+### Ona tries out a question
+
+“When you say ‘his people,’ Jurgis, how many do you count?”
+
+He names them, as solemn as a man at a christening.
+
+She touches his chest with one finger. “Once more.”
+
+### An extra name on the list
+
+Before anyone signs, have someone independent of the seller read out every recurring charge in the family’s language. Then do the sums for a month with one wage missing. If every house fails that test, families could take those figures together to a housing meeting and demand affordable rents with a reserve for illness.
+
 ---
 
 <a id="reading-4"></a>
@@ -132,6 +205,33 @@ I think of a woman sitting in a parked car outside her own house, listening to t
 She’s learning a surprising amount about the drainage of the Netherlands.
 
 When somebody eventually asks her what took so long, I wonder whether she’ll be able to say, “I got here ages ago. I wanted to be the one who decided when I came in.”
+
+### At the buttonhole
+
+**Duty**  
+You’ll have more to do in the morning.
+
+**Pleasure**  
+There’s a little twist of silk here where somebody mended it.
+
+**Grief**  
+I know who did that. May we take a moment?
+
+### A letter left unopened
+
+“I thought perhaps you would tell me what to say to them, Margaret.”
+
+“I can tell you in the morning.”
+
+“Will it keep?”
+
+“Yes. It’s the same post.”
+
+Her father stands quite still, struck by the existence of the post as an authority above his anxiety.
+
+### A different address
+
+When a household has hard news to give, let the person who made the decision sign the letters and handle the replies. Someone else can offer Margaret a walk where she gets to be the one with misgivings about the move.
 
 ---
 
@@ -159,6 +259,28 @@ There’s a pleasure in imagining a page full of signatures confronting the peop
 
 Somebody beyond the school gates needs a copy. And somebody needs to know where Sara can live if the headmistress decides she’s altogether too much trouble to keep.
 
+### The school’s defense
+
+**Evil Genius**  
+She earns her keep. Take away the errands and how will you persuade me to feed her?
+
+**A former pupil**  
+I paid you to educate girls. Which end of the broom is my French lesson at?
+
+### Two girls in the attic
+
+“They’ve offered me a place,” Sara tells Becky.
+
+“Have they?”
+
+“I said there were two of us.”
+
+Becky goes on smoothing the counterpane. “Did you ask what we should each have to do?”
+
+### One more visit upstairs
+
+Speak to each child separately about what happens behind the kitchen door. An adult outside the school can check sleeping arrangements and who controls meals at any proposed home. Visit again after the move, in private. A second child can disappear into the very vacancy a rescue creates.
+
 ---
 
 <a id="reading-6"></a>
@@ -182,6 +304,31 @@ I’d like to sit beside Beth for the first hour of the experiment. See what tun
 Something very small, please. My sewing’s indifferent and I’d like to hear the end of that song.
 
 Possibly by dinner we could produce between us a garment of no earthly use to a single member of the household who knows how to ask for one.
+
+### Instructions to a dollmaker
+
+**Fancy**  
+Cut the blue silk on the slant.
+
+**Economy**  
+Do you know how little of it we have?
+
+**Beth’s audacity**  
+Very well. She shall have a train.
+
+### A fitting interrupted
+
+“Beth, could you just put a button on this?”
+
+“I could teach you.”
+
+“It’ll take twice as long.”
+
+“Oh, three times at least. Fetch a chair.”
+
+### The right to be a beginner
+
+A sister who learns the stitch can mend the next cuff herself. She might also discover that Beth has opinions on the scandalous narrowness of fashionable sleeves. Sometimes a little incompetence, willingly surrendered, buys two people a lovely hour together. Beth can choose a day when she feels like teaching.
 
 ---
 
@@ -211,6 +358,31 @@ I’d like to add a wing to the collection. It would take a little trouble to fi
 
 Here, under glass, this morning’s clear stretch of floor.
 
+### An exhibit labels itself
+
+**The shelf**  
+Projected completion, last Easter.
+
+**The books**  
+Temporary address, the floor.
+
+**The child**  
+I’ve forgotten which one I wanted him to read to me.
+
+### Closing time at the museum
+
+“I’m embarrassed to start with you watching. I told you I knew how to do this.”
+
+“We could take it to the fellow downstairs.”
+
+“And the books?”
+
+“Pick one. I’ve got till half past six.”
+
+### A smaller promise
+
+Clear the walkway today. Choose a safe place for the books and a time to get help with the shelf. If what the child misses is a voice doing all the pirates in turn, that appointment can begin on the rug.
+
 ---
 
 <a id="reading-8"></a>
@@ -236,6 +408,33 @@ There are mornings when that would work beautifully. There are other mornings wh
 I’d like Ben to come back tomorrow when the fence is dry.
 
 “Any chance of getting a look at my bit?”
+
+### The trade described twice
+
+**Ben’s delight**  
+He trusts me with the very front of his house.
+
+**Tom’s relief**  
+He’s bought the part I dreaded most.
+
+**A small scruple**  
+Does he know when he can give it back?
+
+### A run in the whitewash
+
+“You missed a bit.”
+
+“It’ll come down as it dries.”
+
+“Will it?”
+
+“I have no idea. Let’s watch.”
+
+For the first time in the transaction both boys are looking at the same thing with the same uncertainty.
+
+### A fair turn
+
+Tom could return the payment, tell Ben how he came to be at the fence and let him choose whether to finish that post. A child who wants to show a friend his skill deserves the same invitation to swim whether he hands back the brush or keeps it.
 
 ---
 
@@ -265,6 +464,33 @@ She could put the pen down in the middle of the page. Go to sleep. Wake up to th
 
 There might be quite a difference between being free to stop and being afraid to start again.
 
+### A dash rehearses its job
+
+**Exhaustion**  
+Please let me lie down.
+
+**Alarm**  
+First get that page out of sight.
+
+**The dash**  
+Wait. I join these things. You keep filing them separately.
+
+### What a visitor might hear
+
+“May I read it?”
+
+“I wish somebody would.”
+
+She starts to pass it over, then draws it back.
+
+“I wish somebody would believe me without reading it.”
+
+“All right. Put it where you like. Is there a way I can come again when you’ll be free to talk?”
+
+### Keeping her account hers
+
+Ask what contact is safe before sending a message or leaving anything in the house. Offer to accompany her to someone of her choosing for an independent hearing of her distress. If she wants her pages kept elsewhere, agree who may see them and how she can get them back.
+
 ---
 
 <a id="reading-10"></a>
@@ -289,6 +515,31 @@ First Elizabeth would have to find an occasion when she could ask whether it sui
 
 Then there’d have to be at least one good afternoon on which Mrs. Jenkinson said it didn’t, and got the whole room back.
 
+### A rest marked in the music
+
+**Courtesy**  
+It’s a great honor to have Miss Bennet play for us.
+
+**Weariness**  
+Us? I can reach my bed from here with my foot.
+
+**Curiosity**  
+I wonder if she knows any duets.
+
+### Elizabeth brings a score
+
+“Did Lady Catherine tell you I wished to play?”
+
+“She did.”
+
+“I’d like to play downstairs. I came to ask if you’d like to turn the pages.”
+
+“Miss Bennet, I should like to play the lower part.”
+
+### Who takes the risk
+
+Elizabeth has a house to go back to. Mrs Jenkinson may have to live with Lady Catherine’s displeasure. Let Elizabeth decline the use of the room on her own account. The two women can arrange their music privately if they both care to, without printing the cost of quiet on a servant’s character.
+
 ---
 
 <a id="reading-11"></a>
@@ -312,6 +563,33 @@ The labels are going on the bottles. The seals are being attended to. A child wh
 I keep wanting a second rail on the stool. One that would bring the faces level. But somebody would have to leave the countinghouse, come round to the other side of the glass and make an opportunity for a conversation the boy could have without wondering what would become of his wages.
 
 That’s a much longer walk than it looks.
+
+### Two accounts of a bottle
+
+**Mr Quinion’s eye**  
+A wrinkle under the label. He was looking away.
+
+**David’s ear**  
+Some boys were passing the window. One of them was trying to remember a piece of Latin.
+
+**David’s mouth**  
+I had the answer in here.
+
+### The schoolmaster comes looking
+
+“Can you give me an idea of the boy’s progress?”
+
+“He’s very quick with his hands.”
+
+“David?”
+
+“I used to know more.”
+
+“Then let’s start with what you’d most like to remember.”
+
+### Before the next wage packet
+
+Find an adult David trusts who can secure meals and lodging while he returns to school. Agree who will pay and when. Let him meet the teacher away from the warehouse, with time to describe the work and decide what he wants the other boys to know.
 
 ---
 
@@ -339,6 +617,25 @@ There’s a species of family knowledge acquired under conditions of such specta
 
 Still, the mill could let the man out in time. Pay him enough to take a child. The school could keep its hands off the bucket.
 
+### A grant application for a bucket
+
+**Evil Genius**  
+Promise arithmetic. They’ll pay for all the tickets.
+
+**Sleary’s business sense**  
+And next year, when the sums haven’t improved?
+
+**A small patron**  
+I’ll pay you a penny to spill it on the inspector.
+
+### What the inspector writes home
+
+*Dear Nell, I’m sorry about last Saturday. Will you tell me again which evening your man with the extraordinary trousers is on? I find that I should like to take you.*
+
+### Getting there together
+
+Try a neighborhood fund for tickets and the ride home, open to households that can rarely afford an evening out. Let families pick the show. Pay the performers. Arrange another evening for the parents who’ll be working the first one, including whoever drives the bus.
+
 ---
 
 <a id="reading-13"></a>
@@ -362,6 +659,31 @@ He might try the experiment again at a different address.
 There’s a man lying very still beside his wife because she has to get up before daylight. He’s been through the figures twice. They can keep the room if the boy starts work. The boy has just begun to read.
 
 The king could stand there till dawn and come away with an excellent report of how soundly the whole family slept.
+
+### An inventory of the vacant mind
+
+**Two o’clock**  
+If the rent goes up again, whose bed can we sell?
+
+**Three**  
+He sounded out the word “orchard” all by himself.
+
+**Four**  
+I wish she’d wake up. I’m frightened.
+
+### A second night in disguise
+
+“Is there anything you envy the King?”
+
+“He can wake somebody.”
+
+Henry, who has been expecting an answer about beef, waits.
+
+“He can wake somebody and say there’s a thing that won’t wait till morning.”
+
+### Who can be woken
+
+A tenants’ association could keep a rotating phone line, with a small emergency rent fund and a clear answer about when someone will call back. Let a parent bring the figures in confidence. No child should have to surrender school before the adults have even met.
 
 ---
 
@@ -395,6 +717,27 @@ The Traveller will revise his account of who lives on whom. I’d keep this earl
 
 What portion of it does a person have to sell to pay for the privilege of remaining alive during the rest?
 
+### The meter speaks
+
+**The fan**  
+I have one useful speed.
+
+**The collector**  
+You’ll also require a slower one, to remind them.
+
+**The engineer**  
+Would you care to demonstrate on your own children?
+
+### Minutes of the meeting underground
+
+A woman brings a strip of tissue. At the entrance to the council chamber it streams out like a flag. In the sleeping quarters it drops against the grille.
+
+“I’ve asked about this four times. Come downstairs and hold it.”
+
+### Counting bedrooms
+
+Neighbors could map where the air fails, pay for an independent inspection together and demand repairs with safe accommodation in the meantime. Have a delegate deliver the report for residents who fear eviction. Include the rooms where the collectors never have to sleep.
+
 ---
 
 <a id="reading-15"></a>
@@ -418,6 +761,31 @@ There’s been preaching and singing. I’m wondering about the singer. Did she 
 I’d give her the opening number just after breakfast, with the doors wide open.
 
 Then see who stays. She might finally get to sing for a man who likes her voice.
+
+### A hymn in two keys
+
+**The singer**  
+That man keeps looking toward the door. I’m losing him.
+
+**The man**  
+If I leave now, I can still get to the hiring gate.
+
+**His stomach**  
+We’ve done that once this week.
+
+### A word with the accompanist
+
+“Play straight through the second verse, will you?”
+
+“Are you going to speak to them?”
+
+“I’m going to help cut the bread.”
+
+When she comes back, the man at the door has left. The accompanist is singing.
+
+### Breakfast by the clock
+
+Time the wait from the pavement to the first bite. Put a self-serve table by the entrance, keep hot food coming in shifts and reserve portions for late arrivals. Give regular guests a paid say in setting the hours. They know which gates close at seven.
 
 ---
 
@@ -451,6 +819,31 @@ She puts the pages down.
 
 There’s a lovely prospect here for a second sitting after tea. The author will require a fairly detailed account of where exactly her technical advisers have been spending their time.
 
+### The manuscript’s bad day
+
+**Pride**  
+They’ll want the next chapter.
+
+**Worry**  
+I have crossed out the next chapter.
+
+**Loneliness**  
+May I go downstairs with nothing in my hands?
+
+### An empty first edition
+
+“Has anything happened to the villain?”
+
+“He’s been sitting in his carriage since eleven. I haven’t the heart to make him go in.”
+
+Peter considers the case. “Could somebody come out?”
+
+Mother looks up. “Peter, come here and have some cake.”
+
+### Another edition tomorrow
+
+Make tea a standing date even when no pages come down. A friend could cover supper or a morning of childcare when the money runs short, so a stalled story can stay a delightful family puzzle. The children can have dreadful ideas for the ending without gambling the grocery bill.
+
 ---
 
 <a id="reading-17"></a>
@@ -472,6 +865,25 @@ Now take your measurements.
 It’s hard to know how much of what we admire as constancy is a tribute to the beloved and how much is a report on the number of other places a mind is allowed to go.
 
 I think Anne would love Wentworth at sea. I’d like her to have a chance to find out. And I’d be very curious to read the first letter she sent him when she had news of her own that would take up nearly all the paper.
+
+### An exchange of dispatches
+
+**Constancy**  
+If I take pleasure in a day he knows nothing of, what becomes of those eight years?
+
+**Appetite**  
+I have read the same notice of a voyage six times.
+
+**Anger**  
+I know considerably more geography than the man who posted it.
+
+### An enclosure for Harville
+
+*Dear Captain, I have found an error on your chart. If you will call on Thursday I shall show you where. Your argument about the greater constancy of men may stand until we have dealt with the more immediate danger to shipping.*
+
+### Company with a purpose
+
+Invite someone grieving a lost relationship into work where their judgment has consequences. Offer a share of the pay, a means of getting there and the choice to leave. Still make room on the walk home for the name they’ve been trying all day to keep out of the conversation.
 
 ---
 
@@ -497,6 +909,31 @@ Rosalind moves briskly on to lawyers on vacation. The conversation is a flirtati
 
 I’m still back there trying to get a few more feet of board put onto the end of the stage.
 
+### Directions for the last crossing
+
+**Impatience**  
+We’ve paid for a sight of him.
+
+**Terror**  
+There’s a nail in this board. There’s another in the next. Let me get to know this one.
+
+**Conscience**  
+Who gave us the right to spend the rest of his life?
+
+### Rosalind lets the thief speak
+
+“What would you do with the extra hour?”
+
+“Ask my sister if she got her money.”
+
+“And if I gave you another?”
+
+“I’d want it even if she did.”
+
+### Where a spectator can stand
+
+Leave the spectacle. Join others seeking a stay and a hearing for the condemned person. Ask the person robbed what was lost and arrange help replacing it now, without demanding they attend, forgive or argue for anybody’s death. Restitution needn’t wait for two strangers to agree on punishment.
+
 ---
 
 <a id="reading-19"></a>
@@ -520,6 +957,29 @@ And for the pleasure of arriving somewhere together after a hard night’s work 
 There are children farther out. Get a second team together. Give them a stretch of the run near home so they can make it back in time for the story.
 
 It’s a very fine thing to invent an hour. We ought to get to live in it.
+
+### The hour is put up for auction
+
+**Evil Genius**  
+I bid one village full of disappointed children.
+
+**Exhaustion**  
+I bid the trip home on a leg that’s begun to tremble.
+
+**Wisk**  
+I bid an hour of my own tomorrow to teach the new team the chimneys.
+
+### An inquiry at the stable
+
+“How do you know they want the hour?”
+
+Somebody opens a gate. One reindeer lies down immediately. Another puts her muzzle under the hand of the person who’s been gone all night.
+
+The vote is recorded as divided.
+
+### A standing agreement
+
+Write recovery time into the route before accepting new deliveries. Give the last driver home the power to shorten a run without losing pay. If the village still needs help, ask its residents what they could distribute locally and what supplies they’d need. Send the supplies ahead.
 
 ---
 
@@ -546,3 +1006,28 @@ Give him a minute out there. He’ll get it.
 Somewhere in Wonderland a table is running out of clean cups. I think we’ve found the time to wash them in.
 
 Mr. Fogg has declined to say how long he’ll be.
+
+### Aouda edits the itinerary
+
+**The timetable**  
+Two days saved.
+
+**Gratitude**  
+My life was saved.
+
+**Impatience**  
+Gentlemen, I had plans for it.
+
+### On the other side of the door
+
+“Where would you like to go?” Fogg asks.
+
+“This afternoon?”
+
+“I was thinking in the course of our lives.”
+
+“This afternoon will do very well for a beginning. There’s somebody I wish to write to. Could you find me a stamp?”
+
+### A journey of her own
+
+Make sure the person who came home with you has money she can spend independently, private correspondence and somewhere else she could stay. Ask whom she misses. A letter going out of that quiet room might restore a whole part of her world the traveler never saw.
