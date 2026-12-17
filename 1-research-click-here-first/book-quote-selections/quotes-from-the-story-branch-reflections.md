@@ -1288,3 +1288,28 @@ Quotes from public domain books that the AI research library revisited with a se
 > He did not go very far round the corner he gave out completely, and sat down on the steps of a saloon, and hid his face in his hands, and shook all over with dry, racking sobs.
 
 > Dede Antanas had died of the struggle to earn that money—he would have been alive and strong today if he had not had to work in Durham's dark cellars to earn his share.
+
+## Coriolanus, by William Shakespeare, In hunger for bread, not in thirst for revenge:
+
+### Act 1, Scene 1:
+
+> FIRST CITIZEN. You are all resolved rather to die than to famish?
+
+> FIRST CITIZEN. Let us kill him, and we'll have corn at our own price. Is't a verdict?
+> ALL. No more talking on't; let it be done. Away, away!
+
+> SECOND CITIZEN. One word, good citizens.
+
+> MARTIUS. Thanks.—What's the matter, you dissentious rogues,
+> That, rubbing the poor itch of your opinion,
+> Make yourselves scabs?
+
+> MARTIUS. Would the nobility lay aside their ruth
+> And let me use my sword, I'd make a quarry
+> With thousands of these quartered slaves as high
+> As I could pick my lance.
+
+> MARTIUS. They said they were an-hungry, sighed forth proverbs
+> That hunger broke stone walls, that dogs must eat,
+> That meat was made for mouths, that the gods sent not
+> Corn for the rich men only.

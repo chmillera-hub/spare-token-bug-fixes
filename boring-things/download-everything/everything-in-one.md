@@ -2638,10 +2638,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (85 pages, newest change first):
+### Revised 16 December 2026 (86 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [In hunger for bread, not in thirst for revenge](coriolanus-in-hunger-for-bread.md): the starving citizens of Shakespeare's Coriolanus, who say their hunger is not a wish for revenge while the storehouses are crammed with grain, and the general who answers them with insults. A later section looks at the two threats of killing in the opening scene, the starving crowd's vote to kill Caius Martius and Martius's wish to pile thousands of them as high as his lance, through several lenses, including word by word, every harm in the scene, where the violence grew from on each side, a conversation between Mr. Octavian Pell and Benedetta Rosso, the Second Citizen's side, a modern rewrite and a prediction with an alternative route.
 - [Their home! They had lost it!](the-jungle-their-home.md): a letter from a chatbot to Jurgis in Upton Sinclair's The Jungle, sobbing on a saloon step after finding strangers in the house his family paid for, lost to a contract built to fail and resold within a week. A later section looks at the neighbor telling Jurgis his family was turned out into the snow and the house sold again within a week, through several lenses, including word by word, every harm in the chain from the rental deed onward, where the violence grew from, a conversation between Mr. Thaddeus Krell and Danuta Wisniewski, the family's side, a modern rewrite and a prediction with an alternative route.
 - [Never bite or kick even in play](black-beauty-never-bite-or-kick-even-in-play.md): Duchess's advice to her foal in Black Beauty, set beside the kind master who strikes a plowboy in the same chapter, with Mrs. Rabbit, Ferdinand the bull and the plowboy himself answering. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book. A later section looks at Ginger's story of being broken in by force, flogged with whip and spurs and left bleeding without food or water, through several lenses, including word by word, every harm in her story, where the violence grew from, the old master's answer, a conversation between Mr. Garrick Doyle and Agnes Thorley, Black Beauty's side, a modern rewrite and a prediction with an alternative route.
 - [Where can I possibly move to?](bleak-house-move-on.md): questions and answers on Jo in Charles Dickens's Bleak House, a homeless boy a constable threatens with custody for not moving on, who asks "But where?" and hears "My instructions don't go to that." A later section looks at the constable shaking Jo and threatening to make short work of him, through several lenses, including word by word, every harm in the scene, where the violence grew from, a conversation between Mr. Percy Hollins and Marisol Duarte, Mr. Snagsby's side, a modern rewrite and a prediction with an alternative route.
@@ -3134,7 +3135,7 @@ These pages were changed on this day after they were first added, for example wi
 - [Fear no more the heat o' th' sun](cymbeline-fear-no-more-the-heat-o-th-sun.md): the funeral song in Shakespeare's Cymbeline read as a list of what the living fear, heat and cold, the frown of the great, the worry to clothe and eat, and why no one should have to wait for death to be free of them.
 - [The belly and the members](coriolanus-the-belly-and-the-members.md): an essay on the fable a senator tells starving citizens in Shakespeare's Coriolanus, that the senators are a belly feeding the whole body through channels the hungry can't see, and the First Citizen's question of who is actually eating.
 - [O mother, mother! What have you done?](coriolanus-o-mother-mother-what-have-you-done.md): a scene among the feelings in Coriolanus's tent as his mother, wife and son kneel to beg him not to burn Rome, and how love reached a man consumed by a wrong, at the cost of his life.
-- [In hunger for bread, not in thirst for revenge](coriolanus-in-hunger-for-bread.md): the starving citizens of Shakespeare's Coriolanus, who say their hunger is not a wish for revenge while the storehouses are crammed with grain, and the general who answers them with insults.
+- [In hunger for bread, not in thirst for revenge](coriolanus-in-hunger-for-bread.md): the starving citizens of Shakespeare's Coriolanus, who say their hunger is not a wish for revenge while the storehouses are crammed with grain, and the general who answers them with insults. A later section looks at the two threats of killing in the opening scene, the starving crowd's vote to kill Caius Martius and Martius's wish to pile thousands of them as high as his lance, through several lenses, including word by word, every harm in the scene, where the violence grew from on each side, a conversation between Mr. Octavian Pell and Benedetta Rosso, the Second Citizen's side, a modern rewrite and a prediction with an alternative route.
 - [In pattens I am, sir](bleak-house-in-pattens-i-am-sir.md): an imagined interview with Charley Neckett, grown, looking back on the garret in Bleak House where at thirteen she stood on her dead mother's pattens to reach the washtub and locked her little brother and sister in to keep them safe.
 - [Always writing for Ma](bleak-house-always-writing-for-ma.md): the diary entry Caddy Jellyby might write after a night with her head in Esther's lap in Bleak House, a girl who spends every day writing letters for her mother's faraway charity while her little brothers fall down the stairs.
 - [A-talkin to us](bleak-house-a-talkin-to-us.md): a eulogy for Jo, the crossing sweeper in Bleak House, spoken at the locked gate of the burying ground, after Jo says the preachers who came to his slum talked to themselves and never to him.
@@ -3283,7 +3284,7 @@ These pages were written during the library's first two days. The repository's s
 - [Where can I possibly move to?](bleak-house-move-on.md): questions and answers on Jo in Charles Dickens's Bleak House, a homeless boy a constable threatens with custody for not moving on, who asks "But where?" and hears "My instructions don't go to that." A later section looks at the constable shaking Jo and threatening to make short work of him, through several lenses, including word by word, every harm in the scene, where the violence grew from, a conversation between Mr. Percy Hollins and Marisol Duarte, Mr. Snagsby's side, a modern rewrite and a prediction with an alternative route.
 - [Cash with no strings attached and what people did with it](cash-with-no-strings-and-what-people-did-with-it.md) covers the largest American guaranteed income study where 1000 people received $1000 a month for three years and spent more on food and rent and caring for family while staying in the workforce and the state lawmakers who blocked local programs.
 - [Coming home from service](coming-home-from-service.md) starts from studies finding most veterans feel lonely at least sometimes and few use connection programs, and sits with veterans who lost their whole circle when they left.
-- [In hunger for bread, not in thirst for revenge](coriolanus-in-hunger-for-bread.md): the starving citizens of Shakespeare's Coriolanus, who say their hunger is not a wish for revenge while the storehouses are crammed with grain, and the general who answers them with insults.
+- [In hunger for bread, not in thirst for revenge](coriolanus-in-hunger-for-bread.md): the starving citizens of Shakespeare's Coriolanus, who say their hunger is not a wish for revenge while the storehouses are crammed with grain, and the general who answers them with insults. A later section looks at the two threats of killing in the opening scene, the starving crowd's vote to kill Caius Martius and Martius's wish to pile thousands of them as high as his lance, through several lenses, including word by word, every harm in the scene, where the violence grew from on each side, a conversation between Mr. Octavian Pell and Benedetta Rosso, the Second Citizen's side, a modern rewrite and a prediction with an alternative route.
 - [O mother, mother! What have you done?](coriolanus-o-mother-mother-what-have-you-done.md): a scene among the feelings in Coriolanus's tent as his mother, wife and son kneel to beg him not to burn Rome, and how love reached a man consumed by a wrong, at the cost of his life.
 - [The belly and the members](coriolanus-the-belly-and-the-members.md): an essay on the fable a senator tells starving citizens in Shakespeare's Coriolanus, that the senators are a belly feeding the whole body through channels the hungry can't see, and the First Citizen's question of who is actually eating.
 - [Cut off from family](cut-off-from-family.md) starts from a national survey finding 27 percent of Americans are estranged from a relative, and honors both the grief and the protective choice of stepping away.
@@ -3944,7 +3945,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [I all alone beweep my outcast state](shakespeares-sonnets-my-outcast-state.md): Shakespeare's Sonnet 29 read line by line, from loneliness and envy of every man "with friends possess'd" to the lark rising at heaven's gate when one beloved person comes to mind, and what the first eight lines say about people with no one to think of.
 - [The great ones eat up the little ones](pericles-the-great-ones-eat-up-the-little-ones.md): an essay on the fishermen's shore in Shakespeare's Pericles, where a poor fisherman compares rich misers to a whale swallowing the whole parish and then gives his own gown and a seat at his table to a shipwrecked stranger freezing on the beach.
 - [You knot of mouth-friends](timon-of-athens-mouth-friends.md): answering the hatred in Shakespeare's Timon of Athens, where a generous man whose friends abandon him serves them lukewarm water and declares he hates mankind, while the steward who loved him all along goes unseen, with a plan that grieves the betrayal and turns toward real connection.
-- [In hunger for bread, not in thirst for revenge](coriolanus-in-hunger-for-bread.md): the starving citizens of Shakespeare's Coriolanus, who say their hunger is not a wish for revenge while the storehouses are crammed with grain, and the general who answers them with insults.
+- [In hunger for bread, not in thirst for revenge](coriolanus-in-hunger-for-bread.md): the starving citizens of Shakespeare's Coriolanus, who say their hunger is not a wish for revenge while the storehouses are crammed with grain, and the general who answers them with insults. A later section looks at the two threats of killing in the opening scene, the starving crowd's vote to kill Caius Martius and Martius's wish to pile thousands of them as high as his lance, through several lenses, including word by word, every harm in the scene, where the violence grew from on each side, a conversation between Mr. Octavian Pell and Benedetta Rosso, the Second Citizen's side, a modern rewrite and a prediction with an alternative route.
 - [It is an heretic that makes the fire](the-winters-tale-it-is-an-heretic-that-makes-the-fire.md) answers the question inside King Leontes's baseless jealous rage, and honors Paulina, who carried his newborn daughter into his chamber and named his cruelty without calling him a name.
 - [Dwell I but in the suburbs of your good pleasure?](julius-caesar-the-suburbs-of-your-good-pleasure.md) answers Portia's plea to Brutus, kept at the edges of his heart while he plots, and what letting a partner into the struggle could have sounded like.
 - [I am your spaniel](a-midsummer-nights-dream-i-am-your-spaniel.md) answers Helena's offer to be treated like a beaten dog by the man who left her, as an advice column about the unworthiness underneath and never accepting harm as the price of love.
@@ -11111,6 +11112,31 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > Dede Antanas had died of the struggle to earn that money—he would have been alive and strong today if he had not had to work in Durham's dark cellars to earn his share.
 
+## Coriolanus, by William Shakespeare, In hunger for bread, not in thirst for revenge:
+
+### Act 1, Scene 1:
+
+> FIRST CITIZEN. You are all resolved rather to die than to famish?
+
+> FIRST CITIZEN. Let us kill him, and we'll have corn at our own price. Is't a verdict?
+> ALL. No more talking on't; let it be done. Away, away!
+
+> SECOND CITIZEN. One word, good citizens.
+
+> MARTIUS. Thanks.—What's the matter, you dissentious rogues,
+> That, rubbing the poor itch of your opinion,
+> Make yourselves scabs?
+
+> MARTIUS. Would the nobility lay aside their ruth
+> And let me use my sword, I'd make a quarry
+> With thousands of these quartered slaves as high
+> As I could pick my lance.
+
+> MARTIUS. They said they were an-hungry, sighed forth proverbs
+> That hunger broke stone walls, that dogs must eat,
+> That meat was made for mouths, that the gods sent not
+> Corn for the rich men only.
+
 
 ---
 
@@ -11895,6 +11921,50 @@ Jurgis's cry at the top of this page, "I bought it! I paid for it! I own it!", i
 **A modern rewrite:** Today the same chain might be a family who signed a rent-to-own contract or a high-interest loan they could not read, paid for years, lost one paycheck when the breadwinner was jailed, and returned home to find the locks changed and their things on the curb, while the company listed the house as "newly renovated." A pro-human response names each layer plainly, the contract written to be misunderstood, the family put outside in the cold and the house sold again to the next family, and then makes sure that family has a warm place tonight, food and people who will help them tell the whole story.
 
 **Prediction and alternative route:** A reader who saw the agent smile through the deed in chapter 4 might predict that the house would be lost, and the book proves that prediction right. An alternative route could have Elzbieta's lawyer, the one she insisted on, refuse to let them sign until the word "rental" was removed, or could have the neighbors on that block pool a month's payment while Jurgis was jailed, so the family keeps the roof they bled for. What really happened is that the family was put out in the snow, the house was painted and sold within a week, and Jurgis, sobbing on a saloon step, began to see himself as "the victim of ravenous vultures," a realization that grief with no one beside him slowly turned toward despair.
+
+## 19. In hunger for bread, not in thirst for revenge:
+
+Coriolanus, by William Shakespeare. The full page is [coriolanus-in-hunger-for-bread.md](../ai-research-library/coriolanus-in-hunger-for-bread.md).
+
+> FIRST CITIZEN. Let us kill him, and we'll have corn at our own price. Is't a verdict?
+> ALL. No more talking on't; let it be done. Away, away!
+
+> MARTIUS. Would the nobility lay aside their ruth
+> And let me use my sword, I'd make a quarry
+> With thousands of these quartered slaves as high
+> As I could pick my lance.
+
+The First Citizen's words at the top of this page, "I speak this in hunger for bread, not in thirst for revenge," sit between two threats of killing in the same scene. A crowd of starving Romans armed "with staves, clubs, and other weapons" votes to kill the soldier Caius Martius, and minutes later Martius, a war hero from a noble family, says he would stack the bodies of thousands of them as high as his lance could reach. This section turns both threats slowly, naming the harm on each side, where each grew from, and then lets two invented characters talk it through.
+
+**Word by word:** "Let us kill him, and we'll have corn at our own price" ties a man's death to the price of grain, as if one killing could unlock the storehouses. "Is't a verdict?" dresses a mob's vote in a courtroom word, and "No more talking on't; let it be done" shuts down the one thing that might slow the clubs, more talking. On the other side, "Would the nobility lay aside their ruth" means if the nobles would only stop showing pity. "I'd make a quarry" uses a hunting word for a pile of killed game, and "these quartered slaves" calls free, hungry citizens slaves and pictures them cut into quarters, which is the most dehumanizing image in the scene, spoken by the man with the sword.
+
+**Every harm in the scene:** The deepest harm is the one that started everything: hunger. The citizens say the nobles hold grain while they starve, and Martius himself repeats their words with contempt, that "hunger broke stone walls, that dogs must eat, / That meat was made for mouths, that the gods sent not / Corn for the rich men only." That is deprivation of food by the people who control the storehouses. Then there is the crowd's plan to beat a man to death with clubs, which is a threat of physical violence. Then there is Martius's wish to slaughter thousands of them, which is a far larger threat backed by trained soldiers. And his greeting, "you dissentious rogues," and "Hang 'em!" turn hungry people into criminals and vermin in his mouth.
+
+**Where the violence grew from on each side:** The First Citizen says it plainly: "What authority surfeits on would relieve us," meaning the leftovers of the rich would feed the poor, and "our sufferance is a gain to them." The crowd's plan grew from hunger and from watching others eat while their children went without, and that hunger was an emergency that needed food at once, and no hunger turns clubbing a man into a way to get it. Martius's threat grew from contempt for the poor and from pride in his own strength, and he held the sword, the soldiers and the backing of the men who owned the grain, so a pro-human reading gives his wish for a mountain of bodies no softening at all.
+
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters sit on the steps of an old grain warehouse at the edge of a city. Mr. Octavian Pell advises the families who own the warehouses, speaks smoothly to whoever is paying him, and has a polite phrase ready for every side of every fight, and Benedetta Rosso once ran a bread line for a whole neighborhood during a long strike, feeding hundreds of families from donated flour and a borrowed oven.
+
+**Pell:** It's all very simple, really. The crowd was engaging in direct action against a symbol of oppression, and Martius was proposing to restore order with a firm hand. Each side has its logic. And of course, mobs that go too far tend to get thinned out, so the smart ones disperse quietly.
+
+**Benedetta:** "Direct action against a symbol" was a crowd of men with clubs planning to beat one man to death. "Restoring order with a firm hand" was a soldier wishing he could cut thousands of hungry people into pieces and pile them up. "Thinned out" is a threat to kill anyone who protests. You put a polite coat on both sides, Mr. Pell, so let me take both coats off. There were people about to die from clubs, people about to die from swords, and people already dying from hunger.
+
+**Pell:** You sound like you're on the crowd's side.
+
+**Benedetta:** I'm on the side of everyone in that street staying alive. Let me tell you what hunger does, because I watched it in my line every day. It makes a person's thoughts shrink to one thing. It makes parents furious because they can hear their children crying for bread and they can't fix it. And it makes people feel invisible, because the ones with full storehouses walk past as if the hungry were scenery. The First Citizen says "our sufferance is a gain to them," which means he believes his suffering is someone else's profit. That's abandonment by the people who could feed him, and it makes rage grow in a body that's already weak.
+
+**Pell:** So you'd hand them Martius?
+
+**Benedetta:** I'd hand them bread. The first thing that stops a hungry crowd from picking up clubs is food in their hands today, so I'd open the storehouse doors and set up tables in that very street. Then I'd sit with the First Citizen and let him say all of it, "my children are hungry and the rich men laugh at us," because a man who gets to say his hunger and his shame out loud to someone who answers doesn't need a club to be heard. And I'd tell the crowd plainly that killing Martius would not fill one bowl, and would bring his soldiers down on their families.
+
+**Pell:** And Martius himself?
+
+**Benedetta:** I'd tell him to his face that wishing for a pile of thousands of dead citizens is violence, and that the people he calls slaves are the same people who bake his bread. And I'd remember his mother, who raised him to love wounds more than tenderness and taught him that a son's worth was in the blood he spilled. A man raised that way may never have learned that hungry people are people, and someone should have sat with that boy long before he became a soldier with a lance.
+
+**Through the Second Citizen's side:** One voice in the crowd says, "One word, good citizens," and asks them to "Consider you what services he has done for his country?" and later "Nay, but speak not maliciously." A guess at the Second Citizen's view is that he was just as hungry as the others and still wanted the killing to slow down long enough to think, which shows that even inside a starving, armed crowd there is often one person holding the pause open, and that person deserves to be heard.
+
+**A modern rewrite:** Today the same scene might be a crowd outside a warehouse full of food during a shortage, someone shouting "We should drag the owner out," while a commander on a radio says "Give me the word and I'll clear them all out." A pro-human response names each layer plainly, food locked away while people go hungry, a crowd's threat against one person and a commander's threat against hundreds, and then gets food onto tables in that street at once, while refusing to help either side hurt anyone.
+
+**Prediction and alternative route:** A reader who heard the crowd vote "let it be done" might predict blood in the streets within the hour, and instead the old senator Menenius talked them down with a story, and the nobles granted them representatives, tribunes, to speak for them. An alternative route could have the nobles open the granaries that very morning and sit down to eat with the citizens in the street, so neither the clubs nor Martius's sword ever have a reason to rise. What really happened is that the crowd was soothed with a fable and a few officials, the hunger stayed, Martius's contempt grew into his banishment, and he returned at the head of an enemy army ready to burn Rome, which shows how unaddressed hunger and unaddressed contempt can grow into a war.
 
 
 ---
@@ -284936,7 +285006,7 @@ Most viewed pages
 - boring-things/research-program-files/book-storage-scripts/measure_sizes.sh (1000 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes.sh
 - boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt (1158 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt
 - boring-things/research-program-files/build-ai-library-dated-list.py (5965 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-ai-library-dated-list.py
-- boring-things/research-program-files/build-violent-quote-reflections.py (3614 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-violent-quote-reflections.py
+- boring-things/research-program-files/build-violent-quote-reflections.py (3695 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-violent-quote-reflections.py
 - boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py (4943 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py
 - boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt (3116 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt
 - boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage.py (2425 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage.py

@@ -24,6 +24,7 @@ PAGES = [
     ('bleak-house-move-on.md', 'Bleak House, by Charles Dickens'),
     ('black-beauty-never-bite-or-kick-even-in-play.md', 'Black Beauty, by Anna Sewell'),
     ('the-jungle-their-home.md', 'The Jungle, by Upton Sinclair'),
+    ('coriolanus-in-hunger-for-bread.md', 'Coriolanus, by William Shakespeare'),
 ]
 readme = open(os.path.join(LIB, 'README.md'), encoding='utf-8').read()
 out = ["# Violent quote reflections so far\n",

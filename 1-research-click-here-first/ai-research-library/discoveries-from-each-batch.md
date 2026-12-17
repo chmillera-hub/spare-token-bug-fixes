@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 269: a starving crowd and a soldier both dreaming of killing:
+
+- **Two threats in one street:** in Coriolanus the hungry crowd votes "Let us kill him, and we'll have corn at our own price," and Martius answers that if the nobles would stop showing pity he would "make a quarry / With thousands of these quartered slaves," so a reader sees a weak threat and a far larger one side by side.
+- **Hunger as the first harm:** the citizens say "What authority surfeits on would relieve us" and "our sufferance is a gain to them," which names food withheld by those with full storehouses as the emergency underneath both threats.
+- **Euphemism on both sides:** in the new conversation an adviser calls the mob "direct action" and the massacre "restoring order," and a woman who ran a strike bread line takes both coats off and answers with what stops clubs first, bread on tables in that same street today.
+
 ## Run 268: a family put out in the snow by a polite contract:
 
 - **Violence carried out through paperwork:** in The Jungle the deed the agent called "the usual formula" turned out to provide "only for the renting of the property," so after years of payments, an old man's death in the packing-house cellars and a wife's ruined health, one missed month got the family "turned out into the snow."
