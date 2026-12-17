@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 308: a girl treated like a drudge who refuses to treat a rat like vermin:
+
+- **The animal picture turned inside out:** in A Little Princess Sara, now living in a freezing attic as an unpaid servant, imagines people screaming "Oh, a horrid Sara!" and so refuses to scream "horrid rat," which shows how someone looked at like vermin can become the person who stops the label before it does harm.
+- **Two hungry families in one building:** the rat carries the biggest crumb home "for his wife and children," and a girl who often goes to bed hungry feeds a father risking the walk across the floor for his crying children, while the page keeps the people-first rule by noting rats can be moved out of a home without cruelty.
+- **"Another one":** in the new conversation a man who slept in his car remembers a guard saying "we've got another one" about him, and a pest control worker who traps animals alive names that as pest talk, offers to remove his mouse and seal his room, and picks him up for a Sunday supper.
+
 ## Run 307: the wrong red bottle and a door shut on an orphan:
 
 - **A grown-up's slip lands on a child:** in Anne of Green Gables Marilla put the cordial in the cellar instead of the pantry, so Anne served currant wine believing it was juice, and the page reads Anne's wail "I meant to be so—so—hospitable" as the heart of a chapter about a child punished for trying to give her friend something delicious.

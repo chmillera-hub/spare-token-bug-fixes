@@ -2135,3 +2135,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > "I don't think you are a fit little girl for Diana to associate with. You'd better go home and behave yourself."
 
 > "Poor little soul," she murmured, lifting a loose curl of hair from the child's tear-stained face.
+
+## A Little Princess, by Frances Hodgson Burnett, I dare say it is rather hard to be a rat:
+
+### Chapter 9, Melchisedec:
+
+> "I dare say it is rather hard to be a rat," she mused. "Nobody likes you. People jump and run away and scream out, 'Oh, a horrid rat!' I shouldn't like people to scream and jump and say, 'Oh, a horrid Sara!' the moment they saw me. And set traps for me, and pretend they were dinner. It's so different to be a sparrow. But nobody asked this rat if he wanted to be a rat when he was made. Nobody said, 'Wouldn't you rather be a sparrow?'"
+
+> "Come on," said Sara; "I'm not a trap. You can have them, poor thing! Prisoners in the Bastille used to make friends with rats. Suppose I make friends with you."
+
+> Perhaps there is a language which is not made of words and everything in the world understands it. Perhaps there is a soul hidden in everything and it can always speak, without even making a sound, to another soul.
+
+> "You see," said Sara, "that is for his wife and children. He is very nice. He only eats the little bits. After he goes back I can always hear his family squeaking for joy."
+
+> "He IS a person," said Sara. "He gets hungry and frightened, just as we do; and he is married and has children. How do we know he doesn't think things, just as we do? His eyes look as if he was a person. That was why I gave him a name."
