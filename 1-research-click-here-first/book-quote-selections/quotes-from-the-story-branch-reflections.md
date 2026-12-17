@@ -2149,3 +2149,19 @@ Quotes from public domain books that the AI research library revisited with a se
 > "You see," said Sara, "that is for his wife and children. He is very nice. He only eats the little bits. After he goes back I can always hear his family squeaking for joy."
 
 > "He IS a person," said Sara. "He gets hungry and frightened, just as we do; and he is married and has children. How do we know he doesn't think things, just as we do? His eyes look as if he was a person. That was why I gave him a name."
+
+## The Wind in the Willows, by Kenneth Grahame, So Otter goes there every night and watches—on the chance:
+
+### Chapter 7, The Piper at the Gates of Dawn:
+
+> "So Otter goes there every night and watches—on the chance, you know, just on the chance!"
+>
+> They were silent for a time, both thinking of the same thing—the lonely, heart-sore animal, crouched by the ford, watching and waiting, the long night through—on the chance.
+
+> "Rat," said the Mole, "I simply can't go and turn in, and go to sleep, and do nothing, even though there doesn't seem to be anything to be done."
+
+> "Afraid?" murmured the Rat, his eyes shining with unutterable love. "Afraid! Of Him? O, never, never! And yet—and yet—O, Mole, I am afraid!"
+
+> For this is the last best gift that the kindly demi-god is careful to bestow on those to whom he has revealed himself in their helping: the gift of forgetfulness.
+
+> Looking up the river, they could see Otter start up, tense and rigid, from out of the shallows where he crouched in dumb patience, and could hear his amazed and joyous bark

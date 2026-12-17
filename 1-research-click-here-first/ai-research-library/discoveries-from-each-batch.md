@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 309: a father's vigil at the ford and a horned guardian who keeps a lost child safe:
+
+- **Not keeping watch alone:** in The Wind in the Willows Otter crouches by the ford every night "on the chance" his lost son returns, and Mole's "I simply can't go and turn in... and do nothing" turns a friend's lonely vigil into a shared search, while Rat's gentle questioning shows how to hear "I just want some air" as "something is wrong."
+- **Horns and hooves read for their gift:** horned and hoofed figures were long used to picture devils, and Grahame makes the horned one the kindly "Friend and Helper" with the baby otter "sleeping soundly in entire peace and contentment" between his hooves, a lesson against judging a being's heart by how wild it looks.
+- **The ache after awe:** the "gift of forgetfulness" spares the friends a memory too vast to carry and leaves a faint longing, so the page suggests telling someone, writing it down or returning to the place so a moment of beauty is not left to fade alone.
+
 ## Run 308: a girl treated like a drudge who refuses to treat a rat like vermin:
 
 - **The animal picture turned inside out:** in A Little Princess Sara, now living in a freezing attic as an unpaid servant, imagines people screaming "Oh, a horrid Sara!" and so refuses to scream "horrid rat," which shows how someone looked at like vermin can become the person who stops the label before it does harm.
