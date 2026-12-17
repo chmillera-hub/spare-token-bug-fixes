@@ -36,6 +36,7 @@ PAGES = [
     ('north-and-south-if-neighbours-doesnt-see-after-neighbours.md', 'North and South, by Elizabeth Gaskell'),
     ('mary-barton-we-donnot-want-dainties-we-want-bellyfuls.md', 'Mary Barton, by Elizabeth Gaskell'),
     ('little-dorrit-i-have-a-light-hand.md', 'Little Dorrit, by Charles Dickens'),
+    ('david-copperfield-i-should-wash-him.md', 'David Copperfield, by Charles Dickens'),
 ]
 readme = open(os.path.join(LIB, 'README.md'), encoding='utf-8').read()
 out = ["# Violent quote reflections so far\n",

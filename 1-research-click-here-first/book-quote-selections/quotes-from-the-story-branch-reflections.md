@@ -1580,3 +1580,23 @@ Quotes from public domain books that the AI research library revisited with a se
 > 'It's ugly,' returned the little man, who had risen, and was brightening his knife upon his shoe, as he leaned an arm against the wall.
 
 > 'Why, unless you did,' returned the jailer, 'you might depart in so many pieces that it would be difficult to get you together again. There's a crowd, Monsieur Rigaud, and it doesn't love you.'
+
+## David Copperfield, by Charles Dickens, I should wash him!:
+
+### Chapter 4, I Fall into Disgrace:
+
+> He walked me up to my room slowly and gravely--I am certain he had a delight in that formal parade of executing justice--and when we got there, suddenly twisted my head under his arm.
+
+> 'Mr. Murdstone! Sir!' I cried to him. 'Don't! Pray don't beat me! I have tried to learn, sir, but I can't learn while you and Miss Murdstone are by. I can't indeed!'
+
+> He beat me then, as if he would have beaten me to death.
+
+> I saw my mother stop her ears then, and I heard her crying.
+
+> My stripes were sore and stiff, and made me cry afresh, when I moved; but they were nothing to the guilt I felt. It lay heavier on my breast than if I had been a most atrocious criminal, I dare say.
+
+> 'Yes, my own precious Davy,' she replied. 'Be as soft as a mouse, or the Cat'll hear us.'
+
+### Chapter 5, I Am Sent Away from Home:
+
+> 'No, Copperfield,' says he, gravely, 'that's not a dog. That's a boy. My instructions are, Copperfield, to put this placard on your back.

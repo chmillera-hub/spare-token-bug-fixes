@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 281: a child beaten as if to death and then labeled as the one who bites:
+
+- **Beating dressed as ceremony:** in David Copperfield Murdstone takes an eight-year-old upstairs with a cane, the boy noticing "a delight in that formal parade of executing justice," twists his head "as in a vice," and "beat me then, as if he would have beaten me to death."
+- **The child who ends up feeling wicked:** after biting the hand that held him, David lies locked in for five days and says the guilt "lay heavier on my breast than if I had been a most atrocious criminal," and then he is sent to school wearing a placard, "TAKE CARE OF HIM. HE BITES."
+- **Two kinds of powerless love:** his mother "stop her ears" and cried while Miss Murdstone held her back, and his nurse Peggotty whispered "my own precious Davy" through the keyhole, the only care he received, which shows how much a single voice refusing to abandon a child can matter.
+
 ## Run 280: a slap called playful and a death called her fury:
 
 - **An evil genius inside the novel:** in Little Dorrit Rigaud says "I may have been seen to slap her face--nothing more. I have a light hand," and "I have done it almost playfully," turning a blow into a rumor, then a lesson, then a game.
