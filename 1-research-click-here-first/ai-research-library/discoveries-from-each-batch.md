@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 304: the invisible jump, the house of cards and the unasked princess:
+
+- **Merit nobody saw:** in Andersen's "The Leap-Frog" the Flea jumps so high that "nobody could see where he went to; so they all asserted he had not jumped at all," which pictures the quiet work, such as cooking every meal or listening at three in the morning, that goes uncounted because nobody was watching.
+- **A person treated as a prize:** the King promises "my daughter to him who jumps highest" because "it is not so amusing where there is no prize," and the Princess never speaks or gets asked, so the page reads her as a person sorted into an object and asks the question the King skipped.
+- **One witness changes the story:** in the new conversation a stage manager tells a juggler who lost that she saw him pick up his dropped clubs scared and keep going, and offers to sit in the front row with her lunch every Saturday to tell him everything she sees.
+
 ## Run 303: a lonely collar, a garter's boundary and a clean white page:
 
 - **Asking is speech and pressing closer is not:** in Andersen's "The False Collar" the collar fairly asks the garter's name, and the harm starts when she says "Don't come so near me" twice and he keeps edging closer and calls her "Prude!", which shows how an insult after a no can teach people that saying no is dangerous.

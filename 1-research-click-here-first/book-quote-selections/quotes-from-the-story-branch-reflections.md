@@ -2067,3 +2067,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > "I have had such an immense number of sweethearts!" said the collar. "I could not be in peace!"
 
 > "I am extremely sorry for the garter--I mean the girdle--that went into the water-tub. I have much on my conscience, I want to become white paper!"
+
+## Andersen's Fairy Tales, by Hans Christian Andersen, A fine exterior is what people look at now-a-days:
+
+### The Leap-Frog:
+
+> "I will give my daughter to him who jumps highest," exclaimed the King; "for it is not so amusing where there is no prize to jump for."
+
+> The Leap-frog said nothing; but people gave it as their opinion, that he therefore thought the more; and when the housedog snuffed at him with his nose, he confessed the Leap-frog was of good family.
+
+> The Flea jumped so high that nobody could see where he went to; so they all asserted he had not jumped at all; and that was dishonorable.
+
+> "I only hope he is not unwell," said the house-dog; when, pop! he made a jump all on one side into the lap of the Princess, who was sitting on a little golden stool close by.
+
+> "It's all the same to me," said the Flea. "She may have the old Leap-frog, for all I care. I jumped the highest; but in this world merit seldom meets its reward. A fine exterior is what people look at now-a-days."
