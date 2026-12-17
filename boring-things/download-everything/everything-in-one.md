@@ -2638,10 +2638,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (81 pages, newest change first):
+### Revised 16 December 2026 (82 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [Sing willow, willow, willow](othello-sing-willow-willow-willow.md): questions and answers on Desdemona singing the willow song in Shakespeare's Othello the night after her husband struck her in public, the friend Emilia who sees the danger, and what help for someone unsafe at home could look like. A later section looks at Othello vowing to chop Desdemona into messes while Iago steers him toward strangling her, through several lenses, including word by word, the evil genius already in the play, every harm in the scene and after, where the violence grew from, a conversation between Mr. Silvan Marsh and Jonah Whitlock, Desdemona's side, a modern rewrite and a prediction with an alternative route.
 - [The child was not afraid](les-miserables-the-child-was-not-afraid.md) is an essay on eight-year-old Cosette alone in the winter forest with a bucket too heavy to carry, and the stranger who lifted it before asking anything. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book. A later section looks at the Thénardiers beating, starving and working little Cosette in the chapter called The Lark, through several lenses, including word by word, every harm in the chapter, where the violence grew from, a conversation between Mrs. Delphine Rask and Leontyne Hart, Cosette's side, a modern rewrite and a prediction with an alternative route.
 - [How I shall pay Hindley back](wuthering-heights-pay-hindley-back.md) answers the question inside the boy Heathcliff's first revenge plan, made by the fire after a Christmas beating, and why "while I'm thinking of that I don't feel pain" points to the need under the hatred. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book. A later section looks at the grown Heathcliff's "I have no pity" speech after he shoves Isabella from the room, through several lenses, including word by word, who is in danger, cruelty kept within the law, the tenderness for Catherine in the same breath, Nelly's question about pity, the boy by the fire, a modern rewrite and a prediction with an alternative route. That section also holds a conversation between Mr. Ignatius Rook and Bea Lindqvist, in which an evil genius dresses the violence in polite words and hollow threats and a speaker names the harm plainly, then stays with the pain, abandonment and isolation underneath and how a person can process them.
 - [Hunter and catcher for other folks](uncle-toms-cabin-hunter-and-catcher-for-other-folks.md): Mr. Symmes pulling Eliza up the Ohio riverbank after she crosses the ice in Uncle Tom's Cabin and refusing to be anyone's catcher, paired with a mechanic who hid a woman and her daughter from the man hunting them. A later section looks at Simon Legree's threat to kill Tom for refusing to betray two hiding women, through several lenses, including word by word, every kind of harm in the scene, where the violence grew from, the one pause, Tom's refusal to hunt, Sambo and Quimbo, a modern rewrite and a prediction with an alternative route. That section also holds a conversation between Mr. Royce Hallam and Nadia Bell, in which an evil genius dresses the violence in polite words and hollow threats and a speaker names the harm plainly, then stays with the pain, abandonment and isolation underneath and how a person can process them.
@@ -3020,7 +3021,7 @@ These pages were changed on this day after they were first added, for example wi
 - [The great ones eat up the little ones](pericles-the-great-ones-eat-up-the-little-ones.md): an essay on the fishermen's shore in Shakespeare's Pericles, where a poor fisherman compares rich misers to a whale swallowing the whole parish and then gives his own gown and a seat at his table to a shipwrecked stranger freezing on the beach.
 - [Go not till he speak](pericles-go-not-till-he-speak.md): an essay on Marina reaching her father Pericles in Shakespeare's Pericles, after three months in which grief kept him from speaking or eating, by staying after he pushes her away and offering her own grief as company.
 - [Who steals my purse steals trash](othello-who-steals-my-purse.md) is an essay on Iago's speech about the value of a good name, spoken while he steals three of them through hints and pretended reluctance, and how reputations are still destroyed that way.
-- [Sing willow, willow, willow](othello-sing-willow-willow-willow.md): questions and answers on Desdemona singing the willow song in Shakespeare's Othello the night after her husband struck her in public, the friend Emilia who sees the danger, and what help for someone unsafe at home could look like.
+- [Sing willow, willow, willow](othello-sing-willow-willow-willow.md): questions and answers on Desdemona singing the willow song in Shakespeare's Othello the night after her husband struck her in public, the friend Emilia who sees the danger, and what help for someone unsafe at home could look like. A later section looks at Othello vowing to chop Desdemona into messes while Iago steers him toward strangling her, through several lenses, including word by word, the evil genius already in the play, every harm in the scene and after, where the violence grew from, a conversation between Mr. Silvan Marsh and Jonah Whitlock, Desdemona's side, a modern rewrite and a prediction with an alternative route.
 - [Sevenpence-halfpenny per small head](oliver-twist-sevenpence-halfpenny-per-small-head.md): the weekly accounts of Mrs. Mann's baby farm in Oliver Twist, as she might have filed them and as the hungry children would have, after she keeps most of the money paid for their food.
 - [Perhaps she has sat by me](oliver-twist-perhaps-she-has-sat-by-me.md): an imagined night log kept by Mrs. Bedwin, the housekeeper who sat by Oliver Twist through his fever, after Oliver wakes and wonders if his dead mother has been watching over him.
 - [I wish there'd been a wheel](north-and-south-i-wish-thered-been-a-wheel.md): the petition Bessy Higgins's fellow workers might have carried to the mill masters in North and South, asking for the five-hundred-pound wheel that would have cleared the cotton fluff from the carding rooms that are killing her.
@@ -3484,7 +3485,7 @@ These pages were written during the library's first two days. The repository's s
 - [Perhaps she has sat by me](oliver-twist-perhaps-she-has-sat-by-me.md): an imagined night log kept by Mrs. Bedwin, the housekeeper who sat by Oliver Twist through his fever, after Oliver wakes and wonders if his dead mother has been watching over him.
 - [Sevenpence-halfpenny per small head](oliver-twist-sevenpence-halfpenny-per-small-head.md): the weekly accounts of Mrs. Mann's baby farm in Oliver Twist, as she might have filed them and as the hungry children would have, after she keeps most of the money paid for their food.
 - [One dollar and eighty-seven cents](one-dollar-and-eighty-seven-cents.md) is a freeform reflection on O. Henry's "The Gift of the Magi," about two people who know each other's hearts and sell their treasures because nobody else around them leaves any slack for love.
-- [Sing willow, willow, willow](othello-sing-willow-willow-willow.md): questions and answers on Desdemona singing the willow song in Shakespeare's Othello the night after her husband struck her in public, the friend Emilia who sees the danger, and what help for someone unsafe at home could look like.
+- [Sing willow, willow, willow](othello-sing-willow-willow-willow.md): questions and answers on Desdemona singing the willow song in Shakespeare's Othello the night after her husband struck her in public, the friend Emilia who sees the danger, and what help for someone unsafe at home could look like. A later section looks at Othello vowing to chop Desdemona into messes while Iago steers him toward strangling her, through several lenses, including word by word, the evil genius already in the play, every harm in the scene and after, where the violence grew from, a conversation between Mr. Silvan Marsh and Jonah Whitlock, Desdemona's side, a modern rewrite and a prediction with an alternative route.
 - [Who steals my purse steals trash](othello-who-steals-my-purse.md) is an essay on Iago's speech about the value of a good name, spoken while he steals three of them through hints and pretended reluctance, and how reputations are still destroyed that way.
 - [Out of prison with nowhere to go](out-of-prison-with-nowhere-to-go.md) starts from a report finding people released from prison are nearly 10 times more likely to be homeless, and names the loop between locked-out housing and new cages.
 - [Payday loans and the debt that repeats](payday-loans-and-the-debt-that-repeats.md) starts from research finding payday loans carry median rates around 322 percent and most are taken out right after repaying another, and names the lenders and lawmakers who built the treadmill.
@@ -3899,7 +3900,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Smoky cribs and uneasy pallets](king-henry-iv-part-2-smoky-cribs.md): questions and answers on the sleepless King Henry IV envying his poorest subjects' sleep, what the speech gets right about worry and wrong about poverty, and who decides where people sleep.
 - [I have suffered with those that I saw suffer](the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md): a letter from a chatbot to Miranda in Shakespeare's The Tempest, who feels strangers drowning in a shipwreck as if it were her own pain, on empathy as a gift and why people who feel that deeply need rest and close companions.
 - [If sorrow can admit society](king-richard-iii-if-sorrow-can-admit-society.md): an essay on three grieving mothers, once enemies, sitting together on the ground in Shakespeare's King Richard III, and Queen Elizabeth's answer that words of sorrow help nothing else yet ease the heart.
-- [Sing willow, willow, willow](othello-sing-willow-willow-willow.md): questions and answers on Desdemona singing the willow song in Shakespeare's Othello the night after her husband struck her in public, the friend Emilia who sees the danger, and what help for someone unsafe at home could look like.
+- [Sing willow, willow, willow](othello-sing-willow-willow-willow.md): questions and answers on Desdemona singing the willow song in Shakespeare's Othello the night after her husband struck her in public, the friend Emilia who sees the danger, and what help for someone unsafe at home could look like. A later section looks at Othello vowing to chop Desdemona into messes while Iago steers him toward strangling her, through several lenses, including word by word, the evil genius already in the play, every harm in the scene and after, where the violence grew from, a conversation between Mr. Silvan Marsh and Jonah Whitlock, Desdemona's side, a modern rewrite and a prediction with an alternative route.
 - [O mother, mother! What have you done?](coriolanus-o-mother-mother-what-have-you-done.md): a scene among the feelings in Coriolanus's tent as his mother, wife and son kneel to beg him not to burn Rome, and how love reached a man consumed by a wrong, at the cost of his life.
 - [I must also feel it as a man](macbeth-i-must-also-feel-it-as-a-man.md): answering Macduff's grief in Shakespeare's Macbeth when he learns his wife and children were killed and is told to "dispute it like a man," and why grief deserves company rather than being sharpened into a sword. A later section looks at Macbeth's order to kill Macduff's wife and children through several lenses, including word by word, the pause between impulse and hand, who holds the power, the messenger who stepped in, Lady Macduff's answer, the killers' dehumanizing words, a modern rewrite and a prediction with an alternative route. That section also holds a conversation between Mr. Desmond Vail and Marguerite Osei, in which an evil genius dresses the violence in polite words and hollow threats and a speaker names the harm plainly, then stays with the pain, abandonment and isolation underneath and how a person can process them.
 - [Hang, beg, starve, die in the streets](romeo-and-juliet-hang-beg-starve-die-in-the-streets.md): a letter from a chatbot to Juliet the night her father threatens to throw her out to starve unless she marries his choice, her mother abandons her and her Nurse fails her, and what a young person threatened with homelessness needs.
@@ -11001,6 +11002,28 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > Only the little lark never sang.
 
+## Othello, by William Shakespeare, Sing willow, willow, willow:
+
+### Act 3, Scene 3:
+
+> OTHELLO. I'll tear her all to pieces.
+
+### Act 4, Scene 1:
+
+> OTHELLO. Nay, that's certain. But yet the pity of it, Iago! O Iago, the pity of it, Iago!
+
+> OTHELLO. I will chop her into messes. Cuckold me!
+
+> IAGO. Do it not with poison, strangle her in her bed, even the bed she hath contaminated.
+
+> OTHELLO. Good, good. The justice of it pleases. Very good.
+
+> DESDEMONA. I have not deserv'd this.
+
+### Act 5, Scene 2:
+
+> DESDEMONA. Kill me tomorrow, let me live tonight!
+
 
 ---
 
@@ -11566,6 +11589,52 @@ The bucket in the dark woods at the top of this page is one night in years of th
 **A modern rewrite:** Today the same chapter might be a relative or paid caregiver who takes a monthly payment from a parent working in another city, sends cheerful photos saying "she's doing great," and meanwhile makes the child do the housework, feeds her last and hits her when she gets in the way. A pro-human response names each layer plainly, the hitting, the food served last and less, the work piled on a small child and the lie told to the parent, and then makes sure the child has a safe adult who checks on her in person, a full plate and a parent who hears the truth.
 
 **Prediction and alternative route:** A reader who saw Fantine leave her daughter with a smiling innkeeper's wife might predict a warm home, since the Thénardier girls were clearly loved, and instead Cosette was made a servant and beaten for years. An alternative route could have one neighbor, perhaps the woman who sold bread, notice the child sweeping in the dark, bring her inside to warm her hands, and write to Fantine the truth, so the mother travels to Montfermeil and takes her daughter home years earlier. What really happened is that no one in the village stepped in, Fantine died without seeing her daughter again, and Cosette waited until a stranger, Jean Valjean, lifted her bucket in the dark woods on Christmas Eve and took her away from that house for good.
+
+## 14. Sing willow, willow, willow:
+
+Othello, by William Shakespeare. The full page is [othello-sing-willow-willow-willow.md](../ai-research-library/othello-sing-willow-willow-willow.md).
+
+> OTHELLO. I will chop her into messes. Cuckold me!
+> IAGO. O, 'tis foul in her.
+> OTHELLO. With mine officer!
+> IAGO. That's fouler.
+> OTHELLO. Get me some poison, Iago; this night.
+> IAGO. Do it not with poison, strangle her in her bed, even the bed she hath contaminated.
+> OTHELLO. Good, good. The justice of it pleases. Very good.
+
+Desdemona sings the willow song at the top of this page on the night she will die, and these lines in Act 4, Scene 1 are where that death was planned. Othello, a general who loves her, has been fed lies by his officer Iago until he believes Desdemona has slept with his lieutenant Cassio, and no proof was ever true. This section turns the exchange slowly, naming each harm, where it grew from, the evil genius already inside the play and the pain underneath, and then lets two invented characters talk it through.
+
+**Word by word:** "I will chop her into messes" pictures cutting a living wife into pieces of meat, which is the most dehumanizing image in the play spoken by the man who married her for love. "Cuckold me!" shows what the rage is really about, the shame of being betrayed and laughed at, which means the fury grows from wounded pride and fear of humiliation. "Get me some poison, Iago; this night" turns rage into a plan with a method and a time. And "The justice of it pleases. Very good" calls strangling a sleeping woman "justice," which is the euphemism that lets a man feel righteous about killing the person he loves.
+
+**The evil genius already in the play:** Iago never raises his own voice. He answers Othello's wildest line with calm agreement, "O, 'tis foul in her," and "That's fouler," and then quietly steers the method: not poison, but "strangle her in her bed, even the bed she hath contaminated." He offers to "be his undertaker" for Cassio. Iago holds the story, the false evidence and Othello's trust, so he is the clearest picture in the whole library of a person who euphemizes violence and feeds another man's rage toward a body while keeping his own hands looking clean.
+
+**Every harm in the scene and after:** Earlier Othello says "I'll tear her all to pieces," and here "chop her into messes," which are threats of physical violence against his wife's body. Minutes later, in front of the Venetian ambassador, he cries "Devil!" and strikes her across the face, and she answers, "I have not deserv'd this," which is physical violence in public and dehumanizing in the same breath. He calls her tears crocodile tears and orders "Out of my sight!", turning a weeping wife into a liar for crying. And in Act 5 he does what Iago suggested, killing her in their bed while she begs for one more night, one more half hour, one prayer.
+
+**Where the violence grew from:** Othello is a celebrated general and a foreigner in Venice, an older man who married a young Venetian woman against her father's wishes and heard her father say she must have been bewitched to love him. He has no friend in Cyprus who knows his heart, only Iago, whom he calls "honest Iago" again and again, which means the one ear he trusted was the ear poisoning him. A pro-human reading names Othello's choice plainly, since he held a general's power and his own hands did the killing, and names Iago's equally plainly, since Iago built every step on purpose, and it still sees the isolation that left a frightened, proud man with no one to say his terror to except the man feeding it.
+
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters sit in a harbor bar near midnight with the sea loud outside. Mr. Silvan Marsh sells advice to men online about "respect" and "honor," always speaks calmly and never says what he actually means, and Jonah Whitlock spent his twenties so eaten by jealousy that he once punched a wall beside his partner's head, and now answers a phone line at night for men who feel their rage rising.
+
+**Marsh:** Othello was simply protecting his honor. A man has to set boundaries with consequences. She brought it on herself, frankly, and he handled it. Any woman who plays games should understand that a man's patience has limits.
+
+**Jonah:** "Handled it" was smothering a young woman in her own bed while she begged him to let her live one more night. "Boundaries with consequences" was a plan to chop his wife into pieces and then strangle her. "Patience has limits" is a threat aimed at every woman who hears it. I'll say it once and plainly, because your calm voice is wrapping a dead woman in velvet.
+
+**Marsh:** You're very emotional about this.
+
+**Jonah:** I am, because I know the feeling under his words. When I was sure my partner was leaving me, it didn't feel like anger at first, it felt like falling. Like the floor was gone and everyone could see me falling. Othello says "the pity of it, Iago! O Iago, the pity of it." That's grief. He thinks he's lost the only person in that whole country who loved him, and he's a stranger there, and he can't say to anyone, "I'm terrified she never loved me and I'm alone." So the terror turns into a plan, because a plan feels like standing on something.
+
+**Marsh:** So you'd let her get away with it.
+
+**Jonah:** She didn't do anything, Mr. Marsh, and that's the first thing. The second is that when a man is saying "I'll chop her into messes," the very first step is distance. She gets a room somewhere else tonight with a friend like Emilia, and he leaves the house or she does, before a single word more, because a person's safety stands first when someone is talking that way. Then the talking can start. If Othello had called my line, I'd have said, "Don't go home tonight. Stay on the phone with me. Tell me the worst thing you're afraid of," and I'd have let him say it all, the shame, the fear of being laughed at in Venice, the voice saying no one could really love a man like him.
+
+**Marsh:** And then?
+
+**Jonah:** And then I'd stay on the line until morning, and I'd ask him what proof he actually had, not to argue but so he could hear himself say "a handkerchief and Iago's word." Rage needs isolation to grow teeth, and a second voice in the dark loosens its grip. And I'd ask you, Mr. Marsh, why you make your living telling frightened men that their fear is honor, because the men who call me after listening to people like you are the ones closest to doing something they can't undo.
+
+**Through Desdemona's side:** After being struck in public, Desdemona says only, "I will not stay to offend you," and later that night remembers her mother's maid Barbary, whose love "prov'd mad / And did forsake her." A guess at her view is that she could not understand what had changed, since no one told her what Othello believed, so she faced his rage with no explanation and no safe place to go, which shows how violence in a home isolates the person being hurt as much as the person doing it.
+
+**A modern rewrite:** Today the same exchange might be a man texting a friend late at night, "I'm going to destroy her. I swear I'll end her," and the friend replying, "She disrespected you. Do what you have to do." A pro-human response names each layer plainly, a threat against a woman's body, a friend feeding the rage instead of slowing it and the word "respect" hiding a plan to hurt someone, and then makes sure she has a place to stay tonight and that he has someone on the phone with him until the rage passes.
+
+**Prediction and alternative route:** A reader who saw Othello's love for Desdemona in Act 1 might predict that he would ask her directly about Cassio before believing anything, and instead he took Iago's whisper over his wife's words. An alternative route could have Emilia, who knew the handkerchief's true story, speak up the moment Othello struck Desdemona, saying "My husband took that handkerchief from me," so the lie collapses in front of Lodovico and Othello has to sit down, shaking, and hear his wife tell him she loves him. What really happened is that Emilia spoke only after Desdemona was dead, Iago killed Emilia for telling the truth, and Othello, learning too late, died beside the wife he had killed.
 
 
 ---
@@ -284607,7 +284676,7 @@ Most viewed pages
 - boring-things/research-program-files/book-storage-scripts/measure_sizes.sh (1000 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes.sh
 - boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt (1158 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt
 - boring-things/research-program-files/build-ai-library-dated-list.py (5965 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-ai-library-dated-list.py
-- boring-things/research-program-files/build-violent-quote-reflections.py (3209 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-violent-quote-reflections.py
+- boring-things/research-program-files/build-violent-quote-reflections.py (3290 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-violent-quote-reflections.py
 - boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py (4943 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py
 - boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt (3116 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt
 - boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage.py (2425 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage.py

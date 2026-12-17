@@ -1182,3 +1182,25 @@ Quotes from public domain books that the AI research library revisited with a se
 > It was a heart-breaking thing to see this poor child, not yet six years old, shivering in the winter in her old rags of linen, full of holes, sweeping the street before daylight, with an enormous broom in her tiny red hands, and a tear in her great eyes.
 
 > Only the little lark never sang.
+
+## Othello, by William Shakespeare, Sing willow, willow, willow:
+
+### Act 3, Scene 3:
+
+> OTHELLO. I'll tear her all to pieces.
+
+### Act 4, Scene 1:
+
+> OTHELLO. Nay, that's certain. But yet the pity of it, Iago! O Iago, the pity of it, Iago!
+
+> OTHELLO. I will chop her into messes. Cuckold me!
+
+> IAGO. Do it not with poison, strangle her in her bed, even the bed she hath contaminated.
+
+> OTHELLO. Good, good. The justice of it pleases. Very good.
+
+> DESDEMONA. I have not deserv'd this.
+
+### Act 5, Scene 2:
+
+> DESDEMONA. Kill me tomorrow, let me live tonight!

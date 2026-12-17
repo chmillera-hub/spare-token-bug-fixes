@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 264: a husband's rage fed by a calm voice:
+
+- **Murder renamed justice:** in Othello the general vows "I will chop her into messes," Iago calmly advises "strangle her in her bed," and Othello answers "The justice of it pleases," which shows a euphemism letting a man feel righteous about killing the person he loves.
+- **Grief and shame under the rage:** Othello cries "the pity of it, Iago!", a stranger in Venice with no friend but the man poisoning him, so terror of being unloved and laughed at turned into a plan because a plan felt like solid ground.
+- **Distance first, then a voice in the dark:** in the new conversation a man who once punched a wall beside his partner's head says the first step is getting her to a safe room tonight, and the second is staying on the phone with the man until morning, since rage needs isolation to grow teeth.
+
 ## Run 263: a child beaten for moving and fed under the table:
 
 - **Watching the love she was refused:** in Les Misérables Cosette is "incessantly punished, scolded, ill-used, beaten" while "two little creatures like herself" in the same room are adored, so the deepest wound is seeing daily the care withheld from her.
