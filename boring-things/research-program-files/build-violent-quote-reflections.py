@@ -18,6 +18,7 @@ PAGES = [
     ('great-expectations-glad-you-enjoy-it.md', 'Great Expectations, by Charles Dickens'),
     ('dracula-a-stranger-in-a-strange-land.md', 'Dracula, by Bram Stoker'),
     ('hamlet-there-is-rosemary-for-remembrance.md', 'Hamlet, by William Shakespeare'),
+    ('les-miserables-the-child-was-not-afraid.md', 'Les Misérables, by Victor Hugo'),
 ]
 readme = open(os.path.join(LIB, 'README.md'), encoding='utf-8').read()
 out = ["# Violent quote reflections so far\n",

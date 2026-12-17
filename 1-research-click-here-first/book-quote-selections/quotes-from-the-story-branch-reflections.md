@@ -1164,3 +1164,21 @@ Quotes from public domain books that the AI research library revisited with a se
 ### Act 4, Scene 3:
 
 > HAMLET. Not where he eats, but where he is eaten. A certain convocation of politic worms are e'en at him.
+
+## Les Misérables, by Victor Hugo, The child was not afraid:
+
+### Volume I, Book Fourth, Chapter III, The Lark:
+
+> They fed her on what all the rest had left—a little better than the dog, a little worse than the cat. Moreover, the cat and the dog were her habitual table-companions; Cosette ate with them under the table, from a wooden bowl similar to theirs.
+
+> The Thénardiers replied invariably, "Cosette is doing wonderfully well."
+
+> Certain natures cannot love on the one hand without hating on the other. Mother Thénardier loved her two daughters passionately, which caused her to hate the stranger.
+
+> Cosette could not make a motion which did not draw down upon her head a heavy shower of violent blows and unmerited chastisement. The sweet, feeble being, who should not have understood anything of this world or of God, incessantly punished, scolded, ill-used, beaten, and seeing beside her two little creatures like herself, who lived in a ray of dawn!
+
+> "Those Thénardiers are good people. They are not rich, and yet they are bringing up a poor child who was abandoned on their hands!"
+
+> It was a heart-breaking thing to see this poor child, not yet six years old, shivering in the winter in her old rags of linen, full of holes, sweeping the street before daylight, with an enormous broom in her tiny red hands, and a tear in her great eyes.
+
+> Only the little lark never sang.

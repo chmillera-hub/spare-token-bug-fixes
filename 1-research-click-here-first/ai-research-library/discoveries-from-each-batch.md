@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 263: a child beaten for moving and fed under the table:
+
+- **Watching the love she was refused:** in Les Misérables Cosette is "incessantly punished, scolded, ill-used, beaten" while "two little creatures like herself" in the same room are adored, so the deepest wound is seeing daily the care withheld from her.
+- **Love that believes it must hate:** Madame Thénardier "loved her two daughters passionately, which caused her to hate the stranger," as if a small girl took the air her daughters breathed, while the village called the couple "good people."
+- **A voice taken along with comfort:** the neighbors call Cosette "the Lark" for sweeping before dawn, and "Only the little lark never sang," which shows a child who has stopped expecting anyone to want to hear her, and the speaker in the new conversation answers with a bed, a real plate and nightly words that her mother did not forget her.
+
 ## Run 262: eleven conversations between euphemism and the pain underneath:
 
 - **Every euphemism hides a body:** across eleven violent scenes, evil-genius characters say "collect the collateral," "firm management," "balance," "loose ends," "enhanced questioning," "character building," "a bit of fun," "recalibrated," "motivational methods," "leverage" and "security," and each speaker translates the phrase back into the knife, the shove, the throat, the children, the eye, the book, the snow, the cellar, the whip, the tombstone and the wolves.
