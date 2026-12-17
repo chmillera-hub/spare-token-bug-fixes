@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Somebody Open the Door](somebody-open-the-door.md) visits five rooms in *The Blue Castle*, *The Diary of a Nobody*, *The Enchanted April*, *The House of Mirth*, and *The War of the Worlds*. Try drawing a bedroom from memory, pricing a leaky castle, or finishing a sentence interrupted by an invasion.
+
 [Fit to Be Seen](fit-to-be-seen.md) asks what clothes let people see and what they miss. A muddy petticoat, a borrowed royal outfit, a portrait wrapped in satin, a family leaving prison, and a pair of puffed sleeves connect *Pride and Prejudice*, *The Prince and the Pauper*, *The Picture of Dorian Gray*, *Little Dorrit*, and *Anne of Green Gables*.
 
 [Getting to Supper](getting-to-supper.md) follows the distance between a mouth and a meal in *Three Men in a Boat*, *David Copperfield*, *Jane Eyre*, *North and South*, and *The Wind in the Willows*. Along the way there’s a museum of a failed lunch, a school exercise with mismatched spoons, and a mill dinner where the workers decide whether to invite the boss.
