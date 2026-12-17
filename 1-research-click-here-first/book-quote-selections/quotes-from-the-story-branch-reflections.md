@@ -899,3 +899,27 @@ Quotes from public domain books that the AI research library revisited with a se
 ### Chapter 46, Stop Him!:
 
 > "For YOU wos wery good to me too, and I knows it."
+
+## As You Like It, by William Shakespeare, Sit down and feed, and welcome to our table:
+
+### Act 2, Scene 7:
+
+> DUKE SENIOR. What would you have? Your gentleness shall force
+> More than your force move us to gentleness.
+
+> ORLANDO. I almost die for food, and let me have it.
+
+> DUKE SENIOR. Sit down and feed, and welcome to our table.
+
+> ORLANDO. If ever from your eyelids wiped a tear,
+> And know what 'tis to pity and be pitied,
+> Let gentleness my strong enforcement be,
+> In the which hope I blush and hide my sword.
+
+> ORLANDO. There is an old poor man
+> Who after me hath many a weary step
+> Limped in pure love. Till he be first sufficed,
+> Oppressed with two weak evils, age and hunger,
+> I will not touch a bit.
+
+> DUKE SENIOR. Thou seest we are not all alone unhappy.

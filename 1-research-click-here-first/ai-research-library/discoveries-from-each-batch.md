@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 249: ten words that lower a sword:
+
+- **Rest and food before questions:** in As You Like It the duke answers Orlando's drawn sword with "Sit down and feed, and welcome to our table," inviting a frightened, starving man to sit and eat before asking anything about him.
+- **A table set by people who lost their own home:** the duke and his followers are exiles under "melancholy boughs," so the welcome comes from people who already know what losing shelter means.
+- **Recognizing the same sorrow:** Orlando asks whether they know "what 'tis to pity and be pitied," the duke says they do, and Orlando refuses to "touch a bit" until old Adam has eaten first.
+
 ## Run 248: a boy mourning the thanks he never said:
 
 - **Grief for a conversation that never happened:** in Bleak House Jo weeps "I wished he could have heerd me tell him so," which shows the deepest part of his loss is the gratitude he carried around and never got to speak to the clerk.

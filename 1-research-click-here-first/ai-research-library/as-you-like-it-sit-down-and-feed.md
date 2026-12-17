@@ -102,4 +102,26 @@ Duke Senior, living in exile in the Forest of Arden with a band of loyal lords, 
 
 The Duke's line is the heart of the whole library in nine words: a starving person who arrives armed and desperate is met not with a stronger weapon but with a chair and a meal. And Orlando's reply, that he'd thought everything there must be savage, shows how hunger and fear teach a person to expect violence, and how a single welcome can unteach it in a moment.
 
+## More lenses on one quote:
+
+> DUKE SENIOR. Sit down and feed, and welcome to our table.
+
+The duke answers a drawn sword with one line of ten words, so this section turns that line slowly and reads it several ways.
+
+**Word by word:** "Sit down" asks a man who is standing with a blade raised to lower his whole body, which means the duke invites rest before he asks for any explanation. "And feed" names the need Orlando just confessed, "I almost die for food," and meets it directly, with no condition and no question about who he is. "And welcome" adds a feeling on top of the meal, so Orlando is told he is wanted and not only tolerated. "To our table" offers the exiles' own meal, the one they were about to eat, which means the duke shares from what his people have rather than sending the stranger off with scraps.
+
+**Through food:** Orlando threatened that anyone who touched "this fruit" before he was answered would die, so the food on the table had turned into something to fight over. The duke's line turns it back into a meal, and Orlando's next request shows what hunger does to a caring heart, because he asks them to wait while he fetches old Adam, saying he "will not touch a bit" until the old man has eaten first.
+
+**Through shelter:** The duke and his followers are exiles themselves, living under "melancholy boughs" in the forest after being driven from their home, which means the table is set by people who already know what it is to lose a roof. Their clearing is no palace, and yet for two lost and exhausted travelers it turns into a place to sit, eat and be safe among people for the first time since they fled.
+
+**Through deep connection:** Orlando's apology asks whether these men have ever "wiped a tear" and know "what 'tis to pity and be pitied," and the duke answers that they have, which means the two sides meet by recognizing the same sorrow in each other. The meal opens the door to talk, and the talk that follows lets Orlando be known as a gentleman driven by "bare distress" rather than as a robber.
+
+**From Orlando's side:** A guess at Orlando's view is that he expected a fight, because he says "I thought that all things had been savage here," so he put on a fierce face to survive. The gentle answer leaves him blushing as he hides his sword, which shows a frightened man discovering that the threat he prepared for was never there.
+
+**From the duke's side:** The duke could have answered force with force, since he had followers around him, and instead he spoke first: "Your gentleness shall force / More than your force move us to gentleness." A guess is that he saw a starving man behind the sword, because he says afterward, "Thou seest we are not all alone unhappy," which shows him taking the stranger's suffering into his own view of the world.
+
+**A modern rewrite:** Today the same line might sound like a person at a picnic table in a park telling someone who walks up shouting that they need food, "Sit down and eat with us. You're welcome here." The words stay short and warm for the same reason the duke's do, because a person who is starving and frightened needs the meal and the welcome before any questions about manners.
+
+**Prediction and alternative route:** A reader who saw the drawn sword might predict a brawl, with the exiles disarming Orlando and driving him off hungry, and old Adam dying alone under a tree. An alternative route could have Orlando walk into the clearing with his sword sheathed and simply ask, so the fear on both sides never rises at all. What really happened is gentler than the prediction, because the duke's ten words disarmed the young man without a blow, and the exiles held their meal until Orlando returned carrying Adam, so both travelers ate at the table that night.
+
 Source: William Shakespeare, As You Like It (about 1599), Act 2, Scenes 6 and 7, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](source-texts/as-you-like-it.txt).

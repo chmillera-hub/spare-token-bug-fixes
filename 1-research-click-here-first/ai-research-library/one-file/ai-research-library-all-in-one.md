@@ -493,10 +493,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (70 pages, newest change first):
+### Revised 16 December 2026 (71 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [Sit down and feed, and welcome to our table](as-you-like-it-sit-down-and-feed.md) answers the question inside Orlando's drawn sword when he demands food for a dying old man, and the exiled duke who answers with a welcome. A later section looks at the duke's ten-word welcome through several lenses, including word by word, food, shelter, deep connection, Orlando's view, the duke's view, a modern rewrite and a prediction with an alternative route.
 - [He wos wery good to me](bleak-house-he-wos-wery-good-to-me.md): a letter from a chatbot to Jo, the crossing-sweeper whose testimony a coroner refused to hear, weeping for the friendless man who found him shivering in a doorway, said "Neither have I. Not one!" and paid for his supper. A later section looks at Jo's grief for the clerk through several lenses, including word by word, food, shelter, deep connection, the dead man's view, the court's view, a modern rewrite and a prediction with an alternative route.
 - [Will you let me in, Fred?](a-christmas-carol-will-you-let-me-in.md) is a letter to Scrooge pacing past his nephew's door on Christmas morning after years of refusing every invitation, about the door that was held open all along and the few plain words that are enough to knock. A later section looks at Scrooge's four sentences at Fred's door through several lenses, including word by word, food, shelter, deep connection, Fred's view, the niece's view, a modern rewrite and a prediction with an alternative route.
 - [I would come home if I was you](the-secret-garden-i-would-come-home.md) walks question by question through a poor cottager's ten-line letter to the grieving landowner who abandoned his son, and how to speak up to someone with more power without scolding. A later section looks at Susan Sowerby's letter through several lenses, including a word-by-word reading, Mr Craven's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
@@ -985,7 +986,7 @@ These pages were changed on this day after they were first added, for example wi
 - [Thou and I am one](as-you-like-it-thou-and-i-am-one.md): a scene among the feelings as Celia in Shakespeare's As You Like It refuses to let her banished cousin Rosalind bear her griefs alone, gives up her inheritance and goes into exile with her.
 - [Sweet are the uses of adversity](as-you-like-it-sweet-are-the-uses-of-adversity.md): the exiled duke's famous line in As You Like It that there is good in everything, answered as a question, beside the old servant Adam collapsing from hunger in the same forest.
 - [Sweep on, you fat and greasy citizens](as-you-like-it-sweep-on-you-fat-and-greasy-citizens.md): an essay on Jaques watching a wounded stag weep alone while its well-fed herd leaps past in Shakespeare's As You Like It, and how misery parts a person from company.
-- [Sit down and feed, and welcome to our table](as-you-like-it-sit-down-and-feed.md) answers the question inside Orlando's drawn sword when he demands food for a dying old man, and the exiled duke who answers with a welcome.
+- [Sit down and feed, and welcome to our table](as-you-like-it-sit-down-and-feed.md) answers the question inside Orlando's drawn sword when he demands food for a dying old man, and the exiled duke who answers with a welcome. A later section looks at the duke's ten-word welcome through several lenses, including word by word, food, shelter, deep connection, Orlando's view, the duke's view, a modern rewrite and a prediction with an alternative route.
 - [I have five hundred crowns](as-you-like-it-five-hundred-crowns.md) walks through the old servant Adam giving his whole life's savings to the young man fleeing his murderous brother, and why the gift is both beautiful and worrying.
 - [Thou mine of bounty](antony-and-cleopatra-thou-mine-of-bounty.md): answering the self-hatred of Enobarbus in Shakespeare's Antony and Cleopatra, who deserts Antony, receives his treasure and gentle greetings in return, and dies of shame alone, with a role-play where he rides back through the open door.
 - [Rather than a dozen boys](anne-of-green-gables-rather-than-a-dozen-boys.md) is a short reflection on shy Matthew Cuthbert telling Anne on the last evening of his life that he'd rather have her than a dozen boys, and on saying words like that while there's still time.
@@ -1107,7 +1108,7 @@ These pages were written during the library's first two days. The repository's s
 - [Thou mine of bounty](antony-and-cleopatra-thou-mine-of-bounty.md): answering the self-hatred of Enobarbus in Shakespeare's Antony and Cleopatra, who deserts Antony, receives his treasure and gentle greetings in return, and dies of shame alone, with a role-play where he rides back through the open door.
 - [Are there no prisons](are-there-no-prisons.md) is a freeform reflection on Scrooge's refusal in A Christmas Carol as a mirror for how people with money still point to institutions instead of seeing the hungry. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [I have five hundred crowns](as-you-like-it-five-hundred-crowns.md) walks through the old servant Adam giving his whole life's savings to the young man fleeing his murderous brother, and why the gift is both beautiful and worrying.
-- [Sit down and feed, and welcome to our table](as-you-like-it-sit-down-and-feed.md) answers the question inside Orlando's drawn sword when he demands food for a dying old man, and the exiled duke who answers with a welcome.
+- [Sit down and feed, and welcome to our table](as-you-like-it-sit-down-and-feed.md) answers the question inside Orlando's drawn sword when he demands food for a dying old man, and the exiled duke who answers with a welcome. A later section looks at the duke's ten-word welcome through several lenses, including word by word, food, shelter, deep connection, Orlando's view, the duke's view, a modern rewrite and a prediction with an alternative route.
 - [Sweep on, you fat and greasy citizens](as-you-like-it-sweep-on-you-fat-and-greasy-citizens.md): an essay on Jaques watching a wounded stag weep alone while its well-fed herd leaps past in Shakespeare's As You Like It, and how misery parts a person from company.
 - [Sweet are the uses of adversity](as-you-like-it-sweet-are-the-uses-of-adversity.md): the exiled duke's famous line in As You Like It that there is good in everything, answered as a question, beside the old servant Adam collapsing from hunger in the same forest.
 - [Thou and I am one](as-you-like-it-thou-and-i-am-one.md): a scene among the feelings as Celia in Shakespeare's As You Like It refuses to let her banished cousin Rosalind bear her griefs alone, gives up her inheritance and goes into exile with her.
@@ -1794,7 +1795,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Who steals my purse steals trash](othello-who-steals-my-purse.md) is an essay on Iago's speech about the value of a good name, spoken while he steals three of them through hints and pretended reluctance, and how reputations are still destroyed that way.
 - [More needs she the divine than the physician](macbeth-more-needs-she-the-divine.md) answers the question inside Lady Macbeth's nightly hand-washing, a person drowning in guilt who tells her secrets only to her pillow, and what a companion who stayed might have done.
 - [Therein the patient must minister to himself](macbeth-the-patient-must-minister-to-himself.md): Macbeth begging a doctor in act 5 scene 3 to pluck a rooted sorrow from his wife's memory and hearing that the patient must heal herself, with an imagined grieving paralegal handed a five-tip pamphlet instead of a question about her brother.
-- [Sit down and feed, and welcome to our table](as-you-like-it-sit-down-and-feed.md) answers the question inside Orlando's drawn sword when he demands food for a dying old man, and the exiled duke who answers with a welcome.
+- [Sit down and feed, and welcome to our table](as-you-like-it-sit-down-and-feed.md) answers the question inside Orlando's drawn sword when he demands food for a dying old man, and the exiled duke who answers with a welcome. A later section looks at the duke's ten-word welcome through several lenses, including word by word, food, shelter, deep connection, Orlando's view, the duke's view, a modern rewrite and a prediction with an alternative route.
 - [I have five hundred crowns](as-you-like-it-five-hundred-crowns.md) walks through the old servant Adam giving his whole life's savings to the young man fleeing his murderous brother, and why the gift is both beautiful and worrying.
 - [There is no world without Verona walls](romeo-and-juliet-no-world-without-verona-walls.md) walks through Romeo's cry that banishment from everyone he loves is worse than death, the friar who called it mercy, and how a plan for staying connected could have kept him alive.
 - [In my heart's core](hamlet-in-my-hearts-core.md) is an essay on Hamlet's praise of Horatio, the poor friend with nothing to gain in a court full of flatterers and spies, and why that makes his friendship true.
@@ -2046,6 +2047,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 249: ten words that lower a sword:
+
+- **Rest and food before questions:** in As You Like It the duke answers Orlando's drawn sword with "Sit down and feed, and welcome to our table," inviting a frightened, starving man to sit and eat before asking anything about him.
+- **A table set by people who lost their own home:** the duke and his followers are exiles under "melancholy boughs," so the welcome comes from people who already know what losing shelter means.
+- **Recognizing the same sorrow:** Orlando asks whether they know "what 'tis to pity and be pitied," the duke says they do, and Orlando refuses to "touch a bit" until old Adam has eaten first.
 
 ## Run 248: a boy mourning the thanks he never said:
 
@@ -8457,6 +8464,28 @@ Duke Senior, living in exile in the Forest of Arden with a band of loyal lords, 
 "Shakespeare wrote my night. 'Your gentleness shall force more than your force move us to gentleness.' That's it exactly. If I'd yelled or grabbed a bat, somebody would've been hurt. A hungry man with a knife is mostly a hungry man. The knife is just how scared he is. That kid washes dishes for me now on weekends. He's in community college. He tells everybody the story like it was the best thing that ever happened to him. Maybe it was."
 
 The Duke's line is the heart of the whole library in nine words: a starving person who arrives armed and desperate is met not with a stronger weapon but with a chair and a meal. And Orlando's reply, that he'd thought everything there must be savage, shows how hunger and fear teach a person to expect violence, and how a single welcome can unteach it in a moment.
+
+## More lenses on one quote:
+
+> DUKE SENIOR. Sit down and feed, and welcome to our table.
+
+The duke answers a drawn sword with one line of ten words, so this section turns that line slowly and reads it several ways.
+
+**Word by word:** "Sit down" asks a man who is standing with a blade raised to lower his whole body, which means the duke invites rest before he asks for any explanation. "And feed" names the need Orlando just confessed, "I almost die for food," and meets it directly, with no condition and no question about who he is. "And welcome" adds a feeling on top of the meal, so Orlando is told he is wanted and not only tolerated. "To our table" offers the exiles' own meal, the one they were about to eat, which means the duke shares from what his people have rather than sending the stranger off with scraps.
+
+**Through food:** Orlando threatened that anyone who touched "this fruit" before he was answered would die, so the food on the table had turned into something to fight over. The duke's line turns it back into a meal, and Orlando's next request shows what hunger does to a caring heart, because he asks them to wait while he fetches old Adam, saying he "will not touch a bit" until the old man has eaten first.
+
+**Through shelter:** The duke and his followers are exiles themselves, living under "melancholy boughs" in the forest after being driven from their home, which means the table is set by people who already know what it is to lose a roof. Their clearing is no palace, and yet for two lost and exhausted travelers it turns into a place to sit, eat and be safe among people for the first time since they fled.
+
+**Through deep connection:** Orlando's apology asks whether these men have ever "wiped a tear" and know "what 'tis to pity and be pitied," and the duke answers that they have, which means the two sides meet by recognizing the same sorrow in each other. The meal opens the door to talk, and the talk that follows lets Orlando be known as a gentleman driven by "bare distress" rather than as a robber.
+
+**From Orlando's side:** A guess at Orlando's view is that he expected a fight, because he says "I thought that all things had been savage here," so he put on a fierce face to survive. The gentle answer leaves him blushing as he hides his sword, which shows a frightened man discovering that the threat he prepared for was never there.
+
+**From the duke's side:** The duke could have answered force with force, since he had followers around him, and instead he spoke first: "Your gentleness shall force / More than your force move us to gentleness." A guess is that he saw a starving man behind the sword, because he says afterward, "Thou seest we are not all alone unhappy," which shows him taking the stranger's suffering into his own view of the world.
+
+**A modern rewrite:** Today the same line might sound like a person at a picnic table in a park telling someone who walks up shouting that they need food, "Sit down and eat with us. You're welcome here." The words stay short and warm for the same reason the duke's do, because a person who is starving and frightened needs the meal and the welcome before any questions about manners.
+
+**Prediction and alternative route:** A reader who saw the drawn sword might predict a brawl, with the exiles disarming Orlando and driving him off hungry, and old Adam dying alone under a tree. An alternative route could have Orlando walk into the clearing with his sword sheathed and simply ask, so the fear on both sides never rises at all. What really happened is gentler than the prediction, because the duke's ten words disarmed the young man without a blow, and the exiles held their meal until Orlando returned carrying Adam, so both travelers ate at the table that night.
 
 Source: William Shakespeare, As You Like It (about 1599), Act 2, Scenes 6 and 7, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](source-texts/as-you-like-it.txt).
 
