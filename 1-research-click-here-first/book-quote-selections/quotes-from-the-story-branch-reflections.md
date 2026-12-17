@@ -1270,3 +1270,21 @@ Quotes from public domain books that the AI research library revisited with a se
 > He growled out something about a vicious brute. 'Hark ye,' said the father, 'a bad-tempered man will never make a good-tempered horse. You've not learned your trade yet, Samson.'
 
 > He stood by all the time I was eating, stroking me and talking to the man.
+
+## The Jungle, by Upton Sinclair, Their home! They had lost it!:
+
+### Chapter 4:
+
+> This was not a deed of sale at all, so far as he could see—it provided only for the renting of the property!
+
+> The agent was most polite, and explained that that was the usual formula; that it was always arranged that the property should be merely rented.
+
+### Chapter 18:
+
+> "Rented it!" panted Jurgis. "I bought it! I paid for it! I own it! And they—my God, can't you tell me where my people went?"
+
+> The family had moved; they had not been able to pay the rent and they had been turned out into the snow, and the house had been repainted and sold again the next week.
+
+> He did not go very far round the corner he gave out completely, and sat down on the steps of a saloon, and hid his face in his hands, and shook all over with dry, racking sobs.
+
+> Dede Antanas had died of the struggle to earn that money—he would have been alive and strong today if he had not had to work in Durham's dark cellars to earn his share.

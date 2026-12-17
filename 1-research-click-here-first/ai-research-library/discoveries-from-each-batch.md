@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 268: a family put out in the snow by a polite contract:
+
+- **Violence carried out through paperwork:** in The Jungle the deed the agent called "the usual formula" turned out to provide "only for the renting of the property," so after years of payments, an old man's death in the packing-house cellars and a wife's ruined health, one missed month got the family "turned out into the snow."
+- **Erasing a family with a coat of paint:** the house was "repainted and sold again the next week," and the new owners were told "it was all new," while a neighbor says no less than four families had already tried to buy it and failed, which shows the evictions were built into the business.
+- **A step to sit on together:** in the new conversation, a woman evicted at nine says the first thing she would do is sit beside Jurgis on the saloon step so he isn't sobbing alone, then let him say every word of his loss, then walk with him to find his family.
+
 ## Run 267: a young horse whose first touch from people was force:
 
 - **Kindness that was all force:** in Black Beauty Ginger describes men crushing her nose until she "could hardly draw my breath," wrenching her jaw open and flogging her from behind, and calls it "the first experience I had of men's kindness; it was all force."
