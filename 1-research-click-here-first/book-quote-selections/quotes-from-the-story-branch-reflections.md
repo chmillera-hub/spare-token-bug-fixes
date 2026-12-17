@@ -1091,3 +1091,21 @@ Quotes from public domain books that the AI research library revisited with a se
 > "He called my mother names," replied Oliver.
 
 > "She didn't," said Oliver.
+
+## Uncle Tom's Cabin, by Harriet Beecher Stowe, Hunter and catcher for other folks:
+
+### Chapter 40, The Martyr:
+
+> "I know, Mas'r; but I can't tell anything. I can die!"
+
+> "Hark 'e, Tom!—ye think, 'cause I've let you off before, I don't mean what I say; but, this time, I've made up my mind, and counted the cost. You've always stood it out again' me: now, I'll conquer ye, or kill ye!—one or t' other. I'll count every drop of blood there is in you, and take 'em, one by one, till ye give up!"
+
+> Tom looked up to his master, and answered, "Mas'r, if you was sick, or in trouble, or dying, and I could save ye, I'd give ye my heart's blood
+
+> It was but a moment. There was one hesitating pause,—one irresolute, relenting thrill,—and the spirit of evil came back, with seven-fold vehemence; and Legree, foaming with rage, smote his victim to the ground.
+
+> "Pay away, till he gives up! Give it to him!—give it to him!" shouted Legree. "I'll take every drop of blood he has, unless he confesses!"
+
+> They washed his wounds,—they provided a rude bed, of some refuse cotton, for him to lie down on; and one of them, stealing up to the house, begged a drink of brandy of Legree, pretending that he was tired, and wanted it for himself. He brought it back, and poured it down Tom's throat.
+
+> "O, Tom!" said Quimbo, "we's been awful wicked to ye!"

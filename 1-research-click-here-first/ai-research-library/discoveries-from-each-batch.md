@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 258: a man killed for refusing to hunt two hiding women:
+
+- **A life reduced to obey or die:** in Uncle Tom's Cabin Simon Legree tells Tom "I'll conquer ye, or kill ye!" and "I'll count every drop of blood there is in you," turning a person into a container to be emptied, all to force him to betray two women hiding for their lives.
+- **The pause where violence could stop:** after Tom offers his "heart's blood" to save Legree if he were dying, there is "one hesitating pause,—one irresolute, relenting thrill," and the novel shows that opening pass, which is the exact moment a witness could step in.
+- **The hands that struck turning to care:** Sambo and Quimbo, enslaved themselves, beat Tom on Legree's order, a choice no order excuses, and then washed his wounds, made him a bed of cotton and stole brandy for his pain, showing the people with the least power on the plantation were the first to stop.
+
 ## Run 257: hunger prescribed to starve out a child's spirit:
 
 - **A beadle naming deprivation as policy:** in Oliver Twist Mr. Bumble says "What have paupers to do with soul or spirit? It's quite enough that we let 'em have live bodies," and blames Oliver's courage on "meat," which shows the people running the workhouse choosing thin food on purpose to keep children too weak to protest.
