@@ -44,6 +44,7 @@ PAGES = [
     ('jane-eyre-i-care-for-myself.md', 'Jane Eyre, by Charlotte Brontë'),
     ('king-john-have-you-the-heart.md', 'King John, by William Shakespeare'),
     ('macbeth-the-vile-blows-and-buffets-of-the-world.md', 'Macbeth, by William Shakespeare'),
+    ('cymbeline-here-is-money-for-my-meat.md', 'Cymbeline, by William Shakespeare'),
 ]
 readme = open(os.path.join(LIB, 'README.md'), encoding='utf-8').read()
 out = ["# Violent quote reflections so far\n",

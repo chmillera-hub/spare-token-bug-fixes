@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 289: a husband's death order and the servant who threw away the sword:
+
+- **Murder handed to another's hands:** in Cymbeline Posthumus, believing a con man's lie, writes "Let thine own hands take away her life" and threatens his servant that refusing will make him "equally to me disloyal," so the husband never has to see his wife's face.
+- **The hired hand who refuses:** Pisanio says "If it be so to do good service, never / Let me be counted serviceable," then "Hence, vile instrument! / Thou shalt not damn my hand," and builds a plan to save Imogen with a disguise and a false report.
+- **Abandonment in his own handwriting:** Imogen, who wept for her husband "twixt clock and clock," reads her own death order from him, and the new conversation answers with someone staying beside her until the shock passes, food and shelter so she is not left starving in the mountains, and a plain letter telling the husband to ask her before asking anyone to kill.
+
 ## Run 288: poverty and despair turned into a weapon:
 
 - **A false target handed to ruined men:** in Macbeth the king tells two poor men that Banquo "held you / So under fortune" and "beggar'd yours forever," a story built to point their pain at a man who never wronged them, and adds the boy Fleance to the order.

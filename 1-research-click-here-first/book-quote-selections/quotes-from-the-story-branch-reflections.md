@@ -1751,3 +1751,28 @@ Quotes from public domain books that the AI research library revisited with a se
 ### Act 3, Scene 3:
 
 > BANQUO. O, treachery! Fly, good Fleance, fly, fly, fly!
+
+## Cymbeline, by William Shakespeare, Here's money for my meat:
+
+### Act 3, Scene 2:
+
+> PISANIO. How? that I should murder her?
+> Upon the love, and truth, and vows, which I
+> Have made to thy command? I, her? Her blood?
+> If it be so to do good service, never
+> Let me be counted serviceable.
+
+### Act 3, Scene 4:
+
+> IMOGEN. [Reads.] That part thou, Pisanio, must act for me, if thy faith be not tainted with the breach of hers. Let thine own hands take away her life; I shall give thee opportunity at Milford Haven
+
+> PISANIO. What shall I need to draw my sword? The paper
+> Hath cut her throat already. No, 'tis slander,
+> Whose edge is sharper than the sword
+
+> IMOGEN. False to his bed? What is it to be false?
+> To lie in watch there, and to think on him?
+> To weep twixt clock and clock?
+
+> PISANIO. Hence, vile instrument!
+> Thou shalt not damn my hand.
