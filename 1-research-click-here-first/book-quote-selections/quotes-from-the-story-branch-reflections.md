@@ -1688,3 +1688,36 @@ Quotes from public domain books that the AI research library revisited with a se
 ### Chapter 27:
 
 > Glad was I when I at last got her to Thornfield, and saw her safely lodged in that third-storey room, of whose secret inner cabinet she has now for ten years made a wild beast's den—a goblin's cell.
+
+## King John, by William Shakespeare, Have you the heart?:
+
+### Act 3, Scene 3:
+
+> KING JOHN. Good Hubert, Hubert, Hubert, throw thine eye
+> On yon young boy. I'll tell thee what, my friend,
+> He is a very serpent in my way
+
+> KING JOHN. Death.
+> HUBERT. My lord?
+> KING JOHN. A grave.
+> HUBERT. He shall not live.
+> KING JOHN. Enough.
+> I could be merry now. Hubert, I love thee.
+
+### Act 4, Scene 1:
+
+> ARTHUR. Must you with hot irons burn out both mine eyes?
+
+> ARTHUR. O, now you look like Hubert! All this while
+> You were disguis'd.
+
+### Act 4, Scene 2:
+
+> KING JOHN. It is the curse of kings to be attended
+> By slaves that take their humours for a warrant
+> To break within the bloody house of life
+
+> KING JOHN. Hadst not thou been by,
+> A fellow by the hand of nature mark'd,
+> Quoted and sign'd to do a deed of shame,
+> This murder had not come into my mind.

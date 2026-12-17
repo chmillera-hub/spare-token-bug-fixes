@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 287: a child's death ordered in two words:
+
+- **An order built to be denied:** in King John the king calls his nephew Arthur "a very serpent in my way," asks Hubert "Dost thou understand me?", and gives the order only as "Death" and "A grave," then pays for it with "Hubert, I love thee."
+- **Blaming the hand he bought:** when the lords turn against him, John calls Hubert one of the "slaves that take their humours for a warrant" and claims "Hadst not thou been by ... This murder had not come into my mind," which shows a man so afraid of his own order that he pins it on the one he ordered.
+- **The man who stopped:** the new conversation says Hubert putting down the irons was the most important act in the story, and answers with getting the boy back to his mother, never leaving one man alone with a child and an order, and telling Hubert that stopping was the bravest thing he ever did.
+
 ## Run 286: a woman locked ten years in a windowless room and called a beast:
 
 - **Called it, beast, hyena, demon and prize:** in Jane Eyre the narrator cannot tell "whether beast or human being," and Rochester presents Bertha with "That is my wife" and "I must shut up my prize," a person dehumanized so completely that no one in the room uses her name.
