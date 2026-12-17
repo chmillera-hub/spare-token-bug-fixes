@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 318: a head stuck in the railings and the shame that keeps people stuck:
+
+- **Shame heavier than the trap:** in Andersen's "The Shoes of Fortune" a young man with his head jammed through a hospital fence in a downpour will not ring the bell because "how ashamed would he have been to be found caught in a trap, like an outwitted fox," which pictures how many people stay stuck locked out, lost or out of food because asking feels more humiliating than staying stuck.
+- **"He ought to have said that sooner":** the magic shoes free him the moment he says plainly "were my head but loose," and the page reads that as the library's recurring lesson that stating a need out loud is often the fastest way out, adding the real-world versions of the bell: a call, a shout, a message that says exactly what is wrong.
+- **The crowd that never shows:** in the new conversation a locksmith who has never once seen the jeering crowd people fear helps a graduate student sleeping in her car find plain words to tell her parents and offers to walk her to a warming room with coffee and cots that night.
+
 ## Run 317: a caged lark, a smug parrot and a canary who opens the window:
 
 - **A laugh that refuses another's pain:** in Andersen's "The Shoes of Fortune" the parrot answers the canary's homesick songs with "Spare us your elegiac tones" and claims laughing is the highest gift of the mind, and the page reads crying with someone as the more human gift, since the canary's longing for home is what moves it to set the clerk free.

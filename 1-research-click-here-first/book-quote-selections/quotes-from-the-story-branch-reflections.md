@@ -2326,3 +2326,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Spare us your elegiac tones," said the Parrot giggling. "Rather speak of something at which one may laugh heartily. Laughing is an infallible sign of the highest degree of mental development. Can a dog, or a horse laugh? No, but they can cry. The gift of laughing was given to man alone."
 
 > "Poor little Danish grey-bird," said the Canary; "you have been caught too. It is, no doubt, cold enough in your woods, but there at least is the breath of liberty; therefore fly away. In the hurry they have forgotten to shut your cage, and the upper window is open. Fly, my friend; fly away. Farewell!"
+
+## Andersen's Fairy Tales, by Hans Christian Andersen, Oh, were my head but loose!:
+
+### The Shoes of Fortune, part 4, A Moment of Head Importance:
+
+> "Would to Heaven I had got my head through!" said he, involuntarily; and instantly through it slipped, easily and without pain, notwithstanding it was pretty large and thick. But now the rest of the body was to be got through!
+
+> "Ah! I am much too stout," groaned he aloud, while fixed as in a vice.
+
+> To reach up to the bell was what he did not like; to cry aloud for help would have availed him little; besides, how ashamed would he have been to be found caught in a trap, like an outwitted fox!
+
+> "Oh! were I but loose; my dizziness would then cease; oh, were my head but loose!"
+>
+> You see he ought to have said that sooner; for the moment he expressed the wish his head was free;

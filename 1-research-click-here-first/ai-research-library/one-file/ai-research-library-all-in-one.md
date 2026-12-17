@@ -56,6 +56,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - andersens-fairy-tales-the-poor-watchman-is-far-happier.md
 - andersens-fairy-tales-the-strength-of-twelve-men.md
 - andersens-fairy-tales-we-know-who-has-soup.md
+- andersens-fairy-tales-were-my-head-but-loose.md
 - anne-of-green-gables-a-bosom-friend.md
 - anne-of-green-gables-a-rusty-smile.md
 - anne-of-green-gables-as-long-as-the-sun-and-moon-shall-endure.md
@@ -631,8 +632,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (61 pages):
+### Added 16 December 2026 (62 pages):
 
+- [Oh, were my head but loose!](andersens-fairy-tales-were-my-head-but-loose.md): a young hospital worker in Andersen's "The Shoes of Fortune" who wishes his head through the iron railings to sneak out in the rain, gets stuck, and stays trapped because he is too ashamed to ring the bell or call for help, until he finally wishes plainly to be free. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, shame and the imagined crowd, the animal picture, the plain ask as the way out, shelter, a conversation between a locksmith and a graduate student sleeping in her car, the young man's side, a modern rewrite and a prediction with an alternative route.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 - [The poor watchman out there in the street is far happier than I](andersens-fairy-tales-the-poor-watchman-is-far-happier.md): a night watchman in Andersen's "The Shoes of Fortune" slipping on magic galoshes and wishing to trade places with the rich young lieutenant across the street, only to find the lieutenant sighing at his window and wishing to be the watchman with his loving family. The page looks at the tale through several lenses, including word by word, what the laughter is pointing at, food, deep connection, the mystical lens, the lieutenant's money and silence, a conversation between a night security guard and a lonely executive at a laundromat, the watchman's side, a modern rewrite and a prediction with an alternative route.
 - [I would willingly go to the manor-house, be boiled, and laid on a silver dish](andersens-fairy-tales-laid-on-a-silver-dish.md): Andersen's "The Happy Family," where two proud old white snails in an overgrown burdock garden dream that being boiled and served to rich diners is an honor, sneer at houseless snails as common, and lovingly raise an adopted common son who escapes the silver dish. The page looks at the tale through several lenses, including word by word, what the laughter is pointing at, the food lens turned inside out, shelter, the animal picture and the snobbery, deep connection, a conversation between a retired nurse and her grandson, Mother Snail's side, a modern rewrite and a prediction with an alternative route.
@@ -1783,6 +1785,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [I would willingly go to the manor-house, be boiled, and laid on a silver dish](andersens-fairy-tales-laid-on-a-silver-dish.md): Andersen's "The Happy Family," where two proud old white snails in an overgrown burdock garden dream that being boiled and served to rich diners is an honor, sneer at houseless snails as common, and lovingly raise an adopted common son who escapes the silver dish. The page looks at the tale through several lenses, including word by word, what the laughter is pointing at, the food lens turned inside out, shelter, the animal picture and the snobbery, deep connection, a conversation between a retired nurse and her grandson, Mother Snail's side, a modern rewrite and a prediction with an alternative route.
 - [The poor watchman out there in the street is far happier than I](andersens-fairy-tales-the-poor-watchman-is-far-happier.md): a night watchman in Andersen's "The Shoes of Fortune" slipping on magic galoshes and wishing to trade places with the rich young lieutenant across the street, only to find the lieutenant sighing at his window and wishing to be the watchman with his loving family. The page looks at the tale through several lenses, including word by word, what the laughter is pointing at, food, deep connection, the mystical lens, the lieutenant's money and silence, a conversation between a night security guard and a lonely executive at a laundromat, the watchman's side, a modern rewrite and a prediction with an alternative route.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
+- [Oh, were my head but loose!](andersens-fairy-tales-were-my-head-but-loose.md): a young hospital worker in Andersen's "The Shoes of Fortune" who wishes his head through the iron railings to sneak out in the rain, gets stuck, and stays trapped because he is too ashamed to ring the bell or call for help, until he finally wishes plainly to be free. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, shame and the imagined crowd, the animal picture, the plain ask as the way out, shelter, a conversation between a locksmith and a graduate student sleeping in her car, the young man's side, a modern rewrite and a prediction with an alternative route.
 - [We know who has soup](andersens-fairy-tales-we-know-who-has-soup.md): Andersen's "The Swineherd," where a princess refuses a living rose and nightingale because they are natural and trades kisses for a magic pot that lets her peek into every kitchen in the city, paired with a woman who watches strangers' dinners for hours while turning down a coworker's real table. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [There is no Mystery so great as Misery](the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md): a scene among the feelings on top of the column in Oscar Wilde's "The Happy Prince," where a statue who lived walled off from suffering gives away his gold to the poor and a swallow stays out of love, and who should have carried that cost.
 - [I like hearing myself talk](the-happy-prince-and-other-tales-i-like-hearing-myself-talk.md): Oscar Wilde's "The Remarkable Rocket," about a firework who talks without stopping, cries over an imaginary drowning while real beetles nearly drown, and refuses the friend who keeps asking him to keep dry.
@@ -2169,6 +2172,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 318: a head stuck in the railings and the shame that keeps people stuck:
+
+- **Shame heavier than the trap:** in Andersen's "The Shoes of Fortune" a young man with his head jammed through a hospital fence in a downpour will not ring the bell because "how ashamed would he have been to be found caught in a trap, like an outwitted fox," which pictures how many people stay stuck locked out, lost or out of food because asking feels more humiliating than staying stuck.
+- **"He ought to have said that sooner":** the magic shoes free him the moment he says plainly "were my head but loose," and the page reads that as the library's recurring lesson that stating a need out loud is often the fastest way out, adding the real-world versions of the bell: a call, a shout, a message that says exactly what is wrong.
+- **The crowd that never shows:** in the new conversation a locksmith who has never once seen the jeering crowd people fear helps a graduate student sleeping in her car find plain words to tell her parents and offers to walk her to a warming room with coffee and cots that night.
 
 ## Run 317: a caged lark, a smug parrot and a canary who opens the window:
 
@@ -8441,6 +8450,73 @@ If you're the one with the rose and the bird, the friend who keeps inviting, a c
 ## Source:
 
 Hans Christian Andersen, "The Swineherd" (1841), from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/andersens-fairy-tales-were-my-head-but-loose.md
+
+# Oh, were my head but loose!
+
+**Emotional energy:** Soaked, ridiculous and red-faced, a young hospital worker with his head jammed between the iron bars of a fence in a pouring midnight rain, too embarrassed to ring the bell or shout for help, picturing the whole street gathering at dawn to jeer at him, when the way out was simply to say what he needed.
+
+> "Would to Heaven I had got my head through!" said he, involuntarily; and instantly through it slipped, easily and without pain, notwithstanding it was pretty large and thick. But now the rest of the body was to be got through!
+>
+> "Ah! I am much too stout," groaned he aloud, while fixed as in a vice.
+
+> To reach up to the bell was what he did not like; to cry aloud for help would have availed him little; besides, how ashamed would he have been to be found caught in a trap, like an outwitted fox!
+
+In the fourth part of Hans Christian Andersen's "The Shoes of Fortune," the magic wish-granting galoshes have been left at the entrance of Frederick's Hospital in Copenhagen. A young man on night duty there wants to slip out into town for a quarter of an hour without telling the doorkeeper, and the hospital is fenced with iron bars just far enough apart that a very thin person could squeeze through. He puts on the galoshes to keep his feet dry in the rain, sticks his head between the bars and says, "Would to Heaven I had got my head through!" The galoshes grant the wish, his head pops through, and then the rest of him will not follow and his head will not go back. "It never occurred to him to wish himself free." He stands stuck in the downpour, too ashamed to ring the bell or shout, imagining the dawn crowd laughing at him, until at last he cries, "Oh, were my head but loose!" and the shoes release him. This page laughs at one of Andersen's silliest pictures and then looks at how shame kept a man stuck in the rain.
+
+## More lenses on one quote:
+
+> He saw clearly that it was his irrevocable destiny to remain a prisoner till dawn, or, perhaps, even late in the morning; then the smith must be fetched to file away the bars; but all that would not be done so quickly as he could think about it.
+
+> "Oh, my blood is mounting to my brain; 'tis enough to drive one mad! I shall go wild! I know not what to do. Oh! were I but loose; my dizziness would then cease; oh, were my head but loose!"
+>
+> You see he ought to have said that sooner; for the moment he expressed the wish his head was free;
+
+**Word by word:** "Would to Heaven I had got my head through!" is a wish made without thinking ahead, the comic mistake of solving the first problem and forgetting the second. "Ah! I am much too stout... fixed as in a vice" is the moment the audience laughs out loud, a grown man pinned by the neck between iron bars. "It never occurred to him to wish himself free" is Andersen's dry little punchline, since the same shoes that got him stuck could free him in a heartbeat if he only asked. "How ashamed would he have been to be found caught in a trap, like an outwitted fox!" explains why he stays stuck: shame. And "You see he ought to have said that sooner" turns the whole joke into a lesson, since the moment he says plainly what he needs, the need is met.
+
+**What the laughter is pointing at:** The picture of a man's head poking through a fence in the rain is funny the way a cartoon is funny, and the laugh seems to point at a lesson that reaches far past fences. Many people stay stuck in painful situations because asking for help feels more humiliating than staying stuck: a person who is locked out, lost, sick, out of food or overwhelmed, who will not ring the bell because someone might see. The young man spends the whole night imagining the crowd's mockery and never once imagines the doorkeeper simply helping him. The page reads the laugh as a gentle push: say the need out loud, and say it sooner.
+
+**Shame and the imagined crowd:** The young man pictures "the whole Charity School" and the sailors from the nearby houses gathering to greet him "with a wild 'hurrah!' while he was standing in his pillory," and "a mob, a hissing, and rejoicing, and jeering." A pillory was a wooden frame where people being punished were locked by the neck and hands in public so crowds could mock and pelt them, so his fear borrows the picture of a real punishment. The page names that punishment plainly, since being locked in public for others to throw things at is violence, and it shows why the fear of public mockery can feel so overwhelming that a person freezes. The young man's fear is understandable, and it is also a fear about a crowd that had not gathered yet; the only person actually near him was a doorkeeper whose job was to open the gate.
+
+**The animal picture:** "Caught in a trap, like an outwitted fox!" is the young man's own picture of himself, an animal snared by its own cleverness. He sorts himself into a trapped creature and imagines others seeing him that way too, which is part of why he will not call out. The page reads the picture for its gift and its lesson: a fox in a trap is a real image of panic and helplessness, and the lesson is that a trapped person is still a person, who deserves help without mockery, from strangers and from themselves.
+
+**The plain ask as the way out:** The galoshes in this tale grant any wish spoken aloud, and the young man suffers for an hour because he speaks the wrong wishes and never the simple one. The page reads that as a picture of something this library returns to often: plainly stating a need, "I'm stuck, please help me," is often the fastest way out of a painful place, and the shame that blocks it is often heavier than the stuck place itself. In real life no magic shoes grant the wish, so the page adds what can: a bell to ring, a phone call to someone awake, a shout to the doorkeeper, a message to a friend that says exactly what is wrong.
+
+**Through shelter:** The young man is stuck in the gap between two shelters: the hospital behind him, where he is supposed to be on watch, and the warm rooms of the town ahead, where he wanted to go. "The pitch-black clouds poured down their contents in still heavier torrents; not a creature was to be seen in the streets." A person caught outside in a cold downpour for hours is in real danger of chill and sickness, and the page notes that a person stuck outdoors at night for any reason, locked out, turned away or simply frozen by fear, deserves someone who opens a door rather than someone who laughs.
+
+**A conversation between two people about the head in the railings:** Two invented characters sit on a park bench under a streetlight after a rainstorm, sharing a bag of warm pretzels. Henrik Achebe-Morales is a locksmith who has been called to free kids stuck in fences, adults locked out in their pajamas and one man whose wedding ring was stuck in a drain grate, and Sabine Okafor-Lindgren is a graduate student who has been sleeping in her car for a month because she lost her apartment and was too ashamed to tell her family.
+
+**Sabine:** You must see people at their most embarrassing.
+
+**Henrik:** All the time. It reminds me of that Andersen story where a young guy gets his head stuck through a hospital fence in the rain. He stands there all night because he's too ashamed to ring the bell. He keeps picturing a crowd laughing at him.
+
+**Sabine:** Did a crowd show up?
+
+**Henrik:** No. He just finally said "I wish my head was loose," and the magic shoes freed him. Andersen says, "You see he ought to have said that sooner." In thirty years, I've never once seen the crowd people are afraid of. Mostly I see people who waited way too long to call.
+
+**Sabine:** I've been sleeping in my car for a month. My parents live forty minutes away. I haven't told them.
+
+**Henrik:** That's your head in the fence.
+
+**Sabine:** What if they're disappointed?
+
+**Henrik:** They might be, for a minute. And then, if they're anything like most parents, they'll be scared you didn't tell them sooner and glad you're telling them now. You can say it plainly: "I lost my apartment a month ago and I've been sleeping in my car. I'm safe, I'm embarrassed, and I need a place to stay." If calling them feels too big tonight, there's a church two blocks from here with a warming room open till seven in the morning, hot coffee and cots, and I'll walk you there right now. And you can call your parents tomorrow from somewhere warm.
+
+**Sabine:** You'd walk me there?
+
+**Henrik:** I'm a locksmith. Getting people out of stuck places is the whole job.
+
+**Through the young man's side:** The young man wanted fifteen minutes in town, likely to see someone he loved, since Andersen says the fright cured him of "all his paroxysms of love." He did not want to ask permission, so he tried a shortcut, and the shortcut trapped him. A guess at his view is panic, dizziness and a flood of imagined mockery, a mind so full of the crowd's future laughter that it could not find the simplest words. When those words finally slip out, he runs to his room, sore and shaken, and the page hopes that the next time he needs something he asks at the gate.
+
+**A modern rewrite:** Today the same scene might be a college student who locks himself out of his dorm in a T-shirt in January and spends two hours in the stairwell because he is too embarrassed to text the resident assistant at midnight. A pro-human response would be the resident assistant's reply the next day: "Please text me next time, any hour. Getting you inside is my whole job, and nobody's going to laugh."
+
+**Prediction and alternative route:** A reader might predict that the young man would be found at dawn by the jeering crowd he feared, and instead he frees himself in the night with one plain wish. An alternative route would have him, the moment his head stuck, reach up and ring the bell and say to the doorkeeper, "I tried to sneak out and I'm stuck, help," and be free in five minutes with nothing worse than a laugh shared between two people in the rain. What really happened is that he escaped, went to bed sore and shaken, and the next evening went to a theater still wearing the same galoshes, where the shoes led him into an even stranger adventure, which suggests that he still had not learned to be careful what he wished for, or to ask out loud for what he really needed.
+
+Source: Hans Christian Andersen, "The Shoes of Fortune," part 4, "A Moment of Head Importance," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).
 
 
 ---
