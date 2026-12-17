@@ -833,3 +833,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > "You can have as much earth as you want," he said. "You remind me of someone else who loved the earth and things that grow. When you see a bit of earth you want," with something like a smile, "take it, child, and make it come alive."
 
 > "Anywhere," he answered. "There! You must go now, I am tired." He touched the bell to call Mrs. Medlock. "Good-by. I shall be away all summer."
+
+### Chapter 26, a sort of warm supported feeling:
+
+> "Even when I was ill I wanted to see you," he said, "you and Dickon and the secret garden. I'd never wanted to see anyone or anything before."
+
+> "Eh! dear lad!" she broke out tremulously. "Eh! dear lad!" as if she had not known she were going to say it.
+
+> "Do you think," said Colin a little awkwardly, "that will make my father like me?"
+
+> "Aye, for sure, dear lad," she answered and she gave his shoulder a soft quick pat. "He mun come home—he mun come home."
+
+> Each of them kept looking up at her comfortable rosy face, secretly curious about the delightful feeling she gave them—a sort of warm, supported feeling.
+
+> "You are just what I—what I wanted," he said. "I wish you were my mother—as well as Dickon's!"

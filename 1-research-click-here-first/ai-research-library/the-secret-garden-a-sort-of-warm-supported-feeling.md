@@ -64,4 +64,24 @@ If you're young and waiting for a parent who isn't there, and wondering if you'd
 
 If you know a child whose parent is absent, you can be the Susan Sowerby: send something good to eat, put a hand on their shoulder, and if you can, tell the parent plainly that their child needs them home.
 
+## More lenses on one quote:
+
+The quote at the center of this section is the question Colin asks Dickon's mother, Susan Sowerby, the first time she sees him standing and walking in the secret garden: "Do you think that will make my father like me?" Each lens below looks at that one question from a different angle.
+
+**Word by word:** "Do you think" asks an adult he has just met for her honest guess, because he can't ask anyone closer. "That" points at his newly strong legs, the change he worked so long and steadily for. "Will make my father like me" says a ten-year-old believes his father's love depends on his body getting well. He doesn't say love, he says like, which is smaller and sadder, as if even being liked by his father were something he would have to earn.
+
+**Through food, shelter and deep connection:** Colin lives in a great manor with servants bringing every meal, so his food and shelter have always been full. His father left for months at a time and could barely look at him, because the boy reminded him of his dead wife. So Colin grew up with the third need nearly empty, convinced that his father found him unbearable. Susan's answer, a pat on his shoulder and "Aye, for sure, dear lad," gives him in one moment the motherly touch he never had.
+
+**From Susan Sowerby's side:** she has twelve children of her own and sixteen shillings a week, and she walks into the garden of the richest man in the district and sees his son as just another "dear lad." She doesn't call him "Mester Colin." The book says "a mist seemed to sweep over her eyes" and the words broke out of her "as if she had not known she were going to say it." When Colin later clings to her cloak and says, "I wish you were my mother—as well as Dickon's!" she draws him against her "as if he had been Dickon's brother" and promises, "Thy father mun come back to thee—he mun!" She already knows what she'll do about it.
+
+**As a message today:** a kid whose parent works away all year might text a friend's mom after a big swim meet: "Do you think my dad will be proud now?" The friend's mom might write back, "He should be there to watch you swim. I'll tell him." That reply would carry Susan's whole answer: reassurance for the child, and a plan to bring the absent parent home.
+
+**Prediction from the quote alone:** a first guess might be that the father's love was never truly tied to the boy's legs, and that someone will have to tell the father so.
+
+**An alternative route:** years earlier, when Colin is a baby, Susan Sowerby hears from her daughter that the master won't look at his own son. She walks to the manor and asks to see Mr Craven. "Every child needs his father's face," she tells him. "Grieve where the boy can see you. Let him know it's sorrow and not dislike." Mr Craven, shaken, starts visiting the nursery once a week, then more. Colin grows up knowing his father loves him even when that father is sad, and never has to ask a stranger whether strong legs will earn him his father's liking.
+
+**What really happened:** Colin spends ten years hidden in a far wing, believing he'll die young and that his father can't bear to see him. Only after Mary and Dickon bring him into the garden and he learns to walk does he meet Susan Sowerby and ask his question. That same season Susan writes to Mr Craven, "Please, sir, I would come home if I was you." Mr Craven returns and finds his son running out of the garden door to meet him, strong and laughing.
+
+**The emotional energies side by side:** the real path runs through a decade of a child believing he was unloved, a season of slowly earned healing and a stranger's letter that finally brings his father home. The alternative path runs through one plain conversation between a poor mother and a grieving rich man, years earlier. Colin's father loved him in both paths. The difference is whether anyone told the father, while his son was still a baby, what his absence was teaching the boy.
+
 Source: The Secret Garden, by Frances Hodgson Burnett (1911), chapters 1 to 27, quoted from the [plain-text copy in the source texts folder](source-texts/the-secret-garden.txt).

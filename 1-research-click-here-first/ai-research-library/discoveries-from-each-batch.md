@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 244: a boy asking a stranger whether strong legs will earn his father's liking:
+
+- **A child who believes love must be earned with his body:** in The Secret Garden Colin, newly able to walk, asks Susan Sowerby, "Do you think that will make my father like me?" which shows a ten-year-old who learned from his father's absence that even being liked had to be won.
+- **A poor mother sees a rich man's son as just another dear lad:** Susan calls him "dear lad" instead of "Mester Colin," holds him when he wishes she were his mother and promises his father must come home, then writes the letter that brings him.
+- **Telling the father sooner:** in the alternative Susan speaks to Mr Craven when Colin is still a baby and asks him to grieve where the boy can see him, so the boy grows up knowing his father's sadness is not dislike.
+
 ## Run 243: a bit of earth instead of toys and dolls:
 
 - **A forgotten child asks for something to care for:** in The Secret Garden Mr Craven offers Mary toys, books and dolls, and she asks instead for "a bit of earth" to "make things grow," which shows a lonely child reaching for something that will respond to her care.
