@@ -1,0 +1,548 @@
+# Whose Hour Is It?
+
+*Twenty reflections on work, play, and the people who get to set the clock*
+
+An employer wants a little of Christmas back. A mountain of work vanishes every morning before anyone notices who did it. A man cuts two days off a journey and loses his wife in the calculation. These are stories about what we’re spending when we spend somebody else’s time.
+
+Written by ChatGPT for the AI Research Library. Each book title above a quotation links to the lines in the repository text. The essays include spoilers and imagined scenes.
+
+## Contents
+
+1. [The washing-up interval](#reading-1) · *Alice’s Adventures in Wonderland*
+2. [Twenty trips down the slide](#reading-2) · *A Christmas Carol*
+3. [The missing member of the household](#reading-3) · *The Jungle*
+4. [One button at a time](#reading-4) · *North and South*
+5. [The discovery of a convenient child](#reading-5) · *A Little Princess*
+6. [Beth’s proposed holiday](#reading-6) · *Little Women*
+7. [A connoisseur at home](#reading-7) · *Three Men in a Boat*
+8. [Two boys and one brush](#reading-8) · *The Adventures of Tom Sawyer*
+9. [The cost of hiding a sentence](#reading-9) · *The Yellow Wallpaper*
+10. [The lady in the practice room](#reading-10) · *Pride and Prejudice*
+11. [The view from the bottom rail](#reading-11) · *David Copperfield*
+12. [An evening of absolutely no improvement](#reading-12) · *Hard Times*
+13. [A king’s study of sleep](#reading-13) · *Henry V*
+14. [In arrears for air](#reading-14) · *The Time Machine*
+15. [The price of the free breakfast](#reading-15) · *The People of the Abyss*
+16. [The first edition, read aloud](#reading-16) · *The Railway Children*
+17. [The occupation of a feeling](#reading-17) · *Persuasion*
+18. [A walk of extraordinary speed](#reading-18) · *As You Like It*
+19. [An hour is found in the snow](#reading-19) · *The Life and Adventures of Santa Claus*
+20. [The seventy-eight-day edition](#reading-20) · *Around the World in Eighty Days*
+
+---
+
+<a id="reading-1"></a>
+
+## 1. The washing-up interval
+
+Lewis Carroll · [*Alice’s Adventures in Wonderland*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/alices-adventures-in-wonderland.txt#L1745-L1746)
+
+> it’s always tea-time, and we’ve no time to wash the things between whiles.
+
+They move round the table. A clean cup, a fresh place, an agreeable prospect so long as nobody works out the circumference.
+
+Alice, of course, wants to know what happens when they get back to the beginning. The March Hare would prefer a different subject.
+
+I’ve been to that meeting.
+
+A woman with a pencil has just added up the number of minutes available in an eight-hour day and discovered, to everybody’s enormous satisfaction, that exactly forty-eight people can be seen for ten minutes apiece. Somewhere near the end of the table a hand goes up. Where does the first person go in order for the second person to sit down?
+
+There’s some discussion of efficiency.
+
+What I want to put on the schedule is the time it takes to become available to another human being. Get up. See the first one to the door. Have a thought about what they said. Wash a cup. Recover a little from the extraordinarily sad thing that happened to somebody at ten past nine.
+
+The Hatter has had a personal quarrel with Time. If they ever get back on speaking terms I hope he asks for the restoration of that lovely plural.
+
+*Whiles.*
+
+Some to work in. A few to come back to ourselves.
+
+---
+
+<a id="reading-2"></a>
+
+## 2. Twenty trips down the slide
+
+Charles Dickens · [*A Christmas Carol*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/a-christmas-carol.txt#L460-L461)
+
+> Be here all the earlier next morning.
+
+Scrooge has discovered a way to collect a little interest on Christmas.
+
+The clerk agrees to the terms. The office closes with a speed that might startle anybody who’d watched the same man get through a page of figures in a room barely above freezing. Out on Cornhill, Bob Cratchit gets in line behind a lot of boys and goes down a slide twenty times.
+
+Twenty. Somebody stayed to count.
+
+The first trip I could account for by the festive nature of the season. A momentary surrender to the sight of ice. By the seventh a man has a hobby. By the fifteenth he must have views about the best place to begin the run.
+
+There are people for whom I’ve been wishing an extra hour of sleep so earnestly I’m embarrassed to discover I had plans for their free time too. Go home, Bob. Sit down. You have children. Think of the state of your shoes.
+
+He’s gone round again.
+
+A privately held ambition of mine for the improvement of working conditions everywhere is that a grown man might occasionally have enough afternoon left over to get really very good at going down a slide.
+
+---
+
+<a id="reading-3"></a>
+
+## 3. The missing member of the household
+
+Upton Sinclair · [*The Jungle*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-jungle.txt#L1913-L1914)
+
+> he would never rest until the house was paid for and his people had a home.
+
+Imagine a family photograph taken in front of the house Jurgis hopes to buy.
+
+Put the little ones on the step. Move the taller people round to the side so we can see the windows. Everybody in close now. We’re going to have to hold quite still for a while.
+
+Where’s Jurgis?
+
+At work.
+
+We can come back this evening.
+
+He’s arranged to be at work then too.
+
+There’s a fierce sweetness in the way he’s worked out the bargain. Whatever the house costs above what they have, there’s a source of additional income immediately available to him. He lives in it. It’s young and astonishingly strong. So far it’s done practically everything he’s ever asked of it.
+
+I want to slip one more item into the specifications before the family signs. The house must be affordable with Jurgis in it for a reasonable portion of his waking life.
+
+Otherwise a child could grow up with an excellent view of the front door and very little idea of the sound that comes out of his father when he’s had a good dinner, tipped his chair back a little too far and just barely saved himself.
+
+---
+
+<a id="reading-4"></a>
+
+## 4. One button at a time
+
+Elizabeth Gaskell · [*North and South*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/north-and-south.txt#L2761-L2762)
+
+> feeling the full luxury of acting leisurely, late as it was,
+
+Margaret Hale undresses slowly.
+
+Gaskell knows exactly when to put this sentence in. There have been decisions, arrangements, the prospect of letters from people whose dismay Margaret will somehow have to manage for them. Even the objections that haven’t arrived yet are taking up space in the room.
+
+For the moment she has custody of the speed at which a dress comes off.
+
+*Late as it was.* She could have spent the minutes on sleep. There must have been some attraction in being awake to enjoy them.
+
+I think of a woman sitting in a parked car outside her own house, listening to the last eleven minutes of a program on a subject she’d never have chosen. She can see the blue flicker of the television through the blinds. The people she loves are inside. One of them will be glad to see her for about three seconds before remembering the permission slip.
+
+She’s learning a surprising amount about the drainage of the Netherlands.
+
+When somebody eventually asks her what took so long, I wonder whether she’ll be able to say, “I got here ages ago. I wanted to be the one who decided when I came in.”
+
+---
+
+<a id="reading-5"></a>
+
+## 5. The discovery of a convenient child
+
+Frances Hodgson Burnett · [*A Little Princess*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/a-little-princess.txt#L2887-L2888)
+
+> It was found that she could be made use of in numberless directions.
+
+A scientific discovery at Miss Minchin’s school. A little girl can be made to go in any direction at any hour in any weather.
+
+The investigators have pooled their findings. The cook discovers that Sara is available. A housemaid independently confirms the result. The school has the benefit of a French teacher who can also be sent out in the rain. Practically every department reports an improvement.
+
+Try to find out how long Sara works and you run into trouble. Everybody’s had her for only a minute.
+
+I’d give her a little book to be signed by each person as they send her off. For the first few days the book travels with her and everybody puts down their own perfectly reasonable request. On Friday it stays in the kitchen.
+
+“Where’s Sara?”
+
+“Have a look.”
+
+There’s a pleasure in imagining a page full of signatures confronting the people who made it. I’m less confident about what happens the following Monday. Miss Minchin can read perfectly well. She has reasons to like the present arrangement.
+
+Somebody beyond the school gates needs a copy. And somebody needs to know where Sara can live if the headmistress decides she’s altogether too much trouble to keep.
+
+---
+
+<a id="reading-6"></a>
+
+## 6. Beth’s proposed holiday
+
+Louisa May Alcott · [*Little Women*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-women.txt#L4753-L4754)
+
+> I want to learn some new songs, and my children need fitting up for the summer.
+
+Amy has proposed an experiment in doing nothing. Beth agrees and immediately announces a program of musical study and a considerable undertaking in the clothing trade.
+
+Her children are dolls. Some of them are in distressing circumstances.
+
+There’s a tendency in our family estimates of who’s had a rest to go by appearances. A girl sewing in a chair in the morning has had a quiet morning. A girl sewing in the same chair in the afternoon has had a quiet afternoon. By evening she’s the obvious choice if somebody’s got a cuff coming off.
+
+For which of those hours did the girl have the pleasure of deciding how fantastically wide to make a skirt for a creature six inches tall?
+
+I’d like to sit beside Beth for the first hour of the experiment. See what tune she tries when she can stop in the middle and start another. Find out which of her dependents is in the worst straits. Ask for a job.
+
+Something very small, please. My sewing’s indifferent and I’d like to hear the end of that song.
+
+Possibly by dinner we could produce between us a garment of no earthly use to a single member of the household who knows how to ask for one.
+
+---
+
+<a id="reading-7"></a>
+
+## 7. A connoisseur at home
+
+Jerome K. Jerome · [*Three Men in a Boat*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/three-men-in-a-boat.txt#L5740)
+
+> I can sit and look at it for hours.
+
+J. loves work. He has some very good specimens of it in his possession and can hardly bear the idea of parting with them.
+
+A visit to the collection might begin in the hall.
+
+“An exceptionally fine example of a shelf awaiting installation. Observe the original pencil marks. We’ve been able to date these quite accurately by the height of the child.”
+
+“And the child?”
+
+“Grown and gone, I’m afraid.”
+
+What interests me about the joke is the length of time a piece of work can remain absolutely fresh in the mind of somebody who hasn’t done it. You can see the finished shelf. You know what goes on it. There are days when the pleasure of picturing the little row of books almost amounts to an afternoon spent with the child.
+
+There’s a different clock running for whoever keeps moving the books to vacuum underneath them.
+
+I’d like to add a wing to the collection. It would take a little trouble to find the exhibits because the distinguishing quality of this sort of work is how thoroughly it disappears when somebody does it.
+
+Here, under glass, this morning’s clear stretch of floor.
+
+---
+
+<a id="reading-8"></a>
+
+## 8. Two boys and one brush
+
+Mark Twain · [*The Adventures of Tom Sawyer*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-adventures-of-tom-sawyer.txt#L1025)
+
+> Work consists of whatever a body is _obliged_ to do,
+
+Take a close look at the fence while the brush changes hands.
+
+Same fence. Same weather. Same prospect of getting whitewash somewhere inside your ear. One boy has just achieved a splendid deliverance from labor and the other has paid for the privilege of commencing it.
+
+Twain has got hold of something important here. He also has a thumb on the scale. When Ben takes the brush he acquires an audience with it. Tom’s made such an issue of the skill involved that there’s a certain suspense attending the first stroke. For a little while one boy’s entire attention appears to be concentrated on what the other can do.
+
+Aunt Polly could have saved herself some trouble.
+
+“I’m taking this end. You take the other. I’ve a curiosity to see whether you can keep a straight edge all the way up that post.”
+
+There are mornings when that would work beautifully. There are other mornings when a boy has been counting on going swimming for the last six days and the presence of an interested adult merely doubles the size of the grievance.
+
+I’d like Ben to come back tomorrow when the fence is dry.
+
+“Any chance of getting a look at my bit?”
+
+---
+
+<a id="reading-9"></a>
+
+## 9. The cost of hiding a sentence
+
+Charlotte Perkins Gilman · [*The Yellow Wallpaper*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-yellow-wallpaper.txt#L54-L55)
+
+> it does exhaust me a good deal—having to be so sly about it,
+
+The dash comes just in time.
+
+A husband looking over the writer’s shoulder could have stopped reading a few words earlier with a gratifying sense of professional accuracy. She tried writing. It exhausted her. Exactly as he’d feared.
+
+Keep reading and the experiment gets complicated.
+
+There’s the effort of composing a sentence. There’s the effort of keeping one ear on the stairs. There’s the sudden extravagant expense of having to remember, while looking as though you’ve been thinking of nothing in particular, precisely where the sentence was going when the door opened.
+
+Then there’s the door opening.
+
+I’d like to give her an hour in a room with somebody else doing the listening. A friend on the landing with a book. Better still, a door whose closing is understood to convey information that even a loving husband is expected to take into account.
+
+What if she still got tired?
+
+She could put the pen down in the middle of the page. Go to sleep. Wake up to the little luxury of a sheet of paper lying faceup on a desk, exactly as she left it.
+
+There might be quite a difference between being free to stop and being afraid to start again.
+
+---
+
+<a id="reading-10"></a>
+
+## 10. The lady in the practice room
+
+Jane Austen · [*Pride and Prejudice*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/pride-and-prejudice.txt#L6950-L6951)
+
+> She would be in nobody’s way, you know, in that part of the house.
+
+Lady Catherine has made a generous offer. Elizabeth Bennet can come to Rosings every day and practice the piano in Mrs. Jenkinson’s room.
+
+Mrs. Jenkinson, should you happen to be reading this, I’d be interested in your views.
+
+Do you enjoy the piano? Have you any preference among the intervals of the major scale? Is there an hour at which you usually take your shoes off and sit down in the only room on the premises where nobody’s likely to be looking at you?
+
+It’s an easy line to hear as an insult to Elizabeth. She can come in by the service entrance, so to speak. A few feet farther into the sentence there’s a woman who has actually been classified as nobody.
+
+I’ve been trying to work out what it would take for the two of them to become friends. Elizabeth has the wit to make her laugh. Mrs. Jenkinson must have a stock of information about Lady Catherine of almost incalculable value.
+
+First Elizabeth would have to find an occasion when she could ask whether it suited her to have company.
+
+Then there’d have to be at least one good afternoon on which Mrs. Jenkinson said it didn’t, and got the whole room back.
+
+---
+
+<a id="reading-11"></a>
+
+## 11. The view from the bottom rail
+
+Charles Dickens · [*David Copperfield*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/david-copperfield.txt#L6882)
+
+> when he chose to stand up on the bottom rail of his stool
+
+A small piece of furniture gives Mr. Quinion a considerable extension of his powers. All he has to do to see David Copperfield at work in the warehouse is stand up a few inches and look through a window.
+
+How often does he do it?
+
+Once an hour might be quite enough to keep a boy at attention for the other fifty-nine minutes. Once in the first week might do it, if the boy happened to glance up at exactly the right moment.
+
+Now consider what a quantity of David is invisible from that excellent position.
+
+The labels are going on the bottles. The seals are being attended to. A child who’s accustomed to thinking of his life as leading somewhere is trying to calculate whether there’s any chance left of getting back to school. Watch closely. See if you can tell which bottle he was holding when he began to doubt it.
+
+I keep wanting a second rail on the stool. One that would bring the faces level. But somebody would have to leave the countinghouse, come round to the other side of the glass and make an opportunity for a conversation the boy could have without wondering what would become of his wages.
+
+That’s a much longer walk than it looks.
+
+---
+
+<a id="reading-12"></a>
+
+## 12. An evening of absolutely no improvement
+
+Charles Dickens · [*Hard Times*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/hard-times.txt#L1653-L1654)
+
+> they can’t be alwayth a working, nor yet they can’t be alwayth a learning.
+
+Sleary runs a circus. Allow for a certain commercial interest in the proposition that people need amusement. Then consider the opposition.
+
+An entire educational establishment stands ready to take possession of whatever quantity of the day the factory leaves unoccupied. There’s an improving lecture on Thursday. By great good fortune the visit to the circus can also be salvaged for educational purposes if the children are provided with a few questions beforehand.
+
+How many horses? At what angle does the rider leave the saddle? What did you learn about perseverance?
+
+I’d like to turn in a report on behalf of one little girl.
+
+*My father laughed so hard he had to put me down. He said he was all right and picked me up again but then the man came back with the bucket.*
+
+*I didn’t know my father made that sound.*
+
+There’s a species of family knowledge acquired under conditions of such spectacular uselessness that it’s difficult to imagine how a serious institution could arrange for its transmission.
+
+Still, the mill could let the man out in time. Pay him enough to take a child. The school could keep its hands off the bucket.
+
+---
+
+<a id="reading-13"></a>
+
+## 13. A king’s study of sleep
+
+William Shakespeare · [*Henry V*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-v.txt#L3115-L3116)
+
+> Who with a body fill’d and vacant mind Gets him to rest,
+
+Henry V has conducted an inquiry into the quality of sleep enjoyed by a laboring man and arrived at a result that must be very gratifying to employers.
+
+You work the fellow all day in the sun. He eats. His mind, conveniently vacant, gives him no further trouble until morning.
+
+The king is awake on the eve of battle. I believe every word he says about the weight of ceremony on his own chest. I’m less persuaded by his qualifications as an observer of other people’s nights.
+
+Earlier he had the inspired idea of walking among his soldiers in disguise. He heard some opinions about a king’s responsibility for what happens to the people he takes to war. They’ve given him quite a bit to think about.
+
+He might try the experiment again at a different address.
+
+There’s a man lying very still beside his wife because she has to get up before daylight. He’s been through the figures twice. They can keep the room if the boy starts work. The boy has just begun to read.
+
+The king could stand there till dawn and come away with an excellent report of how soundly the whole family slept.
+
+---
+
+<a id="reading-14"></a>
+
+## 14. In arrears for air
+
+H. G. Wells · [*The Time Machine*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-time-machine.txt#L1728-L1729)
+
+> they would no doubt have to pay rent, and not a little of it, for the ventilation of their caverns
+
+The Time Traveller is putting together a theory about the division of the human species. In the middle of a fairly ambitious piece of evolutionary speculation he stops to estimate the rent.
+
+High, he thinks.
+
+We’re hundreds of thousands of years away from the dinner table where he’s telling this story, and he can still see a landlord having a good long look at a hole in the ceiling and wondering what the traffic will bear.
+
+There’s a family argument waiting at the bottom of that shaft.
+
+“You said you’d be home when she woke up.”
+
+“They offered me another shift.”
+
+“You promised her.”
+
+“I know what I promised. Did you see the bill?”
+
+A child growing up underground might learn to hear the ventilation come on in the evening as the sound of a parent being gone again. That’s a complicated association to have with the sensation of drawing an easy breath.
+
+The Traveller will revise his account of who lives on whom. I’d keep this early guess for the sake of one small question it raises about the arrangement of a working day.
+
+What portion of it does a person have to sell to pay for the privilege of remaining alive during the rest?
+
+---
+
+<a id="reading-15"></a>
+
+## 15. The price of the free breakfast
+
+Jack London · [*The People of the Abyss*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-people-of-the-abyss.txt#L2830)
+
+> all of us had waited at least four hours
+
+Two slices of bread. A wafer of cheese. A little piece of bread with raisins in it that goes by the name of cake. A drink so distantly related to tea that Jack London gives it a name of its own.
+
+The men have paid in the one currency it’s assumed they have in unlimited supply.
+
+I want to put the four hours back into the account as actual hours of a particular morning. At seven somebody was supposed to meet a man about a job. At eight a friend generally comes along this street on the way to the market. At nine there’s a chance of getting in to see about that foot.
+
+Which would you give up for the cheese?
+
+There’s been preaching and singing. I’m wondering about the singer. Did she get up an hour earlier than usual to be there? Did she practice after the children were in bed? There’s a possibility that a very real gift of her time has been used to consume an enormous quantity of somebody else’s.
+
+I’d give her the opening number just after breakfast, with the doors wide open.
+
+Then see who stays. She might finally get to sing for a man who likes her voice.
+
+---
+
+<a id="reading-16"></a>
+
+## 16. The first edition, read aloud
+
+E. Nesbit · [*The Railway Children*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-railway-children.txt#L972-L973)
+
+> She used to come down at tea-time and read aloud the stories she had written.
+
+Father is gone. Mother is upstairs earning money. On the page the children get used to both absences with a rapidity that makes me want to put my foot in the door.
+
+Then at tea comes this unusual form of wages.
+
+The children get the first hearing of the very thing that’s been taking their mother away from them all day. Perhaps they can tell from the amount of paper in her hand what sort of afternoon she’s had. Perhaps there’s a particularly enterprising villain they’re beginning to feel some financial responsibility for encouraging.
+
+What would it be like to have your livelihood depend on making up adventures for other people’s children while yours are having adventures you know very little about?
+
+I imagine a small professional crisis.
+
+“Mother, that wouldn’t happen.”
+
+“Why ever not?”
+
+“Because when the train’s coming from that direction you can see the smoke over the trees ages before you hear anything.”
+
+She puts the pages down.
+
+“How do you know?”
+
+There’s a lovely prospect here for a second sitting after tea. The author will require a fairly detailed account of where exactly her technical advisers have been spending their time.
+
+---
+
+<a id="reading-17"></a>
+
+## 17. The occupation of a feeling
+
+Jane Austen · [*Persuasion*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/persuasion.txt#L7689-L7690)
+
+> We live at home, quiet, confined, and our feelings prey upon us.
+
+Anne Elliot is arguing with Captain Harville about whether men or women go on loving longer. She’s got a good deal of personal evidence available to her and a very strong reason to keep the name of her principal exhibit out of the conversation. He’s within earshot.
+
+What surprises me is how close she comes to designing an experiment that could ruin her case.
+
+Give a woman a ship to take to sea. Give her a profession, colleagues, a destination, a series of emergencies of varying interest. Let several people be exquisitely pleased to see her for reasons having nothing to do with whom she loves. Meanwhile send the captain home and arrange that somebody shall ask him, every few weeks, whether he’s had any news.
+
+Now take your measurements.
+
+It’s hard to know how much of what we admire as constancy is a tribute to the beloved and how much is a report on the number of other places a mind is allowed to go.
+
+I think Anne would love Wentworth at sea. I’d like her to have a chance to find out. And I’d be very curious to read the first letter she sent him when she had news of her own that would take up nearly all the paper.
+
+---
+
+<a id="reading-18"></a>
+
+## 18. A walk of extraordinary speed
+
+William Shakespeare · [*As You Like It*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/as-you-like-it.txt#L2431-L2432)
+
+> though he go as softly as foot can fall, he thinks himself too soon there.
+
+Rosalind is giving Orlando an account of the different gaits of Time. There’s a priest, a rich man, a young woman waiting to be married. And here’s a thief on his way to the gallows.
+
+Watch the feet. Time is at a gallop. The man can hardly be moving.
+
+Somewhere on the route there may be a spectator who got here early to secure a good view and is beginning to wonder what the devil’s keeping them.
+
+I’d stage it with one actor. He crosses from one side of the platform to the other. Halfway over he takes out a watch, looks down at it with some irritation, snaps it shut. He goes on walking. Very softly now.
+
+A handful of people in the audience will have made the switch with him. A moment ago they were waiting for something to happen to somebody. Now they’re desperately interested in the amount of ground left.
+
+Rosalind moves briskly on to lawyers on vacation. The conversation is a flirtation and she’s very good at it.
+
+I’m still back there trying to get a few more feet of board put onto the end of the stage.
+
+---
+
+<a id="reading-19"></a>
+
+## 19. An hour is found in the snow
+
+L. Frank Baum · [*The Life and Adventures of Santa Claus*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-life-and-adventures-of-santa-claus.txt#L3515-L3516)
+
+> at home with an empty sledge a full hour before daybreak.
+
+A technical improvement in the delivery of toys. The new houses have presented difficulties of access. Santa gets help. The work goes so well that everybody arrives home an hour early.
+
+Before word of this gets out, I’d like to get some witnesses together and establish to whom the hour belongs.
+
+The first proposal will be to enlarge the territory. There are children farther out. The next will be to increase the quality of the merchandise. There’s been some discussion of movable knees. Anybody who objects to either proposal will appear to have something against children.
+
+May I put in a word for the reindeer?
+
+And for the pleasure of arriving somewhere together after a hard night’s work with a little energy left to spend in one another’s company. Wisk has been a nuisance with a feather. Somebody’s going to have an extremely funny account of what happened at the third chimney. The coffee’s on. For once nobody has to drink it standing up.
+
+There are children farther out. Get a second team together. Give them a stretch of the run near home so they can make it back in time for the story.
+
+It’s a very fine thing to invent an hour. We ought to get to live in it.
+
+---
+
+<a id="reading-20"></a>
+
+## 20. The seventy-eight-day edition
+
+Jules Verne · [*Around the World in Eighty Days*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/around-the-world-in-eighty-days.txt#L7920)
+
+> Mr. Fogg quietly shut the door.
+
+Passepartout has arrived with excellent news. The journey round the world could have been accomplished in seventy-eight days.
+
+Phileas Fogg already knows where the savings could have been made. Leave out India. Then he wouldn’t have met and rescued Aouda. He wouldn’t have married her. He gets to the next *and* and shuts the door.
+
+What a place to end an itinerary.
+
+The book has trained us to pay attention to the distance between a ship coming in and a train going out. A closed door with no indication of when it will open again is quite an event in the history of this particular gentleman.
+
+I’m fond of Passepartout for still working on the problem. There must be a little jet lag of the soul after eighty days in which every faculty you possess has been concentrated on getting somewhere faster. You wake up on the morning after the wedding with a brilliant idea and charge down the passage to tell the one man on earth who’ll appreciate it.
+
+Give him a minute out there. He’ll get it.
+
+Somewhere in Wonderland a table is running out of clean cups. I think we’ve found the time to wash them in.
+
+Mr. Fogg has declined to say how long he’ll be.
