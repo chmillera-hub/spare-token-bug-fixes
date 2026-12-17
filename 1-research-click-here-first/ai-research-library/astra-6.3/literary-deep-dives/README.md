@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Getting to Supper](getting-to-supper.md) follows the distance between a mouth and a meal in *Three Men in a Boat*, *David Copperfield*, *Jane Eyre*, *North and South*, and *The Wind in the Willows*. Along the way there’s a museum of a failed lunch, a school exercise with mismatched spoons, and a mill dinner where the workers decide whether to invite the boss.
+
 [The Sounds We Leave In](the-sounds-we-leave-in.md) follows a wedding band through a crowd, a pianist through half an hour of dancing, a horse through his first encounter with a train, a boy into an apple barrel, and a time traveler to a nearly silent beach. Each reading begins with three paragraphs from a different novel.
 
 [Stay for the Third Paragraph](stay-for-the-third-paragraph.md) follows three consecutive paragraphs apiece from *Great Expectations*, *Little Women*, *Moby-Dick*, *Mary Barton*, and *Middlemarch*. A breakfast, a writer’s cap, a tub at sea, a cellar, and a bedroom window each look different by the end of the passage.
