@@ -2376,3 +2376,61 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Adelaide, I know of only one punishment which will perhaps make you alive to your ill conduct, for you are an utter little barbarian, but we will see if we cannot tame you so that you shall not be guilty of such deeds again, by putting you in a dark cellar with the rats and black beetles."
 
 > Heidi listened in silence and surprise to her sentence, for she had never seen a cellar such as was now described; the place known at her grandfather's as the cellar, where the fresh made cheeses and the new milk were kept, was a pleasant and inviting place.
+
+## The Wind in the Willows, by Kenneth Grahame, Hang spring-cleaning!:
+
+### Chapter 1, The River Bank:
+
+> It was small wonder, then, that he suddenly flung down his brush on the floor, said “Bother!” and “O blow!” and also “Hang spring-cleaning!” and bolted out of the house without even waiting to put on his coat.
+
+> And instead of having an uneasy conscience pricking him and whispering “whitewash!” he somehow could only feel how jolly it was to be the only idle dog among all these busy citizens. After all, the best part of a holiday is perhaps not so much to be resting yourself, as to see all the other fellows busy working.
+
+> and when tired at last, he sat on the bank, while the river still chattered on to him, a babbling procession of the best stories in the world, sent from the heart of the earth to be told at last to the insatiable sea.
+
+> Then the two animals stood and regarded each other cautiously.
+
+> “Oh, its all very well to *talk*,” said the Mole, rather pettishly, he being new to a river and riverside life and its ways.
+
+## The Four Million, by O. Henry, Sarah was crying over her bill of fare:
+
+### Springtime à la Carte:
+
+> But the wall was clearest crystal; and Sarah was looking down a grassy lane shaded with cherry trees and elms and bordered with raspberry bushes and Cherokee roses.
+
+> Sarah was crying over her bill of fare. Tears from the depths of some divine despair rose in her heart and gathered to her eyes. Down went her head on the little typewriter stand; and the keyboard rattled a dry accompaniment to her moist sobs.
+
+> For she had received no letter from Walter in two weeks, and the next item on the bill of fare was dandelions—dandelions with some kind of egg—but bother the egg!—dandelions, with whose golden blooms Walter had crowned her his queen of love and future bride—dandelions, the harbingers of spring, her sorrow’s crown of sorrow—reminder of her happiest days.
+
+## Three Men in a Boat, by Jerome K. Jerome, You keep on taking the first turning to the right:
+
+### Chapter 6:
+
+> “We’ll just go in here, so that you can say you’ve been, but it’s very simple. It’s absurd to call it a maze. You keep on taking the first turning to the right. We’ll just walk round for ten minutes, and then go and get some lunch.”
+
+> People who had given up all hopes of ever getting either in or out, or of ever seeing their home and friends again, plucked up courage at the sight of Harris and his party, and joined the procession, blessing him.
+
+> “The map may be all right enough,” said one of the party, “if you know whereabouts in it we are now.”
+
+> It became so regular at length, that some of the people stopped there, and waited for the others to take a walk round, and come back to them.
+
+## Jane Eyre, by Charlotte Brontë, Other and more vivid kinds of goodness:
+
+### Chapter 12:
+
+> I valued what was good in Mrs. Fairfax, and what was good in Adèle; but I believed in the existence of other and more vivid kinds of goodness, and what I believed in I wished to behold.
+
+> and, best of all, to open my inward ear to a tale that was never ended—a tale my imagination created, and narrated continuously; quickened with all of incident, life, fire, feeling, that I desired and had not in my actual existence.
+
+> It is in vain to say human beings ought to be satisfied with tranquillity: they must have action; and they will make it if they cannot find it.
+
+> When thus alone, I not unfrequently heard Grace Poole’s laugh: the same peal, the same low, slow ha! ha! which, when first heard, had thrilled me: I heard, too, her eccentric murmurs; stranger than her laugh.
+
+## Silas Marner, by George Eliot, Somebody who knew his father and mother:
+
+### Chapter 1:
+
+> No one knew where wandering men had their homes or their origin; and how was a man to be explained unless you at least knew somebody who knew his father and mother?
+
+> In this way it came to pass that those scattered linen-weavers—emigrants from the town into the country—were to the last regarded as aliens by their rustic neighbours, and usually contracted the eccentric habits which belong to a state of loneliness.
+
+> “Is there anything you can fancy that you would like to eat?” I once said to an old labouring man, who was in his last illness, and who had refused all the food his wife had offered him. “No,” he answered, “I’ve never been used to nothing but common victual, and I can’t eat that.” Experience had bred no fancies in him that could raise the phantasm of appetite.

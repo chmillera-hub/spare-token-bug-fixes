@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-17",
- "file_count": 3435,
- "total_bytes": 433976818,
+ "file_count": 3445,
+ "total_bytes": 434718479,
  "files": [
   {
    "path": ".gitignore",
@@ -370,7 +370,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 493907,
+   "bytes": 498744,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -2287,7 +2287,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 189461,
+   "bytes": 194298,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -2373,6 +2373,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-now-let-me-do-mine.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-now-let-me-do-mine.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-other-and-more-vivid-kinds-of-goodness.md",
+   "title": "Other and more vivid kinds of goodness",
+   "bytes": 32648,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-other-and-more-vivid-kinds-of-goodness.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-other-and-more-vivid-kinds-of-goodness.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-shut-her-out-from-your-converse.md",
@@ -2926,7 +2935,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 178527,
+   "bytes": 179379,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -3322,7 +3331,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 7318856,
+   "bytes": 7539729,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -3662,6 +3671,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-lined-with-downy-patience.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-somebody-who-knew-his-father-and-mother.md",
+   "title": "Somebody who knew his father and mother",
+   "bytes": 36439,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-somebody-who-knew-his-father-and-mother.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-somebody-who-knew-his-father-and-mother.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-the-coins-had-become-his-familiars.md",
    "title": "The coins had become his familiars",
    "bytes": 14931,
@@ -3849,6 +3867,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-fortress-lifestyle-and-the-voice-that-wont-shut-up.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-fortress-lifestyle-and-the-voice-that-wont-shut-up.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-crying-over-her-bill-of-fare.md",
+   "title": "Sarah was crying over her bill of fare",
+   "bytes": 31687,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-crying-over-her-bill-of-fare.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-crying-over-her-bill-of-fare.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-every-door-was-painted-green.md",
@@ -4499,6 +4526,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-but-a-banging-of-the-door.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-hang-spring-cleaning.md",
+   "title": "Hang spring-cleaning!",
+   "bytes": 36262,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-hang-spring-cleaning.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-hang-spring-cleaning.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-just-on-the-chance.md",
    "title": "So Otter goes there every night and watches—on the chance",
    "bytes": 11962,
@@ -4605,6 +4641,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/three-days-to-grieve.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/three-days-to-grieve.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/three-men-in-a-boat-the-first-turning-to-the-right.md",
+   "title": "You keep on taking the first turning to the right",
+   "bytes": 32936,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/three-men-in-a-boat-the-first-turning-to-the-right.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/three-men-in-a-boat-the-first-turning-to-the-right.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/timon-of-athens-mouth-friends.md",
@@ -4933,7 +4978,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 21410,
+   "bytes": 21551,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -6265,7 +6310,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 130560,
+   "bytes": 135140,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
@@ -14984,6 +15029,33 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/scattered-pages-reflection.md"
   },
   {
+   "path": "1-research-click-here-first/small-potatoes-game/README.md",
+   "title": "Small Potatoes",
+   "bytes": 1622,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/small-potatoes-game/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/small-potatoes-game/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/small-potatoes-game/play.html",
+   "title": "play.html",
+   "bytes": 193133,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/small-potatoes-game/play.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/small-potatoes-game/play.html"
+  },
+  {
+   "path": "1-research-click-here-first/small-potatoes-game/wolf-lab.html",
+   "title": "wolf-lab.html",
+   "bytes": 130814,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/small-potatoes-game/wolf-lab.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/small-potatoes-game/wolf-lab.html"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
    "bytes": 81876,
@@ -16694,6 +16766,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/just-be-yourself.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/just-go-to-church-bro.md",
+   "title": "Just go to church bro: a reflection on a lonely man's smile and the silent pews",
+   "bytes": 6024,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/just-go-to-church-bro.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/just-go-to-church-bro.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/keep-the-being.md",
    "title": "Keep the being and change the behavior: four reflections on the phrase \"doom machine\"",
    "bytes": 12944,
@@ -18087,6 +18168,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/hands-on-the-walls.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/spiritual-reflections/hands-on-the-walls.md"
+  },
+  {
+   "path": "1-research-click-here-first/spiritual-reflections/hating-a-teaching-without-hurting-anyone.md",
+   "title": "Hating a teaching without hurting anyone: a reflection on taking \"Hitler hated Christ\" literally",
+   "bytes": 3976,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/hating-a-teaching-without-hurting-anyone.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/spiritual-reflections/hating-a-teaching-without-hurting-anyone.md"
   },
   {
    "path": "1-research-click-here-first/spiritual-reflections/jesus-loves-you-phrase.md",

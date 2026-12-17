@@ -4,7 +4,7 @@ This folder holds full plain-text copies of public domain books that the library
 
 ## Texts:
 
-- [three-men-in-a-boat.txt](three-men-in-a-boat.txt) holds Jerome K. Jerome's novel Three Men in a Boat (To Say Nothing of the Dog) (1889), from Project Gutenberg ebook 308, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
+- [three-men-in-a-boat.txt](three-men-in-a-boat.txt) holds Jerome K. Jerome's novel Three Men in a Boat (To Say Nothing of the Dog) (1889), from Project Gutenberg ebook 308, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [You keep on taking the first turning to the right](../opus-5.5/three-men-in-a-boat-the-first-turning-to-the-right.md).
 - [emma.txt](emma.txt) holds Jane Austen's novel Emma (1815), from Project Gutenberg ebook 158, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
 - [the-wonderful-wizard-of-oz.txt](the-wonderful-wizard-of-oz.txt) holds L. Frank Baum's novel The Wonderful Wizard of Oz (1900), from Project Gutenberg ebook 55, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
 - [moby-dick.txt](moby-dick.txt) holds Herman Melville's novel Moby-Dick; or, The Whale (1851), from Project Gutenberg ebook 2701, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
