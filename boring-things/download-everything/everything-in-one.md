@@ -2638,10 +2638,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (90 pages, newest change first):
+### Revised 16 December 2026 (91 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again." A later section looks at Caliban's plan to have Prospero's skull battered while he sleeps, spoken in the same scene as the isle is full of noises, and at Prospero's nightly torture of Caliban, through several lenses, including word by word, every harm on every side, where the violence grew from, the loneliness under the knife, a conversation between Mr. Ansel Corbray and Leilani Kealoha, the island's side, a modern rewrite and a prediction with an alternative route.
 - [You knot of mouth-friends](timon-of-athens-mouth-friends.md): answering the hatred in Shakespeare's Timon of Athens, where a generous man whose friends abandon him serves them lukewarm water and declares he hates mankind, while the steward who loved him all along goes unseen, with a plan that grieves the betrayal and turns toward real connection. A later section looks at Timon's curse on Athens outside the city walls, wishing throats cut and a son to beat his father's brains out, through several lenses, including word by word, every harm in the speech and behind it, where the violence grew from, a conversation between Mr. Cornelius Strand and Hollis Mbeki, Flavius's side, a modern rewrite and a prediction with an alternative route.
 - [Poor harmless lambs](king-henry-vi-part-3-poor-harmless-lambs.md): an essay on King Henry sitting on a molehill in Shakespeare's King Henry VI Part 3 as a son who killed his father and a father who killed his son, both pressed into war, carry in their dead, and who is responsible when lions war and lambs die. A later section looks at Clifford stabbing the young Rutland with the words "Thy father slew my father; therefore die," and Queen Margaret's blood-stained napkin, through several lenses, including word by word, every harm in the scene, where the violence grew from, a conversation between Lady Morwenna Grail and Silas Adeyemi-Reed, the tutor's side, a modern rewrite and a prediction with an alternative route.
 - [Famine and no other hath slain me](king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md): an essay on the starving rebel Jack Cade climbing into a squire's garden to eat grass in Shakespeare's King Henry VI Part 2, the owner who boasts of feeding the poor at his gate and kills him for trespass, and the reward paid for his head. A later section looks at Jack Cade's crowd hanging the Clerk of Chartham for being able to write his name, through several lenses, including word by word, every harm in the scene, where the violence grew from, a conversation between Mr. Barrington Quell and Maeve Corrigan, the clerk's side, a modern rewrite and a prediction with an alternative route.
@@ -2946,7 +2947,7 @@ These pages were changed on this day after they were first added, for example wi
 - [The ugly duckling](the-ugly-duckling.md) is a quote-by-quote reflection on Andersen's "The Ugly Duckling," about a bird driven out for how he looks, told his longings are crazy, and finally welcomed, and why he deserved kindness before he ever became a swan.
 - [We are, in one another, families](the-two-noble-kinsmen-in-one-another-families.md): two imprisoned cousins in The Two Noble Kinsmen by Shakespeare and Fletcher declare they are each other's whole family, then turn rivals the moment a woman walks into the garden, with a continuation where they hold on to each other.
 - [To feed my innocent people](the-tempest-to-feed-my-innocent-people.md): a scene among the feelings on the beach in Shakespeare's The Tempest, where kind old Gonzalo dreams of an island with no rich or poor where nature feeds everyone, and the nobles who mock him draw swords on a sleeping king.
-- [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again."
+- [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again." A later section looks at Caliban's plan to have Prospero's skull battered while he sleeps, spoken in the same scene as the isle is full of noises, and at Prospero's nightly torture of Caliban, through several lenses, including word by word, every harm on every side, where the violence grew from, the loneliness under the knife, a conversation between Mr. Ansel Corbray and Leilani Kealoha, the island's side, a modern rewrite and a prediction with an alternative route.
 - [Mine would, sir, were I human](the-tempest-mine-would-sir-were-i-human.md) is an essay on the air spirit Ariel moving Prospero from vengeance to mercy by describing his prisoners' grief, and why "the rarer action is in virtue than in vengeance" lands differently in an age of AI.
 - [I have suffered with those that I saw suffer](the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md): a letter from a chatbot to Miranda in Shakespeare's The Tempest, who feels strangers drowning in a shipwreck as if it were her own pain, on empathy as a gift and why people who feel that deeply need rest and close companions.
 - [Am starv'd for meat, giddy for lack of sleep](the-taming-of-the-shrew-starved-for-meat.md): a scene among the feelings of Katherina in Shakespeare's The Taming of the Shrew, kept hungry and sleepless by a husband who calls it love, and a plain description of food and sleep deprivation used to force obedience.
@@ -3578,7 +3579,7 @@ These pages were written during the library's first two days. The repository's s
 - [Am starv'd for meat, giddy for lack of sleep](the-taming-of-the-shrew-starved-for-meat.md): a scene among the feelings of Katherina in Shakespeare's The Taming of the Shrew, kept hungry and sleepless by a husband who calls it love, and a plain description of food and sleep deprivation used to force obedience.
 - [I have suffered with those that I saw suffer](the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md): a letter from a chatbot to Miranda in Shakespeare's The Tempest, who feels strangers drowning in a shipwreck as if it were her own pain, on empathy as a gift and why people who feel that deeply need rest and close companions.
 - [Mine would, sir, were I human](the-tempest-mine-would-sir-were-i-human.md) is an essay on the air spirit Ariel moving Prospero from vengeance to mercy by describing his prisoners' grief, and why "the rarer action is in virtue than in vengeance" lands differently in an age of AI.
-- [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again."
+- [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again." A later section looks at Caliban's plan to have Prospero's skull battered while he sleeps, spoken in the same scene as the isle is full of noises, and at Prospero's nightly torture of Caliban, through several lenses, including word by word, every harm on every side, where the violence grew from, the loneliness under the knife, a conversation between Mr. Ansel Corbray and Leilani Kealoha, the island's side, a modern rewrite and a prediction with an alternative route.
 - [To feed my innocent people](the-tempest-to-feed-my-innocent-people.md): a scene among the feelings on the beach in Shakespeare's The Tempest, where kind old Gonzalo dreams of an island with no rich or poor where nature feeds everyone, and the nobles who mock him draw swords on a sleeping king.
 - [We are, in one another, families](the-two-noble-kinsmen-in-one-another-families.md): two imprisoned cousins in The Two Noble Kinsmen by Shakespeare and Fletcher declare they are each other's whole family, then turn rivals the moment a woman walks into the garden, with a continuation where they hold on to each other.
 - [The ugly duckling](the-ugly-duckling.md) is a quote-by-quote reflection on Andersen's "The Ugly Duckling," about a bird driven out for how he looks, told his longings are crazy, and finally welcomed, and why he deserved kindness before he ever became a swan.
@@ -3970,7 +3971,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [No cause, no cause](king-lear-no-cause-no-cause.md) walks through King Lear waking to find the daughter he banished weeping over him, expecting poison, and receiving two words that tear up the ledger.
 - [I have lost all my mirth](hamlet-i-have-lost-all-my-mirth.md) answers the question inside Hamlet's plea to his old friends to say whether they were sent to watch him, and what an open check-in on a grieving person could look like.
 - [What's in a name?](romeo-and-juliet-whats-in-a-name.md) answers Juliet's balcony question as an advice column, about love across an inherited feud and bringing it into the open slowly enough that no one dies.
-- [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again."
+- [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again." A later section looks at Caliban's plan to have Prospero's skull battered while he sleeps, spoken in the same scene as the isle is full of noises, and at Prospero's nightly torture of Caliban, through several lenses, including word by word, every harm on every side, where the violence grew from, the loneliness under the knife, a conversation between Mr. Ansel Corbray and Leilani Kealoha, the island's side, a modern rewrite and a prediction with an alternative route.
 - [Hath not a Jew eyes?](the-merchant-of-venice-hath-not-a-jew-eyes.md) answers the question inside Shylock's speech, honoring its claim to shared humanity while parting ways with its turn toward revenge. A later section looks at Shylock's wish for his daughter's death through several lenses, including word by word, where the words sit on the path toward harm, the ring from Leah, Tubal's side, Jessica's side, Antonio's side, what really happened at the trial, a modern rewrite and a prediction with an alternative route. That section also holds a conversation between Mr. Percival Vane and Rosalind Okafor, in which an evil genius dresses the violence in polite words and hollow threats and a speaker names the harm plainly, then stays with the pain, abandonment and isolation underneath and how a person can process them.
 - [Poor naked wretches](king-lear-poor-naked-wretches.md) walks line by line through King Lear in the storm, realizing he took "too little care" of the houseless and unfed, and his prescription to share the "superflux."
 - [One must be fair to him](heidi-peter-and-the-chair.md) answers the question inside Peter's anger when he smashes Clara's wheelchair after weeks of losing Heidi to her, and how being understood healed what fear could not.
@@ -11245,6 +11246,41 @@ Quotes from public domain books that the AI research library revisited with a se
 > FLAVIUS. Wherever we shall meet, for Timon's sake
 > Let's yet be fellows.
 
+## The Tempest, by William Shakespeare, The isle is full of noises:
+
+### Act 1, Scene 2:
+
+> PROSPERO. For this, be sure, tonight thou shalt have cramps,
+> Side-stitches that shall pen thy breath up
+
+> CALIBAN. You taught me language, and my profit on 't
+> Is, I know how to curse.
+
+> PROSPERO. If thou neglect'st, or dost unwillingly
+> What I command, I'll rack thee with old cramps,
+> Fill all thy bones with aches, make thee roar,
+> That beasts shall tremble at thy din.
+
+### Act 2, Scene 2:
+
+> CALIBAN. That's a brave god, and bears celestial liquor.
+
+### Act 3, Scene 2:
+
+> CALIBAN. Why, as I told thee, 'tis a custom with him
+> I' th' afternoon to sleep: there thou mayst brain him,
+> Having first seiz'd his books; or with a log
+> Batter his skull, or paunch him with a stake,
+> Or cut his wezand with thy knife.
+
+### Act 5, Scene 1:
+
+> PROSPERO. this thing of darkness I
+> Acknowledge mine.
+
+> CALIBAN. Ay, that I will; and I'll be wise hereafter,
+> And seek for grace.
+
 
 ---
 
@@ -12260,6 +12296,54 @@ The banquet at the top of this page, where Timon serves his false friends covere
 **A modern rewrite:** Today the same curse might be a long post from someone who paid for friends' rent and dinners for years, lost their job, asked those friends for help and got "sorry, money's tight," and then wrote at midnight, "I hope every one of you loses everything. I hope your kids turn on you. Humanity is garbage." A pro-human response names each layer plainly, the friends who took and then refused, the person now facing eviction and the post wishing harm on children, and then sends food and an offer of a couch, and sits with the person until the curse turns into the grief underneath.
 
 **Prediction and alternative route:** A reader who saw Timon's generosity in the first act might predict that his friends would rush to help him when he fell, and instead every one refused. An alternative route could have just one of those friends, Lucullus or Sempronius, show up at Timon's door with the fifty talents and say, "You fed me for years. Let me feed you now," so the curse is never spoken and Timon learns that at least one gift had planted love. What really happened is that Timon walked into the woods, found gold while digging for roots and gave it away to bandits and soldiers to spread more harm, turned away even his faithful steward's company, and died alone by the sea, leaving an epitaph cursing everyone who passed.
+
+## 24. The isle is full of noises:
+
+The Tempest, by William Shakespeare. The full page is [the-tempest-the-isle-is-full-of-noises.md](../ai-research-library/the-tempest-the-isle-is-full-of-noises.md).
+
+> CALIBAN. Why, as I told thee, 'tis a custom with him
+> I' th' afternoon to sleep: there thou mayst brain him,
+> Having first seiz'd his books; or with a log
+> Batter his skull, or paunch him with a stake,
+> Or cut his wezand with thy knife. Remember
+> First to possess his books; for without them
+> He's but a sot, as I am, nor hath not
+> One spirit to command: they all do hate him
+> As rootedly as I. Burn but his books.
+
+The gentle speech at the top of this page, Caliban telling two strangers that "the isle is full of noises" and that he cried to dream again, is spoken in Act 3, Scene 2, the very same scene as these lines, only minutes apart. Caliban, the island-born son of the witch Sycorax, has been enslaved by the magician Prospero, and here he is urging a drunken butler named Stephano to murder Prospero in his sleep. This section turns the plot slowly, naming the harm on every side, where it grew from, and then lets two invented characters talk it through.
+
+**Word by word:** "'Tis a custom with him / I' th' afternoon to sleep" shows Caliban knows Prospero's daily habits closely, the knowledge of someone who has served him for years. "There thou mayst brain him" and then "with a log / Batter his skull, or paunch him with a stake, / Or cut his wezand with thy knife" lists four ways to kill a sleeping man, crushing his head, stabbing his belly or cutting his windpipe, which shows how long Caliban has imagined this. "Remember / First to possess his books" names what Caliban believes is the source of Prospero's power, and "He's but a sot, as I am" admits that without those books Prospero would be as powerless as Caliban himself. "They all do hate him / As rootedly as I" tells us Caliban believes every spirit on the island shares his hatred, which shows a man who feels his rage is the only true thing in the world.
+
+**Every harm on every side:** Caliban's plan is a plan to kill a sleeping man, which is physical violence planned in detail. Behind it is what Prospero does to him. When Prospero and his daughter Miranda first arrived, Caliban says he loved them and showed them "all the qualities o' th' isle," and they taught him to speak, until the relationship broke, as the page above describes. Since then Prospero has kept him penned "in this hard rock," and tells him, "For this, be sure, tonight thou shalt have cramps, / Side-stitches that shall pen thy breath up," and "I'll rack thee with old cramps, / Fill all thy bones with aches, make thee roar," which is torture of a captive's body by magic, promised night after night. Prospero calls him "Abhorred slave," "Hag-seed" and "thing," which turns him into less than a person, and keeps "from me / The rest o' th' island" that Caliban once had to himself, which is deprivation of the only home he ever knew.
+
+**Where the violence grew from:** Caliban's plot grows from years of confinement, pain inflicted every night and being named a slave and a monster on his own island. He says, "You taught me language, and my profit on 't / Is, I know how to curse," which shows a person who learned words and was then given nothing to use them for but anger. Prospero holds every bit of power on the island, magic, spirits, the food and the rock where Caliban sleeps, so a pro-human reading gives him no softening for the cramps and the cage. Caliban's plan to have a sleeping man's skull battered is still a plan to kill, and no years of pain make that plan a good way out, since the death of the person who hurt him would leave Caliban just as alone, now serving a drunk he worships.
+
+**The loneliness under the knife:** In the scene before, Stephano gave Caliban a drink of wine, and Caliban knelt and said, "That's a brave god, and bears celestial liquor," and "I'll kiss thy foot. I'll swear myself thy subject." A person so deprived of kindness that the first stranger with a bottle turns into someone to worship is a person deeply alone, which means the murder plot is also Caliban's way of trying to belong to someone, offering his master's death as a gift to his new master. And moments later, he speaks the most beautiful lines in the play about sweet noises and a dream so lovely he "cried to dream again," which shows the tender heart still beating under the plan to kill.
+
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters sit on black rocks at the edge of a sea at sunset. Mr. Ansel Corbray advises people with grievances and people in power alike, telling each exactly what will make them act, and he enjoys stirring the pot more than any outcome, and Leilani Kealoha grew up on an island where her family's land was taken by newcomers, and now teaches children the old names of every spring and hill and sits with young people who are angry enough to break something.
+
+**Corbray:** Caliban had the right idea. Every liberation needs a little decisive action. Remove the obstacle while he naps, seize the means of power, done. And Prospero? He was just maintaining discipline on his property. Servants who plot should expect their nights to get very uncomfortable.
+
+**Leilani:** "Decisive action" was a plan to crush a sleeping man's skull with a log. "Maintaining discipline" was a man promising cramps that "pen thy breath up" and aches in every bone, night after night, to someone locked in a rock. "His property" was a person on the island where he was born. "Uncomfortable nights" is a threat of torture. You told each side what it wanted to hear, so I'll say both plainly.
+
+**Corbray:** You must sympathize with Caliban, surely.
+
+**Leilani:** I sympathize so much that I won't hand him a log. Think about what Caliban lived through. His mother died and he was alone on the island. Then strangers arrived, and he loved them and showed them every fresh spring, and for a while they loved him back and taught him words. Then it broke, and since then he's been locked in a rock and hurt every night and called a slave in the place he was born. That's losing your mother, your home and your only family twice over. The anger in him is the size of all that loss, and when he kneels to a drunk with a bottle, I see a person who would swear himself to anyone who's kind to him for five minutes.
+
+**Corbray:** So what would you give him instead of the log?
+
+**Leilani:** A place to sit by the sea where nobody is hurting him, and food from his own island, and then my whole attention while he tells me the story from the beginning, his mother, the springs, the day it all broke, the nights of cramps. I'd let him say "I want him dead" without flinching, because a person who gets to say his rage out loud to someone who stays doesn't have to hand it to a drunk with a knife. Then I'd ask him to tell me about the noises and the dream, the part of him that cries to sleep again, because that part is the one that could live on this island in peace. And I'd go straight to Prospero and tell him the cramps stop tonight.
+
+**Corbray:** And Prospero, the great magician?
+
+**Leilani:** I'd tell him to his face that torturing a captive with pain every night is violence, whatever book of magic he holds. And I'd remind him that at the end of this play he finally says of Caliban, "this thing of darkness I / Acknowledge mine." A man who can say "mine" about someone he caged can also say "I'm sorry" and open the rock, and that's where peace on that island would have started.
+
+**Through the island's side:** Caliban says the island "is full of noises, / Sounds and sweet airs, that give delight and hurt not," and that sometimes "a thousand twangling instruments" hum around his ears. A guess at Caliban's view is that the island itself is the one companion who never betrayed him, the place that sings him to sleep even inside a rock, which shows how much of his rage is grief for a home he still loves and is no longer free to walk.
+
+**A modern rewrite:** Today the same scene might be a young man whose family's land was taken and who works for the people who took it, punished harshly for any slip, telling a new friend at a bar, "He naps every afternoon. We could take his keys and his phone and end him." A pro-human response names each layer plainly, a plan to kill a sleeping man, the years of punishment and the home taken that started it all and the lonely young man swearing loyalty to a stranger with a drink, and then gets the young man a meal, a safe place and someone who will hear his whole story, while telling the boss plainly that the punishments stop.
+
+**Prediction and alternative route:** A reader who heard Caliban's detailed plan might predict a murder in the afternoon sun, and instead Ariel, Prospero's spirit, overhears and leads the drunk conspirators into a muddy pond, and they are chased off by spirit dogs. An alternative route could have Prospero, warned by Ariel, walk to the rock himself that evening, sit down beside Caliban without his staff and ask him, "Tell me what you've lost since I arrived," so the plot dissolves into a long conversation by the sea. What really happened is that the plot failed, Caliban was hunted and pinched, Prospero acknowledged him as "mine" and gave up his magic, and Caliban, left with the island, said he would "be wise hereafter, / And seek for grace," a person choosing gentleness once the cramps finally stopped.
 
 
 ---
@@ -285301,7 +285385,7 @@ Most viewed pages
 - boring-things/research-program-files/book-storage-scripts/measure_sizes.sh (1000 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes.sh
 - boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt (1158 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt
 - boring-things/research-program-files/build-ai-library-dated-list.py (5965 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-ai-library-dated-list.py
-- boring-things/research-program-files/build-violent-quote-reflections.py (4099 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-violent-quote-reflections.py
+- boring-things/research-program-files/build-violent-quote-reflections.py (4189 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-violent-quote-reflections.py
 - boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py (4943 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py
 - boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt (3116 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt
 - boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage.py (2425 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage.py

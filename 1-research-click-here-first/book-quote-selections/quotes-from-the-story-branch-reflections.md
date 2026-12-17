@@ -1417,3 +1417,38 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > FLAVIUS. Wherever we shall meet, for Timon's sake
 > Let's yet be fellows.
+
+## The Tempest, by William Shakespeare, The isle is full of noises:
+
+### Act 1, Scene 2:
+
+> PROSPERO. For this, be sure, tonight thou shalt have cramps,
+> Side-stitches that shall pen thy breath up
+
+> CALIBAN. You taught me language, and my profit on 't
+> Is, I know how to curse.
+
+> PROSPERO. If thou neglect'st, or dost unwillingly
+> What I command, I'll rack thee with old cramps,
+> Fill all thy bones with aches, make thee roar,
+> That beasts shall tremble at thy din.
+
+### Act 2, Scene 2:
+
+> CALIBAN. That's a brave god, and bears celestial liquor.
+
+### Act 3, Scene 2:
+
+> CALIBAN. Why, as I told thee, 'tis a custom with him
+> I' th' afternoon to sleep: there thou mayst brain him,
+> Having first seiz'd his books; or with a log
+> Batter his skull, or paunch him with a stake,
+> Or cut his wezand with thy knife.
+
+### Act 5, Scene 1:
+
+> PROSPERO. this thing of darkness I
+> Acknowledge mine.
+
+> CALIBAN. Ay, that I will; and I'll be wise hereafter,
+> And seek for grace.

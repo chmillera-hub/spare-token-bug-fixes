@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 274: a murder plan and a lullaby in the same scene:
+
+- **Four ways to kill a sleeping man:** in The Tempest Caliban urges a drunk to "brain him," "Batter his skull, or paunch him with a stake, / Or cut his wezand," then minutes later says the isle is full of sweet noises that made him cry to dream again, which shows a tender heart still beating under a detailed plan to kill.
+- **Torture by the one with all the power:** Prospero promises Caliban "cramps, / Side-stitches that shall pen thy breath up" and to "Fill all thy bones with aches," keeps him penned "in this hard rock" and calls him "Abhorred slave," which is torture and confinement on the island where Caliban was born.
+- **Loneliness that kneels to any kindness:** Caliban calls a drunk with a bottle "a brave god" and swears to "kiss thy foot," and at the end, once the cramps stop, says he will "be wise hereafter, / And seek for grace," a person choosing gentleness when the harm against him ends.
+
 ## Run 273: a generous man cursing all of humanity:
 
 - **A curse as a hollow threat and a warning light:** in Timon of Athens, Timon outside the walls wishes debtors would "cut your trusters' throats" and a "Son of sixteen" would beat out his father's brains, yet he holds no power over anyone now, so the speech harms no body and signals a man in ruins.
