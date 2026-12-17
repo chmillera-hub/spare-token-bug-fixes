@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 303: a lonely collar, a garter's boundary and a clean white page:
+
+- **Asking is speech and pressing closer is not:** in Andersen's "The False Collar" the collar fairly asks the garter's name, and the harm starts when she says "Don't come so near me" twice and he keeps edging closer and calls her "Prude!", which shows how an insult after a no can teach people that saying no is dangerous.
+- **Rejections rewritten as conquests:** in the rag chest the collar tells every refusal as a love affair, so the laugh points at a person who never heard a yes and would rather invent love than admit how alone he was.
+- **The true version is braver than the boast:** in the new conversation a retired seamstress tells a widower turned down four times that "I'm lonely and I miss being someone's person" is braver than any boast, and saves him a chair at a Tuesday supper for widows and widowers.
+
 ## Run 302: a constable who wanted his insult written down:
 
 - **Wanting the wrong on the record:** in Much Ado About Nothing Dogberry is so wounded by "you are an ass" that he wishes it written down and then repeats it again and again, which shows how badly a hurt person can want pain acknowledged, and his list of a house, losses and two gowns shows a person reaching for proof that he matters.

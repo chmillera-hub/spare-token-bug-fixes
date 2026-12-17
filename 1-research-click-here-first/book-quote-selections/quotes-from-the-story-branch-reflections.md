@@ -2049,3 +2049,21 @@ Quotes from public domain books that the AI research library revisited with a se
 > DOGBERRY. Dost thou not suspect my place? Dost thou not suspect my years? O that he were here to write me down an ass! but, masters, remember that I am an ass; though it be not written down, yet forget not that I am an ass.
 
 > DOGBERRY. I am a wise fellow; and, which is more, an officer; and, which is more, a householder; and, which is more, as pretty a piece of flesh as any in Messina; and one that knows the law, go to; and a rich fellow enough, go to; and a fellow that hath had losses; and one that hath two gowns, and everything handsome about him.
+
+## Andersen's Fairy Tales, by Hans Christian Andersen, I have much on my conscience, I want to become white paper!:
+
+### The False Collar:
+
+> It was so old, that it began to think of marriage; and it happened that it came to be washed in company with a garter.
+
+> "Don't come so near me, I beg of you!" said the garter. "You look so much like those men-folks."
+
+> "Don't come so near me," said the garter: "I am not accustomed to it."
+>
+> "Prude!" exclaimed the collar; and then it was taken out of the washing-tub.
+
+> "Rag!" said the box-iron; and went proudly over the collar: for she fancied she was a steam-engine, that would go on the railroad and draw the waggons.
+
+> "I have had such an immense number of sweethearts!" said the collar. "I could not be in peace!"
+
+> "I am extremely sorry for the garter--I mean the girdle--that went into the water-tub. I have much on my conscience, I want to become white paper!"
