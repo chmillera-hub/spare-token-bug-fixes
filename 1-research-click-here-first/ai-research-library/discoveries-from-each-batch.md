@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 237: a girl who believes nobody made her:
+
+- **"I spect I grow'd" describes a childhood nobody claimed:** in Uncle Tom's Cabin Topsy says she was never born and was raised by a slave trader, so she pictures herself springing up like a weed with no maker at all.
+- **A child can feel an adult's disgust through any amount of care:** Miss Ophelia admits she could never bear Topsy's touch and believed the girl didn't know, and St. Clare answers, "Trust any child to find that out."
+- **Touch without disgust reached where scolding never had:** Eva's hand on Topsy's shoulder and her words "I love you" made Topsy weep for the first time, while in the alternative Miss Ophelia sits on the floor on the first day and asks about the old woman who used to braid Topsy's hair.
+
 ## Run 236: "We are just the same," before and after the luck turns:
 
 - **Equality spoken with a hand and a slice of cake:** in A Little Princess Sara tells the terrified scullery maid Becky they are the same girl by accident of birth, touches her cheek and offers cake, and Becky, who doesn't understand the words, understands the kindness.

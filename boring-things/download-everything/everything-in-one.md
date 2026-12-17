@@ -2637,10 +2637,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (58 pages, newest change first):
+### Revised 16 December 2026 (59 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [I spect I grow'd](uncle-toms-cabin-i-spect-i-growd.md): the questions nobody asked Topsy in Uncle Tom's Cabin, an enslaved child raised by a trader with no mother or father, set beside the questions she was asked about sewing and catechism. A later section looks at Topsy's "I spect I grow'd" through several lenses, including a word-by-word reading, Eva's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [We are just the same](a-little-princess-we-are-just-the-same.md): a scene among the feelings when rich Sara finds the exhausted scullery maid Becky asleep in her chair in Frances Hodgson Burnett's A Little Princess and tells her "it's just an accident that I am not you, and you are not me." A later section looks at "we are just the same" through several lenses, including a word-by-word reading, Becky's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [To the little girl in the attic. From a friend.](a-little-princess-to-the-little-girl-in-the-attic.md): questions and answers on Sara Crewe in A Little Princess waking cold and starving to a fire, food and blankets left secretly by neighbors, and weeping not at the food but at the note saying someone cares. A later section looks at the note "To the little girl in the attic. From a friend." through several lenses, including a word-by-word reading, the giver's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
@@ -2887,7 +2888,7 @@ These pages were changed on this day after they were first added, for example wi
 - [Wages that can't reach rent](wages-that-cant-reach-rent.md) starts from a report finding a full-time worker needs 33.63 dollars an hour for a modest two-bedroom and a minimum wage worker would need nearly 116 hours a week, and names what that gap takes from people's homes and time.
 - [The letters that spell the word](uncle-toms-cabin-the-letters-that-spell-the-word.md): the speech Senator Bird in Uncle Tom's Cabin might give after voting to make it a crime to feed people escaping slavery and then finding Eliza, frozen and bleeding, in his own kitchen.
 - [On equal terms at any white man's table](uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md): the seating chart of the Quaker breakfast in Uncle Tom's Cabin, where George, Eliza and Harry eat with the Hallidays and a father calmly says he would pay his fine.
-- [I spect I grow'd](uncle-toms-cabin-i-spect-i-growd.md): the questions nobody asked Topsy in Uncle Tom's Cabin, an enslaved child raised by a trader with no mother or father, set beside the questions she was asked about sewing and catechism.
+- [I spect I grow'd](uncle-toms-cabin-i-spect-i-growd.md): the questions nobody asked Topsy in Uncle Tom's Cabin, an enslaved child raised by a trader with no mother or father, set beside the questions she was asked about sewing and catechism. A later section looks at Topsy's "I spect I grow'd" through several lenses, including a word-by-word reading, Eva's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [Two thousand dollars and not a penny more](two-thousand-dollars-and-not-a-penny-more.md) starts from the SSI savings limit frozen at 2000 dollars since 1989 and the marriage penalty it creates, and names the lawmakers keeping it frozen.
 - [She never told her love](twelfth-night-she-never-told-her-love.md) imagines the feelings inside Viola, disguised as a boy and in love with the Duke she serves, as she describes a "sister" who "sat like patience on a monument, smiling at grief," and the cost of love kept secret.
 - [My love, without retention or restraint](twelfth-night-my-love-without-retention.md): a scene among the feelings of Antonio in Shakespeare's Twelfth Night, the sea captain who saved Sebastian and followed him into danger, believes himself betrayed, and is left silent at the edge of everyone else's happy ending.
@@ -3569,7 +3570,7 @@ These pages were written during the library's first two days. The repository's s
 - [My love, without retention or restraint](twelfth-night-my-love-without-retention.md): a scene among the feelings of Antonio in Shakespeare's Twelfth Night, the sea captain who saved Sebastian and followed him into danger, believes himself betrayed, and is left silent at the edge of everyone else's happy ending.
 - [She never told her love](twelfth-night-she-never-told-her-love.md) imagines the feelings inside Viola, disguised as a boy and in love with the Duke she serves, as she describes a "sister" who "sat like patience on a monument, smiling at grief," and the cost of love kept secret.
 - [Two thousand dollars and not a penny more](two-thousand-dollars-and-not-a-penny-more.md) starts from the SSI savings limit frozen at 2000 dollars since 1989 and the marriage penalty it creates, and names the lawmakers keeping it frozen.
-- [I spect I grow'd](uncle-toms-cabin-i-spect-i-growd.md): the questions nobody asked Topsy in Uncle Tom's Cabin, an enslaved child raised by a trader with no mother or father, set beside the questions she was asked about sewing and catechism.
+- [I spect I grow'd](uncle-toms-cabin-i-spect-i-growd.md): the questions nobody asked Topsy in Uncle Tom's Cabin, an enslaved child raised by a trader with no mother or father, set beside the questions she was asked about sewing and catechism. A later section looks at Topsy's "I spect I grow'd" through several lenses, including a word-by-word reading, Eva's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [On equal terms at any white man's table](uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md): the seating chart of the Quaker breakfast in Uncle Tom's Cabin, where George, Eliza and Harry eat with the Hallidays and a father calmly says he would pay his fine.
 - [The letters that spell the word](uncle-toms-cabin-the-letters-that-spell-the-word.md): the speech Senator Bird in Uncle Tom's Cabin might give after voting to make it a crime to feed people escaping slavery and then finding Eliza, frozen and bleeding, in his own kitchen.
 - [Wages that can't reach rent](wages-that-cant-reach-rent.md) starts from a report finding a full-time worker needs 33.63 dollars an hour for a modest two-bedroom and a minimum wage worker would need nearly 116 hours a week, and names what that gap takes from people's homes and time.
@@ -3763,7 +3764,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [We've nothing to give them](the-wind-in-the-willows-weve-nothing-to-give-them.md): the Rat's Christmas evening at Mole End in The Wind in the Willows written as a recipe for a feast from an empty larder, after the Mole despairs that he has nothing to give the cold field-mice carolers.
 - [He had to drink to stay in them](the-jungle-he-had-to-drink-to-stay-in-them.md): a map of every place a grieving, lonely laborer in The Jungle could go on a winter evening and the price of getting in, from an unheated corner to a church that edged away from him to the saloon that sold warmth by the glass.
 - [Good-bye, Billy Jackson](the-four-million-good-bye-billy-jackson.md): the signs everyone on the boarding-house stoop could have noticed before Miss Leeson starved in her skylight room in O. Henry's story, and the star she named for a friend.
-- [I spect I grow'd](uncle-toms-cabin-i-spect-i-growd.md): the questions nobody asked Topsy in Uncle Tom's Cabin, an enslaved child raised by a trader with no mother or father, set beside the questions she was asked about sewing and catechism.
+- [I spect I grow'd](uncle-toms-cabin-i-spect-i-growd.md): the questions nobody asked Topsy in Uncle Tom's Cabin, an enslaved child raised by a trader with no mother or father, set beside the questions she was asked about sewing and catechism. A later section looks at Topsy's "I spect I grow'd" through several lenses, including a word-by-word reading, Eva's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [Sweet are the uses of adversity](as-you-like-it-sweet-are-the-uses-of-adversity.md): the exiled duke's famous line in As You Like It that there is good in everything, answered as a question, beside the old servant Adam collapsing from hunger in the same forest.
 - [Will you give me a piece of bread?](jane-eyre-will-you-give-me-a-piece-of-bread.md): Jane Eyre's hungry day in chapter 28 as a ladder of three ways of asking, from the request shame locked in her mouth, to a refused trade of gloves and a handkerchief, to the plain words that got her a slice of a farmer's bread.
 - [Perhaps she has sat by me](oliver-twist-perhaps-she-has-sat-by-me.md): an imagined night log kept by Mrs. Bedwin, the housekeeper who sat by Oliver Twist through his fever, after Oliver wakes and wonders if his dead mother has been watching over him.
@@ -10526,6 +10527,20 @@ Quotes from public domain books that the AI research library revisited with a se
 > "If your bedrooms are finished, perhaps you might stay a tiny while. I thought—perhaps—you might like a piece of cake."
 
 > It was Becky, who, in the character of delighted attendant, always accompanied her young mistress to her carriage, carrying wraps and belongings. Already Becky had a pink, round face.
+
+## Uncle Tom's Cabin, by Harriet Beecher Stowe:
+
+### Chapters 20 and 25, I spect I grow'd:
+
+> "Never was born," reiterated the creature, more emphatically; "never had no father nor mother, nor nothin'. I was raised by a speculator, with lots of others. Old Aunt Sue used to take car on us."
+
+> "I spect I grow'd. Don't think nobody never made me."
+
+> "O, Topsy, poor child, I love you!" said Eva, with a sudden burst of feeling, and laying her little thin, white hand on Topsy's shoulder; "I love you, because you haven't had any father, or mother, or friends;—because you've been a poor, abused child!"
+
+> "I've always had a prejudice against negroes," said Miss Ophelia, "and it's a fact, I never could bear to have that child touch me; but, I don't think she knew it."
+
+> "Trust any child to find that out," said St. Clare; "there's no keeping it from them."
 
 
 ---

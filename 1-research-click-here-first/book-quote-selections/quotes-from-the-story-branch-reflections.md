@@ -733,3 +733,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > "If your bedrooms are finished, perhaps you might stay a tiny while. I thought—perhaps—you might like a piece of cake."
 
 > It was Becky, who, in the character of delighted attendant, always accompanied her young mistress to her carriage, carrying wraps and belongings. Already Becky had a pink, round face.
+
+## Uncle Tom's Cabin, by Harriet Beecher Stowe:
+
+### Chapters 20 and 25, I spect I grow'd:
+
+> "Never was born," reiterated the creature, more emphatically; "never had no father nor mother, nor nothin'. I was raised by a speculator, with lots of others. Old Aunt Sue used to take car on us."
+
+> "I spect I grow'd. Don't think nobody never made me."
+
+> "O, Topsy, poor child, I love you!" said Eva, with a sudden burst of feeling, and laying her little thin, white hand on Topsy's shoulder; "I love you, because you haven't had any father, or mother, or friends;—because you've been a poor, abused child!"
+
+> "I've always had a prejudice against negroes," said Miss Ophelia, "and it's a fact, I never could bear to have that child touch me; but, I don't think she knew it."
+
+> "Trust any child to find that out," said St. Clare; "there's no keeping it from them."
