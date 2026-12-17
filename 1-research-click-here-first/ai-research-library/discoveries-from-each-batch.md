@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 232: flour and friendship spelt differently:
+
+- **A word game played beside a full fire:** in Wilde's "The Devoted Friend" the Miller argues that flour and friendship are spelt differently and so must never be confused, which lets him keep calling Hans his best friend while keeping his flour, fire and wine from a hungry man all winter.
+- **The child understood friendship and was mocked for it:** the Miller's youngest son offers Hans half his porridge and a look at his white rabbits, and his father calls him silly, which shows an adult punishing the plainest kind of generosity.
+- **A lantern refused on a stormy night:** the Miller sends Hans for the doctor and won't lend his new lantern, Hans drowns on the moor, and the Miller grieves for the wheelbarrow he never gave, while in the alternative he carries flour and his lantern down the lane himself.
+
 ## Run 231: a Mayor who asks where the jewels went and a giant who sits on the grass:
 
 - **A town's hunger can't rest on a statue and a swallow:** in "The Happy Prince" the Swallow freezes carrying the Prince's jewels to the poor while the Mayor calls the statue shabby and orders a statue of himself, while in the alternative the Mayor asks a seamstress where the ruby went and opens the town's fuel store and soup kitchen.

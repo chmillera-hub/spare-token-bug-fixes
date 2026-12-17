@@ -655,3 +655,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > And the Giant's heart melted as he looked out. "How selfish I have been!" he said; "now I know why the Spring would not come here."
 
 > But when the children saw him they were so frightened that they all ran away, and the garden became winter again.
+
+### The Devoted Friend:
+
+> "'Why, if little Hans came up here, and saw our warm fire, and our good supper, and our great cask of red wine, he might get envious, and envy is a most terrible thing, and would spoil anybody's nature.'"
+
+> "'Besides, if Hans came here, he might ask me to let him have some flour on credit, and that I could not do. Flour is one thing, and friendship is another, and they should not be confused. Why, the words are spelt differently, and mean quite different things.'"
+
+> "'But could we not ask little Hans up here?' said the Miller's youngest son. 'If poor Hans is in trouble I will give him half my porridge, and show him my white rabbits.'"
+
+> "'I am very sorry,' answered the Miller, 'but it is my new lantern, and it would be a great loss to me if anything happened to it.'"
+
+> "'A great loss to me at any rate,' answered the Miller; 'why, I had as good as given him my wheelbarrow, and now I really don't know what to do with it.'"
+
+> "'I will certainly take care not to give away anything again. One always suffers for being generous.'"
