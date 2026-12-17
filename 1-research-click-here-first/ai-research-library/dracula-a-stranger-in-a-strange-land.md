@@ -45,7 +45,7 @@ Embarrassment stands at a tall mirror that shows nothing, practicing words aloud
 
 The Count's fear of being "no one" in London echoes through the rest of the novel in strange ways. In London he does turn anonymous, buying houses under false names, moving his boxes of earth through hired workmen, and walking down Piccadilly unnoticed by everyone except Jonathan. He gets exactly what he asked for, a city where nobody stops to look at him, and he uses that invisibility to harm.
 
-The speech also links to a later moment, when Van Helsing describes the Count as having a "child-brain," clever and still learning but planning in a narrow, selfish way. The book suggests that his centuries alone left him clever but unfinished, a being who learned languages from books but never learned connection from people. "To know not is to care not for" turns out to describe him as much as the Londoners he feared, since he never let anyone know him and never cared for anyone he met.
+The speech also links to a later moment, when Van Helsing describes the Count as having a "child-brain," clever and learning but planning in a narrow, selfish way. The book suggests that his centuries alone left him clever but unfinished, a being who learned languages from books but never learned connection from people. "To know not is to care not for" turns out to describe him as much as the Londoners he feared, since he never let anyone know him and never cared for anyone he met.
 
 There's a sad irony in the request he makes of Jonathan, to stay and correct his smallest errors in speaking. He asks for exactly the kind of daily conversation that could have made him less alone, and then he turns the young man who could have been his teacher into his prisoner.
 

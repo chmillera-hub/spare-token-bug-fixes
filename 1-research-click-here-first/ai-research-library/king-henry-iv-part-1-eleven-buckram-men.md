@@ -40,7 +40,7 @@ In Shakespeare's King Henry IV, Part 1 (about 1597), Sir John Falstaff is an old
 
 **Cosmo:** So you think I'm a liar.
 
-**Tamsin:** I think you were scared out of your mind in that storm, and nobody on the boat was allowed to say so, and the wave grows every year because you still haven't told anybody what it really felt like. When I laugh at the fifty-foot wave, it's not because you're silly. It's because there's something under it I want to hear.
+**Tamsin:** I think you were scared out of your mind in that storm, and nobody on the boat was allowed to say so, and the wave grows every year because nobody has heard from you what it really felt like. When I laugh at the fifty-foot wave, it's not because you're silly. It's because there's something under it I want to hear.
 
 **Cosmo:** What do you want to hear?
 

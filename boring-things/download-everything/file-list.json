@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-17",
  "file_count": 3386,
- "total_bytes": 425544530,
+ "total_bytes": 425587955,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 483142,
+   "bytes": 486172,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -298,7 +298,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-little-princess-as-poor-as-a-beggar.md",
    "title": "As poor as a beggar",
-   "bytes": 16099,
+   "bytes": 16103,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-little-princess-as-poor-as-a-beggar.md",
@@ -1054,7 +1054,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-a-stranger-in-a-strange-land.md",
    "title": "A stranger in a strange land",
-   "bytes": 24264,
+   "bytes": 24258,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-a-stranger-in-a-strange-land.md",
@@ -2242,7 +2242,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/king-henry-iv-part-1-eleven-buckram-men.md",
    "title": "Eleven buckram men grown out of two",
-   "bytes": 11084,
+   "bytes": 11079,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-iv-part-1-eleven-buckram-men.md",
@@ -2674,7 +2674,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 176432,
+   "bytes": 176854,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -3070,7 +3070,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 7271344,
+   "bytes": 7311324,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
