@@ -2748,8 +2748,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (40 pages):
+### Added 16 December 2026 (41 pages):
 
+- [Misery acquaints a man with strange bed-fellows](the-tempest-strange-bed-fellows.md): the jester Trinculo calling Caliban a fish by his smell and then crawling under his cloak to hide from thunder, while the drunk butler Stephano plans to keep him tame and sell him, in The Tempest act 2 scene 2. The page looks at the scene through several lenses, including word by word, the animal and object pictures, shelter, food, the moon picture, disgust, a conversation between a mail carrier and a youth pastor who runs a free laundry night, Caliban's side, a modern rewrite and a prediction with an alternative route.
 - [The mole in my neck, the great wart on my left arm](the-comedy-of-errors-the-great-wart-on-my-left-arm.md): Dromio of Syracuse's gross, famous speech mocking the kitchen servant Nell's sweat, skin and size in The Comedy of Errors act 3 scene 2, while she is the one who knew and accepted every mole and wart on the man she thought she loved. The page looks at the speech through several lenses, including word by word, disgust as a warning sign of dehumanizing by appearance, the animal imagery, food, deep connection, a conversation between a line cook and a new dishwasher, Nell's side, a modern rewrite and a prediction with an alternative route.
 - [O kiss me through the hole of this vile wall](a-midsummer-nights-dream-kiss-me-through-the-hole.md): the workmen's play of Pyramus and Thisbe in A Midsummer Night's Dream act 5 scene 1, where a tinker plays the wall between two fathers' land and the lovers kiss through his fingers while nobles heckle. The page looks at the scene through several lenses, including word by word, the double meanings as a shield for people who are touch starved, food, shelter, the animal imagery in a noble's sneer at the workmen, a conversation between a theater director and a widowed bus driver, Flute's side, a modern rewrite and a prediction with an alternative route.
 - [Bottom's Dream](a-midsummer-nights-dream-bottoms-dream.md): Nick Bottom the weaver waking in the wood in A Midsummer Night's Dream act 4 scene 1 after a night with a donkey's head as the beloved of the fairy queen, unable to say what his dream was. The page looks at the speech through several lenses, including word by word, food, shelter, deep connection, the weird and the gross, the line between honoring an animal and dehumanizing a person, a conversation between a retired upholsterer and a sleep technician, Peter Quince's side, a modern rewrite and a prediction with an alternative route.
@@ -4004,6 +4005,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [I have lost all my mirth](hamlet-i-have-lost-all-my-mirth.md) answers the question inside Hamlet's plea to his old friends to say whether they were sent to watch him, and what an open check-in on a grieving person could look like.
 - [What's in a name?](romeo-and-juliet-whats-in-a-name.md) answers Juliet's balcony question as an advice column, about love across an inherited feud and bringing it into the open slowly enough that no one dies.
 - [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again." A later section looks at Caliban's plan to have Prospero's skull battered while he sleeps, spoken in the same scene as the isle is full of noises, and at Prospero's nightly torture of Caliban, through several lenses, including word by word, every harm on every side, where the violence grew from, the loneliness under the knife, a conversation between Mr. Ansel Corbray and Leilani Kealoha, the island's side, a modern rewrite and a prediction with an alternative route.
+- [Misery acquaints a man with strange bed-fellows](the-tempest-strange-bed-fellows.md): the jester Trinculo calling Caliban a fish by his smell and then crawling under his cloak to hide from thunder, while the drunk butler Stephano plans to keep him tame and sell him, in The Tempest act 2 scene 2. The page looks at the scene through several lenses, including word by word, the animal and object pictures, shelter, food, the moon picture, disgust, a conversation between a mail carrier and a youth pastor who runs a free laundry night, Caliban's side, a modern rewrite and a prediction with an alternative route.
 - [Hath not a Jew eyes?](the-merchant-of-venice-hath-not-a-jew-eyes.md) answers the question inside Shylock's speech, honoring its claim to shared humanity while parting ways with its turn toward revenge. A later section looks at Shylock's wish for his daughter's death through several lenses, including word by word, where the words sit on the path toward harm, the ring from Leah, Tubal's side, Jessica's side, Antonio's side, what really happened at the trial, a modern rewrite and a prediction with an alternative route. That section also holds a conversation between Mr. Percival Vane and Rosalind Okafor, in which an evil genius dresses the violence in polite words and hollow threats and a speaker names the harm plainly, then stays with the pain, abandonment and isolation underneath and how a person can process them.
 - [Poor naked wretches](king-lear-poor-naked-wretches.md) walks line by line through King Lear in the storm, realizing he took "too little care" of the houseless and unfed, and his prescription to share the "superflux."
 - [One must be fair to him](heidi-peter-and-the-chair.md) answers the question inside Peter's anger when he smashes Clara's wheelchair after weeks of losing Heidi to her, and how being understood healed what fear could not.
@@ -11802,6 +11804,27 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > DROMIO OF EPHESUS. We came into the world like brother and brother,
 > And now let's go hand in hand, not one before another.
+
+## The Tempest, by William Shakespeare, Misery acquaints a man with strange bed-fellows:
+
+### Act 2, Scene 2:
+
+> TRINCULO. What have we here? a man or a fish? dead or alive? A fish: he smells like a fish; a very ancient and fish-like smell; a kind of not of the newest Poor-John. A strange fish!
+
+> TRINCULO. Alas, the storm is come again! My best way is to creep under his gaberdine; there is no other shelter hereabout: misery acquaints a man with strange bed-fellows. I will here shroud till the dregs of the storm be past.
+
+> STEPHANO. If I can recover him and keep him tame, and get to Naples with him, he's a present for any emperor that ever trod on neat's-leather.
+
+> CALIBAN. Hast thou not dropped from heaven?
+
+> STEPHANO. Out o' the moon, I do assure thee: I was the Man in the Moon, when time was.
+
+> CALIBAN. I have seen thee in her, and I do adore thee. My mistress showed me thee, and thy dog, and thy bush.
+
+> CALIBAN. I'll show thee the best springs; I'll pluck thee berries;
+> I'll fish for thee, and get thee wood enough.
+
+> TRINCULO. A most ridiculous monster, to make a wonder of a poor drunkard!
 
 
 ---

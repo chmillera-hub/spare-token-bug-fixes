@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 297: a man called a fish and the warmth under a smelly cloak:
+
+- **Labels that make harm sound reasonable:** in The Tempest Caliban is called a fish, a monster, a moon-calf, a devil and "a present for any emperor" in one scene, and each label sorts him into animal, demon or thing, so Stephano can plan to "keep him tame" and sell him and Trinculo can say he could "find in my heart to beat him."
+- **Disgust melts with warmth:** Trinculo judges Caliban by smell first, then admits "this is no fish, but an islander" once he feels warmth, and then crawls under the same cloak to escape the storm, which shows disgust fading fast once a person needs another person's warmth.
+- **The moon as steady light:** Caliban adores Stephano as "the Man in the Moon," whose old picture is a man carrying sticks with a dog, almost Caliban's own life, so the page reads the moon as a gift of steady light and the dark around it as the lesson of a loneliness so vast that a man kneels to the first stranger who pours him something warm.
+
 ## Run 296: a kitchen worker mocked for her body and the disgust slide:
 
 - **From grease to lamp fat:** in The Comedy of Errors Dromio of Syracuse moves step by step from "all grease" to "a very beastly creature" to a globe he maps countries onto to "make a lamp of her," which shows how disgust about a person's sweat, skin and size can slide into imagining her as an animal or object to be used up.

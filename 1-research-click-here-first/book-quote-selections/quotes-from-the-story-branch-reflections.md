@@ -1942,3 +1942,24 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > DROMIO OF EPHESUS. We came into the world like brother and brother,
 > And now let's go hand in hand, not one before another.
+
+## The Tempest, by William Shakespeare, Misery acquaints a man with strange bed-fellows:
+
+### Act 2, Scene 2:
+
+> TRINCULO. What have we here? a man or a fish? dead or alive? A fish: he smells like a fish; a very ancient and fish-like smell; a kind of not of the newest Poor-John. A strange fish!
+
+> TRINCULO. Alas, the storm is come again! My best way is to creep under his gaberdine; there is no other shelter hereabout: misery acquaints a man with strange bed-fellows. I will here shroud till the dregs of the storm be past.
+
+> STEPHANO. If I can recover him and keep him tame, and get to Naples with him, he's a present for any emperor that ever trod on neat's-leather.
+
+> CALIBAN. Hast thou not dropped from heaven?
+
+> STEPHANO. Out o' the moon, I do assure thee: I was the Man in the Moon, when time was.
+
+> CALIBAN. I have seen thee in her, and I do adore thee. My mistress showed me thee, and thy dog, and thy bush.
+
+> CALIBAN. I'll show thee the best springs; I'll pluck thee berries;
+> I'll fish for thee, and get thee wood enough.
+
+> TRINCULO. A most ridiculous monster, to make a wonder of a poor drunkard!
