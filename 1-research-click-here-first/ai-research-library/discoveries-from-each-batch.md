@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 254: a man blinded for giving an old king shelter:
+
+- **Violence aimed at a witness:** in King Lear Cornwall says "Lest it see more, prevent it. Out, vile jelly!", which shows the powerful destroying a man's ability to see what they do, and calling a living eye "jelly" is the dehumanizing step that lets the hand act.
+- **Punished for care:** Gloucester's offense was leading Lear out of a killing storm to shelter and toward friends at Dover, and the blinding is followed by deprivation too, since Regan orders him thrust out "to smell / His way to Dover" with no guide, food or roof.
+- **Many hands in one act:** Cornwall orders "Fellows, hold the chair," so ordinary people held an old man still, while one servant died saying "Hold your hand," and others fetched "flax and whites of eggs" for his bleeding face, care arriving from the people with the least power in the house.
+
 ## Run 253: a king who removes the pause between rage and hand:
 
 - **The pause is where care lives:** in Macbeth the king vows "The very firstlings of my heart shall be / The firstlings of my hand" and acts "before this purpose cool," which shows him destroying the space where a person remembers the faces on the other end, so any rage saying "do it now" is the moment to wait and be heard.

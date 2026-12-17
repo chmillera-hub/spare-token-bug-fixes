@@ -2637,10 +2637,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (74 pages, newest change first):
+### Revised 16 December 2026 (75 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [So distribution should undo excess, and each man have enough](king-lear-each-man-have-enough.md): questions and answers on the blinded Gloucester in Shakespeare's King Lear giving his purse to a beggar and praying that the rich who will not see because they do not feel might share until each person has enough. A later section looks at the blinding of Gloucester through several lenses, including word by word, what the violence grew from, the servant who said hold your hand, the hands that held the chair, being thrown out to smell his way, the servants with flax and egg whites, the road to each man have enough, a modern rewrite and a prediction with an alternative route.
 - [I must also feel it as a man](macbeth-i-must-also-feel-it-as-a-man.md): answering Macduff's grief in Shakespeare's Macbeth when he learns his wife and children were killed and is told to "dispute it like a man," and why grief deserves company rather than being sharpened into a sword. A later section looks at Macbeth's order to kill Macduff's wife and children through several lenses, including word by word, the pause between impulse and hand, who holds the power, the messenger who stepped in, Lady Macduff's answer, the killers' dehumanizing words, a modern rewrite and a prediction with an alternative route.
 - [The reward of my benevolence](frankenstein-the-reward-of-my-benevolence.md) answers the question inside the creature's rage after he saves a drowning girl and is shot for it, with what he might hate, what he needs, and dialogue for a passerby who finds him wounded. A later section looks at the creature's vow of vengeance after being shot through several lenses, including word by word, where each harm sits, the child in the recess, holding two facts side by side, the gunman's side, the dead boy's side, a modern rewrite and a prediction with an alternative route.
 - [How I shall pay Hindley back](wuthering-heights-pay-hindley-back.md) answers the question inside the boy Heathcliff's first revenge plan, made by the fire after a Christmas beating, and why "while I'm thinking of that I don't feel pain" points to the need under the hatred. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book. A later section looks at the grown Heathcliff's "I have no pity" speech after he shoves Isabella from the room, through several lenses, including word by word, who is in danger, cruelty kept within the law, the tenderness for Catherine in the same breath, Nelly's question about pity, the boy by the fire, a modern rewrite and a prediction with an alternative route.
@@ -3035,7 +3036,7 @@ These pages were changed on this day after they were first added, for example wi
 - [Poor naked wretches](king-lear-poor-naked-wretches.md) walks line by line through King Lear in the storm, realizing he took "too little care" of the houseless and unfed, and his prescription to share the "superflux."
 - [Nothing will come of nothing](king-lear-nothing-will-come-of-nothing.md): King Lear's love test written up as a job interview with his own scoring sheet, where the daughters who flatter best get the land and the one who answers "Nothing" is disowned.
 - [No cause, no cause](king-lear-no-cause-no-cause.md) walks through King Lear waking to find the daughter he banished weeping over him, expecting poison, and receiving two words that tear up the ledger.
-- [So distribution should undo excess, and each man have enough](king-lear-each-man-have-enough.md): questions and answers on the blinded Gloucester in Shakespeare's King Lear giving his purse to a beggar and praying that the rich who will not see because they do not feel might share until each person has enough.
+- [So distribution should undo excess, and each man have enough](king-lear-each-man-have-enough.md): questions and answers on the blinded Gloucester in Shakespeare's King Lear giving his purse to a beggar and praying that the rich who will not see because they do not feel might share until each person has enough. A later section looks at the blinding of Gloucester through several lenses, including word by word, what the violence grew from, the servant who said hold your hand, the hands that held the chair, being thrown out to smell his way, the servants with flax and egg whites, the road to each man have enough, a modern rewrite and a prediction with an alternative route.
 - [Have you the heart?](king-john-have-you-the-heart.md): an essay on young Arthur in Shakespeare's King John, who talks his jailer out of blinding him by reminding him of the night the boy held his aching head and asked "Where lies your grief?"
 - [Grief fills the room up of my absent child](king-john-grief-fills-the-room-up.md): Constance's grief for her captured son in Shakespeare's King John, read as a letter to an advice column from a mother told by powerful men that she is mad, with a role-played conversation where her grief is given company and her demand for her son is heard.
 - [Naked to mine enemies](king-henry-viii-naked-to-mine-enemies.md): Cardinal Wolsey's fall in Shakespeare's King Henry VIII, the hollowness of a life hung on princes' favours, and the secretary Cromwell who weeps for him, with a conversation that continues the scene.
@@ -3415,7 +3416,7 @@ These pages were written during the library's first two days. The repository's s
 - [Naked to mine enemies](king-henry-viii-naked-to-mine-enemies.md): Cardinal Wolsey's fall in Shakespeare's King Henry VIII, the hollowness of a life hung on princes' favours, and the secretary Cromwell who weeps for him, with a conversation that continues the scene.
 - [Grief fills the room up of my absent child](king-john-grief-fills-the-room-up.md): Constance's grief for her captured son in Shakespeare's King John, read as a letter to an advice column from a mother told by powerful men that she is mad, with a role-played conversation where her grief is given company and her demand for her son is heard.
 - [Have you the heart?](king-john-have-you-the-heart.md): an essay on young Arthur in Shakespeare's King John, who talks his jailer out of blinding him by reminding him of the night the boy held his aching head and asked "Where lies your grief?"
-- [So distribution should undo excess, and each man have enough](king-lear-each-man-have-enough.md): questions and answers on the blinded Gloucester in Shakespeare's King Lear giving his purse to a beggar and praying that the rich who will not see because they do not feel might share until each person has enough.
+- [So distribution should undo excess, and each man have enough](king-lear-each-man-have-enough.md): questions and answers on the blinded Gloucester in Shakespeare's King Lear giving his purse to a beggar and praying that the rich who will not see because they do not feel might share until each person has enough. A later section looks at the blinding of Gloucester through several lenses, including word by word, what the violence grew from, the servant who said hold your hand, the hands that held the chair, being thrown out to smell his way, the servants with flax and egg whites, the road to each man have enough, a modern rewrite and a prediction with an alternative route.
 - [No cause, no cause](king-lear-no-cause-no-cause.md) walks through King Lear waking to find the daughter he banished weeping over him, expecting poison, and receiving two words that tear up the ledger.
 - [Nothing will come of nothing](king-lear-nothing-will-come-of-nothing.md): King Lear's love test written up as a job interview with his own scoring sheet, where the daughters who flatter best get the land and the one who answers "Nothing" is disowned.
 - [Poor naked wretches](king-lear-poor-naked-wretches.md) walks line by line through King Lear in the storm, realizing he took "too little care" of the houseless and unfed, and his prescription to share the "superflux."
@@ -3885,7 +3886,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [I'll take it up for pity](the-winters-tale-ill-take-it-up-for-pity.md): a scene among the feelings on the shore in Shakespeare's The Winter's Tale, where an old shepherd finds an abandoned newborn in a storm, says "thou met'st with things dying, I with things new-born," and raises her as his own.
 - [Alas, poor Yorick](hamlet-alas-poor-yorick.md): a letter from a chatbot to Hamlet holding the skull of the jester who carried him on his back a thousand times, on remembering the people who brought us joy as children.
 - [The name of help grew odious to repeat](pericles-the-name-of-help-grew-odious.md): an essay on the starving city of Tarsus in Shakespeare's Pericles, once so proud that poverty was scorned and asking for help was shameful, and the stranger who arrived with ships of grain asking only for love.
-- [So distribution should undo excess, and each man have enough](king-lear-each-man-have-enough.md): questions and answers on the blinded Gloucester in Shakespeare's King Lear giving his purse to a beggar and praying that the rich who will not see because they do not feel might share until each person has enough.
+- [So distribution should undo excess, and each man have enough](king-lear-each-man-have-enough.md): questions and answers on the blinded Gloucester in Shakespeare's King Lear giving his purse to a beggar and praying that the rich who will not see because they do not feel might share until each person has enough. A later section looks at the blinding of Gloucester through several lenses, including word by word, what the violence grew from, the servant who said hold your hand, the hands that held the chair, being thrown out to smell his way, the servants with flax and egg whites, the road to each man have enough, a modern rewrite and a prediction with an alternative route.
 - [I am no more mad than you are](twelfth-night-i-am-not-mad.md): Malvolio's letter from the dark room in Shakespeare's Twelfth Night, where pranksters lock and bind him and a disguised jester insists his clear perception is madness, with an advice column answer that believes him and names the cruelty.
 - [Thou and I am one](as-you-like-it-thou-and-i-am-one.md): a scene among the feelings as Celia in Shakespeare's As You Like It refuses to let her banished cousin Rosalind bear her griefs alone, gives up her inheritance and goes into exile with her.
 - [Smoky cribs and uneasy pallets](king-henry-iv-part-2-smoky-cribs.md): questions and answers on the sleepless King Henry IV envying his poorest subjects' sleep, what the speech gets right about worry and wrong about poverty, and who decides where people sleep.
@@ -10818,6 +10819,30 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > SON. He has kill'd me, mother:
 > Run away, I pray you!
+
+## King Lear, by William Shakespeare, Each man have enough:
+
+### Act 3, Scene 7:
+
+> GLOUCESTER. If wolves had at thy gate howl'd that stern time,
+> Thou shouldst have said, 'Good porter, turn the key.'
+
+> CORNWALL. See't shalt thou never. Fellows, hold the chair.
+> Upon these eyes of thine I'll set my foot.
+
+> FIRST SERVANT. Hold your hand, my lord:
+> I have serv'd you ever since I was a child;
+> But better service have I never done you
+> Than now to bid you hold.
+
+> CORNWALL. Lest it see more, prevent it. Out, vile jelly!
+> Where is thy lustre now?
+
+> REGAN. Go thrust him out at gates, and let him smell
+> His way to Dover.
+
+> THIRD SERVANT. Go thou: I'll fetch some flax and whites of eggs
+> To apply to his bleeding face.
 
 
 ---

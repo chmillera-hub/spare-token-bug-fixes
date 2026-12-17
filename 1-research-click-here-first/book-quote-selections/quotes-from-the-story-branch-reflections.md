@@ -1009,3 +1009,27 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > SON. He has kill'd me, mother:
 > Run away, I pray you!
+
+## King Lear, by William Shakespeare, Each man have enough:
+
+### Act 3, Scene 7:
+
+> GLOUCESTER. If wolves had at thy gate howl'd that stern time,
+> Thou shouldst have said, 'Good porter, turn the key.'
+
+> CORNWALL. See't shalt thou never. Fellows, hold the chair.
+> Upon these eyes of thine I'll set my foot.
+
+> FIRST SERVANT. Hold your hand, my lord:
+> I have serv'd you ever since I was a child;
+> But better service have I never done you
+> Than now to bid you hold.
+
+> CORNWALL. Lest it see more, prevent it. Out, vile jelly!
+> Where is thy lustre now?
+
+> REGAN. Go thrust him out at gates, and let him smell
+> His way to Dover.
+
+> THIRD SERVANT. Go thou: I'll fetch some flax and whites of eggs
+> To apply to his bleeding face.
