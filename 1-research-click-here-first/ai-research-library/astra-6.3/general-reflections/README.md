@@ -4,6 +4,8 @@
 
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
+Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
 ## [How Did Thursday Go?](how-did-thursday-go.md)
 
 A newcomer hears about welcoming strangers and goes home to eat alone. Ten reflections on church, loneliness, and the freedom to choose a relationship explore what might happen between one Sunday and the next. The essay includes a conversation with Loneliness and links to the World English Bible Updated.

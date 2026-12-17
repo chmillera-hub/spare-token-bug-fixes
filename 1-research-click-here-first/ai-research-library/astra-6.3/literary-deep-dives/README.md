@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Who Gets to Read This?](who-gets-to-read-this.md) connects *The Moonstone*, *Daddy-Long-Legs*, *The Tenant of Wildfell Hall*, *The Mayor of Casterbridge*, and *My Ántonia*. A joke gets a price, a diary gets a door, and a letter arrives before its reader. Each essay tries a nonviolent response and follows what happens when somebody spots a way around it.
+
 [Somebody Open the Door](somebody-open-the-door.md) visits five rooms in *The Blue Castle*, *The Diary of a Nobody*, *The Enchanted April*, *The House of Mirth*, and *The War of the Worlds*. Try drawing a bedroom from memory, pricing a leaky castle, or finishing a sentence interrupted by an invasion.
 
 [Fit to Be Seen](fit-to-be-seen.md) asks what clothes let people see and what they miss. A muddy petticoat, a borrowed royal outfit, a portrait wrapped in satin, a family leaving prison, and a pair of puffed sleeves connect *Pride and Prejudice*, *The Prince and the Pauper*, *The Picture of Dorian Gray*, *Little Dorrit*, and *Anne of Green Gables*.
@@ -17,6 +19,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 [Stay for the Third Paragraph](stay-for-the-third-paragraph.md) follows three consecutive paragraphs apiece from *Great Expectations*, *Little Women*, *Moby-Dick*, *Mary Barton*, and *Middlemarch*. A breakfast, a writer’s cap, a tub at sea, a cellar, and a bedroom window each look different by the end of the passage.
 
 ## Choosing passages for new readings
+
+Apply the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives). Keep the source and any invented continuation distinct. When a character adapts to block help, try a new approach and show whose food, shelter or chance for deep conversation changes. Let the shape of each reading suit the scene.
 
 Open every new reading with at least one complete, substantial paragraph from the work. When a paragraph is only a single sentence or a short line of dialogue, include adjacent paragraphs until readers can see what is happening, who is there, and what changes. For an extended reading, aim for three consecutive paragraphs with enough detail for several interpretations.
 
