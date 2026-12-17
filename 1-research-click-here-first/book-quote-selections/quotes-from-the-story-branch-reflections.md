@@ -946,3 +946,19 @@ Quotes from public domain books that the AI research library revisited with a se
 ### Act 4, Scene 1:
 
 > I am not well; send the deed after me
+
+## Wuthering Heights, by Emily Brontë, How I shall pay Hindley back:
+
+### Chapter 14:
+
+> The first thing she saw me do, on coming out of the Grange, was to hang up her little dog; and when she pleaded for it, the first words I uttered were a wish that I had the hanging of every being belonging to her, except one
+
+> But tell him, also, to set his fraternal and magisterial heart at ease: that I keep strictly within the limits of the law. I have avoided, up to this period, giving her the slightest right to claim a separation
+
+> He seized, and thrust her from the room; and returned muttering—"I have no pity! I have no pity! The more the worms writhe, the more I yearn to crush out their entrails! It is a moral teething; and I grind with greater energy in proportion to the increase of pain."
+
+> "Do you understand what the word pity means?" I said, hastening to resume my bonnet. "Did you ever feel a touch of it in your life?"
+
+> I only wish to hear from herself how she is, and why she has been ill; and to ask if anything that I could do would be of use to her.
+
+> If Edgar Linton meets me, I shall not hesitate to knock him down, and give him enough to insure his quiescence while I stay. If his servants oppose me, I shall threaten them off with these pistols.

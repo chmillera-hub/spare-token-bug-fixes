@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 251: a man who calls the people he hurts worms:
+
+- **Force before words:** in Wuthering Heights Heathcliff "seized, and thrust" Isabella from the room before saying "The more the worms writhe, the more I yearn to crush out their entrails," so the speech follows real physical force, and calling people worms strips their faces away so he need not see a person in pain.
+- **Legal is not the same as safe:** Heathcliff boasts "I keep strictly within the limits of the law," which shows the men who wrote marriage law had already left a wife almost no road out, so the question that matters is whether a person's mind and body are being hurt.
+- **Tenderness and threats in one breath:** moments later he begs to know how the ill Catherine is, while promising to knock Edgar down and threaten servants with pistols, which keeps both his need to be known and the danger he poses in view together.
+
 ## Run 250: a father's wish for his daughter's death:
 
 - **A wish is a warning light, not yet an injury:** in The Merchant of Venice Shylock says "I would my daughter were dead at my foot," and the words harm no one by themselves, while the real danger grows minutes later when he tells Tubal to "fee me an officer," which turns rage into a plan against a living man.
