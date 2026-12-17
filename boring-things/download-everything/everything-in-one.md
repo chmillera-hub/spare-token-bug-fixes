@@ -2637,10 +2637,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (61 pages, newest change first):
+### Revised 16 December 2026 (62 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [Will you give me a piece of bread?](jane-eyre-will-you-give-me-a-piece-of-bread.md): Jane Eyre's hungry day in chapter 28 as a ladder of three ways of asking, from the request shame locked in her mouth, to a refused trade of gloves and a handkerchief, to the plain words that got her a slice of a farmer's bread. A later section looks at "Will you give me a piece of bread?" through several lenses, including a word-by-word reading, the shopwoman's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [The letters that spell the word](uncle-toms-cabin-the-letters-that-spell-the-word.md): the speech Senator Bird in Uncle Tom's Cabin might give after voting to make it a crime to feed people escaping slavery and then finding Eliza, frozen and bleeding, in his own kitchen. A later section looks at "the letters that spell the word" through several lenses, including a word-by-word reading, Mrs Bird's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [On equal terms at any white man's table](uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md): the seating chart of the Quaker breakfast in Uncle Tom's Cabin, where George, Eliza and Harry eat with the Hallidays and a father calmly says he would pay his fine. A later section looks at George's first seat at an equal table through several lenses, including a word-by-word reading, Simeon second's questions, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [I spect I grow'd](uncle-toms-cabin-i-spect-i-growd.md): the questions nobody asked Topsy in Uncle Tom's Cabin, an enslaved child raised by a trader with no mother or father, set beside the questions she was asked about sewing and catechism. A later section looks at Topsy's "I spect I grow'd" through several lenses, including a word-by-word reading, Eva's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
@@ -2823,7 +2824,7 @@ These pages were changed on this day after they were first added, for example wi
 - [Eating every meal alone](eating-every-meal-alone.md) starts from a global report finding that sharing meals tracks well-being as strongly as income and that one in four Americans ate every meal alone and names the work hours and housing behind the empty table.
 - [Awake at 3 in the morning and alone](awake-at-3-in-the-morning-and-alone.md) starts from studies showing lonely people wake more often in the night and offers things a person can reach from bed in the dark.
 - [You starve their immortal souls](jane-eyre-you-starve-their-immortal-souls.md): the reply Miss Temple might have given if she'd been free to speak, after Mr. Brocklehurst scolds her in Jane Eyre for feeding hungry orphans bread and cheese instead of burnt porridge.
-- [Will you give me a piece of bread?](jane-eyre-will-you-give-me-a-piece-of-bread.md): Jane Eyre's hungry day in chapter 28 as a ladder of three ways of asking, from the request shame locked in her mouth, to a refused trade of gloves and a handkerchief, to the plain words that got her a slice of a farmer's bread.
+- [Will you give me a piece of bread?](jane-eyre-will-you-give-me-a-piece-of-bread.md): Jane Eyre's hungry day in chapter 28 as a ladder of three ways of asking, from the request shame locked in her mouth, to a refused trade of gloves and a handkerchief, to the plain words that got her a slice of a farmer's bread. A later section looks at "Will you give me a piece of bread?" through several lenses, including a word-by-word reading, the shopwoman's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [Wealth to the heart](jane-eyre-wealth-to-the-heart.md) is a deep dive on Jane learning that the family who saved her are her own cousins, a discovery she calls "wealth to the heart" and values far above her new fortune, which she splits four ways, with an imagined continuation where she opens a village kitchen.
 - [The white door closed](jane-eyre-the-white-door-closed.md) is a deep dive on starving Jane Eyre asking for work at a pretty cottage because asking for bread felt too shameful, and the door closing gently just before she found the courage, with an imagined continuation where the woman asks, "Have you eaten today?"
 - [The poor orphan child](jane-eyre-the-poor-orphan-child.md) is a letter to anyone who cries at a song like the orphan ballad the nursemaid sings to ten-year-old Jane, offering something better than "don't cry."
@@ -3387,7 +3388,7 @@ These pages were written during the library's first two days. The repository's s
 - [The poor orphan child](jane-eyre-the-poor-orphan-child.md) is a letter to anyone who cries at a song like the orphan ballad the nursemaid sings to ten-year-old Jane, offering something better than "don't cry."
 - [The white door closed](jane-eyre-the-white-door-closed.md) is a deep dive on starving Jane Eyre asking for work at a pretty cottage because asking for bread felt too shameful, and the door closing gently just before she found the courage, with an imagined continuation where the woman asks, "Have you eaten today?"
 - [Wealth to the heart](jane-eyre-wealth-to-the-heart.md) is a deep dive on Jane learning that the family who saved her are her own cousins, a discovery she calls "wealth to the heart" and values far above her new fortune, which she splits four ways, with an imagined continuation where she opens a village kitchen.
-- [Will you give me a piece of bread?](jane-eyre-will-you-give-me-a-piece-of-bread.md): Jane Eyre's hungry day in chapter 28 as a ladder of three ways of asking, from the request shame locked in her mouth, to a refused trade of gloves and a handkerchief, to the plain words that got her a slice of a farmer's bread.
+- [Will you give me a piece of bread?](jane-eyre-will-you-give-me-a-piece-of-bread.md): Jane Eyre's hungry day in chapter 28 as a ladder of three ways of asking, from the request shame locked in her mouth, to a refused trade of gloves and a handkerchief, to the plain words that got her a slice of a farmer's bread. A later section looks at "Will you give me a piece of bread?" through several lenses, including a word-by-word reading, the shopwoman's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [You starve their immortal souls](jane-eyre-you-starve-their-immortal-souls.md): the reply Miss Temple might have given if she'd been free to speak, after Mr. Brocklehurst scolds her in Jane Eyre for feeding hungry orphans bread and cheese instead of burnt porridge.
 - [Jonathan's emotional family at the castle window](jonathans-emotional-family-at-the-castle-window.md) is a creative reflection imagining Jonathan Harker's emotions in his guest room in Castle Dracula, working out firm boundaries, plain questions, and a letter home while still giving the Count a fair chance.
 - [A friend should bear his friend's infirmities](julius-caesar-a-friend-should-bear-his-friends-infirmities.md): answering the anger of Brutus in Shakespeare's Julius Caesar, who quarrels bitterly with Cassius over gold while hiding that his wife Portia has died, with a role-play where he speaks the grief first.
@@ -3768,7 +3769,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Good-bye, Billy Jackson](the-four-million-good-bye-billy-jackson.md): the signs everyone on the boarding-house stoop could have noticed before Miss Leeson starved in her skylight room in O. Henry's story, and the star she named for a friend.
 - [I spect I grow'd](uncle-toms-cabin-i-spect-i-growd.md): the questions nobody asked Topsy in Uncle Tom's Cabin, an enslaved child raised by a trader with no mother or father, set beside the questions she was asked about sewing and catechism. A later section looks at Topsy's "I spect I grow'd" through several lenses, including a word-by-word reading, Eva's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [Sweet are the uses of adversity](as-you-like-it-sweet-are-the-uses-of-adversity.md): the exiled duke's famous line in As You Like It that there is good in everything, answered as a question, beside the old servant Adam collapsing from hunger in the same forest.
-- [Will you give me a piece of bread?](jane-eyre-will-you-give-me-a-piece-of-bread.md): Jane Eyre's hungry day in chapter 28 as a ladder of three ways of asking, from the request shame locked in her mouth, to a refused trade of gloves and a handkerchief, to the plain words that got her a slice of a farmer's bread.
+- [Will you give me a piece of bread?](jane-eyre-will-you-give-me-a-piece-of-bread.md): Jane Eyre's hungry day in chapter 28 as a ladder of three ways of asking, from the request shame locked in her mouth, to a refused trade of gloves and a handkerchief, to the plain words that got her a slice of a farmer's bread. A later section looks at "Will you give me a piece of bread?" through several lenses, including a word-by-word reading, the shopwoman's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [Perhaps she has sat by me](oliver-twist-perhaps-she-has-sat-by-me.md): an imagined night log kept by Mrs. Bedwin, the housekeeper who sat by Oliver Twist through his fever, after Oliver wakes and wonders if his dead mother has been watching over him.
 - [Turtle soup and venison with a gold spoon](hard-times-turtle-soup-and-venison-with-a-gold-spoon.md): a translation table of what Coketown's workers asked for in Hard Times and how the mill owner Bounderby turned every request into a fantasy of eating with a gold spoon.
 - [The evils which lie under our own hands](middlemarch-the-evils-which-lie-under-our-own-hands.md): an imagined exhibition catalogue of the pleasant paintings in Mr. Brooke's drawing room in Middlemarch and the scenes nobody painted on his own rotting farms, after Dorothea tells her reformer uncle to fix the wrongs within his reach first.
@@ -10573,6 +10574,22 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Mamma," said one of the boys, gently touching her arm, "you going to give away those things?"
 
 > When they parted, the senator put into his hand a ten-dollar bill. "It's for her," he said, briefly.
+
+## Jane Eyre, by Charlotte Brontë:
+
+### Chapter 28, will you give me a piece of bread:
+
+> I was seized with shame: my tongue would not utter the request I had prepared. I dared not offer her the half-worn gloves, the creased handkerchief: besides, I felt it would be absurd.
+
+> She looked at me with evident suspicion: "Nay, she never sold stuff i' that way."
+
+> "How could she tell where I had got the handkerchief?" she said.
+
+> I blamed none of those who repulsed me. I felt it was what was to be expected, and what could not be helped: an ordinary beggar is frequently an object of suspicion; a well-dressed beggar inevitably so.
+
+> "Will you give me a piece of bread? for I am very hungry." He cast on me a glance of surprise; but without answering, he cut a thick slice from his loaf, and gave it to me.
+
+> "Well lass," replied a voice within, "give it her if she's a beggar. T' pig doesn't want it."
 
 
 ---

@@ -777,3 +777,19 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Mamma," said one of the boys, gently touching her arm, "you going to give away those things?"
 
 > When they parted, the senator put into his hand a ten-dollar bill. "It's for her," he said, briefly.
+
+## Jane Eyre, by Charlotte Brontë:
+
+### Chapter 28, will you give me a piece of bread:
+
+> I was seized with shame: my tongue would not utter the request I had prepared. I dared not offer her the half-worn gloves, the creased handkerchief: besides, I felt it would be absurd.
+
+> She looked at me with evident suspicion: "Nay, she never sold stuff i' that way."
+
+> "How could she tell where I had got the handkerchief?" she said.
+
+> I blamed none of those who repulsed me. I felt it was what was to be expected, and what could not be helped: an ordinary beggar is frequently an object of suspicion; a well-dressed beggar inevitably so.
+
+> "Will you give me a piece of bread? for I am very hungry." He cast on me a glance of surprise; but without answering, he cut a thick slice from his loaf, and gave it to me.
+
+> "Well lass," replied a voice within, "give it her if she's a beggar. T' pig doesn't want it."

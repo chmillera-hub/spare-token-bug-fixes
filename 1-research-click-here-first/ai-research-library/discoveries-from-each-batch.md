@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 240: the shortest true sentence at a farmhouse door:
+
+- **A request stripped to its bones:** in Jane Eyre, after a day of offering gloves and a handkerchief and asking about work, Jane says only "Will you give me a piece of bread? for I am very hungry," and the farmer cuts her a thick slice without a word.
+- **Suspicion at a counter can send hunger back onto the road:** the bakery woman refuses Jane's handkerchief because she can't tell where it came from, and Jane says she blamed none of those who turned her away, yet the bread stayed in the window.
+- **A question at the first counter:** in the alternative the bakery woman sees Jane's pale face on her first visit and asks when she last ate, while in the book Jane goes on to eat porridge meant for pigs and collapse at a closed door before St. John Rivers brings her inside.
+
 ## Run 239: eight letters on a page and a dead child's cap:
 
 - **A vote cast about letters instead of a face:** in Uncle Tom's Cabin Senator Bird votes to forbid feeding or sheltering people escaping slavery because his idea of a fugitive was "only an idea of the letters that spell the word," never "the imploring human eye, the frail, trembling human hand."
