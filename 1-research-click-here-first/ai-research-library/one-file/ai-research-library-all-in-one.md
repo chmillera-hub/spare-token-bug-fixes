@@ -276,6 +276,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - macbeth-i-must-also-feel-it-as-a-man.md
 - macbeth-more-needs-she-the-divine.md
 - macbeth-the-patient-must-minister-to-himself.md
+- macbeth-the-vile-blows-and-buffets-of-the-world.md
 - mary-barton-i-dont-know-the-name.md
 - mary-barton-the-last-look-i-ever-had-on-her.md
 - mary-barton-we-donnot-want-dainties-we-want-bellyfuls.md
@@ -601,8 +602,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (35 pages):
+### Added 16 December 2026 (36 pages):
 
+- [The vile blows and buffets of the world](macbeth-the-vile-blows-and-buffets-of-the-world.md): Macbeth in Act 3 Scene 1 telling two poor, beaten-down men that Banquo caused their ruin, ranking them like dogs, and hiring them to kill Banquo and his son Fleance. The page looks at the scene through several lenses, including word by word, every harm in the scene, where the violence grew from, a conversation between Mr. Lucian Marchetti and Delphine Ogunleye, Fleance's side, a modern rewrite and a prediction with an alternative route.
 - [Stop before you spill my blood](oliver-twist-stop-before-you-spill-my-blood.md): Nancy begging Bill Sikes for her life in chapter 47 of Oliver Twist, after Fagin has fed his rage all night and told him at the door not to be "too violent for safety." The page looks at the scene through several lenses, including word by word, every harm in the chapter, where the violence grew from, Nancy's plea, a conversation between Mr. Vincent Larkhall and Maribel Asante, Nancy's side, a modern rewrite and a prediction with an alternative route.
 - [I have a light hand](little-dorrit-i-have-a-light-hand.md): Monsieur Rigaud in a Marseilles prison cell in Little Dorrit book 1 chapter 1, calling a slap on his wife's face "almost playful" and her death on the rocks her own fury, while his small cellmate Cavalletto polishes his knife and answers "It's ugly." The page looks at the speech through several lenses, including word by word, every harm in his own story, where the violence grew from, Cavalletto's answer, the crowd and the razor, a conversation between Mr. Julian Ashworth-Pryce and Grace Okafor-Lindt, a modern rewrite and a prediction with an alternative route.
 - [Tend me tonight](antony-and-cleopatra-tend-me-tonight.md): Mark Antony shaking his servants' hands at a last supper in Antony and Cleopatra act 4 scene 2, telling them tomorrow they may serve another master, then closing their tears with wine, with an imagined dishwasher eating leftover hash browns behind a diner on its last night, nine days from rent.
@@ -1781,6 +1783,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Sing willow, willow, willow](othello-sing-willow-willow-willow.md): questions and answers on Desdemona singing the willow song in Shakespeare's Othello the night after her husband struck her in public, the friend Emilia who sees the danger, and what help for someone unsafe at home could look like. A later section looks at Othello vowing to chop Desdemona into messes while Iago steers him toward strangling her, through several lenses, including word by word, the evil genius already in the play, every harm in the scene and after, where the violence grew from, a conversation between Mr. Silvan Marsh and Jonah Whitlock, Desdemona's side, a modern rewrite and a prediction with an alternative route.
 - [O mother, mother! What have you done?](coriolanus-o-mother-mother-what-have-you-done.md): a scene among the feelings in Coriolanus's tent as his mother, wife and son kneel to beg him not to burn Rome, and how love reached a man consumed by a wrong, at the cost of his life.
 - [I must also feel it as a man](macbeth-i-must-also-feel-it-as-a-man.md): answering Macduff's grief in Shakespeare's Macbeth when he learns his wife and children were killed and is told to "dispute it like a man," and why grief deserves company rather than being sharpened into a sword. A later section looks at Macbeth's order to kill Macduff's wife and children through several lenses, including word by word, the pause between impulse and hand, who holds the power, the messenger who stepped in, Lady Macduff's answer, the killers' dehumanizing words, a modern rewrite and a prediction with an alternative route. That section also holds a conversation between Mr. Desmond Vail and Marguerite Osei, in which an evil genius dresses the violence in polite words and hollow threats and a speaker names the harm plainly, then stays with the pain, abandonment and isolation underneath and how a person can process them.
+- [The vile blows and buffets of the world](macbeth-the-vile-blows-and-buffets-of-the-world.md): Macbeth in Act 3 Scene 1 telling two poor, beaten-down men that Banquo caused their ruin, ranking them like dogs, and hiring them to kill Banquo and his son Fleance. The page looks at the scene through several lenses, including word by word, every harm in the scene, where the violence grew from, a conversation between Mr. Lucian Marchetti and Delphine Ogunleye, Fleance's side, a modern rewrite and a prediction with an alternative route.
 - [Hang, beg, starve, die in the streets](romeo-and-juliet-hang-beg-starve-die-in-the-streets.md): a letter from a chatbot to Juliet the night her father threatens to throw her out to starve unless she marries his choice, her mother abandons her and her Nurse fails her, and what a young person threatened with homelessness needs. A later section looks at Capulet's words just before that threat, dragging Juliet to church on a hurdle, calling her carrion and saying his fingers itch, through several lenses, including word by word, every harm in the scene, where the violence grew from, three adults turning away, a conversation between Mrs. Vivienne Ashcombe and Dario Pellegrini, the Nurse's side, a modern rewrite and a prediction with an alternative route.
 - [Famine and no other hath slain me](king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md): an essay on the starving rebel Jack Cade climbing into a squire's garden to eat grass in Shakespeare's King Henry VI Part 2, the owner who boasts of feeding the poor at his gate and kills him for trespass, and the reward paid for his head. A later section looks at Jack Cade's crowd hanging the Clerk of Chartham for being able to write his name, through several lenses, including word by word, every harm in the scene, where the violence grew from, a conversation between Mr. Barrington Quell and Maeve Corrigan, the clerk's side, a modern rewrite and a prediction with an alternative route.
 - [An ever-fixed mark](shakespeares-sonnets-an-ever-fixed-mark.md): Shakespeare's Sonnet 116 read away from weddings and into a hospital room, where love that alters not when it alteration finds is tested by illness and aging, and what caregivers who stay need from everyone else.
@@ -2083,6 +2086,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 288: poverty and despair turned into a weapon:
+
+- **A false target handed to ruined men:** in Macbeth the king tells two poor men that Banquo "held you / So under fortune" and "beggar'd yours forever," a story built to point their pain at a man who never wronged them, and adds the boy Fleance to the order.
+- **Daring the poor to prove they are not the worst dogs:** when one says "We are men, my liege," Macbeth answers that men are ranked like "hounds, and greyhounds, mongrels, spaniels, curs," and the Second Murderer confesses that "the vile blows and buffets of the world" have made him "reckless what / I do to spite the world."
+- **Reaching them first:** in the new conversation a woman whose brothers were recruited by men like this says a hot meal, a steady job and someone who asks "Who knocked you down?" before anyone else arrives leaves the pain with no need for a target.
 
 ## Run 287: a child's death ordered in two words:
 
@@ -32332,6 +32341,70 @@ If someone in your life is carrying something heavy, you can offer what the doct
 ## Source:
 
 William Shakespeare, *Macbeth*, act 5, scene 3. Project Gutenberg ebook 1533. The full text is in [source-texts/macbeth.txt](source-texts/macbeth.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/macbeth-the-vile-blows-and-buffets-of-the-world.md
+
+# The vile blows and buffets of the world
+
+**Emotional energy:** Cold and exploitative, a king using two poor, beaten-down men's despair to buy a murder, while one of them confesses how the world has worn him into recklessness.
+
+> SECOND MURDERER. I am one, my liege,
+> Whom the vile blows and buffets of the world
+> Hath so incens'd that I am reckless what
+> I do to spite the world.
+
+> MACBETH. Ay, in the catalogue ye go for men;
+> As hounds, and greyhounds, mongrels, spaniels, curs,
+> Shoughs, water-rugs, and demi-wolves are clept
+> All by the name of dogs
+
+In Shakespeare's Macbeth (about 1606), Macbeth has killed King Duncan and taken the crown, and now he fears his old friend Banquo, whose children, the witches said, would one day be kings. In Act 3, Scene 1, he meets two men he has already talked with once before, poor men who have been ruined by bad luck, and tells them that Banquo was the cause of their ruin. They turn into the men who kill Banquo on a dark road that evening. This page reads the scene through a radically nonviolent, pro-human approach, looking at how a powerful man turned two people's poverty and despair into a weapon.
+
+## More lenses on one quote:
+
+> MACBETH. Know
+> That it was he, in the times past, which held you
+> So under fortune, which you thought had been
+> Our innocent self? ...
+> Are you so gospell'd,
+> To pray for this good man and for his issue,
+> Whose heavy hand hath bow'd you to the grave,
+> And beggar'd yours forever?
+
+**Word by word:** "It was he ... which held you / So under fortune" tells the two men that Banquo was the hidden cause of all their bad luck, and the play gives no sign this is true, which means Macbeth is handing two ruined men a target for their pain. "Which you thought had been / Our innocent self" admits that they had blamed Macbeth before, and he turns that blame onto someone else. "Are you so gospell'd, / To pray for this good man" mocks mercy itself, as if forgiving were weakness. And "beggar'd yours forever" names their deepest wound, that their families have been left poor, so the order arrives wrapped in their own hunger.
+
+**Every harm in the scene:** Macbeth's lie about Banquo is the first harm, a story built to point two desperate men at a man who never wronged them. When one says "We are men, my liege," Macbeth answers that men fall into ranks the way dogs do, "hounds, and greyhounds, mongrels, spaniels, curs," which ranks the poor men as dogs and dares them to prove they are not the worst breed. He promises that killing Banquo "Grapples you to the heart and love of us," offering a king's favor as payment. He adds, "Fleance his son, that keeps him company, / Whose absence is no less material to me / Than is his father's, must embrace the fate / Of that dark hour," which orders a boy's death in the same breath. And that night Banquo is killed on the road, crying out, "Fly, good Fleance, fly, fly, fly!", and the boy escapes in the dark.
+
+**Where the violence grew from:** The killing grew from Macbeth's fear that Banquo and his children would take the crown, and he says he could kill Banquo openly "with barefac'd power" but chooses not to because he needs Banquo's friends, so he hires hands that can be denied. He holds the throne, the money and the power to make or break two poor men, so a pro-human reading gives him no softening for buying a murder with lies and flattery. The two men's willingness grew from years of being beaten down, "the vile blows and buffets of the world," and they still chose to take a man's life for a king's favor, which no poverty makes acceptable, and which also shows how poverty can be turned into a weapon by the people who hold power over the poor.
+
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters sit at a sticky table in a back room of a city bar, under a single swinging bulb. Mr. Lucian Marchetti recruits young men for "jobs" nobody writes down, knows exactly which ones are broke and angry, and always tells them someone else is to blame for their troubles, and Delphine Ogunleye grew up in a neighborhood where men like Marchetti recruited her brothers, and now runs a program that finds work, food and a listening ear for young men before anyone else can reach them.
+
+**Marchetti:** Macbeth was simply giving two hungry men an opportunity. A chance to settle an old score and earn the king's favor at the same time. Win-win. And men who turn down an opportunity like that tend to stay at the bottom where they belong.
+
+**Delphine:** "An opportunity" was a king paying two broke men to ambush another man on a dark road and kill his young son too. "Settle an old score" was a lie Macbeth made up, telling them Banquo caused their bad luck when it was never true. "Earn the king's favor" was a bribe. And "stay at the bottom where they belong" is the threat he uses on every young man who says no. I'll say those plainly, because "opportunity" is covering a body on a road and a boy running for his life.
+
+**Marchetti:** They agreed. Nobody forced them.
+
+**Delphine:** They agreed, and they own the knives. And look at what they said before they agreed. One of them told Macbeth that the world's "vile blows and buffets" had made him so angry he'd do anything "to spite the world." I've heard that sentence in my own words from boys in my neighborhood. When you've been knocked down by every landlord, every boss and every officer you've ever met, you start believing the world is your enemy, and then a man in a good suit walks in and gives you a name to blame and a way to feel like somebody. That's the loneliness under the anger, a person who feels the whole world turned its back, and a man like Macbeth, or you, knows exactly how to use it.
+
+**Marchetti:** So what would you have given them?
+
+**Delphine:** Before Macbeth ever got to them, a hot meal and a steady job, and somebody who asked them, "What happened to you? Who knocked you down?", and listened to the whole story without trying to point it anywhere. When a person's pain is heard, it doesn't need a target. And if Macbeth had already reached them, I'd have told them plainly, "Banquo never did this to you. The man telling you he did wants your hands for something he's afraid to do himself." Then I'd have sat with them until the night was over, so the road stayed empty.
+
+**Marchetti:** And Macbeth himself?
+
+**Delphine:** I'd tell him plainly that hiring poor men to kill a man and his son is violence, however softly he speaks. And I'd notice that he can't sleep, that he's terrified of a friend's children, that he's alone at the top with no one to tell the truth to. A king who has to buy every murder from men he calls dogs is a man who has run out of people who love him, and that loneliness is real, and it gives no permission to spend other people's lives to quiet it.
+
+**Through Fleance's side:** Fleance, a boy walking home in the dark with his father, carrying a torch, hears his father cry "Fly, good Fleance, fly, fly, fly!" and runs into the night alone. A guess at Fleance's view is that the last thing he knew of his father was a shout telling him to save himself, which shows how a father's final act of care can be a single word to his child, and how violence planned for "a clearness" leaves a frightened boy alone on a dark road.
+
+**A modern rewrite:** Today the same scene might be a powerful man approaching two young men who have just been evicted and laid off, telling them, "You know who's behind all your bad luck? That guy. He did this to you. Handle him and his kid, and you'll never worry about rent again. Unless you're the kind of man who just takes it." A pro-human response names each layer plainly, the lie that gives desperate people a false target, the insult that dares them to prove their worth through violence and the order aimed at a child, and then gets those young men food, work and someone who listens, and warns the man and his son that night.
+
+**Prediction and alternative route:** A reader who heard the Second Murderer say he was "reckless what / I do to spite the world" might predict that he would kill without hesitation, and he did, though the boy escaped. An alternative route could have the First Murderer, at the moment Macbeth names Fleance, say, "The son too? He's a child," and the two men walk out of the palace together, taking their anger home instead of to the road, so that Banquo and Fleance reach the palace for dinner that night. What really happened is that Banquo was killed in the dark, Fleance escaped alone, and Macbeth, seeing Banquo's ghost at his own feast that evening, began to unravel in front of his whole court, which shows that buying a murder does not buy peace.
+
+Source: William Shakespeare, Macbeth (about 1606), Act 3, Scenes 1 and 3, Project Gutenberg ebook 1533 at https://www.gutenberg.org/ebooks/1533, with a local copy in [the source texts folder](source-texts/macbeth.txt).
 
 
 ---

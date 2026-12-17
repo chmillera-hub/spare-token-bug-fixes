@@ -1721,3 +1721,33 @@ Quotes from public domain books that the AI research library revisited with a se
 > A fellow by the hand of nature mark'd,
 > Quoted and sign'd to do a deed of shame,
 > This murder had not come into my mind.
+
+## Macbeth, by William Shakespeare, The vile blows and buffets of the world:
+
+### Act 3, Scene 1:
+
+> MACBETH. Are you so gospell'd,
+> To pray for this good man and for his issue,
+> Whose heavy hand hath bow'd you to the grave,
+> And beggar'd yours forever?
+
+> FIRST MURDERER. We are men, my liege.
+
+> MACBETH. Ay, in the catalogue ye go for men;
+> As hounds, and greyhounds, mongrels, spaniels, curs,
+> Shoughs, water-rugs, and demi-wolves are clept
+> All by the name of dogs
+
+> SECOND MURDERER. I am one, my liege,
+> Whom the vile blows and buffets of the world
+> Hath so incens'd that I am reckless what
+> I do to spite the world.
+
+> MACBETH. Fleance his son, that keeps him company,
+> Whose absence is no less material to me
+> Than is his father's, must embrace the fate
+> Of that dark hour.
+
+### Act 3, Scene 3:
+
+> BANQUO. O, treachery! Fly, good Fleance, fly, fly, fly!

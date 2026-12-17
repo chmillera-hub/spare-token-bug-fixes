@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 288: poverty and despair turned into a weapon:
+
+- **A false target handed to ruined men:** in Macbeth the king tells two poor men that Banquo "held you / So under fortune" and "beggar'd yours forever," a story built to point their pain at a man who never wronged them, and adds the boy Fleance to the order.
+- **Daring the poor to prove they are not the worst dogs:** when one says "We are men, my liege," Macbeth answers that men are ranked like "hounds, and greyhounds, mongrels, spaniels, curs," and the Second Murderer confesses that "the vile blows and buffets of the world" have made him "reckless what / I do to spite the world."
+- **Reaching them first:** in the new conversation a woman whose brothers were recruited by men like this says a hot meal, a steady job and someone who asks "Who knocked you down?" before anyone else arrives leaves the pain with no need for a target.
+
 ## Run 287: a child's death ordered in two words:
 
 - **An order built to be denied:** in King John the king calls his nephew Arthur "a very serpent in my way," asks Hubert "Dost thou understand me?", and gives the order only as "Death" and "A grave," then pays for it with "Hubert, I love thee."
