@@ -819,3 +819,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > "I have no friends at all," said Mary. "I never had. My Ayah didn't like me and I never played with anyone."
 
 > "Tha' an' me are a good bit alike," he said. "We was wove out of th' same cloth."
+
+### Chapter 12, a bit of earth:
+
+> "I forgot you," he said. "How could I remember you? I intended to send you a governess or a nurse, or someone of that sort, but I forgot."
+
+> "Do you want toys, books, dolls?"
+
+> "Might I," quavered Mary, "might I have a bit of earth?"
+
+> "To plant seeds in—to make things grow—to see them come alive," Mary faltered.
+
+> "You can have as much earth as you want," he said. "You remind me of someone else who loved the earth and things that grow. When you see a bit of earth you want," with something like a smile, "take it, child, and make it come alive."
+
+> "Anywhere," he answered. "There! You must go now, I am tired." He touched the bell to call Mrs. Medlock. "Good-by. I shall be away all summer."
