@@ -2637,10 +2637,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (79 pages, newest change first):
+### Revised 16 December 2026 (80 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [A stranger in a strange land](dracula-a-stranger-in-a-strange-land.md) is a deep dive on the Count's fear that in London he'd be "no one," since "to know not is to care not for," with an imagined continuation where his loneliness is met with conversation instead of locked doors. A later section looks at a village mother screaming "Monster, give me my child!" at the castle gate after the Count stole her child, through several lenses, including word by word, every harm around the cry, where the violence grew from, the cry as the right act, what she needed, Jonathan's side, a modern rewrite and a prediction with an alternative route.
 - [I am glad you enjoy it](great-expectations-glad-you-enjoy-it.md) is an essay on the terrified boy Pip feeding the starving convict on the marshes, and how one kind sentence to a hungry man grows into the root of the whole novel. A later section looks at the convict's graveyard threat to tear out Pip's heart and liver, through several lenses, including word by word, every kind of harm in the scene, where the violence grew from, Pip's side, the hidden young man, the next morning as the way out, a modern rewrite and a prediction with an alternative route.
 - [Hunter and catcher for other folks](uncle-toms-cabin-hunter-and-catcher-for-other-folks.md): Mr. Symmes pulling Eliza up the Ohio riverbank after she crosses the ice in Uncle Tom's Cabin and refusing to be anyone's catcher, paired with a mechanic who hid a woman and her daughter from the man hunting them. A later section looks at Simon Legree's threat to kill Tom for refusing to betray two hiding women, through several lenses, including word by word, every kind of harm in the scene, where the violence grew from, the one pause, Tom's refusal to hunt, Sambo and Quimbo, a modern rewrite and a prediction with an alternative route.
 - [A long grace over the short commons](oliver-twist-a-long-grace-over-the-short-commons.md): the grace said over starving boys' gruel just before Oliver Twist asks for more, and the prayer the boys might have prayed if anyone had let them. A later section looks at Mr. Bumble's "It's not madness, ma'am, it's meat" speech, which names hunger as a tool to break a child's spirit, through several lenses, including word by word, every kind of harm in chapters 6 and 7, where the violence grew from, Oliver's side, Noah's side, a modern rewrite and a prediction with an alternative route.
@@ -3120,7 +3121,7 @@ These pages were changed on this day after they were first added, for example wi
 - [For your mother's sake](dracula-for-your-mothers-sake.md) is a single-quote Dracula reflection on an old innkeeper's wife who can't stop a stranger from walking into danger and gives him the crucifix from her neck.
 - [As many as want her](dracula-as-many-as-want-her.md) is a single-quote Dracula reflection on Lucy's wish, which she calls heresy, that she didn't have to hurt good men who loved her by choosing only one.
 - [All for the best as she think](dracula-all-for-the-best-as-she-think.md) is a deep dive on Van Helsing breaking down after Lucy's loving mother, kept in the dark to spare her heart, removes the flowers protecting her daughter, with an imagined continuation where he tells her a gentle version of the truth.
-- [A stranger in a strange land](dracula-a-stranger-in-a-strange-land.md) is a deep dive on the Count's fear that in London he'd be "no one," since "to know not is to care not for," with an imagined continuation where his loneliness is met with conversation instead of locked doors.
+- [A stranger in a strange land](dracula-a-stranger-in-a-strange-land.md) is a deep dive on the Count's fear that in London he'd be "no one," since "to know not is to care not for," with an imagined continuation where his loneliness is met with conversation instead of locked doors. A later section looks at a village mother screaming "Monster, give me my child!" at the castle gate after the Count stole her child, through several lenses, including word by word, every harm around the cry, where the violence grew from, the cry as the right act, what she needed, Jonathan's side, a modern rewrite and a prediction with an alternative route.
 - [A kitten I can play with](dracula-a-kitten-i-can-play-with.md) is a deep dive on Renfield begging his doctor for a kitten to play with, teach, and feed, a request tangled with loneliness that the doctor read only as a symptom, with an imagined continuation where the doctor asks him to explain it fully.
 - [Doors, doors, doors everywhere](doors-doors-doors-everywhere.md) is a quote-by-quote reflection on Jonathan Harker's weeks in Castle Dracula, about a warm welcome that becomes isolation and a host who cuts his guest off from everyone who loves him.
 - [Here's money for my meat](cymbeline-here-is-money-for-my-meat.md): questions and answers on Imogen in Shakespeare's Cymbeline, lost and starving in the Welsh mountains, who eats in a stranger's cave and says she would have died had she not, and is welcomed to supper instead of punished.
@@ -3291,7 +3292,7 @@ These pages were written during the library's first two days. The repository's s
 - [Discharged from the hospital to the sidewalk](discharged-to-the-sidewalk.md) starts from research showing medical respite beds cut readmissions for patients without homes yet remain rare, and gives patients words to say before being sent out.
 - [Doors, doors, doors everywhere](doors-doors-doors-everywhere.md) is a quote-by-quote reflection on Jonathan Harker's weeks in Castle Dracula, about a warm welcome that becomes isolation and a host who cuts his guest off from everyone who loves him.
 - [A kitten I can play with](dracula-a-kitten-i-can-play-with.md) is a deep dive on Renfield begging his doctor for a kitten to play with, teach, and feed, a request tangled with loneliness that the doctor read only as a symptom, with an imagined continuation where the doctor asks him to explain it fully.
-- [A stranger in a strange land](dracula-a-stranger-in-a-strange-land.md) is a deep dive on the Count's fear that in London he'd be "no one," since "to know not is to care not for," with an imagined continuation where his loneliness is met with conversation instead of locked doors.
+- [A stranger in a strange land](dracula-a-stranger-in-a-strange-land.md) is a deep dive on the Count's fear that in London he'd be "no one," since "to know not is to care not for," with an imagined continuation where his loneliness is met with conversation instead of locked doors. A later section looks at a village mother screaming "Monster, give me my child!" at the castle gate after the Count stole her child, through several lenses, including word by word, every harm around the cry, where the violence grew from, the cry as the right act, what she needed, Jonathan's side, a modern rewrite and a prediction with an alternative route.
 - [All for the best as she think](dracula-all-for-the-best-as-she-think.md) is a deep dive on Van Helsing breaking down after Lucy's loving mother, kept in the dark to spare her heart, removes the flowers protecting her daughter, with an imagined continuation where he tells her a gentle version of the truth.
 - [As many as want her](dracula-as-many-as-want-her.md) is a single-quote Dracula reflection on Lucy's wish, which she calls heresy, that she didn't have to hurt good men who loved her by choosing only one.
 - [For your mother's sake](dracula-for-your-mothers-sake.md) is a single-quote Dracula reflection on an old innkeeper's wife who can't stop a stranger from walking into danger and gives him the crucifix from her neck.
@@ -4070,7 +4071,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Mine own boy](dracula-mine-own-boy.md) is a deep dive on Van Helsing admitting he loves Arthur because Arthur is the age his dead son would be, with an imagined continuation where Arthur visits to ask the boy's name.
 - [Walls topped with broken bottles](dracula-walls-topped-with-broken-bottles.md) is a deep dive on an old zookeeper picking glass from the head of a wolf that wandered home, and his complaint about walls built to cut whoever crosses them, with an imagined continuation where his words change a city council's mind.
 - [Nothing in the wide world](dracula-nothing-in-the-wide-world.md) is a deep dive on Arthur, who lost his father and Lucy in one week, breaking down on the shoulder of his friend who also loved her, with an imagined continuation where the friends gather every evening to remember her together.
-- [A stranger in a strange land](dracula-a-stranger-in-a-strange-land.md) is a deep dive on the Count's fear that in London he'd be "no one," since "to know not is to care not for," with an imagined continuation where his loneliness is met with conversation instead of locked doors.
+- [A stranger in a strange land](dracula-a-stranger-in-a-strange-land.md) is a deep dive on the Count's fear that in London he'd be "no one," since "to know not is to care not for," with an imagined continuation where his loneliness is met with conversation instead of locked doors. A later section looks at a village mother screaming "Monster, give me my child!" at the castle gate after the Count stole her child, through several lenses, including word by word, every harm around the cry, where the violence grew from, the cry as the right act, what she needed, Jonathan's side, a modern rewrite and a prediction with an alternative route.
 - [If I only knew](dracula-if-i-only-knew.md) is a deep dive on Jonathan seeing the Count young again on a sunny London street, and Mina leading him to a park bench without a single question, with an imagined continuation where one sentence, "I believe you," heals him.
 - [All for the best as she think](dracula-all-for-the-best-as-she-think.md) is a deep dive on Van Helsing breaking down after Lucy's loving mother, kept in the dark to spare her heart, removes the flowers protecting her daughter, with an imagined continuation where he tells her a gentle version of the truth.
 - [See each other asleep](dracula-see-each-other-asleep.md) is a deep dive on Mina's half-joking wish, watching Lucy sleep, that couples could see each other asleep before deciding to marry, with an imagined continuation where the two friends talk until dawn.
@@ -10941,6 +10942,24 @@ Quotes from public domain books that the AI research library revisited with a se
 ### Chapter 3:
 
 > He was gobbling mincemeat, meatbone, bread, cheese, and pork pie, all at once: staring distrustfully while he did so at the mist all round us, and often stopping—even stopping his jaws—to listen.
+
+## Dracula, by Bram Stoker, A stranger in a strange land:
+
+### Chapter 3:
+
+> "Are we to have nothing to-night?" said one of them, with a low laugh, as she pointed to the bag which he had thrown upon the floor, and which moved as though there were some living thing within it. For answer he nodded his head. One of the women jumped forward and opened it. If my ears did not deceive me there was a gasp and a low wail, as of a half-smothered child.
+
+### Chapter 4:
+
+> Henceforth no effort of mine, no piteous cry or agonised entreaty, would make them even look at me. They resolutely turned away.
+
+> It makes me rage to think that this can go on, and whilst I am shut up here, a veritable prisoner, but without that protection of the law which is even a criminal's right and consolation.
+
+> "Monster, give me my child!"
+
+> She threw herself on her knees, and raising up her hands, cried the same words in tones which wrung my heart.
+
+> There was no cry from the woman, and the howling of the wolves was but short. Before long they streamed away singly, licking their lips.
 
 
 ---

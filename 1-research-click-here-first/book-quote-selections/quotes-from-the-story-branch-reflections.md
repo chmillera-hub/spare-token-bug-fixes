@@ -1127,3 +1127,21 @@ Quotes from public domain books that the AI research library revisited with a se
 ### Chapter 3:
 
 > He was gobbling mincemeat, meatbone, bread, cheese, and pork pie, all at once: staring distrustfully while he did so at the mist all round us, and often stopping—even stopping his jaws—to listen.
+
+## Dracula, by Bram Stoker, A stranger in a strange land:
+
+### Chapter 3:
+
+> "Are we to have nothing to-night?" said one of them, with a low laugh, as she pointed to the bag which he had thrown upon the floor, and which moved as though there were some living thing within it. For answer he nodded his head. One of the women jumped forward and opened it. If my ears did not deceive me there was a gasp and a low wail, as of a half-smothered child.
+
+### Chapter 4:
+
+> Henceforth no effort of mine, no piteous cry or agonised entreaty, would make them even look at me. They resolutely turned away.
+
+> It makes me rage to think that this can go on, and whilst I am shut up here, a veritable prisoner, but without that protection of the law which is even a criminal's right and consolation.
+
+> "Monster, give me my child!"
+
+> She threw herself on her knees, and raising up her hands, cried the same words in tones which wrung my heart.
+
+> There was no cry from the woman, and the howling of the wolves was but short. Before long they streamed away singly, licking their lips.

@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 260: a mother at the gate of the man who took her child:
+
+- **Ownership of people as the root:** in Dracula the Count who says "I am master" and "This man belongs to me!" hands three women a bag holding "a half-smothered child," which shows every harm in those chapters growing from one man treating people as his property.
+- **Calling out violence without striking back:** the village mother walks alone to the castle gate and cries "Monster, give me my child!", the bravest act in the first part of the book, and the Count answers with wolves, showing the cost the powerful impose on anyone who names their violence alone.
+- **Silence as a second abandonment:** wagon drivers would not "even look at" Jonathan when he begged for help, and no one from the village stood with the mother, so what she needed most was neighbors with lanterns at her side.
+
 ## Run 259: a starving man in leg irons threatening a child at his parents' graves:
 
 - **A threat that turns a child into meat:** in Great Expectations the escaped convict tells Pip his "heart and your liver shall be tore out, roasted, and ate" unless he brings a file and food, tilting the boy backward over a tombstone "so as to give me a greater sense of helplessness and danger."
