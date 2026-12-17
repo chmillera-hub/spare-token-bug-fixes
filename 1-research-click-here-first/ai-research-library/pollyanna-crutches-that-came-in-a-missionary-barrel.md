@@ -46,4 +46,24 @@ If you're on the receiving end of donations that don't fit what you need, you ca
 
 If you're giving, you can ask before you pack the barrel: "What would you like?" and then send that.
 
+## More lenses on one quote:
+
+The quote at the center of this section is Pollyanna's answer when the maid Nancy asks how her "glad game" began: "Why, we began it on some crutches that came in a missionary barrel." Each lens below looks at that one sentence from a different angle.
+
+**Word by word:** "we began it" means the game was something she and her father built together, not a lesson handed down. "Crutches" lands like a joke with a bruise in it, since a small girl who asked for a doll received tools for a body that doesn't walk. "Came in a missionary barrel" names how her family lived: a poor minister and his daughter dressed and supplied by donation barrels from church women far away. In one sentence a disappointment, a family's poverty and a father's love all sit together.
+
+**Through food, shelter and deep connection:** the missionary barrels kept the Whittiers clothed and supplied, so strangers met some of their material needs from a distance. But the doll Pollyanna asked for was a need of a different kind, something to hold and play with and love, which is a small piece of connection. The barrel arrived with the wrong thing because nobody who packed it knew the child. What met her need that day was her father, who sat with her disappointment and made a game out of it, so the deep connection came from the one person who was close enough to know her heart.
+
+**From the side of the woman who packed the barrel:** Pollyanna says "the lady wrote that there hadn't any dolls come in, but the little crutches had. So she sent 'em along as they might come in handy for some child, sometime." Here's a possibility: the lady meant well and sent what she had. But she was sorting donations for a child she'd never met, so a doll and a pair of crutches looked like two items on a list. Giving from a distance can fill a barrel without ever touching the wish written in the letter.
+
+**As a message today:** a parent might post: "Asked the church closet for a winter coat for my daughter and they gave us a box of adult-size dress shoes. 'Someone might need them!' My kid laughed and said at least our feet aren't that big." The laugh would be the glad game. Underneath it would be the same shape as Pollyanna's barrel: help packed by people who never asked what the family actually needed.
+
+**Prediction from the quote alone:** a first guess might be that a little girl who wanted a doll and got crutches learns to swallow disappointment, and that the lesson follows her into heavier times.
+
+**An alternative route:** the lady sorting donations reads the minister's letter asking for a doll for his little girl. There are no dolls in the pile. Instead of sending crutches, she sits down that evening with a scrap of cotton, two buttons and some yarn and sews a rag doll herself. She tucks in a note: "There weren't any dolls, so I made one. What's her name going to be?" Pollyanna names the doll after the lady and writes back, and the two of them trade letters for years.
+
+**What really happened:** the crutches arrive instead of the doll, and Pollyanna's father teaches her the game of finding something to be glad about: "Goosey! Why, just be glad because you don't—NEED—'EM!" The game carries Pollyanna through her father's death and her move to her stern aunt's house, and she teaches it to the whole town. Then a car strikes her and she can't walk, and the crutches from the barrel turn into a picture of her own future. She tells Nancy she "can't think of a thing" to be glad about, and Mr Pendleton answers, "Well, why should she?" The game born from crutches nearly fails her at the very moment she might need crutches herself.
+
+**The emotional energies side by side:** the real path runs through a disappointed child, a father's clever kindness, a game that spreads joy through a town and a cruel turn where the game can't reach her own injury. The alternative path runs through one stranger who read the letter closely and sewed a doll by hand. The father's love is the same in both paths. The difference is whether the people giving from a distance paid attention to what the child actually asked for, so that her first lesson about gifts was being known instead of being glad anyway.
+
 Source: Pollyanna, by Eleanor H. Porter (1913), chapter 5, quoted from the [plain-text copy in the source texts folder](source-texts/pollyanna.txt).

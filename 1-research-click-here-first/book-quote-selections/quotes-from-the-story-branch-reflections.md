@@ -685,3 +685,15 @@ Quotes from public domain books that the AI research library revisited with a se
 > it sounded almost as if they did not care at all what the money DID, so long as the sum opposite the name of their society in a certain "report" "headed the list"
 
 > "But they acted as if little boys HERE weren't any account—only little boys 'way off. I should THINK, though, they'd rather see Jimmy Bean grow—than just a report!"
+
+### Chapter 5 and chapter 27, crutches that came in a missionary barrel:
+
+> "Why, we began it on some crutches that came in a missionary barrel."
+
+> "Yes. You see I'd wanted a doll, and father had written them so; but when the barrel came the lady wrote that there hadn't any dolls come in, but the little crutches had. So she sent 'em along as they might come in handy for some child, sometime. And that's when we began it."
+
+> "Goosey! Why, just be glad because you don't—NEED—'EM!" exulted Pollyanna, triumphantly.
+
+> "But ye see, now she—she can't play it herself, an' it worries her. She says she can't think of a thing—not a thing about this not walkin' again, ter be glad about."
+
+> "Well, why should she?" retorted the man, almost savagely.

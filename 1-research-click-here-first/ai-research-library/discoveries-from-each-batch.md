@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 234: a doll asked for and crutches received:
+
+- **Help packed by strangers can miss the wish in the letter:** in Pollyanna a minister's daughter asks for a doll and the missionary barrel brings crutches instead, because the woman sorting donations never knew the child, while in the alternative she sews a rag doll by hand and starts years of letters.
+- **The connection came from the person close enough to know her:** Pollyanna's father turned her disappointment into the glad game, which met her need for comfort when the distant givers couldn't.
+- **A coping game can fail at the hardest moment:** the game born from crutches carries Pollyanna through grief and a stern aunt's house, then fails her when she herself can't walk, and Mr Pendleton's "Well, why should she?" names that limit plainly.
+
 ## Run 233: a plate set in the kitchen and a woman who says "I'll take him":
 
 - **A ten-year-old turned away five times:** in Pollyanna Jimmy Bean tries four houses, then Miss Polly calls him a ragged little beggar beside tramp cats and mangy dogs, and he walks out with his chin up, while in the alternative she asks whether he has eaten and sets a plate in the kitchen.
