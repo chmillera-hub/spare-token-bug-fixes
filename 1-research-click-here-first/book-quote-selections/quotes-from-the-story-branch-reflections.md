@@ -875,3 +875,13 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Take me into the garden, my boy," he said at last. "And tell me all about it."
 
 > Across the lawn came the Master of Misselthwaite and he looked as many of them had never seen him. And by his side with his head up in the air and his eyes full of laughter walked as strongly and steadily as any boy in Yorkshire—Master Colin!
+
+## A Christmas Carol, by Charles Dickens, Stave 5, Will you let me in, Fred?:
+
+> They were looking at the table (which was spread out in great array); for these young housekeepers are always nervous on such points, and like to see that everything is right.
+
+> "Why bless my soul!" cried Fred, "who's that?"
+
+> "It's I. Your uncle Scrooge. I have come to dinner. Will you let me in, Fred?"
+
+> Let him in! It is a mercy he didn't shake his arm off. He was at home in five minutes. Nothing could be heartier. His niece looked just the same.

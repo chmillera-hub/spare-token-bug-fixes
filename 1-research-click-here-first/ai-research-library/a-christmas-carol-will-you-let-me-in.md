@@ -116,4 +116,26 @@ If you've been away from someone for years and want to return, you can say it as
 
 *Afterward:* Scrooge and Doreen both chose cruel words years earlier, and both chose to walk back up to the door, which shows that a person who has caused a rift can still be the one to knock. Doreen's daughter never blocked her, and Joanna chose to hand a newborn to the woman who had once insulted her and say "it's cold, wait in the kitchen," which is a kind of welcome with no confession demanded at the door. The circling, eleven passes in a Buick and a dozen up the street, shows how much courage a single knock can take, and the egg mess on the kitchen floor shows that what waits on the other side can be a family that was holding a door open the whole time.
 
+## More lenses on one quote:
+
+> "It's I. Your uncle Scrooge. I have come to dinner. Will you let me in, Fred?"
+
+Scrooge says only four short sentences at the dining-room door, and each one carries a different weight, so this section turns the line slowly and reads it several ways.
+
+**Word by word:** "It's I" is the smallest possible way to announce a self, because Scrooge offers no title, no business and no excuse, only the fact of standing there. "Your uncle Scrooge" names the family tie before the surname, which means the first thing he claims is that he belongs to Fred, not that he is a man of money. "I have come to dinner" states his purpose as a meal, so the reunion is framed around sitting at one table and eating together. "Will you let me in, Fred?" ends on a question and on Fred's name, which hands the final choice to the nephew he refused the day before.
+
+**Through food:** Fred's young household is checking the table, "spread out in great array," at the moment Scrooge looks round the door, so the first thing the old man sees is a meal laid out by nervous hosts who want everything right. Scrooge spent years eating gruel alone by a small fire in his rooms, and now he asks for a seat at a full table, which means the change in his heart shows itself first as a change in where and with whom he eats.
+
+**Through shelter:** Scrooge owns more rooms than he can fill, and yet the house he asks to enter belongs to a nephew of modest means. The story suggests that a building with one lonely man in it gives warmth to the walls and little to the person, while Fred's dining-room, crowded with guests, gives the shelter Scrooge was missing all along, so "let me in" asks for a roof shared with people rather than a roof alone.
+
+**Through deep connection:** The line is a request to be known again by someone who already knows him, because Fred has held his uncle in mind through years of refusals and defended him at his own table. Scrooge doesn't ask Fred to forget the past, and he doesn't explain it either. He asks to be in the same room, which opens the door to the long conversations where two people learn each other's hearts and minds.
+
+**From Fred's side of the door:** A guess at Fred's view is that the voice from the doorway sounds impossible at first, since his own reply is "who's that?", and then the four plain sentences tell him the invitation he kept renewing every year has finally been answered. Fred hears no speech and no bargain, so he can answer with his whole body, and he shakes his uncle's hand so fiercely the narrator jokes it nearly fell off.
+
+**From the niece in the corner:** Fred's wife laughed at Scrooge the night before, and she startles when his face appears round the door. The story says she "looked just the same" as everyone else, which means she welcomed him warmly, so the line reaches past Fred to a person Scrooge never tried to know.
+
+**A modern rewrite:** Today the same four sentences might arrive as a text after years of silence, such as "It's me. Your uncle. I'd like to have dinner with you. Can I visit?" The words stay short for the same reason Scrooge kept his short, because a long message carries the risk of turning into a defense, while a plain ask leaves room for the other person's yes.
+
+**Prediction and alternative route:** A reader who knew only Scrooge's past might predict Fred answering coldly, or the guests falling silent, since the old man had insulted the house the day before. An alternative route could have Scrooge knock in the first year after Fan died, when Fred was a boy grieving his mother, so the nephew would have grown up with an uncle at the table instead of an uncle behind a counting-house window. What really happened is gentler than the prediction and later than the alternative, because Fred let him in within a breath and Scrooge "was at home in five minutes," which shows that a door held open for years can still be walked through late.
+
 Source: Charles Dickens, A Christmas Carol (1843), Staves Three and Five, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).

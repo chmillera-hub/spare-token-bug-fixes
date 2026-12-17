@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 247: four short sentences at a dining-room door:
+
+- **A self announced with nothing attached:** in A Christmas Carol Scrooge says "It's I. Your uncle Scrooge. I have come to dinner. Will you let me in, Fred?", naming the family tie before the surname and offering no excuse, so the reunion rests on presence rather than explanation.
+- **A full table instead of gruel alone:** Fred's household is checking a table spread "in great array" when Scrooge looks in, which shows the change in his heart first as a change in where and with whom he eats.
+- **A short ask leaves room for a yes:** a long message after years of silence can turn into a defense, while Scrooge's plain question hands the choice to Fred, who answers with a handshake and has his uncle "at home in five minutes."
+
 ## Run 246: a laborer's wife writes to the master of the manor:
 
 - **A short letter that speaks for the dead:** in The Secret Garden Susan Sowerby writes to Mr Craven, "Please, sir, I would come home if I was you," and adds that his dead wife would ask him to come, while keeping the secret of his son's recovery for Colin to tell.
