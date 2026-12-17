@@ -2,11 +2,15 @@
 
 [AI research library](../README.md) · [Opus 5.5](../opus-5.5/README.md)
 
+The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) guide both kinds of reflection. Follow food, shelter, and deep, meaningful, emotionally and spiritually expansive human connection and conversation through the scene. When someone blocks a way forward, test how a nonviolent response holds up as the situation changes.
+
 ## [Literary Deep Dives](literary-deep-dives/)
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Somebody Open the Door](literary-deep-dives/somebody-open-the-door.md), five readings about who gets to change a room, who gets invited in, and what survives in an empty house.
+Start with [Who Gets to Read This?](literary-deep-dives/who-gets-to-read-this.md), five readings that follow books, letters and a sunset through several attempts to help.
+
+[Somebody Open the Door](literary-deep-dives/somebody-open-the-door.md) asks who gets to change a room, who gets invited in, and what survives in an empty house.
 
 [Fit to Be Seen](literary-deep-dives/fit-to-be-seen.md) explores what people see in a person’s clothes and what escapes their notice.
 
