@@ -1154,9 +1154,9 @@ She’s telling the story to a roomful of people who love her. She has to tell t
 
 She has rather more difficulty extending the same mercy to herself when she describes what happened next. He held her so she had to swallow his blood or suffocate. As she reaches this part of the account she starts asking what she’s done.
 
-I’d like somebody to take down the question exactly as she asks it. She’s done that service for everybody else in this book. Get the words right. Make copies.
+Mina has spent so much of this book getting everyone’s words right and making copies. I wonder if the greatest kindness the others could do her here would be to put their pencils down until she asks for one.
 
-Then let somebody sit down beside her with a pencil and go back through the account slowly, underlining the subject of every verb that describes an act of force.
+If she wants company, someone could sit beside her and go through the account slowly, underlining the subject of every verb that describes an act of force.
 
 He.
 
