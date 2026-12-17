@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 292: a black eye boasted of, dirty water and a dying baby:
+
+- **A blow admitted as a dare:** in Bleak House the brickmaker answers the charity visitor with "how did my wife get that black eye? Why, I give it her; and if she says I didn't, she's a Lie!", a threat to call her a liar if she ever names it, said beside "That's wot we drinks" about filthy water.
+- **A mother shielding her baby from the sight of violence:** Jenny covers her bruised eye with her hand whenever she looks at her gasping baby, "as though she wished to separate any association with noise and violence and ill treatment from the poor little child," and minutes later the baby dies.
+- **Charity as custody versus kneeling beside her:** Mrs. Pardiggle reads at the family "as if it were a constable's staff," while Ada kneels and touches the mother's hand, and another beaten woman from down the row arrives saying only "Jenny! Jenny!", which shows the village the poor build out of each other.
+
 ## Run 291: soldiers laughing as they aimed at a child:
 
 - **A child shot twice:** in Les Misérables "The National Guardsmen and the soldiers laughed as they took aim at him," and after the first bullet the wounded boy sat up singing until "A second bullet from the same marksman stopped him short."

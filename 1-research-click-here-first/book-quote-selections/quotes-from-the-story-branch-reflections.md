@@ -1825,3 +1825,21 @@ Quotes from public domain books that the AI research library revisited with a se
 > The National Guardsmen and the soldiers laughed as they took aim at him.
 
 > He did not finish. A second bullet from the same marksman stopped him short. This time he fell face downward on the pavement, and moved no more. This grand little soul had taken its flight.
+
+## Bleak House, by Charles Dickens, Why, I give it her:
+
+### Chapter 8, Covering a Multitude of Sins:
+
+> Besides ourselves, there were in this damp, offensive room a woman with a black eye, nursing a poor little gasping baby by the fire
+
+> Is my daughter a-washin? Yes, she IS a-washin. Look at the water. Smell it! That's wot we drinks.
+
+> And how did my wife get that black eye? Why, I give it her; and if she says I didn't, she's a Lie!
+
+> Mrs. Pardiggle, who had been regarding him through her spectacles with a forcible composure, calculated, I could not help thinking, to increase his antagonism, pulled out a good book as if it were a constable's staff and took the whole family into custody.
+
+> We had observed before that when she looked at it she covered her discoloured eye with her hand, as though she wished to separate any association with noise and violence and ill treatment from the poor little child.
+
+> Ada, whose gentle heart was moved by its appearance, bent down to touch its little face. As she did so, I saw what happened and drew her back. The child died.
+
+> "It's you, young ladies, is it?" she said in a whisper. "I'm a-watching for my master. My heart's in my mouth. If he was to catch me away from home, he'd pretty near murder me."
