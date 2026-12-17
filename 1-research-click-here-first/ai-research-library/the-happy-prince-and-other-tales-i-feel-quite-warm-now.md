@@ -59,4 +59,14 @@ If you're caring for a sick child and can't afford medicine or food, in the Unit
 
 If you have something to give, you can be the Swallow: notice the tired person working on someone else's ball gown, and carry them something, a meal, a gift card, an hour of childcare, without waiting to be asked.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a small bird who has just carried a ruby to a sick child says, "It is curious, but I feel quite warm now, although it is so cold." A first guess might be that the warmth of giving keeps him going for a while, but that winter is still coming for a bird who should have flown south.
+
+**An alternative route:** one morning the Mayor walks past the column and notices the Happy Prince's sword is missing its ruby. Instead of calling the statue shabby, he asks the seamstress in the nearest window whether she saw anything. She tells him a swallow brought her a ruby the night her boy had a fever, and that the student in the garret and the match-girl in the square got jewels too. The Mayor walks the lanes that afternoon, sees the cold garrets and empty grates for himself and has the town hall open its fuel store and soup kitchen to anyone who asks. With the town feeding its own poor, the Prince releases the Swallow, who flies to Egypt with both his wings still warm.
+
+**What really happened:** night after night the Swallow carries the Prince's ruby, his sapphire eyes and then the gold leaf from his body to the hungry and the cold, until "at last he knew that he was going to die." He kisses the Prince and "fell down dead at his feet," and the statue's "leaden heart had snapped right in two." The next morning the Mayor says, "Dear me! how shabby the Happy Prince looks!" and adds, "here is actually a dead bird at his feet! We must really issue a proclamation that birds are not to be allowed to die here." The councillors melt the statue down and quarrel over whose statue should replace it, while the broken heart and the dead bird are thrown on a dust heap.
+
+**The emotional energies side by side:** the real path runs through a statue giving away his own eyes, a bird freezing to death so others can eat and a Mayor who sees only shabbiness and wants a statue of himself. The alternative path runs through one question to a seamstress at her window, which moves the job of feeding the poor from a statue and a bird to the people who held the town's money. The Prince's love is the same in both paths. The difference is whether the people with power ever asked where the jewels went, instead of leaving the whole weight of the town's hunger on a statue and a swallow.
+
 Source: "The Happy Prince," from The Happy Prince and Other Tales, by Oscar Wilde (1888), quoted from the [plain-text copy in the source texts folder](source-texts/the-happy-prince-and-other-tales.txt).

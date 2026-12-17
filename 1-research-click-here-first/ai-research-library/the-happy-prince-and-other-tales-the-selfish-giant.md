@@ -80,4 +80,14 @@ The Giant, who put up the wall and the sign. Today, owners and officials who fen
 
 If there's no safe place for children to play or people to gather in your neighborhood, you can say it plainly to a neighbor, a landowner, or a local council: "The kids play in the street because everything else is fenced off." Community garden groups and neighborhood associations sometimes help open unused land. If you own land or a building that sits empty, opening it, even part of it, might let spring come in.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a giant returns home, finds children in his garden and roars, "What are you doing here?" so that "the children ran away." A first guess might be that the garden turns cold and lonely without them, and that the giant learns, too late, what he chased away.
+
+**An alternative route:** the giant returns home after seven years, sees the children under his peach trees and stops himself before shouting. He asks the smallest child, "What do you like about my garden?" She says the blossoms and the birds and the soft grass after school. The giant sits down on the grass with them, and they ask him to tell stories about where he's been. He never builds a wall, and spring never leaves the garden, because children play in it every afternoon.
+
+**What really happened:** the giant says, "My own garden is my own garden... any one can understand that, and I will allow nobody to play in it but myself." He builds a high wall and posts a sign: "TRESPASSERS WILL BE PROSECUTED." Winter settles over his garden for years while spring visits everywhere else. Only when the children creep back through a hole in the wall, and the trees blossom wherever a child sits, does "the Giant's heart melted as he looked out. 'How selfish I have been!'" He knocks down the wall, but when he first opens the door, "the children saw him they were so frightened that they all ran away, and the garden became winter again," and only one tiny boy stays long enough to see his kindness.
+
+**The emotional energies side by side:** the real path runs through a roar, a wall, a sign threatening prosecution, years of frost and children who still flee the giant even after he changes. The alternative path runs through one question to a small child and a giant who sits down on the grass. The garden and the children are the same in both paths. The difference is whether the giant asks what the children love about his garden before he decides they don't belong in it.
+
 Source: Oscar Wilde, "The Selfish Giant," from The Happy Prince, and Other Tales (1888), Project Gutenberg ebook 902 at https://www.gutenberg.org/ebooks/902, with a local copy in [the source texts folder](source-texts/the-happy-prince-and-other-tales.txt).

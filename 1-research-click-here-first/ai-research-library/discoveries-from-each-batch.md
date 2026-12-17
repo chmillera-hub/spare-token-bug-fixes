@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 231: a Mayor who asks where the jewels went and a giant who sits on the grass:
+
+- **A town's hunger can't rest on a statue and a swallow:** in "The Happy Prince" the Swallow freezes carrying the Prince's jewels to the poor while the Mayor calls the statue shabby and orders a statue of himself, while in the alternative the Mayor asks a seamstress where the ruby went and opens the town's fuel store and soup kitchen.
+- **A wall built before a question:** in "The Selfish Giant" the giant roars the children out and posts a sign threatening prosecution, and years of frost follow, while in the alternative he asks a small child what she loves about his garden and never builds the wall.
+
 ## Run 230: an officer who asks about sleep and a friend who knocks with stew:
 
 - **An arrest that lands the moment a man decides to change:** in O. Henry's "The Cop and the Anthem" Soapy prefers a jail cell to charity because charity charges humiliation for every bed, and he's arrested right after an organ's anthem moves him to look for work, while in the alternative an officer asks where he'll sleep and names a bed and a job.

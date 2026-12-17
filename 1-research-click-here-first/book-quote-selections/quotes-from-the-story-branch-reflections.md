@@ -629,3 +629,29 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Don't eat it if you don't want to," said Dulcie. "And don't put on so many airs and scold so with your eyes. I wonder if you'd be so superior and snippy if you had to live on six dollars a week."
 
 > "Why," said he, "they are the men who hired working-girls, and paid 'em five or six dollars a week to live on. Are you one of the bunch?"
+
+## The Happy Prince and Other Tales, by Oscar Wilde:
+
+### The Happy Prince:
+
+> "It is curious," he remarked, "but I feel quite warm now, although it is so cold."
+
+> "There is no fire in the grate, and hunger has made him faint."
+
+> And he kissed the Happy Prince on the lips, and fell down dead at his feet.
+
+> "Dear me! how shabby the Happy Prince looks!" he said.
+
+> "And here is actually a dead bird at his feet!" continued the Mayor. "We must really issue a proclamation that birds are not to be allowed to die here."
+
+> "We must have another statue, of course," he said, "and it shall be a statue of myself."
+
+### The Selfish Giant:
+
+> "What are you doing here?" he cried in a very gruff voice, and the children ran away.
+
+> "My own garden is my own garden," said the Giant; "any one can understand that, and I will allow nobody to play in it but myself."
+
+> And the Giant's heart melted as he looked out. "How selfish I have been!" he said; "now I know why the Spring would not come here."
+
+> But when the children saw him they were so frightened that they all ran away, and the garden became winter again.

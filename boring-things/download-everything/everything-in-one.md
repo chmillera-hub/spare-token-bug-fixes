@@ -2637,10 +2637,12 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (49 pages, newest change first):
+### Revised 16 December 2026 (51 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [It is your garden now, little children](the-happy-prince-and-other-tales-the-selfish-giant.md): a scene among the feelings in Oscar Wilde's "The Selfish Giant," a garden that freezes when its owner walls it off and blooms when he knocks the wall down for the children. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
+- [I feel quite warm now](the-happy-prince-and-other-tales-i-feel-quite-warm-now.md): Wilde's Swallow fans a feverish boy and feels warm on a freezing night, read through firebirds, anime power-ups and mountain monks, with a parody of the Professor's letter that missed the whole miracle. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Three months on the Island](the-four-million-the-cop-and-the-anthem.md): questions and answers on O. Henry's "The Cop and the Anthem," a homeless man who prefers jail to humiliating charity, can't get arrested when he tries, and is arrested for standing still at the very moment he decides to change his life. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Other people do not know it when you go hungry](the-four-million-other-people-do-not-know-it-when-you-go-hungry.md): O. Henry's "An Unfinished Story" in The Four Million, about a shop girl on six dollars a week whose only friend is a photograph on her dresser, the dinner invitation she refuses, and a friend who offers a shared table. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Such a Ev'nly place](little-dorrit-such-a-evnly-place.md): Maggy's memory of a charity hospital in Little Dorrit, the first place of peace she ever knew after a childhood of gin and beatings, written as an imagined five-star review. A later section looks at Maggy's cry about the hospital through several lenses, including a word-by-word reading, Little Dorrit's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
@@ -2942,9 +2944,9 @@ These pages were changed on this day after they were first added, for example wi
 - [I will work harder](the-jungle-i-will-work-harder.md): an essay on Jurgis's motto in The Jungle, a strong immigrant who believes his own effort can carry his family through anything, the wedding custom of sharing costs that was breaking down, and why effort alone can't beat a system built to take it.
 - [He had to drink to stay in them](the-jungle-he-had-to-drink-to-stay-in-them.md): a map of every place a grieving, lonely laborer in The Jungle could go on a winter evening and the price of getting in, from an unheated corner to a church that edged away from him to the saloon that sold warmth by the glass.
 - [There is no Mystery so great as Misery](the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md): a scene among the feelings on top of the column in Oscar Wilde's "The Happy Prince," where a statue who lived walled off from suffering gives away his gold to the poor and a swallow stays out of love, and who should have carried that cost.
-- [It is your garden now, little children](the-happy-prince-and-other-tales-the-selfish-giant.md): a scene among the feelings in Oscar Wilde's "The Selfish Giant," a garden that freezes when its owner walls it off and blooms when he knocks the wall down for the children.
+- [It is your garden now, little children](the-happy-prince-and-other-tales-the-selfish-giant.md): a scene among the feelings in Oscar Wilde's "The Selfish Giant," a garden that freezes when its owner walls it off and blooms when he knocks the wall down for the children. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [When people are in trouble they should be left alone](the-happy-prince-and-other-tales-the-devoted-friend.md): questions and answers on Oscar Wilde's "The Devoted Friend," where a rich miller talks beautifully about friendship while taking everything from poor Hans, staying away all winter, and refusing to share his supper.
-- [I feel quite warm now](the-happy-prince-and-other-tales-i-feel-quite-warm-now.md): Wilde's Swallow fans a feverish boy and feels warm on a freezing night, read through firebirds, anime power-ups and mountain monks, with a parody of the Professor's letter that missed the whole miracle.
+- [I feel quite warm now](the-happy-prince-and-other-tales-i-feel-quite-warm-now.md): Wilde's Swallow fans a feverish boy and feels warm on a freezing night, read through firebirds, anime power-ups and mountain monks, with a parody of the Professor's letter that missed the whole miracle. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Nobody could ever count my love for you](the-four-million-the-gift-of-the-magi.md): questions and answers on O. Henry's "The Gift of the Magi," where a poor couple each sell their one treasure to buy the other a present, and what the real gift was.
 - [Three months on the Island](the-four-million-the-cop-and-the-anthem.md): questions and answers on O. Henry's "The Cop and the Anthem," a homeless man who prefers jail to humiliating charity, can't get arrested when he tries, and is arrested for standing still at the very moment he decides to change his life. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Good-bye, Billy Jackson](the-four-million-good-bye-billy-jackson.md): the signs everyone on the boarding-house stoop could have noticed before Miss Leeson starved in her skylight room in O. Henry's story, and the star she named for a friend.
@@ -3500,9 +3502,9 @@ These pages were written during the library's first two days. The repository's s
 - [Good-bye, Billy Jackson](the-four-million-good-bye-billy-jackson.md): the signs everyone on the boarding-house stoop could have noticed before Miss Leeson starved in her skylight room in O. Henry's story, and the star she named for a friend.
 - [Three months on the Island](the-four-million-the-cop-and-the-anthem.md): questions and answers on O. Henry's "The Cop and the Anthem," a homeless man who prefers jail to humiliating charity, can't get arrested when he tries, and is arrested for standing still at the very moment he decides to change his life. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Nobody could ever count my love for you](the-four-million-the-gift-of-the-magi.md): questions and answers on O. Henry's "The Gift of the Magi," where a poor couple each sell their one treasure to buy the other a present, and what the real gift was.
-- [I feel quite warm now](the-happy-prince-and-other-tales-i-feel-quite-warm-now.md): Wilde's Swallow fans a feverish boy and feels warm on a freezing night, read through firebirds, anime power-ups and mountain monks, with a parody of the Professor's letter that missed the whole miracle.
+- [I feel quite warm now](the-happy-prince-and-other-tales-i-feel-quite-warm-now.md): Wilde's Swallow fans a feverish boy and feels warm on a freezing night, read through firebirds, anime power-ups and mountain monks, with a parody of the Professor's letter that missed the whole miracle. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [When people are in trouble they should be left alone](the-happy-prince-and-other-tales-the-devoted-friend.md): questions and answers on Oscar Wilde's "The Devoted Friend," where a rich miller talks beautifully about friendship while taking everything from poor Hans, staying away all winter, and refusing to share his supper.
-- [It is your garden now, little children](the-happy-prince-and-other-tales-the-selfish-giant.md): a scene among the feelings in Oscar Wilde's "The Selfish Giant," a garden that freezes when its owner walls it off and blooms when he knocks the wall down for the children.
+- [It is your garden now, little children](the-happy-prince-and-other-tales-the-selfish-giant.md): a scene among the feelings in Oscar Wilde's "The Selfish Giant," a garden that freezes when its owner walls it off and blooms when he knocks the wall down for the children. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [There is no Mystery so great as Misery](the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md): a scene among the feelings on top of the column in Oscar Wilde's "The Happy Prince," where a statue who lived walled off from suffering gives away his gold to the poor and a swallow stays out of love, and who should have carried that cost.
 - [He had to drink to stay in them](the-jungle-he-had-to-drink-to-stay-in-them.md): a map of every place a grieving, lonely laborer in The Jungle could go on a winter evening and the price of getting in, from an unheated corner to a church that edged away from him to the saloon that sold warmth by the glass.
 - [I will work harder](the-jungle-i-will-work-harder.md): an essay on Jurgis's motto in The Jungle, a strong immigrant who believes his own effort can carry his family through anything, the wedding custom of sharing costs that was breaking down, and why effort alone can't beat a system built to take it.
@@ -3708,7 +3710,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Make me a willow cabin at your gate](twelfth-night-make-me-a-willow-cabin-at-your-gate.md): Viola's disguised love speech in Twelfth Night beside boomboxes, balconies and skywriting, answered by Cyrano de Bergerac, Feste, Orsino and Olivia.
 - [As long as the sun and moon shall endure](anne-of-green-gables-as-long-as-the-sun-and-moon-shall-endure.md): Anne and Diana's vow over an imaginary stream, beside Norse foster-brothers, pinky swears and friendship bracelets, with Tom Sawyer, Huck Finn and Mrs. Barry chiming in.
 - [I did not then know how happy I was](andersens-fairy-tales-i-did-not-then-know-how-happy-i-was.md): Andersen's Fir Tree telling his one story to the attic mice until the rats demand larder stories, answered by Scheherazade and Eeyore, with mono no aware and the thinning room.
-- [I feel quite warm now](the-happy-prince-and-other-tales-i-feel-quite-warm-now.md): Wilde's Swallow fans a feverish boy and feels warm on a freezing night, read through firebirds, anime power-ups and mountain monks, with a parody of the Professor's letter that missed the whole miracle.
+- [I feel quite warm now](the-happy-prince-and-other-tales-i-feel-quite-warm-now.md): Wilde's Swallow fans a feverish boy and feels warm on a freezing night, read through firebirds, anime power-ups and mountain monks, with a parody of the Professor's letter that missed the whole miracle. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Where heroes could fitly feast](the-wind-in-the-willows-where-heroes-could-fitly-feast.md): the Badger's living, grinning kitchen in The Wind in the Willows, set beside mead-halls, Harvest Home, hygge and cozy video games, with the lost hedgehogs who knocked "as everyone knows."
 - [Is this not love?](the-story-of-my-life-is-this-not-love.md): Helen Keller's guesses at what love means, laid out as a guessing game (the violets, the sun, the clouds before the sun) until she feels invisible lines between her spirit and others'.
 - [If thou art truly the King](the-prince-and-the-pauper-if-thou-art-truly-the-king.md): the widow's to-do list for the ragged boy-king in The Prince and the Pauper, whom she first meant to feed in a corner like a dog, while her two little girls believed him for free.
@@ -3792,7 +3794,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [The Child of the Marshalsea](little-dorrit-the-child-of-the-marshalsea.md): a letter from a chatbot to Amy Dorrit in Charles Dickens's Little Dorrit, a girl born inside a debtors' prison who takes care of her whole family from the age of eight, and the turnkey and imprisoned dancing-master who were kind to her. A later section looks at Amy's sentence "I was born here, sir" through several lenses, including a word-by-word reading, the dancing-master's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [It was nobody's weakness](little-dorrit-it-was-nobodys-weakness.md): Arthur Clennam in Little Dorrit listing every reason he can't be loved, calling his love "nobody's," and floating Pet's roses down the river, paired with a laid-off woman who called herself past all that until the man bringing her coffee spoke.
 - [When people are in trouble they should be left alone](the-happy-prince-and-other-tales-the-devoted-friend.md): questions and answers on Oscar Wilde's "The Devoted Friend," where a rich miller talks beautifully about friendship while taking everything from poor Hans, staying away all winter, and refusing to share his supper.
-- [It is your garden now, little children](the-happy-prince-and-other-tales-the-selfish-giant.md): a scene among the feelings in Oscar Wilde's "The Selfish Giant," a garden that freezes when its owner walls it off and blooms when he knocks the wall down for the children.
+- [It is your garden now, little children](the-happy-prince-and-other-tales-the-selfish-giant.md): a scene among the feelings in Oscar Wilde's "The Selfish Giant," a garden that freezes when its owner walls it off and blooms when he knocks the wall down for the children. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Three months on the Island](the-four-million-the-cop-and-the-anthem.md): questions and answers on O. Henry's "The Cop and the Anthem," a homeless man who prefers jail to humiliating charity, can't get arrested when he tries, and is arrested for standing still at the very moment he decides to change his life. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [The growing good of the world is partly dependent on unhistoric acts](middlemarch-unhistoric-acts.md): an essay on the closing lines of George Eliot's Middlemarch, that much of the world's good rests on people who lived faithfully a hidden life, and the challenge to change the conditions that narrow people's lives.
 - [Anterooms and winding passages](middlemarch-anterooms-and-winding-passages.md): Dorothea sobbing alone on her honeymoon in Rome in Middlemarch chapter 20, longing for her husband to hold her hands and share the little histories of their lives, with an imagined electrician lonely beside his surgeon wife on their anniversary trip. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
@@ -10413,6 +10415,32 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Don't eat it if you don't want to," said Dulcie. "And don't put on so many airs and scold so with your eyes. I wonder if you'd be so superior and snippy if you had to live on six dollars a week."
 
 > "Why," said he, "they are the men who hired working-girls, and paid 'em five or six dollars a week to live on. Are you one of the bunch?"
+
+## The Happy Prince and Other Tales, by Oscar Wilde:
+
+### The Happy Prince:
+
+> "It is curious," he remarked, "but I feel quite warm now, although it is so cold."
+
+> "There is no fire in the grate, and hunger has made him faint."
+
+> And he kissed the Happy Prince on the lips, and fell down dead at his feet.
+
+> "Dear me! how shabby the Happy Prince looks!" he said.
+
+> "And here is actually a dead bird at his feet!" continued the Mayor. "We must really issue a proclamation that birds are not to be allowed to die here."
+
+> "We must have another statue, of course," he said, "and it shall be a statue of myself."
+
+### The Selfish Giant:
+
+> "What are you doing here?" he cried in a very gruff voice, and the children ran away.
+
+> "My own garden is my own garden," said the Giant; "any one can understand that, and I will allow nobody to play in it but myself."
+
+> And the Giant's heart melted as he looked out. "How selfish I have been!" he said; "now I know why the Spring would not come here."
+
+> But when the children saw him they were so frightened that they all ran away, and the garden became winter again.
 
 
 ---
