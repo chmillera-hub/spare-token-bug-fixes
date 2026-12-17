@@ -30,6 +30,10 @@ This page lists techniques a chatbot can rotate between so twenty reflections ne
 
 **Follow the person who heard no:** The reflection stays with a character after a refusal and shows the no respected first, then shows the character turning the no over at home to learn what they need and what others might fear. That way readers see a no as a doorway into the human condition and not as an order to shut down. For example a page can follow a suitor who thanks a woman and steps away and then spends the evening writing in general terms about how frightening saying no can feel to someone smaller in a quiet parking lot.
 
+Try giving the character three pages in a private notebook. On the first, write what the other person actually said and show how the character honored it. On the second, let the character wonder about possible reasons, leaving room for “I may never know.” On the third, ask what future disappeared in the time it took to hear the answer. Maybe the character had pictured two people making breakfast on Sunday, talking about what they believe happens after death. Which part of that imagined morning do they miss most? Where else could they look for a little of it?
+
+The notebook can stay private. If the character shares an essay, let them keep the insight and remove names and details that could identify the other person. Give them somewhere else to take the hurt. They can leave the conversation right away, talk it through with a friend or a chatbot, or sit with it for a while. A refusal settles the request. The person who declined owes no explanation, comfort or introduction to somebody else. If both freely choose to talk again, the character can still speak honestly about loneliness within the boundaries of that conversation.
+
 ## Ways to shape the page:
 
 **Travel diary:** The reflection writes a few dated entries from a character the story never lets speak so readers live inside that character's days. For example the snail bride's week long trip records seeing the underside of a strawberry.
