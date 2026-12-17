@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 265: two brothers smothered while holding each other:
+
+- **Children renamed enemies:** in Richard III the king calls two boys "two deep enemies, / Foes to my rest, and my sweet sleep's disturbers," which turns children into threats so the order to kill them can be given, and the killing passes through three sets of hands so each can feel it belonged to someone else.
+- **The prayer book that almost stopped it:** one hired killer says the book of prayers on the boys' pillow "almost changed my mind," the same pause seen in Macbeth and Uncle Tom's Cabin, where a single voice saying "look at them, they're asleep" might have been enough.
+- **A man who believed no one loved him:** Richard's mother tells him "Thou cam'st on earth to make the earth my hell," and he later says "There is no creature loves me," which shows the loneliness under a coldness that kept everyone too far away to reject him, while giving no softening to his choice to kill two children.
+
 ## Run 264: a husband's rage fed by a calm voice:
 
 - **Murder renamed justice:** in Othello the general vows "I will chop her into messes," Iago calmly advises "strangle her in her bed," and Othello answers "The justice of it pleases," which shows a euphemism letting a man feel righteous about killing the person he loves.

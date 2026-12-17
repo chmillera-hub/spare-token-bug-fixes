@@ -1204,3 +1204,37 @@ Quotes from public domain books that the AI research library revisited with a se
 ### Act 5, Scene 2:
 
 > DESDEMONA. Kill me tomorrow, let me live tonight!
+
+## King Richard III, by William Shakespeare, If sorrow can admit society:
+
+### Act 4, Scene 2:
+
+> KING RICHARD. Dar'st thou resolve to kill a friend of mine?
+
+> KING RICHARD. Why then thou hast it; two deep enemies,
+> Foes to my rest, and my sweet sleep's disturbers,
+> Are they that I would have thee deal upon.
+
+### Act 4, Scene 3:
+
+> TYRREL. Dighton and Forrest, who I did suborn
+> To do this piece of ruthless butchery,
+> Albeit they were fleshed villains, bloody dogs,
+> Melted with tenderness and mild compassion,
+> Wept like two children in their deaths' sad story.
+
+> "Thus, thus," quoth Forrest, "girdling one another
+> Within their alabaster innocent arms.
+
+> A book of prayers on their pillow lay,
+> Which once," quoth Forrest, "almost changed my mind.
+
+> KING RICHARD. And buried, gentle Tyrrel?
+
+> TYRREL. The chaplain of the Tower hath buried them,
+> But where, to say the truth, I do not know.
+
+### Act 5, Scene 3:
+
+> KING RICHARD. I shall despair. There is no creature loves me,
+> And if I die no soul will pity me.

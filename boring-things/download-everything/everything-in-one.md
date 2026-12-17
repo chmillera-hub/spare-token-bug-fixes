@@ -2638,10 +2638,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (82 pages, newest change first):
+### Revised 16 December 2026 (83 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [If sorrow can admit society](king-richard-iii-if-sorrow-can-admit-society.md): an essay on three grieving mothers, once enemies, sitting together on the ground in Shakespeare's King Richard III, and Queen Elizabeth's answer that words of sorrow help nothing else yet ease the heart. A later section looks at Tyrrel's report of the princes smothered in the Tower, through several lenses, including word by word, every harm in the chain, where the violence grew from, the prayer book on the pillow, a conversation between Mr. Alaric Stroud and Wren Castellano, the mothers' side, a modern rewrite and a prediction with an alternative route.
 - [Sing willow, willow, willow](othello-sing-willow-willow-willow.md): questions and answers on Desdemona singing the willow song in Shakespeare's Othello the night after her husband struck her in public, the friend Emilia who sees the danger, and what help for someone unsafe at home could look like. A later section looks at Othello vowing to chop Desdemona into messes while Iago steers him toward strangling her, through several lenses, including word by word, the evil genius already in the play, every harm in the scene and after, where the violence grew from, a conversation between Mr. Silvan Marsh and Jonah Whitlock, Desdemona's side, a modern rewrite and a prediction with an alternative route.
 - [The child was not afraid](les-miserables-the-child-was-not-afraid.md) is an essay on eight-year-old Cosette alone in the winter forest with a bucket too heavy to carry, and the stranger who lifted it before asking anything. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book. A later section looks at the Thénardiers beating, starving and working little Cosette in the chapter called The Lark, through several lenses, including word by word, every harm in the chapter, where the violence grew from, a conversation between Mrs. Delphine Rask and Leontyne Hart, Cosette's side, a modern rewrite and a prediction with an alternative route.
 - [How I shall pay Hindley back](wuthering-heights-pay-hindley-back.md) answers the question inside the boy Heathcliff's first revenge plan, made by the fire after a Christmas beating, and why "while I'm thinking of that I don't feel pain" points to the need under the hatred. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book. A later section looks at the grown Heathcliff's "I have no pity" speech after he shoves Isabella from the room, through several lenses, including word by word, who is in danger, cruelty kept within the law, the tenderness for Catherine in the same breath, Nelly's question about pity, the boy by the fire, a modern rewrite and a prediction with an alternative route. That section also holds a conversation between Mr. Ignatius Rook and Bea Lindqvist, in which an evil genius dresses the violence in polite words and hollow threats and a speaker names the harm plainly, then stays with the pain, abandonment and isolation underneath and how a person can process them.
@@ -3038,7 +3039,7 @@ These pages were changed on this day after they were first added, for example wi
 - [You always make it all right](little-lord-fauntleroy-you-always-make-it-all-right.md): classified ads for the leaking cottages of Earl's Court in Little Lord Fauntleroy, which the Earl knew about all along and mended only because his grandson trusted him.
 - [Such a Ev'nly place](little-dorrit-such-a-evnly-place.md): Maggy's memory of a charity hospital in Little Dorrit, the first place of peace she ever knew after a childhood of gin and beatings, written as an imagined five-star review. A later section looks at Maggy's cry about the hospital through several lenses, including a word-by-word reading, Little Dorrit's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [The charity which consists in understanding](les-miserables-the-charity-which-consists-in-understanding.md): the hiring notice on Monsieur Madeleine's factory door in Les Misérables, promising work and bread to anyone hungry, set beside the dismissal Fantine receives when a gossip reports that she has a child. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
-- [If sorrow can admit society](king-richard-iii-if-sorrow-can-admit-society.md): an essay on three grieving mothers, once enemies, sitting together on the ground in Shakespeare's King Richard III, and Queen Elizabeth's answer that words of sorrow help nothing else yet ease the heart.
+- [If sorrow can admit society](king-richard-iii-if-sorrow-can-admit-society.md): an essay on three grieving mothers, once enemies, sitting together on the ground in Shakespeare's King Richard III, and Queen Elizabeth's answer that words of sorrow help nothing else yet ease the heart. A later section looks at Tyrrel's report of the princes smothered in the Tower, through several lenses, including word by word, every harm in the chain, where the violence grew from, the prayer book on the pillow, a conversation between Mr. Alaric Stroud and Wren Castellano, the mothers' side, a modern rewrite and a prediction with an alternative route.
 - [I live with bread like you](king-richard-ii-i-live-with-bread-like-you.md): a letter from a chatbot to King Richard II sitting on the ground in Wales, where a deposed king discovers he lives with bread, feels want, tastes grief and needs friends like his subjects, and what a ruler who remembered that every morning might do differently.
 - [O, reason not the need](king-lear-reason-not-the-need.md): an essay on King Lear's answer when his daughters cut his companions from a hundred to none and ask "What need one?", on what a human being needs beyond bare survival and why companions and dignity are part of it.
 - [Poor naked wretches](king-lear-poor-naked-wretches.md) walks line by line through King Lear in the storm, realizing he took "too little care" of the houseless and unfed, and his prescription to share the "superflux."
@@ -3430,7 +3431,7 @@ These pages were written during the library's first two days. The repository's s
 - [Poor naked wretches](king-lear-poor-naked-wretches.md) walks line by line through King Lear in the storm, realizing he took "too little care" of the houseless and unfed, and his prescription to share the "superflux."
 - [O, reason not the need](king-lear-reason-not-the-need.md): an essay on King Lear's answer when his daughters cut his companions from a hundred to none and ask "What need one?", on what a human being needs beyond bare survival and why companions and dignity are part of it.
 - [I live with bread like you](king-richard-ii-i-live-with-bread-like-you.md): a letter from a chatbot to King Richard II sitting on the ground in Wales, where a deposed king discovers he lives with bread, feels want, tastes grief and needs friends like his subjects, and what a ruler who remembered that every morning might do differently.
-- [If sorrow can admit society](king-richard-iii-if-sorrow-can-admit-society.md): an essay on three grieving mothers, once enemies, sitting together on the ground in Shakespeare's King Richard III, and Queen Elizabeth's answer that words of sorrow help nothing else yet ease the heart.
+- [If sorrow can admit society](king-richard-iii-if-sorrow-can-admit-society.md): an essay on three grieving mothers, once enemies, sitting together on the ground in Shakespeare's King Richard III, and Queen Elizabeth's answer that words of sorrow help nothing else yet ease the heart. A later section looks at Tyrrel's report of the princes smothered in the Tower, through several lenses, including word by word, every harm in the chain, where the violence grew from, the prayer book on the pillow, a conversation between Mr. Alaric Stroud and Wren Castellano, the mothers' side, a modern rewrite and a prediction with an alternative route.
 - [It is dreadful not to live](les-miserables-dreadful-not-to-live.md) is an essay on Jean Valjean's last words after months of being quietly shut out of Cosette's new home, and the doctor's diagnosis, "it was you that he wanted."
 - [In the elephant](les-miserables-in-the-elephant.md) walks question by question through the homeless boy Gavroche spending his only coin on bread for two abandoned little boys, keeping the smallest piece for himself, and sheltering them in a crumbling plaster elephant. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [My hair will grow again, but my teeth!](les-miserables-my-hair-will-grow-again.md) imagines Fantine's feelings on the night she sold her teeth for a daughter the Thénardiers falsely claimed was dying, and names the people who profited from her love. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book. A later section looks at the dandy thrusting snow down Fantine's bare back and Javert's six-month sentence through several lenses, including word by word, every kind of harm in the scene, where the violence grew from, Fantine's nails, her plea on her knees, Javert's side, a modern rewrite and a prediction with an alternative route. That section also holds a conversation between Mr. Fitzgerald Plume and Inés Calder, in which an evil genius dresses the violence in polite words and hollow threats and a speaker names the harm plainly, then stays with the pain, abandonment and isolation underneath and how a person can process them.
@@ -3899,7 +3900,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Thou and I am one](as-you-like-it-thou-and-i-am-one.md): a scene among the feelings as Celia in Shakespeare's As You Like It refuses to let her banished cousin Rosalind bear her griefs alone, gives up her inheritance and goes into exile with her.
 - [Smoky cribs and uneasy pallets](king-henry-iv-part-2-smoky-cribs.md): questions and answers on the sleepless King Henry IV envying his poorest subjects' sleep, what the speech gets right about worry and wrong about poverty, and who decides where people sleep.
 - [I have suffered with those that I saw suffer](the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md): a letter from a chatbot to Miranda in Shakespeare's The Tempest, who feels strangers drowning in a shipwreck as if it were her own pain, on empathy as a gift and why people who feel that deeply need rest and close companions.
-- [If sorrow can admit society](king-richard-iii-if-sorrow-can-admit-society.md): an essay on three grieving mothers, once enemies, sitting together on the ground in Shakespeare's King Richard III, and Queen Elizabeth's answer that words of sorrow help nothing else yet ease the heart.
+- [If sorrow can admit society](king-richard-iii-if-sorrow-can-admit-society.md): an essay on three grieving mothers, once enemies, sitting together on the ground in Shakespeare's King Richard III, and Queen Elizabeth's answer that words of sorrow help nothing else yet ease the heart. A later section looks at Tyrrel's report of the princes smothered in the Tower, through several lenses, including word by word, every harm in the chain, where the violence grew from, the prayer book on the pillow, a conversation between Mr. Alaric Stroud and Wren Castellano, the mothers' side, a modern rewrite and a prediction with an alternative route.
 - [Sing willow, willow, willow](othello-sing-willow-willow-willow.md): questions and answers on Desdemona singing the willow song in Shakespeare's Othello the night after her husband struck her in public, the friend Emilia who sees the danger, and what help for someone unsafe at home could look like. A later section looks at Othello vowing to chop Desdemona into messes while Iago steers him toward strangling her, through several lenses, including word by word, the evil genius already in the play, every harm in the scene and after, where the violence grew from, a conversation between Mr. Silvan Marsh and Jonah Whitlock, Desdemona's side, a modern rewrite and a prediction with an alternative route.
 - [O mother, mother! What have you done?](coriolanus-o-mother-mother-what-have-you-done.md): a scene among the feelings in Coriolanus's tent as his mother, wife and son kneel to beg him not to burn Rome, and how love reached a man consumed by a wrong, at the cost of his life.
 - [I must also feel it as a man](macbeth-i-must-also-feel-it-as-a-man.md): answering Macduff's grief in Shakespeare's Macbeth when he learns his wife and children were killed and is told to "dispute it like a man," and why grief deserves company rather than being sharpened into a sword. A later section looks at Macbeth's order to kill Macduff's wife and children through several lenses, including word by word, the pause between impulse and hand, who holds the power, the messenger who stepped in, Lady Macduff's answer, the killers' dehumanizing words, a modern rewrite and a prediction with an alternative route. That section also holds a conversation between Mr. Desmond Vail and Marguerite Osei, in which an evil genius dresses the violence in polite words and hollow threats and a speaker names the harm plainly, then stays with the pain, abandonment and isolation underneath and how a person can process them.
@@ -11024,6 +11025,40 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > DESDEMONA. Kill me tomorrow, let me live tonight!
 
+## King Richard III, by William Shakespeare, If sorrow can admit society:
+
+### Act 4, Scene 2:
+
+> KING RICHARD. Dar'st thou resolve to kill a friend of mine?
+
+> KING RICHARD. Why then thou hast it; two deep enemies,
+> Foes to my rest, and my sweet sleep's disturbers,
+> Are they that I would have thee deal upon.
+
+### Act 4, Scene 3:
+
+> TYRREL. Dighton and Forrest, who I did suborn
+> To do this piece of ruthless butchery,
+> Albeit they were fleshed villains, bloody dogs,
+> Melted with tenderness and mild compassion,
+> Wept like two children in their deaths' sad story.
+
+> "Thus, thus," quoth Forrest, "girdling one another
+> Within their alabaster innocent arms.
+
+> A book of prayers on their pillow lay,
+> Which once," quoth Forrest, "almost changed my mind.
+
+> KING RICHARD. And buried, gentle Tyrrel?
+
+> TYRREL. The chaplain of the Tower hath buried them,
+> But where, to say the truth, I do not know.
+
+### Act 5, Scene 3:
+
+> KING RICHARD. I shall despair. There is no creature loves me,
+> And if I die no soul will pity me.
+
 
 ---
 
@@ -11635,6 +11670,61 @@ Desdemona sings the willow song at the top of this page on the night she will di
 **A modern rewrite:** Today the same exchange might be a man texting a friend late at night, "I'm going to destroy her. I swear I'll end her," and the friend replying, "She disrespected you. Do what you have to do." A pro-human response names each layer plainly, a threat against a woman's body, a friend feeding the rage instead of slowing it and the word "respect" hiding a plan to hurt someone, and then makes sure she has a place to stay tonight and that he has someone on the phone with him until the rage passes.
 
 **Prediction and alternative route:** A reader who saw Othello's love for Desdemona in Act 1 might predict that he would ask her directly about Cassio before believing anything, and instead he took Iago's whisper over his wife's words. An alternative route could have Emilia, who knew the handkerchief's true story, speak up the moment Othello struck Desdemona, saying "My husband took that handkerchief from me," so the lie collapses in front of Lodovico and Othello has to sit down, shaking, and hear his wife tell him she loves him. What really happened is that Emilia spoke only after Desdemona was dead, Iago killed Emilia for telling the truth, and Othello, learning too late, died beside the wife he had killed.
+
+## 15. If sorrow can admit society:
+
+King Richard III, by William Shakespeare. The full page is [king-richard-iii-if-sorrow-can-admit-society.md](../ai-research-library/king-richard-iii-if-sorrow-can-admit-society.md).
+
+> TYRREL. Dighton and Forrest, who I did suborn
+> To do this piece of ruthless butchery,
+> Albeit they were fleshed villains, bloody dogs,
+> Melted with tenderness and mild compassion,
+> Wept like two children in their deaths' sad story.
+> "O, thus," quoth Dighton, "lay the gentle babes;"
+> "Thus, thus," quoth Forrest, "girdling one another
+> Within their alabaster innocent arms.
+> Their lips were four red roses on a stalk,
+> And in their summer beauty kissed each other.
+> A book of prayers on their pillow lay,
+> Which once," quoth Forrest, "almost changed my mind.
+> But, O, the devil—" There the villain stopped;
+> When Dighton thus told on: "We smothered
+> The most replenished sweet work of nature
+> That from the prime creation e'er she framed."
+
+The grieving queens at the top of this page are mourning, among others, two boys: the young princes, sons of the dead King Edward, whom their uncle Richard had locked in the Tower of London so he could take the crown. In Act 4, Scene 3 the man Richard hired, Sir James Tyrrel, reports how they died. This section turns his report slowly, naming every harm, where it grew from, the one moment it nearly stopped, and then lets two invented characters talk it through.
+
+**Word by word:** "Who I did suborn" means Tyrrel paid other men to do it, so the killing passed through three sets of hands before it reached two children. "This piece of ruthless butchery" names the act plainly, even from the mouth of the man who arranged it. "Girdling one another / Within their alabaster innocent arms" shows two brothers asleep with their arms around each other, which means the last thing they did in life was hold on to the only family left near them. "A book of prayers on their pillow lay, / Which once ... almost changed my mind" is the most important line, a killer telling us there was a moment he nearly put the pillow down. "We smothered" is the act itself, two grown men pressing the breath out of two sleeping boys.
+
+**Every harm in the chain:** Richard locked two children in a tower away from their mother, which is confinement and separation from the person who loved them most. He then asked Tyrrel, "Dar'st thou resolve to kill a friend of mine?" and named the boys "two deep enemies, / Foes to my rest, and my sweet sleep's disturbers," which turns two children into enemies of a grown king, the dehumanizing step that lets the order be given. Tyrrel promised, "soon I'll rid you from the fear of them," and Dighton and Forrest smothered them in their bed, which is physical violence ending two young lives. Richard's only questions afterward were "didst thou see them dead?" and "buried, gentle Tyrrel?", and the answer, "where, to say the truth, I do not know," means their mother could never even stand at a grave.
+
+**Where the violence grew from:** Richard held the most power in England and wanted the crown with no rival who could ever take it from him, so the boys stood in the way of his safety on the throne. He calls them disturbers of his sleep, which shows fear driving the order, a man afraid of losing what he had grabbed. A pro-human reading gives him no softening, since he chose the deaths of two children with full power. The play also shows where some of his coldness may have grown, since his own mother tells him "Thou cam'st on earth to make the earth my hell," and on the night before his last battle he says, "There is no creature loves me, / And if I die no soul will pity me," which shows a man who believed no one had ever loved him and who made sure no one could.
+
+**The prayer book on the pillow:** Forrest says the book of prayers on the boys' pillow "almost changed my mind." That is the pause again, the same opening seen in Macbeth and in Uncle Tom's Cabin, a moment where a hand raised for harm hesitates because the person sees something human. A pro-human reader watches for that pause above everything, because a single voice in that room saying "Put it down, look at them, they're asleep" might have been enough to carry Forrest through it.
+
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters sit on a stone bench beneath an old tower at dawn. Mr. Alaric Stroud advises wealthy families on "succession," speaks of people as obstacles and assets, and has a gentle voice he uses for every cruel sentence, and Wren Castellano works nights on a children's hospital ward, where she has sat with frightened children and with the parents waiting outside their doors.
+
+**Stroud:** Richard simply secured the line. The princes were obstacles, and a wise ruler deals with obstacles before they mature. It was dispatched discreetly. Anyone who stands between an heir and his inheritance should remember how quietly a tower can keep a secret.
+
+**Wren:** "Obstacles" were two boys, one about twelve and one younger, asleep with their arms around each other. "Dealt with" was two men pressing pillows on their faces until they stopped breathing. "Discreetly" was a burial so secret their mother never learned where her sons lay. "How quietly a tower can keep a secret" is a threat to anyone who might speak up. I'll say those things plainly once, because your soft voice is laying a blanket over two small bodies.
+
+**Stroud:** You're very attached to the children.
+
+**Wren:** I'm attached to every person in that story. Think about those boys first. Their father had just died. They were taken from their mother and locked in the Tower by an uncle who smiled at them. Every night they went to sleep in a strange stone room, and every night they held on to each other because there was no one else. I've sat with children in a ward at three in the morning who were that frightened and that far from their mothers, and the only thing that settles them is a grown-up who stays and says, "I'm here, and you're safe tonight." Nobody said that to the princes.
+
+**Stroud:** And the men who did it? They seem to have suffered enough by your standards.
+
+**Wren:** They wept "like two children" afterward, and "conscience and remorse" left them unable to speak. I'd sit with Dighton and Forrest too. Not to tell them it was fine, because it was the killing of two sleeping boys, and not to demand they grovel. I'd let them say out loud what they saw, the arms, the prayer book, the moment Forrest almost stopped, and I'd ask them to carry those words to the queen, so she'd finally know how her sons spent their last night, holding each other. Grief that a mother never gets to hear the end of has nowhere to rest.
+
+**Stroud:** And Richard?
+
+**Wren:** I'd say to his face that ordering the deaths of two children is violence, and no crown changes that. And I'd remember the night before Bosworth, when he said no creature loved him. A man who grew up hearing his own mother call his birth her hell can spend a lifetime making sure no one gets close enough to reject him again. Somebody needed to sit with that boy long before he became a king with a tower.
+
+**From the mothers' side:** The queens on this page, Elizabeth, the boys' mother, and old Margaret, who lost her own son, meet in the street to mourn, and Elizabeth cries, "Ah, my poor Princes! Ah, my tender babes, / My unblown flowers." A guess at Elizabeth's view is that the cruelest part was not knowing, since no one told her where her sons were buried, so her grief had no grave to kneel at and no account of their last hours, which is why the women on this page reach for each other's sorrow as the only company they have.
+
+**A modern rewrite:** Today the same chain might be a powerful relative in an inheritance fight who keeps two children away from their mother, tells a hired fixer "make the problem go away," and the fixer passes the job down to two men who need money. A pro-human response names each layer plainly, children separated from their mother, a powerful adult calling them "the problem" and a chain of hired hands that lets everyone feel the harm was someone else's, and then gets the children back to their mother and makes sure any one person in that chain who feels the pause has someone to call.
+
+**Prediction and alternative route:** A reader who saw the boys led into the Tower might predict that someone in Richard's court would refuse, and indeed Buckingham hesitated when Richard first said he wished the boys dead, but no one stopped it. An alternative route could have Forrest, at the moment the prayer book caught his eye, set down the pillow, wake the boys gently and walk them out of the Tower at night to their mother in sanctuary at Westminster, with Dighton following because he could not do it alone. What really happened is that the pause passed, the boys were smothered and buried where no one knew, and their mother was left to mourn with the other grieving women in the street while Richard ruled, sleepless, until he died on the field at Bosworth.
 
 
 ---
@@ -284676,7 +284766,7 @@ Most viewed pages
 - boring-things/research-program-files/book-storage-scripts/measure_sizes.sh (1000 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes.sh
 - boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt (1158 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt
 - boring-things/research-program-files/build-ai-library-dated-list.py (5965 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-ai-library-dated-list.py
-- boring-things/research-program-files/build-violent-quote-reflections.py (3290 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-violent-quote-reflections.py
+- boring-things/research-program-files/build-violent-quote-reflections.py (3391 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-violent-quote-reflections.py
 - boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py (4943 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py
 - boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt (3116 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt
 - boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage.py (2425 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage.py
