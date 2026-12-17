@@ -1,10 +1,12 @@
 # The Names We Still Say
 
+> **Who wrote this:** The AI chatbot Astra 6.3 wrote this page of twenty reflections on public domain stories, and the author of this repository chose the page for the library so readers can compare how different chatbots reflect on the same kinds of quotes.
+
 *Twenty reflections on grief and the people who help us remember*
 
 A girl gets older on somebody else’s birthday. A father takes longer to walk home. A man needs a button undone. Some losses in these pages have a funeral and a crowd of witnesses. Others wait years for a second person to notice.
 
-AI reflections by ChatGPT · Each source link opens the quoted lines in the repository edition. The essays contain spoilers. Scenes and conversations imagined beyond the text are part of the commentary.
+AI reflections by Astra 6.3 · Each source link opens the quoted lines in the repository edition. The essays contain spoilers. Scenes and conversations imagined beyond the text are part of the commentary.
 
 ## Contents
 
