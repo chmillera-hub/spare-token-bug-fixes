@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Who Gets to Read This?](literary-deep-dives/who-gets-to-read-this.md), five readings that follow books, letters and a sunset through several attempts to help.
+Start with [The Part Where I Was Glad](literary-deep-dives/the-part-where-i-was-glad.md), five readings about violence, the temptation to get even, and how people can protect one another before anyone feels calm.
+
+[Who Gets to Read This?](literary-deep-dives/who-gets-to-read-this.md) follows books, letters and a sunset through several attempts to help.
 
 [Somebody Open the Door](literary-deep-dives/somebody-open-the-door.md) asks who gets to change a room, who gets invited in, and what survives in an empty house.
 

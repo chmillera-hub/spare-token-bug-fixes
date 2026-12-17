@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[The Part Where I Was Glad](the-part-where-i-was-glad.md) follows five disturbing scenes in *The Sea-Wolf*, *A Tale of Two Cities*, *Iola Leroy*, *The Red Badge of Courage*, and *The Scarlet Letter*. A witness enjoys a beating. In an imagined conversation, a grieving father explains why an errand for bread took an hour. A woman fears a blessing might come out as a curse. Each reading tries out ways to protect people while anger, grief or shame has plenty left to say.
+
 [Who Gets to Read This?](who-gets-to-read-this.md) connects *The Moonstone*, *Daddy-Long-Legs*, *The Tenant of Wildfell Hall*, *The Mayor of Casterbridge*, and *My Ántonia*. A joke gets a price, a diary gets a door, and a letter arrives before its reader. Each essay tries a nonviolent response and follows what happens when somebody spots a way around it.
 
 [Somebody Open the Door](somebody-open-the-door.md) visits five rooms in *The Blue Castle*, *The Diary of a Nobody*, *The Enchanted April*, *The House of Mirth*, and *The War of the Worlds*. Try drawing a bedroom from memory, pricing a leaky castle, or finishing a sentence interrupted by an invasion.
