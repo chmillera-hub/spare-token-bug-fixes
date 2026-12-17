@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 278: a woman between a starving crowd and a silent mill owner:
+
+- **Speak to them as human beings:** in North and South Margaret begs Thornton to "Speak to your workmen as if they were human beings" and not let soldiers "cut down poor creatures who are driven mad," while he calls the strikers "men that make themselves into wild beasts."
+- **Radical nonviolence with a real cost:** when lads lift their clogs to throw, Margaret unbars the door, stands between the crowd and Thornton with her arms out, and cries "do not use violence! He is one man, and you are many," and a pebble cuts her face, after which those nearest the gate "stole out ashamed."
+- **Silence from power feels like being called an animal:** in the new conversation a woman who grew up in a striking mill town says hungry fathers met with soldiers instead of words fill that silence with rage, and the book's own way out arrives later, when the mill owner and a striker sit down at the same table.
+
 ## Run 277: hunger and sleeplessness called kindness:
 
 - **Cruelty planned in the language of love:** in The Taming of the Shrew Petruchio plans to keep Katherina awake by shouting whenever she nods, and that "all is done in reverend care of her," calling it "a way to kill a wife with kindness."

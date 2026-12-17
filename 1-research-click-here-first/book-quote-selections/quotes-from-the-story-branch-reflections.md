@@ -1532,3 +1532,19 @@ Quotes from public domain books that the AI research library revisited with a se
 > With oaths kept waking, and with brawling fed.
 > And that which spites me more than all these wants,
 > He does it under name of perfect love
+
+## North and South, by Elizabeth Gaskell, If neighbours doesn't see after neighbours:
+
+### Chapter 22, A Blow and Its Consequences:
+
+> "The only reason that does with men that make themselves into wild beasts. By heaven! they've turned to the mill-door!"
+
+> "Mr. Thornton," said Margaret, shaking all over with her passion, "go down this instant, if you are not a coward. Go down and face them like a man. Save these poor strangers, whom you have decoyed here. Speak to your workmen as if they were human beings. Speak to them kindly. Don't let the soldiers come in and cut down poor creatures who are driven mad. I see one there who is. If you have any courage or noble quality in you, go out and speak to them, man to man!"
+
+> She knew how it was; they were like Boucher,—with starving children at home—relying on ultimate success in their efforts to get higher wages, and enraged beyond measure at discovering that Irishmen were to be brought in to rob their little ones of bread.
+
+> "Oh, do not use violence! He is one man, and you are many"
+
+> A sharp pebble flew by her, grazing forehead and cheek, and drawing a blinding sheet of light before her eyes.
+
+> They were watching, open-eyed and open-mouthed, the thread of dark-red blood which wakened them up from their trance of passion. Those nearest the gate stole out ashamed
