@@ -847,3 +847,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > Each of them kept looking up at her comfortable rosy face, secretly curious about the delightful feeling she gave them—a sort of warm, supported feeling.
 
 > "You are just what I—what I wanted," he said. "I wish you were my mother—as well as Dickon's!"
+
+### Chapter 17, everybody hates you:
+
+> "He's worked himself into hysterics," she said in a great hurry. "He'll do himself harm. No one can do anything with him. You come and try, like a good child. He likes you."
+
+> "I felt the lump—I felt it," choked out Colin.
+
+> "There's not a single lump there!" she said at last. "There's not a lump as big as a pin—except backbone lumps, and you can only feel them because you're thin."
+
+> If he had ever had anyone to talk to about his secret terrors—if he had ever dared to let himself ask questions—if he had had childish companions and had not lain on his back in the huge closed house, breathing an atmosphere heavy with the fears of people who were most of them ignorant and tired of him, he would have found out that most of his fright and illness was created by himself.
+
+> "I didn't know," ventured the nurse, "that he thought he had a lump on his spine. His back is weak because he won't try to sit up. I could have told him there was no lump there."
+
+> "C-could you?" he said pathetically.

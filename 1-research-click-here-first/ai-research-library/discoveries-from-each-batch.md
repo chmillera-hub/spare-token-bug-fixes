@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 245: "I could have told him there was no lump there":
+
+- **The answer was in the room the whole time:** in The Secret Garden, after Mary finds no lump on Colin's thin back, the nurse admits she never knew he feared one and could have told him there was none, and Colin stammers, "C-could you?"
+- **An empty need for connection lets fear grow in the dark:** the narrator says that if Colin had ever had anyone to tell his secret terrors to, he would have learned much of his fright came from lying alone and imagining.
+- **A gentle question while the fear was small:** in the book Colin screams himself raw and an angry child's harsh words break the fear, while in the alternative his nurse sits on the edge of his bed one night and asks what he is afraid of.
+
 ## Run 244: a boy asking a stranger whether strong legs will earn his father's liking:
 
 - **A child who believes love must be earned with his body:** in The Secret Garden Colin, newly able to walk, asks Susan Sowerby, "Do you think that will make my father like me?" which shows a ten-year-old who learned from his father's absence that even being liked had to be won.
