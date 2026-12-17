@@ -1477,8 +1477,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (44 pages):
+### Added 16 December 2026 (45 pages):
 
+- [Eleven buckram men grown out of two](king-henry-iv-part-1-eleven-buckram-men.md): Falstaff in the Boar's Head Tavern turning two attackers into eleven to hide that he ran, in King Henry IV, Part 1 act 2 scene 4, after he and his friends robbed and tied up two travelers on the road. The page looks at the scene through several lenses, including word by word, what each laugh is pointing at, laughter where care is blocked, the disgust lens and the animal pictures in the body insults, the people on the road, food, deep connection, a conversation between a retired fisherman and his granddaughter, Falstaff's side, a modern rewrite and a prediction with an alternative route.
 - [Not black in my mind, though yellow in my legs](twelfth-night-yellow-in-my-legs.md): Malvolio grinning before Olivia in yellow stockings and tight cross-garters after a forged love letter in Twelfth Night act 3 scene 4, while the pranksters laugh from hiding. The page looks at the scene through several lenses, including word by word, what each laugh is pointing at, laughter where care is blocked, the laugh that stops seeing a person, the double meaning, deep connection, a conversation between a stand-up comic and a night custodian, Malvolio's side, a modern rewrite and a prediction with an alternative route.
 - [All over black and blue from three little peas](andersens-fairy-tales-black-and-blue-from-three-little-peas.md): Andersen's tale "The Real Princess," where a soaked stranger in a storm is secretly tested by a queen who hides three peas under forty beds, and a lonely prince waits to learn if she is "real." The page looks at the tale through several lenses, including word by word, the secret test, sorting people into real and not real, the peas read for their gift and their lesson, shelter, deep connection, a conversation between a hotel housekeeper and a man with a mental checklist, the guest's side, a modern rewrite and a prediction with an alternative route.
 - [O bliss! O poop-poop! O my! O my!](the-wind-in-the-willows-o-poop-poop.md): Mr. Toad sitting in the dusty road in a trance after a motor-car wrecks his canary-coloured cart in The Wind in the Willows chapter 2, falling in love with speed while his friends rescue the horse and a sobbing canary. The page looks at the scene through several lenses, including word by word, the craze as a hunger for aliveness, the motor-car read for its gift and its lesson, the animal pictures, shelter, deep connection, a conversation between a tow truck driver and a retired grocer, Toad's side, a modern rewrite and a prediction with an alternative route.
@@ -2707,6 +2708,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Bare ruin'd choirs, where late the sweet birds sang](shakespeares-sonnets-bare-ruined-choirs.md): Shakespeare's Sonnet 73 on aging as autumn, twilight and a dying fire, continued as a conversation in which the beloved promises to sit by the fire, with what it says about elders growing old with or without anyone beside them.
 - [The King is but a man as I am](king-henry-v-the-king-is-but-a-man.md): questions and answers on the night before Agincourt in Shakespeare's King Henry V, where a disguised king calls himself a man like his soldiers and a common soldier asks who will care for the poor widows and children of the dead, a question the king never answers.
 - [Banish plump Jack, and banish all the world](king-henry-iv-part-1-banish-plump-jack.md): the friendship of Prince Hal and Falstaff across Henry IV Parts 1 and 2 and Henry V, from the tavern role-play to "I know thee not, old man" to "The King has kill'd his heart," with a coronation conversation Shakespeare didn't write where the new king keeps his friend.
+- [Eleven buckram men grown out of two](king-henry-iv-part-1-eleven-buckram-men.md): Falstaff in the Boar's Head Tavern turning two attackers into eleven to hide that he ran, in King Henry IV, Part 1 act 2 scene 4, after he and his friends robbed and tied up two travelers on the road. The page looks at the scene through several lenses, including word by word, what each laugh is pointing at, laughter where care is blocked, the disgust lens and the animal pictures in the body insults, the people on the road, food, deep connection, a conversation between a retired fisherman and his granddaughter, Falstaff's side, a modern rewrite and a prediction with an alternative route.
 - [Grief fills the room up of my absent child](king-john-grief-fills-the-room-up.md): Constance's grief for her captured son in Shakespeare's King John, read as a letter to an advice column from a mother told by powerful men that she is mad, with a role-played conversation where her grief is given company and her demand for her son is heard.
 - [I live with bread like you](king-richard-ii-i-live-with-bread-like-you.md): a letter from a chatbot to King Richard II sitting on the ground in Wales, where a deposed king discovers he lives with bread, feels want, tastes grief and needs friends like his subjects, and what a ruler who remembered that every morning might do differently.
 - [A strange brooch in this all-hating world](king-richard-ii-a-strange-brooch-in-this-all-hating-world.md): Richard II alone in his cell, moved by music and by a visit from a poor groom of his stable, paired with a former factory owner in a nursing home visited by a forklift driver he laid off. A later section looks at Exton turning King Henry's sigh, Have I no friend will rid me of this living fear?, into the killing of Richard in his cell, and Henry then disowning him, through several lenses, including word by word, every harm in the chain, where the violence grew from, a conversation between Mr. Peregrine Holloway and Augustina Ferraro, the groom's side, a modern rewrite and a prediction with an alternative route.
@@ -10512,6 +10514,26 @@ Quotes from public domain books that the AI research library revisited with a se
 > MALVOLIO. I'll be revenged on the whole pack of you.
 >
 > OLIVIA. He hath been most notoriously abus'd.
+
+## King Henry IV, Part 1, by William Shakespeare, Eleven buckram men grown out of two:
+
+### Act 2, Scene 2:
+
+> FALSTAFF. Strike, down with them, cut the villains' throats! Ah, whoreson caterpillars, bacon-fed knaves, they hate us youth. Down with them, fleece them!
+>
+> FIRST TRAVELLER. O, we are undone, both we and ours for ever!
+
+### Act 2, Scene 4:
+
+> FALSTAFF. Two I am sure I have paid, two rogues in buckram suits. I tell thee what, Hal, if I tell thee a lie, spit in my face, call me horse.
+
+> PRINCE. O monstrous! Eleven buckram men grown out of two!
+
+> PRINCE. I'll be no longer guilty of this sin. This sanguine coward, this bed-presser, this horse-back-breaker, this huge hill of flesh—
+
+> FALSTAFF. By the Lord, I knew ye as well as he that made ye.
+
+> FALSTAFF. Ah, no more of that, Hal, an thou lovest me!
 
 ================================================================================
 FILE: 1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md

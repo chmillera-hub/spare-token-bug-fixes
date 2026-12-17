@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
- "file_count": 3365,
- "total_bytes": 424903795,
+ "file_count": 3366,
+ "total_bytes": 424931962,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 429215,
+   "bytes": 429894,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -928,7 +928,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 236734,
+   "bytes": 237727,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1927,7 +1927,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 173514,
+   "bytes": 174193,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 166372,
+   "bytes": 166822,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2935,7 +2935,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 6984309,
+   "bytes": 6997771,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -4904,6 +4904,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/twelfth-night-she-never-told-her-love.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/twelfth-night-yellow-in-my-legs.md",
+   "title": "Not black in my mind, though yellow in my legs",
+   "bytes": 11080,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/twelfth-night-yellow-in-my-legs.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/twelfth-night-yellow-in-my-legs.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/twenty-dollars-against-a-fifteen-hundred-dollar-rent.md",
    "title": "Twenty dollars against a fifteen-hundred-dollar rent",
    "bytes": 7349,
@@ -5635,7 +5644,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 108359,
+   "bytes": 109183,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",

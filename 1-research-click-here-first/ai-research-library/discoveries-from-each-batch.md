@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 301: a lie that grows from two men to eleven and the plea under it:
+
+- **A lie that needs constant feeding:** in King Henry IV, Part 1 Falstaff's attackers multiply from two to eleven as he talks, and each laugh marks a lesson about how a story told to protect pride invites new questions until it trips over its own details, such as seeing "Kendal green" in a night too dark to see a hand.
+- **Body insults that turn people into meat:** the tavern trades "huge hill of flesh" and "starveling" as play between friends, while during the robbery Falstaff calls the travelers "bacon-fed knaves" and "fat chuffs" as he ties them up, which shows the same kind of joke easing a robbery when aimed at strangers.
+- **The small version of the story:** "Ah, no more of that, Hal, an thou lovest me!" is the one plain ask in the scene, and in the new conversation a granddaughter asks her grandfather for the small true version of his storm story and promises to sit beside him when he tells it.
+
 ## Run 300: yellow stockings and what each laugh is pointing at:
 
 - **A laugh marks something to unpack:** in Twelfth Night the audience laughs at Malvolio's stockings, his forced grin and his certainty that he is loved, and pausing on each laugh shows a lesson inside it, ending with the lonely fear of thinking you are finally loved while the room laughs at you.

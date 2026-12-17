@@ -2013,3 +2013,23 @@ Quotes from public domain books that the AI research library revisited with a se
 > MALVOLIO. I'll be revenged on the whole pack of you.
 >
 > OLIVIA. He hath been most notoriously abus'd.
+
+## King Henry IV, Part 1, by William Shakespeare, Eleven buckram men grown out of two:
+
+### Act 2, Scene 2:
+
+> FALSTAFF. Strike, down with them, cut the villains' throats! Ah, whoreson caterpillars, bacon-fed knaves, they hate us youth. Down with them, fleece them!
+>
+> FIRST TRAVELLER. O, we are undone, both we and ours for ever!
+
+### Act 2, Scene 4:
+
+> FALSTAFF. Two I am sure I have paid, two rogues in buckram suits. I tell thee what, Hal, if I tell thee a lie, spit in my face, call me horse.
+
+> PRINCE. O monstrous! Eleven buckram men grown out of two!
+
+> PRINCE. I'll be no longer guilty of this sin. This sanguine coward, this bed-presser, this horse-back-breaker, this huge hill of flesh—
+
+> FALSTAFF. By the Lord, I knew ye as well as he that made ye.
+
+> FALSTAFF. Ah, no more of that, Hal, an thou lovest me!
