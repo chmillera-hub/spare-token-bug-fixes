@@ -1991,3 +1991,25 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Oh, very badly indeed!" she replied. "I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!"
 
 > The three peas were however put into the cabinet of curiosities, where they are still to be seen, provided they are not lost.
+
+## Twelfth Night, by William Shakespeare, Not black in my mind, though yellow in my legs:
+
+### Act 3, Scene 2:
+
+> MARIA. He does obey every point of the letter that I dropped to betray him. He does smile his face into more lines than is in the new map with the augmentation of the Indies. You have not seen such a thing as 'tis. I can hardly forbear hurling things at him. I know my lady will strike him. If she do, he'll smile and take't for a great favour.
+
+### Act 3, Scene 4:
+
+> MALVOLIO. Sad, lady? I could be sad: this does make some obstruction in the blood, this cross-gartering. But what of that? If it please the eye of one, it is with me as the very true sonnet is: 'Please one and please all.'
+
+> MALVOLIO. Not black in my mind, though yellow in my legs.
+
+> OLIVIA. Wilt thou go to bed, Malvolio?
+>
+> MALVOLIO. To bed? Ay, sweetheart, and I'll come to thee.
+
+### Act 5, Scene 1:
+
+> MALVOLIO. I'll be revenged on the whole pack of you.
+>
+> OLIVIA. He hath been most notoriously abus'd.

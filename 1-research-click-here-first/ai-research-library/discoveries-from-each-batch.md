@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 300: yellow stockings and what each laugh is pointing at:
+
+- **A laugh marks something to unpack:** in Twelfth Night the audience laughs at Malvolio's stockings, his forced grin and his certainty that he is loved, and pausing on each laugh shows a lesson inside it, ending with the lonely fear of thinking you are finally loved while the room laughs at you.
+- **Laughter where care is blocked:** Malvolio is the household's enforcer, so nobody is supposed to be tender toward him, and when he makes a fool of himself people laugh where they might otherwise have reached out, while Maria's wish to hurl things at him shows the other laugh, the one that stops seeing a person and leads toward ropes and a locked door.
+- **Laughing with and then staying:** in the new conversation a stand-up comic tells a night custodian who was pranked with a fake love note that a good joke is one a person is in on, not one a person is under, and she offers a second bowl of chili, a front-row seat and a ride home.
+
 ## Run 299: forty beds, three peas and a test nobody was told about:
 
 - **Secret tests bruise the tested:** in Andersen's "The Real Princess" the queen "said not a word of what she was going to do," so a soaked stranger was judged in her sleep and woke "all over black and blue," and nobody took the peas out or apologized, which shows how a secret test gives the tester an answer and the tested person bruises.

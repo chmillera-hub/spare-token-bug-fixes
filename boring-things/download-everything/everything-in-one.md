@@ -2748,8 +2748,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (43 pages):
+### Added 16 December 2026 (44 pages):
 
+- [Not black in my mind, though yellow in my legs](twelfth-night-yellow-in-my-legs.md): Malvolio grinning before Olivia in yellow stockings and tight cross-garters after a forged love letter in Twelfth Night act 3 scene 4, while the pranksters laugh from hiding. The page looks at the scene through several lenses, including word by word, what each laugh is pointing at, laughter where care is blocked, the laugh that stops seeing a person, the double meaning, deep connection, a conversation between a stand-up comic and a night custodian, Malvolio's side, a modern rewrite and a prediction with an alternative route.
 - [All over black and blue from three little peas](andersens-fairy-tales-black-and-blue-from-three-little-peas.md): Andersen's tale "The Real Princess," where a soaked stranger in a storm is secretly tested by a queen who hides three peas under forty beds, and a lonely prince waits to learn if she is "real." The page looks at the tale through several lenses, including word by word, the secret test, sorting people into real and not real, the peas read for their gift and their lesson, shelter, deep connection, a conversation between a hotel housekeeper and a man with a mental checklist, the guest's side, a modern rewrite and a prediction with an alternative route.
 - [O bliss! O poop-poop! O my! O my!](the-wind-in-the-willows-o-poop-poop.md): Mr. Toad sitting in the dusty road in a trance after a motor-car wrecks his canary-coloured cart in The Wind in the Willows chapter 2, falling in love with speed while his friends rescue the horse and a sobbing canary. The page looks at the scene through several lenses, including word by word, the craze as a hunger for aliveness, the motor-car read for its gift and its lesson, the animal pictures, shelter, deep connection, a conversation between a tow truck driver and a retired grocer, Toad's side, a modern rewrite and a prediction with an alternative route.
 - [Misery acquaints a man with strange bed-fellows](the-tempest-strange-bed-fellows.md): the jester Trinculo calling Caliban a fish by his smell and then crawling under his cloak to hide from thunder, while the drunk butler Stephano plans to keep him tame and sell him, in The Tempest act 2 scene 2. The page looks at the scene through several lenses, including word by word, the animal and object pictures, shelter, food, the moon picture, disgust, a conversation between a mail carrier and a youth pastor who runs a free laundry night, Caliban's side, a modern rewrite and a prediction with an alternative route.
@@ -3939,6 +3940,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [The name of help grew odious to repeat](pericles-the-name-of-help-grew-odious.md): an essay on the starving city of Tarsus in Shakespeare's Pericles, once so proud that poverty was scorned and asking for help was shameful, and the stranger who arrived with ships of grain asking only for love.
 - [So distribution should undo excess, and each man have enough](king-lear-each-man-have-enough.md): questions and answers on the blinded Gloucester in Shakespeare's King Lear giving his purse to a beggar and praying that the rich who will not see because they do not feel might share until each person has enough. A later section looks at the blinding of Gloucester through several lenses, including word by word, what the violence grew from, the servant who said hold your hand, the hands that held the chair, being thrown out to smell his way, the servants with flax and egg whites, the road to each man have enough, a modern rewrite and a prediction with an alternative route. That section also holds a conversation between Ms. Verity Crane and Elijah Moss, in which an evil genius dresses the violence in polite words and hollow threats and a speaker names the harm plainly, then stays with the pain, abandonment and isolation underneath and how a person can process them.
 - [I am no more mad than you are](twelfth-night-i-am-not-mad.md): Malvolio's letter from the dark room in Shakespeare's Twelfth Night, where pranksters lock and bind him and a disguised jester insists his clear perception is madness, with an advice column answer that believes him and names the cruelty.
+- [Not black in my mind, though yellow in my legs](twelfth-night-yellow-in-my-legs.md): Malvolio grinning before Olivia in yellow stockings and tight cross-garters after a forged love letter in Twelfth Night act 3 scene 4, while the pranksters laugh from hiding. The page looks at the scene through several lenses, including word by word, what each laugh is pointing at, laughter where care is blocked, the laugh that stops seeing a person, the double meaning, deep connection, a conversation between a stand-up comic and a night custodian, Malvolio's side, a modern rewrite and a prediction with an alternative route.
 - [Thou and I am one](as-you-like-it-thou-and-i-am-one.md): a scene among the feelings as Celia in Shakespeare's As You Like It refuses to let her banished cousin Rosalind bear her griefs alone, gives up her inheritance and goes into exile with her.
 - [Smoky cribs and uneasy pallets](king-henry-iv-part-2-smoky-cribs.md): questions and answers on the sleepless King Henry IV envying his poorest subjects' sleep, what the speech gets right about worry and wrong about poverty, and who decides where people sleep.
 - [I have suffered with those that I saw suffer](the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md): a letter from a chatbot to Miranda in Shakespeare's The Tempest, who feels strangers drowning in a shipwreck as if it were her own pain, on empathy as a gift and why people who feel that deeply need rest and close companions.
@@ -11857,6 +11859,28 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Oh, very badly indeed!" she replied. "I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!"
 
 > The three peas were however put into the cabinet of curiosities, where they are still to be seen, provided they are not lost.
+
+## Twelfth Night, by William Shakespeare, Not black in my mind, though yellow in my legs:
+
+### Act 3, Scene 2:
+
+> MARIA. He does obey every point of the letter that I dropped to betray him. He does smile his face into more lines than is in the new map with the augmentation of the Indies. You have not seen such a thing as 'tis. I can hardly forbear hurling things at him. I know my lady will strike him. If she do, he'll smile and take't for a great favour.
+
+### Act 3, Scene 4:
+
+> MALVOLIO. Sad, lady? I could be sad: this does make some obstruction in the blood, this cross-gartering. But what of that? If it please the eye of one, it is with me as the very true sonnet is: 'Please one and please all.'
+
+> MALVOLIO. Not black in my mind, though yellow in my legs.
+
+> OLIVIA. Wilt thou go to bed, Malvolio?
+>
+> MALVOLIO. To bed? Ay, sweetheart, and I'll come to thee.
+
+### Act 5, Scene 1:
+
+> MALVOLIO. I'll be revenged on the whole pack of you.
+>
+> OLIVIA. He hath been most notoriously abus'd.
 
 
 ---
