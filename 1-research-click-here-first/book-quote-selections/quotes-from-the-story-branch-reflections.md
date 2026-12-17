@@ -1618,3 +1618,19 @@ Quotes from public domain books that the AI research library revisited with a se
 > Between them they belaboured the boy right soundly, and then gave the girls and their mother a beating for showing sympathy for the victim.
 
 > "Now," said Canty, "to bed, all of ye. The entertainment has tired me."
+
+## Oliver Twist, by Charles Dickens, Stop before you spill my blood:
+
+### Chapter 47, Fatal Consequences:
+
+> "I mean," said Fagin, showing that he felt all disguise was now useless, "not too violent for safety. Be crafty, Bill, and not too bold."
+
+> "Let it be," said Sikes, thrusting his hand before her. "There's enough light for wot I've got to do."
+
+> "Bill, Bill!" gasped the girl, wrestling with the strength of mortal fear,—"I—I won't scream or cry—not once—hear me—speak to me—tell me what I have done!"
+
+> "You know, you she devil!" returned the robber, suppressing his breath. "You were watched tonight; every word you said was heard."
+
+> "Then spare my life for the love of Heaven, as I spared yours," rejoined the girl, clinging to him. "Bill, dear Bill, you cannot have the heart to kill me.
+
+> Let me see them again, and beg them, on my knees, to show the same mercy and goodness to you; and let us both leave this dreadful place, and far apart lead better lives, and forget how we have lived, except in prayers, and never see each other more.

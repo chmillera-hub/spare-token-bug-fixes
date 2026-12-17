@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 283: a killing fed by a man who keeps his hands clean:
+
+- **The evil genius at the door:** in Oliver Twist Fagin, after feeding Sikes every word of Nancy's meeting, asks "You won't be—too—violent, Bill?" and then admits his meaning, "not too violent for safety. Be crafty," which shows a man who enrages another and speaks only about the risk to himself.
+- **A plea that is the pause made of arms:** Nancy cries "tell me what I have done!", clasps his arms so he cannot raise them, and begs "You shall have time to think, and save yourself this crime," offering that they both "far apart lead better lives."
+- **The most dangerous moment:** in the new conversation a woman who answered shelter calls for fifteen years says the moment a controlling partner learns she has spoken out is the most dangerous of all, so that is the moment to get her out with people beside her, and a single question to the laughing spy, "What'll he do to her?", might have broken the first link.
+
 ## Run 282: a house that beats people for caring:
 
 - **Compassion itself punished:** in The Prince and the Pauper John Canty and his mother beat the prince, "and then gave the girls and their mother a beating for showing sympathy for the victim," so in that room anyone who cares about the person being hurt is hurt too.
