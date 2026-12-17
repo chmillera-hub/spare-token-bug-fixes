@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 280: a slap called playful and a death called her fury:
+
+- **An evil genius inside the novel:** in Little Dorrit Rigaud says "I may have been seen to slap her face--nothing more. I have a light hand," and "I have done it almost playfully," turning a blow into a rumor, then a lesson, then a game.
+- **Moving the harm off his own hands:** by his own account he wanted his wife's money, said "I must govern," fought her protective relatives, and stood with her on a cliff where her screams were "overheard at some distance," yet his story makes her death her own "fury" and the trial mere "prejudice."
+- **The quiet witness:** his cellmate Cavalletto answers only "It's ugly" and then makes himself small, the cost of disagreeing with a smooth man in a locked room, and later he is the one who tracks Rigaud down in London.
+
 ## Run 279: a room of hungry men drawing lots for a killing:
 
 - **How fast a hurt room climbs:** in Mary Barton the men go from "a bit on a fright" to "beaten within an inch of his life" to "beaten till no life were left in him" in three voices, then draw lots on scraps of the very paper Harry Carson's mocking cartoon was drawn on, so the killing is spread across many hands.

@@ -1566,3 +1566,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Ay! or beaten till no life were left in him," growled another.
 
 > He who had drawn the marked paper had drawn the lot of the assassin!
+
+## Little Dorrit, by Charles Dickens, I have a light hand:
+
+### Book 1, Chapter 1, Sun and Shadow:
+
+> 'It is also my character to govern. I can't submit; I must govern.'
+
+> 'It has been said that I treated Madame Rigaud with cruelty. I may have been seen to slap her face--nothing more. I have a light hand; and if I have been seen apparently to correct Madame Rigaud in that manner, I have done it almost playfully.'
+
+> 'At length, Madame Rigaud, in an access of fury that I must ever deplore, threw herself upon me with screams of passion (no doubt those that were overheard at some distance), tore my clothes, tore my hair, lacerated my hands, trampled and trod the dust, and finally leaped over, dashing herself to death upon the rocks below.'
+
+> 'It's ugly,' returned the little man, who had risen, and was brightening his knife upon his shoe, as he leaned an arm against the wall.
+
+> 'Why, unless you did,' returned the jailer, 'you might depart in so many pieces that it would be difficult to get you together again. There's a crowd, Monsieur Rigaud, and it doesn't love you.'
