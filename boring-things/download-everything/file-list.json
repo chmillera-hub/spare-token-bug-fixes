@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
- "file_count": 3384,
- "total_bytes": 425449618,
+ "file_count": 3385,
+ "total_bytes": 425475212,
  "files": [
   {
    "path": ".gitignore",
@@ -3061,7 +3061,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 7243752,
+   "bytes": 7257805,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -3426,6 +3426,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/silas-marner-the-lots-declared.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/silas-marner-the-lots-declared.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/silas-marner-the-smells-what-i-go-by.md",
+   "title": "For the smell's what I go by",
+   "bytes": 11541,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/silas-marner-the-smells-what-i-go-by.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/silas-marner-the-smells-what-i-go-by.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/silas-marner-what-a-pretty-home-ours-is.md",

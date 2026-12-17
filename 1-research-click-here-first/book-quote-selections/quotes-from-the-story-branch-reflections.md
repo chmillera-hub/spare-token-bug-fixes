@@ -2351,7 +2351,7 @@ Quotes from public domain books that the AI research library revisited with a se
 
 ### Chapter 7:
 
-> Yet the next moment there seemed to be some evidence that ghosts had a more condescending disposition than Mr. Macey attributed to them; for the pale thin figure of Silas Marner was suddenly seen standing in the warm light, uttering no word, but looking round at the company with his strange unearthly eyes. The long pipes gave a simultaneous movement, like the antennae of startled insects.
+> Yet the next moment there seemed to be some evidence that ghosts had a more condescending disposition than Mr. Macey attributed to them; for the pale thin figure of Silas Marner was suddenly seen standing in the warm light, uttering no word, but looking round at the company with his strange unearthly eyes. The long pipes gave a simultaneous movement, like the antennae of startled insects,
 
 > "If it was you stole my money," said Silas, clasping his hands entreatingly, and raising his voice to a cry, "give it me back—and I won't meddle with you. I won't set the constable on you. Give it me back, and I'll let you—I'll let you have a guinea."
 
