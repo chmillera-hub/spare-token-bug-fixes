@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 298: a toad in a trance and a craze standing in for company:
+
+- **Always somebody else's horizon:** in The Wind in the Willows Toad sits in the dust murmuring "O poop-poop!" after a car wrecks his cart, and his cry "always somebody else's horizon!" reads as the voice of someone who cannot rest inside his own life, which the page links to a rich toad living alone in a huge quiet house.
+- **The car read for its gift and its lesson:** the motor-car's "dark centre of energy" shows the good human wish for new horizons, and its driver roaring past a rearing horse and a sobbing canary shows how speed and money without care leave smaller travelers in the ditch, with the choice to slow down owned by the person at the wheel.
+- **The passenger seat:** in the new conversation a tow truck driver notices that the people she pulls from crashed fancy cars almost never have anyone in the passenger seat, so she suggests sitting beside a lonely friend on a slow Saturday drive rather than taking away the one thing making his heart beat.
+
 ## Run 297: a man called a fish and the warmth under a smelly cloak:
 
 - **Labels that make harm sound reasonable:** in The Tempest Caliban is called a fish, a monster, a moon-calf, a devil and "a present for any emperor" in one scene, and each label sorts him into animal, demon or thing, so Stephano can plan to "keep him tame" and sell him and Trinculo can say he could "find in my heart to beat him."

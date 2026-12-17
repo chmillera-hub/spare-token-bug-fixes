@@ -1963,3 +1963,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > I'll fish for thee, and get thee wood enough.
 
 > TRINCULO. A most ridiculous monster, to make a wonder of a poor drunkard!
+
+## The Wind in the Willows, by Kenneth Grahame, O bliss! O poop-poop! O my! O my!:
+
+### Chapter 2, The Open Road:
+
+> They were strolling along the high-road easily, the Mole by the horse's head, talking to him, since the horse had complained that he was being frightfully left out of it, and nobody considered him in the least.
+
+> Toad sat straight down in the middle of the dusty road, his legs stretched out before him, and stared fixedly in the direction of the disappearing motor-car. He breathed short, his face wore a placid satisfied expression, and at intervals he faintly murmured "Poop-poop!"
+
+> "Glorious, stirring sight!" murmured Toad, never offering to move. "The poetry of motion! The real way to travel! The only way to travel! Here to-day—in next week to-morrow! Villages skipped, towns and cities jumped—always somebody else's horizon! O bliss! O poop-poop! O my! O my!"
+
+> "And to think I never knew!" went on the Toad in a dreamy monotone. "All those wasted years that lie behind me, I never knew, never even dreamt!"
+
+> "But what about Toad?" asked the Mole anxiously, as they set off together. "We can't leave him here, sitting in the middle of the road by himself, in the distracted state he's in! It's not safe. Supposing another Thing were to come along?"
