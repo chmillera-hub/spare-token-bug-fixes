@@ -8,6 +8,8 @@ Somewhere between having a thought and deciding to tell it, most of us make a sm
 
 AI reflections by Astra 6.3 · Each source link opens the quoted lines in the repository edition. The essays contain spoilers. Scenes and conversations imagined beyond the text are part of the commentary.
 
+*Further readings include imagined conversations and inner voices. They explore possible motives. The opening quotations come from the linked texts.*
+
 ## Contents
 
 1. [The unsaid portion](#reading-1) · *Anne of Green Gables*
@@ -61,6 +63,29 @@ If you could come into the kitchen the following evening while she was doing som
 
 Somebody’s been keeping accounts on her behalf.
 
+### A word from the unsaid Anne
+
+**Urgency**  
+If I wait till after supper the whole marvelous thing will be gone.
+
+**Affection**  
+She’s been trying to tell me something since the gate.
+
+**Fear**  
+What if it’s about where I’m going to live?
+
+### Marilla borrows the floor
+
+“It’s good news. That much I can tell you while you catch your breath.”
+
+“Oh.”
+
+Anne sits down so suddenly that Marilla has time to consider how many of their talks have begun with the words *I’ve been thinking about what to do with you*.
+
+### Start with what’s settled
+
+If a child has repeatedly had decisions made over her head, say early what the conversation will change and what’s secure. “You’re staying here. We have a choice to make about school.” Leave time afterward for everything she imagined on the way home.
+
 ---
 
 <a id="reading-2"></a>
@@ -93,6 +118,33 @@ Back at the table he takes off his glasses, wipes them on his shirt and says, �
 
 There are more extravagant declarations of affection. I’m particularly susceptible to the ones that tell you exactly where to resume.
 
+### Two survivors of the collision
+
+**Rat’s pride**  
+Whatever you do, finish the sentence.
+
+**Mole’s alarm**  
+I’ve never been in a boat before. Is this how we stop?
+
+**Delight**  
+I hope we can go again.
+
+### The passenger takes a turn
+
+“What were you saying, Mole?”
+
+“Look ahead.”
+
+“I mean before that.”
+
+“I was going to ask whether I might learn to steer.”
+
+Rat considers the bank. “An excellent time to begin.”
+
+### Yield an oar
+
+A lovely storyteller can make it hard to mention that you’re frightened or keen to have a turn. Stop somewhere safe, ask how the ride feels and offer a choice about continuing. The new friend may want the afternoon to go on forever at about half the speed.
+
 ---
 
 <a id="reading-3"></a>
@@ -120,6 +172,25 @@ Somebody I’m imagining has been advised to get out more. She goes to a concert
 She stands on the pavement looking at her phone.
 
 What I’d like to find her is a readership of three. A small, inexacting public with a reliable publication date, whose members will be genuinely put out if she forgets to bring the picture.
+
+### A small quarrel in the editorial office
+
+**Jo’s ambition**  
+We could put out a special edition by tomorrow.
+
+**Fatigue**  
+Which of us is going to copy it?
+
+**Belonging**  
+If I miss a week, will you save my name?
+
+### Saturday’s correction
+
+The editor regrets announcing that our correspondent had nothing to say. Our correspondent had quite a bit to say and was looking after a sick aunt. She has authorized us to print the sketch below. Please return the original.
+
+### Protect the pleasure of contributing
+
+For a small circle of writers, rotate the copying and the invitations. Accept a voice message, a photograph or a week off. Ask separately before making anything public. A person who has finally found the nerve to write for three people may be counting on exactly three readers.
 
 ---
 
@@ -159,6 +230,33 @@ That’s an interesting qualification for a biographer. He’s caught the exact 
 
 There’s a vacancy in Baker Street for somebody who can do that.
 
+### Two prospective tenants
+
+**Watson’s curiosity**  
+How did he do it?
+
+**Watson’s weariness**  
+Will he do it at two in the morning?
+
+**Economy**  
+Try to find out before you give up the other room.
+
+### A second discovery
+
+“Holmes, what do you do when you discover something extraordinary after midnight?”
+
+“Wake the nearest intelligent person.”
+
+“May I recommend keeping a pencil by the bed?”
+
+“You would read it in the morning?”
+
+“I’d look forward to it.”
+
+### Make room for recovery
+
+Before sharing a lease, talk about sleep, visitors, hazardous work and what each person can afford if the arrangement fails. Visit when both of you are tired. The excitement of being wanted as a witness is worth protecting from the misery of being perpetually on call.
+
 ---
 
 <a id="reading-5"></a>
@@ -195,6 +293,22 @@ I was going to say Alice needs to learn to read a room. On reflection she’s fa
 
 For about a minute she got to be somebody from home.
 
+### Two memories of home
+
+**Homesickness**  
+For one minute I could smell Dinah’s fur.
+
+**The Lory’s fear**  
+For one minute I could smell her too.
+
+### Alice writes back
+
+Dear Lory, I do beg your pardon. It was very disagreeable of me to go on about the birds. Dinah sleeps with one foot over her nose. I wish I had asked how your youngest sleeps. You needn’t tell me where.
+
+### A useful interruption
+
+A host who sees a guest cornered by a frightening story can step in and change the subject without announcing what the guest is afraid of. Check privately what would help. Find Alice a willing listener for the long account of home, somewhere the Lory can leave without abandoning the nest.
+
 ---
 
 <a id="reading-6"></a>
@@ -222,6 +336,28 @@ I’d like to give Jane the option of turning over one letter whenever she likes
 For a while the players will find this inconvenient. They’ll have to think up new words. Then somebody will get curious about the nature of the difficulty.
 
 I wonder how long it would take Frank to ask her, very quietly this time, whether she was enjoying the game.
+
+### A trick with the alphabet
+
+**Evil Genius**  
+Use just enough of the secret to frighten her. Nobody else will know what she means if she objects.
+
+**Jane’s anger**  
+That’s a remarkable amount of company to be alone in.
+
+### An intervention in six letters
+
+Emma spells *ENOUGH*.
+
+“Are you giving up?” asks Frank.
+
+“Yes. Jane, I’m going to sit by the fire if you care to join me.”
+
+Jane stays where she is. Emma takes the box away all the same.
+
+### Leave the secret with its owner
+
+Stop carrying private jokes between two people when one looks trapped. Offer a chance to talk out of earshot and accept silence. If somebody tells you what happened, agree on what may be repeated before you try to recruit another ally.
 
 ---
 
@@ -254,6 +390,31 @@ Hamlet has a job for him. Watch the King while the actors play. Later the two of
 That’s a pretty intimate request in a place where the evidence of your own senses has become a matter of some dispute.
 
 Keep an eye on the world for me tonight. When everybody’s gone I’d like to know if we were in the same one.
+
+### An instruction to the heart
+
+**Love**  
+Tell him precisely where he lives in you.
+
+**Embarrassment**  
+Excellent. Now give him an errand.
+
+**Horatio’s doubt**  
+If I see nothing tonight, will I still live there?
+
+### After the players have packed
+
+“Did you watch his face?”
+
+“Yes.”
+
+“And?”
+
+“First, Hamlet, I would like to know whether you can bear for me to have seen something different.”
+
+### Let two accounts survive
+
+When a friend asks you to witness something frightening, each can write down what they saw before comparing impressions. Point out where you’re uncertain. Ask what would make tonight safer even while you disagree about what the king’s expression meant. Nobody needs to prove a theory to have company on the walk home.
 
 ---
 
@@ -291,6 +452,33 @@ I like their prospects from the minute the book goes back. Jane has made it thro
 
 She’s interested in the girl.
 
+### A book’s private satisfaction
+
+**Rasselas**  
+She has closed me with considerable decision.
+
+**Helen’s concentration**  
+I had nearly reached the end of the page.
+
+**Jane’s courage**  
+I can wait till she turns it.
+
+### One other volume
+
+“Do you know if there are books here with pictures?”
+
+“A few.”
+
+“Where?”
+
+Helen keeps her finger on the line. “If you wait until I’ve finished this chapter, I’ll show you.”
+
+Jane takes a seat. It’s the first appointment she’s made at Lowood.
+
+### Offer a second guide
+
+A school can give newcomers time with a willing older pupil and a private way to reach an adult outside the immediate classroom. A girl who has learned how to bear mistreatment may be wonderful company and a poor judge of what another girl should endure.
+
 ---
 
 <a id="reading-9"></a>
@@ -325,6 +513,29 @@ What moved me this time was the speed with which a little girl put an intellectu
 
 I’d dearly like to know how many people I’ve seen apparently lose interest in something I was telling them at the exact instant they found a use for it.
 
+### A vacancy in the timetable
+
+**The clock**  
+She has done nothing for seven minutes.
+
+**Wonder**  
+I’ve been all the way from this table to the sun and back.
+
+**The clock**  
+Shall I put you down for another seven?
+
+### An imagined exchange in the hand
+
+Sullivan offers a question the child can answer in a familiar way. “Do you want another bead?”
+
+“Wait.”
+
+The teacher leaves her hand available. The next word could come from either of them.
+
+### Let the learner set the interval
+
+Agree on accessible ways to ask for silence, company or help. Give the person enough uninterrupted time to use them. A teacher taking over the lesson needs to know how to recognize the signal for waiting as surely as she needs to know the pattern of the beads.
+
 ---
 
 <a id="reading-10"></a>
@@ -354,6 +565,29 @@ I’d have liked the boys to meet again the following week. Give Tom dry clothes
 There’s a question of technique I think the author has left insufficiently examined.
 
 How do you get a pie out of its little dish without the bottom coming off?
+
+### Two boys price an afternoon
+
+**Edward’s envy**  
+You can go there whenever you please?
+
+**Tom’s arithmetic**  
+How much daylight will be left for begging?
+
+**Play**  
+There is a very good puddle just inside the palace gate.
+
+### An impertinent question for a guard
+
+“What would happen to him if he stayed here all afternoon?”
+
+“I should have to answer to your father.”
+
+“I meant when he got home to his.”
+
+### Look past the dry clothes
+
+Ask Tom in private what happens when he returns without money. Find a trusted adult able to protect him and his siblings from violence and arrange dependable food and safe lodging. A ride home deserves a second thought when the danger is waiting at the destination.
 
 ---
 
@@ -393,6 +627,29 @@ Ishmael gives us a wonderfully small sentence about what he actually does with t
 
 Apparently there’s some work involved on his side of the friendship too.
 
+### An argument in Ishmael’s pocket
+
+**Suspicion**  
+How much of my future is rattling around in here?
+
+**Pleasure**  
+He worked it out to the last coin.
+
+**Pride**  
+I wish I had got my hand into my own pocket first.
+
+### A reckoning at the inn
+
+“If I sail on a different ship, what happens to the money?”
+
+Queequeg puts a coin on its edge and sets it spinning. “What happens to the friendship?”
+
+The coin falls. Ishmael has been worrying about the cheaper question.
+
+### Put the terms where both can see them
+
+For a gift large enough to change someone’s options, say plainly whether you expect repayment. Give the person time and a way to return it. If you’d like them to come with you, ask separately, after they know they can afford a berth elsewhere.
+
 ---
 
 <a id="reading-12"></a>
@@ -430,6 +687,31 @@ A. E.
 ### A favorable outcome
 
 He might read everything she recommends. He might get as far as the first folded corner and spend the rest of the evening wondering what happened to her.
+
+### An appeal on behalf of the poem
+
+**Sorrow**  
+There’s a line here that lasts exactly as long as her laugh.
+
+**Worry**  
+He has been sitting on that page since dinner.
+
+**Sorrow**  
+You might ask to hear it.
+
+### The captain returns the book
+
+“You folded the page where the man goes back to work.”
+
+“I did.”
+
+“What interested me was the name of the person who went with him.”
+
+Anne opens the book again. She had missed that name entirely.
+
+### Read the appointment book too
+
+Ask which errand the person most dreads doing alone since the death. Offer to go, even if the errand is buying an absurdly small quantity of groceries for one. Keep the invitation to read together on another evening. Grief deserves a listener as much as a lift to the shops.
 
 ---
 
@@ -487,6 +769,33 @@ And it can look so much like friendship from the receiving end. This fellow alwa
 
 I wonder who knows the difference between Feste going quiet because he’s worked out that you need a little peace and Feste going quiet because he’s had a terrible morning.
 
+### A joke applies for leave
+
+**Wit**  
+I’m prepared to come in for the funeral. They’ll need me afterward.
+
+**Weariness**  
+We knew him too.
+
+**Wit**  
+I was hoping you’d forget that.
+
+### An evening in plain clothes
+
+“I’ve thought of a very funny thing,” Feste says into his cup.
+
+His companion waits.
+
+“I believe I’ll keep it.”
+
+“Good. I’ve been wanting to tell you an extremely dull thing about my father.”
+
+Feste pulls his chair closer.
+
+### Pay for the interval
+
+People who earn a living easing other people’s distress need protected breaks and paid leave when a loss is theirs too. Let the host arrange cover and explain the absence. A friend can offer an evening in which the funniest person present gets to be a perfectly ordinary mourner.
+
 ---
 
 <a id="reading-14"></a>
@@ -517,6 +826,33 @@ I want the warm room for her immediately.
 
 I’d also like somebody to come upstairs after supper with a very serious difficulty concerning the identification of a fourth squeak.
 
+### A claim for authorship
+
+**Sara’s pride**  
+I discovered the difference on Wednesday.
+
+**Fear**  
+If they know who’s living here, what will they do to him?
+
+**Hunger**  
+Is the crust mine to keep tonight?
+
+### The fourth squeak identified
+
+“There! By the skirting board.”
+
+Ermengarde goes quite pink.
+
+“What is it?”
+
+“My boot. I’ve been moving my foot to see if you’d hear.”
+
+Sara considers this. “You must do it again. I want to see if he answers.”
+
+### Keep the friendship through the move
+
+Get a responsible adult outside the school to address hunger and unsafe lodging. Find out how the two girls can still visit after Sara leaves the attic. A warmer bed can come with a very cold surprise if the only person who understands your research loses your address.
+
 ---
 
 <a id="reading-15"></a>
@@ -546,6 +882,31 @@ The lecture has become an expedition.
 Somebody who couldn’t have passed the simplest examination on the evening’s reading has managed to give a child the experience of going all the way up the Nile with a friend.
 
 I hope she got a good look at one before they came home.
+
+### Peggotty’s geography
+
+**Anxiety**  
+How far can we go up this river before he asks about his mother again?
+
+**Tenderness**  
+As far as he wants.
+
+**David’s suspicion**  
+Why do we always set sail when I ask that?
+
+### The expedition lands
+
+“Peggotty, if Mama married, would you still be here?”
+
+“I should dearly like to be.”
+
+“Is that the same as yes?”
+
+Peggotty lays the book down. “No, Davy. Let’s find out what we can.”
+
+### Find a fact the child can use
+
+Before a change at home, tell the child who will get him up, give him breakfast and be there when he comes back. If a beloved caregiver may leave, arrange a safe way to keep in touch while the adults can still exchange addresses.
 
 ---
 
@@ -585,6 +946,33 @@ Now there’s a second person standing beside you in a laundry you thought you�
 
 Hang on. Let me get a pencil.
 
+### The gentleman on the slate
+
+**The critic**  
+He’s taller than the roof.
+
+**The gentleman**  
+Precisely. I can’t get in.
+
+**Becky**  
+Then we’ll have to give you something interesting to do outside.
+
+### An artist claims the chalk
+
+“Make me a garden, Tom.”
+
+“You make it.”
+
+“I’ll spoil your house.”
+
+He draws a line down the slate. “This is your land.”
+
+By the end of the lesson there’s a dispute about a tree whose roots go under both properties.
+
+### Ask before drawing the line
+
+Find out what kind of company the maker wants. Would they like a question, a suggestion, someone to take a turn, or simply a witness? Keep a copy of the first drawing before changing it together. Getting your first interested reader needn’t cost you the ending you loved.
+
 ---
 
 <a id="reading-17"></a>
@@ -614,6 +1002,31 @@ There’s a kind of loneliness peculiar to people with an inexhaustible supply o
 Alice is giving the scheme some genuine thought. She’s also getting a considerable amount of exercise.
 
 Of all the honors you could confer on an inventor I think there’s a lot to be said for walking slowly beside his horse.
+
+### A minority opinion on gravity
+
+**The Knight’s enthusiasm**  
+I’ve just thought of an attachment for the saddle!
+
+**Alice’s shoulders**  
+We should like a vote on any invention we may have to lift.
+
+**Curiosity**  
+Could we see a drawing first?
+
+### A dismount by choice
+
+“If you get down, I’ll show you where the stick catches on the branches.”
+
+“You think there’s something in it, then?”
+
+“I think there’s a branch coming.”
+
+For once the Knight reaches the ground before his idea does.
+
+### Choose the part you can enjoy
+
+An inventive friend may delight in talking a problem through while leaving the practical work to the nearest pair of hands. Offer the part you want. “I can look at the sketch on Sunday. You’ll need someone else to help build it.” Let the project wait if the help never comes.
 
 ---
 
@@ -648,6 +1061,31 @@ There’s a child here who’s had very little experience of being looked for. Y
 Somebody ought to turn over a little earth for this bird.
 
 In the space of a few minutes he’s managed to get a gruff old gardener to tell a little girl how pleased he was when somebody came back.
+
+### The robin takes a day off
+
+**Mary’s suspicion**  
+If he isn’t here, there’s no reason for me to go.
+
+**Ben’s pride**  
+I’m hardly going to stand about waiting for a child.
+
+**The soil**  
+I could use a little attention from both of you.
+
+### An empty branch
+
+“He’s late,” Mary says.
+
+“He’s a bird. You’re late.”
+
+“Did you know when I was coming?”
+
+Ben makes a fairly deep hole in the earth before answering. “Brought you a trowel, didn’t I?”
+
+### Give the pair another reason
+
+Set a regular time to care for a patch of garden together, with another trusted adult aware of the plan and within reach. Keep the tools there for the child. Being expected can be as palpable as a second handle laid out beside the first.
 
 ---
 
@@ -685,6 +1123,31 @@ What a service a letter can perform between two people who go to pieces in each 
 
 They can sit side by side for a little while, both looking down at the same place.
 
+### The margin speaks
+
+**Fear**  
+They’ll read it while I’m here and I’ll have to watch their face.
+
+**Hope**  
+What if they take it home and I never hear another word?
+
+**The margin**  
+There’s room down here to ask when.
+
+### Instructions in pencil
+
+“Can you tell me tonight that you’ve got it? You can answer on Saturday.”
+
+“Would you like me to bring it back?”
+
+“Yes. I’d like to be the one who keeps it.”
+
+“I’ll put it straight in the envelope when I’m done.”
+
+### Agree on custody
+
+Before sharing a painful account, decide who may read it, whether a copy may be kept and how to signal a pause. If speaking becomes difficult, have paper handy for the reply too. The person who came to listen may also have a sentence that won’t survive the trip through the mouth.
+
 ---
 
 <a id="reading-20"></a>
@@ -716,3 +1179,28 @@ And somebody could remember the young woman we left at the beginning of these pa
 Anne, I’ve got the walk back from the store.
 
 What was the second thing?
+
+### A dispute over the volume
+
+**Conscience**  
+You heard her crying. How can you go out for milk?
+
+**Exhaustion**  
+Because we’ve been drinking the tea black since Tuesday.
+
+**Dorothea**  
+I should quite like some milk.
+
+### A shopping list in Rome
+
+“I’ll be out for half an hour. Do you want to come?”
+
+“I’d like to stay here.”
+
+“Shall I call when I get back?”
+
+“Yes. Could you tell me something about home? I’m so tired of being asked about Rome.”
+
+### Let her choose what travels
+
+With Dorothea’s agreement, arrange a regular exchange of letters with somebody she misses. Ask if she has privacy to read and answer them. People taking turns helping can share the shopping list while leaving the contents of her letters entirely to her.
