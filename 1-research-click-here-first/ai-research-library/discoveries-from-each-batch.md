@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 312: a rabbit with no hind legs, a sniff and a verdict of not real:
+
+- **"I don't feel like it" as a cover:** in The Velveteen Rabbit the toy says he doesn't feel like playing because "he didn't want to explain that he had no clockwork," which pictures how people whose bodies move differently often hide "I can't" behind "I don't want to," because admitting it has drawn mockery before.
+- **A smell that decides who belongs:** the wild rabbit wrinkles his nose, jumps back and declares "He isn't a rabbit at all! He isn't real!", which shows disgust at a smell sliding into a verdict about whether someone belongs to the group, the slide that leaves people alone at the edge.
+- **"Why couldn't they stop and talk to me?":** the Rabbit asks not to be fixed but only to be talked with, and in the new conversation an adaptive skating teacher helps a teenager with a stutter say plainly "If you wait, I'll get there," and offers Saturday skate mornings where nobody finishes his sentences for him.
+
 ## Run 311: a spirit who serves under threat and still asks to be loved:
 
 - **A question with fear in it:** in The Tempest Ariel ends a skipping goblin rhyme with "Do you love me, master? no?", putting the "no" first to soften it, and the page reads the question against Prospero's earlier threat to "peg thee in his knotty entrails" for twelve winters, which shows how a threat of a cage can sit under cheerful service.

@@ -2222,3 +2222,23 @@ Quotes from public domain books that the AI research library revisited with a se
 > After summer merrily.
 > Merrily, merrily shall I live now
 > Under the blossom that hangs on the bough.
+
+## The Velveteen Rabbit, by Margery Williams, He doesn't smell right! He isn't a rabbit at all!:
+
+### Summer Days:
+
+> "Why don't you get up and play with us?" one of them asked.
+>
+> "I don't feel like it," said the Rabbit, for he didn't want to explain that he had no clockwork.
+
+> "He hasn't got any hind legs!" he called out. "Fancy a rabbit without any hind legs!" And he began to laugh.
+>
+> "I have!" cried the little Rabbit. "I have got hind legs! I am sitting on them!"
+
+> But all the while he was longing to dance, for a funny new tickly feeling ran through him, and he felt he would give anything in the world to be able to jump about like these rabbits did.
+
+> "He doesn't smell right!" he exclaimed. "He isn't a rabbit at all! He isn't real!"
+>
+> "I am Real!" said the little Rabbit. "I am Real! The Boy said so!" And he nearly began to cry.
+
+> "Oh, dear!" he thought. "Why did they run away like that? Why couldn't they stop and talk to me?"

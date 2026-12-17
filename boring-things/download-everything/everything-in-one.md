@@ -2748,8 +2748,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (55 pages):
+### Added 16 December 2026 (56 pages):
 
+- [He doesn't smell right! He isn't a rabbit at all!](the-velveteen-rabbit-he-doesnt-smell-right.md): the Velveteen Rabbit, made all in one piece with no hind legs, pretending he doesn't want to play when two wild rabbits invite him, then being laughed at, sniffed and declared not real before they run off and leave him alone in the bracken. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the disgust lens, real and not real, deep connection and loneliness, the animal picture turned gentle, a conversation between an adaptive skating teacher and a teenager with a stutter, the Rabbit's side, a modern rewrite and a prediction with an alternative route.
 - [Do you love me, master? no?](the-tempest-do-you-love-me-master.md): the spirit Ariel in The Tempest, who sings "Full fathom five" to a prince who wrongly believes his father drowned, and who ends a skipping rhyme about summoning goblins by asking Prospero whether he is loved, after Prospero has threatened to imprison him in an oak for twelve years. The page looks at the play through several lenses, including word by word, what the laughter is pointing at, the threat under the service, the picture of the drowned father read for its gift and its lesson, the animal picture of Caliban, shelter and freedom, a conversation between a night supervisor and a young dishwasher, Ariel's side, a modern rewrite and a prediction with an alternative route.
 - [Lord, what fools these mortals be!](a-midsummer-nights-dream-what-fools-these-mortals-be.md): Puck laughing from the trees as four enchanted lovers in A Midsummer Night's Dream act 3 scene 2 turn on each other, Hermia and Helena trading "puppet" and "painted maypole" over their heights. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the laugh that stops seeing a person, feelings changed without anyone's yes, the object and appearance pictures, the threat in the middle of the laughter, the animal picture at the end, shelter and rest, a conversation between a school counselor and an eighth grader who posted a fight, Hermia's side, a modern rewrite and a prediction with an alternative route.
 - [So Otter goes there every night and watches—on the chance](the-wind-in-the-willows-just-on-the-chance.md): Mole and Rat rowing all night to search for the lost baby otter Portly in The Wind in the Willows chapter 7, finding him asleep between the hooves of a horned Friend and Helper at dawn, forgetting the vision, and returning him to his father's lonely vigil at the ford. The page looks at the chapter through several lenses, including word by word, deep connection, the parent at the ford, the horned guardian and the animal picture, the mystical lens and the gift of forgetfulness, the lost child's waking, shelter and return, a conversation between a search volunteer and a worried father, Otter's side, a modern rewrite and a prediction with an alternative route.
@@ -3939,6 +3940,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [He wos wery good to me](bleak-house-he-wos-wery-good-to-me.md): a letter from a chatbot to Jo, the crossing-sweeper whose testimony a coroner refused to hear, weeping for the friendless man who found him shivering in a doorway, said "Neither have I. Not one!" and paid for his supper. A later section looks at Jo's grief for the clerk through several lenses, including word by word, food, shelter, deep connection, the dead man's view, the court's view, a modern rewrite and a prediction with an alternative route.
 - [Why, I give it her](bleak-house-why-i-give-it-her.md): the brickmaker in Bleak House chapter 8 boasting that he gave his wife Jenny her black eye, while the charity visitor Mrs. Pardiggle reads at the family like a constable and Jenny's baby dies in her lap. The page looks at the scene through several lenses, including word by word, every harm in the room, where the violence grew from, the wife's hand over her eye, a conversation between Mr. Cuthbert Fennimore and Ruth Mbeki-Lawson, the mother's side, a modern rewrite and a prediction with an alternative route.
 - [What is Real?](the-velveteen-rabbit-what-is-real.md): questions and answers on the Skin Horse's answer in Margery Williams's The Velveteen Rabbit, that Real isn't how you are made but what happens when someone loves you for a long, long time, and the boy who insists his shabby rabbit isn't just a toy.
+- [He doesn't smell right! He isn't a rabbit at all!](the-velveteen-rabbit-he-doesnt-smell-right.md): the Velveteen Rabbit, made all in one piece with no hind legs, pretending he doesn't want to play when two wild rabbits invite him, then being laughed at, sniffed and declared not real before they run off and leave him alone in the bracken. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the disgust lens, real and not real, deep connection and loneliness, the animal picture turned gentle, a conversation between an adaptive skating teacher and a teenager with a stutter, the Rabbit's side, a modern rewrite and a prediction with an alternative route.
 - [Break their mainsprings and pass away](the-velveteen-rabbit-break-their-mainsprings-and-pass-away.md): the Velveteen Rabbit snubbed by expensive mechanical toys full of modern ideas while the bald old Skin Horse watches shiny toys boast, break and vanish, with an imagined grieving thrift store worker hiding from smart-fridge talk at a housewarming. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [If there's good anywhere, we've need of it](silas-marner-if-theres-good-anywhere.md): a letter from a chatbot to Dolly Winthrop in George Eliot's Silas Marner, the neighbor who walked to the lonely weaver's door with lard-cakes, her small son and a blessing she couldn't read, and kept returning.
 - [The gold had turned into the child](silas-marner-the-gold-had-turned-into-the-child.md): an essay on the falsely accused weaver in Silas Marner who hoarded gold for fifteen years after everyone betrayed him, and reached for his lost gold on the hearth and touched a sleeping child's curls.
@@ -12112,6 +12114,26 @@ Quotes from public domain books that the AI research library revisited with a se
 > After summer merrily.
 > Merrily, merrily shall I live now
 > Under the blossom that hangs on the bough.
+
+## The Velveteen Rabbit, by Margery Williams, He doesn't smell right! He isn't a rabbit at all!:
+
+### Summer Days:
+
+> "Why don't you get up and play with us?" one of them asked.
+>
+> "I don't feel like it," said the Rabbit, for he didn't want to explain that he had no clockwork.
+
+> "He hasn't got any hind legs!" he called out. "Fancy a rabbit without any hind legs!" And he began to laugh.
+>
+> "I have!" cried the little Rabbit. "I have got hind legs! I am sitting on them!"
+
+> But all the while he was longing to dance, for a funny new tickly feeling ran through him, and he felt he would give anything in the world to be able to jump about like these rabbits did.
+
+> "He doesn't smell right!" he exclaimed. "He isn't a rabbit at all! He isn't real!"
+>
+> "I am Real!" said the little Rabbit. "I am Real! The Boy said so!" And he nearly began to cry.
+
+> "Oh, dear!" he thought. "Why did they run away like that? Why couldn't they stop and talk to me?"
 
 
 ---

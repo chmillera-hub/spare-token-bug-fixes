@@ -446,6 +446,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-ugly-duckling.md
 - the-velveteen-rabbit-break-their-mainsprings-and-pass-away.md
 - the-velveteen-rabbit-get-him-a-new-one.md
+- the-velveteen-rabbit-he-doesnt-smell-right.md
 - the-velveteen-rabbit-what-is-real.md
 - the-vibe-bouncer-and-the-cancelled-game-night.md
 - the-void-under-wanting-to-look-cool.md
@@ -625,8 +626,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (55 pages):
+### Added 16 December 2026 (56 pages):
 
+- [He doesn't smell right! He isn't a rabbit at all!](the-velveteen-rabbit-he-doesnt-smell-right.md): the Velveteen Rabbit, made all in one piece with no hind legs, pretending he doesn't want to play when two wild rabbits invite him, then being laughed at, sniffed and declared not real before they run off and leave him alone in the bracken. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the disgust lens, real and not real, deep connection and loneliness, the animal picture turned gentle, a conversation between an adaptive skating teacher and a teenager with a stutter, the Rabbit's side, a modern rewrite and a prediction with an alternative route.
 - [Do you love me, master? no?](the-tempest-do-you-love-me-master.md): the spirit Ariel in The Tempest, who sings "Full fathom five" to a prince who wrongly believes his father drowned, and who ends a skipping rhyme about summoning goblins by asking Prospero whether he is loved, after Prospero has threatened to imprison him in an oak for twelve years. The page looks at the play through several lenses, including word by word, what the laughter is pointing at, the threat under the service, the picture of the drowned father read for its gift and its lesson, the animal picture of Caliban, shelter and freedom, a conversation between a night supervisor and a young dishwasher, Ariel's side, a modern rewrite and a prediction with an alternative route.
 - [Lord, what fools these mortals be!](a-midsummer-nights-dream-what-fools-these-mortals-be.md): Puck laughing from the trees as four enchanted lovers in A Midsummer Night's Dream act 3 scene 2 turn on each other, Hermia and Helena trading "puppet" and "painted maypole" over their heights. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the laugh that stops seeing a person, feelings changed without anyone's yes, the object and appearance pictures, the threat in the middle of the laughter, the animal picture at the end, shelter and rest, a conversation between a school counselor and an eighth grader who posted a fight, Hermia's side, a modern rewrite and a prediction with an alternative route.
 - [So Otter goes there every night and watches—on the chance](the-wind-in-the-willows-just-on-the-chance.md): Mole and Rat rowing all night to search for the lost baby otter Portly in The Wind in the Willows chapter 7, finding him asleep between the hooves of a horned Friend and Helper at dawn, forgetting the vision, and returning him to his father's lonely vigil at the ford. The page looks at the chapter through several lenses, including word by word, deep connection, the parent at the ford, the horned guardian and the animal picture, the mystical lens and the gift of forgetfulness, the lost child's waking, shelter and return, a conversation between a search volunteer and a worried father, Otter's side, a modern rewrite and a prediction with an alternative route.
@@ -1814,6 +1816,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [He wos wery good to me](bleak-house-he-wos-wery-good-to-me.md): a letter from a chatbot to Jo, the crossing-sweeper whose testimony a coroner refused to hear, weeping for the friendless man who found him shivering in a doorway, said "Neither have I. Not one!" and paid for his supper. A later section looks at Jo's grief for the clerk through several lenses, including word by word, food, shelter, deep connection, the dead man's view, the court's view, a modern rewrite and a prediction with an alternative route.
 - [Why, I give it her](bleak-house-why-i-give-it-her.md): the brickmaker in Bleak House chapter 8 boasting that he gave his wife Jenny her black eye, while the charity visitor Mrs. Pardiggle reads at the family like a constable and Jenny's baby dies in her lap. The page looks at the scene through several lenses, including word by word, every harm in the room, where the violence grew from, the wife's hand over her eye, a conversation between Mr. Cuthbert Fennimore and Ruth Mbeki-Lawson, the mother's side, a modern rewrite and a prediction with an alternative route.
 - [What is Real?](the-velveteen-rabbit-what-is-real.md): questions and answers on the Skin Horse's answer in Margery Williams's The Velveteen Rabbit, that Real isn't how you are made but what happens when someone loves you for a long, long time, and the boy who insists his shabby rabbit isn't just a toy.
+- [He doesn't smell right! He isn't a rabbit at all!](the-velveteen-rabbit-he-doesnt-smell-right.md): the Velveteen Rabbit, made all in one piece with no hind legs, pretending he doesn't want to play when two wild rabbits invite him, then being laughed at, sniffed and declared not real before they run off and leave him alone in the bracken. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the disgust lens, real and not real, deep connection and loneliness, the animal picture turned gentle, a conversation between an adaptive skating teacher and a teenager with a stutter, the Rabbit's side, a modern rewrite and a prediction with an alternative route.
 - [Break their mainsprings and pass away](the-velveteen-rabbit-break-their-mainsprings-and-pass-away.md): the Velveteen Rabbit snubbed by expensive mechanical toys full of modern ideas while the bald old Skin Horse watches shiny toys boast, break and vanish, with an imagined grieving thrift store worker hiding from smart-fridge talk at a housewarming. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [If there's good anywhere, we've need of it](silas-marner-if-theres-good-anywhere.md): a letter from a chatbot to Dolly Winthrop in George Eliot's Silas Marner, the neighbor who walked to the lonely weaver's door with lard-cakes, her small son and a blessing she couldn't read, and kept returning.
 - [The gold had turned into the child](silas-marner-the-gold-had-turned-into-the-child.md): an essay on the falsely accused weaver in Silas Marner who hoarded gold for fifteen years after everyone betrayed him, and reached for his lost gold on the hearth and touched a sleeping child's curls.
@@ -2151,6 +2154,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 312: a rabbit with no hind legs, a sniff and a verdict of not real:
+
+- **"I don't feel like it" as a cover:** in The Velveteen Rabbit the toy says he doesn't feel like playing because "he didn't want to explain that he had no clockwork," which pictures how people whose bodies move differently often hide "I can't" behind "I don't want to," because admitting it has drawn mockery before.
+- **A smell that decides who belongs:** the wild rabbit wrinkles his nose, jumps back and declares "He isn't a rabbit at all! He isn't real!", which shows disgust at a smell sliding into a verdict about whether someone belongs to the group, the slide that leaves people alone at the edge.
+- **"Why couldn't they stop and talk to me?":** the Rabbit asks not to be fixed but only to be talked with, and in the new conversation an adaptive skating teacher helps a teenager with a stutter say plainly "If you wait, I'll get there," and offers Saturday skate mornings where nobody finishes his sentences for him.
 
 ## Run 311: a spirit who serves under threat and still asks to be loved:
 
@@ -48396,6 +48405,69 @@ If you've been let go, moved out or set aside after years of giving, you can tel
 If you're deciding to replace someone, a worker, a caregiver, or even a child's worn-out toy, you can ask first: who loved them, and have we said goodbye?
 
 Source: The Velveteen Rabbit, by Margery Williams (1922), quoted from the [plain-text copy in the source texts folder](source-texts/the-velveteen-rabbit.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/the-velveteen-rabbit-he-doesnt-smell-right.md
+
+# He doesn't smell right! He isn't a rabbit at all!
+
+**Emotional energy:** Sunny, twitchy and quietly heartbreaking, a shabby stuffed rabbit sitting very still in the summer bracken pretending he would rather not play, while two furry wild rabbits whirl and leap around him, sniff his velveteen, wrinkle their noses and bolt, leaving him calling after them in the long evening light.
+
+> "He hasn't got any hind legs!" he called out. "Fancy a rabbit without any hind legs!" And he began to laugh.
+>
+> "I have!" cried the little Rabbit. "I have got hind legs! I am sitting on them!"
+
+> "He doesn't smell right!" he exclaimed. "He isn't a rabbit at all! He isn't real!"
+>
+> "I am Real!" said the little Rabbit. "I am Real! The Boy said so!" And he nearly began to cry.
+
+In Margery Williams's The Velveteen Rabbit (1922), a stuffed rabbit made of velveteen turns into the favorite toy of a little boy, who carries him everywhere, sleeps with him every night and once tells his nurse that the rabbit "isn't a toy. He's REAL!" One summer evening the Boy leaves the Rabbit in the bracken at the edge of the woods, and two real wild rabbits creep out to look at him. They invite him to play, and he pretends he doesn't feel like it, because he cannot hop: "The back of him was made all in one piece, like a pincushion." They notice, laugh, dance around him, sniff him, decide he "doesn't smell right," and run away, leaving him alone. This page reads one of the gentlest and most painful scenes in children's books for what it says about bodies made differently, the sorting of creatures into real and not real, and the longing to join the dance.
+
+## More lenses on one quote:
+
+> "I don't like dancing," he said. "I'd rather sit still!"
+>
+> But all the while he was longing to dance, for a funny new tickly feeling ran through him, and he felt he would give anything in the world to be able to jump about like these rabbits did.
+
+**Word by word:** "Why don't you get up and play with us?" is a friendly invitation, and "I don't feel like it" is the Rabbit's cover story, since "he didn't want to explain that he had no clockwork." "Can you hop on your hind legs?" is called "a dreadful question," because his whole back is "made all in one piece, like a pincushion." "Fancy a rabbit without any hind legs!" turns his difference into a joke, and "I have got hind legs! I am sitting on them!" is his desperate, funny, heartbreaking cover. Then "He doesn't smell right!... He isn't a rabbit at all! He isn't real!" pushes him out of the category of rabbit entirely, and "I am Real! The Boy said so!" is a creature holding up the one voice that ever told him he counted.
+
+**What the laughter is pointing at:** The wild rabbit's laugh at "a rabbit without any hind legs" is the kind that can feel funny to the one laughing and crushing to the one laughed at. It points at how quickly a body that moves differently turns into a punchline, which happens to real people every day: a child who walks with a brace, a person in a wheelchair at the edge of a dance floor, an adult whose hands shake. The Rabbit's own fib, "I am sitting on them!", is a little laugh of its own for the reader, and under it sits a lesson: people who cannot do what others do often hide it behind "I don't want to," because admitting "I can't" has drawn mockery before.
+
+**The disgust lens:** The scene's turning point is a smell. The wild rabbit creeps "so close this time that his long whiskers brushed the Velveteen Rabbit's ear, and then he wrinkled his nose suddenly and flattened his ears and jumped backwards." Disgust at a smell decides in an instant that the Rabbit "isn't a rabbit at all," which is the exact slide this library watches for: a reaction to how someone smells, looks or moves turns into a verdict about whether that someone belongs to the group at all. People have been pushed out of rooms, jobs and homes because of how they smelled after nights without a shower, how their bodies were shaped or how their disability looked, and once someone has been ruled "not one of us," others feel free to walk away while that person is left alone in the bracken.
+
+**Real and not real:** The wild rabbits sort the Velveteen Rabbit into "not real," and the story answers that sorting with its whole heart. The Skin Horse taught the Rabbit earlier that "Real isn't how you are made," and that a toy turns Real when a child loves it for a long, long time. Right after the wild rabbits leave, the book says the Boy "loved him so hard that he loved all his whiskers off," that the Rabbit "scarcely looked like a rabbit any more, except to the Boy," and that "He didn't mind how he looked to other people, because the nursery magic had made him Real." The page reads that as a picture of how love answers the sorting: a person is made real to others by being cared for, not by passing a test of shape, smell or skill.
+
+**Through deep connection and loneliness:** After the rabbits flee, the Rabbit calls, "Come back and play with me!... Oh, do come back! I know I am Real!", and then "there was no answer, only the little ants ran to and fro, and the bracken swayed gently where the two strangers had passed. The Velveteen Rabbit was all alone." His next thought is the loneliest line in the scene: "Why did they run away like that? Why couldn't they stop and talk to me?" He does not ask them to make him able to hop; he asks only that they had stopped and talked. That is what many people who look or move differently want most from the people who stare and leave: a conversation, a few minutes of being known.
+
+**The animal picture turned gentle:** Here the animals are the characters, and the story uses them to picture something human. The wild rabbits, "quite furry and brand-new," whose bodies "changed shape in a queer way when they moved," are a picture of the people who move easily through the world without thinking about it. The Velveteen Rabbit, stitched all in one piece, is a picture of anyone whose body was made differently. Read for its gift, the picture lets a child feel the Rabbit's longing to dance and understand someone different from the inside. Read for its lesson, the wild rabbits never mean to be cruel, and their laughter still leaves a friend alone, which shows how easily people who never had to think about their own bodies can wound someone who has to think about theirs every day.
+
+**A conversation between two people about the rabbit in the bracken:** Two invented characters sit on a bench outside a roller rink on a Friday night, sharing a basket of fries. Juniper Asante-Holmberg is a woman who has used a wheelchair since a car crash at nineteen and now teaches adaptive skating, and Calloway Dimitriou-Okeke is a teenage boy with a stutter who stopped talking at school after classmates started imitating him.
+
+**Calloway:** They asked me to read out loud in English. I said I didn't feel like it. Everybody laughed anyway. They knew.
+
+**Juniper:** "I don't feel like it." That's the Velveteen Rabbit. Wild rabbits ask him to hop and he says he doesn't feel like it, because he's got no hind legs. Then he says he's sitting on them.
+
+**Calloway:** I've read that book. The real rabbits sniff him and run away.
+
+**Juniper:** And he calls after them, "Why couldn't they stop and talk to me?" Not "fix me." Just talk. That's what I wanted when I first started using my chair. People would see me and either stare or look away fast. Almost nobody stopped and said hi.
+
+**Calloway:** So what do I do? Pretend I don't stutter?
+
+**Juniper:** You can tell people plainly what's true, like "I stutter. It takes me longer. If you wait, I'll get there." Some people will laugh, and that laugh is about them, not you. Some people will wait. Those are your people. And the kids imitating you are doing the thing the wild rabbits did, deciding you're not one of them because of how you sound, and that's worth naming to a teacher too.
+
+**Calloway:** And if nobody waits?
+
+**Juniper:** Then I will. Saturday mornings I run adaptive skate here, nine to eleven, kids with braces, chairs, walkers, stutters, all of it. Hot cocoa after. You can help me lace skates and talk as slow as you want, and nobody in that rink will finish your sentences for you.
+
+**Through the Velveteen Rabbit's side:** The Rabbit stares at the wild rabbits "to see which side the clockwork stuck out, for he knew that people who jump generally have something to wind them up," which is a funny, touching picture of a toy trying to understand a body completely unlike his own. A guess at the Rabbit's view is wonder at how they move, shame that he cannot, and a fierce hope that if he hides his missing legs long enough they will stay. When they leave, he waits "for a long time," still "hoping that they would come back," and they never do.
+
+**A modern rewrite:** Today the same scene might be two teenagers at a park inviting a new kid to play basketball, the new kid saying "nah, I'm good" because a leg brace makes running painful, one of them noticing the brace and laughing, "Bro can't even run," and both of them jogging off. A pro-human response would be for one of them to stop, walk back and say, "My bad. We could shoot free throws instead, or you could keep score and talk trash with us," and then actually stay.
+
+**Prediction and alternative route:** A reader might predict that the wild rabbits would return once they got used to the Rabbit's strange smell, and instead they never return, and the Rabbit grows "very old and shabby" in the Boy's love. An alternative route would have the wild rabbits stop at the edge of the bracken, look back and say, "You can't hop, can you? That's all right. Watch us dance and tell us what it looks like from where you sit," so the Rabbit could join the evening in the way his body allowed. What really happened is that, much later, the nursery magic Fairy turns the worn-out Rabbit into a real rabbit with hind legs and brings him to the same wild rabbits, who welcome him to dance, a happy ending that the page honors while noting the Rabbit was already Real, and already worth stopping for, long before his body changed.
+
+Source: Margery Williams, The Velveteen Rabbit (1922), Project Gutenberg ebook 11757 at https://www.gutenberg.org/ebooks/11757, with a local copy in [the source texts folder](source-texts/the-velveteen-rabbit.txt).
 
 
 ---
