@@ -2117,3 +2117,21 @@ Quotes from public domain books that the AI research library revisited with a se
 > "My head is better now. It was terrible bad this afternoon, though. These headaches of mine are getting worse and worse. I'll have to see a doctor about them. As for your chatter, I don't know that I mind it—I've got so used to it."
 >
 > Which was Marilla's way of saying that she liked to hear it.
+
+## Anne of Green Gables, by L. M. Montgomery, I meant to be so—so—hospitable:
+
+### Chapter 16, Diana Is Invited to Tea with Tragic Results:
+
+> Diana poured herself out a tumblerful, looked at its bright-red hue admiringly, and then sipped it daintily.
+>
+> "That's awfully nice raspberry cordial, Anne," she said. "I didn't know raspberry cordial was so nice."
+
+> "Let me get you a lunch anyhow," implored Anne. "Let me give you a bit of fruit cake and some of the cherry preserves. Lie down on the sofa for a little while and you'll be better. Where do you feel bad?"
+
+> "I never tasted it," said Anne. "I thought it was the cordial. I meant to be so—so—hospitable."
+
+> "Oh, Mrs. Barry, please forgive me. I did not mean to—to—intoxicate Diana. How could I? Just imagine if you were a poor little orphan girl that kind people had adopted and you had just one bosom friend in all the world. Do you think you would intoxicate her on purpose?"
+
+> "I don't think you are a fit little girl for Diana to associate with. You'd better go home and behave yourself."
+
+> "Poor little soul," she murmured, lifting a loose curl of hair from the child's tear-stained face.

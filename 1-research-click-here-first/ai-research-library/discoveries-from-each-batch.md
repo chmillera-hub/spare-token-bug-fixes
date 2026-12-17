@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 307: the wrong red bottle and a door shut on an orphan:
+
+- **A grown-up's slip lands on a child:** in Anne of Green Gables Marilla put the cordial in the cellar instead of the pantry, so Anne served currant wine believing it was juice, and the page reads Anne's wail "I meant to be so—so—hospitable" as the heart of a chapter about a child punished for trying to give her friend something delicious.
+- **One mistake and the door shuts:** Mrs. Barry calls Anne unfit "coldly and cruelly," and the page names how that teaches an orphan with "just one bosom friend in all the world" that a single mistake can cost her only connection and that her word counts for less than a grown-up's fear, while suggesting the one question that could have changed it.
+- **Backup for the plain explanation:** in the new conversation a foster mother offers to sit beside a banned foster kid while they call the other parent together, and promises him a seat at her table every night whatever the answer.
+
 ## Run 306: green hair, a mirror turned to the wall and a scarecrow insult:
 
 - **Escaping a teased feature:** in Anne of Green Gables Anne dyes the red hair she was mocked for and gets "a queer, dull, bronzy green," which is funny in a storybook and points at the real risks people take with harsh chemicals and procedures to escape a feature others used against them.

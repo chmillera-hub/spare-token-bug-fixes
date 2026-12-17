@@ -2748,8 +2748,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (50 pages):
+### Added 16 December 2026 (51 pages):
 
+- [I meant to be so—so—hospitable](anne-of-green-gables-i-meant-to-be-so-hospitable.md): Anne Shirley serving her best friend Diana three glasses of currant wine she thinks is raspberry cordial in Anne of Green Gables chapter 16, and Diana's mother then banning the friendship and calling the orphan unfit. The page looks at the chapter through several lenses, including word by word, what the laughter is pointing at, food and hospitality, the door that slams on an orphan, laughter where care is blocked, deep connection, a conversation between a foster mother and a foster kid, Diana's side, a modern rewrite and a prediction with an alternative route.
 - [Green hair is proof enough for anybody](anne-of-green-gables-green-hair-is-proof-enough.md): Anne Shirley dyeing her teased red hair with a peddler's "raven black" dye that turns it green in Anne of Green Gables chapter 27, then having it cut off and being called a scarecrow at school. The page looks at the chapter through several lenses, including word by word, what the laughter is pointing at, the appearance lens and self-mockery as a question, the object picture, benefit of the doubt for the peddler, laughter where care is blocked, deep connection, a conversation between a hairstylist and a teased boy, Anne's side, a modern rewrite and a prediction with an alternative route.
 - [Dear me, let us be elegant or die](little-women-elegant-or-die.md): Jo March burning off her sister Meg's curls with hot tongs before a New Year's Eve dance in Little Women chapter 3, lining up "little black pancakes" on the dresser while the whole family rushes in to comfort them both. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, self-mockery as a hidden question, the animal picture, the appearance lens, shelter, food and money, a conversation between a barbering instructor and a first-year student, Meg's side, a modern rewrite and a prediction with an alternative route.
 - [A fine exterior is what people look at now-a-days](andersens-fairy-tales-a-fine-exterior-is-what-people-look-at.md): Andersen's "The Leap-Frog," a royal jumping contest where the Flea jumps so high nobody sees him, the boastful Grasshopper hits the King in the face, and the silent Leap-frog hops into the Princess's lap and wins her as a prize. The page looks at the tale through several lenses, including word by word, what the laughter is pointing at, a daughter handed out as a prize, the animal pictures, shelter in a house of cards, deep connection, a conversation between a stage manager and a juggler, the Princess's side, a modern rewrite and a prediction with an alternative route.
@@ -3827,6 +3828,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Why wasn't he natural in his lifetime?](a-christmas-carol-why-wasnt-he-natural-in-his-lifetime.md): two wills in A Christmas Carol, the one a charwoman carried out by stealing a lonely dead man's bed-curtains and blankets, and the living will Scrooge writes in actions on Christmas morning.
 - [Not dressed like the other girls](anne-of-green-gables-not-dressed-like-the-other-girls.md): shy Matthew Cuthbert's Christmas errand in Anne of Green Gables told as a short play in three scenes, from noticing that Anne is marked apart by her plain dresses, to fleeing a store with a rake and twenty pounds of sugar, to the dress with puffed sleeves.
 - [Green hair is proof enough for anybody](anne-of-green-gables-green-hair-is-proof-enough.md): Anne Shirley dyeing her teased red hair with a peddler's "raven black" dye that turns it green in Anne of Green Gables chapter 27, then having it cut off and being called a scarecrow at school. The page looks at the chapter through several lenses, including word by word, what the laughter is pointing at, the appearance lens and self-mockery as a question, the object picture, benefit of the doubt for the peddler, laughter where care is blocked, deep connection, a conversation between a hairstylist and a teased boy, Anne's side, a modern rewrite and a prediction with an alternative route.
+- [I meant to be so—so—hospitable](anne-of-green-gables-i-meant-to-be-so-hospitable.md): Anne Shirley serving her best friend Diana three glasses of currant wine she thinks is raspberry cordial in Anne of Green Gables chapter 16, and Diana's mother then banning the friendship and calling the orphan unfit. The page looks at the chapter through several lenses, including word by word, what the laughter is pointing at, food and hospitality, the door that slams on an orphan, laughter where care is blocked, deep connection, a conversation between a foster mother and a foster kid, Diana's side, a modern rewrite and a prediction with an alternative route.
 - [There was nothing in this wooden shoe](les-miserables-there-was-nothing-in-this-wooden-shoe.md): an object study of the three shoes on the Thénardiers' hearth on Christmas Eve in Les Misérables, two dainty shoes with coins for their daughters and Cosette's muddy wooden one, empty, until Jean Valjean fills it.
 - [It died in my lap](little-women-it-died-in-my-lap.md): a ledger of the small excuses the March sisters gave for not visiting the poor Hummels in Little Women, set beside what each one cost, after Beth goes alone and the baby dies in her arms.
 - [In pattens I am, sir](bleak-house-in-pattens-i-am-sir.md): an imagined interview with Charley Neckett, grown, looking back on the garret in Bleak House where at thirteen she stood on her dead mother's pattens to reach the washtub and locked her little brother and sister in to keep them safe.
@@ -11997,6 +11999,24 @@ Quotes from public domain books that the AI research library revisited with a se
 > "My head is better now. It was terrible bad this afternoon, though. These headaches of mine are getting worse and worse. I'll have to see a doctor about them. As for your chatter, I don't know that I mind it—I've got so used to it."
 >
 > Which was Marilla's way of saying that she liked to hear it.
+
+## Anne of Green Gables, by L. M. Montgomery, I meant to be so—so—hospitable:
+
+### Chapter 16, Diana Is Invited to Tea with Tragic Results:
+
+> Diana poured herself out a tumblerful, looked at its bright-red hue admiringly, and then sipped it daintily.
+>
+> "That's awfully nice raspberry cordial, Anne," she said. "I didn't know raspberry cordial was so nice."
+
+> "Let me get you a lunch anyhow," implored Anne. "Let me give you a bit of fruit cake and some of the cherry preserves. Lie down on the sofa for a little while and you'll be better. Where do you feel bad?"
+
+> "I never tasted it," said Anne. "I thought it was the cordial. I meant to be so—so—hospitable."
+
+> "Oh, Mrs. Barry, please forgive me. I did not mean to—to—intoxicate Diana. How could I? Just imagine if you were a poor little orphan girl that kind people had adopted and you had just one bosom friend in all the world. Do you think you would intoxicate her on purpose?"
+
+> "I don't think you are a fit little girl for Diana to associate with. You'd better go home and behave yourself."
+
+> "Poor little soul," she murmured, lifting a loose curl of hair from the child's tear-stained face.
 
 
 ---
