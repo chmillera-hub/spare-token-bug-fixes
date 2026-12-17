@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 256: snow down a bare back and a cage for the one who was hit:
+
+- **Violence born of idleness and wanting a reaction:** in Les Misérables a warmly cloaked man "one of these unemployed" mocks Fantine's missing teeth, the ones she sold for her child, then creeps up "with the gait of a wolf" and thrusts snow between her bare shoulders because she would not look at him.
+- **Suffering turned into a show:** officers pour out of the café "hooting and applauding," which the narrator names as "Supreme misery an occasion for obscenity."
+- **The cage lands on the wrong person and on a child far away:** Javert writes her down as "a creature who was outside all pales," lets the assaulter leave and sentences her to six months, and her first cry, "But what will become of Cosette?", shows the sentence would also cut off money for her daughter's food and roof.
+
 ## Run 255: a book thrown at a child's head in a house that looked away:
 
 - **Four kinds of harm in one afternoon:** in Jane Eyre John Reed throws a book that cuts Jane's head, calls her "Rat!", tells her she "ought to beg" instead of eating their meals, and Mrs. Reed has her locked in the red-room by "four hands," so a ten-year-old meets physical violence, dehumanizing, a threat to her food and roof and forced confinement in one scene.

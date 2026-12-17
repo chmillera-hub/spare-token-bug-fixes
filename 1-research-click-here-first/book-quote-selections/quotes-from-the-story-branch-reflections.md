@@ -1051,3 +1051,23 @@ Quotes from public domain books that the AI research library revisited with a se
 ### Chapter 2:
 
 > "No; you are less than a servant, for you do nothing for your keep. There, sit down, and think over your wickedness."
+
+## Les Misérables, by Victor Hugo, My hair will grow again, but my teeth!:
+
+### Volume I, Book Fifth, Chapter XII, M. Bamatabois's Inactivity:
+
+> Each time that the woman passed in front of him, he bestowed on her, together with a puff from his cigar, some apostrophe which he considered witty and mirthful, such as, "How ugly you are!—Will you get out of my sight?—You have no teeth!" etc., etc.
+
+> The small effect which he produced no doubt piqued the lounger; and taking advantage of a moment when her back was turned, he crept up behind her with the gait of a wolf, and stifling his laugh, bent down, picked up a handful of snow from the pavement, and thrust it abruptly into her back, between her bare shoulders.
+
+> At the noise thus produced, the officers ran out in throngs from the café, passers-by collected, and a large and merry circle, hooting and applauding, was formed around this whirlwind composed of two beings, whom there was some difficulty in recognizing as a man and a woman
+
+### Volume I, Book Fifth, Chapter XIII, The Solution of Some Questions Connected with the Municipal Police:
+
+> The cloud of spectators followed, jesting, in a paroxysm of delight. Supreme misery an occasion for obscenity.
+
+> Then, turning to Fantine, "You are to have six months of it." The unhappy woman shuddered.
+
+> "Six months! six months of prison!" she exclaimed. "Six months in which to earn seven sous a day! But what will become of Cosette? My daughter! my daughter!
+
+> Has any one the right to put snow down our backs when we are walking along peaceably, and doing no harm to any one?
