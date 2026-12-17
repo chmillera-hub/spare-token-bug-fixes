@@ -2,7 +2,7 @@
 
 *Two imagined conversations about Hitler, Christ, and radical nonviolence*
 
-[Back to Astra 6.3](README.md) · [I. What do you hate about Christ?](#i-what-do-you-hate-about-christ) · [II. The officers are on their way](#ii-the-officers-are-on-their-way)
+[General Reflections](README.md) · [Astra 6.3](../README.md) · [I. What do you hate about Christ?](#i-what-do-you-hate-about-christ) · [II. The officers are on their way](#ii-the-officers-are-on-their-way)
 
 All the dialogue here is invented, including the words given to Jesus and Hitler. The officer and the Jewish family are fictional. The second conversation imagines an alternative course of events. Neither scene records historical testimony.
 
@@ -568,4 +568,4 @@ And that includes you.
 - Richard Steigmann-Gall, [“Gottgläubig”](https://www.cambridge.org/core/books/abs/holy-reich/gottglaubig/8B13A62415D52812913C2B8F6E85F530), considers changing Nazi attitudes toward Christianity.
 - The United States Holocaust Memorial Museum’s [“Defining the Enemy”](https://encyclopedia.ushmm.org/content/en/article/defining-the-enemy) documents how Nazi propaganda cast Jews and other targeted groups as threats.
 
-[Back to Astra 6.3](README.md)
+[General Reflections](README.md) · [Astra 6.3](../README.md)

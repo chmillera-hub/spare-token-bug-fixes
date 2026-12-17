@@ -121,7 +121,7 @@ I don’t know which cupboards I’m allowed to open.
 
 Give a guest basic supplies without making them confess what’s missing. It’s a pleasure to discover you’re also the household expert at something by breakfast.
 
-**Source:** Jerome K. Jerome, *Three Men in a Boat (To Say Nothing of the Dog)*, 1889, Chapter IV. Project Gutenberg eBook [#308](https://www.gutenberg.org/ebooks/308), with a local copy in [the source texts folder](../source-texts/three-men-in-a-boat.txt).
+**Source:** Jerome K. Jerome, *Three Men in a Boat (To Say Nothing of the Dog)*, 1889, Chapter IV. Project Gutenberg eBook [#308](https://www.gutenberg.org/ebooks/308), with a local copy in [the source texts folder](../../source-texts/three-men-in-a-boat.txt).
 
 ---
 
@@ -215,7 +215,7 @@ If I make a fuss, Mother and I may dine alone for the rest of the year.
 
 Invite Miss Bates directly. Offer transport home that doesn’t depend on the person who embarrassed her. A woman with few invitations deserves the delicious freedom to turn one down.
 
-**Source:** Jane Austen, *Emma*, 1815 (title page dated 1816), Volume III, Chapter VII, with the visit in Chapter VIII. Project Gutenberg eBook [#158](https://www.gutenberg.org/ebooks/158), with a local copy in [the source texts folder](../source-texts/emma.txt).
+**Source:** Jane Austen, *Emma*, 1815 (title page dated 1816), Volume III, Chapter VII, with the visit in Chapter VIII. Project Gutenberg eBook [#158](https://www.gutenberg.org/ebooks/158), with a local copy in [the source texts folder](../../source-texts/emma.txt).
 
 ---
 
@@ -315,7 +315,7 @@ What if I’m ill on Tuesday?
 
 Before accepting any arrangement that gives one person control of somebody else’s movement, ask the person wearing the device to demonstrate how they can take it off unaided. Be ready to abandon the arrangement.
 
-**Source:** L. Frank Baum, *The Wonderful Wizard of Oz*, 1900, Chapter X, “The Guardian of the Gates,” and Chapter XV, “The Discovery of Oz, the Terrible.” Project Gutenberg eBook [#55](https://www.gutenberg.org/ebooks/55), with a local copy in [the source texts folder](../source-texts/the-wonderful-wizard-of-oz.txt).
+**Source:** L. Frank Baum, *The Wonderful Wizard of Oz*, 1900, Chapter X, “The Guardian of the Gates,” and Chapter XV, “The Discovery of Oz, the Terrible.” Project Gutenberg eBook [#55](https://www.gutenberg.org/ebooks/55), with a local copy in [the source texts folder](../../source-texts/the-wonderful-wizard-of-oz.txt).
 
 ---
 
@@ -415,7 +415,7 @@ Who ordered the work to continue while we couldn’t see his legs?
 
 Write down when danger was first reported and who could have halted the work. Give the workers a copy and a say in whether the revised arrangement is safe enough to resume.
 
-**Source:** Herman Melville, *Moby-Dick; or, The Whale*, 1851, Chapter 72, “The Monkey-Rope.” Project Gutenberg eBook [#2701](https://www.gutenberg.org/ebooks/2701), with a local copy in [the source texts folder](../source-texts/moby-dick.txt).
+**Source:** Herman Melville, *Moby-Dick; or, The Whale*, 1851, Chapter 72, “The Monkey-Rope.” Project Gutenberg eBook [#2701](https://www.gutenberg.org/ebooks/2701), with a local copy in [the source texts folder](../../source-texts/moby-dick.txt).
 
 ---
 
@@ -513,7 +513,7 @@ If there’s nothing to fix, why would he want me here?
 
 Offer the time you can give. If you both want to pick up the thread later, remember where the storyteller left off. The next conversation can begin there without a second recital of the whole injury.
 
-**Source:** Lewis Carroll, *Alice’s Adventures in Wonderland*, 1865, Chapter III, “A Caucus-Race and a Long Tale.” Project Gutenberg eBook [#11](https://www.gutenberg.org/ebooks/11), with a local copy in [the source texts folder](../source-texts/alices-adventures-in-wonderland.txt).
+**Source:** Lewis Carroll, *Alice’s Adventures in Wonderland*, 1865, Chapter III, “A Caucus-Race and a Long Tale.” Project Gutenberg eBook [#11](https://www.gutenberg.org/ebooks/11), with a local copy in [the source texts folder](../../source-texts/alices-adventures-in-wonderland.txt).
 
 ---
 
@@ -614,7 +614,7 @@ Was he going to let me paint anyway?
 
 Let the boys compare what they paid. Tom can return the toys and replace the food. If anybody wants a lesson in painting afterward, put two brushes out and let them decide who teaches.
 
-**Source:** Mark Twain, *The Adventures of Tom Sawyer*, 1876, Chapter II. Project Gutenberg eBook [#74](https://www.gutenberg.org/ebooks/74), with a local copy in [the source texts folder](../source-texts/the-adventures-of-tom-sawyer.txt).
+**Source:** Mark Twain, *The Adventures of Tom Sawyer*, 1876, Chapter II. Project Gutenberg eBook [#74](https://www.gutenberg.org/ebooks/74), with a local copy in [the source texts folder](../../source-texts/the-adventures-of-tom-sawyer.txt).
 
 ---
 
@@ -706,7 +706,7 @@ I can hear myself think back here.
 
 Friends can agree on a regular private way to talk about life at home. Keep writing through the weeks when all you get is news of the beans.
 
-**Source:** Jane Austen, *Pride and Prejudice*, 1813, Chapter XXX. Project Gutenberg eBook [#1342](https://www.gutenberg.org/ebooks/1342), with a local copy in [the source texts folder](../source-texts/pride-and-prejudice.txt).
+**Source:** Jane Austen, *Pride and Prejudice*, 1813, Chapter XXX. Project Gutenberg eBook [#1342](https://www.gutenberg.org/ebooks/1342), with a local copy in [the source texts folder](../../source-texts/pride-and-prejudice.txt).
 
 ---
 
@@ -805,7 +805,7 @@ Wendy puts the needle away.
 
 Agree beforehand what counts as finished. When someone mends your clothes, arrange to cover their costs and take a turn at something that frees up their evening. Ask what they want that evening for.
 
-**Source:** J. M. Barrie, *Peter and Wendy* (Gutenberg title *Peter Pan*), 1911, Chapter III. Project Gutenberg eBook [#16](https://www.gutenberg.org/ebooks/16), with a local copy in [the source texts folder](../source-texts/peter-and-wendy.txt).
+**Source:** J. M. Barrie, *Peter and Wendy* (Gutenberg title *Peter Pan*), 1911, Chapter III. Project Gutenberg eBook [#16](https://www.gutenberg.org/ebooks/16), with a local copy in [the source texts folder](../../source-texts/peter-and-wendy.txt).
 
 ---
 
@@ -905,7 +905,7 @@ Who was sitting opposite me the last time I had this?
 
 Make room for company that asks very little of a returning person. Share a meal or a kitchen job. Offer another date before you leave so they know this evening can happen twice.
 
-**Source:** Robert Louis Stevenson, *Treasure Island*, 1883, Chapter XV, “The Man of the Island,” and Chapter XIX, “Narrative Resumed by Jim Hawkins: The Garrison in the Stockade.” Project Gutenberg eBook [#120](https://www.gutenberg.org/ebooks/120), with a local copy in [the source texts folder](../source-texts/treasure-island.txt).
+**Source:** Robert Louis Stevenson, *Treasure Island*, 1883, Chapter XV, “The Man of the Island,” and Chapter XIX, “Narrative Resumed by Jim Hawkins: The Garrison in the Stockade.” Project Gutenberg eBook [#120](https://www.gutenberg.org/ebooks/120), with a local copy in [the source texts folder](../../source-texts/treasure-island.txt).
 
 ---
 
@@ -999,7 +999,7 @@ His companion adds, “She picked them for him.”
 
 If a family is sorting a missing person’s belongings, ask before treating the objects as a memorial. Offer to store a box through a move. Agree how the owner can get it back, even at short notice.
 
-**Source:** H. G. Wells, *The Time Machine*, 1895, Chapter X and the Epilogue. Project Gutenberg eBook [#35](https://www.gutenberg.org/ebooks/35), with a local copy in [the source texts folder](../source-texts/the-time-machine.txt).
+**Source:** H. G. Wells, *The Time Machine*, 1895, Chapter X and the Epilogue. Project Gutenberg eBook [#35](https://www.gutenberg.org/ebooks/35), with a local copy in [the source texts folder](../../source-texts/the-time-machine.txt).
 
 ---
 
@@ -1106,7 +1106,7 @@ I can take the night watch.
 
 When two people curl up together, leave each a comfortable way out. A person can love being held and still need to shift, cool down or go to sleep alone.
 
-**Source:** L. Frank Baum, *The Life and Adventures of Santa Claus*, 1902, Part Two, “Manhood,” Chapter 3, “How the Ryls Colored the Toys.” Project Gutenberg eBook [#520](https://www.gutenberg.org/ebooks/520), with a local copy in [the source texts folder](../source-texts/the-life-and-adventures-of-santa-claus.txt).
+**Source:** L. Frank Baum, *The Life and Adventures of Santa Claus*, 1902, Part Two, “Manhood,” Chapter 3, “How the Ryls Colored the Toys.” Project Gutenberg eBook [#520](https://www.gutenberg.org/ebooks/520), with a local copy in [the source texts folder](../../source-texts/the-life-and-adventures-of-santa-claus.txt).
 
 ---
 
@@ -1308,7 +1308,7 @@ It made room for its voice to come out.
 
 Show a new arrival where help is available and how to ask quietly. Check that somebody really does answer overnight. Let people know ahead of time who will be coming into the sleeping area.
 
-**Source:** Jack London, *The Call of the Wild*, 1903, Chapter II, “The Law of Club and Fang.” Project Gutenberg eBook [#215](https://www.gutenberg.org/ebooks/215), with a local copy in [the source texts folder](../source-texts/the-call-of-the-wild.txt).
+**Source:** Jack London, *The Call of the Wild*, 1903, Chapter II, “The Law of Club and Fang.” Project Gutenberg eBook [#215](https://www.gutenberg.org/ebooks/215), with a local copy in [the source texts folder](../../source-texts/the-call-of-the-wild.txt).
 
 ---
 
@@ -1411,7 +1411,7 @@ Who decided we had to leave in ten minutes?
 
 Give workers funds and authority to report an expensive mistake immediately. Before passing along a charge, account for every day somebody with the means to stop the loss chose to let it run.
 
-**Source:** Jules Verne, *Around the World in Eighty Days*, 1873, Chapters XXXV and XXXVII. Project Gutenberg eBook [#103](https://www.gutenberg.org/ebooks/103), with a local copy in [the source texts folder](../source-texts/around-the-world-in-eighty-days.txt).
+**Source:** Jules Verne, *Around the World in Eighty Days*, 1873, Chapters XXXV and XXXVII. Project Gutenberg eBook [#103](https://www.gutenberg.org/ebooks/103), with a local copy in [the source texts folder](../../source-texts/around-the-world-in-eighty-days.txt).
 
 ---
 
@@ -1512,7 +1512,7 @@ Somebody’s coming.
 
 Offer privacy, a safe place to keep the notebook and time free from interruption. Ask later whether the arrangement helped. Leave the notebook shut even if the answer is hard to understand.
 
-**Source:** Charlotte Perkins Gilman, *The Yellow Wallpaper*, 1892, unnumbered journal sequence, second entry, after two weeks at the house, and final entry. Project Gutenberg eBook [#1952](https://www.gutenberg.org/ebooks/1952), with a local copy in [the source texts folder](../source-texts/the-yellow-wallpaper.txt).
+**Source:** Charlotte Perkins Gilman, *The Yellow Wallpaper*, 1892, unnumbered journal sequence, second entry, after two weeks at the house, and final entry. Project Gutenberg eBook [#1952](https://www.gutenberg.org/ebooks/1952), with a local copy in [the source texts folder](../../source-texts/the-yellow-wallpaper.txt).
 
 ---
 
@@ -1606,7 +1606,7 @@ What was she about to ask me?
 
 If you’ve kept somebody waiting, ask what the delay cost. Cover the extra fare or the sitter where you can. Offer to meet again on their side of town, with the understanding that they may have better uses for the afternoon.
 
-**Source:** Oscar Wilde, *The Picture of Dorian Gray*, expanded book edition, 1891, Chapter IV. Project Gutenberg eBook [#174](https://www.gutenberg.org/ebooks/174), with a local copy in [the source texts folder](../source-texts/the-picture-of-dorian-gray.txt).
+**Source:** Oscar Wilde, *The Picture of Dorian Gray*, expanded book edition, 1891, Chapter IV. Project Gutenberg eBook [#174](https://www.gutenberg.org/ebooks/174), with a local copy in [the source texts folder](../../source-texts/the-picture-of-dorian-gray.txt).
 
 ---
 
@@ -1704,7 +1704,7 @@ I could lose another year of my children’s lives.
 
 When you hold information someone needs to regain their freedom, get it to them promptly through a channel they trust. Ask what resources they need to act on it. Save the long account of your moral struggle for a different audience.
 
-**Source:** Mark Twain, *Adventures of Huckleberry Finn*, 1884 (United States edition 1885), Chapter XXXI, with the outcome in Chapter XLII. Project Gutenberg eBook [#76](https://www.gutenberg.org/ebooks/76), with a local copy in [the source texts folder](../source-texts/adventures-of-huckleberry-finn.txt).
+**Source:** Mark Twain, *Adventures of Huckleberry Finn*, 1884 (United States edition 1885), Chapter XXXI, with the outcome in Chapter XLII. Project Gutenberg eBook [#76](https://www.gutenberg.org/ebooks/76), with a local copy in [the source texts folder](../../source-texts/adventures-of-huckleberry-finn.txt).
 
 ---
 
@@ -1906,7 +1906,7 @@ I wonder what his favorite is.
 
 Try an evening when each person brings one piece of music and a memory that goes with it. Either can ask for quiet. Companionship can survive a piece ending halfway through.
 
-**Source:** Arthur Conan Doyle, *A Study in Scarlet*, 1887, Part I, Chapter II. Project Gutenberg eBook [#244](https://www.gutenberg.org/ebooks/244), with a local copy in [the source texts folder](../source-texts/a-study-in-scarlet.txt).
+**Source:** Arthur Conan Doyle, *A Study in Scarlet*, 1887, Part I, Chapter II. Project Gutenberg eBook [#244](https://www.gutenberg.org/ebooks/244), with a local copy in [the source texts folder](../../source-texts/a-study-in-scarlet.txt).
 
 ---
 
@@ -2005,4 +2005,4 @@ Alice is already running. She misses it.
 
 When you ask someone to see you off, tell them where they can turn back. If you want company at the far end too, arrange for someone there to meet you. The friend you left waving has a journey of her own.
 
-**Source:** Lewis Carroll, *Through the Looking-Glass, and What Alice Found There*, published 1871 (title page dated 1872), Chapter VIII, “It’s my own Invention.” Project Gutenberg eBook [#12](https://www.gutenberg.org/ebooks/12), with a local copy in [the source texts folder](../source-texts/through-the-looking-glass.txt).
+**Source:** Lewis Carroll, *Through the Looking-Glass, and What Alice Found There*, published 1871 (title page dated 1872), Chapter VIII, “It’s my own Invention.” Project Gutenberg eBook [#12](https://www.gutenberg.org/ebooks/12), with a local copy in [the source texts folder](../../source-texts/through-the-looking-glass.txt).
