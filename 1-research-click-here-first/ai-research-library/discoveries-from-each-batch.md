@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 236: "We are just the same," before and after the luck turns:
+
+- **Equality spoken with a hand and a slice of cake:** in A Little Princess Sara tells the terrified scullery maid Becky they are the same girl by accident of birth, touches her cheek and offers cake, and Becky, who doesn't understand the words, understands the kindness.
+- **A sentence that is easy to mean while both are poor:** Sara's fall to the attic proves her words true, but when her fortune returns Becky follows her as a "delighted attendant," while in the alternative Sara asks that very first evening for Becky to live with her as a sister and share her lessons.
+
 ## Run 235: a grieving child turned into a servant and a note from a friend:
 
 - **Comfort or a debt to collect:** in A Little Princess Miss Minchin meets the news of Captain Crewe's death by telling his grieving eleven-year-old that being liked is nonsense and threatening to send her away, while in the alternative she sits down, says she's sorry and offers teaching work without a threat.

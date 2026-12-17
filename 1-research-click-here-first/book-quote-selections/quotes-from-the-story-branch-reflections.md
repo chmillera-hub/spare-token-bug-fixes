@@ -719,3 +719,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > "I don't know who it is," she said; "but somebody cares for me a little. I have a friend."
 
 > "Ram Dass told me of this child's miseries, and together we invented a romantic plan to help her. I suppose it was a childish thing to do; but it gave me something to plan and think of."
+
+### Chapter 5 and chapter 19, we are just the same:
+
+> Oh, she had got herself into trouble now with a vengeance! To have impudently fallen asleep on such a young lady's chair! She would be turned out of doors without wages.
+
+> She was used to being ordered about and scolded, and having her ears boxed.
+
+> "Why," she said, "we are just the same—I am only a little girl like you. It's just an accident that I am not you, and you are not me!"
+
+> Becky did not understand in the least. Her mind could not grasp such amazing thoughts, and "an accident" meant to her a calamity in which some one was run over or fell off a ladder and was carried to "the 'orspital."
+
+> "If your bedrooms are finished, perhaps you might stay a tiny while. I thought—perhaps—you might like a piece of cake."
+
+> It was Becky, who, in the character of delighted attendant, always accompanied her young mistress to her carriage, carrying wraps and belongings. Already Becky had a pink, round face.
