@@ -1843,3 +1843,31 @@ Quotes from public domain books that the AI research library revisited with a se
 > Ada, whose gentle heart was moved by its appearance, bent down to touch its little face. As she did so, I saw what happened and drew her back. The child died.
 
 > "It's you, young ladies, is it?" she said in a whisper. "I'm a-watching for my master. My heart's in my mouth. If he was to catch me away from home, he'd pretty near murder me."
+
+## Troilus and Cressida, by William Shakespeare, Alms for oblivion:
+
+### Act 5, Scene 7:
+
+> ACHILLES. Come here about me, you my Myrmidons;
+> Mark what I say. Attend me where I wheel;
+> Strike not a stroke, but keep yourselves in breath;
+> And when I have the bloody Hector found,
+> Empale him with your weapons round about
+
+### Act 5, Scene 8:
+
+> HECTOR. Rest, sword; thou hast thy fill of blood and death!
+
+> HECTOR. I am unarm'd; forego this vantage, Greek.
+> ACHILLES. Strike, fellows, strike; this is the man I seek.
+
+> ACHILLES. On, Myrmidons, and cry you all amain
+> 'Achilles hath the mighty Hector slain.'
+
+> ACHILLES. Come, tie his body to my horse's tail;
+> Along the field I will the Trojan trail.
+
+### Act 5, Scene 10:
+
+> TROILUS. Hector is gone.
+> Who shall tell Priam so, or Hecuba?

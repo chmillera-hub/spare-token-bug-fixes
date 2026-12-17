@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 293: an unarmed man killed by a crowd for one warrior's fame:
+
+- **Fame won with other men's spears:** in Troilus and Cressida Hector says "I am unarm'd; forego this vantage, Greek," and Achilles answers "Strike, fellows, strike; this is the man I seek," then has his soldiers shout that he killed Hector and ties the body to his horse's tail.
+- **Grief worked on by pride:** Achilles's dearest companion Patroclus had been killed that day, and instead of anyone sitting with his grief, Ulysses had pushed him back to war by telling him his fame was fading, so the grief went into spears instead of tears.
+- **One voice among the Myrmidons:** the new conversation, with a former war medic, says a single soldier saying "He has no armor. I won't" might have lowered the weapons, and that the soldiers, the grieving family on the walls and Troilus, already swearing revenge, all needed someone to sit with them.
+
 ## Run 292: a black eye boasted of, dirty water and a dying baby:
 
 - **A blow admitted as a dare:** in Bleak House the brickmaker answers the charity visitor with "how did my wife get that black eye? Why, I give it her; and if she says I didn't, she's a Lie!", a threat to call her a liar if she ever names it, said beside "That's wot we drinks" about filthy water.
