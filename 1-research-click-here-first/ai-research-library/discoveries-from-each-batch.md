@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 320: kittens in a pocket, a locked study door and a cellar full of cheese:
+
+- **Blamed for a sound she didn't make:** in Heidi every "Miau!" from the kittens in Heidi's pocket cuts off her explanation and makes the housekeeper think she is being mocked, which pictures how children get blamed for messes they didn't make when an adult already expects bad behavior.
+- **"Tame you" in a dark cellar:** the housekeeper's real fear of cats deserves care, and her threat to lock "an utter little barbarian" in the dark "with the rats and black beetles" to tame her is named plainly as harm, while Heidi, raised in love, imagines a cellar only as the pleasant place where her grandfather kept fresh cheese and milk.
+- **Mischief as medicine:** the lonely invalid girl Clara grows "much more cheerful" once Heidi brings kittens and goat-shaped letters into her quiet days, and in the new conversation a hospital play therapist promises therapy cats on Thursdays and tells a grandfather to bring "a little mischief into a quiet room."
+
 ## Run 319: a tavern ghost debate and a lonely weaver mistaken for a spirit:
 
 - **So alone he looks like a ghost:** in Silas Marner the tavern men argue about whether ghosts exist, and when Silas walks in soaked after his gold is stolen, every man thinks he sees "an apparition," which pictures how a person cut off for fifteen years can stop being seen as a living neighbor at all.

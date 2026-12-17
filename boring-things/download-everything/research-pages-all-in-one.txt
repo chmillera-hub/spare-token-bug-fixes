@@ -1,5 +1,5 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
-Built on 2026-12-16 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
+Built on 2026-12-17 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
 This file holds 653 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
@@ -1366,6 +1366,10 @@ The [index](index.md) lists every page in this library with one sentence on what
 ## Pages with the newest at the top:
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
+
+### Added 17 December 2026 (1 pages):
+
+- [It isn't I, it's the kittens](heidi-it-isnt-i-its-the-kittens.md): Heidi bringing kittens home in her pocket to a grand Frankfurt dinner in Heidi chapters 7 and 8, where every "Miau!" makes the housekeeper think she is mocking her, a basket of kittens later tumbles across the lesson room, and the housekeeper threatens to lock Heidi in a dark cellar to "tame" her. The page looks at the scenes through several lenses, including word by word, what the laughter is pointing at, one animal seen through two pictures, the threat named plainly, food and shelter, deep connection, a conversation between a hospital play therapist and a worried grandfather, Fräulein Rottenmeier's side, a modern rewrite and a prediction with an alternative route.
 
 ### Revised 16 December 2026 (105 pages, newest change first):
 
@@ -2783,6 +2787,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Consumed with homesickness](heidi-consumed-with-homesickness.md) answers the wealthy Herr Sesemann's letter as an advice column after his doctor finds Heidi sleepwalking and wasting away from homesickness in a house full of comforts. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [The rolls are for grandmother](heidi-the-rolls-are-for-grandmother.md) answers the question inside Heidi's grief when the white rolls she saved for the blind grandmother are thrown away, and the day she piles twelve soft rolls into the old woman's lap.
 - [Everything rattles and creaks](heidi-everything-rattles-and-creaks.md) walks question by question through a blind grandmother lying awake in fear of her falling-down house, the child who listened, and the hermit who picked up his hammer.
+- [It isn't I, it's the kittens](heidi-it-isnt-i-its-the-kittens.md): Heidi bringing kittens home in her pocket to a grand Frankfurt dinner in Heidi chapters 7 and 8, where every "Miau!" makes the housekeeper think she is mocking her, a basket of kittens later tumbles across the lesson room, and the housekeeper threatens to lock Heidi in a dark cellar to "tame" her. The page looks at the scenes through several lenses, including word by word, what the laughter is pointing at, one animal seen through two pictures, the threat named plainly, food and shelter, deep connection, a conversation between a hospital play therapist and a worried grandfather, Fräulein Rottenmeier's side, a modern rewrite and a prediction with an alternative route.
 - [It is dreadful not to live](les-miserables-dreadful-not-to-live.md) is an essay on Jean Valjean's last words after months of being quietly shut out of Cosette's new home, and the doctor's diagnosis, "it was you that he wanted."
 - [In the elephant](les-miserables-in-the-elephant.md) walks question by question through the homeless boy Gavroche spending his only coin on bread for two abandoned little boys, keeping the smallest piece for himself, and sheltering them in a crumbling plaster elephant. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book. A later section looks at Gavroche's death at the barricade, gathering cartridges among the dead while soldiers laughed as they took aim at him, through several lenses, including word by word, every harm in the chapter, where the violence grew from, a conversation between Mr. Ambrose Delacourt and Noémie Baptiste, the two little boys' side, a modern rewrite and a prediction with an alternative route.
 - [The child was not afraid](les-miserables-the-child-was-not-afraid.md) is an essay on eight-year-old Cosette alone in the winter forest with a bucket too heavy to carry, and the stranger who lifted it before asking anything. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book. A later section looks at the Thénardiers beating, starving and working little Cosette in the chapter called The Lark, through several lenses, including word by word, every harm in the chapter, where the violence grew from, a conversation between Mrs. Delphine Rask and Leontyne Hart, Cosette's side, a modern rewrite and a prediction with an alternative route.
@@ -10893,6 +10898,26 @@ Quotes from public domain books that the AI research library revisited with a se
 > "If it was you stole my money," said Silas, clasping his hands entreatingly, and raising his voice to a cry, "give it me back—and I won't meddle with you. I won't set the constable on you. Give it me back, and I'll let you—I'll let you have a guinea."
 
 > "You're as wet as a drownded rat. Sit down and dry yourself, and speak straight forrard."
+
+## Heidi, by Johanna Spyri, It isn't I, it's the kittens:
+
+### Chapter 7, Fraulein Rottenmeier Spends an Uncomfortable Day:
+
+> "I did not—" began Heidi—"Miau! miau!"
+>
+> Sebastian almost dropped his dish and rushed out of the room.
+
+> "It isn't I, it's the kittens," Heidi was at last given time to say.
+>
+> "How! what! kittens!" shrieked Fraulein Rottenmeier. "Sebastian! Tinette! Find the horrid little things! take them away!"
+
+### Chapter 8, There Is Great Commotion in the Large House:
+
+> They jumped over the tutor's boots, bit at his trousers, climbed up Fraulein Rottenmeier's dress, rolled about her feet, sprang up on to Clara's couch, scratching, scrambling, and mewing: it was a sad scene of confusion.
+
+> "Adelaide, I know of only one punishment which will perhaps make you alive to your ill conduct, for you are an utter little barbarian, but we will see if we cannot tame you so that you shall not be guilty of such deeds again, by putting you in a dark cellar with the rats and black beetles."
+
+> Heidi listened in silence and surprise to her sentence, for she had never seen a cellar such as was now described; the place known at her grandfather's as the cellar, where the fresh made cheeses and the new milk were kept, was a pleasant and inviting place.
 
 ================================================================================
 FILE: 1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md

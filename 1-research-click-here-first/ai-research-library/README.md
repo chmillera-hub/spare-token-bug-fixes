@@ -10,6 +10,10 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
+### Added 17 December 2026 (1 pages):
+
+- [It isn't I, it's the kittens](heidi-it-isnt-i-its-the-kittens.md): Heidi bringing kittens home in her pocket to a grand Frankfurt dinner in Heidi chapters 7 and 8, where every "Miau!" makes the housekeeper think she is mocking her, a basket of kittens later tumbles across the lesson room, and the housekeeper threatens to lock Heidi in a dark cellar to "tame" her. The page looks at the scenes through several lenses, including word by word, what the laughter is pointing at, one animal seen through two pictures, the threat named plainly, food and shelter, deep connection, a conversation between a hospital play therapist and a worried grandfather, Fräulein Rottenmeier's side, a modern rewrite and a prediction with an alternative route.
+
 ### Revised 16 December 2026 (105 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.

@@ -2356,3 +2356,23 @@ Quotes from public domain books that the AI research library revisited with a se
 > "If it was you stole my money," said Silas, clasping his hands entreatingly, and raising his voice to a cry, "give it me back—and I won't meddle with you. I won't set the constable on you. Give it me back, and I'll let you—I'll let you have a guinea."
 
 > "You're as wet as a drownded rat. Sit down and dry yourself, and speak straight forrard."
+
+## Heidi, by Johanna Spyri, It isn't I, it's the kittens:
+
+### Chapter 7, Fraulein Rottenmeier Spends an Uncomfortable Day:
+
+> "I did not—" began Heidi—"Miau! miau!"
+>
+> Sebastian almost dropped his dish and rushed out of the room.
+
+> "It isn't I, it's the kittens," Heidi was at last given time to say.
+>
+> "How! what! kittens!" shrieked Fraulein Rottenmeier. "Sebastian! Tinette! Find the horrid little things! take them away!"
+
+### Chapter 8, There Is Great Commotion in the Large House:
+
+> They jumped over the tutor's boots, bit at his trousers, climbed up Fraulein Rottenmeier's dress, rolled about her feet, sprang up on to Clara's couch, scratching, scrambling, and mewing: it was a sad scene of confusion.
+
+> "Adelaide, I know of only one punishment which will perhaps make you alive to your ill conduct, for you are an utter little barbarian, but we will see if we cannot tame you so that you shall not be guilty of such deeds again, by putting you in a dark cellar with the rats and black beetles."
+
+> Heidi listened in silence and surprise to her sentence, for she had never seen a cellar such as was now described; the place known at her grandfather's as the cellar, where the fresh made cheeses and the new milk were kept, was a pleasant and inviting place.
