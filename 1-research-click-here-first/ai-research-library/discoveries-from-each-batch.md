@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 261: a man killed blind through a curtain and called a rat:
+
+- **Naming a person vermin before the blade moves:** in Hamlet the prince cries "How now? A rat? Dead for a ducat, dead!" and stabs through a wall hanging without looking, so the killing is done with no face, no name and no question.
+- **A corpse turned into a punchline:** afterward Hamlet says "I'll lug the guts into the neighbour room" and jokes that Polonius is at supper "where he is eaten," while Ophelia is left with no father, no proper burial and no one to sit with her.
+- **Answering euphemism with precision:** in a new conversation, an evil genius calls the death being "taken out of the conversation" and warns spies to "take note," and a night-shift nurse translates each phrase back into the blade, the body and the grieving daughter, and says what she would bring: bread, a seat on the floor and the question "tell me about your father."
+
 ## Run 260: a mother at the gate of the man who took her child:
 
 - **Ownership of people as the root:** in Dracula the Count who says "I am master" and "This man belongs to me!" hands three women a bag holding "a half-smothered child," which shows every harm in those chapters growing from one man treating people as his property.

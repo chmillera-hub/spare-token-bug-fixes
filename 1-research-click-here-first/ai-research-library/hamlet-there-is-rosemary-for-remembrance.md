@@ -102,4 +102,47 @@ Ophelia speaks that language when she can no longer speak any other. Her father 
 
 Ophelia's flowers are a last, fragmentary attempt to be understood by a court that has stopped listening to her. The library's reading is that a mind overwhelmed by grief still communicates, in songs, flowers, repeated phrases, and that the cruelest response is the Queen's first instinct: refusing to speak with her. The kindest is Sung-min's: a table, and someone willing to sit at it.
 
-Source: William Shakespeare, Hamlet (about 1600), Act 4, Scenes 5 and 7, and Act 5, Scene 1, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](source-texts/hamlet.txt).
+## More lenses on one quote:
+
+> HAMLET. How now? A rat? [Draws.]
+> Dead for a ducat, dead!
+> [Makes a pass through the arras.]
+> POLONIUS. [Behind.] O, I am slain!
+
+Ophelia hands out her flowers at the top of this page because her father, Polonius, is dead, and these lines in Act 3, Scene 4 are how he died. He was hiding behind a wall hanging in the queen's room to listen, he cried out for help, and Prince Hamlet drove a sword through the cloth without looking. This section turns the moment slowly, naming each harm, where it grew from, and then lets two invented characters argue over it, one who dresses violence up in polite words and one who answers with plain, pro-human clarity.
+
+**Word by word:** "How now? A rat?" names a man as vermin before the blade moves, which is the dehumanizing step that makes stabbing into a curtain feel like pest control. "Dead for a ducat, dead!" bets a coin on a death, so a human life is priced at the smallest piece of money in the room. "Makes a pass through the arras" means Hamlet pushes a sword through a cloth he cannot see past, which shows a killing done blind, with no face, no name and no question first. "O, I am slain!" is the last thing Polonius says, four words from a man who a moment before had been calling "help, help, help!"
+
+**Every harm in the scene:** A sword enters a living man's body through a curtain, which is physical violence ending a life. Afterward Hamlet calls him "Thou wretched, rash, intruding fool," says "I'll lug the guts into the neighbour room," and drags the body out, so even in death Polonius is handled as meat rather than as a father. When the king asks where the body is, Hamlet jokes that Polonius is "At supper... Not where he eats, but where he is eaten," and that "you shall nose him as you go up the stairs," which turns a corpse into a punchline about worms and smell. And Ophelia, who loved her father, is left with no parent, no explanation and the man she loved as his killer, so the harm runs straight into her grief at the top of this page.
+
+**Where the violence grew from:** Hamlet is a prince, heir to the throne, with a sword at his side, carrying rage at his uncle the king, who murdered Hamlet's father and married his mother. When he hears a man's voice behind the curtain, he hopes it is the king, and asks after, "Is it the King?", which shows his rage at one man spilling onto whoever stood nearest. Hamlet holds power over everyone in that room except the king, and the killing was his choice, so a pro-human reading gives no softening for the blade, while still seeing a grieving son whose father's murder no one in the court would name aloud.
+
+**A conversation between an evil genius and a woman with a lamp:** Two invented characters sit in an empty theatre after a performance of the play. Mr. Thackery Bloom is a tall, silver-tongued man who runs things from behind other people's curtains and never says plainly what he means, and Ada Fenn is a night-shift nurse who has washed blood from floors and holds a lamp in her lap because the theatre lights are off.
+
+**Bloom:** Delicious scene. A nosy old man got exactly what nosy old men get. If you stick your ear where it doesn't belong, sometimes the ear gets removed, you know?
+
+**Ada:** A sword went through a cloth and into a man's chest while he was calling for help, and he bled until he stopped breathing. Nobody's ear was removed. A father died on a floor while his daughter was in another room.
+
+**Bloom:** "Died" is such a heavy word. Let's say he was taken out of the conversation. Problem solved itself. People who spy get dealt with, and the ones still spying should take note.
+
+**Ada:** "Dealt with" in this scene means a blade through the body of an old man who could not see the blade, and "take note" sounds like you're telling anyone who listens behind a door that the same could happen to them. I'm hearing a threat with the edges sanded off. What exactly do you picture happening to a person who eavesdrops?
+
+**Bloom:** Oh, nothing so crude. Consequences. A lesson.
+
+**Ada:** A lesson is someone being told, "Please don't listen at my door, it frightens me," and the listener stepping away. What happened here was a death, and then the body was dragged by the legs and joked about as worm food. The daughter who loved him is about to sing at court with flowers in her hands because no one will tell her what happened to his body.
+
+**Bloom:** She'll get over it. Sentimental girls always do, or they don't, and either way the play goes on.
+
+**Ada:** Ophelia lost her father to a sword and her trust in the man she loved in the same night, and nobody at court sat with her. If I had been in that castle, I'd have walked into her room with bread, sat on the floor by her, and asked her to tell me about her father, because grief that nobody hears has nowhere to go but deeper inside a person. And I'd have asked Hamlet the same question, about his own father, long before his hand reached for the sword.
+
+**Bloom:** You'd talk to the killer? How sweet.
+
+**Ada:** I'd talk to anyone holding a sword, and I'd say plainly that the blade goes down first and no one in this room gets hurt tonight. A man who calls a living person a rat is a man who has stopped seeing faces, and the way back to faces is someone looking him in the eye and asking what happened to his father.
+
+**From Ophelia's side:** A guess at Ophelia's view is that she heard of the death in pieces, from people who would not say it plainly, since at court "He is dead and gone, lady" arrives only in the songs she sings herself. Her father was buried "in hugger-mugger," hurriedly and in secret, so she never stood beside his grave, which means the violence took her father and then took away the mourning that might have helped her live with the loss.
+
+**A modern rewrite:** Today the same moment might be a person who hears a noise in a dark hallway, assumes it is the person they hate most, and strikes before looking, then jokes online afterward, "Guess he should've minded his business." A pro-human response names each layer plainly, a blow struck blind into a body, a joke that turns a death into a punchline and a family left grieving, and then sits with the grieving family and with the person who struck, asking each what happened, so no one is left alone with the loss or the rage.
+
+**Prediction and alternative route:** A reader who heard Polonius cry "help, help, help!" might predict Hamlet pulling back the curtain to see who was there, and instead the sword went through first. An alternative route could have Hamlet say, "Who's there? Step out," hear the old man's frightened voice, and spend the night telling his mother what he knows about his father's murder, with Polonius listening openly from a chair. What really happened is that one blind thrust killed a father, drove his daughter into grief that no one tended and sent his son, Laertes, home swearing revenge, which ended with almost everyone in the royal court dead.
+
+Source: William Shakespeare, Hamlet (about 1600), Act 3, Scene 4, Act 4, Scenes 3, 5 and 7, and Act 5, Scene 1, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](source-texts/hamlet.txt).

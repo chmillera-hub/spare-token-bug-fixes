@@ -1145,3 +1145,22 @@ Quotes from public domain books that the AI research library revisited with a se
 > She threw herself on her knees, and raising up her hands, cried the same words in tones which wrung my heart.
 
 > There was no cry from the woman, and the howling of the wolves was but short. Before long they streamed away singly, licking their lips.
+
+## Hamlet, by William Shakespeare, There's rosemary, that's for remembrance:
+
+### Act 3, Scene 4:
+
+> POLONIUS. [Behind.] What, ho! help, help, help!
+
+> HAMLET. How now? A rat? [Draws.]
+> Dead for a ducat, dead!
+
+> POLONIUS. [Behind.] O, I am slain!
+
+> HAMLET. Thou wretched, rash, intruding fool, farewell!
+
+> HAMLET. I'll lug the guts into the neighbour room.
+
+### Act 4, Scene 3:
+
+> HAMLET. Not where he eats, but where he is eaten. A certain convocation of politic worms are e'en at him.

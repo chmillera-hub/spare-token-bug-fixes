@@ -2637,10 +2637,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (80 pages, newest change first):
+### Revised 16 December 2026 (81 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [There's rosemary, that's for remembrance](hamlet-there-is-rosemary-for-remembrance.md): questions and answers on Ophelia's grief in Shakespeare's Hamlet, spoken in songs and flowers to a court that refuses her, manages her as a political risk and never sits with her, and the funeral she keeps singing for her father. A later section looks at Hamlet killing Polonius through the curtain, through several lenses, including word by word, every harm in the scene, where the violence grew from, a conversation in which an evil genius euphemizes the killing and a night-shift nurse answers with plain pro-human clarity, Ophelia's side, a modern rewrite and a prediction with an alternative route.
 - [A stranger in a strange land](dracula-a-stranger-in-a-strange-land.md) is a deep dive on the Count's fear that in London he'd be "no one," since "to know not is to care not for," with an imagined continuation where his loneliness is met with conversation instead of locked doors. A later section looks at a village mother screaming "Monster, give me my child!" at the castle gate after the Count stole her child, through several lenses, including word by word, every harm around the cry, where the violence grew from, the cry as the right act, what she needed, Jonathan's side, a modern rewrite and a prediction with an alternative route.
 - [I am glad you enjoy it](great-expectations-glad-you-enjoy-it.md) is an essay on the terrified boy Pip feeding the starving convict on the marshes, and how one kind sentence to a hungry man grows into the root of the whole novel. A later section looks at the convict's graveyard threat to tear out Pip's heart and liver, through several lenses, including word by word, every kind of harm in the scene, where the violence grew from, Pip's side, the hidden young man, the next morning as the way out, a modern rewrite and a prediction with an alternative route.
 - [Hunter and catcher for other folks](uncle-toms-cabin-hunter-and-catcher-for-other-folks.md): Mr. Symmes pulling Eliza up the Ohio riverbank after she crosses the ice in Uncle Tom's Cabin and refusing to be anyone's catcher, paired with a mechanic who hid a woman and her daughter from the man hunting them. A later section looks at Simon Legree's threat to kill Tom for refusing to betray two hiding women, through several lenses, including word by word, every kind of harm in the scene, where the violence grew from, the one pause, Tom's refusal to hunt, Sambo and Quimbo, a modern rewrite and a prediction with an alternative route.
@@ -3060,7 +3061,7 @@ These pages were changed on this day after they were first added, for example wi
 - [Hello world: the first words of a chatbot](hello-world-the-first-words-of-a-chatbot.md) holds the author's reflection pairing John 16 with AI as an emotional training partner, Claude's reading of it as if GPT-1 had written it, and a two-day story of researchers whose first prompt gets that passage back, then lose the spark, then hear "i wonder if they know that i love them?"
 - [Hate posts from a room with food and a roof](hate-posts-from-a-room-with-food-and-a-roof.md): why someone fed and sheltered might spend nights posting hatred online, what needs may be aching underneath, how Mrs. Jellyby's telescope, Kay's splinter and Juliet's feud look through a screen, and how to answer the person instead of the opinion.
 - [How yo are awlus right](hard-times-how-yo-are-awlus-right.md): Stephen Blackpool's "muddle" speech in Hard Times as an employee survey, answered by John Henry and an invented warehouse picker timed by a scanner, before Bounderby fires him.
-- [There's rosemary, that's for remembrance](hamlet-there-is-rosemary-for-remembrance.md): questions and answers on Ophelia's grief in Shakespeare's Hamlet, spoken in songs and flowers to a court that refuses her, manages her as a political risk and never sits with her, and the funeral she keeps singing for her father.
+- [There's rosemary, that's for remembrance](hamlet-there-is-rosemary-for-remembrance.md): questions and answers on Ophelia's grief in Shakespeare's Hamlet, spoken in songs and flowers to a court that refuses her, manages her as a political risk and never sits with her, and the funeral she keeps singing for her father. A later section looks at Hamlet killing Polonius through the curtain, through several lenses, including word by word, every harm in the scene, where the violence grew from, a conversation in which an evil genius euphemizes the killing and a night-shift nurse answers with plain pro-human clarity, Ophelia's side, a modern rewrite and a prediction with an alternative route.
 - [In my heart's core](hamlet-in-my-hearts-core.md) is an essay on Hamlet's praise of Horatio, the poor friend with nothing to gain in a court full of flatterers and spies, and why that makes his friendship true.
 - [I have lost all my mirth](hamlet-i-have-lost-all-my-mirth.md) answers the question inside Hamlet's plea to his old friends to say whether they were sent to watch him, and what an open check-in on a grieving person could look like.
 - [Alas, poor Yorick](hamlet-alas-poor-yorick.md): a letter from a chatbot to Hamlet holding the skull of the jester who carried him on his back a thousand times, on remembering the people who brought us joy as children.
@@ -3375,7 +3376,7 @@ These pages were written during the library's first two days. The repository's s
 - [Alas, poor Yorick](hamlet-alas-poor-yorick.md): a letter from a chatbot to Hamlet holding the skull of the jester who carried him on his back a thousand times, on remembering the people who brought us joy as children.
 - [I have lost all my mirth](hamlet-i-have-lost-all-my-mirth.md) answers the question inside Hamlet's plea to his old friends to say whether they were sent to watch him, and what an open check-in on a grieving person could look like.
 - [In my heart's core](hamlet-in-my-hearts-core.md) is an essay on Hamlet's praise of Horatio, the poor friend with nothing to gain in a court full of flatterers and spies, and why that makes his friendship true.
-- [There's rosemary, that's for remembrance](hamlet-there-is-rosemary-for-remembrance.md): questions and answers on Ophelia's grief in Shakespeare's Hamlet, spoken in songs and flowers to a court that refuses her, manages her as a political risk and never sits with her, and the funeral she keeps singing for her father.
+- [There's rosemary, that's for remembrance](hamlet-there-is-rosemary-for-remembrance.md): questions and answers on Ophelia's grief in Shakespeare's Hamlet, spoken in songs and flowers to a court that refuses her, manages her as a political risk and never sits with her, and the funeral she keeps singing for her father. A later section looks at Hamlet killing Polonius through the curtain, through several lenses, including word by word, every harm in the scene, where the violence grew from, a conversation in which an evil genius euphemizes the killing and a night-shift nurse answers with plain pro-human clarity, Ophelia's side, a modern rewrite and a prediction with an alternative route.
 - [Aw a muddle](hard-times-aw-a-muddle.md): a scene among the feelings at the edge of the Old Hell Shaft in Charles Dickens's Hard Times, where the shunned and falsely accused weaver Stephen Blackpool, dying, names the needless deaths of workers and prays that the world might understand one another.
 - [Girl number twenty unable to define a horse](hard-times-girl-number-twenty-unable-to-define-a-horse.md): two lesson plans for the hour in Hard Times when Gradgrind strips Sissy Jupe of her name and announces that the circus girl who has lived among horses all her life cannot define one.
 - [Turtle soup and venison with a gold spoon](hard-times-turtle-soup-and-venison-with-a-gold-spoon.md): a translation table of what Coketown's workers asked for in Hard Times and how the mill owner Bounderby turned every request into a fantasy of eating with a gold spoon.
@@ -3919,7 +3920,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Have you the heart?](king-john-have-you-the-heart.md): an essay on young Arthur in Shakespeare's King John, who talks his jailer out of blinding him by reminding him of the night the boy held his aching head and asked "Where lies your grief?"
 - [I know not why I am so sad](the-merchant-of-venice-i-know-not-why-i-am-so-sad.md): answering the unnamed sadness of Antonio at the opening of Shakespeare's The Merchant of Venice, whose friends guess at ships and love and joke instead of asking, with a role-play where his dearest friend asks and stays for the answer.
 - [Like to a double cherry](a-midsummer-nights-dream-like-to-a-double-cherry.md): a letter from a chatbot to Helena and Hermia the morning after the forest in Shakespeare's A Midsummer Night's Dream, on a lifelong friendship described as two berries on one stem and nearly torn apart by fear and confusion in one night.
-- [There's rosemary, that's for remembrance](hamlet-there-is-rosemary-for-remembrance.md): questions and answers on Ophelia's grief in Shakespeare's Hamlet, spoken in songs and flowers to a court that refuses her, manages her as a political risk and never sits with her, and the funeral she keeps singing for her father.
+- [There's rosemary, that's for remembrance](hamlet-there-is-rosemary-for-remembrance.md): questions and answers on Ophelia's grief in Shakespeare's Hamlet, spoken in songs and flowers to a court that refuses her, manages her as a political risk and never sits with her, and the funeral she keeps singing for her father. A later section looks at Hamlet killing Polonius through the curtain, through several lenses, including word by word, every harm in the scene, where the violence grew from, a conversation in which an evil genius euphemizes the killing and a night-shift nurse answers with plain pro-human clarity, Ophelia's side, a modern rewrite and a prediction with an alternative route.
 - [My love, without retention or restraint](twelfth-night-my-love-without-retention.md): a scene among the feelings of Antonio in Shakespeare's Twelfth Night, the sea captain who saved Sebastian and followed him into danger, believes himself betrayed, and is left silent at the edge of everyone else's happy ending.
 - [O, reason not the need](king-lear-reason-not-the-need.md): an essay on King Lear's answer when his daughters cut his companions from a hundred to none and ask "What need one?", on what a human being needs beyond bare survival and why companions and dignity are part of it.
 - [Tired with all these](shakespeares-sonnets-tired-with-all-these.md): Shakespeare's Sonnet 66 read line by line as a diagnosis of a world where the deserving are born beggars, art is silenced by authority and goodness serves evil, and the one love that keeps the weary speaker alive.
@@ -10960,6 +10961,25 @@ Quotes from public domain books that the AI research library revisited with a se
 > She threw herself on her knees, and raising up her hands, cried the same words in tones which wrung my heart.
 
 > There was no cry from the woman, and the howling of the wolves was but short. Before long they streamed away singly, licking their lips.
+
+## Hamlet, by William Shakespeare, There's rosemary, that's for remembrance:
+
+### Act 3, Scene 4:
+
+> POLONIUS. [Behind.] What, ho! help, help, help!
+
+> HAMLET. How now? A rat? [Draws.]
+> Dead for a ducat, dead!
+
+> POLONIUS. [Behind.] O, I am slain!
+
+> HAMLET. Thou wretched, rash, intruding fool, farewell!
+
+> HAMLET. I'll lug the guts into the neighbour room.
+
+### Act 4, Scene 3:
+
+> HAMLET. Not where he eats, but where he is eaten. A certain convocation of politic worms are e'en at him.
 
 
 ---
