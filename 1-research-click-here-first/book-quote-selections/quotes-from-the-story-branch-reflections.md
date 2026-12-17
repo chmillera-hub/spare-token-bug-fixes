@@ -1452,3 +1452,29 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > CALIBAN. Ay, that I will; and I'll be wise hereafter,
 > And seek for grace.
+
+## King Henry V, by William Shakespeare, For pax of little price:
+
+### Act 3, Scene 6:
+
+> PISTOL. And let not Bardolph's vital thread be cut
+> With edge of penny cord and vile reproach.
+
+> KING HENRY. We would have all such offenders so cut off; and we give express charge, that in our marches through the country, there be nothing compell'd from the villages, nothing taken but paid for
+
+### Act 4, Scene 6:
+
+> KING HENRY. The French have reinforc'd their scatter'd men.
+> Then every soldier kill his prisoners;
+> Give the word through.
+
+### Act 4, Scene 7:
+
+> GOWER. 'Tis certain there's not a boy left alive; and the cowardly rascals that ran from the battle ha' done this slaughter. Besides, they have burned and carried away all that was in the King's tent; wherefore the King, most worthily, hath caus'd every soldier to cut his prisoner's throat. O, 'tis a gallant king!
+
+> KING HENRY. I was not angry since I came to France
+> Until this instant.
+
+> KING HENRY. Besides, we'll cut the throats of those we have,
+> And not a man of them that we shall take
+> Shall taste our mercy.

@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 275: surrendered men killed on a king's order:
+
+- **Fear giving the worst order:** in Henry V a trumpet call in the chaos of Agincourt leads the king to say "Then every soldier kill his prisoners; / Give the word through," which ended the lives of men already disarmed and kneeling, and the soldier Gower calls it "gallant."
+- **A cool phrase for an old friend's hanging:** told that Bardolph, once his drinking companion, was hanged for stealing a church ornament, Henry answers "We would have all such offenders so cut off," and Pistol, who begged for him, is left with no one to grieve with.
+- **The wound nobody sees:** in the new conversation a former combat medic describes soldiers who carry for decades the face of a man who had surrendered, and answers with a folding table where they can say it out loud to someone who neither flinches nor calls it gallant.
+
 ## Run 274: a murder plan and a lullaby in the same scene:
 
 - **Four ways to kill a sleeping man:** in The Tempest Caliban urges a drunk to "brain him," "Batter his skull, or paunch him with a stake, / Or cut his wezand," then minutes later says the isle is full of sweet noises that made him cry to dream again, which shows a tender heart still beating under a detailed plan to kill.
