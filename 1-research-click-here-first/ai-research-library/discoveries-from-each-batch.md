@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 295: a kiss through a hole in a wall and the double meanings that shield longing:
+
+- **Loving the barrier:** in A Midsummer Night's Dream Pyramus sweet-talks the wall that divides "her father's ground and mine," which is funny and also shows how a person kept apart long enough starts to love even the crack that lets a voice through.
+- **Double meanings as a shield:** Thisbe's "cherry lips have often kiss'd thy stones" draws laughs from an old slang meaning, and the page reads double meanings as a way a touch starved person can voice longing and still say "I only meant the wall" if the room turns cold, which means plain asking has been made dangerous somewhere nearby.
+- **The plain ask:** in the new conversation a theater director tells a widowed bus driver to say "I haven't been hugged in two years and I miss it" to someone safe and let them answer yes or no just as plainly, and she answers yes and offers a seat at her Thursday soup table.
+
 ## Run 294: a dream with no bottom and a weaver who asked for hay:
 
 - **Every sense scrambled by wonder:** in A Midsummer Night's Dream Bottom wakes saying "The eye of man hath not heard, the ear of man hath not seen," and "Man is but an ass if he go about to expound this dream," the best joke in the play, since he was an ass a minute ago and does not know it.

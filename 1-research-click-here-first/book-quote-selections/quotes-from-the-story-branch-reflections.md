@@ -1891,3 +1891,28 @@ Quotes from public domain books that the AI research library revisited with a se
 > BOTTOM. I have had a most rare vision. I have had a dream, past the wit of man to say what dream it was. Man is but an ass if he go about to expound this dream.
 
 > BOTTOM. The eye of man hath not heard, the ear of man hath not seen, man's hand is not able to taste, his tongue to conceive, nor his heart to report, what my dream was.
+
+## A Midsummer Night's Dream, by William Shakespeare, O kiss me through the hole of this vile wall:
+
+### Act 5, Scene 1:
+
+> PYRAMUS. And thou, O wall, O sweet, O lovely wall,
+> That stand'st between her father's ground and mine;
+> Thou wall, O wall, O sweet and lovely wall,
+> Show me thy chink, to blink through with mine eyne.
+
+> THISBE. O wall, full often hast thou heard my moans,
+> For parting my fair Pyramus and me.
+> My cherry lips have often kiss'd thy stones,
+> Thy stones with lime and hair knit up in thee.
+
+> PYRAMUS. I see a voice; now will I to the chink,
+> To spy an I can hear my Thisbe's face.
+
+> PYRAMUS. O kiss me through the hole of this vile wall.
+>
+> THISBE. I kiss the wall's hole, not your lips at all.
+
+> DEMETRIUS. No wonder, my lord. One lion may, when many asses do.
+
+> THESEUS. Now is the mural down between the two neighbours.
