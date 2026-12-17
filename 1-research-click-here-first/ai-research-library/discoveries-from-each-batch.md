@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 239: eight letters on a page and a dead child's cap:
+
+- **A vote cast about letters instead of a face:** in Uncle Tom's Cabin Senator Bird votes to forbid feeding or sheltering people escaping slavery because his idea of a fugitive was "only an idea of the letters that spell the word," never "the imploring human eye, the frail, trembling human hand."
+- **Grief can open a door that a debate closed:** when Eliza's son wears the cap of the Birds' dead boy Henry, the senator's own loss connects him to her fear, and Mrs Bird turns her drawer of mourning into clothes for another mother's child.
+- **Meeting the face before the vote:** in the book the senator breaks his own law the same night by driving Eliza through the mud himself, while in the alternative he listens to people who escaped slavery before the vote and stands up against the law in the chamber.
+
 ## Run 238: an equal seat at the Hallidays' table and a hunter nursed in a Quaker bed:
 
 - **An equal seat can feel strange to someone never offered one:** in Uncle Tom's Cabin George Harris sits at a white family's table as an equal for the first time and feels stiff and awkward until "simple, overflowing kindness" lifts it like fog, and the book calls the Halliday home the first meaning he ever knew for the word home.

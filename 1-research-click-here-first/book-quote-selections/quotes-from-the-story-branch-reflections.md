@@ -763,3 +763,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Well, do stop, then," said Eliza, "and do something for that poor man; he's groaning dreadfully."
 
 > Tom always spoke reverently of the Quakers. "Nice people," he would say; "wanted to convert me, but couldn't come it, exactly. But, tell ye what, stranger, they do fix up a sick fellow first rate,—no mistake."
+
+### Chapter 9, the letters that spell the word:
+
+> his idea of a fugitive was only an idea of the letters that spell the word,—or at the most, the image of a little newspaper picture of a man with a stick and bundle with "Ran away from the subscriber" under it.
+
+> The magic of the real presence of distress,—the imploring human eye, the frail, trembling human hand, the despairing appeal of helpless agony,—these he had never tried.
+
+> He had never thought that a fugitive might be a hapless mother, a defenceless child,—like that one which was now wearing his lost boy's little well-known cap
+
+> She sat down by the drawer, and, leaning her head on her hands over it, wept till the tears fell through her fingers into the drawer
+
+> "Mamma," said one of the boys, gently touching her arm, "you going to give away those things?"
+
+> When they parted, the senator put into his hand a ten-dollar bill. "It's for her," he said, briefly.
