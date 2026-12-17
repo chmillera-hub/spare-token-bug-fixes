@@ -1600,3 +1600,21 @@ Quotes from public domain books that the AI research library revisited with a se
 ### Chapter 5, I Am Sent Away from Home:
 
 > 'No, Copperfield,' says he, gravely, 'that's not a dog. That's a boy. My instructions are, Copperfield, to put this placard on your back.
+
+## The Prince and the Pauper, by Mark Twain, His empty grandeurs:
+
+### Chapter 10, The Prince in the Toils:
+
+> The single pleader for the lad sprang to stop the man's arm, and the blow descended upon his own wrist. Canty roared out--
+>
+> "Thou'lt meddle, wilt thou? Then have thy reward."
+>
+> His cudgel crashed down upon the meddler's head: there was a groan, a dim form sank to the ground among the feet of the crowd, and the next moment it lay there in the dark alone.
+
+> "The morrow must we pay two pennies to him that owns this hole; two pennies, mark ye--all this money for a half-year's rent, else out of this we go. Show what thou'st gathered with thy lazy begging."
+
+> A sounding blow upon the Prince's shoulder from Canty's broad palm sent him staggering into goodwife Canty's arms, who clasped him to her breast, and sheltered him from a pelting rain of cuffs and slaps by interposing her own person.
+
+> Between them they belaboured the boy right soundly, and then gave the girls and their mother a beating for showing sympathy for the victim.
+
+> "Now," said Canty, "to bed, all of ye. The entertainment has tired me."

@@ -37,6 +37,7 @@ PAGES = [
     ('mary-barton-we-donnot-want-dainties-we-want-bellyfuls.md', 'Mary Barton, by Elizabeth Gaskell'),
     ('little-dorrit-i-have-a-light-hand.md', 'Little Dorrit, by Charles Dickens'),
     ('david-copperfield-i-should-wash-him.md', 'David Copperfield, by Charles Dickens'),
+    ('the-prince-and-the-pauper-his-empty-grandeurs.md', 'The Prince and the Pauper, by Mark Twain'),
 ]
 readme = open(os.path.join(LIB, 'README.md'), encoding='utf-8').read()
 out = ["# Violent quote reflections so far\n",

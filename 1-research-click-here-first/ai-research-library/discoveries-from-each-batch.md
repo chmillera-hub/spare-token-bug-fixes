@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 282: a house that beats people for caring:
+
+- **Compassion itself punished:** in The Prince and the Pauper John Canty and his mother beat the prince, "and then gave the girls and their mother a beating for showing sympathy for the victim," so in that room anyone who cares about the person being hurt is hurt too.
+- **Two people who stepped between and paid:** Tom's mother shields the boy "by interposing her own person," and old Father Andrew, who taught Tom to read, "sprang to stop the man's arm" in the street and was struck down and left to die.
+- **A house of blows makes everyone alone:** in the new conversation a woman raised in such a house says beatings for crying teach children to stop crying for anyone, and answers with a locked room, a hot meal and enough neighbors that no one ever has to step in alone again.
+
 ## Run 281: a child beaten as if to death and then labeled as the one who bites:
 
 - **Beating dressed as ceremony:** in David Copperfield Murdstone takes an eight-year-old upstairs with a cane, the boy noticing "a delight in that formal parade of executing justice," twists his head "as in a vice," and "beat me then, as if he would have beaten me to death."
