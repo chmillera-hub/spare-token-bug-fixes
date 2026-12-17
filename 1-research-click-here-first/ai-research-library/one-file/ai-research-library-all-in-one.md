@@ -270,6 +270,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - little-women-a-full-heart-and-these-empty-hands.md
 - little-women-angry-nearly-every-day-of-my-life.md
 - little-women-bread-and-milk.md
+- little-women-elegant-or-die.md
 - little-women-it-died-in-my-lap.md
 - little-women-like-looking-at-a-picture.md
 - little-women-love-casts-out-fear.md
@@ -618,8 +619,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (48 pages):
+### Added 16 December 2026 (49 pages):
 
+- [Dear me, let us be elegant or die](little-women-elegant-or-die.md): Jo March burning off her sister Meg's curls with hot tongs before a New Year's Eve dance in Little Women chapter 3, lining up "little black pancakes" on the dresser while the whole family rushes in to comfort them both. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, self-mockery as a hidden question, the animal picture, the appearance lens, shelter, food and money, a conversation between a barbering instructor and a first-year student, Meg's side, a modern rewrite and a prediction with an alternative route.
 - [A fine exterior is what people look at now-a-days](andersens-fairy-tales-a-fine-exterior-is-what-people-look-at.md): Andersen's "The Leap-Frog," a royal jumping contest where the Flea jumps so high nobody sees him, the boastful Grasshopper hits the King in the face, and the silent Leap-frog hops into the Princess's lap and wins her as a prize. The page looks at the tale through several lenses, including word by word, what the laughter is pointing at, a daughter handed out as a prize, the animal pictures, shelter in a house of cards, deep connection, a conversation between a stage manager and a juggler, the Princess's side, a modern rewrite and a prediction with an alternative route.
 - [I have much on my conscience, I want to become white paper!](andersens-fairy-tales-i-want-to-become-white-paper.md): Andersen's "The False Collar," where a lonely old collar courts a garter, an iron, scissors and a hair-comb, calls the garter a prude when she asks him not to come near, boasts of conquests that never happened, and finally asks to be turned into clean white paper. The page looks at the tale through several lenses, including word by word, asking versus pressing closer, the insult after a no, the object pictures, what the laughter is pointing at, the wish to start over, a conversation between a retired seamstress and a widower, the garter's side, a modern rewrite and a prediction with an alternative route.
 - [O that he were here to write me down an ass!](much-ado-about-nothing-write-me-down-an-ass.md): the constable Dogberry in Much Ado About Nothing, wounded when a prisoner calls him an ass and wishing the insult were written down, then listing his house, his losses and his two gowns to prove his worth, along with his comic orders to the watch to let people go. The page looks at the scene through several lenses, including word by word, what each laugh is pointing at, the animal pictures, the constable who would rather let a man go, shelter, the child crying in the night, a conversation between a night stocker and a retired bus driver, Dogberry's side, a modern rewrite and a prediction with an alternative route.
@@ -1967,6 +1969,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [I'm lonely](the-secret-garden-im-lonely.md) is a flowing essay on sour, disagreeable Mary Lennox discovering, while looking at an abandoned robin, that what everyone called her crankiness was loneliness all along. A later section looks at Mary's "I'm lonely" through several lenses, including a word-by-word reading, Ben Weatherstaff's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [Rather than a dozen boys](anne-of-green-gables-rather-than-a-dozen-boys.md) is a short reflection on shy Matthew Cuthbert telling Anne on the last evening of his life that he'd rather have her than a dozen boys, and on saying words like that while there's still time.
 - [My one beauty](little-women-my-one-beauty.md) is a scene among Jo March's emotions on the night she cries in secret over the hair she sold for her mother's train fare, about grieving a sacrifice you would make again.
+- [Dear me, let us be elegant or die](little-women-elegant-or-die.md): Jo March burning off her sister Meg's curls with hot tongs before a New Year's Eve dance in Little Women chapter 3, lining up "little black pancakes" on the dresser while the whole family rushes in to comfort them both. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, self-mockery as a hidden question, the animal picture, the appearance lens, shelter, food and money, a conversation between a barbering instructor and a first-year student, Meg's side, a modern rewrite and a prediction with an alternative route.
 - [Love casts out fear](little-women-love-casts-out-fear.md) is a flowing essay on shy Beth March hugging the grieving old neighbor who gave her his dead granddaughter's piano, and on courage that moves before fear can stop it.
 - [A rusty smile](anne-of-green-gables-a-rusty-smile.md) is a story among Marilla Cuthbert's emotions on the night an orphan girl sobs "Nobody ever did want me" at her kitchen table, imagining why a lonely woman's smile, "rusty from long disuse," began to move.
 - [A bosom friend](anne-of-green-gables-a-bosom-friend.md) walks question by question through Anne Shirley asking whether she'll ever find "a really kindred spirit to whom I can confide my inmost soul," and what her plain asking teaches lonely people today.
@@ -2130,6 +2133,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 305: burned curls, little black pancakes and a family that piles into the room:
+
+- **Pain to look acceptable:** in Little Women Meg's tight slippers, Jo's nineteen stabbing hairpins and the burned curls are summed up as "let us be elegant or die," a joke that also pictures how much pain people accept to be seen as fine, which the page treats as a quiet warning when a standard starts to hurt mind and body.
+- **Two hidden questions answered:** Jo's "I always spoil everything" and Meg's "Serves me right for trying to be fine" read as questions about whether each is still loved, and the family answers both with a fix, a kiss and no scolding.
+- **The plain fix:** in the new conversation a barbering instructor tells a student who shaved a bald patch that "I always ruin everything" sounds like a question about belonging, answers yes, shows the fix, and offers Thursday practice on mannequin heads with sandwiches.
 
 ## Run 304: the invisible jump, the house of cards and the unasked princess:
 
@@ -31620,6 +31629,65 @@ Someone could hold up the March girls as proof that poor families should solve e
 *Afterward:* In Little Women, nobody in the March story is named for the Hummels' cold, but in Mateus's story the landlord chose to leave a family with a newborn baby without heat for nine days in December, saying "next week," and the meatpacking plant owners chose wages that left a father working nights unable to fix anything himself. A broken heater in winter with a newborn baby inside is an emergency. Children in families under that kind of strain often ask for something small, like sugar, when they need something enormous. Jo's bread and milk, Mrs. Lindqvist's "we're having grilled cheese tonight" that kept a meal for her own family, a baked ziti carried through the snow, two space heaters, a towel in a cracked window, a code enforcement call, a visiting nurse and a bag of sugar that stays on the table by the door show what giving looks like when the giver keeps enough for her own household.
 
 Source: Louisa May Alcott, Little Women (1868), chapter 2, Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with the full text in [source-texts/little-women.txt](source-texts/little-women.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/little-women-elegant-or-die.md
+
+# Dear me, let us be elegant or die
+
+**Emotional energy:** Smoky, giggly and tender, four sisters in a cramped bedroom getting ready for a New Year's Eve party, a sizzling pair of curling tongs, a smell like burned feathers, and a row of tiny black curls lined up on the dresser while the oldest sister wails and the rest of the family swarms in to comfort her.
+
+> She did take off the papers, but no cloud of ringlets appeared, for the hair came with the papers, and the horrified hairdresser laid a row of little scorched bundles on the bureau before her victim.
+
+> "Just my luck! You shouldn't have asked me to do it. I always spoil everything. I'm so sorry, but the tongs were too hot, and so I've made a mess," groaned poor Jo, regarding the little black pancakes with tears of regret.
+
+In Louisa May Alcott's Little Women (1868), the four March sisters, Meg, Jo, Beth and Amy, live with their mother in a house with little money while their father is away at war. In Chapter 3, "The Laurence Boy," the two oldest, Meg and Jo, are invited to a New Year's Eve dance at a richer family's home. They have one good dress each, one clean glove each, and Jo's dress has a scorched patch on the back from standing too near the fire. Meg wants a few curls around her face, so Jo heats a pair of tongs and pinches Meg's hair, which is wrapped in little papers. The hair smokes, the room fills with a smell like burned feathers, and when Jo takes off the papers, the curls peel away with them. This page reads one of the funniest little disasters in American fiction for what it says about beauty, pain, guilt and sisters who rush in to help.
+
+## More lenses on one quote:
+
+> Meg's high-heeled slippers were very tight and hurt her, though she would not own it, and Jo's nineteen hairpins all seemed stuck straight into her head, which was not exactly comfortable, but, dear me, let us be elegant or die.
+
+**Word by word:** "Ought they to smoke like that?" asks Beth from the bed, the innocent question that every reader knows the answer to. "It's the dampness drying," Jo says confidently, which is the moment the audience starts to wince and laugh at once. "It's like burned feathers," Amy observes, smoothing her own curls "with a superior air," the youngest sister enjoying a tiny moment of being the pretty one. "A row of little scorched bundles on the bureau before her victim" turns the disaster into a crime scene, with Jo as the "horrified hairdresser" and Meg as the "victim." And Jo's "little black pancakes" is the grossest and funniest phrase of all, comparing burned curls to something burned in a frying pan.
+
+**What the laughter is pointing at:** Each laugh seems to point at something worth stopping on. The smoke rising while Jo insists everything is fine teaches how a person in the middle of a mistake can reach for any explanation rather than admit something is going wrong. The scorched curls lined up "before her victim" teach how small disasters can feel enormous to the person they happen to, since a teenage girl who loses her curls an hour before her first big dance feels her whole evening is ruined. And Alcott's line "let us be elegant or die" teaches how people will put up with pinched toes, stabbing hairpins and burned hair just to look acceptable at a party, which is funny and also a picture of how much pain people accept to be seen as fine.
+
+**Self-mockery as a hidden question:** Both sisters reach for self-blame at once. Jo groans "I always spoil everything," and Meg cries "Serves me right for trying to be fine. I wish I'd let my hair alone." A guess at what sits under Jo's line is a hidden question, the kind a person asks when they say "I ruin everything": do you still love me, even though I burned your hair? And under Meg's line sits another: was it wrong of me to want to look pretty? The family answers both questions without words. Amy offers a fix, "Just frizzle it, and tie your ribbon so the ends come on your forehead a bit, and it will look like the last fashion," and Beth walks over "to kiss and comfort the shorn sheep." Nobody scolds Jo, and nobody tells Meg her wish was vain, which is the pro-human answer to self-mockery: a plain yes to the person who made the mistake and a plain yes to the person who got hurt.
+
+**The animal picture:** Beth comforting "the shorn sheep" uses an animal picture the honoring way, a soft, funny, loving image of Meg as a lamb who just lost her fleece. A sheep picture like that says "you look a little silly right now and you are still dear to me," which is very different from an animal picture that sorts a person into something lower. The "burned feathers" smell is an animal picture too, and it lands as pure comedy, a reminder that a person who scorched their hair smells for a moment like a singed bird and is no less loved for it.
+
+**The appearance lens:** Meg says she is "spoiled" because of an uneven frizzle on her forehead, and Meg later tells Jo to "keep the bad breadth out of sight," meaning the scorched patch on Jo's dress, and lectures that "a real lady is always known by neat boots, gloves, and handkerchief." These lines show how quickly people begin to rank themselves by small details of hair, clothes and gloves, which can slide into ranking other people the same way. Alcott seems to wink at it: the girls share one good glove each and carry a soiled one, the slippers pinch, the hairpins stab, and the whole effort is summed up as "elegant or die." The pro-human reading laughs along and also notices the quiet warning: when looking acceptable starts to hurt a person's feet, scalp or sense of worth, the standard is asking too much of mind and body.
+
+**Through shelter:** The whole scene takes place in a small, crowded bedroom in a house where money is short, and the family's warmth fills every corner of it. "By the united exertions of the entire family Jo's hair was got up and her dress on," which shows a home where getting ready is a group project, where a younger sister sits on the bed asking questions and another offers styling advice. A home like that shelters more than bodies, since it holds the embarrassment and the tears of a burned-hair disaster and turns them into a story the sisters can laugh about later.
+
+**Through food and money:** The family's poverty runs under the comedy: one good dress each, one clean glove each, a scorched dress that cannot be replaced, and Marmee's parting advice, "Don't eat much supper," so the girls will not look greedy at a rich family's table. That instruction hints at how a person with little money can feel watched while eating at someone else's party, and how hunger can be hidden to look polite. The page notes that a host who notices a guest from a poorer home can make that guest feel welcome by saying, "Please, eat as much as you like, there's plenty," so nobody leaves a party hungry for the sake of looking refined.
+
+**A conversation between two people about the little black pancakes:** Two invented characters sit at a picnic table outside a barber college where students cut hair for free, sharing a thermos of cocoa. Marisela Quansah-Lundgren is a barbering instructor who has fixed hundreds of botched haircuts, and Fitzgerald Obi-Haverford is a nervous first-year student who just shaved an accidental bald patch into a customer's head.
+
+**Fitzgerald:** I always ruin everything. That guy trusted me and I gave him a bald spot the size of a quarter.
+
+**Marisela:** You sound like Jo in Little Women. Burns her sister's curls off with hot tongs and lines up the little black pancakes on the dresser. "I always spoil everything."
+
+**Fitzgerald:** Did her sister forgive her?
+
+**Marisela:** Her whole family piled into the room. One sister kissed the one with the burned hair, the little one said "just frizzle it and tie a ribbon," and off they went to the party. Nobody yelled at Jo. That's the part I want you to hear. When you say "I always ruin everything," I hear a question: does the shop still want me after this?
+
+**Fitzgerald:** Does it?
+
+**Marisela:** Yes. You told the customer right away, you didn't hide it, and you said you were sorry. Now here's the fix: we blend the sides shorter so the spot disappears into a fade, and we don't charge him, and he leaves with a fresh cut. And here's what I can give you: every Thursday after closing I stay an hour to practice on mannequin heads with anybody who wants, and I bring sandwiches. You can make all your bald spots on the mannequins.
+
+**Fitzgerald:** And the guy?
+
+**Marisela:** Go tell him the plan yourself, plainly. People forgive a mistake a lot faster when the person who made it stands in front of them and says "I messed up, here's how I'll fix it."
+
+**Through Meg's side:** Meg is sixteen, about to attend a big dance in her mended dress, and she wanted one small thing, a few curls around her face. A guess at Meg's view is that losing the curls felt like losing her chance to look as nice as the wealthier girls, which is why she cried "I'm spoiled! I can't go!" and then turned on herself with "Serves me right for trying to be fine." Under the wail is a young person who wanted to be seen as lovely for one evening, and the comfort her sisters give her says she is lovely already, frizzle and all.
+
+**A modern rewrite:** Today the same scene might be two sisters getting ready for prom with a cheap flat iron that melts a chunk of hair, and a phone video of the smoking iron going viral with a crying emoji. A pro-human response would laugh with the sisters, not at them, and then do what the March family did: pile into the bathroom, find a cute clip or a braid to hide the burn, tell the sister who did it that she is forgiven, and tell the sister who got burned that she will be beautiful at the dance because the people who love her will be watching her face, not her ends.
+
+**Prediction and alternative route:** A reader might predict that Meg would stay home in tears, and instead the family rescues the evening with ribbons and kisses and the girls go to the party. An alternative route would have Jo ask before heating the tongs, "I've never done curls before, so what if we try one strand first?", which might have saved the hair and still given them a laugh. What really happened is that Meg went with frizzled bangs and tight shoes, sprained her ankle in those shoes during the evening, and Jo, hiding her scorched dress, slipped behind a curtain and met the shy boy next door, Laurie, which began one of the warmest friendships in the book.
+
+Source: Louisa May Alcott, Little Women (1868), Chapter 3, "The Laurence Boy," Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with a local copy in [the source texts folder](source-texts/little-women.txt).
 
 
 ---

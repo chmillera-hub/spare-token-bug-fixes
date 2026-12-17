@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 305: burned curls, little black pancakes and a family that piles into the room:
+
+- **Pain to look acceptable:** in Little Women Meg's tight slippers, Jo's nineteen stabbing hairpins and the burned curls are summed up as "let us be elegant or die," a joke that also pictures how much pain people accept to be seen as fine, which the page treats as a quiet warning when a standard starts to hurt mind and body.
+- **Two hidden questions answered:** Jo's "I always spoil everything" and Meg's "Serves me right for trying to be fine" read as questions about whether each is still loved, and the family answers both with a fix, a kiss and no scolding.
+- **The plain fix:** in the new conversation a barbering instructor tells a student who shaved a bald patch that "I always ruin everything" sounds like a question about belonging, answers yes, shows the fix, and offers Thursday practice on mannequin heads with sandwiches.
+
 ## Run 304: the invisible jump, the house of cards and the unasked princess:
 
 - **Merit nobody saw:** in Andersen's "The Leap-Frog" the Flea jumps so high that "nobody could see where he went to; so they all asserted he had not jumped at all," which pictures the quiet work, such as cooking every meal or listening at three in the morning, that goes uncounted because nobody was watching.

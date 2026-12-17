@@ -1477,8 +1477,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (48 pages):
+### Added 16 December 2026 (49 pages):
 
+- [Dear me, let us be elegant or die](little-women-elegant-or-die.md): Jo March burning off her sister Meg's curls with hot tongs before a New Year's Eve dance in Little Women chapter 3, lining up "little black pancakes" on the dresser while the whole family rushes in to comfort them both. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, self-mockery as a hidden question, the animal picture, the appearance lens, shelter, food and money, a conversation between a barbering instructor and a first-year student, Meg's side, a modern rewrite and a prediction with an alternative route.
 - [A fine exterior is what people look at now-a-days](andersens-fairy-tales-a-fine-exterior-is-what-people-look-at.md): Andersen's "The Leap-Frog," a royal jumping contest where the Flea jumps so high nobody sees him, the boastful Grasshopper hits the King in the face, and the silent Leap-frog hops into the Princess's lap and wins her as a prize. The page looks at the tale through several lenses, including word by word, what the laughter is pointing at, a daughter handed out as a prize, the animal pictures, shelter in a house of cards, deep connection, a conversation between a stage manager and a juggler, the Princess's side, a modern rewrite and a prediction with an alternative route.
 - [I have much on my conscience, I want to become white paper!](andersens-fairy-tales-i-want-to-become-white-paper.md): Andersen's "The False Collar," where a lonely old collar courts a garter, an iron, scissors and a hair-comb, calls the garter a prude when she asks him not to come near, boasts of conquests that never happened, and finally asks to be turned into clean white paper. The page looks at the tale through several lenses, including word by word, asking versus pressing closer, the insult after a no, the object pictures, what the laughter is pointing at, the wish to start over, a conversation between a retired seamstress and a widower, the garter's side, a modern rewrite and a prediction with an alternative route.
 - [O that he were here to write me down an ass!](much-ado-about-nothing-write-me-down-an-ass.md): the constable Dogberry in Much Ado About Nothing, wounded when a prisoner calls him an ass and wishing the insult were written down, then listing his house, his losses and his two gowns to prove his worth, along with his comic orders to the watch to let people go. The page looks at the scene through several lenses, including word by word, what each laugh is pointing at, the animal pictures, the constable who would rather let a man go, shelter, the child crying in the night, a conversation between a night stocker and a retired bus driver, Dogberry's side, a modern rewrite and a prediction with an alternative route.
@@ -2826,6 +2827,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [I'm lonely](the-secret-garden-im-lonely.md) is a flowing essay on sour, disagreeable Mary Lennox discovering, while looking at an abandoned robin, that what everyone called her crankiness was loneliness all along. A later section looks at Mary's "I'm lonely" through several lenses, including a word-by-word reading, Ben Weatherstaff's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [Rather than a dozen boys](anne-of-green-gables-rather-than-a-dozen-boys.md) is a short reflection on shy Matthew Cuthbert telling Anne on the last evening of his life that he'd rather have her than a dozen boys, and on saying words like that while there's still time.
 - [My one beauty](little-women-my-one-beauty.md) is a scene among Jo March's emotions on the night she cries in secret over the hair she sold for her mother's train fare, about grieving a sacrifice you would make again.
+- [Dear me, let us be elegant or die](little-women-elegant-or-die.md): Jo March burning off her sister Meg's curls with hot tongs before a New Year's Eve dance in Little Women chapter 3, lining up "little black pancakes" on the dresser while the whole family rushes in to comfort them both. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, self-mockery as a hidden question, the animal picture, the appearance lens, shelter, food and money, a conversation between a barbering instructor and a first-year student, Meg's side, a modern rewrite and a prediction with an alternative route.
 - [Love casts out fear](little-women-love-casts-out-fear.md) is a flowing essay on shy Beth March hugging the grieving old neighbor who gave her his dead granddaughter's piano, and on courage that moves before fear can stop it.
 - [A rusty smile](anne-of-green-gables-a-rusty-smile.md) is a story among Marilla Cuthbert's emotions on the night an orphan girl sobs "Nobody ever did want me" at her kitchen table, imagining why a lonely woman's smile, "rusty from long disuse," began to move.
 - [A bosom friend](anne-of-green-gables-a-bosom-friend.md) walks question by question through Anne Shirley asking whether she'll ever find "a really kindred spirit to whom I can confide my inmost soul," and what her plain asking teaches lonely people today.
@@ -10588,6 +10590,24 @@ Quotes from public domain books that the AI research library revisited with a se
 > "I only hope he is not unwell," said the house-dog; when, pop! he made a jump all on one side into the lap of the Princess, who was sitting on a little golden stool close by.
 
 > "It's all the same to me," said the Flea. "She may have the old Leap-frog, for all I care. I jumped the highest; but in this world merit seldom meets its reward. A fine exterior is what people look at now-a-days."
+
+## Little Women, by Louisa May Alcott, Dear me, let us be elegant or die:
+
+### Chapter 3, The Laurence Boy:
+
+> "Ought they to smoke like that?" asked Beth from her perch on the bed.
+>
+> "It's the dampness drying," replied Jo.
+>
+> "What a queer smell! It's like burned feathers," observed Amy, smoothing her own pretty curls with a superior air.
+
+> She did take off the papers, but no cloud of ringlets appeared, for the hair came with the papers, and the horrified hairdresser laid a row of little scorched bundles on the bureau before her victim.
+
+> "Just my luck! You shouldn't have asked me to do it. I always spoil everything. I'm so sorry, but the tongs were too hot, and so I've made a mess," groaned poor Jo, regarding the little black pancakes with tears of regret.
+
+> "So do I, it was so smooth and pretty. But it will soon grow out again," said Beth, coming to kiss and comfort the shorn sheep.
+
+> Meg's high-heeled slippers were very tight and hurt her, though she would not own it, and Jo's nineteen hairpins all seemed stuck straight into her head, which was not exactly comfortable, but, dear me, let us be elegant or die.
 
 ================================================================================
 FILE: 1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md

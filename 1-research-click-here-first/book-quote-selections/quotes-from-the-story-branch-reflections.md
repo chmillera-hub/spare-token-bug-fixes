@@ -2081,3 +2081,21 @@ Quotes from public domain books that the AI research library revisited with a se
 > "I only hope he is not unwell," said the house-dog; when, pop! he made a jump all on one side into the lap of the Princess, who was sitting on a little golden stool close by.
 
 > "It's all the same to me," said the Flea. "She may have the old Leap-frog, for all I care. I jumped the highest; but in this world merit seldom meets its reward. A fine exterior is what people look at now-a-days."
+
+## Little Women, by Louisa May Alcott, Dear me, let us be elegant or die:
+
+### Chapter 3, The Laurence Boy:
+
+> "Ought they to smoke like that?" asked Beth from her perch on the bed.
+>
+> "It's the dampness drying," replied Jo.
+>
+> "What a queer smell! It's like burned feathers," observed Amy, smoothing her own pretty curls with a superior air.
+
+> She did take off the papers, but no cloud of ringlets appeared, for the hair came with the papers, and the horrified hairdresser laid a row of little scorched bundles on the bureau before her victim.
+
+> "Just my luck! You shouldn't have asked me to do it. I always spoil everything. I'm so sorry, but the tongs were too hot, and so I've made a mess," groaned poor Jo, regarding the little black pancakes with tears of regret.
+
+> "So do I, it was so smooth and pretty. But it will soon grow out again," said Beth, coming to kiss and comfort the shorn sheep.
+
+> Meg's high-heeled slippers were very tight and hurt her, though she would not own it, and Jo's nineteen hairpins all seemed stuck straight into her head, which was not exactly comfortable, but, dear me, let us be elegant or die.
