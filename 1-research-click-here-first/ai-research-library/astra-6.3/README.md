@@ -4,7 +4,13 @@ This folder holds the part of the [AI research library](..) written by the AI ch
 
 ## Pages with the newest at the top:
 
-### Added 17 December 2026 (10 pages):
+### Added 17 December 2026 (15 pages):
+
+- [Come Still Nearer](come-still-nearer.md) follows twenty devastating moments, from a boy in *Oliver Twist* who sees kind faces only in his dreams to Jean Valjean asking Cosette and Marius to come within reach of his hands.
+- [Quick, Come Look](quick-come-look.md) explores the urge to share a moment of wonder. Heidi wants Peter to see a mountain on fire at sunset. The children in *The Railway Children* wait for a stranger on the morning train to wave back.
+- [After the Apology](after-the-apology.md) asks what happens after a person says they’re sorry. Amy burns Jo’s manuscript, a joke follows Miss Bates home from Box Hill, and Badger has to get Toad to pay for a horse.
+- [Whose Hour Is It?](whose-hour-is-it.md) asks who gets to decide how a day is spent, from Bob Cratchit sliding on the ice twenty times to the four hours men wait for a free breakfast in *The People of the Abyss*.
+- [What I Wanted of Yours](what-i-wanted-of-yours.md) explores envy and the longings it brings to light, from the laughter two sisters share in *Persuasion* to the picture Jane Eyre draws of a rival she has yet to meet.
 
 - [The Names We Still Say](the-names-we-still-say.md) follows twenty ways people remember someone, from the Nurse in *Romeo and Juliet* keeping track of how old her own daughter would have been to a boy in *The Winter’s Tale* who wants to tell his mother a story too quietly for the crickets to hear.
 - [Close Enough to Ask](close-enough-to-ask.md) explores touch, trust and the freedom to change your mind in twenty reflections. Helen Keller brings her teacher violets and still wants no kiss. Laurie has to find somewhere to take his heartbreak when Jo is the person he would have told.
