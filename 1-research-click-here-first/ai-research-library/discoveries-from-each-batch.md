@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 271: a teacher hanged for writing his name:
+
+- **Any answer becomes a confession:** in Henry VI Part 2 the Clerk of Chartham says he is grateful he "can write my name," and the crowd answers "He hath confessed. Away with him!", which shows a mob that has already decided to punish treating even gratitude as guilt.
+- **Real grievance, wrong target:** Cade's rage grows from people cheated by paper they could not read, "I did but seal once to a thing, and I was never mine own man since," yet the man hanged was a village teacher who had cheated no one.
+- **Shame under the rage:** in the new conversation an adult literacy tutor describes the humiliation of signing what you cannot read, and answers it by sitting beside that shame and teaching, which is exactly what the clerk was doing with boys' copies the day he was taken.
+
 ## Run 270: purgers, not murderers, and a poet torn apart for his name:
 
 - **Polite words as preparation for killing:** in Julius Caesar Brutus asks "gentle friends" to "carve him as a dish fit for the gods" so they "shall be call'd purgers, not murderers," which says out loud that the careful language exists to give a stabbing a cleaner name.

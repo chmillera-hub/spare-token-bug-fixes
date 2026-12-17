@@ -1341,3 +1341,20 @@ Quotes from public domain books that the AI research library revisited with a se
 > FOURTH CITIZEN. Tear him for his bad verses, tear him for his bad verses.
 
 > FOURTH CITIZEN. It is no matter, his name's Cinna; pluck but his name out of his heart, and turn him going.
+
+## King Henry VI, Part 2, by William Shakespeare, Famine and no other hath slain me:
+
+### Act 4, Scene 2:
+
+> DICK. The first thing we do, let's kill all the lawyers.
+
+> CADE. Nay, that I mean to do. Is not this a lamentable thing, that of the skin of an innocent lamb should be made parchment; that parchment, being scribbled o'er, should undo a man? Some say the bee stings, but I say 'tis the bee's wax; for I did but seal once to a thing, and I was never mine own man since.
+
+> SMITH. The clerk of Chartham. He can write and read and cast account.
+> CADE. O, monstrous!
+
+> CLERK. Sir, I thank God, I have been so well brought up that I can write my name.
+
+> ALL. He hath confessed. Away with him! He's a villain and a traitor.
+
+> CADE. Away with him, I say! Hang him with his pen and inkhorn about his neck.
