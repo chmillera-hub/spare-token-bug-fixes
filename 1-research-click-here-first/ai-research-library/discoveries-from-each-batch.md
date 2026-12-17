@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 246: a laborer's wife writes to the master of the manor:
+
+- **A short letter that speaks for the dead:** in The Secret Garden Susan Sowerby writes to Mr Craven, "Please, sir, I would come home if I was you," and adds that his dead wife would ask him to come, while keeping the secret of his son's recovery for Colin to tell.
+- **Connection aimed at reconnecting two other people:** Susan can't make the master return, but her few lines tell him plainly that someone is waiting, and he reads them twice the morning after dreaming his wife called him to the garden.
+- **The same letter a decade sooner:** in the book Colin heals himself before his father returns, while in the alternative Susan writes the month his mother dies, asking Mr Craven to stay with his baby son instead of leaving the country.
+
 ## Run 245: "I could have told him there was no lump there":
 
 - **The answer was in the room the whole time:** in The Secret Garden, after Mary finds no lump on Colin's thin back, the nurse admits she never knew he feared one and could have told him there was none, and Colin stammers, "C-could you?"

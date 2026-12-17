@@ -861,3 +861,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > "I didn't know," ventured the nurse, "that he thought he had a lump on his spine. His back is weak because he won't try to sit up. I could have told him there was no lump there."
 
 > "C-could you?" he said pathetically.
+
+### Chapter 27, I would come home:
+
+> "What is it?" he said, almost in a whisper, and he passed his hand over his forehead. "I almost feel as if—I were alive!"
+
+> I am Susan Sowerby that made bold to speak to you once on the moor. It was about Miss Mary I spoke. I will make bold to speak again. Please, sir, I would come home if I was you. I think you would be glad to come and—if you will excuse me, sir—I think your lady would ask you to come if she was here.
+
+> Mr. Craven read the letter twice before he put it back in its envelope. He kept thinking about the dream.
+
+> "Father," he said, "I'm Colin. You can't believe it. I scarcely can myself. I'm Colin."
+
+> "Take me into the garden, my boy," he said at last. "And tell me all about it."
+
+> Across the lawn came the Master of Misselthwaite and he looked as many of them had never seen him. And by his side with his head up in the air and his eyes full of laughter walked as strongly and steadily as any boy in Yorkshire—Master Colin!
