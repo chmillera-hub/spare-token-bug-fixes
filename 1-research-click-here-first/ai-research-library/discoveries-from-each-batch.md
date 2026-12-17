@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 267: a young horse whose first touch from people was force:
+
+- **Kindness that was all force:** in Black Beauty Ginger describes men crushing her nose until she "could hardly draw my breath," wrenching her jaw open and flogging her from behind, and calls it "the first experience I had of men's kindness; it was all force."
+- **Biting as a story, not a nature:** taken from her mother young, stoned by passing boys, spurred until she bled and left in the sun with no water while called "a vicious brute," Ginger learned that every hand hurts, so her teeth were a way of striking first.
+- **The whole pro-human path in one evening:** the old master walks out at sunset shaking oats, calls "Come along, lassie," tends her wounds by hand, brings a soft mash for her torn mouth and "stood by all the time I was eating," and names the root plainly: "a bad-tempered man will never make a good-tempered horse."
+
 ## Run 266: a barefoot boy ordered to keep moving with nowhere to go:
 
 - **A threat with no answer to where:** in Bleak House the constable shakes Jo by the arm and says "I shall make blessed short work of you," and when asked where the boy should go answers "My instructions don't go to that," which shows a man with the power to cage hiding his choice behind orders.

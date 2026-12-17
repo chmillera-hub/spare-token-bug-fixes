@@ -1252,3 +1252,21 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Don't you come none of that or I shall make blessed short work of you!" says the constable, giving him a passionless shake. "My instructions are that you are to move on. I have told you so five hundred times."
 
 > "I can't go and live in no nicer place, sir," replies Jo. "They wouldn't have nothink to say to me if I wos to go to a nice innocent place fur to live. Who ud go and let a nice innocent lodging to such a reg'lar one as me!"
+
+## Black Beauty, by Anna Sewell, Never bite or kick even in play:
+
+### Chapter 7, Ginger:
+
+> "I never had any one, horse or man, that was kind to me, or that I cared to please, for in the first place I was taken from my mother as soon as I was weaned, and put with a lot of other young colts; none of them cared for me, and I cared for none of them.
+
+> then one dragged me along by the halter, another flogging behind, and this was the first experience I had of men's kindness; it was all force.
+
+> I felt from the first that what he wanted was to wear all the spirit out of me, and just make me into a quiet, humble, obedient piece of horseflesh.
+
+> for a long time he stuck to the saddle and punished me cruelly with his whip and spurs, but my blood was thoroughly up, and I cared for nothing he could do if only I could get him off.
+
+> The time went on, and the sun was very hot; the flies swarmed round me and settled on my bleeding flanks where the spurs had dug in.
+
+> He growled out something about a vicious brute. 'Hark ye,' said the father, 'a bad-tempered man will never make a good-tempered horse. You've not learned your trade yet, Samson.'
+
+> He stood by all the time I was eating, stroking me and talking to the man.

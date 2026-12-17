@@ -22,6 +22,7 @@ PAGES = [
     ('othello-sing-willow-willow-willow.md', 'Othello, by William Shakespeare'),
     ('king-richard-iii-if-sorrow-can-admit-society.md', 'King Richard III, by William Shakespeare'),
     ('bleak-house-move-on.md', 'Bleak House, by Charles Dickens'),
+    ('black-beauty-never-bite-or-kick-even-in-play.md', 'Black Beauty, by Anna Sewell'),
 ]
 readme = open(os.path.join(LIB, 'README.md'), encoding='utf-8').read()
 out = ["# Violent quote reflections so far\n",
