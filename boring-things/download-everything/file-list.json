@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
  "file_count": 3353,
- "total_bytes": 423510909,
+ "total_bytes": 423554532,
  "files": [
   {
    "path": ".gitignore",
@@ -2872,7 +2872,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 6494850,
+   "bytes": 6537657,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -5527,7 +5527,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/README.md",
    "title": "Book quote selections",
-   "bytes": 1626,
+   "bytes": 2442,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/README.md",

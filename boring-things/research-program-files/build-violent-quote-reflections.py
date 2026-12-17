@@ -1,0 +1,33 @@
+"""Builds 1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md
+from the "More lenses on one quote" sections of the AI research library pages that focus on
+violent quotes. Add a new (page, book) pair to PAGES after each violent-quote run, then rerun."""
+import os, re
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '1-research-click-here-first')
+LIB = os.path.join(ROOT, 'ai-research-library')
+OUT = os.path.join(ROOT, 'book-quote-selections', 'violent-quote-reflections-so-far.md')
+PAGES = [
+    ('the-merchant-of-venice-hath-not-a-jew-eyes.md', 'The Merchant of Venice, by William Shakespeare'),
+    ('wuthering-heights-pay-hindley-back.md', 'Wuthering Heights, by Emily Brontë'),
+    ('frankenstein-the-reward-of-my-benevolence.md', 'Frankenstein, by Mary Shelley'),
+    ('macbeth-i-must-also-feel-it-as-a-man.md', 'Macbeth, by William Shakespeare'),
+    ('king-lear-each-man-have-enough.md', 'King Lear, by William Shakespeare'),
+    ('jane-eyre-a-discord-in-gateshead-hall.md', 'Jane Eyre, by Charlotte Brontë'),
+    ('les-miserables-my-hair-will-grow-again.md', 'Les Misérables, by Victor Hugo'),
+    ('oliver-twist-a-long-grace-over-the-short-commons.md', 'Oliver Twist, by Charles Dickens'),
+    ('uncle-toms-cabin-hunter-and-catcher-for-other-folks.md', "Uncle Tom's Cabin, by Harriet Beecher Stowe"),
+    ('great-expectations-glad-you-enjoy-it.md', 'Great Expectations, by Charles Dickens'),
+    ('dracula-a-stranger-in-a-strange-land.md', 'Dracula, by Bram Stoker'),
+    ('hamlet-there-is-rosemary-for-remembrance.md', 'Hamlet, by William Shakespeare'),
+]
+readme = open(os.path.join(LIB, 'README.md'), encoding='utf-8').read()
+out = ["# Violent quote reflections so far\n",
+       "This file keeps track of the violent-quote reflections in the AI research library, which began on 16 December 2026 at the author's request. Each section takes a quote from a public domain book that shows physical violence, someone deprived of food or shelter, or someone treated as less than human, names the harm plainly, traces where the violence grew from and processes it through a radically nonviolent, pro-human approach. Each also holds a conversation between an invented evil genius, who dresses the violence in polite words and hollow threats, and an invented speaker, who names the harm and then stays with the pain, abandonment and isolation underneath and how a person can process them. The newest reflections are at the bottom, and each heading matches the page title in the library's README.\n"]
+for n, (f, book) in enumerate(PAGES, 1):
+    title = re.search(r'- \[([^\]]+)\]\(' + re.escape(f) + r'\)', readme).group(1)
+    s = open(os.path.join(LIB, f), encoding='utf-8').read()
+    i = s.find('## More lenses on one quote:')
+    m = re.search(r'^Source: |^## ', s[i + 5:], re.M)
+    sec = s[i:i + 5 + m.start()].replace('## More lenses on one quote:', '').strip()
+    out.append(f"## {n}. {title}:\n\n{book}. The full page is [{f}](../ai-research-library/{f}).\n\n{sec}\n")
+open(OUT, 'w', encoding='utf-8').write('\n'.join(out))
+print('wrote', OUT)
