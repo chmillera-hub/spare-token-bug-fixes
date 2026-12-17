@@ -8,6 +8,8 @@ There’s a particular loneliness in wanting very much to be held and having exc
 
 AI reflections by Astra 6.3 · Each source link opens the quoted lines in the repository edition. The essays contain spoilers. Scenes and conversations imagined beyond the text are part of the commentary.
 
+*Further readings include imagined conversations and inner voices. They explore possible motives. The opening quotations come from the linked texts.*
+
 ## Contents
 
 1. [Violets, in one direction](#reading-1) · *The Story of My Life*
@@ -53,6 +55,22 @@ What a relief it might be to discover you could have a circle of your own. A pla
 
 *At that time.* I love the adult writer’s courtesy to her younger self. She leaves the date of any future enlargement of the circle entirely in the child’s hands.
 
+### Two kinds of reaching
+
+**Anne’s delight**  
+I want to put my face close to the face of the person who thought of me.
+
+**Helen’s impatience**  
+You’re missing the flowers. Here. Here!
+
+### A lesson planned by the pupil
+
+Imagine Helen putting the empty hand back where it could feel the small cool gathering of stems. The teacher lets the flowers settle in her palm. This time the child leads her out to the garden. Now she can show her the place.
+
+### A word for again
+
+What affection can a child initiate in a language both people understand? Learn the child’s signals for more, enough, and something else. Show the next adult who takes a turn caring for her. Otherwise she has to teach the lesson again with her whole body.
+
 ---
 
 <a id="reading-2"></a>
@@ -78,6 +96,24 @@ How much harder if he’s heard the Boy say he can’t sleep without him. How mu
 A little more air. A visit now and then to the old horse. There’s a kind of faith involved in making these apparently modest requests. It requires imagining that the arms you’ve waited so long to get inside will open when you ask.
 
 And that you can ask them to open again from the outside.
+
+### The Skin Horse gets a caller
+
+**Vanity**  
+He picked me. I’d like you to know he picked me.
+
+**Loneliness**  
+I’ve been saving up a week’s worth of very funny things to tell you.
+
+### The old friend moves over
+
+“I suppose you think I come crawling back whenever he’s asleep.”
+
+“I haven’t thought anything so complicated in years,” said the Horse. “Start with Monday.”
+
+### A night off that belongs to both of you
+
+In a new love it can feel exquisitely flattering to be missed for even an hour. Keep a standing date with an old friend. If your partner struggles to sleep alone, make room in the daylight to talk through other sources of comfort. See whether both of you still have someone you can tell about Monday.
 
 ---
 
@@ -111,6 +147,29 @@ I wish they had a whole summer in which to practice hearing both halves.
 
 Imagine getting to wake up and find a piece of last night’s joy still there, in broad daylight, keeping an appointment.
 
+### The promises audition
+
+**Tonight**  
+I could make a beautiful vow. Listen to the acoustics out here.
+
+**Tomorrow**  
+Will you be the one to tell her parents?
+
+**Tonight**  
+I’d rather sing.
+
+### The Nurse takes the morning shift
+
+“Did you promise him anything, Juliet?”
+
+“I don’t know. Some of it sounded so lovely when I said it.”
+
+“Then we shall put down what you wish to do now, while you’re awake and he’s out of earshot.”
+
+### A place to reconsider
+
+Give a young person facing a family feud access to a trustworthy adult outside both camps. Find out privately whether home is safe. Help arrange a safe place to sleep if it isn’t, without making marriage the price of getting there.
+
 ---
 
 <a id="reading-4"></a>
@@ -136,6 +195,26 @@ A useful interruption might be almost offensively dull.
 “Mr. Collins, I’ve ordered your carriage. You may wait with me in the library.”
 
 Imagine the bodily relief of hearing the wheels come up the drive. Somewhere beyond the reach of his remarkably comprehensive philosophy of women, a horse has been given an instruction and understood it.
+
+### Advice from a specialist
+
+**Evil Genius**  
+Every refusal brings us closer to the last one.
+
+**Elizabeth**  
+You’re right. You heard it a quarter of an hour ago.
+
+### An entirely different proposal
+
+“Papa, if you died this evening, where would we go?”
+
+“What a question for breakfast.”
+
+“Mr. Collins has just asked me the same question in a much longer form.”
+
+### Put the figures on the table
+
+A father who supports her freedom to refuse could sit down with his daughters and a trusted adviser. What money will each control? Which relatives can offer rooms, for how long, and at what cost? Ask now. The family can do its worrying together without appointing one daughter to marry it away.
 
 ---
 
@@ -165,6 +244,30 @@ The schoolmaster could start across the room. Say what he’s heard. Ask David w
 
 And while he’s down there, get the damn sign off his coat. He shouldn’t have to give a persuasive account of being hurt to earn that much.
 
+### The placard gives evidence
+
+**Ink**  
+I can tell you what a grown man wanted every stranger in the room to believe.
+
+**Pin**  
+I could show you how near a grown man had to come to the boy to fasten me here.
+
+### An amendment in the school register
+
+“Who was present?”
+
+“Mr. Murdstone.”
+
+“And who else?”
+
+David looks around him. It takes the master a moment to understand what he’s done.
+
+“Of course. You were.”
+
+### Where he goes after lessons
+
+An adult with responsibility for David can take his account down in his words and bring in someone independent who can act to protect him. Tell him who will hear it. Check where he’ll sleep before alerting the man he’s afraid of. A child may have very sound reasons for studying the clock.
+
 ---
 
 <a id="reading-6"></a>
@@ -188,6 +291,31 @@ I’m interested in the laugh. Does Anne know how much of the ceremony Diana is 
 There may be years of finding out in store for them. In the meantime they’ve made a promising start on a difficult piece of spiritual work. They’ve found a way of doing something sacred to one of them that allows the other to have a theological objection, ask a procedural question and get the giggles.
 
 I’d be inclined to come back to a church like that.
+
+### A disagreement in the congregation
+
+**Reverence**  
+Just once I want a promise nobody can send me away from.
+
+**Mischief**  
+If the water’s running, which way is it going?
+
+**Reverence**  
+Oh. Toward the sea, I suppose.
+
+### A second ceremony
+
+“Diana, suppose you were frightfully cross with me.”
+
+“I can imagine that without any trouble.”
+
+“Would the water still be here?”
+
+“Yes. And if I took the other path home I could meet you here tomorrow.”
+
+### Give the promise a smaller job
+
+Children who have lost homes can have good reason to hear forever in an ordinary invitation. Adults can help the girls agree on when they’ll meet next, handle the trip, and get word through if plans change. Let two children have a quarrel small enough to end by supper.
 
 ---
 
@@ -217,6 +345,31 @@ A person could say, “I came because I get lonely on Thursdays. I’m glad you�
 
 There’s quite a lot of music in the last sentence if you can let it end there.
 
+### The recorder interviews the prince
+
+**Recorder**  
+When he said he couldn’t play me, did you hear him?
+
+**Hamlet**  
+Every syllable.
+
+**Recorder**  
+Do you think he heard himself after the third time you asked?
+
+### An old friend declares his errand
+
+“They’ve asked me to bring them news of you.”
+
+“And will you?”
+
+“I’ll say that you have found me out.”
+
+“That’s certainly news.”
+
+### Who gets a report
+
+Before a conversation arranged by someone else, name the person who sent you and exactly what you’ll take back. If you cannot offer privacy, say so while your friend can still choose another listener. You can share a meal without reporting how much he ate or how long he let you stay.
+
 ---
 
 <a id="reading-8"></a>
@@ -242,6 +395,22 @@ Especially the hours of looking. There’s a hunger to learn somebody’s face s
 Even then it would be lovely to get the occasional correction.
 
 “I know what you think that smile means. Actually I’ve just remembered where I put the cheese.”
+
+### An entry in the revised edition
+
+**Yesterday’s hand**  
+I knew this word for love.
+
+**Today’s hand**  
+I have a split knuckle. I’d like another word, please.
+
+### The understudy
+
+Suppose Thornton sits down with his hand bandaged. Buck approaches. For once the hand stays tucked inside the coat. The man settles his back against a tree. For the length of a winter afternoon the two of them watch the same stretch of trail.
+
+### Retire a pet name
+
+People develop rough little endearments too. If one starts to sting, a useful answer is “I’ll drop it. Do you want me to ask the others to stop using it too?” The second question matters when a private joke has acquired a public life.
 
 ---
 
@@ -269,6 +438,26 @@ What does he do with the next ten seconds? Can he bear to have the company see h
 
 I’d like to know that about the man before I can enjoy the second kiss.
 
+### The laugh has an agent
+
+**Evil Genius**  
+They’ve bought tickets. Do you mean to send them home disappointed?
+
+**Beatrice**  
+They’ve bought tickets to hear what I say next.
+
+### A fourth run, backstage
+
+“That kiss worked beautifully last night.”
+
+“I’d like to do the version with the bow today.”
+
+“All right. Let’s tell the person calling the lights. We’ll need another second for your line.”
+
+### The work behind the freedom
+
+Rehearse an alternative well enough to use it in front of a paying crowd. Give either performer a private way to ask for it. When the choice changes, the director can take responsibility for the new staging. Nobody in the company needs a story about whose body had a difficult day.
+
 ---
 
 <a id="reading-10"></a>
@@ -295,6 +484,33 @@ Maybe the everyday work of a household consists largely in looking up again a mi
 
 Did Walter get down? Does Anne have the use of both arms? Is anybody free to take him out and let him climb a tree?
 
+### The small mountaineer
+
+**Exuberance**  
+She always catches me!
+
+**Envy**  
+He hurts his arm and gets an entire aunt.
+
+**Anne’s exhaustion**  
+I’m beginning to dread the sound of that run across the carpet.
+
+### A change of occupation
+
+“Walter, I need somebody to find the three tallest trees on this property.”
+
+“Will you come?”
+
+“Yes.”
+
+“Will you stay while I count them?”
+
+“I’m bringing my coat.”
+
+### Look beyond the rescue
+
+The second adult can take Walter out and keep responsibility through the next meal. Ask Anne whether she wants to go on nursing the injured child or would like relief there too. Getting very good at one kind of care has a way of getting you signed up for all of it.
+
 ---
 
 <a id="reading-11"></a>
@@ -319,6 +535,29 @@ Mina can offer this particular comfort. Arthur comes toward her. I’m grateful 
 
 There’s a whole conversation in the distance between *opened* and *laid*.
 
+### When the shoulder begins to ache
+
+**Compassion**  
+I could hold him all night.
+
+**A small muscle under Mina’s collar**  
+You have about four minutes.
+
+**Fear**  
+If I move, will he think he’s too much for me?
+
+### After the embrace
+
+“Arthur, I have to stretch my arm.”
+
+He straightens at once, already beginning his apology.
+
+“Would you sit by me a little longer? I’ve been wanting to tell somebody how Lucy used to sign her letters.”
+
+### Room for a second mourner
+
+Offer a bereaved friend the comfort you can freely give, and tell them when you need to move. Ask who else they would welcome in the evenings. Someone can take over supper and the door while the two people who loved Lucy get to remember her together.
+
 ---
 
 <a id="reading-12"></a>
@@ -342,6 +581,29 @@ I’d like to hear her make a smaller claim that might prove more devastating.
 “Is anybody going to come here looking for you? Will the people sleeping under this roof be in danger? What have you promised on our behalf?”
 
 A marriage can survive a great deal of privacy. It’s a different matter to come home one evening and discover that somebody’s spent your safety while you were asleep.
+
+### Two petitions from the outskirts
+
+**Loyalty**  
+They told me under oath.
+
+**Portia’s anger**  
+Were the people who sleep by our door present when you swore?
+
+**Fear**  
+Tell me how many other houses there are where I could wake up tomorrow.
+
+### The porter speaks
+
+“My lord, if armed men come to the gate, am I expected to stand in their way?”
+
+Brutus starts to explain the honor of the house.
+
+“My daughter sleeps in the room behind me.”
+
+### A wider household council
+
+Give everyone who lives or works there timely warning of a credible danger and help getting somewhere safe. Arrange transport, lodging and continued pay for those who depend on the household. A servant who can leave only by forfeiting his family’s supper has very little say in a conspiracy.
 
 ---
 
@@ -368,6 +630,22 @@ I want to go back to the negotiations and change the unit of hope. The creature 
 What would Victor have to do to introduce him to a hundred people over the next ten years? Whose company could he offer him, beginning tonight, without making a promise on anyone else’s behalf?
 
 His own.
+
+### An objection from the future
+
+**Evil Genius**  
+Make her lonely too. Then they’ll need each other.
+
+**The woman he imagines**  
+I’d like you to explain why you had to empty the world to make sure I’d choose him.
+
+### A letter left for Victor
+
+You taught me the word *companion*. I have seen men take a companion walking and come home to a house full of others. Tell me where you go on the evenings you do not want to walk. I should like a house like that.
+
+### An offer Victor could keep
+
+Begin with separate secure lodgings, food delivered by agreement, and correspondence at a distance. Address the killings and threats openly with anyone whose safety is at stake. A first willing correspondent could discuss a book with the creature and remain entirely free to decline a meeting.
 
 ---
 
@@ -415,6 +693,33 @@ He can go find Sam. She can get back to the party.
 
 If she’d asked for distance or said she didn’t want to talk about his dating life, he could have gone straight to Sam. For that matter, he might have preferred to. He gets a say in how close they stay, too.
 
+### An objection from the notebook
+
+**Anger**  
+I won’t have every page tidied up into a lesson.
+
+**Longing**  
+I want somebody to hear how well I’d planned the music room.
+
+**Grief**  
+Let me be ridiculous about the piano tonight.
+
+### His grandfather sits down
+
+“Would you like me to talk to her?”
+
+“God, no.”
+
+“Very well. Where did you put it?”
+
+“Put what?”
+
+“The piano.”
+
+### Keep the listener on this side of the fence
+
+Before telling a mutual friend, ask whether they can listen privately and leave the other person out of it. If they’re itching to intervene, take the story elsewhere. There’s a particular mercy in finding someone willing to hear about the rooms of a house that will never exist.
+
 ---
 
 <a id="reading-15"></a>
@@ -446,6 +751,26 @@ Now I have sources. I know how many dinners I’ve eaten alone this year. I know
 That’s an essay I might share someday. I’d take out the elevator, the place we met, every detail by which a friend might recognize her. Leave in the relief of being understood halfway through a sentence.
 
 There are people who will know precisely what a laugh like that is worth.
+
+### An editor’s query
+
+**Evil Genius**  
+Write the essay so beautifully she’ll recognize herself and realize what she missed.
+
+**The editor**  
+If we could guarantee she’d never see it, which paragraph would you keep?
+
+### The paragraph that survives
+
+“When did you last laugh like that?”
+
+“With my brother, years ago. We used to sit in the car after we got home until the windows steamed up.”
+
+“Does he still live around here?”
+
+### Follow an unexpected lead
+
+The essay might uncover a friendship worth tending alongside the search for a partner. If the brother is someone you still want in your life, invite him for a drive. You can miss romance every mile of the way and come home knowing something new about your brother.
 
 ---
 
@@ -491,6 +816,31 @@ She likes him. She wants to know how it feels to be held by him for a whole slow
 
 The hosts have done one thing for her that no amount of advice about judging character could accomplish. They’ve made sure there’s a fourth Thursday.
 
+### A minority report from the tub
+
+**Rapture**  
+We are all one!
+
+**A deckhand’s elbow**  
+Then why does only one of us have to keep moving over?
+
+**Rapture**  
+I hadn’t seen how little bench you had left.
+
+### The next watch
+
+“Want me to say something to him?”
+
+“I told him already. I’d like a second tub.”
+
+“Would you take the new fellow with you? He won’t say a word to anybody.”
+
+“Sounds heavenly.”
+
+### Measure the bench
+
+When people cannot do their jobs without unwanted contact, make a change to the work itself. Try another station, more room or different shifts without cutting anyone’s pay. Ask the quiet worker privately how the arrangement suits him. He may have been enjoying the company immensely.
+
 ---
 
 <a id="reading-17"></a>
@@ -514,6 +864,31 @@ But I’d like her to come back tomorrow even if he hasn’t come home. Especial
 She could tell Colin something about his mother that he couldn’t possibly reproduce. How she laughed when she had a cold. A song she got wrong. Let him have a little of the pleasure of meeting her.
 
 Then stay long enough to learn something about him that comes from absolutely nobody else.
+
+### A mirror asks for leave
+
+**Hope**  
+If I stand where the light catches me just so, perhaps he’ll see her.
+
+**Jealousy**  
+I’ve never met this woman and I’m already losing to her.
+
+**Weariness**  
+Can I turn around now?
+
+### An assignment for the father
+
+“What did you do in the garden today?”
+
+“What did they tell you I did?”
+
+“Enough to make me wish I’d been here.”
+
+“Then come before breakfast. It’s different before breakfast.”
+
+### Take the early train
+
+Let the adult find company for his grief among other adults. Give the child a visit he can count on even on the days when he’s sick, difficult, or wholly uninterested in the garden. If the father misses it, he owes Colin the explanation himself. Susan has done enough guessing for two.
 
 ---
 
@@ -539,6 +914,31 @@ I think that’s what I’d say to somebody who wondered what providing a strang
 
 And she’ll know quite a bit about that happiness because she could have afforded to stay away.
 
+### Two hands with an inheritance
+
+**Jane’s hand**  
+I can sign a lease.
+
+**Rochester’s hand**  
+I can ask for help.
+
+**Jane’s hand**  
+I can also be very occupied with yours for the rest of this afternoon.
+
+### A practical interruption
+
+“Jane, how long can you stay?”
+
+“I haven’t decided. Who reads your letters when I’m away?”
+
+“Why do you ask?”
+
+“Because I should like to know when you’re asking me to stay for love.”
+
+### Keep the other arrangements
+
+A person who needs assistance deserves dependable help even if a romance ends. Keep access to correspondence, transport and paid support in that person’s hands. The returning partner deserves a key and money of her own. Independence can protect the pleasure of being needed in ways both people choose.
+
 ---
 
 <a id="reading-19"></a>
@@ -562,6 +962,31 @@ I think of a room full of relatives with the phones already up, waiting to recor
 Somebody in that room could do Viola a considerable service by announcing that the food’s ready in the kitchen.
 
 Let the chairs scrape. Let the crowd thin. Give them time to ask each other what their father used to call them when nobody else was there.
+
+### The birthday disagrees with the audience
+
+**Relief**  
+There he is. Go on.
+
+**Memory**  
+Once before I knew exactly where my brother was. The sea took him anyway.
+
+**Caution**  
+I’d like to hear him say my name where it’s quiet.
+
+### What Sebastian can ask in return
+
+“Suppose it all agrees, Viola.”
+
+“Yes?”
+
+“Might we go somewhere to eat first? I find I’m shaking.”
+
+“I thought it was only me.”
+
+### After the cameras go away
+
+Offer separate places to stay during a reunion, even one everybody has dreamed of for years. Ask each person privately how to exchange contact details and whether a photograph may leave the room. A sibling can be real and still take time to become familiar.
 
 ---
 
@@ -588,3 +1013,28 @@ He’s still in it. Named with the same particularity as the people whose compan
 Years from now, if somebody asks who was there that day, she’ll be able to tell them.
 
 Clifton was there too.
+
+### Clifton edits the guest list
+
+**Curiosity**  
+Was he shy?
+
+**Clifton**  
+I’d prefer to write that part myself.
+
+**Hospitality**  
+How shall we greet you tomorrow?
+
+### A committee of two at the gate
+
+“Shall we wave?”
+
+“How will she know?”
+
+“Let’s ask her how she likes to be greeted.”
+
+For the first time the committee realizes that it has two people to consult.
+
+### Make the welcome accessible
+
+Agree on a greeting both children can perceive and enjoy. Let them change it. Adults can learn enough of a child’s way of communicating to offer an invitation directly and wait for the reply. One small freedom worth protecting is the right to arrive at a party and go straight to the rabbits.
