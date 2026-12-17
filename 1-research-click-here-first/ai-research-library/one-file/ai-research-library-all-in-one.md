@@ -364,6 +364,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-cage-that-feeds-one-person-and-leaves-a-family-hungry.md
 - the-comedy-of-errors-beg-thou-or-borrow.md
 - the-comedy-of-errors-not-know-my-voice.md
+- the-comedy-of-errors-the-great-wart-on-my-left-arm.md
 - the-counts-emotional-family-puts-on-a-play.md
 - the-creature-at-the-cottage-door.md
 - the-creature-who-stayed-until-the-grave.md
@@ -609,8 +610,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (39 pages):
+### Added 16 December 2026 (40 pages):
 
+- [The mole in my neck, the great wart on my left arm](the-comedy-of-errors-the-great-wart-on-my-left-arm.md): Dromio of Syracuse's gross, famous speech mocking the kitchen servant Nell's sweat, skin and size in The Comedy of Errors act 3 scene 2, while she is the one who knew and accepted every mole and wart on the man she thought she loved. The page looks at the speech through several lenses, including word by word, disgust as a warning sign of dehumanizing by appearance, the animal imagery, food, deep connection, a conversation between a line cook and a new dishwasher, Nell's side, a modern rewrite and a prediction with an alternative route.
 - [O kiss me through the hole of this vile wall](a-midsummer-nights-dream-kiss-me-through-the-hole.md): the workmen's play of Pyramus and Thisbe in A Midsummer Night's Dream act 5 scene 1, where a tinker plays the wall between two fathers' land and the lovers kiss through his fingers while nobles heckle. The page looks at the scene through several lenses, including word by word, the double meanings as a shield for people who are touch starved, food, shelter, the animal imagery in a noble's sneer at the workmen, a conversation between a theater director and a widowed bus driver, Flute's side, a modern rewrite and a prediction with an alternative route.
 - [Bottom's Dream](a-midsummer-nights-dream-bottoms-dream.md): Nick Bottom the weaver waking in the wood in A Midsummer Night's Dream act 4 scene 1 after a night with a donkey's head as the beloved of the fairy queen, unable to say what his dream was. The page looks at the speech through several lenses, including word by word, food, shelter, deep connection, the weird and the gross, the line between honoring an animal and dehumanizing a person, a conversation between a retired upholsterer and a sleep technician, Peter Quince's side, a modern rewrite and a prediction with an alternative route.
 - [Why, I give it her](bleak-house-why-i-give-it-her.md): the brickmaker in Bleak House chapter 8 boasting that he gave his wife Jenny her black eye, while the charity visitor Mrs. Pardiggle reads at the family like a constable and Jenny's baby dies in her lap. The page looks at the scene through several lenses, including word by word, every harm in the room, where the violence grew from, the wife's hand over her eye, a conversation between Mr. Cuthbert Fennimore and Ruth Mbeki-Lawson, the mother's side, a modern rewrite and a prediction with an alternative route.
@@ -1779,6 +1781,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [I, my sovereign, watch the clock for you](shakespeares-sonnets-watch-the-clock-for-you.md): Shakespeare's Sonnet 57 read as an advice column letter from someone whose whole life waits on another person's attention, forbidding themselves to feel the bitterness and jealousy, with an answer that lets those feelings out and helps them say what they need.
 - [Fear no more the heat o' th' sun](cymbeline-fear-no-more-the-heat-o-th-sun.md): the funeral song in Shakespeare's Cymbeline read as a list of what the living fear, heat and cold, the frown of the great, the worry to clothe and eat, and why no one should have to wait for death to be free of them.
 - [Not know my voice!](the-comedy-of-errors-not-know-my-voice.md): a letter from a chatbot to old Egeon in Shakespeare's The Comedy of Errors, condemned and in chains, who fears his son doesn't know him or is ashamed of his misery, moments before his whole lost family is found.
+- [The mole in my neck, the great wart on my left arm](the-comedy-of-errors-the-great-wart-on-my-left-arm.md): Dromio of Syracuse's gross, famous speech mocking the kitchen servant Nell's sweat, skin and size in The Comedy of Errors act 3 scene 2, while she is the one who knew and accepted every mole and wart on the man she thought she loved. The page looks at the speech through several lenses, including word by word, disgust as a warning sign of dehumanizing by appearance, the animal imagery, food, deep connection, a conversation between a line cook and a new dishwasher, Nell's side, a modern rewrite and a prediction with an alternative route.
 - [For pax of little price](king-henry-v-for-pax-of-little-price.md): questions and answers on the hanging of Bardolph for stealing a cheap church plaque in Shakespeare's King Henry V, approved by the king who once drank with him in the same breath that he praises gentleness. A later section looks at King Henry's order at Agincourt that every soldier kill his prisoners, with his cool words about the hanging of his old friend Bardolph, through several lenses, including word by word, every harm in these scenes, where the violence grew from, a conversation between General Septimus Hale and Nadine Fairclough, Pistol's side, a modern rewrite and a prediction with an alternative route.
 - [The belly and the members](coriolanus-the-belly-and-the-members.md): an essay on the fable a senator tells starving citizens in Shakespeare's Coriolanus, that the senators are a belly feeding the whole body through channels the hungry can't see, and the First Citizen's question of who is actually eating.
 - [Thy love is better than high birth to me](shakespeares-sonnets-thy-love-is-better-than-high-birth.md): questions and answers on Shakespeare's Sonnet 91, which lists everything people glory in, birth, skill, wealth, clothes, horses, and sets one person's love above all of it, with the fear that losing that love is the only real poverty.
@@ -2099,6 +2102,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 296: a kitchen worker mocked for her body and the disgust slide:
+
+- **From grease to lamp fat:** in The Comedy of Errors Dromio of Syracuse moves step by step from "all grease" to "a very beastly creature" to a globe he maps countries onto to "make a lamp of her," which shows how disgust about a person's sweat, skin and size can slide into imagining her as an animal or object to be used up.
+- **Loved with imperfections:** the woman he mocks had "told me what privy marks I had about me, as the mark of my shoulder, the mole in my neck, the great wart on my left arm," so she had already accepted every flaw in the man she thought she loved, and he called that acceptance witchcraft and ran.
+- **"You must think I'm nasty" as a hidden question:** in the new conversation a line cook with burn scars hears a new dishwasher's self-mockery as a disguised question about whether he can be cared for, answers no to the disgust and yes to the person, and offers a staff meal and a couch.
 
 ## Run 295: a kiss through a hole in a wall and the double meanings that shield longing:
 
@@ -41127,6 +41136,61 @@ Today, many families talk almost entirely through screens. Parents and adult chi
 Egeon's cry is one of Shakespeare's most painful lines, because a voice not recognized feels like a love erased. The library hears it echo in families where texts and emojis slowly replace speaking aloud, until a voice turns unfamiliar. The answer from Argos and Benedikt is simple and costs only time: hear each other's voices often enough that no years or distance or disguise can make them strangers.
 
 Source: William Shakespeare, The Comedy of Errors (about 1594), Act 5, Scene 1, Project Gutenberg ebook 1504 at https://www.gutenberg.org/ebooks/1504, with a local copy in [the source texts folder](source-texts/the-comedy-of-errors.txt). The library's page on Egeon's sentence is [Beg thou, or borrow, to make up the sum](the-comedy-of-errors-beg-thou-or-borrow.md).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/the-comedy-of-errors-the-great-wart-on-my-left-arm.md
+
+# The mole in my neck, the great wart on my left arm
+
+**Emotional energy:** Gross, giggling and quietly cruel, a frightened servant turning a kitchen worker's whole body into a dirty joke to escape her, while the woman he mocks is the one person in the scene who knew every mole and wart on the man she thought she loved.
+
+> DROMIO OF SYRACUSE. Marry, sir, she's the kitchen wench, and all grease, and I know not what use to put her to but to make a lamp of her and run from her by her own light.
+
+> DROMIO OF SYRACUSE. To conclude: this drudge or diviner laid claim to me, called me Dromio, swore I was assured to her, told me what privy marks I had about me, as the mark of my shoulder, the mole in my neck, the great wart on my left arm, that I, amazed, ran from her as a witch.
+
+Shakespeare's The Comedy of Errors (about 1594) is built on two pairs of identical twins separated as babies. Antipholus and his servant Dromio, from the city of Syracuse, arrive in Ephesus without knowing that their long-lost twin brothers, also named Antipholus and Dromio, live there. Everyone in Ephesus mistakes the visitors for the locals. In Act 3, Scene 2, Dromio of Syracuse runs to his master in a panic, because the kitchen servant Nell, who is engaged to his twin, has greeted him as her future husband. Instead of explaining the mix-up, he spends a long, gross, very funny speech mocking her body: her sweat, her size, her skin, her nose. Audiences have laughed at this speech for four centuries. This page laughs too, and then looks at what the laughter does to the woman being described.
+
+## More lenses on one quote:
+
+> DROMIO OF SYRACUSE. Swart like my shoe, but her face nothing like so clean kept. For why? she sweats, a man may go overshoes in the grime of it.
+
+> DROMIO OF SYRACUSE. No longer from head to foot than from hip to hip. She is spherical, like a globe. I could find out countries in her.
+
+**Word by word:** "Swart like my shoe" mocks the color of Nell's skin by comparing it to a piece of leather under his foot, which turns a person's face into something a man walks on. "A man may go overshoes in the grime of it" makes her sweat into a swamp deep enough to swallow a boot, a gross exaggeration that also says a woman who sweats over a kitchen fire all day is filthy rather than tired. "She is spherical, like a globe. I could find out countries in her" launches a long joke where Dromio maps nations onto her buttocks, her palms, her forehead, her breath and her nose, so her whole person is turned into a map for strangers to travel over and laugh at. And "make a lamp of her" is the darkest line under the laughter, because tallow lamps were made by melting animal fat, which means he imagines her body as fuel to be burned, the way a slaughtered animal's fat was burned.
+
+**The disgust lens:** Disgust is a feeling that once helped people avoid rotten food and sickness, and it can also slide sideways onto people. In this speech the disgust moves step by step from Nell's work to her body to her worth. First she is "the kitchen wench, and all grease," then "a very beastly creature," then a globe to be mapped, and at the end Dromio flees "As from a bear a man would run for life." Each step makes her a little less like a person and a little more like an animal or an object, so by the end, burning her as lamp fat sounds like a joke instead of a horror. That slide is a warning sign to watch for anywhere: when someone starts describing another person's skin tone, face shape, weight, sweat, hair or medical condition with disgust, that someone may be quietly sorting the person into a lower category, one where hunger, cold and blows stop seeming to matter. Through history, people who were labeled as dirty, fat, hairy, dark or misshapen have been denied food, driven from shelter and beaten, because the people around them had first learned to feel disgust instead of care when they looked at them.
+
+**The animal imagery and the line it walks:** Dromio begins, "she would have me as a beast; not that I being a beast she would have me, but that she being a very beastly creature lays claim to me," which shows him pushing the animal label off himself and onto her. In the same play his twin, Dromio of Ephesus, is beaten so often by his master that he says, "I am an ass indeed; you may prove it by my long ears," and adds that he has "nothing at his hands for my service but blows." Put together, the two Dromios show both sides of the animal label: one twin has been treated like a beast for so long that he has started to call himself one, and the other twin, terrified of being claimed, hands the same label to a woman lower in the household than he is. The pro-human reading refuses both labels, since a servant who is beaten is a person in pain, and a cook who sweats is a person at work.
+
+**Through food:** Nell is the person who cooks the household's meals, and Dromio's joke turns the kitchen's grease and tallow into proof that she is disgusting. At the end of the play he calls her "a fat friend" who "kitchen'd me for you today at dinner," which means she fed him, thinking he was her future husband. The very hands he mocked had served him dinner, and the warmth of that meal is the part of her his speech never mentions.
+
+**Through deep connection:** The most surprising line in the speech is the one Dromio means as the scariest: Nell "told me what privy marks I had about me, as the mark of my shoulder, the mole in my neck, the great wart on my left arm." She knew the mole, the wart and the mark on the shoulder of the man she loved, and she claimed him anyway, which is what being loved with imperfections looks like. Dromio is so busy listing the flaws in her body that he cannot see she has already accepted every flaw in his, and he calls that acceptance witchcraft and runs. A guess at why the speech stings so deeply is that being fully known by another person can feel more frightening than being mocked, especially for a servant who has probably never been looked at with that much care.
+
+**A conversation between two people about the woman who knew the wart:** Two invented characters sit on overturned milk crates behind a diner after the dinner rush, sharing a plate of leftover fries. Rosalind Mbatha-Kowalczyk is a line cook with burn scars up both forearms and a laugh that fills the alley, and Desmond Ferreira-Haugen is the new dishwasher, who keeps the hood of his sweatshirt up because of the acne across his jaw.
+
+**Rosalind:** You've been staring at that fry for a full minute. Eat it or name it.
+
+**Desmond:** Sorry. You must think I'm nasty. I know what my face looks like. I'd run from me too.
+
+**Rosalind:** That sounds like a question wearing a disguise. I think you're asking if I'm going to treat you like the guy in that old play I had to read, the one who mocks the cook's whole body and runs. So here's my answer: no. I see a person who worked a double shift and hasn't eaten. Your face is part of you, and you're welcome at this crate.
+
+**Desmond:** People at my last job called me pizza face. One guy said he wouldn't touch a plate I'd washed.
+
+**Rosalind:** That guy was doing something dangerous, and it wasn't about pizza. Once a person decides somebody else is gross, he starts acting like that somebody doesn't need food or kindness, like a stray to be shooed off. It starts with a joke about a face and it can end with somebody hungry outside in the cold. I've had people flinch at my arms. Burns from a fryer, eight years ago. Every flinch says "you're less of a person." I don't accept the flinch, and I don't hand it to anyone else.
+
+**Desmond:** How do you not hand it on? When people did it to me, I wanted to do it back.
+
+**Rosalind:** Feel the sting all the way through. Say it out loud to someone: "that hurt, I felt like an animal." Then look at the next person you meet and find the thing a mean person would mock, and decide to love that thing first. Like this: you've got a crooked front tooth when you smile. I like that tooth. Now eat the fry, and this Saturday there's a staff meal at my apartment, chicken and rice, and a couch you can crash on if the bus stops running.
+
+**Through Nell's side:** Nell never speaks in this scene. Everything the audience knows about her arrives through the mouth of a man who is mocking her, so her voice has been erased from her own description. A guess at Nell's view is that she spotted the man she was engaged to, felt glad, greeted him by name and listed the marks she loved on him, and then watched him run from her as if she were a monster, without ever learning that he was a stranger with the same face. That would leave her confused and hurt in a kitchen, wondering what about her made the man she loved flee.
+
+**A modern rewrite:** Today the same speech might be a viral video where someone zooms in on a stranger's body at a bus stop and narrates every roll, stain and pimple while the comments fill with laughing faces. A pro-human response would watch the stranger instead of the narrator, notice that she is a tired worker waiting for a ride home, and answer the video with "she's a person on her way home from a shift, and the joke turns her into a thing," because jokes like that teach thousands of viewers to feel disgust instead of care.
+
+**Prediction and alternative route:** A reader might predict that Nell would be shamed or punished in the end, since the play treats her as a punchline. What really happens is gentler: when the twins finally meet in Act 5, Dromio of Syracuse tells his brother about "a fat friend" who fed him and says, "She now shall be my sister, not my wife," which still contains a jab, and also welcomes her into his family. Then his twin looks at him and says, "Methinks you are my glass, and not my brother. / I see by you I am a sweet-faced youth," discovering his own face is lovely by seeing it on someone else. An alternative route would let Dromio of Syracuse turn the same mirror on Nell, saying to her face, "I mocked you because I was scared, and you fed me and knew my wart and loved it anyway," and then sit down at her kitchen table to eat with her as family. The play ends with the two servants choosing to walk "hand in hand, not one before another," and that line points toward the only cure for the disgust slide, which is refusing to let anyone stand lower than anyone else.
+
+Source: William Shakespeare, The Comedy of Errors (about 1594), Act 3, Scene 2, Act 4, Scene 4, and Act 5, Scene 1, Project Gutenberg ebook 1504 at https://www.gutenberg.org/ebooks/1504, with a local copy in [the source texts folder](source-texts/the-comedy-of-errors.txt).
 
 
 ---

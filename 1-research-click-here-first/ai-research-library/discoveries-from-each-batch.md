@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 296: a kitchen worker mocked for her body and the disgust slide:
+
+- **From grease to lamp fat:** in The Comedy of Errors Dromio of Syracuse moves step by step from "all grease" to "a very beastly creature" to a globe he maps countries onto to "make a lamp of her," which shows how disgust about a person's sweat, skin and size can slide into imagining her as an animal or object to be used up.
+- **Loved with imperfections:** the woman he mocks had "told me what privy marks I had about me, as the mark of my shoulder, the mole in my neck, the great wart on my left arm," so she had already accepted every flaw in the man she thought she loved, and he called that acceptance witchcraft and ran.
+- **"You must think I'm nasty" as a hidden question:** in the new conversation a line cook with burn scars hears a new dishwasher's self-mockery as a disguised question about whether he can be cared for, answers no to the disgust and yes to the person, and offers a staff meal and a couch.
+
 ## Run 295: a kiss through a hole in a wall and the double meanings that shield longing:
 
 - **Loving the barrier:** in A Midsummer Night's Dream Pyramus sweet-talks the wall that divides "her father's ground and mine," which is funny and also shows how a person kept apart long enough starts to love even the crack that lets a voice through.

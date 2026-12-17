@@ -1916,3 +1916,29 @@ Quotes from public domain books that the AI research library revisited with a se
 > DEMETRIUS. No wonder, my lord. One lion may, when many asses do.
 
 > THESEUS. Now is the mural down between the two neighbours.
+
+## The Comedy of Errors, by William Shakespeare, The mole in my neck, the great wart on my left arm:
+
+### Act 3, Scene 2:
+
+> DROMIO OF SYRACUSE. Marry, sir, such claim as you would lay to your horse, and she would have me as a beast; not that I being a beast she would have me, but that she being a very beastly creature lays claim to me.
+
+> DROMIO OF SYRACUSE. Marry, sir, she's the kitchen wench, and all grease, and I know not what use to put her to but to make a lamp of her and run from her by her own light.
+
+> DROMIO OF SYRACUSE. Swart like my shoe, but her face nothing like so clean kept. For why? she sweats, a man may go overshoes in the grime of it.
+
+> DROMIO OF SYRACUSE. No longer from head to foot than from hip to hip. She is spherical, like a globe. I could find out countries in her.
+
+> DROMIO OF SYRACUSE. To conclude: this drudge or diviner laid claim to me, called me Dromio, swore I was assured to her, told me what privy marks I had about me, as the mark of my shoulder, the mole in my neck, the great wart on my left arm, that I, amazed, ran from her as a witch.
+
+### Act 4, Scene 4:
+
+> DROMIO OF EPHESUS. I am an ass indeed; you may prove it by my long ears.
+
+### Act 5, Scene 1:
+
+> DROMIO OF EPHESUS. Methinks you are my glass, and not my brother.
+> I see by you I am a sweet-faced youth.
+
+> DROMIO OF EPHESUS. We came into the world like brother and brother,
+> And now let's go hand in hand, not one before another.
