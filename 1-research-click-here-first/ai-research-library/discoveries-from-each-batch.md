@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 284: a threat aimed at the happiest night of someone else's life:
+
+- **The made being calls his maker a slave:** in Frankenstein the creature, after watching Victor tear apart his promised companion, says "You are my creator, but I am your master; obey!" and "I shall be with you on your wedding-night," a gentle phrase hiding a plan to kill.
+- **The last door shutting:** "Shall each man ... find a wife for his bosom, and each beast have his mate, and I be alone?" is the deepest loneliness a mind can hold, and the destroyed companion was the final shut door after a lifetime of them, while Victor's own words, "dæmon" and "Devil," and his wish to drown the creature show violence on both sides.
+- **A threat misread because no one asked who else was in danger:** Victor assumed the threat was aimed at himself and kept it secret from Elizabeth, who was killed that night, so the new conversation puts her safety first, with the truth told to her and friends beside her every hour.
+
 ## Run 283: a killing fed by a man who keeps his hands clean:
 
 - **The evil genius at the door:** in Oliver Twist Fagin, after feeding Sikes every word of Nancy's meeting, asks "You won't be—too—violent, Bill?" and then admits his meaning, "not too violent for safety. Be crafty," which shows a man who enrages another and speaks only about the risk to himself.

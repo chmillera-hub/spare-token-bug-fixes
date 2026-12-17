@@ -1634,3 +1634,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Then spare my life for the love of Heaven, as I spared yours," rejoined the girl, clinging to him. "Bill, dear Bill, you cannot have the heart to kill me.
 
 > Let me see them again, and beg them, on my knees, to show the same mercy and goodness to you; and let us both leave this dreadful place, and far apart lead better lives, and forget how we have lived, except in prayers, and never see each other more.
+
+## Frankenstein, by Mary Shelley, And each beast have his mate:
+
+### Chapter 20:
+
+> I thought with a sensation of madness on my promise of creating another like to him, and trembling with passion, tore to pieces the thing on which I was engaged.
+
+> I have endured incalculable fatigue, and cold, and hunger; do you dare destroy my hopes?
+
+> "Slave, I before reasoned with you, but you have proved yourself unworthy of my condescension. Remember that I have power; you believe yourself miserable, but I can make you so wretched that the light of day will be hateful to you. You are my creator, but I am your master; obey!"
+
+> "It is well. I go; but remember, I shall be with you on your wedding-night."
+
+> I burned with rage to pursue the murderer of my peace and precipitate him into the ocean.

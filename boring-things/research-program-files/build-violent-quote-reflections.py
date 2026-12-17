@@ -39,6 +39,7 @@ PAGES = [
     ('david-copperfield-i-should-wash-him.md', 'David Copperfield, by Charles Dickens'),
     ('the-prince-and-the-pauper-his-empty-grandeurs.md', 'The Prince and the Pauper, by Mark Twain'),
     ('oliver-twist-stop-before-you-spill-my-blood.md', 'Oliver Twist, by Charles Dickens'),
+    ('frankenstein-each-beast-have-his-mate.md', 'Frankenstein, by Mary Shelley'),
 ]
 readme = open(os.path.join(LIB, 'README.md'), encoding='utf-8').read()
 out = ["# Violent quote reflections so far\n",
