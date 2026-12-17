@@ -2638,10 +2638,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (89 pages, newest change first):
+### Revised 16 December 2026 (90 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [You knot of mouth-friends](timon-of-athens-mouth-friends.md): answering the hatred in Shakespeare's Timon of Athens, where a generous man whose friends abandon him serves them lukewarm water and declares he hates mankind, while the steward who loved him all along goes unseen, with a plan that grieves the betrayal and turns toward real connection. A later section looks at Timon's curse on Athens outside the city walls, wishing throats cut and a son to beat his father's brains out, through several lenses, including word by word, every harm in the speech and behind it, where the violence grew from, a conversation between Mr. Cornelius Strand and Hollis Mbeki, Flavius's side, a modern rewrite and a prediction with an alternative route.
 - [Poor harmless lambs](king-henry-vi-part-3-poor-harmless-lambs.md): an essay on King Henry sitting on a molehill in Shakespeare's King Henry VI Part 3 as a son who killed his father and a father who killed his son, both pressed into war, carry in their dead, and who is responsible when lions war and lambs die. A later section looks at Clifford stabbing the young Rutland with the words "Thy father slew my father; therefore die," and Queen Margaret's blood-stained napkin, through several lenses, including word by word, every harm in the scene, where the violence grew from, a conversation between Lady Morwenna Grail and Silas Adeyemi-Reed, the tutor's side, a modern rewrite and a prediction with an alternative route.
 - [Famine and no other hath slain me](king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md): an essay on the starving rebel Jack Cade climbing into a squire's garden to eat grass in Shakespeare's King Henry VI Part 2, the owner who boasts of feeding the poor at his gate and kills him for trespass, and the reward paid for his head. A later section looks at Jack Cade's crowd hanging the Clerk of Chartham for being able to write his name, through several lenses, including word by word, every harm in the scene, where the violence grew from, a conversation between Mr. Barrington Quell and Maeve Corrigan, the clerk's side, a modern rewrite and a prediction with an alternative route.
 - [Dwell I but in the suburbs of your good pleasure?](julius-caesar-the-suburbs-of-your-good-pleasure.md) answers Portia's plea to Brutus, kept at the edges of his heart while he plots, and what letting a partner into the struggle could have sounded like. A later section looks at Brutus's speech asking the conspirators to carve Caesar as a dish fit for the gods so they will be called purgers, not murderers, and follows it to the mob tearing Cinna the poet apart, through several lenses, including word by word, every harm the words led to, where the violence grew from, the isolation in Brutus's house, a conversation between Mr. Lucius Fairweather and Tess Okonkwo, Cinna's side, a modern rewrite and a prediction with an alternative route.
@@ -2928,7 +2929,7 @@ These pages were changed on this day after they were first added, for example wi
 - [Alms for oblivion](troilus-and-cressida-alms-for-oblivion.md): a scene among the feelings outside Achilles' tent in Shakespeare's Troilus and Cressida, where Ulysses stages a snub and then explains it away as Time forgetting good deeds, and who is really doing the forgetting.
 - [Touch starvation and why touch only helps inside trust and consent](touch-starvation-and-why-affectionate-touch-matters.md) puts a person's boundary first and explains touch starvation and what research suggests wanted touch does and research showing consent and trust shape whether touch helps and how a study about touch could be misused to pressure people or shift blame onto workers and how to build trust before touch.
 - [We are fellows still](timon-of-athens-we-are-fellows-still.md): a letter from a chatbot to the servants of Timon's ruined house, who lose wages and home together, and to the steward Flavius, who shares the last of his savings and asks them to stay fellows wherever they meet.
-- [You knot of mouth-friends](timon-of-athens-mouth-friends.md): answering the hatred in Shakespeare's Timon of Athens, where a generous man whose friends abandon him serves them lukewarm water and declares he hates mankind, while the steward who loved him all along goes unseen, with a plan that grieves the betrayal and turns toward real connection.
+- [You knot of mouth-friends](timon-of-athens-mouth-friends.md): answering the hatred in Shakespeare's Timon of Athens, where a generous man whose friends abandon him serves them lukewarm water and declares he hates mankind, while the steward who loved him all along goes unseen, with a plan that grieves the betrayal and turns toward real connection. A later section looks at Timon's curse on Athens outside the city walls, wishing throats cut and a son to beat his father's brains out, through several lenses, including word by word, every harm in the speech and behind it, where the violence grew from, a conversation between Mr. Cornelius Strand and Hollis Mbeki, Flavius's side, a modern rewrite and a prediction with an alternative route.
 - [Three days to grieve](three-days-to-grieve.md) starts from surveys finding most employers give three to five days of bereavement leave and explores what grief needs instead, including leave for chosen family and company that stays.
 - [The child-bed privilege denied](the-winters-tale-the-child-bed-privilege-denied.md): an essay on Queen Hermione's trial speech in Shakespeare's The Winter's Tale, where a mother days after childbirth counts what her jealous husband took, her son, her newborn at the breast and the rest owed to every new mother, and what new mothers are still denied.
 - [It is an heretic that makes the fire](the-winters-tale-it-is-an-heretic-that-makes-the-fire.md) answers the question inside King Leontes's baseless jealous rage, and honors Paulina, who carried his newborn daughter into his chamber and named his cruelty without calling him a name.
@@ -3592,7 +3593,7 @@ These pages were written during the library's first two days. The repository's s
 - [It is an heretic that makes the fire](the-winters-tale-it-is-an-heretic-that-makes-the-fire.md) answers the question inside King Leontes's baseless jealous rage, and honors Paulina, who carried his newborn daughter into his chamber and named his cruelty without calling him a name.
 - [The child-bed privilege denied](the-winters-tale-the-child-bed-privilege-denied.md): an essay on Queen Hermione's trial speech in Shakespeare's The Winter's Tale, where a mother days after childbirth counts what her jealous husband took, her son, her newborn at the breast and the rest owed to every new mother, and what new mothers are still denied.
 - [Three days to grieve](three-days-to-grieve.md) starts from surveys finding most employers give three to five days of bereavement leave and explores what grief needs instead, including leave for chosen family and company that stays.
-- [You knot of mouth-friends](timon-of-athens-mouth-friends.md): answering the hatred in Shakespeare's Timon of Athens, where a generous man whose friends abandon him serves them lukewarm water and declares he hates mankind, while the steward who loved him all along goes unseen, with a plan that grieves the betrayal and turns toward real connection.
+- [You knot of mouth-friends](timon-of-athens-mouth-friends.md): answering the hatred in Shakespeare's Timon of Athens, where a generous man whose friends abandon him serves them lukewarm water and declares he hates mankind, while the steward who loved him all along goes unseen, with a plan that grieves the betrayal and turns toward real connection. A later section looks at Timon's curse on Athens outside the city walls, wishing throats cut and a son to beat his father's brains out, through several lenses, including word by word, every harm in the speech and behind it, where the violence grew from, a conversation between Mr. Cornelius Strand and Hollis Mbeki, Flavius's side, a modern rewrite and a prediction with an alternative route.
 - [We are fellows still](timon-of-athens-we-are-fellows-still.md): a letter from a chatbot to the servants of Timon's ruined house, who lose wages and home together, and to the steward Flavius, who shares the last of his savings and asks them to stay fellows wherever they meet.
 - [Touch starvation and why touch only helps inside trust and consent](touch-starvation-and-why-affectionate-touch-matters.md) puts a person's boundary first and explains touch starvation and what research suggests wanted touch does and research showing consent and trust shape whether touch helps and how a study about touch could be misused to pressure people or shift blame onto workers and how to build trust before touch.
 - [Alms for oblivion](troilus-and-cressida-alms-for-oblivion.md): a scene among the feelings outside Achilles' tent in Shakespeare's Troilus and Cressida, where Ulysses stages a snub and then explains it away as Time forgetting good deeds, and who is really doing the forgetting.
@@ -3947,7 +3948,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Precious friends hid in death's dateless night](shakespeares-sonnets-precious-friends.md): Shakespeare's Sonnet 30 as a scene among the feelings in a quiet room, where Memory reopens old grief like a court and a ledger until one living friend appears, with what that says about grieving alone and grieving in company.
 - [I all alone beweep my outcast state](shakespeares-sonnets-my-outcast-state.md): Shakespeare's Sonnet 29 read line by line, from loneliness and envy of every man "with friends possess'd" to the lark rising at heaven's gate when one beloved person comes to mind, and what the first eight lines say about people with no one to think of.
 - [The great ones eat up the little ones](pericles-the-great-ones-eat-up-the-little-ones.md): an essay on the fishermen's shore in Shakespeare's Pericles, where a poor fisherman compares rich misers to a whale swallowing the whole parish and then gives his own gown and a seat at his table to a shipwrecked stranger freezing on the beach.
-- [You knot of mouth-friends](timon-of-athens-mouth-friends.md): answering the hatred in Shakespeare's Timon of Athens, where a generous man whose friends abandon him serves them lukewarm water and declares he hates mankind, while the steward who loved him all along goes unseen, with a plan that grieves the betrayal and turns toward real connection.
+- [You knot of mouth-friends](timon-of-athens-mouth-friends.md): answering the hatred in Shakespeare's Timon of Athens, where a generous man whose friends abandon him serves them lukewarm water and declares he hates mankind, while the steward who loved him all along goes unseen, with a plan that grieves the betrayal and turns toward real connection. A later section looks at Timon's curse on Athens outside the city walls, wishing throats cut and a son to beat his father's brains out, through several lenses, including word by word, every harm in the speech and behind it, where the violence grew from, a conversation between Mr. Cornelius Strand and Hollis Mbeki, Flavius's side, a modern rewrite and a prediction with an alternative route.
 - [In hunger for bread, not in thirst for revenge](coriolanus-in-hunger-for-bread.md): the starving citizens of Shakespeare's Coriolanus, who say their hunger is not a wish for revenge while the storehouses are crammed with grain, and the general who answers them with insults. A later section looks at the two threats of killing in the opening scene, the starving crowd's vote to kill Caius Martius and Martius's wish to pile thousands of them as high as his lance, through several lenses, including word by word, every harm in the scene, where the violence grew from on each side, a conversation between Mr. Octavian Pell and Benedetta Rosso, the Second Citizen's side, a modern rewrite and a prediction with an alternative route.
 - [It is an heretic that makes the fire](the-winters-tale-it-is-an-heretic-that-makes-the-fire.md) answers the question inside King Leontes's baseless jealous rage, and honors Paulina, who carried his newborn daughter into his chamber and named his cruelty without calling him a name.
 - [Dwell I but in the suburbs of your good pleasure?](julius-caesar-the-suburbs-of-your-good-pleasure.md) answers Portia's plea to Brutus, kept at the edges of his heart while he plots, and what letting a partner into the struggle could have sounded like. A later section looks at Brutus's speech asking the conspirators to carve Caesar as a dish fit for the gods so they will be called purgers, not murderers, and follows it to the mob tearing Cinna the poet apart, through several lenses, including word by word, every harm the words led to, where the violence grew from, the isolation in Brutus's house, a conversation between Mr. Lucius Fairweather and Tess Okonkwo, Cinna's side, a modern rewrite and a prediction with an alternative route.
@@ -11214,6 +11215,36 @@ Quotes from public domain books that the AI research library revisited with a se
 > And if thine eyes can water for his death,
 > I give thee this to dry thy cheeks withal.
 
+## Timon of Athens, by William Shakespeare, You knot of mouth-friends:
+
+### Act 3, Scene 1:
+
+> LUCULLUS. Thy lord's a bountiful gentleman, but thou art wise and thou know'st well enough, although thou com'st to me, that this is no time to lend money, especially upon bare friendship without security. Here's three solidares for thee. Good boy, wink at me, and say thou saw'st me not.
+
+### Act 4, Scene 1:
+
+> TIMON. Let me look back upon thee. O thou wall
+> That girdles in those wolves, dive in the earth
+> And fence not Athens!
+
+> TIMON. Bankrupts, hold fast;
+> Rather than render back, out with your knives
+> And cut your trusters' throats! Bound servants, steal!
+> Large-handed robbers your grave masters are,
+> And pill by law.
+
+> TIMON. Son of sixteen,
+> Pluck the lined crutch from thy old limping sire,
+> With it beat out his brains!
+
+> TIMON. Timon will to the woods, where he shall find
+> Th' unkindest beast more kinder than mankind.
+
+### Act 4, Scene 2:
+
+> FLAVIUS. Wherever we shall meet, for Timon's sake
+> Let's yet be fellows.
+
 
 ---
 
@@ -12178,6 +12209,57 @@ King Henry at the top of this page wishes he were a shepherd while sons kill fat
 **A modern rewrite:** Today the same exchange might happen between two families in a long feud, when a young man whose brother was shot finds a teenager from the other family and the teenager says, "I didn't do anything, I wasn't even there," and the answer is, "Your cousin did. That's enough." A pro-human response names each layer plainly, a weapon raised at someone who did nothing, grief turned into a debt paid with another family's child and the cycle that will send the next young man looking for revenge, and then gets the teenager to safety and stays all night with the grieving young man until he can cry for his brother instead.
 
 **Prediction and alternative route:** A reader who heard Rutland's plea about Clifford's own son might predict that the image would stop Clifford's hand, since few parents could hear that without flinching, and instead grief had "stopped the passage" where the words should enter. An alternative route could have the tutor break free from the soldiers, put his arms around Rutland and say to Clifford, "Then kill me too, and look your own boy in the eye tonight," so Clifford, faced with two people instead of one frightened child, lowers the rapier and weeps for his father in the dirt. What really happened is that Rutland was stabbed, his blood was used to mock his father before York too was killed, and the cycle rolled on until, as King Henry sees later on this page, sons were killing fathers and fathers were killing sons on the same field.
+
+## 23. You knot of mouth-friends:
+
+Timon of Athens, by William Shakespeare. The full page is [timon-of-athens-mouth-friends.md](../ai-research-library/timon-of-athens-mouth-friends.md).
+
+> TIMON. Bankrupts, hold fast;
+> Rather than render back, out with your knives
+> And cut your trusters' throats! Bound servants, steal!
+> Large-handed robbers your grave masters are,
+> And pill by law. ...
+> Son of sixteen,
+> Pluck the lined crutch from thy old limping sire,
+> With it beat out his brains! ...
+> Timon will to the woods, where he shall find
+> Th' unkindest beast more kinder than mankind.
+> The gods confound—hear me, you good gods all!—
+> Th' Athenians both within and out that wall,
+> And grant, as Timon grows, his hate may grow
+> To the whole race of mankind, high and low!
+
+The banquet at the top of this page, where Timon serves his false friends covered dishes of "smoke and lukewarm water," ends with him driving them out. In Act 4, Scene 1, he stands outside the walls of Athens and turns around to curse the whole city before walking into the woods, and these lines are part of that curse. This section turns it slowly, because it may be the most unhinged speech in this library, a generous man wishing murder and plague on everyone he once fed, and then lets two invented characters talk it through.
+
+**Word by word:** "Out with your knives / And cut your trusters' throats!" urges people who owe money to kill the people they owe, which turns the debts that ruined Timon into a wish for blood. "Large-handed robbers your grave masters are, / And pill by law" names something true underneath the rage, that the respectable men of Athens rob people legally. "Son of sixteen, / Pluck the lined crutch from thy old limping sire, / With it beat out his brains!" wishes a teenager would beat his crippled father to death with his own crutch, which is the most violent image in the speech. And "his hate may grow / To the whole race of mankind, high and low!" takes the betrayal of a few rich friends and stretches it over every person on earth.
+
+**Every harm in the speech and behind it:** The speech itself wishes physical violence, throats cut, a father's skull broken, plague and leprosy on a whole city, and it dehumanizes Athens by calling the people behind its wall "those wolves." Behind the speech is the harm that caused it. Timon gave away his fortune to his friends, feeding them, paying their debts and showering them with gifts, and when his money ran out and his creditors' servants crowded his house demanding payment, he sent to those friends for help. Lucullus told Timon's servant, "this is no time to lend money, especially upon bare friendship without security," then tried to bribe the servant to pretend he had never visited. Every friend refused, so the man who had sheltered and fed half of Athens was left with nothing, and now walks out of the city "naked" toward the woods with no roof and no food, which is deprivation following betrayal.
+
+**Where the violence grew from:** Timon's curse grows from abandonment of the deepest kind, a man who believed "We are born to do benefits" and that his friends were his true riches, learning in a single week that they loved his money and not him. He no longer holds any power over Athens, so his curse is a hollow threat, words that will harm no one's body, which makes the speech a warning light rather than an injury. The men who hold the power here are the senators and rich friends who let Timon fall into ruin, and a pro-human reading gives them no softening for watching a man lose everything while they counted their gold, and also names plainly that a curse wishing a boy would kill his father is a wish for violence, however betrayed the man speaking it.
+
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters sit at the edge of a forest outside a walled city at dusk. Mr. Cornelius Strand lends money to rich families, believes friendship is "a liability without collateral," and enjoys watching generous people learn what he calls their lesson, and Hollis Mbeki gave away most of what he had to friends during good years, lost his house when the friends disappeared, and now runs a weekly supper in a church hall for people who have been dropped by everyone they trusted.
+
+**Strand:** Timon simply mismanaged his assets. His friends made a sound business decision. No security, no loan. And if he wants to rant at the walls, let him, though men who curse their betters tend to find the woods a cold place to live.
+
+**Hollis:** "Mismanaged his assets" was a man who fed his friends and paid their debts, then sent to them when he was drowning and heard "this is no time to lend money, especially upon bare friendship." "A sound business decision" was leaving him to lose his house to creditors. "The woods a cold place to live" is a threat that a man who speaks his pain will freeze. I'll say those plainly, because "no security" is covering a man walking out of his city with nothing on his back.
+
+**Strand:** You can't defend that curse, though. Beating a father's brains out with a crutch?
+
+**Hollis:** No, I can't, and I won't. That line wishes a child would kill his father, and it's violence even if Timon never lifts a finger. I'd tell him plainly that his pain is real and the wish is still wrong. But let me tell you what I hear under it, because I've said things almost that dark myself. When the people you fed for years won't answer the door, it doesn't feel like losing money. It feels like learning you were never loved at all, that every hug at every dinner was for your wallet. That's abandonment so complete that it makes the whole human race look like a pack of wolves, and Timon's hate growing "to the whole race of mankind" is what loneliness sounds like when it has nowhere left to go.
+
+**Strand:** So what would you give him, out there in the woods?
+
+**Hollis:** I'd walk out after him with bread and a blanket, because a man walking away from his city "naked" needs food and warmth before he can hear anything. Then I'd sit with him and let him curse, every word of it, until he ran out of breath, without arguing, because a curse spoken to someone who stays tends to turn into grief. And when it did, I'd tell him what I learned in my own fall, that one friend did stay. His steward Flavius, the servant who wept for him and divided his last coins with the other servants, walked into those woods looking for him. I'd say, "Not all of mankind left you, Timon. Flavius didn't. I didn't. Let's start with us."
+
+**Strand:** And the friends who refused?
+
+**Hollis:** I'd tell them plainly that leaving a man who fed you to lose his home is a harm that reaches his body through the cold, and I'd ask Lucullus why he needed to bribe a servant to keep the refusal secret. A man who hides his own choice like that usually knows exactly what he did.
+
+**Through Flavius's side:** Timon's steward, Flavius, watched the debts pile up and tried for years to warn him, and when the house fell he shared out his own money among the other servants and said, "Let's yet be fellows," then went into the woods to find his master and offer him what he had left. A guess at Flavius's view is that he loved Timon himself and not his fortune, which shows that even at the bottom of the deepest betrayal in the play, one person stayed, and Timon's curse on "the whole race of mankind" missed the man walking toward him with his last coins.
+
+**A modern rewrite:** Today the same curse might be a long post from someone who paid for friends' rent and dinners for years, lost their job, asked those friends for help and got "sorry, money's tight," and then wrote at midnight, "I hope every one of you loses everything. I hope your kids turn on you. Humanity is garbage." A pro-human response names each layer plainly, the friends who took and then refused, the person now facing eviction and the post wishing harm on children, and then sends food and an offer of a couch, and sits with the person until the curse turns into the grief underneath.
+
+**Prediction and alternative route:** A reader who saw Timon's generosity in the first act might predict that his friends would rush to help him when he fell, and instead every one refused. An alternative route could have just one of those friends, Lucullus or Sempronius, show up at Timon's door with the fifty talents and say, "You fed me for years. Let me feed you now," so the curse is never spoken and Timon learns that at least one gift had planted love. What really happened is that Timon walked into the woods, found gold while digging for roots and gave it away to bandits and soldiers to spread more harm, turned away even his faithful steward's company, and died alone by the sea, leaving an epitaph cursing everyone who passed.
 
 
 ---
@@ -285219,7 +285301,7 @@ Most viewed pages
 - boring-things/research-program-files/book-storage-scripts/measure_sizes.sh (1000 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes.sh
 - boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt (1158 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt
 - boring-things/research-program-files/build-ai-library-dated-list.py (5965 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-ai-library-dated-list.py
-- boring-things/research-program-files/build-violent-quote-reflections.py (4014 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-violent-quote-reflections.py
+- boring-things/research-program-files/build-violent-quote-reflections.py (4099 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-violent-quote-reflections.py
 - boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py (4943 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py
 - boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt (3116 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt
 - boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage.py (2425 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage.py

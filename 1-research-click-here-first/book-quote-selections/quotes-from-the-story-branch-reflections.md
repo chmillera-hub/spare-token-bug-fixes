@@ -1387,3 +1387,33 @@ Quotes from public domain books that the AI research library revisited with a se
 > Made issue from the bosom of the boy;
 > And if thine eyes can water for his death,
 > I give thee this to dry thy cheeks withal.
+
+## Timon of Athens, by William Shakespeare, You knot of mouth-friends:
+
+### Act 3, Scene 1:
+
+> LUCULLUS. Thy lord's a bountiful gentleman, but thou art wise and thou know'st well enough, although thou com'st to me, that this is no time to lend money, especially upon bare friendship without security. Here's three solidares for thee. Good boy, wink at me, and say thou saw'st me not.
+
+### Act 4, Scene 1:
+
+> TIMON. Let me look back upon thee. O thou wall
+> That girdles in those wolves, dive in the earth
+> And fence not Athens!
+
+> TIMON. Bankrupts, hold fast;
+> Rather than render back, out with your knives
+> And cut your trusters' throats! Bound servants, steal!
+> Large-handed robbers your grave masters are,
+> And pill by law.
+
+> TIMON. Son of sixteen,
+> Pluck the lined crutch from thy old limping sire,
+> With it beat out his brains!
+
+> TIMON. Timon will to the woods, where he shall find
+> Th' unkindest beast more kinder than mankind.
+
+### Act 4, Scene 2:
+
+> FLAVIUS. Wherever we shall meet, for Timon's sake
+> Let's yet be fellows.

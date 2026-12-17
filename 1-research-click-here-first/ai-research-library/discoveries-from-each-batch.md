@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 273: a generous man cursing all of humanity:
+
+- **A curse as a hollow threat and a warning light:** in Timon of Athens, Timon outside the walls wishes debtors would "cut your trusters' throats" and a "Son of sixteen" would beat out his father's brains, yet he holds no power over anyone now, so the speech harms no body and signals a man in ruins.
+- **Abandonment so complete it covers the earth:** the friends he fed answered his one request with "this is no time to lend money, especially upon bare friendship without security," which made a betrayal by a few rich men feel like proof that "the whole race of mankind" are wolves.
+- **The one who stayed:** the steward Flavius shares his last coins with the other servants, says "Let's yet be fellows," and walks into the woods to find his master, so the curse on all mankind misses the person walking toward Timon with what he had left.
+
 ## Run 272: a child killed for what his father did before he was born:
 
 - **Revenge choosing a target who did nothing:** in Henry VI Part 3 Rutland asks "I never did thee harm; why wilt thou slay me?" and hears "Thy father hath," then "Thy father slew my father; therefore die," the shortest statement of a blood feud passed down to a child.
