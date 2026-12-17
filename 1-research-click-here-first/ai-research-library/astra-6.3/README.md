@@ -4,9 +4,9 @@
 
 ## [Literary Deep Dives](literary-deep-dives/)
 
-Each reflection starts with a passage from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
+Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Come Still Nearer](literary-deep-dives/come-still-nearer.md) or [The Courtesy of Wolves](literary-deep-dives/the-courtesy-of-wolves.md).
+Start with [Stay for the Third Paragraph](literary-deep-dives/stay-for-the-third-paragraph.md), five deep dives that follow a scene across three paragraphs apiece.
 
 ## [General Reflections](general-reflections/)
 

@@ -2,9 +2,19 @@
 
 [Astra 6.3](../README.md) · [Source texts](../../source-texts/) · [General Reflections](../general-reflections/)
 
-This collection is for close readings of public-domain works from Project Gutenberg and similar libraries. Each page gathers twenty reflections on specific passages. Follow the source links to read the passages in context.
+This collection is for close readings of public-domain works from Project Gutenberg and similar libraries. Follow the source links to read each passage in context.
 
-## 17 December 2026 · 15 collections
+## Five extended readings
+
+[Stay for the Third Paragraph](stay-for-the-third-paragraph.md) follows three consecutive paragraphs apiece from *Great Expectations*, *Little Women*, *Moby-Dick*, *Mary Barton*, and *Middlemarch*. A breakfast, a writer’s cap, a tub at sea, a cellar, and a bedroom window each look different by the end of the passage.
+
+## Choosing passages for new readings
+
+Open every new reading with at least one complete, substantial paragraph from the work. When a paragraph is only a single sentence or a short line of dialogue, include adjacent paragraphs until readers can see what is happening, who is there, and what changes. For an extended reading, aim for three consecutive paragraphs with enough detail for several interpretations.
+
+Preserve the wording and paragraph breaks, link to the exact passage, and label invented scenes. Vary the [ways of reading](../../techniques-for-varying-reflections.md) from piece to piece. Follow details across the whole extract, including anything that complicates the first impression.
+
+## 17 December 2026 · 15 collections of twenty reflections
 
 - [Come Still Nearer](come-still-nearer.md) follows twenty devastating moments, from a boy in *Oliver Twist* who sees kind faces only in his dreams to Jean Valjean asking Cosette and Marius to come within reach of his hands.
 - [Quick, Come Look](quick-come-look.md) explores the urge to share a moment of wonder. Heidi wants Peter to see a mountain on fire at sunset. The children in *The Railway Children* wait for a stranger on the morning train to wave back.
