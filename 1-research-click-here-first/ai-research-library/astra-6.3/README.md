@@ -6,7 +6,9 @@
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Fit to Be Seen](literary-deep-dives/fit-to-be-seen.md), five readings about what people see in a person’s clothes and what escapes their notice.
+Start with [Somebody Open the Door](literary-deep-dives/somebody-open-the-door.md), five readings about who gets to change a room, who gets invited in, and what survives in an empty house.
+
+[Fit to Be Seen](literary-deep-dives/fit-to-be-seen.md) explores what people see in a person’s clothes and what escapes their notice.
 
 [Getting to Supper](literary-deep-dives/getting-to-supper.md) explores hunger, hospitality, and who gets a place at the table.
 
