@@ -1,0 +1,61 @@
+# A snapper-up of unconsidered trifles
+
+**Emotional energy:** Sly, sing-song and sneakily sad, a ragged out-of-work thief rolling in the dirt and moaning about a dislocated shoulder so that a kind, simple young shepherd will lift him up, and picking the shepherd's pocket at the exact moment he is being helped to his feet.
+
+> AUTOLYCUS. My traffic is sheets; when the kite builds, look to lesser linen. My father named me Autolycus; who being, I as am, littered under Mercury, was likewise a snapper-up of unconsidered trifles. With die and drab I purchased this caparison, and my revenue is the silly cheat. Gallows and knock are too powerful on the highway. Beating and hanging are terrors to me.
+
+> AUTOLYCUS. O, good sir, softly, good sir. I fear, sir, my shoulder blade is out.
+>
+> CLOWN. How now! canst stand?
+>
+> AUTOLYCUS. Softly, dear sir! [_Picks his pocket._] good sir, softly. You ha' done me a charitable office.
+
+In Shakespeare's The Winter's Tale (about 1611), Autolycus is a cheerful con man who wanders the countryside of Bohemia singing ballads and selling cheap trinkets. He tells the audience he once served Prince Florizel and "wore three-pile," a rich velvet, "but now I am out of service," and that he lives by stealing sheets from hedges where they hang to dry and by small cons. In Act 4, Scene 3, he spots a young shepherd, called the Clown in the play, walking to market with money to buy spices for the sheep-shearing feast. Autolycus throws himself on the ground, moans that robbers beat him and stripped him, and begs for help. The Clown, full of pity, lifts him up and even offers him money, and Autolycus picks his pocket while being helped. It is one of the funniest con scenes in Shakespeare. This page laughs at the trick and then asks what sits under the man who plays it.
+
+## More lenses on one quote:
+
+> CLOWN. Dost lack any money? I have a little money for thee.
+>
+> AUTOLYCUS. No, good sweet sir; no, I beseech you, sir: I have a kinsman not past three-quarters of a mile hence, unto whom I was going. I shall there have money or anything I want. Offer me no money, I pray you; that kills my heart.
+
+> AUTOLYCUS. Your purse is not hot enough to purchase your spice. I'll be with you at your sheep-shearing too. If I make not this cheat bring out another, and the shearers prove sheep, let me be unrolled, and my name put in the book of virtue!
+
+**Word by word:** "A snapper-up of unconsidered trifles" is Autolycus's own job description, a man who grabs the small things nobody is watching, like a sheet on a hedge or a purse in a crowd. "My revenue is the silly cheat" admits plainly that tricking simple people is how he eats. "Gallows and knock are too powerful on the highway. Beating and hanging are terrors to me" explains why he picks pockets instead of robbing travelers with a weapon: the punishments for highway robbery were hanging and beatings, so he chooses the crimes that carry less risk to his own neck. "Softly, dear sir! good sir, softly" is the funniest moment, the thief begging to be handled gently while his fingers slip into the helper's pocket. And "Offer me no money, I pray you; that kills my heart" is the cheekiest line of all, since he refuses the gift because he has already taken more than was offered.
+
+**What the laughter is pointing at:** The audience laughs at Autolycus's quick fingers and his innocent face, and each laugh seems to point at a lesson. The fake beating teaches how easily a performance of suffering can fool a kind heart, and the Clown's instant pity teaches how good-hearted people rush to help someone lying in the road. The deeper laugh lands on the Clown's offer of money, because the man being robbed is trying to give his robber more, which shows kindness and theft side by side in one breath. And under the giggles is a sadder lesson: a world where people fake injuries to get help may also be a world where people with real injuries get doubted, which can leave someone truly hurt on the roadside while passersby wonder if it is a trick.
+
+**The animal picture used the dangerous way:** Autolycus calls his victims animals. He hopes "the shearers prove sheep," turning the farmers at the sheep-shearing feast into sheep to be fleeced. Later in the play he gloats that his ballad "drew the rest of the herd to me," and that he "picked and cut most of their festival purses" while they stood listening. Calling people sheep and a herd sorts them into creatures to be used, sheared and herded, which is how many con artists and many powerful people talk about the people they take from. A person who sees a crowd as a herd stops seeing each farmer saving coins for spices and sugar for the family feast, and that blindness makes the stealing feel easy.
+
+**The man out of service:** "I have served Prince Florizel, and in my time wore three-pile, but now I am out of service." Autolycus describes the thief who robbed him, really himself, as someone "certainly whipped out of the court," which hints that he lost his place at the palace and was punished with a whip on the way out. A guess at what sits under his cheerful stealing is a man who lost his job, his clothes and his roof all at once, with no village to catch him, and who now lives on sheets from hedges and coins from pockets. The page does not excuse taking the shepherd's money, since the Clown was carrying the family's money for the feast and the theft could leave that household short of food. It does name the choice made by the people with power who whipped a servant out of court and left him with nothing, since a person put out on the road with no money and no work is a person pushed toward survival theft.
+
+**Through food:** The Clown's shopping list is one of the most charming passages in the play: "Three pound of sugar, five pound of currants, rice," "saffron to colour the warden pies; mace; dates," "nutmegs, seven; a race or two of ginger," "four pound of prunes, and as many of raisins o' th' sun." It is a list for a village feast, sweets and spices for a whole community gathering after the long work of shearing. Autolycus steals the money meant for that table. The page notices that the same man who takes the money for the feast is the man who has no table of his own, and that a village feast with an open seat for the ragged wanderer could have fed him without anyone's purse being cut.
+
+**The enforcement named plainly:** "Gallows and knock are too powerful on the highway. Beating and hanging are terrors to me." Autolycus names the punishments of his world with a shrug: men with ropes who hang thieves and men with clubs who beat them. The page names those punishments plainly too, because the threat of a rope and a beating hangs over every poor wanderer in the play, and it pushes Autolycus toward tricks rather than toward asking for help, since a man who expects a beating does not walk up to the authorities and say, "I'm hungry and I have nowhere to sleep."
+
+**The ending that refuses the rope:** At the end of the play the shepherd and his son are suddenly made gentlemen, and Autolycus begs them "to pardon me all the faults I have committed to your worship, and to give me your good report to the prince my master." The Clown asks, "Thou wilt amend thy life?" and when Autolycus says yes, the Clown answers, "Give me thy hand: I will swear to the prince thou art as honest a true fellow as any is in Bohemia," even though he knows Autolycus drinks and is no brave fighter. That is a remarkable answer to the man who once picked his pocket: no rope, no beating, no demand that he grovel, just a hand held out and a promise to speak well of him to the prince who might give him work again.
+
+**A conversation between two people about the thief in the road:** Two invented characters sit in a hospital emergency waiting room at midnight, splitting a vending machine sandwich. Bartholomew Achterberg-Ojo is a bus driver who once stopped to help a man lying by the road and had his wallet stolen, and Imogen Castellanos-Fairweather is a hospital social worker who meets people every night who have lost jobs and homes.
+
+**Bartholomew:** I swore I'd never stop for anybody again. Guy was moaning, I knelt down, and when I got home my wallet was gone.
+
+**Imogen:** That's Autolycus in The Winter's Tale. Rolls in the road crying that his shoulder's out, the shepherd lifts him up, and he picks the shepherd's pocket while saying "softly, good sir, softly."
+
+**Bartholomew:** So I was the shepherd.
+
+**Imogen:** You were. And the shepherd was right to stop. The trouble with never stopping again is the next person in the road might be having a heart attack.
+
+**Bartholomew:** How am I supposed to tell?
+
+**Imogen:** You can help without making yourself an easy mark. Keep your wallet in a front pocket, call 911, ask for an ambulance and describe the medical problem you see, and stay talking to them while you wait. Police sometimes arrive with the ambulance, which can scare a person who's been in trouble before, so tell the dispatcher plainly that you're asking for medical help, not an arrest. If they're truly hurt, help is on the way. If it was a trick, they may get up and leave before the ambulance pulls in. And here's the other half of it: Autolycus says he got whipped out of the palace and lost his job. A lot of people I meet down here at night started out like that, lost work, lost the room, then started doing things they'd never have done with a full fridge.
+
+**Bartholomew:** Doesn't make it right to take my wallet.
+
+**Imogen:** No, it doesn't, and you're allowed to be angry about it. What I can give you is this: if you ever see someone on your route who looks like they're sleeping outside, you can hand them one of these cards. It's our hospital's social work desk, open all night, and it lists the warming center and the free breakfast at the church on Fifth. That way you're helping without having to kneel down in the road alone.
+
+**Through the Clown's side:** The Clown is a young shepherd whose family found an abandoned baby girl years ago and raised her as his sister, who is excited about the feast, who cannot do sums "without counters," and who stops instantly for a stranger moaning in the road. A guess at the Clown's view is plain pity and the pride of being useful, which is why he offers money on top of help. At the end of the play, when the same stranger asks forgiveness, the Clown's heart has not hardened at all, and he holds out his hand again, which suggests his kindness was never a weakness to be trained out of him but the best thing about him.
+
+**A modern rewrite:** Today Autolycus might be a man at a gas station with a sign saying his car broke down and his kids are waiting, who takes a stranger's twenty and then posts in an online group about the "easy marks" at that station. A pro-human response would protect the kindness rather than shame it: keep giving in safer ways, such as buying food directly or pointing toward the free meal at the shelter, call out the "easy marks" post for what it is, and also ask whether the man behind the sign has a place to sleep tonight, since a person conning strangers for twenties is often a person with nothing to fall back on.
+
+**Prediction and alternative route:** A reader might predict that Autolycus would be caught and hanged, the punishment he fears, and instead he ends the play asking the people he robbed to speak well of him, and they do. An alternative route would have the Clown, when Autolycus refuses money and claims a kinsman nearby, say, "Then let me walk you there, and if your kinsman can't help, join us at our sheep-shearing feast, there's food for everyone," so the wanderer got a meal and a seat at the table without needing to cut anyone's purse. What really happened is that Autolycus robbed the feast, helped by accident to bring the royal family back together, and finished the play with the shepherd's son swearing to the prince that he was "as honest a true fellow as any is in Bohemia," a promise made with full knowledge of who he was.
+
+Source: William Shakespeare, The Winter's Tale (about 1611), Act 4, Scenes 3 and 4, and Act 5, Scene 2, Project Gutenberg ebook 1539 at https://www.gutenberg.org/ebooks/1539, with a local copy in [the source texts folder](source-texts/the-winters-tale.txt).

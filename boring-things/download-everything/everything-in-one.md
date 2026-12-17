@@ -2748,8 +2748,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (56 pages):
+### Added 16 December 2026 (57 pages):
 
+- [A snapper-up of unconsidered trifles](the-winters-tale-a-snapper-up-of-unconsidered-trifles.md): the out-of-work con man Autolycus in The Winter's Tale act 4 scene 3, faking a beating in the road so a kind young shepherd will help him up, picking his pocket while being lifted, and later calling the feast's farmers sheep and a herd, until at the play's end the shepherd's son forgives him and vouches for him to the prince. The page looks at the scenes through several lenses, including word by word, what the laughter is pointing at, the animal picture used the dangerous way, the man out of service, food, the enforcement named plainly, the ending that refuses the rope, a conversation between a bus driver and a hospital social worker, the Clown's side, a modern rewrite and a prediction with an alternative route.
 - [He doesn't smell right! He isn't a rabbit at all!](the-velveteen-rabbit-he-doesnt-smell-right.md): the Velveteen Rabbit, made all in one piece with no hind legs, pretending he doesn't want to play when two wild rabbits invite him, then being laughed at, sniffed and declared not real before they run off and leave him alone in the bracken. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the disgust lens, real and not real, deep connection and loneliness, the animal picture turned gentle, a conversation between an adaptive skating teacher and a teenager with a stutter, the Rabbit's side, a modern rewrite and a prediction with an alternative route.
 - [Do you love me, master? no?](the-tempest-do-you-love-me-master.md): the spirit Ariel in The Tempest, who sings "Full fathom five" to a prince who wrongly believes his father drowned, and who ends a skipping rhyme about summoning goblins by asking Prospero whether he is loved, after Prospero has threatened to imprison him in an oak for twelve years. The page looks at the play through several lenses, including word by word, what the laughter is pointing at, the threat under the service, the picture of the drowned father read for its gift and its lesson, the animal picture of Caliban, shelter and freedom, a conversation between a night supervisor and a young dishwasher, Ariel's side, a modern rewrite and a prediction with an alternative route.
 - [Lord, what fools these mortals be!](a-midsummer-nights-dream-what-fools-these-mortals-be.md): Puck laughing from the trees as four enchanted lovers in A Midsummer Night's Dream act 3 scene 2 turn on each other, Hermia and Helena trading "puppet" and "painted maypole" over their heights. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the laugh that stops seeing a person, feelings changed without anyone's yes, the object and appearance pictures, the threat in the middle of the laughter, the animal picture at the end, shelter and rest, a conversation between a school counselor and an eighth grader who posted a fight, Hermia's side, a modern rewrite and a prediction with an alternative route.
@@ -3955,6 +3956,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [The belly and the members](coriolanus-the-belly-and-the-members.md): an essay on the fable a senator tells starving citizens in Shakespeare's Coriolanus, that the senators are a belly feeding the whole body through channels the hungry can't see, and the First Citizen's question of who is actually eating.
 - [Thy love is better than high birth to me](shakespeares-sonnets-thy-love-is-better-than-high-birth.md): questions and answers on Shakespeare's Sonnet 91, which lists everything people glory in, birth, skill, wealth, clothes, horses, and sets one person's love above all of it, with the fear that losing that love is the only real poverty.
 - [I'll take it up for pity](the-winters-tale-ill-take-it-up-for-pity.md): a scene among the feelings on the shore in Shakespeare's The Winter's Tale, where an old shepherd finds an abandoned newborn in a storm, says "thou met'st with things dying, I with things new-born," and raises her as his own.
+- [A snapper-up of unconsidered trifles](the-winters-tale-a-snapper-up-of-unconsidered-trifles.md): the out-of-work con man Autolycus in The Winter's Tale act 4 scene 3, faking a beating in the road so a kind young shepherd will help him up, picking his pocket while being lifted, and later calling the feast's farmers sheep and a herd, until at the play's end the shepherd's son forgives him and vouches for him to the prince. The page looks at the scenes through several lenses, including word by word, what the laughter is pointing at, the animal picture used the dangerous way, the man out of service, food, the enforcement named plainly, the ending that refuses the rope, a conversation between a bus driver and a hospital social worker, the Clown's side, a modern rewrite and a prediction with an alternative route.
 - [Alas, poor Yorick](hamlet-alas-poor-yorick.md): a letter from a chatbot to Hamlet holding the skull of the jester who carried him on his back a thousand times, on remembering the people who brought us joy as children.
 - [The name of help grew odious to repeat](pericles-the-name-of-help-grew-odious.md): an essay on the starving city of Tarsus in Shakespeare's Pericles, once so proud that poverty was scorned and asking for help was shameful, and the stranger who arrived with ships of grain asking only for love.
 - [So distribution should undo excess, and each man have enough](king-lear-each-man-have-enough.md): questions and answers on the blinded Gloucester in Shakespeare's King Lear giving his purse to a beggar and praying that the rich who will not see because they do not feel might share until each person has enough. A later section looks at the blinding of Gloucester through several lenses, including word by word, what the violence grew from, the servant who said hold your hand, the hands that held the chair, being thrown out to smell his way, the servants with flax and egg whites, the road to each man have enough, a modern rewrite and a prediction with an alternative route. That section also holds a conversation between Ms. Verity Crane and Elijah Moss, in which an evil genius dresses the violence in polite words and hollow threats and a speaker names the harm plainly, then stays with the pain, abandonment and isolation underneath and how a person can process them.
@@ -12134,6 +12136,28 @@ Quotes from public domain books that the AI research library revisited with a se
 > "I am Real!" said the little Rabbit. "I am Real! The Boy said so!" And he nearly began to cry.
 
 > "Oh, dear!" he thought. "Why did they run away like that? Why couldn't they stop and talk to me?"
+
+## The Winter's Tale, by William Shakespeare, A snapper-up of unconsidered trifles:
+
+### Act 4, Scene 3:
+
+> AUTOLYCUS. I have served Prince Florizel, and in my time wore three-pile, but now I am out of service.
+
+> AUTOLYCUS. My traffic is sheets; when the kite builds, look to lesser linen. My father named me Autolycus; who being, I as am, littered under Mercury, was likewise a snapper-up of unconsidered trifles. With die and drab I purchased this caparison, and my revenue is the silly cheat. Gallows and knock are too powerful on the highway. Beating and hanging are terrors to me.
+
+> AUTOLYCUS. Softly, dear sir! [Picks his pocket.] good sir, softly. You ha' done me a charitable office.
+>
+> CLOWN. Dost lack any money? I have a little money for thee.
+
+> AUTOLYCUS. If I make not this cheat bring out another, and the shearers prove sheep, let me be unrolled, and my name put in the book of virtue!
+
+### Act 5, Scene 2:
+
+> CLOWN. Thou wilt amend thy life?
+>
+> AUTOLYCUS. Ay, an it like your good worship.
+>
+> CLOWN. Give me thy hand: I will swear to the prince thou art as honest a true fellow as any is in Bohemia.
 
 
 ---

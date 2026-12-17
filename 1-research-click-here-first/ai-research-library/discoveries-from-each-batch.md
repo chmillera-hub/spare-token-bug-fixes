@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 313: a thief who fakes a beating, a kind shepherd and a hand held out at the end:
+
+- **Kindness and theft in one breath:** in The Winter's Tale Autolycus moans "softly, good sir, softly" while picking the pocket of the shepherd lifting him up, and refuses the money the shepherd offers, which shows how a performance of suffering can fool a kind heart and how such tricks can leave people with real injuries doubted in the road.
+- **People called sheep and a herd:** Autolycus hopes "the shearers prove sheep" and boasts that his ballad "drew the rest of the herd to me," the animal picture a person uses to stop seeing each farmer saving coins for the family feast, while his own past, "whipped out of the court" and "out of service," points to people with power who left him with nothing.
+- **No rope, a hand instead:** the play ends with the robbed shepherd's son saying "Give me thy hand" and promising to vouch for Autolycus to the prince, and in the new conversation a hospital social worker shows a bus driver who was robbed while helping how to keep helping safely, with an ambulance call and a card for the all-night social work desk.
+
 ## Run 312: a rabbit with no hind legs, a sniff and a verdict of not real:
 
 - **"I don't feel like it" as a cover:** in The Velveteen Rabbit the toy says he doesn't feel like playing because "he didn't want to explain that he had no clockwork," which pictures how people whose bodies move differently often hide "I can't" behind "I don't want to," because admitting it has drawn mockery before.

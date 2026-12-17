@@ -2242,3 +2242,25 @@ Quotes from public domain books that the AI research library revisited with a se
 > "I am Real!" said the little Rabbit. "I am Real! The Boy said so!" And he nearly began to cry.
 
 > "Oh, dear!" he thought. "Why did they run away like that? Why couldn't they stop and talk to me?"
+
+## The Winter's Tale, by William Shakespeare, A snapper-up of unconsidered trifles:
+
+### Act 4, Scene 3:
+
+> AUTOLYCUS. I have served Prince Florizel, and in my time wore three-pile, but now I am out of service.
+
+> AUTOLYCUS. My traffic is sheets; when the kite builds, look to lesser linen. My father named me Autolycus; who being, I as am, littered under Mercury, was likewise a snapper-up of unconsidered trifles. With die and drab I purchased this caparison, and my revenue is the silly cheat. Gallows and knock are too powerful on the highway. Beating and hanging are terrors to me.
+
+> AUTOLYCUS. Softly, dear sir! [Picks his pocket.] good sir, softly. You ha' done me a charitable office.
+>
+> CLOWN. Dost lack any money? I have a little money for thee.
+
+> AUTOLYCUS. If I make not this cheat bring out another, and the shearers prove sheep, let me be unrolled, and my name put in the book of virtue!
+
+### Act 5, Scene 2:
+
+> CLOWN. Thou wilt amend thy life?
+>
+> AUTOLYCUS. Ay, an it like your good worship.
+>
+> CLOWN. Give me thy hand: I will swear to the prince thou art as honest a true fellow as any is in Bohemia.
