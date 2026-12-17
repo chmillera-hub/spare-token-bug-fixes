@@ -4,6 +4,19 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Mega deep dives, fourth batch on violent and disturbing passages: a street fight in Verona, a grudge at a lime kiln, a dog broken with a club, a captain's vengeance and a dagger in the dark:
+
+- **Calm is not the goal:** the man in the red sweater in The Call of the Wild is the calmest person in the yard and the one doing the violence, so pro-human conflict resolution aims at nobody's mind and body being harmed, not at everyone being calm.
+- **Words cool deeds:** Macbeth says "Whiles I threat, he lives," knowing that talking cools the heat of violence, and stops talking on purpose, which makes keeping a person talking one of the most practical ways to prevent harm.
+- **Peace needs a reason someone can hold:** Romeo's loving refusal to fight Tybalt fails partly because the reason, his secret marriage, can't be spoken, so a nonviolent answer works better when it gives the other person something to understand and a time to talk later.
+- **Help me into some house:** Mercutio, dying for a feud that was never his, curses both families' leaders and asks to be carried into any house, which shows what a wounded person needs most: a roof and a friend beside them.
+- **A plan with no brakes:** Orlick's "one keeps a secret better than two" marks violence planned in total isolation, and his decades alone on the marshes, a job lost with no path to another and a woman's no he had nobody to grieve with all fed a grudge that a seat at a table might have softened.
+- **The dread of being misremembered:** tied up and facing death, Pip fears dying without explaining himself to the people he loves more than he fears dying, which shows the need to be known outlasting the fear of death.
+- **Water from the hand that struck:** the dog-breaker withholds water, beats, then feeds from his own hand, a picture of every key-holder who uses food and shelter to shape obedience, answered by putting food and water beyond any one person's control.
+- **Grief that finds a crew:** Ahab's sob over his lost leg is the most human sound on the deck, and his crew answers it with a war cry instead of care, which turns one man's grief into thirty men's danger.
+- **Lonely dissent:** Starbuck's "I came here to hunt whales, not my commander's vengeance" defends the crew's livelihood, and his later refusal to kill Ahab is the bravest act in the novel, while the missing piece in both moments is allies who would have spoken with him.
+- **Euphemisms translated:** each page's evil genius speaks in polite words, "learn a lesson," "respect has to be taken," "our little ruction," "restore order," "nature takes its course," and each caring speaker translates them into the funeral, the cage or the frozen apartment they point toward, then offers food, shelter and a listener.
+
 ## Mega deep dives, third batch: a palace swapped for a hospital, two housemates naming their worst habits, a picture hung by a whole household, a feast with nobody staying to talk, and a wife walking downstairs in black:
 
 - **A mistake in the keys:** in Les Misérables the new bishop counts the patients himself, agrees with every hardship the hospital director names, measures his own dining hall with his eyes, and calls the old arrangement "evidently a mistake" so that thirty-six sick people move into his palace the next day as people who are "at home here" instead of guests owing thanks, which shows how anyone holding keys to empty rooms can do the same arithmetic.

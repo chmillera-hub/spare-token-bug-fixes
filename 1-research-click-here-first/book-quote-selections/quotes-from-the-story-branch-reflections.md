@@ -2530,3 +2530,51 @@ Quotes from public domain books that the AI research library revisited with a se
 > “Look up, Nicholas.”
 
 > His confession was silent, and her promise of faithfulness was silent.
+
+## Romeo and Juliet, by William Shakespeare, A plague o' both your houses:
+
+### Act III, Scene I:
+
+> Either withdraw unto some private place, And reason coldly of your grievances, Or else depart; here all eyes gaze on us.
+
+> I do protest I never injur’d thee, But love thee better than thou canst devise Till thou shalt know the reason of my love.
+
+> Help me into some house, Benvolio, Or I shall faint.
+
+> Away to heaven respective lenity, And fire-ey’d fury be my conduct now!
+
+## Great Expectations, by Charles Dickens, You was favoured, and he was bullied and beat:
+
+### Chapter LIII:
+
+> Because I mean to do it all myself. One keeps a secret better than two.
+
+> far more terrible than death was the dread of being misremembered after death.
+
+> You was favoured, and he was bullied and beat. Old Orlick bullied and beat, eh? Now you pays for it.
+
+## The Call of the Wild, by Jack London, You've learned your place, and I know mine:
+
+### Chapter I, Into the Primitive:
+
+> “Well, Buck, my boy,” he went on in a genial voice, “we’ve had our little ruction, and the best thing we can do is to let it go at that. You’ve learned your place, and I know mine. Be a good dog and all ’ll go well and the goose hang high. Be a bad dog, and I’ll whale the stuffin’ outa you. Understand?”
+
+> He was beaten (he knew that); but he was not broken. He saw, once for all, that he stood no chance against a man with a club. He had learned the lesson, and in all his after life he never forgot it.
+
+## Moby-Dick, by Herman Melville, Not my commander's vengeance:
+
+### Chapter 36, The Quarter-Deck:
+
+> I am game for his crooked jaw, and for the jaws of Death too, Captain Ahab, if it fairly comes in the way of the business we follow; but I came here to hunt whales, not my commander’s vengeance.
+
+> “He smites his chest,” whispered Stubb, “what’s that for? methinks it rings most vast, but hollow.”
+
+## Macbeth, by William Shakespeare, Whiles I threat, he lives:
+
+### Act II, Scene I:
+
+> So I lose none In seeking to augment it, but still keep My bosom franchis’d, and allegiance clear, I shall be counsell’d.
+
+> A dagger of the mind, a false creation, Proceeding from the heat-oppressed brain?
+
+> Whiles I threat, he lives. Words to the heat of deeds too cold breath gives.

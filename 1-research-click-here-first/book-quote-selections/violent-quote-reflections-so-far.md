@@ -1860,3 +1860,43 @@ The speech at the top of this page, Ulysses warning Achilles that "Time hath, my
 **A modern rewrite:** Today the same scene might be a gang leader, whose best friend was just killed by a rival, finding that rival alone and unarmed in a parking lot and telling his crew, "Get him, all of you," then posting a video of the body with the words "Look who I got." A pro-human response names each layer plainly, a crowd attacking one unarmed person, a leader claiming credit for a killing others did and a body shown off to hurt a grieving family, and then sits with the grieving friend long before that night, and stands with any one person in the crew willing to say "I won't."
 
 **Prediction and alternative route:** A reader who heard Hector say "I am unarm'd" might predict that a warrior who cared about fame would at least let him pick up his sword, and instead Achilles ordered the stabbing on the spot. An alternative route could have Achilles, seeing Hector bareheaded and tired at sunset, say, "Not like this. Tomorrow, on equal ground," and walk back to his tent to sit beside Patroclus's body and weep at last, so that Hector goes home that night to his wife. What really happened is that Hector was killed unarmed by a crowd, his body was dragged through the field, Troilus swore endless revenge, and the play ends with no peace at all, only more grief and more war.
+
+## 44. A plague o' both your houses:
+
+Romeo and Juliet, by William Shakespeare, Act 3, Scene 1. The full page is [romeo-and-juliet-a-plague-o-both-your-houses.md](../ai-research-library/opus-5.5/romeo-and-juliet-a-plague-o-both-your-houses.md).
+
+> Help me into some house, Benvolio, Or I shall faint. A plague o' both your houses.
+
+The page follows a street fight step by step, from Benvolio's advice to "reason coldly of your grievances" in private, through Romeo's peace offering that fails because the reason for it is a secret, to Mercutio stabbed under Romeo's arm and Romeo killing Tybalt in grief, and it tests a nonviolent move at every turn so that a reader can see how each move has to change as the danger grows. An evil genius on a modern street corner dresses revenge as "justice" and "learning a lesson," and a community worker who lost her own brother translates each phrase into the funeral it leads to, then offers a grieving young man food, a safe bed with family and someone to hear the whole story of his friend.
+
+## 45. You was favoured, and he was bullied and beat:
+
+Great Expectations, by Charles Dickens, chapter 53. The full page is [great-expectations-you-was-favoured.md](../ai-research-library/opus-5.5/great-expectations-you-was-favoured.md).
+
+> You was favoured, and he was bullied and beat. Old Orlick bullied and beat, eh? Now you pays for it.
+
+The page names Orlick's plan to kill Pip and burn his body, and his confession to attacking Pip's sister, plainly, and then traces the losses under the grudge: a job lost without a path to another, a woman's no he had nobody to grieve with, a man living alone on the marshes who was never invited to a table. It shows how "one keeps a secret better than two" marks a plan with no brakes, and pairs Pip's terror of being misremembered after death with Orlick's decades of feeling misremembered. An evil genius in a late-night voice chat tells a fired man that "respect has to be taken," and a retired union steward answers with unemployment, emergency rent help, a grievance on paper and a nightly listener.
+
+## 46. You've learned your place, and I know mine:
+
+The Call of the Wild, by Jack London, chapter 1. The full page is [the-call-of-the-wild-a-man-with-a-club.md](../ai-research-library/opus-5.5/the-call-of-the-wild-a-man-with-a-club.md).
+
+> Well, Buck, my boy, we've had our little ruction, and the best thing we can do is to let it go at that. You've learned your place, and I know mine.
+
+The page reads the beating of a stolen dog as a mirror of how people are broken in homes and workplaces: deprivation of water first, then violence, then food and water from the same hand. It notices that the man with the club is the calmest person in the scene, which shows that calm and nonviolence are different goals, and it honors fawning, obeying and refusing as equal survival strategies for a cornered creature. An evil genius warehouse manager calls a denied water break "our little ruction," and a workers' center volunteer answers with water, a written record, a lawyer's hours and the names of four other workers who went through the same thing.
+
+## 47. Not my commander's vengeance:
+
+Moby-Dick, by Herman Melville, chapter 36. The full page is [moby-dick-not-my-commanders-vengeance.md](../ai-research-library/opus-5.5/moby-dick-not-my-commanders-vengeance.md).
+
+> I am game for his crooked jaw, and for the jaws of Death too, Captain Ahab, if it fairly comes in the way of the business we follow; but I came here to hunt whales, not my commander's vengeance.
+
+The page honors Ahab's grief over his lost leg, a sob like a heart-stricken moose, and traces how that grief turned into a vow that swept thirty working men into a hunt that drowned all but one of them. It reads Starbuck's dissent as nonviolent courage that needed allies, names silence as something other than consent, and honors Starbuck's later choice to put down the musket outside Ahab's door. An evil genius councilman who was robbed rewrites a sanitation crew's job into nightly encampment sweeps, and a veteran driver answers with storage lockers, outreach with shelter beds lined up, and an offer to talk over coffee about the robbery.
+
+## 48. Whiles I threat, he lives:
+
+Macbeth, by William Shakespeare, Act 2, Scene 1. The full page is [macbeth-whiles-i-threat-he-lives.md](../ai-research-library/opus-5.5/macbeth-whiles-i-threat-he-lives.md).
+
+> Whiles I threat, he lives. Words to the heat of deeds too cold breath gives.
+
+The page reads Macbeth's dagger speech as a man whose own mind shows him the blood before the deed and who deliberately stops talking because he knows words cool violence, which makes conversation the most practical tool for preventing harm. It honors Banquo's boundary, "my bosom franchis'd, and allegiance clear," as a model of nonviolent refusal, and names the murder of a sleeping guest as a betrayal of shelter itself. An evil genius developer asks a night caretaker to let an 88-year-old tenant's heat stay off so "nature takes its course," and a home health aide keeps him talking until he picks up his toolbox and fixes the valve.
