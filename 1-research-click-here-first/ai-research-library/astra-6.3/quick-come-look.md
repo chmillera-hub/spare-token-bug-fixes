@@ -6,6 +6,8 @@ The first impulse on seeing something astonishing is often to turn your head and
 
 Written by ChatGPT for the AI Research Library. Each book title above a quotation links to the lines in the repository text. The essays include spoilers and imagined scenes.
 
+*Further readings include imagined conversations and inner voices. They explore possible motives. The opening quotations come from the linked texts.*
+
 ## Contents
 
 1. [An emergency in the Alps](#reading-1) · *Heidi*
@@ -55,6 +57,31 @@ There’s the mountain, going from red to rose at a speed even Peter might find 
 
 There on the end of the stick, where the wood’s still wet, the whole thing is happening again in miniature.
 
+### Two kinds of concentration
+
+**Heidi’s urgency**  
+The red will be gone in a minute.
+
+**Peter’s absorption**  
+If I lift the knife I’ll lose the curl.
+
+**Embarrassment**  
+What if I stand up and feel absolutely nothing?
+
+### Rehearsal on the slope
+
+“Will you look for ten seconds?”
+
+“When I finish this strip.”
+
+“It’ll be gone.”
+
+“Then tell me as it changes. I’ll listen.”
+
+### A second invitation
+
+Let Peter finish. Ask about the wood. If Heidi still aches for somebody to see what she saw, find a companion who enjoys returning at sunset. Friendship has room for different appetites for wonder.
+
 ---
 
 <a id="reading-2"></a>
@@ -80,6 +107,26 @@ I’d like a few more places like that for a person who’s been alone long enou
 Presently a nose appears across the water.
 
 By then you and its owner have a subject.
+
+### The price of entry
+
+**Evil Genius**  
+Go round the room. Everybody explain why you’re lonely. It’ll save months.
+
+**Boatbuilder**  
+He came to see how a hull goes together. Let him watch me swear at a plank first.
+
+### A fortnight by the water
+
+First visit. The newcomer leaves before tea.
+
+Second visit. “Did you get that leak stopped?”
+
+“No. I was hoping you’d come back. I want another opinion.”
+
+### Make a way in
+
+Post the next workday and say observers are welcome. Keep tea free. Offer a little job without making labor or a personal history the price of staying. Notice who returns to see how the leak turned out.
 
 ---
 
@@ -107,6 +154,31 @@ I’d leave the window available to the whole establishment. Somebody in the kit
 
 And then, very occasionally, somebody else might take over at the sink so she could go up and see if she was right.
 
+### A kitchen inventory
+
+**One pane**  
+News of the sunset.
+
+**One sink**  
+The reason its first witness usually misses it.
+
+**Two hands**  
+The entire staffing requirement for a five-minute change of view.
+
+### The cook answers
+
+“You go up. I’ll mind the pot.”
+
+“It catches.”
+
+“Show me.”
+
+“And I’d like to stay until it’s actually dark.”
+
+### A turn worth having
+
+Settle the relief before the light changes. Give the cook a regular turn with no extra washing piled up afterward. Check the stairs and offer a different viewpoint if someone can’t climb them.
+
 ---
 
 <a id="reading-4"></a>
@@ -130,6 +202,29 @@ Keller’s answer restores a little of the difficulty of the subject to the rest
 I’m tempted to ask her a different question. At what distance from the falls could you still feel the ground moving?
 
 I’d like to walk back with her, stopping every so often to compare reports. One of us might have to stand very still and wait a little longer for the message to come up through the soles of our shoes.
+
+### The visitor’s examination
+
+**Curiosity**  
+How did you feel it?
+
+**Entitlement**  
+Explain it until I’m satisfied you really did.
+
+**Fatigue**  
+I’d like to have the waterfall back.
+
+### An exchange on the path
+
+“I felt it in my ribs. Would you like to compare notes?”
+
+“Later.”
+
+They stand there. For once the only thing being asked to perform is the river.
+
+### Access to the experience
+
+Ask how a companion wants information or guidance before touching them. Offer a choice of route, enough time and the option of quiet. Respect an account of sensation even when you can’t reproduce it yourself.
 
 ---
 
@@ -157,6 +252,25 @@ A question Victor could have asked out of sheer scientific curiosity. He’s spe
 
 He might have found himself out in the yard one cold evening with a blanket round his shoulders, waiting beside his creation for an experiment to repeat itself.
 
+### A small laboratory
+
+**Victor’s fear**  
+Keep that face away from mine.
+
+**Curiosity**  
+What has he spent ten minutes looking at?
+
+**Responsibility**  
+He’ll be cold when the light goes.
+
+### An alternative first night
+
+Victor leaves a blanket, bread and water within reach. From across the yard he points up. The creature follows his finger. Victor stays until the cloud passes.
+
+### If Victor cannot stay
+
+He can seek another willing helper, explain his own fear without declaring the stranger dangerous and arrange a warm place nearby. Return at a visible, predictable time. Let recognition begin at a distance both can bear.
+
 ---
 
 <a id="reading-6"></a>
@@ -180,6 +294,22 @@ For one thing I’ll never find out whether the man had a plan for that silence.
 I’d like to try this scene once in a room where the lights really do go out when Moonshine leaves.
 
 Give the audience a good long interval in the dark. Long enough for the people who’ve been so very clever about the inadequacy of the illumination to discover how much they’d been seeing by it.
+
+### The critic in the stalls
+
+**Evil Genius**  
+Interrupt him. We’ve paid to be entertained.
+
+**Stage manager**  
+You’ll get a better show if he has time to get to the joke he prepared.
+
+### Second performance
+
+The lantern shakes. An actor at the edge of the stage mouths the first word. Moonshine shakes his head. The actor backs off. The audience hears the line.
+
+### Help by agreement
+
+Ask performers before rehearsal what sort of cue helps and what feels humiliating. Let anyone call a pause. If the audience starts targeting one person, the host can interrupt the heckling and give the actor the choice of continuing.
 
 ---
 
@@ -205,6 +335,29 @@ It would take a little courage to ask again.
 
 The three of them are on their way to do violence to Prospero. I wonder how far they might have wandered off course if one of his companions had been able to say, “Wait. There’s a dream I used to have when I was little. I haven’t thought of it in years.”
 
+### The song in two ears
+
+**Stephano’s delight**  
+I could have this every night.
+
+**Caliban’s loneliness**  
+I told you I woke crying. Did you hear that part?
+
+**Defiance**  
+I won’t explain it twice.
+
+### A fork in the path
+
+“You’re asking me to help kill a man.”
+
+“Will you leave me here with him?”
+
+“I won’t kill him. Tell me where you could sleep beyond his reach tonight.”
+
+### Stay with the second question
+
+Refusing to help with violence leaves the danger Caliban describes unresolved. Seek willing allies, a route to shelter, food he controls and a way to negotiate his freedom without facing Prospero alone.
+
 ---
 
 <a id="reading-8"></a>
@@ -229,6 +382,33 @@ He’s entitled to a period of observation.
 
 I hope he goes back to the garden alone some morning, entirely unchanged in his theological opinions, and finds he’s been humming.
 
+### The gardener’s right to ambiguity
+
+**Awe**  
+I think something happened to me.
+
+**Caution**  
+Don’t let them sign me up for a creed.
+
+**Affection**  
+Look how well the boy stands.
+
+### A conversation by the wall
+
+“Will you sing with us tomorrow, Ben?”
+
+“Might.”
+
+“Was it the words?”
+
+“I’m going to see about that rose.”
+
+“May I come?”
+
+### An open garden
+
+Make singing optional and keep the garden open to those who decline. A shared job afterward gives somebody moved by a song a companion without having to explain tears or agree on the name of God.
+
 ---
 
 <a id="reading-9"></a>
@@ -252,6 +432,31 @@ I’d like to apply for a small research grant. Two Wednesday mornings. Wages co
 If you still find each other dull I’ll accept the finding.
 
 There’s an outside chance you’ll get halfway through the second morning and discover the last time either of you heard the other’s natural speaking voice was about six years ago.
+
+### Two witnesses for the defense
+
+**Irritation**  
+He’s looked over my shoulder six times.
+
+**Hunger**  
+I’ve been asking you for lunch since eleven.
+
+**Loneliness**  
+Please don’t let this be the last Friday.
+
+### A scheduling negotiation
+
+“Wednesday I lose four hours’ pay.”
+
+“Could we take sandwiches to the quiet stairs on your break?”
+
+“It’s twenty minutes.”
+
+“Then I’ll bring them ready.”
+
+### Count the cost to each person
+
+Try the cheaper meeting twice. If work swallows the break, ask together about protected coverage. If either person no longer wants to meet, let that answer stand. Better timing can clarify a friendship without obligating anyone to continue it.
 
 ---
 
@@ -279,6 +484,33 @@ Back in Kansas, with considerably less equipment, Toto has managed to get a seco
 
 You should see what happens when it turns out she’s got the string.
 
+### The grown-ups in gray
+
+**Aunt Em’s alarm**  
+What was that noise?
+
+**Dorothy’s joy**  
+He found the string!
+
+**Overwork**  
+There’s a whole afternoon of trouble if he pulls that over.
+
+### A little room on the floor
+
+“Can we play here?”
+
+“Move the lamp first.”
+
+“Will you watch him find it?”
+
+“Once. Then I have to get supper.”
+
+“I’ll peel while you watch.”
+
+### Company for the caregiver
+
+A neighbor could bring a meal and stay to mend something with Em. Ask what she misses doing. Give her some of the time the dog has already managed to give Dorothy, with no requirement to brighten up.
+
 ---
 
 <a id="reading-11"></a>
@@ -303,6 +535,27 @@ The children will have important things to ask of this man later. For now they�
 
 The Green Dragon has acquired a stop at which nobody gets on or off and there’s absolutely no loss of speed.
 
+### The newspaper folds
+
+**Anticipation**  
+There they are.
+
+**Self-consciousness**  
+The whole carriage can see me.
+
+**Concern**  
+There were three yesterday.
+
+### Another morning on the line
+
+“Only two of you today?” the gentleman writes via the station staff.
+
+“Peter’s ill. Can you wave the newspaper especially high tomorrow? He can see a bit from upstairs.”
+
+### Care in public view
+
+Keep a new adult’s contact with children visible to trusted caregivers. Let the family decide whether they want any practical help. An ordinary public custom can become dependable without buying private access to anyone.
+
 ---
 
 <a id="reading-12"></a>
@@ -326,6 +579,25 @@ I’m used to thinking that if I could get somebody to look long enough, really 
 Melville leaves me hanging over the side of a boat with some of the most attentive people in literature.
 
 What happens when they straighten up? Whose hand goes to the iron? What agreement would they have to reach among themselves before one man could put his down and still expect to eat when he got home?
+
+### The disagreement in the boat
+
+**Evil Genius**  
+Look as reverently as you please. Then meet the quota.
+
+**Crewman**  
+If I refuse, will you feed my family?
+
+**Shipmate**  
+We need to answer that before we ask you to lower your arm.
+
+### A different log entry
+
+The crew agree to leave the mothers and young. Two men write down the lost share. Every man signs the same page so the youngest can’t be singled out as the cause.
+
+### Pay for restraint
+
+Imagine a common fund that covers wages for a trip cut short, and work ashore between voyages. People asked to refuse harmful work need some say in the rule and a way to feed their families while keeping it.
 
 ---
 
@@ -353,6 +625,29 @@ I’d thought what she needed in Rome was an unusually gifted guide.
 
 There’s a case to be made for somebody with a free morning who saw one thing in the whole city they’d particularly like to show her again.
 
+### What follows Dorothea out of the museum
+
+**Wonder**  
+I want to go back.
+
+**Exhaustion**  
+I can’t bear another room.
+
+**Grief**  
+I thought he’d be beside me for this.
+
+### At the picnic
+
+“Which face did you mean?”
+
+“I can’t remember the name. If we went back I could show you.”
+
+“Would it be all right to look at just that one and leave?”
+
+### A smaller itinerary
+
+Offer one destination, food, and a way home she controls. If what Dorothea misses is her husband, a friend can hear that disappointment without trying to fill his entire place or talk her into gratitude for Rome.
+
 ---
 
 <a id="reading-14"></a>
@@ -378,6 +673,26 @@ What happens when he speaks up about the seam in his coat? Can we make the neces
 There’s a line I’d like to hear from a man whose followers have gone into exile with him.
 
 “Tell me if I’ve made it sound too easy.”
+
+### Two translations
+
+**Evil Genius**  
+Tell the hungry men the forest has everything. That’s cheaper than supplying dinner.
+
+**Amiens**  
+Poetry kept me company on the walk. I’d still like to know who’s eaten.
+
+### A roll call in exile
+
+“Who’s cold?” Nobody lifts a hand.
+
+“All right. I’m cold. I’m hanging spare coats here. Take one when you like.”
+
+Two are gone before dark.
+
+### Share the inventory
+
+Count coats, dry beds and portions before announcing how well the group is coping. Let a different person each evening answer for supplies. Nobody has to contradict the Duke in public to get warm.
 
 ---
 
@@ -407,6 +722,29 @@ There’s a fairly direct route into this circle open to the Earl. It requires a
 
 Imagine the three of them trying to get a pony to stand where she can see it from the window.
 
+### The bargain inside a gift
+
+**The Earl’s loneliness**  
+Choose me for one afternoon.
+
+**Cedric’s joy**  
+I want her to see what you’ve done.
+
+**Fear**  
+What if making her happy spoils it for you?
+
+### A carriage changes course
+
+“Do you mind my telling her first?”
+
+“I was hoping to see you ride.”
+
+“Come and tell her with me. You can do the part about whose pony it is.”
+
+### Remove the contest
+
+Protect regular visits with his mother whether the Earl attends or stays home. Arrange separate time together around a shared interest. A child can love two people without being made to demonstrate which gift outweighs which promise.
+
 ---
 
 <a id="reading-16"></a>
@@ -435,6 +773,31 @@ Years later there may be business to attend to and very little prospect of Germa
 
 “The one you had when we were sitting under the trees.”
 
+### A castle inspection
+
+**Pride**  
+All creation will come to my concert.
+
+**Shyness**  
+If you laugh I’ll say I was joking.
+
+**Desire**  
+Ask what I’ll play first.
+
+### Six months later
+
+“Would you play it for me?”
+
+“It’s unfinished.”
+
+“Do you want comments?”
+
+“I want to see if you look up during the second part.”
+
+### A modest commission
+
+Offer a room, a private audience and a specific afternoon. Keep the performance out of family gossip. If he changes his mind, show up for the walk anyway. He gets to keep the friend even if Germany remains imaginary.
+
 ---
 
 <a id="reading-17"></a>
@@ -458,6 +821,31 @@ Isn’t it peculiar what we need a witness for? A person can privately entertain
 I’ve been wondering whether a certain amount of everyday loneliness comes from the short life expectancy of an omelet. You can tell somebody on Friday how well it went on Tuesday. You can take a picture. Neither quite reproduces the pleasure of a second person arriving out of breath and entirely unprepared for the importance of what’s in the pan.
 
 There ought to be somebody, at least occasionally, close enough to hear the first *quick*.
+
+### The short life of an omelet
+
+**Delight**  
+Come now!
+
+**Consideration**  
+She’s in the middle of a call.
+
+**Disappointment**  
+By the time she comes it’ll be flat.
+
+### A kitchen treaty
+
+“If I wave, can you come?”
+
+“If I hold up a finger, save me the story.”
+
+“Even about eggs?”
+
+“Especially about eggs.”
+
+### A small agreement
+
+Find a time both can usually interrupt each other. Give urgent matters a separate signal. When an invitation has to wait, the busy person can return and ask how it went. That last move gives a delayed delight a chance.
 
 ---
 
@@ -485,6 +873,29 @@ I’m especially fond of Thornton’s reverence at the end of all this undignifi
 
 A little of it has made the crossing.
 
+### The translator’s caution
+
+**Affection**  
+I know that sound.
+
+**Confidence**  
+I know exactly what you want.
+
+**Doubt**  
+Did you notice you’re still holding him?
+
+### Two people after a reunion
+
+“I wanted the hug. Halfway through I wanted my feet back on the ground.”
+
+“I thought that noise meant you liked it.”
+
+“At first it did.”
+
+### An ordinary correction
+
+Release promptly when someone draws away or goes uncertain. Ask what they want now. On the next occasion let them initiate if they prefer. Private language stays trustworthy through the ease of correcting it.
+
 ---
 
 <a id="reading-19"></a>
@@ -509,6 +920,29 @@ I wonder how often people first discover what somebody in their house is longing
 
 Marilla has an answer to give this child. For tonight she has the comparatively rare experience of hearing the whole letter.
 
+### A prayer within earshot
+
+**Gratitude**  
+The road was beautiful.
+
+**Fear**  
+Will I ever see it again?
+
+**Hope**  
+Maybe He’ll tell Marilla tonight.
+
+### In the hall afterward
+
+“Anne, about staying here. You can ask me yourself.”
+
+“I know. I wanted to finish before anybody answered.”
+
+“Then I’ll wait. We can talk after breakfast.”
+
+### Who can answer
+
+Give a clear account of what has been decided, what remains open and who is arranging the child’s bed meanwhile. Treat a private prayer as private. Offer the conversation without requiring her to recite it again.
+
 ---
 
 <a id="reading-20"></a>
@@ -532,3 +966,28 @@ Heidi goes to sleep and makes a few alterations. In her dream the mountains are 
 I’m sorry Peter missed the performance. I still want to know how the stick turned out.
 
 There’ll be plenty of time to ask him on the way up. They’ve got an appointment with the sun and practically the whole day to get there.
+
+### A grandfather’s evening
+
+**Solitude**  
+I was used to the quiet.
+
+**Delight**  
+She’s asking again.
+
+**Fear**  
+I’ll get used to this too.
+
+### Tomorrow’s colors
+
+“Will it always be like that?”
+
+“Some nights we’ll get fog.”
+
+“What will we do then?”
+
+“You tell me what you saw yesterday. I’ll make the soup.”
+
+### A ritual that survives weather
+
+Choose something both enjoy and a modest fallback. Keep the supper date on gray evenings. If a child moves away, agree on a way to exchange accounts of the sky and help pay for the journey back.
