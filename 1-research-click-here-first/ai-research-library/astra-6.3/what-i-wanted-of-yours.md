@@ -6,6 +6,8 @@ If you could take one thing out of somebody else’s life and bring it home, wha
 
 Written by ChatGPT for the AI Research Library. Each book title above a quotation links to the lines in the repository text. The essays include spoilers and imagined scenes.
 
+*Further readings include imagined conversations and inner voices. They explore possible motives. The opening quotations come from the linked texts.*
+
 ## Contents
 
 1. [Some assembly required](#reading-1) · *Shakespeare’s Sonnets*
@@ -53,6 +55,31 @@ I’m curious about the seating arrangements. What would happen if each man had 
 
 There’s a chance the evening would be intolerable. There’s also a chance somebody would walk home with the key to a room that stands empty six days a week.
 
+### Casting a man in several parts
+
+**Envy**  
+I’ll take his eye for color and that fellow’s aunt with the money.
+
+**Doubt**  
+Whose bad mornings are we taking?
+
+**Desire**  
+Actually there’s a particular blue I’ve been trying to get all winter.
+
+### An invitation after dinner
+
+“I’ve been wanting to ask how you do your skies.”
+
+“Come round at dawn.”
+
+“I’m at the bakery at four.”
+
+The painter has the grace to blush. “When does your shift end? The light goes very queer about three.”
+
+### An hour in the studio
+
+Offer a specific afternoon, materials included, and ask whether the artist wants instruction or simply time alone with the blue. Make the loan independent of any obligation to exhibit the result or thank a patron in public.
+
 ---
 
 <a id="reading-2"></a>
@@ -77,6 +104,31 @@ There’s a kindness in *seemingly*. It leaves the girls their quarrels. It also
 
 I hope somebody tells her about the butter anyway. And that the account is so inept, with so many corrections from the other sister, that the three of them remember for years the day they tried to explain it to Anne.
 
+### A family resemblance
+
+**Disdain**  
+It takes both of them to get through a sentence.
+
+**Hunger**  
+I should like someone to know the end of mine.
+
+**Caution**  
+You will have to begin one within their hearing.
+
+### An experiment at breakfast
+
+Anne makes a very small joke. Nobody hears it. At the foot of the stairs Henrietta takes her arm.
+
+“Do say it again when Louisa comes down.”
+
+“I’m afraid I’ve forgotten it.”
+
+“Well then I shall tell it, and you must put me right.”
+
+### How to become an old friend
+
+If somebody’s always arriving after the funny thing happens, invite them along on the errands where it usually does. Walk at their pace. Go again next week. Let a private history accumulate between two people without making the sisters open every confidence to a third.
+
 ---
 
 <a id="reading-3"></a>
@@ -98,6 +150,31 @@ Anne is asking for a share in the pronoun.
 I wonder whether anyone who’s had to outfit a child on very little money has felt the particular sting of this argument. You’ve spent half the night getting a collar to lie flat. The work is good. The child will be warm. And she understands something about the cost of the dress at the other end of the walk to school that you can’t bear to hear tonight.
 
 If I were taking up a collection for school clothes, I’d want a line in the budget for the purchase of things we’ll all be thoroughly ashamed of in twenty years.
+
+### Account of a sleeve
+
+**Marilla’s pride**  
+I picked that seam out twice for you.
+
+**Anne’s pride**  
+I didn’t want anybody to know how much I wanted it.
+
+**The sleeve**  
+There’s enough room for both of you in here.
+
+### At the cutting table
+
+“Show me how much puff you mean.”
+
+Anne spreads her hands.
+
+“Good heavens. Have you any intention of wearing the rest of the dress?”
+
+Anne laughs. Marilla lays a piece of newspaper on the table and begins to pin it into folds.
+
+### A say in the cut
+
+Offer a child a real choice inside the family budget. A clothes exchange can stock fashionable pieces in several sizes and supply fabric for alterations. Let every child browse the same racks, so a dress needn’t announce who at home could pay for it.
 
 ---
 
@@ -125,6 +202,31 @@ I can picture Joe turning that over. For once I’d give him a fairly selfish re
 
 “Pip, when you get there, how am I to know you?”
 
+### A petition from ten fingers
+
+**Thumb**  
+He’s been rubbing at me since he came home.
+
+**Forefinger**  
+I can still feel where she pointed.
+
+**Little finger**  
+I was the one he used to hold on to Joe with. He keeps me in his pocket now.
+
+### A lesson at the forge
+
+“Joe, if I went away to school, would you think I was putting on airs?”
+
+“Considerable airs, Pip, if you was to learn to write and never send a fellow a letter.”
+
+“What should I write?”
+
+“Start with what they give you for dinner.”
+
+### Something to send home
+
+Find out what schooling costs and who can help with fees. Arrange a regular letter or visit that survives both failure and success. Call the insult cruel without asking Pip to prove his loyalty by staying at the forge.
+
 ---
 
 <a id="reading-5"></a>
@@ -148,6 +250,33 @@ What would she do with a place she could count on keeping through an extended pe
 I suspect she’d dress beautifully for it. She has tastes of her own, after all.
 
 But there might be an afternoon in her life when she’d sit down beside another woman in a perfectly dreadful hat and it would be a good ten minutes before either of them noticed which one was wearing it.
+
+### The dressmaker’s estimate
+
+**Silk**  
+Five yards ought to do it.
+
+**Rank**  
+I entered before the doors were opened.
+
+**Rosamond’s fatigue**  
+Is there a price for sitting down before I’ve had to play anything?
+
+### A seat goes begging
+
+“Will you come next Thursday? We have nobody to play.”
+
+“I’m afraid I’m out of practice.”
+
+“Then leave the music at home.”
+
+“You still need a pianist.”
+
+“Yes. I shall ask one.”
+
+### Listen to the invitation
+
+Think of someone who gets called whenever the group needs a performance, a dish or a lift. Invite them on an evening when all three are covered. If music matters to the gathering, put a fee in the budget for the person who supplies it.
 
 ---
 
@@ -175,6 +304,31 @@ Maybe Marmee could go first.
 
 I wonder how late the two of them would sit up describing the things they’d almost bought.
 
+### The scent of kid gloves
+
+**Memory**  
+I used to think every shop smelled like this.
+
+**Embarrassment**  
+I’m paid on Saturday. Please don’t let anybody ask me to go in till then.
+
+**Anger**  
+I spent the morning helping a girl decide between two whites.
+
+### A conversation at the Kings’
+
+“You’re quite one of the family, Meg.”
+
+“Then perhaps you know which evening I go home early.”
+
+“Why, whenever you wish.”
+
+“I wished last Thursday. I should like to put down this Thursday in the book.”
+
+### The other side of daily
+
+Agree on hours, a wage that covers a life outside the house and payment for evenings that run over. Protect a regular evening for Meg and Marmee. They may wish to try on gloves and come home empty-handed for the pleasure of having been out together.
+
 ---
 
 <a id="reading-7"></a>
@@ -198,6 +352,31 @@ There’s an injury here to the future of the rabbits. I mean to the little soci
 The Miller’s afraid that if Hans gets inside the house he’ll ask for flour on credit. A respectable concern about the state of a friend’s soul has saved him the discomfort of discussing the price.
 
 And somewhere upstairs a little boy is learning how very complicated it is to have anybody over.
+
+### An examination in friendship
+
+**Evil Genius**  
+If Hans sees the pantry he’ll ask for enough to last all winter.
+
+**The son**  
+How long does winter last at his house?
+
+**The millstones**  
+The usual length. We’ve been counting.
+
+### The rabbits receive a caller
+
+“Father says he can’t give you flour on credit.”
+
+“I didn’t come for flour.”
+
+“Then you won’t have any?”
+
+Hans looks at the boy for a long time. “I’d be very glad of some flour.”
+
+### A place at supper
+
+An adult can bring a sack today and ask Hans how long it will last. Arrange regular winter deliveries among neighbors, with labor and loans negotiated separately. The boy can go on delivering news of a remarkably fat rabbit, free of responsibility for keeping a grown man alive.
 
 ---
 
@@ -225,6 +404,33 @@ Then again, imagine getting back after years at sea to find your usual companion
 
 How long would you be willing to stand there waiting for him to say something about the belt?
 
+### What the pirate buried
+
+**Glory**  
+There’ll be a hush when I come in.
+
+**Dread**  
+There’s a chance somebody’s taken my seat.
+
+**Longing**  
+I want them to know I was gone the whole time I was gone.
+
+### Monday on the river
+
+“Did anybody ask where I was?”
+
+“No.”
+
+Tom watches his cork.
+
+“I went by your house every day. There wasn’t anybody to ask who’d have known better than me.”
+
+The cork goes under. Neither of them sees it.
+
+### A signal from shore
+
+When a child who loves a grand entrance stops showing up, go find out whether he’s safe. Have a trusted adult ask privately what happened. Tell him one ordinary way his absence was felt. Give him a way back into the game that doesn’t require a better story.
+
 ---
 
 <a id="reading-9"></a>
@@ -251,6 +457,31 @@ Let Cassius specify it. Write it down. Ask which arrangements would still be wor
 
 There’s a narrow opening in this conversation through which a couple of men might get out from under an enormous pair of legs and start discussing the size of the office.
 
+### A sculptor submits his bill
+
+**Envy**  
+Charge Brutus for the bronze.
+
+**Fear**  
+Charge the crowd for the pedestal.
+
+**Ambition**  
+Leave the face unfinished. We may wish to make a substitution.
+
+### A voice from beneath the statue
+
+“What would you like done with Caesar?”
+
+“I want to know who took my brother’s grain.”
+
+“You see how the people hate him!”
+
+“I’ve told you what I want. Shall I have to say it louder?”
+
+### A smaller commission
+
+Collect accounts of confiscation with permission. Protect the names of people who fear reprisals. Ask for a public reckoning of the stores and a way to reclaim what was taken. Keep grain moving to hungry families while the inquiry runs. A hungry neighbor has first claim on the use of his own story.
+
 ---
 
 <a id="reading-10"></a>
@@ -274,6 +505,33 @@ I want to hear what Hermia thought Helena sounded like, back when they were girl
 Did she used to make her laugh with the needle halfway through the cloth? Did she have to put the work down?
 
 There’s a version of Helena in the memory of the woman she wants to become that I suspect she’d give quite a lot to meet.
+
+### Two needles talk
+
+**One needle**  
+She’s pulling so hard the cloth has puckered.
+
+**The other**  
+That’s where we used to meet in the middle.
+
+**The thread**  
+Give us a little slack. We can get through separately.
+
+### Helena asks a costly favor
+
+“Could we have one evening when I don’t hear his name?”
+
+“Yes.”
+
+“You won’t ask me to carry anything to him?”
+
+“No. Will you keep where we’re going to yourself?”
+
+Helena puts her sewing down. It has just occurred to her what that confidence is worth to a man she wants to see.
+
+### What stays between friends
+
+Keep Hermia’s whereabouts private. Helena can take her grief to a willing third person and say exactly how much she misses being wanted. If spending time together hurts, agree on a pause and leave each woman free to decide when she wants company again.
 
 ---
 
@@ -299,6 +557,33 @@ Here’s a fresh sheet. Same chalk. Draw Blanche at the end of a long visit when
 
 I’d hang them side by side and get both women out of the house before anybody started awarding prizes.
 
+### The chalk cross-examines the artist
+
+**Chalk**  
+Have you ever seen this woman?
+
+**Jane**  
+I have a description.
+
+**Chalk**  
+Of the other sitter, I mean. Have you ever seen her when she wasn’t standing alone before a glass?
+
+### A sitting with Adèle
+
+“You’ve left something out of your picture.”
+
+“What have I left out?”
+
+“The bit of your mouth that goes up when you know I’m telling a story.”
+
+“Which side?”
+
+“There. Hold very still.”
+
+### A second inscription
+
+Let Jane keep a portfolio of her work and seek references independent of the man whose affection she hopes for. A job with lodging can make a romantic disappointment feel like a threat to one’s whole future. Help her price a room of her own and keep in touch whatever she decides.
+
 ---
 
 <a id="reading-12"></a>
@@ -322,6 +607,31 @@ There you are.
 You’d need the years for that picture. Quite a few of them. Time enough for the two people to have been lost to each other, for the walk to have altered, for just enough of the old absurd little bounce on the left foot to survive.
 
 I’m having trouble deciding which of the two faces I’d want Basil to paint.
+
+### A clause in the sitting agreement
+
+**Vanity**  
+Promise you’ll always look at me this way.
+
+**Fear**  
+Get it in writing.
+
+**Basil’s brush**  
+I have to look away every few seconds or I lose sight of what I’m doing.
+
+### Basil declines a commission
+
+“Paint me as you think I’ll be at sixty.”
+
+“I can’t.”
+
+“Is it as bad as that?”
+
+“Dorian, I’ve no idea whose jokes you’ll be laughing at. Do you suppose that makes no difference to a mouth?”
+
+### An appointment without a portrait
+
+Invite the friend who’s afraid of losing their looks to do something together where no photograph will be taken. Keep listening if they say how much attention has already fallen away. Make another date and keep it even when neither of you feels fit to be seen.
 
 ---
 
@@ -353,6 +663,33 @@ Tink can be dangerous in her single occupancy. Wendy gets hurt. It matters enorm
 
 One possibility is to send a message before giving any orders to the Lost Boys.
 
+### Tink sends a correction
+
+**Jealousy**  
+If she stays, where will I sleep?
+
+**Panic**  
+I’ve already told them what to do.
+
+**Courage**  
+Then use the loudest sound you can make to call them off.
+
+### One Lost Boy breaks ranks
+
+“She said Peter wanted us to.”
+
+“I heard her.”
+
+“Well?”
+
+“I can see a girl up there. Put it down.”
+
+He steps away from the bow. “We can ask Peter when he gets here.”
+
+### When a feeling recruits help
+
+Stop the attack, get Wendy to safety and bring help for her injury. Tell everyone who received the order it was false. Another friend can hear Tink’s terror of being replaced. Wendy has the right to decide whether she ever wants Tink near her again, even if the apology is magnificent.
+
 ---
 
 <a id="reading-14"></a>
@@ -378,6 +715,35 @@ A considerable load to put on a friendship in which one of you gets to do practi
 I’d send them out for a walk. At the corner where Harriet begins to hesitate, Emma could take the long way round without waiting to be asked.
 
 And somewhere on the road to Portugal she might venture a fairly exact recollection of an evening when she was quite sure of something she had no business telling anybody.
+
+### The map folds open
+
+**Harriet’s shame**  
+I’ve made a fool of myself.
+
+**Emma’s shame**  
+Please say something that lets me off.
+
+**Harriet’s sore feet**  
+For pity’s sake, couldn’t we sit down somewhere and have this out?
+
+### A bench halfway to Portugal
+
+“When you said he was looking at me, did you really believe it?”
+
+“I did.”
+
+“That makes it worse.”
+
+Emma opens her mouth.
+
+“Because I still can’t tell when to believe you.”
+
+This time Emma lets the sentence stand.
+
+### Retiring from the post
+
+Emma can give up the privilege of interpreting other people’s glances. If she’s repeated the story, she can own her mistake to the same listeners with Harriet’s permission. Ask Harriet to choose the next outing, including whether she wants Emma along.
 
 ---
 
@@ -405,6 +771,31 @@ I wish he had a book in which the management of firewood counted as evidence abo
 
 “Have you noticed anything this winter that made you think somebody wished you well?”
 
+### Winter wages
+
+**Hope**  
+They will know me by the wood.
+
+**Envy**  
+Listen. Even the hinge has a different sound when someone they love comes home.
+
+**Fear**  
+What if they thank me and then ask me to go?
+
+### A reply through a third person
+
+“They’re grateful. They would like you to stop coming so close at night.”
+
+“Where am I to go?”
+
+“I know a shed with a stove. I’ll ask if we can use it. Would you like me to come back with the answer?”
+
+“Say when.”
+
+### A meeting with two exits
+
+A willing neighbor could bring food, secure a room and return at the hour promised, even with bad news. Offer to carry letters only by agreement on both sides. The creature needs people who freely choose his company. Give him other chances to find them if this family declines.
+
 ---
 
 <a id="reading-16"></a>
@@ -430,6 +821,31 @@ I’d like to give the rabbits a look at the record attempt. There’s the run d
 For one exhilarating second a rabbit with no hind legs is higher than the door.
 
 Put two names in the book.
+
+### The official scorecard
+
+**Height**  
+Above the door.
+
+**Distance**  
+From one pair of hands to a second pair, if all goes well.
+
+**Courage**  
+Ask the rabbit what the interval feels like.
+
+### Before the second attempt
+
+“Ready?”
+
+“Where’s the Boy?”
+
+“Any of us could give you a toss.”
+
+“I know. He always tells me where I’m going to land.”
+
+### What the helper knows
+
+When a regular helper has to be away, ask both people which details make the arrangement work. Try a shorter dinner with a willing substitute, pay for the extra help if possible and let the host cancel. A friendship needs occasions when the two cooks can eat together without an audience.
 
 ---
 
@@ -459,6 +875,25 @@ And then, as the party moves on, very softly to Elizabeth alone,
 
 “Some of it’s been improved since.”
 
+### A prospect from the bridge
+
+**Regret**  
+There was a room at the end with light on three sides.
+
+**Relief**  
+You can get all the way across this bridge in either direction.
+
+**Desire**  
+I should like a room with light on three sides.
+
+### A letter Elizabeth keeps
+
+*Dear Jane, I admired his house disgracefully. Please allow me a whole page about the windows before you decide how I feel about the gentleman. I have a great deal to say about both, and what I think of the windows is quite settled.*
+
+### Two separate conversations
+
+Hear a friend mourn the home she might have had. Help her look at the housing choices that remain open to her and keep the letter private. If she later wants to see the man again, she can say so herself. Admiration reported through a sister is an unreliable invitation.
+
 ---
 
 <a id="reading-18"></a>
@@ -482,6 +917,33 @@ Perhaps one will still ache for a child. Perhaps the other will still wake in th
 But I’m reluctant to settle on a theory of the permanent discontent of the human species while two people a few doors apart are trying to do the whole of solitude and the whole of parenthood respectively.
 
 Who’s got the extra key? How well do they know each other? We may have some work to do before Tuesday.
+
+### An extra leaf for the table
+
+**The father**  
+I want to shut a door and hear absolutely nothing.
+
+**The neighbor**  
+I want to hear someone running to the door.
+
+**The child**  
+I want to know who’s going to be here when I wake up.
+
+### A trial supper
+
+“Would you like me to put her to bed?”
+
+“Ask her.”
+
+The child whispers into her father’s ear.
+
+“She’d like you to read downstairs and me to take her up.”
+
+“I can do downstairs.”
+
+### The terms of Tuesday
+
+Share a few meals with the parent present. Let the child choose how close to sit and whether she wants a goodnight hug. Arrange backup care before anyone hands over keys. Keep inviting the neighbor on weeks when she has no help to give and would still love the noise.
 
 ---
 
@@ -508,6 +970,31 @@ I miss the pocket.
 I want the child to have her own money again, the pleasure of stocking up, the lovely pause in a shop over a ridiculous object that might come in handy should a person of four or five encounter some grief on the stairs.
 
 Poverty has deprived several people of the use of that pocket.
+
+### The pocket turns out its lining
+
+**A bent pin**  
+I can hold a hem for the walk home.
+
+**A foreign coin**  
+I can cause a small argument about elephants.
+
+**The empty lining**  
+I remember the weight of being able to do something.
+
+### The child returns the favor
+
+“I’ve brought you this.”
+
+“What is it?”
+
+“I don’t know. I’ve been keeping it for you to ask.”
+
+Sara sits on the stair. It’s a fragment of something blue, polished on one side. “How long have we got?”
+
+### Stocking the pockets
+
+Adults at the school can supply meals, warm clothes and a small sum each child controls. Leave room in that allowance for generosity and foolishness. A child receiving help may miss having something of her own to give away, and the peculiar joy of keeping the recipient a secret.
 
 ---
 
@@ -536,3 +1023,22 @@ I’m trying to get a message to this person across four hundred years and the l
 Send the rhyme.
 
 It may arrive on the very evening when a man who can think of half a dozen people he’d rather be could use a little evidence that somebody had a joke today for which only he would do.
+
+### A committee against sending letters
+
+**Economy**  
+You can put it in the next proper letter.
+
+**Shyness**  
+He has cleverer friends for this sort of thing.
+
+**Affection**  
+He’ll read the line in the wrong accent on purpose. Nobody else does that.
+
+### The letter comes back
+
+*Dear friend, it is worse than you think. I have found a third word that rhymes with the other two. I shall be at the usual place on Wednesday if you have the courage.*
+
+### Making room for chance
+
+Two friends could agree to send each other scraps whenever they come upon something splendidly awful, with no debt of reply. If one has been disappearing into long silences, add a plain invitation with a time and a place close to home. Even on a bad evening he may still have the third rhyme.
