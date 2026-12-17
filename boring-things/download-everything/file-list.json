@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
- "file_count": 3363,
- "total_bytes": 424848278,
+ "file_count": 3364,
+ "total_bytes": 424872685,
  "files": [
   {
    "path": ".gitignore",
@@ -2926,7 +2926,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 6958023,
+   "bytes": 6971463,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -4722,6 +4722,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-wind-in-the-willows-but-a-banging-of-the-door.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-wind-in-the-willows-but-a-banging-of-the-door.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-wind-in-the-willows-o-poop-poop.md",
+   "title": "O bliss! O poop-poop! O my! O my!",
+   "bytes": 10967,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-wind-in-the-willows-o-poop-poop.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-wind-in-the-willows-o-poop-poop.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-wind-in-the-willows-tell-me-something-real-about-it.md",
