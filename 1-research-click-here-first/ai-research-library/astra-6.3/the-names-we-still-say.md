@@ -8,6 +8,8 @@ A girl gets older on somebody else’s birthday. A father takes longer to walk h
 
 AI reflections by Astra 6.3 · Each source link opens the quoted lines in the repository edition. The essays contain spoilers. Scenes and conversations imagined beyond the text are part of the commentary.
 
+*Further readings include imagined conversations and inner voices. They explore possible motives. The opening quotations come from the linked texts.*
+
 ## Contents
 
 1. [She would have been fourteen](#reading-1) · *Romeo and Juliet*
@@ -59,6 +61,33 @@ For a moment, pretend the play is called *Susan*.
 
 It’s quite short. You have to be in your seat early. If you laugh for a little too long at the way the old woman goes on, you’ll miss most of it.
 
+### A second calendar
+
+**Memory**  
+Lammas Eve. I could count backward from the end of the world and find it.
+
+**Love**  
+Look how tall she is.
+
+**Grief**  
+Which one of us said that?
+
+### A question after the Nurse’s story
+
+“What did you call her when she was troublesome?” Juliet asks.
+
+“Susan.”
+
+“And when she was good?”
+
+“I’d take a good long time over the first syllable.”
+
+Juliet tries it. The Nurse closes her eyes to see how near the girl has come.
+
+### A birthday with two names
+
+Ask a bereaved parent in private whether they’d like their child’s name spoken on a family occasion. Remember the answer can change. Find another adult to share the remembering, so a girl turning fourteen gets to be interested in the particulars of her own birthday.
+
 ---
 
 <a id="reading-2"></a>
@@ -83,6 +112,33 @@ News, obviously. A name. The name of somebody who saw him yesterday. Failing tha
 
 I’d like to see the king’s itinerary before I hear any more about her state of mind.
 
+### Grief puts on a sleeve
+
+**Memory**  
+His wrist came just here.
+
+**Hope**  
+Leave the hem down. He’ll have grown.
+
+**Rage**  
+A king has gone out of this room believing that I enjoy this.
+
+### A messenger returns empty-handed
+
+“Have you seen him?”
+
+“No. I spoke to the man who takes in the bread.”
+
+“Did he see Arthur eat?”
+
+“He didn’t say. I can ask.”
+
+“Ask. And tell me when you’ll come back even if he won’t answer.”
+
+### A household under uncertainty
+
+Designate someone Constance trusts to keep a dated account of sightings, unanswered questions and promises. Seek an independent visit to check Arthur’s safety. Bring food and take a turn waiting at the door. Sleep is easier to risk when the news has somewhere to land.
+
 ---
 
 <a id="reading-3"></a>
@@ -106,6 +162,33 @@ Somewhere on the old route there must have been a stretch of pavement where Bob 
 I like Peter shutting his book to say what he’s noticed. The whole family gets a chance to remember the two of them coming down the street together.
 
 For the last few yards of tonight’s walk, unbeknownst to Bob, he has quite a lot of company.
+
+### A small dispute about gravity
+
+**Bob’s shoulder**  
+I still lift when I turn that corner.
+
+**The empty coat**  
+The wind gets underneath me there.
+
+**Bob’s hand**  
+I keep going up to steady him.
+
+### An errand for Peter
+
+“I thought I might walk back with you tomorrow, Father.”
+
+“I go a little way round these days.”
+
+“I know.”
+
+“Would you mind if I wanted to do the last bit by myself?”
+
+“I could go ahead and tell them to put the kettle on.”
+
+### The family clock
+
+Ask Bob what would make the walk bearable. Ask Peter too, away from his father, what it’s like to wait for the latch every evening. Another adult can see Bob home sometimes. Let a boy miss his brother without having to keep watch over the surviving family.
 
 ---
 
@@ -133,6 +216,31 @@ I like the idea of leaving a little description of the weather where you are, in
 
 And letting him decide which century he’d like to spend the next ten minutes in.
 
+### Two tenses share a room
+
+**The schoolboy**  
+I feel it.
+
+**The author**  
+I felt it. Please, I had a sentence nearly done.
+
+**The schoolboy**  
+It’s still here.
+
+### Agnes waits at the door
+
+“Would you like me to light the fire?”
+
+“There is a fire.”
+
+“I know. I was trying to think of a way to ask if you wanted me to stay.”
+
+“Will you read for a while? Anything, as long as I can hear you turn the pages.”
+
+### An anniversary with bad weather
+
+Before a difficult birthday, ask what would feel welcome this year. Leave a familiar book handy or arrange a short visit with a clear end. If he wants quiet, make sure he still gets supper. A closed door can be respected without letting the whole day pass unmarked.
+
 ---
 
 <a id="reading-5"></a>
@@ -156,6 +264,31 @@ After a while Dorothy might have folded the towel lengthwise. Then again. Rolled
 Would the heart have passed?
 
 Baum gives him several minutes of tears and a thorough oiling afterward. I’m glad. I’d also like to reserve a place in Oz for the two friends sitting there with a ridiculous animal between them, surprised to find themselves laughing on the day somebody dear went away.
+
+### A heart under examination
+
+**Gratitude**  
+I ought to produce at least one drop.
+
+**Fear**  
+If I begin I might seize up halfway through.
+
+**Dorothy’s towel**  
+I’ve got a dry corner left. That’s all I can tell you about the future.
+
+### A change of instructions
+
+“Would you mind if I did the wiping myself for a little?”
+
+“Here.”
+
+“Oh, I didn’t mean I wanted you to go.”
+
+Dorothy sits down again. “I was getting another towel.”
+
+### Near enough to help
+
+Someone who asks to be held can want their arms free a moment later. Pause at the first sign of pulling away. Ask what would help now and accept the change without making them soothe you. See what the hour after the tears requires, even if it’s just a ride home.
 
 ---
 
@@ -181,6 +314,34 @@ Somewhere in the middle of this conversation about Scotland it occurs to him tha
 
 Let the silence last as long as it takes him to move it.
 
+### A father interrupts a recruiting speech
+
+**Fury**  
+Give me somewhere to go.
+
+**Love**  
+I have somewhere to go. I want to go home.
+
+**Guilt**  
+I left them there.
+
+**Love**  
+I know. I was there when we left.
+
+### Malcolm tries another question
+
+“You knew her. What did she say of Scotland?”
+
+Macduff turns on him.
+
+Malcolm starts again. “What did she say of you?”
+
+“That I was forever asking where my things were while I had them in my hand.”
+
+### A refusal to conscript grief
+
+Let the family decide which names and memories may be used publicly. Send trusted people to offer safe passage and shelter to other households under threat. Make room for Macduff to tell the worst of his rage to someone who can hear it without handing him a target.
+
 ---
 
 <a id="reading-7"></a>
@@ -204,6 +365,33 @@ Beth gets as far as the beginning of her speech. Then she remembers the girl and
 I wonder if he’d been preparing a speech too. Some gruff little pleasantry to get them both through the transaction without undue exposure.
 
 How extraordinary to have made a present large enough to require several people to move it and still to be taken completely by surprise at the distance a shy child will travel to thank you.
+
+### An instrument changes houses
+
+**One key**  
+She used to miss me on the way down.
+
+**The damper**  
+Shall I stop it ringing?
+
+**The open window**  
+I think he’s listening.
+
+### A very private concert
+
+“Was there something she particularly liked?”
+
+“There was a tune I never could abide.”
+
+Beth’s hands come off the keys.
+
+“Would you be good enough to play it?”
+
+Halfway through the second verse he remembers what was so maddening about it. A portion has to be whistled.
+
+### The gift and the invitation
+
+Give Beth freedom to play badly, to choose different songs and to have days when the lid stays shut. Mr Laurence might ask another adult to come sit in the newly empty room. Keeping the old man company is a pleasure a child should be able to put down.
 
 ---
 
@@ -231,6 +419,25 @@ There’s a kind of bereavement notice I wish we could send around among friends
 
 And the name of the person who has agreed to deal with the jeweler.
 
+### A jeweler studies the commission
+
+**The miniature**  
+I was finished before she died.
+
+**The setting**  
+I’ll have to be made to fit somebody else.
+
+**Harville’s hand**  
+Why has nobody noticed how long I’ve been holding this?
+
+### A note to Benwick
+
+*Wentworth has the picture. I meant to write that I was detained on business. The truth is that I wanted to see my sister open it, and for some reason I find I want that more today than I did the day we buried her. I should like to see you when you are next in town.*
+
+### An errand one can decline
+
+Offer to return the parcel, cancel the reservation or collect the clothes. Ask which objects the family wants left untouched and obtain permission before passing anything on. Invite the grieving friend to lunch afterward, even if somebody else already took care of the errand.
+
 ---
 
 <a id="reading-9"></a>
@@ -254,6 +461,31 @@ I’d like somebody to tell the boy before the adults have finished settling whe
 Take him down to the beach on a windy day. Bring something very small and valuable, a shell perhaps. Walk far enough away that he can watch you turn for home.
 
 Then hitch up your shirt, let it fill with wind and bring him the whole fleet.
+
+### Terms of passage
+
+**Titania’s loyalty**  
+I promised myself he’d never want for anything.
+
+**Oberon’s pride**  
+You know I’m asking for him in front of everyone.
+
+**The boy’s curiosity**  
+When she came back with the cargo, did you have to pay?
+
+### A customs office on the beach
+
+“She charged me a very high price.”
+
+“How much?”
+
+“I had to tell her everything I’d been thinking while she was away.”
+
+The boy looks down the long strand of sand. “Then you’d better go slowly. I’ve got a lot.”
+
+### A child gets a hearing
+
+Give the boy a trusted person outside the quarrel to ask where he feels safe, whom he misses and what he fears losing. Preserve his routines and contact with people who knew his mother. He can have a say without being made to deliver a verdict between two powerful adults.
 
 ---
 
@@ -285,6 +517,29 @@ Come over and move the books downstairs with me. Leave a few up there, would you
 
 You can see the very top of the tree from there.
 
+### Depositions from a tree
+
+**Fear**  
+I counted none. I was afraid to go on looking.
+
+**Hope**  
+I counted seven. I may have counted the same one twice.
+
+**The oldest leaf**  
+I wish you’d come out and look at the view from here.
+
+### Tuesday speaks for herself
+
+“I wish you hadn’t told everyone I went upstairs.”
+
+“I thought they’d be pleased.”
+
+“They were. Now I’ve got six people coming on Sunday to see me do it.”
+
+### Where to put the chair
+
+Ask before changing somebody’s home or circulating news of what they can do. Try the new arrangement for a week, leaving the paths clear. If she misses watching birds, set aside time to watch with her wherever she chooses. Let the day’s report concern the arrival of a thrush.
+
 ---
 
 <a id="reading-11"></a>
@@ -311,6 +566,31 @@ Perhaps a good-sized sheet of paper and a pencil, if he felt like it. Where was 
 
 A person can be the last living authority on the way home through a place in which nobody believed a word he said.
 
+### The lot is drawn again
+
+**Faith**  
+I put my whole weight on the hand that reached into that vessel.
+
+**Doubt**  
+Someone else decided what the result would mean.
+
+**Anger**  
+They sent me out carrying the shame of their decision.
+
+### Dolly looks at the map
+
+“And did nobody come after you, Silas?”
+
+“No.”
+
+“Where would a body have had to stand to see which way you went?”
+
+He marks the corner. Dolly puts her finger there. For the first time in years somebody is standing at that turning.
+
+### A record that can travel
+
+Offer to write down Silas’s account in his words and let him decide where it goes. If the congregation survives elsewhere, ask it to correct the accusation wherever it traveled. His welcome at the next table can begin before anyone has located the old register.
+
 ---
 
 <a id="reading-12"></a>
@@ -332,6 +612,31 @@ There are afternoons after the death of a beloved person when a perfectly good f
 I’d hate to lose the memory. I’d also hate to have every future breakfast ruined by an unfavorable comparison with the divine.
 
 Maybe a little fluctuation in the signal would be welcome. A morning when you’re free to enjoy the company of the friend who gets almost everything wrong and has brought, without being asked, the excellent bread from the place across the river.
+
+### A debate on the riverbank
+
+**Mercy**  
+They have to get back to their breakfasts.
+
+**Memory**  
+There’s something he did with his hands that I wanted to learn.
+
+**The reeds**  
+You can forget the tune and still bend toward a sound.
+
+### An interruption over breakfast
+
+“You were saying something when I asked about the mustard.”
+
+“I’ve lost it.”
+
+Rat waits. Mole breaks a piece of bread very slowly.
+
+“It was about the little fellow. I don’t think I’ve ever seen anybody so completely asleep.”
+
+### The particular mercy of being heard
+
+When you interrupt a story, return to the exact place you left your friend. Ask whether they want to keep going. Over many breakfasts a person can teach you what used to be understood at a glance. Keep bringing the bread on mornings when talking is too much work.
 
 ---
 
@@ -356,6 +661,33 @@ I’m interested in the work implied by *spring cleaning*. An annual visit would
 What an adventure he’s missed by skipping the uneventful visits.
 
 He could have been there the first time a little girl looked up at Wendy and Peter felt the frightening pleasure of recognizing his old friend in the way she answered.
+
+### An account of the missing springs
+
+**Peter’s bewilderment**  
+I put her down right here.
+
+**Wendy’s pleasure**  
+He remembers how to get in.
+
+**Wendy’s alarm**  
+He remembers how to get in.
+
+### A new rule for the window
+
+“How shall I know when I can come?”
+
+“Knock.”
+
+“What if the little girl hears?”
+
+“Then she’ll know what it sounds like when an old friend asks to come in.”
+
+Peter goes out onto the sill. Wendy waits for three small taps.
+
+### An introduction after twenty years
+
+Old closeness makes a lovely reason to ask for a visit. Check the address, agree on a time and wait for an answer. Learn who lives there now. Let Wendy tell Peter what became of her before he starts planning adventures with her daughter.
 
 ---
 
@@ -385,6 +717,35 @@ Inside, in a hand he knows, a single line.
 
 “I’d always thought it was just me.”
 
+### The share nobody bid for
+
+**The ledger**  
+Paid in full.
+
+**The ear**  
+There’s another payment due tonight.
+
+**Shame**  
+You took the money, Jim. What did you think was in those boxes?
+
+### A feather on the breakfast table
+
+“Shall I put this with your other letters?”
+
+“Leave it where I can see it, please.”
+
+“Bad news?”
+
+“A friend had a rotten night.”
+
+“Oh, I’m sorry.”
+
+“So am I. I’ve slept better than I have in a month.”
+
+### The watch below
+
+Agree in daylight who’s willing to answer a late call, how to wake Jim without startling him and where he’d like company afterward. If the other survivor needs a night off, have a second willing person in mind. A shared memory can be a comfort and still cost both men sleep.
+
 ---
 
 <a id="reading-15"></a>
@@ -411,6 +772,31 @@ One of them may be the only person there who knows how to get the blasted foldin
 
 There’s a speaking part for you. Come in.
 
+### The buttonhole resists
+
+**Panic**  
+It’s the only thing he’s asked us for. Hurry.
+
+**The hand**  
+I’m shaking.
+
+**Patience**  
+Push the cloth toward him first. There’s a little give left.
+
+### The extra comes home
+
+“Did you speak to the King?”
+
+“He spoke to me.”
+
+“What did he say?”
+
+The man tries out the two words. To his astonishment he has to sit down before he can get them out.
+
+### After the small service
+
+Ask before reaching into someone’s clothing and stop if they draw back. At the end of the night, check who’s getting the helper home. The person who opened the folding bed may have spent the whole evening inches from a grief they’ll need someone to hear tomorrow.
+
 ---
 
 <a id="reading-16"></a>
@@ -435,6 +821,33 @@ A heroic death can take up an awful lot of space in a little boy’s name.
 
 It might be good to know there was room in it once for a man to spend most of an afternoon looking for his hat.
 
+### A name called across a garden
+
+**Mina’s hope**  
+Sometimes when you turn your head I think I see him.
+
+**The boy’s worry**  
+What happens when I turn the other way?
+
+**Mina’s delight**  
+There you are.
+
+### A birthday request
+
+“May we do the remembering before breakfast this year?”
+
+“Have you got an engagement?”
+
+“Yes. I’m taking my boat out. I should like you all to come.”
+
+“Shall we tell you about Quincey’s boat?”
+
+“I’d like you to see mine first.”
+
+### Two invitations
+
+Give friends a separate time to gather in memory of Morris. Let the child choose whether to join and what name he wants on his cake. As he grows, ask what he makes of the family’s belief about his spirit. He may have a theology of his own.
+
 ---
 
 <a id="reading-17"></a>
@@ -458,6 +871,31 @@ I think I’d write down one of the bulletins. Get the sequence right, especiall
 Then when the grown woman comes over, resist the temptation to get it out every time.
 
 She’s looking at you with that particular expression. It seems there’s been a development.
+
+### Two sisters at different ends of a sentence
+
+**The elder**  
+You used to tell me everything.
+
+**Alice**  
+You used to be here when I came running in.
+
+**The elder**  
+I hadn’t thought of my going away as something that happened to you.
+
+### A revised account of the Caterpillar
+
+“You know that part about changing sizes?”
+
+“I wrote it down exactly.”
+
+“I know. I’ve been wondering if he was lonely up there.”
+
+Her sister turns the paper over. There’s an entire clean page on the back.
+
+### The grown woman’s news
+
+Set aside an hour when the younger person can call and find you free. Ask before retelling a childhood story to company. If the grown Alice wants to keep a new development between the two of you, let that confidence become something the sisters share now.
 
 ---
 
@@ -487,6 +925,31 @@ Meanwhile somebody’s edging down a row of folding chairs in a school auditoriu
 
 There. That’s the visit.
 
+### An entry missing from the time sheet
+
+**Gratitude**  
+She covered for me every time my mother took ill.
+
+**Unease**  
+Did anybody ever cover for her?
+
+**The payroll clerk**  
+I can tell you how many hours she worked. I can’t tell you what she missed.
+
+### At the next concert
+
+“I saved you a seat.”
+
+“I’m on till nine.”
+
+“Again?”
+
+“I haven’t got children. They seem to think that’s the same as having nowhere to go.”
+
+### A chair for the person who covered
+
+Set up a paid relief rotation where everyone can reserve an evening without ranking the importance of their plans. Check who keeps taking the late shifts and ask them privately what would help. Some of the town’s hidden lives are still within reach of a very ordinary invitation.
+
 ---
 
 <a id="reading-19"></a>
@@ -510,6 +973,31 @@ Then Anne remembers the time. Marilla gets lonely at twilight. She must go home.
 I’d put those two observations beside each other in any account of Anne’s spiritual education. She can picture a form of everlasting life in which a pleasure as brief as a rose is preserved down to the last petal. She also knows the approximate hour at which the light begins to go out of a kitchen in Avonlea.
 
 She sets off in time to get there.
+
+### Twilight in two places
+
+**Anne’s faith**  
+There will be roses enough for every summer.
+
+**Marilla’s loneliness**  
+There were three of us at this table.
+
+**Anne’s grief**  
+I should like to come in crying sometimes and find somebody here ahead of me.
+
+### A neighbor knocks early
+
+“Anne said you were lonesome at this hour.”
+
+“Did she indeed?”
+
+“Well, I was. I thought you might let me shell these here.”
+
+Marilla slides a bowl across the table. “Leave a few for Anne. She likes to pop them.”
+
+### A wider circle at dusk
+
+Ask Marilla which evenings she’d enjoy company and whom she’d welcome. Arrange visits among willing neighbors, with supper enough for whoever comes home late. Keep a few evenings free for Anne to walk as long as she likes and tell someone about the roses.
 
 ---
 
@@ -538,3 +1026,32 @@ Somebody would have to remember the ridiculous standard Mamillius set for a real
 Get close enough, if she wants you to. Let her cup her hands. Bend down.
 
 The crickets are all ears.
+
+### A family attempts a second act
+
+**Joy**  
+Your daughter is here. Look at her.
+
+**Grief**  
+I am looking. She has his mouth.
+
+**Fear**  
+If I say so, will she ever smile quite freely at me again?
+
+### Perdita asks for the rest
+
+“Do you remember the story he was telling?”
+
+“Only how it began.”
+
+“Could we make up the rest?”
+
+“Another night, perhaps.”
+
+“Would you like me to go?”
+
+Hermione draws a chair up beside her own. “I’d like to hear how you came by your name.”
+
+### A village with room for both stories
+
+Give the surviving child a place to ask about her brother and a place to tell her own story from the beginning. Invite someone she trusts from the home she grew up in. Keep an evening for her mother to grieve with other adults, so the daughter can leave the room without taking the last of the company with her.
