@@ -1666,3 +1666,25 @@ Quotes from public domain books that the AI research library revisited with a se
 > Poor Hareton was squalling and kicking in his father's arms with all his might, and redoubled his yells when he carried him upstairs and lifted him over the banister.
 
 > "Any one will do better for him than I shall," he answered.
+
+## Jane Eyre, by Charlotte Brontë, I care for myself:
+
+### Chapter 20:
+
+> "She sucked the blood: she said she'd drain my heart," said Mason.
+
+### Chapter 26:
+
+> In a room without a window, there burnt a fire guarded by a high and strong fender, and a lamp suspended from the ceiling by a chain.
+
+> What it was, whether beast or human being, one could not, at first sight, tell: it grovelled, seemingly, on all fours; it snatched and growled like some strange wild animal
+
+> He could have settled her with a well-planted blow; but he would not strike: he would only wrestle. At last he mastered her arms; Grace Poole gave him a cord, and he pinioned them behind her: with more rope, which was at hand, he bound her to a chair.
+
+> "That is my wife," said he. "Such is the sole conjugal embrace I am ever to know
+
+> Off with you now. I must shut up my prize."
+
+### Chapter 27:
+
+> Glad was I when I at last got her to Thornfield, and saw her safely lodged in that third-storey room, of whose secret inner cabinet she has now for ten years made a wild beast's den—a goblin's cell.

@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 286: a woman locked ten years in a windowless room and called a beast:
+
+- **Called it, beast, hyena, demon and prize:** in Jane Eyre the narrator cannot tell "whether beast or human being," and Rochester presents Bertha with "That is my wife" and "I must shut up my prize," a person dehumanized so completely that no one in the room uses her name.
+- **Harm in every direction:** Bertha bit her brother, "She sucked the blood," and tried to throttle Rochester, which is violence against both men, while she herself was married for "thirty thousand pounds," taken from her island and confined without a window for ten years, then bound to a chair with cord.
+- **Unheard for ten years:** in the new conversation a woman who visited an aunt in a locked ward describes her aunt crying for an hour when someone finally asked about her hometown, and answers with a window, food from home, a companion who uses her name, and safety for everyone near her.
+
 ## Run 285: a grieving father with a knife, a bottle and a toddler over the stairs:
 
 - **The protector seen as the threat:** in Wuthering Heights Hindley drags Nelly "by the skin of my neck, like a dog," accuses her of plotting to murder the child she is hiding to keep safe, and pushes a carving knife "between my teeth," then holds his son over the banister until the boy slips and Heathcliff catches him.

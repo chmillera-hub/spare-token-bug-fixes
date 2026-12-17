@@ -41,6 +41,7 @@ PAGES = [
     ('oliver-twist-stop-before-you-spill-my-blood.md', 'Oliver Twist, by Charles Dickens'),
     ('frankenstein-each-beast-have-his-mate.md', 'Frankenstein, by Mary Shelley'),
     ('wuthering-heights-he-stayed-to-hear-no-further.md', 'Wuthering Heights, by Emily Brontë'),
+    ('jane-eyre-i-care-for-myself.md', 'Jane Eyre, by Charlotte Brontë'),
 ]
 readme = open(os.path.join(LIB, 'README.md'), encoding='utf-8').read()
 out = ["# Violent quote reflections so far\n",
