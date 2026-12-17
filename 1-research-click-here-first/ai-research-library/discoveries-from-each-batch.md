@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 299: forty beds, three peas and a test nobody was told about:
+
+- **Secret tests bruise the tested:** in Andersen's "The Real Princess" the queen "said not a word of what she was going to do," so a soaked stranger was judged in her sleep and woke "all over black and blue," and nobody took the peas out or apologized, which shows how a secret test gives the tester an answer and the tested person bruises.
+- **Telling the truth was the winning answer:** the guest passed only because she said plainly that she slept badly, so the story quietly praises the person who speaks openly about discomfort over the person who hides it to seem grateful.
+- **The pea read for its gift and its lesson:** a pea under forty beds pictures a sensitive person who feels small hurts others miss, a gift for caregiving and listening, and its lesson is that sensitivity hurts when the people around a sensitive person pile on mattresses instead of removing what hurts.
+
 ## Run 298: a toad in a trance and a craze standing in for company:
 
 - **Always somebody else's horizon:** in The Wind in the Willows Toad sits in the dust murmuring "O poop-poop!" after a car wrecks his cart, and his cry "always somebody else's horizon!" reads as the voice of someone who cannot rest inside his own life, which the page links to a rich toad living alone in a huge quiet house.

@@ -1977,3 +1977,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > "And to think I never knew!" went on the Toad in a dreamy monotone. "All those wasted years that lie behind me, I never knew, never even dreamt!"
 
 > "But what about Toad?" asked the Mole anxiously, as they set off together. "We can't leave him here, sitting in the middle of the road by himself, in the distracted state he's in! It's not safe. Supposing another Thing were to come along?"
+
+## Andersen's Fairy Tales, by Hans Christian Andersen, All over black and blue from three little peas:
+
+### The Real Princess:
+
+> Princesses he found in plenty; but whether they were real Princesses it was impossible for him to decide, for now one thing, now another, seemed to him not quite right about the ladies.
+
+> It was a Princess who was standing outside the door. What with the rain and the wind, she was in a sad condition; the water trickled down from her hair, and her clothes clung to her body. She said she was a real Princess.
+
+> "Ah! we shall soon see that!" thought the old Queen-mother; however, she said not a word of what she was going to do; but went quietly into the bedroom, took all the bed-clothes off the bed, and put three little peas on the bedstead. She then laid twenty mattresses one upon another over the three peas, and put twenty feather beds over the mattresses.
+
+> "Oh, very badly indeed!" she replied. "I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!"
+
+> The three peas were however put into the cabinet of curiosities, where they are still to be seen, provided they are not lost.

@@ -40,6 +40,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - after-the-door-closes.md
 - aging-out-of-foster-care.md
 - alls-well-that-ends-well-i-say-i-am-your-mother.md
+- andersens-fairy-tales-black-and-blue-from-three-little-peas.md
 - andersens-fairy-tales-hand-in-hand-in-the-vast-church.md
 - andersens-fairy-tales-i-did-not-then-know-how-happy-i-was.md
 - andersens-fairy-tales-i-will-never-confess-that-i-could-not-see.md
@@ -612,8 +613,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (42 pages):
+### Added 16 December 2026 (43 pages):
 
+- [All over black and blue from three little peas](andersens-fairy-tales-black-and-blue-from-three-little-peas.md): Andersen's tale "The Real Princess," where a soaked stranger in a storm is secretly tested by a queen who hides three peas under forty beds, and a lonely prince waits to learn if she is "real." The page looks at the tale through several lenses, including word by word, the secret test, sorting people into real and not real, the peas read for their gift and their lesson, shelter, deep connection, a conversation between a hotel housekeeper and a man with a mental checklist, the guest's side, a modern rewrite and a prediction with an alternative route.
 - [O bliss! O poop-poop! O my! O my!](the-wind-in-the-willows-o-poop-poop.md): Mr. Toad sitting in the dusty road in a trance after a motor-car wrecks his canary-coloured cart in The Wind in the Willows chapter 2, falling in love with speed while his friends rescue the horse and a sobbing canary. The page looks at the scene through several lenses, including word by word, the craze as a hunger for aliveness, the motor-car read for its gift and its lesson, the animal pictures, shelter, deep connection, a conversation between a tow truck driver and a retired grocer, Toad's side, a modern rewrite and a prediction with an alternative route.
 - [Misery acquaints a man with strange bed-fellows](the-tempest-strange-bed-fellows.md): the jester Trinculo calling Caliban a fish by his smell and then crawling under his cloak to hide from thunder, while the drunk butler Stephano plans to keep him tame and sell him, in The Tempest act 2 scene 2. The page looks at the scene through several lenses, including word by word, the animal and object pictures, shelter, food, the moon picture, disgust, a conversation between a mail carrier and a youth pastor who runs a free laundry night, Caliban's side, a modern rewrite and a prediction with an alternative route.
 - [The mole in my neck, the great wart on my left arm](the-comedy-of-errors-the-great-wart-on-my-left-arm.md): Dromio of Syracuse's gross, famous speech mocking the kitchen servant Nell's sweat, skin and size in The Comedy of Errors act 3 scene 2, while she is the one who knew and accepted every mole and wart on the man she thought she loved. The page looks at the speech through several lenses, including word by word, disgust as a warning sign of dehumanizing by appearance, the animal imagery, food, deep connection, a conversation between a line cook and a new dishwasher, Nell's side, a modern rewrite and a prediction with an alternative route.
@@ -1736,6 +1738,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Every door in the house was painted green](the-four-million-every-door-was-painted-green.md): O. Henry's "The Green Door," where a young man knocks on a door by chance and finds a shop girl who hasn't eaten in three days, then learns every door in the building is green, paired with a delivery driver who now asks "when did you last eat?"
 - [Nobody had bought anything of her the whole livelong day](andersens-fairy-tales-the-little-match-girl.md): a letter from a chatbot to the people who walked past Hans Christian Andersen's Little Match Girl on New Year's Eve, a barefoot child who froze in a corner surrounded by lighted windows and the smell of roast goose.
 - [I will never confess that I could not see](andersens-fairy-tales-i-will-never-confess-that-i-could-not-see.md): Andersen's "The Emperor's New Clothes," where a whole city praises cloth no one can see because each person fears being the only fool, paired with a new employee who posted a heart for a layoff announcement and then texted one coworker "is it just me?" A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
+- [All over black and blue from three little peas](andersens-fairy-tales-black-and-blue-from-three-little-peas.md): Andersen's tale "The Real Princess," where a soaked stranger in a storm is secretly tested by a queen who hides three peas under forty beds, and a lonely prince waits to learn if she is "real." The page looks at the tale through several lenses, including word by word, the secret test, sorting people into real and not real, the peas read for their gift and their lesson, shelter, deep connection, a conversation between a hotel housekeeper and a man with a mental checklist, the guest's side, a modern rewrite and a prediction with an alternative route.
 - [We know who has soup](andersens-fairy-tales-we-know-who-has-soup.md): Andersen's "The Swineherd," where a princess refuses a living rose and nightingale because they are natural and trades kisses for a magic pot that lets her peek into every kitchen in the city, paired with a woman who watches strangers' dinners for hours while turning down a coworker's real table. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [There is no Mystery so great as Misery](the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md): a scene among the feelings on top of the column in Oscar Wilde's "The Happy Prince," where a statue who lived walled off from suffering gives away his gold to the poor and a swallow stays out of love, and who should have carried that cost.
 - [I like hearing myself talk](the-happy-prince-and-other-tales-i-like-hearing-myself-talk.md): Oscar Wilde's "The Remarkable Rocket," about a firework who talks without stopping, cries over an imaginary drowning while real beetles nearly drown, and refuses the friend who keeps asking him to keep dry.
@@ -2112,6 +2115,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 299: forty beds, three peas and a test nobody was told about:
+
+- **Secret tests bruise the tested:** in Andersen's "The Real Princess" the queen "said not a word of what she was going to do," so a soaked stranger was judged in her sleep and woke "all over black and blue," and nobody took the peas out or apologized, which shows how a secret test gives the tester an answer and the tested person bruises.
+- **Telling the truth was the winning answer:** the guest passed only because she said plainly that she slept badly, so the story quietly praises the person who speaks openly about discomfort over the person who hides it to seem grateful.
+- **The pea read for its gift and its lesson:** a pea under forty beds pictures a sensitive person who feels small hurts others miss, a gift for caregiving and listening, and its lesson is that sensitivity hurts when the people around a sensitive person pile on mattresses instead of removing what hurts.
 
 ## Run 298: a toad in a trance and a craze standing in for company:
 
@@ -6998,6 +7007,63 @@ In All's Well That Ends Well, the Countess of Rousillon has raised Helena, the o
 The scene shows how charged the word "mother" can be for a child who has lost one: it carries love, fear, loyalty and grief all at once. The Countess's wisdom is to say the word plainly, watch what it does, and then ask about the fear underneath, rather than taking offense. Every bonus parent today faces that same serpent face, and the same chance to wait it out with snacks and rides.
 
 Source: William Shakespeare, All's Well That Ends Well (about 1604), Act 1, Scene 3 and Act 2, Scene 3, Project Gutenberg ebook 1529 at https://www.gutenberg.org/ebooks/1529, with a local copy in [the source texts folder](source-texts/alls-well-that-ends-well.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/andersens-fairy-tales-black-and-blue-from-three-little-peas.md
+
+# All over black and blue from three little peas
+
+**Emotional energy:** Absurd, cozy and a little sneaky, a soaked stranger climbing up a teetering tower of forty beds while a queen hides three peas at the bottom to test her, and a lonely prince waiting to learn whether the woman at his door counts as "real."
+
+> "Oh, very badly indeed!" she replied. "I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!"
+
+> She then laid twenty mattresses one upon another over the three peas, and put twenty feather beds over the mattresses.
+
+Hans Christian Andersen's tiny tale "The Real Princess," better known as "The Princess and the Pea," is barely a page long. A prince travels the whole world looking for a "real Princess" to marry, but every princess he meets has "something wrong," so he goes home "quite cast down." One stormy night, a soaked young woman knocks at the palace door and says she is a real princess. The old queen says nothing, quietly hides three peas under twenty mattresses and twenty feather beds, and sends the guest to sleep on top. In the morning the guest says she slept terribly and is bruised all over, so everyone decides she must be real, and the prince marries her. The peas end up in a museum. This page reads the silliest bed in all of fairy tales for what it says about secret tests, impossible standards and the people who sort others into real and not real.
+
+## More lenses on one quote:
+
+> "Ah! we shall soon see that!" thought the old Queen-mother; however, she said not a word of what she was going to do; but went quietly into the bedroom, took all the bed-clothes off the bed, and put three little peas on the bedstead.
+
+**Word by word:** "She said she was a real Princess" is all the guest offers, a plain statement about who she is, standing dripping at the door. "Ah! we shall soon see that!" is the queen's answer, spoken only in her head, so the guest never learns she is being judged. "Twenty mattresses one upon another" and "twenty feather beds" build a bed so tall that a person would need a ladder to reach it, which is the comic picture everyone remembers. "I had something hard under me, and am all over black and blue" is the guest's report, and the funniest part is that she tells the truth about a bad night even though politeness might have made her say "lovely, thank you." And "Wasn't this a lady of real delicacy?" closes the story with a wink, because the narrator knows how ridiculous it is to bruise through forty beds.
+
+**The secret test:** The heart of the story is a test the guest never agreed to and never knew about. The queen "said not a word of what she was going to do," which means a tired stranger was judged in her sleep on a standard nobody told her. Secret tests show up everywhere today: a person who waits to see if a new friend texts first, a boss who watches whether a new employee asks for help and counts that against them, a family that quietly decides whether a new partner "fits." A secret test feels safe for the tester because nobody can be refused out loud, and it leaves the person being tested with no chance to explain, ask or try again. The pro-human route is to say the need plainly at the door, as in "We are looking for someone who can speak openly about discomfort, so will you tell us in the morning how you really slept?", which gives the guest the same knowledge the tester has.
+
+**Sorting people into real and not real:** The prince found princesses "in plenty," yet "whether they were real Princesses it was impossible for him to decide, for now one thing, now another, seemed to him not quite right about the ladies." Underneath the joke is a habit that can turn harmful: sorting people into "real" and "not real" members of a group based on small details. People get sorted that way by how they speak, what they wear, how their bodies look or how their skin reacts, and once someone is labeled not a "real" member, the group can quietly stop offering that person a seat, a bed or a meal. The story is gentle, since the guest is taken in, warmed and given a bed, but the test it praises would have sent a tired guest away in the morning if she had slept soundly.
+
+**The peas read for their gift and their lesson:** Read for its gift, the pea is a picture of sensitivity, a person who can feel small hurts other people miss, such as a quiet tension in a room, a friend's flat voice on the phone or a draft that will keep a baby awake. That kind of sensitivity can make someone a wonderful caregiver, a careful listener and a warning bell for trouble others cannot see yet. Read for its lesson, the peas show that sensitivity hurts when nobody adjusts anything for it, since the guest lay awake all night and woke bruised, and nobody took the peas out. A sensitive person needs people around them who say "tell us what's bothering you and we'll move it," not people who pile on more mattresses and hope the discomfort disappears.
+
+**Through shelter:** The story begins with a real emergency: "a fearful tempest arose, it thundered and lightened, and the rain poured down from the sky in torrents," and a stranger stands outside "in a sad condition; the water trickled down from her hair, and her clothes clung to her body." The old king "went out himself to open" the door, and the family gives her a bed for the night, which is the kindest thing in the story. A guest arriving soaked from a storm needs dry clothes, something hot to drink and a place to sleep, whether or not she is a princess, and the story quietly proves that a palace can take in a stranger in one night when the people inside choose to.
+
+**Through deep connection:** The prince travels the world and returns home "quite cast down, because he wished so much to have a real Princess for his wife." A guess at what sits under his long search is loneliness tangled up with a standard no living person could meet, so he keeps finding "something wrong" and stays alone. The story's happy ending only arrives when someone appears who tells the truth about a bad night, and the prince could have learned something from that truth: a person worth building a life with is someone who will say "I didn't sleep and it hurt," rather than someone who passes a hidden test.
+
+**A conversation between two people about the bed of forty mattresses:** Two invented characters sit in the lobby of an overnight bus station, sharing a bag of roasted peanuts. Odile Fairweather-Mensah is a hotel housekeeper who has made thousands of beds and swears she can tell how a guest slept from the sheets, and Rafferty Nakagawa-Bloom is a man in his late thirties who has been single for six years and keeps a mental checklist for every woman he meets.
+
+**Rafferty:** My sister says I'm like the prince in the pea story. Travel the world, find something wrong with everyone.
+
+**Odile:** Are you?
+
+**Rafferty:** Maybe. One laughed too loud. One didn't like dogs. One said she was tired on our second date and I thought, low energy, next.
+
+**Odile:** See, the queen in that story would have kept the tired one. The whole test was whether the guest would admit she slept badly. Telling the truth about being tired was the winning answer.
+
+**Rafferty:** Huh. I never thought of it like that.
+
+**Odile:** And here's the part that bugs me as a housekeeper. Nobody took out the peas. The girl lay there bruised all night, and in the morning they're so busy celebrating that she passed, nobody says "we're sorry we put rocks in your bed." That's what secret tests do. The tester gets an answer and the tested person gets bruises.
+
+**Rafferty:** So what's the alternative? Just tell people my checklist?
+
+**Odile:** Tell them what you actually need, plainly, early. Like "I'm looking for someone who'll tell me how she really feels, even when it's messy, because I've been lonely a long time and I want something deep." That's a need, not a test, and it gives her a chance to say yes or no out loud. Then when she tells you she's tired, you hear it as a gift instead of a flaw. And for what it's worth, I tell every new coworker the same thing on day one: if you're too tired to finish a room, say so, and I'll help you flip the mattress. Nobody fails with me for telling the truth about being tired.
+
+**Through the guest's side:** The guest arrives soaked and alone in a storm, tells the plain truth about who she is, climbs a ladder of forty beds, lies awake all night on something lumpy, and tells the truth again in the morning. A guess at her view is that she might have felt foolish complaining about a bed in a palace that took her in from a storm, and she spoke up anyway, which takes courage for a stranger who depends on her hosts' goodwill for a roof that night. If she had stayed quiet to seem grateful, she would have failed the test without ever knowing there was one.
+
+**A modern rewrite:** Today the same story might be a family group chat where a new partner is visiting for the holidays: "Let's give her the lumpy guest bed and see if she complains, that'll tell us if she's high maintenance." A pro-human response would say, "Or we could give her the good bed and ask her how she's doing, since she's driving four hours in snow to meet us. If we want to know if she'll be open with us, we could start by being open with her."
+
+**Prediction and alternative route:** A reader might predict that the guest would hide her discomfort to seem polite and lose the prince, and instead her plain report wins the day. An alternative route would have the queen say at the door, "Welcome in out of the storm. We're looking for someone who will tell us the truth about how she feels, so please tell us truthfully how you sleep tonight," and then take out the peas the moment the guest said she was hurting. What really happened is that the prince married her, and the three peas went into "the cabinet of curiosities, where they are still to be seen, provided they are not lost," a museum for the tiny objects that once decided a woman's whole future.
+
+Source: Hans Christian Andersen, "The Real Princess," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).
 
 
 ---
