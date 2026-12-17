@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 276: a father's fingers itching over his kneeling daughter:
+
+- **Threats of force, a fist and the street in one outburst:** in Romeo and Juliet Capulet threatens to "drag thee on a hurdle," the frame used for condemned prisoners, says "My fingers itch," calls his thirteen-year-old "green-sickness carrion" and "a curse," and then promises she may "beg, starve, die in the streets."
+- **Abandonment stacked three times:** Juliet turns from her father to her mother, who says "Talk not to me ... I have done with thee," and then to the Nurse, who tells her to marry Paris, so the three people who knew her longest all turn away within minutes.
+- **The most dangerous moment for a young person:** in the new conversation a man put out at sixteen says the night every door shuts is when a young person most needs someone kneeling beside them, a bed with a lock on their side and an adult who listens to the whole story.
+
 ## Run 275: surrendered men killed on a king's order:
 
 - **Fear giving the worst order:** in Henry V a trumpet call in the chaos of Agincourt leads the king to say "Then every soldier kill his prisoners; / Give the word through," which ended the lives of men already disarmed and kneeling, and the soldier Gower calls it "gallant."

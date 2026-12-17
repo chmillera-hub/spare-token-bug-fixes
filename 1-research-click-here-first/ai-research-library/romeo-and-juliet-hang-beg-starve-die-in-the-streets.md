@@ -115,4 +115,52 @@ Today, many young people who tell their families who they love, or who are outed
 
 Capulet's threat is one of the cruelest in Shakespeare because it uses the most basic needs, food, shelter, family, as weapons to force a child's obedience. The library names that plainly as harm. And it holds up the other half of modern life: the same screens that can expose young people can also connect them, in the middle of the night, to strangers ready to open a door.
 
+## More lenses on one quote:
+
+> CAPULET. But fettle your fine joints 'gainst Thursday next
+> To go with Paris to Saint Peter's Church,
+> Or I will drag thee on a hurdle thither.
+> Out, you green-sickness carrion! Out, you baggage!
+> You tallow-face!
+
+> CAPULET. Hang thee young baggage, disobedient wretch!
+> I tell thee what,—get thee to church a Thursday,
+> Or never after look me in the face.
+> Speak not, reply not, do not answer me.
+> My fingers itch.
+
+The threat at the top of this page, "hang, beg, starve, die in the streets," is the end of a longer outburst in Act 3, Scene 5, and these lines are spoken just before it. Juliet, thirteen years old and secretly married to Romeo, has just told her parents she will not marry Count Paris, and her father, Capulet, answers her. This section turns his words slowly, naming every kind of harm in them, where they grew from, how three adults turned away from her in a row, and then lets two invented characters talk it through.
+
+**Word by word:** "Fettle your fine joints" means get your body ready, which treats his daughter's body as something he can prepare and deliver. "Or I will drag thee on a hurdle thither" threatens to drag her to church on the kind of frame used to haul condemned prisoners to execution, which ties her wedding to a picture of a criminal's last ride. "Green-sickness carrion" calls her a sick, pale piece of rotting flesh, "baggage" calls her a worthless woman, and "tallow-face" mocks her pale crying face, so in three phrases a father turns his only child into dead meat, a thing and a candle. "Speak not, reply not, do not answer me" takes away her voice entirely. And "My fingers itch" says plainly that he wants to hit her, a threat of physical violence from a grown man standing over a kneeling child.
+
+**Every harm in the scene:** The threat to drag her bodily to a wedding is a threat of force against her body. "My fingers itch" is a threat to strike her. The names "carrion," "baggage," "tallow-face," "disobedient wretch," and "hilding" dehumanize her, and he tells his wife "this one is one too much, / And that we have a curse in having her," which calls a living child a curse. Then the deprivation threat at the top of this page, "Graze where you will, you shall not house with me" and "hang, beg, starve, die in the streets," promises to take away her roof, her food and her family. A thirteen-year-old girl in Verona with no money and no family would face exactly the hunger and cold he names, so the threat reaches her body through the loss of shelter.
+
+**Where the violence grew from:** Capulet says, "Day, night, hour, ride, time, work, play, / Alone, in company, still my care hath been / To have her match'd," which shows a father whose whole idea of loving his daughter was arranging her marriage, so her refusal feels to him like a refusal of all his care. The house is also in deep mourning, since Juliet's cousin Tybalt was killed only the day before, and Capulet rushed the wedding to lift the grief. He holds every bit of power over Juliet's food, roof and future, so a pro-human reading gives him no softening for "my fingers itch" or for the threat of the streets, and also sees a grieving, frightened man who turned his fear of losing control into rage at the one person in the room who could not fight back.
+
+**Three adults turning away:** Juliet kneels and asks her father, "Hear me with patience but to speak a word," and he refuses. She turns to her mother, "O sweet my mother, cast me not away," and Lady Capulet answers, "Talk not to me, for I'll not speak a word. / Do as thou wilt, for I have done with thee." She turns to the Nurse, who raised her from a baby, and the Nurse advises her to marry Paris anyway and calls Romeo "a dishclout" next to him. In a few minutes the three people who knew her longest all turn away from her, which is abandonment stacked three times over, and the play shows where that leaves a thirteen-year-old: alone, with only a friar's dangerous plan left to try.
+
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters sit on a stone balcony above a city square at night. Mrs. Vivienne Ashcombe writes an advice column for parents, recommends "firm boundaries" for every problem, and has a pleasant way of making cruelty sound like good manners, and Dario Pellegrini was put out of his own home at sixteen with a trash bag of clothes, and now runs a network of families who open spare rooms to young people with nowhere else to sleep.
+
+**Ashcombe:** Capulet was simply setting firm boundaries for an ungrateful child. Tough love. He made the consequences clear, which is good parenting. Girls who defy their fathers learn very quickly how cold the street gets at night.
+
+**Dario:** "Firm boundaries" was a father threatening to drag his thirteen-year-old to church on a frame used for condemned criminals. "Tough love" was calling her rotting meat and a curse and saying his fingers itched to hit her. "Clear consequences" was promising that she would "beg, starve, die in the streets." "How cold the street gets" is a threat aimed at every young person who says no to a parent. I'll say those plainly, because "boundaries" is covering a kneeling child being told she has no home.
+
+**Ashcombe:** You'd let children do whatever they please, then?
+
+**Dario:** I'd let children speak, which is all Juliet asked for. Let me tell you what that night feels like, because I lived it. The words from a parent land like a fall through the floor, and then you look to the next person, your mother, someone who raised you, and they look away too. By the end you're not just homeless in your head, you're alone in the whole world, and you start feeling that no one is left on your side. Juliet goes from father to mother to nurse in a few minutes and each door shuts. That's the most dangerous moment there is for a young person, and nobody in that house sat down with her.
+
+**Ashcombe:** And what would you have done, in that room?
+
+**Dario:** Knelt down next to her on the floor, so she wasn't kneeling alone. Told her father plainly that hands stay down and nobody's going on the street tonight, because a child's body and roof stand first. Then taken her somewhere safe, a room with a bed and a door that locks from her side, and sat there while she told me everything, the marriage she already made, the cousin who died, the boy who was banished, without telling her she's too young to feel it. And the next day I'd ask her father to sit with me too, because a man who says "my fingers itch" at his own child is a man whose grief and fear are running the house, and he needs someone to say that out loud to him before it costs him his daughter.
+
+**Ashcombe:** It did cost him his daughter, as it happens.
+
+**Dario:** It did, and that's exactly why I do this work. A whole houseful of adults chose silence or anger in that room, and every one of those choices left one thirteen-year-old with fewer places to turn. One spare room and one person who listens can be the difference.
+
+**Through the Nurse's side:** The Nurse is the only one who first defends Juliet aloud, saying "You are to blame, my lord, to rate her so," and is told "Peace, you mumbling fool!" Minutes later, she advises Juliet to give up Romeo and marry Paris. A guess at the Nurse's view is that she was frightened for her own place in a house where the master was shouting, and wanted Juliet safe in the only way she could imagine, which shows how a person who loves a child can still leave her alone when fear for her own job and roof is in the room.
+
+**A modern rewrite:** Today the same scene might be a parent standing over a teenager who refuses an arranged plan, shouting, "You'll do it or you can pack your bags. I swear I'll drag you there. You're dead to me," with the other parent saying "Don't talk to me" and walking out. A pro-human response names each layer plainly, the threat of force, the threat of hitting, the names that turn a child into a curse and the threat of putting a young person on the street, and then makes sure that young person has a safe bed tonight, food and an adult who stays and listens, and that someone sits with the parent until the rage has been spoken and cooled.
+
+**Prediction and alternative route:** A reader who heard Juliet beg "Hear me with patience but to speak a word" might predict that a father who loved her would at least listen, and instead he shouted her down. An alternative route could have Lady Capulet, rather than walking out, sit beside her daughter and say, "Tell me why, my girl," so Juliet confesses her marriage to Romeo, and the parents, horrified and grieving, nonetheless keep their child under their roof while the families talk. What really happened is that every adult turned away, Juliet took the friar's plan with no one at home to help her, and both young people were dead within days, leaving two families to make peace over their graves.
+
 Source: William Shakespeare, Romeo and Juliet (about 1595), Act 3, Scene 5, Project Gutenberg ebook 1513 at https://www.gutenberg.org/ebooks/1513, with a local copy in [the source texts folder](source-texts/romeo-and-juliet.txt).

@@ -31,6 +31,7 @@ PAGES = [
     ('timon-of-athens-mouth-friends.md', 'Timon of Athens, by William Shakespeare'),
     ('the-tempest-the-isle-is-full-of-noises.md', 'The Tempest, by William Shakespeare'),
     ('king-henry-v-for-pax-of-little-price.md', 'King Henry V, by William Shakespeare'),
+    ('romeo-and-juliet-hang-beg-starve-die-in-the-streets.md', 'Romeo and Juliet, by William Shakespeare'),
 ]
 readme = open(os.path.join(LIB, 'README.md'), encoding='utf-8').read()
 out = ["# Violent quote reflections so far\n",

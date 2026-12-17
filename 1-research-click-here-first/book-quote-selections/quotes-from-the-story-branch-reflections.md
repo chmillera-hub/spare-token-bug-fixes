@@ -1478,3 +1478,29 @@ Quotes from public domain books that the AI research library revisited with a se
 > KING HENRY. Besides, we'll cut the throats of those we have,
 > And not a man of them that we shall take
 > Shall taste our mercy.
+
+## Romeo and Juliet, by William Shakespeare, Hang, beg, starve, die in the streets:
+
+### Act 3, Scene 5:
+
+> CAPULET. But fettle your fine joints 'gainst Thursday next
+> To go with Paris to Saint Peter's Church,
+> Or I will drag thee on a hurdle thither.
+> Out, you green-sickness carrion! Out, you baggage!
+> You tallow-face!
+
+> JULIET. Good father, I beseech you on my knees,
+> Hear me with patience but to speak a word.
+
+> CAPULET. Speak not, reply not, do not answer me.
+> My fingers itch.
+
+> CAPULET. But now I see this one is one too much,
+> And that we have a curse in having her.
+
+> CAPULET. Graze where you will, you shall not house with me.
+
+> LADY CAPULET. Talk not to me, for I'll not speak a word.
+> Do as thou wilt, for I have done with thee.
+
+> NURSE. I think it best you married with the County.
