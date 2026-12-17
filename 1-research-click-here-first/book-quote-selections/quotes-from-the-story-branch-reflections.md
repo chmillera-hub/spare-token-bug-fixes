@@ -1709,7 +1709,7 @@ Quotes from public domain books that the AI research library revisited with a se
 > ARTHUR. Must you with hot irons burn out both mine eyes?
 
 > ARTHUR. O, now you look like Hubert! All this while
-> You were disguis'd.
+> You were disguised.
 
 ### Act 4, Scene 2:
 
