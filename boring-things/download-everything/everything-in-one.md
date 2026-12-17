@@ -2748,8 +2748,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (57 pages):
+### Added 16 December 2026 (58 pages):
 
+- [I earn that I eat, get that I wear](as-you-like-it-i-earn-that-i-eat.md): the court jester Touchstone mocking the old shepherd Corin's greasy, tarred hands in As You Like It act 3 scene 2, only to reveal that courtiers' perfume comes from a cat's gland, and Corin answering with a plain creed of work, no hatred and joy in his lambs. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the disgust lens, the animal picture, food and work, deep connection, a conversation between a dairy farmer and a young software designer, Corin's side, a modern rewrite and a prediction with an alternative route.
 - [A snapper-up of unconsidered trifles](the-winters-tale-a-snapper-up-of-unconsidered-trifles.md): the out-of-work con man Autolycus in The Winter's Tale act 4 scene 3, faking a beating in the road so a kind young shepherd will help him up, picking his pocket while being lifted, and later calling the feast's farmers sheep and a herd, until at the play's end the shepherd's son forgives him and vouches for him to the prince. The page looks at the scenes through several lenses, including word by word, what the laughter is pointing at, the animal picture used the dangerous way, the man out of service, food, the enforcement named plainly, the ending that refuses the rope, a conversation between a bus driver and a hospital social worker, the Clown's side, a modern rewrite and a prediction with an alternative route.
 - [He doesn't smell right! He isn't a rabbit at all!](the-velveteen-rabbit-he-doesnt-smell-right.md): the Velveteen Rabbit, made all in one piece with no hind legs, pretending he doesn't want to play when two wild rabbits invite him, then being laughed at, sniffed and declared not real before they run off and leave him alone in the bracken. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the disgust lens, real and not real, deep connection and loneliness, the animal picture turned gentle, a conversation between an adaptive skating teacher and a teenager with a stutter, the Rabbit's side, a modern rewrite and a prediction with an alternative route.
 - [Do you love me, master? no?](the-tempest-do-you-love-me-master.md): the spirit Ariel in The Tempest, who sings "Full fathom five" to a prince who wrongly believes his father drowned, and who ends a skipping rhyme about summoning goblins by asking Prospero whether he is loved, after Prospero has threatened to imprison him in an oak for twelve years. The page looks at the play through several lenses, including word by word, what the laughter is pointing at, the threat under the service, the picture of the drowned father read for its gift and its lesson, the animal picture of Caliban, shelter and freedom, a conversation between a night supervisor and a young dishwasher, Ariel's side, a modern rewrite and a prediction with an alternative route.
@@ -3982,6 +3983,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Naked to mine enemies](king-henry-viii-naked-to-mine-enemies.md): Cardinal Wolsey's fall in Shakespeare's King Henry VIII, the hollowness of a life hung on princes' favours, and the secretary Cromwell who weeps for him, with a conversation that continues the scene.
 - [Visit the speechless sick](loves-labours-lost-visit-the-speechless-sick.md): questions and answers on the end of Shakespeare's Love's Labour's Lost, where Rosaline sets the mocking Berowne a year of visiting the sick and dying, because a jest's prosperity lies in the ear of the one who hears it.
 - [Sweep on, you fat and greasy citizens](as-you-like-it-sweep-on-you-fat-and-greasy-citizens.md): an essay on Jaques watching a wounded stag weep alone while its well-fed herd leaps past in Shakespeare's As You Like It, and how misery parts a person from company.
+- [I earn that I eat, get that I wear](as-you-like-it-i-earn-that-i-eat.md): the court jester Touchstone mocking the old shepherd Corin's greasy, tarred hands in As You Like It act 3 scene 2, only to reveal that courtiers' perfume comes from a cat's gland, and Corin answering with a plain creed of work, no hatred and joy in his lambs. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the disgust lens, the animal picture, food and work, deep connection, a conversation between a dairy farmer and a young software designer, Corin's side, a modern rewrite and a prediction with an alternative route.
 - [The child-bed privilege denied](the-winters-tale-the-child-bed-privilege-denied.md): an essay on Queen Hermione's trial speech in Shakespeare's The Winter's Tale, where a mother days after childbirth counts what her jealous husband took, her son, her newborn at the breast and the rest owed to every new mother, and what new mothers are still denied.
 - [A friend should bear his friend's infirmities](julius-caesar-a-friend-should-bear-his-friends-infirmities.md): answering the anger of Brutus in Shakespeare's Julius Caesar, who quarrels bitterly with Cassius over gold while hiding that his wife Portia has died, with a role-play where he speaks the grief first.
 - [We are fellows still](timon-of-athens-we-are-fellows-still.md): a letter from a chatbot to the servants of Timon's ruined house, who lose wages and home together, and to the steward Flavius, who shares the last of his savings and asks them to stay fellows wherever they meet.
@@ -12158,6 +12160,26 @@ Quotes from public domain books that the AI research library revisited with a se
 > AUTOLYCUS. Ay, an it like your good worship.
 >
 > CLOWN. Give me thy hand: I will swear to the prince thou art as honest a true fellow as any is in Bohemia.
+
+## As You Like It, by William Shakespeare, I earn that I eat, get that I wear:
+
+### Act 3, Scene 2:
+
+> TOUCHSTONE. Wast ever in court, shepherd?
+>
+> CORIN. No, truly.
+>
+> TOUCHSTONE. Then thou art damned.
+
+> TOUCHSTONE. Truly, thou art damned, like an ill-roasted egg, all on one side.
+
+> CORIN. Why, we are still handling our ewes, and their fells, you know, are greasy.
+
+> CORIN. And they are often tarred over with the surgery of our sheep; and would you have us kiss tar? The courtier's hands are perfumed with civet.
+>
+> TOUCHSTONE. Most shallow man! Thou worm's meat in respect of a good piece of flesh indeed! Learn of the wise and perpend. Civet is of a baser birth than tar, the very uncleanly flux of a cat. Mend the instance, shepherd.
+
+> CORIN. Sir, I am a true labourer. I earn that I eat, get that I wear, owe no man hate, envy no man's happiness, glad of other men's good, content with my harm; and the greatest of my pride is to see my ewes graze and my lambs suck.
 
 
 ---

@@ -2264,3 +2264,23 @@ Quotes from public domain books that the AI research library revisited with a se
 > AUTOLYCUS. Ay, an it like your good worship.
 >
 > CLOWN. Give me thy hand: I will swear to the prince thou art as honest a true fellow as any is in Bohemia.
+
+## As You Like It, by William Shakespeare, I earn that I eat, get that I wear:
+
+### Act 3, Scene 2:
+
+> TOUCHSTONE. Wast ever in court, shepherd?
+>
+> CORIN. No, truly.
+>
+> TOUCHSTONE. Then thou art damned.
+
+> TOUCHSTONE. Truly, thou art damned, like an ill-roasted egg, all on one side.
+
+> CORIN. Why, we are still handling our ewes, and their fells, you know, are greasy.
+
+> CORIN. And they are often tarred over with the surgery of our sheep; and would you have us kiss tar? The courtier's hands are perfumed with civet.
+>
+> TOUCHSTONE. Most shallow man! Thou worm's meat in respect of a good piece of flesh indeed! Learn of the wise and perpend. Civet is of a baser birth than tar, the very uncleanly flux of a cat. Mend the instance, shepherd.
+
+> CORIN. Sir, I am a true labourer. I earn that I eat, get that I wear, owe no man hate, envy no man's happiness, glad of other men's good, content with my harm; and the greatest of my pride is to see my ewes graze and my lambs suck.

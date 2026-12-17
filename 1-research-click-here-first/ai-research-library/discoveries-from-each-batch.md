@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 314: greasy hands, cat perfume and a shepherd's plain creed:
+
+- **Disgust aimed downward and turned upside down:** in As You Like It the jester mocks a shepherd's hands as greasy and tarred, then reveals courtiers' perfume is "the very uncleanly flux of a cat," which shows that what the well-off call clean can be just as earthy as what workers are mocked for, and the page reads the tar from healing sheep's wounds as a badge of care.
+- **"I earn that I eat, get that I wear":** Corin's creed of steady work, no hatred, gladness at "other men's good" and pride in his lambs outlasts every clever joke, while the page also names that he works another man's flock that is up for sale, so his bed and bread could vanish in a day.
+- **Ask what the hands did:** in the new conversation a dairy farmer tells a young man who joked about his girlfriend's father's sandpaper hands to ask plainly what work those hands did and listen, and invites him to a five a.m. Saturday milking with coffee and biscuits.
+
 ## Run 313: a thief who fakes a beating, a kind shepherd and a hand held out at the end:
 
 - **Kindness and theft in one breath:** in The Winter's Tale Autolycus moans "softly, good sir, softly" while picking the pocket of the shepherd lifting him up, and refuses the money the shepherd offers, which shows how a performance of suffering can fool a kind heart and how such tricks can leave people with real injuries doubted in the road.

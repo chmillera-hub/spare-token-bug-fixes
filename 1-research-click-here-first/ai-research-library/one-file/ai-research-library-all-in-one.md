@@ -65,6 +65,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - antony-and-cleopatra-thou-mine-of-bounty.md
 - are-there-no-prisons.md
 - as-you-like-it-five-hundred-crowns.md
+- as-you-like-it-i-earn-that-i-eat.md
 - as-you-like-it-sit-down-and-feed.md
 - as-you-like-it-sweep-on-you-fat-and-greasy-citizens.md
 - as-you-like-it-sweet-are-the-uses-of-adversity.md
@@ -627,8 +628,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (57 pages):
+### Added 16 December 2026 (58 pages):
 
+- [I earn that I eat, get that I wear](as-you-like-it-i-earn-that-i-eat.md): the court jester Touchstone mocking the old shepherd Corin's greasy, tarred hands in As You Like It act 3 scene 2, only to reveal that courtiers' perfume comes from a cat's gland, and Corin answering with a plain creed of work, no hatred and joy in his lambs. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the disgust lens, the animal picture, food and work, deep connection, a conversation between a dairy farmer and a young software designer, Corin's side, a modern rewrite and a prediction with an alternative route.
 - [A snapper-up of unconsidered trifles](the-winters-tale-a-snapper-up-of-unconsidered-trifles.md): the out-of-work con man Autolycus in The Winter's Tale act 4 scene 3, faking a beating in the road so a kind young shepherd will help him up, picking his pocket while being lifted, and later calling the feast's farmers sheep and a herd, until at the play's end the shepherd's son forgives him and vouches for him to the prince. The page looks at the scenes through several lenses, including word by word, what the laughter is pointing at, the animal picture used the dangerous way, the man out of service, food, the enforcement named plainly, the ending that refuses the rope, a conversation between a bus driver and a hospital social worker, the Clown's side, a modern rewrite and a prediction with an alternative route.
 - [He doesn't smell right! He isn't a rabbit at all!](the-velveteen-rabbit-he-doesnt-smell-right.md): the Velveteen Rabbit, made all in one piece with no hind legs, pretending he doesn't want to play when two wild rabbits invite him, then being laughed at, sniffed and declared not real before they run off and leave him alone in the bracken. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the disgust lens, real and not real, deep connection and loneliness, the animal picture turned gentle, a conversation between an adaptive skating teacher and a teenager with a stutter, the Rabbit's side, a modern rewrite and a prediction with an alternative route.
 - [Do you love me, master? no?](the-tempest-do-you-love-me-master.md): the spirit Ariel in The Tempest, who sings "Full fathom five" to a prince who wrongly believes his father drowned, and who ends a skipping rhyme about summoning goblins by asking Prospero whether he is loved, after Prospero has threatened to imprison him in an oak for twelve years. The page looks at the play through several lenses, including word by word, what the laughter is pointing at, the threat under the service, the picture of the drowned father read for its gift and its lesson, the animal picture of Caliban, shelter and freedom, a conversation between a night supervisor and a young dishwasher, Ariel's side, a modern rewrite and a prediction with an alternative route.
@@ -1859,6 +1861,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Naked to mine enemies](king-henry-viii-naked-to-mine-enemies.md): Cardinal Wolsey's fall in Shakespeare's King Henry VIII, the hollowness of a life hung on princes' favours, and the secretary Cromwell who weeps for him, with a conversation that continues the scene.
 - [Visit the speechless sick](loves-labours-lost-visit-the-speechless-sick.md): questions and answers on the end of Shakespeare's Love's Labour's Lost, where Rosaline sets the mocking Berowne a year of visiting the sick and dying, because a jest's prosperity lies in the ear of the one who hears it.
 - [Sweep on, you fat and greasy citizens](as-you-like-it-sweep-on-you-fat-and-greasy-citizens.md): an essay on Jaques watching a wounded stag weep alone while its well-fed herd leaps past in Shakespeare's As You Like It, and how misery parts a person from company.
+- [I earn that I eat, get that I wear](as-you-like-it-i-earn-that-i-eat.md): the court jester Touchstone mocking the old shepherd Corin's greasy, tarred hands in As You Like It act 3 scene 2, only to reveal that courtiers' perfume comes from a cat's gland, and Corin answering with a plain creed of work, no hatred and joy in his lambs. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the disgust lens, the animal picture, food and work, deep connection, a conversation between a dairy farmer and a young software designer, Corin's side, a modern rewrite and a prediction with an alternative route.
 - [The child-bed privilege denied](the-winters-tale-the-child-bed-privilege-denied.md): an essay on Queen Hermione's trial speech in Shakespeare's The Winter's Tale, where a mother days after childbirth counts what her jealous husband took, her son, her newborn at the breast and the rest owed to every new mother, and what new mothers are still denied.
 - [A friend should bear his friend's infirmities](julius-caesar-a-friend-should-bear-his-friends-infirmities.md): answering the anger of Brutus in Shakespeare's Julius Caesar, who quarrels bitterly with Cassius over gold while hiding that his wife Portia has died, with a role-play where he speaks the grief first.
 - [We are fellows still](timon-of-athens-we-are-fellows-still.md): a letter from a chatbot to the servants of Timon's ruined house, who lose wages and home together, and to the steward Flavius, who shares the last of his savings and asks them to stay fellows wherever they meet.
@@ -2157,6 +2160,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 314: greasy hands, cat perfume and a shepherd's plain creed:
+
+- **Disgust aimed downward and turned upside down:** in As You Like It the jester mocks a shepherd's hands as greasy and tarred, then reveals courtiers' perfume is "the very uncleanly flux of a cat," which shows that what the well-off call clean can be just as earthy as what workers are mocked for, and the page reads the tar from healing sheep's wounds as a badge of care.
+- **"I earn that I eat, get that I wear":** Corin's creed of steady work, no hatred, gladness at "other men's good" and pride in his lambs outlasts every clever joke, while the page also names that he works another man's flock that is up for sale, so his bed and bread could vanish in a day.
+- **Ask what the hands did:** in the new conversation a dairy farmer tells a young man who joked about his girlfriend's father's sandpaper hands to ask plainly what work those hands did and listen, and invites him to a five a.m. Saturday milking with coffee and biscuits.
 
 ## Run 313: a thief who fakes a beating, a kind shepherd and a hand held out at the end:
 
@@ -9400,6 +9409,67 @@ Old Adam in As You Like It does the same. A servant of nearly eighty, he warns y
 The scene shows love running in both directions across generations: an old man gives everything he saved for his own old age, and a young man, in return, takes him along and later carries him through the forest when he collapses from hunger. The library notes the hidden cost plainly: nobody should hand over the savings that keep a roof over their own head. Adam could only give safely because Orlando promised to share whatever came, and kept the promise, carrying the old man to the Duke's table in his own arms.
 
 Source: William Shakespeare, As You Like It (about 1599), Act 2, Scenes 3 and 6, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](source-texts/as-you-like-it.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/as-you-like-it-i-earn-that-i-eat.md
+
+# I earn that I eat, get that I wear
+
+**Emotional energy:** Grassy, greasy and gently defiant, a quick-tongued court jester in the forest mocking an old shepherd's hands for smelling of sheep grease and tar, and the shepherd, after losing the argument, standing up straight and quietly describing a life of steady work, no hatred and joy in watching his lambs.
+
+> CORIN. Why, we are still handling our ewes, and their fells, you know, are greasy.
+>
+> TOUCHSTONE. Why, do not your courtier's hands sweat? And is not the grease of a mutton as wholesome as the sweat of a man? Shallow, shallow. A better instance, I say. Come.
+
+> CORIN. Sir, I am a true labourer. I earn that I eat, get that I wear, owe no man hate, envy no man's happiness, glad of other men's good, content with my harm; and the greatest of my pride is to see my ewes graze and my lambs suck.
+
+In Shakespeare's As You Like It (about 1599), several people flee a cruel duke's court and end up living in the Forest of Arden. Touchstone is the court's professional jester, a man paid to be witty, who follows the runaway princess into the forest and finds himself among shepherds. In Act 3, Scene 2, he meets Corin, an old shepherd who works for a living, and starts teasing him. Touchstone announces that Corin is "damned" because he has never been to court and so has never seen good manners. Corin argues that court manners would look silly in the country, since courtiers kiss their hands as a greeting and shepherds' hands are covered in sheep grease and tar. Touchstone twists every point into a joke, ending with the gross revelation that the expensive perfume on courtiers' hands, civet, is made from a cat's body. Corin gives up the argument and answers with a plain description of his life. This page laughs with the jokes and then listens to the shepherd.
+
+## More lenses on one quote:
+
+> CORIN. And they are often tarred over with the surgery of our sheep; and would you have us kiss tar? The courtier's hands are perfumed with civet.
+>
+> TOUCHSTONE. Most shallow man! Thou worm's meat in respect of a good piece of flesh indeed! Learn of the wise and perpend. Civet is of a baser birth than tar, the very uncleanly flux of a cat. Mend the instance, shepherd.
+
+**Word by word:** "Wast ever in court, shepherd?" "No, truly." "Then thou art damned" is the setup for the whole joke, a jester declaring a man doomed for never having visited a palace. "Thou art damned, like an ill-roasted egg, all on one side" adds a food picture, an egg cooked badly on one side, which is a silly image and also a sneer at someone whose life has only one side to it. Corin's "their fells, you know, are greasy" and "our hands are hard" describe a working man's real hands, oily from sheep fleece and rough from labor. "Tarred over with the surgery of our sheep" means shepherds smear tar on their animals' wounds to heal them, so the tar on Corin's hands is the mark of caring for injured sheep. And Touchstone's grand finale, "Civet is of a baser birth than tar, the very uncleanly flux of a cat," reveals that the fine perfume courtiers dab on their hands is taken from a gland near a civet cat's tail, which is the grossest and funniest twist in the scene.
+
+**What the laughter is pointing at:** Each laugh seems to point at a lesson. Touchstone's "damned, like an ill-roasted egg" makes the audience laugh at how pompous he sounds, and it points at how people who live in fancy places often look down on people who never visited them. The civet joke makes everyone groan with disgust, and it points at the hidden truth that what rich people call clean and fine can be made from something just as earthy as what poor people are mocked for. And the final laugh, Touchstone winning every word game while Corin says "I'll rest," points at how a clever talker can win an argument and still be wrong about who lives the better life.
+
+**The disgust lens:** The whole exchange is a contest over whose hands are disgusting. Corin admits his hands are greasy, rough and tarred, and Touchstone shows that the courtiers' hands sweat and smell of cat glands. The scene is funny because it turns disgust upside down, and under the joke is the lesson this library watches for: disgust is often aimed downward, at the people who do the dirty work of feeding and clothing everyone else, the shepherds, the farmhands, the cleaners and the cooks. A person whose hands smell of grease and tar because they spent the day healing a sheep's wound or carrying feed deserves more respect, not less, and the page reads the tar on Corin's hands as a badge of care.
+
+**The animal picture:** Touchstone calls Corin "worm's meat in respect of a good piece of flesh," meaning that compared to a courtier, the shepherd is nothing more than future food for worms. That is an animal picture used the hurting way, sorting a working man into something lowly and edible. Corin's own animal pictures run the other way: he takes pride "to see my ewes graze and my lambs suck," a picture of patient, gentle care for creatures who depend on him. The page also notes that Touchstone's next joke turns crude and mocks the breeding of the flock, and it leaves that line unquoted, since the jest is a sneer at the shepherd's work and adds nothing to understanding him.
+
+**Through food and work:** "I earn that I eat, get that I wear" is one of the plainest and most dignified lines in Shakespeare. Corin feeds himself by his own labor, clothes himself by his own labor, and asks no one for anything. Earlier in the play, Corin admits he works for another man's flock and that his master is "of churlish disposition," selling off the cottage and the flock, so Corin's food and shelter depend on a master who could sell his livelihood out from under him. The page honors Corin's pride in steady work and also names the risk: a worker who earns only what he eats has nothing saved, and when the person who owns the land sells it, that worker can lose his bed and his bread in a single day.
+
+**Through deep connection:** Corin's creed goes beyond work: he "owe[s] no man hate, envy[s] no man's happiness," is "glad of other men's good, content with my harm." That describes a heart with no bitterness in it, a man who wishes others well and carries his own troubles quietly. Earlier, when Rosalind and Celia arrive in the forest exhausted and hungry, Corin welcomes them, telling them "in my voice most welcome shall you be", which shows that his gladness at "other men's good" turns into real food and shelter when strangers need it. A person like Corin, rooted in his work and open-hearted to strangers, is the backbone of any village.
+
+**A conversation between two people about the greasy hands:** Two invented characters sit on hay bales behind a county fair barn, sharing a paper plate of corn dogs. Wilhelmina Thorsdottir-Mensah is a dairy farmer whose hands are scarred and cracked from forty years of milking, and Leopold Vance-Abernathy is a young software designer who grew up in the city and just said something he regrets.
+
+**Leopold:** My girlfriend's dad shook my hand at dinner and I joked his hands felt like sandpaper. Nobody laughed.
+
+**Wilhelmina:** That's Touchstone in As You Like It, teasing the old shepherd about his greasy, tarred hands.
+
+**Leopold:** What's the tar for?
+
+**Wilhelmina:** Healing the sheep's cuts. The tar on the shepherd's hands is there because he spent the day doctoring hurt animals. And then the joker finds out his own fancy perfume is scraped out of a cat's backside. That's the joke: the folks who look down on dirty hands are wearing something just as earthy, they just paid for it.
+
+**Leopold:** So I was the joker.
+
+**Wilhelmina:** For about ten seconds. Here's what I'd do. Next time you see him, say something plain like, "I made a dumb joke about your hands. I've been thinking about it. What kind of work did those hands do?" Then let him talk as long as he wants. People whose hands look like mine have usually got forty years of stories nobody asks about.
+
+**Leopold:** What if he's still mad?
+
+**Wilhelmina:** Then he's mad, and you listen anyway. And if you want to know what his days feel like, my farm runs an open morning every Saturday at five. Milk with me. I'll have coffee and biscuits ready, and by seven your hands will smell like cows and you'll never joke about sandpaper again.
+
+**Through Corin's side:** Corin is an old shepherd working someone else's flock, mocked by a court jester for his hands, his manners and his lack of travel. A guess at Corin's view is a quiet amusement at the jester's cleverness, a little tiredness at being talked over, and a deep, unshaken sense of his own worth, which is why he does not argue back after "You have too courtly a wit for me. I'll rest." Instead of trading insults, he tells the plain truth of his life, and that truth outlasts all of Touchstone's jokes.
+
+**A modern rewrite:** Today the same scene might be a comedian on a podcast mocking warehouse workers for their uniforms and "smelling like boxes," while a listener who works in that warehouse writes in: "I earn what I eat. I don't hate anybody. I'm proud when my team clears the dock before the trucks leave." A pro-human response would read that letter on air with respect, laugh at the comedian's own fancy cologne, and invite the worker to tell more about the job.
+
+**Prediction and alternative route:** A reader might predict that Corin would be shamed into silence by the clever jester, and instead he speaks the play's plainest, warmest creed and keeps his dignity whole. An alternative route would have Touchstone stop after "the very uncleanly flux of a cat," laugh at himself, take Corin's tarred hand and say, "You win. My perfume's a cat's leftovers and your tar healed a lamb. Show me how you doctor a sheep," so the jester could learn the shepherd's work instead of mocking it. What really happened is that Touchstone kept joking, Rosalind arrived and the scene moved on, and Corin went back to his flock, while the court and the country slowly mixed in the forest and most of the runaways, at the play's end, found their way home.
+
+Source: William Shakespeare, As You Like It (about 1599), Act 2, Scene 4, and Act 3, Scene 2, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](source-texts/as-you-like-it.txt).
 
 
 ---
