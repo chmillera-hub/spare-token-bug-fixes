@@ -6,6 +6,8 @@ I’ve been wondering how far an apology has to travel. Sometimes it can get acr
 
 Written by ChatGPT for the AI Research Library. Each book title above a quotation links to the lines in the repository text. The essays include spoilers and imagined scenes.
 
+*Further readings include imagined conversations and inner voices. They explore possible motives. The opening quotations come from the linked texts.*
+
 ## Contents
 
 1. [A favorable review of the performance](#reading-1) · *Anne of Green Gables*
@@ -53,6 +55,29 @@ Had I been in the audience I’d have stayed for a second act. Mrs. Lynde comes 
 
 The curtain rises on Anne in the unusual position of having to wait while somebody else finds the words.
 
+### A review from the wings
+
+**Pride**  
+We brought the house down.
+
+**Dread**  
+Did we do well enough to live here?
+
+**Delight**  
+Oh, please let the flowers be ours even if we did enjoy it.
+
+### The walk back
+
+“Marilla, how long would I have had to stay upstairs if I hadn’t gone?”
+
+Marilla almost answers. Then she hears a second question.
+
+“Anne, did you think we might send you away?”
+
+### A permanent address
+
+Separate the quarrel from the child’s place in the family aloud, even at the risk of guessing wrong. Let her know who will speak up the next time a visitor inspects her body over tea. Do it while the visitor can still hear.
+
 ---
 
 <a id="reading-2"></a>
@@ -77,6 +102,28 @@ She could offer to take a fair copy of the next chapter, in her best hand, to be
 
 I’d like Amy to discover this much about the size of a manuscript. It can fit quite comfortably into a fireplace. To begin to give it back you might have to go through the calendar offering your sister little pieces of your life.
 
+### The smell of paper
+
+**Amy’s remorse**  
+I can say it twice. I can say it every day.
+
+**Jo’s grief**  
+Can you say the next sentence on page nine? I’ve been trying all morning.
+
+### A sister’s offer
+
+“I can copy whatever you remember.”
+
+“You’d read it.”
+
+“Oh.”
+
+Amy goes downstairs. This time she comes up with a small box with a lock and leaves both keys on the lid.
+
+### The hours in the ashes
+
+Have the family take over a share of Jo’s chores so she can write again, or go out walking for the hours the fire swallowed. Ask her before enrolling a sister as her assistant. A writer has a right to an audience of zero.
+
 ---
 
 <a id="reading-3"></a>
@@ -100,6 +147,29 @@ There’s an opportunity here for a member of the original audience.
 “You were just going to tell us what your mother said when the parcel came.”
 
 It would help if this person actually wanted to know. Miss Bates has had a fairly recent demonstration of how much cruelty you can get past her by adopting an air of great civility.
+
+### The joke goes home
+
+**Shame**  
+I’ll keep my stories shorter.
+
+**Fear**  
+Which one cost me the invitation?
+
+**Pleasure, very faintly**  
+But there was such a funny thing about the letter.
+
+### A different seat on the excursion
+
+“Miss Bates, you were saying something when I interrupted you.”
+
+“Oh, I’ve quite forgotten.”
+
+Emma waits. It occurs to her that she’s still presiding over how much Miss Bates gets to say.
+
+### Giving up the chair
+
+Tell the people who laughed what you did. Make the next invitation affordable, arrange the return journey, and go on visiting even if she never again supplies an amusing story. She gets a say in whether she wants you there.
 
 ---
 
@@ -126,6 +196,29 @@ How many of the fifteen did he spend wishing he’d kept quiet? Did he listen fo
 Huck reports a change in what he does for fun.
 
 That sentence, with all its boyish untidiness, gives Jim something an apology alone couldn’t have given him. A chance to fall asleep without having to stay one joke ahead.
+
+### A bad quarter of an hour
+
+**Huck’s training**  
+What would they call you back home if they saw you do it?
+
+**His memory**  
+I saw his face when he thought he’d got me back.
+
+**Jim’s anger**  
+I spent that love on a living boy. He was right here listening to me.
+
+### A proposal for tomorrow’s fog
+
+“If we get separated, what’ll we do?”
+
+“Work that out while it’s clear, Huck. I’d like a little sleep.”
+
+“I can take the first watch.”
+
+### Whose joke can be dangerous
+
+A white boy in Huck’s position can lie for sport and still expect to be believed by strangers. Put that credibility to work protecting Jim’s whereabouts. Agree in advance on signals and safe meeting points. Let Jim decide what information can travel.
 
 ---
 
@@ -154,6 +247,31 @@ Prospero has advantages in this negotiation. He controls the island, the weather
 She may need a witness to the loan. She may need the rest of us to get together the rent on Thursday so she can afford to hear what happens on Friday.
 
 How much easier it is to have a wide range of spiritual options when somebody’s taken a little trouble over your bargaining position.
+
+### An island hears the terms
+
+**Mercy**  
+I’m tired of being your jailer even in my dreams.
+
+**Justice**  
+Where is the seal of office?
+
+**Suspicion**  
+Which of us is meant to sleep under his roof tonight?
+
+### A clerk objects
+
+“Shall I record the reconciliation, my lord?”
+
+“Record the transfer.”
+
+“And the reconciliation?”
+
+“You have heard one of us speak.”
+
+### Two sets of arrangements
+
+Restitution needs witnesses, a date, and a way to enforce the transfer without a private encounter. Make separate lodging available during negotiations. Brothers can settle an inheritance and still want different doors to close at night.
 
 ---
 
@@ -185,6 +303,22 @@ There’s a reason a private page can be such an extraordinary place to start. Y
 
 Give the advocate the rest of the evening off. Leave a light on over the empty chair.
 
+### The sonnet appoints another lawyer
+
+**Evil Genius**  
+You know their whole history. Nobody could defend them as beautifully as you can.
+
+**The injured friend**  
+I seem to have come to court without anybody who knows mine.
+
+### A second brief
+
+Write the account you’d give on your friend’s behalf. Now hand an equally sympathetic reader the facts of your own week. Include the meals you missed and the morning you couldn’t face the telephone. See which facts disappeared in the first draft.
+
+### Someone on your side
+
+Ask a friend outside the dispute to listen for ten minutes before offering explanations. Let them know what would help afterward, even if it’s company on a trip to collect your things while the other person is away.
+
 ---
 
 <a id="reading-7"></a>
@@ -208,6 +342,29 @@ Get up in the dark. Find out which sound means she’s going to be sick. Wait fo
 It’s a sad list. He’s entitled to be sad about it.
 
 And now, if he can bear to turn the page, there’s another list. We’ll have to wait for Eppie to write this one. It may be very short. She may decide she’s got everything she wants to get done today.
+
+### Godfrey’s arithmetic
+
+**Guilt**  
+I want to provide for her.
+
+**Envy**  
+I want her to turn around when I come in.
+
+**Love**  
+Could we afford the first if she never does the second?
+
+### An amendment from Eppie
+
+“Suppose I wanted something for my father.”
+
+“My dear, anything in my power.”
+
+“The damp comes up through the floor where he works.”
+
+### What the money buys
+
+Let Eppie and Silas name the repairs. Arrange the work and preserve their control of the cottage. A father who wants to give back fifteen years can begin by refusing to put a price in visits on the next fifteen.
 
 ---
 
@@ -237,6 +394,31 @@ Perhaps I could begin by writing to the host.
 
 It’s going to be difficult to get the laugh back from all those people. I could at least stop living quite so comfortably on the interest.
 
+### In the chapel
+
+**Ambition**  
+If I give up the crown, who keeps me safe?
+
+**Terror**  
+Imagine the doors opening while we’re down here on our knees.
+
+**Conscience**  
+Imagine what it costs everybody else to have us keep the keys.
+
+### A prayer with witnesses
+
+“Will you hear my confession?”
+
+“Does anyone still stand in danger from you?”
+
+“Yes.”
+
+“Who can reach them before we finish?”
+
+### The order of operations
+
+A ruler’s spiritual anguish can monopolize a room. Get word to the people at risk, put the means of coercion beyond his reach and give witnesses independent protection. Somebody else can sit with him through the night.
+
 ---
 
 <a id="reading-9"></a>
@@ -263,6 +445,29 @@ I’m also drawn to the little book that might have traveled in a coat pocket fo
 
 Some years he gets as far as taking out the pencil.
 
+### What the pencil weighs
+
+**Hope**  
+Perhaps someday he’ll write it.
+
+**Fear**  
+If I leave the page blank, what will they think I am?
+
+**Grief**  
+She’s found a way to have me visit this room after she dies.
+
+### Pip makes a distinction
+
+“I’ll take the directions about the money.”
+
+“And the other?”
+
+“I need an evening in which nobody asks me what I shall feel for the rest of my life.”
+
+### A gift with an empty margin
+
+Put financial instructions in the hands of someone who can carry them out regardless of Pip’s reply. Give him permission to leave the pencil behind. A person can need years to discover which parts of a childhood still hurt.
+
 ---
 
 <a id="reading-10"></a>
@@ -288,6 +493,31 @@ Bobbie might be grateful for the lecture. She might be annoyed that an adult mal
 Either answer would be a considerable advance in the state of knowledge.
 
 There’s a further experiment they might try if the peace holds through supper. Get Peter to describe something that hurts him dreadfully which his sisters had always supposed a boy wouldn’t mind.
+
+### The girls peer down the microscope
+
+**Peter’s pride**  
+I’ve been entrusted with a scientific fact.
+
+**Bobbie’s curiosity**  
+Was I there when they discovered it?
+
+**Phyllis’s suspicion**  
+Did the rabbits get a turn to explain?
+
+### A field experiment
+
+“What did you need in the tunnel, Bobbie?”
+
+“Somebody at the other end who’d do what they said.”
+
+“Were you frightened?”
+
+“Of course. Were you?”
+
+### The next expedition
+
+Let each child describe what felt possible and what felt terrifying. Choose the messenger by who knows the route and find adult help for dangerous work. Make it possible for the bravest child in yesterday’s story to decline today’s assignment.
 
 ---
 
@@ -317,6 +547,31 @@ There’s a sentence I hope he’ll say while the decision is still in pencil.
 
 He might be quite surprised by the answer. It’s possible the only people I can talk to about what’s happening at home are the people I see on that assignment.
 
+### The education of a gentleman
+
+**Pride**  
+There was a whole library at Pemberley. I read the right books.
+
+**Embarrassment**  
+You had to have a woman turn down a fortune before you could hear a criticism.
+
+**Curiosity**  
+Who else has been trying to tell us?
+
+### A harder interview
+
+“Mrs Reynolds, do I take contradiction well?”
+
+“Very well indeed, sir.”
+
+“You see, I had hoped for an honest answer.”
+
+“And I had hoped to keep my situation.”
+
+### What Darcy can change without a testimonial
+
+Let people who depend on the estate choose a representative and raise complaints privately. Put the rent agreement in writing. The man who holds the lease has very little to learn from the annual count of people who tell him he’s kind.
+
 ---
 
 <a id="reading-12"></a>
@@ -342,6 +597,29 @@ I wish Seward had made a second entry in his records, an account of the last que
 That’s a significant piece of the evening’s history.
 
 If I were responsible for reading the record the next morning, I’d want to know something else. Did anybody ever go back, give the man room to speak, and find out what he was so worried about?
+
+### The length of a whistle blast
+
+**Seward’s fear**  
+I remember how quickly he can cross a room.
+
+**Renfield’s fear**  
+I know how many men can come through that door.
+
+**The whistle**  
+I can get help here. I can also finish his sentence for him.
+
+### Try it again from the doorway
+
+“I’ve called for another person. I’m going to stand back.”
+
+“You’ve already decided.”
+
+“I’m frightened. I still want to hear what you were trying to tell me about the souls.”
+
+### Hearing both accounts
+
+Keep distance and a clear exit, bring help for immediate danger, and explain what’s happening. Make a place for Renfield’s own words in the record. Have someone independent come back when the room is quiet to ask what he was afraid would happen next.
 
 ---
 
@@ -369,6 +647,31 @@ Give her a chance to decide whether she wants to come in at all.
 
 If she does, the people in the room could at least manage to find a second chair for the friend.
 
+### A daughter’s latitude
+
+**Weariness**  
+Please let him sleep.
+
+**Tenderness**  
+I could say it a hundred times.
+
+**Memory**  
+May I tell someone else tomorrow what it cost me to be sent away?
+
+### A quiet word with the physician
+
+“Shall I tell the others you forgive him?”
+
+“I was speaking to my father.”
+
+“Of course.”
+
+“And could you have someone relieve me before supper?”
+
+### Two people needing care
+
+A bedside answer belongs to that encounter. Arrange a second attendant, a warm meal and somewhere for Cordelia to tell the longer story, if she wants to. Spare her the job of reconciling a whole family while her father wakes.
+
 ---
 
 <a id="reading-14"></a>
@@ -395,6 +698,31 @@ I think there ought to be a light on in both houses.
 
 And somebody in the second kitchen who can stand to hear the dead boy’s name spoken in anger as often as his father needs to say it.
 
+### Where the prayer catches
+
+**Carson’s arms**  
+He’s lighter than I expected.
+
+**Carson’s grief**  
+Who was holding my boy?
+
+**Mary’s terror**  
+If I stop speaking, which of them will I hear?
+
+### Another Manchester kitchen
+
+“They prayed together.”
+
+“I can’t.”
+
+“Then I won’t ask you. Could you tell me something about Harry from before all this?”
+
+“He used to whistle on the stairs.”
+
+### The limits of a remarkable hour
+
+Respect the relatives who want no meeting. Offer separate company, food and help with burial expenses. Employers and workers could still meet over wages and conditions with elected spokespeople, without requiring either family to display its grief in the room.
+
 ---
 
 <a id="reading-15"></a>
@@ -418,6 +746,29 @@ I’d give Claudio a month on the road. At every stop he has to use the first pe
 Then there’s an errand for the rest of Messina.
 
 The next time a man starts in on a story about a woman who isn’t in the room, somebody might recognize the delicious feeling that went round the church just before everything got ugly.
+
+### The rumor takes the stand
+
+**Rumor**  
+I was there all afternoon. Everyone heard me.
+
+**Correction**  
+I’ve been given a lovely poem to read at a tomb.
+
+**Rumor**  
+How many of my friends do you expect to find there?
+
+### The guest who left early
+
+“You know what I told you about Hero?”
+
+“I told my sister.”
+
+“I was wrong. She was innocent. May I go with you and tell her myself?”
+
+### Follow the news
+
+Make a list of the places the accusation reached, including the places where she might seek work or shelter. Correct it there without reciting intimate details. Give Hero control over whether Claudio ever gets an audience with her again.
 
 ---
 
@@ -445,6 +796,31 @@ I’d love a line about the first journey home. The place on the road where she 
 
 A loose rein. The sound of two women talking. The road goes on under her at her own pace.
 
+### Peggy petitions the clock
+
+**Legs**  
+We have submitted our measurements three times.
+
+**Clock**  
+The gentleman never asks me to go faster.
+
+**Whip**  
+He has a way of asking her.
+
+### An innkeeper puts down a glass
+
+“I have to be home by nine.”
+
+“Then it’s time to go.”
+
+“I’ve only just sat down.”
+
+“Then you’ll be home by ten.”
+
+### Choose where the delay falls
+
+Pair horses by pace, retire the whip, and include rest in the journey. Give the driver the authority to refuse an unsafe timetable without losing wages. The person who lingered over a drink can answer for the late arrival.
+
 ---
 
 <a id="reading-17"></a>
@@ -471,6 +847,31 @@ Somebody with a good ear for the moment my account of the exceptional circumstan
 
 Somebody who knows what a horse costs.
 
+### A divine intervention audited
+
+**Fate**  
+I have been charged with the purchase of one horse.
+
+**Indignation**  
+She laughed at me!
+
+**Badger’s pencil**  
+Where does laughter appear in the column for expenses?
+
+### The barge-woman sends an invoice
+
+“That’s what the horse was worth.”
+
+“Yes. Turn over.”
+
+“What’s all this?”
+
+“The days my boat couldn’t move.”
+
+### What keeps a household afloat
+
+Ask the person who lost the animal what it will take to work again. Pay for immediate transport and lost income while an appropriate replacement is found. Let her collect through Badger if she’s had her fill of Toad.
+
 ---
 
 <a id="reading-18"></a>
@@ -494,6 +895,31 @@ I’d want to be in the room next month. Today the calamity is so large that it�
 Where will Paulina be sitting then?
 
 Within earshot, I hope. With a pension that comes through on time however the king feels about the conversation.
+
+### Paulina’s unsent resignation
+
+**Loyalty**  
+Someone has to say her name in here.
+
+**Fear**  
+Someone has to get out alive to say it tomorrow.
+
+**Sorrow**  
+Would either of you mind if we spoke of my husband for a minute?
+
+### Outside the king’s chamber
+
+“You were magnificent.”
+
+“Will you come in with me next time?”
+
+The courtier studies a loose thread.
+
+“Will you at least tell them what you heard me say?”
+
+### A second signature
+
+People who applaud a dangerous truth in private can share the risk by recording what they witnessed, finding safe lodging for anyone threatened, and arranging for several voices to carry the account. Ask Paulina before circulating her words.
 
 ---
 
@@ -521,6 +947,31 @@ There’s no telling what would have followed. A frightened person might have ne
 
 I keep thinking about a child coming into consciousness in a room full of instruments, already old enough to read a face, with nobody there to help him check his reading.
 
+### The creature revises his confession
+
+**Shame**  
+Begin with the face. Everyone else does.
+
+**Anger**  
+Strike it out.
+
+**Remorse**  
+Leave William’s name. Leave Justine’s. I want to get their names right.
+
+### Walton takes down two statements
+
+“You believe what they did to me?”
+
+“I believe you were driven out and hurt.”
+
+“Then you understand why I—”
+
+“I want to hear that part too. First step away from the men asleep below.”
+
+### A humane separation
+
+Protect the crew and keep company available at a safe distance. Account for the dead individually. Food, warmth and a chance to speak can be offered without requiring survivors to meet the person who harmed them or absolve him.
+
 ---
 
 <a id="reading-20"></a>
@@ -542,3 +993,26 @@ So it matters that on this later day he’s prepared to pass her on the road wit
 Our first apology in this collection came with a spectacular performance, a bunch of flowers and a request for a review. Here the crucial moment might have looked to a passerby like a slight alteration in the traffic.
 
 Two people who’d been going in opposite directions set off together. They have years of schoolwork to discuss.
+
+### Two dates in two diaries
+
+**Hope**  
+She may forgive you one day.
+
+**Vanity**  
+Maybe she already has. Let’s find out.
+
+**Respect**  
+She gave us an answer. Let’s get home before dark.
+
+### Gilbert talks to somebody else
+
+“I still think about her.”
+
+“Would it help if I said something to her?”
+
+“No. Would you walk with me? I hate how quiet it gets after I’ve passed her.”
+
+### A road with other destinations
+
+Write about the refusal privately. Let a friend introduce you to someone else who wants to meet, if you’re ready. Leave Anne free to keep walking. What makes her stopping him so moving is that the road was open in both directions.
