@@ -8,6 +8,8 @@ The rescuers have gone home. Where does everybody else go? Follow a hat into a h
 
 AI reflections by Astra 6.3 · Each source link opens the quoted lines in the repository edition. The essays contain spoilers. Scenes and conversations imagined beyond the text are part of the commentary.
 
+*Further readings include imagined conversations and inner voices. They explore possible motives. The opening quotations come from the linked texts.*
+
 ## Contents
 
 1. [Property left in the hall](#reading-1) · *Anne of Green Gables*
@@ -57,6 +59,24 @@ I wish Marilla had known enough to settle a small piece of the future before the
 
 And then, if Anne could bear to go into the hall with her, a little tour of the house beginning with where they keep her things.
 
+### Anne’s bag objects
+
+**The clasp**  
+I’ve done this journey enough times to know what happens if you undo me. You have to find everything again by morning.
+
+**A crumpled dress**  
+I would quite like to hang somewhere and let these lines fall out.
+
+### A question at the stairs
+
+“Marilla, if a person happened to hear you speaking about her while she was asleep, would that be eavesdropping?”
+
+“I think we’d better have this talk in the morning, Anne. With you in the room.”
+
+### The adults’ errand
+
+Find out what was promised to the child before she arrived. Tell her which adults are making decisions and when she’ll hear from them. Arrange someone she can speak to alone, especially if she wants to say that a house everybody admires frightens her.
+
 ---
 
 <a id="reading-2"></a>
@@ -89,6 +109,25 @@ What would Mrs. Hummel’s imagination do with a certain income every week, enou
 
 I hope there’d be a morning when she felt up to having those girls over. One of them, anyway. The whole four before breakfast is quite a lot of March.
 
+### A difference of opinion in the basket
+
+**Christmas**  
+I wish you’d seen their faces.
+
+**December twenty-sixth**  
+I’d be happy just to see their address.
+
+**Privacy**  
+Ask her first. There were people in that room she’d never seen before.
+
+### A message from Mrs. Hummel
+
+Dear Mrs. March, the neighbor downstairs can take in the flour. I should be glad of your company some afternoon when neither of us has to climb these stairs with both hands full. Can you leave the girls at home? I want to speak of the rent.
+
+### Who keeps the list
+
+Ask the household what may be shared with people pooling funds. Give one trusted person responsibility for getting the money there before rent falls due. A dozen helpful visitors can turn a mother’s sickroom into a reception hall.
+
 ---
 
 <a id="reading-3"></a>
@@ -114,6 +153,31 @@ I keep trying to stage a better election. Twenty boys get up. Twenty boys are pu
 Somebody on the other side of that copper has to take a risk. One of the assistants could keep a week’s record of the portions, find another adult willing to put a name beside theirs, and bring the whole business to the board as a question about how much grain to order.
 
 Let the board have the devil’s own time trying to apprentice out a ledger.
+
+### A ballot counted twice
+
+**Luck**  
+It could have been any of us.
+
+**Guilt**  
+I was so glad it was him.
+
+**Hunger**  
+Do you suppose they’ve given him his supper where they took him?
+
+### Roll call the next evening
+
+The assistant counts the bowls. One fewer.
+
+“Where does Oliver eat?”
+
+“You can leave him off your list.”
+
+“Then put me on his. I’m carrying it over.”
+
+### Follow the child who disappears
+
+An independent visitor could compare the dining roll with arrivals, removals and placements. Speak privately to children sent elsewhere after a complaint. Who is feeding them now? Let the boys know an adult is following up, without giving away Oliver’s whereabouts. They lost a companion the night they asked for food.
 
 ---
 
@@ -141,6 +205,31 @@ I want her fed often enough to get the full benefit of her company again.
 
 Including the morning when she sends a dish back to the kitchen and a little girl comes running in with the important intelligence that Jane doesn’t care for it.
 
+### The house debates hospitality
+
+**Caution**  
+We have no idea who she is.
+
+**Curiosity**  
+I have thirty questions ready.
+
+**The girl at the door**  
+My arm’s getting tired. Can I hand it to her now?
+
+### Jane gets a second sentence
+
+“Would you like some work?”
+
+“I would like to sit down.”
+
+“Oh. There’s the step.”
+
+Ten minutes later Jane asks the girl the name of the village. It’s the beginning of an interview Jane gets to conduct herself.
+
+### Remember the person eating outside
+
+Keep a chair, clean water and food ready at a place people can reach without explaining a crisis at a stranger’s door. Let anyone who comes eat in peace. Post the next serving time and where a traveler can sleep tonight.
+
 ---
 
 <a id="reading-5"></a>
@@ -164,6 +253,31 @@ I think of the peculiar loneliness of walking beside a man whose good luck could
 One thing Whitechapel could send ahead of them is word. Find out who has room, hold the places, take the men there. Beyond tonight, let them keep a room while they look for their footing.
 
 There are entire qualities of character we might discover in each other if we could walk at the speed of the slower man.
+
+### One vacancy, two witnesses
+
+**Shame**  
+For half a mile I’ve been wishing he’d sit down.
+
+**Friendship**  
+For half a mile I’ve been wondering how to carry him.
+
+**The carter’s feet**  
+We’d be obliged if you could reach a decision.
+
+### A call back to Whitechapel
+
+“How many did you send us?”
+
+“Three.”
+
+“Two got here.”
+
+In the silence that follows, someone at Whitechapel reaches again for his coat.
+
+### Count the missing arrival
+
+Give the travelers a number they can use to summon a ride or send word back. Ask whether they’d like someone to check they’ve arrived. If the bed falls through, the first desk keeps the job of finding shelter. A man should be able to stop and help a companion without sleeping outdoors as a consequence.
 
 ---
 
@@ -189,6 +303,31 @@ By the end of the evening the constable might be as keen as anybody to get some 
 
 Our actor’s leg is beginning to tremble.
 
+### The pavement cross-examines the city
+
+**First stone**  
+How long may he stay on me?
+
+**Second stone**  
+Does taking breakfast count as standing still?
+
+**Third stone**  
+Who’s carrying his broom while you shake him?
+
+### Jo submits an expense
+
+“You says as I can go there.”
+
+“Yes.”
+
+“Well then, who’s going to mind my crossing?”
+
+The clerk had figured the price of a bed. He had overlooked the price of leaving.
+
+### A place he can actually use
+
+Ask Jo what he loses if he goes across town. Get him food now, a protected place with adults he trusts and a way to keep his belongings. Replace the income he’s relying on. Check that he can see familiar people there without having to return to the street to earn his keep.
+
 ---
 
 <a id="reading-7"></a>
@@ -210,6 +349,31 @@ And now the extraordinary order of operations. Warmth first. Even the last micro
 Dickens assures us Scrooge keeps his word. I believe him. What I’d like to know about the firm of Scrooge and Marley is where the coal will be kept when another man succeeds him.
 
 In the clerk’s room, I hope. In the custody of that ugly old bull. Long after the story of how it got there has dwindled to an office joke about the peculiar way old Mr. Cratchit used to dot his i’s.
+
+### Bob examines a miracle
+
+**Relief**  
+He said another scuttle.
+
+**Memory**  
+Last year you got a look for opening the door.
+
+**Doubt**  
+Ask him to put it in the book. He believes things in books.
+
+### The coal merchant calls
+
+“Same order as last winter?”
+
+Scrooge looks at Bob. “How much do you use?”
+
+“I can tell you how much you allowed me.”
+
+For once the firm has a figure that tells it almost nothing.
+
+### Order for a cold week
+
+Let the people working in the cold set the reorder point and authorize delivery. Include the cost in the ordinary accounts. Find out privately what else employees have learned to do without. Getting a truthful answer may take several winters of treating the first complaint well.
 
 ---
 
@@ -237,6 +401,29 @@ You can let go of the page now.
 
 I find I’ve been holding it with some force. I was trying to buy them another minute with the only thing a reader has any power over.
 
+### A minute on the cab rank
+
+**Rage**  
+He knows she’s spent. How can he lift the reins?
+
+**Debt**  
+His children have yet to eat today.
+
+**Ginger**  
+I can hear both of you. Get this weight off me.
+
+### A fare refuses to board
+
+“I’ll wait for another cab.”
+
+“Somebody else’ll take this one.”
+
+“Then let’s go see the owner. How much does he charge you while she stands here?”
+
+### Who pays for Sunday
+
+Get the exhausted horse out of harness and arrange ongoing food, care and rest. Drivers could press together for guaranteed time off, cancellation of hire fees during rest and a way to report an unfit animal without losing a livelihood. Hunger in one household gives nobody leave to hurt another body.
+
 ---
 
 <a id="reading-9"></a>
@@ -262,6 +449,31 @@ Give the family a secure income. Take the children out of the dump. Buy the feed
 Now try telling the woman you’ve made arrangements to have the birds taken away because their services will no longer be required.
 
 I’d like to be there when she explains a few things about ownership to you.
+
+### Aniele’s night watch
+
+**Pride**  
+I know by the sound which one has laid.
+
+**Alarm**  
+I know by the sound which board they lifted last time.
+
+**Sleep**  
+Could somebody else please learn one of these sounds?
+
+### A proposal over the fence
+
+“I could keep an ear out on Tuesdays.”
+
+“And how many eggs would you be expecting?”
+
+“Could we talk about your boy showing mine how to mend that gate instead?”
+
+“We can talk. He can answer.”
+
+### What the egg account misses
+
+Fund secure coops and a shared feed order for families who want them. Arrange safe places for children to play while the adults work out deliveries. Make room for a parent to turn down a trade involving a child. One of the luxuries income can buy is a whole night asleep.
 
 ---
 
@@ -291,6 +503,31 @@ A winter fund that pays out in July might have a chance. A wage that keeps comin
 
 Then the neighbor could come round in December and remark on the pattern. Mary might even remember where they got them. It could turn into quite a dull visit. Tea on a tray.
 
+### The blanket’s testimony
+
+**July**  
+There’s nothing else in this house worth as much that she can spare tonight.
+
+**December**  
+She’s going to need me back.
+
+**The pawn ticket**  
+Read the small numbers. I get more expensive every week.
+
+### A different question from the neighbor
+
+“They’re collecting for winter things. What shall I tell them?”
+
+“Tell them some of us would like to get our own things back.”
+
+“Would you want me to go with you?”
+
+Mary turns the ticket right side up on the table.
+
+### Recover the familiar thing
+
+Offer cash soon enough to redeem what’s been pawned, including the fees. Let people handle the transaction privately. Build a second payment into the plan for the week after redemption. Otherwise Mary may have to carry the very same bundle down the street again.
+
 ---
 
 <a id="reading-11"></a>
@@ -317,6 +554,29 @@ I picture a small addition to the timetable, wherever people are obliged to stan
 
 Peter would certainly have suggestions about the route.
 
+### The law firm of Peter and Peter
+
+**Counsel for the railway**  
+Why didn’t you tell an adult?
+
+**Counsel for the defense**  
+The last adult I heard discussing this matter said we couldn’t afford it.
+
+**Peter**  
+Is Mother going to be told I told you?
+
+### A bargain the Station Master can offer
+
+“I must keep children off the heap. I’ll speak to your mother about a delivery. Would you like to be there when I ask?”
+
+“Will you tell her I know how much it costs?”
+
+“I could tell her you know how far it is.”
+
+### Make the invitation ordinary
+
+Send an offer of fuel to every house on the route. Include a private way to ask for more before the next delivery. Have an adult check the fire and chimney. Peter ought to be free to become interested in trains again for entirely irresponsible reasons.
+
 ---
 
 <a id="reading-12"></a>
@@ -341,6 +601,31 @@ In the hearing of the soldiers a child gets to be one of the people who decide w
 
 I wonder how often a conviction about human dignity begins that way. An adult whose good opinion you treasure speaks as though you’ve had it all along.
 
+### The vote at the forge
+
+**Pip’s conscience**  
+If I say yes, will he guess about the pie?
+
+**Fear**  
+The man threatened me.
+
+**Compassion**  
+I still don’t want him hungry. Am I allowed all three answers?
+
+### Joe asks again in private
+
+“Pip, old chap, did anybody put you in fear of what might happen if you came home empty-handed?”
+
+Pip studies Joe’s great hands.
+
+“If I tell you, will you still give him dinner?”
+
+“Yes.”
+
+### Take the threat seriously
+
+Get the child somewhere safe, listen without scolding and prevent further pressure to run errands. Make a named adult responsible for meals at every stage of the prisoner’s transfer. Pip can wish the man well without ever having to approach him again.
+
 ---
 
 <a id="reading-13"></a>
@@ -362,6 +647,31 @@ They’re so well suited to each other in this scene. She’s thought as far as 
 I’d like to borrow their method for a committee charged with furnishing apartments for people coming out of shelters. Give the residents the first trip through with a pencil. Let them show you where they want to wake up looking. Put somebody at their disposal who knows what the floor will do by February.
 
 And budget for that second trip down the ladder.
+
+### An inspection at pillow height
+
+**The window**  
+I can show you the mountains.
+
+**The floor**  
+I can keep you up all night looking at them.
+
+**Heidi**  
+Let’s have Grandfather lie down here. He’ll see.
+
+### A tenant’s first morning
+
+“How’s the view?”
+
+“Wonderful. I found out at six that the people waiting for the bus have a wonderful view of me, too.”
+
+“Would you like curtains?”
+
+“Just the bottom half. I want to see the sky.”
+
+### The first week’s repairs
+
+Give the resident a small furnishing budget they can spend directly. Agree on a time to come back, ask permission before entering, and make the second visit optional. Having a home includes the deeply ordinary authority to keep somebody with a clipboard outside it.
 
 ---
 
@@ -391,6 +701,25 @@ A city editor sends a reporter out to learn how many people slept in the square.
 
 “I found a fellow who knows the subject. He wants the money in advance.”
 
+### A small advertisement
+
+**Evil Genius**  
+You’ll get a room faster if you break something expensive.
+
+**Soapy**  
+I’m trying to work out what’s expensive enough.
+
+**A city accountant**  
+Has anybody priced the room by itself?
+
+### Under the classifieds
+
+WANTED. One winter lease. Applicant can supply three references concerning the direction of the wind in Madison Square. Would prefer to discuss the terms indoors. Has no wish to discuss his mother.
+
+### Try the door after dark
+
+Pay for rooms people can enter overnight without a referral or a confession. Give out the address and arrange transport from the square. Make a plan for spring with the tenant long before the winter lease ends. The only newspaper under his coat might then be one he means to finish reading.
+
 ---
 
 <a id="reading-15"></a>
@@ -415,6 +744,29 @@ Still, imagine the dinner conversation the first time one of the diners realizes
 
 Some things have to simmer a very long time out of earshot of the boss.
 
+### Two recipes for silence
+
+**Gratitude**  
+He’s eating beside us. Give him one pleasant dinner.
+
+**Fear**  
+He does the hiring tomorrow.
+
+**Appetite**  
+Who moved the potatoes to his end of the table?
+
+### The cook interrupts
+
+“You gentlemen have arranged to talk over dinner. When am I to make my remarks?”
+
+“When the dishes are done?”
+
+“Very good. Which of you is washing?”
+
+### Give the kitchen a vote
+
+Pay kitchen workers for time spent planning the meals and let them choose their own representative. Set aside money for people between jobs. Keep one place to raise grievances outside the owner’s hearing. Some of the most useful things said over dinner need a little protection on their way back to the mill.
+
 ---
 
 <a id="reading-16"></a>
@@ -438,6 +790,29 @@ There’s still a rather beautiful opportunity open to Godfrey.
 Help make the cottage sound. See that there’s enough land for the garden. Make the arrangements secure even if Eppie spends the rest of her life introducing him to people as Mr. Cass.
 
 It would take some strength to do a fatherly thing and watch another man get called Father in the improved premises.
+
+### An unoccupied chair speaks
+
+**Godfrey’s regret**  
+I’d give anything to sit there just once.
+
+**Eppie’s loyalty**  
+Would you still give it if I never pulled out the chair?
+
+**Silas’s worry**  
+Will she feel she has to ask my leave to know him?
+
+### A fourth place, one afternoon
+
+“If I invited him to tea, Dad, would you mind?”
+
+Silas rubs the table where the cloth has worn thin.
+
+“I might mind a good deal. You can ask him all the same.”
+
+### Keep the deed separate
+
+Settle any gift of land independently of visits. Let Eppie choose how much she wants to learn about her birth family and where to meet. Help Silas find another adult to talk to about his fear of losing her. Eppie has enough to decide without tending two men’s regrets over tea.
 
 ---
 
@@ -465,6 +840,33 @@ The two might still see each other across a field one morning. The shepherd migh
 
 At least one of them could wait till the other waved before he crossed.
 
+### A statement by the open door
+
+**Hunger**  
+You were open.
+
+**The shepherd**  
+I was home.
+
+**The door**  
+Both of you have mistaken me for somebody who can speak for him.
+
+### The shepherd comes back with a neighbor
+
+“Would you like me to go in with you?”
+
+“First I’d like to know whether he’s gone.”
+
+“I’ll look from the rise.”
+
+“And if he’s hungry again tomorrow?”
+
+They stand in the snow a little longer over that one.
+
+### A signal somebody can understand
+
+A village keeping a travelers’ hut could mark the way with pictures of bread and a bed. Keep it supplied through storms and knock before entering. Offer a regular outdoor meeting where a newcomer can learn the local words for welcome, danger and leave me alone. The creature will need all three.
+
 ---
 
 <a id="reading-18"></a>
@@ -490,6 +892,31 @@ I wish one of the children had been on the council. A child might remember the s
 Imagine commissioning the next statue with that effect in mind. A very plain fellow on a low plinth. A plaque giving the annual cost of covering him in gold.
 
 Every year, at the unveiling, the baker gets the check.
+
+### A motion to adjourn
+
+**The Swallow’s loyalty**  
+There’s one more child.
+
+**The Swallow’s body**  
+There’s one more good wind.
+
+**A child**  
+I can show the baker where we live. Let him go.
+
+### The game resumes
+
+“What are you playing?”
+
+“Statues. You stand very still until somebody comes along and takes something off you.”
+
+“Then what?”
+
+“Then you get to run.”
+
+### Let the helper leave
+
+Before winter, pay a second baker and a relief driver to cover illness, bad weather and days off. Ask families which children the morning route misses. Keep a place for them to collect a loaf later. A dependable delivery lets a tired volunteer say goodbye while flying is still possible.
 
 ---
 
@@ -519,6 +946,31 @@ One entirely satisfactory answer would be “I don’t know.” Sissy might even
 
 She’s spent quite enough time crying over missing information it was somebody else’s business to collect.
 
+### An oral examination for Louisa
+
+**Embarrassment**  
+Should I tell her the answer they wanted?
+
+**Affection**  
+She’s crying. I want to get her out of here.
+
+**Curiosity**  
+What if we went back and asked where they keep the fifty millions?
+
+### The first column in Sissy’s ledger
+
+“Shall I write down everybody’s name?”
+
+“What for?”
+
+“So we can tell who’s hungry.”
+
+“We could ask how many people had to leave before they served dinner. We might learn something about the hour.”
+
+### Change one figure together
+
+Invite diners to set the questions and pay them for the work. Try a later meal on the nights shifts run long. Count how many people still miss it and ask why, without requiring names. Bring the answers back to the table where people can dispute them.
+
 ---
 
 <a id="reading-20"></a>
@@ -546,3 +998,26 @@ She can’t possibly be responsible for keeping that vacancy filled. She’ll ne
 That’s when I’d like to come back to the hall where Marilla put down her things.
 
 By now there ought to be a peg there that stays empty when she’s away.
+
+### A vacancy at Green Gables
+
+**Matthew’s hope**  
+I wonder what she’ll say about the road in winter.
+
+**Marilla’s fatigue**  
+And who’ll be getting her boots dry?
+
+**Matthew’s hands**  
+We could manage the boots.
+
+### The quiet ride
+
+One winter evening Anne gets into the sleigh and pulls the rug over her chin. A mile from home she says, “I haven’t anything interesting to tell you.”
+
+“Well, now,” says Matthew, “I was going to tell you something.”
+
+It takes him half a mile to start.
+
+### Divide the work of wanting someone
+
+The adult who delights in the child can take on school runs, wet boots and the cost of help on the farm. Ask the adult doing the daily care where relief is most needed. A child can feel the difference between being welcomed by a household and being somebody’s wonderful idea for somebody else to carry out.
