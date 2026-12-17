@@ -2747,8 +2747,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (37 pages):
+### Added 16 December 2026 (38 pages):
 
+- [Bottom's Dream](a-midsummer-nights-dream-bottoms-dream.md): Nick Bottom the weaver waking in the wood in A Midsummer Night's Dream act 4 scene 1 after a night with a donkey's head as the beloved of the fairy queen, unable to say what his dream was. The page looks at the speech through several lenses, including word by word, food, shelter, deep connection, the weird and the gross, a conversation between a retired upholsterer and a sleep technician, Peter Quince's side, a modern rewrite and a prediction with an alternative route.
 - [Why, I give it her](bleak-house-why-i-give-it-her.md): the brickmaker in Bleak House chapter 8 boasting that he gave his wife Jenny her black eye, while the charity visitor Mrs. Pardiggle reads at the family like a constable and Jenny's baby dies in her lap. The page looks at the scene through several lenses, including word by word, every harm in the room, where the violence grew from, the wife's hand over her eye, a conversation between Mr. Cuthbert Fennimore and Ruth Mbeki-Lawson, the mother's side, a modern rewrite and a prediction with an alternative route.
 - [The vile blows and buffets of the world](macbeth-the-vile-blows-and-buffets-of-the-world.md): Macbeth in Act 3 Scene 1 telling two poor, beaten-down men that Banquo caused their ruin, ranking them like dogs, and hiring them to kill Banquo and his son Fleance. The page looks at the scene through several lenses, including word by word, every harm in the scene, where the violence grew from, a conversation between Mr. Lucian Marchetti and Delphine Ogunleye, Fleance's side, a modern rewrite and a prediction with an alternative route.
 - [Stop before you spill my blood](oliver-twist-stop-before-you-spill-my-blood.md): Nancy begging Bill Sikes for her life in chapter 47 of Oliver Twist, after Fagin has fed his rage all night and told him at the door not to be "too violent for safety." The page looks at the scene through several lenses, including word by word, every harm in the chapter, where the violence grew from, Nancy's plea, a conversation between Mr. Vincent Larkhall and Maribel Asante, Nancy's side, a modern rewrite and a prediction with an alternative route.
@@ -3975,6 +3976,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [It is an heretic that makes the fire](the-winters-tale-it-is-an-heretic-that-makes-the-fire.md) answers the question inside King Leontes's baseless jealous rage, and honors Paulina, who carried his newborn daughter into his chamber and named his cruelty without calling him a name.
 - [Dwell I but in the suburbs of your good pleasure?](julius-caesar-the-suburbs-of-your-good-pleasure.md) answers Portia's plea to Brutus, kept at the edges of his heart while he plots, and what letting a partner into the struggle could have sounded like. A later section looks at Brutus's speech asking the conspirators to carve Caesar as a dish fit for the gods so they will be called purgers, not murderers, and follows it to the mob tearing Cinna the poet apart, through several lenses, including word by word, every harm the words led to, where the violence grew from, the isolation in Brutus's house, a conversation between Mr. Lucius Fairweather and Tess Okonkwo, Cinna's side, a modern rewrite and a prediction with an alternative route.
 - [I am your spaniel](a-midsummer-nights-dream-i-am-your-spaniel.md) answers Helena's offer to be treated like a beaten dog by the man who left her, as an advice column about the unworthiness underneath and never accepting harm as the price of love.
+- [Bottom's Dream](a-midsummer-nights-dream-bottoms-dream.md): Nick Bottom the weaver waking in the wood in A Midsummer Night's Dream act 4 scene 1 after a night with a donkey's head as the beloved of the fairy queen, unable to say what his dream was. The page looks at the speech through several lenses, including word by word, food, shelter, deep connection, the weird and the gross, a conversation between a retired upholsterer and a sleep technician, Peter Quince's side, a modern rewrite and a prediction with an alternative route.
 - [Call me a fool](much-ado-about-nothing-call-me-a-fool.md) walks through Hero's public shaming at the altar, abandoned even by her father, and the friar who believed her because he watched her face instead of listening to the powerful.
 - [Patch grief with proverbs](much-ado-about-nothing-patch-grief-with-proverbs.md): Leonato in Much Ado About Nothing act 5 scene 1 telling his brother that men speak comfort to grief they never felt and demanding no more counsel, then hearing a call for revenge, with an imagined home health aide whose son was jailed and who gets only sayings from everyone around her. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Dressed in a little brief authority](measure-for-measure-a-little-brief-authority.md) answers the question inside Isabella's speech to the deputy who would execute her brother under a long-ignored law, about ordinary people handed power over lives.
@@ -11720,6 +11722,26 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > TROILUS. Hector is gone.
 > Who shall tell Priam so, or Hecuba?
+
+## A Midsummer Night's Dream, by William Shakespeare, Bottom's Dream:
+
+### Act 3, Scene 1:
+
+> SNOUT. O Bottom, thou art changed! What do I see on thee?
+
+> QUINCE. Bless thee, Bottom! bless thee! Thou art translated.
+
+> BOTTOM. And yet, to say the truth, reason and love keep little company together nowadays.
+
+### Act 4, Scene 1:
+
+> BOTTOM. I must to the barber's, monsieur, for methinks I am marvellous hairy about the face; and I am such a tender ass, if my hair do but tickle me, I must scratch.
+
+> BOTTOM. Methinks I have a great desire to a bottle of hay: good hay, sweet hay, hath no fellow.
+
+> BOTTOM. I have had a most rare vision. I have had a dream, past the wit of man to say what dream it was. Man is but an ass if he go about to expound this dream.
+
+> BOTTOM. The eye of man hath not heard, the ear of man hath not seen, man's hand is not able to taste, his tongue to conceive, nor his heart to report, what my dream was.
 
 
 ---

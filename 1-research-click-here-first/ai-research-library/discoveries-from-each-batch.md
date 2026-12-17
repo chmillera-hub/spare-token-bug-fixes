@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 294: a dream with no bottom and a weaver who asked for hay:
+
+- **Every sense scrambled by wonder:** in A Midsummer Night's Dream Bottom wakes saying "The eye of man hath not heard, the ear of man hath not seen," and "Man is but an ass if he go about to expound this dream," the best joke in the play, since he was an ass a minute ago and does not know it.
+- **Receiving love without needing to understand it:** adored by a fairy queen, Bottom asks only for "good hay, sweet hay," a scratch from Cobweb, and says "reason and love keep little company together nowadays," which shows a person who can accept love as it is offered.
+- **The dream as a reaching-out:** in the new conversation a sleep technician says that the strangest waking dreams are usually about being looked at kindly and fed, so the answer to "nobody will understand" is "Tell me everything, even the parts that don't make sense," while the page also notes that Titania's love was a potion forced on her by her husband.
+
 ## Run 293: an unarmed man killed by a crowd for one warrior's fame:
 
 - **Fame won with other men's spears:** in Troilus and Cressida Hector says "I am unarm'd; forego this vantage, Greek," and Achilles answers "Strike, fellows, strike; this is the man I seek," then has his soldiers shout that he killed Hector and ties the body to his horse's tail.

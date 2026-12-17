@@ -1871,3 +1871,23 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > TROILUS. Hector is gone.
 > Who shall tell Priam so, or Hecuba?
+
+## A Midsummer Night's Dream, by William Shakespeare, Bottom's Dream:
+
+### Act 3, Scene 1:
+
+> SNOUT. O Bottom, thou art changed! What do I see on thee?
+
+> QUINCE. Bless thee, Bottom! bless thee! Thou art translated.
+
+> BOTTOM. And yet, to say the truth, reason and love keep little company together nowadays.
+
+### Act 4, Scene 1:
+
+> BOTTOM. I must to the barber's, monsieur, for methinks I am marvellous hairy about the face; and I am such a tender ass, if my hair do but tickle me, I must scratch.
+
+> BOTTOM. Methinks I have a great desire to a bottle of hay: good hay, sweet hay, hath no fellow.
+
+> BOTTOM. I have had a most rare vision. I have had a dream, past the wit of man to say what dream it was. Man is but an ass if he go about to expound this dream.
+
+> BOTTOM. The eye of man hath not heard, the ear of man hath not seen, man's hand is not able to taste, his tongue to conceive, nor his heart to report, what my dream was.
