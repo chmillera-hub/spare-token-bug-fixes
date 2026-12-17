@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 291: soldiers laughing as they aimed at a child:
+
+- **A child shot twice:** in Les Misérables "The National Guardsmen and the soldiers laughed as they took aim at him," and after the first bullet the wounded boy sat up singing until "A second bullet from the same marksman stopped him short."
+- **Adults who let a child walk into gunfire:** the rebels "did not dare to shout to him to return," and the narrator calls it "a charming and terrible sight" and "a fearful game," words that can turn a homeless child gathering ammunition among corpses into a heroic image.
+- **Belonging as the thing he was looking for:** in the new conversation a woman put out on the streets at ten says a child that alone will walk into bullets for any group that lets him belong, and answers with a bed, soup and an adult who knows his name long before any street turns into a battle.
+
 ## Run 290: a sigh turned into a sword:
 
 - **An order that is never spoken:** in Richard II the new king asks twice "Have I no friend will rid me of this living fear?", and Exton, reading a glance as a request, decides "I am the King's friend, and will rid his foe," renaming murder as friendship.

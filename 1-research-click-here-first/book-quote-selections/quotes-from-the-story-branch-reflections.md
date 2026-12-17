@@ -1804,3 +1804,24 @@ Quotes from public domain books that the AI research library revisited with a se
 > KING HENRY. They love not poison that do poison need,
 > Nor do I thee. Though I did wish him dead,
 > I hate the murderer, love him murdered.
+
+## Les Misérables, by Victor Hugo, In the elephant:
+
+### Volume V, Book First, Chapter XV, Gavroche Outside:
+
+> "What are you doing there?" asked Courfeyrac.
+>
+> Gavroche raised his face:—
+>
+> "I'm filling my basket, citizen."
+
+> They did not dare to shout to him to return from the barricade, which was quite near, for fear of attracting attention to him.
+
+> "Joy is my character,
+> 'Tis the fault of Voltaire;
+> Misery is my trousseau,
+> 'Tis the fault of Rousseau."
+
+> The National Guardsmen and the soldiers laughed as they took aim at him.
+
+> He did not finish. A second bullet from the same marksman stopped him short. This time he fell face downward on the pavement, and moved no more. This grand little soul had taken its flight.

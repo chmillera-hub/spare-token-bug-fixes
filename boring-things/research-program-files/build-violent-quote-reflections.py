@@ -46,6 +46,7 @@ PAGES = [
     ('macbeth-the-vile-blows-and-buffets-of-the-world.md', 'Macbeth, by William Shakespeare'),
     ('cymbeline-here-is-money-for-my-meat.md', 'Cymbeline, by William Shakespeare'),
     ('king-richard-ii-a-strange-brooch-in-this-all-hating-world.md', 'King Richard II, by William Shakespeare'),
+    ('les-miserables-in-the-elephant.md', 'Les Misérables, by Victor Hugo'),
 ]
 readme = open(os.path.join(LIB, 'README.md'), encoding='utf-8').read()
 out = ["# Violent quote reflections so far\n",
