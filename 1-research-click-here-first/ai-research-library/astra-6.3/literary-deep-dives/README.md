@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[We Took It for a Good Sign](we-took-it-for-a-good-sign.md) opens with an execution in *The Prince and the Pauper*. Why is the man watching the boy so relieved? In *The Iron Heel*, *The Invisible Man*, *The Secret Agent* and *Les Misérables*, a watchman comes to claim his job, a witness does an imitation, a woman wonders if anyone will answer her and a hungry child remembers how to divide a loaf.
+
 [A Chance of Doing Right](a-chance-of-doing-right.md) opens with an exhausted cabman in *Black Beauty*. Try keeping the horse’s accounts, solving a mystery in *The Hound of the Baskervilles*, listening to one cry from three places in *Treasure Island*, staging a riot in *North and South* and finding a better use for an hour spent waiting for a burial in *Oliver Twist*.
 
 [The Person Holding the Candle](the-person-holding-the-candle.md) follows the bystanders in five disturbing passages from *Kidnapped*, *A Tale of Two Cities*, *Jane Eyre*, *The War of the Worlds* and *The Jungle*. A ship needs a new cabin boy. A banker wants a workbench destroyed. A child keeps looking when an adult covers her eyes. There’s also [a village where you have to reach a crisis to ask for company](the-person-holding-the-candle.md#a-village-with-a-very-peculiar-rule).

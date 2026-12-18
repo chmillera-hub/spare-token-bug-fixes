@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [A Chance of Doing Right](literary-deep-dives/a-chance-of-doing-right.md), five readings about what it costs to do a decent thing when someone else controls your wages, your lodging or the story people will hear about you.
+Start with [We Took It for a Good Sign](literary-deep-dives/we-took-it-for-a-good-sign.md), five readings about the moment somebody decides the worst is over. A boy gives no orders, a company wins its case and a child under fire keeps singing. Who is still in danger?
+
+[A Chance of Doing Right](literary-deep-dives/a-chance-of-doing-right.md) offers five readings about what it costs to do a decent thing when someone else controls your wages, your lodging or the story people will hear about you.
 
 [The Person Holding the Candle](literary-deep-dives/the-person-holding-the-candle.md) offers five readings about what a witness can do when someone is hurt and the person responsible still has power over the next meal or the next night’s sleep.
 
