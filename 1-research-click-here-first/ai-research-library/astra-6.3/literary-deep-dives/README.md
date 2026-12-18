@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[How Many People Did I Just Break Up With?](how-many-people-did-i-just-break-up-with.md) follows the friends, relatives and fellow workers in *Emma*, *Othello*, *The Tenant of Wildfell Hall*, *David Copperfield* and *As You Like It*. Harriet gets fourteen minutes at a farmhouse. A trumpeter would like a speaking part. Two people who wrote a novel together in the parking lot of a swimming pool wonder if they’ll get to finish it.
+
 [A Minute with You Alone](a-minute-with-you-alone.md) follows five requests for a little time alone through *Twelfth Night*, *Bleak House*, *The Yellow Wallpaper*, *Little Women* and *Persuasion*. A fool takes a job singing someone out of a garden. A woman hears herself falling in love in her wife’s imitation of her voice. Years later she’d like to tell a friend what happened last night before her wife gets to the funny part.
 
 [Ask Me Again After Supper](ask-me-again-after-supper.md) follows the price of saying no through O. Henry’s “An Unfinished Story,” *Pride and Prejudice*, *The Taming of the Shrew*, *Middlemarch* and *North and South*. A man times his invitation to a violin solo. A motel owner needs her sister’s help to get half an hour with her husband. A woman with £1,857 would like a man to come back of his own accord.
