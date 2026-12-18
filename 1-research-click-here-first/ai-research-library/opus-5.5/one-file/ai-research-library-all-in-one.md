@@ -67,6 +67,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - anne-of-green-gables-nobody-wanted-me-even-then.md
 - anne-of-green-gables-not-dressed-like-the-other-girls.md
 - anne-of-green-gables-rather-than-a-dozen-boys.md
+- antony-and-cleopatra-made-not-the-match.md
 - antony-and-cleopatra-tend-me-tonight.md
 - antony-and-cleopatra-thou-mine-of-bounty.md
 - are-there-no-prisons.md
@@ -241,6 +242,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - jane-eyre-you-starve-their-immortal-souls.md
 - jonathans-emotional-family-at-the-castle-window.md
 - julius-caesar-a-friend-should-bear-his-friends-infirmities.md
+- julius-caesar-ambitions-debt-is-paid.md
 - julius-caesar-the-suburbs-of-your-good-pleasure.md
 - keep-it-in-your-pants-and-the-enforced-distance-at-work.md
 - king-henry-iv-part-1-banish-plump-jack.md
@@ -321,6 +323,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - moby-dick-not-my-commanders-vengeance.md
 - more-generations-under-one-roof.md
 - much-ado-about-nothing-call-me-a-fool.md
+- much-ado-about-nothing-not-for-the-wide-world.md
 - much-ado-about-nothing-patch-grief-with-proverbs.md
 - much-ado-about-nothing-write-me-down-an-ass.md
 - naming-a-feeling-out-loud-calms-the-body.md
@@ -489,12 +492,14 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-winters-tale-it-is-an-heretic-that-makes-the-fire.md
 - the-winters-tale-the-child-bed-privilege-denied.md
 - the-wish-list-typed-into-a-server-farm.md
+- the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md
 - three-days-to-grieve.md
 - three-men-in-a-boat-the-first-turning-to-the-right.md
 - three-men-in-a-boat-you-leave-that-to-me.md
 - timon-of-athens-mouth-friends.md
 - timon-of-athens-we-are-fellows-still.md
 - touch-starvation-and-why-affectionate-touch-matters.md
+- treasure-island-not-one-would-help-us.md
 - troilus-and-cressida-alms-for-oblivion.md
 - turned-away-for-keeping-a-pet.md
 - twelfth-night-i-am-not-mad.md
@@ -576,8 +581,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (24 pages):
+### Added 17 December 2026 (29 pages):
 
+- [Not for the wide world](much-ado-about-nothing-not-for-the-wide-world.md): a mega deep dive on Hero shamed at her own wedding in Much Ado About Nothing act 4 scene 1 where her father wishes her dead and threatens her with his own hands and a friar hides her away and Beatrice asks Benedick to kill Claudio and Benedick first refuses. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Help me and I will help you](the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md): a mega deep dive on the Wizard of Oz in chapter 11 demanding that Dorothy kill the Wicked Witch of the West as the price of her way home and then making the same demand of the Scarecrow and the Tin Woodman and the Lion while wearing four different shapes. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Not one would help us to defend the inn](treasure-island-not-one-would-help-us.md): a mega deep dive on a hamlet refusing to walk back with Jim Hawkins and his widowed mother in Treasure Island chapters 4 and 5 while the mother counts out the dead captain's debt and Blind Pew's gang tears the inn apart and Pew dies under a horse after his own crew abandons him. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [I that do bring the news made not the match](antony-and-cleopatra-made-not-the-match.md): a mega deep dive on Cleopatra beating and dragging a messenger and drawing a knife on him for reporting Antony's marriage in Antony and Cleopatra act 2 scene 5 while her servant Charmian tells her the man is innocent. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Ambition's debt is paid](julius-caesar-ambitions-debt-is-paid.md): a mega deep dive on the killing of Caesar in Julius Caesar act 3 scene 1 where a plea for a banished brother's return becomes cover for the knives and the killers bathe their hands in blood while crying peace and freedom. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [A plague o' both your houses](romeo-and-juliet-a-plague-o-both-your-houses.md): a mega deep dive on the street fight in Romeo and Juliet Act 3, Scene 1, where Romeo answers Tybalt's insult with love, Mercutio calls the peace "vile submission" and draws, Romeo steps between the swords and Mercutio is stabbed under his arm, and grief turns into the killing of Tybalt and Romeo's exile. Part of a batch on violent passages read through a radically nonviolent, pro-human lens, the page keeps pulling from the same passage through Benvolio's advice to reason coldly in private, pride in front of watchers, a peace that fails because its reason is secret, a culture that calls calm shameful, the danger of stepping between blades, a dying man's curse on both families' leaders and his request for "some house," Romeo turning on his own gentleness, a nonviolent move tested at every turn, an evil genius and a community worker on a street corner, Tybalt's side, two strangers in an emergency room and a prediction with an alternative route.
 - [You was favoured, and he was bullied and beat](great-expectations-you-was-favoured.md): a mega deep dive on Orlick tying Pip up beside a lime kiln in Great Expectations chapter 53, threatening to kill him and burn his body and confessing to an earlier attack on Pip's sister, while blaming Pip for every loss in his life. The page names the violence plainly and traces the losses beneath the grudge through many lenses, including a plan made in isolation with no brakes, calling a man a wolf to make killing feel allowed, a job lost with no path to another, a woman's no with nobody to grieve it with, Pip's dread of being misremembered after death, Pip's own wish to kill, drink used to drown hesitation, blame moved onto the victim, a fight at the forge that ended with a shared pot of beer, a nonviolent move tested at every turn, an evil genius in a late-night voice chat and a retired union steward, Biddy's side and a prediction with an alternative route.
 - [You've learned your place, and I know mine](the-call-of-the-wild-a-man-with-a-club.md): a mega deep dive on Buck, a stolen dog shipped north for two days without water, beaten unconscious by a calm man in a red sweater and then fed water and meat from the same hand, in The Call of the Wild chapter 1. The page reads the beating as a mirror of how people are broken through deprivation, violence and controlled food, through many lenses, including thirst as the first violence, men taunting a trapped animal, the bystanders on the wall, calm that is not nonviolence, a trade name for cruelty, the euphemism of "our little ruction," the key-holder who controls the water, beaten but not broken, the club named as a man's choice rather than law, fawning, obeying and refusing as equal survival strategies, a nonviolent move tested at every turn, an evil genius warehouse manager and a workers' center volunteer, the red sweater's side and a prediction with an alternative route.
@@ -1880,6 +1890,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Not for the wide world](much-ado-about-nothing-not-for-the-wide-world.md): a mega deep dive on Hero shamed at her own wedding in Much Ado About Nothing act 4 scene 1 where her father wishes her dead and threatens her with his own hands and a friar hides her away and Beatrice asks Benedick to kill Claudio and Benedick first refuses. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Help me and I will help you](the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md): a mega deep dive on the Wizard of Oz in chapter 11 demanding that Dorothy kill the Wicked Witch of the West as the price of her way home and then making the same demand of the Scarecrow and the Tin Woodman and the Lion while wearing four different shapes. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Not one would help us to defend the inn](treasure-island-not-one-would-help-us.md): a mega deep dive on a hamlet refusing to walk back with Jim Hawkins and his widowed mother in Treasure Island chapters 4 and 5 while the mother counts out the dead captain's debt and Blind Pew's gang tears the inn apart and Pew dies under a horse after his own crew abandons him. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [I that do bring the news made not the match](antony-and-cleopatra-made-not-the-match.md): a mega deep dive on Cleopatra beating and dragging a messenger and drawing a knife on him for reporting Antony's marriage in Antony and Cleopatra act 2 scene 5 while her servant Charmian tells her the man is innocent. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Ambition's debt is paid](julius-caesar-ambitions-debt-is-paid.md): a mega deep dive on the killing of Caesar in Julius Caesar act 3 scene 1 where a plea for a banished brother's return becomes cover for the knives and the killers bathe their hands in blood while crying peace and freedom. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [A plague o' both your houses](romeo-and-juliet-a-plague-o-both-your-houses.md): a mega deep dive on the street fight in Romeo and Juliet Act 3, Scene 1, where Romeo answers Tybalt's insult with love, Mercutio calls the peace "vile submission" and draws, Romeo steps between the swords and Mercutio is stabbed under his arm, and grief turns into the killing of Tybalt and Romeo's exile. Part of a batch on violent passages read through a radically nonviolent, pro-human lens, the page keeps pulling from the same passage through Benvolio's advice to reason coldly in private, pride in front of watchers, a peace that fails because its reason is secret, a culture that calls calm shameful, the danger of stepping between blades, a dying man's curse on both families' leaders and his request for "some house," Romeo turning on his own gentleness, a nonviolent move tested at every turn, an evil genius and a community worker on a street corner, Tybalt's side, two strangers in an emergency room and a prediction with an alternative route.
 - [You was favoured, and he was bullied and beat](great-expectations-you-was-favoured.md): a mega deep dive on Orlick tying Pip up beside a lime kiln in Great Expectations chapter 53, threatening to kill him and burn his body and confessing to an earlier attack on Pip's sister, while blaming Pip for every loss in his life. The page names the violence plainly and traces the losses beneath the grudge through many lenses, including a plan made in isolation with no brakes, calling a man a wolf to make killing feel allowed, a job lost with no path to another, a woman's no with nobody to grieve it with, Pip's dread of being misremembered after death, Pip's own wish to kill, drink used to drown hesitation, blame moved onto the victim, a fight at the forge that ended with a shared pot of beer, a nonviolent move tested at every turn, an evil genius in a late-night voice chat and a retired union steward, Biddy's side and a prediction with an alternative route.
 - [You've learned your place, and I know mine](the-call-of-the-wild-a-man-with-a-club.md): a mega deep dive on Buck, a stolen dog shipped north for two days without water, beaten unconscious by a calm man in a red sweater and then fed water and meat from the same hand, in The Call of the Wild chapter 1. The page reads the beating as a mirror of how people are broken through deprivation, violence and controlled food, through many lenses, including thirst as the first violence, men taunting a trapped animal, the bystanders on the wall, calm that is not nonviolence, a trade name for cruelty, the euphemism of "our little ruction," the key-holder who controls the water, beaten but not broken, the club named as a man's choice rather than law, fawning, obeying and refusing as equal survival strategies, a nonviolent move tested at every turn, an evil genius warehouse manager and a workers' center volunteer, the red sweater's side and a prediction with an alternative route.
@@ -2414,6 +2429,18 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, fifth batch on violent and disturbing passages played as flourishing games: a bride shamed at the altar and a wizard demanding a killing and a widow counting coins while pirates close in and a queen beating a messenger and senators kneeling with knives:
+
+- **The weapon hides inside the plea:** the conspirators in Julius Caesar kneel to ask for a banished brother's return so their knives can get within reach which means violence dressed as a request for someone's home poisons every sincere request that follows.
+- **Powerful people send others to do the violence:** the Wizard of Oz admits he cannot kill the Witch himself and sends Dorothy and her friends while holding their deepest needs as payment which means a demand for violence often travels downward from the person with the most power to the people with the least.
+- **The opponent changes faces and keeps the demand:** the Wizard appears as a Head and a Lady and a Beast and a Ball of Fire and names the same price each time which means an intelligent opponent can change every surface tactic while the core demand stays fixed so a strong answer has to address the demand itself.
+- **Fear trains truth-tellers into flatterers:** Cleopatra's messenger is beaten for reporting a marriage and later receives gold for describing Octavia as dull which means a household ruled by fear teaches every servant that truth earns blows and flattery earns gold.
+- **One bystander's sentence can open a gap:** Charmian's plain words that the man is innocent are the first thing that slows Cleopatra's rage which means a person close to someone in a violent fury can sometimes interrupt with one sentence naming the harmed person's innocence.
+- **Frightened neighbours hand over tools instead of company:** the hamlet in Treasure Island gives Jim a loaded pistol and promises horses and then stays indoors which means frightened people often offer weapons and messengers while keeping their own bodies behind their doors and a plain request for two companions might have changed the night.
+- **Violence wears the words of peace:** Brutus calls a stabbing the payment of ambition's debt and the conspirators wave bloody swords while crying peace and freedom which means translating a slogan into the concrete harm the slogan covers is one of the strongest nonviolent moves a reader can make.
+- **A threat can turn a home into the most dangerous place:** Leonato threatens his daughter's life after a public accusation which means a person's own roof can turn deadly in a minute and a second roof such as the friar's hiding place is the move that keeps the person alive.
+- **Abandonment falls on the violent too:** Pew's crew leaves him alone on the road in front of the galloping horses after he beats them with his stick which means the people who use violence often lose their own last companions and a pro-human page refuses to cheer even that loss.
 
 ## Flourishing game sections added to all twenty mega deep dives:
 
@@ -9968,6 +9995,305 @@ One misreading worth avoiding is the idea that Anne owed Matthew a boy's labor t
 *Afterward:* Lawmakers and officials who set disability payments below the cost of rent choose to make a disabled person's housing depend entirely on another person staying, which turns every dropped glass into a frightening calculation about where she'd sleep if her husband left. That dependency can push disabled people to apologize constantly and shrink themselves out of fear. Matthew's "rather have you than a dozen boys" and Teo's "I married you" both answer the hidden fear directly, and the Saturday tamale lessons show how a person who can no longer do a task with their hands can still pass on everything their hands knew.
 
 Source: L. M. Montgomery, Anne of Green Gables (1908), chapter 36, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45, and in full at [source-texts/anne-of-green-gables.txt](../source-texts/anne-of-green-gables.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/antony-and-cleopatra-made-not-the-match.md
+
+# I that do bring the news made not the match
+
+**Emotional energy:** Glittering and then savage because a queen who has been waiting for word from her lover greets a messenger with promises of gold and pearls and then learns from the same messenger that her lover has married another woman and beats the man to the floor and drags him by the hair and threatens him with wire and brine and draws a knife until the messenger runs for his life and the queen's own servant reminds her that the man is innocent.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what the messenger and the queen and her servants needed and how grief turned into violence against the bearer of news and what moves could have kept the messenger's mind and body safe while the queen's pain found a listener.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Shakespeare's words apart from mine. The page names the beating and the knife plainly and does not dwell on wounds.
+
+1. [The passage](#the-passage)
+2. [Thou kill'st thy mistress](#thou-killst-thy-mistress)
+3. [Down thy ill-uttering throat](#down-thy-ill-uttering-throat)
+4. [The good and bad together](#the-good-and-bad-together)
+5. [Bound unto Octavia](#bound-unto-octavia)
+6. [Whipped with wire and stewed in brine](#whipped-with-wire-and-stewed-in-brine)
+7. [I that do bring the news made not the match](#i-that-do-bring-the-news-made-not-the-match)
+8. [A province I will give thee](#a-province-i-will-give-thee)
+9. [Nay then I'll run](#nay-then-ill-run)
+10. [Keep yourself within yourself](#keep-yourself-within-yourself)
+11. [Some innocents scape not the thunderbolt](#some-innocents-scape-not-the-thunderbolt)
+12. [These hands do lack nobility](#these-hands-do-lack-nobility)
+13. [A rehearsal in the palace](#a-rehearsal-in-the-palace)
+14. [The flourishing game in the palace at Alexandria](#the-flourishing-game-in-the-palace-at-alexandria)
+15. [An evil genius and a speaker at a call centre](#an-evil-genius-and-a-speaker-at-a-call-centre)
+16. [Through the messenger's side](#through-the-messengers-side)
+17. [Prediction and alternative route](#prediction-and-alternative-route)
+18. [Gold for a round face](#gold-for-a-round-face)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Antony and Cleopatra* · Act II Scene V · Alexandria · A Room in the Palace**
+
+Cleopatra is the Queen of Egypt and Mark Antony is one of the three men who rule the Roman world and the two are lovers. Antony has gone back to Rome to deal with a war and a quarrel with his fellow ruler Octavius Caesar and to patch the quarrel Antony has agreed to marry Caesar's sister Octavia. Cleopatra does not know about the marriage. She waits in her palace in Alexandria with her waiting-women Charmian and Iras and passes the hours remembering days with Antony. A messenger arrives from Italy.
+
+[Read lines 1944–2097 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/antony-and-cleopatra.txt#L1944-L2097) · [Project Gutenberg 1534](https://www.gutenberg.org/ebooks/1534)
+
+> MESSENGER.
+> Madam, madam—
+>
+> CLEOPATRA.
+> Antony’s dead! If thou say so, villain,
+> Thou kill’st thy mistress. But well and free,
+> If thou so yield him, there is gold, and here
+> My bluest veins to kiss, a hand that kings
+> Have lipped, and trembled kissing.
+>
+> MESSENGER.
+> First, madam, he’s well.
+>
+> CLEOPATRA.
+> Why, there’s more gold.
+> But sirrah, mark, we use
+> To say the dead are well. Bring it to that,
+> The gold I give thee will I melt and pour
+> Down thy ill-uttering throat.
+>
+> MESSENGER.
+> Good madam, hear me.
+>
+> CLEOPATRA.
+> Well, go to, I will.
+> But there’s no goodness in thy face if Antony
+> Be free and healthful. So tart a favour
+> To trumpet such good tidings! If not well,
+> Thou shouldst come like a Fury crowned with snakes,
+> Not like a formal man.
+>
+> MESSENGER.
+> Will’t please you hear me?
+>
+> CLEOPATRA.
+> I have a mind to strike thee ere thou speak’st.
+> Yet if thou say Antony lives, is well,
+> Or friends with Caesar, or not captive to him,
+> I’ll set thee in a shower of gold and hail
+> Rich pearls upon thee.
+>
+> MESSENGER.
+> Madam, he’s well.
+>
+> CLEOPATRA.
+> Well said.
+>
+> MESSENGER.
+> And friends with Caesar.
+>
+> CLEOPATRA.
+> Th’ art an honest man.
+>
+> MESSENGER.
+> Caesar and he are greater friends than ever.
+>
+> CLEOPATRA.
+> Make thee a fortune from me.
+>
+> MESSENGER.
+> But yet, madam—
+>
+> CLEOPATRA.
+> I do not like “But yet”, it does allay
+> The good precedence. Fie upon “But yet”!
+> “But yet” is as a gaoler to bring forth
+> Some monstrous malefactor. Prithee, friend,
+> Pour out the pack of matter to mine ear,
+> The good and bad together: he’s friends with Caesar,
+> In state of health, thou say’st; and, thou say’st, free.
+>
+> MESSENGER.
+> Free, madam? No. I made no such report.
+> He’s bound unto Octavia.
+>
+> CLEOPATRA.
+> I am pale, Charmian.
+>
+> MESSENGER.
+> Madam, he’s married to Octavia.
+>
+> CLEOPATRA.
+> The most infectious pestilence upon thee!
+>
+>  [_Strikes him down._]
+>
+> MESSENGER.
+> Good madam, patience.
+>
+> CLEOPATRA.
+> What say you?
+>
+>  [_Strikes him again._]
+>
+> Hence, horrible villain, or I’ll spurn thine eyes
+> Like balls before me! I’ll unhair thy head!
+>
+>  [_She hales him up and down._]
+>
+> Thou shalt be whipped with wire and stewed in brine,
+> Smarting in ling’ring pickle.
+>
+> MESSENGER.
+> Gracious madam,
+> I that do bring the news made not the match.
+>
+> CLEOPATRA.
+> Say ’tis not so, a province I will give thee,
+> And make thy fortunes proud. The blow thou hadst
+> Shall make thy peace for moving me to rage,
+> And I will boot thee with what gift beside
+> Thy modesty can beg.
+>
+> MESSENGER.
+> He’s married, madam.
+>
+> CLEOPATRA.
+> Rogue, thou hast lived too long.
+>
+>  [_Draws a knife._]
+>
+> MESSENGER.
+> Nay then I’ll run.
+> What mean you, madam? I have made no fault.
+>
+>  [_Exit._]
+>
+> CHARMIAN.
+> Good madam, keep yourself within yourself.
+> The man is innocent.
+>
+> CLEOPATRA.
+> Some innocents ’scape not the thunderbolt.
+> Melt Egypt into Nile, and kindly creatures
+> Turn all to serpents! Call the slave again.
+> Though I am mad, I will not bite him. Call!
+>
+> CHARMIAN.
+> He is afeard to come.
+>
+> CLEOPATRA.
+> I will not hurt him.
+>
+>  [_Exit Charmian._]
+>
+> These hands do lack nobility that they strike
+> A meaner than myself, since I myself
+> Have given myself the cause.
+
+### Thou kill'st thy mistress:
+
+Cleopatra greets the messenger by saying that if he reports Antony dead he kills his mistress which means the queen hands the messenger responsibility for the news before he has spoken a word. The greeting turns the messenger into the cause of whatever the news contains because a queen with power over his life tells him that bad tidings from his mouth will count as an attack on her. In the same breath Cleopatra offers gold and her hand to kiss if Antony is well and free which means the messenger hears a reward for good news and a sentence for bad news before he can choose his first word. A person carrying news to someone with massive power often stands in exactly this place because the person's safety depends on a story that someone else wrote far away. The messenger's first need in the scene is plain because the messenger needs to be heard as a carrier and not as the author of what he carries.
+
+### Down thy ill-uttering throat:
+
+Cleopatra warns that people say the dead are well and that if the messenger means Antony is dead she will melt the gold she gave him and pour it down his ill-uttering throat. The threat is torture described in detail before any news arrives which means the queen sets the terms of the conversation with a picture of molten metal in a man's throat. The page names the threat plainly because a servant standing before a queen who controls guards and executioners has every reason to believe such a threat. The threat also shows how dread can arrive before facts because Cleopatra's mind has already rushed to the worst news and her fear has already found a target. A reader can feel the messenger's position tighten because the man must now deliver mixed news to someone who has promised pain for the bad half.
+
+### The good and bad together:
+
+The messenger begins carefully by saying Antony is well and friends with Caesar and Cleopatra rewards each phrase until the messenger says but yet. Cleopatra says she does not like the words but yet because those words act like a jailer bringing forth some monstrous criminal and she begs the messenger to pour out the good and bad together. The request sounds like an invitation to speak freely and the scene shows that the invitation has a trap inside because the bad half is about to be punished with blows. A person who says tell me everything while holding a weapon has not made speaking safe because the speaker can see the weapon the whole time. The queen's request shows a deep need under the threats since Cleopatra wants the whole truth about the man she loves and the same queen has made the truth dangerous to deliver.
+
+### Bound unto Octavia:
+
+The messenger says Antony is not free and is bound unto Octavia and then says plainly that Antony is married to Octavia. The news reveals a choice made far away by powerful men because Antony and Caesar arranged the marriage in Rome to hold their alliance together and nobody asked Cleopatra or perhaps Octavia what either woman needed. Octavia is a person in the story who was handed to a husband as a seal on a political deal which means Octavia's own need for a home with a person who knows her heart was traded for peace between two rulers. Cleopatra's first words after the news are that she is pale and she says this to her servant Charmian which means the queen's body speaks before the queen's anger does. The paleness is the moment of grief in the scene because the news lands in Cleopatra's body as a loss before Cleopatra turns the loss into blows.
+
+### Whipped with wire and stewed in brine:
+
+Cleopatra curses the messenger and strikes him down and strikes him again and drags him up and down by the hair and threatens to spurn his eyes like balls and to have him "whipped with wire and stewed in brine" which means a queen beats a servant on the floor of her palace for reporting a marriage he did not make. The page names the violence plainly because a person's body is being struck and dragged and threatened with torture in front of witnesses who serve the same queen. Grief explains where the energy arose and grief does not excuse the blows because Cleopatra chose to aim her pain at the one person in the room who could not hit back. A household that watches the most powerful person beat a servant learns a lesson about what happens to anyone who brings unwelcome truth. Every servant in that palace depends on the queen for food and shelter which means every servant watching the beating also learned that the roof over each head could turn violent in a moment.
+
+### I that do bring the news made not the match:
+
+The messenger answers the blows with the clearest sentence in the scene because he says "I that do bring the news made not the match" which means the man separates himself from the harm he reported. The sentence is a nonviolent move made under attack because the messenger neither strikes back nor begs for mercy and instead names the plain fact that a carrier is not a cause. The messenger also says "Good madam" again and again and asks for patience which means the man keeps addressing the queen with respect while she harms him. A person in that position faces a terrible choice because respect may calm the attacker and respect may also teach the attacker that the victim will take the blows quietly. The messenger's words matter because the words give every later reader a sentence that can be spoken to anyone who blames a messenger: the person bringing the news did not make the news.
+
+### A province I will give thee:
+
+Cleopatra changes tactics and offers the messenger a province and a proud fortune if he will say the news is not true and promises that the blow he received will make peace for moving her to rage. The offer is a bribe to lie because the queen will pay a fortune for a falsehood after beating the man for the truth. A powerful person who rewards lies and punishes truth trains everyone around her to lie because servants learn quickly which words bring gold and which words bring wire. The messenger answers "He's married" and refuses the bribe which means the messenger chooses truth twice in a row under threat and under temptation. The offer also shows Cleopatra's deep need because Cleopatra does not want a province given away and does not want a lie for its own sake and wants the marriage not to exist.
+
+### Nay then I'll run:
+
+Cleopatra calls the messenger a rogue who has lived too long and draws a knife which means the threat moves from wire and brine to an immediate weapon in the queen's hand. The messenger says "Nay then I'll run" and asks what she means and says "I have made no fault" and leaves the room. The run is the right move because the library's rule for immediate physical danger is distance first and talk second and the messenger does exactly that. A person facing a drawn knife owes the person holding the knife nothing but distance because staying to explain could cost a life. The messenger's last words before running are words of truth since the messenger says he has made no fault and a person who can say that while fleeing keeps his own mind clear about who caused the danger.
+
+### Keep yourself within yourself:
+
+Charmian speaks the moment the messenger is gone and tells her queen to keep herself within herself and says "The man is innocent" which means a servant with almost no power speaks up for another servant to the most powerful person in the room. Charmian's sentence is a model of fully validated support because Charmian names what Cleopatra is doing to herself and names the innocence of the man who was harmed in the same breath. Charmian does not tell Cleopatra to stop feeling and Charmian does tell Cleopatra that the feeling has gone outside the queen's own body and onto someone else. The move carries risk for Charmian because a queen who just beat one servant could turn on a second servant who corrects her. Charmian's courage shows how a bystander can interrupt violence with words because one plain sentence from someone close to the person in rage can open a gap where reflection fits.
+
+### Some innocents scape not the thunderbolt:
+
+Cleopatra answers Charmian with "Some innocents ’scape not the thunderbolt" which means the queen compares her own blows to lightning that strikes the guilty and the innocent alike. The comparison hides who chose because a thunderbolt falls from a storm and Cleopatra's hand fell because Cleopatra moved it. The library's rule about keeping agency with living people applies here with force because a person who calls her own violence weather is excusing herself from the choice. Cleopatra then cries that Egypt should melt into the Nile and every kindly creature turn to a serpent which means her grief floods into pictures of a whole world destroyed. The pictures show the size of the pain because a person whose heart feels drowned may picture everything drowning and the pain deserves a listener who can stay with the flood without becoming its next target.
+
+### These hands do lack nobility:
+
+Cleopatra calls for the messenger to return and promises she will not hurt him and then says "These hands do lack nobility" that strike a person beneath her since she herself gave herself the cause. The line is the nearest Cleopatra gets to seeing what she did because she admits that striking a servant is beneath her and that the true cause of her pain lies within her own choices. The admission is real and partial because Cleopatra frames the wrong as a lapse in her own nobility and not as harm done to the messenger's mind and body. The messenger returns with Charmian beside him which means the messenger agrees to face the queen again with a witness at his side and the page notes that choice as a wise one. In the lines just past the passage Cleopatra asks the messenger again whether Antony is married and the messenger answers yes and asks "Should I lie" which means the messenger holds to the truth for the third time.
+
+### A rehearsal in the palace:
+
+*An invented rehearsal of the moment after the news*
+
+In this invented version Charmian steps between the queen and the messenger the moment Cleopatra says she is pale. Charmian sends the messenger to the kitchen for food and rest because a man who has travelled from Italy needs a meal before anyone questions him further. Charmian then kneels beside Cleopatra and says she can see the news has gone through the queen like a blade and that she will stay as long as the queen wants to talk. Cleopatra rages about Antony and about Octavia and about Rome and Charmian listens without defending anyone. When the rage turns to tears Charmian asks what the queen needs tonight and Cleopatra says she needs to know whether Antony loves her now. Charmian offers to bring the messenger back once he has eaten so the queen can ask calm questions about what the messenger saw in Rome with Charmian standing between them the whole time.
+
+### The flourishing game in the palace at Alexandria:
+
+A queen waits for word from her lover and a messenger arrives with news of the lover's marriage which means the scene can be played as a flourishing game where the goal is that the messenger keeps his life and his post and his safety and that the queen's grief finds a listener and where the opponent is a queen's rage backed by power over every servant in the palace.
+
+**The opening score:** Food and shelter score well for the messenger because the messenger serves a rich court. Safety scores low from the first line because the queen threatens molten gold before any news arrives. Deep conversation scores low for Cleopatra because the person she most wants to talk with is far away in Rome and married to someone else.
+
+**The book's first turn:** Cleopatra's first tool is threat and reward together because Cleopatra promises gold for good news and molten gold for bad news. The messenger's answer is careful order because he gives the good news first and then the painful part. Cleopatra's counter is violence because she beats him and drags him by the hair and threatens torture.
+
+**The book's second turn:** The messenger's answer to the blows is a plain truth because he says he brought the news and did not make the match. Cleopatra's counter is a bribe because she offers a province for a lie. The messenger answers with the truth again and Cleopatra draws a knife and the messenger runs which means distance protects the messenger's body when words cannot.
+
+**The book's third turn:** Charmian's move is to tell the queen that the man is innocent which means a bystander interrupts the violence with words. Cleopatra's answer is partial recognition because she says her hands lack nobility and promises not to hurt the messenger. The messenger returns with Charmian beside him and tells the truth a third time.
+
+**An invented turn:** In this invented turn Cleopatra orders that the messenger be dismissed from her service and sent away from Alexandria because she cannot bear the sight of the man who brought the news. The invented tool is a threat to the messenger's food and shelter because losing a post at court can mean losing meals and a bed in one day. Charmian's invented answer is to ask the steward to place the messenger in the household of a lord outside the palace because a second post that does not depend on the queen's mood keeps the messenger fed and housed while the queen's anger cools.
+
+**Cleopatra's invented counter and the answer:** Cleopatra hears about the new post and calls the messenger a traitor in front of the court which means the opponent turns a rumor against the messenger's name. The invented answer is to have Charmian and Iras tell the court plainly what happened in the room because two witnesses who saw the beating can protect a servant's name better than one servant defending himself.
+
+**A third invented turn:** In this invented turn Cleopatra sends for the messenger again and offers gold if he will describe Octavia as ugly and dull. The invented answer is the messenger saying that he will describe what he saw and nothing more and asking Charmian to stay in the room because truth told with a witness present is safer than truth told alone.
+
+**The closing score:** In the play the messenger survives and returns in a later scene where he describes Octavia as round-faced and low-browed and receives gold and a promise of future employment which means the messenger keeps his life and his post. The open need in the closing score is the lesson the messenger learned because the scenes together teach him that truth earned blows and a flattering description earned gold.
+
+### An evil genius and a speaker at a call centre:
+
+*An invented conversation in a present-day office where a customer service worker has just delivered bad news to a caller on speakerphone*
+
+**The evil genius:** "You heard how that caller screamed at her. Some people need to learn that bad news has consequences for whoever delivers it."
+
+**The speaker:** "The consequence you mean is a worker being screamed at and threatened for reading a decision she did not make. The worker's job pays her rent and her groceries and the caller just threatened to come to the building."
+
+**The evil genius:** "The caller is upset. Let her vent. It's part of the job."
+
+**The speaker:** "Venting that turns into threats against a worker's body is not part of anyone's job. Here is what I can do right now because I can take the next call from that number so the worker can step away and eat lunch and I can sit with her afterward if she wants to talk about what the caller said."
+
+**The evil genius:** "And the caller just gets away with it?"
+
+**The speaker:** "The caller lost something that matters to her and she needs someone to hear that loss without becoming the target of it. When she calls back I will tell her I hear how much the decision hurts and I will tell her the worker did not make the decision and I will give her the name and number of the person who did."
+
+### Through the messenger's side:
+
+Here is a possibility since the play never gives the messenger a name: the messenger may have ridden and sailed for weeks from Italy rehearsing how to give mixed news to a queen known for her temper. A guess about his careful opening is that he chose to lead with Antony's health because he hoped good news first might soften the blow of the marriage. The messenger's repeated words of respect suggest a man who has learned to survive at court by staying polite whatever happens. The run from the knife suggests a man who knew exactly where the line of danger fell and refused to cross it for anyone's pride. His return with Charmian beside him suggests a man who understood that a witness makes truth safer and his question about whether he should lie suggests a man who chose truth even when lying was the safer road.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches the knife drawn might predict that the messenger will be killed or banished. A reader who hears Cleopatra admit her hands lack nobility might predict that she will apologize and reward him.
+
+**An alternative route:** In a gentler invented branch Cleopatra goes pale and sits down and asks Charmian to hold her hand while the messenger tells everything he saw in Rome. Cleopatra weeps and asks question after question about Octavia and the messenger answers each one from where he stands across the room. Cleopatra thanks the messenger and sends him to eat and sleep before he travels again.
+
+**What really happens:** In a later scene the messenger returns and this time he describes Octavia as dull and short and round-faced with a low forehead and Cleopatra gives him gold and says he must not take her former sharpness ill and promises to employ him again. Antony later returns to Egypt and the quarrel with Caesar turns into war and both Antony and Cleopatra are dead by the end of the play.
+
+**Comparing the energies:** The gentle branch is tender and quiet because grief finds a listener before grief finds a target. The real route is violent and revealing because the messenger survives by learning to tell the queen what she wants to hear and the play shows how a court built on fear turns truth-tellers into flatterers.
+
+### Gold for a round face:
+
+In a later scene the same messenger stands before the same queen describing a face he says is round even to faultiness. Cleopatra hands him gold and he bows and leaves the room unhurt and nobody in the palace mentions the day he ran from the knife.
+
+Source: Antony and Cleopatra by William Shakespeare (about 1607) act 2 scene 5 from Project Gutenberg ebook 1534 at https://www.gutenberg.org/ebooks/1534 with a local copy in [the source texts folder](../source-texts/antony-and-cleopatra.txt).
 
 
 ---
@@ -29009,6 +29335,329 @@ Source: William Shakespeare, Julius Caesar (about 1599), Act 4, Scene 3, Project
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/julius-caesar-ambitions-debt-is-paid.md
+
+# Ambition's debt is paid
+
+**Emotional energy:** Tense and then sickening because a crowd of senators kneels around the most powerful man in Rome pleading for a banished brother's return home and the man refuses them with a speech about his own steadiness and in the next breath a dozen hands stab him and his closest friend strikes last and the killers kneel to wash their hands in his blood while shouting peace and freedom and liberty to a city that runs from them as if the world were ending.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what Caesar and the conspirators and the banished brother and the people of Rome needed and how the words of freedom were used to dress a killing and what nonviolent moves could have answered the fear of a tyrant without a single knife.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Shakespeare's words apart from mine. The page names the killing plainly and does not dwell on wounds.
+
+1. [The passage](#the-passage)
+2. [An humble heart](#an-humble-heart)
+3. [Base spaniel fawning](#base-spaniel-fawning)
+4. [Thy brother by decree is banished](#thy-brother-by-decree-is-banished)
+5. [Constant as the northern star](#constant-as-the-northern-star)
+6. [Hands that speak](#hands-that-speak)
+7. [Then fall Caesar](#then-fall-caesar)
+8. [Tyranny is dead](#tyranny-is-dead)
+9. [Ambition's debt is paid](#ambitions-debt-is-paid)
+10. [As it were doomsday](#as-it-were-doomsday)
+11. [So are we Caesar's friends](#so-are-we-caesars-friends)
+12. [Bathe our hands](#bathe-our-hands)
+13. [Acted over in states unborn](#acted-over-in-states-unborn)
+14. [A rehearsal on the night before](#a-rehearsal-on-the-night-before)
+15. [The flourishing game at the Capitol](#the-flourishing-game-at-the-capitol)
+16. [An evil genius and a speaker in a parking garage](#an-evil-genius-and-a-speaker-in-a-parking-garage)
+17. [Through Brutus's side](#through-brutuss-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [Seventy-five drachmas](#seventy-five-drachmas)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Julius Caesar* · Act III Scene I · Rome · The Capitol**
+
+Julius Caesar has won a civil war and returned to Rome in triumph and some senators fear that Caesar means to make himself king. A group of senators led by Cassius has drawn Caesar's close friend Brutus into a plan to kill Caesar at a meeting of the Senate. That morning Caesar's wife Calpurnia begged him to stay home after dreaming of his statue running with blood and the senator Decius persuaded him to go anyway. The conspirators plan to surround Caesar by pleading for the return of Publius Cimber who is the banished brother of the conspirator Metellus Cimber. Another conspirator has drawn Caesar's loyal friend Mark Antony out of the room. Caesar has just asked what wrongs the Senate must set right today.
+
+[Read lines 2012–2178 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/julius-caesar.txt#L2012-L2178) · [Project Gutenberg 1522](https://www.gutenberg.org/ebooks/1522)
+
+> METELLUS.
+> Most high, most mighty, and most puissant Caesar,
+> Metellus Cimber throws before thy seat
+> An humble heart.
+>
+> [_Kneeling._]
+>
+> CAESAR.
+> I must prevent thee, Cimber.
+> These couchings and these lowly courtesies
+> Might fire the blood of ordinary men,
+> And turn pre-ordinance and first decree
+> Into the law of children. Be not fond,
+> To think that Caesar bears such rebel blood
+> That will be thaw’d from the true quality
+> With that which melteth fools; I mean sweet words,
+> Low-crooked curtsies, and base spaniel fawning.
+> Thy brother by decree is banished:
+> If thou dost bend, and pray, and fawn for him,
+> I spurn thee like a cur out of my way.
+> Know, Caesar dost not wrong, nor without cause
+> Will he be satisfied.
+>
+> METELLUS.
+> Is there no voice more worthy than my own,
+> To sound more sweetly in great Caesar’s ear
+> For the repealing of my banish’d brother?
+>
+> BRUTUS.
+> I kiss thy hand, but not in flattery, Caesar;
+> Desiring thee that Publius Cimber may
+> Have an immediate freedom of repeal.
+>
+> CAESAR.
+> What, Brutus?
+>
+> CASSIUS.
+> Pardon, Caesar; Caesar, pardon:
+> As low as to thy foot doth Cassius fall,
+> To beg enfranchisement for Publius Cimber.
+>
+> CAESAR.
+> I could be well mov’d, if I were as you;
+> If I could pray to move, prayers would move me:
+> But I am constant as the northern star,
+> Of whose true-fix’d and resting quality
+> There is no fellow in the firmament.
+> The skies are painted with unnumber’d sparks,
+> They are all fire, and every one doth shine;
+> But there’s but one in all doth hold his place.
+> So in the world; ’tis furnish’d well with men,
+> And men are flesh and blood, and apprehensive;
+> Yet in the number I do know but one
+> That unassailable holds on his rank,
+> Unshak’d of motion: and that I am he,
+> Let me a little show it, even in this,
+> That I was constant Cimber should be banish’d,
+> And constant do remain to keep him so.
+>
+> CINNA.
+> O Caesar,—
+>
+> CAESAR.
+> Hence! wilt thou lift up Olympus?
+>
+> DECIUS.
+> Great Caesar,—
+>
+> CAESAR.
+> Doth not Brutus bootless kneel?
+>
+> CASCA.
+> Speak, hands, for me!
+>
+> [_Casca stabs Caesar in the neck. Caesar catches hold of his arm. He is
+> then stabbed by several other Conspirators, and at last by Marcus
+> Brutus._]
+>
+> CAESAR.
+> _Et tu, Brute?_—Then fall, Caesar!
+>
+> [_Dies. The Senators and People retire in confusion._]
+>
+> CINNA.
+> Liberty! Freedom! Tyranny is dead!
+> Run hence, proclaim, cry it about the streets.
+>
+> CASSIUS.
+> Some to the common pulpits and cry out,
+> “Liberty, freedom, and enfranchisement!”
+>
+> BRUTUS.
+> People and Senators, be not affrighted.
+> Fly not; stand still; ambition’s debt is paid.
+>
+> CASCA.
+> Go to the pulpit, Brutus.
+>
+> DECIUS.
+> And Cassius too.
+>
+> BRUTUS.
+> Where’s Publius?
+>
+> CINNA.
+> Here, quite confounded with this mutiny.
+>
+> METELLUS.
+> Stand fast together, lest some friend of Caesar’s
+> Should chance—
+>
+> BRUTUS.
+> Talk not of standing. Publius, good cheer!
+> There is no harm intended to your person,
+> Nor to no Roman else. So tell them, Publius.
+>
+> CASSIUS.
+> And leave us, Publius; lest that the people
+> Rushing on us, should do your age some mischief.
+>
+> BRUTUS.
+> Do so; and let no man abide this deed
+> But we the doers.
+>
+> Enter Trebonius.
+>
+> CASSIUS.
+> Where’s Antony?
+>
+> TREBONIUS.
+> Fled to his house amaz’d.
+> Men, wives, and children stare, cry out, and run,
+> As it were doomsday.
+>
+> BRUTUS.
+> Fates, we will know your pleasures.
+> That we shall die, we know; ’tis but the time
+> And drawing days out, that men stand upon.
+>
+> CASCA.
+> Why, he that cuts off twenty years of life
+> Cuts off so many years of fearing death.
+>
+> BRUTUS.
+> Grant that, and then is death a benefit:
+> So are we Caesar’s friends, that have abridg’d
+> His time of fearing death. Stoop, Romans, stoop,
+> And let us bathe our hands in Caesar’s blood
+> Up to the elbows, and besmear our swords:
+> Then walk we forth, even to the market-place,
+> And waving our red weapons o’er our heads,
+> Let’s all cry, “Peace, freedom, and liberty!”
+>
+> CASSIUS.
+> Stoop then, and wash. How many ages hence
+> Shall this our lofty scene be acted over
+> In States unborn, and accents yet unknown!
+>
+> BRUTUS.
+> How many times shall Caesar bleed in sport,
+> That now on Pompey’s basis lies along,
+> No worthier than the dust!
+>
+> CASSIUS.
+> So oft as that shall be,
+> So often shall the knot of us be call’d
+> The men that gave their country liberty.
+
+### An humble heart:
+
+Metellus Cimber kneels before Caesar's seat and throws down what he calls an humble heart which means the first move in the killing looks exactly like a prayer. The kneeling is a disguise because Metellus and the men gathering beside him plan to use the closeness that pleading allows to bring their knives within reach. The plea itself is real in one sense because Metellus's brother Publius Cimber has been banished from Rome by Caesar's decree and a banished man loses his home and his household and his place among the people who know him. The conspirators turn a real need for shelter and belonging into cover for a killing which means the banished brother's homecoming becomes a prop in a plan that does nothing to bring him home. A plea used as a weapon also poisons every sincere plea that follows because the next person who kneels before a ruler may be met with suspicion.
+
+### Base spaniel fawning:
+
+Caesar answers the kneeling with contempt because Caesar calls the bowing and curtsies base spaniel fawning and says he will spurn Metellus like a cur out of his way. The words show how a person with massive power can see a plea as a dog's behaviour which means people who must beg for their needs get treated as less than human by the person they beg. Caesar boasts that sweet words melt fools and will not melt him which means Caesar treats being moved by another person's need as a weakness. The library's rules ask that a dismissal like this be named plainly because a ruler who scorns every plea leaves people with needs nowhere to turn. The contempt also helps explain the conspirators' fear because a ruler who cannot be moved by kneeling may seem to leave no path for change except force and the page will show that force was never the one path left.
+
+### Thy brother by decree is banished:
+
+Caesar says that Metellus's brother was banished by decree and that Caesar does no wrong and will not change his mind without cause. The banishment is a tool of power that strips a man of his home and his city and every person he could sit and talk with in his own language. Brutus kisses Caesar's hand and asks for Publius Cimber's freedom and Cassius falls at Caesar's feet with the same plea which means the requests pile up until Caesar is surrounded by kneeling men. The scene never shows Publius Cimber himself and never tells what Publius Cimber did or what Publius Cimber needs which means the man whose home is at stake has no voice in the room where his fate is argued. A pro-human reading notices the missing person because the banished man is the one person in the scene whose food and shelter and connection are already gone.
+
+### Constant as the northern star:
+
+Caesar answers every plea by saying he is constant as the northern star which keeps its place while every other star moves. Caesar says that in the whole world he knows of one man who holds his rank unshaken and that he is that man and that he was constant in banishing Cimber and will stay constant in keeping him away. The speech turns refusal of mercy into a virtue because Caesar describes his unwillingness to change as the steadiness that holds the sky in place. A ruler who cannot be moved by prayer or by friendship or by a banished man's need has cut every nonviolent channel between himself and the people he rules. The speech is the last thing Caesar says before the knives because the next words in the scene belong to a man who has decided that his hands will speak instead.
+
+### Hands that speak:
+
+Casca cries out for his hands to speak for him and stabs Caesar in the neck and Caesar catches Casca's arm and then the other conspirators stab Caesar one after another and Brutus strikes last. The cry marks the moment that talk ends because Casca announces that the hands will now say what the voice would not. The page names the act plainly because a group of men surround one man in a public building and stab him to death. The killing happens in the Senate where laws are made and arguments are heard which means the conspirators choose the room built for words as the place to abandon words. The cry also carries a lesson for every later reader since the moment someone says that hands must speak is the moment a listener is most needed beside that person.
+
+### Then fall Caesar:
+
+Caesar sees Brutus among the killers and asks in Latin whether Brutus too has struck him and then tells himself to fall which means the last thing Caesar registers is the betrayal of a friend. The words show that the deepest wound in the scene is a broken bond because Caesar's last breath goes to the man he trusted and not to the men who struck first. Brutus loved Caesar as the play shows elsewhere and Brutus chose to strike anyway which means a friend's knife carries a grief that no other blow can match. Deep conversation between Caesar and Brutus could have been the move that changed everything because a friend who fears where a leader is heading can tell the leader so in private. The play gives no scene where Brutus brings his fear to Caesar face to face and that missing conversation sits at the centre of the tragedy.
+
+### Tyranny is dead:
+
+Cinna shouts "Liberty! Freedom! Tyranny is dead!" and tells the others to run and cry the news through the streets and Cassius tells them to cry liberty and freedom from the public pulpits. The slogans arrive seconds after a man's body falls which means the conspirators wrap a killing in the most hopeful words a city knows. The library's rules ask that a euphemism like this be translated into the harm it covers so the translation is plain because liberty here means a man stabbed by a crowd of colleagues. Slogans spoken over a body can make a killing sound like a festival and the sound can travel faster than the truth of what happened. The senators and people in the Capitol flee in confusion which means the people the slogans claim to free answer the freedom by running for their lives.
+
+### Ambition's debt is paid:
+
+Brutus tells the people and senators not to be afraid and not to flee because "ambition's debt is paid" which means Brutus describes a killing in the language of a settled account. The phrase turns a man's death into a payment and turns the killers into collectors who have closed a debt that Caesar owed to Rome. A debt is something a person can pay with money or labour or an apology and Brutus chooses a word that hides the fact that the payment taken was a life. Brutus then tells the elderly senator Publius that no harm is intended to his person or to any other Roman which means the men holding bloody swords reassure a frightened old man with promises of safety. The reassurance shows how violence can arrive dressed as protection because the person comforting the frightened man is the person who made the room dangerous.
+
+### As it were doomsday:
+
+Trebonius reports that Antony has fled to his house and that men and wives and their families stare and cry out and run as if it were doomsday. The report shows the cost of the killing outside the Senate because a whole city feels the ground give way when its ruler is stabbed in public. Families running through the streets cannot know whether more killings will follow or whether the soldiers will turn on them which means fear spreads to every household that depends on a stable city for its food and roof. Antony's flight to his house shows that even the most powerful men in Rome feel unsafe after the knives which means violence at the top makes every home less secure. The conspirators meant to free Rome from one man's power and the first result of their move is a city where no one feels safe.
+
+### So are we Caesar's friends:
+
+Casca says that whoever cuts off twenty years of life cuts off twenty years of fearing death and Brutus agrees and says that death is then a benefit and that the killers are Caesar's friends for shortening his time of fearing death. The reasoning is one of the most disturbing passages in the play because two men who just stabbed a third man describe the stabbing as a gift to the dead man. The page names the reasoning plainly as a rationalization because a person who calls a killing a kindness has found words that let the killer feel like a friend. The words matter beyond the play because people who hurt others often reach for the same move and describe the harm as something the victim needed or deserved or will be grateful for. A pro-human reading refuses the frame entirely because a person's years of life belong to the person living them and nobody else can decide that those years are better cut short.
+
+### Bathe our hands:
+
+Brutus tells the conspirators to stoop and bathe their hands in Caesar's blood up to the elbows and smear their swords and then walk to the market-place waving their red weapons over their heads and crying peace and freedom and liberty. The ritual turns the killing into a public display because the conspirators plan to show the whole city the blood on their arms while shouting the word peace. The contradiction is plain because people carrying weapons dripping with a man's blood cannot bring peace to a crowd that just watched them run from the Senate. The page names the ritual plainly as a celebration of violence and refuses to honour the ritual because celebrating a killing teaches every watching person that killing earns praise. A reader can feel the sickness of the moment because the men who were kneeling in pleading a few minutes before are now kneeling in blood.
+
+### Acted over in states unborn:
+
+Cassius wonders how many ages hence their lofty scene will be acted over in states unborn and accents yet unknown and Brutus imagines Caesar bleeding in sport on future stages. Cassius adds that each time the scene is acted the conspirators will be called the men who gave their country liberty. The speech shows the killers imagining their own fame while the body lies at their feet which means the conspirators care about how history will remember them as much as about the city they claim to save. The play itself is one of those future stagings and Shakespeare's audience saw what the conspirators did not foresee because the next scenes show a riot and a civil war and the deaths of the conspirators. A pro-human reading answers the speech with the plainest possible truth because the scene acted over through the ages is a scene of a man stabbed by his friends and the honour the killers imagined never arrives.
+
+### A rehearsal on the night before:
+
+*An invented rehearsal of a conversation the play never shows*
+
+In this invented scene Brutus goes to Caesar's house alone on the night before the Senate meets. Brutus says he has not slept for many nights because Brutus fears Caesar means to take a crown and Brutus says he is frightened of what Rome becomes if one man rules it forever. Caesar laughs at first and Brutus says that he is not joking and that other senators share the fear and that some are talking about violence. Caesar goes quiet and asks who and Brutus says he will not name anyone because naming the senators would put their lives at risk. Brutus asks Caesar to refuse the crown in front of the Senate and to recall Publius Cimber from exile as a sign that Caesar can be moved by a plea. Caesar says he will think about it and asks Brutus to stay for supper and the two old friends sit at the table talking until the lamps burn low.
+
+### The flourishing game at the Capitol:
+
+A ruler with massive power sits surrounded by men who fear him and plead with him and plan to kill him which means the scene can be played as a flourishing game where the goal is that Caesar and every senator survive and that the banished brother returns home and that the people of Rome keep food and shelter and a stable city and where the opponents are a ruler who refuses every plea and a group of men who meet in secret to plan a killing and dress the killing in the words of freedom.
+
+**The opening score:** Food and shelter score well for Caesar and the senators because every person in the room holds wealth and a house in Rome. Shelter scores nothing for Publius Cimber because Caesar's decree has banished him from his home. Deep conversation scores low across the room because the conspirators have hidden their fear from Caesar and Caesar has hidden himself behind his own constancy.
+
+**The book's first turn:** The conspirators' tool is a disguised plea because Metellus kneels and asks for his banished brother's return while the others gather close. Caesar's answer is contempt because he calls the pleading fawning and refuses to move.
+
+**The book's second turn:** Brutus and Cassius add their pleas and Caesar answers with the northern star speech which means Caesar closes every channel of persuasion. The conspirators' counter is violence because Casca strikes first and the others follow and Brutus strikes last and Caesar dies.
+
+**The book's third turn:** The conspirators' next tool is language because the conspirators cry liberty and freedom and call the killing the payment of ambition's debt and then bathe their hands in the blood. The city's answer is terror because people run through the streets as if the world were ending. In the next scene Antony sends a servant to beg safe conduct and shakes the killers' bloody hands and then turns the crowd against them at Caesar's funeral by reading a will that leaves seventy-five drachmas to every citizen and gives Caesar's gardens to the people which means a clever opponent turns the people's own need for food and a share in the city into the spark of a riot.
+
+**An invented turn:** In this invented turn Brutus brings his fear to Caesar privately on the night before as the rehearsal above imagines. Cassius's invented counter is to warn Brutus that Caesar will banish him for disloyalty and to tell the other conspirators that Brutus has betrayed them which means the opponent threatens Brutus's home and turns a rumor against the one man trying to talk. Brutus's invented answer is to ask three other senators who share the fear to walk with him to Caesar in daylight because a group of voices speaking openly in the Senate cannot be exiled as easily as one man speaking alone at night.
+
+**Caesar's invented counter and the answer:** Caesar answers the group with the same constancy and refuses both the request about the crown and the recall of Cimber which means the ruler's refusal remains in place. The invented answer is to take the case to the people because the senators can speak in the market-place about their fear of a single ruler and can ask the citizens what they need from whoever governs and can offer a plan for grain and housing that does not depend on one man's mood.
+
+**A third invented turn:** In this invented turn Caesar's supporters answer the open speeches by threatening the senators' houses and families which means the opponent moves from refusal to the threat of violence. The invented answer is distance first because the senators move their households to the country for a season and continue to write and speak from there and ask the people of Rome to sign their names to a petition that no soldier can unwrite.
+
+**The closing score:** In the play Caesar dies and Antony's speech turns the crowd into a mob that burns houses and tears apart an innocent poet who shares a conspirator's name and Brutus and Cassius die in the civil war that follows. Food and shelter and life fall to nothing for many households across the Roman world which means the killing meant to protect the city destroyed the city's peace for years. The open needs in the closing score are Publius Cimber's home and every frightened household's roof because the play never shows the banished brother returning and never shows the families who ran from the Capitol finding safety.
+
+### An evil genius and a speaker in a parking garage:
+
+*An invented conversation in a present-day parking garage after a meeting with a domineering manager*
+
+**The evil genius:** "He has crushed every one of us for years. Somebody needs to settle the score with him in the parking lot tonight. Call it freedom."
+
+**The speaker:** "Settling the score in a parking lot means several people beating a man in the dark. Freedom for the people who do it would mean arrest and a criminal record and every paycheck gone. His freedom from pain would also be gone and his family would sit beside a hospital bed."
+
+**The evil genius:** "He deserves it. Nobody listens to us when we ask nicely."
+
+**The speaker:** "I hear how long all of us have been ignored and I feel the same fury about the hours and the threats. Here is what I can do tonight because I can write down every threat he has made with dates and I can ask everyone in this garage to sign one letter to the owner and to the labour office. I can also share the names of two other companies that are hiring right now because a paycheck that does not depend on him is the thing that makes him less dangerous to all of us."
+
+**The evil genius:** "And if the owner ignores the letter?"
+
+**The speaker:** "Then the letter goes to a reporter and to the union and to every person who reviews this company online. The plan keeps every one of us out of a cell and keeps every family fed. If anyone here wants to talk about what working under him has done to them I will stay after the others leave."
+
+### Through Brutus's side:
+
+Here is a possibility drawn from what the play shows of Brutus elsewhere: Brutus may have spent many sleepless nights torn between his love for Caesar and his fear that Rome would lose its freedom to one man. A guess about his last blow is that Brutus struck last because some part of him held back until he could not stand apart from the others without betraying them as well. Brutus's speech about death as a benefit might have been the words he needed to tell himself because a man who loved the friend he just killed may need a story that turns the act into kindness. Brutus's promise to the old senator that no harm was intended to any Roman suggests a man who wanted to believe the violence could stop at one body. The play shows that it did not stop and that Brutus himself dies in the war his blow began which means the story Brutus told himself could not hold back what his hands set loose.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the conspirators cry liberty might predict a free Rome cheering its new protectors. A reader who watches families run from the Capitol as if it were doomsday might predict a city turning against the killers.
+
+**An alternative route:** In a gentler invented branch Caesar listens to the kneeling senators and recalls Publius Cimber from exile and says he will put the question of a crown to the Senate in the open. The conspirators leave their knives sheathed under their robes and the meeting ends with a vote that nobody wins entirely and nobody dies.
+
+**What really happens:** Antony asks to speak at Caesar's funeral and Brutus agrees against Cassius's warning. Antony praises the conspirators as honourable men again and again while showing the crowd Caesar's wounds and reading a will that leaves money and gardens to the people. The crowd riots and burns the conspirators' houses and tears apart an innocent poet who shares a conspirator's name. Civil war follows and Brutus and Cassius die at the battle of Philippi.
+
+**Comparing the energies:** The gentle branch is frustrating and alive because the fear of a crown stays unsettled and every person in the room walks home. The real route is grand and horrifying because a killing done in the name of freedom delivers a mob and a war and a long line of deaths and shows how quickly a city loses its peace once a group decides that hands must speak.
+
+### Seventy-five drachmas:
+
+A few days after the killing a crowd gathers in the market-place to hear a will read aloud. Each citizen in the crowd learns that Caesar left seventy-five drachmas to every person in Rome and left his gardens by the river as public parks where any family can walk and rest which means the last gift of the murdered man was money for bread and open ground for the people his killers claimed to free.
+
+Source: Julius Caesar by William Shakespeare (about 1599) act 3 scene 1 from Project Gutenberg ebook 1522 at https://www.gutenberg.org/ebooks/1522 with a local copy in [the source texts folder](../source-texts/julius-caesar.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/julius-caesar-the-suburbs-of-your-good-pleasure.md
 
 # Dwell I but in the suburbs of your good pleasure?
@@ -38629,6 +39278,317 @@ In Much Ado About Nothing, a young woman named Hero is denounced at her own wedd
 The Friar's speech is a small masterpiece of quiet courage: one person in a crowd of certainty, trusting what he sees in a frightened face over what powerful men are shouting. The library's reading is that the most protective act in a room full of accusers is often the simplest: watch the accused person's face, slow everyone down, and insist on looking at the evidence before anyone's life is decided.
 
 Source: William Shakespeare, Much Ado About Nothing (about 1599), Act 4, Scene 1, Project Gutenberg ebook 1519 at https://www.gutenberg.org/ebooks/1519, with a local copy in [the source texts folder](../source-texts/much-ado-about-nothing.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/much-ado-about-nothing-not-for-the-wide-world.md
+
+# Not for the wide world
+
+**Emotional energy:** Shattering and airless and then quietly brave because a wedding turns into a public trial where a bride is called false in front of everyone she knows and her own father wishes her dead and threatens her with his own hands and then a friar and a cousin and a man in love start searching for any move that does not end in another death.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what each person in the church needed and where a nonviolent move could open food and shelter and deep conversation and how that move would have to change when an opponent answered back.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Shakespeare's words apart from mine. The page names a father's threat against his daughter plainly and does not dwell on any wound.
+
+1. [The passage](#the-passage)
+2. [Death is the fairest cover for her shame](#death-is-the-fairest-cover-for-her-shame)
+3. [On the rearward of reproaches](#on-the-rearward-of-reproaches)
+4. [A beggar's issue at my gates](#a-beggars-issue-at-my-gates)
+5. [Would the two princes lie](#would-the-two-princes-lie)
+6. [They know that do accuse me](#they-know-that-do-accuse-me)
+7. [The practice of it lives in John](#the-practice-of-it-lives-in-john)
+8. [Change slander to remorse](#change-slander-to-remorse)
+9. [Kill Claudio](#kill-claudio)
+10. [Not for the wide world](#not-for-the-wide-world)
+11. [Eat his heart in the market-place](#eat-his-heart-in-the-market-place)
+12. [A rehearsal in the empty church](#a-rehearsal-in-the-empty-church)
+13. [The flourishing game at the altar in Messina](#the-flourishing-game-at-the-altar-in-messina)
+14. [An evil genius and a speaker in a wedding hall](#an-evil-genius-and-a-speaker-in-a-wedding-hall)
+15. [Through Claudio's side](#through-claudios-side)
+16. [Prediction and alternative route](#prediction-and-alternative-route)
+17. [A wedding veil on the church floor](#a-wedding-veil-on-the-church-floor)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Much Ado About Nothing* · Act IV Scene I · The Inside of a Church**
+
+Leonato is the governor of Messina and his daughter Hero is about to marry Claudio who is a young lord serving the Prince of Aragon. The night before the wedding the prince's resentful half-brother Don John led Claudio and the prince to watch a window in the dark where Don John's man Borachio courted a waiting-woman dressed in Hero's clothes and called her by Hero's name. Claudio believed he saw Hero meeting another man and said nothing until the wedding. At the altar Claudio hands Hero back to her father and accuses her before the whole congregation of being unfaithful and the prince and Don John confirm the story. Hero faints and the three accusers walk out. The night watch of Messina has already arrested Borachio after overhearing him boast about the trick but the constable failed to deliver the news before the wedding. The passage opens while Hero lies on the church floor.
+
+[Read lines 3049–3354 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/much-ado-about-nothing.txt#L3049-L3354) · [Project Gutenberg 1519](https://www.gutenberg.org/ebooks/1519)
+
+> LEONATO.
+> O Fate! take not away thy heavy hand:
+> Death is the fairest cover for her shame
+> That may be wish’d for.
+>
+> BEATRICE.
+> How now, cousin Hero?
+>
+> FRIAR.
+> Have comfort, lady.
+>
+> LEONATO.
+> Dost thou look up?
+>
+> FRIAR.
+> Yea; wherefore should she not?
+>
+> LEONATO.
+> Wherefore! Why, doth not every earthly thing
+> Cry shame upon her? Could she here deny
+> The story that is printed in her blood?
+> Do not live, Hero; do not ope thine eyes;
+> For, did I think thou wouldst not quickly die,
+> Thought I thy spirits were stronger than thy shames,
+> Myself would, on the rearward of reproaches,
+> Strike at thy life. Griev’d I, I had but one?
+> Chid I for that at frugal Nature’s frame?
+> O! one too much by thee. Why had I one?
+> Why ever wast thou lovely in my eyes?
+> Why had I not with charitable hand
+> Took up a beggar’s issue at my gates,
+> Who smirched thus, and mir’d with infamy,
+> I might have said, ‘No part of it is mine;
+> This shame derives itself from unknown loins?’
+> But mine, and mine I lov’d, and mine I prais’d,
+> And mine that I was proud on, mine so much
+> That I myself was to myself not mine,
+> Valuing of her; why, she—O! she is fallen
+> Into a pit of ink, that the wide sea
+> Hath drops too few to wash her clean again,
+> And salt too little which may season give
+> To her foul tainted flesh.
+>
+> BENEDICK.
+> Sir, sir, be patient.
+> For my part, I am so attir’d in wonder,
+> I know not what to say.
+>
+> BEATRICE.
+> O! on my soul, my cousin is belied!
+>
+> BENEDICK.
+> Lady, were you her bedfellow last night?
+>
+> BEATRICE.
+> No, truly, not; although, until last night,
+> I have this twelvemonth been her bedfellow.
+>
+> LEONATO.
+> Confirm’d, confirm’d! O! that is stronger made,
+> Which was before barr’d up with ribs of iron.
+> Would the two princes lie? and Claudio lie,
+> Who lov’d her so, that, speaking of her foulness,
+> Wash’d it with tears? Hence from her! let her die.
+
+*A little later in the same scene:*
+
+> FRIAR.
+> Lady, what man is he you are accus’d of?
+>
+> HERO.
+> They know that do accuse me, I know none;
+> If I know more of any man alive
+> Than that which maiden modesty doth warrant,
+> Let all my sins lack mercy! O, my father!
+> Prove you that any man with me convers’d
+> At hours unmeet, or that I yesternight
+> Maintain’d the change of words with any creature,
+> Refuse me, hate me, torture me to death.
+>
+> FRIAR.
+> There is some strange misprision in the princes.
+>
+> BENEDICK.
+> Two of them have the very bent of honour;
+> And if their wisdoms be misled in this,
+> The practice of it lives in John the bastard,
+> Whose spirits toil in frame of villainies.
+>
+> LEONATO.
+> I know not. If they speak but truth of her,
+> These hands shall tear her; if they wrong her honour,
+> The proudest of them shall well hear of it.
+> Time hath not yet so dried this blood of mine,
+> Nor age so eat up my invention,
+> Nor fortune made such havoc of my means,
+> Nor my bad life reft me so much of friends,
+> But they shall find, awak’d in such a kind,
+> Both strength of limb and policy of mind,
+> Ability in means and choice of friends,
+> To quit me of them throughly.
+>
+> FRIAR.
+> Pause awhile,
+> And let my counsel sway you in this case.
+> Your daughter here the princes left for dead;
+> Let her awhile be secretly kept in,
+> And publish it that she is dead indeed:
+> Maintain a mourning ostentation;
+> And on your family’s old monument
+> Hang mournful epitaphs and do all rites
+> That appertain unto a burial.
+>
+> LEONATO.
+> What shall become of this? What will this do?
+>
+> FRIAR.
+> Marry, this well carried shall on her behalf
+> Change slander to remorse; that is some good.
+
+*After the friar leads Hero and Leonato away:*
+
+> BEATRICE.
+> I love you with so much of my heart that none is left to protest.
+>
+> BENEDICK.
+> Come, bid me do anything for thee.
+>
+> BEATRICE.
+> Kill Claudio.
+>
+> BENEDICK.
+> Ha! not for the wide world.
+>
+> BEATRICE.
+> You kill me to deny it. Farewell.
+>
+> BENEDICK.
+> Tarry, sweet Beatrice.
+>
+> BEATRICE.
+> I am gone, though I am here: there is no love in you: nay, I
+> pray you, let me go.
+>
+> BENEDICK.
+> Beatrice,—
+>
+> BEATRICE.
+> In faith, I will go.
+>
+> BENEDICK.
+> We’ll be friends first.
+>
+> BEATRICE.
+> You dare easier be friends with me than fight with mine enemy.
+>
+> BENEDICK.
+> Is Claudio thine enemy?
+>
+> BEATRICE.
+> Is he not approved in the height a villain, that hath slandered,
+> scorned, dishonoured my kinswoman? O! that I were a man. What! bear her in
+> hand until they come to take hands, and then, with public accusation,
+> uncovered slander, unmitigated rancour,—O God, that I were a man! I would
+> eat his heart in the market-place.
+
+### Death is the fairest cover for her shame:
+
+Leonato's first full thought after his daughter collapses is that death would be the fairest cover for her shame which means a father looks at his one daughter lying on stone and wishes the stone would keep her. The words show how public shame works on a person because shame makes the person feel that the whole town is watching and that the fastest way out of the watching is for the shamed person to vanish. Hero has done nothing that the scene can prove and the father's mind skips straight past the question of whether the story is true because a crowd of witnesses has already heard it. A reader can feel the cold of that church floor because Hero wakes to the voice of her own father telling her not to open her eyes. The need in the room is plain because Hero needs someone to kneel beside her and ask what happened and the person with the most power to do that is the person wishing her gone.
+
+### On the rearward of reproaches:
+
+Leonato goes further than a wish because Leonato says that if Hero's spirits prove stronger than her shame he would strike at her life himself once the reproaches end. The threat is violence against a daughter by the man who controls her roof and her meals which means Hero now faces a danger inside the one home she has. The library's rules ask that a threat like this be named plainly so the page names it plainly: a father has just threatened to kill his daughter over a story he has not checked. A threat spoken in grief remains a threat because the words tell everyone in the church that Hero's body is no longer safe in her father's house. The first pro-human move for anyone hearing such words is distance because a person under threat needs to be out of reach before any talk can help and the friar's plan a few lines later does exactly that by hiding Hero away from public view.
+
+### A beggar's issue at my gates:
+
+Leonato wishes he had taken in a beggar's baby left at his gates instead of fathering Hero because then he could say the shame was none of his. The wish reveals a whole economy of love inside the governor's house because Leonato loved Hero partly as a source of pride and now that the pride has turned to shame the love turns cold within a minute. The beggar's baby in the wish is a person treated as disposable because Leonato imagines a foundling as someone whose disgrace would cost him nothing. A household where love depends on reputation is a household where every member's food and shelter rest on never being accused which means one rumor can put anyone in that house at risk. Leonato's words also show grief speaking because the same speech says Hero was so dear that he was not his own when he valued her and a person who loved that much may feel the loss as an injury to his own body.
+
+### Would the two princes lie:
+
+Leonato asks whether the two princes would lie and whether Claudio would lie when Claudio wept while accusing her which means Leonato decides the truth by the rank and the tears of the accusers. The question shows how power shapes belief because the prince and his brother outrank everyone in the church and a governor who depends on the prince's favour finds it easier to doubt his daughter than to doubt his guests. Beatrice answers with a fact because Beatrice has shared Hero's bedroom for a year and was not with Hero on that one night and Leonato hears even that as proof against Hero. A person accused by powerful people often meets the same wall because each piece of evidence for the accused gets read as one more sign of guilt. The pro-human answer to that wall is a second witness with no stake in the powerful people's favour and the friar steps forward next as exactly that kind of witness.
+
+### They know that do accuse me:
+
+Hero speaks for herself once she can and says that the people who accuse her know the man they name and that she knows none. The line turns the accusation around in the plainest possible way because Hero points out that the people in the church claiming knowledge of a man at the window are the accusers themselves. Hero then asks her father to prove that any man spoke with her at an unfit hour and says that if he can prove it he may refuse her and hate her and torture her to death. The offer is heartbreaking because a young woman on a church floor is bargaining for her life by offering it as the price of a lie being proven. Hero's words are also the first fully expressive voice of the accused in the scene because Hero names her innocence and names the harm her father is threatening at the same moment.
+
+### The practice of it lives in John:
+
+Benedick guesses that the scheme must be the work of Don John because the prince and Claudio have a strong sense of honour and Don John spends his days plotting mischief. Benedick's guess is correct and the guess is the first moment anyone in the church looks for the hidden person behind the public accusers. The play shows earlier that Don John resents his brother's favour because Don John says he had rather be a canker in a hedge than a rose in his brother's grace which means a man shut out of his family's warmth chose to wound the warmest moment in his brother's circle. Benedick calls Don John a bastard in the same breath which means Benedick names Don John by the shame of his birth and the play keeps that label on Don John from start to finish. The deeper picture is a man treated as lesser from birth who learned to hurt the people treated as greater and a pro-human reading names both the harm Don John caused and the exclusion Don John lived inside.
+
+### Change slander to remorse:
+
+Friar Francis proposes to hide Hero away and announce that she died of the shock and to hold a full mourning so that the slander turns into remorse. The friar's reasoning is that people prize what they have lost more than what they hold and that Claudio will grieve and regret his accusation once he believes his words killed her. The plan is nonviolent and the plan carries a hidden cost because Hero must give up her name and her place at the table and her freedom to speak while the town mourns a person who is in fact alive. The plan also rests on a single hope since the friar expects Claudio's grief to do the work of clearing Hero and the friar adds a fallback that Hero can enter a religious house out of all eyes if the plan fails. A plan that saves a life by hiding the person is a strong first move against a father's threat and a reader can see the hiding as a shelter that keeps Hero away from the people who threatened her.
+
+### Kill Claudio:
+
+Benedick asks Beatrice to bid him do anything for her and Beatrice answers with two words: "Kill Claudio." The request lands like a blow because the scene has just turned toward a declaration of love and Beatrice asks the man who loves her to end the life of his close friend. Beatrice's anger is unmasked and fully expressive because Beatrice has watched her cousin destroyed in public by men who walked away without looking back. The anger points at a real need since Beatrice wants Hero's name restored and wants the men who shamed Hero to face what they did. The library's nonviolence rule means the page will not treat the request as justice because a sword through Claudio would put another person in the ground and send Benedick into exile or worse and would leave Hero's name exactly as stained as before.
+
+### Not for the wide world:
+
+Benedick answers "Ha! not for the wide world" and the refusal is the strongest nonviolent move in the passage because Benedick refuses to kill a friend even when the woman he loves makes the killing the test of his love. Beatrice answers that there is no love in Benedick and tries to leave and Benedick asks to stay friends which means Benedick keeps the conversation open after refusing the violence. A few lines past the passage Benedick changes course and promises to challenge Claudio which means the pressure of love and anger wins a second round that the first refusal won. The pattern is common in real life because a person who says no to violence once can be worn down when the request keeps arriving from someone the person loves. The refusal deserves to be read as a first move that needs support because a no to violence holds best when the person saying no can offer the angry person a different action that answers the anger.
+
+### Eat his heart in the market-place:
+
+Beatrice says that if she were a man she would eat Claudio's heart in the market-place which means Beatrice pictures a public punishment as savage as the public shaming Hero endured. The words show how anger looks for a mirror because a harm done in front of everyone makes the harmed side want an answer in front of everyone. Beatrice also names why she reaches for a man's sword because the play's world lets a man challenge another man and gives a woman almost no public way to answer an insult which means Beatrice is cut off from every tool except the one she has to borrow. The page will not cheer the fantasy because the market-place picture is a picture of a person's body torn apart. The page can hear the need under the fantasy because Beatrice wants a public place where the truth about Hero gets said as loudly as the lie was said and a public truth is something that can be built without any blood.
+
+### A rehearsal in the empty church:
+
+*An invented rehearsal of the moment after "Kill Claudio"*
+
+In this invented version Benedick does not swear by his sword and does not walk away. Benedick sits down on the altar step beside Beatrice and says that he hears how much Beatrice loves Hero and that he will not kill Claudio and that he wants to do something that helps Hero tonight. Beatrice says that nothing helps while Claudio walks the streets believing the lie. Benedick asks what Hero needs before the sun goes down and Beatrice names three things because Hero needs a bed where her father cannot reach her and a meal she can eat without anyone watching and one person who will hear the whole story of the night before without interrupting. Benedick offers to stand at the friar's door while Beatrice sits with Hero and offers to find the waiting-woman who wore Hero's clothes because the waiting-woman knows what happened at the window. Beatrice says Benedick's offer is a start and that she will hold him to it and the two of them leave the church together toward the friar's house.
+
+### The flourishing game at the altar in Messina:
+
+Hero stands at the altar expecting a husband and a home and leaves the church hidden away under a false report of her death which means the scene can be played as a flourishing game where the goal is that Hero keeps a safe roof and food and deep conversation and that every person in the church stays alive and where the opponents are a hidden plotter and a public accuser and a father turned against his daughter and an anger that asks for a killing.
+
+**The opening score:** Food and shelter score well for Hero at the start because Hero lives in the governor's house and is about to marry into the prince's circle. Deep conversation scores well because Hero has a cousin who has shared her room for a year. Safety scores well until the wedding because nobody in the church yet knows about the scheme at the window.
+
+**The book's first turn:** Don John's tool is a staged deception carried out in the dark because Don John arranged for Claudio and the prince to watch a woman in Hero's clothes at Hero's window. Claudio's tool is public shaming because Claudio waits for the wedding to make the accusation in front of the whole town. Hero's answer is to deny the charge and then to faint which means the score on safety and connection falls in one minute.
+
+**The book's second turn:** Leonato's tool is a threat because Leonato wishes Hero dead and says he would strike at her life himself which means Hero's own roof becomes the most dangerous place in Messina. The friar's answer is to hide Hero and announce her death because a person thought dead cannot be struck by a father who believes she is gone. Shelter rises because Hero is out of reach and deep conversation drops because Hero must hide from almost everyone.
+
+**The book's third turn:** Beatrice's tool is a demand for violence because Beatrice asks Benedick to kill Claudio as the proof of his love. Benedick's first answer refuses the killing and Benedick's second answer a few lines later agrees to challenge Claudio which means the opponent wins the second round by pressing on love. Outside the church the night watch holds Borachio and the watch's report is the move that finally clears Hero in the next act because Borachio confesses before the prince and Claudio.
+
+**An invented turn:** In this invented turn Don John learns that the watch holds Borachio and spreads a second rumor that Borachio was paid by Leonato to invent a confession which means the hidden plotter answers the truth with a new lie. The invented answer is to have the waiting-woman who wore Hero's clothes tell the prince in person what happened at the window because a witness who was there in body outweighs a rumor from a man who stayed out of sight.
+
+**Don John's invented counter and the answer:** Don John flees the city which matches the play because the last act reports that Don John was caught in flight. The invented answer refuses the cage and the whipping that Benedick jokes about planning because punishments carried out on Don John's mind and body would add a new harm and give Hero nothing she needs. Benedick and Beatrice ask the prince to sit with his half-brother and ask what Don John resents and what Don John needs because a man who wounds his brother's circle out of exclusion might stop wounding when someone in that circle finally listens.
+
+**A third invented turn:** In this invented turn Leonato refuses to take Hero back into his house even after the truth is known because Leonato fears the town remembers the accusation and not the confession. The invented answer is a second roof because Beatrice offers Hero the room they shared and asks her uncle to give Hero an allowance from the household while Hero decides where to live and the friar offers a room at the friary as a fallback.
+
+**The closing score:** In the play Hero is cleared and marries Claudio and Beatrice marries Benedick and nobody in the church dies which means food and shelter and deep conversation all recover by the last scene. The open needs in the closing score are Hero's trust in a father who threatened her life and the exclusion that drove Don John because the play ends with dancing and never shows anyone repairing either one.
+
+### An evil genius and a speaker in a wedding hall:
+
+*An invented conversation between two people at a present-day wedding hall after a public accusation*
+
+**The evil genius:** "Someone had to tell the truth before the vows because a family's good name matters more than one awkward afternoon."
+
+**The speaker:** "The truth you mean is a story nobody checked and the awkward afternoon is a young woman lying on the floor while her father says he wishes she were dead. Tonight that young woman has no safe bed because the man who pays for her bed just threatened her life."
+
+**The evil genius:** "Her father was upset and people say things when they are upset. She will be fine once everyone calms down."
+
+**The speaker:** "Calm will not give her a room or a meal or a person to talk to. I have a spare room in my apartment and I can offer it to her tonight with a lock on the inside of the door. I also have time this evening to sit and listen to everything she wants to say about last night."
+
+**The evil genius:** "Taking her in makes you look like you are taking sides against her family."
+
+**The speaker:** "Her safety is the side I am on and her family can call me whenever any of them wants to talk about what happened. A rumor can cost her a wedding and a threat can cost her a home so the plan has two parts: a locked room tonight and a meeting tomorrow with anyone who saw what happened at that window."
+
+### Through Claudio's side:
+
+Here is a possibility since the play gives Claudio few words about his inner life: Claudio may have spent the night before the wedding in a kind of sleepless horror because Claudio believed he had watched the woman he loved betray him and had nobody to ask about what he saw except the man who arranged the sight. Claudio's choice to accuse Hero in public might have felt to Claudio like protecting his own honour in front of the prince because the prince had arranged the match and Claudio may have feared looking like a fool in the prince's eyes. A guess about the tears Leonato mentions is that Claudio was grieving while accusing because a person can feel betrayed and heartbroken and yet choose the cruelest possible way to say so. The scene never shows Claudio asking Hero a private question before the wedding and that missing conversation is the move that could have stopped everything because one question asked alone could have led to the waiting-woman and the truth.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Leonato threaten his daughter and Beatrice ask for a killing might predict a duel and a death and a daughter cast out of her house. A reader who hears the friar's plan and Benedick's first refusal might predict the opposite because two people in the church are already looking for a way through without blood.
+
+**An alternative route:** In a gentler invented branch Claudio goes to Leonato the night of the window and says what Claudio believes he saw and Leonato asks Hero in the morning and Hero brings her waiting-woman and the waiting-woman tells about the clothes and the courtship. The wedding happens a week late and nobody lies on a church floor.
+
+**What really happens:** In the next act Benedick challenges Claudio and the duel never takes place because the night watch brings Borachio before the prince and Borachio confesses the whole scheme. Claudio agrees to marry a woman Leonato calls his niece and at the altar the woman lifts her veil and is Hero. Benedick and Beatrice agree to marry and a messenger reports that Don John was caught in flight.
+
+**Comparing the energies:** The gentle branch is calm and forgettable because nothing in that branch tests anyone. The real route is frightening and moving because a woman nearly loses her father and her name and her life and is saved by a friar who hid her and a constable's men who listened in the dark. The real route also teaches more because the truth reached the prince through the humblest people in the play and not through the powerful people who started the harm.
+
+### A wedding veil on the church floor:
+
+The congregation has gone home and the friar has led Hero and her father away by a side door. On the stone in front of the altar I picture a scrap of white lace from Hero's veil torn when she fell and nobody in the church has yet picked the scrap up.
+
+Source: Much Ado About Nothing by William Shakespeare (about 1598) act 4 scene 1 from Project Gutenberg ebook 1519 at https://www.gutenberg.org/ebooks/1519 with a local copy in [the source texts folder](../source-texts/much-ado-about-nothing.txt).
 
 
 ---
@@ -56583,6 +57543,277 @@ This page is a reflection, written from conversation with the library's owner ab
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md
+
+# Help me and I will help you
+
+**Emotional energy:** Dazzling and green and chilling underneath because a farm girl who wants nothing but her aunt and uncle stands alone in a throne room of emeralds while a giant floating Head tells her she will never see her home again unless she kills someone and then the same demand returns to each of her friends wearing a new face until four tired travellers pack a basket of food and walk toward a killing none of them wants.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what Dorothy and her friends needed and how a powerful man turned those needs into a price paid in violence and what moves could meet the needs without anyone being killed.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell L. Frank Baum's words apart from mine. The page names the Wizard's demand plainly as a demand for a killing.
+
+1. [The passage](#the-passage)
+2. [Why do you seek me](#why-do-you-seek-me)
+3. [The Small and Meek](#the-small-and-meek)
+4. [Everyone must pay for everything he gets](#everyone-must-pay-for-everything-he-gets)
+5. [Kill the Wicked Witch of the West](#kill-the-wicked-witch-of-the-west)
+6. [That just happened](#that-just-happened)
+7. [I never killed anything](#i-never-killed-anything)
+8. [Tremendously Wicked](#tremendously-wicked)
+9. [A Head and a Lady and a Beast and a Ball of Fire](#a-head-and-a-lady-and-a-beast-and-a-ball-of-fire)
+10. [The tears will fall on your green silk gown](#the-tears-will-fall-on-your-green-silk-gown)
+11. [I do not want to kill anybody](#i-do-not-want-to-kill-anybody)
+12. [A rehearsal in the Throne Room](#a-rehearsal-in-the-throne-room)
+13. [The flourishing game in the Emerald City](#the-flourishing-game-in-the-emerald-city)
+14. [An evil genius and a speaker in a housing office](#an-evil-genius-and-a-speaker-in-a-housing-office)
+15. [Through the Wizard's side](#through-the-wizards-side)
+16. [Prediction and alternative route](#prediction-and-alternative-route)
+17. [A little bell on a green ribbon](#a-little-bell-on-a-green-ribbon)
+
+---
+
+## The passage:
+
+**L. Frank Baum · *The Wonderful Wizard of Oz* · Chapter XI · The Emerald City of Oz**
+
+Dorothy lives on a gray farm in Kansas with her Aunt Em and Uncle Henry until a cyclone lifts the farmhouse with Dorothy and her dog Toto inside and sets the house down in a strange land where the house falls on the Wicked Witch of the East and kills her by accident. The Good Witch of the North kisses Dorothy's forehead and leaves a mark that protects her and sends her to the Emerald City to ask the great Wizard Oz to send her home. On the road Dorothy gathers three friends because a Scarecrow wants brains and a Tin Woodman wants a heart and a Cowardly Lion wants courage. In the Emerald City every visitor wears green spectacles locked on by the Guardian of the Gates and nobody has seen the Wizard's face. Dorothy has just been told that she must enter the Throne Room alone.
+
+[Read lines 2234–2318 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-wonderful-wizard-of-oz.txt#L2234-L2318) · [Project Gutenberg 55](https://www.gutenberg.org/ebooks/55)
+
+> As Dorothy gazed upon this in wonder and fear, the eyes turned slowly
+> and looked at her sharply and steadily. Then the mouth moved, and
+> Dorothy heard a voice say:
+>
+> “I am Oz, the Great and Terrible. Who are you, and why do you seek me?”
+>
+> It was not such an awful voice as she had expected to come from the big
+> Head; so she took courage and answered:
+>
+> “I am Dorothy, the Small and Meek. I have come to you for help.”
+>
+> The eyes looked at her thoughtfully for a full minute. Then said the
+> voice:
+>
+> “Where did you get the silver shoes?”
+>
+> “I got them from the Wicked Witch of the East, when my house fell on
+> her and killed her,” she replied.
+>
+> “Where did you get the mark upon your forehead?” continued the voice.
+>
+> “That is where the Good Witch of the North kissed me when she bade me
+> good-bye and sent me to you,” said the girl.
+>
+> Again the eyes looked at her sharply, and they saw she was telling the
+> truth. Then Oz asked, “What do you wish me to do?”
+>
+> “Send me back to Kansas, where my Aunt Em and Uncle Henry are,” she
+> answered earnestly. “I don’t like your country, although it is so
+> beautiful. And I am sure Aunt Em will be dreadfully worried over my
+> being away so long.”
+>
+> The eyes winked three times, and then they turned up to the ceiling and
+> down to the floor and rolled around so queerly that they seemed to see
+> every part of the room. And at last they looked at Dorothy again.
+>
+> “Why should I do this for you?” asked Oz.
+>
+> “Because you are strong and I am weak; because you are a Great Wizard
+> and I am only a little girl.”
+>
+> “But you were strong enough to kill the Wicked Witch of the East,” said
+> Oz.
+>
+> “That just happened,” returned Dorothy simply; “I could not help it.”
+>
+> “Well,” said the Head, “I will give you my answer. You have no right to
+> expect me to send you back to Kansas unless you do something for me in
+> return. In this country everyone must pay for everything he gets. If
+> you wish me to use my magic power to send you home again you must do
+> something for me first. Help me and I will help you.”
+>
+> “What must I do?” asked the girl.
+>
+> “Kill the Wicked Witch of the West,” answered Oz.
+>
+> “But I cannot!” exclaimed Dorothy, greatly surprised.
+>
+> “You killed the Witch of the East and you wear the silver shoes, which
+> bear a powerful charm. There is now but one Wicked Witch left in all
+> this land, and when you can tell me she is dead I will send you back to
+> Kansas—but not before.”
+>
+> The little girl began to weep, she was so much disappointed; and the
+> eyes winked again and looked upon her anxiously, as if the Great Oz
+> felt that she could help him if she would.
+>
+> “I never killed anything, willingly,” she sobbed. “Even if I wanted to,
+> how could I kill the Wicked Witch? If you, who are Great and Terrible,
+> cannot kill her yourself, how do you expect me to do it?”
+>
+> “I do not know,” said the Head; “but that is my answer, and until the
+> Wicked Witch dies you will not see your uncle and aunt again. Remember
+> that the Witch is Wicked—tremendously Wicked—and ought to be killed.
+> Now go, and do not ask to see me again until you have done your task.”
+>
+> Sorrowfully Dorothy left the Throne Room and went back where the Lion
+> and the Scarecrow and the Tin Woodman were waiting to hear what Oz had
+> said to her. “There is no hope for me,” she said sadly, “for Oz will
+> not send me home until I have killed the Wicked Witch of the West; and
+> that I can never do.”
+>
+> Her friends were sorry, but could do nothing to help her; so Dorothy
+> went to her own room and lay down on the bed and cried herself to
+> sleep.
+
+*On the following three mornings the Wizard receives the Scarecrow and the Tin Woodman and the Lion one at a time and makes each of them the same demand. Then the four friends meet again:*
+
+> “What shall we do now?” asked Dorothy sadly.
+>
+> “There is only one thing we can do,” returned the Lion, “and that is to
+> go to the land of the Winkies, seek out the Wicked Witch, and destroy
+> her.”
+>
+> “But suppose we cannot?” said the girl.
+>
+> “Then I shall never have courage,” declared the Lion.
+>
+> “And I shall never have brains,” added the Scarecrow.
+>
+> “And I shall never have a heart,” spoke the Tin Woodman.
+>
+> “And I shall never see Aunt Em and Uncle Henry,” said Dorothy,
+> beginning to cry.
+>
+> “Be careful!” cried the green girl. “The tears will fall on your green
+> silk gown and spot it.”
+>
+> So Dorothy dried her eyes and said, “I suppose we must try it; but I am
+> sure I do not want to kill anybody, even to see Aunt Em again.”
+>
+> “I will go with you; but I’m too much of a coward to kill the Witch,”
+> said the Lion.
+>
+> “I will go too,” declared the Scarecrow; “but I shall not be of much
+> help to you, I am such a fool.”
+>
+> “I haven’t the heart to harm even a Witch,” remarked the Tin Woodman;
+> “but if you go I certainly shall go with you.”
+>
+> Therefore it was decided to start upon their journey the next morning,
+> and the Woodman sharpened his axe on a green grindstone and had all his
+> joints properly oiled. The Scarecrow stuffed himself with fresh straw
+> and Dorothy put new paint on his eyes that he might see better. The
+> green girl, who was very kind to them, filled Dorothy’s basket with
+> good things to eat, and fastened a little bell around Toto’s neck with
+> a green ribbon.
+
+### Why do you seek me:
+
+The Head greets Dorothy by calling itself Great and Terrible and then asks who Dorothy is and why she seeks him which means the most powerful person in the city opens the meeting by making the visitor justify her presence. The greeting turns a plea for help into an interview because Dorothy must explain herself to a voice with no body while the voice explains nothing about itself. The Throne Room is built for the same effect because the walls and floor are covered with emeralds and a light as bright as the sun hangs from the roof and a girl standing alone on that floor feels small before a word is spoken. The Head watches Dorothy's eyes and asks about her silver shoes and the mark on her forehead which means the Wizard studies what power Dorothy carries before deciding what Dorothy is worth to him. A person who needs help from someone with massive power often meets the same reversal because the person in need ends up answering questions while the powerful person keeps every answer hidden.
+
+### The Small and Meek:
+
+Dorothy answers the Head by calling herself Dorothy the Small and Meek which means Dorothy shapes her own name to match the size the Head has just claimed. The answer shows a quick and searching mind because Dorothy reads the room and offers the shape that seems safest in front of a giant. Dorothy's request is the plainest one in the whole book because Dorothy asks to be sent back to Kansas where her Aunt Em and Uncle Henry are and says her aunt will be dreadfully worried. The request covers all three needs at once since the farmhouse in Kansas is Dorothy's shelter and the farm table is Dorothy's food and her aunt and uncle are the people who know her heart. Dorothy also adds that she does not like the Wizard's country although it is so beautiful which means Dorothy refuses to flatter the Head even while calling herself small.
+
+### Everyone must pay for everything he gets:
+
+The Head asks why he should help and Dorothy answers that the Wizard is strong and she is weak which means Dorothy appeals to the oldest reason for help that exists. The Head replies that in this country everyone must pay for everything he gets and that Dorothy must do something for him before he will use his magic to send her home. The Wizard speaks as if the rule were a law of nature and the rule belongs to the Wizard himself because the Wizard built the city and rules it and decides who receives help. A ruler who says that every need must be paid for turns the most basic needs into a market where people with nothing to trade are left outside. The rule also hides a choice because the Wizard could send a lost girl home for free and chooses to name a price instead.
+
+### Kill the Wicked Witch of the West:
+
+The price the Head names is a killing because the Head tells Dorothy to "Kill the Wicked Witch of the West" and says Dorothy will not see her uncle and aunt again until the Witch dies. The demand is a powerful man ordering an assassination and paying for the killing with a girl's way home which means the Wizard holds Dorothy's shelter and family hostage until Dorothy commits violence on his behalf. The demand also keeps the Wizard's own hands clean because the Wizard sends the weakest person in the room to do what the Wizard admits he cannot do himself. The page names the demand plainly because the words "pay" and "help" in the Head's speech can make a reader forget that the price is a life. A reader who has ever been told to do something harmful to keep a job or a room can feel the cold in the Head's offer because the offer leaves the person in need choosing between her home and her conscience.
+
+### That just happened:
+
+The Head reminds Dorothy that she was strong enough to kill the Wicked Witch of the East and Dorothy answers "That just happened" and says she could not help it. The exchange shows the Wizard turning an accident into a résumé because a house falling out of a cyclone becomes proof in the Wizard's mouth that Dorothy can kill on purpose. Dorothy refuses the new identity in four words because Dorothy knows the difference between being carried by a storm and choosing to hurt someone. People who have caused harm by accident often meet the same pressure because others may try to treat the accident as a skill and recruit the person into harm done on purpose. Dorothy's plain answer protects her own mind because Dorothy will not let a powerful voice rewrite the worst moment of her journey into a talent.
+
+### I never killed anything:
+
+Dorothy begins to weep and says "I never killed anything" willingly and then asks how she could kill the Witch if the Great and Terrible Wizard cannot do it himself. The question exposes the outsourcing at the centre of the demand because Dorothy points out that the person giving the order has more power than the person receiving the order. Dorothy's tears are fully expressive and the tears carry a clear message because Dorothy grieves the home she has just been told she may never see. The Head answers that it does not know how Dorothy could do it and that the answer stands anyway which means the Wizard admits the demand may be impossible and keeps the demand in place. The Head then sends Dorothy away and tells her not to return until the task is done and Dorothy cries herself to sleep in her room which means the most basic need for a listener goes unanswered on the night Dorothy needs one most.
+
+### Tremendously Wicked:
+
+The Head tells Dorothy to remember that the Witch is Wicked and tremendously Wicked and ought to be killed which means the Wizard uses a label to make a killing sound like a cleanup. The book shows later that the Witch of the West does real harm because she has made the yellow Winkies her slaves and rules their country by fear. A pro-human reading names that harm plainly because people forced to labour for a ruler lose control over their own food and shelter and time. The same reading refuses the Wizard's conclusion because a label such as "Wicked" can be stamped on anyone by the person holding the stamp and the Wizard never shows Dorothy a single person the Witch has harmed. The question that a label hides is the question the Head never asks because nobody in the Throne Room asks what the Winkies need or whether freedom for the Winkies could arrive without a death.
+
+### A Head and a Lady and a Beast and a Ball of Fire:
+
+On the three mornings after Dorothy's visit the Wizard receives the Scarecrow as a lovely Lady with wings and the Tin Woodman as a monstrous Beast with five eyes and the Lion as a Ball of Fire so hot that the Lion's whiskers singe. Each shape speaks the same greeting and each shape names the same price which means an intelligent opponent changes his face for every petitioner while keeping the demand exactly the same. The Lady says she does not care who kills the Witch which shows that the Wizard cares about the death and not about the person doing the killing. The Lion plans before his visit to frighten the Wizard into giving way by roaring or by pretending to spring which means the Lion answers a threat with a plan to threaten. The Ball of Fire drives the Lion out of the room with heat which shows that a plan built on intimidation fails against a person who controls the room.
+
+### The tears will fall on your green silk gown:
+
+When Dorothy begins to cry again among her friends the green girl who serves her cries "Be careful!" and warns that the tears will fall on her green silk gown and spot it. The warning is small and painful because a girl grieving her home is told to stop crying to protect a dress that the palace lent her. The library's rules hold that voicing emotional suffering is welcome at every moment because a person who is told to hide tears learns that the people around her care more about the surface than about her heart. The same green girl fills Dorothy's basket with good things to eat and ties a little bell on Toto's neck with a green ribbon which means care and suppression arrive from the same hands on the same evening. A reader can hold both truths at once because a helper can give food generously and yet need to learn that tears are welcome at the table.
+
+### I do not want to kill anybody:
+
+Dorothy dries her eyes and says she supposes they must try and adds that she does not want to kill anybody even to see Aunt Em again. The sentence is the clearest statement of conscience in the passage because Dorothy names the price and names her refusal and names the person she is giving up in the same breath. The Lion says he will go but is too much of a coward to kill the Witch and the Tin Woodman says he has not the heart to harm even a Witch which means none of the four friends wants the killing that all four are walking toward. The Woodman then sharpens his axe on a green grindstone which means the tools of violence get prepared by people who have just said they will not use them. The four friends leave together because staying together is the one move every friend can agree on and a group that refuses to split up keeps each member from facing the danger alone.
+
+### A rehearsal in the Throne Room:
+
+*An invented rehearsal of Dorothy's audience*
+
+In this invented version Dorothy does not answer the question about why she should be helped. Dorothy asks the Head a question of her own and asks what the Witch of the West has done. The Head answers that the Witch keeps the Winkies as slaves and Dorothy asks whether the Winkies want to be free and whether anyone has asked them. The Head goes silent and Dorothy says that she will not kill anybody and that she would walk to the West to talk with the Winkies if the Wizard would give her a map and a guide and a promise to help the Winkies find homes and work once they are free. Dorothy then says plainly that her own need has not changed because she wants to go home to the people who love her and she asks whether there is any price the Wizard would accept that does not cost a life. The Head says it must think and for the first time in the city the Wizard lets a visitor leave without a demand.
+
+### The flourishing game in the Emerald City:
+
+Dorothy and three friends reach the most powerful person in the land asking for a way home and brains and a heart and courage which means the passage can be played as a flourishing game where the goal is that Dorothy returns to her home and family and that every person in Oz keeps food and shelter and a listener and where the opponents are a ruler who hides behind masks and sells help for violence and a Witch who keeps a whole people as slaves.
+
+**The opening score:** Food scores well for the travellers in the city because the palace feeds them and the green girl fills their basket. Shelter scores well inside the palace and scores nothing for the future because Dorothy has no road home. Deep conversation scores well among the four friends and scores nothing with the Wizard because the Wizard has shut himself away from his own people for years.
+
+**The book's first turn:** The Wizard's tool is a hostage price because the Wizard holds Dorothy's way home until Dorothy kills the Witch. Dorothy's answer is tears and a refusal stated plainly because Dorothy says she never killed anything willingly and asks why the Wizard cannot do the task himself.
+
+**The book's second turn:** The Wizard's counter is to repeat the demand to each friend in a new shape because the Wizard appears as a Head and a Lady and a Beast and a Ball of Fire which means each friend faces the pressure alone. The friends' answer is to meet again and to go together because four people sharing one danger can protect each member better than four people sent out separately.
+
+**The book's third turn:** The Witch's tools in the next chapters are violence and forced labour because the Witch sends wolves and crows and bees and her Winkie soldiers and then the Winged Monkeys and finally makes Dorothy scrub pots in her kitchen. The friends answer some of those tools with violence because the Tin Woodman kills forty wolves with his axe and the Scarecrow twists the necks of forty crows and the page names those deaths plainly. Dorothy's answer in the kitchen is endurance until the Witch trips her and steals one silver shoe and Dorothy throws a bucket of water in anger and the Witch melts which means a death Dorothy never intended ends the Witch's rule. Dorothy then tells the Winkies they are no longer slaves.
+
+**An invented turn:** In this invented turn Dorothy asks the soldier with green whiskers why nobody in the city has seen the Wizard's face because a ruler who hides may be hiding a weakness worth knowing. The Wizard's invented counter is to order the soldier not to speak to the travellers again which means the opponent cuts off the one person in the palace who answered questions. Dorothy's invented answer is to ask the green girl instead and to ask the people at the city gate whether any of them has ever received help without paying a price because a second source of knowledge outside the palace guard can reveal how the Wizard really rules.
+
+**The Wizard's invented counter and the answer:** The Wizard sends word that the travellers must leave the city by the next morning which means the opponent threatens their shelter to stop the questions. Dorothy's invented answer is to set out for the South toward Glinda the Good Witch who appears in the last chapters of the book because a helper who does not demand a killing is a second source of help the Wizard does not control. The book itself shows the result of reaching Glinda because Glinda tells Dorothy that the silver shoes could have carried her home from the very first day.
+
+**The closing score:** In the book Dorothy returns to Aunt Em and the Winkies are freed and the Scarecrow and the Tin Woodman and the Lion each become rulers which means all three needs score well for every traveller. The open need in the closing score is the cost of getting there because two travellers who said they would harm nobody killed eighty animals along the way and a death Dorothy never wanted was the event that unlocked every promise.
+
+### An evil genius and a speaker in a housing office:
+
+*An invented conversation in a present-day office that controls a waiting list for apartments*
+
+**The evil genius:** "Everyone pays for what they get. I can move your name to the top of the list once you take care of a little problem for me."
+
+**The speaker:** "The little problem is a family down the hall who complained about the mold and taking care of them means scaring that family out of their home. You are offering me an apartment if I help push another family onto the street."
+
+**The evil genius:** "Nobody is pushing anybody. They just need a reason to move on. You need a home and I can give you one."
+
+**The speaker:** "A reason to move on for a family with a sick member means that family sleeping in a car next month. I will not threaten anyone and I will not keep quiet about the offer you just made. I need a home and so does that family so here is what I will do today because I am going to call the tenant union and the city housing inspector with the family's permission and I am going to ask two other agencies for a place on their lists so my roof does not depend on your favour."
+
+**The evil genius:** "Then you will stay at the bottom of my list."
+
+**The speaker:** "My name can sit at the bottom of your list while I build two other lists that do not cost anyone a home. The family down the hall can call me tonight if the family wants someone to sit with them while they write down every repair they have asked for."
+
+### Through the Wizard's side:
+
+Here is a possibility drawn from the Wizard's own words later in the book: the Wizard is an ordinary old man from Omaha who arrived in a runaway circus balloon years ago and let the people believe he was a great wizard because they saw him drop out of the clouds. The Wizard later says that one of his greatest fears was the Witches and that he lived in deadly fear of the Witches of the East and West for many years because the Witches had real powers and he had none. A guess about the Throne Room is that the demand to kill grew out of that fear because a frightened man with no magic might see a girl whose house killed one Witch as the answer to the danger he could not face himself. The Wizard also says he shut himself up in his palace and would not see any of his people which means the Wizard lived his own kind of loneliness behind the green walls. Fear and loneliness may explain the Wizard's choice and the choice remains his own because a person with power over a whole city decided to pay for his safety with someone else's conscience.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees the four friends leave the city with a sharpened axe might predict a battle in which the Witch dies by the friends' hands. A reader who hears all four friends say they do not want to kill might predict that the friends will find another way or fail and turn back.
+
+**An alternative route:** In a gentler invented branch Dorothy asks to speak with the Wizard face to face and the soldier with green whiskers quietly tells her that nobody has ever seen the Wizard leave the palace. Dorothy pushes aside the screen in the corner of the Throne Room and finds a frightened old man who admits he has no magic and asks Dorothy for help with his own fear and the two of them sit down together and plan a balloon trip home.
+
+**What really happens:** The friends walk west and the Witch sends wolves and crows and bees and soldiers and Winged Monkeys against them and the Tin Woodman and the Scarecrow kill the wolves and the crows. Dorothy is made to work in the Witch's kitchen until the Witch steals one of her silver shoes and Dorothy in anger throws water over the Witch who melts away and Dorothy frees the Winkies. Back in the Emerald City Toto knocks over a screen and the great Wizard turns out to be a little old man who calls himself a humbug and admits he cannot keep his promises. The Wizard gives the friends symbolic gifts and leaves in a balloon without Dorothy. Glinda the Good Witch then tells Dorothy that the silver shoes could have carried her home all along and Dorothy clicks her heels together three times and is carried back to the Kansas prairie where Aunt Em runs out to meet her.
+
+**Comparing the energies:** The gentle branch is warm and short because a screen pushed aside early saves everyone a long walk. The real route is darker and richer because Dorothy reaches home after a journey full of killings that the Wizard ordered and the friends never wanted and the deepest revelation in the book arrives at the end when Dorothy learns that the power to go home was on her own feet before she ever met the man behind the screen.
+
+### A little bell on a green ribbon:
+
+The four friends sleep early in the palace before the long walk west. On the floor beside Dorothy's bed sits a basket filled with good things to eat and next to the basket Toto sleeps with a little bell tied around his neck on a green ribbon that rings softly each time Toto stirs in a dream.
+
+Source: The Wonderful Wizard of Oz by L. Frank Baum (1900) chapter 11 from Project Gutenberg ebook 55 at https://www.gutenberg.org/ebooks/55 with a local copy in [the source texts folder](../source-texts/the-wonderful-wizard-of-oz.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/three-days-to-grieve.md
 
 # Three days to grieve
@@ -57778,6 +59009,304 @@ Some people say touch is healthy, so people should touch more and anyone who res
 - Science Focus article on touch and health: https://www.sciencefocus.com/wellbeing/touch-deprivation-health-wellbeing
 - The Nightly reprint of a New York Times article on being touch starved: https://thenightly.com.au/society/health/the-new-york-times-what-it-means-to-be-touch-starved-and-how-to-fix-it-c-21552783
 - Texas Medical Center article on touch starvation: https://www.tmc.edu/news/2020/05/touch-starvation/
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/treasure-island-not-one-would-help-us.md
+
+# Not one would help us to defend the inn
+
+**Emotional energy:** Frozen and pounding and desperate because a widow and her son walk back through moonlit fog to an inn where a dead man lies on the parlour floor and count out the coins he owed them while a blind man's stick taps closer on the frozen road and the neighbours who could have walked beside them stay behind their lit windows and the night ends with a gang tearing the inn apart and a blind man screaming under the hooves of a galloping horse.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what the widow and her son needed and what the neighbours and the pirates needed and where a nonviolent move could keep food and a roof and a listener within reach of everyone on that road.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Robert Louis Stevenson's words apart from mine. The page names a threat to blind a boy and a death under a horse plainly and does not dwell on wounds.
+
+1. [The passage](#the-passage)
+2. [They clung to the shelter of their houses](#they-clung-to-the-shelter-of-their-houses)
+3. [Big hulking chicken-hearted men](#big-hulking-chicken-hearted-men)
+4. [Our lawful money](#our-lawful-money)
+5. [Not a farthing over](#not-a-farthing-over)
+6. [The tap-tapping of the blind man's stick](#the-tap-tapping-of-the-blind-mans-stick)
+7. [Take the money and run on](#take-the-money-and-run-on)
+8. [A poor crawling beggar](#a-poor-crawling-beggar)
+9. [He struck at them right and left](#he-struck-at-them-right-and-left)
+10. [You won't leave old Pew](#you-wont-leave-old-pew)
+11. [The rider tried to save him](#the-rider-tried-to-save-him)
+12. [A rehearsal in the hamlet](#a-rehearsal-in-the-hamlet)
+13. [The flourishing game at the Admiral Benbow](#the-flourishing-game-at-the-admiral-benbow)
+14. [An evil genius and a speaker in a corner shop](#an-evil-genius-and-a-speaker-in-a-corner-shop)
+15. [Through Pew's side](#through-pews-side)
+16. [Prediction and alternative route](#prediction-and-alternative-route)
+17. [A candle by the empty chest](#a-candle-by-the-empty-chest)
+
+---
+
+## The passage:
+
+**Robert Louis Stevenson · *Treasure Island* · Chapters IV and V · The Sea-Chest and The Last of the Blind Man**
+
+Jim Hawkins and his parents keep the Admiral Benbow inn on a lonely stretch of the English coast. For months an old seaman called the captain has lodged at the inn without paying because Jim's father never dared to insist and the captain roared whenever the bill was mentioned. Jim's father has just died of illness and the funeral took place the day before. That afternoon a blind beggar named Pew gripped Jim's arm and threatened to break it unless Jim led him to the captain and then pressed into the captain's hand a black spot which is a pirate summons and a warning of death. The captain fell dead on the parlour floor from a stroke within minutes. Jim and his mother know the captain owed them money and they know the pirates will return for his sea-chest so they run through the evening fog to the nearest hamlet for help.
+
+[Read lines 814–1128 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/treasure-island.txt#L814-L1128) · [Project Gutenberg 120](https://www.gutenberg.org/ebooks/120)
+
+> It was already candle-light when we reached the hamlet, and I shall
+> never forget how much I was cheered to see the yellow shine in doors and
+> windows; but that, as it proved, was the best of the help we were likely
+> to get in that quarter. For--you would have thought men would have been
+> ashamed of themselves--no soul would consent to return with us to the
+> Admiral Benbow. The more we told of our troubles, the more--man, woman,
+> and child--they clung to the shelter of their houses. The name of
+> Captain Flint, though it was strange to me, was well enough known to
+> some there and carried a great weight of terror. Some of the men who
+> had been to field-work on the far side of the Admiral Benbow remembered,
+> besides, to have seen several strangers on the road, and taking them to
+> be smugglers, to have bolted away; and one at least had seen a little
+> lugger in what we called Kitt’s Hole. For that matter, anyone who was a
+> comrade of the captain’s was enough to frighten them to death. And the
+> short and the long of the matter was, that while we could get several
+> who were willing enough to ride to Dr. Livesey’s, which lay in another
+> direction, not one would help us to defend the inn.
+>
+> They say cowardice is infectious; but then argument is, on the other
+> hand, a great emboldener; and so when each had said his say, my mother
+> made them a speech. She would not, she declared, lose money that
+> belonged to her fatherless boy; “If none of the rest of you dare,”
+>  she said, “Jim and I dare. Back we will go, the way we came, and small
+> thanks to you big, hulking, chicken-hearted men. We’ll have that chest
+> open, if we die for it. And I’ll thank you for that bag, Mrs. Crossley,
+> to bring back our lawful money in.”
+>
+> Of course I said I would go with my mother, and of course they all cried
+> out at our foolhardiness, but even then not a man would go along with
+> us. All they would do was to give me a loaded pistol lest we were
+> attacked, and to promise to have horses ready saddled in case we were
+> pursued on our return, while one lad was to ride forward to the doctor’s
+> in search of armed assistance.
+
+*Back at the inn Jim takes the key from the dead captain's neck and his mother opens the sea-chest:*
+
+> “I’ll show these rogues that I’m an honest woman,” said my mother. “I’ll
+> have my dues, and not a farthing over. Hold Mrs. Crossley’s bag.” And
+> she began to count over the amount of the captain’s score from the
+> sailor’s bag into the one that I was holding.
+>
+> It was a long, difficult business, for the coins were of all countries
+> and sizes--doubloons, and louis d’ors, and guineas, and pieces of eight,
+> and I know not what besides, all shaken together at random. The guineas,
+> too, were about the scarcest, and it was with these only that my mother
+> knew how to make her count.
+>
+> When we were about half-way through, I suddenly put my hand upon her
+> arm, for I had heard in the silent frosty air a sound that brought my
+> heart into my mouth--the tap-tapping of the blind man’s stick upon the
+> frozen road. It drew nearer and nearer, while we sat holding our breath.
+> Then it struck sharp on the inn door, and then we could hear the handle
+> being turned and the bolt rattling as the wretched being tried to enter;
+> and then there was a long time of silence both within and without.
+> At last the tapping recommenced, and, to our indescribable joy and
+> gratitude, died slowly away again until it ceased to be heard.
+>
+> “Mother,” said I, “take the whole and let’s be going,” for I was sure
+> the bolted door must have seemed suspicious and would bring the whole
+> hornet’s nest about our ears, though how thankful I was that I had
+> bolted it, none could tell who had never met that terrible blind man.
+>
+> But my mother, frightened as she was, would not consent to take a
+> fraction more than was due to her and was obstinately unwilling to be
+> content with less. It was not yet seven, she said, by a long way; she
+> knew her rights and she would have them; and she was still arguing with
+> me when a little low whistle sounded a good way off upon the hill. That
+> was enough, and more than enough, for both of us.
+>
+> “I’ll take what I have,” she said, jumping to her feet.
+>
+> “And I’ll take this to square the count,” said I, picking up the oilskin
+> packet.
+>
+> Next moment we were both groping downstairs, leaving the candle by
+> the empty chest; and the next we had opened the door and were in full
+> retreat. We had not started a moment too soon. The fog was rapidly
+> dispersing; already the moon shone quite clear on the high ground on
+> either side; and it was only in the exact bottom of the dell and round
+> the tavern door that a thin veil still hung unbroken to conceal the
+> first steps of our escape. Far less than half-way to the hamlet, very
+> little beyond the bottom of the hill, we must come forth into the
+> moonlight. Nor was this all, for the sound of several footsteps running
+> came already to our ears, and as we looked back in their direction, a
+> light tossing to and fro and still rapidly advancing showed that one of
+> the newcomers carried a lantern.
+>
+> “My dear,” said my mother suddenly, “take the money and run on. I am
+> going to faint.”
+>
+> This was certainly the end for both of us, I thought. How I cursed the
+> cowardice of the neighbours; how I blamed my poor mother for her honesty
+> and her greed, for her past foolhardiness and present weakness! We were
+> just at the little bridge, by good fortune; and I helped her, tottering
+> as she was, to the edge of the bank, where, sure enough, she gave a sigh
+> and fell on my shoulder. I do not know how I found the strength to do it
+> at all, and I am afraid it was roughly done, but I managed to drag her
+> down the bank and a little way under the arch. Farther I could not move
+> her, for the bridge was too low to let me do more than crawl below it.
+> So there we had to stay--my mother almost entirely exposed and both of
+> us within earshot of the inn.
+
+*From the bank Jim watches the pirates break into the inn and find the chest emptied of what they wanted:*
+
+> “You have your hands on thousands, you fools, and you hang a leg! You’d
+> be as rich as kings if you could find it, and you know it’s here, and
+> you stand there skulking. There wasn’t one of you dared face Bill, and
+> I did it--a blind man! And I’m to lose my chance for you! I’m to be a
+> poor, crawling beggar, sponging for rum, when I might be rolling in a
+> coach! If you had the pluck of a weevil in a biscuit you would catch
+> them still.”
+>
+> “Hang it, Pew, we’ve got the doubloons!” grumbled one.
+>
+> “They might have hid the blessed thing,” said another. “Take the
+> Georges, Pew, and don’t stand here squalling.”
+>
+> Squalling was the word for it; Pew’s anger rose so high at these
+> objections till at last, his passion completely taking the upper hand,
+> he struck at them right and left in his blindness and his stick sounded
+> heavily on more than one.
+>
+> These, in their turn, cursed back at the blind miscreant, threatened him
+> in horrid terms, and tried in vain to catch the stick and wrest it from
+> his grasp.
+>
+> This quarrel was the saving of us, for while it was still raging,
+> another sound came from the top of the hill on the side of the
+> hamlet--the tramp of horses galloping. Almost at the same time a
+> pistol-shot, flash and report, came from the hedge side. And that was
+> plainly the last signal of danger, for the buccaneers turned at once
+> and ran, separating in every direction, one seaward along the cove, one
+> slant across the hill, and so on, so that in half a minute not a sign of
+> them remained but Pew. Him they had deserted, whether in sheer panic
+> or out of revenge for his ill words and blows I know not; but there he
+> remained behind, tapping up and down the road in a frenzy, and groping
+> and calling for his comrades. Finally he took a wrong turn and ran a few
+> steps past me, towards the hamlet, crying, “Johnny, Black Dog, Dirk,”
+>  and other names, “you won’t leave old Pew, mates--not old Pew!”
+>
+> Just then the noise of horses topped the rise, and four or five riders
+> came in sight in the moonlight and swept at full gallop down the slope.
+>
+> At this Pew saw his error, turned with a scream, and ran straight for
+> the ditch, into which he rolled. But he was on his feet again in a
+> second and made another dash, now utterly bewildered, right under the
+> nearest of the coming horses.
+>
+> The rider tried to save him, but in vain. Down went Pew with a cry that
+> rang high into the night; and the four hoofs trampled and spurned him
+> and passed by. He fell on his side, then gently collapsed upon his face
+> and moved no more.
+
+### They clung to the shelter of their houses:
+
+The hamlet glows with yellow candlelight in every door and window and the glow is the best help Jim and his mother receive there because no soul will walk back with them to the inn. The more the two describe their trouble the more every man and woman in the hamlet clings to the shelter of their own houses which means fear spreads from house to house faster than any argument. The name of the pirate Captain Flint carries a great weight of terror and some field-workers have seen strangers on the road and one has seen a small boat in the cove which means the neighbours' fear rests on real signs of danger. The neighbours do offer something because the neighbours give Jim a loaded pistol and promise saddled horses and send a lad riding for armed help from the doctor. The offer shows how frightened people often help because the neighbours hand over tools and send a messenger while keeping their own bodies behind their own doors.
+
+### Big hulking chicken-hearted men:
+
+Jim's mother answers the refusal with a speech because she will not lose money that belongs to her fatherless son and she says that if nobody else dares then she and Jim dare. She calls the men big hulking chicken-hearted men and says she will have the chest open if she dies for it which means shame becomes the tool she reaches for when every other request fails. The shame does not move a single man and the book says plainly that not a man would go along which means insults can feel righteous and yet leave the person who spoke them alone on a dark road. The mother's anger is unmasked and fully expressive because a woman who buried her husband the day before is watching neighbours abandon her on the worst night of her life. The anger points at a real need because the mother needs two or three people walking beside her and the speech that might have found those people was a plain request for a specific small help.
+
+### Our lawful money:
+
+The mother asks Mrs. Crossley for a bag to bring back their lawful money which means the whole dangerous errand rests on a debt. The captain lodged for months without paying and the book says Jim's father was too frightened to insist and wrung his hands after every rebuff which means the captain used terror as a tool to eat and sleep at a poor family's expense. Jim believes the terror hastened his father's death and a reader can feel the weight of that belief because the debt now stands for every meal the family served to a man who would not pay. A widow running an inn alone needs that money for food and rent and wages because the inn is the family's home and income at the same time. The errand is a demand for justice in its plainest form since the mother wants what was owed for food and a bed and nothing more.
+
+### Not a farthing over:
+
+The mother opens the chest and finds a bag of gold and says she will show these rogues she is a fair dealer and will take her dues and not a farthing over. The coins are from many countries and the mother knows how to count in guineas alone so the count goes slowly while the danger grows. Jim begs her to take the whole bag and run and the mother refuses to take a fraction more than she is owed and refuses to accept less which means a moral rule about fairness costs time that the two of them may not have. The refusal can look foolish from outside and the refusal also protects something deep because a widow who takes her dues and nothing more keeps her own sense of who she is on a night when everything else has been taken. A pro-human reading honours that rule and also notices the cost because a rule of fairness that risks two lives may need a second rule saying that safety stands before the count.
+
+### The tap-tapping of the blind man's stick:
+
+Halfway through the count Jim hears the tap-tapping of the blind man's stick on the frozen road and the tapping draws nearer until the stick strikes the inn door. The blind man turns the handle and rattles the bolt and then a long silence falls inside and outside the house. The bolt Jim slid when they arrived is the move that saves both lives in that moment because a locked door puts distance between two people and a man who has already threatened to break a boy's arm. The silence after the rattling is one of the most frightening silences in the book because neither side knows what the other side will do next. A reader can feel Jim's heart in his mouth because the boy who just lost his father now sits beside his mother in candlelight waiting to learn whether a door is strong enough.
+
+### Take the money and run on:
+
+The two flee when a low whistle sounds on the hill and on the road back the mother tells Jim to take the money and run on because she is going to faint. Jim curses the neighbours and blames his mother for her fairness and her greed and her foolhardiness and her weakness which means terror turns into blame aimed at the person Jim loves most. Jim drags his mother down the bank and under the arch of a small bridge where the two hide within earshot of the inn. The blame Jim feels is a common reaction in terror because a mind in danger looks for someone to hold responsible and the nearest person is often the one who cannot answer back. The pro-human move inside that blame is the move Jim actually makes because Jim keeps hold of his mother and refuses to run on alone even when she tells him to.
+
+### A poor crawling beggar:
+
+Pew screams at his crew that they have their hands on thousands and that he is to be a poor crawling beggar sponging for rum when he might be rolling in a coach. The speech reveals the hunger under the violence because Pew is a blind man who lives by begging and sees the treasure map as his one way out of poverty and dependence. Earlier Pew said he wished he had put Jim's eyes out which means a man who has lost his own sight threatens to take a boy's sight and the page names that threat plainly as a threat of maiming. Pew's fear of a life spent sponging for drink is a real fear about food and shelter and dignity and the fear does not make the threat less dangerous. A reader can hold both truths because a person driven by the dread of poverty can become one of the most dangerous people on the road.
+
+### He struck at them right and left:
+
+Pew's crew grumble that they have the doubloons and should run and Pew's anger rises until he strikes at them right and left with his stick in his blindness. The crew curse back and threaten him and try to wrest the stick from his hand which means the gang turns its violence inward once the prize slips away. The quarrel is the thing that saves Jim and his mother because the pirates waste the minutes they needed to search the dell. The scene shows how a group held together by greed and fear can split apart in seconds because each member's loyalty rests on the share each member expects to receive. Pew's blows land on the very people Pew depends on to see for him which means Pew's rage destroys his own last source of help.
+
+### You won't leave old Pew:
+
+When horses sound on the hill the pirates scatter in every direction and leave Pew alone tapping up and down the road and calling the names of his mates. Pew cries that his mates will not leave old Pew and the cry is the loneliest sound in the chapter because a blind man is abandoned on a moonlit road by the people he just struck. Jim says he cannot tell whether the crew left out of panic or out of revenge for Pew's words and blows which means the book leaves the motive open. Abandonment is one of the tools the library's rules name and here the tool falls on the person who used threats and violence all night. A pro-human reading does not cheer the abandonment because a blind man left alone in front of galloping horses is a person in mortal danger whatever Pew did an hour before.
+
+### The rider tried to save him:
+
+Pew turns with a scream and runs into the ditch and then runs straight under the nearest horse and the rider tries to save him in vain. The hooves trample Pew and he collapses on his face and moves no more which means a man dies on the road outside the inn he arrived to rob. The page names the death plainly because a person's life ended under a horse in front of a hidden boy. The riders are horrified at the accident and the detail matters because the people who arrived as armed help did not want the death that happened. Jim's family is safe and the safety arrived with a corpse on the road which means even a rescue can leave a weight on the person who watched.
+
+### A rehearsal in the hamlet:
+
+*An invented rehearsal of the mother's request*
+
+In this invented version Jim's mother does not call the men cowards. She stands in the doorway of the largest house and says that her husband was buried yesterday and that she is frightened and that the captain owed her family money for months of meals and a bed. She says she is not asking anyone to fight and that she is asking for two people to walk beside her with a lantern and to wait outside the inn while she counts what is owed. Mrs. Crossley says she will walk because a neighbour who knew the dead husband can stand beside his widow without carrying a weapon. A field-worker says he will walk as far as the bridge and keep watch on the road because the bridge is close enough to shout and far enough to run. The mother thanks both by name and the four set out together with the lantern held low in the fog.
+
+### The flourishing game at the Admiral Benbow:
+
+A widow and her son try to recover money owed for months of food and lodging on the night after a funeral which means the scene can be played as a flourishing game where the goal is that the family keeps its inn and its income and its lives and that every person on the road survives the night and where the opponents are a gang of pirates who want the dead captain's chest and a hamlet frozen by fear.
+
+**The opening score:** Food and shelter score low for the future because the inn's income has gone unpaid for months and Jim's father died the day before. Safety scores nothing because a blind man has already twisted Jim's arm and the pirates plan to return at ten. Deep conversation scores low because the widow and her son have no time to grieve together and no neighbour has yet sat with them.
+
+**The book's first turn:** The pirates' first tool is terror because the name of Captain Flint frightens the hamlet into staying indoors which means the pirates win the hamlet without setting foot in it. The mother's answer is shame aimed at the men and the shame fails which means the score on support stays at nothing. The neighbours' partial answer is tools and a messenger because the neighbours give a pistol and promise horses and send a lad for armed help.
+
+**The book's second turn:** Pew's tool is force at the door because Pew tries the handle and rattles the bolt. The bolt is the answer that holds because a locked door creates distance without striking anyone. The mother's rule of fairness then costs the two of them time and Jim's answer is to drag his fainting mother under the bridge instead of running alone which means Jim keeps the bond between them at the cost of his own easy escape.
+
+**The book's third turn:** Pew's next tool is violence turned on his own crew because Pew strikes his mates when they want to flee. The crew's counter is abandonment because the crew scatter and leave Pew alone on the road. The revenue officers arrive on horseback and Pew dies under a horse which means the night ends with the family alive and a man dead and the inn wrecked by the gang's search.
+
+**An invented turn:** In this invented turn the mother asks Mrs. Crossley and one field-worker to walk with her as the rehearsal above imagines. The pirates' invented counter is to send one man ahead to watch the road from the hill because a watcher who sees a lantern can warn the gang that the inn has company. The invented answer is to keep the lantern covered and to let the field-worker wait at the bridge with a whistle of his own because a warning signal for the family can match the pirates' warning signal and give the family the same head start the pirates have.
+
+**The pirates' invented counter and the answer:** The gang reaches the inn early and finds the door bolted and begins to break it down which means the opponent escalates from watching to force. The invented answer is distance first because the mother and Jim and Mrs. Crossley leave by the back door with the counted money while the field-worker shouts from the bridge that riders are on the way. The invented answer also refuses to fire the pistol because a shot in the dark could kill a man and could bring the whole gang running toward the sound.
+
+**A third invented turn:** In this invented turn Pew survives the night and is left blind and alone at the roadside with his crew gone. The invented answer for Pew is food and a dry place to wait because a blind man abandoned on a frozen road needs warmth before anything else and the people at the hamlet could give a bowl of soup and a corner of a barn without giving Pew any access to the family he threatened.
+
+**The closing score:** In the book Jim and his mother survive with part of what they were owed and the packet Jim took from the chest turns out to hold the map that starts the voyage. When Jim returns many months later he finds that the squire paid to repair the inn and added an armchair for his mother and found her an apprentice so she would not lack help which means food and shelter recover for the widow through a wealthy man's generosity. The open needs in the closing score are the neighbours' courage and Pew's last minutes because the hamlet never learns how to walk together in fear and Pew dies with the names of the men who left him on his lips.
+
+### An evil genius and a speaker in a corner shop:
+
+*An invented conversation in a present-day corner shop run by a widow and her son*
+
+**The evil genius:** "My friends just want to look around the back room. It's a quick visit. Nobody needs to make a fuss."
+
+**The speaker:** "A quick visit from four men with no invitation means four men going through a widow's home behind her shop while she stands outside. The fuss you want to avoid is the widow saying no."
+
+**The evil genius:** "Things can get broken when people make a fuss. Accidents happen."
+
+**The speaker:** "An accident that you announce in advance is a threat. I am going to stand at this counter with the owner and her son and two neighbours who agreed to stay through closing tonight. The back door stays locked and the shop stays open with the lights on and people walking past the window."
+
+**The evil genius:** "Your neighbours will go home eventually."
+
+**The speaker:** "Then more neighbours will come because I have a list of six people who each agreed to give one evening this week. I also brought soup and bread for the family because a widow who has spent the day afraid may have forgotten to eat. The owner can talk with me about her husband after closing because she told me she has not had one quiet hour to grieve since the funeral."
+
+### Through Pew's side:
+
+Here is a possibility drawn from what Pew says on the road: Pew may have spent years as a blind beggar on the edges of seaside towns relying on strangers for coins and on rum to dull the days. Pew's opening words to Jim claim that he lost his sight defending his country and a guess is that the claim was a beggar's story meant to loosen strangers' purses because the story turns into a twisted arm the moment Jim draws close. Pew's dream of rolling in a coach suggests a man who imagined the treasure as the end of every humiliation he had swallowed for food and drink. Pew's rage at his crew may have carried the terror of being left behind because a blind man on a frozen road at night depends on sighted companions to reach any shelter. None of these possibilities makes the threat to blind Jim acceptable and all of them show a man whose need for food and shelter and dignity was answered for years with coins thrown from a distance and never with a seat at a table.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the neighbours refuse might predict that Jim and his mother will be caught at the inn and that the pirates will take everything. A reader who hears the bolt slide home and the stick tap away might predict that the family will slip away just in time.
+
+**An alternative route:** In a gentler invented branch the field-workers who saw the strangers on the road walk to the inn with Jim and his mother and stand at the door with lanterns. The pirates see the lights and the crowd and turn back to their boat in the cove and the widow counts her dues by the fire with Mrs. Crossley holding the bag.
+
+**What really happens:** The revenue officers arrive too late to catch the gang and Jim leads them to the inn which the pirates have wrecked from cellar to roof. Jim takes the oilskin packet to Doctor Livesey and Squire Trelawney and the packet holds Captain Flint's map of the island where the treasure lies. The squire fits out a ship called the Hispaniola and Jim sails as cabin boy on the voyage that fills the rest of the book. When Jim finally returns home he finds the inn repaired and his mother well with an armchair of her own and an apprentice to help her.
+
+**Comparing the energies:** The gentle branch is reassuring and short because a crowd with lanterns needs no hero. The real route is wilder and more frightening because a boy and his grieving mother face a gang alone and the boy's courage on that night becomes the beginning of the whole adventure. The real route also leaves a lesson about the hamlet because the danger that a few neighbours might have shared on one night fell entirely on a widow and a boy.
+
+### A candle by the empty chest:
+
+In the little room upstairs at the Admiral Benbow a candle burns beside a seaman's chest with the letter B burned into its lid. The chest stands open and empty and somewhere on the floor nearby lie the things the widow lifted out in her hurry such as a folded suit of good clothes that the captain never wore and five or six curious shells from the West Indies that he carried with him across every sea.
+
+Source: Treasure Island by Robert Louis Stevenson (1883) chapters 4 and 5 from Project Gutenberg ebook 120 at https://www.gutenberg.org/ebooks/120 with a local copy in [the source texts folder](../source-texts/treasure-island.txt).
 
 
 ---

@@ -4,6 +4,18 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Mega deep dives, fifth batch on violent and disturbing passages played as flourishing games: a bride shamed at the altar and a wizard demanding a killing and a widow counting coins while pirates close in and a queen beating a messenger and senators kneeling with knives:
+
+- **The weapon hides inside the plea:** the conspirators in Julius Caesar kneel to ask for a banished brother's return so their knives can get within reach which means violence dressed as a request for someone's home poisons every sincere request that follows.
+- **Powerful people send others to do the violence:** the Wizard of Oz admits he cannot kill the Witch himself and sends Dorothy and her friends while holding their deepest needs as payment which means a demand for violence often travels downward from the person with the most power to the people with the least.
+- **The opponent changes faces and keeps the demand:** the Wizard appears as a Head and a Lady and a Beast and a Ball of Fire and names the same price each time which means an intelligent opponent can change every surface tactic while the core demand stays fixed so a strong answer has to address the demand itself.
+- **Fear trains truth-tellers into flatterers:** Cleopatra's messenger is beaten for reporting a marriage and later receives gold for describing Octavia as dull which means a household ruled by fear teaches every servant that truth earns blows and flattery earns gold.
+- **One bystander's sentence can open a gap:** Charmian's plain words that the man is innocent are the first thing that slows Cleopatra's rage which means a person close to someone in a violent fury can sometimes interrupt with one sentence naming the harmed person's innocence.
+- **Frightened neighbours hand over tools instead of company:** the hamlet in Treasure Island gives Jim a loaded pistol and promises horses and then stays indoors which means frightened people often offer weapons and messengers while keeping their own bodies behind their doors and a plain request for two companions might have changed the night.
+- **Violence wears the words of peace:** Brutus calls a stabbing the payment of ambition's debt and the conspirators wave bloody swords while crying peace and freedom which means translating a slogan into the concrete harm the slogan covers is one of the strongest nonviolent moves a reader can make.
+- **A threat can turn a home into the most dangerous place:** Leonato threatens his daughter's life after a public accusation which means a person's own roof can turn deadly in a minute and a second roof such as the friar's hiding place is the move that keeps the person alive.
+- **Abandonment falls on the violent too:** Pew's crew leaves him alone on the road in front of the galloping horses after he beats them with his stick which means the people who use violence often lose their own last companions and a pro-human page refuses to cheer even that loss.
+
 ## Flourishing game sections added to all twenty mega deep dives:
 
 - **One source can fail:** Friar Laurence's plan in Romeo and Juliet rests on one messenger and Sarah's meals in Springtime à la Carte rest on one restaurant deal and Watson's company in A Study in Scarlet rests on one moody housemate which means a second source of food or shelter or a listener keeps turning out to be the move that survives an opponent's answer.

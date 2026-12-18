@@ -1900,3 +1900,43 @@ Macbeth, by William Shakespeare, Act 2, Scene 1. The full page is [macbeth-while
 > Whiles I threat, he lives. Words to the heat of deeds too cold breath gives.
 
 The page reads Macbeth's dagger speech as a man whose own mind shows him the blood before the deed and who deliberately stops talking because he knows words cool violence, which makes conversation the most practical tool for preventing harm. It honors Banquo's boundary, "my bosom franchis'd, and allegiance clear," as a model of nonviolent refusal, and names the murder of a sleeping guest as a betrayal of shelter itself. An evil genius developer asks a night caretaker to let an 88-year-old tenant's heat stay off so "nature takes its course," and a home health aide keeps him talking until he picks up his toolbox and fixes the valve.
+
+## 49. Not for the wide world:
+
+Much Ado About Nothing by William Shakespeare · act 4 scene 1. The full page is [much-ado-about-nothing-not-for-the-wide-world.md](../ai-research-library/opus-5.5/much-ado-about-nothing-not-for-the-wide-world.md).
+
+> Kill Claudio.
+
+The page reads a wedding turned into a public trial where a father wishes his daughter dead and threatens to strike at her life himself and names that threat plainly as violence inside the one home the daughter has. The friar's plan to hide Hero is read as a second roof that keeps her out of reach and Beatrice's request for a killing is heard as unmasked anger about a public lie while Benedick's first refusal is honoured as a nonviolent move that needed support to hold.
+
+## 50. Help me and I will help you:
+
+The Wonderful Wizard of Oz by L. Frank Baum · chapter 11. The full page is [the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md](../ai-research-library/opus-5.5/the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md).
+
+> “Kill the Wicked Witch of the West,” answered Oz.
+
+The page reads the Wizard's demand as a powerful man holding a girl's way home hostage until she commits a killing he admits he cannot do himself. The page follows the same demand through four disguises and translates the label Wicked into the concrete harm the Witch does to the enslaved Winkies while refusing the Wizard's conclusion that a death is the answer.
+
+## 51. Not one would help us to defend the inn:
+
+Treasure Island by Robert Louis Stevenson · chapters 4 and 5. The full page is [treasure-island-not-one-would-help-us.md](../ai-research-library/opus-5.5/treasure-island-not-one-would-help-us.md).
+
+> “you won’t leave old Pew, mates--not old Pew!”
+
+The page follows a widow and her son through a night when neighbours hand them a pistol instead of company and a blind man threatens to put a boy's eyes out and then dies under a horse after his own crew abandons him. The page names both the threat and the death plainly and imagines a plain request for two companions with a lantern in place of the mother's shaming speech.
+
+## 52. I that do bring the news made not the match:
+
+Antony and Cleopatra by William Shakespeare · act 2 scene 5. The full page is [antony-and-cleopatra-made-not-the-match.md](../ai-research-library/opus-5.5/antony-and-cleopatra-made-not-the-match.md).
+
+> Gracious madam, I that do bring the news made not the match.
+
+The page reads a queen beating a messenger and drawing a knife on him as grief aimed at the one person who could not strike back and honours the messenger's run from the knife as distance first and talk second. The page also follows how the same messenger later earns gold by describing a rival unkindly which shows how a court ruled by fear trains truth-tellers into flatterers.
+
+## 53. Ambition's debt is paid:
+
+Julius Caesar by William Shakespeare · act 3 scene 1. The full page is [julius-caesar-ambitions-debt-is-paid.md](../ai-research-library/opus-5.5/julius-caesar-ambitions-debt-is-paid.md).
+
+> Fly not; stand still; ambition’s debt is paid.
+
+The page reads the killing of Caesar as violence hidden inside a plea for a banished man's homecoming and translates the killers' slogans of peace and freedom and a paid debt into the stabbing they cover. The page imagines Brutus bringing his fear to Caesar in private the night before and follows how the killing meant to protect Rome delivered a mob and a civil war.

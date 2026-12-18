@@ -2578,3 +2578,57 @@ Quotes from public domain books that the AI research library revisited with a se
 > A dagger of the mind, a false creation, Proceeding from the heat-oppressed brain?
 
 > Whiles I threat, he lives. Words to the heat of deeds too cold breath gives.
+
+## Much Ado About Nothing by William Shakespeare · Not for the wide world:
+
+### Act IV Scene I:
+
+> Death is the fairest cover for her shame That may be wish’d for.
+
+> They know that do accuse me, I know none
+
+> Kill Claudio.
+
+> Ha! not for the wide world.
+
+## The Wonderful Wizard of Oz by L. Frank Baum · Help me and I will help you:
+
+### Chapter XI · The Emerald City of Oz:
+
+> “Kill the Wicked Witch of the West,” answered Oz.
+
+> “That just happened,” returned Dorothy simply; “I could not help it.”
+
+> So Dorothy dried her eyes and said, “I suppose we must try it; but I am sure I do not want to kill anybody, even to see Aunt Em again.”
+
+## Treasure Island by Robert Louis Stevenson · Not one would help us to defend the inn:
+
+### Chapters IV and V · The Sea-Chest and The Last of the Blind Man:
+
+> The more we told of our troubles, the more--man, woman, and child--they clung to the shelter of their houses.
+
+> “I’ll show these rogues that I’m an honest woman,” said my mother. “I’ll have my dues, and not a farthing over. Hold Mrs. Crossley’s bag.”
+
+> “you won’t leave old Pew, mates--not old Pew!”
+
+## Antony and Cleopatra by William Shakespeare · I that do bring the news made not the match:
+
+### Act II Scene V:
+
+> Gracious madam, I that do bring the news made not the match.
+
+> Good madam, keep yourself within yourself. The man is innocent.
+
+> These hands do lack nobility that they strike A meaner than myself, since I myself Have given myself the cause.
+
+## Julius Caesar by William Shakespeare · Ambition's debt is paid:
+
+### Act III Scene I:
+
+> But I am constant as the northern star,
+
+> Speak, hands, for me!
+
+> Fly not; stand still; ambition’s debt is paid.
+
+> Stoop, Romans, stoop, And let us bathe our hands in Caesar’s blood Up to the elbows, and besmear our swords:
