@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3692,
- "total_bytes": 466207743,
+ "file_count": 3698,
+ "total_bytes": 466883767,
  "files": [
   {
    "path": ".gitignore",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 18312,
+   "bytes": 18610,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -379,7 +379,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
    "title": "Literary Deep Dives",
-   "bytes": 25594,
+   "bytes": 25932,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
@@ -537,6 +537,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-brought-his-own-fork.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-brought-his-own-fork.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-was-just-going-to-say.md",
+   "title": "He Was Just Going to Say",
+   "bytes": 193244,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-was-just-going-to-say.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-was-just-going-to-say.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-long-was-it-funny.md",
@@ -892,7 +901,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 630607,
+   "bytes": 632652,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -1799,6 +1808,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-i-owed-him-nothing.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-i-raised-my-mother-up.md",
+   "title": "I raised my mother up",
+   "bytes": 47637,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-i-raised-my-mother-up.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-i-raised-my-mother-up.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-in-pattens-i-am-sir.md",
    "title": "In pattens I am, sir",
    "bytes": 13324,
@@ -2080,7 +2098,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 407111,
+   "bytes": 411199,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -3313,7 +3331,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 330760,
+   "bytes": 332804,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -3860,6 +3878,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-in-the-elephant.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-like-the-sunlight-to-me.md",
+   "title": "Like the sunlight to me",
+   "bytes": 50645,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-like-the-sunlight-to-me.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-like-the-sunlight-to-me.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-my-hair-will-grow-again.md",
    "title": "My hair will grow again, but my teeth!",
    "bytes": 24746,
@@ -4213,7 +4240,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 220772,
+   "bytes": 222428,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -4789,7 +4816,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 15046108,
+   "bytes": 15284867,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -4893,6 +4920,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/pericles-the-name-of-help-grew-odious.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/pericles-the-name-of-help-grew-odious.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/pericles-this-great-sea-of-joys.md",
+   "title": "This great sea of joys",
+   "bytes": 43782,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/pericles-this-great-sea-of-joys.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/pericles-this-great-sea-of-joys.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/persuasion-a-mere-mrs-smith.md",
@@ -6542,6 +6578,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-winters-tale-it-is-an-heretic-that-makes-the-fire.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-winters-tale-o-shes-warm.md",
+   "title": "O she's warm",
+   "bytes": 48399,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-winters-tale-o-shes-warm.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-winters-tale-o-shes-warm.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-winters-tale-the-child-bed-privilege-denied.md",
    "title": "The child-bed privilege denied",
    "bytes": 13074,
@@ -6828,6 +6873,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/twelfth-night-some-have-greatness-thrust-upon-them.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/twelfth-night-some-have-greatness-thrust-upon-them.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/twelfth-night-thrice-welcome-drowned-viola.md",
+   "title": "Thrice welcome drowned Viola",
+   "bytes": 39360,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/twelfth-night-thrice-welcome-drowned-viola.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/twelfth-night-thrice-welcome-drowned-viola.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/twelfth-night-yellow-in-my-legs.md",
@@ -8533,7 +8587,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 239696,
+   "bytes": 243425,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",

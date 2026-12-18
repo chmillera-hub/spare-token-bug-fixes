@@ -5625,3 +5625,122 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > How was the truth to reach him?
 
+
+## Les Misérables by Victor Hugo · Like the sunlight to me:
+
+### Volume V Book Third Chapter XII The Grandfather · M. Gillenormand's drawing room:
+
+> he had the air of a phantom who is gazing into a tomb.
+
+> “He is dead!” cried the old man in a terrible voice. “Ah! The rascal!”
+
+> he began to talk into the street, to the night:
+
+> and that I remained by my fireside, with my hands on my knees, not knowing what to do,
+
+> One does not fly into a rage against a dead man.
+
+> I stopped up the holes that he made in the earth with his shovel, with my cane.
+
+> In the morning, when he entered my room, I grumbled, but he was like the sunlight to me, all the same.
+
+> They take hold of you, they hold you fast, they never let you go again.
+
+> Reproaches in the low voice of an agonizing man, addressed to a corpse.
+
+> “Marius!” cried the old man. “Marius! My little Marius! my child! my well-beloved son!
+
+> And he fell fainting.
+
+## Bleak House by Charles Dickens · I raised my mother up:
+
+### Chapter XXXVI Chesney Wold · The woods near the Dedlock estate:
+
+> something in her face that I had pined for and dreamed of when I was a little child,
+
+> I cannot tell in any words what the state of my mind was when I saw in her hand my handkerchief with which I had covered the dead baby.
+
+> “Oh, my child, my child, I am your wicked and unhappy mother! Oh, try to forgive me!”
+
+> I raised my mother up,
+
+> I told her that my heart overflowed with love for her,
+
+> there seemed to be nothing but our two troubled minds that was not at peace.
+
+> I must travel my dark road alone,
+
+> she would be humbled and ashamed there, in the only natural moments of her life.
+
+> and no affection could come near her, and no human creature could render her any aid.
+
+## The Winter's Tale by William Shakespeare · O she's warm:
+
+### Act V Scene III · A chapel in Paulina's house:
+
+> Hermione was not so much wrinkled,
+
+> does not the stone rebuke me For being more stone than it?
+
+> Dear queen, that ended when I but began,
+
+> Make me to think so twenty years together!
+
+> What fine chisel Could ever yet cut breath?
+
+> It is requir’d You do awake your faith.
+
+> Bequeath to death your numbness, for from him Dear life redeems you.
+
+> O, she’s warm! If this be magic, let it be an art Lawful as eating.
+
+> Our Perdita is found.
+
+> Perform’d in this wide gap of time
+
+## Pericles Prince of Tyre by William Shakespeare · This great sea of joys:
+
+### Act V Scene I · On board Pericles's ship off Mytilene:
+
+> My name is Marina.
+
+> Have you a working pulse? and are no fairy?
+
+> Call’d Marina For I was born at sea.
+
+> I will believe you by the syllable Of what you shall deliver.
+
+> Why do you weep?
+
+> Give me a gash, put me to present pain; Lest this great sea of joys rushing upon me O’erbear the shores of my mortality, And drown me with their sweetness.
+
+> For truth can never be confirm’d enough,
+
+> Thaisa was my mother, who did end The minute I began.
+
+> Now, blessing on thee! rise; thou art my child.
+
+> The music of the spheres! List, my Marina.
+
+## Twelfth Night by William Shakespeare · Thrice welcome drowned Viola:
+
+### Act V Scene I · Before Olivia's house in Illyria:
+
+> An apple cleft in two is not more twin Than these two creatures.
+
+> Do I stand there? I never had a brother:
+
+> Whom the blind waves and surges have devoured.
+
+> Of charity, what kin are you to me?
+
+> I should my tears let fall upon your cheek, And say, ‘Thrice welcome, drowned Viola.’
+
+> My father had a mole upon his brow.
+
+> O, that record is lively in my soul!
+
+> Do not embrace me till each circumstance Of place, time, fortune, do cohere and jump That I am Viola;
+
+> I shall have share in this most happy wreck.
+
