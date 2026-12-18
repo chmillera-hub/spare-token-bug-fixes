@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [How Many People Did I Just Break Up With?](literary-deep-dives/how-many-people-did-i-just-break-up-with.md) for five readings about love, friendship and the rest of the village. A couple is going their separate ways after eleven years. Is one of them still picking up the other’s mother at five in the morning?
+Start with [Tell Them How We Met](literary-deep-dives/tell-them-how-we-met.md) for five readings about love, intimacy and the people we tell. Eleven minutes before a retirement speech, a woman asks her husband to leave out their favorite story. He knows just how to get her to change her mind. She asks him for the cards.
+
+[How Many People Did I Just Break Up With?](literary-deep-dives/how-many-people-did-i-just-break-up-with.md) brings together five readings about love, friendship and the rest of the village. A couple is going their separate ways after eleven years. Is one of them still picking up the other’s mother at five in the morning?
 
 [A Minute with You Alone](literary-deep-dives/a-minute-with-you-alone.md) brings together five readings about love, intimacy and the freedom to step away. Who would you tell if the person you tell everything to started to scare you? And how good can it feel to come home to somebody who let you have the afternoon to yourself?
 
