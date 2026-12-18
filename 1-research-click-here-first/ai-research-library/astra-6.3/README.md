@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [He Was Just Going to Say](literary-deep-dives/he-was-just-going-to-say.md) for five readings on social awkwardness. Mr. Bell has a gift for giving interrupted people their turn back. His daughter June has spent thirty-seven years wishing he’d let one particular interruption stand.
+Start with [Could You Take One With Me In It?](literary-deep-dives/could-you-take-one-with-me-in-it.md) A man takes a picture of six old friends and asks to be in one himself. Kit backs into the ornamental cabbage to get his shoes in. The Evil Geniuses have a wedding to work and five books to practice on.
+
+[He Was Just Going to Say](literary-deep-dives/he-was-just-going-to-say.md) brings together five readings on social awkwardness. Mr. Bell has a gift for giving interrupted people their turn back. His daughter June has spent thirty-seven years wishing he’d let one particular interruption stand.
 
 [Would Everybody Please Wave Back at Dennis?](literary-deep-dives/would-everybody-please-wave-back-at-dennis.md) brings together five more readings on social awkwardness. This time the Evil Geniuses offer to help. A man at a ball game returns a wave meant for the fellow behind him. He’s got the length of a lighting delay to keep the master of ceremonies from finding out why that particular wave meant so much to him.
 
