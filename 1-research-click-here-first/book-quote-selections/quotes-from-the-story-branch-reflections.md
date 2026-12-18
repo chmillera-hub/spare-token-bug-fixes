@@ -5817,3 +5817,64 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > Speak what we feel, not what we ought to say.
 
+
+## Anne of Green Gables by L. M. Montgomery · Five years' lost conversations:
+
+### Chapter XXXVIII The Bend in the Road · The hill road below the Blythe homestead:
+
+> you are very lovely, and I am glad to be alive in you.
+
+> I want to thank you for giving up the school for me.
+
+> I forgave you that day by the pond landing, although I didn’t know it.
+
+> we have five years’ lost conversations to catch up with, Marilla.
+
+## David Copperfield by Charles Dickens · If you please aunt I am your nephew:
+
+### Chapter 13 The Sequel of My Resolution · A cottage on the cliffs above Dover:
+
+> without a scrap of courage, but with a great deal of desperation, I went softly in and stood beside her, touching her with my finger.
+
+> If you please, aunt, I am your nephew.
+
+> I have been very unhappy since she died.
+
+> I broke into a passion of crying
+
+## Silas Marner by George Eliot · Eppie is my child:
+
+### Chapter XVIII · The parlour at the Red House:
+
+> It’s been ‘I will’ and ‘I won’t’ with me all my life—I’ll make sure of myself now.
+
+> Do you think I’d have refused to take her in, if I’d known she was yours?
+
+> But I wasn’t worth doing wrong for—nothing is in this world.
+
+> It’s another you did the wrong to
+
+## Les Misérables by Victor Hugo · It is I I am Jean Valjean:
+
+### Volume I Book Seventh Chapter XI · The courtroom at Arras:
+
+> He is not the man whom you are in search of; it is I: I am Jean Valjean.
+
+> the galleys make the convict what he is
+
+> Later on, indulgence and kindness saved me, as severity had ruined me.
+
+> Do not, at least, condemn this man!
+
+## Middlemarch by George Eliot · I can't keep my word:
+
+### Chapter XXIV · The Garths' kitchen and parlour:
+
+> I can’t keep my word.
+
+> I must give you the ninety-two pounds that I have put by for Alfred’s premium
+
+> this exercise of the imagination on other people’s needs is not common with hopeful young gentlemen.
+
+> But boys cannot well be apprenticed ultimately
+
