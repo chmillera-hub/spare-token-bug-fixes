@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[How Long Was It Funny?](how-long-was-it-funny.md) follows the people left behind when a joke is over in *The Mayor of Casterbridge*, *Moby-Dick*, “The Little Match Girl,” “The Furnished Room” and *Emma*. A swallow buys a woman fifteen minutes before her husband offers her for sale again. An old cook gets three paces toward bed. A child with an empty pitcher walks too fast for a woman trying to arrange a marriage.
+
 [I Didn’t Know We Liked Her](i-didnt-know-we-liked-her.md) follows a joke from one person to the next in *Mary Barton*, *How the Other Half Lives*, *Timon of Athens*, *The Prince and the Pauper* and *Les Misérables*. A hungry father asks for a picture to take home to his boy. A crowd calls for people to make way for the child they’re keeping out. A boy with a gift for imitations gets a commission from the old man he’s been making fun of.
 
 [You Should Have Seen His Face](you-should-have-seen-his-face.md) asks how much you have to know about someone’s predicament to get the joke. In *Coriolanus* a hungry crowd gets a lecture from a talking belly. In *The People of the Abyss* a crowd gets a laugh out of waking two people asleep on a bench. A maid in *A Little Princess*, a man trying to get arrested in “The Cop and the Anthem” and two friends in *Persuasion* have plans of their own.

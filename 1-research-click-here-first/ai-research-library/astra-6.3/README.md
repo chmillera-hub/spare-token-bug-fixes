@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [I Didn’t Know We Liked Her](literary-deep-dives/i-didnt-know-we-liked-her.md) for five readings on how people learn to laugh at hunger, homelessness and loneliness by watching those around them. An eight-year-old sees her mother kiss a woman who’s just lost her apartment. From the way the family talks about the woman at home, the child had understood she’d be in trouble if she spoke to her.
+Start with [How Long Was It Funny?](literary-deep-dives/how-long-was-it-funny.md) for five readings on casual mockery, hunger, homelessness and existential isolation. At a radio station the staff bet on how long it takes a regular caller to mention his wife. The new hire wins on her third night. Then she hears him in her headphones.
+
+[I Didn’t Know We Liked Her](literary-deep-dives/i-didnt-know-we-liked-her.md) brings together five readings on how people learn to laugh at hunger, homelessness and loneliness by watching those around them. An eight-year-old sees her mother kiss a woman who’s just lost her apartment. From the way the family talks about the woman at home, the child had understood she’d be in trouble if she spoke to her.
 
 [You Should Have Seen His Face](literary-deep-dives/you-should-have-seen-his-face.md) brings together five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. A family watches a video of a man trying to keep dry under a shop awning. On the second viewing someone at breakfast has a question about the camera angle.
 
