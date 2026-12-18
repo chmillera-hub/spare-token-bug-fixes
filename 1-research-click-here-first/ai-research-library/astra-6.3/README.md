@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Are We Too Late?](literary-deep-dives/are-we-too-late.md) for five readings on what people do with the last few minutes they have to change what happens next. At a county fair two dollars buys a telephone call to your house a year from today. One afternoon everybody from Bellwether gets the same woman. She can tell you how many people they got out.
+Start with [I Was Hoping You’d Ask](literary-deep-dives/i-was-hoping-youd-ask.md) for five readings on hopeful longing. You’d love to get more than half the human connection you want. You’re getting less than a tenth. How do you ask again? For Mel’s fiftieth birthday her brother makes an eleven-minute movie of her asking people out to eat. Nobody goes. Then a woman writes to ask how much he’d charge her for the rest of her sentence.
+
+[Are We Too Late?](literary-deep-dives/are-we-too-late.md) brings together five readings on what people do with the last few minutes they have to change what happens next. At a county fair two dollars buys a telephone call to your house a year from today. One afternoon everybody from Bellwether gets the same woman. She can tell you how many people they got out.
 
 [Is There Anybody Else Here?](literary-deep-dives/is-there-anybody-else-here.md) brings together five readings about hiding, being found and the fear that someone has stopped looking. Every man on the list has come up out of the St. Agnes mine. The high school band starts to play. Then the telephone rings. A boy underground wants to know who’s playing.
 
