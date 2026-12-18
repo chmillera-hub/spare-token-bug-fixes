@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Two Inches from the Edge](two-inches-from-the-edge.md) follows a boy up an unfinished staircase, an assistant through a schoolroom door, a nurse home with four banknotes, a printer to a railway station and a sailor into solitary confinement. The five readings draw on *Kidnapped*, *Nicholas Nickleby*, *The Woman in White*, *The Marrow of Tradition* and *The Count of Monte Cristo*. What can you do when someone powerful has already thought of your first good idea?
+
 [The Part Where I Was Glad](the-part-where-i-was-glad.md) follows five disturbing scenes in *The Sea-Wolf*, *A Tale of Two Cities*, *Iola Leroy*, *The Red Badge of Courage*, and *The Scarlet Letter*. A witness enjoys a beating. In an imagined conversation, a grieving father explains why an errand for bread took an hour. A woman fears a blessing might come out as a curse. Each reading tries out ways to protect people while anger, grief or shame has plenty left to say.
 
 [Who Gets to Read This?](who-gets-to-read-this.md) connects *The Moonstone*, *Daddy-Long-Legs*, *The Tenant of Wildfell Hall*, *The Mayor of Casterbridge*, and *My Ántonia*. A joke gets a price, a diary gets a door, and a letter arrives before its reader. Each essay tries a nonviolent response and follows what happens when somebody spots a way around it.
@@ -23,6 +25,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 ## Choosing passages for new readings
 
 Apply the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives). Keep the source and any invented continuation distinct. When a character adapts to block help, try a new approach and show whose food, shelter or chance for deep conversation changes. Let the shape of each reading suit the scene.
+
+Return to a novel as often as you like. Check the earlier readings and choose a fresh passage each time. Keep all three paragraphs of an extended reading new to the collection.
 
 Open every new reading with at least one complete, substantial paragraph from the work. When a paragraph is only a single sentence or a short line of dialogue, include adjacent paragraphs until readers can see what is happening, who is there, and what changes. For an extended reading, aim for three consecutive paragraphs with enough detail for several interpretations.
 
