@@ -3726,3 +3726,111 @@ Quotes from public domain books that the AI research library revisited with a se
 > If they haven’t a friend to talk to, they must whisper their secrets to the fishes
 
 > I am a slave—a prisoner
+
+## Washington Square by Henry James · It's so quiet and we are alone:
+
+### Chapter XXIV:
+
+> “Have you given him up?”
+
+> “I am very angry.”
+
+> “You try my patience,” her father went on, “and you ought to know what I am, I am not a very good man.
+
+> Was it to startle her suddenly into a retractation—to take an advantage of her by dread?
+
+> But just now this seemed a good place to flare out. It’s so quiet, and we are alone.”
+
+> “I would if I could, father; but I can’t.”
+
+> “Should you like to be left in such a place as this, to starve?”
+
+> “That is not true, father,” she broke out, “and you ought not to say it!
+
+> We have fattened the sheep for him before he kills it!”
+
+## The Mayor of Casterbridge by Thomas Hardy · You cannot in honour refuse me:
+
+### Chapter XXVII:
+
+> “You have my leave,” Lucetta was saying gaily. “Speak what you like.”
+
+> “In everything! What special thing did you mean?”
+
+> on reaching Lucetta’s door he did not knock but opened it
+
+> Then why not leave me the freedom that I gained with such sorrow!
+
+> “If you were as good as he you would leave me!” she cried passionately.
+
+> “You cannot in honour refuse me,” he said.
+
+> “If you—wish it, I must agree!”
+
+> “Don’t compel her to do anything against her will!
+
+> how is it he has got this power over you, that you promise to marry him against your will?
+
+## The Portrait of a Lady by Henry James · It may be a disagreeable proximity:
+
+### Chapter LI:
+
+> “When I come to your room I always knock,” he answered, going on with his work.
+
+> Ah, you’re not grateful!”
+
+> “Leave him alone then. Don’t run after him.”
+
+> If you leave Rome to-day it will be a piece of the most deliberate, the most calculated, opposition.”
+
+> It’s your own opposition that’s calculated. It’s malignant.”
+
+> I assure you that _we_, _we_, Mrs. Osmond, is all I know.
+
+> It may be a disagreeable proximity; it’s one, at any rate, of our own deliberate making.
+
+> what I value most in life is the honour of a thing!”
+
+> “Are you out of your mind?” he enquired.
+
+## Far from the Madding Crowd by Thomas Hardy · It is only a little promise:
+
+### Chapter LI · Bathsheba Talks with Her Outrider:
+
+> “Mrs. Troy, you will marry again some day?”
+
+> It is difficult for a woman to define her feelings in language which is chiefly made by men to express theirs.
+
+> You own that you owe me amends—let that be your way of making them.”
+
+> O Bathsheba, promise—it is only a little promise—that if you marry again, you will marry me!”
+
+> It was a simple physical fear—the weak of the strong
+
+> I don’t love you, and I much fear that I never shall love you as much as a woman ought to love a husband.
+
+> she felt coerced by a force stronger than her own will
+
+> I believe that if I don’t give my word, he’ll go out of his mind.”
+
+> how kind and inoffensive a woman’s “No” can sometimes be.
+
+## Sense and Sensibility by Jane Austen · Cost him what it might:
+
+### Chapter XXXVII:
+
+> represented to him the certain penury that must attend the match.
+
+> she would never see him again
+
+> she would do all in her power to prevent him advancing in it.”
+
+> He would stand to it, cost him what it might.”
+
+> Elinor’s heart wrung for the feelings of Edward, while braving his mother’s threats, for a woman who could not reward him.
+
+> it is totally out of our power to assist him.”
+
+> I am sure he should be very welcome to bed and board at my house
+
+> “that is _her_ revenge.
