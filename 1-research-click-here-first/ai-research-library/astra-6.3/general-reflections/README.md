@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## [Twenty Unhinged Reactions](twenty-unhinged-reactions.md)
+
+Jesus gets flagged on a dating app, Irene pays for somebody else’s spiritual awakening and a pharmacist finally gets to see what her unanswered email was worth.
+
 ## [What If the Boss Reads It First?](what-if-the-boss-reads-it-first.md)
 
 A pharmacist loses two shifts. Complaints drop to zero. What did the owner just learn about the safety of his stores? A thought experiment, two workplace studies and an assignment for the owner’s chatbot.

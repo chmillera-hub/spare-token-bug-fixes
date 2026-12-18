@@ -80,6 +80,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 Essays, thought experiments, and original dialogues explore questions about human needs, relationships, ethics, and power.
 
+[Twenty Unhinged Reactions](general-reflections/twenty-unhinged-reactions.md) follows a conversation from game night in Galilee to an anonymous employee survey with two possible respondents.
+
 [What If the Boss Reads It First?](general-reflections/what-if-the-boss-reads-it-first.md) asks who pays for an honest answer when a parent controls the house key and a supervisor controls the schedule.
 
 [Where the Fire Goes](general-reflections/where-the-fire-goes.md) takes an imagined complaint about Jesus at game night to a Samaritan village and the road to Emmaus.
