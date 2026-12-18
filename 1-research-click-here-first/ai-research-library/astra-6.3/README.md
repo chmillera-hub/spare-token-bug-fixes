@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [I Was Hoping I’d Be Worse at This](literary-deep-dives/i-was-hoping-id-be-worse-at-this.md), a Mega Deep Dive into love and the end of a lesson. Five passages from *Jane Eyre* meet a wedding above a bowling alley. Len has learned to dance with his daughter. He’d like another Wednesday with the woman who taught him.
+Start with [Ask Me Again After Supper](literary-deep-dives/ask-me-again-after-supper.md) for five readings about love, intimacy and coercion. What happens to your dinner, your room or your rent money if you give somebody an answer they don’t want to hear? And how do you ask the question when you’re wildly in love and you’d like an honest answer?
+
+[I Was Hoping I’d Be Worse at This](literary-deep-dives/i-was-hoping-id-be-worse-at-this.md) explores love and the end of a lesson. Five passages from *Jane Eyre* meet a wedding above a bowling alley. Len has learned to dance with his daughter. He’d like another Wednesday with the woman who taught him.
 
 [The Part Where You Fell in Love with Me](literary-deep-dives/the-part-where-you-fell-in-love-with-me.md) follows five couples in love. Elizabeth and Darcy secretly hire the same painter. Beatrice and Benedick have been married a week when the man who got them together comes to ask for his friend back on Wednesdays.
 

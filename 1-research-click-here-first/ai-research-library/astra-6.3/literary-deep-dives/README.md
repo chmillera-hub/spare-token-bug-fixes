@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Ask Me Again After Supper](ask-me-again-after-supper.md) follows the price of saying no through O. Henry’s “An Unfinished Story,” *Pride and Prejudice*, *The Taming of the Shrew*, *Middlemarch* and *North and South*. A man times his invitation to a violin solo. A motel owner needs her sister’s help to get half an hour with her husband. A woman with £1,857 would like a man to come back of his own accord.
+
 [I Was Hoping I’d Be Worse at This](i-was-hoping-id-be-worse-at-this.md) weaves five readings of Charlotte Brontë’s *Jane Eyre* into a single wedding story. The groom’s mother teaches the bride’s father to dance. She’s very good at it. He’s running out of Wednesdays. What did she give him, and what does he get to keep?
 
 [The Part Where You Fell in Love with Me](the-part-where-you-fell-in-love-with-me.md) follows five couples through *Pride and Prejudice*, “Springtime à la Carte,” *Little Women*, *Much Ado About Nothing* and *Middlemarch*. Elizabeth wants to see the look she missed on the day she accepted Darcy. Jo and Friedrich start housekeeping by post. A husband wants to lend a young man a fine specimen of handwriting. His wife would like her love letter left where it is.
