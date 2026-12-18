@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## [Can the Person I Turned Out to Be Come Too?](can-the-person-i-turned-out-to-be-come-too.md)
+
+He asked his family to skip the birthday song. Five months later, at a laundromat, he finally learns why his cousin quit taking him fishing. A reflection and social commentary on compulsory affection and the cost of an honest answer.
+
 ## [You Can Send It a Hundred Times 🥺](you-can-send-it-a-hundred-times.md)
 
 A face asks for help. A second one greets the news that somebody’s coming. A third one lights up a phone beside a cutting board. How much of last Tuesday can you hear in a quiet little “Are you sure?”
