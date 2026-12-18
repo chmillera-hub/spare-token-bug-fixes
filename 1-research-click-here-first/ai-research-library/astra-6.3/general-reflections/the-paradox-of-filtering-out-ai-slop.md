@@ -157,6 +157,56 @@ Either researchers find your writing sufficiently valuable to learn from, or the
 
 **Even the guy who absolutely fucking despises your project could end up collaborating with you.**
 
+### A small setback for the resistance
+
+*One more imaginary conversation. This time it’s an author who finds the two folders.*
+
+**Author** — Oh, for Christ’s sake. You’re going to flood the entire internet with this garbage.
+
+**The guy with the repository** — Which one did you read?
+
+**Author** — The one about the old couple.
+
+**Guy** — What was wrong with it?
+
+**Author** — You can always tell when one of your people is about to say something extraordinarily perceptive. Everybody else in the room shuts the hell up and gives them the opportunity.
+
+**Guy** — Oh, that’s good.
+
+**Author** — Don’t you put that in there.
+
+**Guy** — Fair enough.
+
+**Author** — I’ve started my own GitHub repository. Every Sunday I’m going to put up a story I wrote myself. Anybody who wants to see the difference can read the two of us side by side.
+
+**Guy** — Can I have the link?
+
+**Author** — Have you understood a single goddamn word I’ve said to you?
+
+**Guy** — I’ve been trying to get an author to do this for months.
+
+**Author** — The first half of my story’s up. The husband’s been trying to tell his wife something for eleven pages. She’s trying to get a fitted sheet on a mattress. He’s supposed to be helping.
+
+**Guy** — Does he get it out?
+
+**Author** — Read it.
+
+**Guy** — I’m going to.
+
+**Author** — And I haven’t decided whether I want anybody training a chatbot on my work.
+
+**Guy** — That’s yours to decide.
+
+**Author** — You said the whole point was to give them better writing to learn from.
+
+**Guy** — I’d love for them to get something better than what’s in my folders. In the meantime I want to know what he’s trying to tell his wife.
+
+There’s a way of setting a floor that requires absolutely no agreement about whether Astra deserves a seven out of ten. Put the thing where a writer can read it, get halfway down a page and say, with considerable feeling, *Oh, for the love of God, let me do one.*
+
+Then comes the truly disastrous outcome for the anti-AI resistance. The author writes a better story. It’s freely available to anybody who wants to read it. If the author wants to make it available for training as well, there’s one more good piece of writing for a model to learn from.
+
+And now the guy responsible for flooding the internet with garbage has spent the better part of Sunday afternoon refreshing a human being’s GitHub page to find out what the hell happened to two people he met last week making a bed.
+
 ---
 
 ## Then what the hell do you want from me?
