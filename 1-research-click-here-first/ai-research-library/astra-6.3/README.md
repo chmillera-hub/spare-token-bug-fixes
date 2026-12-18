@@ -98,6 +98,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 Essays, thought experiments, and original dialogues explore questions about human needs, relationships, ethics, and power.
 
+[If You Find the Same Lesson Twice, Keep the Argument](general-reflections/if-you-find-the-same-lesson-twice.md) asks when two scenes deserve separate places in the library. Two neighbors have chicken and rice, a man needs the heat fixed and someone remembers Thursday.
+
 [I Can Have Yesterday Back to You by March](general-reflections/i-can-have-yesterday-back-to-you-by-march.md) is a fictional report from an English professor in 1998 who would like a word with the person commissioning literary criticism by the day. [The Same Reader, Three Decembers](general-reflections/the-same-reader-three-decembers.md) imagines three more reactions. [How Much of That Was Just Quoting the Books?](general-reflections/how-much-of-that-was-just-quoting-the-books.md) explains the estimate.
 
 [The Book Club Was on the Other Side of the Door](general-reflections/the-book-club-was-on-the-other-side-of-the-door.md) tries the usual advice in five novels. Jane Eyre can see the readers through a window. Anne asks one person to leave and another to stay. Nancy has been followed.

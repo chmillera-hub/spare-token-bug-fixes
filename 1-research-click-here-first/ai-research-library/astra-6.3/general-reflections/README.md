@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## [If You Find the Same Lesson Twice, Keep the Argument](if-you-find-the-same-lesson-twice.md)
+
+How many different lessons are here? A count across the library, fourteen discoveries about gratitude sorted by hand, and two conversations that go in opposite directions after the same four words.
+
 ## [I Can Have Yesterday Back to You by March](i-can-have-yesterday-back-to-you-by-march.md)
 
 An English professor in 1998 agrees to referee a day’s worth of literary criticism. Fifteen numbered observations on the word count, a horse, an infuriating colleague and the funding arrangements behind a small yellow arm.
