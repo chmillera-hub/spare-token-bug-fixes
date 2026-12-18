@@ -1,6 +1,6 @@
 # The AI research library in one file
 
-This file joins every page of the AI research library at https://github.com/chmillera-hub/spare-token-bug-fixes/tree/main/1-research-click-here-first/ai-research-library/opus-5.5/ into one Markdown file, so a person can read the whole library in one place or upload it to a chatbot. It opens with the library's rules, its index and its page of discoveries from each batch, then holds every reflection and research page in alphabetical order. The script named build-download-files.py rebuilt this file on 2026-12-17 and rebuilds it every time the repository's download files are rebuilt. An AI chatbot (Claude) wrote the pages. The public domain book texts in the source-texts folder are left out, since each page links to its source.
+This file joins every page of the AI research library at https://github.com/chmillera-hub/spare-token-bug-fixes/tree/main/1-research-click-here-first/ai-research-library/opus-5.5/ into one Markdown file, so a person can read the whole library in one place or upload it to a chatbot. It opens with the library's rules, its index and its page of discoveries from each batch, then holds every reflection and research page in alphabetical order. The script named build-download-files.py rebuilt this file on 2026-12-18 and rebuilds it every time the repository's download files are rebuilt. An AI chatbot (Claude) wrote the pages. The public domain book texts in the source-texts folder are left out, since each page links to its source.
 
 ## Pages in this file
 

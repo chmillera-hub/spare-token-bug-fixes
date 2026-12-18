@@ -4,6 +4,60 @@
 
 How to read the numbers: a view is one page opened in a browser. A unique visitor is one person or device and the author's own visits are counted. A clone is one full copy of the repository pulled by a program. A unique cloner is one machine and not one person because every automatic rebuild of the website and every chatbot session pulls a copy from a different machine.
 
+## 18 December 2026 (morning)
+
+This entry covers 4 December to 17 December.
+
+- Views: 116
+- Unique visitors: 19
+- Clones: 3875
+- Unique cloners: 903
+- Stars and forks and watchers: 0 and 0 and 0
+- Uploads recorded in the repository history from 4 December to 17 December: 586 (532 made by Claude sessions and 54 made under the author's account by the Astra 6.3 chatbot or the author)
+
+Sites that sent visitors
+
+- github.com: 14 views from 6 visitors
+- X (shown as t.co): 10 views from 5 visitors
+- Instagram: 8 views from 5 visitors
+- Facebook: 4 views from 3 visitors (2 views from 2 visitors on the phone version and 2 views from 1 visitor on the link redirect)
+
+Most viewed pages
+
+- Front page: 33 views from 19 visitors
+- Folders inside the research folder: 12 views from 2 visitors and 7 views from 2 visitors and 4 views from 2 visitors and 3 views from 2 visitors and 3 views from 1 visitor and 2 views from 2 visitors
+- Single pages inside the research folder: 4 views from 1 visitor and 2 views from 1 visitor
+- The file list of the main branch: 3 views from 1 visitor
+- The recording cut off the full addresses so the exact folders and pages were not recorded.
+
+What the daily graphs show
+
+- Views stayed under about 6 a day from 4 December to 10 December and rose to about 12 near 11 December and then climbed to about 24 on 16 December and about 23 on 17 December which are the two busiest days of this window.
+- Unique visitors moved between 1 and 5 a day with 4 near 7 December and 4 near 13 December and the highest day of 5 near 15 December.
+- Clones stayed between about 100 and about 250 a day until 15 December and then jumped to about 700 on 16 December and about 1150 on 17 December which is the highest single day in the whole record.
+- Unique cloners stayed under about 100 a day until 15 December and then jumped to about 200 and then about 315 on the last day.
+
+## What changed between 8 December and 18 December
+
+- Unique visitors rose from 15 to 19 while views fell from 147 to 116. More people opened the repository and each person opened fewer pages on average because the views per visitor dropped from about 10 to about 6.
+- The front page was opened by all 19 visitors so every visitor in this window saw the front page at least once. In the earlier entry 14 of the 15 visitors opened the front page.
+- The daily views line rose at the end of the window where the earlier entry showed a quiet stretch at the end. The two busiest days of this window were the last two days so more readers were arriving as the window closed.
+- X sent 5 visitors where the earlier entry had 4 and Instagram sent 5 visitors again. Facebook sent 3 visitors where the earlier entry had 1. Taken together the three social media sites sent 13 of the 19 visitors so the author's posts brought in most of the readers again.
+- github.com sent 6 visitors where the earlier entry had 4 which means more people found the repository while moving around GitHub itself.
+- Google sent no visitors in this window where each earlier entry had 1 visitor from Google. The repository does not yet show up for people searching the open web in a way that brings readers over.
+- One folder inside the research folder was opened 12 times by 2 visitors which is the largest number of repeat views on a single folder since the 25 November entry. A visitor who opens a folder that many times is likely reading through several pages inside the folder or returning to the folder on more than one day.
+- Clones rose from 2067 to 3875 and unique cloners rose from 539 to 903 which are the highest totals in the record. The chatbot's estimate is that the jump grew mostly from automated copies because almost all of the rise sits on the last two days. The uploads alone do not explain the jump because 16 December had about 55 uploads and about 700 clones. Every new chatbot session that works on the repository starts by pulling a full copy from a fresh cloud machine and many sessions ran on those days so the chatbot sessions likely made a large share of the copies. Crawlers that copy public repositories for search tools and for AI training collections likely made the rest. GitHub does not show who made each copy so the split between chatbot sessions and outside crawlers cannot be checked from this page.
+- Stars and forks and watchers stayed at 0.
+
+## Looking across all five entries since 15 November
+
+- Unique visitors went 10 then 22 then 21 then 15 then 19. The number of people reading has held between about 15 and about 22 for a month so a steady small group of readers keeps arriving every two weeks.
+- Views went 220 then 290 then 180 then 147 then 116. Views have fallen in every entry since 25 November while visitors held steady which means each reader opens fewer pages per visit than readers did in the first weeks.
+- The front page has been opened by almost every visitor in every entry while the research folder has been opened by 1 to 3 visitors in each entry. Most readers look at the front page on github.com and leave and a small group of 2 or 3 readers goes deeper into the folders each time.
+- X was the largest source of visitors in the first three entries with up to 13 visitors and then fell to 4 and 5. Instagram grew from 0 to 1 to 3 to 5 and held at 5. Facebook grew from 1 to 3 in the newest entry. The sources of visitors are spreading across more social media sites so the repository depends less on a single site than the repository did in November.
+- Clones went 1689 then 2812 then 1961 then 2067 then 3875 and unique cloners went 455 then 678 then 551 then 539 then 903. The copying by machines rises and falls with the days of heavy uploading and the newest entry holds the most copying in the record.
+- Stars and forks and watchers have stayed at 0 in every entry so no visitor has yet saved or copied the repository through the buttons that GitHub shows on the front page.
+
 ## 8 December 2026 (afternoon)
 
 This entry covers 24 November to 7 December.

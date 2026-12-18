@@ -3,9 +3,9 @@
  "website": "https://chmillera-hub.github.io/spare-token-bug-fixes/",
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
- "built_on": "2026-12-17",
- "file_count": 3535,
- "total_bytes": 441213265,
+ "built_on": "2026-12-18",
+ "file_count": 3541,
+ "total_bytes": 441713845,
  "files": [
   {
    "path": ".gitignore",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 5397,
+   "bytes": 5741,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -217,7 +217,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
    "title": "Literary Deep Dives",
-   "bytes": 13928,
+   "bytes": 14394,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
@@ -267,6 +267,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/close-enough-to-ask.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/close-enough-to-ask.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/come-all-the-way-back-and-get-me.md",
+   "title": "Come All the Way Back and Get Me",
+   "bytes": 134521,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/come-all-the-way-back-and-get-me.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/come-all-the-way-back-and-get-me.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/come-still-nearer.md",
@@ -2915,6 +2924,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-robbd-me-of-my-youth.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-what-is-honour-a-word.md",
+   "title": "What is honour A word",
+   "bytes": 29172,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-what-is-honour-a-word.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-what-is-honour-a-word.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-2-smoky-cribs.md",
    "title": "Smoky cribs and uneasy pallets",
    "bytes": 9856,
@@ -3880,7 +3898,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 10245941,
+   "bytes": 10432041,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -4074,6 +4092,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/power-and-heat-shut-off.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/power-and-heat-shut-off.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-are-the-shades-of-pemberley.md",
+   "title": "Are the shades of Pemberley to be thus polluted",
+   "bytes": 43491,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-are-the-shades-of-pemberley.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-are-the-shades-of-pemberley.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-can-i-speak-plainer.md",
@@ -4380,6 +4407,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-adventures-of-tom-sawyer-does-a-boy-get-a-chance-to-whitewash.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-adventures-of-tom-sawyer-does-a-boy-get-a-chance-to-whitewash.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-adventures-of-tom-sawyer-somebodys-got-to-be-glad-to-see-huck.md",
+   "title": "Somebody's got to be glad to see Huck",
+   "bytes": 33936,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-adventures-of-tom-sawyer-somebodys-got-to-be-glad-to-see-huck.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-adventures-of-tom-sawyer-somebodys-got-to-be-glad-to-see-huck.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-bishops-candlesticks.md",
@@ -4796,6 +4832,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-prince-and-the-pauper-my-back-is-my-bread.md",
+   "title": "My back is my bread",
+   "bytes": 33699,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-prince-and-the-pauper-my-back-is-my-bread.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-prince-and-the-pauper-my-back-is-my-bread.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-prince-and-the-pauper-that-i-and-my-heirs-may-sit.md",
    "title": "That I and my heirs may sit",
    "bytes": 8399,
@@ -5181,6 +5226,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-weaver-and-the-open-door.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-weaver-and-the-open-door.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-a-round-twenty-years.md",
+   "title": "Make it a round twenty years",
+   "bytes": 32949,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-a-round-twenty-years.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-a-round-twenty-years.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-but-a-banging-of-the-door.md",
@@ -31816,7 +31870,7 @@
   {
    "path": "boring-things/traffic-log.md",
    "title": "Traffic log for this repository",
-   "bytes": 10221,
+   "bytes": 16123,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/traffic-log.md",
