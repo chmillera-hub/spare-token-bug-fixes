@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Who’s Going to Stay Awake?](literary-deep-dives/whos-going-to-stay-awake.md) for five readings on the terror of falling asleep in somebody else’s care. On the way to a new life on another planet a woman kisses her husband good night. He’s twenty-eight. When he comes to wake her he’s sixty-three.
+Start with [Have You Got Me?](literary-deep-dives/have-you-got-me.md) for five readings on the terror of having somebody else’s life in your hands. A photographer wins a prize for a picture of a baby falling from a burning building. Thirty years later a man walks into the studio with a pair of scissors. He wants to buy the part of the picture below the baby’s feet.
+
+[Who’s Going to Stay Awake?](literary-deep-dives/whos-going-to-stay-awake.md) brings together five readings on the terror of falling asleep in somebody else’s care. On the way to a new life on another planet a woman kisses her husband good night. He’s twenty-eight. When he comes to wake her he’s sixty-three.
 
 [Is That Part of the Show?](literary-deep-dives/is-that-part-of-the-show.md) brings together five readings on terrifying moments when a life hangs on somebody recognizing the danger in time. In a sideshow on a pier, customers pay to pick out the one living bride among seven. One night a little girl in a yellow raincoat picks the right one. She needs help.
 

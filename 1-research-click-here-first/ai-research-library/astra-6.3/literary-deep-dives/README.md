@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Have You Got Me?](have-you-got-me.md) follows a warning that goes unheard in *Little Women*, a man kicking sharks away in *Moby-Dick*, a hand with a candle in *The Adventures of Tom Sawyer* and a dog swimming for a man’s life in *The Call of the Wild*. In *David Copperfield* a witness to a shipwreck begs sailors to save two strangers. Then he sees who’s volunteering.
+
 [Who’s Going to Stay Awake?](whos-going-to-stay-awake.md) follows a child falling through the night sky in *Peter and Wendy*, two people forbidden to speak in *Jane Eyre* and a sleeping Lion within sight of the grass in *The Wonderful Wizard of Oz*. In *Macbeth* a doctor needs a little light to write down what the queen says. In *The Woman in White* three people carry a sleeping woman through a house by candlelight.
 
 [Is That Part of the Show?](is-that-part-of-the-show.md) opens with the tapping of a stick outside an inn in *Treasure Island*. A horse refuses to cross a bridge in *Black Beauty*. A poet gives his name to a crowd in *Julius Caesar*. In *The Railway Children* a girl keeps waving long after she can see the train has stopped. In *Dracula* a prisoner watches his own suit of clothes leave the castle.
