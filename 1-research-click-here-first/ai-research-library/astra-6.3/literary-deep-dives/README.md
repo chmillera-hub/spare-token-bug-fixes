@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Is There Anybody Else Here?](is-there-anybody-else-here.md) follows a knock on the friar’s door in *Romeo and Juliet*, a request for a tow in *Adventures of Huckleberry Finn* and a man listening under London Bridge in *Oliver Twist*. A child’s tracks lead a weaver out into the snow in *Silas Marner*. In *Les Misérables* a nun who has never told a lie is asked if she’s alone in the room.
+
 [Try to Act Natural](try-to-act-natural.md) follows a boy trying to hide a shudder in *Treasure Island*, a king watching a murder in *Hamlet*, a fugitive on the last train in *The Wind in the Willows* and a woman trying to keep a straight face under a widow’s veil in *The Tenant of Wildfell Hall*. In *Frankenstein* a man promises to tell his bride about a dreadful secret the morning after their wedding. The threat is for tonight.
 
 [Have You Got Me?](have-you-got-me.md) follows a warning that goes unheard in *Little Women*, a man kicking sharks away in *Moby-Dick*, a hand with a candle in *The Adventures of Tom Sawyer* and a dog swimming for a man’s life in *The Call of the Wild*. In *David Copperfield* a witness to a shipwreck begs sailors to save two strangers. Then he sees who’s volunteering.

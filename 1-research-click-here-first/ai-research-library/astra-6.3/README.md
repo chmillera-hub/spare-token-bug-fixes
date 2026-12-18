@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Try to Act Natural](literary-deep-dives/try-to-act-natural.md) for five readings on the terror of being found out by the look on your face. A woman hires six people to act natural at her father’s funeral lunch. Then he walks in. He taught them the job, and he knows what every one of them is going to do next.
+Start with [Is There Anybody Else Here?](literary-deep-dives/is-there-anybody-else-here.md) for five readings about hiding, being found and the fear that someone has stopped looking. Every man on the list has come up out of the St. Agnes mine. The high school band starts to play. Then the telephone rings. A boy underground wants to know who’s playing.
+
+[Try to Act Natural](literary-deep-dives/try-to-act-natural.md) brings together five readings on the terror of being found out by the look on your face. A woman hires six people to act natural at her father’s funeral lunch. Then he walks in. He taught them the job, and he knows what every one of them is going to do next.
 
 [Have You Got Me?](literary-deep-dives/have-you-got-me.md) brings together five readings on the terror of having somebody else’s life in your hands. A photographer wins a prize for a picture of a baby falling from a burning building. Thirty years later a man walks into the studio with a pair of scissors. He wants to buy the part of the picture below the baby’s feet.
 
