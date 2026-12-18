@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-17",
- "file_count": 3476,
- "total_bytes": 437066367,
+ "file_count": 3481,
+ "total_bytes": 437368866,
  "files": [
   {
    "path": ".gitignore",
@@ -1124,6 +1124,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/black-beauty-they-are-not-fit-to-be-seen.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/black-beauty-why-will-they-sell-that-cursed-drink.md",
+   "title": "Why will they sell that cursed drink",
+   "bytes": 33097,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/black-beauty-why-will-they-sell-that-cursed-drink.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/black-beauty-why-will-they-sell-that-cursed-drink.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-a-talkin-to-us.md",
    "title": "A-talkin to us",
    "bytes": 14042,
@@ -1230,6 +1239,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/coriolanus-o-mother-mother-what-have-you-done.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/coriolanus-o-mother-mother-what-have-you-done.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/coriolanus-put-him-to-choler-straight.md",
+   "title": "Put him to choler straight",
+   "bytes": 29397,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/coriolanus-put-him-to-choler-straight.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/coriolanus-put-him-to-choler-straight.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/coriolanus-the-belly-and-the-members.md",
@@ -2175,6 +2193,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/hamlet-there-is-rosemary-for-remembrance.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/hamlet-there-is-rosemary-for-remembrance.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/hamlet-we-heard-it-all.md",
+   "title": "We heard it all",
+   "bytes": 27613,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/hamlet-we-heard-it-all.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/hamlet-we-heard-it-all.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/hard-times-aw-a-muddle.md",
@@ -3464,6 +3491,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/oliver-twist-a-long-grace-over-the-short-commons.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/oliver-twist-do-not-make-me-steal.md",
+   "title": "Do not make me steal",
+   "bytes": 27028,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/oliver-twist-do-not-make-me-steal.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/oliver-twist-do-not-make-me-steal.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/oliver-twist-give-the-paupers-exactly-what-they-dont-want.md",
    "title": "Give the paupers exactly what they don't want",
    "bytes": 11581,
@@ -3520,7 +3556,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 8446095,
+   "bytes": 8602320,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -4047,6 +4083,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-comedy-of-errors-the-great-wart-on-my-left-arm.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-comedy-of-errors-the-great-wart-on-my-left-arm.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-comedy-of-errors-were-not-my-doors-lockd-up.md",
+   "title": "Were not my doors lock'd up and I shut out",
+   "bytes": 29139,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-comedy-of-errors-were-not-my-doors-lockd-up.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-comedy-of-errors-were-not-my-doors-lockd-up.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-counts-emotional-family-puts-on-a-play.md",
