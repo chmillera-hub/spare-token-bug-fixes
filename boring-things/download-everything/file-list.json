@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3585,
- "total_bytes": 455212067,
+ "file_count": 3591,
+ "total_bytes": 455636445,
  "files": [
   {
    "path": ".gitignore",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 8087,
+   "bytes": 8411,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -244,7 +244,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
    "title": "Literary Deep Dives",
-   "bytes": 17306,
+   "bytes": 17701,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
@@ -431,6 +431,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/stay-for-the-third-paragraph.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/tell-them-how-we-met.md",
+   "title": "Tell Them How We Met",
+   "bytes": 179482,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/tell-them-how-we-met.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/tell-them-how-we-met.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-courtesy-of-wolves.md",
    "title": "The Courtesy of Wolves",
    "bytes": 60340,
@@ -586,7 +595,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 571183,
+   "bytes": 576253,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -1693,7 +1702,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 342519,
+   "bytes": 347296,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -2519,6 +2528,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-what-have-i-done.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-what-real-love-is.md",
+   "title": "What real love is",
+   "bytes": 43453,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-what-real-love-is.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-what-real-love-is.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-you-never-deserted-me.md",
    "title": "You've never deserted me, dear boy",
    "bytes": 12719,
@@ -2827,7 +2845,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 272312,
+   "bytes": 276406,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -3129,6 +3147,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-v-if-you-can-mock-a-leek.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-v-if-you-can-mock-a-leek.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-henry-v-nice-customs-curtsy-to-great-kings.md",
+   "title": "Nice customs curtsy to great kings",
+   "bytes": 42146,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-v-nice-customs-curtsy-to-great-kings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-v-nice-customs-curtsy-to-great-kings.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-henry-v-the-king-is-but-a-man.md",
@@ -3619,7 +3646,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 203828,
+   "bytes": 205036,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -3786,6 +3813,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/measure-for-measure-like-unscoured-armour-hung-by-the-wall.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/measure-for-measure-like-unscoured-armour-hung-by-the-wall.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/measure-for-measure-plainly-conceive-i-love-you.md",
+   "title": "Plainly conceive I love you",
+   "bytes": 45832,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/measure-for-measure-plainly-conceive-i-love-you.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/measure-for-measure-plainly-conceive-i-love-you.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/medical-debt-and-the-fear-of-getting-care.md",
@@ -4123,7 +4159,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 11599777,
+   "bytes": 11599769,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -4515,6 +4551,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/shared-housing-that-works-like-a-village.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/shared-housing-that-works-like-a-village.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/shirley-go-you-shall-not.md",
+   "title": "Go you shall not",
+   "bytes": 46137,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/shirley-go-you-shall-not.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/shirley-go-you-shall-not.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/shirley-like-a-brigand-who-demanded-my-purse.md",
@@ -5417,6 +5462,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-tenant-of-wildfell-hall-a-confiscation-of-property.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-tenant-of-wildfell-hall-i-must-not-be-denied.md",
+   "title": "I must not be denied",
+   "bytes": 48697,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-tenant-of-wildfell-hall-i-must-not-be-denied.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-tenant-of-wildfell-hall-i-must-not-be-denied.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-threat-scale-and-the-witness-who-holds-a-key.md",
    "title": "The threat scale and the witness who holds a key",
    "bytes": 9815,
@@ -6148,7 +6202,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 30376,
+   "bytes": 30568,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -7570,7 +7624,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 188985,
+   "bytes": 191564,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",

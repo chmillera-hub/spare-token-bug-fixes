@@ -220,6 +220,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - great-expectations-room-for-him-at-the-forge.md
 - great-expectations-the-office-is-one-thing.md
 - great-expectations-what-have-i-done.md
+- great-expectations-what-real-love-is.md
 - great-expectations-you-never-deserted-me.md
 - great-expectations-you-was-favoured.md
 - growing-old-with-no-one-to-call.md
@@ -287,6 +288,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - king-henry-iv-part-2-smoky-cribs.md
 - king-henry-v-for-pax-of-little-price.md
 - king-henry-v-if-you-can-mock-a-leek.md
+- king-henry-v-nice-customs-curtsy-to-great-kings.md
 - king-henry-v-the-king-is-but-a-man.md
 - king-henry-v-their-cheeks-are-paper.md
 - king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md
@@ -359,6 +361,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - measure-for-measure-a-little-brief-authority.md
 - measure-for-measure-i-will-not-consent-to-die.md
 - measure-for-measure-like-unscoured-armour-hung-by-the-wall.md
+- measure-for-measure-plainly-conceive-i-love-you.md
 - medical-debt-and-the-fear-of-getting-care.md
 - meeting-a-partner-online.md
 - men-losing-close-friends.md
@@ -439,6 +442,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - shakespeares-sonnets-watch-the-clock-for-you.md
 - shakespeares-sonnets-what-silent-love-hath-writ.md
 - shared-housing-that-works-like-a-village.md
+- shirley-go-you-shall-not.md
 - shirley-like-a-brigand-who-demanded-my-purse.md
 - silas-marner-any-father-but-one.md
 - silas-marner-if-theres-good-anywhere.md
@@ -539,6 +543,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-tempest-the-isle-is-full-of-noises.md
 - the-tempest-to-feed-my-innocent-people.md
 - the-tenant-of-wildfell-hall-a-confiscation-of-property.md
+- the-tenant-of-wildfell-hall-i-must-not-be-denied.md
 - the-threat-scale-and-the-witness-who-holds-a-key.md
 - the-time-machine-their-lack-of-interest.md
 - the-two-noble-kinsmen-in-one-another-families.md
@@ -638,8 +643,19 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 18 December 2026 (26 pages):
+### Revised 18 December 2026 (1 pages, newest change first):
 
+These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
+
+- [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+
+### Added 18 December 2026 (31 pages):
+
+- [What real love is](great-expectations-what-real-love-is.md): a mega deep dive on Great Expectations chapter 29 where a cool and beautiful woman tells the man who worships her that she has no heart and then an old woman in a yellowed wedding dress pulls his head down beside hers and orders him to love her adopted daughter through every wound and defines real love as utter submission and giving your whole heart and soul to the smiter. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [Nice customs curtsy to great kings](king-henry-v-nice-customs-curtsy-to-great-kings.md): a mega deep dive on King Henry V Act 5 Scene 2 where a conquering king woos the defeated king's daughter whom his treaty names as its first demand and calls his conquest of France love and tells her that her father's answer will please him and kisses her over her protest that it is not the custom. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [Plainly conceive I love you](measure-for-measure-plainly-conceive-i-love-you.md): a mega deep dive on Measure for Measure Act 2 Scene 4 where a deputy famous for spotless virtue tells a novice nun plainly that he loves her and that her brother will live only if she gives herself to him and that nobody will believe her if she speaks and she refuses him with nothing but her voice. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [Go you shall not](shirley-go-you-shall-not.md): a mega deep dive on Shirley chapter 31 where a former guardian pulls his grown niece into a shut room and demands to read a baronet's letter and tells her she shall not leave and prophesies infamy until she declares that her heart and her conscience alone will dispose of her hand. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [I must not be denied](the-tenant-of-wildfell-hall-i-must-not-be-denied.md): a mega deep dive on The Tenant of Wildfell Hall chapter 39 where a guest who calls himself the only gentleman in a house of drinkers walks into a wife's one safe room and tells her that her husband offered her to any man and blocks the door and grips her hands and swears heaven made him her protector until she lifts her palette-knife and reaches for the bell-cord and tells him plainly that she does not like him. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 - [Do you command me to go](daniel-deronda-do-you-command-me-to-go.md): a mega deep dive on Daniel Deronda chapter 27 where a cold rich heir calls on a proud young woman whose family has just lost its fortune and calls her cruel for leaving him and offers to lift her mother's poverty and asks whether she commands him to go until her no to his leaving turns into a yes she speaks as gravely as a prisoner answering to her name in court. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 - [What does it matter](hard-times-what-does-it-matter.md): a mega deep dive on Hard Times book 1 chapter 15 where a father lays a fifty-year-old banker's proposal before his twenty-year-old daughter as a question of fact and statistics and she asks him three times whether love has anything to do with it and says fire bursts out at night and then asks what does it matter and accepts. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 - [You are the ruin of me](our-mutual-friend-you-are-the-ruin-of-me.md): a mega deep dive on Our Mutual Friend book 2 chapter 15 where a young woman's brother leads her into a lonely churchyard and leaves her with his schoolmaster who tells her she is the ruin of him and offers his home and his influence over her brother's future and answers her kind no with a bleeding fist and a threat against her friend and a grip on her arm until she frees herself. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
@@ -1948,6 +1964,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [What real love is](great-expectations-what-real-love-is.md): a mega deep dive on Great Expectations chapter 29 where a cool and beautiful woman tells the man who worships her that she has no heart and then an old woman in a yellowed wedding dress pulls his head down beside hers and orders him to love her adopted daughter through every wound and defines real love as utter submission and giving your whole heart and soul to the smiter. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [I must not be denied](the-tenant-of-wildfell-hall-i-must-not-be-denied.md): a mega deep dive on The Tenant of Wildfell Hall chapter 39 where a guest who calls himself the only gentleman in a house of drinkers walks into a wife's one safe room and tells her that her husband offered her to any man and blocks the door and grips her hands and swears heaven made him her protector until she lifts her palette-knife and reaches for the bell-cord and tells him plainly that she does not like him. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [Go you shall not](shirley-go-you-shall-not.md): a mega deep dive on Shirley chapter 31 where a former guardian pulls his grown niece into a shut room and demands to read a baronet's letter and tells her she shall not leave and prophesies infamy until she declares that her heart and her conscience alone will dispose of her hand. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [Plainly conceive I love you](measure-for-measure-plainly-conceive-i-love-you.md): a mega deep dive on Measure for Measure Act 2 Scene 4 where a deputy famous for spotless virtue tells a novice nun plainly that he loves her and that her brother will live only if she gives herself to him and that nobody will believe her if she speaks and she refuses him with nothing but her voice. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [Nice customs curtsy to great kings](king-henry-v-nice-customs-curtsy-to-great-kings.md): a mega deep dive on King Henry V Act 5 Scene 2 where a conquering king woos the defeated king's daughter whom his treaty names as its first demand and calls his conquest of France love and tells her that her father's answer will please him and kisses her over her protest that it is not the custom. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 - [Do you command me to go](daniel-deronda-do-you-command-me-to-go.md): a mega deep dive on Daniel Deronda chapter 27 where a cold rich heir calls on a proud young woman whose family has just lost its fortune and calls her cruel for leaving him and offers to lift her mother's poverty and asks whether she commands him to go until her no to his leaving turns into a yes she speaks as gravely as a prisoner answering to her name in court. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 - [I am your husband and am not obliged](the-woman-in-white-i-am-your-husband.md): a mega deep dive on The Woman in White where a baronet deep in debt holds the terms of a parchment hidden under his hand and orders his wife to sign and tells her a lawyer was her servant and obliged to explain while he is her husband and not obliged until her sister stands beside her and she throws down the pen and refuses to sign anything she has not read. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 - [You are the ruin of me](our-mutual-friend-you-are-the-ruin-of-me.md): a mega deep dive on Our Mutual Friend book 2 chapter 15 where a young woman's brother leads her into a lonely churchyard and leaves her with his schoolmaster who tells her she is the ruin of him and offers his home and his influence over her brother's future and answers her kind no with a bleeding fist and a threat against her friend and a grip on her arm until she frees herself. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
@@ -2573,6 +2594,28 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder: an old woman who pulls a man's head down and defines real love as giving your heart to the smiter and a guest who blocks a wife's one safe room and swears heaven made him her protector and a former guardian who forbids his grown niece to leave the room and a deputy who says I love you while holding her brother's death sentence and a conquering king who kisses a defeated king's daughter over her protest:
+
+- **A definition of love can be a recipe for harm:** Miss Havisham defines real love as blind devotion and utter submission and giving your heart to the smiter which means a person taught that definition may stay in a home where his body is injured and his needs ignored.
+- **A command to love through every wound is a command to accept injury:** Miss Havisham tells Pip to love Estella if she favours him and if she wounds him and if she tears his heart to pieces which means the command is pressed into him with her arm round his neck.
+- **A warning about one's own limits is a form of care:** Estella tells Pip plainly that she has no heart which means a person who names what she cannot give is handing the other person the information he needs to protect himself.
+- **Abandoning the people who raised you to please a partner builds isolation into the bond:** Pip drops his plan to visit Joe the moment Estella calls his old companions unfit which means worship of one person can cost a whole village.
+- **An offer of protection from the person who is the danger is capture:** Hargrave blocks the door and grips Helen's hands and says let me protect you which means his protection would replace one man's control with another's.
+- **A threat of gossip can be used to remove the last reason for no:** Hargrave tells Helen nobody will believe she leaves alone and welcomes Grimsby's spying which means a ruined name is being used as a lever.
+- **Distance first and witnesses second and words third:** Helen lifts her palette-knife as a barrier and reaches for the bell-cord and only then says plainly that she does not like him which means the order of her actions protected her body and her plan.
+- **Worship that turns to contempt at a refusal was a demand all along:** Hargrave calls Helen the most cold-hearted and ungrateful woman the instant she refuses which means his devotion was never freely given.
+- **Care given to a child is not a debt:** Mr. Sympson cries that he reared Shirley as his own daughter which means a relative can turn love into a loan and her choices into its repayment.
+- **Forbidding an adult to leave a room is control of her body:** Mr. Sympson says go you shall not which means a conversation turns into a detention even without a hand laid on her.
+- **A heart and conscience that alone dispose of a hand:** Shirley declares that her heart and her conscience shall dispose of her hand and they only which means no guardian or family or fortune has the final word on a marriage.
+- **Fear does not belong in love:** Shirley says she wants a husband very possible to fear which means even a fiercely independent woman of her time had been taught that love and fear go together.
+- **I love you spoken over a death sentence is a purchase:** Angelo says plainly conceive I love you while holding Claudio's life which means a declaration of love can be the label on a coercive bargain.
+- **Who will believe thee is a second harm:** Angelo tells Isabella his spotless name will outweigh her truth which means a powerful person's reputation can be used to isolate the person he harms.
+- **No person ever owes her body to save another:** Isabella refuses Angelo's bargain which means the full weight of any harm to her brother belongs to the man who set the price.
+- **A courtship can rest on a battlefield:** Henry calls Katharine his capital demand and says he loves France so well that he will have every village which means conquest and love can share a sentence until love means possession.
+- **A defeated father's yes is not his daughter's consent:** Katharine says her answer is as it shall please her father and Henry says it shall please him which means the answer was decided by the war.
+- **A kiss that stops a mouth overrides speech:** Henry says nice customs curtsy to great kings and kisses Katharine over her protest which means touch can be used to silence a refusal.
+- **Keeping every need in view:** in every scene coercion entered when one person's longing or ambition or grief was treated as the need that decided everything which means a pro-human love keeps every person's safety and freedom and longing for connection on the table the whole time.
 
 ## Mega deep dives, twenty-second batch on careful calling out of coercion behind declarations of love and closeness: a cold heir who offers to lift a ruined family's poverty if the daughter will marry him and a baronet who hides the terms of a document under his hand and orders his wife to sign and a schoolmaster who tells a young woman she is the ruin of him and answers her no with a bleeding fist and a mill owner who proposes to his benefactress's purse and a father who erases a thirty-year age gap with statistics:
 
@@ -33885,6 +33928,398 @@ Source: Charles Dickens, Great Expectations (1860-1861), chapters 8 and 49, Proj
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-what-real-love-is.md
+
+# What real love is
+
+**Emotional energy:** Candlelit and dusty and gripping at the throat because in a ruined garden a cool and beautiful woman tells the man who worships her that she has no heart and lays her hand on his shoulder like a lady on her page and then indoors an old woman in a yellowed wedding dress pulls his head down beside hers and hisses love her love her love her and defines real love as blind devotion and utter submission and giving your whole heart and soul to the smiter.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to love scenes and to the careful calling out of coercion hidden behind declarations of love and closeness because a command to love can be whispered by a person who holds a man's hopes in her hands and wrapped around his neck with her own arm. Love is high stakes in these scenes for a plain physical reason and not a mystical one because a person who teaches someone that love means submission is preparing that person to hand over body and home and days to whoever wounds them which means the tension of keeping every person's freedom and needs met has to be held the whole time or coercion creeps in even through a lesson about the heart. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the longing in Pip and the guarded clarity in Estella and the decades of grief in Miss Havisham and also names plainly that Miss Havisham shaped a child into a weapon against men and then ordered a man to love that weapon no matter how deeply it tore him.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. The passage below leaves out one clause near the end and marks the gap because the clause imagines Miss Havisham harming herself and this library does not repeat lines of that kind.
+
+1. [The passage](#the-passage)
+2. [Trembling in spirit and worshipping the very hem of her dress](#trembling-in-spirit-and-worshipping-the-very-hem-of-her-dress)
+3. [Quite unfit company for you now](#quite-unfit-company-for-you-now)
+4. [The air of youthfulness and submission](#the-air-of-youthfulness-and-submission)
+5. [So set apart for her and assigned to her](#so-set-apart-for-her-and-assigned-to-her)
+6. [Not remember that you made me cry](#not-remember-that-you-made-me-cry)
+7. [I have no heart](#i-have-no-heart)
+8. [No sympathy sentiment nonsense](#no-sympathy-sentiment-nonsense)
+9. [You shall be my Page and give me your shoulder](#you-shall-be-my-page-and-give-me-your-shoulder)
+10. [Our patroness had chosen us for one another](#our-patroness-had-chosen-us-for-one-another)
+11. [A ravenous intensity](#a-ravenous-intensity)
+12. [Love her love her love her](#love-her-love-her-love-her)
+13. [I adopted her to be loved](#i-adopted-her-to-be-loved)
+14. [More like a curse](#more-like-a-curse)
+15. [What real love is](#what-real-love-is-1)
+16. [Giving up your whole heart and soul to the smiter](#giving-up-your-whole-heart-and-soul-to-the-smiter)
+17. [Struck at the air](#struck-at-the-air)
+18. [My guardian in the room](#my-guardian-in-the-room)
+19. [Walking on eggshells in Satis House](#walking-on-eggshells-in-satis-house)
+20. [Keeping every need in view](#keeping-every-need-in-view)
+21. [A rehearsal by the bridal table](#a-rehearsal-by-the-bridal-table)
+22. [The flourishing game in Satis House](#the-flourishing-game-in-satis-house)
+23. [An evil genius and a speaker at a graduation party](#an-evil-genius-and-a-speaker-at-a-graduation-party)
+24. [Through Estella's side](#through-estellas-side)
+25. [Prediction and alternative route](#prediction-and-alternative-route)
+26. [Candles over the ashes of the feast](#candles-over-the-ashes-of-the-feast)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Great Expectations* · Chapter XXIX · Satis House**
+
+Pip was raised by his harsh older sister and her gentle husband Joe the village blacksmith and he spent his childhood visits to Satis House the decaying mansion of Miss Havisham where he played cards with her adopted daughter Estella who called him coarse and common and made him cry. Miss Havisham was abandoned by her bridegroom on her wedding morning decades ago and she stopped every clock in the house at the minute the letter arrived and still wears her yellowed wedding dress while the wedding feast rots on the long table under cobwebs. She adopted Estella as a small child and has raised her to break men's hearts as revenge for her own. A secret benefactor has since given Pip a fortune and a gentleman's education in London and Pip believes Miss Havisham is that benefactor and that she means Estella for him. Mr. Jaggers is the powerful London lawyer who manages Pip's money and whom everyone fears. Herbert Pocket was the pale boy Pip once fought in the garden and is now his closest friend. Estella has just returned from France and Pip has traveled down to visit without going to see Joe.
+
+[Read lines 9913–10108 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/great-expectations.txt#L9913-L10108) · [Project Gutenberg 1400](https://www.gutenberg.org/ebooks/1400)
+
+> It was settled that I should stay there all the rest of the day, and
+> return to the hotel at night, and to London to-morrow. When we had
+> conversed for a while, Miss Havisham sent us two out to walk in the
+> neglected garden: on our coming in by and by, she said, I should wheel
+> her about a little, as in times of yore.
+>
+> So, Estella and I went out into the garden by the gate through which I
+> had strayed to my encounter with the pale young gentleman, now Herbert;
+> I, trembling in spirit and worshipping the very hem of her dress; she,
+> quite composed and most decidedly not worshipping the hem of mine. As
+> we drew near to the place of encounter, she stopped and said,—
+>
+> “I must have been a singular little creature to hide and see that fight
+> that day; but I did, and I enjoyed it very much.”
+>
+> “You rewarded me very much.”
+>
+> “Did I?” she replied, in an incidental and forgetful way. “I remember I
+> entertained a great objection to your adversary, because I took it ill
+> that he should be brought here to pester me with his company.”
+>
+> “He and I are great friends now.”
+>
+> “Are you? I think I recollect though, that you read with his father?”
+>
+> “Yes.”
+>
+> I made the admission with reluctance, for it seemed to have a boyish
+> look, and she already treated me more than enough like a boy.
+>
+> “Since your change of fortune and prospects, you have changed your
+> companions,” said Estella.
+>
+> “Naturally,” said I.
+>
+> “And necessarily,” she added, in a haughty tone; “what was fit company
+> for you once, would be quite unfit company for you now.”
+>
+> In my conscience, I doubt very much whether I had any lingering
+> intention left of going to see Joe; but if I had, this observation put
+> it to flight.
+>
+> “You had no idea of your impending good fortune, in those times?” said
+> Estella, with a slight wave of her hand, signifying in the fighting
+> times.
+>
+> “Not the least.”
+>
+> The air of completeness and superiority with which she walked at my
+> side, and the air of youthfulness and submission with which I walked at
+> hers, made a contrast that I strongly felt. It would have rankled in me
+> more than it did, if I had not regarded myself as eliciting it by being
+> so set apart for her and assigned to her.
+>
+> The garden was too overgrown and rank for walking in with ease, and
+> after we had made the round of it twice or thrice, we came out again
+> into the brewery yard. I showed her to a nicety where I had seen her
+> walking on the casks, that first old day, and she said, with a cold and
+> careless look in that direction, “Did I?” I reminded her where she had
+> come out of the house and given me my meat and drink, and she said, “I
+> don’t remember.” “Not remember that you made me cry?” said I. “No,”
+> said she, and shook her head and looked about her. I verily believe
+> that her not remembering and not minding in the least, made me cry
+> again, inwardly,—and that is the sharpest crying of all.
+>
+> “You must know,” said Estella, condescending to me as a brilliant and
+> beautiful woman might, “that I have no heart,—if that has anything to
+> do with my memory.”
+>
+> I got through some jargon to the effect that I took the liberty of
+> doubting that. That I knew better. That there could be no such beauty
+> without it.
+>
+> “Oh! I have a heart to be stabbed in or shot in, I have no doubt,” said
+> Estella, “and of course if it ceased to beat I should cease to be. But
+> you know what I mean. I have no softness there,
+> no—sympathy—sentiment—nonsense.”
+>
+> What _was_ it that was borne in upon my mind when she stood still and
+> looked attentively at me? Anything that I had seen in Miss Havisham?
+> No. In some of her looks and gestures there was that tinge of
+> resemblance to Miss Havisham which may often be noticed to have been
+> acquired by children, from grown person with whom they have been much
+> associated and secluded, and which, when childhood is passed, will
+> produce a remarkable occasional likeness of expression between faces
+> that are otherwise quite different. And yet I could not trace this to
+> Miss Havisham. I looked again, and though she was still looking at me,
+> the suggestion was gone.
+>
+> What _was_ it?
+>
+> “I am serious,” said Estella, not so much with a frown (for her brow
+> was smooth) as with a darkening of her face; “if we are to be thrown
+> much together, you had better believe it at once. No!” imperiously
+> stopping me as I opened my lips. “I have not bestowed my tenderness
+> anywhere. I have never had any such thing.”
+>
+> In another moment we were in the brewery, so long disused, and she
+> pointed to the high gallery where I had seen her going out on that same
+> first day, and told me she remembered to have been up there, and to
+> have seen me standing scared below. As my eyes followed her white hand,
+> again the same dim suggestion that I could not possibly grasp crossed
+> me. My involuntary start occasioned her to lay her hand upon my arm.
+> Instantly the ghost passed once more and was gone.
+>
+> What _was_ it?
+>
+> “What is the matter?” asked Estella. “Are you scared again?”
+>
+> “I should be, if I believed what you said just now,” I replied, to turn
+> it off.
+>
+> “Then you don’t? Very well. It is said, at any rate. Miss Havisham will
+> soon be expecting you at your old post, though I think that might be
+> laid aside now, with other old belongings. Let us make one more round
+> of the garden, and then go in. Come! You shall not shed tears for my
+> cruelty to-day; you shall be my Page, and give me your shoulder.”
+>
+> Her handsome dress had trailed upon the ground. She held it in one hand
+> now, and with the other lightly touched my shoulder as we walked. We
+> walked round the ruined garden twice or thrice more, and it was all in
+> bloom for me. If the green and yellow growth of weed in the chinks of
+> the old wall had been the most precious flowers that ever blew, it
+> could not have been more cherished in my remembrance.
+>
+> There was no discrepancy of years between us to remove her far from me;
+> we were of nearly the same age, though of course the age told for more
+> in her case than in mine; but the air of inaccessibility which her
+> beauty and her manner gave her, tormented me in the midst of my
+> delight, and at the height of the assurance I felt that our patroness
+> had chosen us for one another. Wretched boy!
+>
+> At last we went back into the house, and there I heard, with surprise,
+> that my guardian had come down to see Miss Havisham on business, and
+> would come back to dinner. The old wintry branches of chandeliers in
+> the room where the mouldering table was spread had been lighted while
+> we were out, and Miss Havisham was in her chair and waiting for me.
+>
+> It was like pushing the chair itself back into the past, when we began
+> the old slow circuit round about the ashes of the bridal feast. But, in
+> the funereal room, with that figure of the grave fallen back in the
+> chair fixing its eyes upon her, Estella looked more bright and
+> beautiful than before, and I was under stronger enchantment.
+>
+> The time so melted away, that our early dinner-hour drew close at hand,
+> and Estella left us to prepare herself. We had stopped near the centre
+> of the long table, and Miss Havisham, with one of her withered arms
+> stretched out of the chair, rested that clenched hand upon the yellow
+> cloth. As Estella looked back over her shoulder before going out at the
+> door, Miss Havisham kissed that hand to her, with a ravenous intensity
+> that was of its kind quite dreadful.
+>
+> Then, Estella being gone and we two left alone, she turned to me, and
+> said in a whisper,—
+>
+> “Is she beautiful, graceful, well-grown? Do you admire her?”
+>
+> “Everybody must who sees her, Miss Havisham.”
+>
+> She drew an arm round my neck, and drew my head close down to hers as
+> she sat in the chair. “Love her, love her, love her! How does she use
+> you?”
+>
+> Before I could answer (if I could have answered so difficult a question
+> at all) she repeated, “Love her, love her, love her! If she favours
+> you, love her. If she wounds you, love her. If she tears your heart to
+> pieces,—and as it gets older and stronger it will tear deeper,—love
+> her, love her, love her!”
+>
+> Never had I seen such passionate eagerness as was joined to her
+> utterance of these words. I could feel the muscles of the thin arm
+> round my neck swell with the vehemence that possessed her.
+>
+> “Hear me, Pip! I adopted her, to be loved. I bred her and educated her,
+> to be loved. I developed her into what she is, that she might be loved.
+> Love her!”
+>
+> She said the word often enough, and there could be no doubt that she
+> meant to say it; but if the often repeated word had been hate instead
+> of love—despair—revenge—dire death—it could not have sounded from her
+> lips more like a curse.
+>
+> “I’ll tell you,” said she, in the same hurried passionate whisper,
+> “what real love is. It is blind devotion, unquestioning
+> self-humiliation, utter submission, trust and belief against yourself
+> and against the whole world, giving up your whole heart and soul to the
+> smiter—as I did!”
+>
+> When she came to that, and to a wild cry that followed that, I caught
+> her round the waist. For she rose up in the chair, in her shroud of a
+> dress, and struck at the air [...]
+>
+> All this passed in a few seconds. As I drew her down into her chair, I
+> was conscious of a scent that I knew, and turning, saw my guardian in
+> the room.
+
+### Trembling in spirit and worshipping the very hem of her dress:
+
+Pip describes walking into the garden with Estella as he trembles in spirit and worships the very hem of her dress while she is quite composed and most decidedly does not worship the hem of his. The image sets the imbalance of the whole chapter because one person kneels in his heart while the other walks upright and cool. The library names what this imbalance does to a person because a man who worships someone from below cannot see her as a person with her own needs and cannot ask for his own which means neither of them can be known. The library also honors Pip's longing as real because a person who aches this deeply to be near someone is showing the deep need for connection that every human carries. Worship and love are different things and the chapter is about to show what happens when an old woman teaches that they are the same.
+
+### Quite unfit company for you now:
+
+Estella tells Pip that since his change of fortune he has changed his companions and that what was fit company for him once would be quite unfit company for him now and Pip admits that any lingering intention of visiting Joe is put to flight by her words. The exchange is the quietest coercion in the chapter because a woman Pip worships tells him that the man who raised him is beneath him and he abandons his plan to visit at once. The library names the cost plainly because Joe is the person who sheltered and fed Pip through his whole childhood and a man who drops that bond to please someone he hopes to marry is cutting himself off from his truest source of love which means the worship of Estella is already costing Pip his village. The library also notes that Estella was trained to speak this way because she has learned from Miss Havisham to measure people by rank. A person who teaches someone that love requires abandoning the people who raised him is building isolation into the foundation of the bond.
+
+### The air of youthfulness and submission:
+
+Pip feels the contrast between the air of completeness and superiority with which Estella walks beside him and the air of youthfulness and submission with which he walks beside her and says it would have rankled more if he had not seen himself as set apart for her. The sentence names the posture that Miss Havisham's whole plan depends on because a man who feels small beside a woman will accept slights as part of the price of being near her. The library names the danger plainly because submission in a bond means that one person's needs disappear into the other's moods which means the submissive partner may stay through cruelty and lose his own voice. The library also honors Pip's awareness because a person who can feel the contrast is still able to name it and naming a pattern is the first step toward changing it. Pip's feeling of being set apart is the very thing that keeps him from leaving.
+
+### So set apart for her and assigned to her:
+
+Pip says the contrast would have rankled in him more if he had not regarded himself as eliciting it by being so set apart for her and assigned to her. The phrase reveals the belief that holds Pip in place because he thinks an older woman with power over his fortune has assigned him to Estella like a piece of property. The library names the belief as coercion through expectation because a person who believes his future marriage has been arranged by the one who pays his way will tolerate anything to keep that future which means his freedom to walk away has been quietly bought. The library also notes that Pip is wrong about who his benefactor is because the novel reveals later that his money flows from someone else entirely which shows how a false belief about who holds power can shape a whole heart. A person assigned to another has not chosen and a bond that rests on assignment rests on someone else's will.
+
+### Not remember that you made me cry:
+
+Pip reminds Estella of the places where she walked on the casks and gave him meat and drink and made him cry and she says she does not remember and Pip says her not remembering and not minding in the least made him cry again inwardly which he calls the sharpest crying of all. The moment is the most painful in the garden because a person learns that the wound that shaped his life barely registered with the one who gave it. The library honors Pip's inward crying because a person who feels sorrow and cannot show it is carrying grief alone which means the sharpest crying is also the loneliest. The library also names how Miss Havisham's training appears in Estella's forgetting because a child raised to wound men may have been taught not to notice the wounds. A bond where one person's pain is invisible to the other cannot keep every need in view.
+
+### I have no heart:
+
+Estella tells Pip condescendingly that he must know that she has no heart if that has anything to do with her memory and when Pip says he doubts it she insists. The declaration is the most candid warning in the chapter because a woman tells a man plainly that she cannot love him the way he hopes. The library honors the warning because a person who tells someone the truth about her own limits is giving him the information he needs to protect himself which means Estella's coldness here is also a kind of care. The library also names how Pip refuses to hear it because a man who has been told by his own longing that love is on its way will argue with the very person who says it is not. Estella's words show a person shaped by someone else's grief speaking the truth of that shaping out loud.
+
+### No sympathy sentiment nonsense:
+
+Estella says she has a heart to be stabbed in or shot in and that if it ceased to beat she would cease to be but that she has no softness there and no sympathy or sentiment or nonsense. The line is the most chilling self-portrait in the chapter because a woman lists the tender feelings she was trained to throw away as if they were rubbish. The library names the harm of that training plainly because a person raised to treat sympathy as nonsense may grow up unable to receive comfort or give it which means she is cut off from the deep connection that keeps a human mind and body well. The library also notes that she speaks of her heart as something that can be stabbed or shot which shows that she thinks of her heart only as a target. Miss Havisham did this to a child and the library names that plainly while caring for the woman Estella grew into.
+
+### You shall be my Page and give me your shoulder:
+
+Estella tells Pip that he shall not shed tears for her cruelty today and that he shall be her page and give her his shoulder and she lightly touches his shoulder as they walk round the ruined garden twice or thrice more and Pip says the weeds bloomed for him like the most precious flowers. The gesture is the sweetest and most confining image in the chapter because a woman offers a man closeness only in the role of a servant. The library names the shape of the offer because a person who is allowed near someone only as a page is being given touch on the condition of lowered rank which means the closeness itself holds him in place. The library also honors Pip's joy because a person who has gone without touch for years may treasure even a light hand on a shoulder and the weeds blooming in his memory show how deeply he needs to be near someone. Touch offered with a rank attached is closeness and control at once.
+
+### Our patroness had chosen us for one another:
+
+Pip says there was no discrepancy of years between them since they are nearly the same age and that her inaccessibility tormented him in the midst of his delight and at the height of his assurance that their patroness had chosen them for one another and then he cries out at himself wretched boy. The cry is the narrator's judgment on his younger self because the older Pip knows that his assurance was false. The library names the trap plainly because a person who believes a powerful patron has chosen a partner for him will stop asking whether the partner chooses him which means consent from both sides drops out of view. The library also notes that Pip calls himself wretched because a person who looks back on how much he gave up for a dream built by someone else may feel shame and grief together. Choosing for one another is something two people do and not something a patron does for them.
+
+### A ravenous intensity:
+
+As Estella leaves the room to dress for dinner she looks back over her shoulder and Miss Havisham kisses her own clenched hand to her with a ravenous intensity that Pip calls quite dreadful. The image is the most frightening sign of Miss Havisham's attachment because an old woman's love for her daughter looks like hunger. The library names the shape of that love plainly because a parent whose love for a child feeds on the child's power to wound others is loving the child as a tool which means Estella has been loved for what she can do and not for who she is. The library also honors the depth of Miss Havisham's need because a woman abandoned on her wedding day and shut away for decades may cling to the one person she has with a desperation that frightens everyone near her. A hunger that great can only be met by more people and more care and not by a single daughter.
+
+### Love her love her love her:
+
+Alone with Pip Miss Havisham asks whether Estella is beautiful and graceful and whether he admires her and then she draws an arm round his neck and draws his head down close to hers and says love her love her love her and asks how Estella uses him and before he can answer says if she favours you love her and if she wounds you love her and if she tears your heart to pieces love her. The speech is the most direct command to love in this whole batch because an old woman pulls a man's head down with her arm and orders him to love her daughter whatever she does to him. The library names the physical proximity plainly because a person whose head is held down by someone's arm while she speaks is not free to step back or answer which means the command is pressed into him through his body. The library also names the content of the command because a person told to love someone who tears his heart to pieces is being told to stay through harm which is the logic that keeps people in bonds that injure them. Love cannot be ordered and a command to keep loving through injury is a command to accept injury.
+
+### I adopted her to be loved:
+
+Miss Havisham tells Pip that she adopted Estella to be loved and bred her and educated her to be loved and developed her into what she is that she might be loved and orders him again to love her. The speech is the most revealing confession in the chapter because a mother admits that she raised a child as an object to be loved rather than as a person who could love. The library names the harm plainly because a child raised to be loved without learning to love has been denied the very skill that would let her form deep connection which means Estella was given beauty and polish and kept from tenderness. The library also notes the phrase developed her into what she is because it describes a person as a product. A pro-human upbringing would teach a child to give and receive love freely and not to collect it as a prize.
+
+### More like a curse:
+
+Pip says Miss Havisham repeated the word love often enough but that if the word had been hate or despair or revenge or dire death it could not have sounded more like a curse. The observation is the moral center of the scene because a word that should mean care is spoken in a voice that means harm. The library names the danger of that voice plainly because a person who hears love spoken like a curse may learn to expect pain whenever love is offered which means the word itself is poisoned for him. The library also honors Pip's perception because a person who can hear the curse inside the word is noticing that the declaration and the intention do not match. The careful calling out of coercion behind declarations of love starts with exactly this kind of listening.
+
+### What real love is:
+
+Miss Havisham tells Pip in a hurried passionate whisper that she will tell him what real love is and that it is blind devotion and unquestioning self-humiliation and utter submission and trust and belief against yourself and against the whole world and giving up your whole heart and soul to the smiter as she did. The definition is the title of this page because a woman broken by betrayal teaches a man that love means surrendering to the one who strikes him. The library names every part of the definition as a recipe for harm because blind devotion means no vetting and unquestioning self-humiliation means no self-respect and utter submission means no boundaries and belief against yourself means silencing your own warnings and giving your heart to the smiter means staying with the person who hits you which means a person who follows this definition may remain in a home where his body is injured and his needs ignored. The library offers a pro-human definition in its place because real love lets each person keep their own eyes open and their own voice and their freedom to leave at any moment while choosing again and again to stay because both people are cared for. Miss Havisham learned her definition from her own wound and the library holds her grief and refuses her lesson.
+
+### Giving up your whole heart and soul to the smiter:
+
+Miss Havisham ends her definition with giving up your whole heart and soul to the smiter and then adds as I did. The last two words reveal the root of the whole teaching because a woman who once gave everything to a man who abandoned her has turned her own injury into a law for others. The library names the pattern plainly because a person who was harmed and never helped to heal may pass the harm along as wisdom which means a betrayal decades old is still reaching new people through her instructions. The library also names who the smiter is in Estella's life because a daughter raised to break hearts is being set up to strike and a man taught to submit is being set up to be struck. A pro-human village would have surrounded Miss Havisham with care after her wedding morning so that her wound never needed to turn into a curriculum.
+
+### Struck at the air:
+
+When Miss Havisham reaches the end of her definition she gives a wild cry and rises up in her chair in her shroud of a dress and strikes at the air and Pip catches her round the waist and draws her down into her chair and says it all passed in a few seconds. The moment is the most physical in the chapter because an old woman's grief bursts out of her body and a man holds her steady. The library honors Pip's gentle response because a person who catches someone in distress and helps her sit is offering the care that the whole house has lacked for decades. The library also notes that this passage leaves out a clause about what Miss Havisham's motion looked like because the library does not repeat lines of that kind. A person whose grief has been shut in a dark room for years may need many arms to hold her and not just one visitor's.
+
+### My guardian in the room:
+
+As Pip draws Miss Havisham into her chair he smells a familiar scent and turns and sees his guardian Mr. Jaggers in the room holding his great silk handkerchief and looking at them and Pip says Miss Havisham like everybody else was afraid of him. The arrival is the most quietly ominous moment in the chapter because the man who manages Pip's money walks in on the scene of coerced love without a word. The library names what Jaggers represents because a lawyer who holds the purse strings and frightens everyone in the room is a reminder that Pip's whole life depends on money he does not control which means his freedom to refuse anything Miss Havisham asks feels tied to his income. The library also notes that Jaggers knows the truth about Estella's origins and about Pip's benefactor which shows how much power sits silently in a room when one person holds secrets about everyone else.
+
+### Walking on eggshells in Satis House:
+
+Pip has walked into Satis House since childhood as a visitor in a world where an old woman's moods decide whether he is praised or mocked and where a beautiful girl was allowed to slap him and call him common which means he learned early to read every glance for danger. The library reads his trembling worship through that history because a child who was made to cry in a house and still returns to it as an adult may have learned that pain and closeness belong together which is the definition of walking on eggshells inside a bond. The command to love arrives inside that same closeness because Miss Havisham's arm is round his neck and his whole fortune seems to flow from her which means saying no would feel like refusing his future. The library also names the social cage around him because a man of humble birth raised into a gentleman's life by unknown money may fear that losing his patroness's favor would send him back to the forge with nothing.
+
+The library names the missing step that made Pip so vulnerable because he never had a chance to know Estella slowly as an equal and with nobody else's plans pressing on them. A bond built on a patron's design and a mother's revenge has skipped the slow mutual knowing that lets two people choose each other freely which means Pip's love is aimed at a woman neither of them has been allowed to be.
+
+### Keeping every need in view:
+
+The scene shows how coercion creeps in when one person's grief swallows everyone else's needs. Miss Havisham needed healing and company after a betrayal that shattered her life and Estella needed a childhood with tenderness in it and the freedom to feel and Pip needed the steady love of Joe and his village and the chance to know a partner as an equal and Jaggers held the money that kept everyone's comfort in place. When Miss Havisham's unhealed wound was allowed to define love for everyone in the house every other person's need was twisted around it which means coercion entered through the space where her own care should have been. A pro-human household would keep every need on the table the whole time by finding people to sit with Miss Havisham in her grief and by letting Estella learn tenderness and by encouraging Pip to visit Joe and by making clear that his money carries no claim on his heart.
+
+### A rehearsal by the bridal table:
+
+*An invented rehearsal of the moment Miss Havisham draws Pip's head down and says love her*
+
+In this invented version Pip gently lifts Miss Havisham's arm from his neck and straightens up and takes her withered hand in both of his. He says that he cares for Estella very much and that he will not promise to love anyone who tears his heart to pieces because he wants a love where both people are safe. Miss Havisham stares at him and then her face crumples and she says that nobody ever told her that. Pip asks whether she would like him to sit with her a while and she nods and they sit by the cold fireplace and she tells him about the morning the letter arrived and he listens without hurrying her. In this invented rehearsal Pip writes to Joe that same night and visits the forge the next morning and on his next visit to Satis House he brings Biddy his kind friend from the village who has a gift for comfort and the two women talk for an hour while Estella watches from the doorway.
+
+### The flourishing game in Satis House:
+
+An old woman who was abandoned on her wedding day pulls a man's head down beside hers and orders him to love her adopted daughter through every wound and defines love as submission to the smiter while the daughter tells him plainly that she has no heart and his guardian walks in holding the purse which means the scene can be played as a flourishing game where the goal is that Miss Havisham finds healing and company and that Estella learns tenderness and the freedom to choose and that Pip keeps his village and learns to love with his eyes open. The opponents are an old betrayal that was never healed and a definition of love as submission and a childhood spent shaping a girl into a weapon and a fortune that seems to hang on a patron's favor and a man's habit of worshipping instead of knowing.
+
+**The opening score:** Food and shelter score full for all three. Deep conversation scores near zero between Pip and Estella and twisted between Pip and Miss Havisham and warm but abandoned between Pip and Joe.
+
+**The book's first turn:** The opponent's tool is Estella's training when she tells Pip his old companions are unfit. Pip answers by dropping his plan to visit Joe. The opponent gains ground.
+
+**The book's second turn:** Estella warns Pip that she has no heart. Pip answers with disbelief and keeps worshipping her and she makes him her page.
+
+**The book's third turn:** Miss Havisham orders Pip to love Estella through every wound and defines love as submission. In the novel Pip keeps loving Estella for years while she marries a brutal man who mistreats her and Pip learns that his fortune was sent by a convict he once helped and Miss Havisham finally begs Pip's forgiveness and asks what she has done and much later Estella returns softened by suffering and the two meet again in the ruined garden.
+
+**An invented turn:** In this invented turn the opponent adapts when Miss Havisham tightens her arm and demands a promise. The invented answer is that Pip steps back out of her reach first and then tells her calmly that he will not promise to love through harm and that he would like to visit her as a friend.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as money when Pip fears his fortune will vanish if he displeases Miss Havisham. The invented answer is that Pip asks Mr. Jaggers directly whether his money depends on any marriage and Jaggers tells him it depends on nothing of the kind and Pip breathes easier for the first time in years.
+
+**A third invented turn:** In this invented turn the opponent tries Estella's training when she mocks Pip for caring about the blacksmith. The invented answer is that Pip tells Estella that Joe is the kindest man he knows and invites her to meet him and Estella hesitates and then accepts and Joe makes her laugh with a story about the forge.
+
+**The closing score:** In the novel Pip loses his fortune and finds his way back to Joe and Biddy and Miss Havisham dies after asking forgiveness and Estella suffers in a cruel marriage and is widowed and the ending leaves Pip and Estella walking out of the ruined garden together. The open needs in the closing score belong to every child raised by a grieving adult to carry out that adult's revenge and every person taught that love means staying through injury.
+
+### An evil genius and a speaker at a graduation party:
+
+*An invented conversation at a graduation party in a large house where a wealthy woman who has paid for a man's college tuition pulls him aside after he chats with her adopted daughter*
+
+**The evil genius:** "Isn't she beautiful? Do you like her? Step over here." She puts her arm around his neck and pulls his head down close. "Love her. If she's sweet to you love her. If she's cruel to you love her. If she breaks your heart love her anyway. I raised her to be loved. Real love means giving everything to the person who hurts you. That's what I did."
+
+**The speaker:** He lifts her arm from his neck gently and straightens up and takes a small step back so he can see her face. "I care about her a lot and I'm grateful for everything you've done for me. I can't promise to love anyone who keeps hurting me because staying with someone who hurts you can end with your body hurt and your mind worn down. I want a love where both of us are safe and both of us can leave any day and we keep choosing to stay."
+
+**The evil genius:** "After everything I've paid for? You owe me this."
+
+**The speaker:** "I'm thankful for the tuition and I'll tell you that as often as you want to hear it. My heart isn't something tuition can buy and I don't think you'd want a son-in-law who married for a debt. If the money has conditions I need to know now so I can apply for loans and work study. Can you tell me whether it does?"
+
+**The evil genius:** "There are no conditions. I just want her to be loved."
+
+**The speaker:** "Then let me get to know her slowly as a friend first and let her decide what she wants too. She told me earlier that she doesn't feel things the way other people do. I'd like to hear her talk about that without anyone pushing either of us."
+
+**The evil genius:** "My fiancé left me a week before our wedding. Thirty years ago. I gave him everything and he took my savings and disappeared. I haven't let anyone close since. She's all I have."
+
+**The speaker:** "Thirty years without letting anyone close after someone took everything from you sounds unbearably lonely and I'm so sorry. You deserve people around you and not just one person. My grandmother runs a Sunday dinner at her place every week with about twelve people. I'd like to bring you next Sunday if you'll let me."
+
+### Through Estella's side:
+
+Here is a possibility drawn from what the novel shows of Estella: she may be a woman who was taken from her first family as a very small child and raised in a dark house by a grieving woman who praised her for every heart she broke and taught her that tenderness was weakness. A guess about her coldness toward Pip is that she has been told since childhood that her purpose is to wound men and she does not know any other way to be near one. Another guess about her warning that she has no heart is that a part of her wants to spare Pip the pain she was raised to cause which would make the warning an act of care hidden inside a cruel tone. Her momentary resemblance to someone Pip cannot place suggests a person whose true origins have been hidden from her and whose face carries a history she has never been allowed to know. Every possibility shows a person who was shaped into a weapon against her will and who still finds small ways to tell the truth and who deserves a chance to learn tenderness at her own pace.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Estella say she has no heart might predict that Pip will be hurt if he keeps loving her. A reader who hears Miss Havisham define love as submission to the smiter might predict that her teaching will trap all three of them in pain.
+
+**An alternative route:** In a gentler invented branch Pip believes Estella's warning and asks her what she does feel and listens and the two grow into friends who speak plainly while Pip visits Joe every month and Miss Havisham is drawn out of her dark room by Biddy's visits.
+
+**What really happens:** Estella warns Pip that she has no heart and makes him her page and Miss Havisham pulls his head down and orders him to love Estella through every wound and defines love as giving your heart to the smiter and then rises in her chair and strikes at the air while Pip holds her and Jaggers watches from the doorway.
+
+**Comparing the energies:** The gentle branch is slow and warm because two people allowed to know each other as equals might have found friendship or love on their own terms. The real route is candlelit and dusty and gripping at the throat because a woman's unhealed wound was turned into a law of love and pressed into a man through the arm round his neck.
+
+### Candles over the ashes of the feast:
+
+The long room is lit by the old wintry branches of the chandeliers and the yellow tablecloth is grey with dust beneath them. I picture the rotted cake under its cobwebs and the stopped clocks on the wall and an old woman sitting very still in her chair after her cry while a man stands beside her with his hand still resting lightly on her shoulder and a lawyer folds his great silk handkerchief in the doorway and upstairs a woman sits before a mirror pinning up her hair and looking at a face she was never allowed to call her own.
+
+Source: Great Expectations by Charles Dickens (1860-1861) chapter 29 from Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400 with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-you-never-deserted-me.md
 
 # You've never deserted me, dear boy
@@ -43737,6 +44172,434 @@ Here is a possibility drawn from what the play shows of Pistol: Pistol may be a 
 The camp is quiet after Fluellen and Gower walk away and Pistol stands holding his head. I picture a half-eaten leek lying on an upturned camp stool with tooth marks along its white stem and a small silver groat beside it shining in the grey French light.
 
 Source: King Henry V by William Shakespeare (about 1599) act 5 scene 1 from Project Gutenberg ebook 1521 at https://www.gutenberg.org/ebooks/1521 with a local copy in [the source texts folder](../source-texts/king-henry-v.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-henry-v-nice-customs-curtsy-to-great-kings.md
+
+# Nice customs curtsy to great kings
+
+**Emotional energy:** Bright and bluff and iron underneath because in a French palace a conquering king who has just won a war asks to be left alone with the defeated king's daughter whom he calls his capital demand and woos her in plain soldier's English that she barely understands and tells her he loves France so well that he will have every village of it and when she says her answer is as it shall please her father he tells her it shall please him and kisses her over her protest that it is not the custom.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to love scenes and to the careful calling out of coercion hidden behind declarations of love and closeness because a courtship can be charming and funny and full of real warmth and still rest on an army camped outside the gates. Love is high stakes in these scenes for a plain physical reason and not a mystical one because a marriage arranged as a peace term hands a person's body and home and days to the leader of the soldiers who just killed her countrymen which means the tension of keeping every person's freedom and needs met has to be held the whole time or coercion creeps in even through a laughing proposal. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the humor and humility in King Henry's wooing and Katharine's sharp wit across a language barrier and also names plainly that her consent was asked for after her country was defeated in war and that her answer was decided before he ever spoke.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. Katharine's French lines appear in the passage as Shakespeare wrote them and the lenses below give their meaning in English.
+
+1. [The passage](#the-passage)
+2. [She is our capital demand](#she-is-our-capital-demand)
+3. [Teach a soldier terms](#teach-a-soldier-terms)
+4. [I cannot speak your England](#i-cannot-speak-your-england)
+5. [The tongues of men are full of deceits](#the-tongues-of-men-are-full-of-deceits)
+6. [Clap hands and a bargain](#clap-hands-and-a-bargain)
+7. [I could lay on like a butcher](#i-could-lay-on-like-a-butcher)
+8. [Take a soldier take a king](#take-a-soldier-take-a-king)
+9. [The enemy of France](#the-enemy-of-france)
+10. [I will have it all mine](#i-will-have-it-all-mine)
+11. [Then yours is France and you are mine](#then-yours-is-france-and-you-are-mine)
+12. [I cannot tell](#i-cannot-tell)
+13. [I get thee with scambling](#i-get-thee-with-scambling)
+14. [A good soldier-breeder](#a-good-soldier-breeder)
+15. [It shall please him Kate](#it-shall-please-him-kate)
+16. [Den it sall also content me](#den-it-sall-also-content-me)
+17. [Nice customs curtsy to great kings](#nice-customs-curtsy-to-great-kings-1)
+18. [Patiently and yielding](#patiently-and-yielding)
+19. [Walking on eggshells in the palace](#walking-on-eggshells-in-the-palace)
+20. [Keeping every need in view](#keeping-every-need-in-view)
+21. [A rehearsal in the presence chamber](#a-rehearsal-in-the-presence-chamber)
+22. [The flourishing game in the French palace](#the-flourishing-game-in-the-french-palace)
+23. [An evil genius and a speaker in a corner office](#an-evil-genius-and-a-speaker-in-a-corner-office)
+24. [Through Katharine's side](#through-katharines-side)
+25. [Prediction and alternative route](#prediction-and-alternative-route)
+26. [A treaty on the council table](#a-treaty-on-the-council-table)
+
+---
+
+## The passage:
+
+**William Shakespeare · *King Henry V* · Act V Scene II · A royal palace in France**
+
+King Henry the Fifth of England invaded France to claim the French crown and besieged the town of Harfleur and then won the battle of Agincourt where thousands of French soldiers were killed and where he ordered his soldiers to kill their French prisoners. Now he meets the French king and queen at their palace to settle a peace. The Duke of Burgundy has just pleaded for peace by describing the ruined vineyards and untended fields and wild children of a France wasted by war. Henry's written demands include marriage to Princess Katharine the French king's daughter which would make Henry the heir to the French throne. Katharine has been learning a little English from her gentlewoman Alice who now stays as interpreter. Henry sends the French king and his own lords to go over the treaty and asks that Katharine stay behind with him.
+
+[Read lines 4545–4773 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-v.txt#L4545-L4773) · [Project Gutenberg 1521](https://www.gutenberg.org/ebooks/1521)
+
+> KING HENRY.
+> Yet leave our cousin Katharine here with us:
+> She is our capital demand, compris’d
+> Within the fore-rank of our articles.
+>
+> QUEEN ISABEL.
+> She hath good leave.
+>
+>  [_Exeunt all except Henry, Katharine and Alice._]
+>
+> KING HENRY.
+> Fair Katharine, and most fair,
+> Will you vouchsafe to teach a soldier terms
+> Such as will enter at a lady’s ear
+> And plead his love-suit to her gentle heart?
+>
+> KATHARINE.
+> Your Majesty shall mock me; I cannot speak your England.
+>
+> KING HENRY.
+> O fair Katharine, if you will love me soundly with your French heart, I
+> will be glad to hear you confess it brokenly with your English tongue.
+> Do you like me, Kate?
+>
+> KATHARINE.
+> _Pardonnez-moi_, I cannot tell wat is “like me.”
+>
+> KING HENRY.
+> An angel is like you, Kate, and you are like an angel.
+>
+> KATHARINE.
+> _Que dit-il? Que je suis semblable à les anges?_
+>
+> ALICE.
+> _Oui, vraiment, sauf votre Grâce, ainsi dit-il._
+>
+> KING HENRY.
+> I said so, dear Katharine; and I must not blush to affirm it.
+>
+> KATHARINE.
+> _O bon Dieu! les langues des hommes sont pleines de tromperies._
+>
+> KING HENRY.
+> What says she, fair one? That the tongues of men are full of deceits?
+>
+> ALICE.
+> _Oui_, dat de tongues of de mans is be full of deceits: dat is de
+> Princess.
+>
+> KING HENRY.
+> The Princess is the better Englishwoman. I’ faith, Kate, my wooing is
+> fit for thy understanding. I am glad thou canst speak no better
+> English; for if thou couldst, thou wouldst find me such a plain king
+> that thou wouldst think I had sold my farm to buy my crown. I know no
+> ways to mince it in love, but directly to say, “I love you”; then if
+> you urge me farther than to say, “Do you in faith?” I wear out my suit.
+> Give me your answer; i’ faith, do; and so clap hands and a bargain. How
+> say you, lady?
+>
+> KATHARINE.
+> _Sauf votre honneur_, me understand well.
+>
+> KING HENRY.
+> Marry, if you would put me to verses, or to dance for your sake, Kate,
+> why you undid me; for the one, I have neither words nor measure, and
+> for the other I have no strength in measure, yet a reasonable measure
+> in strength. If I could win a lady at leap-frog, or by vaulting into my
+> saddle with my armour on my back, under the correction of bragging be
+> it spoken, I should quickly leap into a wife. Or if I might buffet for
+> my love, or bound my horse for her favours, I could lay on like a
+> butcher and sit like a jack-an-apes, never off. But, before God, Kate,
+> I cannot look greenly, nor gasp out my eloquence, nor I have no cunning
+> in protestation; only downright oaths, which I never use till urg’d,
+> nor never break for urging. If thou canst love a fellow of this temper,
+> Kate, whose face is not worth sunburning, that never looks in his glass
+> for love of anything he sees there, let thine eye be thy cook. I speak
+> to thee plain soldier. If thou canst love me for this, take me; if not,
+> to say to thee that I shall die, is true; but for thy love, by the
+> Lord, no; yet I love thee too. And while thou liv’st, dear Kate, take a
+> fellow of plain and uncoined constancy; for he perforce must do thee
+> right, because he hath not the gift to woo in other places; for these
+> fellows of infinite tongue, that can rhyme themselves into ladies’
+> favours, they do always reason themselves out again. What! a speaker is
+> but a prater: a rhyme is but a ballad. A good leg will fall; a straight
+> back will stoop; a black beard will turn white; a curl’d pate will grow
+> bald; a fair face will wither; a full eye will wax hollow; but a good
+> heart, Kate, is the sun and the moon; or rather the sun and not the
+> moon; for it shines bright and never changes, but keeps his course
+> truly. If thou would have such a one, take me; and take me, take a
+> soldier; take a soldier, take a king. And what say’st thou then to my
+> love? Speak, my fair, and fairly, I pray thee.
+>
+> KATHARINE.
+> Is it possible dat I should love de enemy of France?
+>
+> KING HENRY.
+> No; it is not possible you should love the enemy of France, Kate; but,
+> in loving me, you should love the friend of France; for I love France
+> so well that I will not part with a village of it, I will have it all
+> mine; and, Kate, when France is mine and I am yours, then yours is
+> France and you are mine.
+>
+> KATHARINE.
+> I cannot tell wat is dat.
+>
+> KING HENRY.
+> No, Kate? I will tell thee in French; which I am sure will hang upon my
+> tongue like a new-married wife about her husband’s neck, hardly to be
+> shook off. _Je quand sur le possession de France, et quand vous avez le
+> possession de moi_,—let me see, what then? Saint Denis be my
+> speed!—_donc votre est France, et vous êtes mienne._ It is as easy for
+> me, Kate, to conquer the kingdom as to speak so much more French. I
+> shall never move thee in French, unless it be to laugh at me.
+>
+> KATHARINE.
+> _Sauf votre honneur, le français que vous parlez, il est meilleur que
+> l’anglais lequel je parle._
+>
+> KING HENRY.
+> No, faith, is’t not, Kate; but thy speaking of my tongue, and I thine,
+> most truly-falsely, must needs be granted to be much at one. But, Kate,
+> dost thou understand thus much English: canst thou love me?
+>
+> KATHARINE.
+> I cannot tell.
+>
+> KING HENRY.
+> Can any of your neighbours tell, Kate? I’ll ask them. Come, I know thou
+> lovest me; and at night, when you come into your closet, you’ll
+> question this gentlewoman about me; and I know, Kate, you will to her
+> dispraise those parts in me that you love with your heart. But, good
+> Kate, mock me mercifully; the rather, gentle princess, because I love
+> thee cruelly. If ever thou beest mine, Kate, as I have a saving faith
+> within me tells me thou shalt, I get thee with scambling, and thou must
+> therefore needs prove a good soldier-breeder. Shall not thou and I,
+> between Saint Denis and Saint George, compound a boy, half French, half
+> English, that shall go to Constantinople and take the Turk by the
+> beard? Shall we not? What say’st thou, my fair flower-de-luce?
+>
+> KATHARINE.
+> I do not know dat.
+>
+> KING HENRY.
+> No; ’tis hereafter to know, but now to promise. Do but now promise,
+> Kate, you will endeavour for your French part of such a boy; and for my
+> English moiety, take the word of a king and a bachelor. How answer you,
+> _la plus belle Katherine du monde, mon très cher et divin déesse?_
+>
+> KATHARINE.
+> Your Majestee ’ave _fausse_ French enough to deceive de most _sage
+> demoiselle_ dat is _en France_.
+>
+> KING HENRY.
+> Now, fie upon my false French! By mine honour, in true English, I love
+> thee, Kate; by which honour I dare not swear thou lovest me; yet my
+> blood begins to flatter me that thou dost, notwithstanding the poor and
+> untempering effect of my visage. Now, beshrew my father’s ambition! He
+> was thinking of civil wars when he got me; therefore was I created with
+> a stubborn outside, with an aspect of iron, that, when I come to woo
+> ladies, I fright them. But, in faith, Kate, the elder I wax, the better
+> I shall appear. My comfort is, that old age, that ill layer up of
+> beauty, can do no more spoil upon my face. Thou hast me, if thou hast
+> me, at the worst; and thou shalt wear me, if thou wear me, better and
+> better; and therefore tell me, most fair Katharine, will you have me?
+> Put off your maiden blushes; avouch the thoughts of your heart with the
+> looks of an empress; take me by the hand, and say, Harry of England, I
+> am thine; which word thou shalt no sooner bless mine ear withal, but I
+> will tell thee aloud, England is thine, Ireland is thine, France is
+> thine, and Henry Plantagenet is thine; who, though I speak it before
+> his face, if he be not fellow with the best king, thou shalt find the
+> best king of good fellows. Come, your answer in broken music; for thy
+> voice is music and thy English broken; therefore, queen of all,
+> Katharine, break thy mind to me in broken English. Wilt thou have me?
+>
+> KATHARINE.
+> Dat is as it shall please _le roi mon père_.
+>
+> KING HENRY.
+> Nay, it will please him well, Kate; it shall please him, Kate.
+>
+> KATHARINE.
+> Den it sall also content me.
+>
+> KING HENRY.
+> Upon that I kiss your hand, and call you my queen.
+>
+> KATHARINE.
+> _Laissez, mon seigneur, laissez, laissez! Ma foi, je ne veux point que
+> vous abaissiez votre grandeur en baisant la main d’une—Notre
+> Seigneur!—indigne serviteur. Excusez-moi, je vous supplie, mon
+> très-puissant seigneur._
+>
+> KING HENRY.
+> Then I will kiss your lips, Kate.
+>
+> KATHARINE.
+> _Les dames et demoiselles pour être baisées devant leurs noces, il
+> n’est pas la coutume de France._
+>
+> KING HENRY.
+> Madame my interpreter, what says she?
+>
+> ALICE.
+> Dat it is not be de fashion _pour les_ ladies of France,—I cannot tell
+> wat is _baiser en_ Anglish.
+>
+> KING HENRY.
+> To kiss.
+>
+> ALICE.
+> Your Majestee _entend_ bettre _que moi_.
+>
+> KING HENRY.
+> It is not a fashion for the maids in France to kiss before they are
+> married, would she say?
+>
+> ALICE.
+> _Oui, vraiment._
+>
+> KING HENRY.
+> O Kate, nice customs curtsy to great kings. Dear Kate, you and I cannot
+> be confined within the weak list of a country’s fashion. We are the
+> makers of manners, Kate; and the liberty that follows our places stops
+> the mouth of all find-faults, as I will do yours, for upholding the
+> nice fashion of your country in denying me a kiss; therefore, patiently
+> and yielding. [_Kissing her._] You have witchcraft in your lips, Kate;
+> there is more eloquence in a sugar touch of them than in the tongues of
+> the French council; and they should sooner persuade Harry of England
+> than a general petition of monarchs. Here comes your father.
+
+### She is our capital demand:
+
+As the French queen agrees to go with the lords to review the treaty Henry asks that their cousin Katharine be left with him and says she is their capital demand and is comprised within the fore-rank of their articles and the queen says she has good leave. The line frames the whole courtship that follows because a king names a woman as the first item on a list of war demands just before telling her he loves her. The library names the frame plainly because a person listed in a peace treaty as a demand has already been traded before she speaks which means whatever she says in the conversation that follows cannot change the outcome. The library also names who decides she stays behind because her mother gives the leave and Katharine herself is not asked. A courtship that begins with the words capital demand has told the reader where the power lies.
+
+### Teach a soldier terms:
+
+Henry begins by asking fair Katharine whether she will teach a soldier terms that will enter a lady's ear and plead his love-suit to her gentle heart. The opening is the most charming line in the scene because a conqueror presents himself as a humble student of love who needs her help. The library honors the humility in the words because a person who admits he does not know how to woo is showing a vulnerability that can open real conversation. The library also names the word soldier because a man who reminds a woman from a defeated country that he is a soldier is reminding her of the war even while asking for tenderness which means his humility and his power arrive in the same breath. The word terms also means the conditions of a treaty and the double meaning carries through the whole scene.
+
+### I cannot speak your England:
+
+Katharine answers that his majesty shall mock her because she cannot speak his England and when he asks whether she likes him she says pardon me she cannot tell what is like me. The answer is the first sign of the language barrier that shapes the whole scene because a woman being courted for marriage cannot fully understand the man courting her. The library names the barrier plainly because a person who cannot follow the words of a proposal cannot give a fully informed answer which means her consent is limited by language as well as by politics. The library also honors her wit because the phrase your England playfully confuses the language with the country he has just tried to conquer which may be a sly reminder of what is really at stake. A pro-human courtship across languages would take months of patient talk with trusted interpreters and not one afternoon.
+
+### The tongues of men are full of deceits:
+
+When Henry says she is like an angel Katharine asks Alice in French what he said and Alice confirms it and Katharine says in French that the tongues of men are full of deceits and Henry asks Alice to translate and then says the princess is the better Englishwoman. The exchange is Katharine's sharpest line in the scene because a woman says out loud in her own language that men's flattery cannot be trusted. The library honors her skepticism because a person who doubts sweet words from a man with power over her is protecting herself with clear judgment which means her caution is wisdom and not coldness. The library also notes that Henry takes her doubt with good humor which shows a man who can laugh at himself. Her suspicion is the first boundary she sets and it is a fully reasonable one given who he is and what he has done to her country.
+
+### Clap hands and a bargain:
+
+Henry says he is glad she cannot speak better English because otherwise she would find him such a plain king that she would think he had sold his farm to buy his crown and that he knows no way to mince love but to say I love you and that she should give him her answer and so clap hands and a bargain. The phrase is the most revealing in the scene because a man describes a proposal of marriage as a handshake over a trade. The library names the language plainly because a person who treats a marriage as a bargain is treating the other person as a party to a deal and her body and life as goods exchanged which means the word love in his speech sits beside the word bargain without contradiction in his mind. The library also honors his plain speech because a man who refuses to flatter is at least not pretending. A bargain made between a victor and the daughter of the defeated is never a bargain between equals.
+
+### I could lay on like a butcher:
+
+Henry says that if he could win a lady at leap-frog or by vaulting into his saddle in armor he would quickly leap into a wife and that if he might buffet for his love or make his horse bound for her favors he could lay on like a butcher and sit like a monkey and never be thrown. The boast is the most unsettling joke in the scene because a man who has just led an army through France compares his wooing to the work of a butcher. The library names the image plainly because a person who describes his strength in terms of slaughter while courting a woman whose countrymen he has killed is speaking from inside the violence even while joking which means the war is present in every line of his charm. The library also honors his self-mockery because a man who laughs at his own clumsiness is offering a kind of openness. The butcher's image cannot be unheard by a woman whose fields are full of graves.
+
+### Take a soldier take a king:
+
+Henry tells Katharine that a good leg will fall and a straight back will stoop and a black beard will turn white and a fair face will wither but a good heart is the sun and the moon and shines bright and never changes and that if she would have such a one she should take him and take a soldier and take a king. The speech is the most beautiful passage of the wooing because a man offers his steady heart as the one thing that will outlast beauty and youth. The library honors the speech because a person who values a constant heart above looks is naming something deeply true about lasting love which means Henry does understand what a good partner offers. The library also names the closing words because take a soldier take a king reminds her that the heart on offer arrives wrapped in an army and a crown. A good heart offered by someone with absolute power over her still asks her to trust that power.
+
+### The enemy of France:
+
+Katharine asks whether it is possible that she should love the enemy of France. The question is the bravest line Katharine speaks because a defeated king's daughter names the man courting her as her country's enemy to his face. The library honors her question because a person who refuses to pretend that the war did not happen is keeping the truth of her people's suffering in the room which means she will not let the charm of the wooing erase the dead. The library also names how much courage it takes to say this to a conqueror because a person in her position might fear that naming him as an enemy could anger him and harm her family. Her question is the moment where she most fully speaks for herself.
+
+### I will have it all mine:
+
+Henry answers that it is not possible she should love the enemy of France but that in loving him she would love the friend of France because he loves France so well that he will not part with a village of it and will have it all his. The answer is the most chilling declaration of love in the batch because a man says he loves her country so much that he means to own every village. The library names the move plainly because a person who calls conquest love is redefining love as possession which means his love for Katharine may be the same kind of love he has for France. The library also names the villages themselves because every village he will not part with is a place where French families live and farm and bury their dead. A love that will not part with a single village leaves no room for anyone else's freedom.
+
+### Then yours is France and you are mine:
+
+Henry finishes his thought by saying that when France is his and he is hers then France is hers and she is his. The riddle is the most clever and the most revealing line in the scene because a man dresses up ownership of a woman and her country as a gift to her. The library names the logic plainly because a person who says that what he takes turns into hers through him is keeping all the power while calling it sharing which means Katharine receives France only by being his. The library also notes that she answers that she cannot tell what that means which may be confusion or may be a polite refusal to accept the riddle. Possession described as a gift is still possession.
+
+### I cannot tell:
+
+When Henry asks whether she understands enough English to say whether she can love him Katharine answers I cannot tell and Henry asks whether any of her neighbours can tell and says he will ask them and then insists that he knows she loves him. The exchange is the moment where Henry overrides Katharine's answer because a woman says she does not know and a man tells her that he knows for her. The library names the override plainly because a person who replies to I cannot tell with I know you love me is replacing the other person's uncertainty with his own certainty which means her inner life is being decided by him. The library also honors her answer as both truthful and protective because a person who does not yet know her feelings toward a stranger and conqueror is right to say so. A pro-human courtship would take I cannot tell as the beginning of a long conversation and not as a hidden yes.
+
+### I get thee with scambling:
+
+Henry says that if she is ever his as he has a saving faith she shall be he gets her with scambling which means by fighting and scrambling for her. The phrase is the most candid admission in the scene because a man acknowledges that he is winning her through struggle and seizure rather than through her free choice. The library names the admission plainly because a person who says he gets someone through a fight is describing a capture which means the whole courtship rests on the war he just won. The library also notes his saving faith that she shall be his because a man who is certain of the outcome before she answers has already decided for her. His candor about scrambling is more truthful than any of his sweet words.
+
+### A good soldier-breeder:
+
+Henry continues that because he gets her with scambling she must therefore prove a good soldier-breeder and asks whether they shall not compound a boy half French and half English who will go to Constantinople and take the Turk by the beard. The line is the most troubling vision of the future in the scene because a man pictures their child as a soldier for the next war before they are even married. The library names the vision plainly because a person who imagines a child mainly as a fighter for his conquests is planning another generation of killing which means the war he just finished is already being passed down in his imagination. The library also holds that a child is a gift and a new person with a life of his own and not a weapon. A pro-human father would picture his child playing in the vineyards Burgundy described rather than marching to another country's capital.
+
+### It shall please him Kate:
+
+When Henry finally asks will you have me Katharine answers that it is as it shall please the king her father and Henry says nay it will please him well and it shall please him Kate. The exchange is the clearest moment of coercion in the scene because a woman places her answer in her defeated father's hands and the conqueror tells her what her father will decide. The library names the logic plainly because a father who has just lost a war has no real freedom to refuse the victor and a daughter who defers to that father has no real freedom either which means the yes was decided on the battlefield. The library also names the phrase it shall please him because a man who says shall about another person's choice is commanding it. Katharine's answer may also be the wisest one available to her because it gives no personal consent while avoiding open refusal.
+
+### Den it sall also content me:
+
+Katharine says then it shall also content her. The line is the quietest yes in this batch because a woman agrees to marry a man by saying that what contents her father will content her. The library names the word content plainly because a person who says she will be content is describing acceptance and not desire which means her yes is a yielding to circumstance. The library also honors whatever feelings she may have that the scene does not show because a person who has been charmed a little and frightened a little and outvoted entirely may feel many things at once. Content is a long way from love and the library honors the distance.
+
+### Nice customs curtsy to great kings:
+
+When Henry moves to kiss Katharine's lips she protests in French that it is not the custom for ladies in France to be kissed before their weddings and Alice translates and Henry answers that nice customs curtsy to great kings and that he and she cannot be confined within the weak list of a country's fashion and that they are the makers of manners. The line is the title of this page because a king tells a woman that her refusal and her customs must bow to his power. The library names the words plainly because a person who answers a stated boundary by saying that customs bow to kings is declaring that his rank overrides her no which means the kiss that follows is given over her protest. The library also notes that this is the second boundary Katharine sets in the scene and the second one Henry sweeps aside. A pro-human courtship treats a person's customs and comfort as boundaries to honor and not as fashions to override.
+
+### Patiently and yielding:
+
+Henry says the liberty that follows their places stops the mouth of all fault-finders as he will stop hers for upholding her country's fashion in denying him a kiss and tells her therefore patiently and yielding and kisses her and then says she has witchcraft in her lips and that there is more eloquence in their sugar touch than in the French council. The moment is the most physical act of coercion in the scene because a man stops a woman's mouth with a kiss as a way of silencing her refusal. The library names the phrase stops the mouth plainly because a person who describes a kiss as a way to stop someone from objecting is using touch to override speech which means the kiss is an act of power over her body. The library also names the command patiently and yielding because a person told to yield patiently is being told to accept what is done to her without resisting. His praise of her lips afterward shows that he experiences the kiss as a joy while the scene gives Katharine no words at all.
+
+### Walking on eggshells in the palace:
+
+Katharine stands in her own father's palace surrounded by the lords of the army that has just killed thousands of her countrymen and taken her father's towns which means every courtesy she offers and every word she chooses must be weighed against what the conqueror might do to her family and people if he is displeased. The library reads her careful short answers and her deference to her father through that danger because a person speaking to someone with power over her whole country may keep her words small and safe which is the definition of walking on eggshells before power. The courtship arrives inside that danger because Henry has asked to be left alone with her while the treaty that names her as its first demand is being reviewed in the next room. The library also names the social cage around her because a princess who refused the victor could be blamed for breaking the peace and for every death that might follow.
+
+Here is a possibility about Henry that refuses to excuse him: he may be a man who has spent his life as a soldier and a king and who truly does not know how to court a woman except by the plain methods of a camp and who genuinely hopes she will grow to love him. A guess is that his warmth and humor in the scene are real and that he believes his frankness is a kind of respect. None of that excuses the kiss given over her protest or the treaty that made her a war prize or the prisoners killed at Agincourt. The pro-human answer to Henry is that he must give up the power to compel her and then court her from a distance through letters and long months of conversation so that she can decide freely.
+
+The library names the missing step that made this courtship coercive because Katharine and Henry met as conqueror and captive rather than as two people free to know each other slowly. A marriage arranged by a peace treaty skips the slow mutual knowing that lets two people choose freely which means even a charming wooing cannot make the choice hers.
+
+### Keeping every need in view:
+
+The scene shows how coercion creeps in when a marriage is used to settle a war. Katharine needed her family safe and her people fed and her own heart and customs respected and the freedom to say no to a man her country called its enemy and Henry needed a lasting peace and an heir and also a wife who might truly love him and the French king needed his country's survival and the people of France needed their fields planted and their children fed and an end to the soldiers marching through their villages. When Henry's need for France and an heir was treated as the need that decided everything Katharine's freedom became a clause in a treaty which means coercion entered through the space where her choice should have been counted. A pro-human peace would keep every need on the table the whole time by ending the war without making any person a term of the treaty and by feeding the farming families Burgundy described and by letting Katharine and Henry write to each other for a year with no promise attached.
+
+### A rehearsal in the presence chamber:
+
+*An invented rehearsal of the moment Katharine asks whether it is possible that she should love the enemy of France*
+
+In this invented version Henry hears her question and stops smiling. He is quiet for a long moment and then asks Alice to tell Katharine that he understands and that she is right to ask it. He tells her through Alice that he will go back to the council and ask that her name be taken out of the treaty so that the peace does not depend on her answer. Katharine looks at him in astonishment and asks through Alice why he would do that and Henry says that a wife won by a treaty would always wonder whether she chose him and that he would rather wait and be chosen. In this invented rehearsal the treaty is signed without the marriage clause and Henry writes Katharine a letter every week for a year in his clumsy French and she writes back in her clumsy English and the following summer she invites him to walk in the restored vineyards of Burgundy.
+
+### The flourishing game in the French palace:
+
+A conquering king asks to be left alone with the defeated king's daughter whom his treaty names as its first demand and woos her in a language she barely speaks and calls his conquest of France love and tells her that her father's answer will please him and kisses her over her protest which means the scene can be played as a flourishing game where the goal is that the war ends and the people of France are fed and Katharine chooses freely whether to marry and whom and that Henry learns to court without conquest. The opponents are a war that made one king master of another's country and a treaty that lists a person as a demand and a language barrier that limits her understanding and a custom of royal marriage as political settlement and a king's belief that his rank overrides her refusals.
+
+**The opening score:** Food and shelter score full for Katharine in the palace but her people's fields lie ruined and hungry. Deep conversation scores near zero between Katharine and Henry because they barely share a language and warm between Katharine and Alice.
+
+**The book's first turn:** The opponent's tool is the treaty that names her as its first demand. Katharine answers with careful humor and doubt about men's flattery.
+
+**The book's second turn:** Henry calls his conquest of France a form of love and tells her she will be his. Katharine names him the enemy of France and says she cannot tell whether she loves him.
+
+**The book's third turn:** Henry asks her to have him and she defers to her father and he tells her it shall please her father and then kisses her over her protest. In the play the treaty is signed and the marriage is agreed and the chorus at the end tells the audience that their son Henry the Sixth will lose France and see England bleed in civil war.
+
+**An invented turn:** In this invented turn the opponent adapts when the English lords insist that the marriage clause must stay. The invented answer is that Queen Isabel speaks for her daughter and asks that Katharine be given a year to know Henry before any wedding and Henry agrees in front of everyone.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the language barrier when Henry and Katharine misunderstand each other's letters. The invented answer is that Alice and an English clerk meet weekly to translate carefully and teach each side the other's idioms and both Katharine and Henry begin to laugh at the same jokes.
+
+**A third invented turn:** In this invented turn the opponent tries the old habit of war when Henry's lords urge him to march on another French town. The invented answer is that Katharine writes to Henry describing the hungry families she saw on her way to the palace and Henry sends grain wagons instead of soldiers.
+
+**The closing score:** In history Henry and Katharine married and had a son and Henry died two years later of illness in France and their son became king as an infant and lost France in the wars that followed. The open needs in the closing score belong to every person whose marriage has been written into a treaty or a merger or a family deal and every people whose land has been called someone else's love.
+
+### An evil genius and a speaker in a corner office:
+
+*An invented conversation in a corner office the day after a large corporation completed a hostile takeover of a family business where the new owner asks the founder's daughter who works as a manager there to stay after a meeting*
+
+**The evil genius:** "You're the best thing in this whole acquisition. Truthfully you were on my list from the start. I'm not good with words. I just say what I mean. I love this company so much I'm not closing a single store. I'll keep every one. And when the company's mine and I'm yours then the company's yours and you're mine. Get it? Will you go out with me?"
+
+**The speaker:** "I don't really know you. Two weeks ago your lawyers were threatening my dad's company. I can't tell whether I'd ever like you."
+
+**The evil genius:** "Your dad will be fine with it. Trust me. He'll be happy. Just this once." He leans in to kiss her.
+
+**The speaker:** She steps back out of his reach and holds up her hand. "Stop. I didn't agree to that. Don't try to kiss me again. You own the company my family built and you sign my paycheck and that means I can't say yes or no to you freely while that's true. If saying no costs me this job I could lose my apartment and my health insurance and that harm would be yours."
+
+**The evil genius:** "Customs like that are for small companies. People like us make the rules."
+
+**The speaker:** "People with power over someone's job don't get to make rules about her body. I'm writing down what just happened and I'm going to talk to the HR director and an employment lawyer this afternoon. My dad's decisions are his and my heart is mine."
+
+**The evil genius:** "My father only ever talked to me about winning. Every deal. Every quarter. I've never had anyone want me without the money. I thought if I just got the company you'd be part of the package."
+
+**The speaker:** "Growing up with a father who only talked to you about winning sounds lonely and I'm sorry. Thinking a person is part of a package with a company is part of what makes it lonely. I won't be part of the deal. If you want to know people you'll have to meet them somewhere you don't own anything." She walks out and goes straight to the HR office.
+
+### Through Katharine's side:
+
+Here is a possibility drawn from what the play shows of Princess Katharine: she may be a quick-witted and curious woman who began learning English in secret as her country lost the war because she sensed she might be married to the English king and wanted to be ready to understand him. A guess about her short answers in the wooing is that she understands more than she lets on and chooses her words carefully because she knows how much depends on keeping the conqueror pleased. Another guess about her remark that the tongues of men are full of deceits is that she has watched the men of two courts make promises and break them and does not intend to be fooled. Her deference to her father may be both a daughter's duty and a clever shield because it lets her give no personal consent. Every possibility shows a perceptive and courageous woman doing her best to protect her family and her dignity in a situation where nobody asked what she truly wanted.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Henry call Katharine his capital demand might predict that the wooing will be a formality. A reader who hears Katharine ask whether she can love the enemy of France might predict that she will try to protect herself with careful words.
+
+**An alternative route:** In a gentler invented branch Henry hears Katharine name him the enemy of France and asks that her name be taken out of the treaty and courts her by letter for a year and she chooses him freely or does not.
+
+**What really happens:** Henry asks to be left alone with Katharine and woos her in plain English she barely understands and calls his conquest of France love and overrides her I cannot tell and pictures their son as a soldier and tells her that her father's answer will please him and kisses her over her protest that it is not the custom.
+
+**Comparing the energies:** The gentle branch is patient and hopeful because a king who gave up his power over a woman's answer would have given her the chance to love him for himself. The real route is bright and bluff and iron underneath because a charming and humorous courtship rested the whole time on a battlefield and a treaty that had already decided her answer.
+
+### A treaty on the council table:
+
+The presence chamber is bright with afternoon light after the lords return and the voices fill the room. I picture a long council table in the next room covered with parchment and a quill lying across a list of demands with Katharine's name near the top and through the tall windows the vineyards of France running wild down the hillsides with no one left to prune them while a woman stands very still beside a king with her hand in his and her gentlewoman watching her face for any sign of what she feels.
+
+Source: King Henry V by William Shakespeare (written about 1599) Act 5 Scene 2 from Project Gutenberg ebook 1521 at https://www.gutenberg.org/ebooks/1521 with a local copy in [the source texts folder](../source-texts/king-henry-v.txt).
 
 
 ---
@@ -55037,6 +55900,525 @@ Saying out loud to people around you, "they're enforcing a law that nobody used 
 ## Source:
 
 William Shakespeare, *Measure for Measure*, act 1, scene 2. Project Gutenberg ebook 1530. The full text is in [source-texts/measure-for-measure.txt](../source-texts/measure-for-measure.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/measure-for-measure-plainly-conceive-i-love-you.md
+
+# Plainly conceive I love you
+
+**Emotional energy:** Cold-lit and airless and quietly blazing because in a deputy's private room a man who rules a city by its harshest law circles a novice nun with hints and hypotheticals until he says plainly that he loves her and that her brother will live only if she gives herself to him and that nobody will believe her if she speaks and she stands alone in the silence after he leaves asking to whom she should complain.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to love scenes and to the careful calling out of coercion hidden behind declarations of love and closeness because the words I love you can be spoken by a man who holds another person's brother's life in his hand. Love is high stakes in these scenes for a plain physical reason and not a mystical one because a person who demands closeness as the price of someone's survival is trading one body against another which means the tension of keeping every person's freedom and needs met has to be held the whole time or coercion creeps in through a sentence that sounds like a confession. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Isabella's steady refusals and her love for her brother and also names plainly that Angelo used a death sentence and his spotless reputation and a threat of drawn-out suffering to try to force her into his bed. Nothing on this page is explicit and the library describes the demand only as plainly as the play does.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. The passage below leaves out a few lines of Isabella's and marks the gap because those lines picture her own death in a way this library does not repeat. Isabella's first plea to Angelo earlier in the act and a few lines of this scene are the subject of the shorter Opus 5.5 page [Dressed in a little brief authority](measure-for-measure-a-little-brief-authority.md).
+
+1. [The passage](#the-passage)
+2. [Heaven in my mouth](#heaven-in-my-mouth)
+3. [Blood thou art blood](#blood-thou-art-blood)
+4. [Their untaught love](#their-untaught-love)
+5. [Your brother cannot live](#your-brother-cannot-live)
+6. [To redeem him](#to-redeem-him)
+7. [I had rather give my body than my soul](#i-had-rather-give-my-body-than-my-soul)
+8. [Our compelled sins](#our-compelled-sins)
+9. [Might there not be a charity in sin](#might-there-not-be-a-charity-in-sin)
+10. [I'll speak more gross](#ill-speak-more-gross)
+11. [Finding yourself desired of such a person](#finding-yourself-desired-of-such-a-person)
+12. [Lawful mercy is nothing kin to foul redemption](#lawful-mercy-is-nothing-kin-to-foul-redemption)
+13. [Nay women are frail too](#nay-women-are-frail-too)
+14. [Plainly conceive I love you](#plainly-conceive-i-love-you-1)
+15. [My brother did love Juliet](#my-brother-did-love-juliet)
+16. [He shall not Isabel if you give me love](#he-shall-not-isabel-if-you-give-me-love)
+17. [I will proclaim thee Angelo](#i-will-proclaim-thee-angelo)
+18. [Who will believe thee Isabel](#who-will-believe-thee-isabel)
+19. [My false o'erweighs your true](#my-false-oerweighs-your-true)
+20. [To whom should I complain](#to-whom-should-i-complain)
+21. [Then Isabel live chaste and brother die](#then-isabel-live-chaste-and-brother-die)
+22. [Walking on eggshells in Vienna](#walking-on-eggshells-in-vienna)
+23. [Keeping every need in view](#keeping-every-need-in-view)
+24. [A rehearsal in Angelo's house](#a-rehearsal-in-angelos-house)
+25. [The flourishing game in Vienna](#the-flourishing-game-in-vienna)
+26. [An evil genius and a speaker in a director's office](#an-evil-genius-and-a-speaker-in-a-directors-office)
+27. [Through Claudio's side](#through-claudios-side)
+28. [Prediction and alternative route](#prediction-and-alternative-route)
+29. [A candle in an emptied room](#a-candle-in-an-emptied-room)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Measure for Measure* · Act II Scene IV · A room in Angelo's house**
+
+The Duke of Vienna has left the city in the hands of his deputy Angelo a man famous for strict and spotless virtue while the Duke secretly stays nearby disguised as a friar to watch how Angelo governs. Angelo has revived an old law that punishes lovers who live together before marriage with death and he has condemned a gentleman named Claudio because Claudio's betrothed Juliet is expecting their child before their public church wedding which the couple had delayed while they settled her dowry. Claudio's sister Isabella is about to take her vows as a nun in a strict convent. In the scene before this one she pleaded with Angelo for her brother's life and her passion and purity stirred a desire in Angelo that shocked him and he told her to return the next day. Now she has returned.
+
+[Read lines 1811–2119 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/measure-for-measure.txt#L1811-L2119) · [Project Gutenberg 1530](https://www.gutenberg.org/ebooks/1530)
+
+> ANGELO.
+> When I would pray and think, I think and pray
+> To several subjects. Heaven hath my empty words,
+> Whilst my invention, hearing not my tongue,
+> Anchors on Isabel. Heaven in my mouth,
+> As if I did but only chew his name,
+> And in my heart the strong and swelling evil
+> Of my conception. The state whereon I studied
+> Is, like a good thing being often read,
+> Grown sere and tedious; yea, my gravity,
+> Wherein—let no man hear me—I take pride,
+> Could I with boot change for an idle plume
+> Which the air beats for vain. O place, O form,
+> How often dost thou with thy case, thy habit,
+> Wrench awe from fools, and tie the wiser souls
+> To thy false seeming! Blood, thou art blood.
+> Let’s write good angel on the devil’s horn.
+> ’Tis not the devil’s crest.
+>
+> [_Knock within._]
+>
+> How now, who’s there?
+>
+> Enter Servant.
+>
+> SERVANT.
+> One Isabel, a sister, desires access to you.
+>
+> ANGELO.
+> Teach her the way.
+>
+> [_Exit Servant._]
+>
+> O heavens,
+> Why does my blood thus muster to my heart,
+> Making both it unable for itself
+> And dispossessing all my other parts
+> Of necessary fitness?
+> So play the foolish throngs with one that swoons,
+> Come all to help him, and so stop the air
+> By which he should revive. And even so
+> The general subject to a well-wished king
+> Quit their own part, and in obsequious fondness
+> Crowd to his presence, where their untaught love
+> Must needs appear offence.
+>
+> Enter Isabella.
+>
+> How now, fair maid?
+>
+> ISABELLA.
+> I am come to know your pleasure.
+>
+> ANGELO.
+> That you might know it, would much better please me
+> Than to demand what ’tis. Your brother cannot live.
+>
+> ISABELLA.
+> Even so. Heaven keep your honour.
+>
+> ANGELO.
+> Yet may he live a while. And, it may be,
+> As long as you or I. Yet he must die.
+>
+> ISABELLA.
+> Under your sentence?
+>
+> ANGELO.
+> Yea.
+>
+> ISABELLA.
+> When, I beseech you? That in his reprieve,
+> Longer or shorter, he may be so fitted
+> That his soul sicken not.
+>
+> ANGELO.
+> Ha! Fie, these filthy vices! It were as good
+> To pardon him that hath from nature stolen
+> A man already made, as to remit
+> Their saucy sweetness that do coin heaven’s image
+> In stamps that are forbid. ’Tis all as easy
+> Falsely to take away a life true made
+> As to put metal in restrained means
+> To make a false one.
+>
+> ISABELLA.
+> ’Tis set down so in heaven, but not in earth.
+>
+> ANGELO.
+> Say you so? Then I shall pose you quickly.
+> Which had you rather, that the most just law
+> Now took your brother’s life; or, to redeem him,
+> Give up your body to such sweet uncleanness
+> As she that he hath stained?
+>
+> ISABELLA.
+> Sir, believe this:
+> I had rather give my body than my soul.
+>
+> ANGELO.
+> I talk not of your soul. Our compelled sins
+> Stand more for number than for accompt.
+>
+> ISABELLA.
+> How say you?
+>
+> ANGELO.
+> Nay, I’ll not warrant that, for I can speak
+> Against the thing I say. Answer to this:
+> I, now the voice of the recorded law,
+> Pronounce a sentence on your brother’s life.
+> Might there not be a charity in sin
+> To save this brother’s life?
+>
+> ISABELLA.
+> Please you to do’t,
+> I’ll take it as a peril to my soul;
+> It is no sin at all, but charity.
+>
+> ANGELO.
+> Pleased you to do’t at peril of your soul,
+> Were equal poise of sin and charity.
+>
+> ISABELLA.
+> That I do beg his life, if it be sin,
+> Heaven let me bear it. You granting of my suit,
+> If that be sin, I’ll make it my morn prayer
+> To have it added to the faults of mine,
+> And nothing of your answer.
+>
+> ANGELO.
+> Nay, but hear me.
+> Your sense pursues not mine. Either you are ignorant,
+> Or seem so, crafty; and that’s not good.
+>
+> ISABELLA.
+> Let me be ignorant, and in nothing good,
+> But graciously to know I am no better.
+>
+> ANGELO.
+> Thus wisdom wishes to appear most bright
+> When it doth tax itself, as these black masks
+> Proclaim an enshield beauty ten times louder
+> Than beauty could, displayed. But mark me;
+> To be received plain, I’ll speak more gross.
+> Your brother is to die.
+>
+> ISABELLA.
+> So.
+>
+> ANGELO.
+> And his offence is so, as it appears,
+> Accountant to the law upon that pain.
+>
+> ISABELLA.
+> True.
+>
+> ANGELO.
+> Admit no other way to save his life—
+> As I subscribe not that, nor any other,
+> But, in the loss of question, that you, his sister,
+> Finding yourself desired of such a person
+> Whose credit with the judge, or own great place,
+> Could fetch your brother from the manacles
+> Of the all-binding law; and that there were
+> No earthly mean to save him but that either
+> You must lay down the treasures of your body
+> To this supposed, or else to let him suffer,
+> What would you do?
+>
+> ISABELLA.
+> As much for my poor brother as myself.
+> [...]
+>
+> ANGELO.
+> Then must your brother die.
+>
+> ISABELLA.
+> And ’twere the cheaper way.
+> Better it were a brother died at once
+> Than that a sister, by redeeming him,
+> Should die for ever.
+>
+> ANGELO.
+> Were not you then as cruel as the sentence
+> That you have slandered so?
+>
+> ISABELLA.
+> Ignominy in ransom and free pardon
+> Are of two houses. Lawful mercy
+> Is nothing kin to foul redemption.
+>
+> ANGELO.
+> You seemed of late to make the law a tyrant,
+> And rather proved the sliding of your brother
+> A merriment than a vice.
+>
+> ISABELLA.
+> O, pardon me, my lord. It oft falls out,
+> To have what we would have, we speak not what we mean.
+> I something do excuse the thing I hate
+> For his advantage that I dearly love.
+>
+> ANGELO.
+> We are all frail.
+>
+> ISABELLA.
+> Else let my brother die,
+> If not a feodary but only he
+> Owe and succeed by weakness.
+>
+> ANGELO.
+> Nay, women are frail too.
+>
+> ISABELLA.
+> Ay, as the glasses where they view themselves,
+> Which are as easy broke as they make forms.
+> Women?—Help, heaven! Men their creation mar
+> In profiting by them. Nay, call us ten times frail;
+> For we are soft as our complexions are,
+> And credulous to false prints.
+>
+> ANGELO.
+> I think it well.
+> And from this testimony of your own sex,
+> Since I suppose we are made to be no stronger
+> Than faults may shake our frames, let me be bold.
+> I do arrest your words. Be that you are,
+> That is, a woman. If you be more, you’re none.
+> If you be one, as you are well expressed
+> By all external warrants, show it now
+> By putting on the destined livery.
+>
+> ISABELLA.
+> I have no tongue but one. Gentle my lord,
+> Let me intreat you speak the former language.
+>
+> ANGELO.
+> Plainly conceive, I love you.
+>
+> ISABELLA.
+> My brother did love Juliet,
+> And you tell me that he shall die for ’t.
+>
+> ANGELO.
+> He shall not, Isabel, if you give me love.
+>
+> ISABELLA.
+> I know your virtue hath a license in’t,
+> Which seems a little fouler than it is,
+> To pluck on others.
+>
+> ANGELO.
+> Believe me, on mine honour,
+> My words express my purpose.
+>
+> ISABELLA.
+> Ha! Little honour to be much believed,
+> And most pernicious purpose! Seeming, seeming!
+> I will proclaim thee, Angelo, look for’t.
+> Sign me a present pardon for my brother
+> Or with an outstretched throat I’ll tell the world aloud
+> What man thou art.
+>
+> ANGELO.
+> Who will believe thee, Isabel?
+> My unsoiled name, th’ austereness of my life,
+> My vouch against you, and my place i’ th’ state
+> Will so your accusation overweigh
+> That you shall stifle in your own report,
+> And smell of calumny. I have begun,
+> And now I give my sensual race the rein.
+> Fit thy consent to my sharp appetite;
+> Lay by all nicety and prolixious blushes
+> That banish what they sue for. Redeem thy brother
+> By yielding up thy body to my will;
+> Or else he must not only die the death,
+> But thy unkindness shall his death draw out
+> To ling’ring sufferance. Answer me tomorrow,
+> Or, by the affection that now guides me most,
+> I’ll prove a tyrant to him. As for you,
+> Say what you can, my false o’erweighs your true.
+>
+> [_Exit._]
+>
+> ISABELLA.
+> To whom should I complain? Did I tell this,
+> Who would believe me? O perilous mouths,
+> That bear in them one and the self-same tongue
+> Either of condemnation or approof,
+> Bidding the law make curtsy to their will,
+> Hooking both right and wrong to th’ appetite,
+> To follow as it draws! I’ll to my brother.
+> Though he hath fall’n by prompture of the blood,
+> Yet hath he in him such a mind of honour
+> That, had he twenty heads to tender down
+> On twenty bloody blocks, he’d yield them up
+> Before his sister should her body stoop
+> To such abhorred pollution.
+> Then, Isabel, live chaste, and, brother, die.
+> More than our brother is our chastity.
+> I’ll tell him yet of Angelo’s request,
+> And fit his mind to death, for his soul’s rest.
+>
+> [_Exit._]
+
+### Heaven in my mouth:
+
+Angelo opens the scene alone saying that when he tries to pray his words go to heaven while his thoughts anchor on Isabel and that he has heaven in his mouth as if he only chewed its name while in his heart swells the evil of his desire. The speech is the most candid moment Angelo has because a man known for perfect virtue admits that his prayers have turned to empty words. The library honors the candor of the soliloquy because a person who can see his own inner split clearly has the chance to stop before he acts which means the scene begins with a door still open. The library also names what Angelo does with that knowledge because a person who sees his desire turning toward harm and does not seek help or distance is choosing to let it grow. A man who knows his prayers have gone hollow could ask someone to sit with him in that hollowness instead of filling it with another person's body.
+
+### Blood thou art blood:
+
+Angelo says that his gravity in which he takes pride has grown tedious and that he would trade it for an idle feather and then cries out against place and form that wrench awe from fools and tie wiser souls to false seeming and says blood thou art blood and let's write good angel on the devil's horn. The lines are the most self-aware in the play because a powerful man admits that his reputation is a costume that hides the same desires as anyone else. The library names the danger of that knowledge plainly because a person who decides that his virtue was only a mask may conclude that he can do anything as long as the mask stays on which means his self-knowledge turns into permission. The library also honors the truth inside his words because every human body carries longings and a man who admits his longing is more human than the statue Vienna thought he was. The harm lies not in the longing but in what he decides to do with his power.
+
+### Their untaught love:
+
+When the servant announces Isabel Angelo asks why his blood musters to his heart and leaves his other parts unfit and compares the feeling to foolish crowds who rush to help a fainting man and stop the air he needs or subjects who crowd round a beloved king until their untaught love must needs appear offence. The image is the most revealing of Angelo's state because a man feels his whole body rush toward a woman the way a crowd smothers the very person it means to help. The library names the image as a warning Angelo gives himself because a love that crowds and smothers its object is a love that harms which means he already senses that his desire will hurt Isabella. The library also honors the phrase untaught love because a person who never learned how to love freely and gently may only know how to love by crowding which is a loneliness of its own. A pro-human village would teach every child how to love without smothering.
+
+### Your brother cannot live:
+
+Isabella enters and says she is here to know his pleasure and Angelo says that he would rather she knew it than asked it and tells her that her brother cannot live and when she accepts this calmly he says that Claudio may live a while and then says yet he must die. The opening exchange is the cruelest game in the scene because a man who holds a life in his hand toys with a sister's hope by giving and taking it in three short lines. The library names the game plainly because a person who dangles another's survival back and forth is testing how much power he has over the listener which means Isabella is being trained to hang on his every word. The library also names the full chain of harm behind the sentence because a man under a death sentence in that city would be led out by armed guards and killed on a block which means every word of the game is about the death of a real body. Isabella's quiet answer heaven keep your honour shows a woman holding steady under a cruel test.
+
+### To redeem him:
+
+When Isabella asks when her brother will die so that he may prepare his soul Angelo calls Claudio's offense filthy and then asks her which she would rather that the law take her brother's life or that to redeem him she give up her body as Juliet did. The question is the first open sign of the coercion because a man frames a woman's body as the price of her brother's survival. The library names the bargain plainly because a person who offers to spare a life only if someone gives up her body is using a death sentence as leverage for sex which is coercion in its starkest form. The library also names the hypocrisy inside the question because Angelo calls Claudio's love filthy while proposing something far worse which shows how a man who condemns others may be hiding the same longing behind his judgment. Isabella does not yet understand him which shows how unthinkable his demand is.
+
+### I had rather give my body than my soul:
+
+Isabella answers that she would rather give her body than her soul meaning that she would rather die than sin. The line is the first of Isabella's refusals and a misunderstanding at once because she thinks Angelo is asking about her soul's salvation while he is asking about her body. The library honors her answer because a person who places her conscience above her safety is showing the depth of her integrity which means Angelo is facing a woman whose deepest self is not for sale. The library also names the tragedy of the misunderstanding because a person who answers in good faith may be twisted by someone who means something else which shows how coercion often begins with words that sound innocent. Her clarity of values protects her even before she sees the trap.
+
+### Our compelled sins:
+
+Angelo answers that he does not speak of her soul and that compelled sins stand more for number than for account meaning that sins done under force count for little in heaven's ledger. The line is Angelo's most cunning argument because a man tells a woman that if she yields under pressure her conscience need not trouble her. The library names the argument plainly because a person who tells someone that a forced act will not stain her is acknowledging that he means to force her which means his reassurance is a confession. The library also names the purpose of the argument because a person who removes the moral weight from someone's surrender is trying to make the surrender easier to extract. Angelo immediately backs away from his own words which shows a man testing how far he can go without being caught.
+
+### Might there not be a charity in sin:
+
+Angelo asks whether there might not be a charity in sin to save her brother's life and Isabella answers that if he pardons Claudio she will take it as a peril to her own soul and that it is no sin at all but charity and that she will make it her morning prayer to have it added to her faults. The exchange is the most painful misunderstanding in the scene because a woman offers to carry the sin of mercy on her own soul while a man means a sin of a very different kind. The library honors Isabella's offer because a person who would take another's moral burden on herself to save a life is showing deep love for her brother which means her goodness is fully engaged. The library also names how Angelo uses her goodness against her because a man who speaks of charity in sin is wrapping his demand in the language of the very virtues she lives by. Coercion often arrives in the vocabulary of its target's highest values.
+
+### I'll speak more gross:
+
+Angelo says that she seems either ignorant or crafty and that her wisdom appears brightest when it taxes itself and then says that to be received plainly he will speak more grossly and repeats that her brother is to die. The line marks the moment Angelo stops hinting because a man frustrated by a woman's innocence decides to make his demand plain. The library names the shift plainly because a person who escalates from hints to bluntness when the other person does not understand is refusing to accept her confusion as a no which means he will keep pushing until she either agrees or understands enough to refuse clearly. The library also notes that he calls her crafty which shows how a man who wants something may accuse the other person of deception when she does not cooperate. Her innocence is real and his accusation is a pressure tactic.
+
+### Finding yourself desired of such a person:
+
+Angelo lays out the case plainly as a supposition that there is no other way to save her brother but that she find herself desired by a person whose credit with the judge or own great place could free her brother from the law and that she must either lay down the treasures of her body to this supposed person or let her brother suffer and he asks what she would do. The speech is the full shape of the bargain because a man describes his own demand in the third person as if it were a riddle. The library names the trick of the hypothetical plainly because a person who presents his own coercion as a supposed case is keeping a way out for himself in case she reports him which means the disguise is a shield for his reputation. The library also names the phrase great place because it shows that the demand rests on power and not on love. Isabella's answer is that she would do as much for her brother as for herself and the passage leaves out her next lines because they picture her own death.
+
+### Lawful mercy is nothing kin to foul redemption:
+
+Angelo says then her brother must die and Isabella says that would be the cheaper way and that it is better a brother die at once than that a sister by redeeming him should die forever and when Angelo says she is then as cruel as the sentence she condemned she answers that ignominy in ransom and free pardon are of two houses and that lawful mercy is nothing kin to foul redemption. The exchange is Isabella's clearest moral distinction in the scene because a woman separates real mercy from a deal that only looks like mercy. The library honors her distinction because a person who sees that a pardon bought with coercion is not mercy at all is naming the corruption at the heart of Angelo's offer which means she refuses to let his bargain be called kindness. The library also names how painful her choice is because a sister who refuses a bargain that might save her brother carries a grief no one should have to carry and the fault for that grief belongs to the man who set the price. Angelo's attempt to call her cruel shows how a coercer tries to shift guilt onto the person who refuses.
+
+### Nay women are frail too:
+
+When Isabella admits that people often excuse what they hate to help someone they love Angelo says we are all frail and then says nay women are frail too and Isabella agrees that women are frail as mirrors that break easily and soft as their complexions and then Angelo says he will arrest her words and that she should be what she is a woman and show it now by putting on the destined livery. The exchange is the most insidious argument in the scene because a man takes a woman's candid admission of human weakness and twists it into a claim that she owes him her body. The library names the twist plainly because a person who says your nature is weak therefore yield to me is turning a shared human truth into a weapon which means any humility she shows turns into ammunition. The library also names the phrase destined livery because it presents surrender as a woman's uniform which is a lie about women and about love. Isabella's request that he speak the former language shows that she still hopes he means something innocent.
+
+### Plainly conceive I love you:
+
+Angelo says plainly conceive I love you. The line is the title of this page because a man who has spent the whole scene describing a coercive bargain finally calls it love. The library names the declaration as the clearest example in this batch of coercion behind a declaration of love because a person who says I love you while holding another person's brother's death sentence is using the word love to cover a demand backed by the power of life and death which means the declaration and the threat are one sentence. The library also names what love would look like from a man in Angelo's position because a person who truly loved Isabella would pardon her brother freely and then ask nothing of her and wait to see if she ever chose to know him. A declaration of love that arrives with a price attached is not love but a purchase.
+
+### My brother did love Juliet:
+
+Isabella answers that her brother did love Juliet and that Angelo tells her he shall die for it. The reply is the sharpest single line Isabella speaks because a woman points out that the man condemning her brother for love now claims love as his own excuse. The library honors the reply because a person who names the double standard in a single breath is exposing the coercer's hypocrisy with perfect clarity which means Angelo's own words now condemn him. The library also names the difference between the two loves because Claudio and Juliet chose each other freely and planned to marry while Angelo demands Isabella's body as a ransom which means one love was mutual and the other is coercion. Her line is a defense of her brother's love as much as a refusal of Angelo's.
+
+### He shall not Isabel if you give me love:
+
+Angelo says that her brother shall not die if she gives him love. The line is the bargain made explicit because a man tells a woman directly that her brother's life depends on her surrender. The library names the bargain plainly because a person who links another's survival to sexual compliance has made the most direct threat a powerful person can make which means the word love in his mouth now means only the use of her body. The library also names the full chain of harm on both sides of the bargain because if she refuses her brother may be killed by armed men on the block and if she yields her body is used against her will by a man with power over her which means both outcomes harm a real person and the man setting the terms is responsible for both. Isabella has no good choice because Angelo has removed every good choice.
+
+### I will proclaim thee Angelo:
+
+Isabella cries out seeming seeming and says she will proclaim him and tells him to sign a present pardon for her brother or she will tell the world aloud with an outstretched throat what man he is. The cry is the bravest line in the scene because a novice nun facing the most powerful man in the city threatens to expose him. The library honors her threat as nonviolent resistance because a person who answers coercion by promising to tell the truth publicly is using the only weapon that harms no one's body which means she is fighting with her voice. The library also names the double seeming she cries because Angelo's outward virtue and his inward demand are the exact split he confessed in his soliloquy. A pro-human community would give every person a safe place to proclaim the truth about someone in power and be believed.
+
+### Who will believe thee Isabel:
+
+Angelo answers who will believe thee Isabel and lists his unsoiled name and the austereness of his life and his word against hers and his place in the state and says these will so outweigh her accusation that she will stifle in her own report and smell of calumny. The answer is the most chilling line in the play because a powerful man tells his victim that his reputation makes her truth worthless. The library names the threat plainly because a person who says nobody will believe you is using his status to silence the person he harms which means the harm is doubled by the isolation that follows. The library also names how often this happens in real life because people with spotless public reputations can and do use them to discredit those who speak about their private conduct and the library gives the benefit of the doubt to the person speaking up. A pro-human community would listen to Isabella first and examine Angelo's conduct second.
+
+### My false o'erweighs your true:
+
+Angelo then says he has begun and now gives his sensual race the rein and orders her to fit her consent to his appetite and lay aside her blushes and redeem her brother by yielding to his will or else her brother shall not only die but her unkindness shall draw out his death to lingering suffering and that she should answer tomorrow or he will be a tyrant to him and that whatever she says his false outweighs her true. The speech is the full unmasking of Angelo because a man who began the scene praying ends it threatening to torture a prisoner to force a woman's consent. The library names the threat of lingering suffering plainly because a man who promises to prolong another man's death with pain if a woman refuses him is threatening to injure a real body slowly which means this is the most violent threat in the whole batch. The library also names the phrase fit thy consent because consent that is fitted to another's appetite under threat of torture is not consent at all. His final line admits that he knows he is lying and that his power will make the lie win.
+
+### To whom should I complain:
+
+Alone Isabella asks to whom she should complain and says that if she told this who would believe her and cries out against perilous mouths that hold one tongue for condemning and approving and that make the law curtsy to their will and hook right and wrong to their appetite. The soliloquy is the loneliest moment in the scene because a woman who has just been threatened realizes that she has no one in the city to turn to. The library honors her question as the deepest wound in the passage because a person harmed by someone in power and left without anyone who will believe her is being harmed twice which means isolation is part of the coercion. The library also names what a pro-human city would offer her because a person in her place needs someone outside the chain of power who will listen and protect her and her brother at once. Her decision to go to her brother shows that she reaches for the one bond she trusts.
+
+### Then Isabel live chaste and brother die:
+
+Isabella says she will go to her brother and that though he fell through the prompting of his blood he has such a mind of honor that had he twenty heads to lay down on twenty bloody blocks he would yield them before his sister should stoop to such pollution and then she says then Isabel live chaste and brother die and that more than our brother is our chastity and that she will tell him of Angelo's request and prepare his mind for death. The closing lines are the most debated in the play because a sister chooses her own bodily integrity over her brother's life. The library honors Isabella's right to refuse completely because no person ever owes her body to save another and a refusal of coercion is always valid which means the blame for any harm to Claudio belongs to Angelo alone. The library also names the cost of her choice and its loneliness because a sister who must walk to her brother's cell to tell him he will die for her refusal carries a grief that Angelo forced on her. The play later shows that Claudio begs her to yield and that the disguised Duke finds a way to save both of them which shows how much she needed someone with power on her side.
+
+### Walking on eggshells in Vienna:
+
+Isabella lives in a city ruled by a deputy who has the power to put people to death and who has just shown that he will use an old harsh law on a man for loving his betrothed which means every citizen is walking carefully around a man whose word can end a life. The library reads Isabella's careful courtesy and her repeated heaven keep your honour through that danger because a person pleading with someone who holds her brother's life must weigh every word which is the definition of walking on eggshells before power. The demand arrives inside that danger because Angelo's private room is a place where no witness can hear and his reputation makes him unaccusable which means Isabella is alone with him in every sense. The library also names the social cage around her because a woman of her time who accused a famous judge of demanding her body would be called a liar or worse and could lose her place in the convent and her family's name.
+
+Here is a possibility about Angelo that refuses to excuse him: he may be a man who has spent his whole life suppressing every longing to build a reputation for perfect virtue and who never learned how to feel desire without either crushing it or being crushed by it. A guess is that the sudden flood of feeling for Isabella overwhelmed a man with no practice at holding his own longing gently. None of that excuses using a death sentence to demand her body or threatening to torture her brother. The pro-human answer to Angelo is that his power over Claudio must be taken from him at once and then help from a safe distance such as a counselor who could sit with him and help him learn to feel longing without turning it into a weapon.
+
+The library names the missing step in Angelo's own life because a man who had known deep and free connection with people who could see his heart might have recognized his desire as loneliness and sought companionship freely given. A person who has never been known may mistake power over someone for closeness with her.
+
+### Keeping every need in view:
+
+The scene shows how coercion creeps in when one person's longing is combined with power over another person's life. Isabella needed her brother safe and her own body and conscience untouched and Claudio needed his life and his marriage to Juliet and Juliet needed her betrothed alive to help raise their baby and Angelo needed connection and relief from the loneliness of his rigid life and the city needed laws that did not kill people for loving each other. When Angelo treated his own longing as the one need that must be met he turned Claudio's life into a bargaining chip and Isabella's body into the price which means coercion entered through the space where everyone else's survival should have been counted. A pro-human city would keep every need on the table the whole time by never letting one person hold the power of life and death alone and by giving lovers like Claudio and Juliet a simple way to marry and by surrounding people like Angelo with friends who could see his loneliness before it turned to harm.
+
+### A rehearsal in Angelo's house:
+
+*An invented rehearsal of the moment Angelo says plainly conceive I love you*
+
+In this invented version Angelo hears Isabella say that her brother did love Juliet and he stops. He looks at the floor and then says quietly that she is right and that he has no business condemning love while speaking of it himself. He walks to his desk and writes a pardon for Claudio and hands it to her and says that he asks nothing for it and that he will write to the Duke tonight to confess that he is not fit to judge. Isabella takes the pardon with shaking hands and asks him whether he is all right and Angelo says that he has not been all right for a very long time. In this invented rehearsal Isabella tells the friar at her convent about Angelo's confession and the friar who is the disguised Duke visits Angelo that evening and sits with him for three hours while Claudio and Juliet are married the next morning.
+
+### The flourishing game in Vienna:
+
+A deputy famous for virtue circles a novice nun with hypotheticals and then says plainly that he loves her and that her brother will live only if she gives herself to him and threatens to draw out her brother's death in suffering and tells her nobody will believe her if she speaks which means the scene can be played as a flourishing game where the goal is that Claudio lives and marries Juliet and that Isabella keeps her body and conscience untouched and that Angelo loses his power and finds healing and that the city stops killing people for love. The opponents are a harsh law that one man can use as he pleases and a reputation that shields its owner from accusation and a lifetime of suppressed longing and a city where a woman's word counts for little against a powerful man's.
+
+**The opening score:** Food and shelter score full for Isabella in her convent and for Angelo in his house. Claudio's survival scores near zero because he faces death. Deep conversation scores near zero between Isabella and Angelo and warm and urgent between Isabella and her brother.
+
+**The book's first turn:** The opponent's tool is the hypothetical bargain. Isabella answers by refusing in good faith without yet understanding.
+
+**The book's second turn:** Angelo says plainly that he loves her and that her brother will live if she gives him love. Isabella threatens to proclaim him to the world.
+
+**The book's third turn:** Angelo says nobody will believe her and threatens to draw out Claudio's death in suffering. In the play Isabella tells Claudio and he begs her to save him and she refuses him in anguish and then the disguised Duke arranges for Angelo's abandoned betrothed Mariana to take Isabella's place in secret and later exposes Angelo publicly and forces him to marry Mariana and pardons Claudio.
+
+**An invented turn:** In this invented turn the opponent adapts when Angelo sends a guard to watch Isabella's convent. The invented answer is that Isabella tells the mother superior everything and the mother superior keeps Isabella inside the convent walls and sends a letter to the Duke's court by a trusted messenger.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Angelo's reputation when the court officials laugh at the letter. The invented answer is that Isabella finds Mariana who tells the officials that Angelo abandoned her years ago when her dowry was lost at sea which gives them a second witness to his conduct.
+
+**A third invented turn:** In this invented turn the opponent tries the law itself when the execution date arrives. The invented answer is that the provost of the prison who has grown fond of Claudio delays the execution on a technicality until the Duke can return.
+
+**The closing score:** In the play the Duke returns and exposes Angelo and pardons Claudio who marries Juliet and Angelo is made to marry Mariana and the Duke asks Isabella to marry him and the play ends before she answers. The open needs in the closing score belong to every person whose loved one's survival has been used as leverage for her body and every person told by someone powerful that nobody will believe her.
+
+### An evil genius and a speaker in a director's office:
+
+*An invented conversation in the office of a nonprofit director who controls whether a woman's brother keeps his apartment in a supportive housing program after the brother broke a program rule*
+
+**The evil genius:** "Your brother broke the rules. He's out by Friday. Unless. Look. Let's say hypothetically that someone with my authority could make this go away. And let's say that person had feelings for you. Plainly. I love you. Spend the night with me and he stays. Otherwise he's on the street and I'll sign off on it."
+
+**The speaker:** "No. My brother losing his apartment would mean sheriff's deputies putting his things on the curb and him sleeping outside in the cold with his health problems. That would be on the person who signed it and not on me. I'm not trading my body for his roof and nobody should ever be asked to."
+
+**The evil genius:** "Then you're as cruel as the rules you're complaining about."
+
+**The speaker:** "Refusing to be coerced isn't cruel. I'm going to report this conversation to your board chair today and I'm calling legal aid about my brother's eviction because there's an appeal process for program rules. I wrote down the time and your words as soon as you said them."
+
+**The evil genius:** "Who's going to believe you? I've run this place for twenty years. I've got awards on the wall. You'll look like you're making things up to save your brother."
+
+**The speaker:** "Maybe some people won't believe me. I'll tell them anyway and I'll keep telling them. And if my brother does have to leave I'm calling 211 tonight to ask about emergency shelter and he can sleep on my couch while we sort it out."
+
+**The evil genius:** "I haven't had anyone touch me in eleven years. I go home to an empty condo every night. Everyone here thinks I'm a saint. Nobody ever asks how I am."
+
+**The speaker:** "Eleven years without anyone touching you and going home to an empty place every night sounds terribly lonely and I'm sorry. That loneliness is real and it still isn't something I'm going to fill this way and it can't be filled with anyone through a threat. Please call someone tonight and tell them how lonely you are because you need people who can actually be with you." She leaves the office and walks straight to the board chair's door.
+
+### Through Claudio's side:
+
+Here is a possibility drawn from what the play shows of Claudio: he may be a warm and impulsive man who truly loves Juliet and who considered himself married to her in every way but the public ceremony and who now sits in a prison cell waiting to be killed for a love the whole city once smiled at. A guess about his later plea to Isabella to yield is that a person facing death by a block may grasp at any chance to live and that his terror speaks louder than his principles in that moment. Another guess is that he is ashamed afterward of what he asked because the play shows him falling silent when Isabella turns on him in anger. His love for Juliet and their expected child suggests a man with a great deal to live for and every reason to want his sister's help. Every possibility shows a frightened and loving person caught between his sister's conscience and a man's cruelty and the library places the full weight of his danger on Angelo and none on his sister.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Angelo's soliloquy about his hollow prayers might predict that he will act on his desire. A reader who hears Isabella threaten to proclaim him might predict that she will be disbelieved at first.
+
+**An alternative route:** In a gentler invented branch Angelo hears Isabella say that her brother did love Juliet and sees his own hypocrisy and writes the pardon freely and confesses to the Duke and Claudio marries Juliet the next morning while Angelo begins the slow work of learning to be known.
+
+**What really happens:** Angelo circles Isabella with hypotheticals and says plainly that he loves her and that her brother will live if she gives him love and when she threatens to expose him he says nobody will believe her and threatens to draw out her brother's death in suffering and leaves her alone asking to whom she should complain.
+
+**Comparing the energies:** The gentle branch is humbling and freeing because a man who saw his own hypocrisy in time could have saved a life and his own soul. The real route is cold-lit and airless and quietly blazing because a man who confused power with love tried to buy a woman's body with her brother's life and a woman refused him with nothing but her voice.
+
+### A candle in an emptied room:
+
+The room in Angelo's house is quiet after both of them leave. I picture a single candle on a desk beside a stack of legal papers and a death warrant waiting for a signature and the chair where a woman stood straight-backed while a man paced and a dark doorway through which she walked out alone toward a prison where her brother sits on a narrow bench in the cold thinking of the woman he loves and the child they are expecting.
+
+Source: Measure for Measure by William Shakespeare (written about 1604) Act 2 Scene 4 from Project Gutenberg ebook 1530 at https://www.gutenberg.org/ebooks/1530 with a local copy in [the source texts folder](../source-texts/measure-for-measure.txt).
 
 
 ---
@@ -68105,6 +69487,515 @@ One extreme says shared housing fixes loneliness, so everyone should cram in wit
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/shirley-go-you-shall-not.md
+
+# Go you shall not
+
+**Emotional energy:** Fidgeting and bristling and then sea-clear because in a shut drawing-room a former guardian who has lived for days on the hope of a baronet's proposal demands to read his grown niece's private letter and to know why she refused and tells her she shall not leave the room and prophesies infamy for her and she answers him with growing fire until she sweeps his schemes from her path and declares that her heart and conscience alone will dispose of her hand.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to love scenes and to the careful calling out of coercion hidden behind declarations of love and closeness because a relative who says he raised someone as his own child can use that closeness as a claim on her marriage. Love is high stakes in these scenes for a plain physical reason and not a mystical one because a marriage pushed by a family hands a person's body and home and days into a partner's keeping which means the tension of keeping every person's freedom and needs met has to be held the whole time or coercion creeps in even through a family's ambition. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Shirley Keeldar's fearless refusal and her humor and also names plainly that Mr. Sympson used his old authority and the threat of scandal and the shutting of a door to try to force her choice.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charlotte Brontë's words apart from mine. The passage below skips the long middle of the quarrel and one short exchange earlier and marks both gaps because those stretches lean on insults about nationality that this library does not repeat. The chapter just before this one is the subject of the Opus 5.5 page [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md).
+
+1. [The passage](#the-passage)
+2. [A strictly private interview](#a-strictly-private-interview)
+3. [I will not be put off](#i-will-not-be-put-off)
+4. [I suppose sir they had a right to go](#i-suppose-sir-they-had-a-right-to-go)
+5. [I am your guardian](#i-am-your-guardian)
+6. [Having ceased to be a ward I have no guardian](#having-ceased-to-be-a-ward-i-have-no-guardian)
+7. [Reared by me as my own daughter](#reared-by-me-as-my-own-daughter)
+8. [Go you shall not](#go-you-shall-not-1)
+9. [To be quiet and to do just as I please](#to-be-quiet-and-to-do-just-as-i-please)
+10. [It will end in infamy](#it-will-end-in-infamy)
+11. [I will accept no hand which cannot hold me in check](#i-will-accept-no-hand-which-cannot-hold-me-in-check)
+12. [I wish you had a real tyrant](#i-wish-you-had-a-real-tyrant)
+13. [Very possible to fear](#very-possible-to-fear)
+14. [Sound solid practical sense](#sound-solid-practical-sense)
+15. [It is useless to scheme for me](#it-is-useless-to-scheme-for-me)
+16. [My heart my conscience shall dispose of my hand](#my-heart-my-conscience-shall-dispose-of-my-hand)
+17. [A coarse epithet at his mistress](#a-coarse-epithet-at-his-mistress)
+18. [No man no woman is always strong](#no-man-no-woman-is-always-strong)
+19. [Walking on eggshells in Fieldhead](#walking-on-eggshells-in-fieldhead)
+20. [Keeping every need in view](#keeping-every-need-in-view)
+21. [A rehearsal in the drawing-room](#a-rehearsal-in-the-drawing-room)
+22. [The flourishing game in Fieldhead](#the-flourishing-game-in-fieldhead)
+23. [An evil genius and a speaker in a guest room](#an-evil-genius-and-a-speaker-in-a-guest-room)
+24. [Through Louis Moore's side](#through-louis-moores-side)
+25. [Prediction and alternative route](#prediction-and-alternative-route)
+26. [Snuff on the carpet](#snuff-on-the-carpet)
+
+---
+
+## The passage:
+
+**Charlotte Brontë · *Shirley* · Chapter XXXI · Uncle and Niece**
+
+Shirley Keeldar is a wealthy orphan who owns the manor of Fieldhead and the land under several mills in a Yorkshire district during lean years for the mill-workers and she is now of age and in charge of her own fortune. Mr. Sympson is her uncle by marriage and was her guardian through her girlhood and he has arrived to stay at Fieldhead with his wife and daughters and his son Henry who walks with a crutch. He is determined to see Shirley married to a man of high rank. Louis Moore is Henry's tutor and was once Shirley's tutor too and he is poor and quiet and is the brother of Robert Moore the struggling mill owner whose proposal Shirley refused in the chapter before. Sir Philip Nunnely is a gentle baronet of twenty-two who writes poetry and whose mother disapproves of Shirley. At a dinner at his house Mr. Sympson saw Sir Philip whisper to Shirley in a quiet recess and has waited for days to hear of an engagement. Tartar is Shirley's great dog.
+
+[Read lines 20805–21387 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/shirley.txt#L20805-L21387) · [Project Gutenberg 30486](https://www.gutenberg.org/ebooks/30486)
+
+> Mr. Sympson had been out, to while away an anxious hour in the society
+> of his friends at De Walden Hall. He returned a little sooner than was
+> expected. His family and Miss Keeldar were assembled in the oak parlour.
+> Addressing the latter, he requested her to step with him into another
+> room. He wished to have with her a "_strictly_ private interview."
+>
+> She rose, asking no questions and professing no surprise.
+>
+> "Very well, sir," she said, in the tone of a determined person who is
+> informed that the dentist is come to extract that large double tooth of
+> his, from which he has suffered such a purgatory this month past. She
+> left her sewing and her thimble in the window-seat, and followed her
+> uncle where he led.
+>
+> Shut into the drawing-room, the pair took seats, each in an arm-chair,
+> placed opposite, a few yards between them.
+>
+> "I have been to De Walden Hall," said Mr. Sympson. He paused. Miss
+> Keeldar's eyes were on the pretty white-and-green carpet. _That_
+> information required no response. She gave none.
+>
+> "I have learned," he went on slowly--"I have learned a circumstance
+> which surprises me."
+>
+> Resting her cheek on her forefinger, she waited to be told _what_
+> circumstance.
+>
+> "It seems that Nunnely Priory is shut up--that the family are gone back
+> to their place in ----shire. It seems that the baronet--that the
+> baronet--that Sir Philip himself has accompanied his mother and
+> sisters."
+>
+> "Indeed!" said Shirley.
+>
+> "May I ask if you share the amazement with which I received this news?"
+>
+> "No, sir."
+>
+> "_Is_ it news to you?"
+>
+> "Yes, sir."
+>
+> "I mean--I mean," pursued Mr. Sympson, now fidgeting in his chair,
+> quitting his hitherto brief and tolerably clear phraseology, and
+> returning to his customary wordy, confused, irritable style--"I mean to
+> have a _thorough_ explanation. I will _not_ be put off. I--I--shall
+> _insist_ on being heard, and on--on having my own way. My questions
+> _must_ be answered. I will have clear, satisfactory replies. I am not to
+> be trifled with. (Silence.)
+>
+> "It is a strange and an extraordinary thing--a very singular--a most odd
+> thing! I thought all was right, knew no other; and there--the family are
+> gone!"
+>
+> "I suppose, sir, they had a right to go."
+>
+> "_Sir Philip is gone!_" (with emphasis).
+>
+> Shirley raised her brows. "_Bon voyage!_" said she.
+>
+> "This will not do; this must be altered, ma'am."
+>
+> He drew his chair forward; he pushed it back; he looked perfectly
+> incensed, and perfectly helpless.
+>
+> "Come, come now, uncle," expostulated Shirley, "do not begin to fret and
+> fume, or we shall make no sense of the business. Ask me what you want to
+> know. I am as willing to come to an explanation as you. I promise you
+> truthful replies."
+>
+> "I want--I demand to know, Miss Keeldar, whether Sir Philip has made you
+> an offer?"
+>
+> "He has."
+>
+> "You avow it?"
+>
+> "I avow it. But now, go on. Consider that point settled."
+>
+> "He made you an offer that night we dined at the priory?"
+>
+> "It is enough to say that he made it. Go on."
+>
+> "He proposed in the recess--in the room that used to be a
+> picture-gallery--that Sir Monckton converted into it saloon?"
+>
+> No answer.
+>
+> "You were both examining a cabinet. I saw it all. My sagacity was not at
+> fault--it never is. Subsequently you received a letter from him. On what
+> subject--of what nature were the contents?"
+>
+> "No matter."
+>
+> "Ma'am, is that the way in which you speak to me?"
+>
+> Shirley's foot tapped quick on the carpet.
+>
+> "There you sit, silent and sullen--_you_ who promised truthful replies."
+>
+> "Sir, I have answered you thus far. Proceed."
+>
+> "I should like to see that letter."
+>
+> "You _cannot_ see it."
+>
+> "I _must_ and _shall_, ma'am; I am your guardian."
+>
+> "Having ceased to be a ward, I have no guardian."
+>
+> "Ungrateful being! Reared by me as my own daughter----"
+>
+> "Once more, uncle, have the kindness to keep to the point. Let us both
+> remain cool. For my part, I do not wish to get into a passion; but, you
+> know, once drive me beyond certain bounds, I care little what I say--I
+> am not then soon checked. Listen! You have asked me whether Sir Philip
+> made me an offer. That question is answered. What do you wish to know
+> next?"
+>
+> "I desire to know whether you accepted or refused him, and know it I
+> will."
+>
+> "Certainly, you ought to know it. I refused him."
+>
+> "Refused him! You--_you_, Shirley Keeldar, _refused_ Sir Philip
+> Nunnely?"
+>
+> "I did."
+>
+> The poor gentleman bounced from his chair, and first rushed and then
+> trotted through the room.
+>
+> "There it is! There it is! There it is!"
+>
+> "Sincerely speaking, I am sorry, uncle, you are so disappointed."
+>
+> Concession, contrition, never do any good with some people. Instead of
+> softening and conciliating, they but embolden and harden them. Of that
+> number was Mr. Sympson.
+>
+> "_I_ disappointed? What is it to me? Have _I_ an interest in it? You
+> would insinuate, perhaps, that I have motives?"
+>
+> "Most people have motives of some sort for their actions."
+>
+> "She accuses me to my face! I, that have been a parent to her, she
+> charges with bad motives!"
+>
+> "_Bad_ motives I did not say."
+>
+> "And now you prevaricate; you have no principles!"
+>
+> "Uncle, you tire me. I want to go away."
+>
+> "Go you shall not! I will be answered. What are your intentions, Miss
+> Keeldar?"
+>
+> "In what respect?"
+>
+> "In respect of matrimony?"
+>
+> "To be quiet, and to do just as I please."
+>
+> "Just as you please! The words are to the last degree indecorous."
+>
+> "Mr. Sympson, I advise you not to become insulting. You know I will not
+> bear that."
+>
+> [...]
+>
+> "The ground you are treading now returns a mighty hollow sound under
+> your feet. Beware!"
+>
+> "It will end in infamy, sooner or later. I have foreseen it all along."
+>
+> "Do you assert, sir, that something in which _I_ am concerned will end
+> in infamy?"
+>
+> "That it will--that it will. You said just now you would act as you
+> please. You acknowledge no rules--no limitations."
+>
+> "Silly stuff, and vulgar as silly!"
+>
+> "Regardless of decorum, you are prepared to fly in the face of
+> propriety."
+>
+> "You tire me, uncle."
+>
+> "What, madam--_what_ could be your reasons for refusing Sir Philip?"
+>
+> "At last there is another sensible question; I shall be glad to reply to
+> it. Sir Philip is too young for me. I regard him as a boy. All his
+> relations--his mother especially--would be annoyed if he married me.
+> Such a step would embroil him with them. I am not his equal in the
+> world's estimation."
+>
+> "Is that all?"
+>
+> "Our dispositions are not compatible."
+>
+> "Why, a more amiable gentleman never breathed."
+>
+> "He is very amiable--very excellent--truly estimable; but _not my
+> master_--not in one point. I could not trust myself with his happiness.
+> I would not undertake the keeping of it for thousands. I will accept no
+> hand which cannot hold me in check."
+>
+> "I thought you liked to do as you please. You are vastly inconsistent."
+>
+> "When I promise to obey, it shall be under the conviction that I can
+> keep that promise. I could not obey a youth like Sir Philip. Besides, he
+> would never command me. He would expect me always to rule--to guide--and
+> I have no taste whatever for the office."
+>
+> "_You_ no taste for swaggering, and subduing, and ordering, and ruling?"
+>
+> "Not my husband; only my uncle."
+>
+> "Where is the difference?"
+>
+> "There _is_ a slight difference--that is certain. And I know full well
+> any man who wishes to live in decent comfort with me as a husband must
+> be able to control me."
+>
+> "I wish you had a real tyrant."
+>
+> "A tyrant would not hold me for a day, not for an hour. I would
+> rebel--break from him--defy him."
+>
+> "Are you not enough to bewilder one's brain with your
+> self-contradiction?"
+>
+> "It is evident I bewilder your brain."
+>
+> "You talk of Sir Philip being young. He is two-and-twenty."
+>
+> "My husband must be thirty, with the sense of forty."
+>
+> "You had better pick out some old man--some white-headed or bald-headed
+> swain."
+>
+> "No, thank you."
+>
+> "You could lead some doting fool; you might pin him to your apron."
+>
+> "I might do that with a boy; but it is not my vocation. Did I not say I
+> prefer a _master_--one in whose presence I shall feel obliged and
+> disposed to be good; one whose control my impatient temper must
+> acknowledge; a man whose approbation can reward, whose displeasure
+> punish me; a man I shall feel it impossible not to love, and very
+> possible to fear?"
+>
+> "What is there to hinder you from doing all this with Sir Philip? He is
+> a baronet--a man of rank, property, connections far above yours. If you
+> talk of intellect, he is a poet--he writes verses; which you, I take it,
+> cannot do, with all your cleverness."
+>
+> "Neither his title, wealth, pedigree, nor poetry avail to invest him
+> with the power I describe. These are feather-weights; they want ballast.
+> A measure of sound, solid, practical sense would have stood him in
+> better stead with me."
+>
+> [...]
+>
+> "Now, sir, do you begin to be aware that it is useless to scheme for me;
+> that in doing so you but sow the wind to reap the whirlwind? I sweep
+> your cobweb projects from my path, that I may pass on unsullied. I am
+> anchored on a resolve you cannot shake. My heart, my conscience shall
+> dispose of my hand--_they only_. Know this at last."
+>
+> Mr. Sympson was becoming a little bewildered.
+>
+> "Never heard such language!" he muttered again and again; "never was so
+> addressed in my life--never was so used!"
+>
+> "You are quite confused, sir. You had better withdraw, or I will."
+>
+> He rose hastily. "We must leave this place; they must pack up at once."
+>
+> "Do not hurry my aunt and cousins; give them time."
+>
+> "No more intercourse; she's not proper."
+>
+> He made his way to the door. He came back for his handkerchief. He
+> dropped his snuff-box, leaving the contents scattered on the carpet; he
+> stumbled out. Tartar lay outside across the mat; Mr. Sympson almost fell
+> over him. In the climax of his exasperation he hurled an oath at the dog
+> and a coarse epithet at his mistress.
+>
+> "Poor Mr. Sympson! he is both feeble and vulgar," said Shirley to
+> herself. "My head aches, and I am tired," she added; and leaning her
+> head upon a cushion, she softly subsided from excitement to repose. One,
+> entering the room a quarter of an hour afterwards, found her asleep.
+> When Shirley had been agitated, she generally took this natural
+> refreshment; it would come at her call.
+>
+> The intruder paused in her unconscious presence, and said, "Miss
+> Keeldar."
+>
+> Perhaps his voice harmonized with some dream into which she was passing.
+> It did not startle, it hardly roused her. Without opening her eyes, she
+> but turned her head a little, so that her cheek and profile, before
+> hidden by her arm, became visible. She looked rosy, happy, half smiling,
+> but her eyelashes were wet. She had wept in slumber; or perhaps, before
+> dropping asleep, a few natural tears had fallen after she had heard that
+> epithet. No man--no woman--is always strong, always able to bear up
+> against the unjust opinion, the vilifying word. Calumny, even from the
+> mouth of a fool, will sometimes cut into unguarded feelings. Shirley
+> looked like a child that had been naughty and punished, but was now
+> forgiven and at rest.
+
+### A strictly private interview:
+
+Mr. Sympson returns from a visit and asks Shirley to step with him into another room for a strictly private interview and she rises asking no questions and professing no surprise in the tone of a person told that the dentist has arrived to pull an aching tooth and she leaves her sewing and thimble in the window-seat and follows him and they sit opposite each other in two armchairs a few yards apart. The opening sets the stage for coercion because an older man who once held authority over a woman draws her away from the rest of the family into a shut room. The library names why that move matters because a person who separates someone from witnesses before pressing a demand has made it easier to raise his voice and less likely that anyone will hear her call for help which means the privacy itself is a tool of pressure. The library also honors Shirley's calm because a person who knows a difficult conversation lies ahead and walks into it steadily is protecting herself with readiness. Her joke about the dentist shows that she can keep her humor even while facing pain.
+
+### I will not be put off:
+
+Mr. Sympson tells Shirley that Sir Philip and his family have gone away and that he means to have a thorough explanation and that he will not be put off and shall insist on being heard and on having his own way and that his questions must be answered and that he is not to be trifled with. The speech is the clearest statement of entitlement in the chapter because a man announces in advance that his will must prevail in a matter that belongs to someone else. The library names the claim plainly because a person who insists on having his own way over another adult's marriage is treating her life as his property which means her answers are being demanded rather than requested. The library also notes how his confused and fidgeting manner sits beside his commanding words because a man who feels helpless may grab at control more fiercely. His promise to have his own way is the seed of every later threat in the scene.
+
+### I suppose sir they had a right to go:
+
+When Mr. Sympson exclaims that the family is gone Shirley answers that she supposes they had a right to go and when he cries that Sir Philip is gone she raises her brows and says bon voyage and he says this will not do and this must be altered. The exchange is the first light of Shirley's freedom in the scene because a woman calmly affirms that other people may arrive and leave as they choose. The library honors her answer because a person who says that others have a right to leave is stating the very principle that her uncle is about to deny her which means she names the rule before he breaks it. The library also names his reply because a man who says that another family's departure must be altered believes that other people's choices should yield to his plans. Shirley's light reply keeps the conversation from sliding into his panic.
+
+### I am your guardian:
+
+Mr. Sympson questions Shirley about the proposal in the recess and the letter that followed and demands to see the letter and when she says he cannot he says he must and shall because he is her guardian. The claim is the heart of the coercion because a man reaches for an authority that once gave him control over a girl's life and tries to use it on a grown woman. The library names the demand to read her letter plainly because a person who insists on reading someone's private correspondence about a proposal is reaching into the most personal part of her life which means her privacy is being treated as his right. The library also notes that a letter from a suitor is the kind of thing a person may want to keep to protect the suitor's feelings too because Sir Philip's refused offer deserves discretion. Shirley's refusal to show the letter protects both her own privacy and the gentle baronet's dignity.
+
+### Having ceased to be a ward I have no guardian:
+
+Shirley answers her uncle that having ceased to be a ward she has no guardian. The line is the plainest statement of adult freedom in the passage because a woman tells the man who raised her that his authority over her has ended. The library honors the sentence because a person who calmly names the boundary of another's power is protecting her autonomy with facts which means she is not arguing about feelings but about who decides. The library also names how painful such a sentence can be to say because a person may feel love and gratitude toward someone who cared for her as a child and still need him to step back now. Growing up means that the people who guided a person through childhood turn into advisers she may consult and not commanders she must obey.
+
+### Reared by me as my own daughter:
+
+Mr. Sympson cries ungrateful being and says she was reared by him as his own daughter and Shirley asks him once more to keep to the point and warns him that if he drives her beyond certain bounds she will care little what she says. The cry is the most common form of family coercion in the chapter because a relative turns the care he gave into a debt that must be paid with obedience. The library names the move plainly because a person who says I raised you so you owe me your choices is converting love into a loan which means the child's whole life has been placed under a lien. The library also names that care given to a child is not a debt because a child does not choose to be born or to be raised and any adult who raises a child has made that choice himself. Shirley's warning about her temper shows a person who knows her limits and states them clearly before they are crossed.
+
+### Go you shall not:
+
+When Shirley says her uncle tires her and she wants to go away Mr. Sympson says go you shall not and that he will be answered and demands to know her intentions in respect of matrimony. The line is the title of this page because a man forbids a grown woman to leave a room. The library names the words as the moment the conversation turns to control of her body because a person who says another adult shall not leave is claiming power over where her body goes which means the interview is no longer a conversation but a detention. The library also names that Mr. Sympson is not physically strong and does not touch her and still his words try to hold her in place which shows how authority and habit can function like a locked door. Shirley stays in the room by her own choice and that choice keeps her power intact.
+
+### To be quiet and to do just as I please:
+
+When her uncle demands her intentions in respect of matrimony Shirley answers to be quiet and to do just as she pleases and he calls the words indecorous to the last degree and she warns him not to turn insulting. The answer is the most freeing sentence in the passage because a woman claims the simple right to decide her own life in peace. The library honors the claim because a person who says she wants to be quiet and to do as she pleases is naming autonomy in its plainest form which means she is asking for nothing more than every adult deserves. The library also names why her uncle hears it as indecent because a man who believes women must be managed will hear a woman's freedom as scandal. Her warning against insult shows that she will defend her dignity as firmly as her choices.
+
+### It will end in infamy:
+
+After a short gap in the passage Mr. Sympson declares that it will end in infamy sooner or later and that he has foreseen it all along and that because she said she would act as she pleases she acknowledges no rules and is prepared to fly in the face of propriety. The prophecy is the most dangerous threat in the chapter because a man predicts public disgrace for a woman who refuses his choice of husband. The library names the threat plainly because in her time a woman called infamous could be shut out of every decent home and her name could follow her into every business dealing which means a guardian's prophecy of infamy is a warning that he may help spread it. The library also names how often a person who loses control of someone's choices reaches for her reputation instead because shame can do what authority cannot. Shirley calls his words silly stuff and vulgar which shows a woman refusing to be frightened by a scandal that exists only in his mouth.
+
+### I will accept no hand which cannot hold me in check:
+
+When her uncle finally asks a sensible question about why she refused Sir Philip Shirley gives her reasons calmly and says he is very amiable and excellent and truly estimable but not her master and that she could not trust herself with his happiness and would not undertake the keeping of it for thousands and that she will accept no hand which cannot hold her in check. The answer is the most complicated in the scene because a woman fighting fiercely for her freedom says she wants a husband who can restrain her. The library honors the wisdom inside her words because a person who knows that she would dominate a gentle partner and would not be happy doing so is protecting both of them from an unequal marriage. The library also names the danger in the language of her time because a wish for a hand that holds a person in check can be twisted by others into a license for control which means the pro-human version of her wish is a partner whose steadiness she respects and who never needs to hold her at all. Her refusal to take on Sir Philip's happiness shows deep care for him.
+
+### I wish you had a real tyrant:
+
+When Shirley explains that any man who wishes to live in comfort with her must be able to control her Mr. Sympson says he wishes she had a real tyrant and she answers that a tyrant would not hold her for a day or an hour and that she would rebel and break from him and defy him. The exchange is the most revealing about the uncle because a man wishes cruelty on his niece in a moment of frustration. The library names the wish plainly because a person who wishes someone a tyrant for a husband is wishing her a life of control and possibly injury which means his anger has turned into a wish for her harm. The library honors Shirley's reply because a person who states that she would break free of any tyrant is declaring that her autonomy cannot be taken from her by marriage. The library also names that breaking free of a tyrant in her time could cost a woman her fortune and her home which shows the courage inside her words.
+
+### Very possible to fear:
+
+Shirley says she prefers a master in whose presence she will feel obliged and disposed to be good and whose control her impatient temper must acknowledge and whose approval can reward and whose displeasure punish her and a man she will feel it impossible not to love and very possible to fear. The speech is the line in the chapter that the library holds with the most care because a woman of fierce independence says she wants a husband she could fear. The library names the harm that fear brings into a home plainly because a person who fears her partner may hide her needs and may stay through mistreatment and may lose her own voice which means fear in a marriage can lead to injury and isolation. The library also offers a reading that keeps Shirley's longing whole because what she seems to want is a partner wise enough that his good opinion matters to her and strong enough that she cannot bully him which a pro-human love can give without any fear at all. Her words show how deeply her time had taught even the bravest women that love and fear belong together.
+
+### Sound solid practical sense:
+
+When her uncle presses Sir Philip's title and wealth and poetry Shirley answers that these are feather-weights that want ballast and that a measure of sound solid practical sense would have stood him in better stead with her. The answer is the clearest statement of what Shirley values because a woman sets aside rank and fortune and verses and asks for good judgment. The library honors her priorities because a person who looks for practical wisdom in a partner is looking for someone who can share the work of food and shelter and household decisions which means she is choosing for the long daily life of a marriage rather than for display. The library also notes that she speaks kindly of Sir Philip even while refusing him which shows care for a man she does not want to marry. A pro-human choice of partner weighs character over rank exactly as Shirley does here.
+
+### It is useless to scheme for me:
+
+After the second gap in the passage Shirley asks her uncle whether he begins to be aware that it is useless to scheme for her and that in doing so he sows the wind to reap the whirlwind and says she sweeps his cobweb projects from her path that she may pass on unsullied and that she is anchored on a resolve he cannot shake. The speech is the strongest declaration of independence in the passage because a woman tells a scheming relative that his plans have no power over her. The library honors the image of sweeping cobwebs because a person who sees another's plots as flimsy threads rather than iron chains is refusing to be caught in them which means she reclaims her path by seeing it clearly. The library also names that scheming for someone is a form of coercion because a person who arranges another's marriage behind her back is making choices that belong to her. Shirley's anchor image shows a person whose inner resolve holds against every pressure.
+
+### My heart my conscience shall dispose of my hand:
+
+Shirley declares that her heart and her conscience shall dispose of her hand and they only and tells her uncle to know this at last. The sentence is the most important line in the scene because a woman names exactly who has the right to decide whom she marries. The library honors the sentence as the pro-human heart of the passage because a marriage decided by a person's own heart and conscience is a marriage entered freely which means no guardian or family or fortune or fear has the final word. The library also names why the word only matters because a person who says they only is closing every door through which others might claim a share in her choice. A pro-human village would teach every child that their own heart and conscience will decide their hand.
+
+### A coarse epithet at his mistress:
+
+Mr. Sympson rises in confusion and says they must leave the house and pack at once and that there must be no more contact because she is not proper and on his way out he drops his snuff-box and nearly falls over Tartar the dog lying across the mat and in his exasperation he hurls an oath at the dog and a coarse epithet at his mistress. The exit is the most painful moment of the passage because a man who claimed to love his niece like a daughter insults her as he leaves. The library names the insult plainly because a person who calls someone a vile name the moment she refuses his control shows that his care was conditional on her obedience which means the declaration of fatherly love has been unmasked. The library also names that his threat to take his family away and cut off contact is a form of withdrawal used as punishment because a person who removes family companionship to punish a refusal is using loneliness as a weapon. Shirley stays seated and lets him go.
+
+### No man no woman is always strong:
+
+Shirley says to herself that poor Mr. Sympson is feeble and vulgar and that her head aches and she is tired and she rests her head on a cushion and falls asleep and the narrator says her eyelashes were wet because she had wept in slumber or before sleeping after hearing that epithet and that no man and no woman is always strong or always able to bear unjust opinion and that calumny even from the mouth of a fool will sometimes cut into unguarded feelings. The ending is the most tender moment of the chapter because a woman who stood like a rock through the whole quarrel weeps quietly once she is alone. The library honors her tears as fully expressive and valid because a person who holds firm under pressure and then releases her grief afterward is responding in a fully human way which means her strength and her tears belong together. The library also names that the narrator refuses to call the tears weakness and the library agrees because a person hurt by an insult from someone who raised her is feeling the loss of a bond. A quiet voice then speaks her name and the next lines show that it belongs to Louis Moore.
+
+### Walking on eggshells in Fieldhead:
+
+Shirley owns Fieldhead and yet she lives with an uncle who still behaves as if he governs her and who brought his whole family into her home which means every day she must share her table and her rooms with a man who watches her for signs of disobedience. The library reads her weariness and her warning about her temper through that closeness because a person who has to guard her words in her own house may feel the strain of constant watchfulness which is a form of walking on eggshells even for a wealthy woman. The pressure to marry arrives inside that closeness because her uncle demands to read her letters and questions her about proposals and saw the whisper in the recess which means even the most private moment of her life was watched. The library also names the social cage around her because a woman of her time who refused a baronet and was rumored to care for a poor man could be talked about in every drawing-room in the county and her uncle could feed those rumors.
+
+Here is a possibility about Mr. Sympson that refuses to excuse him: he may be a man who has spent his whole life believing that a good marriage to a man of rank is the only safety for a woman and who truly thinks he is protecting Shirley from ruin. A guess is that he is frightened by her independence because it reminds him how little control he has over the world. None of that excuses the demand to read her letter or the words go you shall not or the coarse name he called her. The pro-human answer to Mr. Sympson is distance first by his family leaving her home and then help from a safe distance such as a calm letter from Shirley telling him that she wishes him well and will welcome him as a guest when he can accept her choices.
+
+The library names the missing step that made this pressure possible because Mr. Sympson treated Shirley's marriage as a family project rather than as a slow mutual knowing between two people. A family that pushes a match before the two people have truly learned to know each other can turn love into a contract and the person who refuses into a traitor.
+
+### Keeping every need in view:
+
+The scene shows how coercion creeps in when one person's anxiety about status swallows everyone else's needs. Shirley needed freedom and privacy and the right to choose a partner whose mind she respected and Sir Philip needed a wife his mother would accept and the dignity of a private refusal and Mr. Sympson needed reassurance that his family would be respected and that his years of care had mattered and Louis Moore needed a way to live near the woman he loved without being treated as a servant. When Mr. Sympson's need for status was treated as the only need that mattered he demanded letters and forbade his niece to leave and threatened her name which means coercion entered through the space where her freedom should have been counted. A pro-human household would keep every need on the table the whole time by letting Shirley keep her letters and by thanking Mr. Sympson for his years of care while telling him his authority has ended and by honoring Sir Philip's feelings with discretion and by treating Louis Moore as a member of the household rather than as hired help.
+
+### A rehearsal in the drawing-room:
+
+*An invented rehearsal of the moment Mr. Sympson says go you shall not*
+
+In this invented version Shirley rises and walks to the door and turns with her hand on the knob. She tells her uncle calmly that she will not be kept in any room against her will and that she is happy to talk with him for as long as he likes if he will sit and speak quietly. Mr. Sympson opens his mouth and then closes it and sinks back into his chair and after a long silence he says that he was only afraid for her. Shirley sits down again and tells him that she understands his fear and that she refused Sir Philip because she respects him too much to marry him without loving him. In this invented rehearsal Mr. Sympson nods slowly and asks whether she might at least tell him if she loves anyone and Shirley smiles and says that when she knows for certain he will be among the first to hear and that afternoon she asks Louis Moore to walk with her in the garden.
+
+### The flourishing game in Fieldhead:
+
+A former guardian pulls his grown niece into a private room and demands to read a suitor's letter and to know why she refused a baronet and tells her she shall not leave and prophesies infamy and wishes her a tyrant and leaves with an insult while she answers with fire and humor and declares that her heart and conscience alone will dispose of her hand which means the scene can be played as a flourishing game where the goal is that Shirley keeps her freedom and marries whom she truly loves and that Mr. Sympson finds peace and pride in his niece's independence and that Sir Philip finds a partner who loves him and that Louis Moore is seen as an equal. The opponents are an old guardianship that would not let go and a ranking of people by rank and money and the threat of scandal and a family habit of treating marriage as a business deal and a teaching of the time that love and fear belong together.
+
+**The opening score:** Food and shelter score full for Shirley who owns her own home and full for her uncle's family as her guests. Deep conversation scores near zero between Shirley and her uncle and warm but hidden between Shirley and Louis Moore.
+
+**The book's first turn:** The opponent's tool is the private interview and the demand for the letter. Shirley answers by refusing to show it and stating that she has no guardian.
+
+**The book's second turn:** Mr. Sympson forbids her to leave and prophesies infamy and wishes her a tyrant. Shirley answers with her reasons for refusing Sir Philip and her picture of the partner she hopes for.
+
+**The book's third turn:** Mr. Sympson presses about a poor man and attacks her character. Shirley sweeps his schemes away and declares that her heart and conscience alone will dispose of her hand and he leaves with an insult. In the novel Shirley and Louis Moore later confess their love and she chooses to marry him over her uncle's furious objection and her friend Caroline marries Robert Moore.
+
+**An invented turn:** In this invented turn the opponent adapts when Mr. Sympson tries to read her letters while she is out. The invented answer is that Shirley keeps her private papers in a locked writing-desk and gives the key to her housekeeper Mrs. Gill with instructions to open it for no one.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as gossip when Mr. Sympson tells his friends at De Walden Hall that Shirley is entangled with a bankrupt foreigner. The invented answer is that Shirley invites the neighboring families to a dinner at Fieldhead and speaks warmly of the Moore brothers in front of everyone so that the rumor loses its sting in the light of her open respect.
+
+**A third invented turn:** In this invented turn the opponent tries Mr. Sympson's withdrawal of family when he forbids his daughters to speak to her. The invented answer is that Shirley writes a kind note to each cousin saying her door is always open and Henry the son who loves her dearly writes back that he will visit whenever he can.
+
+**The closing score:** In the novel Shirley marries Louis Moore and keeps her land and her spirit and the Moore brothers' fortunes recover and Mr. Sympson leaves Fieldhead in a fury. The open needs in the closing score belong to every adult whose family treats their marriage as a family project and every person who has been told that she owes her choices to the people who raised her.
+
+### An evil genius and a speaker in a guest room:
+
+*An invented conversation in a guest room where an uncle who managed his niece's trust fund until she turned twenty-one has asked her to step in privately after she turned down a proposal from a wealthy family friend*
+
+**The evil genius:** He closes the door. "I want a full explanation. I won't be put off. Did Phil propose? Show me the messages he sent you. I'm your trustee."
+
+**The speaker:** "You were my trustee until I turned twenty-one and I'm grateful for how you managed things. My messages with Phil are private and I won't show them to you because they're his words too and he deserves to have them kept between us. He proposed and I said no."
+
+**The evil genius:** "After I raised you like my own daughter? You're not leaving this room until you tell me why."
+
+**The speaker:** She stands and opens the door and keeps one hand on it. "I'm going to keep this door open because I don't talk to anyone behind a closed door when they say I can't leave. I'm happy to keep talking if we can talk calmly. I said no because Phil is kind and I don't love him and I'd make him miserable trying to run his life for him."
+
+**The evil genius:** "You'll ruin yourself. People are already talking about you and that guy who rents the warehouse from you. He's broke. If you keep this up I'll make sure the family knows what kind of person you are."
+
+**The speaker:** "If you tell people I'm doing something shameful that could cost me friendships and clients for my business and that would put real strain on the people who work for me. I'm asking you not to do that. My heart and my conscience are going to decide who I marry and nobody else. I love you and I'm thankful you took care of me. You can visit any time you're ready to accept that."
+
+**The evil genius:** "My father picked my wife for me. Said she was from a good family. We've been married thirty-two years and I don't think we've had one real conversation. I just wanted you to be safe."
+
+**The speaker:** "Thirty-two years in a marriage without real conversation sounds so lonely and I'm sorry. Wanting me safe is a loving wish. I'd love to take you to lunch next week just the two of us and hear what you wanted when you were my age."
+
+### Through Louis Moore's side:
+
+Here is a possibility drawn from what the novel shows of Louis Moore: he may be a quiet and proud man who tutored Shirley when she was a girl and who has loved her silently for years while working as a hired tutor in her uncle's household and who knows that his poverty makes any declaration seem like fortune-hunting. A guess about his silence through these days of proposals is that he fears speaking would look like the very greed that Robert's proposal showed and so he waits in agony while richer men try their luck. Another guess about his gentle words when he finds Shirley asleep with wet eyelashes is that seeing her hurt by her uncle stirs the protective tenderness he has kept hidden. His habit of standing two or three yards from her rather than close at her side suggests a man who respects her space even when he longs to be near. Every possibility shows a patient and self-respecting man who refuses to press his love on a woman with more power than he has and who waits for her heart to speak freely.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Mr. Sympson say go you shall not might predict that the quarrel will end with a break in the family. A reader who hears Shirley describe the partner she hopes for might predict that she already has someone particular in mind.
+
+**An alternative route:** In a gentler invented branch Mr. Sympson hears Shirley say that she has no guardian and sits back and tells her he is proud of her strength and asks only that she let him meet whoever she chooses and Shirley promises gladly and the family stays on at Fieldhead in peace.
+
+**What really happens:** Mr. Sympson pulls Shirley into a private room and demands her letter and forbids her to leave and prophesies infamy and wishes her a tyrant and presses about a poor man until she sweeps his schemes away and declares that her heart and conscience alone will dispose of her hand and he leaves with an insult while she weeps in her sleep.
+
+**Comparing the energies:** The gentle branch is warm and settling because a guardian who let go with grace would have kept his niece's love and trust. The real route is fidgeting and bristling and then sea-clear because a man who could not release control tried every tool from authority to scandal and lost both his argument and his niece's company.
+
+### Snuff on the carpet:
+
+The drawing-room is quiet after the door slams and the afternoon light falls across the white-and-green carpet. I picture a scatter of brown snuff spilled near the door where a snuff-box fell and a great dog lifting his head from the mat to watch footsteps hurry down the hall and a woman lying back against a cushion with her eyes closed and her eyelashes wet while across the house a quiet tutor sets down his book and walks toward the room where he has heard voices fall silent.
+
+Source: Shirley by Charlotte Brontë (1849) chapter 31 from Project Gutenberg ebook 30486 at https://www.gutenberg.org/ebooks/30486 with a local copy in [the source texts folder](../source-texts/shirley.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/shirley-like-a-brigand-who-demanded-my-purse.md
 
 # Like a brigand who demanded my purse
@@ -80465,6 +82356,482 @@ Here is a possibility drawn from what the novel shows of Benson the butler: he m
 The library fire roars with a blue flame from the turpentine and then settles to an ordinary glow. I picture a half-finished picture curling at the edges in the kitchen grate and a woman sitting very still in an armchair with her empty hands in her lap and upstairs a five-year-old boy asleep in the nursery who will not know for many months that his mother is about to carry him across the moors to a cold old house where the paint smells will return and nobody will teach him to curse at her again.
 
 Source: The Tenant of Wildfell Hall by Anne Brontë (1848) chapter 40 from Project Gutenberg ebook 969 at https://www.gutenberg.org/ebooks/969 with a local copy in [the source texts folder](../source-texts/the-tenant-of-wildfell-hall.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-tenant-of-wildfell-hall-i-must-not-be-denied.md
+
+# I must not be denied
+
+**Emotional energy:** Turpentine-sharp and cornered and steady-handed because in a library that a wife has made her one safe room a guest who calls himself the only gentleman in the house tells her that her husband has offered her to any man who wants her and that nobody will believe she leaves alone and then seizes her hands and kneels and swears heaven made him her protector and springs at her until she lifts her palette-knife and puts her hand on the bell-cord and tells him plainly that she does not like him.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to love scenes and to the careful calling out of coercion hidden behind declarations of love and closeness because an offer of protection can arrive dressed as worship from a man who is himself the danger in the room. Love is high stakes in these scenes for a plain physical reason and not a mystical one because a person who declares love inside someone's private room while gripping her hands is close enough to harm her body which means the tension of keeping every person's freedom and needs met has to be held the whole time or coercion creeps in even through a speech about devotion. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Helen Huntingdon's clear plan and her steady courage and also names plainly that Walter Hargrave used her husband's cruelty and the gossip of the house and his own strength to try to force her into his keeping.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Anne Brontë's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [A secure retreat at all hours of the day](#a-secure-retreat-at-all-hours-of-the-day)
+3. [Though among them I am not of them](#though-among-them-i-am-not-of-them)
+4. [Any one among you that can fancy her may have her and welcome](#any-one-among-you-that-can-fancy-her-may-have-her-and-welcome)
+5. [What he prizes so lightly will not be long in his possession](#what-he-prizes-so-lightly-will-not-be-long-in-his-possession)
+6. [My heart is too thoroughly dried to be broken in a hurry](#my-heart-is-too-thoroughly-dried-to-be-broken-in-a-hurry)
+7. [Alone and unprotected](#alone-and-unprotected)
+8. [My heart will burst if I don't](#my-heart-will-burst-if-i-dont)
+9. [No one will believe that you go alone](#no-one-will-believe-that-you-go-alone)
+10. [Let me protect you](#let-me-protect-you)
+11. [I must not be denied](#i-must-not-be-denied-1)
+12. [Designed me to be your comfort and protector](#designed-me-to-be-your-comfort-and-protector)
+13. [Your fair fame is gone](#your-fair-fame-is-gone)
+14. [Say I overcame you](#say-i-overcame-you)
+15. [I snatched up my palette-knife](#i-snatched-up-my-palette-knife)
+16. [I don't like you](#i-dont-like-you)
+17. [The most cold-hearted unnatural ungrateful woman](#the-most-cold-hearted-unnatural-ungrateful-woman)
+18. [How dare you blame me](#how-dare-you-blame-me)
+19. [Walking on eggshells in Grassdale Manor](#walking-on-eggshells-in-grassdale-manor)
+20. [Keeping every need in view](#keeping-every-need-in-view)
+21. [A rehearsal in the library](#a-rehearsal-in-the-library)
+22. [The flourishing game in Grassdale Manor](#the-flourishing-game-in-grassdale-manor)
+23. [An evil genius and a speaker in a home studio](#an-evil-genius-and-a-speaker-in-a-home-studio)
+24. [Through Hattersley's side](#through-hattersleys-side)
+25. [Prediction and alternative route](#prediction-and-alternative-route)
+26. [Wet paint on the canvas](#wet-paint-on-the-canvas)
+
+---
+
+## The passage:
+
+**Anne Brontë · *The Tenant of Wildfell Hall* · Chapter XXXIX · Helen's diary at Grassdale Manor**
+
+Helen Huntingdon married the charming Arthur Huntingdon against her aunt's warnings and he has turned out to be a heavy drinker who mocks her faith and fills their country house each autumn with drinking friends. Arthur has carried on an affair with Lady Annabella Lowborough under his own roof and when Lord Lowborough discovered it he left with his wife. Helen has told Arthur that they are husband and wife in name only and she watches in grief as he teaches their small son Arthur to drink and swear. In her time a married woman's earnings and property belonged to her husband and judges would back a husband who sent men to bring a runaway wife home and take her child from her. Helen has secretly decided to escape with her son by painting pictures to sell through a dealer in a distant town. Walter Hargrave is a guest in the house and the brother of Helen's dear friend Milicent. He has pursued Helen for a long time while presenting himself as the one refined man among the drinkers and she has made him promise to keep his distance. Ralph Hattersley is Milicent's loud and rough husband and Mr. Grimsby is another of Arthur's drinking friends.
+
+[Read lines 13139–13415 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-tenant-of-wildfell-hall.txt#L13139-L13415) · [Project Gutenberg 969](https://www.gutenberg.org/ebooks/969)
+
+> Since Lord Lowborough’s departure I had regarded the library as
+> entirely my own, a secure retreat at all hours of the day. None of our
+> gentlemen had the smallest pretensions to a literary taste, except Mr.
+> Hargrave; and he, at present, was quite contented with the newspapers
+> and periodicals of the day. And if, by any chance, he should look in
+> here, I felt assured he would soon depart on seeing me, for, instead of
+> becoming less cool and distant towards me, he had become decidedly more
+> so since the departure of his mother and sisters, which was just what I
+> wished. Here, then, I set up my easel, and here I worked at my canvas
+> from daylight till dusk, with very little intermission, saving when
+> pure necessity, or my duties to little Arthur, called me away: for I
+> still thought proper to devote some portion of every day exclusively to
+> his instruction and amusement. But, contrary to my expectation, on the
+> third morning, while I was thus employed, Mr. Hargrave _did_ look in,
+> and did _not_ immediately withdraw on seeing me. He apologized for his
+> intrusion, and said he was only come for a book; but when he had got
+> it, he condescended to cast a glance over my picture. Being a man of
+> taste, he had something to say on this subject as well as another, and
+> having modestly commented on it, without much encouragement from me, he
+> proceeded to expatiate on the art in general. Receiving no
+> encouragement in that either, he dropped it, but did not depart.
+>
+> “You don’t give us much of your company, Mrs. Huntingdon,” observed he,
+> after a brief pause, during which I went on coolly mixing and tempering
+> my colours; “and I cannot wonder at it, for you must be heartily sick
+> of us all. I myself am so thoroughly ashamed of my companions, and so
+> weary of their irrational conversation and pursuits—now that there is
+> no one to humanize them and keep them in check, since you have justly
+> abandoned us to our own devices—that I think I shall presently withdraw
+> from amongst them, probably within this week; and I cannot suppose you
+> will regret my departure.”
+>
+> He paused. I did not answer.
+>
+> “Probably,” he added, with a smile, “your only regret on the subject
+> will be that I do not take all my companions along with me. I flatter
+> myself, at times, that though among them I am not of them; but it is
+> natural that you should be glad to get rid of me. I may regret this,
+> but I cannot blame you for it.”
+>
+> “I shall not rejoice at _your_ departure, for you _can_ conduct
+> yourself like a gentleman,” said I, thinking it but right to make some
+> acknowledgment for his good behaviour; “but I must confess I shall
+> rejoice to bid adieu to the rest, inhospitable as it may appear.”
+>
+> “No one can blame you for such an avowal,” replied he gravely: “not
+> even the gentlemen themselves, I imagine. I’ll just tell you,” he
+> continued, as if actuated by a sudden resolution, “what was said last
+> night in the dining-room, after you left us: perhaps you will not mind
+> it, as you’re so _very_ philosophical on certain points,” he added with
+> a slight sneer. “They were talking about Lord Lowborough and his
+> delectable lady, the cause of whose sudden departure is no secret
+> amongst them; and her character is so well known to them all, that,
+> nearly related to me as she is, I could not attempt to defend it. Curse
+> me!” he muttered, _par parenthése_, “if I don’t have vengeance for
+> this! If the villain must disgrace the family, must he blazon it abroad
+> to every low-bred knave of his acquaintance? I beg your pardon, Mrs.
+> Huntingdon. Well, they were talking of these things, and some of them
+> remarked that, as she was separated from her husband, he might see her
+> again when he pleased.”
+>
+> “‘Thank you,’ said he; ‘I’ve had enough of her for the present: I’ll
+> not trouble to see her, unless she comes to me.’
+>
+> “‘Then what do you mean to do, Huntingdon, when we’re gone?’ said Ralph
+> Hattersley. ‘Do you mean to turn from the error of your ways, and be a
+> good husband, a good father, and so forth; as I do, when I get shut of
+> you and all these rollicking devils you call your friends? I think it’s
+> time; and your wife is fifty times too good for you, you _know_—’
+>
+> “And he added some praise of you, which you would not thank me for
+> repeating, nor him for uttering; proclaiming it aloud, as he did,
+> without delicacy or discrimination, in an audience where it seemed
+> profanation to utter your name: himself utterly incapable of
+> understanding or appreciating your real excellences. Huntingdon,
+> meanwhile, sat quietly drinking his wine,—or looking smilingly into his
+> glass and offering no interruption or reply, till Hattersley shouted
+> out,—‘Do you hear me, man?’
+>
+> “‘Yes, go on,’ said he.
+>
+> “‘Nay, I’ve done,’ replied the other: ‘I only want to know if you
+> intend to take my advice.’
+>
+> “‘What advice?’
+>
+> “‘To turn over a new leaf, you double-dyed scoundrel,’ shouted Ralph,
+> ‘and beg your wife’s pardon, and be a good boy for the future.’
+>
+> “‘My wife! what wife? I have no wife,’ replied Huntingdon, looking
+> innocently up from his glass, ‘or if I have, look you, gentlemen: I
+> value her so highly that any one among you, that can fancy her, may
+> have her and welcome: you may, by Jove, and my blessing into the
+> bargain!’
+>
+> “I—hem—someone asked if he really meant what he said; upon which he
+> solemnly swore he did, and no mistake. What do you think of that, Mrs.
+> Huntingdon?” asked Mr. Hargrave, after a short pause, during which I
+> had felt he was keenly examining my half-averted face.
+>
+> “I say,” replied I, calmly, “that what he prizes so lightly will not be
+> long in his possession.”
+>
+> “You cannot mean that you will break your heart and die for the
+> detestable conduct of an infamous villain like that!”
+>
+> “By no means: my heart is too thoroughly dried to be broken in a hurry,
+> and I mean to live as long as I can.”
+>
+> “Will you leave him then?”
+>
+> “Yes.”
+>
+> “When: and how?” asked he, eagerly.
+>
+> “_When_ I am ready, and _how_ I can manage it most effectually.”
+>
+> “But your child?”
+>
+> “My child goes with me.”
+>
+> “He will not allow it.”
+>
+> “I shall not ask him.”
+>
+> “Ah, then, it is a secret flight you meditate! but with whom, Mrs.
+> Huntingdon?”
+>
+> “With my son: and possibly, his nurse.”
+>
+> “Alone—and unprotected! But where can you go? what can you do? He will
+> follow you and bring you back.”
+>
+> “I have laid my plans too well for that. Let me once get clear of
+> Grassdale, and I shall consider myself safe.”
+>
+> Mr. Hargrave advanced one step towards me, looked me in the face, and
+> drew in his breath to speak; but that look, that heightened colour,
+> that sudden sparkle of the eye, made my blood rise in wrath: I abruptly
+> turned away, and, snatching up my brush, began to dash away at my
+> canvas with rather too much energy for the good of the picture.
+>
+> “Mrs. Huntingdon,” said he with bitter solemnity, “you are cruel—cruel
+> to me—cruel to yourself.”
+>
+> “Mr. Hargrave, remember your promise.”
+>
+> “I _must_ speak: my heart will burst if I don’t! I have been silent
+> long enough, and you _must_ hear me!” cried he, boldly intercepting my
+> retreat to the door. “You tell me you owe no allegiance to your
+> husband; he openly declares himself weary of you, and calmly gives you
+> up to anybody that will take you; you are about to leave him; no one
+> will believe that you go alone; all the world will say, ‘She has left
+> him at last, and who can wonder at it? Few can blame her, fewer still
+> can pity him; but who is the companion of her flight?’ Thus you will
+> have no credit for your virtue (if you call it such): even your best
+> friends will not believe in it; because it is monstrous, and not to be
+> credited but by those who suffer, from the effects of it, such cruel
+> torments that they know it to be indeed reality. But what can you do in
+> the cold, rough world alone? you, a young and inexperienced woman,
+> delicately nurtured, and utterly—”
+>
+> “In a word, you would advise me to stay where I am,” interrupted I.
+> “Well, I’ll see about it.”
+>
+> “By _all means_, leave him!” cried he earnestly; “but NOT alone! Helen!
+> let _me_ protect you!”
+>
+> “Never! while heaven spares my reason,” replied I, snatching away the
+> hand he had presumed to seize and press between his own. But he was in
+> for it now; he had fairly broken the barrier: he was completely roused,
+> and determined to hazard all for victory.
+>
+> “I must not be denied!” exclaimed he, vehemently; and seizing both my
+> hands, he held them very tight, but dropped upon his knee, and looked
+> up in my face with a half-imploring, half-imperious gaze. “You have no
+> reason now: you are flying in the face of heaven’s decrees. God has
+> designed me to be your comfort and protector—I feel it, I know it as
+> certainly as if a voice from heaven declared, ‘Ye twain shall be one
+> flesh’—and you spurn me from you—”
+>
+> “Let me go, Mr. Hargrave!” said I, sternly. But he only tightened his
+> grasp.
+>
+> “Let me go!” I repeated, quivering with indignation.
+>
+> His face was almost opposite the window as he knelt. With a slight
+> start, I saw him glance towards it; and then a gleam of malicious
+> triumph lit up his countenance. Looking over my shoulder, I beheld a
+> shadow just retiring round the corner.
+>
+> “That is Grimsby,” said he deliberately. “He will report what he has
+> seen to Huntingdon and all the rest, with such embellishments as he
+> thinks proper. He has no love for you, Mrs. Huntingdon—no reverence for
+> your sex, no belief in virtue, no admiration for its image. He will
+> give such a version of this story as will leave no doubt at all about
+> your character, in the minds of those who hear it. Your fair fame is
+> gone; and nothing that I or you can say can ever retrieve it. But give
+> me the power to protect you, and show me the villain that dares to
+> insult!”
+>
+> “No one has ever dared to insult me as you are doing now!” said I, at
+> length releasing my hands, and recoiling from him.
+>
+> “I do not insult you,” cried he: “I worship you. You are my angel, my
+> divinity! I lay my powers at your feet, and you must and shall accept
+> them!” he exclaimed, impetuously starting to his feet. “I _will_ be
+> your consoler and defender! and if your conscience upbraid you for it,
+> say I overcame you, and you could not choose but yield!”
+>
+> I never saw a man go terribly excited. He precipitated himself towards
+> me. I snatched up my palette-knife and held it against him. This
+> startled him: he stood and gazed at me in astonishment; I daresay I
+> looked as fierce and resolute as he. I moved to the bell, and put my
+> hand upon the cord. This tamed him still more. With a
+> half-authoritative, half-deprecating wave of the hand, he sought to
+> deter me from ringing.
+>
+> “Stand off, then!” said I; he stepped back. “And listen to me. I don’t
+> like you,” I continued, as deliberately and emphatically as I could, to
+> give the greater efficacy to my words; “and if I were divorced from my
+> husband, or if he were dead, I would not marry you. There now! I hope
+> you’re satisfied.”
+>
+> His face grew blanched with anger.
+>
+> “I _am_ satisfied,” he replied, with bitter emphasis, “that you are the
+> most cold-hearted, unnatural, ungrateful woman I ever yet beheld!”
+>
+> “Ungrateful, sir?”
+>
+> “Ungrateful.”
+>
+> “No, Mr. Hargrave, I am not. For all the good you ever did me, or ever
+> wished to do, I most sincerely thank you: for all the evil you have
+> done me, and all you would have done, I pray God to pardon you, and
+> make you of a better mind.”
+>
+> Here the door was thrown open, and Messrs. Huntingdon and Hattersley
+> appeared without. The latter remained in the hall, busy with his ramrod
+> and his gun; the former walked in, and stood with his back to the fire,
+> surveying Mr. Hargrave and me, particularly the former, with a smile of
+> insupportable meaning, accompanied as it was by the impudence of his
+> brazen brow, and the sly, malicious, twinkle of his eye.
+>
+> “Well, sir?” said Hargrave, interrogatively, and with the air of one
+> prepared to stand on the defensive.
+>
+> “Well, sir,” returned his host.
+>
+> “We want to know if you are at liberty to join us in a go at the
+> pheasants, Walter,” interposed Hattersley from without. “Come! there
+> shall be nothing shot besides, except a puss or two; _I’ll_ vouch for
+> that.”
+>
+> Walter did not answer, but walked to the window to collect his
+> faculties. Arthur uttered a low whistle, and followed him with his
+> eyes. A slight flush of anger rose to Hargrave’s cheek; but in a moment
+> he turned calmly round, and said carelessly:
+>
+> “I came here to bid farewell to Mrs. Huntingdon, and tell her I must go
+> to-morrow.”
+>
+> “Humph! You’re mighty sudden in your resolution. What takes you off so
+> soon, may I ask?”
+>
+> “Business,” returned he, repelling the other’s incredulous sneer with a
+> glance of scornful defiance.
+>
+> “Very good,” was the reply; and Hargrave walked away. Thereupon Mr.
+> Huntingdon, gathering his coat-laps under his arms, and setting his
+> shoulder against the mantel-piece, turned to me, and, addressing me in
+> a low voice, scarcely above his breath, poured forth a volley of the
+> vilest and grossest abuse it was possible for the imagination to
+> conceive or the tongue to utter. I did not attempt to interrupt him;
+> but my spirit kindled within me, and when he had done, I replied, “If
+> your accusation were true, Mr. Huntingdon, how _dare you_ blame me?”
+
+### A secure retreat at all hours of the day:
+
+Helen writes that since Lord Lowborough left she has regarded the library as entirely her own and a secure retreat at all hours of the day and that she set up her easel there and worked at her canvas from daylight till dusk except when her duties to little Arthur called her away. The opening matters because a woman living in a house full of men who drink and mock her has carved out one room where she feels safe. The library names why that room is so precious because a person whose home is shared with people who frighten her needs at least one space where she can breathe and plan which means every intrusion into that room threatens her whole hope of escape. The library also honors the painting itself as her road out because each canvas she finishes is money she can use for food and a roof for herself and her son far from Grassdale. A safe room and a skill that earns a living are two of the most precious gifts a person planning to leave a harmful home can have.
+
+### Though among them I am not of them:
+
+Hargrave looks in on the third morning and does not withdraw and after commenting on her painting he says he is so ashamed of his companions and their irrational pursuits that he will soon leave and that he flatters himself that though among them he is not of them. The speech is the most carefully built approach in the chapter because a man presents himself as the one ally a lonely woman has in a house of drinkers. The library names the strategy plainly because a person who sets himself apart from the people who hurt someone may be preparing her to trust him precisely because she has nobody else which means her isolation is being used as his doorway. The library also notes that Hargrave has spent weeks behaving coolly toward her which made her believe she was safe in the library and that coolness now looks like patience rather than respect. A declaration of difference from the harmful crowd is not the same as safety.
+
+### Any one among you that can fancy her may have her and welcome:
+
+Hargrave tells Helen what was said in the dining-room the night before when Hattersley urged Arthur to be a good husband and Arthur answered that he had no wife or if he had he valued her so highly that any one among them that could fancy her might have her and welcome with his blessing into the bargain. The report is the cruelest thing in the chapter because a husband offers his wife to his friends as if she were a horse he no longer wants. The library names the harm plainly because a husband who publicly declares that any man may take his wife has told a room full of drinking men that she is unprotected which means her body is in more danger in her own house. The library also names why Hargrave repeats the words because a man who wants a woman for himself may use her husband's cruelty to persuade her that she has no one else which means he is turning her wound into his opening. Helen's calm reply shows that she will not be pushed by either man.
+
+### What he prizes so lightly will not be long in his possession:
+
+When Hargrave asks what she thinks of her husband's words Helen answers calmly that what he prizes so lightly will not be long in his possession. The sentence is the first sign of Helen's escape plan and the coolest line in the chapter because a wife answers her husband's public cruelty with a quiet promise to leave. The library honors the reply because a person who refuses to collapse at a cruel report and instead states her intention plainly is keeping her own power in the conversation. The library also names the danger of saying it to Hargrave because a woman who reveals a plan to leave to a man who wants her has given him information he may use to press his claim. Her candor with him shows how badly she needs someone to tell and how few safe people she has.
+
+### My heart is too thoroughly dried to be broken in a hurry:
+
+Hargrave asks whether she will break her heart and die for her husband's conduct and Helen answers that her heart is too thoroughly dried to be broken in a hurry and that she means to live as long as she can. The answer is the most resilient line in the passage because a woman who has suffered years of cruelty declares that she intends to live. The library honors her will to live and to build a new life with her son because a person who refuses to let another's cruelty define her ending is protecting her own future. The library also names what a dried heart costs because a person who has had to stop feeling in order to survive a harmful marriage has lost some of her capacity for tenderness which is a harm her husband caused. Helen's strength here is real and so is her exhaustion.
+
+### Alone and unprotected:
+
+When Helen says she will leave with her son and possibly his nurse Hargrave cries alone and unprotected and asks where she can go and what she can do and says her husband will follow her and bring her back. The exclamation is the hinge of the scene because a man turns a woman's brave plan into a picture of helplessness. The library names the move plainly because a person who answers someone's escape plan with fear of her weakness is preparing to offer himself as the solution which means the fear is being planted to make his protection look necessary. The library also names the real danger Helen faces because a husband in her time could send men to drag her home and take her son and Hargrave is right that the risk is serious. A pro-human ally would help her plan for that danger without using it to claim her.
+
+### My heart will burst if I don't:
+
+Helen turns away and paints with too much energy and Hargrave says she is cruel to him and to herself and when she reminds him of his promise he cries that he must speak because his heart will burst if he does not and that she must hear him and he blocks her retreat to the door. The moment is the turning point from courtship to coercion because a man places himself between a woman and the only exit. The library names the physical act plainly because a person who stands in front of a door to stop someone from leaving is controlling her body even before he touches her which means the conversation from this point happens under the threat of force. The library also names his reason as a pressure tactic because a man who says his heart will burst if he cannot speak is making his feelings into an emergency that she must solve. Her clear reminder of his promise shows a woman who set a boundary in advance and holds it.
+
+### No one will believe that you go alone:
+
+Hargrave tells Helen that her husband openly gives her up and that she is about to leave him and that no one will believe she goes alone and that the world will ask who is the companion of her flight and that she will have no credit for her virtue and that even her best friends will not believe in it. The speech is the most cunning argument in the chapter because a man uses the threat of gossip to persuade a woman that she might as well have the lover she will be accused of having. The library names the trap plainly because a person who tells someone that her reputation is already lost is trying to remove the last reason she has to say no which means he is using the cruelty of other people's tongues as his lever. The library also names how reputation in her time decided whether a woman could find work or lodging or keep her child which means the gossip he describes could put her and her son without a roof. Helen's dry reply that he would advise her to stay where she is shows that she sees through the argument.
+
+### Let me protect you:
+
+Hargrave cries that she should by all means leave her husband but not alone and says Helen let me protect you. The offer is the clearest example in this batch of coercion dressed as care because a man who blocks the door and grips her hands calls himself her protector. The library names the contradiction plainly because a person who offers protection while being the danger in the room is offering only a different kind of capture which means his protection would replace one man's control with another's. The library also names what real protection would look like because a person who wanted Helen safe would help her reach a distant town and a dealer and a rented room and then leave her free. Helen's answer of never while heaven spares her reason shows a woman who knows exactly what kind of protection this is.
+
+### I must not be denied:
+
+When Helen snatches her hand away Hargrave exclaims that he must not be denied and seizes both her hands and holds them very tight and drops on one knee and looks up at her with a half-imploring and half-imperious gaze. The cry is the title of this page because a man declares that a woman's no does not apply to him. The library names the words as the core of coercion because a person who says he must not be denied has decided that the other person's refusal is not real which means any boundary she sets will be treated as an obstacle to overcome. The library also names the posture because a man who kneels while holding a woman's hands tight is mixing worship with restraint which confuses the eye and keeps the grip. Kneeling does not make a grip gentle and a declaration of love does not make a refusal void.
+
+### Designed me to be your comfort and protector:
+
+Kneeling and gripping her hands Hargrave tells Helen that she has no reason now and is flying in the face of heaven's decrees and that heaven has designed him to be her comfort and protector and that he knows it as certainly as if a voice from heaven declared ye twain shall be one flesh. The speech is the most dangerous use of faith in the chapter because a man claims that heaven itself has assigned a married woman to him against her will. The library names the move plainly because a person who says that a higher power commands someone to accept him has placed his own wish beyond questioning which means her refusal is recast as rebellion against heaven. The library also notes that Helen's faith is deep and sincere which makes this argument a weapon aimed at the very thing she holds most dear. A love that needs heaven to override a no is not love.
+
+### Your fair fame is gone:
+
+As Hargrave kneels he glances at the window and a look of malicious triumph lights his face and Helen sees a shadow slip round the corner and Hargrave tells her deliberately that it was Grimsby who will report what he has seen to her husband and the others and that her fair fame is gone and that nothing can retrieve it but that she should give him the power to protect her. The moment is the most chilling in the scene because a man welcomes the gossip that ruins a woman's name and then offers himself as the cure. The library names the triumph plainly because a person who is glad that someone has been compromised in front of witnesses is benefiting from her harm which means he wants her trapped. The library also names how the ruin of a woman's name in her time could close every door of work and shelter to her which means Grimsby's report threatens her and her son's food and roof. A man who smiles at that danger is not her protector.
+
+### Say I overcame you:
+
+Helen tells him no one has ever insulted her as he is doing now and frees her hands and Hargrave cries that he does not insult her but worships her and that she is his angel and his divinity and that she must and shall accept his powers and that he will be her consoler and defender and that if her conscience reproaches her she should say he overcame her and she could not choose but yield. The last phrase is the most frightening sentence in the chapter because a man offers a woman an excuse for yielding that is in fact a description of force. The library names the words plainly because a person who tells someone to say he overcame her is announcing that he is prepared to overpower her which means the declaration of worship ends in a threat to her body. The library holds that worship and force cannot share a sentence without the force winning. Helen's next action shows that she heard the threat clearly.
+
+### I snatched up my palette-knife:
+
+Helen writes that she never saw a man so excited and that he precipitated himself toward her and she snatched up her palette-knife and held it against him and he stopped and gazed at her in astonishment and she moved to the bell and put her hand on the cord and he was tamed and waved his hand to stop her ringing and she told him to stand off and he stepped back. The moment is the most decisive act of self-protection in this batch because a woman facing a man's rush toward her creates distance with the tool in her hand and the call for help within reach. The library honors her actions as the right order because a person facing immediate physical danger needs distance first and witnesses second and words third which is exactly what Helen does. The library names that she never strikes him because holding a blade between herself and a rushing man is a barrier and not an attack and the bell-cord brings people rather than violence. Her courage and her clear thinking in that instant protected her body and her plan.
+
+### I don't like you:
+
+Once Hargrave steps back Helen tells him to listen and says as deliberately and emphatically as she can that she does not like him and that if she were divorced from her husband or if he were dead she would not marry him and that she hopes he is satisfied. The refusal is the plainest no in the whole batch because a woman tells a man the exact truth of her feelings so that no hope remains for him to lean on. The library honors the plainness because a person who has been pursued through hints and arguments for months may need to say the simplest words possible to end the pursuit which means clarity is itself protection. The library also notes that Helen waits until he has stepped back before she says it because a refusal spoken at a safe distance is less likely to provoke the rush again. Her words close the door that he kept trying to wedge open.
+
+### The most cold-hearted unnatural ungrateful woman:
+
+Hargrave's face grows white with anger and he says he is satisfied that she is the most cold-hearted and unnatural and ungrateful woman he ever beheld and when she asks why ungrateful he repeats it and she answers that for all the good he ever did or wished to do her she sincerely thanks him and for all the evil he has done and would have done she prays for him to be forgiven and made of a better mind. The exchange is the clearest unmasking in the chapter because the worship of a moment ago turns into contempt the instant she refuses. The library names the flip plainly because a person whose devotion turns to insult when he is refused was never offering devotion freely which means his love was a demand all along. The library honors Helen's answer because a person who thanks someone for any real kindness and prays for his healing while naming his harm is responding to cruelty without cruelty. Her reply is a model of pro-human nonviolent speech under pressure.
+
+### How dare you blame me:
+
+Huntingdon and Hattersley appear at the door and Huntingdon smirks while Hargrave announces he is leaving tomorrow on business and walks out and then Huntingdon leans on the mantelpiece and pours out a low stream of the vilest abuse at Helen and she answers that if his accusation were true how dare he blame her. The closing line is the sharpest truth in the passage because a husband who offered his wife to any man now abuses her for the very thing he invited. The library names the hypocrisy plainly because a person who gives his partner away and then punishes her for being approached is using her as a target for every outcome which means no choice she makes can be safe in his eyes. The library also honors Hattersley's rough defense of her when he says her husband has no right to blame her because a person who speaks up for someone being abused even clumsily is breaking the silence of the room. Helen's question leaves her husband with nothing to say.
+
+### Walking on eggshells in Grassdale Manor:
+
+Helen lives under the same roof as a husband who drinks and mocks her and teaches their son to swear and who fills the house each autumn with men who follow his lead which means every corridor and dining-room holds people who might insult or corner her. The library reads her retreat into the library and her silent painting through that closeness because a person who has learned that most rooms in her home are unsafe will shrink her life down to the one room where she can breathe which is the definition of walking on eggshells inside a home. Hargrave's declaration arrives inside that last safe room because he looks in on the third morning and does not leave which means the pursuit has followed her into her refuge. The library also names the social cage around her because a wife in her time who left her husband would be called wicked and could lose her son and her good name and every chance of respectable work.
+
+Here is a possibility about Hargrave that refuses to excuse him: he may be a man who has watched his drinking friends take whatever they wanted for years and who has told himself he is better than them while wanting the same thing they want. A guess is that he truly believes he loves Helen and that his belief in his own refinement keeps him from seeing that his pursuit is as selfish as their drinking. None of that excuses the blocked door or the tight grip or the rush toward her. The pro-human answer to Hargrave is distance first and then help from a safe distance through someone else such as his sister Milicent who could sit with him and ask what loneliness he is trying to fill.
+
+The library names the missing step that made Helen so vulnerable because she married Arthur after a whirlwind courtship in which she never saw him drunk or cruel and nobody around her helped her know his heart slowly. A marriage entered without slow mutual knowing can trap a person in a home where the other person's mask falls off once the vows are made and leaving is nearly impossible.
+
+### Keeping every need in view:
+
+The scene shows how coercion creeps in when one person's longing is treated as more urgent than another's safety. Helen needed a safe room and a way to earn money and a way to protect her son and the freedom to leave without being followed and Hargrave needed to be chosen and to feel that he was better than the men around him and Arthur needed to feel admired while he drank and Hattersley needed his rough friends and also a home where he could be a better husband to Milicent. When Hargrave decided that his need to be chosen outweighed Helen's need for safety he walked into her refuge and blocked the door which means coercion entered through the space where her freedom should have been held. A pro-human household would keep every need on the table the whole time by making sure Helen had a locked room and trusted friends who knew her plan and by helping Hargrave find connection among people who were free to return it and by giving Arthur and his friends something other than drink to fill their evenings.
+
+### A rehearsal in the library:
+
+*An invented rehearsal of the moment Hargrave blocks the door and says he must speak*
+
+In this invented version Hargrave stands in the doorway and then sees Helen's face and stops. He steps aside so that the door is clear and says quietly that he has wanted to say something for months but that he can see she does not want to hear it. Helen tells him plainly that she does not return his feelings and that she needs him to keep his promise. Hargrave is silent and then says that he understands and that if she ever needs help reaching his sister Milicent he will carry a letter without reading it and ask nothing in return. In this invented rehearsal Hargrave leaves the next morning and Milicent receives Helen's letter a week later and travels to Grassdale and helps Helen find a dealer in a distant town and Helen and little Arthur leave in the spring with a trunk of paints and enough money for a year.
+
+### The flourishing game in Grassdale Manor:
+
+A guest who calls himself the only gentleman in a house of drinkers walks into a wife's one safe room and tells her that her husband offered her to any man and that her name is already ruined and then blocks the door and grips her hands and swears heaven made him her protector and rushes at her until she holds up her palette-knife and reaches for the bell which means the scene can be played as a flourishing game where the goal is that Helen and her son escape safely with enough money for food and a roof and that Hargrave learns to take a no and finds people free to love him and that Arthur stops drinking and learns to cherish his family. The opponents are a husband's public cruelty and a guest's entitled longing and a house full of drink and gossip and the rules of her time that let a husband take a wife's money and child and a reputation system that could turn one glance through a window into ruin.
+
+**The opening score:** Food and shelter score full for Helen and her son at Grassdale but they are tied to a man who mocks them. Deep conversation scores near zero between Helen and her husband and between Helen and Hargrave and warm but distant between Helen and Milicent.
+
+**The book's first turn:** The opponent's tool is Hargrave's report of Arthur's offer. Helen answers by stating calmly that she will leave. Hargrave gains the information he wanted.
+
+**The book's second turn:** Hargrave blocks the door and argues that nobody will believe she goes alone and offers to protect her. Helen refuses and pulls her hands free.
+
+**The book's third turn:** Hargrave kneels and grips her and uses heaven and Grimsby's spying and then rushes at her. Helen holds up her palette-knife and reaches for the bell and tells him plainly that she does not like him. In the novel Arthur discovers Helen's diary and burns her paints and takes her money and jewels which ends her first plan and later her brother Frederick helps her escape with little Arthur to Wildfell Hall where she lives under a false name and paints for her living.
+
+**An invented turn:** In this invented turn the opponent adapts when Hargrave stays a day longer and watches her in the dining-room. The invented answer is that Helen asks Milicent's husband Hattersley to sit beside her at meals and to walk her to her room each night and Hattersley agrees gruffly and keeps his word.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Grimsby's gossip when the men begin to whisper about Helen. The invented answer is that Helen writes to her brother Frederick at once explaining everything and asking him to prepare a house for her and Frederick replies that the old family house at Wildfell is empty and hers whenever she needs it.
+
+**A third invented turn:** In this invented turn the opponent tries Arthur's control when he finds her paintings and threatens to burn them. The invented answer is that Helen has already sent her finished canvases to the dealer through her loyal servant Rachel so that the money is waiting in a distant town where Arthur cannot reach it.
+
+**The closing score:** In the novel Helen escapes to Wildfell Hall and lives by her painting and finds deep friendship and later love with a neighboring farmer named Gilbert and returns to nurse Arthur through his final illness and marries Gilbert after Arthur's death. The open needs in the closing score belong to every person whose one safe room is entered by someone who calls himself her protector and every person planning to leave a harmful home without money or allies.
+
+### An evil genius and a speaker in a home studio:
+
+*An invented conversation in a converted garage studio behind a house where a married woman who is secretly saving money from her art sales to leave her drinking husband is working when her husband's college friend walks in during a weekend visit*
+
+**The evil genius:** "You know what he said last night after you went to bed? He said any of us could have you. Any of us. He was laughing. I'm not like those guys. I'm leaving tomorrow. Are you leaving him? You can't do it alone. Nobody's going to believe you left alone anyway."
+
+**The speaker:** "I don't want to talk about my plans with you. I need you to leave the studio."
+
+**The evil genius:** He steps in front of the door and takes both her hands. "I'm not leaving until you hear me. I'm meant to take care of you. I know it. And Mike just walked past the window and saw us. He'll tell everyone. Your reputation's already gone. Just let me protect you. If you feel guilty later say I talked you into it."
+
+**The speaker:** She pulls her hands free and steps back behind her worktable and picks up her phone with 911 already dialed and her thumb over the call button. "Step back from me now. If you move toward me again I'm calling. Stand by the door and keep your hands where I can see them." He steps back. "I don't return your feelings. I wouldn't date you if I were single. Blocking the door and grabbing my hands and telling me to say you talked me into it means you were ready to use force and that frightens me. You need to leave this studio right now and leave this house tomorrow morning."
+
+**The evil genius:** "You're the coldest most ungrateful person I've ever met. I was trying to help you."
+
+**The speaker:** "If you ever truly helped me I thank you for it. Help that arrives with a blocked door isn't help. I'm calling my sister to stay with me tonight and I'm telling my husband's other friend Dave what just happened so someone else in this house knows."
+
+**The evil genius:** He pauses at the door. "Every woman I ever cared about picked one of these guys over me. I'm always the one at the edge of the room watching."
+
+**The speaker:** "Standing at the edge of the room watching for years sounds really lonely and I'm sorry. I can't be the one to fix that and I can't be near you after this. Please call your sister tonight and talk to her about how you're feeling because you need someone who can actually be there for you." She stays behind the table with her phone until she hears his car door close in the driveway.
+
+### Through Hattersley's side:
+
+Here is a possibility drawn from what the novel shows of Ralph Hattersley: he may be a loud and rough man who drinks with Arthur's crowd and treats his gentle wife Milicent carelessly and who still sees clearly that Helen is far too good for her husband and says so out loud at the table. A guess about his outburst in the dining-room is that some part of him is tired of the life he leads and wishes he and Arthur could both turn over a new leaf. Another guess about his defense of Helen at the door is that he cannot stand to watch a woman blamed for something her husband invited even if he does not know how to say it gently. His habit of standing in the hall with his gun while the others talk suggests a man who hides tenderness behind noise. Every possibility shows a person capable of change who later in the novel does reform and grows into a devoted husband to Milicent which shows how a rough voice that breaks the silence of a cruel room can be the first sign of a heart waking up.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Hargrave call himself not of his companions might predict that he will make his move now that Helen is alone. A reader who sees Helen snatch up her palette-knife might predict that she will survive and escape.
+
+**An alternative route:** In a gentler invented branch Hargrave sees Helen's frightened face and steps aside from the door and offers to carry a letter to his sister and leaves the next day and Helen and her son escape in the spring with Milicent's help.
+
+**What really happens:** Hargrave reports her husband's cruel offer and uses her escape plan and the gossip of the house to press his claim and blocks the door and grips her hands and swears heaven made him her protector and rushes at her until she holds up her palette-knife and reaches for the bell and tells him she does not like him and then her husband abuses her for the very thing he invited.
+
+**Comparing the energies:** The gentle branch is quiet and freeing because a man who respected a woman's no would have helped her leave without claiming her. The real route is turpentine-sharp and cornered and steady-handed because a guest who called himself her protector turned her one safe room into the place where she had to defend her body with a painting tool.
+
+### Wet paint on the canvas:
+
+The library is empty after the men walk out and the fire burns low behind the mantelpiece. I picture an easel by the window with a half-finished landscape on it and streaks of color still wet where a brush was dashed across the sky and a palette-knife lying on the ledge where a woman set it down and a bell-cord still swaying slightly by the wall while upstairs a small boy calls for his mother and she wipes her hands on a cloth and goes to him.
+
+Source: The Tenant of Wildfell Hall by Anne Brontë (1848) chapter 39 from Project Gutenberg ebook 969 at https://www.gutenberg.org/ebooks/969 with a local copy in [the source texts folder](../source-texts/the-tenant-of-wildfell-hall.txt).
 
 
 ---

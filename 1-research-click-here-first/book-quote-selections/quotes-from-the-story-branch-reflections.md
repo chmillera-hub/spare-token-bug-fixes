@@ -3950,3 +3950,113 @@ Quotes from public domain books that the AI research library revisited with a se
 > You have been so careful of me, that I never had a child’s heart.
 
 > ‘you abundantly repay my care.
+
+## Great Expectations by Charles Dickens · What real love is:
+
+### Chapter XXIX:
+
+> I, trembling in spirit and worshipping the very hem of her dress
+
+> what was fit company for you once, would be quite unfit company for you now.
+
+> and that is the sharpest crying of all.
+
+> I have no softness there,
+
+> you shall be my Page, and give me your shoulder.
+
+> “Love her, love her, love her! How does she use
+
+> I adopted her, to be loved.
+
+> It is blind devotion, unquestioning
+
+> smiter—as I did!”
+
+## The Tenant of Wildfell Hall by Anne Brontë · I must not be denied:
+
+### Chapter XXXIX · Helen's diary at Grassdale Manor:
+
+> a secure retreat at all hours of the day.
+
+> that though among them I am not of them;
+
+> that what he prizes so lightly will not be long in his possession.”
+
+> “Alone—and unprotected! But where can you go? what can you do? He will
+
+> let _me_ protect you!”
+
+> “I must not be denied!” exclaimed he, vehemently;
+
+> I snatched up my palette-knife and held it against him.
+
+> “Stand off, then!” said I; he stepped back.
+
+> how _dare you_ blame me?”
+
+## Shirley by Charlotte Brontë · Go you shall not:
+
+### Chapter XXXI · Uncle and Niece:
+
+> "I suppose, sir, they had a right to go."
+
+> "Having ceased to be a ward, I have no guardian."
+
+> "Go you shall not! I will be answered.
+
+> "To be quiet, and to do just as I please."
+
+> "A tyrant would not hold me for a day, not for an hour.
+
+> These are feather-weights; they want ballast.
+
+> I am anchored on a resolve you cannot shake.
+
+> My heart, my conscience shall dispose of my hand--_they only_.
+
+> No man--no woman--is always strong,
+
+## Measure for Measure by William Shakespeare · Plainly conceive I love you:
+
+### Act II Scene IV · A room in Angelo's house:
+
+> Heaven in my mouth,
+
+> Blood, thou art blood.
+
+> I had rather give my body than my soul.
+
+> Lawful mercy
+
+> Is nothing kin to foul redemption.
+
+> Plainly conceive, I love you.
+
+> My brother did love Juliet,
+
+> Who will believe thee, Isabel?
+
+> To whom should I complain? Did I tell this,
+
+## King Henry V by William Shakespeare · Nice customs curtsy to great kings:
+
+### Act V Scene II · A royal palace in France:
+
+> She is our capital demand, compris’d
+
+> Your Majesty shall mock me; I cannot speak your England.
+
+> so clap hands and a bargain.
+
+> Is it possible dat I should love de enemy of France?
+
+> so well that I will not part with a village of it, I will have it all
+
+> I cannot tell.
+
+> Dat is as it shall please _le roi mon père_.
+
+> O Kate, nice customs curtsy to great kings.
+
+> and yielding.
