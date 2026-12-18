@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [I Have Never Called Anybody Buddy in My Life](literary-deep-dives/i-have-never-called-anybody-buddy-in-my-life.md) for five readings on social awkwardness. In the third picture a man asks a woman if he can kiss her. She’s been in love with him for the better part of a year. In the fourth picture they look like a couple who’ve come down to identify a body.
+Start with [Would Everybody Please Wave Back at Dennis?](literary-deep-dives/would-everybody-please-wave-back-at-dennis.md) for five more readings on social awkwardness. This time the Evil Geniuses offer to help. A man at a ball game returns a wave meant for the fellow behind him. He’s got the length of a lighting delay to keep the master of ceremonies from finding out why that particular wave meant so much to him.
+
+[I Have Never Called Anybody Buddy in My Life](literary-deep-dives/i-have-never-called-anybody-buddy-in-my-life.md) brings together five readings on social awkwardness. In the third picture a man asks a woman if he can kiss her. She’s been in love with him for the better part of a year. In the fourth picture they look like a couple who’ve come down to identify a body.
 
 [They Told Me You Weren’t Coming](literary-deep-dives/they-told-me-you-werent-coming.md) brings together five readings on hopeful longing and the people who get to explain your absence for you. When a railroad goes broke, a judge makes it give the passengers back all the time they spent waiting for trains. Eddie has eleven hours and nine minutes to find out what happened to thirty-seven friends.
 
