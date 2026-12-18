@@ -4060,3 +4060,103 @@ Quotes from public domain books that the AI research library revisited with a se
 > O Kate, nice customs curtsy to great kings.
 
 > and yielding.
+
+## Our Mutual Friend by Charles Dickens · I don't want to know about it:
+
+### Book the First Chapter XI · Podsnappery:
+
+> Mr Podsnap settled that whatever he put behind him he put out of existence.
+
+> ‘I don’t want to know about it; I don’t choose to discuss it; I don’t admit it!’
+
+> For they affronted him.
+
+> ‘I don’t believe it,’ said Mr Podsnap, putting it behind him.
+
+> ‘Then it was their own fault,’ said Mr Podsnap.
+
+> as showing that there must be something appallingly wrong somewhere.
+
+> Might he ask, was dying of destitution and neglect necessarily English?
+
+> And I remove it from the face of the earth.
+
+## Bleak House by Charles Dickens · You had better turn him out:
+
+### Chapter XXXI · Nurse and Patient:
+
+> “I don’t want no shelter,” he said; “I can lay amongst the warm bricks.”
+
+> “They dies everywheres,” said the boy.
+
+> “You had better turn him out,” said Mr. Skimpole.
+
+> I have not the least idea what he is to do then. But I have no doubt he’ll do it.”
+
+> but why ISN’T he a prisoner then?”
+
+> The amiable face with which he said it, I think I shall never forget.
+
+> I have no will at all—and no won’t—simply can’t.”
+
+> frequently calling him “Old Chap” was likely to revive his spirits.
+
+## Sense and Sensibility by Jane Austen · They will live so cheap:
+
+### Chapter II · Norland Park:
+
+> her mother and sisters-in-law were degraded to the condition of visitors.
+
+> ten to one but he was light-headed at the time.
+
+> The promise, therefore, was given, and must be performed.
+
+> Five hundred pounds would be a prodigious increase to their fortunes!”
+
+> people always live for ever when there is an annuity to be paid them;
+
+> and sending them presents of fish and game, and so forth, whenever they are in season.
+
+> They will live so cheap!
+
+> They will be much more able to give _you_ something.”
+
+## Hard Times by Charles Dickens · The person I most like to feed:
+
+### Book the Second Chapter I · Effects in the Bank:
+
+> The whole town seemed to be frying in oil.
+
+> ‘What are the restless wretches doing now?’ asked Mrs. Sparsit.
+
+> I only know that these people must be conquered, and that it’s high time it was done, once for all.’
+
+> she had been shut up in the workhouse ever since.
+
+> What I did you can do. Why don’t you go and do it?
+
+> I don’t want a wife and family. Why should they?’
+
+> I have only one to feed, and that’s the person I most like to feed.”’
+
+> ‘To be sure,’ assented Mrs. Sparsit, eating muffin.
+
+## Little Dorrit by Charles Dickens · He doesn't feel it himself:
+
+### Book the First Chapter XXXI · Spirit:
+
+> ‘In the Workhouse, sir, the Union; no privacy, no visitors, no station, no respect, no speciality. Most deplorable!’
+
+> for such old men should not be born.
+
+> While there’s a ounce of wittles or drink of any sort in this present roof, you’re fully welcome to your share on it.
+
+> The idea of coming along the open streets, in the broad light of day, with a Pauper!’
+
+> ‘to take care of this poor old man?’
+
+> So, with a gulf between him and the good company of about a foot in width, standard measure, Mrs Plornish’s father was handsomely regaled.
+
+> ‘We don’t call this a shilling, Nandy, you know,’ he said, putting one in his hand. ‘We call it tobacco.’
+
+> consolation of knowing that he doesn’t feel it himself.

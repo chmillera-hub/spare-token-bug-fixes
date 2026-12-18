@@ -108,6 +108,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - bleak-house-jo-meets-gavroche.md
 - bleak-house-move-on.md
 - bleak-house-why-i-give-it-her.md
+- bleak-house-you-had-better-turn-him-out.md
 - cash-with-no-strings-and-what-people-did-with-it.md
 - coming-home-from-service.md
 - coriolanus-in-hunger-for-bread.md
@@ -235,6 +236,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - hard-times-how-yo-are-awlus-right.md
 - hard-times-the-garden-that-should-have-bloomed.md
 - hard-times-the-life-of-solitude-among-a-familiar-crowd.md
+- hard-times-the-person-i-most-like-to-feed.md
 - hard-times-turtle-soup-and-venison-with-a-gold-spoon.md
 - hard-times-unless-i-knew-who-had-got-the-money.md
 - hard-times-what-does-it-matter.md
@@ -320,6 +322,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - les-miserables-whether-he-has-a-grief.md
 - libraries-as-daytime-shelter.md
 - library-statistics.md
+- little-dorrit-he-doesnt-feel-it-himself.md
 - little-dorrit-how-not-to-do-it.md
 - little-dorrit-i-have-a-light-hand.md
 - little-dorrit-it-was-nobodys-weakness.md
@@ -401,6 +404,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - one-dollar-and-eighty-seven-cents.md
 - othello-sing-willow-willow-willow.md
 - othello-who-steals-my-purse.md
+- our-mutual-friend-i-dont-want-to-know-about-it.md
 - our-mutual-friend-you-are-the-ruin-of-me.md
 - out-of-prison-with-nowhere-to-go.md
 - payday-loans-and-the-debt-that-repeats.md
@@ -433,6 +437,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - romeo-and-juliet-whats-in-a-name.md
 - schedules-that-change-every-week.md
 - sense-and-sensibility-cost-him-what-it-might.md
+- sense-and-sensibility-they-will-live-so-cheap.md
 - shakespeares-sonnets-an-ever-fixed-mark.md
 - shakespeares-sonnets-bare-ruined-choirs.md
 - shakespeares-sonnets-my-outcast-state.md
@@ -649,8 +654,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (31 pages):
+### Added 18 December 2026 (36 pages):
 
+- [You had better turn him out](bleak-house-you-had-better-turn-him-out.md): a mega deep dive on Bleak House chapter 31 where a feverish homeless boy passed between officials is brought into a warm house and a charming guest at the piano says they had better turn him out with a few coins and admits he has not the least idea what the boy will do then and jokes that the boy would be more poetic as a prisoner while the servants carry him to a warm loft calling him Old Chap. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [The person I most like to feed](hard-times-the-person-i-most-like-to-feed.md): a mega deep dive on Hard Times book 2 chapter 1 where a fallen lady eats muffin in a bank above a mill town frying in the heat while the porter who left his own mother in the workhouse with half a pound of tea a year calls the workers a bad lot and mocks them for wanting recreation and families and says he has only one to feed and that is the person he most likes to feed. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [He doesn't feel it himself](little-dorrit-he-doesnt-feel-it-himself.md): a mega deep dive on Little Dorrit book 1 chapter 31 where an old man who chose the workhouse to leave more bread for his grandchildren is mocked as a pauper in the street and served tea on a newspaper on a prison windowsill while his host narrates his failing teeth and legs and memory to the guests and hands him a shilling called tobacco and says the poor old fellow does not feel it himself. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [I don't want to know about it](our-mutual-friend-i-dont-want-to-know-about-it.md): a mega deep dive on Our Mutual Friend book 1 chapter 11 where a quiet guest tells a ring of rich men on a hearthrug that half a dozen people have just died of starvation in the streets and Mr. Podsnap answers that he does not believe it and then that it was their own fault and then that the subject is repugnant to his feelings and sweeps it from the face of the earth with his arm. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [They will live so cheap](sense-and-sensibility-they-will-live-so-cheap.md): a mega deep dive on Sense and Sensibility chapter 2 where a wealthy couple talk a dying father's promise to his widow and daughters down from three thousand pounds to occasional gifts of fish and game while joking that the widow will live forever and that four women will live so cheap and coveting their breakfast china. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [What real love is](great-expectations-what-real-love-is.md): a mega deep dive on Great Expectations chapter 29 where a cool and beautiful woman tells the man who worships her that she has no heart and then an old woman in a yellowed wedding dress pulls his head down beside hers and orders him to love her adopted daughter through every wound and defines real love as utter submission and giving your whole heart and soul to the smiter. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 - [Nice customs curtsy to great kings](king-henry-v-nice-customs-curtsy-to-great-kings.md): a mega deep dive on King Henry V Act 5 Scene 2 where a conquering king woos the defeated king's daughter whom his treaty names as its first demand and calls his conquest of France love and tells her that her father's answer will please him and kisses her over her protest that it is not the custom. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 - [Plainly conceive I love you](measure-for-measure-plainly-conceive-i-love-you.md): a mega deep dive on Measure for Measure Act 2 Scene 4 where a deputy famous for spotless virtue tells a novice nun plainly that he loves her and that her brother will live only if she gives herself to him and that nobody will believe her if she speaks and she refuses him with nothing but her voice. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
@@ -1964,6 +1974,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [I don't want to know about it](our-mutual-friend-i-dont-want-to-know-about-it.md): a mega deep dive on Our Mutual Friend book 1 chapter 11 where a quiet guest tells a ring of rich men on a hearthrug that half a dozen people have just died of starvation in the streets and Mr. Podsnap answers that he does not believe it and then that it was their own fault and then that the subject is repugnant to his feelings and sweeps it from the face of the earth with his arm. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [You had better turn him out](bleak-house-you-had-better-turn-him-out.md): a mega deep dive on Bleak House chapter 31 where a feverish homeless boy passed between officials is brought into a warm house and a charming guest at the piano says they had better turn him out with a few coins and admits he has not the least idea what the boy will do then and jokes that the boy would be more poetic as a prisoner while the servants carry him to a warm loft calling him Old Chap. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [They will live so cheap](sense-and-sensibility-they-will-live-so-cheap.md): a mega deep dive on Sense and Sensibility chapter 2 where a wealthy couple talk a dying father's promise to his widow and daughters down from three thousand pounds to occasional gifts of fish and game while joking that the widow will live forever and that four women will live so cheap and coveting their breakfast china. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [The person I most like to feed](hard-times-the-person-i-most-like-to-feed.md): a mega deep dive on Hard Times book 2 chapter 1 where a fallen lady eats muffin in a bank above a mill town frying in the heat while the porter who left his own mother in the workhouse with half a pound of tea a year calls the workers a bad lot and mocks them for wanting recreation and families and says he has only one to feed and that is the person he most likes to feed. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [He doesn't feel it himself](little-dorrit-he-doesnt-feel-it-himself.md): a mega deep dive on Little Dorrit book 1 chapter 31 where an old man who chose the workhouse to leave more bread for his grandchildren is mocked as a pauper in the street and served tea on a newspaper on a prison windowsill while his host narrates his failing teeth and legs and memory to the guests and hands him a shilling called tobacco and says the poor old fellow does not feel it himself. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [What real love is](great-expectations-what-real-love-is.md): a mega deep dive on Great Expectations chapter 29 where a cool and beautiful woman tells the man who worships her that she has no heart and then an old woman in a yellowed wedding dress pulls his head down beside hers and orders him to love her adopted daughter through every wound and defines real love as utter submission and giving your whole heart and soul to the smiter. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 - [I must not be denied](the-tenant-of-wildfell-hall-i-must-not-be-denied.md): a mega deep dive on The Tenant of Wildfell Hall chapter 39 where a guest who calls himself the only gentleman in a house of drinkers walks into a wife's one safe room and tells her that her husband offered her to any man and blocks the door and grips her hands and swears heaven made him her protector until she lifts her palette-knife and reaches for the bell-cord and tells him plainly that she does not like him. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 - [Go you shall not](shirley-go-you-shall-not.md): a mega deep dive on Shirley chapter 31 where a former guardian pulls his grown niece into a shut room and demands to read a baronet's letter and tells her she shall not leave and prophesies infamy until she declares that her heart and her conscience alone will dispose of her hand. Part of a twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
@@ -2594,6 +2609,29 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder: a rich man who sweeps the starving dead from the face of the earth with his arm and a charming guest who recommends turning a feverish homeless boy out into the rain and a wealthy couple who talk a dying father's promise down to fish and game and a porter who left his mother in the workhouse and mocks workers for wanting families and a proud prisoner who serves an old pauper tea on a windowsill and says he does not feel it:
+
+- **Looking away is not solving:** Mr. Podsnap puts out of existence whatever he puts behind him which means a person can treat turning his back as if it removed the hungry from the world.
+- **Blaming the dead is the short cut and the broad road:** Mr. Podsnap says the starving died by their own fault and the important men approve which means blame lets a whole room skip the duty to help.
+- **Nobody chooses to starve:** the meek man answers that the dead would rather not have been starved which means calm irony can expose the absurdity of blaming people for their own hunger.
+- **A noble system that lets people die is noble only on paper:** the meek man says the boast makes the deaths worse because something must be appallingly wrong somewhere which means finding the somewhere is the work that saves the next life.
+- **A frightening label can change the subject from the dying:** Mr. Podsnap calls a plea to investigate deaths centralization and not English which means people can hide behind words about government while the hungry vanish.
+- **A shrug at a piano can decide whether a child lives:** Skimpole says they had better turn the feverish boy out which means a light remark can send a sick person back to the place that is killing him.
+- **Coins in place of a bed are a fee for not having to look:** Skimpole suggests sixpence or five pounds ten to get rid of the boy which means a small payment can buy the giver's comfort and not the receiver's survival.
+- **I have no idea what he will do then is a choice not to imagine:** Skimpole admits he has not the least idea what the boy will do which means refusing to picture the consequences is part of the indifference.
+- **People staffing a refuge own every refusal:** the officials who sent Liz back and forth were skilled at evading their duties which means too early and too late are two halves of a closed door.
+- **The poorest people in the house often carry the sick across the yard:** the servants wrap Jo up and call him Old Chap which means kindness often flows most freely from people who know hardship.
+- **A promise can be reasoned away one comfortable step at a time:** John and Fanny Dashwood talk three thousand pounds down to fish and game in season which means a sacred obligation can vanish in a single pleasant chat.
+- **Joking that a widow will live too long treats a life as a cost:** Fanny says people always live for ever when an annuity is owed them which means mockery can turn a person's survival into a nuisance.
+- **They will live so cheap is hardship called simplicity:** Fanny lists everything the women will lose and calls them comfortable which means the comfortable often rename other people's losses as bargains.
+- **Saving is easy when someone else pays the cost:** Bitzer holds up his thrift as a model while his mother sits in the workhouse which means one person's savings can be built on another's abandonment.
+- **Standing by one another is the opposite of indifference:** the Hands unite to protect each other while the bank people call them wretches to be conquered which means mutual care among the poor is often treated as a threat by the comfortable.
+- **Mocking the wish for a family is mocking a deep human need:** Bitzer says he does not want a wife and family and asks why the workers should which means a person cut off from love may call love itself a waste.
+- **Food served apart is half a meal:** Mr. Dorrit gives Old Nandy his tea on a newspaper on the windowsill which means a person can be fed and still denied a place at the table.
+- **Narrating someone's decline in front of him turns a guest into an exhibit:** Mr. Dorrit tells his guests the old man's teeth and legs and memory are going which means mockery can strip a person of private dignity.
+- **He doesn't feel it is the oldest excuse of indifference:** Mr. Dorrit assures himself the old man does not feel his condition which means claiming the poor cannot feel protects the mocker and abandons the mocked.
+- **Welcome to a share of nothing is the largest welcome there is:** Mr. Plornish offers his father-in-law half of whatever is under his roof even if it is nothing which means the poorest home can be the richest in care.
 
 ## Mega deep dives, twenty-third batch on careful calling out of coercion behind declarations of love and closeness drawn only from books already in the source texts folder: an old woman who pulls a man's head down and defines real love as giving your heart to the smiter and a guest who blocks a wife's one safe room and swears heaven made him her protector and a former guardian who forbids his grown niece to leave the room and a deputy who says I love you while holding her brother's death sentence and a conquering king who kisses a defeated king's daughter over her protest:
 
@@ -19350,6 +19388,407 @@ In chapter 8 of Charles Dickens's Bleak House (1853), titled "Covering a Multitu
 **Prediction and alternative route:** A reader who heard the brickmaker boast of the black eye might predict that the charity lady would turn her attention to the wife, and instead Mrs. Pardiggle read at the whole family and left. An alternative route could have Mrs. Pardiggle, hearing "I give it her," put down her book, kneel beside the mother, notice that the baby was gasping and send at once for a doctor and clean water, so the baby lives through the night and the mother learns there is one visitor who sees her. What really happened is that the baby died within minutes, Jenny was comforted by Ada, Esther and her beaten friend from down the row, and the family remained in that room with the same dirty water and the same fists, which is why Esther says she could not see by whom or how the "iron barrier" between them could ever be removed.
 
 Source: Charles Dickens, Bleak House (1853), chapter 8, "Covering a Multitude of Sins," Project Gutenberg ebook 1023 at https://www.gutenberg.org/ebooks/1023, with a local copy in [the source texts folder](../source-texts/bleak-house.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-you-had-better-turn-him-out.md
+
+# You had better turn him out
+
+**Emotional energy:** Rain-soaked and feverish and lightly tinkling because a sick and homeless boy who has been moved on all his life shivers in the corner of a warm hall like a wounded animal found in a ditch while a charming guest seated at the piano says with an engaging smile that they had better turn him out and give him a few coins and get rid of him and admits that he has not the least idea what the boy will do then.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to casual indifference and casual mockery in the face of hunger and homelessness and deep isolation because a shrug or a joke or a wave of the hand can withdraw food or a roof or human company as surely as a locked door. The stakes are bodily and not abstract because a feverish child sent back out into a rainy night may lose the strength to find any shelter and may lie down among warm bricks where people die which means a light remark at a piano can decide whether a person lives through the night. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the kindness of Esther and Charley and the servants and also names plainly that Harold Skimpole treated a dying child's need for a bed as a joke and a nuisance to be paid off.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Played about from hand to hand](#played-about-from-hand-to-hand)
+3. [Appointed for their skill in evading their duties](#appointed-for-their-skill-in-evading-their-duties)
+4. [I can lay amongst the warm bricks](#i-can-lay-amongst-the-warm-bricks)
+5. [They dies everywheres](#they-dies-everywheres)
+6. [Strangely unconcerned about himself](#strangely-unconcerned-about-himself)
+7. [Like some wounded animal that had been found in a ditch](#like-some-wounded-animal-that-had-been-found-in-a-ditch)
+8. [You had better turn him out](#you-had-better-turn-him-out-1)
+9. [I am a child](#i-am-a-child)
+10. [You only put him where he was before](#you-only-put-him-where-he-was-before)
+11. [And get rid of him](#and-get-rid-of-him)
+12. [I have not the least idea what he is to do then](#i-have-not-the-least-idea-what-he-is-to-do-then)
+13. [His hospital would be wide open to him](#his-hospital-would-be-wide-open-to-him)
+14. [Why isn't he a prisoner then](#why-isnt-he-a-prisoner-then)
+15. [Produce your spoon and feed me](#produce-your-spoon-and-feed-me)
+16. [He is getting worse](#he-is-getting-worse)
+17. [The amiable face with which he said it](#the-amiable-face-with-which-he-said-it)
+18. [I have no will at all and no won't simply can't](#i-have-no-will-at-all-and-no-wont-simply-cant)
+19. [Frequently calling him Old Chap](#frequently-calling-him-old-chap)
+20. [From the shrug to the body](#from-the-shrug-to-the-body)
+21. [Keeping every need in view](#keeping-every-need-in-view)
+22. [A rehearsal in the hall at Bleak House](#a-rehearsal-in-the-hall-at-bleak-house)
+23. [The flourishing game at Bleak House](#the-flourishing-game-at-bleak-house)
+24. [An evil genius and a speaker in a living room](#an-evil-genius-and-a-speaker-in-a-living-room)
+25. [Through Charley's side](#through-charleys-side)
+26. [Prediction and alternative route](#prediction-and-alternative-route)
+27. [A lantern in the loft-room](#a-lantern-in-the-loft-room)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Bleak House* · Chapter XXXI · Nurse and Patient**
+
+Esther Summerson tells this part of the story herself. She lives at Bleak House in the country with her kind guardian John Jarndyce and she has a maid named Charley who is still a child who lost her father and has been raising her small brother and sister on her own. Jo is a homeless boy who sweeps a street crossing in London and sleeps in the ruined slum called Tom-all-Alone's and has been told to move on by police all his life. He has walked out of London with a fever and been taken in for a day by Jenny the wife of a poor brickmaker whose husband would be rough with him if he found him there. Jenny's friend Liz has spent the day trying to get Jo into a refuge for the sick. Harold Skimpole is a charming and musical friend of Mr. Jarndyce who says he is a mere child about money and the practical world and who lives by borrowing from his friends. Jo is frightened of Esther because her face reminds him of a veiled lady who once paid him to show her a grave.
+
+[Read lines 19559–19757 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/bleak-house.txt#L19559-L19757) · [Project Gutenberg 1023](https://www.gutenberg.org/ebooks/1023)
+
+> The friend had been here and there, and had been played about from
+> hand to hand, and had come back as she went. At first it was too
+> early for the boy to be received into the proper refuge, and at last
+> it was too late. One official sent her to another, and the other sent
+> her back again to the first, and so backward and forward, until it
+> appeared to me as if both must have been appointed for their skill in
+> evading their duties instead of performing them. And now, after all,
+> she said, breathing quickly, for she had been running and was
+> frightened too, “Jenny, your master’s on the road home, and mine’s
+> not far behind, and the Lord help the boy, for we can do no more for
+> him!” They put a few halfpence together and hurried them into his
+> hand, and so, in an oblivious, half-thankful, half-insensible way, he
+> shuffled out of the house.
+>
+> “Give me the child, my dear,” said its mother to Charley, “and thank
+> you kindly too! Jenny, woman dear, good night! Young lady, if my
+> master don’t fall out with me, I’ll look down by the kiln by and by,
+> where the boy will be most like, and again in the morning!” She
+> hurried off, and presently we passed her hushing and singing to her
+> child at her own door and looking anxiously along the road for her
+> drunken husband.
+>
+> I was afraid of staying then to speak to either woman, lest I should
+> bring her into trouble. But I said to Charley that we must not leave
+> the boy to die. Charley, who knew what to do much better than I did,
+> and whose quickness equalled her presence of mind, glided on before
+> me, and presently we came up with Jo, just short of the brick-kiln.
+>
+> I think he must have begun his journey with some small bundle under
+> his arm and must have had it stolen or lost it. For he still carried
+> his wretched fragment of fur cap like a bundle, though he went
+> bare-headed through the rain, which now fell fast. He stopped when we
+> called to him and again showed a dread of me when I came up, standing
+> with his lustrous eyes fixed upon me, and even arrested in his
+> shivering fit.
+>
+> I asked him to come with us, and we would take care that he had some
+> shelter for the night.
+>
+> “I don’t want no shelter,” he said; “I can lay amongst the warm
+> bricks.”
+>
+> “But don’t you know that people die there?” replied Charley.
+>
+> “They dies everywheres,” said the boy. “They dies in their
+> lodgings—she knows where; I showed her—and they dies down in
+> Tom-all-Alone’s in heaps. They dies more than they lives, according
+> to what I see.” Then he hoarsely whispered Charley, “If she ain’t the
+> t’other one, she ain’t the forrenner. Is there THREE of ’em then?”
+>
+> Charley looked at me a little frightened. I felt half frightened at
+> myself when the boy glared on me so.
+>
+> But he turned and followed when I beckoned to him, and finding that
+> he acknowledged that influence in me, I led the way straight home. It
+> was not far, only at the summit of the hill. We passed but one man. I
+> doubted if we should have got home without assistance, the boy’s
+> steps were so uncertain and tremulous. He made no complaint, however,
+> and was strangely unconcerned about himself, if I may say so strange
+> a thing.
+>
+> Leaving him in the hall for a moment, shrunk into the corner of the
+> window-seat and staring with an indifference that scarcely could be
+> called wonder at the comfort and brightness about him, I went into
+> the drawing-room to speak to my guardian. There I found Mr. Skimpole,
+> who had come down by the coach, as he frequently did without notice,
+> and never bringing any clothes with him, but always borrowing
+> everything he wanted.
+>
+> They came out with me directly to look at the boy. The servants had
+> gathered in the hall too, and he shivered in the window-seat with
+> Charley standing by him, like some wounded animal that had been found
+> in a ditch.
+>
+> “This is a sorrowful case,” said my guardian after asking him a
+> question or two and touching him and examining his eyes. “What do you
+> say, Harold?”
+>
+> “You had better turn him out,” said Mr. Skimpole.
+>
+> “What do you mean?” inquired my guardian, almost sternly.
+>
+> “My dear Jarndyce,” said Mr. Skimpole, “you know what I am: I am a
+> child. Be cross to me if I deserve it. But I have a constitutional
+> objection to this sort of thing. I always had, when I was a medical
+> man. He’s not safe, you know. There’s a very bad sort of fever about
+> him.”
+>
+> Mr. Skimpole had retreated from the hall to the drawing-room again
+> and said this in his airy way, seated on the music-stool as we stood
+> by.
+>
+> “You’ll say it’s childish,” observed Mr. Skimpole, looking gaily at
+> us. “Well, I dare say it may be; but I AM a child, and I never
+> pretend to be anything else. If you put him out in the road, you only
+> put him where he was before. He will be no worse off than he was, you
+> know. Even make him better off, if you like. Give him sixpence, or
+> five shillings, or five pound ten—you are arithmeticians, and I am
+> not—and get rid of him!”
+>
+> “And what is he to do then?” asked my guardian.
+>
+> “Upon my life,” said Mr. Skimpole, shrugging his shoulders with his
+> engaging smile, “I have not the least idea what he is to do then. But
+> I have no doubt he’ll do it.”
+>
+> “Now, is it not a horrible reflection,” said my guardian, to whom I
+> had hastily explained the unavailing efforts of the two women, “is it
+> not a horrible reflection,” walking up and down and rumpling his
+> hair, “that if this wretched creature were a convicted prisoner, his
+> hospital would be wide open to him, and he would be as well taken
+> care of as any sick boy in the kingdom?”
+>
+> “My dear Jarndyce,” returned Mr. Skimpole, “you’ll pardon the
+> simplicity of the question, coming as it does from a creature who is
+> perfectly simple in worldly matters, but why ISN’T he a prisoner
+> then?”
+>
+> My guardian stopped and looked at him with a whimsical mixture of
+> amusement and indignation in his face.
+>
+> “Our young friend is not to be suspected of any delicacy, I should
+> imagine,” said Mr. Skimpole, unabashed and candid. “It seems to me
+> that it would be wiser, as well as in a certain kind of way more
+> respectable, if he showed some misdirected energy that got him into
+> prison. There would be more of an adventurous spirit in it, and
+> consequently more of a certain sort of poetry.”
+>
+> “I believe,” returned my guardian, resuming his uneasy walk, “that
+> there is not such another child on earth as yourself.”
+>
+> “Do you really?” said Mr. Skimpole. “I dare say! But I confess I
+> don’t see why our young friend, in his degree, should not seek to
+> invest himself with such poetry as is open to him. He is no doubt
+> born with an appetite—probably, when he is in a safer state of
+> health, he has an excellent appetite. Very well. At our young
+> friend’s natural dinner hour, most likely about noon, our young
+> friend says in effect to society, ‘I am hungry; will you have the
+> goodness to produce your spoon and feed me?’ Society, which has taken
+> upon itself the general arrangement of the whole system of spoons and
+> professes to have a spoon for our young friend, does NOT produce that
+> spoon; and our young friend, therefore, says ‘You really must excuse
+> me if I seize it.’ Now, this appears to me a case of misdirected
+> energy, which has a certain amount of reason in it and a certain
+> amount of romance; and I don’t know but what I should be more
+> interested in our young friend, as an illustration of such a case,
+> than merely as a poor vagabond—which any one can be.”
+>
+> “In the meantime,” I ventured to observe, “he is getting worse.”
+>
+> “In the meantime,” said Mr. Skimpole cheerfully, “as Miss Summerson,
+> with her practical good sense, observes, he is getting worse.
+> Therefore I recommend your turning him out before he gets still
+> worse.”
+>
+> The amiable face with which he said it, I think I shall never forget.
+>
+> “Of course, little woman,” observed my guardian, turning to me, “I
+> can ensure his admission into the proper place by merely going there
+> to enforce it, though it’s a bad state of things when, in his
+> condition, that is necessary. But it’s growing late, and is a very
+> bad night, and the boy is worn out already. There is a bed in the
+> wholesome loft-room by the stable; we had better keep him there till
+> morning, when he can be wrapped up and removed. We’ll do that.”
+>
+> “Oh!” said Mr. Skimpole, with his hands upon the keys of the piano as
+> we moved away. “Are you going back to our young friend?”
+>
+> “Yes,” said my guardian.
+>
+> “How I envy you your constitution, Jarndyce!” returned Mr. Skimpole
+> with playful admiration. “You don’t mind these things; neither does
+> Miss Summerson. You are ready at all times to go anywhere, and do
+> anything. Such is will! I have no will at all—and no won’t—simply
+> can’t.”
+>
+> “You can’t recommend anything for the boy, I suppose?” said my
+> guardian, looking back over his shoulder half angrily; only half
+> angrily, for he never seemed to consider Mr. Skimpole an accountable
+> being.
+>
+> “My dear Jarndyce, I observed a bottle of cooling medicine in his
+> pocket, and it’s impossible for him to do better than take it. You
+> can tell them to sprinkle a little vinegar about the place where he
+> sleeps and to keep it moderately cool and him moderately warm. But it
+> is mere impertinence in me to offer any recommendation. Miss
+> Summerson has such a knowledge of detail and such a capacity for the
+> administration of detail that she knows all about it.”
+>
+> We went back into the hall and explained to Jo what we proposed to
+> do, which Charley explained to him again and which he received with
+> the languid unconcern I had already noticed, wearily looking on at
+> what was done as if it were for somebody else. The servants
+> compassionating his miserable state and being very anxious to help,
+> we soon got the loft-room ready; and some of the men about the house
+> carried him across the wet yard, well wrapped up. It was pleasant to
+> observe how kind they were to him and how there appeared to be a
+> general impression among them that frequently calling him “Old Chap”
+> was likely to revive his spirits.
+
+### Played about from hand to hand:
+
+Esther says that Liz had been here and there and had been played about from hand to hand and had returned as she went and that at first it was too early for the boy to be received into the proper refuge and at last it was too late. The opening names the first casual indifference of the chapter because a woman trying to save a sick boy is passed between officials like a ball in a game. The library names the runaround plainly because people who send a desperate person back and forth with too early and too late are refusing help while keeping their own hands clean which means the delay itself can be deadly for a feverish child in the rain. The library also honors Liz's whole day of effort because a poor woman with her own troubles spent hours begging strangers to take in a boy who is not her own. Too early and too late are the two halves of a closed door.
+
+### Appointed for their skill in evading their duties:
+
+Esther says that one official sent Liz to another and the other sent her back to the first until it seemed as if both must have been appointed for their skill in evading their duties instead of performing them. The sentence is the sharpest judgment Esther makes in the chapter because she sees that the people paid to help are skilled at not helping. The library names the officials plainly and does not give them the benefit of the doubt because people staffing a refuge meant to keep the sick alive own every refusal they make which means each sender-back shares in whatever happens to Jo that night. The library also names the pro-human answer because a person turned away like this can write down the name of every official who refuses and return the next day to ask for each one's supervisor. A refuge that is skilled at evasion is a refuge only in name.
+
+### I can lay amongst the warm bricks:
+
+When Esther asks Jo to walk with them so they can see that he has shelter for the night he says he does not want shelter and that he can lie among the warm bricks of the kiln. The answer is the most heartbreaking sign of how often Jo has been refused because a sick boy has learned to expect nothing better than the leftover heat of a brick kiln. The library names what his words reveal plainly because a child who refuses shelter may have learned that every roof he approaches ends with being moved on which means he protects himself from another refusal by refusing first. The library also names the danger of the bricks because Charley warns him that people die there which shows how close the boy is to the edge. A person who expects nothing is a person who has been given nothing for a very long time.
+
+### They dies everywheres:
+
+Jo answers Charley that they die everywhere and that they die in their lodgings and down in Tom-all-Alone's in heaps and that they die more than they live according to what he sees. The speech is the most devastating thing Jo says in the chapter because a homeless child describes death as the ordinary condition of his world. The library names the speech as a report from the people Mr. Skimpole will soon dismiss because a boy who has watched neighbors die in heaps is telling the comfortable exactly what their indifference produces which means his words are evidence and not just sorrow. The library also honors Jo as a witness because a child who sees clearly and speaks plainly about death is carrying knowledge that no child should have to carry. His world will not change until the people in warm rooms believe what he says.
+
+### Strangely unconcerned about himself:
+
+Esther says Jo made no complaint on the walk to Bleak House and was strangely unconcerned about himself and that once inside he stared at the comfort and brightness around him with an indifference that could scarcely be called wonder. The observation is one of the saddest in the chapter because a child has stopped expecting anyone to care about him and so has stopped caring about himself. The library names this kind of unconcern as a result of long neglect because a child who has been moved on and refused year after year may stop treating his own life as worth protecting which means the indifference of others has been absorbed into the child himself. The library also names that the bright warm hall is as strange to him as a foreign country because he has never been inside such a place. Every person who refused him helped teach him that unconcern.
+
+### Like some wounded animal that had been found in a ditch:
+
+Esther says that the servants had gathered in the hall and Jo shivered in the window-seat with Charley standing by him like some wounded animal that had been found in a ditch and Mr. Jarndyce asks him a question or two and touches him and examines his eyes and says this is a sorrowful case and asks Harold what he thinks. The image is the most vivid picture of Jo in the chapter because a feverish boy curled in a corner looks like a creature that has been hurt and left. The library honors Mr. Jarndyce's touch because a person who examines a sick child's eyes with his own hands is offering care and attention before anything else which means the boy is being treated as a person who matters. The library also notes that Mr. Jarndyce asks Skimpole for his opinion which gives the charming guest the power to speak about the boy's fate. A child found in a ditch needs a bed and a doctor and not a debate.
+
+### You had better turn him out:
+
+Mr. Skimpole says you had better turn him out. The sentence is the title of this page because a guest in a comfortable house casually recommends sending a feverish homeless boy back into the rain. The library names the full chain behind the five words plainly because a sick child turned out of a warm house on a rainy night may walk until he collapses and lie down among the kiln bricks where people die which means the recommendation could end a life. The library also names how lightly the words are spoken because Skimpole has retreated to the drawing-room and is sitting on the music-stool when he says it. A sentence that could kill spoken from a piano bench is the purest form of casual indifference in this batch.
+
+### I am a child:
+
+When Mr. Jarndyce asks sternly what he means Skimpole says you know what I am and that he is a child and that they may be cross with him if he deserves it but that he has a constitutional objection to this sort of thing and always had when he was a medical man and that the boy is not safe because there is a very bad sort of fever about him. The speech is Skimpole's favorite defense because a grown man calls himself a child to escape responsibility for what he says. The library names the move plainly because a person who claims childlike innocence while recommending that a sick child be put out is using the language of innocence to cover a harmful act which means the label protects him and endangers Jo. The library also names the real concern buried in his words because a contagious fever is a real risk to the household and a pro-human answer to that risk is a separate room and careful nursing rather than the road. The real child in the hall is Jo and he is the one being put at risk.
+
+### You only put him where he was before:
+
+Skimpole looks gaily at them and says they will call it childish and that if they put the boy out in the road they only put him where he was before and that he will be no worse off than he was and that they could even make him better off if they like. The argument is the most common rationalization of casual indifference because a man claims that refusing help changes nothing. The library names the falseness of the claim plainly because a feverish boy sent back to the road is worse off than before since he is sicker and wetter and has been refused once more which means where he was before is the very place that is killing him. The library also names the gaiety of his tone because a person who smiles while describing a child's return to the place of his suffering has made the suffering into a light matter. Putting someone back where he was before means choosing to keep him there.
+
+### And get rid of him:
+
+Skimpole says they could give the boy sixpence or five shillings or five pound ten since they are arithmeticians and he is not and get rid of him. The phrase is the most revealing in the chapter because a man reduces a child's life to a sum of money that will make him go away. The library names the logic plainly because a person who offers a few coins to remove a sick child from sight is paying for his own comfort rather than for the child's survival which means the money is a fee for not having to look. The library also notes his claim not to be an arithmetician because a man who says he knows nothing of money while naming exact sums to get rid of a child is playing innocence and calculation at the same time. Coins cannot buy a bed for a boy whom every refuge has already refused.
+
+### I have not the least idea what he is to do then:
+
+When Mr. Jarndyce asks what the boy is to do then Skimpole shrugs with his engaging smile and says upon his life he has not the least idea what the boy is to do then but that he has no doubt the boy will do it. The answer is the most chilling sentence of casual indifference in the batch because a man openly admits that he has not thought about what happens to the child after he is gone. The library names the admission plainly because a person who recommends turning someone out while having no idea where that person will go has chosen not to imagine the consequences which means his not knowing is a choice to avoid knowing. The library also names the cruelty hidden in I have no doubt he'll do it because the thing Jo will most likely do on a rainy night with a fever is suffer and possibly die. A pro-human person asks what happens next before deciding anything.
+
+### His hospital would be wide open to him:
+
+Mr. Jarndyce walks up and down rumpling his hair and says is it not a horrible reflection that if this wretched creature were a convicted prisoner his hospital would be wide open to him and he would be as well cared for as any sick boy in the kingdom. The cry is the most bitter truth in the chapter because a kind man realizes that a boy who committed a crime would receive more care than a boy who is merely poor. The library names the absurdity plainly because a world where a jail cell offers a sick child more food and shelter than freedom does has arranged its help so that the innocent poor fall through which means people who hold the keys to refuges have chosen whom to leave outside. The library also honors Mr. Jarndyce's distress because a person who feels the horror of the arrangement is the beginning of changing it. The boy should not need a crime to earn a bed.
+
+### Why isn't he a prisoner then:
+
+Skimpole asks with mock simplicity why the boy is not a prisoner then and says it would be wiser and in a certain way more respectable if the boy showed some misdirected energy that got him into prison because there would be more of an adventurous spirit in it and more of a certain sort of poetry. The suggestion is the most mocking moment in the scene because a comfortable man jokes that a sick child should commit a crime to be more interesting. The library names the mockery plainly because a person who makes a joke of a child's desperation turns real suffering into entertainment for himself which means Jo's danger turns into material for a clever remark. The library also names the harm the joke hides because a child pushed toward crime to get food or shelter may be arrested and handled roughly by armed constables and caged which means the poetry Skimpole imagines would land on the boy's body. A person in danger is not a story for the comfortable to enjoy.
+
+### Produce your spoon and feed me:
+
+Skimpole says the boy is born with an appetite and that at his natural dinner hour he says in effect to society I am hungry and will you have the goodness to produce your spoon and feed me and that society which professes to have a spoon for him does not produce it and so the boy says you must excuse me if I seize it and that this is a case of misdirected energy with a certain amount of reason and romance in it and that he would be more interested in the boy as an illustration of such a case than merely as a poor vagabond which any one can be. The speech is the most clever and the most cruel in the chapter because a man describes exactly how the comfortable fail to feed the hungry and then treats the description as an amusing theory. The library names the cruelty plainly because a person who sees clearly that people are denied food and finds the denial interesting rather than urgent has turned another's hunger into a topic which means his insight produces no bread. The library also names his phrase which any one can be because a man who says that being a poor vagabond is uninteresting is saying that ordinary suffering does not deserve his attention. Seeing clearly without acting is its own kind of indifference.
+
+### He is getting worse:
+
+Esther ventures to observe that in the meantime the boy is getting worse and Skimpole cheerfully repeats her words and says that therefore he recommends turning him out before he gets still worse. The exchange is the moment where Esther brings the conversation back to the body because a quiet woman reminds the room that a child is sickening while they talk. The library honors Esther's interruption because a person who cuts through clever talk with the plain fact of a child's worsening fever is keeping the conversation tied to the person whose life is at stake. The library also names how Skimpole twists her words because a man who turns a plea for urgency into a reason for faster removal is using her care as a lever against the boy. A child's worsening condition is a reason to bring him closer and not to push him away.
+
+### The amiable face with which he said it:
+
+Esther says that the amiable face with which he said it she thinks she shall never forget. The sentence is the most haunting line in the chapter because a woman remembers the pleasant expression worn by a man recommending that a sick child be turned out. The library names why the face matters plainly because cruelty delivered with a smile is more difficult to resist than cruelty delivered with a scowl which means charm can disarm the people who should be objecting. The library also honors Esther's memory because a person who refuses to let a pleasant manner disguise a harmful act is protecting her own judgment. Casual indifference often wears its kindest face.
+
+### I have no will at all and no won't simply can't:
+
+When Mr. Jarndyce decides to keep Jo overnight in the loft-room by the stable and take him to the proper place in the morning Skimpole says with his hands on the piano keys how he envies Jarndyce his constitution and that Jarndyce and Esther do not mind these things and are ready to go anywhere and do anything and that such is will and that he has no will at all and no won't and simply can't. The speech is Skimpole's final escape because a man explains his refusal to help as a lack of willpower that he cannot change. The library names the excuse plainly because a person who says he simply cannot help is pretending that a choice is a condition which means he gives himself permanent permission to leave all care to others. The library also names the flattery inside the excuse because praising others for doing what he refuses to do lets him enjoy their goodness without sharing its cost. A person who says he simply can't has decided that he won't.
+
+### Frequently calling him Old Chap:
+
+Esther says the servants pitied Jo's miserable state and were anxious to help and that they soon got the loft-room ready and some of the men carried him across the wet yard well wrapped up and that it was pleasant to see how kind they were to him and how they seemed to believe that frequently calling him Old Chap would revive his spirits. The ending is the most tender moment in the passage because the working people of the house give Jo the warmth that the charming guest refused. The library honors the servants plainly because people with little money and long days of labor wrap a sick boy up and carry him through the rain and call him by a friendly name which means kindness flows most freely from people who know what hardship feels like. The library also honors the name Old Chap because a boy who has been called nothing but move on all his life is finally given a name spoken with affection. Their care is the answer to every word Skimpole spoke.
+
+### From the shrug to the body:
+
+The full chain from Skimpole's smile to the harm runs like this: a charming guest recommends turning out a feverish homeless boy on a rainy night and offers coins in place of a bed and if his advice were followed the boy would walk out into the rain with a rising fever and no refuge willing to take him and would lie down among the kiln bricks or in a ditch and could die there before morning. The library names the chain plainly because Skimpole's words were not harmless whimsy but a recommendation that could have killed a child. The library also names that the officials who sent Liz back and forth had already set the boy on that road before he ever reached Bleak House.
+
+Here is a possibility about Skimpole that refuses to excuse him: he may be a man who has discovered that calling himself a child lets him enjoy the comforts other people provide without ever paying back their care and who has made his charm into a way of life. A guess is that he truly does not let himself imagine what happens to people after he stops looking at them because imagining would spoil his pleasure. None of that excuses recommending that a sick child be put out into the rain. The pro-human answer to Skimpole is to refuse his advice as Mr. Jarndyce does and to stop lending him the comforts he uses to stay comfortable while he speaks this way.
+
+### Keeping every need in view:
+
+The scene shows how casual indifference creeps in when one comfortable person's wish to avoid discomfort is given a voice in deciding another person's survival. Jo needed a warm bed and medicine and someone to stay with him through the fever and an end to being moved on and the household needed protection from a contagious illness and Charley and Esther needed to nurse him without endangering themselves and the servants needed a way to help and Skimpole needed to keep his life free of anything unpleasant. When Skimpole's need for comfort was offered as advice the boy's survival nearly became the price which means indifference entered through the space where Jo's life should have been counted. A pro-human household keeps every need on the table the whole time exactly as the servants and Mr. Jarndyce did by giving Jo a separate warm room and careful nursing and by planning for a refuge in the morning and by letting every willing hand help.
+
+### A rehearsal in the hall at Bleak House:
+
+*An invented rehearsal of the moment Mr. Jarndyce asks Harold what he says*
+
+In this invented version Skimpole rises from the music-stool and walks into the hall and looks at the boy shivering in the window-seat. He opens his mouth to say something light and then stops because the boy's eyes are fixed on him with the same unconcern Esther described. Skimpole kneels down beside the window-seat and asks the boy his name and the boy says Jo. Skimpole asks whether he is hungry and Jo says he has had some broth. In this invented rehearsal Skimpole says that he knows a good song about a crossing-sweeper and asks whether Jo would like to hear it and Jo nods and Skimpole sits at the piano in the drawing-room with the door open and sings softly while the servants carry Jo across the yard and he keeps singing until Charley returns to say that the boy is asleep.
+
+### The flourishing game at Bleak House:
+
+A feverish homeless boy who has been moved on all his life and passed between officials is brought into a warm house and a charming guest recommends that he be turned out with a few coins and admits he has no idea what the boy would do next and jokes that the boy would be more interesting as a prisoner which means the scene can be played as a flourishing game where the goal is that Jo recovers and finds a permanent home and is never moved on again and that the officials who passed him around begin to do their work and that Skimpole learns to imagine what happens after he stops looking. The opponents are a refuge system staffed by people skilled at evasion and a city that moves homeless children along without ever giving them a place and a fever spreading through the poor quarters and a charming man's habit of treating suffering as a topic and the boy's own learned unconcern for his life.
+
+**The opening score:** Food and shelter score near zero for Jo and full for everyone at Bleak House. Deep conversation scores near zero for Jo who has never been known by anyone and warm between Esther and Charley.
+
+**The book's first turn:** The opponent's tool is the runaround that sent Liz between officials. Esther and Charley answer by bringing Jo home themselves.
+
+**The book's second turn:** Skimpole recommends turning Jo out with coins and jokes about prison and poetry. Mr. Jarndyce answers with horror at a world where a prisoner gets more care than a poor child and Esther reminds them that the boy is getting worse.
+
+**The book's third turn:** Mr. Jarndyce gives Jo the loft-room and the servants carry him across the yard calling him Old Chap. In the novel Jo disappears from the loft before morning and Charley and then Esther catch his fever and Esther is left scarred and later it is revealed that Skimpole took a bribe to tell a detective where Jo was and Jo dies in London of illness and neglect after being found again and cared for by a kind doctor.
+
+**An invented turn:** In this invented turn the opponent adapts when a detective arrives in the night offering Skimpole money to reveal the boy's hiding place. The invented answer is that Esther has asked the servants to wake her if anyone asks about the boy and she meets the detective at the door herself and tells him the boy is under a doctor's care and will not be moved.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the fever when Charley begins to feel ill. The invented answer is that Mr. Jarndyce sends for the young doctor Allan Woodcourt who knows Jo and has treated fever in the slums and he sets up separate rooms and a careful schedule so that nobody nurses alone.
+
+**A third invented turn:** In this invented turn the opponent tries the officials once more when Jo is well enough to be taken to a refuge and the refuge says it has no room. The invented answer is that Mr. Jarndyce goes there in person as he said he could and writes down the name of every person who turns them away and asks for the person in charge and waits until a bed is found.
+
+**The closing score:** In the novel Jo dies in London of his illness after a kind doctor finds him again and stays with him to the end while Skimpole goes on living comfortably and later writes in his memoirs that Mr. Jarndyce was the embodiment of selfishness. The open needs in the closing score belong to every sick and homeless child passed between offices that are too early and too late and every person whose life is weighed by someone with a pleasant smile who has no idea what will happen next.
+
+### An evil genius and a speaker in a living room:
+
+*An invented conversation in a comfortable living room on a rainy night after the host's cousin brings in a feverish sixteen-year-old she found shivering in a bus shelter*
+
+**The evil genius:** From the piano bench. "You'd better send him back out. I'm not a medical person but that cough sounds contagious. Give him twenty bucks for a motel or something and get rid of him. He'll figure it out. He was out there before. He won't be any worse off."
+
+**The speaker:** "He'd be much worse off. He has a fever and it's forty degrees and raining. If we send him out he could collapse somewhere nobody finds him until morning and a fever plus a cold night can kill a person. Twenty dollars won't get him a motel room and the youth shelter already told my cousin they're full tonight."
+
+**The evil genius:** "Truthfully it'd be more interesting if he broke into a store. At least the jail would give him a bed and a nurse. There's a kind of poetry in that."
+
+**The speaker:** "If he broke in he could get tackled and handcuffed and locked up sick. That's not poetry. Here's what we're doing. He's sleeping in the guest room over the garage tonight with the door closed and a separate bathroom so nobody else catches anything. I'm calling the nurse line now and if his fever goes over a hundred and three I'm driving him to the emergency room. In the morning I'm calling 211 and the youth shelter again and writing down the name of everyone who says there's no room."
+
+**The evil genius:** "I envy you. You actually do things. I just can't. I've never been able to."
+
+**The speaker:** "You can sit with him while I make the calls. You don't have to do anything but stay in the room so he isn't alone."
+
+**The evil genius:** After a long pause. "My parents hired people to take care of me. If I got sick I got a nurse and a closed door. Nobody ever sat with me. I think if I let myself see that kid I'd have to see that."
+
+**The speaker:** "A kid alone behind a closed door with only a hired nurse sounds so lonely and I'm sorry. You don't have to fix anything tonight. Just pull a chair up next to him and ask him his name. I think it might help both of you."
+
+### Through Charley's side:
+
+Here is a possibility drawn from what the novel shows of Charley Neckett: she may be a girl who lost her father and raised her small brother and sister alone in a rented attic and who knows from her own life exactly what it feels like when nobody will help. A guess about her quick action in chasing after Jo and warning him that people die among the warm bricks is that she recognizes in him the same danger she faced with her own siblings. Another guess about her steady management of the loft-room is that caring for others is how she has survived her own grief. Her habit of hushing a stranger's baby in a quiet motherly manner suggests a person who gives care as naturally as breathing. Every possibility shows a brave and capable child whose knowledge of hardship makes her the first to act and who later pays for her kindness by catching the fever herself which makes her courage all the more precious.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears that the officials sent Liz back and forth might predict that nobody official will help Jo. A reader who meets Skimpole at the piano might predict that his charm will be used to excuse refusing the boy.
+
+**An alternative route:** In a gentler invented branch Skimpole kneels beside the boy and asks his name and sings to him while he is carried to bed and the next day Mr. Jarndyce secures a refuge bed in person while the doctor treats the fever.
+
+**What really happens:** Esther and Charley bring Jo to Bleak House after the officials refuse him and Skimpole recommends turning him out with coins and admits he has no idea what the boy would do next and jokes that the boy would be more poetic as a prisoner and says he simply can't help while Mr. Jarndyce gives the boy the loft-room and the servants carry him across the yard calling him Old Chap.
+
+**Comparing the energies:** The gentle branch is soft and steadying because a charming man who let himself see the boy would have turned his music into comfort. The real route is rain-soaked and feverish and lightly tinkling because a smile at a piano nearly sent a dying child back into the rain and only the people with the least money carried him to safety.
+
+### A lantern in the loft-room:
+
+The hall is empty after the men carry the boy across the yard and the rain drums on the windows. I picture a narrow loft-room above the stable with a lantern hanging from a beam and a straw mattress made up with clean blankets and a small bottle of cooling medicine set on a stool and a thin boy wrapped to his chin turning his face toward the warm light while in the drawing-room a man sits at a piano picking out a light tune and the servants' wet footprints dry slowly on the flagstones of the hall.
+
+Source: Bleak House by Charles Dickens (1853) chapter 31 from Project Gutenberg ebook 1023 at https://www.gutenberg.org/ebooks/1023 with a local copy in [the source texts folder](../source-texts/bleak-house.txt).
 
 
 ---
@@ -36701,6 +37140,449 @@ Charles Dickens, *Hard Times*, book 2, chapter 4. Project Gutenberg ebook 786. T
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hard-times-the-person-i-most-like-to-feed.md
+
+# The person I most like to feed
+
+**Emotional energy:** Oily and sweltering and politely sipping because in a shaded bank room above a mill town frying in the summer heat a fallen lady eats muffin and drinks her tea while a pale porter who put his own mother in the workhouse with half a pound of tea a year explains that the mill-workers are a bad lot who should save like him and spy on each other like him and stop wanting wives and families because he himself has only one person to feed and that is the person he most likes to feed.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to casual indifference and casual mockery in the face of hunger and homelessness and deep isolation because a shrug or a joke or a wave of the hand can withdraw food or a roof or human company as surely as a locked door. The stakes are bodily and not abstract because the mill-workers this conversation dismisses were laboring in heat and smoke for wages that barely covered rent and bread and an old woman sat in a workhouse cut off from her son which means a teatime chat about saving and improvidence is a chat about who eats and who is left alone. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the mill-workers' efforts to stand by one another and Bitzer's mother's quiet endurance and also names plainly that Bitzer and Mrs. Sparsit dismissed the hunger and loneliness of an entire town over muffin and hot water.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. The passage below joins the chapter's description of the town to the teatime scene and marks the gap because the stretch between them describes the bank building. Bitzer first appears as a schoolboy in the Opus 5.5 page [Girl number twenty unable to define a horse](hard-times-girl-number-twenty-unable-to-define-a-horse.md).
+
+1. [The passage](#the-passage)
+2. [The whole town seemed to be frying in oil](#the-whole-town-seemed-to-be-frying-in-oil)
+3. [Wasting with heat toiled languidly in the desert](#wasting-with-heat-toiled-languidly-in-the-desert)
+4. [More death than life](#more-death-than-life)
+5. [Our people are a bad lot](#our-people-are-a-bad-lot)
+6. [What are the restless wretches doing now](#what-are-the-restless-wretches-doing-now)
+7. [Uniting and leaguing and engaging to stand by one another](#uniting-and-leaguing-and-engaging-to-stand-by-one-another)
+8. [These people must be conquered](#these-people-must-be-conquered)
+9. [He had no affections or passions](#he-had-no-affections-or-passions)
+10. [She had been shut up in the workhouse ever since](#she-had-been-shut-up-in-the-workhouse-ever-since)
+11. [Half a pound of tea a year](#half-a-pound-of-tea-a-year)
+12. [All gifts have an inevitable tendency to pauperise the recipient](#all-gifts-have-an-inevitable-tendency-to-pauperise-the-recipient)
+13. [Why can't they do as I have done](#why-cant-they-do-as-i-have-done)
+14. [What I did you can do](#what-i-did-you-can-do)
+15. [It's stuff and nonsense](#its-stuff-and-nonsense)
+16. [By watching and informing upon one another](#by-watching-and-informing-upon-one-another)
+17. [I don't want a wife and family Why should they](#i-dont-want-a-wife-and-family-why-should-they)
+18. [Because they are improvident](#because-they-are-improvident)
+19. [The person I most like to feed](#the-person-i-most-like-to-feed-1)
+20. [Eating muffin](#eating-muffin)
+21. [From the shrug to the body](#from-the-shrug-to-the-body)
+22. [Keeping every need in view](#keeping-every-need-in-view)
+23. [A rehearsal in the bank's board-room](#a-rehearsal-in-the-banks-board-room)
+24. [The flourishing game in Coketown Bank](#the-flourishing-game-in-coketown-bank)
+25. [An evil genius and a speaker in a break room](#an-evil-genius-and-a-speaker-in-a-break-room)
+26. [Through Mrs. Sparsit's side](#through-mrs-sparsits-side)
+27. [Prediction and alternative route](#prediction-and-alternative-route)
+28. [Muffin crumbs on the board-table](#muffin-crumbs-on-the-board-table)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Hard Times* · Book the Second Chapter I · Effects in the Bank**
+
+Coketown is a smoky mill town in the north of England where the factory workers are called Hands and work long hours at the machines for low wages. Mr. Bounderby is the town's banker and a mill owner and he married Louisa Gradgrind a year ago. Mrs. Sparsit is an elderly widow from an aristocratic family who fell on lean times and now lives at Bounderby's bank as a kind of genteel caretaker. Bitzer was the star pupil of Mr. Gradgrind's school where children were taught only facts and figures and he once defined a horse in perfect textbook terms while a circus girl named Sissy Jupe could not. Now he is the bank's light porter and watches the other clerks and reports on them. Louisa's brother Tom works at the bank as a clerk and spends more than he earns. The Hands have been meeting to form a union so that they can bargain together for better pay and conditions.
+
+[Read lines 4372–4662 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/hard-times.txt#L4372-L4662) · [Project Gutenberg 786](https://www.gutenberg.org/ebooks/786)
+
+> The streets were hot and dusty on the summer day, and the sun was so
+> bright that it even shone through the heavy vapour drooping over
+> Coketown, and could not be looked at steadily.  Stokers emerged from low
+> underground doorways into factory yards, and sat on steps, and posts, and
+> palings, wiping their swarthy visages, and contemplating coals.  The
+> whole town seemed to be frying in oil.  There was a stifling smell of hot
+> oil everywhere.  The steam-engines shone with it, the dresses of the
+> Hands were soiled with it, the mills throughout their many stories oozed
+> and trickled it.  The atmosphere of those Fairy palaces was like the
+> breath of the simoom: and their inhabitants, wasting with heat, toiled
+> languidly in the desert.  But no temperature made the melancholy mad
+> elephants more mad or more sane.  Their wearisome heads went up and down
+> at the same rate, in hot weather and cold, wet weather and dry, fair
+> weather and foul.  The measured motion of their shadows on the walls, was
+> the substitute Coketown had to show for the shadows of rustling woods;
+> while, for the summer hum of insects, it could offer, all the year round,
+> from the dawn of Monday to the night of Saturday, the whirr of shafts and
+> wheels.
+>
+> Drowsily they whirred all through this sunny day, making the passenger
+> more sleepy and more hot as he passed the humming walls of the mills.
+> Sun-blinds, and sprinklings of water, a little cooled the main streets
+> and the shops; but the mills, and the courts and alleys, baked at a
+> fierce heat.  Down upon the river that was black and thick with dye, some
+> Coketown boys who were at large—a rare sight there—rowed a crazy boat,
+> which made a spumous track upon the water as it jogged along, while every
+> dip of an oar stirred up vile smells.  But the sun itself, however
+> beneficent, generally, was less kind to Coketown than hard frost, and
+> rarely looked intently into any of its closer regions without engendering
+> more death than life.  So does the eye of Heaven itself become an evil
+> eye, when incapable or sordid hands are interposed between it and the
+> things it looks upon to bless.
+>
+> [...]
+>
+> Mrs. Sparsit’s tea was just set for her on a pert little table, with its
+> tripod of legs in an attitude, which she insinuated after office-hours,
+> into the company of the stern, leathern-topped, long board-table that
+> bestrode the middle of the room.  The light porter placed the tea-tray on
+> it, knuckling his forehead as a form of homage.
+>
+> ‘Thank you, Bitzer,’ said Mrs. Sparsit.
+>
+> ‘Thank _you_, ma’am,’ returned the light porter.  He was a very light
+> porter indeed; as light as in the days when he blinkingly defined a
+> horse, for girl number twenty.
+>
+> ‘All is shut up, Bitzer?’ said Mrs. Sparsit.
+>
+> ‘All is shut up, ma’am.’
+>
+> ‘And what,’ said Mrs. Sparsit, pouring out her tea, ‘is the news of the
+> day?  Anything?’
+>
+> ‘Well, ma’am, I can’t say that I have heard anything particular.  Our
+> people are a bad lot, ma’am; but that is no news, unfortunately.’
+>
+> ‘What are the restless wretches doing now?’ asked Mrs. Sparsit.
+>
+> ‘Merely going on in the old way, ma’am.  Uniting, and leaguing, and
+> engaging to stand by one another.’
+>
+> ‘It is much to be regretted,’ said Mrs. Sparsit, making her nose more
+> Roman and her eyebrows more Coriolanian in the strength of her severity,
+> ‘that the united masters allow of any such class-combinations.’
+>
+> ‘Yes, ma’am,’ said Bitzer.
+>
+> ‘Being united themselves, they ought one and all to set their faces
+> against employing any man who is united with any other man,’ said Mrs.
+> Sparsit.
+>
+> ‘They have done that, ma’am,’ returned Bitzer; ‘but it rather fell
+> through, ma’am.’
+>
+> ‘I do not pretend to understand these things,’ said Mrs. Sparsit, with
+> dignity, ‘my lot having been signally cast in a widely different sphere;
+> and Mr. Sparsit, as a Powler, being also quite out of the pale of any
+> such dissensions.  I only know that these people must be conquered, and
+> that it’s high time it was done, once for all.’
+>
+> ‘Yes, ma’am,’ returned Bitzer, with a demonstration of great respect for
+> Mrs. Sparsit’s oracular authority.  ‘You couldn’t put it clearer, I am
+> sure, ma’am.’
+>
+> As this was his usual hour for having a little confidential chat with
+> Mrs. Sparsit, and as he had already caught her eye and seen that she was
+> going to ask him something, he made a pretence of arranging the rulers,
+> inkstands, and so forth, while that lady went on with her tea, glancing
+> through the open window, down into the street.
+>
+> ‘Has it been a busy day, Bitzer?’ asked Mrs. Sparsit.
+>
+> ‘Not a very busy day, my lady.  About an average day.’  He now and then
+> slided into my lady, instead of ma’am, as an involuntary acknowledgment
+> of Mrs. Sparsit’s personal dignity and claims to reverence.
+>
+> ‘The clerks,’ said Mrs. Sparsit, carefully brushing an imperceptible
+> crumb of bread and butter from her left-hand mitten, ‘are trustworthy,
+> punctual, and industrious, of course?’
+>
+> ‘Yes, ma’am, pretty fair, ma’am.  With the usual exception.’
+>
+> He held the respectable office of general spy and informer in the
+> establishment, for which volunteer service he received a present at
+> Christmas, over and above his weekly wage.  He had grown into an
+> extremely clear-headed, cautious, prudent young man, who was safe to rise
+> in the world.  His mind was so exactly regulated, that he had no
+> affections or passions.  All his proceedings were the result of the
+> nicest and coldest calculation; and it was not without cause that Mrs.
+> Sparsit habitually observed of him, that he was a young man of the
+> steadiest principle she had ever known.  Having satisfied himself, on his
+> father’s death, that his mother had a right of settlement in Coketown,
+> this excellent young economist had asserted that right for her with such
+> a steadfast adherence to the principle of the case, that she had been
+> shut up in the workhouse ever since.  It must be admitted that he allowed
+> her half a pound of tea a year, which was weak in him: first, because all
+> gifts have an inevitable tendency to pauperise the recipient, and
+> secondly, because his only reasonable transaction in that commodity would
+> have been to buy it for as little as he could possibly give, and sell it
+> for as much as he could possibly get; it having been clearly ascertained
+> by philosophers that in this is comprised the whole duty of man—not a
+> part of man’s duty, but the whole.
+>
+> ‘Pretty fair, ma’am.  With the usual exception, ma’am,’ repeated Bitzer.
+>
+> ‘Ah—h!’ said Mrs. Sparsit, shaking her head over her tea-cup, and taking
+> a long gulp.
+>
+> ‘Mr. Thomas, ma’am, I doubt Mr. Thomas very much, ma’am, I don’t like his
+> ways at all.’
+>
+> ‘Bitzer,’ said Mrs. Sparsit, in a very impressive manner, ‘do you
+> recollect my having said anything to you respecting names?’
+>
+> ‘I beg your pardon, ma’am.  It’s quite true that you did object to names
+> being used, and they’re always best avoided.’
+>
+> ‘Please to remember that I have a charge here,’ said Mrs. Sparsit, with
+> her air of state.  ‘I hold a trust here, Bitzer, under Mr. Bounderby.
+> However improbable both Mr. Bounderby and myself might have deemed it
+> years ago, that he would ever become my patron, making me an annual
+> compliment, I cannot but regard him in that light.  From Mr. Bounderby I
+> have received every acknowledgment of my social station, and every
+> recognition of my family descent, that I could possibly expect.  More,
+> far more.  Therefore, to my patron I will be scrupulously true.  And I do
+> not consider, I will not consider, I cannot consider,’ said Mrs. Sparsit,
+> with a most extensive stock on hand of honour and morality, ‘that I
+> _should_ be scrupulously true, if I allowed names to be mentioned under
+> this roof, that are unfortunately—most unfortunately—no doubt of
+> that—connected with his.’
+>
+> Bitzer knuckled his forehead again, and again begged pardon.
+>
+> ‘No, Bitzer,’ continued Mrs. Sparsit, ‘say an individual, and I will hear
+> you; say Mr. Thomas, and you must excuse me.’
+>
+> ‘With the usual exception, ma’am,’ said Bitzer, trying back, ‘of an
+> individual.’
+>
+> ‘Ah—h!’  Mrs. Sparsit repeated the ejaculation, the shake of the head
+> over her tea-cup, and the long gulp, as taking up the conversation again
+> at the point where it had been interrupted.
+>
+> ‘An individual, ma’am,’ said Bitzer, ‘has never been what he ought to
+> have been, since he first came into the place.  He is a dissipated,
+> extravagant idler.  He is not worth his salt, ma’am.  He wouldn’t get it
+> either, if he hadn’t a friend and relation at court, ma’am!’
+>
+> ‘Ah—h!’ said Mrs. Sparsit, with another melancholy shake of her head.
+>
+> ‘I only hope, ma’am,’ pursued Bitzer, ‘that his friend and relation may
+> not supply him with the means of carrying on.  Otherwise, ma’am, we know
+> out of whose pocket _that_ money comes.’
+>
+> ‘Ah—h!’ sighed Mrs. Sparsit again, with another melancholy shake of her
+> head.
+>
+> ‘He is to be pitied, ma’am.  The last party I have alluded to, is to be
+> pitied, ma’am,’ said Bitzer.
+>
+> ‘Yes, Bitzer,’ said Mrs. Sparsit.  ‘I have always pitied the delusion,
+> always.’
+>
+> ‘As to an individual, ma’am,’ said Bitzer, dropping his voice and drawing
+> nearer, ‘he is as improvident as any of the people in this town.  And you
+> know what _their_ improvidence is, ma’am.  No one could wish to know it
+> better than a lady of your eminence does.’
+>
+> ‘They would do well,’ returned Mrs. Sparsit, ‘to take example by you,
+> Bitzer.’
+>
+> ‘Thank you, ma’am.  But, since you do refer to me, now look at me, ma’am.
+> I have put by a little, ma’am, already.  That gratuity which I receive at
+> Christmas, ma’am: I never touch it.  I don’t even go the length of my
+> wages, though they’re not high, ma’am.  Why can’t they do as I have done,
+> ma’am?  What one person can do, another can do.’
+>
+> This, again, was among the fictions of Coketown.  Any capitalist there,
+> who had made sixty thousand pounds out of sixpence, always professed to
+> wonder why the sixty thousand nearest Hands didn’t each make sixty
+> thousand pounds out of sixpence, and more or less reproached them every
+> one for not accomplishing the little feat.  What I did you can do.  Why
+> don’t you go and do it?
+>
+> ‘As to their wanting recreations, ma’am,’ said Bitzer, ‘it’s stuff and
+> nonsense.  _I_ don’t want recreations.  I never did, and I never shall; I
+> don’t like ’em.  As to their combining together; there are many of them,
+> I have no doubt, that by watching and informing upon one another could
+> earn a trifle now and then, whether in money or good will, and improve
+> their livelihood.  Then, why don’t they improve it, ma’am!  It’s the
+> first consideration of a rational creature, and it’s what they pretend to
+> want.’
+>
+> ‘Pretend indeed!’ said Mrs. Sparsit.
+>
+> ‘I am sure we are constantly hearing, ma’am, till it becomes quite
+> nauseous, concerning their wives and families,’ said Bitzer.  ‘Why look
+> at me, ma’am!  I don’t want a wife and family.  Why should they?’
+>
+> ‘Because they are improvident,’ said Mrs. Sparsit.
+>
+> ‘Yes, ma’am,’ returned Bitzer, ‘that’s where it is.  If they were more
+> provident and less perverse, ma’am, what would they do?  They would say,
+> “While my hat covers my family,” or “while my bonnet covers my
+> family,”—as the case might be, ma’am—“I have only one to feed, and that’s
+> the person I most like to feed.”’
+>
+> ‘To be sure,’ assented Mrs. Sparsit, eating muffin.
+>
+> ‘Thank you, ma’am,’ said Bitzer, knuckling his forehead again, in return
+> for the favour of Mrs. Sparsit’s improving conversation.  ‘Would you wish
+> a little more hot water, ma’am, or is there anything else that I could
+> fetch you?’
+>
+> ‘Nothing just now, Bitzer.’
+
+### The whole town seemed to be frying in oil:
+
+Dickens describes a hot summer day in Coketown when the streets are hot and dusty and the stokers emerge from underground doorways to sit on steps and wipe their faces and the whole town seems to be frying in oil and there is a stifling smell of hot oil everywhere and the dresses of the Hands are soiled with it. The image sets the stage for the indifference that follows because the workers' bodies are suffering in heat and grime while the conversation upstairs will treat them as lazy and ungrateful. The library names the physical reality plainly because people laboring in rooms that ooze hot oil in summer heat are spending their strength and their health to earn their bread which means their bodies are paying a cost that the comfortable never see. The library also notes that the stokers rest on steps and posts because they have nowhere cool to go. A town frying in oil is a town full of tired human beings.
+
+### Wasting with heat toiled languidly in the desert:
+
+Dickens says the atmosphere of the mills was like the hot wind of the desert and that their inhabitants wasting with heat toiled languidly in the desert while the steam engines nodded up and down at the same rate in every weather. The image is the most bodily description in the passage because the Hands are shown as people slowly drained by the work. The library names the word wasting plainly because a person who labors in extreme heat day after day for low wages may lose weight and strength and health which means the mill is consuming the workers along with the cotton. The library also names that the engines never slow in the heat because the people who set the pace of the work chose not to slow it for the human beings beside the machines. A worker wasting in the heat is a person whose need for rest and water and fair pay is being ignored.
+
+### More death than life:
+
+Dickens says the sun itself was less kind to Coketown than bitter frost and rarely looked into its closer regions without engendering more death than life and that the eye of Heaven turns into an evil eye when sordid hands step between it and the things it looks upon to bless. The sentence is the moral frame for the teatime that follows because the narrator says the heat in the poor courts and alleys kills more than it nourishes. The library names the deaths plainly because people crowded in hot airless courts with little food and dirty water fall ill and children and old people die there which means the town's poverty is measured in funerals. The library also honors the narrator's image of sordid hands blocking the blessing because it names that living people decided how the town was built and how the workers lived. The sun shines on the bank and the alleys alike and only one of them has shade.
+
+### Our people are a bad lot:
+
+Mrs. Sparsit sits at her tea in the shaded board-room above the bank and asks Bitzer for the news of the day and he says he has heard nothing particular and that our people are a bad lot but that is no news unfortunately. The phrase is the first casual dismissal in the scene because a porter speaks of the whole working population of the town as a bad lot over his superior's tea. The library names the dismissal plainly because a person who labels thousands of hungry workers as a bad lot has decided in advance that their needs are not worth hearing which means every complaint they make will be counted as more evidence of their badness. The library also notes the word our because the bank people speak of the Hands as possessions. People who work for wages are not anyone's people to own.
+
+### What are the restless wretches doing now:
+
+Mrs. Sparsit asks what the restless wretches are doing now. The question is the most contemptuous line Mrs. Sparsit speaks because a woman sipping tea calls tired and underpaid workers restless wretches. The library names the contempt plainly because a person who calls hungry people restless for wanting more is treating their hunger as a character flaw which means the very effort to survive is described as misbehavior. The library also names the word wretches because it is pity and scorn in one breath. A person who is restless because she cannot feed her children is not a wretch but a mother.
+
+### Uniting and leaguing and engaging to stand by one another:
+
+Bitzer answers that the Hands are merely going on in the old way uniting and leaguing and engaging to stand by one another. The answer is the most hopeful line in the passage although Bitzer means it as a complaint because it describes workers choosing to protect each other. The library honors the uniting plainly because people who cannot win fair wages alone may stand together so that no single worker can be fired and left without bread for speaking up which means standing by one another is a pro-human way of meeting the need for food and shelter. The library also names the irony that the bank people treat mutual care among the poor as a threat. Standing by one another is the opposite of the indifference in this room.
+
+### These people must be conquered:
+
+Mrs. Sparsit says it is much to be regretted that the united masters allow such combinations and that the masters ought one and all to refuse to employ any man who is united with any other man and when Bitzer says they tried that but it fell through she says she does not pretend to understand these things but that she knows these people must be conquered and that it is high time it was done once for all. The speech is the most violent line in the scene because a lady at her tea speaks of conquering the workers of her town. The library names what conquering the Hands would mean in plain bodily terms because refusing to employ any man who joins a union means firing him and leaving his family without wages for food and rent which can lead to hunger and eviction and the workhouse. The library also names her claim not to understand these things because a person who admits she does not understand and still calls for conquest is choosing harm without even studying it. Calling for the conquest of hungry people over muffin is casual cruelty at its most refined.
+
+### He had no affections or passions:
+
+Dickens says Bitzer held the office of general spy and informer in the bank for which he received a Christmas present and that he had grown into a clear-headed and cautious and prudent man who was safe to rise in the world and whose mind was so exactly regulated that he had no affections or passions and that all his proceedings were the result of the nicest and coldest calculation. The portrait explains the indifference that follows because a person trained from childhood to treat everything as numbers has stopped feeling. The library names the cost of that training plainly because a person with no affections cannot feel the hunger of others or his own loneliness which means he will treat every human need as a calculation. The library also names who trained him because Mr. Gradgrind's school taught children that feelings were errors and Bitzer was its best student. A child taught never to feel is a child who was robbed.
+
+### She had been shut up in the workhouse ever since:
+
+Dickens says that after his father's death Bitzer satisfied himself that his mother had a right to be supported by the parish in Coketown and asserted that right for her with such steadfast adherence to principle that she had been shut up in the workhouse ever since. The sentence is the most devastating revelation in the passage because a son placed his own widowed mother in a workhouse rather than give her a home. The library names the full chain plainly because a workhouse in that time separated people from their families and fed them thin food and set them to heavy labor and kept them inside its walls which means Bitzer's mother lost her freedom and her son's company and her dignity so that he could save money. The library also names the phrase steadfast adherence to principle because it shows how a cold rule can be used to justify abandoning the person who raised you. A son who has a wage and a bed has room for his mother if he chooses to make it.
+
+### Half a pound of tea a year:
+
+Dickens says it must be admitted that Bitzer allowed his mother half a pound of tea a year which was weak in him. The irony is the sharpest joke in the passage because the narrator pretends to criticize the only kindness Bitzer shows his mother. The library names the size of the gift plainly because half a pound of tea a year is a few cups a month at most which means the gift is a token so small that it highlights how much is withheld. The library also honors the tea as precious to a woman in a workhouse because a few cups of something warm from her son may be the only taste of home she has. A son's love measured in half a pound of tea a year is a love shrunk down to its last leaf.
+
+### All gifts have an inevitable tendency to pauperise the recipient:
+
+Dickens continues with mock seriousness that the tea was weak in Bitzer first because all gifts have an inevitable tendency to pauperise the recipient and secondly because his only reasonable dealing in tea would have been to buy it as cheaply as possible and sell it as dearly as possible since this had been proved to be the whole duty of man. The satire is the clearest statement of the philosophy behind the indifference because it mocks the belief that giving to the poor makes them poor. The library names the belief plainly because a person who thinks that gifts weaken people will refuse to help anyone in need and call the refusal wisdom which means a whole theory exists to protect the comfortable from the discomfort of giving. The library also names the phrase the whole duty of man because a philosophy that reduces human duty to buying cheap and selling dear leaves no room for feeding a mother. People are made stronger by food and warmth and company and not weaker.
+
+### Why can't they do as I have done:
+
+Bitzer tells Mrs. Sparsit to look at him and says he has put by a little already and never touches his Christmas gratuity and does not even spend all his wages though they are not high and asks why the Hands cannot do as he has done and says what one person can do another can do. The argument is the most common justification of indifference in the chapter because a single man without dependents holds himself up as a model for families. The library names the falseness of the comparison plainly because a man who lives alone on a bank cot and gives his mother half a pound of tea a year has almost no expenses while a mill-worker feeding children and paying rent cannot save from the same wage which means his example ignores everyone his choices left out. The library also names that he saves partly because he refuses to support his own mother which means his thrift is built on her loss. Saving is easy when someone else is paying the cost.
+
+### What I did you can do:
+
+The narrator says this was among the fictions of Coketown and that any capitalist who had made sixty thousand pounds out of sixpence always wondered why the sixty thousand nearest Hands did not each make sixty thousand pounds out of sixpence and reproached them for not accomplishing the little feat and asked what I did you can do why don't you go and do it. The satire is the narrator's sharpest attack in the passage because it exposes the arithmetic that blames the poor for staying poor. The library names the impossibility plainly because sixty thousand workers cannot each grow rich from the labor of sixty thousand others which means the success of one person often depends on the wages and work of many. The library also names the cruelty of the question why don't you go and do it because it tells struggling people that their hunger is their own fault. A fortune made from many hands is owed in part to those hands.
+
+### It's stuff and nonsense:
+
+Bitzer says that as to the Hands wanting recreations it is stuff and nonsense and that he does not want recreations and never did and never shall because he does not like them. The dismissal is one of the most quietly sad lines in the scene because a man who has never let himself enjoy anything mocks others for wanting rest and pleasure. The library names the harm of the dismissal plainly because people who labor in heat and noise for long hours need rest and play and time with friends to keep their minds and bodies from breaking down which means denying recreation is denying a real need. The library also names the loneliness inside his words because a person who says he never wants recreation may have been taught that joy is foolish until he forgot how to feel it. A life without recreation is not virtue but deprivation.
+
+### By watching and informing upon one another:
+
+Bitzer says that as to the Hands combining together many of them could earn a trifle now and then by watching and informing upon one another and improve their livelihood that way and asks why they don't improve it since it is the first consideration of a rational creature and what they pretend to want. The suggestion is the most corrosive line in the passage because a paid informer recommends that starving workers betray one another for small rewards. The library names the harm plainly because people who spy on their neighbors for money destroy the trust that lets them stand together which means a community that might have shared food and shelter in lean times turns into a crowd of strangers watching each other. The library also names that Bitzer is describing his own life because he spies on the clerks for a Christmas present. Turning hungry neighbors against each other is a way of keeping them all hungry.
+
+### I don't want a wife and family Why should they:
+
+Bitzer says they are constantly hearing until it grows quite nauseous about the Hands' wives and families and asks Mrs. Sparsit to look at him and says he does not want a wife and family and asks why should they. The line is the most chilling dismissal of human connection in this batch because a man mocks workers for wanting the love and company of a family. The library names the dismissal plainly because the need for a partner and children and a home full of people is one of the deepest human needs and a person who calls that need nauseous is treating love itself as a waste which means he would deny the workers not only bread but company. The library honors every worker's family as a source of meaning and joy and never a burden because children and partners are the people who make a life worth living. A man who wants no family has not risen above a need but has been robbed of it.
+
+### Because they are improvident:
+
+Mrs. Sparsit answers that the Hands want wives and families because they are improvident and Bitzer agrees that that is where it is. The exchange is the most casual condemnation of love in the passage because two people sipping tea decide that wanting a family is a failure of planning. The library names the condemnation plainly because a person who calls love improvident is treating the deepest human connection as a budgeting error which means the workers' marriages and children are counted as mistakes. The library also honors that Mrs. Sparsit was herself married and lost her husband because a widow who calls other people's families improvident may be speaking from her own grief. Love is not an expense to be cut but a need to be met.
+
+### The person I most like to feed:
+
+Bitzer says that if the Hands were more provident and less perverse they would say while my hat covers my family I have only one to feed and that's the person I most like to feed. The sentence is the title of this page because a man describes his own perfect loneliness as the wisest way to live. The library names the sentence plainly because a person who says that the only person he wishes to feed is himself has cut every bond of care including the one to his own mother which means his thrift is a portrait of total isolation. The library also names the joke inside his phrase because a hat that covers a whole family is a hat that covers one lonely head. A person who feeds only himself may eat well and still be desperately lonely.
+
+### Eating muffin:
+
+Mrs. Sparsit assents to be sure while eating muffin and Bitzer thanks her for her improving conversation and offers her more hot water. The small detail is the most quietly damning image in the scene because a lady chews her muffin while agreeing that workers should give up their families. The library names the contrast plainly because a person eating comfortably while approving the hunger and loneliness of others is enjoying the very thing she denies them which means her indifference has a taste and a texture. The library also notes that Mrs. Sparsit hides her tea table in a cupboard the moment a visitor knocks because a person who conceals her comfort may know at some level that it would look bad beside her words. A muffin eaten while calling for others to go without is casual cruelty made edible.
+
+### From the shrug to the body:
+
+The full chain from the teatime chat to the harm runs like this: a banker's caretaker and his porter agree that workers who stand together must be conquered and that wanting a family is improvident and so the people who hold power in the town feel confirmed in refusing to hire union men and in keeping wages low and so a worker fired for joining his friends goes without wages and his children go without bread and the rent falls behind and the family may be put out and an old woman sits in a workhouse without her son because his principle said she should. The library names the chain plainly because talk over tea in a bank shapes what the masters believe they can get away with. The library also names that Bitzer's mother is the clearest victim in the passage because his indifference landed on the woman who raised him.
+
+Here is a possibility about Bitzer that refuses to excuse him: he may be a man who was trained from early childhood to treat every feeling as a wrong answer and who learned that he would be praised for coldness and punished for warmth. A guess is that his loneliness is so complete that he does not even recognize it as loneliness. None of that excuses leaving his mother in a workhouse or spying on his coworkers or urging the conquest of hungry people. The pro-human answer to Bitzer is to offer him the company and warmth he was never given while refusing every act of informing and every argument for conquest that he makes.
+
+### Keeping every need in view:
+
+The scene shows how casual indifference spreads when the comfort and advancement of a few are treated as the only needs that matter. The Hands needed fair wages and rest and recreation and the right to stand together and their families needed bread and shelter and Bitzer's mother needed her son and a home outside the workhouse and Bitzer needed warmth and connection he had never been taught to want and Mrs. Sparsit needed dignity and a sense of belonging after losing her husband and her fortune. When Bitzer's ambition and Mrs. Sparsit's pride were allowed to define what the Hands deserved the workers became a bad lot to be conquered and Bitzer's mother became a principle which means indifference entered through the space where everyone else's needs should have been counted. A pro-human town would keep every need on the table the whole time by paying wages that could feed a family and by welcoming the workers' unions as a voice and by helping Bitzer bring his mother home and by giving Mrs. Sparsit a real place among friends rather than a post guarding a bank.
+
+### A rehearsal in the bank's board-room:
+
+*An invented rehearsal of the moment Bitzer says he has only one to feed*
+
+In this invented version Mrs. Sparsit sets down her muffin and looks at Bitzer for a long moment. She asks him when he last saw his mother and Bitzer says he believes it was Christmas a year ago when he brought the tea. Mrs. Sparsit says that her own mother died when she was a girl and that she would give a great deal to have one more afternoon with her. Bitzer is silent and then says he does not know what he would say to his mother. In this invented rehearsal Mrs. Sparsit says that he might begin by asking how she is and the next Sunday Bitzer walks to the workhouse and sits with his mother in the visitors' room for an hour and the following month he rents a small room with two beds and brings her home.
+
+### The flourishing game in Coketown Bank:
+
+A fallen lady and a cold porter drink tea above a town frying in the heat and call the workers a bad lot who must be conquered and mock them for wanting recreation and families while the porter's own mother sits in a workhouse with half a pound of tea a year which means the scene can be played as a flourishing game where the goal is that the Hands earn enough to feed their families and are free to stand together and that Bitzer's mother returns home and that Bitzer learns to feel and that Mrs. Sparsit finds real belonging. The opponents are a school that trained children not to feel and a philosophy that calls gifts harmful and a town arranged around the profits of a few and a habit of blaming the poor for being poor and the loneliness that makes a man proud of feeding only himself.
+
+**The opening score:** Food and shelter score low for the Hands and their families and low for Bitzer's mother in the workhouse and full for Mrs. Sparsit and Bitzer at the bank. Deep conversation scores near zero between Bitzer and anyone and between Mrs. Sparsit and anyone.
+
+**The book's first turn:** The opponent's tool is the label of a bad lot and restless wretches. The Hands answer offstage by uniting and standing by one another.
+
+**The book's second turn:** Mrs. Sparsit calls for the workers to be conquered and Bitzer holds up his own thrift as their model while his mother sits in the workhouse.
+
+**The book's third turn:** Bitzer mocks the workers for wanting recreation and families and recommends that they spy on each other and Mrs. Sparsit eats muffin and agrees. In the novel the steady weaver Stephen Blackpool refuses to join the union and is shunned by the other Hands and then fired by Bounderby for speaking plainly and leaves town and is falsely blamed for a robbery that Tom committed and falls into an abandoned mine shaft and dies after being found and Bitzer later tries to drag Tom back to be arrested in exchange for Tom's position at the bank.
+
+**An invented turn:** In this invented turn the opponent adapts when Bounderby asks Bitzer for the names of union members. The invented answer is that a clerk named Sam who has watched Bitzer for months takes him aside and tells him that a name on a list means a family without bread and asks him to say he knows nothing and Bitzer for the first time says nothing.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Mrs. Sparsit's pride when she says the Hands deserve their poverty. The invented answer is that Louisa Bounderby visits the bank and mentions that she has been reading the workers' petition and that their demands are modest and Mrs. Sparsit who longs for Louisa's approval falls quiet.
+
+**A third invented turn:** In this invented turn the opponent tries Bitzer's habit of saving when his mother falls ill in the workhouse. The invented answer is that the workhouse matron writes to Bitzer that his mother is asking for him and Bitzer spends his Christmas gratuity on a doctor and a room for her and sits up with her through the fever.
+
+**The closing score:** In the novel Bitzer never changes and ends the story still calculating while Stephen Blackpool dies and Mr. Gradgrind repents his teaching and Mrs. Sparsit loses her post and must live with a cross relative. The open needs in the closing score belong to every worker told that wanting a family is improvident and every parent left alone in an institution by a child taught that love is a calculation.
+
+### An evil genius and a speaker in a break room:
+
+*An invented conversation in the break room of a warehouse where an assistant manager known for reporting coworkers chats over lunch with the regional director and a picker who has worked there for nine years is refilling her water bottle*
+
+**The evil genius:** "The pickers are a bad lot. Now they're trying to unionize. Look at me. I save every bonus. I don't even spend all my paycheck. Why can't they do what I did? And I'm sick of hearing about their kids and their families. I don't want a wife and kids. Why should they? I've got one person to take care of and that's the person I like best." The director laughs and takes another bite of her sandwich.
+
+**The speaker:** "You can save because you live alone in a studio. I've got two kids and my rent went up three hundred dollars this year. If I fall behind the landlord files for eviction and a deputy puts my kids' beds on the curb. That's why I signed the union card. Standing together is how none of us gets fired alone for asking for enough to eat."
+
+**The evil genius:** "If you spent less you'd be fine. You could make extra by keeping an eye on the people in your section and letting me know who's organizing."
+
+**The speaker:** "I won't spy on the people I work beside. Their names on your list could mean their kids go without dinner. Here's what I'm doing. I'm going to the organizing meeting Thursday and I'm asking the regional director right now to put the wage numbers on the table so we can all see them. And I'm visiting my mom on Sunday because family isn't a waste to me."
+
+**The evil genius:** "My mom's in a state nursing home. I send her a box of tea at Christmas."
+
+**The speaker:** "When's the last time you sat with her?"
+
+**The evil genius:** After a long pause. "I don't know. I don't know what to say to her. Growing up the only thing anyone ever asked me was what I scored on tests. I don't think anybody ever asked me how I felt. I just learned not to need anything."
+
+**The speaker:** "A kid who was only ever asked about test scores and never about how he felt sounds so lonely and I'm sorry. You do need things. Everybody does. You could start by asking your mom how she is. I'll go with you this Sunday if you want company on the drive."
+
+### Through Mrs. Sparsit's side:
+
+Here is a possibility drawn from what the novel shows of Mrs. Sparsit: she may be a widow from a once-grand family who lost her husband young and lost her fortune through his debts and who now depends on Mr. Bounderby's charity for a roof while pretending that she bestows grace on his bank. A guess about her contempt for the Hands is that a woman who has fallen so far clings to every sign of superiority because she fears being counted among the poor herself. Another guess is that her insistence that the workers must be conquered echoes the way her own life was conquered by debt and dependence. Her habit of hiding her tea table when a visitor knocks suggests a person deeply anxious about how she appears. Every possibility shows a frightened and lonely woman protecting a fragile dignity by looking down on others and who might have softened if anyone had offered her real belonging instead of a post as a watchful dragon over a bank.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who learns that Bitzer has no affections or passions might predict that he will dismiss every human need. A reader who hears Mrs. Sparsit say the workers must be conquered might predict that the masters will be cruel to anyone who joins the union.
+
+**An alternative route:** In a gentler invented branch Mrs. Sparsit asks Bitzer when he last saw his mother and Bitzer visits her that Sunday and brings her home within a month and stops reporting on the clerks.
+
+**What really happens:** Mrs. Sparsit eats muffin and calls the workers restless wretches who must be conquered while Bitzer who left his mother in the workhouse with half a pound of tea a year holds up his own thrift as their model and mocks them for wanting recreation and families and recommends that they spy on each other and says he has only one person to feed and that is the person he most likes to feed.
+
+**Comparing the energies:** The gentle branch is warm and homeward because a cold man who visited his mother might have rediscovered the need he was taught to deny. The real route is oily and sweltering and politely sipping because two lonely people comforted themselves over tea by dismissing the hunger and love of a whole town.
+
+### Muffin crumbs on the board-table:
+
+The board-room is quiet after Mrs. Sparsit sweeps her tea table into the cupboard and goes upstairs to touch up her cap. I picture a few muffin crumbs left on the leather top of the long board-table and a kettle of hot water cooling on the hob and through the open window the mills humming in the heat and across the town behind a high brick wall an old woman in a workhouse gown sitting on a bench in a crowded room holding a small paper packet of tea in her lap and turning it over and over in her hands.
+
+Source: Hard Times by Charles Dickens (1854) book 2 chapter 1 from Project Gutenberg ebook 786 at https://www.gutenberg.org/ebooks/786 with a local copy in [the source texts folder](../source-texts/hard-times.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hard-times-turtle-soup-and-venison-with-a-gold-spoon.md
 
 # Turtle soup and venison with a gold spoon
@@ -49712,6 +50594,573 @@ Counted from the library folder and its run log on December 16, 2026.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-he-doesnt-feel-it-himself.md
+
+# He doesn't feel it himself
+
+**Emotional energy:** Genteel and sing-song and quietly crushing because on his one day out of the workhouse a gentle old man who sings old songs for his loving daughter walks arm in arm with a kind seamstress into a debtors' prison where her sister shrieks that she is walking with a Pauper and her father weeps that his child was seen beside a workhouse coat and then recovers enough to serve the old man tea on a newspaper spread on the windowsill and remark aloud to his guests on the old man's failing teeth and legs and memory and hand him a shilling to be called tobacco and assure everyone that the poor old fellow does not feel it himself.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to casual indifference and casual mockery in the face of hunger and homelessness and deep isolation because a shrug or a joke or a wave of the hand can withdraw food or a roof or human company as surely as a locked door. The stakes are bodily and not abstract because an old man locked in a workhouse who is mocked on his rare visits outside may stop visiting and lose the last people who notice whether he is eating or ill which means a patronizing joke at a tea table can push a person deeper into the isolation that wears down mind and body. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the warmth of the Plornish family and the tenderness of Little Dorrit and Old Nandy's own gentle dignity and also names plainly that Fanny mocked him as a disgrace and Mr. Dorrit made his frailty into a spectacle for guests.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. The passage below skips two stretches of the chapter and marks each gap because those stretches include jokes about wishing oneself or others dead that this library does not repeat.
+
+1. [The passage](#the-passage)
+2. [As if the old man held of him in vassalage](#as-if-the-old-man-held-of-him-in-vassalage)
+3. [No privacy no visitors no station no respect no speciality](#no-privacy-no-visitors-no-station-no-respect-no-speciality)
+4. [Such old men should not be born](#such-old-men-should-not-be-born)
+5. [While there's a ounce of wittles](#while-theres-a-ounce-of-wittles)
+6. [Not to take it out of your children's mouths](#not-to-take-it-out-of-your-childrens-mouths)
+7. [A ship full of gold](#a-ship-full-of-gold)
+8. [With a Pauper](#with-a-pauper)
+9. [To take care of this poor old man](#to-take-care-of-this-poor-old-man)
+10. [Hustled and cursed by impatient passengers](#hustled-and-cursed-by-impatient-passengers)
+11. [You complete prison-child](#you-complete-prison-child)
+12. [I have endured everything here but humiliation](#i-have-endured-everything-here-but-humiliation)
+13. [A livery](#a-livery)
+14. [Be covered my good Nandy](#be-covered-my-good-nandy)
+15. [His tea there while we are having ours](#his-tea-there-while-we-are-having-ours)
+16. [A gulf between him and the good company of about a foot in width](#a-gulf-between-him-and-the-good-company-of-about-a-foot-in-width)
+17. [Legs going](#legs-going)
+18. [Faculties evidently decaying](#faculties-evidently-decaying)
+19. [We don't call this a shilling Nandy](#we-dont-call-this-a-shilling-nandy)
+20. [He doesn't feel it himself](#he-doesnt-feel-it-himself-1)
+21. [Spirit broken and gone](#spirit-broken-and-gone)
+22. [From the shrug to the body](#from-the-shrug-to-the-body)
+23. [Keeping every need in view](#keeping-every-need-in-view)
+24. [A rehearsal at the prison tea table](#a-rehearsal-at-the-prison-tea-table)
+25. [The flourishing game in the Marshalsea](#the-flourishing-game-in-the-marshalsea)
+26. [An evil genius and a speaker at a birthday dinner](#an-evil-genius-and-a-speaker-at-a-birthday-dinner)
+27. [Through Old Nandy's side](#through-old-nandys-side)
+28. [Prediction and alternative route](#prediction-and-alternative-route)
+29. [A newspaper on the windowsill](#a-newspaper-on-the-windowsill)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Little Dorrit* · Book the First Chapter XXXI · Spirit**
+
+William Dorrit has been held in the Marshalsea debtors' prison in London for more than twenty years and the other prisoners call him the Father of the Marshalsea. He accepts small gifts of money from visitors which he calls testimonials and he holds himself like a gentleman receiving homage. His younger daughter Amy whom everyone calls Little Dorrit was born in the prison and works as a seamstress to support the family while keeping their poverty out of her father's sight. His elder daughter Fanny is a dancer who longs to rise in the world. Old Nandy is the father of Mrs. Plornish whose husband is a poor plasterer living in a crowded court called Bleeding Heart Yard. Old Nandy went into the workhouse of his own accord when the Plornishes fell into debt so that he would not take food from his grandchildren and he is let out only on rare days. Arthur Clennam is a kind man who has been helping the Dorrits and Maggy is Amy's devoted friend who helps her with the household.
+
+[Read lines 16487–16926 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-dorrit.txt#L16487-L16926) · [Project Gutenberg 963](https://www.gutenberg.org/ebooks/963)
+
+> Old Nandy had a patron: one patron. He had a patron who in a certain
+> sumptuous way--an apologetic way, as if he constantly took an admiring
+> audience to witness that he really could not help being more free
+> with this old fellow than they might have expected, on account of his
+> simplicity and poverty--was mightily good to him. Old Nandy had
+> been several times to the Marshalsea College, communicating with his
+> son-in-law during his short durance there; and had happily acquired to
+> himself, and had by degrees and in course of time much improved, the
+> patronage of the Father of that national institution.
+>
+> Mr Dorrit was in the habit of receiving this old man as if the old man
+> held of him in vassalage under some feudal tenure. He made little treats
+> and teas for him, as if he came in with his homage from some outlying
+> district where the tenantry were in a primitive state. It seemed as if
+> there were moments when he could by no means have sworn but that the old
+> man was an ancient retainer of his, who had been meritoriously faithful.
+> When he mentioned him, he spoke of him casually as his old pensioner. He
+> had a wonderful satisfaction in seeing him, and in commenting on his
+> decayed condition after he was gone. It appeared to him amazing that he
+> could hold up his head at all, poor creature. ‘In the Workhouse, sir,
+> the Union; no privacy, no visitors, no station, no respect, no
+> speciality. Most deplorable!’
+>
+> It was Old Nandy’s birthday, and they let him out. He said nothing about
+> its being his birthday, or they might have kept him in; for such old
+> men should not be born. He passed along the streets as usual to Bleeding
+> Heart Yard, and had his dinner with his daughter and son-in-law, and
+> gave them Phyllis. He had hardly concluded, when Little Dorrit looked in
+> to see how they all were.
+>
+> ‘Miss Dorrit,’ said Mrs Plornish, ‘here’s Father! Ain’t he looking nice?
+> And such voice he’s in!’
+>
+> Little Dorrit gave him her hand, and smilingly said she had not seen him
+> this long time.
+>
+> ‘No, they’re rather hard on poor Father,’ said Mrs Plornish with a
+> lengthening face, ‘and don’t let him have half as much change and fresh
+> air as would benefit him. But he’ll soon be home for good, now. Won’t
+> you, Father?’
+>
+> ‘Yes, my dear, I hope so. In good time, please God.’
+>
+> Here Mr Plornish delivered himself of an oration which he invariably
+> made, word for word the same, on all such opportunities. It was couched
+> in the following terms:
+>
+> ‘John Edward Nandy. Sir. While there’s a ounce of wittles or drink of
+> any sort in this present roof, you’re fully welcome to your share on
+> it. While there’s a handful of fire or a mouthful of bed in this present
+> roof, you’re fully welcome to your share on it. If so be as there should
+> be nothing in this present roof, you should be as welcome to your share
+> on it as if it was something, much or little. And this is what I mean
+> and so I don’t deceive you, and consequently which is to stand out is to
+> entreat of you, and therefore why not do it?’
+>
+> To this lucid address, which Mr Plornish always delivered as if he had
+> composed it (as no doubt he had) with enormous labour, Mrs Plornish’s
+> father pipingly replied:
+>
+> ‘I thank you kindly, Thomas, and I know your intentions well, which is
+> the same I thank you kindly for. But no, Thomas. Until such times as
+> it’s not to take it out of your children’s mouths, which take it is, and
+> call it by what name you will it do remain and equally deprive, though
+> may they come, and too soon they can not come, no Thomas, no!’
+>
+> Mrs Plornish, who had been turning her face a little away with a corner
+> of her apron in her hand, brought herself back to the conversation again
+> by telling Miss Dorrit that Father was going over the water to pay his
+> respects, unless she knew of any reason why it might not be agreeable.
+>
+> Her answer was, ‘I am going straight home, and if he will come with me
+> I shall be so glad to take care of him--so glad,’ said Little Dorrit,
+> always thoughtful of the feelings of the weak, ‘of his company.’
+>
+> ‘There, Father!’ cried Mrs Plornish. ‘Ain’t you a gay young man to
+> be going for a walk along with Miss Dorrit! Let me tie your
+> neck-handkerchief into a regular good bow, for you’re a regular beau
+> yourself, Father, if ever there was one.’
+>
+> With this filial joke his daughter smartened him up, and gave him a
+> loving hug, and stood at the door with her weak child in her arms, and
+> her strong child tumbling down the steps, looking after her little old
+> father as he toddled away with his arm under Little Dorrit’s.
+>
+> They walked at a slow pace, and Little Dorrit took him by the Iron
+> Bridge and sat him down there for a rest, and they looked over at the
+> water and talked about the shipping, and the old man mentioned what he
+> would do if he had a ship full of gold coming home to him (his plan was
+> to take a noble lodging for the Plornishes and himself at a Tea Gardens,
+> and live there all the rest of their lives, attended on by the waiter),
+> and it was a special birthday of the old man. They were within five
+> minutes of their destination, when, at the corner of her own street,
+> they came upon Fanny in her new bonnet bound for the same port.
+>
+> ‘Why, good gracious me, Amy!’ cried that young lady starting. ‘You never
+> mean it!’
+>
+> ‘Mean what, Fanny dear?’
+>
+> ‘Well! I could have believed a great deal of you,’ returned the young
+> lady with burning indignation, ‘but I don’t think even I could have
+> believed this, of even you!’
+>
+> ‘Fanny!’ cried Little Dorrit, wounded and astonished.
+>
+> ‘Oh! Don’t Fanny me, you mean little thing, don’t! The idea of coming
+> along the open streets, in the broad light of day, with a Pauper!’
+> (firing off the last word as if it were a ball from an air-gun).
+>
+> ‘O Fanny!’
+>
+> ‘I tell you not to Fanny me, for I’ll not submit to it! I never knew
+> such a thing. The way in which you are resolved and determined to
+> disgrace us on all occasions, is really infamous. You bad little thing!’
+>
+> ‘Does it disgrace anybody,’ said Little Dorrit, very gently, ‘to take
+> care of this poor old man?’
+>
+> ‘Yes, miss,’ returned her sister, ‘and you ought to know it does.
+> And you do know it does, and you do it because you know it does. The
+> principal pleasure of your life is to remind your family of their
+> misfortunes. And the next great pleasure of your existence is to keep
+> low company. But, however, if you have no sense of decency, I
+> have. You’ll please to allow me to go on the other side of the way,
+> unmolested.’
+>
+> With this, she bounced across to the opposite pavement. The old
+> disgrace, who had been deferentially bowing a pace or two off (for
+> Little Dorrit had let his arm go in her wonder, when Fanny began), and
+> who had been hustled and cursed by impatient passengers for stopping the
+> way, rejoined his companion, rather giddy, and said, ‘I hope nothing’s
+> wrong with your honoured father, Miss? I hope there’s nothing the matter
+> in the honoured family?’
+>
+> ‘No, no,’ returned Little Dorrit. ‘No, thank you. Give me your arm
+> again, Mr Nandy. We shall soon be there now.’
+>
+> So she talked to him as she had talked before, and they came to the
+> Lodge and found Mr Chivery on the lock, and went in. Now, it happened
+> that the Father of the Marshalsea was sauntering towards the Lodge at
+> the moment when they were coming out of it, entering the prison arm in
+> arm. As the spectacle of their approach met his view, he displayed the
+> utmost agitation and despondency of mind; and--altogether regardless of
+> Old Nandy, who, making his reverence, stood with his hat in his hand, as
+> he always did in that gracious presence--turned about, and hurried in at
+> his own doorway and up the staircase.
+>
+> Leaving the old unfortunate, whom in an evil hour she had taken under
+> her protection, with a hurried promise to return to him directly, Little
+> Dorrit hastened after her father, and, on the staircase, found Fanny
+> following her, and flouncing up with offended dignity. The three came
+> into the room almost together; and the Father sat down in his chair,
+> buried his face in his hands, and uttered a groan.
+>
+> ‘Of course,’ said Fanny. ‘Very proper. Poor, afflicted Pa! Now, I hope
+> you believe me, Miss?’
+>
+> ‘What is it, father?’ cried Little Dorrit, bending over him. ‘Have I
+> made you unhappy, father? Not I, I hope!’
+>
+> ‘You hope, indeed! I dare say! Oh, you’--Fanny paused for a sufficiently
+> strong expression--‘you Common-minded little Amy! You complete
+> prison-child!’
+>
+> He stopped these angry reproaches with a wave of his hand, and sobbed
+> out, raising his face and shaking his melancholy head at his younger
+> daughter, ‘Amy, I know that you are innocent in intention. But you
+> have cut me to the soul.’
+>
+> ‘Innocent in intention!’ the implacable Fanny struck in. ‘Stuff in
+> intention! Low in intention! Lowering of the family in intention!’
+>
+> ‘Father!’ cried Little Dorrit, pale and trembling. ‘I am very sorry.
+> Pray forgive me. Tell me how it is, that I may not do it again!’
+>
+> ‘How it is, you prevaricating little piece of goods!’ cried Fanny. ‘You
+> know how it is. I have told you already, so don’t fly in the face of
+> Providence by attempting to deny it!’
+>
+> ‘Hush! Amy,’ said the father, passing his pocket-handkerchief several
+> times across his face, and then grasping it convulsively in the hand
+> that dropped across his knee, ‘I have done what I could to keep you
+> select here; I have done what I could to retain you a position here. I
+> may have succeeded; I may not. You may know it; you may not. I give no
+> opinion. I have endured everything here but humiliation. That I have
+> happily been spared--until this day.’
+>
+> Here his convulsive grasp unclosed itself, and he put his
+> pocket-handkerchief to his eyes again. Little Dorrit, on the ground
+> beside him, with her imploring hand upon his arm, watched him
+> remorsefully. Coming out of his fit of grief, he clenched his
+> pocket-handkerchief once more.
+>
+> ‘Humiliation I have happily been spared until this day. Through all
+> my troubles there has been that--Spirit in myself, and that--that
+> submission to it, if I may use the term, in those about me, which has
+> spared me--ha--humiliation. But this day, this minute, I have keenly
+> felt it.’
+>
+> ‘Of course! How could it be otherwise?’ exclaimed the irrepressible
+> Fanny. ‘Careering and prancing about with a Pauper!’ (air-gun again).
+>
+> ‘But, dear father,’ cried Little Dorrit, ‘I don’t justify myself for
+> having wounded your dear heart--no! Heaven knows I don’t!’ She clasped
+> her hands in quite an agony of distress. ‘I do nothing but beg and pray
+> you to be comforted and overlook it. But if I had not known that you
+> were kind to the old man yourself, and took much notice of him, and were
+> always glad to see him, I would not have come here with him, father, I
+> would not, indeed. What I have been so unhappy as to do, I have done
+> in mistake. I would not wilfully bring a tear to your eyes, dear love!’
+> said Little Dorrit, her heart well-nigh broken, ‘for anything the world
+> could give me, or anything it could take away.’
+>
+>
+> [...]
+>
+> The Father of the Marshalsea in the meantime took his younger daughter
+> to his breast, and patted her head.
+>
+> ‘There, there! Say no more, Amy, say no more, my child. I will forget it
+> as soon as I can. I,’ with hysterical cheerfulness, ‘I--shall soon be
+> able to dismiss it. It is perfectly true, my dear, that I am always glad
+> to see my old pensioner--as such, as such--and that I do--ha--extend as
+> much protection and kindness to the--hum--the bruised reed--I trust I
+> may so call him without impropriety--as in my circumstances, I can. It
+> is quite true that this is the case, my dear child. At the same
+> time, I preserve in doing this, if I may--ha--if I may use the
+> expression--Spirit. Becoming Spirit. And there are some things which
+> are,’ he stopped to sob, ‘irreconcilable with that, and wound
+> that--wound it deeply. It is not that I have seen my good Amy
+> attentive, and--ha--condescending to my old pensioner--it is not _that_
+> that hurts me. It is, if I am to close the painful subject by being
+> explicit, that I have seen my child, my own child, my own daughter,
+> coming into this College out of the public streets--smiling!
+> smiling!--arm in arm with--O my God, a livery!’
+>
+> [...]
+>
+> The Father of the Marshalsea, even humming a tune, and wearing his black
+> velvet cap a little on one side, so much improved were his spirits, went
+> down into the yard, and found his old pensioner standing there hat in
+> hand just within the gate, as he had stood all this time. ‘Come, Nandy!’
+> said he, with great suavity. ‘Come up-stairs, Nandy; you know the way;
+> why don’t you come up-stairs?’ He went the length, on this occasion,
+> of giving him his hand and saying, ‘How are you, Nandy? Are you pretty
+> well?’ To which that vocalist returned, ‘I thank you, honoured sir, I am
+> all the better for seeing your honour.’ As they went along the yard, the
+> Father of the Marshalsea presented him to a Collegian of recent date.
+> ‘An old acquaintance of mine, sir, an old pensioner.’ And then said, ‘Be
+> covered, my good Nandy; put your hat on,’ with great consideration.
+>
+> His patronage did not stop here; for he charged Maggy to get the tea
+> ready, and instructed her to buy certain tea-cakes, fresh butter,
+> eggs, cold ham, and shrimps: to purchase which collation he gave her a
+> bank-note for ten pounds, laying strict injunctions on her to be careful
+> of the change. These preparations were in an advanced stage of progress,
+> and his daughter Amy had come back with her work, when Clennam presented
+> himself; whom he most graciously received, and besought to join their
+> meal.
+>
+> ‘Amy, my love, you know Mr Clennam even better than I have the happiness
+> of doing. Fanny, my dear, you are acquainted with Mr Clennam.’ Fanny
+> acknowledged him haughtily; the position she tacitly took up in all such
+> cases being that there was a vast conspiracy to insult the family by not
+> understanding it, or sufficiently deferring to it, and here was one of
+> the conspirators. ‘This, Mr Clennam, you must know, is an old pensioner
+> of mine, Old Nandy, a very faithful old man.’ (He always spoke of him as
+> an object of great antiquity, but he was two or three years younger than
+> himself.) ‘Let me see. You know Plornish, I think? I think my daughter
+> Amy has mentioned to me that you know poor Plornish?’
+>
+> ‘O yes!’ said Arthur Clennam.
+>
+> ‘Well, sir, this is Mrs Plornish’s father.’
+>
+> ‘Indeed? I am glad to see him.’
+>
+> ‘You would be more glad if you knew his many good qualities, Mr
+> Clennam.’
+>
+> ‘I hope I shall come to know them through knowing him,’ said Arthur,
+> secretly pitying the bowed and submissive figure.
+>
+> ‘It is a holiday with him, and he comes to see his old friends, who are
+> always glad to see him,’ observed the Father of the Marshalsea. Then he
+> added behind his hand, [‘Union, poor old fellow. Out for the day.’)
+>
+> By this time Maggy, quietly assisted by her Little Mother, had spread
+> the board, and the repast was ready. It being hot weather and the prison
+> very close, the window was as wide open as it could be pushed. ‘If Maggy
+> will spread that newspaper on the window-sill, my dear,’ remarked the
+> Father complacently and in a half whisper to Little Dorrit, ‘my old
+> pensioner can have his tea there, while we are having ours.’
+>
+> So, with a gulf between him and the good company of about a foot in
+> width, standard measure, Mrs Plornish’s father was handsomely regaled.
+> Clennam had never seen anything like his magnanimous protection by that
+> other Father, he of the Marshalsea; and was lost in the contemplation of
+> its many wonders.
+>
+> The most striking of these was perhaps the relishing manner in which he
+> remarked on the pensioner’s infirmities and failings, as if he were
+> a gracious Keeper making a running commentary on the decline of the
+> harmless animal he exhibited.
+>
+> ‘Not ready for more ham yet, Nandy? Why, how slow you are! (His last
+> teeth,’ he explained to the company, ‘are going, poor old boy.’)
+>
+> At another time, he said, ‘No shrimps, Nandy?’ and on his not instantly
+> replying, observed, [‘His hearing is becoming very defective. He’ll be
+> deaf directly.’)
+>
+> At another time he asked him, ‘Do you walk much, Nandy, about the yard
+> within the walls of that place of yours?’
+>
+> ‘No, sir; no. I haven’t any great liking for that.’
+>
+> ‘No, to be sure,’ he assented. ‘Very natural.’ Then he privately
+> informed the circle [‘Legs going.’)
+>
+> Once he asked the pensioner, in that general clemency which asked him
+> anything to keep him afloat, how old his younger grandchild was?
+>
+> ‘John Edward,’ said the pensioner, slowly laying down his knife and fork
+> to consider. ‘How old, sir? Let me think now.’
+>
+> The Father of the Marshalsea tapped his forehead [‘Memory weak.’)
+>
+> ‘John Edward, sir? Well, I really forget. I couldn’t say at this minute,
+> sir, whether it’s two and two months, or whether it’s two and five
+> months. It’s one or the other.’
+>
+> ‘Don’t distress yourself by worrying your mind about it,’ he returned,
+> with infinite forbearance. [‘Faculties evidently decaying--old man rusts
+> in the life he leads!’)
+>
+> The more of these discoveries that he persuaded himself he made in the
+> pensioner, the better he appeared to like him; and when he got out of
+> his chair after tea to bid the pensioner good-bye, on his intimating
+> that he feared, honoured sir, his time was running out, he made himself
+> look as erect and strong as possible.
+>
+> ‘We don’t call this a shilling, Nandy, you know,’ he said, putting one
+> in his hand. ‘We call it tobacco.’
+>
+> ‘Honoured sir, I thank you. It shall buy tobacco. My thanks and duty to
+> Miss Amy and Miss Fanny. I wish you good night, Mr Clennam.’
+>
+> ‘And mind you don’t forget us, you know, Nandy,’ said the Father. ‘You
+> must come again, mind, whenever you have an afternoon. You must not come
+> out without seeing us, or we shall be jealous. Good night, Nandy. Be
+> very careful how you descend the stairs, Nandy; they are rather uneven
+> and worn.’ With that he stood on the landing, watching the old man down:
+> and when he came into the room again, said, with a solemn satisfaction
+> on him, ‘A melancholy sight that, Mr Clennam, though one has the
+> consolation of knowing that he doesn’t feel it himself. The poor old
+> fellow is a dismal wreck. Spirit broken and gone--pulverised--crushed
+> out of him, sir, completely!’
+
+### As if the old man held of him in vassalage:
+
+Dickens says Old Nandy had one patron and that Mr. Dorrit was in the habit of receiving the old man as if the old man held of him in vassalage under some feudal tenure and made little treats and teas for him as if he arrived with homage from some outlying district where the tenantry were in a primitive state. The portrait sets up the casual condescension of the chapter because a man who is himself imprisoned for debt treats a poorer man as his serf. The library names the pattern plainly because a person who receives a friend as a vassal turns every act of hospitality into a display of his own rank which means the treats he offers feed his pride more than the old man's hunger. The library also names the irony that Mr. Dorrit cannot leave the prison walls while Old Nandy cannot leave the workhouse walls which means two confined men meet and one of them chooses to look down on the other. Condescension between two captives is the loneliest kind.
+
+### No privacy no visitors no station no respect no speciality:
+
+Dickens says Mr. Dorrit spoke of Nandy casually as his old pensioner and had a wonderful satisfaction in seeing him and in commenting on his decayed condition after he was gone and would say in the workhouse sir the Union and no privacy no visitors no station no respect no speciality and most deplorable. The speech is the most revealing in the opening because a man recites the deprivations of the workhouse with relish rather than grief. The library names the relish plainly because a person who enjoys listing another person's losses is using those losses to feel better about his own position which means the old man's suffering has turned into entertainment. The library also names each loss in the list because a person without privacy or visitors or respect is cut off from the deep connection every human needs and the workhouse that took these from him was run by living people who chose its rules. Most deplorable is a word of pity spoken by someone who does nothing to change what he pities.
+
+### Such old men should not be born:
+
+Dickens says it was Old Nandy's birthday and the workhouse let him out and that he said nothing about its being his birthday or they might have kept him in for such old men should not be born. The irony is the bitterest joke in the chapter because the narrator voices the workhouse's attitude that an old pauper's existence is unwelcome. The library names the irony plainly because a place that might punish an old man for having a birthday treats his very life as a burden which means the people who run it have decided that some lives are not worth celebrating. The library also honors Old Nandy's quiet wisdom in keeping his birthday to himself because a person who has learned that joy may be taken from him guards it in silence. Every person's birthday deserves a song.
+
+### While there's a ounce of wittles:
+
+At the Plornish home Mr. Plornish delivers the oration he always makes to his father-in-law that while there is an ounce of victuals or drink of any sort in this present roof he is fully welcome to his share and while there is a handful of fire or a mouthful of bed in this present roof he is fully welcome and that if there should be nothing in the roof he should be as welcome to his share of it as if it were something. The speech is the most generous moment in the passage because a poor plasterer offers his father-in-law half of everything he has including nothing. The library honors the oration as the pro-human answer to every act of indifference in this batch because a person who offers food and fire and bed to an old man whatever his own poverty is meeting all three needs at once which means the poorest home in the chapter is also the richest in care. The library also notes that Mr. Plornish composed the speech with enormous labor because a man with few words labored to say the most important thing he knows. Welcome to a share of nothing is the largest welcome there is.
+
+### Not to take it out of your children's mouths:
+
+Old Nandy answers that he thanks Thomas kindly and knows his intentions well but no and that until such times as it is not to take it out of his grandchildren's mouths he will not move in. The refusal is the most heartbreaking moment in the passage because an old man chooses the workhouse so that his grandchildren will have more to eat. The library honors his sacrifice because a person who gives up his own freedom and comfort so that small children will not go hungry is showing a love that asks nothing in return which means the man Mr. Dorrit will soon mock is the most self-giving person in the chapter. The library also names that no grandfather should have to choose between his family's bread and his own home because a town that paid fair wages would leave room at the table for everyone. Mrs. Plornish turning her face away with a corner of her apron shows how much the refusal costs her too.
+
+### A ship full of gold:
+
+Little Dorrit offers to walk Old Nandy to the prison and on the way they rest on the Iron Bridge and look over the water and talk about the shipping and the old man says what he would do if he had a ship full of gold sailing home to him which is to take a noble lodging for the Plornishes and himself at a tea garden and live there the rest of their lives attended by a waiter. The dream is the most tender moment in the chapter because an old man in a workhouse imagines spending a fortune on his family's happiness. The library honors the dream because a person whose first thought with imagined wealth is to house his whole family together shows that his deepest wish is shared shelter and company which means his poverty has not shrunk his heart at all. The library also honors Little Dorrit for resting on the bridge with him and listening because a person who gives an old man time to dream is giving him the connection he cannot find in the workhouse. A ship full of gold in his mind turns into a home full of people.
+
+### With a Pauper:
+
+At the corner of her own street Little Dorrit meets her sister Fanny in a new bonnet and Fanny cries out that she could have believed a great deal of Amy but not this and says the idea of walking along the open streets in the broad light of day with a Pauper and fires off the last word as if it were a ball from an air-gun. The outburst is the most open mockery in the chapter because a woman shouts the word pauper at a gentle old man in a public street as an insult. The library names the insult plainly because a person who uses someone's poverty as a word of contempt is telling everyone nearby that he is less than human which means the old man is shamed in front of strangers for being poor. The library also names that Fanny herself lives in a prison family supported by her sister's needle which suggests her contempt may be fear of being seen as poor herself. A word fired like a bullet at a frail man on his birthday is casual cruelty with aim.
+
+### To take care of this poor old man:
+
+Little Dorrit asks very gently whether it disgraces anybody to take care of this poor old man and Fanny answers that it does and that Amy knows it does and does it because she knows and that the principal pleasure of her life is to remind her family of their misfortunes and to keep low company and then Fanny bounces across to the other side of the street. The exchange is the clearest moral contrast in the chapter because one sister defends caring for an old man while the other calls that care a disgrace. The library honors Little Dorrit's question because a person who asks calmly whether kindness can ever be shameful is exposing the cruelty in the accusation without attacking anyone which means her gentleness is a form of courage. The library also names Fanny's crossing of the street because a person who physically moves away from a poor old man is enacting the withdrawal of company that this batch is about. The low company Fanny fears is the best company in the chapter.
+
+### Hustled and cursed by impatient passengers:
+
+Dickens says the old disgrace as he calls him with irony had been bowing deferentially a pace or two away and had been hustled and cursed by impatient passersby for stopping the way and that he rejoined Little Dorrit rather giddy and said he hoped nothing was wrong with her honored father or the honored family. The moment is the most painful image of the old man in the passage because a frail person is shoved and sworn at by strangers while waiting politely for the sisters to finish quarreling about him. The library names the hustling plainly because people who curse and push an old man for standing still on a pavement are treating him as an obstacle rather than a person which means the street's indifference adds to the sister's mockery. The library also honors the old man's response because a person who answers being cursed by asking whether his friends are well is showing a gentleness that nothing in his life has taken from him. He is the most courteous person on the street.
+
+### You complete prison-child:
+
+When they reach Mr. Dorrit's room Mr. Dorrit groans with his face in his hands and Fanny calls Amy a common-minded little Amy and a complete prison-child. The insult is the most revealing thing Fanny says because she attacks her sister for the very circumstance of her birth inside the prison. The library names the insult plainly because a person who mocks her sister for being born in a debtors' prison is using the family's shared misfortune as a weapon against the one member who carries them all which means the insult wounds the person who feeds the family. The library also names that Amy's birth in the prison was no choice of hers and that she has turned it into a life of care. A child born in a prison who grows up to care for everyone around her is a gift and not a shame.
+
+### I have endured everything here but humiliation:
+
+Mr. Dorrit says he has done what he could to keep Amy select here and to retain her a position and that he has endured everything here but humiliation and that he was happily spared that until this day. The speech is the most self-pitying moment in the chapter because a man who has accepted coins from strangers for twenty years declares that walking beside a workhouse pauper is the first humiliation of his life. The library names the self-pity plainly because a person who feels humiliated by the company of a poorer friend is placing his own image above the friend's dignity which means the old man's presence is treated as an injury to the father. The library also names the irony that Mr. Dorrit enjoys Nandy's company in private and is mortified by it in public because a friendship that must be hidden is a friendship held on condition. The humiliation in the room belongs to the man who feels it and not to the old man who caused it.
+
+### A livery:
+
+After a gap in the passage Mr. Dorrit says it is not that he has seen Amy being attentive to his old pensioner that hurts him but that he has seen his own daughter walking into the prison from the public streets smiling arm in arm with a livery. The final word of his complaint is the most dehumanizing in the chapter because a father reduces an old man to the workhouse uniform he wears. The library names the word plainly because a person who calls someone a livery has stopped seeing the human being inside the coat which means Old Nandy has turned into a piece of clothing in his eyes. The library also names that the coat of no cut and no time was issued by the people who ran the workhouse to mark the poor as poor which means the uniform itself is a tool of public shaming designed by living people. A coat cannot walk arm in arm with anyone and a man in a coat is still a man.
+
+### Be covered my good Nandy:
+
+After a letter with money from Mr. Clennam lifts his spirits Mr. Dorrit goes down humming to the yard and finds his old pensioner still standing hat in hand inside the gate where he has stood all this time and invites him up the stairs and gives him his hand and presents him to a new prisoner as an old acquaintance and an old pensioner and says be covered my good Nandy and put your hat on with great consideration. The scene is the most theatrical patronage in the chapter because a man who was mortified a moment ago now displays his kindness to the old man in front of a new audience. The library names the change plainly because a person whose warmth toward a poor friend depends on his own mood and on who is watching is offering a performance rather than friendship which means Old Nandy is welcome only as a prop. The library also names the long wait at the gate because an old man left standing hat in hand for the length of a family quarrel has been forgotten while everyone talked about him. Telling someone to put his hat on is a small kindness that should never have been needed.
+
+### His tea there while we are having ours:
+
+When Maggy and Little Dorrit spread the table Mr. Dorrit remarks complacently and in a half whisper that if Maggy will spread that newspaper on the windowsill his old pensioner can have his tea there while they are having theirs. The arrangement is the most painful image of withdrawal in this batch because an old man is given food on a newspaper on a windowsill while the family and their guest eat at the table. The library names the arrangement plainly because a person who feeds a guest apart from the table is giving him food while denying him company which means the meal meets the need for bread and refuses the need for belonging. The library also names that the newspaper on the sill replaces a plate and a place which tells the old man that he is not one of them. Food served apart is half a meal.
+
+### A gulf between him and the good company of about a foot in width:
+
+Dickens says that with a gulf between him and the good company of about a foot in width standard measure Mrs. Plornish's father was handsomely regaled and that Clennam had never seen anything like this magnanimous protection and was lost in contemplation of its many wonders. The irony is the sharpest image in the chapter because a single foot of space turns into a gulf as wide as the distance between rank and poverty. The library names the gulf plainly because a small physical gap that separates one person from a shared table can carry the full weight of exclusion which means the old man sits close enough to hear every word and far enough to belong to none of it. The library also honors Clennam's silent witness because a person who sees cruelty clearly is the first step toward someone naming it. A foot of distance at a table can feel like a mile to the person on the wrong side.
+
+### Legs going:
+
+Dickens says the most striking wonder was the relishing manner in which Mr. Dorrit remarked on the pensioner's infirmities as if he were a gracious keeper making a running commentary on the decline of the harmless animal he exhibited and that he asked whether Nandy was not ready for more ham and told the company his last teeth were going and that when the old man was slow to answer about shrimps he said his hearing was growing very defective and when the old man said he did not like walking in the workhouse yard he told the circle privately legs going. The commentary is the most casual mockery in the chapter because a host describes his guest's failing body aloud to other guests while the guest sits within earshot. The library names the commentary plainly because a person who narrates another's decline in front of him treats him as an exhibit rather than a companion which means the old man is denied even the dignity of private frailty. The library also names the old man's candid answer that he has no great liking for walking in the workhouse yard because a person who does not want to walk in a yard surrounded by walls is telling the truth about confinement and not about his legs. The keeper and the animal is Dickens's image for a friendship turned into a show.
+
+### Faculties evidently decaying:
+
+When Mr. Dorrit asks how old the pensioner's younger grandchild is and the old man lays down his knife and fork to think and says he cannot remember whether the child is two years and two months or two years and five months Mr. Dorrit taps his forehead and says memory weak and then tells him not to distress himself and adds to the company faculties evidently decaying and that the old man rusts in the life he leads. The exchange is the cruelest moment of mockery at the table because a host mocks an old man's memory over a detail any grandparent might forget. The library names the mockery plainly because a person who treats a small lapse as proof of decay is searching for signs of weakness to feel strong which means every answer the old man gives is turned against him. The library also names the truth inside Mr. Dorrit's phrase because an old man shut in a workhouse without visitors or freedom may indeed lose some sharpness from loneliness and the harm of that loneliness belongs to the people who keep him shut in. A grandfather who stops eating to think carefully about his grandchild's age is showing love and not decay.
+
+### We don't call this a shilling Nandy:
+
+When the old man says his time is running out Mr. Dorrit rises and makes himself look as erect and strong as possible and puts a shilling in his hand and says we don't call this a shilling Nandy you know we call it tobacco. The gesture is the most patronizing gift in this batch because a man gives a coin while instructing the receiver how to think about it. The library names the gesture plainly because a person who renames his gift to avoid the appearance of charity is protecting his own image while making the receiver play along which means even the gift turns into a little performance of superiority. The library also names that Mr. Dorrit stands as tall as he can while giving it because the gift is a way to measure himself against the frailty he has spent the afternoon pointing out. Old Nandy's thanks are gracious and promise only that the shilling shall buy tobacco.
+
+### He doesn't feel it himself:
+
+After watching the old man down the uneven stairs Mr. Dorrit returns and says with solemn satisfaction that it is a melancholy sight but that one has the consolation of knowing that he doesn't feel it himself and that the poor old fellow is a dismal wreck. The sentence is the title of this page because a man ends an afternoon of mockery by assuring himself that the person he mocked cannot feel it. The library names the assurance as the oldest excuse of casual indifference because a person who claims that the poor or the old or the confined do not feel their condition has given himself permission to keep treating them as objects which means the claim protects the mocker and abandons the mocked. The library also names what the passage shows about Old Nandy's feelings because a man who chose the workhouse to feed his grandchildren and dreams of a ship full of gold for his family feels everything deeply. The person who does not feel it in this scene is Mr. Dorrit.
+
+### Spirit broken and gone:
+
+Mr. Dorrit adds that the old fellow's spirit is broken and gone and pulverized and crushed out of him completely and then stands at the window like an affable and accessible sovereign whose recognition of the salutes from the yard just stopped short of a blessing. The ending is the most ironic moment in the chapter because the chapter is called Spirit and the man who claims to have kept his own spirit declares the old man's spirit dead. The library names the irony plainly because a person who measures spirit by pride and posture will miss the real spirit in a man who sings for his daughter and refuses to take bread from children which means Mr. Dorrit has mistaken his own vanity for spirit and the old man's gentleness for defeat. The library also names the image of the sovereign at the window because a man who looks down on the prison yard as if blessing his subjects is still a prisoner looking through bars. Old Nandy's spirit is whole and Mr. Dorrit cannot see it.
+
+### From the shrug to the body:
+
+The full chain from the tea on the windowsill to the harm runs like this: an old man who went into the workhouse to leave more food for his grandchildren spends his rare day out visiting people he trusts and is mocked in the street as a pauper and kept standing at a gate and fed apart on a newspaper and has his teeth and legs and memory discussed in front of guests and so he may begin to feel that his visits are unwelcome and visit less and spend more of his days inside walls where nobody knows him and loneliness wears on his mind and body until fewer people notice when he stops eating or falls ill. The library names the chain plainly because the deepest harm of casual mockery toward the old and poor is the isolation it produces. The library also names that the workhouse rules that let him out so rarely were set by living people who chose them.
+
+Here is a possibility about Mr. Dorrit that refuses to excuse him: he may be a man who has lived so long on gifts and pretense that he needs someone below him to feel like a gentleman and who has found in Old Nandy the one person poorer than himself. A guess is that seeing his daughter walk proudly beside a workhouse coat in public threatened the fragile story he tells himself about his rank. None of that excuses calling a friend a livery or narrating his decline to guests. The pro-human answer to Mr. Dorrit is to set a chair for Old Nandy at the table and to ask him to sing and to let the father see that his guest is a person whose company honors the room.
+
+### Keeping every need in view:
+
+The scene shows how casual mockery spreads when one person's pride is treated as the most important need in the room. Old Nandy needed company and respect and a place at the table and the freedom to leave the workhouse more often and his grandchildren needed bread and the Plornishes needed enough to bring him home and Little Dorrit needed her kindness to be honored rather than shamed and Fanny needed to feel that her family was respected and Mr. Dorrit needed to feel like a gentleman after twenty years in prison. When Mr. Dorrit's and Fanny's need for status was allowed to decide how Old Nandy was treated he was mocked in the street and fed on a windowsill and discussed like an exhibit which means indifference entered through the space where his need for belonging should have been counted. A pro-human household would keep every need on the table the whole time by giving the old man a chair beside everyone else and by thanking Little Dorrit for bringing him and by finding ways for Fanny and Mr. Dorrit to feel respected that never require looking down on anyone.
+
+### A rehearsal at the prison tea table:
+
+*An invented rehearsal of the moment Mr. Dorrit asks Maggy to spread the newspaper on the windowsill*
+
+In this invented version Little Dorrit sets down the teapot and says quietly that there is room at the table if everyone moves a little. Maggy grins and pushes her chair aside and Clennam stands and pulls the windowsill stool up to the table himself. Mr. Dorrit opens his mouth and then sees Clennam settling the old man beside him and says nothing. Little Dorrit asks Old Nandy whether he would sing them Phyllis for his birthday and the old man's face lights up. In this invented rehearsal Old Nandy sings in his thin piping voice and Clennam applauds and Fanny who has been sulking in the corner finds herself smiling and Mr. Dorrit says gruffly that it is a very fine song and asks for another.
+
+### The flourishing game in the Marshalsea:
+
+An old man who chose the workhouse to feed his grandchildren walks on his birthday with a kind woman into a debtors' prison where her sister shouts that he is a pauper and her father weeps that his daughter walked with a livery and then serves the old man tea on a windowsill and narrates his decline to guests and hands him a shilling called tobacco and declares that he does not feel it which means the scene can be played as a flourishing game where the goal is that Old Nandy is welcomed at every table and leaves the workhouse to live with his family and that Fanny and Mr. Dorrit learn to find their dignity in kindness and that Little Dorrit's care is honored. The opponents are a workhouse that confines the old poor and marks them with a uniform and a prison that breeds pretense and a family's fear of being seen as poor and the habit of treating the frail as exhibits and the old excuse that the poor do not feel their condition.
+
+**The opening score:** Food scores adequate for Old Nandy on his day out and thin in the workhouse. Shelter scores confined for both old men. Deep connection scores warm in the Plornish home and on the Iron Bridge and near zero at the Dorrit tea table.
+
+**The book's first turn:** The opponent's tool is Fanny's public shout of pauper. Little Dorrit answers by asking gently whether caring for an old man disgraces anyone.
+
+**The book's second turn:** Mr. Dorrit weeps that his daughter walked with a livery. Little Dorrit begs his forgiveness while refusing to say the kindness was wrong.
+
+**The book's third turn:** Mr. Dorrit serves the old man on a windowsill and narrates his decline and calls him a wreck who does not feel it. In the novel Mr. Dorrit later inherits a great fortune and leaves the prison and travels through Europe pretending he was never poor and Old Nandy eventually leaves the workhouse to live with the Plornishes above the little grocery shop they open and the Plornish home remains a place where he is welcome and sings his songs.
+
+**An invented turn:** In this invented turn the opponent adapts when Fanny refuses to walk on the same side of the street as Old Nandy. The invented answer is that Little Dorrit and Old Nandy walk on happily and Mrs. Plornish later invites Fanny to tea at Bleeding Heart Yard where Fanny hears the old man sing and quietly asks him for another song.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the workhouse rules when the master refuses to let Old Nandy out for another month. The invented answer is that Mr. Plornish and Clennam visit the workhouse together and ask for the master's name and his supervisor's name and return each week until the old man is allowed out every Sunday.
+
+**A third invented turn:** In this invented turn the opponent tries the old excuse when a guest at the prison says that paupers like Nandy are used to it and don't mind. The invented answer is that Little Dorrit tells the guest about the old man's dream of a ship full of gold and a tea garden for his whole family and the guest falls silent.
+
+**The closing score:** In the novel Old Nandy finds a home with his family above their little shop and Mr. Dorrit dies after losing his grip on reality at a grand dinner in Rome where he imagines himself back in the prison welcoming visitors. The open needs in the closing score belong to every old person shut away from family and mocked on the rare days they appear and every person told by the comfortable that they do not feel their own suffering.
+
+### An evil genius and a speaker at a birthday dinner:
+
+*An invented conversation in a small apartment where a man who has been unemployed and behind on rent for years hosts a birthday dinner and his daughter has brought along an elderly neighbor from the state nursing home where she volunteers*
+
+**The evil genius:** In a half whisper. "Put a paper plate on the TV tray by the window. He can eat there while we eat at the table." Then louder to the guests. "This is my old friend Walt. Not hungry yet Walt? Slow eater. His teeth are going." Walt pauses before answering a question. "Hearing's shot." Walt can't recall his grandson's age. "Memory's gone. Poor guy." As Walt leaves he presses a five-dollar bill into his hand. "We won't call it money. Call it coffee." Then to the room. "Sad to see. At least he doesn't really feel it anymore."
+
+**The speaker:** "Walt feels it. He's sitting four feet away. I'm moving his chair to the table now." She pulls up a chair and sets his plate beside hers. "Talking about someone's teeth and memory in front of him tells him he's an exhibit and not a guest. If he starts feeling unwelcome he'll stop visiting and he'll spend his days in a room where hardly anyone notices if he skips meals or gets sick."
+
+**The evil genius:** "I'm just telling it like it is. I'm kind to him. I always give him something."
+
+**The speaker:** "Being kind to Walt means eating with him. Here's what I'm doing. Walt's going to sing us the song he sang at the nursing home talent night. Then I'm driving him back myself. I'm visiting him every Thursday and I'm calling his daughter to ask if she can take him out on Sundays."
+
+**The evil genius:** After a long pause. "I've been behind on rent for six years. Everybody looks at me like I'm a charity case. When Walt visits he's the only person who calls me sir. If he sits at the table I'm just another broke old man like him."
+
+**The speaker:** "Six years of everyone looking at you like a charity case sounds so lonely and I'm sorry. You don't have to be above Walt to matter. You and Walt could be two people at the same table who understand each other. Ask him about the song."
+
+### Through Old Nandy's side:
+
+Here is a possibility drawn from what the novel shows of Old Nandy: he may be a gentle old man who once bound music for a living and lost his trade to misfortune and who chose the workhouse rather than eat food his grandchildren needed and who treasures his rare days out as the brightest hours of his life. A guess about his deference to Mr. Dorrit is that a man who has been treated as nobody for years is grateful for any attention even when it arrives wrapped in condescension. Another guess is that he notices far more than Mr. Dorrit believes because his question about whether anything is wrong with the honored family shows a person reading the room with care. His dream of a ship full of gold and a tea garden for his family suggests a heart whose deepest wish is shared shelter and company. Every possibility shows a loving and dignified man whose poverty took his trade and his freedom and could not take his gentleness and who deserves a place at every table he enters.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Mr. Dorrit call Nandy his old pensioner and relish the workhouse's deprivations might predict that he will humiliate the old man. A reader who hears Mr. Plornish's oration might predict that the old man's truest welcome is in Bleeding Heart Yard.
+
+**An alternative route:** In a gentler invented branch Little Dorrit makes room at the table and Clennam settles the old man in a chair and Old Nandy sings Phyllis for his birthday and Mr. Dorrit asks for another song.
+
+**What really happens:** Fanny shouts pauper in the street and crosses to the other side and Mr. Dorrit weeps that his daughter walked with a livery and then serves the old man tea on a newspaper on the windowsill and narrates his teeth and legs and memory to his guests and hands him a shilling called tobacco and declares that the poor old wreck does not feel it himself.
+
+**Comparing the energies:** The gentle branch is warm and musical because a family that gave the old man a chair would have heard his song and honored his love. The real route is genteel and sing-song and quietly crushing because a proud prisoner protected his rank by making a gentler man's frailty into a show.
+
+### A newspaper on the windowsill:
+
+The prison room is quiet after the old man's slow steps fade down the worn stairs. I picture a sheet of newspaper on the windowsill dotted with crumbs and a ring left by a teacup and a few shrimp shells pushed to its edge and in the yard below a little old man in a coat of no cut and no time pausing by the gate to turn a shilling over in his palm before tucking it carefully into his pocket and humming the first line of an old song about Phyllis as he walks out into the evening toward the workhouse.
+
+Source: Little Dorrit by Charles Dickens (1857) book 1 chapter 31 from Project Gutenberg ebook 963 at https://www.gutenberg.org/ebooks/963 with a local copy in [the source texts folder](../source-texts/little-dorrit.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-how-not-to-do-it.md
 
 # How not to do it
@@ -62546,6 +63995,353 @@ Source: William Shakespeare, Othello (about 1603), Act 3, Scene 3, and Act 5, Sc
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/our-mutual-friend-i-dont-want-to-know-about-it.md
+
+# I don't want to know about it
+
+**Emotional energy:** Flushed and well-fed and sweeping because on a warm hearthrug after a heavy dinner a rich man in a stiff collar hears a quiet guest mention that half a dozen people have just died of starvation in the streets outside and answers first that he does not believe it and then that it was their own fault and then that the subject is odious and with one flourish of his arm sweeps the dead from the face of the earth while the important men around him murmur their approval.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to casual indifference and casual mockery in the face of hunger and homelessness and deep isolation because a shrug or a joke or a wave of the hand can withdraw food or a roof or human company as surely as a locked door. The stakes are bodily and not abstract because a person turned away from food may go without eating until the body fails and a person turned away from shelter may sleep in the cold until illness or frost reaches the heart and a person cut off from company may sink into a loneliness that wears down mind and body together. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the meek guest who spoke up and also names plainly that Mr. Podsnap used his wealth and his place at the center of the room to make the deaths of starving people disappear from the conversation.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. The passage below joins the opening of the chapter to its central exchange and marks the gap because the stretch between them leans on mockery of a foreign guest's accent that this library does not repeat.
+
+1. [The passage](#the-passage)
+2. [Stood very high in Mr Podsnap's opinion](#stood-very-high-in-mr-podsnaps-opinion)
+3. [Whatever he put behind him he put out of existence](#whatever-he-put-behind-him-he-put-out-of-existence)
+4. [I don't want to know about it](#i-dont-want-to-know-about-it-1)
+5. [For they affronted him](#for-they-affronted-him)
+6. [Not English](#not-english)
+7. [What Providence meant was invariably what Mr Podsnap meant](#what-providence-meant-was-invariably-what-mr-podsnap-meant)
+8. [Died in the streets of starvation](#died-in-the-streets-of-starvation)
+9. [It was not in good taste](#it-was-not-in-good-taste)
+10. [I don't believe it](#i-dont-believe-it)
+11. [Then it was their own fault](#then-it-was-their-own-fault)
+12. [As if they would rather not have been starved](#as-if-they-would-rather-not-have-been-starved)
+13. [So noble a provision is made for the poor](#so-noble-a-provision-is-made-for-the-poor)
+14. [Something appallingly wrong somewhere](#something-appallingly-wrong-somewhere)
+15. [Centralization No Never with my consent](#centralization-no-never-with-my-consent)
+16. [Was dying of destitution and neglect necessarily English](#was-dying-of-destitution-and-neglect-necessarily-english)
+17. [You shall have the poor always with you](#you-shall-have-the-poor-always-with-you)
+18. [It is repugnant to my feelings](#it-is-repugnant-to-my-feelings)
+19. [I remove it from the face of the earth](#i-remove-it-from-the-face-of-the-earth)
+20. [From the shrug to the body](#from-the-shrug-to-the-body)
+21. [Keeping every need in view](#keeping-every-need-in-view)
+22. [A rehearsal on the hearthrug](#a-rehearsal-on-the-hearthrug)
+23. [The flourishing game in the Podsnap drawing-room](#the-flourishing-game-in-the-podsnap-drawing-room)
+24. [An evil genius and a speaker at a holiday party](#an-evil-genius-and-a-speaker-at-a-holiday-party)
+25. [Through the meek man's side](#through-the-meek-mans-side)
+26. [Prediction and alternative route](#prediction-and-alternative-route)
+27. [The hearthrug after dinner](#the-hearthrug-after-dinner)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Our Mutual Friend* · Book the First Chapter XI · Podsnappery**
+
+Mr. Podsnap is a wealthy London businessman in marine insurance who married money on top of inherited money and who sets the tone for a whole circle of comfortable and important men. He and his wife are giving a dinner and dance for their daughter Georgiana's eighteenth birthday and the drawing-room is full of rich guests including the newly wealthy Veneerings and a pair of smooth schemers named the Lammles who are quietly befriending Georgiana for their own ends. After dinner the important men gather on the hearthrug around Mr. Podsnap whom the narrator calls one of the heads of tribes. A quiet guest the narrator calls the meek man has wandered among them. The coroners' inquests and the official death records of the city have recently shown that several people died of hunger in the streets of London.
+
+[Read lines 5993–6631 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/our-mutual-friend.txt#L5993-L6631) · [Project Gutenberg 883](https://www.gutenberg.org/ebooks/883)
+
+> Mr Podsnap was well to do, and stood very high in Mr Podsnap’s opinion.
+> Beginning with a good inheritance, he had married a good inheritance,
+> and had thriven exceedingly in the Marine Insurance way, and was
+> quite satisfied. He never could make out why everybody was not quite
+> satisfied, and he felt conscious that he set a brilliant social example
+> in being particularly well satisfied with most things, and, above all
+> other things, with himself.
+>
+> Thus happily acquainted with his own merit and importance, Mr Podsnap
+> settled that whatever he put behind him he put out of existence. There
+> was a dignified conclusiveness—not to add a grand convenience—in
+> this way of getting rid of disagreeables which had done much towards
+> establishing Mr Podsnap in his lofty place in Mr Podsnap’s satisfaction.
+> ‘I don’t want to know about it; I don’t choose to discuss it; I don’t
+> admit it!’ Mr Podsnap had even acquired a peculiar flourish of his
+> right arm in often clearing the world of its most difficult problems, by
+> sweeping them behind him (and consequently sheer away) with those words
+> and a flushed face. For they affronted him.
+>
+> Mr Podsnap’s world was not a very large world, morally; no, nor even
+> geographically: seeing that although his business was sustained upon
+> commerce with other countries, he considered other countries, with that
+> important reservation, a mistake, and of their manners and customs would
+> conclusively observe, ‘Not English!’ when, PRESTO! with a flourish of
+> the arm, and a flush of the face, they were swept away. Elsewise, the
+> world got up at eight, shaved close at a quarter-past, breakfasted at
+> nine, went to the City at ten, came home at half-past five, and dined
+> at seven. Mr Podsnap’s notions of the Arts in their integrity might have
+> been stated thus. Literature; large print, respectfully descriptive of
+> getting up at eight, shaving close at a quarter past, breakfasting
+> at nine, going to the City at ten, coming home at half-past five,
+> and dining at seven. Painting and Sculpture; models and portraits
+> representing Professors of getting up at eight, shaving close at a
+> quarter past, breakfasting at nine, going to the City at ten, coming
+> home at half-past five, and dining at seven. Music; a respectable
+> performance (without variations) on stringed and wind instruments,
+> sedately expressive of getting up at eight, shaving close at a quarter
+> past, breakfasting at nine, going to the City at ten, coming home at
+> half-past five, and dining at seven. Nothing else to be permitted to
+> those same vagrants the Arts, on pain of excommunication. Nothing else
+> To Be—anywhere!
+>
+> As a so eminently respectable man, Mr Podsnap was sensible of its being
+> required of him to take Providence under his protection. Consequently he
+> always knew exactly what Providence meant. Inferior and less respectable
+> men might fall short of that mark, but Mr Podsnap was always up to it.
+> And it was very remarkable (and must have been very comfortable) that
+> what Providence meant, was invariably what Mr Podsnap meant.
+>
+> These may be said to have been the articles of a faith and school
+> which the present chapter takes the liberty of calling, after its
+> representative man, Podsnappery. They were confined within close bounds,
+> as Mr Podsnap’s own head was confined by his shirt-collar; and they
+> were enunciated with a sounding pomp that smacked of the creaking of Mr
+> Podsnap’s own boots.
+>
+> [...]
+>
+> In the mean time a stray personage of a meek demeanour, who had wandered
+> to the hearthrug and got among the heads of tribes assembled there in
+> conference with Mr Podsnap, eliminated Mr Podsnap’s flush and
+> flourish by a highly unpolite remark; no less than a reference to the
+> circumstance that some half-dozen people had lately died in the streets,
+> of starvation. It was clearly ill-timed after dinner. It was not adapted
+> to the cheek of the young person. It was not in good taste.
+>
+> ‘I don’t believe it,’ said Mr Podsnap, putting it behind him.
+>
+> The meek man was afraid we must take it as proved, because there were
+> the Inquests and the Registrar’s returns.
+>
+> ‘Then it was their own fault,’ said Mr Podsnap.
+>
+> Veneering and other elders of tribes commended this way out of it. At
+> once a short cut and a broad road.
+>
+> The man of meek demeanour intimated that truly it would seem from
+> the facts, as if starvation had been forced upon the culprits in
+> question—as if, in their wretched manner, they had made their weak
+> protests against it—as if they would have taken the liberty of staving
+> it off if they could—as if they would rather not have been starved upon
+> the whole, if perfectly agreeable to all parties.
+>
+> ‘There is not,’ said Mr Podsnap, flushing angrily, ‘there is not a
+> country in the world, sir, where so noble a provision is made for the
+> poor as in this country.’
+>
+> The meek man was quite willing to concede that, but perhaps it
+> rendered the matter even worse, as showing that there must be something
+> appallingly wrong somewhere.
+>
+> ‘Where?’ said Mr Podsnap.
+>
+> The meek man hinted Wouldn’t it be well to try, very seriously, to find
+> out where?
+>
+> ‘Ah!’ said Mr Podsnap. ‘Easy to say somewhere; not so easy to say
+> where! But I see what you are driving at. I knew it from the first.
+> Centralization. No. Never with my consent. Not English.’
+>
+> An approving murmur arose from the heads of tribes; as saying, ‘There
+> you have him! Hold him!’
+>
+> He was not aware (the meek man submitted of himself) that he was driving
+> at any ization. He had no favourite ization that he knew of. But he
+> certainly was more staggered by these terrible occurrences than he was
+> by names, of howsoever so many syllables. Might he ask, was dying of
+> destitution and neglect necessarily English?
+>
+> ‘You know what the population of London is, I suppose,’ said Mr Podsnap.
+>
+> The meek man supposed he did, but supposed that had absolutely nothing
+> to do with it, if its laws were well administered.
+>
+> ‘And you know; at least I hope you know;’ said Mr Podsnap, with
+> severity, ‘that Providence has declared that you shall have the poor
+> always with you?’
+>
+> The meek man also hoped he knew that.
+>
+> ‘I am glad to hear it,’ said Mr Podsnap with a portentous air. ‘I am
+> glad to hear it. It will render you cautious how you fly in the face of
+> Providence.’
+>
+> In reference to that absurd and irreverent conventional phrase, the meek
+> man said, for which Mr Podsnap was not responsible, he the meek man had
+> no fear of doing anything so impossible; but—
+>
+> But Mr Podsnap felt that the time had come for flushing and flourishing
+> this meek man down for good. So he said:
+>
+> ‘I must decline to pursue this painful discussion. It is not pleasant to
+> my feelings; it is repugnant to my feelings. I have said that I do not
+> admit these things. I have also said that if they do occur (not that I
+> admit it), the fault lies with the sufferers themselves. It is not for
+> ME’—Mr Podsnap pointed ‘me’ forcibly, as adding by implication though
+> it may be all very well for YOU—‘it is not for me to impugn the
+> workings of Providence. I know better than that, I trust, and I have
+> mentioned what the intentions of Providence are. Besides,’ said
+> Mr Podsnap, flushing high up among his hair-brushes, with a strong
+> consciousness of personal affront, ‘the subject is a very disagreeable
+> one. I will go so far as to say it is an odious one. It is not one to be
+> introduced among our wives and young persons, and I—’ He finished with
+> that flourish of his arm which added more expressively than any words,
+> And I remove it from the face of the earth.
+
+### Stood very high in Mr Podsnap's opinion:
+
+Dickens opens by saying that Mr. Podsnap was well to do and stood very high in his own opinion and that he began with a good inheritance and married a good inheritance and thrived in marine insurance and was quite satisfied and could never make out why everybody else was not quite satisfied too. The portrait sets the trap of the whole chapter because a man who has never lacked anything cannot imagine why anyone else would lack anything. The library names the danger of that kind of comfort plainly because a person whose every need has always been met may treat other people's unmet needs as a puzzle or an insult rather than an emergency which means the hunger of strangers will look to him like a failure of their character. The library also notes that his wealth arrived mostly through inheritance and marriage rather than through any work he could point to which makes his satisfaction a gift he never earned. A person handed food and shelter from birth owes the most care to people who were handed nothing.
+
+### Whatever he put behind him he put out of existence:
+
+Dickens says Mr. Podsnap settled that whatever he put behind him he put out of existence and that this way of getting rid of disagreeable things had done much to establish him in his lofty place in his own satisfaction. The sentence names the whole method of casual indifference because a man treats looking away as if it were the same as solving a problem. The library names the method plainly because a person who decides that whatever he does not look at does not exist has given himself permission to ignore any suffering that would disturb his comfort which means hungry people outside his window vanish the moment he turns his back. The library also names who pays for this convenience because the people he puts out of existence go on existing and go on being cold and hungry while he sleeps well. Looking away from a person in danger removes nothing but the onlooker's discomfort.
+
+### I don't want to know about it:
+
+Mr. Podsnap's favorite saying is I don't want to know about it and I don't choose to discuss it and I don't admit it and he says it with a flourish of his right arm that clears the world of its most difficult problems by sweeping them behind him. The saying is the title of this page because a man has built a whole philosophy out of refusing to hear about pain. The library names each part of the sentence plainly because not wanting to know means refusing information and not choosing to discuss means refusing conversation and not admitting means refusing truth which means all three doors through which help might enter are shut at once. The library also names the arm gesture because a physical sweep of the hand turns a refusal into a performance that other people can copy. A pro-human person would say I want to know about it and I will discuss it and I admit it even when the knowledge hurts.
+
+### For they affronted him:
+
+Dickens says that Mr. Podsnap swept problems away with a flushed face because they affronted him. The short sentence reveals the feeling underneath the indifference because a man treats other people's suffering as an insult to himself. The library names the feeling plainly because a person who feels personally offended by someone else's hunger has placed his own comfort at the center of the story which means the starving person's danger turns into a rudeness committed against the comfortable person. The library also notes the flushed face because the body shows that the indifference is not calm at all and may be covering something that troubles him. Here is a possibility about that flush: it may be the discomfort of a conscience being pushed away and the library holds that a conscience pushed away can also be invited back.
+
+### Not English:
+
+Dickens says Mr. Podsnap considered other countries a mistake and would dismiss their manners and customs by saying not English and sweeping them away with the same flourish of the arm. The phrase shows how the same sweep that erases other countries will later erase the starving because a man who can dismiss whole peoples with two words has already practiced dismissing human beings. The library names the habit plainly because a person who judges everything by whether it resembles his own small world will treat anyone outside that world as unreal which means strangers abroad and strangers starving in his own city meet the same flourish. The library also notes that his business depends on commerce with those same countries which shows that he takes their money while refusing their reality. A world shrunk to one man's habits leaves no room for anyone's need.
+
+### What Providence meant was invariably what Mr Podsnap meant:
+
+Dickens says that as a respectable man Mr. Podsnap took Providence under his protection and always knew exactly what Providence meant and that it was remarkable and must have been comfortable that what Providence meant was invariably what Mr. Podsnap meant. The satire is the most important preparation for the scene that follows because a man who believes heaven always agrees with him can use heaven to justify anything. The library names the move plainly because a person who claims that the highest power shares his preferences has made his own comfort sacred which means questioning his indifference feels to him like questioning heaven. The library also names how often this happens because people with plenty may say that poverty is part of a divine plan while those without food are left to suffer under that claim. A faith that always agrees with the comfortable has stopped listening.
+
+### Died in the streets of starvation:
+
+After dinner a stray guest of meek demeanor wanders to the hearthrug among the important men in conference with Mr. Podsnap and makes the highly impolite remark that some half dozen people had lately died in the streets of starvation. The remark is the center of the chapter because a quiet person names the deaths of the hungry in a room full of well-fed people. The library honors the meek man's courage because a person who brings up starvation at a rich man's party is risking embarrassment and exclusion to speak for people who cannot speak anymore which means his small voice carries the weight of six lives. The library also names the full chain behind the word starvation because each of those people went without food day after day until their bodies weakened and shut down while lying on cold pavement within reach of shops and kitchens. The remark is impolite only to people who would rather not know.
+
+### It was not in good taste:
+
+The narrator says the remark was clearly ill-timed after dinner and not adapted to the cheek of the young person and not in good taste. The irony is the sharpest in the chapter because the narrator voices the room's judgment that the problem is the mention of death rather than the death itself. The library names the irony plainly because a group of people who treat the mention of starvation as a breach of manners have placed their own comfort above the lives of the dead which means good taste has turned into a wall that keeps suffering out of the room. The library also names the phrase the young person because the room uses Georgiana's supposed innocence as an excuse to silence talk of real suffering. A pro-human household would consider it good taste to speak about people dying of hunger and to ask what could be done.
+
+### I don't believe it:
+
+Mr. Podsnap answers I don't believe it and puts it behind him. The answer is the first wall of indifference because a man refuses to believe reported deaths rather than allow them to disturb him. The library names the denial plainly because a person who rejects facts about suffering without examining them is choosing his comfort over the truth which means the dead are being denied even their deaths. The library also notes the meek man's reply that it must be taken as proved because there are the inquests and the official records because a person who brings evidence gently is still refusing to let the truth be swept away. Denial costs the denier nothing and costs the hungry everything.
+
+### Then it was their own fault:
+
+When the meek man says the deaths are proved Mr. Podsnap says then it was their own fault and the Veneerings and other heads of tribes commend this way out of it as at once a short cut and a broad road. The line is the most chilling sentence in the scene because a man who cannot deny the deaths blames the dead. The library names the move plainly because a person who says that starving people caused their own starvation has relieved himself and everyone around him of any duty to help which means blame is being used as a shield against compassion. The library also names the narrator's image of a short cut and a broad road because blaming the poor is the easiest path for comfortable people and many people walk it together. Nobody chooses to lie down in the cold and stop eating if food and shelter are offered freely.
+
+### As if they would rather not have been starved:
+
+The meek man answers that it would seem from the facts as if starvation had been forced upon the people in question and as if they had made their weak protests against it and would have taken the liberty of staving it off if they could and as if they would rather not have been starved upon the whole if perfectly agreeable to all parties. The answer is the gentlest and most devastating irony in the chapter because a quiet man points out that nobody wishes to die of hunger. The library honors his irony because a person who answers cruelty with a calm description of the obvious is exposing the absurdity of blame without attacking anyone which means his nonviolent words carry more force than any shout. The library also names the phrase weak protests because people dying of hunger often lack the strength to make their need heard which means the duty to listen falls on those who are strong and fed. The meek man is speaking for people whose voices gave out before their bodies did.
+
+### So noble a provision is made for the poor:
+
+Mr. Podsnap flushes angrily and says there is not a country in the world where so noble a provision is made for the poor as in this country. The boast is the most common defense of indifference because a man points to the existence of help as proof that nobody can lack help. The library names the boast plainly because a person who says that a great system for the poor exists may be using the system's reputation to avoid asking whether it actually reached the people who died which means the boast protects the comfortable rather than the hungry. The library also names who runs the system because the workhouses and relief offices he praises were staffed by people who decided each day whom to turn away and the library does not give them the benefit of the doubt. A noble provision that lets people die in the street is noble only on paper.
+
+### Something appallingly wrong somewhere:
+
+The meek man concedes that the provision may be noble but says that this makes the matter even worse as showing that there must be something appallingly wrong somewhere. The reply is the most clear-sighted logic in the scene because a quiet man turns the boast into an accusation. The library honors the logic because a person who points out that deaths amid plenty prove a failure somewhere is asking the right question which means he refuses to let pride in a system replace the work of finding where it broke. The library also names what somewhere means in practice because somewhere is a desk where an officer turned a person away or a door that stayed locked on a frozen night or a meal that was never offered. Finding the somewhere is the work that could save the next life.
+
+### Centralization No Never with my consent:
+
+When the meek man hints that it would be well to try seriously to find out where the failure lies Mr. Podsnap says easy to say somewhere and not so easy to say where and that he sees what the meek man is driving at and says centralization and no and never with his consent and not English and the heads of tribes murmur their approval as if saying there you have him and hold him. The exchange is the most cunning move in the scene because a man turns a plea to investigate deaths into an accusation of a political plot. The library names the trick plainly because a person who labels a call for help with a frightening political word has changed the subject from dying people to a debate about ideas which means the starving vanish behind an argument about government. The library also names the murmur of approval because a group that cheers a man for silencing a question about death is sharing in the silencing. Labels cannot feed anyone and a person dying of hunger has no interest in what the rescue is called.
+
+### Was dying of destitution and neglect necessarily English:
+
+The meek man says he was not aware that he was driving at any ization and had no favorite ization but that he was more staggered by these terrible deaths than by names of however many syllables and asks whether dying of destitution and neglect was necessarily English. The question is the most piercing line the meek man speaks because he turns Mr. Podsnap's own pride in being English against his indifference. The library honors the question because a person who asks whether letting people die is part of his nation's character is challenging the comfortable to live up to their own boasts which means pride turns into a reason to act instead of a reason to look away. The library also honors his refusal to be drawn into a debate about labels because a person who keeps returning to the dead keeps the conversation where it belongs. Neglect is a choice that living people make and living people can unmake it.
+
+### You shall have the poor always with you:
+
+Mr. Podsnap asks whether the meek man knows the population of London and then says with severity that he hopes the meek man knows that Providence has declared that you shall have the poor always with you and says he is glad to hear it because it will render him cautious how he flies in the face of Providence. The speech is the most dangerous use of scripture in the scene because a man uses a sacred saying to declare that poverty and death are permanent and therefore not his concern. The library names the move plainly because a person who quotes a saying about the poor always being present to excuse letting them starve has turned a call to care into a license for neglect which means a holy text is being used to protect his comfort. The library also notes that the saying in its original setting was spoken at a meal where a woman poured costly ointment in love and nobody there used it to justify letting anyone die. The meek man's answer that he has no fear of doing anything so impossible shows a person refusing to be frightened by borrowed authority.
+
+### It is repugnant to my feelings:
+
+Mr. Podsnap says he must decline to pursue this painful discussion because it is not pleasant to his feelings and is repugnant to his feelings and that he does not admit these things and that if they do occur the fault lies with the sufferers and that it is not for him to question Providence. The speech is the most revealing in the chapter because a man ends a discussion of starvation by saying that it hurts his feelings. The library names the inversion plainly because a person who treats his own discomfort at hearing about death as more important than the death itself has made himself the victim of the story which means the dead are erased twice once by hunger and once by his feelings. The library also honors that hearing about starvation is painful because pain at someone else's suffering is the beginning of compassion if a person stays with it rather than sweeping it away. Feelings that end a conversation about hunger protect the comfortable and abandon the hungry.
+
+### I remove it from the face of the earth:
+
+Mr. Podsnap says the subject is very disagreeable and odious and not one to be introduced among their wives and young persons and finishes with that flourish of his arm which the narrator says added more expressively than any words and I remove it from the face of the earth. The gesture is the final image of casual indifference in this batch because a man waves his arm and believes that the dead and the dying are gone. The library names the gesture plainly because a person who imagines he can remove suffering by refusing to hear about it is acting out the most common form of indifference which means a wave of the hand stands in for every meal not given and every door not opened. The library also names that the meek man's fire is quenched by the gesture which shows how a powerful person's flourish can silence the only voice in the room speaking for the dead. The hungry remain on the face of the earth no matter how many arms are waved.
+
+### From the shrug to the body:
+
+The full chain from Mr. Podsnap's flourish to the harm runs like this: a powerful man refuses to hear about starvation and the important men around him follow his lead and no one in a room full of people who could pay for food and shelter asks how to stop the next death and so the next person who runs out of food in a London street goes without a meal and then another and lies down on cold stones and weakens and dies. The library names the chain plainly because a shrug among the wealthy is not harmless talk but the moment when help is withheld from people whose lives depend on it. The library also names that Mr. Podsnap held money and social power that could have fed many people for a year and he chose to spend that power silencing a question.
+
+Here is a possibility about Mr. Podsnap that refuses to excuse him: he may be a man who has deliberately built a life where nothing unpleasant can reach him because he enjoys his comfort and fears that knowing about suffering would oblige him to share it. A guess is that the flush on his face shows a conscience he has worked very diligently to silence. None of that excuses the denial or the blame or the flourish and a man with his wealth and influence owns every refusal he makes. The pro-human answer to Mr. Podsnap is to keep naming the dead in every room he enters and to take the question to the people who actually run the relief offices and to document every person turned away.
+
+### Keeping every need in view:
+
+The scene shows how casual indifference spreads when the comfort of a powerful person is treated as the need that decides the conversation. The people who died needed food and shelter and someone to notice before it was too late and the meek man needed to be heard and to find allies and Georgiana needed to grow up in a home where suffering could be spoken about and Mr. Podsnap needed relief from the discomfort that the truth caused him. When Mr. Podsnap's need for comfort was allowed to rule the hearthrug the dead were swept away and the meek man was silenced and Georgiana learned again that real things are not to be mentioned which means indifference entered through the space where the hungry should have been counted. A pro-human gathering would keep every need on the table the whole time by letting the meek man finish and by asking who among the wealthy guests could fund food and beds that winter and by letting Georgiana hear the conversation so that she learned that caring about strangers is part of growing up.
+
+### A rehearsal on the hearthrug:
+
+*An invented rehearsal of the moment the meek man says that half a dozen people have died of starvation*
+
+In this invented version Mr. Podsnap opens his mouth to say he does not believe it and then sees the meek man's face and stops. He asks quietly where the deaths happened and the meek man names three streets near the river. Mr. Podsnap is silent and then says that his own office is on one of those streets and that he walks past the doorways every morning. One of the heads of tribes clears his throat but Mr. Podsnap holds up his hand and asks the meek man what would help. In this invented rehearsal the meek man says that a warm room open all night with soup and bread would save lives this winter and Mr. Podsnap writes a check before the dancing resumes and asks Georgiana the next morning whether she would like to help serve the soup on Saturdays and Georgiana says yes with more warmth in her voice than anyone in the house has heard in years.
+
+### The flourishing game in the Podsnap drawing-room:
+
+A rich man on a hearthrug hears that people have died of hunger in the streets and denies it and blames the dead and calls the subject repugnant to his feelings and sweeps it away while the important men around him murmur approval which means the scene can be played as a flourishing game where the goal is that nobody else in the city dies of hunger or cold and that the meek man finds allies and that Georgiana grows up free to care about real things and that Mr. Podsnap learns to look at suffering without sweeping it away. The opponents are a lifetime of inherited comfort and a habit of treating looking away as solving and a crowd of comfortable men who follow the loudest voice and a claim that heaven agrees with the rich and a relief system staffed by people who turned the hungry away.
+
+**The opening score:** Food and shelter score full for everyone in the drawing-room and zero for the people who died. Deep conversation scores near zero on the hearthrug and near zero between Georgiana and her parents.
+
+**The book's first turn:** The meek man names the deaths. Mr. Podsnap answers I don't believe it and then their own fault.
+
+**The book's second turn:** The meek man points out that nobody chooses to starve and asks where the failure lies. Mr. Podsnap calls the question centralization and not English and the room approves.
+
+**The book's third turn:** The meek man asks whether dying of neglect is necessarily English. Mr. Podsnap quotes scripture and calls the subject repugnant and sweeps it from the face of the earth. In the novel Georgiana is nearly trapped by the Lammles into a marriage for her money and is saved at the last moment and the old woman Betty Higden later flees the workhouse and dies on the road rather than be taken in which shows the human cost of the indifference Mr. Podsnap defends.
+
+**An invented turn:** In this invented turn the opponent adapts when the meek man is not invited to the next dinner. The invented answer is that the meek man writes a short account of each of the six people who died with their names and the streets where they lay and sends a copy to every guest who stood on the hearthrug.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the relief office when a clerk tells the meek man that the system has no record of turning anyone away. The invented answer is that the meek man sits outside the relief office for a week and writes down the name of every clerk who sends a hungry person away and takes the list to the clerk's supervisor in person.
+
+**A third invented turn:** In this invented turn the opponent tries the crowd's approval when the heads of tribes laugh at the meek man in the street. The invented answer is that Georgiana who heard everything from the corner of the drawing-room writes to the meek man asking how she can help and he invites her to visit the warm room on Saturdays.
+
+**The closing score:** In the novel Mr. Podsnap never changes and the novel's warmer characters build their own small circles of care around food and shelter and connection. The open needs in the closing score belong to every person who dies of hunger or cold within sight of people who could have fed or housed them and every quiet person whose question about the dead was swept away by a powerful hand.
+
+### An evil genius and a speaker at a holiday party:
+
+*An invented conversation at a holiday party in a large house where a guest mentions to the host and his friends by the fireplace that six people died outside in the cold in the city this month*
+
+**The evil genius:** "I don't believe that. And if it happened it's on them. There's no city in the country with a better shelter system than ours. Can we not do this at a Christmas party? It's depressing. I don't want to hear about it." He waves his hand and his friends laugh.
+
+**The speaker:** "The county medical examiner reported all six deaths. Each of those people spent night after night on frozen pavement until their bodies shut down. Nobody chooses to freeze if a warm bed is really open to them. If our system is as good as you say then something broke somewhere and I'd like to find out where so it doesn't happen to a seventh person this week."
+
+**The evil genius:** "Oh here we go. You want the government to take over everything. That's socialism. Not in this house."
+
+**The speaker:** "I don't care what anyone calls it. I care that six people died. Here's what I'm doing. Tomorrow I'm calling 211 to find out which warming centers close at night and why. If anyone I meet is told there are no beds I'm going to tell them they can go to the emergency room and say they will freeze outside and ask for the name of every person who tells them they can't stay. And I'm going to the shelter board meeting next Tuesday with the names of the six people who died."
+
+**The evil genius:** "You're ruining the party."
+
+**The speaker:** "I know it's uncomfortable to hear about. The discomfort is a sign you care a little. You have more money than anyone in this room and one check from you could keep a warming center open all night through February. I'd like you to think about it."
+
+**The evil genius:** He is quiet for a long moment. "When I was nine my dad lost his business and we lived in our car for a winter. Nobody ever talked about it. Not once. My mom said if we didn't talk about it then it wasn't real. I swore I'd never think about it again."
+
+**The speaker:** "A nine-year-old living in a car through a winter with nobody willing to talk about it sounds unbearably lonely and I'm so sorry. That boy was real and his cold was real. Maybe the people sleeping outside now remind you of him. I'd be glad to sit with you sometime and hear about that winter if you ever want to tell someone."
+
+### Through the meek man's side:
+
+Here is a possibility drawn from what the novel shows of the meek man: he may be a quiet guest who does not belong among the heads of tribes and who has been reading the coroners' reports with a growing heaviness and who finally cannot keep silent in a warm room full of well-fed people. A guess about why he speaks up after dinner is that the contrast between the feast he just ate and the deaths he read about became more than his conscience could hold. Another guess is that he knew he would be swept away and spoke anyway because silence felt like joining the indifference. His gentle irony and his refusal to be drawn into debates about labels suggest a person who keeps his eyes on the dead even when everyone around him looks away. Every possibility shows a brave and steady person whose small voice in a room of powerful men is the only sound of care in the whole chapter and who deserves allies far more than he deserves the narrator's description of his fire as ineffectual.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears that Mr. Podsnap puts out of existence whatever he puts behind him might predict that he will sweep away any mention of suffering. A reader who meets the meek man might predict that his question will be silenced.
+
+**An alternative route:** In a gentler invented branch Mr. Podsnap asks where the deaths happened and realizes he walks past those doorways every morning and writes a check for a warm room and invites his daughter to help serve soup.
+
+**What really happens:** The meek man names the deaths and Mr. Podsnap says he does not believe it and then says it was their own fault and boasts of the noble provision for the poor and calls the question centralization and quotes scripture and calls the subject repugnant to his feelings and sweeps it from the face of the earth with his arm while the room approves.
+
+**Comparing the energies:** The gentle branch is warm and waking because a man who let himself see would have turned his comfort into bread for the hungry. The real route is flushed and well-fed and sweeping because a man protected his feelings by erasing the dead and a whole room followed his hand.
+
+### The hearthrug after dinner:
+
+The drawing-room is warm and bright and the piano starts up again for another set of dances. I picture a thick hearthrug before a roaring fire with a ring of black dinner coats standing on it and a crumb of plum cake on a silver plate on the mantelpiece and through the tall windows behind them the dark wet street outside where a figure in a thin shawl sits curled in a doorway with her knees drawn up to her chin while the music drifts down to her through the glass.
+
+Source: Our Mutual Friend by Charles Dickens (1865) book 1 chapter 11 from Project Gutenberg ebook 883 at https://www.gutenberg.org/ebooks/883 with a local copy in [the source texts folder](../source-texts/our-mutual-friend.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/our-mutual-friend-you-are-the-ruin-of-me.md
 
 # You are the ruin of me
@@ -68527,6 +70323,410 @@ Here is a possibility drawn from what the novel shows of Mrs. Jennings: she may 
 The drawing-room door closes behind John Dashwood and his assurances about Fanny's health. I picture Marianne pacing the carpet with her cheeks flushed and Mrs. Jennings already counting the spare bedrooms upstairs and Elinor sitting very still by the window looking down into the London street and wondering which lodging house or tavern a quiet young man with a small income and a large promise is sleeping in tonight.
 
 Source: Sense and Sensibility by Jane Austen (1811) chapter 37 from Project Gutenberg ebook 161 at https://www.gutenberg.org/ebooks/161 with a local copy in [the source texts folder](../source-texts/sense-and-sensibility.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/sense-and-sensibility-they-will-live-so-cheap.md
+
+# They will live so cheap
+
+**Emotional energy:** Cozy and reasonable and steadily shrinking because in a grand house the widow and daughters have just lost a married couple sit comfortably and talk a dying father's promise down from three thousand pounds to five hundred to an allowance to fifty pounds now and then to helping them move their furniture and sending them fish in season while the wife marvels at how cheaply four women will live and covets their breakfast china.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to casual indifference and casual mockery in the face of hunger and homelessness and deep isolation because a shrug or a joke or a wave of the hand can withdraw food or a roof or human company as surely as a locked door. The stakes in this chapter are quieter than in the others but still bodily because four women in a time when most paid work was closed to women of their class are losing the home they lived in and the money that would have protected them from falling further which means every pound that is reasoned away narrows the margin between them and a cold and crowded life. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the dying father's wish and the women's dignity and also names plainly that John and Fanny Dashwood used their wealth and a comfortable chat to withdraw almost all the help that had been promised.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Degraded to the condition of visitors](#degraded-to-the-condition-of-visitors)
+3. [As much kindness as he could feel towards anybody beyond himself his wife and their child](#as-much-kindness-as-he-could-feel-towards-anybody-beyond-himself-his-wife-and-their-child)
+4. [Impoverishing him to the most dreadful degree](#impoverishing-him-to-the-most-dreadful-degree)
+5. [Only by half blood](#only-by-half-blood)
+6. [He was light-headed at the time](#he-was-light-headed-at-the-time)
+7. [The promise therefore was given and must be performed](#the-promise-therefore-was-given-and-must-be-performed)
+8. [It will be gone for ever](#it-will-be-gone-for-ever)
+9. [Five hundred pounds would be a prodigious increase to their fortunes](#five-hundred-pounds-would-be-a-prodigious-increase-to-their-fortunes)
+10. [I would not wish to do any thing mean](#i-would-not-wish-to-do-any-thing-mean)
+11. [People always live for ever when there is an annuity to be paid them](#people-always-live-for-ever-when-there-is-an-annuity-to-be-paid-them)
+12. [It takes away one's independence](#it-takes-away-ones-independence)
+13. [It raises no gratitude at all](#it-raises-no-gratitude-at-all)
+14. [A present of fifty pounds now and then](#a-present-of-fifty-pounds-now-and-then)
+15. [Sending them presents of fish and game](#sending-them-presents-of-fish-and-game)
+16. [What on earth can four women want for more than that](#what-on-earth-can-four-women-want-for-more-than-that)
+17. [They will live so cheap](#they-will-live-so-cheap-1)
+18. [Much more able to give you something](#much-more-able-to-give-you-something)
+19. [A great deal too handsome](#a-great-deal-too-handsome)
+20. [Such kind of neighbourly acts as his own wife pointed out](#such-kind-of-neighbourly-acts-as-his-own-wife-pointed-out)
+21. [From the shrug to the body](#from-the-shrug-to-the-body)
+22. [Keeping every need in view](#keeping-every-need-in-view)
+23. [A rehearsal in the Norland drawing-room](#a-rehearsal-in-the-norland-drawing-room)
+24. [The flourishing game at Norland](#the-flourishing-game-at-norland)
+25. [An evil genius and a speaker at a kitchen island](#an-evil-genius-and-a-speaker-at-a-kitchen-island)
+26. [Through Elinor's side](#through-elinors-side)
+27. [Prediction and alternative route](#prediction-and-alternative-route)
+28. [The breakfast china](#the-breakfast-china)
+
+---
+
+## The passage:
+
+**Jane Austen · *Sense and Sensibility* · Chapter II · Norland Park**
+
+Mr. Henry Dashwood has just died. Because of an old uncle's will the great estate of Norland where Henry lived with his second wife and their three daughters passed to John his son from his first marriage and to John's small son Harry. Henry's widow and her daughters Elinor and Marianne and Margaret were left with only about ten thousand pounds among them which would bring in roughly five hundred pounds a year in interest. In their world women of their class were shut out of almost all paid work and their security depended on inherited money and on marriage. On his deathbed Henry begged John to take care of his stepmother and half-sisters and John promised and privately planned to give his sisters a thousand pounds each. John's wife Fanny arrived at Norland with their child the moment the funeral was over and without warning took charge of the house.
+
+[Read lines 229–425 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/sense-and-sensibility.txt#L229-L425) · [Project Gutenberg 161](https://www.gutenberg.org/ebooks/161)
+
+> Mrs. John Dashwood now installed herself mistress of Norland; and her
+> mother and sisters-in-law were degraded to the condition of visitors.
+> As such, however, they were treated by her with quiet civility; and by
+> her husband with as much kindness as he could feel towards anybody
+> beyond himself, his wife, and their child. He really pressed them, with
+> some earnestness, to consider Norland as their home; and, as no plan
+> appeared so eligible to Mrs. Dashwood as remaining there till she could
+> accommodate herself with a house in the neighbourhood, his invitation
+> was accepted.
+>
+> A continuance in a place where everything reminded her of former
+> delight, was exactly what suited her mind. In seasons of cheerfulness,
+> no temper could be more cheerful than hers, or possess, in a greater
+> degree, that sanguine expectation of happiness which is happiness
+> itself. But in sorrow she must be equally carried away by her fancy,
+> and as far beyond consolation as in pleasure she was beyond alloy.
+>
+> Mrs. John Dashwood did not at all approve of what her husband intended
+> to do for his sisters. To take three thousand pounds from the fortune
+> of their dear little boy would be impoverishing him to the most
+> dreadful degree. She begged him to think again on the subject. How
+> could he answer it to himself to rob his child, and his only child too,
+> of so large a sum? And what possible claim could the Miss Dashwoods,
+> who were related to him only by half blood, which she considered as no
+> relationship at all, have on his generosity to so large an amount. It
+> was very well known that no affection was ever supposed to exist
+> between the children of any man by different marriages; and why was he
+> to ruin himself, and their poor little Harry, by giving away all his
+> money to his half sisters?
+>
+> “It was my father’s last request to me,” replied her husband, “that I
+> should assist his widow and daughters.”
+>
+> “He did not know what he was talking of, I dare say; ten to one but he
+> was light-headed at the time. Had he been in his right senses, he could
+> not have thought of such a thing as begging you to give away half your
+> fortune from your own child.”
+>
+> “He did not stipulate for any particular sum, my dear Fanny; he only
+> requested me, in general terms, to assist them, and make their
+> situation more comfortable than it was in his power to do. Perhaps it
+> would have been as well if he had left it wholly to myself. He could
+> hardly suppose I should neglect them. But as he required the promise, I
+> could not do less than give it; at least I thought so at the time. The
+> promise, therefore, was given, and must be performed. Something must be
+> done for them whenever they leave Norland and settle in a new home.”
+>
+> “Well, then, _let_ something be done for them; but _that_ something
+> need not be three thousand pounds. Consider,” she added, “that when the
+> money is once parted with, it never can return. Your sisters will
+> marry, and it will be gone for ever. If, indeed, it could be restored
+> to our poor little boy—”
+>
+> “Why, to be sure,” said her husband, very gravely, “that would make
+> great difference. The time may come when Harry will regret that so
+> large a sum was parted with. If he should have a numerous family, for
+> instance, it would be a very convenient addition.”
+>
+> “To be sure it would.”
+>
+> “Perhaps, then, it would be better for all parties, if the sum were
+> diminished one half.—Five hundred pounds would be a prodigious increase
+> to their fortunes!”
+>
+> “Oh! beyond anything great! What brother on earth would do half so much
+> for his sisters, even if _really_ his sisters! And as it is—only half
+> blood!—But you have such a generous spirit!”
+>
+> “I would not wish to do any thing mean,” he replied. “One had rather,
+> on such occasions, do too much than too little. No one, at least, can
+> think I have not done enough for them: even themselves, they can hardly
+> expect more.”
+>
+> “There is no knowing what _they_ may expect,” said the lady, “but we
+> are not to think of their expectations: the question is, what you can
+> afford to do.”
+>
+> “Certainly—and I think I may afford to give them five hundred pounds
+> a-piece. As it is, without any addition of mine, they will each have
+> about three thousand pounds on their mother’s death—a very comfortable
+> fortune for any young woman.”
+>
+> “To be sure it is; and, indeed, it strikes me that they can want no
+> addition at all. They will have ten thousand pounds divided amongst
+> them. If they marry, they will be sure of doing well, and if they do
+> not, they may all live very comfortably together on the interest of ten
+> thousand pounds.”
+>
+> “That is very true, and, therefore, I do not know whether, upon the
+> whole, it would not be more advisable to do something for their mother
+> while she lives, rather than for them—something of the annuity kind I
+> mean.—My sisters would feel the good effects of it as well as herself.
+> A hundred a year would make them all perfectly comfortable.”
+>
+> His wife hesitated a little, however, in giving her consent to this
+> plan.
+>
+> “To be sure,” said she, “it is better than parting with fifteen hundred
+> pounds at once. But, then, if Mrs. Dashwood should live fifteen years
+> we shall be completely taken in.”
+>
+> “Fifteen years! my dear Fanny; her life cannot be worth half that
+> purchase.”
+>
+> “Certainly not; but if you observe, people always live for ever when
+> there is an annuity to be paid them; and she is very stout and healthy,
+> and hardly forty. An annuity is a very serious business; it comes over
+> and over every year, and there is no getting rid of it. You are not
+> aware of what you are doing. I have known a great deal of the trouble
+> of annuities; for my mother was clogged with the payment of three to
+> old superannuated servants by my father’s will, and it is amazing how
+> disagreeable she found it. Twice every year these annuities were to be
+> paid; and then there was the trouble of getting it to them; and then
+> one of them was said to have died, and afterwards it turned out to be
+> no such thing. My mother was quite sick of it. Her income was not her
+> own, she said, with such perpetual claims on it; and it was the more
+> unkind in my father, because, otherwise, the money would have been
+> entirely at my mother’s disposal, without any restriction whatever. It
+> has given me such an abhorrence of annuities, that I am sure I would
+> not pin myself down to the payment of one for all the world.”
+>
+> “It is certainly an unpleasant thing,” replied Mr. Dashwood, “to have
+> those kind of yearly drains on one’s income. One’s fortune, as your
+> mother justly says, is _not_ one’s own. To be tied down to the regular
+> payment of such a sum, on every rent day, is by no means desirable: it
+> takes away one’s independence.”
+>
+> “Undoubtedly; and after all you have no thanks for it. They think
+> themselves secure, you do no more than what is expected, and it raises
+> no gratitude at all. If I were you, whatever I did should be done at my
+> own discretion entirely. I would not bind myself to allow them any
+> thing yearly. It may be very inconvenient some years to spare a
+> hundred, or even fifty pounds from our own expenses.”
+>
+> “I believe you are right, my love; it will be better that there should
+> be no annuity in the case; whatever I may give them occasionally will
+> be of far greater assistance than a yearly allowance, because they
+> would only enlarge their style of living if they felt sure of a larger
+> income, and would not be sixpence the richer for it at the end of the
+> year. It will certainly be much the best way. A present of fifty
+> pounds, now and then, will prevent their ever being distressed for
+> money, and will, I think, be amply discharging my promise to my
+> father.”
+>
+> “To be sure it will. Indeed, to say the truth, I am convinced within
+> myself that your father had no idea of your giving them any money at
+> all. The assistance he thought of, I dare say, was only such as might
+> be reasonably expected of you; for instance, such as looking out for a
+> comfortable small house for them, helping them to move their things,
+> and sending them presents of fish and game, and so forth, whenever they
+> are in season. I’ll lay my life that he meant nothing farther; indeed,
+> it would be very strange and unreasonable if he did. Do but consider,
+> my dear Mr. Dashwood, how excessively comfortable your mother-in-law
+> and her daughters may live on the interest of seven thousand pounds,
+> besides the thousand pounds belonging to each of the girls, which
+> brings them in fifty pounds a year a-piece, and, of course, they will
+> pay their mother for their board out of it. Altogether, they will have
+> five hundred a-year amongst them, and what on earth can four women want
+> for more than that?—They will live so cheap! Their housekeeping will be
+> nothing at all. They will have no carriage, no horses, and hardly any
+> servants; they will keep no company, and can have no expenses of any
+> kind! Only conceive how comfortable they will be! Five hundred a year!
+> I am sure I cannot imagine how they will spend half of it; and as to
+> your giving them more, it is quite absurd to think of it. They will be
+> much more able to give _you_ something.”
+>
+> “Upon my word,” said Mr. Dashwood, “I believe you are perfectly right.
+> My father certainly could mean nothing more by his request to me than
+> what you say. I clearly understand it now, and I will strictly fulfil
+> my engagement by such acts of assistance and kindness to them as you
+> have described. When my mother removes into another house my services
+> shall be readily given to accommodate her as far as I can. Some little
+> present of furniture too may be acceptable then.”
+>
+> “Certainly,” returned Mrs. John Dashwood. “But, however, _one_ thing
+> must be considered. When your father and mother moved to Norland,
+> though the furniture of Stanhill was sold, all the china, plate, and
+> linen was saved, and is now left to your mother. Her house will
+> therefore be almost completely fitted up as soon as she takes it.”
+>
+> “That is a material consideration undoubtedly. A valuable legacy
+> indeed! And yet some of the plate would have been a very pleasant
+> addition to our own stock here.”
+>
+> “Yes; and the set of breakfast china is twice as handsome as what
+> belongs to this house. A great deal too handsome, in my opinion, for
+> any place _they_ can ever afford to live in. But, however, so it is.
+> Your father thought only of _them_. And I must say this: that you owe
+> no particular gratitude to him, nor attention to his wishes; for we
+> very well know that if he could, he would have left almost everything
+> in the world to _them_.”
+>
+> This argument was irresistible. It gave to his intentions whatever of
+> decision was wanting before; and he finally resolved, that it would be
+> absolutely unnecessary, if not highly indecorous, to do more for the
+> widow and children of his father, than such kind of neighbourly acts as
+> his own wife pointed out.
+
+### Degraded to the condition of visitors:
+
+Austen opens by saying that Mrs. John Dashwood now installed herself mistress of Norland and that her mother-in-law and sisters-in-law were degraded to the condition of visitors and treated with quiet civility. The sentence names the first withdrawal in the chapter because four women who lived in a house for years are turned into guests in their own home within days of a death. The library names what that change does to a person plainly because someone who is turned into a visitor in the place where she grieves has lost the right to rest and the security of belonging which means her grief now unfolds under the watch of the people who replaced her. The library also names that quiet civility can be a form of indifference because polite manners that never ask how a grieving family is coping keep the family at arm's length. A home taken during mourning is a double loss.
+
+### As much kindness as he could feel towards anybody beyond himself his wife and their child:
+
+Austen says John treated his stepmother and sisters with as much kindness as he could feel towards anybody beyond himself and his wife and their child and that he pressed them to consider Norland their home for now. The phrase is the sharpest portrait of John in the chapter because a man's kindness is measured as the small amount left over after his own household. The library names the limit plainly because a person whose care stops at the walls of his own small family will treat anyone outside those walls as optional which means his father's widow and daughters are already outside his circle before the money is discussed. The library also honors the invitation to stay because a roof offered even for a while is real help and the library does not erase it. A heart that can feel for only three people is a lonely heart however full the house.
+
+### Impoverishing him to the most dreadful degree:
+
+Fanny did not approve of her husband's plan and says that taking three thousand pounds from the fortune of their dear little boy would be impoverishing him to the most dreadful degree. The phrase is the first great exaggeration of the chapter because a wife describes a child who will inherit an enormous estate as being made poor by a gift to his aunts. The library names the exaggeration plainly because a person who calls the smallest reduction of great wealth dreadful impoverishment while four women are losing their home has turned the language of suffering upside down which means the rich child's comfort is described as danger while the women's real danger goes unnamed. The library also honors little Harry as a beloved child whose welfare matters because using a child's name as a shield is the adults' doing and not his. A boy heir to Norland would never feel the loss of three thousand pounds.
+
+### Only by half blood:
+
+Fanny asks what claim the Miss Dashwoods could have on his generosity when they are related to him only by half blood which she considers no relationship at all and says it is well known that no affection is supposed to exist between the children of a man's different marriages. The argument is the most cutting dismissal in the chapter because a woman declares that sisters are not really sisters and therefore owed nothing. The library names the move plainly because a person who redefines family to exclude the people she does not want to help is shrinking the circle of obligation until it holds only her own household which means the half-sisters are erased as kin. The library also names that affection between half-siblings is common and real and that her claim is a convenient story. Family is made by care and not by measuring blood.
+
+### He was light-headed at the time:
+
+When John says it was his father's last request that he should assist his widow and daughters Fanny answers that his father did not know what he was talking of and that ten to one he was light-headed at the time and could not have meant such a thing if he had been in his right senses. The answer is the most disrespectful moment in the chapter because a woman dismisses a dying man's final wish as the raving of a fevered mind. The library names the dismissal plainly because a person who says a dying man did not mean his own last request is erasing his voice in order to keep the money he wanted given which means the dead father's love for his family is waved away. The library also honors Henry Dashwood's deathbed plea as the clearest expression of care in the whole chapter because a man spending his last strength to protect his wife and daughters is doing the most important work of his life. A dying wish is never more lucid than when it asks the living to care for one another.
+
+### The promise therefore was given and must be performed:
+
+John answers that his father did not stipulate any particular sum but only asked him to assist them and make their situation more comfortable and that as his father required the promise he could not do less than give it and that the promise was given and must be performed and that something must be done for them when they leave Norland. The speech is the high point of John's conscience in the chapter because a son admits that his promise binds him. The library honors the sentence because a person who says a promise must be performed is standing on the firmest ground he has which means this is the moment where the women's welfare could still be secured. The library also names the opening John leaves himself because a man who notes that no particular sum was named has already begun to look for a smaller one. The chapter's whole slide begins in the gap between must be performed and no particular sum.
+
+### It will be gone for ever:
+
+Fanny says let something be done but that something need not be three thousand pounds and asks him to consider that when the money is once parted with it can never return and that his sisters will marry and it will be gone for ever and wishes it could be restored to their poor little boy. The argument is the core of casual indifference in the chapter because a wife treats money given to people in need as money lost. The library names the frame plainly because a person who sees help given to others as a permanent loss rather than as a gift that keeps people housed and fed will always find reasons to give less which means the women's security is weighed only against the rich family's balance. The library also names what the money would do in the sisters' hands because three thousand pounds could secure a home and protect them from sinking into poverty if illness or misfortune struck. Money that keeps a roof over someone's head is not gone but working.
+
+### Five hundred pounds would be a prodigious increase to their fortunes:
+
+John agrees gravely that the sum might be a convenient addition to Harry's fortune if Harry has a large family and suggests it might be better for all parties if the sum were cut in half and that five hundred pounds would be a prodigious increase to their fortunes. The line is the first visible drop in the chapter because a man halves his promise within a minute of hearing his wife's objection. The library names how quickly the slide begins plainly because a person who abandons half of a deathbed promise in a single breath is showing how little the promise weighed against his wife's approval which means the women's future is being decided by the comfort of the conversation. The library also notes the word prodigious because a man who calls a halved gift enormous is praising himself for his own reduction. Generosity measured against a broken promise is not generosity at all.
+
+### I would not wish to do any thing mean:
+
+Fanny praises his generous spirit and John says he would not wish to do any thing mean and that one had rather do too much than too little on such occasions and that no one can think he has not done enough. The line is the most self-deceiving in the chapter because a man speaks of not wanting to be mean at the very moment he is cutting his promise down. The library names the self-deception plainly because a person who reassures himself of his own goodness while reducing help to people in need is using his self-image as a cover for his choices which means the words about not being mean make the meanness easier. The library also notes his worry about what people will think because a man more concerned with appearing generous than with being generous will give exactly as much as keeps his reputation safe. Not wanting to look mean is different from not being mean.
+
+### People always live for ever when there is an annuity to be paid them:
+
+When John proposes instead a yearly allowance of a hundred pounds to his stepmother Fanny hesitates and says that if Mrs. Dashwood should live fifteen years they would be completely taken in and that people always live for ever when there is an annuity to be paid them and that Mrs. Dashwood is very stout and healthy and hardly forty. The joke is the most chilling moment of casual mockery in the chapter because a wife jokes that a widow's long life would be a financial nuisance. The library names the joke plainly because a person who treats another person's continued life as a cost and laughs about it has placed money above a human being's existence which means the widow's health is discussed as a risk to be avoided. The library also names the old servants Fanny mentions whose annuities her mother found so tiresome because elderly workers who served a family for years and were promised a small yearly support are remembered only as a burden. A person's survival is never something to be taken in by.
+
+### It takes away one's independence:
+
+John agrees that it is an unpleasant thing to have yearly drains on one's income and that one's fortune is not one's own and that being tied down to regular payments takes away one's independence. The line is the most ironic in the chapter because a very rich man worries about his independence while discussing four women who are losing theirs. The library names the irony plainly because a person who calls a small regular payment to his family a loss of independence is blind to the fact that the payment is what would give them independence which means his freedom is measured and theirs is not. The library also names that a yearly allowance would let the women plan for rent and food with confidence while occasional gifts would leave them waiting on his mood. Security for the poor is independence for the poor.
+
+### It raises no gratitude at all:
+
+Fanny says that after all he would have no thanks for it and that they would think themselves secure and that he would do no more than what is expected and it would raise no gratitude at all and that if she were he whatever she did should be done at her own discretion entirely and she would not bind herself to anything yearly. The argument reveals what Fanny wants in return for help because a wife objects to regular support on the grounds that it would not earn enough gratitude. The library names the demand plainly because a person who gives only when gratitude is guaranteed is treating help as a purchase of praise which means the receiver must keep performing thanks to keep receiving. The library also names that the women would think themselves secure because security is exactly what Fanny wants to deny them. Help that keeps people uncertain so that they stay grateful is control dressed as kindness.
+
+### A present of fifty pounds now and then:
+
+John agrees that there should be no annuity and that occasional gifts would be far better because the women would only enlarge their style of living with a regular income and that a present of fifty pounds now and then would prevent their ever being distressed for money and would amply discharge his promise. The decision is the third drop in the slide because a promise of three thousand pounds has shrunk to an occasional fifty. The library names the arithmetic plainly because a man who once planned to give three thousand pounds outright now plans to give an unscheduled fifty whenever he pleases which means the women's security depends entirely on his future mood. The library also names his worry that they would enlarge their style of living because a rich man fearing that poorer women might live a little more comfortably shows how deeply he begrudges their ease. Now and then is a phrase that may mean never.
+
+### Sending them presents of fish and game:
+
+Fanny says she is convinced that his father had no idea of his giving them any money at all and that the assistance he meant was only such as might be reasonably expected such as looking out for a comfortable small house for them and helping them move their things and sending them presents of fish and game whenever they are in season. The suggestion is the fourth and final drop in the slide because a dying man's plea for financial help has been reduced to help carrying boxes and the occasional dead pheasant. The library names the reduction plainly because a person who redefines a promise of money as a promise of small favors has kept the word assist and removed everything that made it matter which means the promise survives in name and dies in substance. The library also notes that fish and game from Norland's own woods and rivers would cost the couple almost nothing. A gift that costs the giver nothing and changes nothing for the receiver is a gesture and not help.
+
+### What on earth can four women want for more than that:
+
+Fanny calculates that the women will have the interest of seven thousand pounds besides a thousand for each girl and that altogether they will have five hundred a year among them and asks what on earth four women can want for more than that. The question is the most dismissive line in the chapter because a wife living in a great estate wonders aloud why four women would ever need more than a modest income. The library names the dismissal plainly because a person who cannot imagine what others might need has never had to count the cost of rent and coal and food and doctors from a small fixed sum which means her question reveals the limits of her imagination rather than the limits of their needs. The library also names that four women living on interest have no way to replace money spent on an illness or a broken roof because most work was closed to them. Asking what someone could possibly need is a way of refusing to find out.
+
+### They will live so cheap:
+
+Fanny goes on that they will live so cheap and their housekeeping will be nothing at all and they will have no carriage and no horses and hardly any servants and will keep no company and can have no expenses of any kind and only conceive how comfortable they will be and that she cannot imagine how they will spend half of it. The speech is the title of this page because a wealthy woman cheerfully describes the shrinking of four lives as if it were a pleasant economy. The library names the cheerfulness plainly because a person who lists everything someone else will have to give up and calls the result comfortable is mocking their loss by pretending it is no loss at all which means the women's isolation from carriages and company is presented as a bargain. The library also names the line they will keep no company because losing the means to visit and be visited cuts a family off from the friendships and introductions that sustain both connection and future security. Living cheap is a hardship that the comfortable like to call simplicity.
+
+### Much more able to give you something:
+
+Fanny concludes that as to his giving them more it is quite absurd to think of it and that they will be much more able to give him something. The line is the most absurd and the most cutting joke in the chapter because a wife suggests that the women who were just left a fraction of the family wealth should be giving money to the man who received the estate. The library names the joke plainly because a person who turns the situation upside down so that the poor appear rich and the rich appear needy is using mockery to make her refusal feel reasonable which means the laughter covers a real withdrawal of support. The library also notes that John answers upon my word you are perfectly right which shows how a casual joke can finish the work of persuasion. A joke that ends a promise is never only a joke.
+
+### A great deal too handsome:
+
+When John mentions giving the women some furniture Fanny reminds him that the china and plate and linen from their old home were saved and left to his stepmother and John says some of the plate would have been a pleasant addition to their own stock and Fanny says the set of breakfast china is twice as handsome as what belongs to Norland and a great deal too handsome for any place they can ever afford to live in. The exchange is the most petty moment in the chapter because a couple who have just taken a great estate begin to covet the dishes of the women they are dismissing. The library names the coveting plainly because a person who envies the few possessions left to someone she is pushing down is revealing that her indifference contains appetite which means she does not merely refuse to give but would like to take. The library also names the phrase any place they can ever afford to live in because it shows that Fanny knows exactly how far the women are falling and finds it fitting. Envy of the poor is the clearest sign that indifference has turned to greed.
+
+### Such kind of neighbourly acts as his own wife pointed out:
+
+Fanny ends by saying that John owes no particular gratitude to his father nor attention to his wishes because his father would have left almost everything to them if he could and Austen says this argument was irresistible and that John finally resolved that it would be absolutely unnecessary if not highly indecorous to do more for his father's widow and children than such kind of neighbourly acts as his own wife pointed out. The ending is the full collapse of the promise because a son who said his father's request must be performed now decides that even remembering it would be improper. The library names the collapse plainly because a promise to a dying parent that is talked down to neighborly favors in a single comfortable conversation shows how easily casual indifference can undo a sacred obligation which means the women's welfare was traded for the couple's ease in less than an hour. The library also honors Austen's dry narration because a writer who lets the couple talk themselves into meanness in their own words exposes the slide more clearly than any lecture could. Neighborly acts are what strangers do and these women were his family.
+
+### From the shrug to the body:
+
+The full chain from Fanny's cheerful arithmetic to the harm runs like this: a promise of three thousand pounds shrinks to occasional gifts of fish and so four women who cannot earn wages in their world must live on a small fixed income and give up their carriage and most of their servants and their circle of friends and move far from the only home they knew to a small cottage offered by a cousin and if illness or misfortune struck they would have almost nothing to fall back on and could slide toward real want. The library names the chain plainly because the slide in a comfortable drawing-room set the outer limits of four people's food and shelter and company for years ahead. The library also names that John and Fanny held enough wealth to make the women secure for life and chose to keep it.
+
+Here is a possibility about John and Fanny Dashwood that refuses to excuse them: they may be a couple who have always had more than enough and who deliberately talk each other out of every obligation because giving anything away frightens them more than breaking a promise. A guess is that Fanny's jokes are a way of making the refusal feel light so that neither of them has to feel the weight of it. None of that excuses breaking a deathbed promise or mocking a widow's long life and people with their wealth own every refusal they make. The pro-human answer to John and Fanny is to name the promise out loud to them again and to ask in plain words for the specific sum that was promised.
+
+### Keeping every need in view:
+
+The scene shows how casual indifference creeps in when a wealthy couple's comfort is treated as the only need in the room. Mrs. Dashwood and her daughters needed a secure home and enough money to keep their food and warmth and friendships and the chance to grieve in peace and Henry Dashwood needed his last wish honored and little Harry needed to grow up in a family that keeps its promises and John needed a clear conscience and Fanny needed to feel that her family's wealth was safe. When Fanny's fear for her family's wealth was allowed to decide the conversation every other need was reasoned away which means indifference entered through the space where the women's security should have been counted. A pro-human family would keep every need on the table the whole time by honoring the promise in full and by letting the women stay at Norland until they chose a new home and by teaching Harry that his father kept his word.
+
+### A rehearsal in the Norland drawing-room:
+
+*An invented rehearsal of the moment Fanny says that money once parted with can never return*
+
+In this invented version John puts down his cup and looks at his wife for a long moment. He says quietly that he sat beside his father's bed and held his hand and promised and that his father's face relaxed when he heard the promise. Fanny begins to answer and John says that he understands her worry for Harry and that Harry will inherit Norland and will never miss three thousand pounds. He says that he will give his sisters the money this week and that he would be glad if she would help him choose a good cottage near enough for visits. In this invented rehearsal Fanny is silent and then says she supposes the breakfast china ought to stay with them too and John smiles and says it ought to and the next morning he tells his stepmother and sisters at breakfast and Elinor quietly takes her brother's hand.
+
+### The flourishing game at Norland:
+
+A wealthy couple sitting comfortably in a great estate talk a dying father's promise to his widow and daughters down from three thousand pounds to fish and game in season while joking about how cheaply four women will live and coveting their breakfast china which means the scene can be played as a flourishing game where the goal is that Mrs. Dashwood and her daughters keep a secure home and enough to live with dignity and keep their friendships and that John keeps his promise and that Fanny learns that sharing does not endanger her child. The opponents are a will that sent the whole estate to the male heir and a world that shut women out of most paid work and a wife's fear of losing even a fraction of great wealth and a husband who wants his wife's approval more than his own word and the habit of joking about other people's losses.
+
+**The opening score:** Food and shelter score full for John and Fanny and adequate but shrinking for the Dashwood women. Deep conversation scores near zero between the two households and warm among the mother and daughters.
+
+**The book's first turn:** The opponent's tool is Fanny's claim that the gift would impoverish her son. John answers that his promise must be performed.
+
+**The book's second turn:** Fanny says the money would be gone for ever and John halves it and then turns it into an allowance. Fanny jokes that people live forever when an annuity is owed them.
+
+**The book's third turn:** Fanny turns the allowance into occasional gifts and then into fish and game and moving help while laughing at how cheaply four women will live. In the novel Fanny makes the women so unwelcome that they leave Norland for a small cottage in Devon offered by a cousin and John never gives them money and Elinor and Marianne suffer heartbreaks and both eventually marry men who love them.
+
+**An invented turn:** In this invented turn the opponent adapts when Fanny makes the women feel unwelcome at Norland. The invented answer is that Elinor asks John plainly at breakfast whether the house is still their home for the time being and John says yes in front of his wife so that the promise of a roof is made public.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Fanny's jokes when she laughs at dinner about how comfortable the women will be on five hundred a year. The invented answer is that Mrs. Dashwood lays down her fork and says quietly that she would be glad to show Fanny their household accounts so that Fanny can see exactly where each pound goes and Fanny falls silent.
+
+**A third invented turn:** In this invented turn the opponent tries forgetfulness when a year passes and no gift arrives. The invented answer is that Elinor writes John a short kind letter reminding him of his father's last words and naming the sum he once intended and John reads it twice and sends a bank draft.
+
+**The closing score:** In the novel the Dashwood women live modestly but warmly at Barton Cottage with the friendship of their cousin Sir John Middleton and both elder daughters find husbands who love them while John and Fanny remain wealthy and grasping to the end. The open needs in the closing score belong to every family whose promised support was talked down in a comfortable room and every person whose loss was joked about by those who caused it.
+
+### An evil genius and a speaker at a kitchen island:
+
+*An invented conversation at a kitchen island in a large house the week after a man's father died and left him the family home where his stepmother and two half-sisters have been living*
+
+**The evil genius:** "Thirty thousand each? That's ninety thousand out of Ethan's college fund. They're your half-sisters. You barely know them. Your dad was on so much morphine he didn't know what he was saying. Give them ten. Actually why give them anything? They'll each get money when their mom dies. And they'll live so cheap in an apartment. No big house to heat. Truthfully they'll probably end up helping us out." She laughs.
+
+**The speaker:** "Dad looked me in the eyes and asked me to take care of them and I promised. Their mom has a part-time job and the girls are in school and rent in this city is two thousand a month. If they fall behind they could be evicted and end up in a shelter or sleeping in their car. Ethan is going to inherit this house. He won't miss what I give them. I'm keeping the promise."
+
+**The evil genius:** "You're going to tie us down to them forever. And they won't even be grateful."
+
+**The speaker:** "I'm not doing it for gratitude. Here's the plan. I'm transferring thirty thousand to each of them this week and I'm putting it in writing so nobody wonders later. They can stay in the house until they've signed a lease somewhere they like. And I'm going to help them move and stay for dinner when I do."
+
+**The evil genius:** "You care more about them than about us."
+
+**The speaker:** "I care about all of us. This promise is part of how I want Ethan to see his father."
+
+**The evil genius:** After a long pause. "In my family every dollar was a fight. My mom kept a notebook of every cent anyone ever borrowed. If you gave something away you were stupid. Nobody ever just helped anybody. I don't think anybody ever helped me without wanting something back."
+
+**The speaker:** "Growing up where every dollar was a fight and nobody helped without wanting something back sounds so lonely and I'm sorry. I'd like our house to be different. Will you join me at dinner with them on Sunday and just get to know them a little?"
+
+### Through Elinor's side:
+
+Here is a possibility drawn from what the novel shows of Elinor Dashwood: she may be a calm and clear-sighted woman of nineteen who sees exactly how her brother's promise is shrinking and who holds her grief and her worry behind a steady face so that her mother and sisters can lean on her. A guess about her silence in the face of Fanny's coldness is that she knows that open anger would make their position at Norland even more difficult and chooses patience as a way of protecting her family. Another guess is that she quietly counts the cost of every economy and plans their new life down to the last candle because someone must. Her later kindness even to people who wronged her suggests a person who refuses to let other people's meanness change her own heart. Every possibility shows a strong and caring woman carrying more than her share of her family's loss and deserving far more support than her brother chose to give.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears that John's kindness reaches only himself and his wife and child might predict that his promise will shrink. A reader who hears Fanny call the gift dreadful impoverishment might predict that she will talk it down to nothing.
+
+**An alternative route:** In a gentler invented branch John remembers his father's face and keeps his promise in full and asks Fanny to help choose a cottage near enough for visits and the two households share Sunday dinners.
+
+**What really happens:** Fanny calls the gift impoverishment and dismisses the sisters as half blood and the dying father as light-headed and John halves the sum and then turns it into an allowance and then into occasional gifts and then into fish and game and moving help while Fanny jokes that the widow will live forever and that the women will live so cheap and covets their breakfast china.
+
+**Comparing the energies:** The gentle branch is warm and trustworthy because a son who kept his word would have given his father's family security and his own son an example. The real route is cozy and reasonable and steadily shrinking because a comfortable chat between two wealthy people reasoned a sacred promise down to nothing while they laughed.
+
+### The breakfast china:
+
+The drawing-room at Norland is quiet after the couple go up to dress for dinner and the afternoon light falls across the polished table. I picture a breakfast set of fine painted china stacked on a sideboard in a room that is no longer its owner's and a pair of empty teacups left on a tray beside a ledger and in a small upstairs sitting-room four women sitting close together by a low fire making lists of the furniture and linen they will take with them to a cottage none of them has seen.
+
+Source: Sense and Sensibility by Jane Austen (1811) chapter 2 from Project Gutenberg ebook 161 at https://www.gutenberg.org/ebooks/161 with a local copy in [the source texts folder](../source-texts/sense-and-sensibility.txt).
 
 
 ---
