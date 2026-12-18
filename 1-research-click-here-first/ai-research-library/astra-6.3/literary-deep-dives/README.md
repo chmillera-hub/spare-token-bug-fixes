@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[He Was Just Going to Say](he-was-just-going-to-say.md) sends one Evil Genius through *Pride and Prejudice*, *The Wind in the Willows*, *David Copperfield*, *Emma* and *The Secret Garden*. He gets better at making an awkward silence worse with every stop. At his own retirement dinner, his daughter gets a button that can stop the show.
+
 [Would Everybody Please Wave Back at Dennis?](would-everybody-please-wave-back-at-dennis.md) gives the Evil Geniuses a chance to make five awkward moments ten times worse. In *The Adventures of Tom Sawyer* a judge corrects Tom on his own name. In *Through the Looking-Glass* the Red Queen introduces Alice to her dinner. A hat keeps falling in *Great Expectations*. A nervous speaker gets four reviews between speeches in *A Midsummer Night’s Dream*. In *Anne of Green Gables* a guest takes a bite of cake and tries very hard to keep her face out of it.
 
 [I Have Never Called Anybody Buddy in My Life](i-have-never-called-anybody-buddy-in-my-life.md) follows a desperate change of subject in *Alice’s Adventures in Wonderland*, two people hiding behind the same curtain in *Little Women* and an apology that makes things worse in *Jane Eyre*. In *Three Men in a Boat* a guest finds an extra place to laugh. In *Sense and Sensibility* a woman misses her chance to shake hands. Back at the roller rink, somebody’s been telling a very private story.
