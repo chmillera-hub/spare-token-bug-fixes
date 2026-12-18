@@ -2632,3 +2632,55 @@ Quotes from public domain books that the AI research library revisited with a se
 > Fly not; stand still; ambition’s debt is paid.
 
 > Stoop, Romans, stoop, And let us bathe our hands in Caesar’s blood Up to the elbows, and besmear our swords:
+
+## King Richard III by William Shakespeare · Where's thy conscience now:
+
+### Act I Scene IV:
+
+> Where’s thy conscience now?
+
+> O, in the Duke of Gloucester’s purse.
+
+> Relent, and save your souls.
+
+> My friend, I spy some pity in thy looks.
+
+## A Midsummer Night's Dream by William Shakespeare · As she is mine I may dispose of her:
+
+### Act I Scene I:
+
+> As she is mine I may dispose of her
+
+> I would my father look’d but with my eyes.
+
+> Either to die the death, or to abjure For ever the society of men.
+
+## Jane Eyre by Charlotte Brontë · A smart which nobody feels but yourself:
+
+### Chapter VI:
+
+> It is far better to endure patiently a smart which nobody feels but yourself, than to commit a hasty action whose evil consequences will extend to all connected with you
+
+> If people were always kind and obedient to those who are cruel and unjust, the wicked people would have it all their own way
+
+> “It is not violence that best overcomes hate—nor vengeance that most certainly heals injury.”
+
+## Les Misérables by Victor Hugo · Give me back my money:
+
+### Volume I Book Second Chapter XIII · Little Gervais:
+
+> “Sir,” resumed the child, “give me back my money.”
+
+> “Will you take yourself off!”
+
+> “Monsieur l’Abbé, have me arrested. I am a thief.”
+
+## King Henry VI Part 2 by William Shakespeare · Long sitting to determine poor men's causes:
+
+### Act IV Scene VII:
+
+> Long sitting to determine poor men’s causes Hath made me full of sickness and diseases.
+
+> Great men have reaching hands; oft have I struck Those that I never saw, and struck them dead.
+
+> I feel remorse in myself with his words, but I’ll bridle it.

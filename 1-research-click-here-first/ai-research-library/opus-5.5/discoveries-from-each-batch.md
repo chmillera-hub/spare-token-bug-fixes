@@ -4,6 +4,18 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Mega deep dives, sixth batch on violent and disturbing passages played as flourishing games: hired killers arguing about conscience and a father asking for his daughter's death and a girl flogged for frozen water and a boy's coin under a boot and a lord beheaded for pleading well:
+
+- **A wage can silence a conscience in one sentence:** the second murderer in King Richard III feels remorse at the word Judgement and drops it the moment his partner mentions the reward which means a living that does not depend on violence is one of the strongest protections a person's conscience can have.
+- **Remorse can be overruled on purpose:** Jack Cade admits in an aside that Lord Saye's plea moves him and orders the beheading anyway which means a person can feel doubt about violence and still choose violence so the doubt needs a listener before the order is given.
+- **The law is a set of living people's choices:** the Duke of Athens says he cannot soften the law that kills disobedient daughters while ruling the city that keeps the law which means naming the people who keep a cruel law in force is the first step toward changing it.
+- **Punishment for the effects of hardship lands on the people with the least:** Helen Burns is flogged for dirty nails in a school where the water froze in the basins which means people with power often punish the visible results of conditions they themselves created.
+- **Silent endurance and striking back both leave the cruelty in place:** Helen's endurance keeps every body safe and leaves the rod in use and Jane's wish to strike back names the cruelty and risks more harm which means a third path of telling a trusted adult who acts is the move that changed Jane's own story.
+- **Mercy does not undo years of harsh treatment in one day:** Jean Valjean takes a boy's coin the day after the bishop's mercy which means a person on the way to changing can still cause harm and the person harmed deserves repair arriving in a form the harmed person can trust.
+- **A repair that arrives in the voice of the harm frightens the person it means to reach:** Valjean shouts the boy's name across the plain in the same terrible voice that drove the boy away which means a sincere apology may need a quiet voice or a trusted messenger to land.
+- **Real grievances can be turned into a war on the wrong target:** Cade's rebels name a law that hanged poor men who could not read and answer it by attacking reading itself which means a just grievance needs a plan aimed at the harm and not at whatever the harmed people were denied.
+- **Powerful people strike from a distance:** Lord Saye admits that great men have reaching hands and strike people they never see which means taxes and courts and orders can do harm as real as a blade and the people who sign them own that harm.
+
 ## Mega deep dives, fifth batch on violent and disturbing passages played as flourishing games: a bride shamed at the altar and a wizard demanding a killing and a widow counting coins while pirates close in and a queen beating a messenger and senators kneeling with knives:
 
 - **The weapon hides inside the plea:** the conspirators in Julius Caesar kneel to ask for a banished brother's return so their knives can get within reach which means violence dressed as a request for someone's home poisons every sincere request that follows.

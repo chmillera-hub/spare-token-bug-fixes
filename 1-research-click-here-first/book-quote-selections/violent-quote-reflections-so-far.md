@@ -1940,3 +1940,43 @@ Julius Caesar by William Shakespeare · act 3 scene 1. The full page is [julius-
 > Fly not; stand still; ambition’s debt is paid.
 
 The page reads the killing of Caesar as violence hidden inside a plea for a banished man's homecoming and translates the killers' slogans of peace and freedom and a paid debt into the stabbing they cover. The page imagines Brutus bringing his fear to Caesar in private the night before and follows how the killing meant to protect Rome delivered a mob and a civil war.
+
+## 54. Where's thy conscience now:
+
+King Richard III by William Shakespeare · act 1 scene 4. The full page is [king-richard-iii-wheres-thy-conscience-now.md](../ai-research-library/opus-5.5/king-richard-iii-wheres-thy-conscience-now.md).
+
+> Where’s thy conscience now?
+
+The page reads two hired killers whose conscience flickers at the word Judgement and goes out at the mention of the reward and names the killing of a sleeping prisoner plainly. The page follows the Duke of Clarence's pleas for evidence and mercy and his search for the one killer who wavers and imagines a keeper who stays in the room and a messenger who reaches the king in time.
+
+## 55. As she is mine I may dispose of her:
+
+A Midsummer Night's Dream by William Shakespeare · act 1 scene 1. The full page is [a-midsummer-nights-dream-i-may-dispose-of-her.md](../ai-research-library/opus-5.5/a-midsummer-nights-dream-i-may-dispose-of-her.md).
+
+> As she is mine I may dispose of her
+
+The page reads a father's request for his daughter's death under the ancient law of Athens and names the duke who agrees to enforce it as a living person choosing to keep a law that kills daughters. The page honours Hermia's refusal and Lysander's plan of flight to a second roof beyond the law and imagines the duke's bride offering Hermia a room and asking for mercy as a wedding gift.
+
+## 56. A smart which nobody feels but yourself:
+
+Jane Eyre by Charlotte Brontë · chapter 6. The full page is [jane-eyre-a-smart-which-nobody-feels.md](../ai-research-library/opus-5.5/jane-eyre-a-smart-which-nobody-feels.md).
+
+> It is far better to endure patiently a smart which nobody feels but yourself, than to commit a hasty action whose evil consequences will extend to all connected with you
+
+The page reads a girl flogged on the neck for nails she could not wash in frozen water and the evening argument between silent endurance and striking back. The page looks for a third path where a girl refuses to strike and refuses to stay silent by telling a trusted adult who acts and follows how the school changed after a fever and an inquiry and not before.
+
+## 57. Give me back my money:
+
+Les Misérables by Victor Hugo · volume 1 book 2 chapter 13. The full page is [les-miserables-give-me-back-my-money.md](../ai-research-library/opus-5.5/les-miserables-give-me-back-my-money.md).
+
+> “Sir,” resumed the child, “give me back my money.”
+
+The page reads a starving man's foot on a wandering boy's silver coin the day after the bishop's mercy and names the threat with a cudgel that drove the boy away in terror. The page follows the man's search across the empty plain and imagines a repair that reaches the boy through a farm doorstep in place of a shout in the dark.
+
+## 58. Long sitting to determine poor men's causes:
+
+King Henry VI Part 2 by William Shakespeare · act 4 scene 7. The full page is [king-henry-vi-part-2-poor-mens-causes.md](../ai-research-library/opus-5.5/king-henry-vi-part-2-poor-mens-causes.md).
+
+> Great men have reaching hands; oft have I struck Those that I never saw, and struck them dead.
+
+The page reads a crowd of hungry rebels condemning a lord before he speaks and naming a real law that hanged poor men who could not read. The page names Lord Saye's own admission of harm done at a distance and Jack Cade's choice to overrule his own remorse and imagines a hearing where the rebels' demands for bread and fair law travel back to the king with the lord's signature beside theirs.

@@ -34,6 +34,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - a-medic-and-a-counselor-instead-of-a-gun.md
 - a-midsummer-nights-dream-bottoms-dream.md
 - a-midsummer-nights-dream-i-am-your-spaniel.md
+- a-midsummer-nights-dream-i-may-dispose-of-her.md
 - a-midsummer-nights-dream-kiss-me-through-the-hole.md
 - a-midsummer-nights-dream-like-to-a-double-cherry.md
 - a-midsummer-nights-dream-what-fools-these-mortals-be.md
@@ -224,6 +225,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - i-would-prefer-not-to.md
 - jane-eyre-a-discord-in-gateshead-hall.md
 - jane-eyre-a-good-sized-seed-cake.md
+- jane-eyre-a-smart-which-nobody-feels.md
 - jane-eyre-as-much-soul-as-you.md
 - jane-eyre-half-myself.md
 - jane-eyre-how-dare-i.md
@@ -252,6 +254,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - king-henry-v-for-pax-of-little-price.md
 - king-henry-v-the-king-is-but-a-man.md
 - king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md
+- king-henry-vi-part-2-poor-mens-causes.md
 - king-henry-vi-part-3-poor-harmless-lambs.md
 - king-henry-viii-naked-to-mine-enemies.md
 - king-john-grief-fills-the-room-up.md
@@ -264,7 +267,9 @@ This file joins every page of the AI research library at https://github.com/chmi
 - king-richard-ii-a-strange-brooch-in-this-all-hating-world.md
 - king-richard-ii-i-live-with-bread-like-you.md
 - king-richard-iii-if-sorrow-can-admit-society.md
+- king-richard-iii-wheres-thy-conscience-now.md
 - les-miserables-dreadful-not-to-live.md
+- les-miserables-give-me-back-my-money.md
 - les-miserables-in-the-elephant.md
 - les-miserables-my-hair-will-grow-again.md
 - les-miserables-seven-heads.md
@@ -581,8 +586,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (29 pages):
+### Added 17 December 2026 (34 pages):
 
+- [Where's thy conscience now](king-richard-iii-wheres-thy-conscience-now.md): a mega deep dive on two hired men in King Richard III act 1 scene 4 who argue over a sleeping prisoner until money silences one man's conscience and then hear the Duke of Clarence plead for evidence and mercy before one of them stabs him while the other refuses his share of the fee. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [As she is mine I may dispose of her](a-midsummer-nights-dream-i-may-dispose-of-her.md): a mega deep dive on a father in A Midsummer Night's Dream act 1 scene 1 asking the Duke of Athens to put his daughter Hermia to death if she will not marry the man he chose and on the duke giving her four days to choose death or a cloister or obedience while her lover plans an escape to a house beyond the law. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [A smart which nobody feels but yourself](jane-eyre-a-smart-which-nobody-feels.md): a mega deep dive on Helen Burns flogged on the neck at Lowood school in Jane Eyre chapter 6 for nails she could not wash in frozen water and on the evening argument by the fire where Helen defends silent endurance and Jane defends striking back. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Give me back my money](les-miserables-give-me-back-my-money.md): a mega deep dive on Jean Valjean in Les Misérables putting his foot on a wandering boy's silver coin the day after the bishop's mercy and refusing to lift it until the boy runs away in terror and then searching the empty plain calling the boy's name. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Long sitting to determine poor men's causes](king-henry-vi-part-2-poor-mens-causes.md): a mega deep dive on Jack Cade's hungry rebels in King Henry VI Part 2 act 4 scene 7 condemning Lord Saye before he speaks and charging him with building a school and hanging men who could not read and on Cade admitting that Saye's plea moves him before ordering the beheading anyway. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Not for the wide world](much-ado-about-nothing-not-for-the-wide-world.md): a mega deep dive on Hero shamed at her own wedding in Much Ado About Nothing act 4 scene 1 where her father wishes her dead and threatens her with his own hands and a friar hides her away and Beatrice asks Benedick to kill Claudio and Benedick first refuses. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Help me and I will help you](the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md): a mega deep dive on the Wizard of Oz in chapter 11 demanding that Dorothy kill the Wicked Witch of the West as the price of her way home and then making the same demand of the Scarecrow and the Tin Woodman and the Lion while wearing four different shapes. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Not one would help us to defend the inn](treasure-island-not-one-would-help-us.md): a mega deep dive on a hamlet refusing to walk back with Jim Hawkins and his widowed mother in Treasure Island chapters 4 and 5 while the mother counts out the dead captain's debt and Blind Pew's gang tears the inn apart and Pew dies under a horse after his own crew abandons him. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -1890,6 +1900,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Where's thy conscience now](king-richard-iii-wheres-thy-conscience-now.md): a mega deep dive on two hired men in King Richard III act 1 scene 4 who argue over a sleeping prisoner until money silences one man's conscience and then hear the Duke of Clarence plead for evidence and mercy before one of them stabs him while the other refuses his share of the fee. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [As she is mine I may dispose of her](a-midsummer-nights-dream-i-may-dispose-of-her.md): a mega deep dive on a father in A Midsummer Night's Dream act 1 scene 1 asking the Duke of Athens to put his daughter Hermia to death if she will not marry the man he chose and on the duke giving her four days to choose death or a cloister or obedience while her lover plans an escape to a house beyond the law. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [A smart which nobody feels but yourself](jane-eyre-a-smart-which-nobody-feels.md): a mega deep dive on Helen Burns flogged on the neck at Lowood school in Jane Eyre chapter 6 for nails she could not wash in frozen water and on the evening argument by the fire where Helen defends silent endurance and Jane defends striking back. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Give me back my money](les-miserables-give-me-back-my-money.md): a mega deep dive on Jean Valjean in Les Misérables putting his foot on a wandering boy's silver coin the day after the bishop's mercy and refusing to lift it until the boy runs away in terror and then searching the empty plain calling the boy's name. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Long sitting to determine poor men's causes](king-henry-vi-part-2-poor-mens-causes.md): a mega deep dive on Jack Cade's hungry rebels in King Henry VI Part 2 act 4 scene 7 condemning Lord Saye before he speaks and charging him with building a school and hanging men who could not read and on Cade admitting that Saye's plea moves him before ordering the beheading anyway. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Not for the wide world](much-ado-about-nothing-not-for-the-wide-world.md): a mega deep dive on Hero shamed at her own wedding in Much Ado About Nothing act 4 scene 1 where her father wishes her dead and threatens her with his own hands and a friar hides her away and Beatrice asks Benedick to kill Claudio and Benedick first refuses. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Help me and I will help you](the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md): a mega deep dive on the Wizard of Oz in chapter 11 demanding that Dorothy kill the Wicked Witch of the West as the price of her way home and then making the same demand of the Scarecrow and the Tin Woodman and the Lion while wearing four different shapes. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Not one would help us to defend the inn](treasure-island-not-one-would-help-us.md): a mega deep dive on a hamlet refusing to walk back with Jim Hawkins and his widowed mother in Treasure Island chapters 4 and 5 while the mother counts out the dead captain's debt and Blind Pew's gang tears the inn apart and Pew dies under a horse after his own crew abandons him. Part of a fifth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -2429,6 +2444,18 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, sixth batch on violent and disturbing passages played as flourishing games: hired killers arguing about conscience and a father asking for his daughter's death and a girl flogged for frozen water and a boy's coin under a boot and a lord beheaded for pleading well:
+
+- **A wage can silence a conscience in one sentence:** the second murderer in King Richard III feels remorse at the word Judgement and drops it the moment his partner mentions the reward which means a living that does not depend on violence is one of the strongest protections a person's conscience can have.
+- **Remorse can be overruled on purpose:** Jack Cade admits in an aside that Lord Saye's plea moves him and orders the beheading anyway which means a person can feel doubt about violence and still choose violence so the doubt needs a listener before the order is given.
+- **The law is a set of living people's choices:** the Duke of Athens says he cannot soften the law that kills disobedient daughters while ruling the city that keeps the law which means naming the people who keep a cruel law in force is the first step toward changing it.
+- **Punishment for the effects of hardship lands on the people with the least:** Helen Burns is flogged for dirty nails in a school where the water froze in the basins which means people with power often punish the visible results of conditions they themselves created.
+- **Silent endurance and striking back both leave the cruelty in place:** Helen's endurance keeps every body safe and leaves the rod in use and Jane's wish to strike back names the cruelty and risks more harm which means a third path of telling a trusted adult who acts is the move that changed Jane's own story.
+- **Mercy does not undo years of harsh treatment in one day:** Jean Valjean takes a boy's coin the day after the bishop's mercy which means a person on the way to changing can still cause harm and the person harmed deserves repair arriving in a form the harmed person can trust.
+- **A repair that arrives in the voice of the harm frightens the person it means to reach:** Valjean shouts the boy's name across the plain in the same terrible voice that drove the boy away which means a sincere apology may need a quiet voice or a trusted messenger to land.
+- **Real grievances can be turned into a war on the wrong target:** Cade's rebels name a law that hanged poor men who could not read and answer it by attacking reading itself which means a just grievance needs a plan aimed at the harm and not at whatever the harmed people were denied.
+- **Powerful people strike from a distance:** Lord Saye admits that great men have reaching hands and strike people they never see which means taxes and courts and orders can do harm as real as a blade and the people who sign them own that harm.
 
 ## Mega deep dives, fifth batch on violent and disturbing passages played as flourishing games: a bride shamed at the altar and a wizard demanding a killing and a widow counting coins while pirates close in and a queen beating a messenger and senators kneeling with knives:
 
@@ -6795,6 +6822,313 @@ Helena in A Midsummer Night's Dream offers that loyalty to a man who doesn't wan
 Helena's devotion is fierce and real, and the play eventually turns it into a happy ending only through fairy magic, by enchanting Demetrius's eyes. Without the potion, her spaniel speech is a picture of a person who has learned that being scorned is the price of being near anyone. The library's reading: the hunger to be close is beautiful, and it deserves a person who chooses you back, with open eyes and no spell required.
 
 Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 2, Scene 1, Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514, with a local copy in [the source texts folder](../source-texts/a-midsummer-nights-dream.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/a-midsummer-nights-dream-i-may-dispose-of-her.md
+
+# As she is mine I may dispose of her
+
+**Emotional energy:** Bright and ceremonial on the surface and freezing underneath because a father walks into a palace on the eve of a royal wedding and asks the ruler of Athens to put his daughter to death if she will not marry the man he chose and the ruler calmly lays out her choices as death or a lifetime shut away or obedience and gives her four days to decide while the young woman stands pale in front of everyone and her lover starts planning a night escape through the woods.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what Hermia and Lysander and the father and the duke needed and how a law written and enforced by living people turned a daughter's heart into property and what moves could keep Hermia alive and housed and heard.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Shakespeare's words apart from mine. The page names the threat of death plainly because a father asked for his daughter's execution and a ruler agreed to carry it out.
+
+1. [The passage](#the-passage)
+2. [Full of vexation come I](#full-of-vexation-come-i)
+3. [Filch'd my daughter's heart](#filchd-my-daughters-heart)
+4. [As she is mine](#as-she-is-mine)
+5. [A form in wax](#a-form-in-wax)
+6. [I would my father look'd but with my eyes](#i-would-my-father-lookd-but-with-my-eyes)
+7. [The worst that may befall me](#the-worst-that-may-befall-me)
+8. [Either to die the death](#either-to-die-the-death)
+9. [My soul consents not](#my-soul-consents-not)
+10. [By the next new moon](#by-the-next-new-moon)
+11. [This spotted and inconstant man](#this-spotted-and-inconstant-man)
+12. [Some private schooling](#some-private-schooling)
+13. [A widow aunt seven leagues away](#a-widow-aunt-seven-leagues-away)
+14. [A rehearsal in the palace hall](#a-rehearsal-in-the-palace-hall)
+15. [The flourishing game in the palace of Theseus](#the-flourishing-game-in-the-palace-of-theseus)
+16. [An evil genius and a speaker at a family dinner](#an-evil-genius-and-a-speaker-at-a-family-dinner)
+17. [Through Egeus's side](#through-egeuss-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [Four days until the new moon](#four-days-until-the-new-moon)
+
+---
+
+## The passage:
+
+**William Shakespeare · *A Midsummer Night's Dream* · Act I Scene I · Athens · A room in the Palace of Theseus**
+
+Theseus is the Duke of Athens and he will marry Hippolyta the Queen of the Amazons in four days. Theseus has just reminded Hippolyta that he wooed her with his sword and won her love by doing her injuries because he defeated her people in war. Into the palace walks Egeus with his daughter Hermia and two young men. Hermia loves Lysander and Lysander loves Hermia. Egeus wants Hermia to marry Demetrius and Demetrius wants to marry Hermia although Demetrius once courted Hermia's childhood friend Helena.
+
+[Read lines 122–330 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/a-midsummer-nights-dream.txt#L122-L330) · [Project Gutenberg 1514](https://www.gutenberg.org/ebooks/1514)
+
+> EGEUS.
+> Happy be Theseus, our renownèd Duke!
+>
+> THESEUS.
+> Thanks, good Egeus. What’s the news with thee?
+>
+> EGEUS.
+> Full of vexation come I, with complaint
+> Against my child, my daughter Hermia.
+> Stand forth, Demetrius. My noble lord,
+> This man hath my consent to marry her.
+> Stand forth, Lysander. And, my gracious Duke,
+> This man hath bewitch’d the bosom of my child.
+> Thou, thou, Lysander, thou hast given her rhymes,
+> And interchang’d love-tokens with my child.
+> Thou hast by moonlight at her window sung,
+> With feigning voice, verses of feigning love;
+> And stol’n the impression of her fantasy
+> With bracelets of thy hair, rings, gauds, conceits,
+> Knacks, trifles, nosegays, sweetmeats (messengers
+> Of strong prevailment in unharden’d youth)
+> With cunning hast thou filch’d my daughter’s heart,
+> Turn’d her obedience (which is due to me)
+> To stubborn harshness. And, my gracious Duke,
+> Be it so she will not here before your grace
+> Consent to marry with Demetrius,
+> I beg the ancient privilege of Athens:
+> As she is mine I may dispose of her;
+> Which shall be either to this gentleman
+> Or to her death, according to our law
+> Immediately provided in that case.
+>
+> THESEUS.
+> What say you, Hermia? Be advis’d, fair maid.
+> To you your father should be as a god;
+> One that compos’d your beauties, yea, and one
+> To whom you are but as a form in wax
+> By him imprinted, and within his power
+> To leave the figure, or disfigure it.
+> Demetrius is a worthy gentleman.
+>
+> HERMIA.
+> So is Lysander.
+>
+> THESEUS.
+> In himself he is.
+> But in this kind, wanting your father’s voice,
+> The other must be held the worthier.
+>
+> HERMIA.
+> I would my father look’d but with my eyes.
+>
+> THESEUS.
+> Rather your eyes must with his judgment look.
+>
+> HERMIA.
+> I do entreat your Grace to pardon me.
+> I know not by what power I am made bold,
+> Nor how it may concern my modesty
+> In such a presence here to plead my thoughts:
+> But I beseech your Grace that I may know
+> The worst that may befall me in this case,
+> If I refuse to wed Demetrius.
+>
+> THESEUS.
+> Either to die the death, or to abjure
+> For ever the society of men.
+> Therefore, fair Hermia, question your desires,
+> Know of your youth, examine well your blood,
+> Whether, if you yield not to your father’s choice,
+> You can endure the livery of a nun,
+> For aye to be in shady cloister mew’d,
+> To live a barren sister all your life,
+> Chanting faint hymns to the cold fruitless moon.
+> Thrice-blessèd they that master so their blood
+> To undergo such maiden pilgrimage,
+> But earthlier happy is the rose distill’d
+> Than that which, withering on the virgin thorn,
+> Grows, lives, and dies, in single blessedness.
+>
+> HERMIA.
+> So will I grow, so live, so die, my lord,
+> Ere I will yield my virgin patent up
+> Unto his lordship, whose unwishèd yoke
+> My soul consents not to give sovereignty.
+>
+> THESEUS.
+> Take time to pause; and by the next new moon
+> The sealing-day betwixt my love and me
+> For everlasting bond of fellowship,
+> Upon that day either prepare to die
+> For disobedience to your father’s will,
+> Or else to wed Demetrius, as he would,
+> Or on Diana’s altar to protest
+> For aye austerity and single life.
+
+*Demetrius and Lysander answer and then the duke rules:*
+
+> LYSANDER.
+> You have her father’s love, Demetrius.
+> Let me have Hermia’s. Do you marry him.
+>
+> EGEUS.
+> Scornful Lysander, true, he hath my love;
+> And what is mine my love shall render him;
+> And she is mine, and all my right of her
+> I do estate unto Demetrius.
+>
+> LYSANDER.
+> I am, my lord, as well deriv’d as he,
+> As well possess’d; my love is more than his;
+> My fortunes every way as fairly rank’d,
+> If not with vantage, as Demetrius’;
+> And, which is more than all these boasts can be,
+> I am belov’d of beauteous Hermia.
+> Why should not I then prosecute my right?
+> Demetrius, I’ll avouch it to his head,
+> Made love to Nedar’s daughter, Helena,
+> And won her soul; and she, sweet lady, dotes,
+> Devoutly dotes, dotes in idolatry,
+> Upon this spotted and inconstant man.
+>
+> THESEUS.
+> I must confess that I have heard so much,
+> And with Demetrius thought to have spoke thereof;
+> But, being over-full of self-affairs,
+> My mind did lose it.—But, Demetrius, come,
+> And come, Egeus; you shall go with me.
+> I have some private schooling for you both.—
+> For you, fair Hermia, look you arm yourself
+> To fit your fancies to your father’s will,
+> Or else the law of Athens yields you up
+> (Which by no means we may extenuate)
+> To death, or to a vow of single life.
+
+*Left alone with Hermia Lysander proposes a plan:*
+
+> LYSANDER.
+> A good persuasion; therefore, hear me, Hermia.
+> I have a widow aunt, a dowager
+> Of great revenue, and she hath no child.
+> From Athens is her house remote seven leagues,
+> And she respects me as her only son.
+> There, gentle Hermia, may I marry thee,
+> And to that place the sharp Athenian law
+> Cannot pursue us. If thou lovest me then,
+> Steal forth thy father’s house tomorrow night;
+> And in the wood, a league without the town
+> (Where I did meet thee once with Helena
+> To do observance to a morn of May),
+> There will I stay for thee.
+
+### Full of vexation come I:
+
+Egeus opens with a complaint against his own daughter Hermia which means a father walks into the ruler's palace to bring a case against his own daughter in public. The setting matters because the palace is preparing a royal wedding and Egeus chooses the day of celebration to demand a judgment about a marriage. Egeus orders both young men to stand forth like witnesses and names Demetrius as the man with his consent and Lysander as the man who has bewitched his daughter. A daughter standing in a palace while her father describes her love as a crime faces a public shaming before any law is spoken. The need in the room is already visible because Hermia needs a parent who asks her what her heart says and instead she has a parent who has brought her to court.
+
+### Filch'd my daughter's heart:
+
+Egeus describes Lysander's courtship as theft because he says Lysander sang at Hermia's window by moonlight and gave her bracelets of his hair and rings and sweets and with cunning filch'd his daughter's heart. The accusation treats Hermia's love as stolen property which means Hermia is spoken of as a house that was broken into and not as a person who chose. The father also says Lysander turned Hermia's obedience into stubborn harshness which means Egeus sees her refusal as damage done to her by someone else. The picture hides a plain fact because Hermia's heart chose Lysander and no gift or song can make a heart choose without the heart's own consent. A pro-human reading names the danger in the father's framing because a parent who believes a daughter's love was stolen may feel entitled to take the love back by force.
+
+### As she is mine:
+
+Egeus begs the ancient privilege of Athens and says "As she is mine I may dispose of her" either to Demetrius or to her death according to the law. The sentence is the most chilling line in the play because a father claims ownership of his daughter's life and asks the state to kill her if she will not obey. The law Egeus names was written and kept in force by living people and the man who will enforce the law is standing in front of Egeus wearing the duke's crown. The page names the request plainly because a father asked for his daughter's execution in front of witnesses on a festival day. A household where a parent can ask for a daughter's death is a household where the daughter's food and shelter and life all rest on one person's approval which means every meal Hermia eats under her father's roof is a meal served by a man who has just asked for her death.
+
+### A form in wax:
+
+Theseus tells Hermia that her father should be to her as a god and that she is to him but as a form in wax that he made and that lies within his power to leave as it is or to disfigure. The picture is a picture of a person as a thing because wax has no will and can be melted and reshaped by the hand that holds it. Theseus adds that Demetrius is a worthy gentleman and Hermia answers that so is Lysander and Theseus replies that the one with her father's voice must be held the worthier. The duke's reasoning shows how power decides worth because the young man chosen by the father counts for more than the young man chosen by the daughter. A reader who has ever been told that a parent's wishes outrank the reader's own heart can feel the wax image tighten around the chest.
+
+### I would my father look'd but with my eyes:
+
+Hermia answers with a single line wishing that her father looked with her eyes and Theseus answers that her eyes must look with his judgment instead. The exchange holds the whole conflict in two lines because Hermia asks to be seen and the duke tells her to see herself as her father sees her. Hermia's line is a plea for deep conversation because a father who looked through his daughter's eyes would see Lysander as she sees him and could ask what she loves and why. The duke's answer closes that door because a ruler who tells a young woman to borrow her father's sight has told her that her own sight does not count. The scene shows that the simplest move toward peace was available the whole time because a father and daughter sitting together and comparing what each sees could have opened a way that no law could.
+
+### The worst that may befall me:
+
+Hermia asks the duke to pardon her boldness and then asks to know the worst that may befall her if she refuses to wed Demetrius. The question is brave and practical because a person facing a powerful opponent needs to know the full extent of the threat before choosing a response. Hermia also names how strange it feels to plead her thoughts in such a presence which means she admits fear while speaking anyway. The request turns a vague menace into a clear set of facts because the duke must now say the penalties aloud in front of everyone. A person who asks for the worst case takes some power back from the person making the threat because a named danger can be planned around and an unnamed danger hangs over every hour.
+
+### Either to die the death:
+
+Theseus answers that Hermia must either die the death or abjure forever the society of men and live as a nun shut away in a shady cloister chanting faint hymns to the cold moon. The duke's options are death or a lifetime cut off from love and conversation with any man or obedience to a marriage she refuses which means every option on the table costs Hermia something essential. The cloister is offered as the gentle choice and the cloister is a form of exile because Hermia would lose the person she loves and the home she knows and the life she imagined. The page names the death option plainly because the duke of Athens has agreed to kill a young woman for refusing a marriage. A ruler who lists death calmly among the options teaches everyone in the room that a daughter's refusal is a capital matter.
+
+### My soul consents not:
+
+Hermia answers that she would rather grow and live and die in a single life than yield herself to a man whose yoke her soul consents not to accept. The answer is a fully expressive refusal because Hermia names her soul as the deciding voice and refuses to let her father or the duke speak for it. The refusal costs her everything the duke has threatened and Hermia gives the refusal anyway because a marriage forced on her would mean a lifetime in a house with a man she did not choose. A refusal like this deserves to be honoured as an act of courage because a young woman standing alone before the ruler of the city has told him to his face that her consent cannot be ordered. The refusal also needs company because one person's no holds best when other people stand beside the person who said it.
+
+### By the next new moon:
+
+Theseus gives Hermia until the new moon which is the day of his own wedding to Hippolyta to decide whether to die or to wed Demetrius or to take the nun's vow. The deadline is a tool of pressure because four days is a short time to choose between a life and a death and the date is tied to the duke's own happiness. A ruler who times a young woman's execution to his own wedding shows how distant the ruler stands from the fear he is causing. Demetrius then tells Hermia to relent and tells Lysander to yield his crazed title to Demetrius's certain right which means the young man who benefits from the law speaks as if the law settles the matter. Lysander answers that Demetrius has her father's love and should let Lysander have Hermia's and should marry the father himself which means Lysander answers the pressure with mockery that names the father's choice as the father's own desire.
+
+### This spotted and inconstant man:
+
+Lysander reveals that Demetrius courted Helena and won her heart and that Helena dotes on him devoutly while Demetrius has abandoned her for Hermia. The revelation is a strong move because Lysander exposes the man the law favours as someone who already broke a promise of love. Theseus admits he had heard as much and meant to speak to Demetrius about it but forgot because he was over-full of his own affairs. The admission shows how a powerful person's busyness becomes harm because a ruler who forgot to look into a broken courtship is about to enforce a death sentence that rests on that same courtship. Helena is the unseen person in the scene whose need is plainest because a woman abandoned by the man she loves now watches that man claim her best friend by law.
+
+### Some private schooling:
+
+Theseus tells Demetrius and Egeus to go with him because he has some private schooling for both of them and then tells Hermia that the law of Athens yields her up to death or a single life by no means the duke can lessen. The private schooling is a conversation behind closed doors among the three men with power over Hermia's fate and Hermia is not invited. The duke's claim that he cannot soften the law hides who keeps the law in force because the person speaking is the ruler of the city and has just shown he can delay and reconsider when he wishes. The library's rules ask that agency stay with living people and the plain truth is that Theseus and Egeus and every Athenian official who keeps the ancient privilege alive are choosing to keep a law that kills daughters. The scene leaves Hermia outside the room where her life is being discussed which means the person most affected has the least voice in the decision.
+
+### A widow aunt seven leagues away:
+
+Alone with Hermia Lysander says he has a widow aunt with great wealth and no sons or daughters of her own who lives seven leagues from Athens and treats him as her son. Lysander says the sharp Athenian law cannot follow them to her house and asks Hermia to steal out of her father's house the next night and meet him in the wood a league outside the town. The plan is a nonviolent move built on a second shelter because a house beyond the reach of the law can give Hermia a roof and food and a marriage of her own choosing. The plan also carries risks because a night journey through a wood and a marriage made in secret can leave Hermia with no protection if the aunt turns them away or the lovers lose each other in the dark. Hermia swears by every vow she can name to meet him and the scene shows two people answering a death sentence with distance and a destination.
+
+### A rehearsal in the palace hall:
+
+*An invented rehearsal of a conversation after the duke leaves*
+
+In this invented version Hippolyta stays behind in the hall when Theseus leads Egeus and Demetrius away. Hippolyta tells Hermia that she knows what it feels like to be won by force because Theseus won her with a sword and that she will not watch another woman's life ended on her wedding day. Hippolyta asks Hermia what she wants and Hermia says she wants to marry Lysander and to keep her father's love if her father will let her. Hippolyta offers to speak with Theseus that night and to ask him to lift the sentence as a wedding gift and offers Hermia a room among the Amazon women in the palace until the wedding so that Hermia need not sleep under her father's roof. Hermia accepts the room and asks Hippolyta to be present when she speaks to her father again because a witness with standing can keep a conversation from turning into a threat.
+
+### The flourishing game in the palace of Theseus:
+
+A young woman stands before the ruler of her city while her father asks for her death which means the scene can be played as a flourishing game where the goal is that Hermia lives and keeps a roof and food and a marriage of her own choosing and that every person in the story keeps someone to talk with and where the opponents are a father who claims ownership of his daughter and a duke who enforces a killing law and a rival who benefits from both.
+
+**The opening score:** Food and shelter score well for Hermia on paper because she lives in her father's house. Safety scores nothing because her father has asked the state to kill her. Deep conversation scores well with Lysander and nothing with her father because Egeus speaks about Hermia and never with her.
+
+**The book's first turn:** Egeus's tool is the law because he claims the ancient privilege to dispose of his daughter. Hermia's answer is to ask for the worst case and then to refuse plainly which means she names the threat and declines it in the same breath.
+
+**The book's second turn:** Theseus's tool is a deadline because he gives Hermia four days and ties the date to his own wedding. Lysander's answer is to expose Demetrius's broken courtship of Helena and the duke's counter is private schooling with the father and the rival behind closed doors.
+
+**The book's third turn:** Lysander's answer to the closed doors is a second shelter because he proposes flight to his aunt's house beyond Athenian law. Hermia tells Helena about the plan and Helena tells Demetrius in the hope of winning his thanks which means a broken heart turns into a betrayal that sends the rival after the lovers. In the wood Lysander is enchanted by a love potion and abandons Hermia and Hermia wakes alone from a nightmare of a serpent eating her heart which means the escape route itself becomes a place of danger and loss.
+
+**An invented turn:** In this invented turn Egeus learns of the flight before the lovers leave and stations servants at the city gate which means the opponent closes the road to the second shelter. The invented answer is to ask Lysander's aunt to send her own carriage and steward to the palace with a letter offering Hermia a place in her household because a powerful widow's open invitation is harder for a father to block than a secret night walk.
+
+**Egeus's invented counter and the answer:** Egeus answers by asking the duke to declare that any household sheltering Hermia breaks the law which means the opponent threatens the helper's own standing. The invented answer is Hippolyta's voice because the duke's bride can ask the duke before witnesses to lift the sentence as a wedding gift and a ruler asked publicly by his bride on his wedding day may find mercy easier than enforcement.
+
+**A third invented turn:** In this invented turn Demetrius spreads word that Hermia has disgraced her father so that no other family will welcome her which means the rival uses a rumor to close every remaining door. The invented answer is Helena's testimony because Helena can tell the duke that Demetrius courted her first and broke his word which shows the rumor-spreader as a man with a broken promise of his own.
+
+**The closing score:** In the play Demetrius's love returns to Helena through the same love potion and Theseus overrules Egeus and both couples marry on the duke's wedding day which means Hermia ends with food and shelter and the husband she chose. The open needs in the closing score are Hermia's trust in her father and the law itself because Egeus calls for the law upon Lysander's head to the very end and the ancient privilege stays on the books for the next daughter who refuses.
+
+### An evil genius and a speaker at a family dinner:
+
+*An invented conversation at a present-day family dinner after a daughter announces whom she plans to marry*
+
+**The evil genius:** "Your father only wants what's best. If you go through with this you'll be on your own and you'll learn what respect for the family means."
+
+**The speaker:** "On her own means no room in this house and no help with rent and no family at the table. Learning respect means being cut off until she gives up the person she loves."
+
+**The evil genius:** "Nobody is throwing her out. She'll just have to make her own choices with her own money."
+
+**The speaker:** "She is twenty and works part-time and her own money covers a few weeks of groceries. I have a spare room and I can offer it to her for as long as she needs with no conditions about whom she marries. I can also drive her to her shifts so she keeps her job."
+
+**The evil genius:** "You're taking sides against her parents."
+
+**The speaker:** "I am on the side of her having a roof and enough food while her family talks this through. Her parents can call me anytime and I will sit with all of them if they want a conversation where everyone gets to say what they are afraid of. The door to my place stays open to her parents too."
+
+### Through Egeus's side:
+
+Here is a possibility since the play gives Egeus few words about his inner life: Egeus may be a widower who raised Hermia alone because the play never mentions her mother and a father who has lost a wife might hold on to a daughter with frightened force. A guess about his choice of Demetrius is that Egeus saw Demetrius as a safe and steady match and saw Lysander's songs and trinkets as signs of a young man who could not be trusted. His word for Hermia's love is bewitchment and that word suggests a man who cannot imagine that his daughter chose freely and who needs a villain to explain a heart he does not understand. None of these possibilities makes his request for her death anything other than a request for her death and every possibility points to the same missing move because a father sitting with his daughter and asking what she sees in Lysander could have found out whether his fear had any ground.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the duke set a deadline might predict that Hermia will give in or be shut away. A reader who hears Lysander's plan might predict a successful escape to the aunt's house and a happy marriage far from Athens.
+
+**An alternative route:** In a gentler invented branch Egeus goes home after the palace and finds Hermia crying in the kitchen and sits down across from her and asks her to tell him about Lysander from the beginning. Hermia talks for an hour and Egeus says he is afraid of losing her and Hermia says she is afraid of losing him and the two agree to invite Lysander to supper the next evening.
+
+**What really happens:** Hermia and Lysander flee into the wood and Demetrius follows them and Helena follows Demetrius. A fairy king's servant puts a love potion on the wrong young man's eyes and both men turn against Hermia and pursue Helena and the two men nearly fight with swords before the fairies lead them apart. By morning the potion has been undone for Lysander and left on Demetrius who now loves Helena and Theseus finds the four sleeping lovers and tells Egeus he will overbear his will and the couples marry alongside the duke.
+
+**Comparing the energies:** The gentle branch is short and warm because a father's question at a kitchen table dissolves a death sentence. The real route is wild and dreamlike and frightening underneath because the happy ending depends on a magic potion left working on one man's eyes and on a ruler changing his mind once the rival no longer wants Hermia.
+
+### Four days until the new moon:
+
+Above the palace of Athens the old moon wanes toward darkness. In four nights the sky will show a new moon and on that day the city will celebrate a royal wedding and a young woman will either marry the man she refused or die or vanish into a cloister unless someone in the city chooses another way.
+
+Source: A Midsummer Night's Dream by William Shakespeare (about 1595) act 1 scene 1 from Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514 with a local copy in [the source texts folder](../source-texts/a-midsummer-nights-dream.txt).
 
 
 ---
@@ -27131,6 +27465,252 @@ The scene also shows how food and dignity arrive together. Miss Temple didn't ha
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-a-smart-which-nobody-feels.md
+
+# A smart which nobody feels but yourself
+
+**Emotional energy:** Cold and stinging and then hushed and searching because a girl at a freezing charity school is flogged on the neck in front of her class for dirty nails she could not wash in frozen water and fetches the rod herself and makes no sound and that evening by the schoolroom fire a new pupil burning with anger asks her why she does not resist and the two girls argue in low voices about whether cruelty should be endured or struck back while snow piles against the windows.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what Helen and Jane and the teacher and the school's owner needed and looks for a path between silent endurance and striking back that could bring the girls warmth and enough food and a listener who acts.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charlotte Brontë's words apart from mine. The page names the flogging plainly and does not dwell on wounds.
+
+1. [The passage](#the-passage)
+2. [The water was frozen](#the-water-was-frozen)
+3. [A respectful curtesy](#a-respectful-curtesy)
+4. [Unavailing and impotent anger](#unavailing-and-impotent-anger)
+5. [The trace of a tear](#the-trace-of-a-tear)
+6. [The bit of bread](#the-bit-of-bread)
+7. [Break it under her nose](#break-it-under-her-nose)
+8. [A smart which nobody feels but yourself](#a-smart-which-nobody-feels-but-yourself)
+9. [What it is your fate to be required to bear](#what-it-is-your-fate-to-be-required-to-bear)
+10. [The wicked people would have it all their own way](#the-wicked-people-would-have-it-all-their-own-way)
+11. [Not violence and not vengeance](#not-violence-and-not-vengeance)
+12. [A rehearsal by the schoolroom fire](#a-rehearsal-by-the-schoolroom-fire)
+13. [The flourishing game at Lowood](#the-flourishing-game-at-lowood)
+14. [An evil genius and a speaker in a school hallway](#an-evil-genius-and-a-speaker-in-a-school-hallway)
+15. [Through Miss Scatcherd's side](#through-miss-scatcherds-side)
+16. [Prediction and alternative route](#prediction-and-alternative-route)
+17. [A drift against the lower panes](#a-drift-against-the-lower-panes)
+
+---
+
+## The passage:
+
+**Charlotte Brontë · *Jane Eyre* · Chapter VI**
+
+Jane Eyre is ten years old and an orphan and her aunt Mrs. Reed has sent her away to Lowood which is a charity school for orphaned girls run by a wealthy clergyman named Mr. Brocklehurst. The girls at Lowood live on burnt porridge and scraps of bread and sleep in cold rooms and on this winter morning the water in the washbasins has frozen. Jane has made one friend so far because an older pupil named Helen Burns spoke to her kindly on her first day. Helen is answering questions in the history class taught by Miss Scatcherd and answering them well.
+
+[Read lines 2345–2565 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/jane-eyre.txt#L2345-L2565) · [Project Gutenberg 1260](https://www.gutenberg.org/ebooks/1260)
+
+> “You dirty, disagreeable girl! you have never cleaned your nails this
+> morning!”
+>
+> Burns made no answer: I wondered at her silence.
+>
+> “Why,” thought I, “does she not explain that she could neither clean
+> her nails nor wash her face, as the water was frozen?”
+>
+> My attention was now called off by Miss Smith desiring me to hold a
+> skein of thread: while she was winding it, she talked to me from time
+> to time, asking whether I had ever been at school before, whether I
+> could mark, stitch, knit, &c.; till she dismissed me, I could not
+> pursue my observations on Miss Scatcherd’s movements. When I returned
+> to my seat, that lady was just delivering an order of which I did not
+> catch the import; but Burns immediately left the class, and going into
+> the small inner room where the books were kept, returned in half a
+> minute, carrying in her hand a bundle of twigs tied together at one
+> end. This ominous tool she presented to Miss Scatcherd with a
+> respectful curtesy; then she quietly, and without being told, unloosed
+> her pinafore, and the teacher instantly and sharply inflicted on her
+> neck a dozen strokes with the bunch of twigs. Not a tear rose to Burns’
+> eye; and, while I paused from my sewing, because my fingers quivered at
+> this spectacle with a sentiment of unavailing and impotent anger, not a
+> feature of her pensive face altered its ordinary expression.
+>
+> “Hardened girl!” exclaimed Miss Scatcherd; “nothing can correct you of
+> your slatternly habits: carry the rod away.”
+>
+> Burns obeyed: I looked at her narrowly as she emerged from the
+> book-closet; she was just putting back her handkerchief into her
+> pocket, and the trace of a tear glistened on her thin cheek.
+>
+> The play-hour in the evening I thought the pleasantest fraction of the
+> day at Lowood: the bit of bread, the draught of coffee swallowed at
+> five o’clock had revived vitality, if it had not satisfied hunger: the
+> long restraint of the day was slackened; the schoolroom felt warmer
+> than in the morning—its fires being allowed to burn a little more
+> brightly, to supply, in some measure, the place of candles, not yet
+> introduced: the ruddy gloaming, the licensed uproar, the confusion of
+> many voices gave one a welcome sense of liberty.
+
+*That evening Jane finds Helen reading by the fire and asks her about her home in the north. Then:*
+
+> “You must wish to leave Lowood?”
+>
+> “No! why should I? I was sent to Lowood to get an education; and it
+> would be of no use going away until I have attained that object.”
+>
+> “But that teacher, Miss Scatcherd, is so cruel to you?”
+>
+> “Cruel? Not at all! She is severe: she dislikes my faults.”
+>
+> “And if I were in your place I should dislike her; I should resist her.
+> If she struck me with that rod, I should get it from her hand; I should
+> break it under her nose.”
+>
+> “Probably you would do nothing of the sort: but if you did, Mr.
+> Brocklehurst would expel you from the school; that would be a great
+> grief to your relations. It is far better to endure patiently a smart
+> which nobody feels but yourself, than to commit a hasty action whose
+> evil consequences will extend to all connected with you; and besides,
+> the Bible bids us return good for evil.”
+>
+> “But then it seems disgraceful to be flogged, and to be sent to stand
+> in the middle of a room full of people; and you are such a great girl:
+> I am far younger than you, and I could not bear it.”
+>
+> “Yet it would be your duty to bear it, if you could not avoid it: it is
+> weak and silly to say you _cannot bear_ what it is your fate to be
+> required to bear.”
+
+*The two girls talk about their teachers and then Jane speaks her mind:*
+
+> “A great deal: you are good to those who are good to you. It is all I
+> ever desire to be. If people were always kind and obedient to those who
+> are cruel and unjust, the wicked people would have it all their own
+> way: they would never feel afraid, and so they would never alter, but
+> would grow worse and worse. When we are struck at without a reason, we
+> should strike back again very hard; I am sure we should—so hard as to
+> teach the person who struck us never to do it again.”
+>
+> “You will change your mind, I hope, when you grow older: as yet you are
+> but a little untaught girl.”
+>
+> “But I feel this, Helen; I must dislike those who, whatever I do to
+> please them, persist in disliking me; I must resist those who punish me
+> unjustly. It is as natural as that I should love those who show me
+> affection, or submit to punishment when I feel it is deserved.”
+> “It is not violence that best overcomes hate—nor vengeance that most
+> certainly heals injury.”
+>
+> “What then?”
+>
+> “Read the New Testament, and observe what Christ says, and how He acts;
+> make His word your rule, and His conduct your example.”
+>
+> “What does He say?”
+>
+> “Love your enemies; bless them that curse you; do good to them that
+> hate you and despitefully use you.”
+
+### The water was frozen:
+
+Miss Scatcherd cries out that Helen is a dirty and disagreeable girl who has not cleaned her nails and Helen makes no answer. Jane wonders silently why Helen does not explain that she could neither clean her nails nor wash her face because the water was frozen which means the cause of the dirt was the cold of the school itself. The scene turns an environmental barrier into a moral failing because a girl is punished for the effect of conditions she did not choose and cannot change. The people who chose those conditions are the adults who run Lowood because Mr. Brocklehurst sets the budget for fuel and food and the teachers enforce his rules. A reader can feel the cold in the scene because the girls have stood at basins of ice before breakfast and then been scolded for the result.
+
+### A respectful curtesy:
+
+Helen leaves the class at an order Jane did not hear and returns carrying a bundle of twigs tied together at one end and presents the rod to Miss Scatcherd with a respectful curtesy and then loosens her pinafore without being told. Miss Scatcherd strikes Helen a dozen times on the neck with the twigs which means a teacher beats a pupil in front of the class for nails the girl could not wash. The page names the beating plainly because a girl's neck was struck twelve times by an adult with power over her food and bed. The detail that Helen fetches the rod herself and prepares for the blows without being told shows how a school can train a person to take part in her own punishment. A person who has learned to hand over the rod has learned that resisting would cost even more and that lesson is one of the deepest harms the scene shows.
+
+### Unavailing and impotent anger:
+
+Jane stops sewing because her fingers quiver with what she calls unavailing and impotent anger which means a bystander feels the full force of outrage and has no way to act on it. The anger is unmasked in Jane's body because her hands shake while her face stays lowered over the work she is supposed to be doing. Anger that has nowhere to go can burn inside a person for years and Jane's whole story shows a girl carrying unspoken outrage from her aunt's house into the school. The anger points at a clear need because Jane needs a safe way to say what she saw to someone who can change it. A school where no pupil can report a teacher's violence without risk leaves every witness holding the same quivering anger in silence.
+
+### The trace of a tear:
+
+Not a tear rises to Helen's eye during the flogging and her pensive face does not change its ordinary expression and Miss Scatcherd calls her a hardened girl. When Helen returns from putting the rod away Jane sees her putting her handkerchief back in her pocket and sees the trace of a tear glistening on her thin cheek. The two details together show a girl who keeps her face calm in public and lets her tears fall alone in the closet. The library's rules hold that every inner reaction to pain is valid which means Helen's stillness and Helen's tear both deserve respect and neither one proves the other false. The teacher's word hardened shows how a person in power can read stillness as defiance and use the stillness as one more reason to punish.
+
+### The bit of bread:
+
+Jane describes the evening play-hour as the pleasantest part of the day because the bit of bread and the draught of coffee at five o'clock revived her body even if they did not satisfy her hunger. The line shows how little food the girls receive because a ten-year-old calls a scrap of bread and a swallow of coffee the best moment of her day. The fires burn a little brighter in the evening and the noise of many voices gives Jane a sense of liberty which means warmth and talk arrive together for one hour. The scene shows the three needs side by side because the girls are hungry and cold and starved of kind attention from the adults who run the school. A pro-human reading notices that the evening hour is the hour when the girls can talk freely and that the conversation Jane begins with Helen grows out of that hour of warmth.
+
+### Break it under her nose:
+
+Jane asks Helen whether she wants to leave Lowood and calls Miss Scatcherd cruel and says that if she were in Helen's place she would resist and would get the rod from the teacher's hand and break it under her nose. The words are a fantasy of resistance because a ten-year-old who has watched her friend beaten imagines turning the weapon on the person who used it. Jane's fantasy is not violence against the teacher's body and the fantasy is a picture of disarming the person with the rod which means Jane imagines taking away the tool of harm. The page honours the anger and notes the danger because a pupil who seized a rod from a teacher would face expulsion and perhaps worse in a school where adults hold every key. Helen answers that Jane would probably do nothing of the sort and that if she did Mr. Brocklehurst would expel her.
+
+### A smart which nobody feels but yourself:
+
+Helen says it is far better to endure patiently "a smart which nobody feels but yourself" than to commit a hasty action whose evil consequences will extend to everyone connected with you. Helen's reasoning holds a real fear because expulsion from Lowood would leave a pupil with no school and no bed and would grieve the relatives who sent her there. Helen's reasoning also hides a false belief because the smart that nobody feels but the girl herself is felt by Jane in her quivering fingers and by every pupil who watched. Pain endured in silence does not stay with the person enduring it because the people who witness it carry the fear and the school learns that the rod costs the teacher nothing. A reader can hold Helen's wisdom and Helen's blind spot together because Helen protects her family from a real danger while teaching herself that her own pain does not count.
+
+### What it is your fate to be required to bear:
+
+Jane says it seems disgraceful to be flogged and sent to stand in the middle of a room full of people and that she could not bear it and Helen answers that it would be Jane's duty to bear it and that it is weak and silly to say you cannot bear what it is your fate to be required to bear. Helen's answer is a doctrine of endurance and the doctrine carries a cost because a person told that saying she cannot bear something is weak learns to hide the very words that might bring help. The library's rules hold that voicing suffering is welcome at every moment because a person who says plainly that something is too much gives the people around her a chance to act. Jane says she cannot understand Helen's doctrine and suspects Helen might be right and Jane wrong which means Jane holds her own feeling and Helen's teaching side by side without settling the matter. The page notices that the word fate in Helen's sentence hides the people who require the bearing because a flogging is required by a teacher and a school and not by fate.
+
+### The wicked people would have it all their own way:
+
+Jane argues that if people were kind and obedient every time to those who are cruel and unjust the wicked people would have it all their own way and would never feel afraid and would never alter. The argument is sharp and true to life because a person who meets cruelty with silent obedience gives the cruel person no reason to change. Jane goes on to say that people struck without reason should strike back with such force that the striker never strikes again which means Jane's answer to the real problem is retaliation. The page honours the first half of Jane's argument and declines the second half because answering a blow with a harder blow can teach the striker to strike with more force and can bring armed adults down on the girl who struck back. Jane also says she must resist those who punish her unjustly and that resistance is as natural as loving those who show her affection which means Jane names resistance as a basic human need.
+
+### Not violence and not vengeance:
+
+Helen answers that it is not violence that best overcomes hate and not vengeance that most certainly heals injury and points Jane to the teaching to love enemies and bless those who curse. Helen's answer refuses retaliation and the refusal is a real nonviolent position because Helen will not strike anyone even after being struck. The conversation between the two girls lays out two paths and neither path is the whole answer because Helen's path keeps everyone's body safe and leaves the cruelty untouched and Jane's path names the cruelty and risks more violence. A third path runs between them because a girl can refuse to strike back and also refuse to stay silent by telling a trusted adult exactly what happened and asking that adult to act. The book itself shows that third path a few chapters later because the kind superintendent Miss Temple listens to Jane's account of a false accusation and writes a letter that clears Jane's name in front of the whole school.
+
+### A rehearsal by the schoolroom fire:
+
+*An invented rehearsal of the end of the conversation*
+
+In this invented version Jane does not argue for striking back. Jane says she hated watching Helen beaten and asks whether Helen would let Jane tell Miss Temple about the frozen water and the rod. Helen hesitates and says she does not want to make trouble for Miss Scatcherd and Jane says the trouble is the frozen water and that Miss Temple might be able to bring warm water to the washroom before lessons. Helen agrees on one condition because Helen wants to be in the room when Jane speaks so that the account is told in Helen's own words too. The next morning the two girls stand in Miss Temple's room and Helen describes the basins of ice and the twigs and the dozen strokes in a quiet voice and Miss Temple listens to the end and asks what would help and writes the answer down.
+
+### The flourishing game at Lowood:
+
+Two girls at a freezing charity school try to survive a teacher's rod and a wealthy owner's thin rations which means the scene can be played as a flourishing game where the goal is that every pupil at Lowood has enough food and warmth and a safe body and an adult who listens and acts and where the opponents are a teacher who punishes the effects of cold and hunger and a wealthy man whose budget keeps the school cold and hungry.
+
+**The opening score:** Food scores low because a bit of bread and coffee at five o'clock leaves the girls hungry. Shelter scores low because the water freezes in the basins and the rooms are cold. Deep conversation scores well between Jane and Helen and scores nothing with the teacher who holds the rod.
+
+**The book's first turn:** Miss Scatcherd's tool is public shaming and a flogging because she calls Helen dirty and strikes her neck a dozen times for nails Helen could not wash. Helen's answer is silent endurance and a private tear. Jane's answer is quivering anger with no outlet.
+
+**The book's second turn:** Jane's next move is conversation because Jane finds Helen by the fire and asks why Helen does not resist. Helen's answer is a doctrine of endurance that protects her family from her expulsion and Jane's answer is a doctrine of striking back which means the two girls name two paths and neither one reaches an adult who can change the school.
+
+**The book's third turn:** In the next chapter Mr. Brocklehurst stands Jane on a stool before the whole school and calls her a liar which means the owner himself uses public shaming. Miss Temple's answer is to listen to Jane's full story and to write to the apothecary who knew Jane's history and to clear Jane's name before the school which means an adult listener turns a private hurt into public truth. Later Miss Scatcherd binds a pasteboard label reading Slattern round Helen's forehead and Jane tears it off and throws it in the fire.
+
+**An invented turn:** In this invented turn Jane and Helen go to Miss Temple together about the frozen water as the rehearsal above imagines. Miss Scatcherd's invented counter is to report to Mr. Brocklehurst that the two girls are spreading complaints which means the opponent turns a request for warmth into a charge of disloyalty. The invented answer is to gather three other girls who stood at the same frozen basins and to ask Miss Temple to write down each girl's account because five accounts of the same morning are harder to dismiss than one.
+
+**Mr. Brocklehurst's invented counter and the answer:** Mr. Brocklehurst threatens to expel any girl who complains about the food or the cold which means the opponent threatens the one roof the girls have. The invented answer is a second listener outside the school because Miss Temple can write to the apothecary Mr. Lloyd and to the families of the girls and to the gentlemen who give money to the school so that people beyond Mr. Brocklehurst's control see the facts.
+
+**A third invented turn:** In this invented turn Mr. Brocklehurst cuts the evening bread to punish the school for the letters which means the opponent uses hunger as a weapon against the whole group. The invented answer is Miss Temple's own pantry because the book shows Miss Temple ordering bread and cheese for every girl after a breakfast of burnt porridge and taking responsibility for the cost before Mr. Brocklehurst and a superintendent willing to take that risk can keep the girls fed while the letters travel.
+
+**The closing score:** In the book a typhus fever sweeps through Lowood in the spring and many girls die and Helen dies of consumption with Jane asleep beside her in her bed. The deaths bring a public inquiry that reveals the unhealthy site and the poor food and the foul water and wealthy people in the county pay for a new building and better food and clothing which means food and shelter rise for the girls who survive. The open needs in the closing score are justice for the girls who died and a voice for the girls who remain at the school because Mr. Brocklehurst keeps a post as treasurer through his wealth and family connections and the inquiry arrived after the graves and not before.
+
+### An evil genius and a speaker in a school hallway:
+
+*An invented conversation in a present-day school hallway after a teacher humiliates a student in front of her class*
+
+**The evil genius:** "She needed to be taught a lesson. Kids today need toughening up. A little discipline never hurt anyone."
+
+**The speaker:** "The lesson was a student mocked in front of thirty classmates for coming to school in yesterday's clothes because her family's washing machine broke. Toughening up means teaching her that her body and her home are a joke to the adults in charge."
+
+**The evil genius:** "She should have said something instead of just sitting there."
+
+**The speaker:** "She sat there because saying something to the person in charge of her grade felt dangerous. Here is what I can do today because I can sit with her at lunch and ask what happened and I can tell the counsellor and the principal with her agreement. I also know the laundromat on Fifth Street has a free wash day on Tuesdays and the school has a clothing closet that nobody told her about."
+
+**The evil genius:** "And if the principal backs the teacher?"
+
+**The speaker:** "Then I will help her write down exactly what happened and send it to the school board and her parents can bring two other families whose sons and daughters saw the same thing. A student who hears from an adult that her pain counts is a student who knows where to go next time."
+
+### Through Miss Scatcherd's side:
+
+Here is a possibility since the book never shows Miss Scatcherd's own life: Miss Scatcherd may be a woman with few choices who depends on her post at Lowood for her own food and roof because teaching at a charity school was one of the few paid paths open to a single woman of her time. A guess about her harshness is that she was trained the same way she trains her pupils and that the rod was handed to her as a tool of order by the people who taught her. Helen describes her as naturally neat and punctual and particular which suggests a woman for whom disorder feels like a personal threat. None of these possibilities makes the flogging anything other than violence against a girl's body and every possibility points to the same missing move because a teacher who asked Helen why her nails were dirty would have heard about the frozen water. The book gives Miss Scatcherd no listener of her own either and a teacher with nobody to talk to about her own frustrations may turn the frustration on the people who cannot answer back.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Helen's doctrine might predict that Helen will endure everything quietly and that Jane will learn to do the same. A reader who hears Jane's fury might predict that Jane will strike a teacher and be expelled.
+
+**An alternative route:** In a gentler invented branch Miss Scatcherd sees the frozen basins herself on the way to class and asks the cook for a kettle of hot water each morning. Helen arrives at class with clean hands and answers every question and Miss Scatcherd praises her attention and the bundle of twigs stays in the book closet all winter.
+
+**What really happens:** Jane is shamed by Mr. Brocklehurst and cleared by Miss Temple and Helen continues to endure with quiet faith. In spring the fever arrives and Helen dies of consumption with Jane asleep beside her and the public inquiry that follows transforms the school. Jane stays at Lowood eight more years as pupil and teacher and leaves as a young woman who has learned both Helen's patience and her own refusal to be silenced.
+
+**Comparing the energies:** The gentle branch is quiet and practical because one kettle answers the cause of the punishment. The real route is heartbreaking and slow because change at Lowood arrives after girls die and not before and the book shows how much suffering a school can hold in silence before people with power are forced to look.
+
+### A drift against the lower panes:
+
+Outside the schoolroom windows the snow falls fast and a drift is already forming against the lower panes. Inside by the high wire fender two girls sit close to the embers and one of them holds a finished copy of a book called Rasselas in her lap while the other leans toward her asking one more question.
+
+Source: Jane Eyre by Charlotte Brontë (1847) chapter 6 from Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260 with a local copy in [the source texts folder](../source-texts/jane-eyre.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-as-much-soul-as-you.md
 
 # As much soul as you
@@ -30665,6 +31245,298 @@ Source: William Shakespeare, King Henry VI, Part 2 (about 1591), Act 4, Scenes 2
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-henry-vi-part-2-poor-mens-causes.md
+
+# Long sitting to determine poor men's causes
+
+**Emotional energy:** Roaring and ragged and then sickening because a crowd of hungry rebels has just broken into London and drags a trembling old lord before their leader who sentences him to death before he speaks and then lists his crimes as building a school and using printing and speaking Latin and the old man pleads with every argument he has and the leader admits in an aside that the plea moves him and orders the old man beheaded anyway for pleading too well.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what the rebels and their leader and the captured lord needed and how real grievances about hunger and taxes and hangings were turned into a killing and what moves could have answered the rebels' hunger without a single head on a pole.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Shakespeare's words apart from mine. The page names the killing plainly and does not dwell on the beheading.
+
+1. [The passage](#the-passage)
+2. [One-and-twenty fifteens](#one-and-twenty-fifteens)
+3. [Beheaded for it ten times](#beheaded-for-it-ten-times)
+4. [Because they could not read](#because-they-could-not-read)
+5. [Honester men than thou go in their hose](#honester-men-than-thou-go-in-their-hose)
+6. [Bona terra mala gens](#bona-terra-mala-gens)
+7. [Hear me but speak](#hear-me-but-speak)
+8. [Great men have reaching hands](#great-men-have-reaching-hands)
+9. [Long sitting to determine poor men's causes](#long-sitting-to-determine-poor-mens-causes)
+10. [The palsy and not fear](#the-palsy-and-not-fear)
+11. [Whom have I injured](#whom-have-i-injured)
+12. [I feel remorse in myself](#i-feel-remorse-in-myself)
+13. [If God should be so obdurate](#if-god-should-be-so-obdurate)
+14. [A rehearsal at Smithfield](#a-rehearsal-at-smithfield)
+15. [The flourishing game at Smithfield](#the-flourishing-game-at-smithfield)
+16. [An evil genius and a speaker at a town meeting](#an-evil-genius-and-a-speaker-at-a-town-meeting)
+17. [Through Cade's side](#through-cades-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [Seven halfpenny loaves](#seven-halfpenny-loaves)
+
+---
+
+## The passage:
+
+**William Shakespeare · *King Henry VI Part 2* · Act IV Scene VII · London · Smithfield**
+
+King Henry VI is a gentle and weak ruler and his nobles quarrel over power while England loses its lands in France and taxes rise. The ambitious Duke of York has secretly encouraged a Kentish man named Jack Cade to raise a rebellion so that York can measure how the common people feel about a new king. Cade claims royal blood and promises his followers that seven halfpenny loaves will sell for a penny and that all the realm will be held in common. Cade's rebels have hanged a clerk for being able to write and defeated the king's soldiers and broken into London. Cade has just ordered his men to burn the records of the realm and declared that his mouth shall be the parliament of England.
+
+[Read lines 4134–4269 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-vi-part-2.txt#L4134-L4269) · [Project Gutenberg 1501](https://www.gutenberg.org/ebooks/1501)
+
+> MESSENGER.
+> My lord, a prize, a prize! Here’s the Lord Saye, which sold the towns
+> in France; he that made us pay one-and-twenty fifteens, and one
+> shilling to the pound, the last subsidy.
+>
+> Enter George Bevis with the Lord Saye.
+>
+> CADE.
+> Well, he shall be beheaded for it ten times. Ah, thou say, thou serge,
+> nay, thou buckram lord! Now art thou within point-blank of our
+> jurisdiction regal. What canst thou answer to my majesty for giving up
+> of Normandy unto Mounsieur Basimecu, the Dauphin of France? Be it known
+> unto thee by these presence, even the presence of Lord Mortimer, that I
+> am the besom that must sweep the court clean of such filth as thou art.
+> Thou hast most traitorously corrupted the youth of the realm in
+> erecting a grammar school; and whereas, before, our forefathers had no
+> other books but the score and the tally, thou hast caused printing to
+> be used, and, contrary to the King, his crown, and dignity, thou hast
+> built a paper-mill. It will be proved to thy face that thou hast men
+> about thee that usually talk of a noun and a verb, and such abominable
+> words as no Christian ear can endure to hear. Thou hast appointed
+> justices of peace, to call poor men before them about matters they were
+> not able to answer. Moreover, thou hast put them in prison, and because
+> they could not read, thou hast hanged them, when indeed only for that
+> cause they have been most worthy to live. Thou dost ride on a
+> foot-cloth, dost thou not?
+>
+> SAYE.
+> What of that?
+>
+> CADE.
+> Marry, thou ought’st not to let thy horse wear a cloak when honester
+> men than thou go in their hose and doublets.
+>
+> DICK.
+> And work in their shirt too; as myself, for example, that am a butcher.
+>
+> SAYE.
+> You men of Kent—
+>
+> DICK.
+> What say you of Kent?
+>
+> SAYE.
+> Nothing but this; ’tis _bona terra, mala gens_.
+>
+> CADE.
+> Away with him, away with him! He speaks Latin.
+>
+> SAYE.
+> Hear me but speak, and bear me where you will.
+> Kent, in the Commentaries Caesar writ,
+> Is termed the civil’st place of all this isle.
+> Sweet is the country, because full of riches;
+> The people liberal, valiant, active, wealthy;
+> Which makes me hope you are not void of pity.
+> I sold not Maine, I lost not Normandy,
+> Yet to recover them would lose my life.
+> Justice with favour have I always done;
+> Prayers and tears have moved me, gifts could never.
+> When have I aught exacted at your hands
+> Kent to maintain the King, the realm, and you?
+> Large gifts have I bestowed on learned clerks,
+> Because my book preferred me to the King.
+> And seeing ignorance is the curse of God,
+> Knowledge the wing wherewith we fly to heaven,
+> Unless you be possessed with devilish spirits,
+> You cannot but forbear to murder me.
+> This tongue hath parleyed unto foreign kings
+> For your behoof—
+>
+> CADE.
+> Tut, when struck’st thou one blow in the field?
+>
+> SAYE.
+> Great men have reaching hands; oft have I struck
+> Those that I never saw, and struck them dead.
+>
+> GEORGE.
+> O monstrous coward! What, to come behind folks?
+>
+> SAYE.
+> These cheeks are pale for watching for your good.
+>
+> CADE.
+> Give him a box o’ th’ ear, and that will make ’em red again.
+>
+> SAYE.
+> Long sitting to determine poor men’s causes
+> Hath made me full of sickness and diseases.
+>
+> CADE.
+> Ye shall have a hempen caudle then, and the help of hatchet.
+>
+> DICK.
+> Why dost thou quiver, man?
+>
+> SAYE.
+> The palsy, and not fear, provokes me.
+>
+> CADE.
+> Nay, he nods at us, as who should say, “I’ll be even with you.” I’ll
+> see if his head will stand steadier on a pole or no. Take him away, and
+> behead him.
+>
+> SAYE.
+> Tell me, wherein have I offended most?
+> Have I affected wealth or honour? Speak.
+> Are my chests filled up with extorted gold?
+> Is my apparel sumptuous to behold?
+> Whom have I injured, that ye seek my death?
+> These hands are free from guiltless bloodshedding,
+> This breast from harbouring foul deceitful thoughts.
+> O, let me live!
+>
+> CADE.
+> [_Aside_.] I feel remorse in myself with his words, but I’ll bridle it.
+> He shall die, an it be but for pleading so well for his life. Away with
+> him! He has a familiar under his tongue; he speaks not i’ God’s name.
+> Go, take him away, I say, and strike off his head presently; and then
+> break into his son-in-law’s house, Sir James Cromer, and strike off his
+> head, and bring them both upon two poles hither.
+>
+> ALL.
+> It shall be done.
+>
+> SAYE.
+> Ah, countrymen, if when you make your prayers,
+> God should be so obdurate as yourselves,
+> How would it fare with your departed souls?
+> And therefore yet relent, and save my life.
+>
+> CADE.
+> Away with him! And do as I command ye.
+>
+> [_Exeunt some with Lord Saye._]
+
+### One-and-twenty fifteens:
+
+A messenger brings in Lord Saye as a prize and names his crimes as selling the towns in France and making the people pay one-and-twenty fifteens and a shilling in the pound in the last tax. The charges point at real grievances because a fifteenth was a tax on a fifteenth part of a household's goods and twenty-one of them would take a crushing share of a poor family's food and tools. People who see their bread and their livelihoods taxed away while their rulers lose wars abroad carry a grief that can turn into rage. The rebels' hunger and anger are real and the page honours them as signals of real needs because a crowd that cannot afford bread has every reason to demand an accounting from the men who set the taxes. The question the scene raises is what kind of accounting can feed a hungry crowd and the scene answers with a killing that feeds no one.
+
+### Beheaded for it ten times:
+
+Cade answers the messenger by saying Saye shall be beheaded ten times for it before Saye has spoken a word. The sentence arrives before the hearing which means the rebel leader copies the very injustice the rebels claim to fight because a man is condemned without a chance to answer. Cade mocks Saye's name as cloth and calls himself the broom that must sweep the court clean of such filth which means the leader turns a person into dirt to be swept away. Dehumanizing names are a tool that makes killing easier because a crowd told that a man is filth may stop seeing the trembling old man in front of them. The page names the tool plainly because the speed of the sentence and the scorn of the names together prepare a crowd to watch a death without flinching.
+
+### Because they could not read:
+
+Cade charges Saye with corrupting the youth by building a grammar school and using printing and building a paper-mill and keeping men about him who talk of nouns and verbs. In the middle of the mockery Cade names a terrible truth because he says Saye appointed justices who called poor men before them and put them in prison and hanged them because they could not read. The charge points at a real law of the time because a man who could read could claim the protection of the church and escape the gallows while a poor man who could not read was hanged for the same crime. The grievance is just because a law that spares the literate and kills the poor turns schooling into a matter of life and death. Cade's answer to that grievance is to attack reading itself which means the rebels' leader turns a real injustice into a war on the very skill that could have saved the poor from the gallows.
+
+### Honester men than thou go in their hose:
+
+Cade asks whether Saye rides on a foot-cloth which is a richly decorated cloth spread over a horse and says Saye ought not let his horse wear a cloak when better men than Saye go in their plain clothes. Dick the butcher adds that some work in their shirts too as he does which means a working man names the gulf between a lord's horse and a butcher's back. The charge is about display because a lord who dresses his horse in cloth while his tenants work in shirts shows the crowd exactly how far apart their lives have grown. The page honours the anger because people who work in the cold watching a horse wear a cloak can feel their own worth measured below an animal's. The anger also points toward a plan that the scene never reaches because the money spent on a horse's cloak could clothe a family and a demand for that money could be made without a blade.
+
+### Bona terra mala gens:
+
+Saye begins to answer and addresses the men of Kent and when Dick asks what he has to say of Kent Saye answers in Latin that Kent is good land with bad people. Cade shouts to take Saye away because he speaks Latin which means the old lord's contempt and the rebels' hatred of learning collide in one line. Saye's Latin insult is a mistake made under terror and the mistake shows the lord's habit of speaking down to the people he governs. A person pleading for his life who insults his judges in a language they cannot read has handed them the reason they wanted. The page notices that both sides reach for contempt in the same moment because the lord sneers in Latin and the rebels sneer at the Latin and nobody in the room yet speaks to anyone as an equal.
+
+### Hear me but speak:
+
+Saye begs to be heard and then praises Kent as the most civil place in the land and its people as liberal and valiant and says he hopes they are not void of pity. Saye says he did not sell Maine or lose Normandy and that he would lose his life to recover them and that he has given justice with favour all his life and has been moved by prayers and tears and never by gifts. Saye adds that he gave large gifts to learned clerks and that ignorance is the curse of God and knowledge the wing that carries people to heaven and that unless the rebels are possessed by devils they cannot murder him. The plea is a full nonviolent move because Saye answers each charge with his own account and appeals to the rebels' pity and to their faith. The plea also shows Saye's blind spot because he defends learning as a ladder to heaven before people whose fathers were hanged for lacking it and never once asks what the rebels need.
+
+### Great men have reaching hands:
+
+Cade asks when Saye ever struck a blow in battle and Saye answers that great men have reaching hands and that he has often struck dead people he never saw. The answer is one of the most revealing lines in the scene because a lord admits that men of his rank kill at a distance through orders and taxes and courts without ever lifting a weapon themselves. The library's rules give no benefit of the doubt to people with massive power over others and Saye's own words show why because the reaching hand of a lord can starve or hang a family that never meets him. George answers that Saye is a monstrous coward who strikes at people from behind which means the rebels hear the confession and turn it into another reason for death. The line holds a truth that both sides need because the lord's distant harm is real and the crowd's close harm is about to be real too.
+
+### Long sitting to determine poor men's causes:
+
+Saye says his cheeks are pale from watching over the people's good and Cade says a box on the ear will make them red again. Saye then says that "Long sitting to determine poor men's causes" has made him full of sickness and diseases which means the old lord claims that his years of judging poor people's cases have worn out his body. The claim may hold some truth because a judge who sits for years in cold courts can grow sick and the claim also shows how a man of power describes his work as a sacrifice for the people his courts sentenced. Cade answers with a hempen caudle and the help of a hatchet which means a rope and an axe instead of medicine. The exchange shows two people talking past each other completely because one man describes his illness and the other answers with the tools of execution.
+
+### The palsy and not fear:
+
+Dick asks why Saye trembles and Saye answers that the palsy and not fear makes him shake which means an old man insists that his trembling body is sick and not afraid. The answer is a small act of dignity because a man facing death refuses to let his captors read his body as cowardice. Cade answers that Saye nods at them as if to say he will be even with them and says he will see whether Saye's head stands steadier on a pole. The leader reads the shaking of an old man's illness as a threat and uses the reading to order the beheading which means fear and illness and threat all blur together in a crowd that has already decided. The page names the order plainly because a trembling old man is sentenced to death for the way his sick head moves.
+
+### Whom have I injured:
+
+Saye asks what offence he has committed most and whether he has sought wealth or honour and whether his chests are filled with extorted gold and his clothing sumptuous and whom he has injured that they seek his death. Saye says his hands are free from innocent blood and his heart free from deceit and then cries "O, let me live!" which means the old man's last argument is the simplest one of all. The questions are fair questions for any accused person and the rebels answer none of them because the sentence was passed before the questions were asked. Saye's earlier admission that great men strike people they never see sits beside his claim that his hands are free from innocent blood and the two claims cannot both be true in full. A pro-human reading holds both truths and refuses the killing anyway because a man whose distant hands may have harmed others deserves to live and to answer and to make amends.
+
+### I feel remorse in myself:
+
+Cade says in an aside that he feels remorse in himself at Saye's words and that he will bridle it and that Saye shall die even if the one reason is that he pleaded so well for his life. The aside is the most disturbing line in the scene because the leader admits that his own conscience is moved and decides to overrule his conscience on purpose. The reason Cade gives turns eloquence into a crime because a man is to be killed precisely because his words might move the crowd to mercy. Cade then orders Saye's head struck off and orders his men to break into the house of Saye's son-in-law and strike off his head too and bring both heads on poles which means one killing becomes two within a breath. A leader who silences his own remorse to keep a crowd's anger hot shows how violence can be chosen with full knowledge of the doubt that might have stopped it.
+
+### If God should be so obdurate:
+
+Saye's last plea asks the countrymen to imagine God being as unbending toward their souls as they are toward him and asks them to relent and save his life. The plea turns the rebels' own faith toward mercy because a person who hopes for mercy in heaven is asked to give mercy on earth. Cade answers by ordering his men to take Saye away and do as he commands which means the leader cuts off the last appeal with an order. The scene ends with men leading an old lord away to be beheaded while their leader turns to plans for more plunder. A reader can feel the weight of the plea left hanging in the air because no one in the crowd answers it and the plea becomes the last thing the old man says on stage.
+
+### A rehearsal at Smithfield:
+
+*An invented rehearsal of the moment after the charge about hanging men who could not read*
+
+In this invented version Dick the butcher steps forward before Cade can order the beheading. Dick says that his own cousin was hanged at the assizes for stealing a sheep in a hungry winter and that the clerk beside him was spared for the same crime because the clerk could read a verse from the Bible. Dick asks Saye whether Saye knew that men were hanged for being unable to read and Saye goes white and says he knew and did nothing. Dick asks what Saye will do now and Saye offers to open the grammar school he built to the sons of every man in Kent without fees and to give the grain in his barns to the families of men hanged under that law. Dick says that a promise from a lord in danger is worth little and asks that Saye sign it before witnesses and that two rebels hold the keys to the grain until the first wagons arrive in Kent. Saye signs and the crowd argues for an hour about whether a signed paper is better than a head on a pole.
+
+### The flourishing game at Smithfield:
+
+A crowd of hungry and overtaxed rebels holds an old lord who helped govern the country they blame which means the scene can be played as a flourishing game where the goal is that the rebels and their families get bread and fair taxes and a law that does not hang the poor for being unable to read and that every person at Smithfield lives through the day and where the opponents are lords who strike from a distance and a rebel leader who silences his own remorse and a duke who started the rebellion in secret for his own ends.
+
+**The opening score:** Food scores low for the rebels because heavy taxes have taken their goods and Cade's promise of cheap bread is a promise and not a loaf. Shelter scores low for many rebels because the rebellion has pulled men away from their homes and fields. Safety scores nothing for Saye because the crowd has condemned him before he speaks. Deep conversation scores nothing on both sides because the lord and the rebels speak in insults and Latin and threats.
+
+**The book's first turn:** Cade's tool is a mob verdict because he sentences Saye before hearing him and names him filth. Saye's answer is a plea that defends his record and praises Kent and appeals to pity which means the lord tries every argument except asking what the rebels need.
+
+**The book's second turn:** Cade's counter is mockery and the threat of a noose and an axe because he answers Saye's illness with the tools of execution. Saye's answer is to insist on his dignity and ask whom he has injured. Cade's final counter is to bridle his own remorse and order the beheading for the very eloquence of the plea.
+
+**The book's third turn:** In the next scene the king's men Buckingham and old Clifford offer the rebels a free pardon and remind them of the glory of King Henry V and the rebels switch sides in a moment and abandon Cade. Cade flees and hides in the woods for five days without food until hunger drives him over a garden wall to look for greens and the owner of the garden kills him in a fight. The rebels who wanted bread go home with a pardon and no bread which means the pardon answered the danger to the king and left the hunger exactly as it was.
+
+**An invented turn:** In this invented turn Dick the butcher asks for a public hearing where Saye answers the charges before the whole crowd as the rehearsal above imagines. Cade's invented counter is to tell the crowd that a lord who answers questions is a lord buying time for the king's soldiers to arrive which means the opponent uses fear of betrayal to close the hearing. The invented answer is to hold the hearing in the open square with Saye's hands free and with the rebels' own men guarding the roads because a hearing guarded by the people asking the questions cannot be a trap set by the king.
+
+**The Duke of York's invented counter and the answer:** York's agents in the crowd shout that a pardon from the king will be a lie and that the one safe lord is a dead one which means the noble who started the rebellion in secret steers the crowd back toward killing for his own ends. The invented answer is to name York aloud because Saye and Dick both know that a duke encouraged the rising and a crowd that hears that a powerful man is using its hunger for his own crown may stop following the voices he planted.
+
+**A third invented turn:** In this invented turn the king's soldiers arrive and their captain demands the rebels' surrender under threat of the sword which means the opponent shifts to armed force. The invented answer is distance first and a written list second because the rebels withdraw to the fields outside the city and send Saye himself back to the king carrying the rebels' demands for bread and lower taxes and an end to hanging men who cannot read with Saye's signature beside theirs.
+
+**The closing score:** In the play Saye and his son-in-law are beheaded and their heads carried through the streets and the rebellion dissolves soon after when the king's men offer pardon and Cade dies starving in a garden. Food scores nothing for the rebels at the end because the taxes and the hunger that started the rising are untouched. The open needs in the closing score are bread and fair law because the play shows a crowd that killed a lord and a lord who struck people he never saw and neither side ever sat down to talk about the hangings that started the grievance.
+
+### An evil genius and a speaker at a town meeting:
+
+*An invented conversation at a present-day town meeting after the town's water rates double while the council members give themselves raises*
+
+**The evil genius:** "They need to feel what we feel. Let's go to the councilman's house tonight and send him a message he won't forget."
+
+**The speaker:** "A message he won't forget means a crowd at a man's door at night and someone getting hurt and a dozen of us in jail and our families with no paychecks. The water rates would stay doubled and the jail would be one more bill."
+
+**The evil genius:** "Nothing else works. They never listen to people like us."
+
+**The speaker:** "I hear the fury and I feel it too because my water bill took half my grocery money this month. Here is what I can do tonight because I can write down every family's bill and what the increase cost them in food and I can ask every person in this room to sign one list of demands."
+
+**The evil genius:** "And if they ignore the list?"
+
+**The speaker:** "Then we bring the list to every council meeting with a hundred people standing in the room and we bring it to the newspaper and to the state regulators. The food bank on Third Street has extra boxes this week for anyone whose water bill ate their grocery money and I can drive people there after the meeting."
+
+### Through Cade's side:
+
+Here is a possibility drawn from what the play shows of Cade: Cade may have grown up poor and unschooled in a world where men like him were hanged for crimes that literate men survived because his charge about the hangings carries the heat of a personal wound. A guess about his promise of cheap bread is that Cade knew hunger firsthand because the promise he chose to rally his followers is the promise a hungry man would make. His aside about remorse suggests a man who felt pity and who had learned that pity was dangerous in a world where showing softness could get a man killed. His trust in the Duke of York's secret encouragement suggests a man who believed a powerful noble would stand behind him and who learned too late that the noble was using him. None of these possibilities makes the beheadings anything other than killings and every possibility shows a hungry man handed a crowd and no plan for bread.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Cade's remorse might predict that he will spare Saye and keep him as a hostage. A reader who hears Cade call learning a crime might predict that every educated person in London will be hunted.
+
+**An alternative route:** In a gentler invented branch Cade hears the charge about the hangings read aloud and asks Saye to swear before the crowd to change that law. Saye swears and goes to the king under guard with the rebels' demands and the king remits the last tax and the rebels march home with a promise and their lives.
+
+**What really happens:** Saye is beheaded and his son-in-law with him and Cade orders their heads paraded through the streets. Buckingham and Clifford arrive with the king's pardon and the rebels desert Cade in a moment. Cade hides in the woods for five days and at last climbs into a garden looking for food and the garden's owner kills him in a fight and carries his head to the king.
+
+**Comparing the energies:** The gentle branch is fragile and hopeful because a sworn promise from a frightened lord may or may not hold. The real route is savage and empty because every death in the scene leaves the rebels' hunger untouched and the rebellion ends with the leader dying of hunger himself in someone else's garden.
+
+### Seven halfpenny loaves:
+
+Somewhere in Kent a baker sets out loaves on a board at the same price as before the rebellion. No loaf sells for a halfpenny and the promise of seven loaves for a penny lives on in the memory of men who marched to London and walked home with a pardon and nothing in their sacks and nowhere else.
+
+Source: King Henry VI Part 2 by William Shakespeare (about 1591) act 4 scene 7 from Project Gutenberg ebook 1501 at https://www.gutenberg.org/ebooks/1501 with a local copy in [the source texts folder](../source-texts/king-henry-vi-part-2.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-henry-vi-part-3-poor-harmless-lambs.md
 
 # Poor harmless lambs
@@ -32199,6 +33071,357 @@ Source: William Shakespeare, King Richard III (about 1593), Act 4, Scenes 2, 3 a
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-richard-iii-wheres-thy-conscience-now.md
+
+# Where's thy conscience now
+
+**Emotional energy:** Cold and whispering and then frantic because two hired men stand over a sleeping prisoner in the Tower and argue about whether to kill him while sleeping and one man's conscience flickers and then goes out at the thought of the reward and the prisoner wakes and pleads with every argument a frightened mind can find until one killer softens and the other stabs him from behind and drags his body away to a cask of wine.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what the prisoner and the two hired men needed and how money and orders silenced a conscience and what moves could have kept a man alive inside a locked tower.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Shakespeare's words apart from mine. The page names the killing plainly and does not dwell on wounds.
+
+1. [The passage](#the-passage)
+2. [Stab him as he sleeps](#stab-him-as-he-sleeps)
+3. [Some certain dregs of conscience](#some-certain-dregs-of-conscience)
+4. [In the Duke of Gloucester's purse](#in-the-duke-of-gloucesters-purse)
+5. [It beggars any man that keeps it](#it-beggars-any-man-that-keeps-it)
+6. [We'll reason with him](#well-reason-with-him)
+7. [A man as you are](#a-man-as-you-are)
+8. [You scarcely have the hearts](#you-scarcely-have-the-hearts)
+9. [Where is the evidence that doth accuse me](#where-is-the-evidence-that-doth-accuse-me)
+10. [Upon command](#upon-command)
+11. [They that set you on](#they-that-set-you-on)
+12. [I spy some pity in thy looks](#i-spy-some-pity-in-thy-looks)
+13. [Wash my hands](#wash-my-hands)
+14. [A rehearsal at the Tower gate](#a-rehearsal-at-the-tower-gate)
+15. [The flourishing game in the Tower](#the-flourishing-game-in-the-tower)
+16. [An evil genius and a speaker in a security office](#an-evil-genius-and-a-speaker-in-a-security-office)
+17. [Through the second murderer's side](#through-the-second-murderers-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [A countermand on a slow road](#a-countermand-on-a-slow-road)
+
+---
+
+## The passage:
+
+**William Shakespeare · *King Richard III* · Act I Scene IV · London · A Room in the Tower**
+
+Richard Duke of Gloucester wants the crown that his older brother King Edward IV wears and the middle brother George Duke of Clarence stands in Richard's way. Richard spread a prophecy that a man whose name begins with G would murder the king's heirs and King Edward had Clarence locked in the Tower of London. Richard told Clarence that he would work to free him and then hired two men to kill Clarence and gave them a warrant to show the keeper. Clarence has just told the keeper a terrible dream of drowning and of the people he wronged in the wars and has fallen asleep. The keeper has read the warrant and left the two hired men alone with the sleeping prisoner.
+
+[Read lines 1590–1913 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-richard-iii.txt#L1590-L1913) · [Project Gutenberg 1503](https://www.gutenberg.org/ebooks/1503)
+
+> SECOND MURDERER.
+> What, shall I stab him as he sleeps?
+>
+> FIRST MURDERER.
+> No. He’ll say ’twas done cowardly, when he wakes.
+>
+> SECOND MURDERER.
+> Why, he shall never wake until the great Judgement Day.
+>
+> FIRST MURDERER.
+> Why, then he’ll say we stabbed him sleeping.
+>
+> SECOND MURDERER.
+> The urging of that word “judgement” hath bred a kind of remorse in me.
+>
+> FIRST MURDERER.
+> What, art thou afraid?
+>
+> SECOND MURDERER.
+> Not to kill him, having a warrant, but to be damned for killing him,
+> from the which no warrant can defend me.
+>
+> FIRST MURDERER.
+> I thought thou hadst been resolute.
+>
+> SECOND MURDERER.
+> So I am—to let him live.
+>
+> FIRST MURDERER.
+> I’ll back to the Duke of Gloucester and tell him so.
+>
+> SECOND MURDERER.
+> Nay, I prithee stay a little. I hope this passionate humour will
+> change. It was wont to hold me but while one tells twenty.
+>
+> FIRST MURDERER.
+> How dost thou feel thyself now?
+>
+> SECOND MURDERER.
+> Faith, some certain dregs of conscience are yet within me.
+>
+> FIRST MURDERER.
+> Remember our reward, when the deed’s done.
+>
+> SECOND MURDERER.
+> Zounds, he dies! I had forgot the reward.
+>
+> FIRST MURDERER.
+> Where’s thy conscience now?
+>
+> SECOND MURDERER.
+> O, in the Duke of Gloucester’s purse.
+>
+> FIRST MURDERER.
+> So, when he opens his purse to give us our reward, thy conscience flies
+> out.
+>
+> SECOND MURDERER.
+> ’Tis no matter; let it go. There’s few or none will entertain it.
+
+*The second murderer goes on to describe conscience and then the two men decide to strike. Clarence wakes:*
+
+> FIRST MURDERER.
+> No, we’ll reason with him.
+>
+> CLARENCE.
+> Where art thou, keeper? Give me a cup of wine.
+>
+> SECOND MURDERER.
+> You shall have wine enough, my lord, anon.
+>
+> CLARENCE.
+> In God’s name, what art thou?
+>
+> FIRST MURDERER.
+> A man, as you are.
+>
+> CLARENCE.
+> But not as I am, royal.
+>
+> SECOND MURDERER.
+> Nor you as we are, loyal.
+>
+> CLARENCE.
+> Thy voice is thunder, but thy looks are humble.
+>
+> FIRST MURDERER.
+> My voice is now the King’s, my looks mine own.
+>
+> CLARENCE.
+> How darkly and how deadly dost thou speak!
+> Your eyes do menace me; why look you pale?
+> Who sent you hither? Wherefore do you come?
+>
+> SECOND MURDERER.
+> To, to, to—
+>
+> CLARENCE.
+> To murder me?
+>
+> BOTH MURDERERS.
+> Ay, ay.
+>
+> CLARENCE.
+> You scarcely have the hearts to tell me so,
+> And therefore cannot have the hearts to do it.
+> Wherein, my friends, have I offended you?
+>
+> FIRST MURDERER.
+> Offended us you have not, but the King.
+>
+> CLARENCE.
+> I shall be reconciled to him again.
+>
+> SECOND MURDERER.
+> Never, my lord; therefore prepare to die.
+>
+> CLARENCE.
+> Are you drawn forth among a world of men
+> To slay the innocent? What is my offence?
+> Where is the evidence that doth accuse me?
+> What lawful quest have given their verdict up
+> Unto the frowning judge? Or who pronounced
+> The bitter sentence of poor Clarence’ death?
+> Before I be convict by course of law,
+> To threaten me with death is most unlawful.
+> I charge you, as you hope to have redemption,
+> By Christ’s dear blood shed for our grievous sins,
+> That you depart, and lay no hands on me.
+> The deed you undertake is damnable.
+>
+> FIRST MURDERER.
+> What we will do, we do upon command.
+>
+> SECOND MURDERER.
+> And he that hath commanded is our King.
+
+*Clarence argues with the two men for many more lines and then:*
+
+> SECOND MURDERER.
+> Make peace with God, for you must die, my lord.
+>
+> CLARENCE.
+> Have you that holy feeling in your souls
+> To counsel me to make my peace with God,
+> And are you yet to your own souls so blind
+> That you will war with God by murd’ring me?
+> O sirs, consider: they that set you on
+> To do this deed will hate you for the deed.
+>
+> SECOND MURDERER.
+> What shall we do?
+>
+> CLARENCE.
+> Relent, and save your souls.
+>
+> FIRST MURDERER.
+> Relent? No, ’tis cowardly and womanish.
+>
+> CLARENCE.
+> Not to relent is beastly, savage, devilish.
+> Which of you—if you were a prince’s son,
+> Being pent from liberty, as I am now—
+> If two such murderers as yourselves came to you,
+> Would not entreat for life? Ay, you would beg,
+> Were you in my distress.
+> My friend, I spy some pity in thy looks.
+> O, if thine eye be not a flatterer,
+> Come thou on my side, and entreat for me;
+> A begging prince what beggar pities not?
+>
+> SECOND MURDERER.
+> Look behind you, my lord.
+>
+> FIRST MURDERER.
+> Take that, and that! [_Stabs him._] If all this will not do,
+> I’ll drown you in the malmsey-butt within.
+>
+> [_Exit with the body._]
+>
+> SECOND MURDERER.
+> A bloody deed, and desperately dispatched.
+> How fain, like Pilate, would I wash my hands
+> Of this most grievous murder.
+>
+> Enter First Murderer.
+>
+> FIRST MURDERER.
+> How now? What mean’st thou that thou help’st me not?
+> By heavens, the Duke shall know how slack you have been.
+>
+> SECOND MURDERER.
+> I would he knew that I had saved his brother.
+> Take thou the fee, and tell him what I say,
+> For I repent me that the Duke is slain.
+
+### Stab him as he sleeps:
+
+The second murderer opens the scene by asking whether he should stab Clarence as he sleeps which means the first question in the room is about method and not about whether. The first murderer objects that Clarence would call the killing cowardly when he wakes and the second murderer answers that Clarence will never wake until Judgement Day. The exchange is grimly comic and the comedy is part of the horror because two men discuss a death the way workers discuss how to finish a job before supper. A warrant from the king's court sits in their pockets which means the paper of the state has turned a killing into an errand. A reader can feel the cold of the stone room because a man lies asleep a few feet away while two strangers plan how to end his life.
+
+### Some certain dregs of conscience:
+
+The word Judgement stirs something in the second murderer because he says the word has bred a kind of remorse in him and that he fears being damned for the killing even though the warrant protects him from the law. The fear is the first crack in the plan because the second murderer separates what the law allows from what his own soul can carry. The first murderer threatens to go back to the Duke of Gloucester and report the hesitation which means the opponent's first tool against conscience is the threat of the employer's displeasure. The second murderer asks his partner to wait because his passionate mood usually lasts no longer than the time a man takes to count to twenty and the page notes that even a conscience that flickers deserves a listener before the flicker fades. The second murderer then says some certain dregs of conscience are yet within him which means the moral voice survives in a small amount at the bottom of the man like the last of a drink in a cup.
+
+### In the Duke of Gloucester's purse:
+
+The first murderer says to remember the reward and the second murderer cries that Clarence dies because he had forgotten the reward. The first murderer asks "Where's thy conscience now?" and the second murderer answers that his conscience is in the Duke of Gloucester's purse. The line is the darkest joke in the scene because a man admits that money bought his conscience and that the conscience will fly out when the purse opens to pay him. The library's rules ask what need sits under a choice and the plain need here is money for two men who earn their bread by violence for a powerful lord. The person with the most power in the story stays out of the room because Richard set the price and wrote the warrant and sent hired hands while he kept his own hands clean and that arrangement deserves no benefit of the doubt because a man who buys a death in secret owns that death.
+
+### It beggars any man that keeps it:
+
+The second murderer describes conscience as a thing that makes a man a coward and that accuses him whenever he steals and checks him whenever he swears. He says conscience once made him give back a purse of gold he found by chance and that conscience beggars any man that keeps it and that every man who means to live well tries to live without it. The speech is a portrait of a whole society because the speaker describes a world where keeping a conscience leaves a person poor and where comfort belongs to people who drop their scruples. A person whose food and rent depend on doing harmful work can feel exactly this pull because the voice that says no also seems to say go hungry. The speech also holds a buried memory of goodness since the man once returned a purse of gold and that act shows a self that could be called back if anyone offered the man a living that did not require a knife.
+
+### We'll reason with him:
+
+Clarence stirs and the second murderer says strike and the first murderer says no and that they will reason with him. The choice to talk first is strange and important because the more ruthless of the two killers decides that the victim should hear why he dies. Clarence wakes and asks for a cup of wine and the second murderer answers that he shall have wine enough soon which means a man asking for a drink is answered with a joke about the cask where his body will go. Clarence asks who they are and what they are and the first murderer answers that he is a man as Clarence is. The moment opens the conversation that fills the rest of the scene and the conversation is the space where every nonviolent move has a chance because the men have chosen to speak before striking.
+
+### A man as you are:
+
+The first murderer answers Clarence's question by saying he is a man as Clarence is and Clarence answers that the man is not royal as Clarence is and the second murderer answers that Clarence is not loyal as they are. The exchange shows the gulf between the prisoner and the killers because Clarence reaches first for his rank while the killers reach for their obedience. The first murderer's reply holds a truth that the whole scene keeps circling because the man holding the knife and the man in the bed share the same flesh and fear and need for breath. Clarence notices that the first murderer's voice is like thunder while his looks are humble and the murderer replies that his voice belongs to the king and his looks belong to himself. The reply is a confession that the man has split himself in two because the voice that threatens is borrowed from a master and the face that hesitates is his own.
+
+### You scarcely have the hearts:
+
+Clarence asks whether they are there to murder him and both men answer yes and Clarence says they scarcely have the hearts to tell him so and therefore cannot have the hearts to do it. The answer is a sharp reading of the room because Clarence sees the stammer in the second murderer's voice and the paleness in both faces and names the hesitation out loud. Naming a person's reluctance can be a strong nonviolent move because a person who hears their own doubt spoken may feel permission to act on the doubt. Clarence then asks how he has offended them and the first murderer answers that Clarence has offended the king and not them which means the killers hold no grievance of their own and carry someone else's grievance in their hands. A killing with no personal grievance is one of the coldest kinds of violence because the people doing the killing have nothing to forgive and nothing to settle.
+
+### Where is the evidence that doth accuse me:
+
+Clarence asks where the evidence is that accuses him and which lawful jury has given a verdict and which judge pronounced his death and says that to threaten him with death before he is convicted by law is most unlawful. The plea is the plea of anyone seized without a hearing because Clarence asks for the slow and public process that lets an accused person answer the charge. Clarence then charges them by Christ's blood to depart and lay no hands on him and calls the deed damnable which means Clarence calls on the deepest authority the men might respect. The plea is reasonable and the plea also has a blind spot because Clarence speaks as if the law were a shield when the law's own paper is the warrant in the killers' pockets. The scene shows that a person with massive power can bend the law into an instrument of murder and that a plea for due process works on people who believe in the process.
+
+### Upon command:
+
+The first murderer answers that what they do they do upon command and the second murderer adds that the one who commanded is their king. The answer is the oldest excuse for violence because a person who harms another person under orders hands the weight of the act to the person who gave the order. The library's rules refuse that handoff because each hired man owns the choice to strike and no order can carry a man's hand for him. Clarence answers that the King of kings has commanded that thou shalt do no murder and asks whether they will spurn God's law to fulfil a man's which means Clarence sets one authority against another. The killers answer by reminding Clarence of his own broken oath and of the young prince he helped kill in the wars which means the opponent turns the victim's past violence into a reason for his death.
+
+### They that set you on:
+
+Clarence admits that he did the ill deed for his brother Edward's sake and says Edward is as deep in that sin as he is and then pleads that God needs no lawless course to punish offenders. The killers say they were sent by Edward and Clarence offers to send them to his brother Gloucester who will reward them better for his life than Edward will for his death. The second murderer tells Clarence that Gloucester hates him and that Gloucester is the one who sent them and Clarence refuses to believe it and says Gloucester wept for him and hugged him and swore to labour for his release. The first murderer answers that Gloucester will deliver Clarence indeed from this earth to heaven which means the opponent mocks the victim's trust in his brother. Clarence then warns the killers that the people who set them on will hate them for the deed which means Clarence finds the killers' own interest and shows them that the employer who buys a murder rarely protects the murderers afterward.
+
+### I spy some pity in thy looks:
+
+The second murderer asks what they should do and Clarence answers that they should relent and save their souls. The first murderer calls relenting cowardly and womanish and Clarence answers that not to relent is beastly and asks whether either man would not beg for life if he were a prince locked in a tower. Clarence then turns to the second murderer and says he spies some pity in his looks and asks him to stand on his side and plead for him. The move is the most precise nonviolent move in the scene because Clarence finds the one person in the room who is wavering and asks that person to become an ally. The second murderer's answer is to tell Clarence to look behind him which may be a warning to turn and see the knife approaching and the first murderer stabs Clarence and says he will drown him in the malmsey-butt in the next room.
+
+### Wash my hands:
+
+The second murderer cries that the deed was bloody and desperately done and says he would wash his hands of the grievous murder like Pilate. The first murderer returns and threatens to tell the duke how slack his partner was and the second murderer answers that he wishes the duke knew that he had tried to save the duke's brother. The second murderer then tells his partner to take the fee and leaves because he repents that Clarence is slain which means the man refuses the money that silenced his conscience at the start of the scene. The refusal arrives too late for Clarence and the refusal matters anyway because a person who walks away from the pay of violence has broken the chain that bought him. The first murderer stays and goes to hide the body which means one hired man keeps the wage and the other keeps his conscience and the man in the cask lost everything.
+
+### A rehearsal at the Tower gate:
+
+*An invented rehearsal before the warrant is delivered*
+
+In this invented version the keeper of the Tower reads the warrant and does not leave the room. The keeper says he will stay because a prisoner in his charge has a right to the keeper's presence until the king himself sends word. The first murderer says the warrant is enough and the keeper answers that a warrant for a royal brother's death deserves a messenger to the king to confirm it. The second murderer says quietly that he would welcome the delay and the keeper sends a guard riding to the palace. While the rider is gone the keeper brings Clarence the cup of wine he asked for and sits with him and asks about the dream of drowning and Clarence tells him about the young prince he helped kill and about the oath he broke and weeps. The rider returns before dawn with word that King Edward has reversed the order and the second murderer asks the keeper whether the Tower needs another guard.
+
+### The flourishing game in the Tower:
+
+A prisoner sleeps in a locked room while two hired men discuss his death which means the scene can be played as a flourishing game where the goal is that Clarence survives and that the two hired men find a living that does not require a killing and that the brothers of the royal house can talk openly before anyone dies and where the opponent is a duke who hires killers in secret and a wage that buys a conscience.
+
+**The opening score:** Food and shelter score low for Clarence because Clarence is locked in the Tower and depends on his keeper for every meal. Safety scores nothing because two men with a warrant for his death stand beside his bed. Deep conversation scores low because Clarence believes his brother Richard loves him and has no one in the Tower who can tell him the truth.
+
+**The book's first turn:** Richard's tool is a hidden contract because Richard pays two men and writes a warrant and keeps himself out of sight. The second murderer's conscience answers with hesitation because the word Judgement frightens him. The first murderer's counter is the reward because a reminder of the money silences the conscience within a sentence.
+
+**The book's second turn:** Clarence wakes and the killers choose to reason with him. Clarence's moves are a plea for evidence and due process and then a plea to God's law which means Clarence reaches for every authority above the warrant. The killers' counter is to name Clarence's own past killing which means the opponent uses the victim's guilt to justify his death.
+
+**The book's third turn:** Clarence offers to send the killers to Gloucester for a better reward and the killers reveal that Gloucester sent them which means the victim's last trusted helper turns out to be the hidden opponent. Clarence then finds the wavering killer and asks him to become an ally. The first murderer answers with the knife and the second murderer refuses his share of the fee and walks away.
+
+**An invented turn:** In this invented turn the second murderer stands between Clarence and his partner the moment Clarence asks for an ally because a man who has just been asked by name to stand on one side can choose that side with his body. The first murderer's invented counter is a threat to tell Gloucester that his partner betrayed the job which means the opponent threatens the second murderer's life and income. The invented answer is distance first because the second murderer pulls Clarence toward the door and shouts for the keeper so that a third person enters the room and the room no longer holds two killers alone with one prisoner.
+
+**The first murderer's invented counter and the answer:** The first murderer leaves to report to Richard and Richard sends word that the prisoner will be moved to another room by morning which means the opponent changes the place to get a second chance. The invented answer is to send the keeper's rider to King Edward that same night with the second murderer as a witness to the warrant because a king who hears from a man hired to kill his brother can reverse the order before the move happens.
+
+**A third invented turn:** In this invented turn Richard spreads word through the court that the second murderer is a liar and a thief who wants money from the king which means the opponent uses a rumor to discredit the witness. The invented answer is the keeper's own testimony and the warrant paper itself because two witnesses and a written order carry more weight than a rumor from the man who wrote the order. The second murderer also asks the keeper for work as a guard because a paid post at the Tower gives the man a living that needs no knife.
+
+**The closing score:** In the play Clarence dies in the Tower and King Edward learns too late that his order to spare Clarence was reversed and carried by a slow messenger and Edward dies soon after which leaves Richard free to seize the crown. The open needs in the closing score are a living for men who sell violence and a conversation between brothers because the play never shows Richard and Clarence speaking plainly about the crown before the knives arrive.
+
+### An evil genius and a speaker in a security office:
+
+*An invented conversation in a present-day security office where two guards have been told to remove a man who keeps returning to complain about unpaid wages*
+
+**The evil genius:** "The boss wants him handled tonight. Rough him up enough that he stops coming back. There's a bonus in it."
+
+**The speaker:** "Handled tonight means two guards beating a man in the dark for asking to be paid. The bonus is money for hurting someone's mind and body and the boss will deny he ever said it."
+
+**The evil genius:** "It's an order. We just do the job."
+
+**The speaker:** "An order does not move my hands for me. I need this job and I am going to keep doing the parts of it that protect people. Tonight I am going to walk out to the man myself and ask what he is owed and write it down and give him the number of the labour office and of a lawyer who works for free."
+
+**The evil genius:** "The boss will fire you."
+
+**The speaker:** "Then I will have written down what the boss asked for and when and I will take that paper to the labour office too. I have already asked a friend about openings at the hospital because a paycheck that does not depend on hurting anyone is the thing that keeps me out of rooms like this one. If you want to come with me to talk to the man you can."
+
+### Through the second murderer's side:
+
+Here is a possibility drawn from the second murderer's own words: the man may have grown up poor and learned early that a conscience costs money because he says his conscience once made him return a purse of gold and that a conscience beggars any man that keeps it. A guess about why he took the job is that a duke's gold looked like an escape from poverty and the warrant looked like a promise that the law would protect him. His fear of Judgement suggests a man raised with faith who carried that faith into a room where he meant to break its plainest rule. His warning to Clarence to look behind him may have been the last nonviolent act available to him in a single second because a man who cannot stop a blow in time can at least warn the person about to receive it. His refusal of the fee suggests a man who discovered too late that no wage could pay for what he had watched and helped to do.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the second murderer's remorse might predict that he will refuse and that Clarence will live. A reader who hears the second murderer forget his conscience at the mention of money might predict that both men will kill without hesitation.
+
+**An alternative route:** In a gentler invented branch the second murderer tells Clarence the truth about Gloucester as soon as Clarence wakes and asks Clarence what he would do if he were free. Clarence asks him to carry a letter to King Edward and the second murderer leaves with the letter while the first murderer waits uneasily for his partner to return and the night passes without a blow.
+
+**What really happens:** Richard announces Clarence's death to the court while King Edward is trying to make peace among his nobles. Edward cries out that he had reversed the order and that a slow messenger must have carried the reversal and Edward sickens and dies soon after. Richard has the young sons of Edward locked in the Tower and seizes the crown and orders more killings until he dies in battle at Bosworth.
+
+**Comparing the energies:** The gentle branch is quiet and uncertain because a letter on the road is a fragile hope. The real route is cold and relentless because Clarence's murder is the first step in a chain of killings and the second murderer's late remorse shows how much depended on a single man's courage in a single second.
+
+### A countermand on a slow road:
+
+Somewhere on the road to the Tower I picture a messenger riding with a folded paper from the king reversing the order for Clarence's death. The paper reaches the Tower after the cask in the next room has already been closed.
+
+Source: King Richard III by William Shakespeare (about 1593) act 1 scene 4 from Project Gutenberg ebook 1503 at https://www.gutenberg.org/ebooks/1503 with a local copy in [the source texts folder](../source-texts/king-richard-iii.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-dreadful-not-to-live.md
 
 # It is dreadful not to live
@@ -32316,6 +33539,301 @@ If you've withdrawn from people you love because you feel unwanted, you can tell
 *Afterward:* Marius chose to push Valjean out without a word to Cosette, and in Augustin's story his son-in-law Brent chose to tell Inés her father wanted space, and stood in the doorway deciding what each of them heard. People who once served time often find that a single sentence about their past can shrink their place at a family's table decades later, and an older person who stops eating out of loneliness can slide toward illness in weeks. Valjean's untouched potatoes, Mrs. Odunsi asking "who are you missing?", the true sentence said aloud on the phone, a daughter on the kitchen floor holding her father's knees and a chair moved back to the middle of the table show how one direct question can open a door that one person had been holding shut.
 
 Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume V, Book Ninth, chapters II and V, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](../source-texts/les-miserables.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-give-me-back-my-money.md
+
+# Give me back my money
+
+**Emotional energy:** Golden and lonely and then terrifying because a boy of about ten walks singing across an empty plain at sunset tossing his few coins and one silver piece rolls under the boot of a starving man who has just been shown mercy for the first time in his life and the man will not lift his foot and the boy pleads and shakes him and threatens him and finally runs sobbing into the dusk while the man stands frozen until he sees the coin shining in the dirt like an open eye and begins shouting the boy's name into an empty night.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what the boy and the man needed and how a single act of taking can follow a single act of mercy and what moves could have returned the coin and the boy's safety and the man's conscience before the night closed in.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Victor Hugo's words apart from mine. The page names the threat against a boy plainly and does not soften the fear the boy felt.
+
+1. [The passage](#the-passage)
+2. [His whole fortune](#his-whole-fortune)
+3. [Jean Valjean set his foot upon it](#jean-valjean-set-his-foot-upon-it)
+4. [Sir my money](#sir-my-money)
+5. [His eyes remained fixed on the earth](#his-eyes-remained-fixed-on-the-earth)
+6. [Grasped him by the collar](#grasped-him-by-the-collar)
+7. [Who's there](#whos-there)
+8. [Take your foot away or we'll see](#take-your-foot-away-or-well-see)
+9. [Will you take yourself off](#will-you-take-yourself-off)
+10. [An open eye riveted upon him](#an-open-eye-riveted-upon-him)
+11. [Little Gervais Little Gervais](#little-gervais-little-gervais)
+12. [For your poor](#for-your-poor)
+13. [A rehearsal on the plain](#a-rehearsal-on-the-plain)
+14. [The flourishing game on the plain](#the-flourishing-game-on-the-plain)
+15. [An evil genius and a speaker at a bus stop](#an-evil-genius-and-a-speaker-at-a-bus-stop)
+16. [Through Little Gervais's side](#through-little-gervaiss-side)
+17. [Prediction and alternative route](#prediction-and-alternative-route)
+18. [A shard of blue earthenware](#a-shard-of-blue-earthenware)
+
+---
+
+## The passage:
+
+**Victor Hugo · *Les Misérables* · Volume I Book Second Chapter XIII · Little Gervais**
+
+Jean Valjean was a tree-pruner who stole a loaf of bread for his sister's hungry family and spent nineteen years in the prison galleys because of the theft and his attempts to escape. Released with a yellow passport that marks him as a former convict he was turned away by every inn and household in the town of D—— until the bishop fed him at his own table and gave him a bed. Valjean stole the bishop's silver in the night and was dragged back by gendarmes and the bishop told them the silver was a gift and gave Valjean the silver candlesticks too and told him to use the silver to become a new man. Valjean has walked out of town all morning without eating and is sitting behind a bush on an empty plain with the bishop's silver in his bag.
+
+[Read lines 6281–6485 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/les-miserables.txt#L6281-L6485) · [Project Gutenberg 135](https://www.gutenberg.org/ebooks/135)
+
+> He turned his head and saw a little Savoyard, about ten years of age,
+> coming up the path and singing, his hurdy-gurdy on his hip, and his
+> marmot-box on his back.
+>
+> One of those gay and gentle children, who go from land to land
+> affording a view of their knees through the holes in their trousers.
+>
+> Without stopping his song, the lad halted in his march from time to
+> time, and played at knuckle-bones with some coins which he had in his
+> hand—his whole fortune, probably.
+>
+> Among this money there was one forty-sou piece.
+>
+> The child halted beside the bush, without perceiving Jean Valjean, and
+> tossed up his handful of sous, which, up to that time, he had caught
+> with a good deal of adroitness on the back of his hand.
+>
+> This time the forty-sou piece escaped him, and went rolling towards the
+> brushwood until it reached Jean Valjean.
+>
+> Jean Valjean set his foot upon it.
+>
+> In the meantime, the child had looked after his coin and had caught
+> sight of him.
+>
+> He showed no astonishment, but walked straight up to the man.
+>
+> The spot was absolutely solitary. As far as the eye could see there was
+> not a person on the plain or on the path. The only sound was the tiny,
+> feeble cries of a flock of birds of passage, which was traversing the
+> heavens at an immense height. The child was standing with his back to
+> the sun, which cast threads of gold in his hair and empurpled with its
+> blood-red gleam the savage face of Jean Valjean.
+>
+> “Sir,” said the little Savoyard, with that childish confidence which is
+> composed of ignorance and innocence, “my money.”
+>
+>
+> “What is your name?” said Jean Valjean.
+>
+> “Little Gervais, sir.”
+>
+>
+> “Go away,” said Jean Valjean.
+>
+> “Sir,” resumed the child, “give me back my money.”
+>
+>
+> Jean Valjean dropped his head, and made no reply.
+>
+> The child began again, “My money, sir.”
+>
+>
+> Jean Valjean’s eyes remained fixed on the earth.
+>
+> “My piece of money!” cried the child, “my white piece! my silver!”
+>
+>
+> It seemed as though Jean Valjean did not hear him. The child grasped
+> him by the collar of his blouse and shook him. At the same time he made
+> an effort to displace the big iron-shod shoe which rested on his
+> treasure.
+>
+> “I want my piece of money! my piece of forty sous!”
+>
+>
+> The child wept. Jean Valjean raised his head. He still remained seated.
+> His eyes were troubled. He gazed at the child, in a sort of amazement,
+> then he stretched out his hand towards his cudgel and cried in a
+> terrible voice, “Who’s there?”
+>
+>
+> “I, sir,” replied the child. “Little Gervais! I! Give me back my forty
+> sous, if you please! Take your foot away, sir, if you please!”
+>
+>
+> Then irritated, though he was so small, and becoming almost menacing:—
+>
+> “Come now, will you take your foot away? Take your foot away, or we’ll
+> see!”
+>
+>
+> “Ah! It’s still you!” said Jean Valjean, and rising abruptly to his
+> feet, his foot still resting on the silver piece, he added:—
+>
+> “Will you take yourself off!”
+>
+>
+> The frightened child looked at him, then began to tremble from head to
+> foot, and after a few moments of stupor he set out, running at the top
+> of his speed, without daring to turn his neck or to utter a cry.
+>
+> Nevertheless, lack of breath forced him to halt after a certain
+> distance, and Jean Valjean heard him sobbing, in the midst of his own
+> reverie.
+>
+> At the end of a few moments the child had disappeared.
+>
+> The sun had set.
+
+*Valjean stands frozen in the dusk and then sees the coin and runs after the boy shouting his name. Then:*
+
+> He encountered a priest on horseback. He stepped up to him and said:—
+>
+> “Monsieur le Curé, have you seen a child pass?”
+>
+>
+> “No,” said the priest.
+>
+> “One named Little Gervais?”
+>
+>
+> “I have seen no one.”
+>
+>
+> He drew two five-franc pieces from his money-bag and handed them to the
+> priest.
+>
+> “Monsieur le Curé, this is for your poor people. Monsieur le Curé, he
+> was a little lad, about ten years old, with a marmot, I think, and a
+> hurdy-gurdy. One of those Savoyards, you know?”
+>
+>
+> “I have not seen him.”
+>
+>
+> “Little Gervais? There are no villages here? Can you tell me?”
+>
+>
+> “If he is like what you say, my friend, he is a little stranger. Such
+> persons pass through these parts. We know nothing of them.”
+>
+>
+> Jean Valjean seized two more coins of five francs each with violence,
+> and gave them to the priest.
+>
+> “For your poor,” he said.
+>
+> Then he added, wildly:—
+>
+> “Monsieur l’Abbé, have me arrested. I am a thief.”
+>
+>
+> The priest put spurs to his horse and fled in haste, much alarmed.
+
+### His whole fortune:
+
+The boy is a little Savoyard of about ten with a hurdy-gurdy on his hip and a marmot-box on his back and the book calls him one of those gay and gentle boys who go from land to land showing their knees through the holes in their trousers. Boys from the poor mountain villages of Savoy often travelled far from home playing music and showing small animals for coins which means the coins in his hand are his wages and his supper. He plays at knuckle-bones with the coins as he walks and the book says the coins are probably his whole fortune and that one of them is a silver forty-sou piece. A boy whose whole fortune fits in one hand is a boy whose next meal depends on every coin staying in that hand. The scene opens on a picture of a person with almost nothing who is singing anyway which makes what follows harder to watch.
+
+### Jean Valjean set his foot upon it:
+
+The forty-sou piece slips from the boy's hand and rolls toward the brushwood until it reaches Jean Valjean and Valjean sets his foot upon it. The sentence is short and the act is enormous because a grown man who spent nineteen years in prison for stealing bread now puts his heavy shoe on a poor boy's silver. The book says later that Valjean could not have explained why he did it which means the act arrived from somewhere below thought in a man who has lived nineteen years among people who took from each other to survive. The page names the act plainly as taking a boy's money because the coin was the boy's and the foot kept the coin from him. The act also happens on the day after the greatest mercy Valjean has ever received which shows that mercy given once does not instantly undo the habits that years of harsh treatment built into a person.
+
+### Sir my money:
+
+The boy walks straight up to the man without astonishment and says "my money" in a voice the book describes as full of the confidence that grows from innocence. The request is the plainest possible statement of need because the boy names what is his and asks for it back with no threat and no fear. Valjean asks the boy's name and the boy answers Little Gervais and Valjean tells him to go away which means the man learns the boy's name and then dismisses him in the same breath. The boy asks again and again for his money and each request is a nonviolent move made by the smallest person on the plain. A reader can feel the boy's trust in the world in those first requests because the boy assumes that a grown man who hears a plain request will do the plain right thing.
+
+### His eyes remained fixed on the earth:
+
+Valjean drops his head and makes no reply and his eyes stay fixed on the earth while the boy repeats his request. The silence is its own kind of refusal because a man who will not look at the person asking for help has closed the door on the request without saying a word. The book describes Valjean all morning as a man full of rage he could not aim and of emotions he fought against with the hardness of twenty years which means the man on the plain is lost inside a storm the boy cannot see. The boy's need and the man's storm meet at the shoe because the boy's supper lies under the foot of a man whose mind is somewhere else entirely. A pro-human reading holds both truths because the boy deserves his coin back at once and the man deserves someone who could sit with the storm he carries.
+
+### Grasped him by the collar:
+
+The boy grasps Valjean by the collar of his blouse and shakes him and tries to push the big iron-shod shoe off his treasure while crying that he wants his money and his piece of forty sous. The move is brave and physical because a small boy lays hands on a grown man to recover what belongs to him. The boy's tears arrive with the shaking which means the boy's request has turned into fully expressive grief and anger in the same moment. A boy shaking a man's collar is a boy who has run out of words and the shaking is a sign that the boy's need is greater than his fear. The page notes the danger in the move because a man lost in a storm and suddenly shaken may answer with force and the next lines show exactly that danger.
+
+### Who's there:
+
+Valjean raises his head and gazes at the boy in a kind of amazement and then stretches out his hand toward his cudgel and cries in a terrible voice "Who's there?" The question shows a man who seems not to have registered the boy at all until the shaking reached him which means the man's mind has been far away while the boy pleaded. The hand reaching for the cudgel is a threat whatever the man intended because a boy who sees a grown man reach for a club has every reason to fear for his body. The boy answers that it is Little Gervais and asks politely for his forty sous and asks the man to take his foot away if he pleases which means the boy keeps his manners even while a club is within the man's reach. The boy's politeness under threat is one of the most moving moves in the scene because a frightened boy keeps trying to reach the man with courtesy.
+
+### Take your foot away or we'll see:
+
+Then the boy grows irritated and almost menacing although he is so small and says take your foot away or we'll see. The threat is the threat of a person who has tried every gentle move and been ignored and who reaches for the last tool left which is a warning. The page honours the boy's anger because a person whose wages are being taken in front of him has every right to unmasked anger. The threat also carries risk because a small boy threatening a large man who has just reached for a club can provoke the man into something worse. The scene shows how quickly a conflict escalates when one side refuses to answer because a plain request became tears and then shaking and then a threat in less than a minute.
+
+### Will you take yourself off:
+
+Valjean rises abruptly to his feet with his foot resting on the silver and shouts at the boy to take himself off which means the man uses his full height and voice to drive the boy away. The frightened boy trembles from head to foot and after a moment of stupor runs at full speed without daring to turn his head or to cry out. The boy's run is the right move in that moment because distance protects a boy's body from a man who has just reached for a club and shouted in a terrible voice. The book says the boy had to stop for breath at a distance and Valjean heard him sobbing in the middle of his own reverie which means the boy's grief reaches the man's ears and the man does not move. The page names the outcome plainly because a boy lost his supper money and fled in terror from an adult on an empty plain.
+
+### An open eye riveted upon him:
+
+The sun sets and Valjean stands without changing his posture until he feels the chill of evening and stoops to pick up his cudgel and sees the forty-sou piece half ground into the earth and shining among the pebbles. The book says the coin seemed to him like an open eye riveted upon him which means the coin becomes the conscience Valjean could not feel while the boy stood in front of him. Valjean recoils three paces and then seizes the coin and stands shivering and looking toward every point of the horizon like a frightened animal seeking refuge. The recognition arrives after the person harmed has gone which shows how often a person sees the harm done once the harmed person can no longer be reached. The coin in Valjean's hand is now a burden instead of a gain because the boy who could receive it back is nowhere in sight.
+
+### Little Gervais Little Gervais:
+
+Valjean runs in the direction the boy took and shouts "Little Gervais! Little Gervais!" with all his might and waits and hears no reply. The plain is gloomy and deserted and an icy north wind makes the bushes shake as if they were threatening and pursuing someone. The book adds that if the boy had heard him the boy would have been alarmed and would have kept hidden which means the man's loud search frightens the very person it means to reach. A repair attempt that arrives in the same terrible voice as the harm can deepen the harm because the boy has no way to know that the shouting now means sorrow. The scene shows that a sincere attempt to make amends needs to arrive in a form the harmed person can trust such as a quiet voice or a message carried by someone the harmed person already trusts.
+
+### For your poor:
+
+Valjean meets a priest on horseback and asks whether he has seen a boy pass and gives the priest two five-franc pieces for his poor and then two more and then cries wildly that the priest should have him arrested because he is a thief. The coins for the poor are a repair aimed at the wrong place because the boy who lost the money will not receive the priest's alms. The cry to be arrested is a man asking for a cage as the answer to his guilt and the page refuses that answer because a cage would feed nobody and return nothing to the boy. The priest spurs his horse and flees in alarm which means the one person Valjean meets on the road runs from him just as the boy did. A man who has been shown mercy and then harmed a boy now finds himself alone on a cold plain with his guilt and a coin he cannot return.
+
+### A rehearsal on the plain:
+
+*An invented rehearsal of the moment the coin rolls*
+
+In this invented version Valjean looks down at the coin under his shoe and then looks up at the boy walking toward him. Valjean lifts his foot before the boy speaks and holds out the coin and the boy takes it and thanks him. Valjean asks the boy's name and where he is going and the boy says Little Gervais and names a village a day's walk away. Valjean opens his bag and takes out a piece of bread he has not eaten all day and breaks it in half and gives half to the boy because a man who has been hungry for nineteen years knows what an empty stomach feels like at sunset. The two eat sitting on the edge of the path and the boy plays one song on the hurdy-gurdy and Valjean listens and the boy walks on toward the village before dark.
+
+### The flourishing game on the plain:
+
+A boy with a few coins meets a starving man with a bag of silver on an empty plain which means the scene can be played as a flourishing game where the goal is that the boy keeps his wages and his safety and reaches a roof before dark and that the man finds food and a listener for the storm inside him and where the opponents are the habits of taking that nineteen years in prison built into a man and the cold and the empty distance of the plain.
+
+**The opening score:** Food scores low for the boy because his whole fortune is a handful of coins and his next meal depends on them. Food scores nothing for Valjean today because he has eaten nothing all day although his bag holds silver. Shelter scores nothing for both because sunset is falling on a plain with no village in sight. Deep conversation scores nothing for Valjean because the one person who ever spoke to him with kindness is three leagues behind him.
+
+**The book's first turn:** Valjean's tool is a foot on the coin because he takes the boy's money without a word. The boy's answer is a plain request repeated again and again. Valjean's counter is silence and a command to go away.
+
+**The book's second turn:** The boy's next move is physical because he shakes the man's collar and tries to move the shoe and weeps. Valjean's counter is a threat because he reaches for his cudgel and cries out in a terrible voice. The boy's answer is a threat of his own and Valjean's final counter is to rise and shout at the boy to leave which means the boy runs and distance protects his body while his money stays under the shoe.
+
+**The book's third turn:** Valjean sees the coin and recognizes what he did and runs shouting the boy's name and gives money to a priest for the poor and asks to be arrested. The repair misses the person harmed because the boy has gone and the shouting frightens anyone who hears it. That night Valjean weeps for the first time in nineteen years and the book follows him into a new life of generosity.
+
+**An invented turn:** In this invented turn the boy stops running at the edge of the plain and hides behind a wall at the entrance to a farm because a tired boy at dusk needs shelter more than distance. Valjean's invented next move is to walk to the farm and knock and tell the farmer's wife plainly that he took a Savoyard boy's money and wants to return it because a person the boy might trust can carry the coin for him. The farmer's wife's invented counter is suspicion because a stranger in rags asking about a boy at dusk frightens her and she bars the door.
+
+**The farmer's wife's invented counter and the answer:** In this invented answer Valjean sets the forty-sou piece and two silver francs on the doorstep and walks back to the road and calls out that the money is the boy's and that he will not return. The invented answer keeps distance between the man and the frightened household while putting the coin where the boy can find it. The boy watches from behind the wall until the man is gone and then the farmer's wife opens the door and gives the boy his coins and a bowl of soup and a corner of the barn for the night.
+
+**A third invented turn:** In this invented turn Valjean keeps walking and reaches the next town hungry and the innkeeper turns him away because of his yellow passport which means the label that marks him as a former convict blocks his own food and shelter again. The invented answer is the bishop's silver because Valjean can buy bread at a baker's stall in daylight where a coin speaks louder than a passport and he can ask the town priest for a bed in exchange for a day's work pruning trees.
+
+**The closing score:** In the book the boy disappears into the dusk without his coin and the book never tells whether he reached shelter that night. Valjean weeps and becomes a factory owner and mayor who gives work and food to a whole town and years later the theft from Little Gervais is the crime that the law can use to send him back to the galleys for life. The open needs in the closing score are the boy's supper and the boy's trust because Little Gervais never learns that the man who frightened him spent the night shouting his name.
+
+### An evil genius and a speaker at a bus stop:
+
+*An invented conversation at a present-day bus stop where a teenage delivery worker has just dropped his tip money*
+
+**The evil genius:** "Finders keepers. The world never gave you anything for free so take what rolls your way."
+
+**The speaker:** "What rolled my way is a kid's tip money from four hours of deliveries in the rain. Finders keepers means a teenager going home without the bus fare he needs to get back tomorrow."
+
+**The evil genius:** "You haven't eaten today either. You need it more than he does."
+
+**The speaker:** "My hunger is real and his money will not fix it and taking his money would leave two hungry people instead of one. I am giving him back his money right now and then I am walking to the community kitchen on Ninth Street because they serve dinner at six and do not ask for anything."
+
+**The evil genius:** "He already looks scared of you."
+
+**The speaker:** "Then I will hand the money to the driver of the next bus and ask the driver to give it to him so he does not have to come close to a stranger. If he wants to talk I can tell him which delivery apps pay the best tips because I used to do the same work."
+
+### Through Little Gervais's side:
+
+Here is a possibility drawn from the boy's own words and actions: Little Gervais may have been walking for weeks from village to village with his hurdy-gurdy and his marmot and the coins in his hand may have been everything he earned since the last town. A guess about his lack of fear when he first approached the man is that a boy who travels alone learns to ask strangers for things every day and expects most strangers to answer kindly. His shaking of the man's collar suggests a boy who knew exactly what the coin meant for his supper and his bed. His run across the plain without daring to turn his head suggests a boy who learned in that moment that a grown man could take from him and threaten him with a club. The book never follows him further and his story ends with his sobbing heard at a distance which means the boy carries away a fear of strangers that may have stayed with him on every road afterward.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who knows Valjean has just received the bishop's mercy might predict that he will hand the coin back the moment the boy asks. A reader who knows Valjean has spent nineteen years among thieves might predict that he will pocket the coin and walk on without a second thought.
+
+**An alternative route:** In a gentler invented branch the coin rolls toward the bush and Valjean picks it up and calls out to the boy and hands it back with a smile. The boy thanks him and plays a tune and Valjean feels for the first time in nineteen years what it is like to give something back.
+
+**What really happens:** Valjean searches the plain for hours calling the boy's name and finds no one. He collapses on a stone and cries out that he is a wretch and weeps for the first time in nineteen years. The book follows him to a town where under a new name he builds a factory and becomes mayor and gives work and food to the poor and years later when an innocent man is about to be condemned in his place Valjean confesses in court and the theft from Little Gervais is part of the charge that pursues him.
+
+**Comparing the energies:** The gentle branch is tender and too easy because it skips the struggle that makes Valjean's change real. The real route is painful and searching because the book shows that a single act of mercy does not undo years of harsh treatment in one day and that the harm a person does on the way to changing lands on a real boy all the same who carries it away into the dark.
+
+### A shard of blue earthenware:
+
+The plain is empty and cold and the last light is gone. In the grass ten or twelve paces from the bush where Valjean stood an old fragment of blue earthenware lies where it fell long ago and near it a small dent in the earth shows where a silver coin was ground down by a heavy shoe.
+
+Source: Les Misérables by Victor Hugo (1862) volume 1 book 2 chapter 13 from Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135 with a local copy in [the source texts folder](../source-texts/les-miserables.txt).
 
 
 ---
