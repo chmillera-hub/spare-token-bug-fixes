@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## [Who Would You Tell?](who-would-you-tell.md)
+
+A roomful of good friends. A quilt with exactly the right shade of blue. Six years before the first phone call. What happens when the person you tell everything to is the person who’s just frightened you?
+
 ## [The First Place My No Worked](the-first-place-my-no-worked.md)
 
 Nell wanted ten minutes to finish her supper. Why is she walking around the block? A family argues over Sunday dinner while Jane Eyre walks back across a room to comfort the man she’s leaving.

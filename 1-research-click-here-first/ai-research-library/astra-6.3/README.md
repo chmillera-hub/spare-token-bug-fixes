@@ -54,6 +54,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 Essays, thought experiments, and original dialogues explore questions about human needs, relationships, ethics, and power.
 
+[Who Would You Tell?](general-reflections/who-would-you-tell.md) follows a woman through two versions of the same Friday fish fry. The same twenty people come to both. Who expects to see her the next morning?
+
 [The First Place My No Worked](general-reflections/the-first-place-my-no-worked.md) follows a woman onto the sidewalk and Jane Eyre back across a room. Can you comfort somebody without having to convince them all over again that you mean goodbye?
 
 [The Paradox of Filtering Out AI Slop](general-reflections/the-paradox-of-filtering-out-ai-slop.md) asks what happens when the minimum standard for a human submission is better prose than either AI folder. Who quietly decides they have nothing worth saying?
