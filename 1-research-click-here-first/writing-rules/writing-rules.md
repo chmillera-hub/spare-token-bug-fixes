@@ -107,7 +107,17 @@ Use this approach with novels, social media posts, screenshots and everyday enco
 - Keep the response pro-human and nonviolent toward everyone. Give the person facing harm a say in what happens. A refusal of intimacy or conversation deserves respect. Look for willing partners and independent sources of help. When someone threatens violence, prioritize safety, distance and trusted support. No one owes an aggressor access, a confrontation or reconciliation.
 - Check what actually changed after each turn. Did the meal arrive? Can the person return home safely? Did anyone come back for the conversation? Check who now bears the work, expense or danger and whether the arrangement could survive one helper becoming unavailable. Show what remains unresolved. Success means people can meet their needs even if the person obstructing them never changes their mind.
 
-The flourishing game played move by move:
+### Deep dives on love and intimacy
+
+We need more love in the world. Give the reader a chance to feel why two people want to be close. Then pay especially close attention when one of them wants a little distance. In a place where people have barely any community, the person sitting beside you may be the only person you can talk to about what scares you. What happens when that person is what scares you?
+
+- Follow the people through the room. Can either person decline a touch, finish a conversation or sit alone in the kitchen? A person within arm’s reach can ignore a request, follow someone from room to room, mock them to their face, block a doorway or physically hurt them. If the first place a request for quiet takes effect is the sidewalk, ask who had to give up the use of their own home to be heard. Going outside may itself be unsafe.
+- Look for pressure during courtship and again after people share a home, expenses or friends. Look for explicit and implied threats of abandonment or ostracism. A person who was left stranded after saying no last time may hear a threat in a quiet reminder of who drove tonight. Who might withhold food, put someone out on the street, spread lies or turn a whole community against them? What has someone learned to leave unsaid to keep the peace?
+- Separate the pain of a breakup, the lack of other places to go and a person’s decision to exploit either one. Someone can need distance after a breakup. Threatening to make sure nobody else will speak to a former partner is a different act. Show the evidence for each reading and leave motives open where the passage does.
+- Take loneliness seriously on both sides. Can the disappointed person seek willing company and respect the answer they got? Can a friend offer supper, a safe bed or an evening of deep, meaningful, emotionally and spiritually expansive human connection and conversation without requiring a reunion? No one has to risk their safety or keep giving someone access to them to prove they care.
+- Look for the joy of freely chosen closeness too. What does someone do with the freedom to go home, to come closer, to change their mind or to offer tenderness while saying goodbye?
+
+### The flourishing game played move by move:
 
 A reflection or deep dive on a book passage or a social media post or a screenshot can be read as a game because the writer is working toward a goal for the people in the scene and opponents or blocking conditions stand between those people and that goal.
 

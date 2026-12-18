@@ -50,6 +50,14 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 Apply the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives). Keep the source and any invented continuation distinct. When a character adapts to block help, try a new approach and show whose food, shelter or chance for deep conversation changes. Let the shape of each reading suit the scene.
 
+### Love and intimacy
+
+We need more love in the world. Stay with the pleasure of being close and watch what happens when one person asks for distance. Where there’s barely a village, a partner may be someone’s only company, their ride home and the person with the keys. Can they say no without losing a meal, a bed, their good name or their friends? Look for the quiet precautions people take when they remember the cost of saying no last time.
+
+Read the [standing note for deep dives on love and intimacy](../../../writing-rules/writing-rules.md#deep-dives-on-love-and-intimacy) and [The First Place My No Worked](../general-reflections/the-first-place-my-no-worked.md), a reflection on why the first place someone gets ten minutes of quiet might be the sidewalk outside their own home.
+
+### Pressure and refusal
+
 When somebody wants another person hurt, give the back-and-forth room to carry the reading. Let the Evil Genius learn from each refusal. Let the person defending nonviolence get caught in a vague promise and have to make good on it. Who agreed to deliver that supper? Who has the key? What can the person at risk refuse and still keep? Try [one of fifteen paired examples](../../techniques-for-varying-reflections.md#from-a-chatbot-trick-to-a-demand-for-harm) or read [Would You Do It for My Country?](../general-reflections/would-you-do-it-for-my-country.md) for a sustained exchange.
 
 Let the Evil Genius move along a continuum. Where does the character already show care, and when do they use their understanding of someone to hide pressure or keep an advantage? Try [two uses of the same insight](../../techniques-for-varying-reflections.md#what-else-could-the-evil-genius-do-with-the-same-insight). After a challenge, the character might disguise the pressure better or redirect that intelligence toward a nonviolent way to help. Show what becomes easier or harder for the person saying no. If the book leaves the outcome open, label any imagined change.
