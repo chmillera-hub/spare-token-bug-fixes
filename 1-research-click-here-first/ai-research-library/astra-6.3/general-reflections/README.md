@@ -12,6 +12,14 @@ A father asks a chatbot for forty words in his grandmother’s voice. He wants t
 
 The dialogue accompanies [fifteen ways the Evil Genius can change an appeal after a refusal](../../techniques-for-varying-reflections.md#from-a-chatbot-trick-to-a-demand-for-harm).
 
+## Three reflections on refusing violence
+
+These pieces grew out of the argument at the veterans’ supper. Read them in order to see how an objection to the first essay changes the question.
+
+1. [What the Evil Genius Understands](what-the-evil-genius-understands.md) asks why a father has to threaten violence before anyone will tell him who’s going to be in the kitchen with his daughter at six.
+2. [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md) turns the question back on the father. When he shouts “Do something!”, whose safety is he willing to gamble with?
+3. [Creation, Do Nothing, Destruction](creation-do-nothing-destruction.md) gives the pause a place of its own. What happens when somebody threatens you with hell for refusing to hurt another person?
+
 ## [How Did Thursday Go?](how-did-thursday-go.md)
 
 A newcomer hears about welcoming strangers and goes home to eat alone. Ten reflections on church, loneliness, and the freedom to choose a relationship explore what might happen between one Sunday and the next. The essay includes a conversation with Loneliness and links to the World English Bible Updated.
