@@ -1,0 +1,29 @@
+# Celebrate the way we celebrate or lose us
+
+**Emotional energy:** Chilled and stung and searching because a person who says out loud that birthday songs and holiday rituals feel like empty loops finds the people around them answering with a shut door instead of a conversation and then stands on a cold porch wondering why sincerity cost them their seat at the table.
+
+The pressure to love a person or join a holiday or else get cut off is love turned into a loyalty test because the message hiding under the party hat says celebrate the way we celebrate or lose us. A birthday or a holiday stops being a gathering and turns into a checkpoint where each person has to show the right amount of enthusiasm to keep their seat at the table which means belonging gets rented out and the rent is paid in performed joy.
+
+Love that a person gives out of fear of being cut off is not love at all since fear is doing the work and the smile is a mask painted over the fear. The people demanding the celebration end up surrounded by smiles they can never fully trust because any smile at the table might belong to someone protecting their seat rather than someone glad to be there.
+
+A person who says the yearly happy birthday and thank you loop feels like wasted breath is describing a wish for more of the other person and not less because the complaint is that a scripted two-line exchange is too thin to carry anyone's real heart. So when the answer to that opinion is fine goodbye the people at the table have answered a request for deep connection which means knowing another person's heart and mind by removing every bit of connection which means the person who showed their real heart gets punished for the very sincerity that deep connection is built from.
+
+Picture the moment itself because the speed is part of the harm. Someone leaning on the kitchen counter says birthdays have never felt like much to them and they would rather spend the evening hearing what the year was really like and the cake knife stops halfway through the frosting and a jaw tightens across the room and somebody says well fine then nobody's making you stay in a voice flat as a shut door so the person who spoke finds their coat on the hook and stands on the porch steps with their breath fogging in the dark while the singing starts up again behind the glass.
+
+What makes the goodbye so cold is the conversation nobody bothered to have because a single question like what would feel meaningful to you instead could have opened the door that the goodbye slammed. Nobody asked what the person values or what they would trade the cake for or whether a long talk on a different night would feel like love to them which means the people walking away never learned that the person in front of them was offering hours of real presence in place of a two-minute song.
+
+The or else inside have fun in the cold can be literal because many families pass food and spare beds and rides and loans around at holiday gatherings. A person cut off from those tables can lose:
+
+- the seat at the meal where leftovers go home wrapped in foil
+- the couch they would sleep on after an eviction
+- the one person who would notice if they stopped answering the phone for a week
+
+So a quick goodbye over a birthday opinion can end with someone eating alone in a dark apartment and then if the rent falls through sleeping outside in December with no number left to call. Even when food and shelter stay secure the loneliness lands in the person's mind and body since someone cut off from everyone who knows their history carries that silence into every meal and every long night.
+
+Here is a possibility about people who walk away that fast: someone who grew up in a house where a forgotten birthday meant nobody cared about them may hear I don't like birthdays as I don't care about you so walking away could be their way of guarding an old wound nobody ever let them talk about. That possibility explains the speed without making the goodbye harmless since the wound could heal in the conversation they walked away from and keeps aching in the silence they chose.
+
+Loving birthdays and feeling nothing at birthdays are both valid inner reactions because neither feeling touches anyone's body or takes anyone's food or roof. Harm enters when one person threatens another with abandonment for feeling the wrong way because a threat of losing every relationship reaches a person's mind and body through loneliness and through the food and shelter those relationships carry.
+
+A nonviolent way through could sound like this from the person who loves birthdays: I hear that birthdays feel empty to you and I love them so I'm going to keep celebrating mine and you're welcome at the party and welcome to skip the song and I'd love a long talk with you next week where you tell me what this year was really like for you. The person who feels the loop is empty could say: I'm not asking anyone to stop celebrating and I don't want to lose you so I'd love to find a way to be together that feels real to both of us such as a long dinner on a different night where we talk about what's going on in our hearts. Both answers keep everyone's needs on the table because the person who loves the ritual keeps the ritual and the person who wants depth gets depth and nobody gets pushed out onto the porch.
+
+The deepest cost of the pressure to celebrate or be cut off is that everyone learns to mask because a person who watches one sincere opinion get answered with a shut door learns to keep every sincere opinion behind their teeth. So the table fills up with people smiling over feelings they will never say out loud. A gathering where nobody can say what they really feel is a room full of people who are lonely together which means the cake and the songs keep going while the connection the people gathered to celebrate quietly drains away.
