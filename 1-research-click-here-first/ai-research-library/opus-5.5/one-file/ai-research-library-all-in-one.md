@@ -273,6 +273,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - jane-eyre-no-lightning-struck-tree.md
 - jane-eyre-now-let-me-do-mine.md
 - jane-eyre-other-and-more-vivid-kinds-of-goodness.md
+- jane-eyre-say-nothing-about-it.md
 - jane-eyre-shut-her-out-from-your-converse.md
 - jane-eyre-solitary-and-hated.md
 - jane-eyre-t-pig-doesnt-want-it.md
@@ -326,6 +327,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - les-miserables-there-is-evidently-a-mistake-here.md
 - les-miserables-there-was-nothing-in-this-wooden-shoe.md
 - les-miserables-whether-he-has-a-grief.md
+- les-miserables-who-will-be-good-and-save-the-old-man.md
 - libraries-as-daytime-shelter.md
 - library-statistics.md
 - little-dorrit-he-doesnt-feel-it-himself.md
@@ -529,6 +531,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-prince-and-the-pauper-there-was-no-hereditary-scratcher.md
 - the-railway-children-io-u-for-all-the-things-mother-wants.md
 - the-railway-children-not-charity-friendliness.md
+- the-railway-children-not-yet-not-yet.md
 - the-railway-children-nous-etre-bong-pour-vous.md
 - the-railway-children-oh-my-daddy-my-daddy.md
 - the-railway-children-three-waves-arent-much.md
@@ -561,6 +564,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-tenant-of-wildfell-hall-a-confiscation-of-property.md
 - the-tenant-of-wildfell-hall-i-must-not-be-denied.md
 - the-threat-scale-and-the-witness-who-holds-a-key.md
+- the-time-machine-four-safety-matches.md
 - the-time-machine-their-lack-of-interest.md
 - the-two-noble-kinsmen-in-one-another-families.md
 - the-ugly-duckling.md
@@ -577,6 +581,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-wind-in-the-willows-just-on-the-chance.md
 - the-wind-in-the-willows-o-poop-poop.md
 - the-wind-in-the-willows-tell-me-something-real-about-it.md
+- the-wind-in-the-willows-then-the-faces-began.md
 - the-wind-in-the-willows-weve-nothing-to-give-them.md
 - the-wind-in-the-willows-where-heroes-could-fitly-feast.md
 - the-wind-in-the-willows-you-wouldnt-turn-back.md
@@ -665,8 +670,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (47 pages):
+### Added 18 December 2026 (52 pages):
 
+- [Say nothing about it](jane-eyre-say-nothing-about-it.md): a mega deep dive on Jane Eyre chapter 15 where Jane wakes at two in the morning to fingers on her door and a laugh at her keyhole and finds Mr. Rochester's bed curtains on fire and drowns the flames and is then told to wake nobody and sit in the dark and say nothing while he lets a servant take the blame for the woman he keeps locked on the third storey and holds Jane's hand when she asks to go. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Who will be good and save the old man](les-miserables-who-will-be-good-and-save-the-old-man.md): a mega deep dive on Les Misérables Volume I Book Fifth chapters 6 and 7 where an old carter is crushed under his sinking cart while the crowd stands frozen and the police inspector Javert announces that he has known only one man strong enough to lift it and that he was a convict in the galleys and Monsieur Madeleine smiles sadly and crawls under the cart anyway and lifts it until twenty arms join him. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Not yet not yet](the-railway-children-not-yet-not-yet.md): a mega deep dive on The Railway Children chapter 6 where three siblings watch a hillside fall onto the line minutes before a passenger train and tear their red flannel petticoats into flags and Bobbie refuses to step back until the engine stops twenty yards away and then faints across the rails and is laughed at for fainting and thought heartless for wanting only to go home. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Four safety-matches](the-time-machine-four-safety-matches.md): a mega deep dive on The Time Machine chapter 9 where the traveler shakes off Weena's pleading hands and climbs two hundred yards down a well into the dark world of the Morlocks and finds a cavern of machines and a table laid with meat and discovers he has only four matches left as unseen hands take his light and handle his face and drag at his feet until he climbs free into the sunlight. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Then the faces began](the-wind-in-the-willows-then-the-faces-began.md): a mega deep dive on The Wind in the Willows chapter 3 where the Mole slips out alone on a winter afternoon to meet the solitary Badger and is surrounded in the darkening Wild Wood by watching faces and whistling and the pattering of feet until he hides trembling in a hollow beech tree and the Rat wakes by the fire and finds the empty peg and walks into the wood calling his name and the two end up lost together in deep snow. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [Celebrate the way we celebrate or lose us](celebrate-the-way-we-celebrate-or-lose-us.md): a reflection on love turned into a loyalty test where saying that birthdays or holiday rituals feel like empty loops gets answered with abandonment instead of a conversation and on how that goodbye can cost a seat at the table and a couch after an eviction and the one person who would notice a silent phone with a caring guess about why people walk away so fast and nonviolent words for both the person who loves the ritual and the person who wants depth.
 - [Did not deserve corn gratis](coriolanus-did-not-deserve-corn-gratis.md): a mega deep dive on Coriolanus Act 3 Scene 1 where the people's tribunes stop a war hero on his way to be confirmed as consul and remind him that he complained when free corn was given to the hungry in a famine and he repeats his speech louder and calls the people a rank-scented herd and measles and a many-headed monster and argues that because they would not march to war they did not deserve corn gratis and that feeding them nourished disobedience. Part of a twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [Will you go for twopence more](david-copperfield-will-you-go-for-twopence-more.md): a mega deep dive on David Copperfield chapter 13 where a robbed runaway child tries to sell his jacket for bread and a drunken old dealer seizes him by the hair and haggles him down and takes the jacket and refuses to pay and keeps him waiting outside from morning until sunset while neighborhood boys pelt him and then pays him a halfpenny at a time and haggles him down again until the child leaves more hungry and thirsty than ever. Part of a twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
@@ -1996,6 +2006,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Then the faces began](the-wind-in-the-willows-then-the-faces-began.md): a mega deep dive on The Wind in the Willows chapter 3 where the Mole slips out alone on a winter afternoon to meet the solitary Badger and is surrounded in the darkening Wild Wood by watching faces and whistling and the pattering of feet until he hides trembling in a hollow beech tree and the Rat wakes by the fire and finds the empty peg and walks into the wood calling his name and the two end up lost together in deep snow. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Say nothing about it](jane-eyre-say-nothing-about-it.md): a mega deep dive on Jane Eyre chapter 15 where Jane wakes at two in the morning to fingers on her door and a laugh at her keyhole and finds Mr. Rochester's bed curtains on fire and drowns the flames and is then told to wake nobody and sit in the dark and say nothing while he lets a servant take the blame for the woman he keeps locked on the third storey and holds Jane's hand when she asks to go. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Who will be good and save the old man](les-miserables-who-will-be-good-and-save-the-old-man.md): a mega deep dive on Les Misérables Volume I Book Fifth chapters 6 and 7 where an old carter is crushed under his sinking cart while the crowd stands frozen and the police inspector Javert announces that he has known only one man strong enough to lift it and that he was a convict in the galleys and Monsieur Madeleine smiles sadly and crawls under the cart anyway and lifts it until twenty arms join him. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Not yet not yet](the-railway-children-not-yet-not-yet.md): a mega deep dive on The Railway Children chapter 6 where three siblings watch a hillside fall onto the line minutes before a passenger train and tear their red flannel petticoats into flags and Bobbie refuses to step back until the engine stops twenty yards away and then faints across the rails and is laughed at for fainting and thought heartless for wanting only to go home. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Four safety-matches](the-time-machine-four-safety-matches.md): a mega deep dive on The Time Machine chapter 9 where the traveler shakes off Weena's pleading hands and climbs two hundred yards down a well into the dark world of the Morlocks and finds a cavern of machines and a table laid with meat and discovers he has only four matches left as unseen hands take his light and handle his face and drag at his feet until he climbs free into the sunlight. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [Celebrate the way we celebrate or lose us](celebrate-the-way-we-celebrate-or-lose-us.md): a reflection on love turned into a loyalty test where saying that birthdays or holiday rituals feel like empty loops gets answered with abandonment instead of a conversation and on how that goodbye can cost a seat at the table and a couch after an eviction and the one person who would notice a silent phone with a caring guess about why people walk away so fast and nonviolent words for both the person who loves the ritual and the person who wants depth.
 - [Did not deserve corn gratis](coriolanus-did-not-deserve-corn-gratis.md): a mega deep dive on Coriolanus Act 3 Scene 1 where the people's tribunes stop a war hero on his way to be confirmed as consul and remind him that he complained when free corn was given to the hungry in a famine and he repeats his speech louder and calls the people a rank-scented herd and measles and a many-headed monster and argues that because they would not march to war they did not deserve corn gratis and that feeding them nourished disobedience. Part of a twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [Make them learn their place](north-and-south-make-them-learn-their-place.md): a mega deep dive on North and South chapter 20 where Margaret grieves at dressing for a party after seeing a striking worker's children go hungry and her father repeats the mill owner's teaching that refusing all help to the strikers is the kindest thing and at the mill owner's lavish dinner his mother speaks of making the workers learn their place and the masters never mention the strike except to call the hands fools and chuckle at their defeat. Part of a twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
@@ -2642,6 +2657,28 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder: a newcomer lost alone in a winter wood among watching faces until a friend walks in calling his name and a governess who puts out a fire in her master's bed and is told to say nothing while a woman stays locked upstairs and a mayor who lifts a cart off his old enemy while a police inspector announces that only a convict could do it and three siblings who stop a train with torn red petticoats and are then laughed at for fainting and a traveler who climbs alone into a dark world of hunters with four matches:
+
+- **A wish to meet a lonely neighbor deserves a friend who walks with you:** The Mole slips into the Wild Wood alone because the Rat put off every request to visit Badger which means a good wish for connection can turn dangerous when nobody offers to go along.
+- **The most dangerous word in a list of dangers is alone:** Grahame writes that the Mole was alone and unarmed and far from any help which means the absence of a companion strips away every other safety at once.
+- **Every rescue begins with someone noticing an empty chair:** The Rat wakes and sees the Mole's cap missing from its peg which means care that notices absence is the first link in saving a life.
+- **Safety knowledge kept back until the emergency arrives too late:** The Rat lists the passwords and signs that keep small creatures safe in the wood only after the Mole is lost which means a community protects its newcomers by teaching them before winter.
+- **A frightened person who goes to find someone is following the oldest safety rule there is:** Jane decides it is impossible to stay alone after the laugh at her door which means fear that moves a person toward company is fear doing its best work.
+- **Silence about a fire protects the secret and endangers the sleepers:** Rochester tells Jane to wake nobody and say nothing which means a powerful person's secret can leave a whole household sleeping beside a danger.
+- **A lie that shifts blame onto a servant is a lie with a body at the end of it:** Rochester lets Jane believe Grace Poole set the fire which means an innocent worker's wages and roof are risked to keep a man's secret.
+- **A hand held after someone asks to leave is a hand that has not let go of control:** Rochester says go while keeping hold of Jane's hand until she invents an excuse which means words of release can hide a grip that keeps a person in place.
+- **Frozen bodies in a crowd are often bodies that see the danger clearly:** Nobody will crawl under the sinking cart even for twenty louis which means the crowd's stillness is a valid fear of being crushed and a sign that tools and a shared plan were missing.
+- **A threat spoken in the middle of an emergency is cruelty with a badge behind it:** Javert says he has known only one man who could lift the cart and that he was a convict which means a person with the power to cage can turn a rescue into a trap.
+- **Courage spreads fastest when someone else goes first:** The devotion of a single man gave force and courage to all and the cart was raised by twenty arms which means a frozen crowd can be waiting for one person to begin.
+- **A familiar face raising an alarm deserves to be heard as an alarm:** Peter fears the train will think their waving is just their usual greeting which means people who are usually seen as harmless worry that their real warnings will be dismissed.
+- **Fainting after courage is not cowardice:** Bobbie collapses across the rails once the train stops and is later laughed at for fainting which means a body letting go after terror deserves comfort and never mockery.
+- **Every nonviolent response to praise after danger deserves respect:** Phyllis enjoys being a heroine while Peter blushes and Bobbie wants only to go home which means three people who shared the same terror can need three different things afterward.
+- **Talking about cherries can be how a full heart protects itself:** Bobbie is thought heartless for mentioning the cherries instead of the deaths that nearly happened which means changing the subject can be a way of carrying a horror too heavy to speak in a crowd.
+- **A companion's plea is a warning worth stopping for:** Weena cries out and pulls at the traveler with her hands and he shakes her off and climbs down which means rushing past someone's love can mean rushing past the knowledge that would keep you alive.
+- **Unseen hands taking away your light is the oldest nightmare there is:** The Morlocks take the traveler's matches and handle his face and clothes in the dark which means touch without consent in darkness strips a person of his body's last defense.
+- **Disgust at a face is a warning sign that a person is being moved outside the circle of care:** The traveler calls the Morlocks nauseatingly inhuman because of their pale faces and great eyes which means revulsion at how people look can prepare the ground for harming them.
+- **A table laid with another person's body is the end of a long road of hunger and division:** The traveler finds a meal of meat in the Underworld that turns out to be the flesh of the people above which means a humanity split into those in the sun and those in the dark can end with one group feeding on the other.
 
 ## Mega deep dives, twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder: a war hero who calls the hungry a herd and a disease and argues they did not deserve free corn and a mill owner's family who feast during a strike and chuckle at the workers' defeat and farmers who mock a grieving homeless man about breakfast hours and call him a tramp and a dealer who seizes a hungry child by the hair and keeps him waiting all day for the price of his jacket and a policeman who strikes a starving petitioner and laughs when he hears about the children clemming at home:
 
@@ -43224,6 +43261,421 @@ Source: Charlotte Brontë, Jane Eyre (1847), chapters 11, 12 and 26, Project Gut
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-say-nothing-about-it.md
+
+# Say nothing about it
+
+**Emotional energy:** Marrow-chilled and smoke-choked and then uneasy because a governess woken at two in the morning by fingers on her door and a low laugh at her keyhole finds the master's bed curtains on fire and drowns the flames with every jug of water she can carry and then is told to sit still in the dark and say nothing about it while he protects a secret upstairs and holds her hand when she wants to go.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because a fire in a sleeping house at night can kill everyone inside within minutes and because the woman who set it has been locked for years in a room on the third storey which means this passage holds two dangers at once in a burning bed and a hidden cage. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Jane's fear and her courage and her quick hands and also names plainly that Mr. Rochester kept a woman confined in his house and let the whole household sleep beside a danger he would not name and asked the person who saved his life to keep his secret.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charlotte Brontë's words apart from mine. Jane's first hearing of the strange laugh on the third storey is part of the Opus 5.5 page [Other and more vivid kinds of goodness](jane-eyre-other-and-more-vivid-kinds-of-goodness.md) and the day the secret is revealed and Jane chooses to leave is the subject of the Opus 5.5 page [I care for myself](jane-eyre-i-care-for-myself.md). The library gives no benefit of the doubt to Mr. Rochester because a man who holds the key to another person's locked room owns every choice he makes about her and about the safety of everyone in his house.
+
+1. [The passage](#the-passage)
+2. [A vague murmur peculiar and lugubrious](#a-vague-murmur-peculiar-and-lugubrious)
+3. [As if fingers had swept the panels](#as-if-fingers-had-swept-the-panels)
+4. [I was chilled with fear](#i-was-chilled-with-fear)
+5. [A demoniac laugh](#a-demoniac-laugh)
+6. [Is she possessed with a devil](#is-she-possessed-with-a-devil)
+7. [Impossible now to remain longer by myself](#impossible-now-to-remain-longer-by-myself)
+8. [A strong smell of burning](#a-strong-smell-of-burning)
+9. [Tongues of flame darted round the bed](#tongues-of-flame-darted-round-the-bed)
+10. [Wake wake](#wake-wake)
+11. [Have you plotted to drown me](#have-you-plotted-to-drown-me)
+12. [Somebody has plotted something](#somebody-has-plotted-something)
+13. [Let her sleep unmolested](#let-her-sleep-unmolested)
+14. [Be as still as a mouse](#be-as-still-as-a-mouse)
+15. [I was left in total darkness](#i-was-left-in-total-darkness)
+16. [Grace Poole you have guessed it](#grace-poole-you-have-guessed-it)
+17. [Say nothing about it](#say-nothing-about-it-1)
+18. [You have saved my life](#you-have-saved-my-life)
+19. [There is no debt](#there-is-no-debt)
+20. [He still retained my hand](#he-still-retained-my-hand)
+21. [I bethought myself of an expedient](#i-bethought-myself-of-an-expedient)
+22. [From the fear to the body](#from-the-fear-to-the-body)
+23. [Keeping every need in view](#keeping-every-need-in-view)
+24. [A rehearsal in the smoky chamber](#a-rehearsal-in-the-smoky-chamber)
+25. [The flourishing game at Thornfield](#the-flourishing-game-at-thornfield)
+26. [An evil genius and a speaker at a care home](#an-evil-genius-and-a-speaker-at-a-care-home)
+27. [Through the third storey's side](#through-the-third-storeys-side)
+28. [Prediction and alternative route](#prediction-and-alternative-route)
+29. [A blackened bed and a locked door](#a-blackened-bed-and-a-locked-door)
+
+---
+
+## The passage:
+
+**Charlotte Brontë · *Jane Eyre* · Chapter 15 · Jane's room and Mr. Rochester's chamber at Thornfield Hall**
+
+Jane Eyre is an orphan who was raised unkindly by her aunt and then sent to a harsh charity school and who now works as governess to a little French girl at Thornfield Hall. The master of the house is Mr. Rochester who is moody and secretive and who has lately begun to talk with Jane late into the evenings. Mrs. Fairfax is the kindly housekeeper and Grace Poole is a silent servant who works in the rooms on the third storey and whom Jane has heard laughing strangely there. Pilot is Mr. Rochester's large dog. Jane does not yet know what the reader learns later in the novel which is that Mr. Rochester has a wife named Bertha Mason whom he has kept locked in a room on the third storey for years with Grace Poole as her keeper.
+
+[Read lines 6679–6887 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/jane-eyre.txt#L6679-L6887) · [Project Gutenberg 1260](https://www.gutenberg.org/ebooks/1260)
+
+> I hardly know whether I had slept or not after this musing; at any
+> rate, I started wide awake on hearing a vague murmur, peculiar and
+> lugubrious, which sounded, I thought, just above me. I wished I had
+> kept my candle burning: the night was drearily dark; my spirits were
+> depressed. I rose and sat up in bed, listening. The sound was hushed.
+>
+> I tried again to sleep; but my heart beat anxiously: my inward
+> tranquillity was broken. The clock, far down in the hall, struck two.
+> Just then it seemed my chamber-door was touched; as if fingers had
+> swept the panels in groping a way along the dark gallery outside. I
+> said, “Who is there?” Nothing answered. I was chilled with fear.
+>
+> All at once I remembered that it might be Pilot, who, when the
+> kitchen-door chanced to be left open, not unfrequently found his way up
+> to the threshold of Mr. Rochester’s chamber: I had seen him lying there
+> myself in the mornings. The idea calmed me somewhat: I lay down.
+> Silence composes the nerves; and as an unbroken hush now reigned again
+> through the whole house, I began to feel the return of slumber. But it
+> was not fated that I should sleep that night. A dream had scarcely
+> approached my ear, when it fled affrighted, scared by a marrow-freezing
+> incident enough.
+>
+> This was a demoniac laugh—low, suppressed, and deep—uttered, as it
+> seemed, at the very keyhole of my chamber door. The head of my bed was
+> near the door, and I thought at first the goblin-laugher stood at my
+> bedside—or rather, crouched by my pillow: but I rose, looked round, and
+> could see nothing; while, as I still gazed, the unnatural sound was
+> reiterated: and I knew it came from behind the panels. My first impulse
+> was to rise and fasten the bolt; my next, again to cry out, “Who is
+> there?”
+>
+> Something gurgled and moaned. Ere long, steps retreated up the gallery
+> towards the third-storey staircase: a door had lately been made to shut
+> in that staircase; I heard it open and close, and all was still.
+>
+> “Was that Grace Poole? and is she possessed with a devil?” thought I.
+> Impossible now to remain longer by myself: I must go to Mrs. Fairfax. I
+> hurried on my frock and a shawl; I withdrew the bolt and opened the
+> door with a trembling hand. There was a candle burning just outside,
+> and on the matting in the gallery. I was surprised at this
+> circumstance: but still more was I amazed to perceive the air quite
+> dim, as if filled with smoke; and, while looking to the right hand and
+> left, to find whence these blue wreaths issued, I became further aware
+> of a strong smell of burning.
+>
+> Something creaked: it was a door ajar; and that door was Mr.
+> Rochester’s, and the smoke rushed in a cloud from thence. I thought no
+> more of Mrs. Fairfax; I thought no more of Grace Poole, or the laugh:
+> in an instant, I was within the chamber. Tongues of flame darted round
+> the bed: the curtains were on fire. In the midst of blaze and vapour,
+> Mr. Rochester lay stretched motionless, in deep sleep.
+>
+> “Wake! wake!” I cried. I shook him, but he only murmured and turned:
+> the smoke had stupefied him. Not a moment could be lost: the very
+> sheets were kindling, I rushed to his basin and ewer; fortunately, one
+> was wide and the other deep, and both were filled with water. I heaved
+> them up, deluged the bed and its occupant, flew back to my own room,
+> brought my own water-jug, baptized the couch afresh, and, by God’s aid,
+> succeeded in extinguishing the flames which were devouring it.
+>
+> The hiss of the quenched element, the breakage of a pitcher which I
+> flung from my hand when I had emptied it, and, above all, the splash of
+> the shower-bath I had liberally bestowed, roused Mr. Rochester at last.
+> Though it was now dark, I knew he was awake; because I heard him
+> fulminating strange anathemas at finding himself lying in a pool of
+> water.
+>
+> “Is there a flood?” he cried.
+>
+> “No, sir,” I answered; “but there has been a fire: get up, do; you are
+> quenched now; I will fetch you a candle.”
+>
+> “In the name of all the elves in Christendom, is that Jane Eyre?” he
+> demanded. “What have you done with me, witch, sorceress? Who is in the
+> room besides you? Have you plotted to drown me?”
+>
+> “I will fetch you a candle, sir; and, in Heaven’s name, get up.
+> Somebody has plotted something: you cannot too soon find out who and
+> what it is.”
+>
+> “There! I am up now; but at your peril you fetch a candle yet: wait two
+> minutes till I get into some dry garments, if any dry there be—yes,
+> here is my dressing-gown. Now run!”
+>
+> I did run; I brought the candle which still remained in the gallery. He
+> took it from my hand, held it up, and surveyed the bed, all blackened
+> and scorched, the sheets drenched, the carpet round swimming in water.
+>
+> “What is it? and who did it?” he asked.
+>
+> I briefly related to him what had transpired: the strange laugh I had
+> heard in the gallery: the step ascending to the third storey; the
+> smoke,—the smell of fire which had conducted me to his room; in what
+> state I had found matters there, and how I had deluged him with all the
+> water I could lay hands on.
+>
+>
+> “What is it and who did it?” he asked
+>
+> He listened very gravely; his face, as I went on, expressed more
+> concern than astonishment; he did not immediately speak when I had
+> concluded.
+>
+> “Shall I call Mrs. Fairfax?” I asked.
+>
+> “Mrs. Fairfax? No; what the deuce would you call her for? What can she
+> do? Let her sleep unmolested.”
+>
+> “Then I will fetch Leah, and wake John and his wife.”
+>
+> “Not at all: just be still. You have a shawl on. If you are not warm
+> enough, you may take my cloak yonder; wrap it about you, and sit down
+> in the arm-chair: there,—I will put it on. Now place your feet on the
+> stool, to keep them out of the wet. I am going to leave you a few
+> minutes. I shall take the candle. Remain where you are till I return;
+> be as still as a mouse. I must pay a visit to the second storey. Don’t
+> move, remember, or call any one.”
+>
+> He went: I watched the light withdraw. He passed up the gallery very
+> softly, unclosed the staircase door with as little noise as possible,
+> shut it after him, and the last ray vanished. I was left in total
+> darkness. I listened for some noise, but heard nothing. A very long
+> time elapsed. I grew weary: it was cold, in spite of the cloak; and
+> then I did not see the use of staying, as I was not to rouse the house.
+> I was on the point of risking Mr. Rochester’s displeasure by disobeying
+> his orders, when the light once more gleamed dimly on the gallery wall,
+> and I heard his unshod feet tread the matting. “I hope it is he,”
+> thought I, “and not something worse.”
+>
+> He re-entered, pale and very gloomy. “I have found it all out,” said
+> he, setting his candle down on the washstand; “it is as I thought.”
+>
+> “How, sir?”
+>
+> He made no reply, but stood with his arms folded, looking on the
+> ground. At the end of a few minutes he inquired in rather a peculiar
+> tone—
+>
+> “I forget whether you said you saw anything when you opened your
+> chamber door.”
+>
+> “No, sir, only the candlestick on the ground.”
+>
+> “But you heard an odd laugh? You have heard that laugh before, I should
+> think, or something like it?”
+>
+> “Yes, sir: there is a woman who sews here, called Grace Poole,—she
+> laughs in that way. She is a singular person.”
+>
+> “Just so. Grace Poole—you have guessed it. She is, as you say,
+> singular—very. Well, I shall reflect on the subject. Meantime, I am
+> glad that you are the only person, besides myself, acquainted with the
+> precise details of to-night’s incident. You are no talking fool: say
+> nothing about it. I will account for this state of affairs” (pointing
+> to the bed): “and now return to your own room. I shall do very well on
+> the sofa in the library for the rest of the night. It is near four:—in
+> two hours the servants will be up.”
+>
+> “Good-night, then, sir,” said I, departing.
+>
+> He seemed surprised—very inconsistently so, as he had just told me to
+> go.
+>
+> “What!” he exclaimed, “are you quitting me already, and in that way?”
+>
+> “You said I might go, sir.”
+>
+> “But not without taking leave; not without a word or two of
+> acknowledgment and good-will: not, in short, in that brief, dry
+> fashion. Why, you have saved my life!—snatched me from a horrible and
+> excruciating death! and you walk past me as if we were mutual
+> strangers! At least shake hands.”
+>
+> He held out his hand; I gave him mine: he took it first in one, then in
+> both his own.
+>
+> “You have saved my life: I have a pleasure in owing you so immense a
+> debt. I cannot say more. Nothing else that has being would have been
+> tolerable to me in the character of creditor for such an obligation:
+> but you: it is different;—I feel your benefits no burden, Jane.”
+>
+> He paused; gazed at me: words almost visible trembled on his lips,—but
+> his voice was checked.
+>
+> “Good-night again, sir. There is no debt, benefit, burden, obligation,
+> in the case.”
+>
+> “I knew,” he continued, “you would do me good in some way, at some
+> time;—I saw it in your eyes when I first beheld you: their expression
+> and smile did not”—(again he stopped)—“did not” (he proceeded hastily)
+> “strike delight to my very inmost heart so for nothing. People talk of
+> natural sympathies; I have heard of good genii: there are grains of
+> truth in the wildest fable. My cherished preserver, good-night!”
+>
+> Strange energy was in his voice, strange fire in his look.
+>
+> “I am glad I happened to be awake,” I said: and then I was going.
+>
+> “What! you _will_ go?”
+>
+> “I am cold, sir.”
+>
+> “Cold? Yes,—and standing in a pool! Go, then, Jane; go!” But he still
+> retained my hand, and I could not free it. I bethought myself of an
+> expedient.
+>
+> “I think I hear Mrs. Fairfax move, sir,” said I.
+>
+> “Well, leave me:” he relaxed his fingers, and I was gone.
+
+### A vague murmur peculiar and lugubrious:
+
+Jane wakes in the night to a vague murmur peculiar and lugubrious which seems to sound just above her and wishes she had kept her candle burning because the night is drearily dark and her spirits are low. The sound is the first sign of danger because something is moving in the rooms above a sleeping household. The library honors Jane's waking because a person who rises at a strange sound in the night is letting the part of her that watches for danger do its work which means her ears caught what the rest of the house slept through. The library also names that the sound rose from the third storey where a woman had been locked away for years. A murmur from a locked room is a voice nobody was meant to hear.
+
+### As if fingers had swept the panels:
+
+As the clock strikes two it seems to Jane that her door is touched as if fingers had swept the panels groping a way along the dark gallery. The image is one of the most frightening in the novel because a woman alone in bed hears someone feeling along her door in the dark. The library names the fear plainly because a person who hears hands on her door at two in the morning has no lock between her and whoever is outside except a bolt she has not yet fastened which means her body is right to go cold. The library also names that the hand on the panels belonged to a woman who had escaped her cage for a few hours and was groping through a house she could not see. Fingers on a door in the dark carry the fear of the person inside and the fear of the person outside.
+
+### I was chilled with fear:
+
+Jane calls out who is there and nothing answers and she writes that she was chilled with fear. The words are the plainest statement of fear in the passage because Jane names the cold that runs through her body when her question goes unanswered. The library honors the fear because a person who asks who is there and hears silence has learned that whoever is outside does not want to be known which means her fear is a fully valid reading of the moment. The library also honors that she then reasons that it might be Pilot the dog and lets herself calm because a frightened mind searches for the safest explanation it can find. Fear that names itself is already preparing to act.
+
+### A demoniac laugh:
+
+Just as Jane drifts toward sleep a demoniac laugh low and suppressed and deep sounds at the very keyhole of her door and she feels for a moment that the laugher crouches by her pillow. The laugh is the moment of greatest terror in the passage because a sound that should mean joy arrives at her keyhole in the dark carrying something wild. The library honors the terror because a person who hears a stranger laughing at her door in the night has every reason to fear for her body which means Jane's first impulse to fasten the bolt is wisdom. The library also names that the laugh belonged to a woman who had been shut away from every other voice for years. A laugh in the dark can be the sound of a person who has nobody left to laugh with.
+
+### Is she possessed with a devil:
+
+When the steps retreat toward the third storey Jane wonders whether it was Grace Poole and whether she is possessed with a devil. The question shows how a frightened mind reaches for the darkest explanation because Jane can only make sense of the laugh by imagining something inhuman. The library names the question plainly because a person who describes a frightening human being as possessed is turning her into a monster which means the woman upstairs is pushed further outside the circle of human care. The library also names that the real woman upstairs was a person kept in a locked room and that the novel itself often describes her as a beast. A frightening person is still a person with a story behind the fear.
+
+### Impossible now to remain longer by myself:
+
+Jane decides it is impossible now to remain longer by herself and that she must go to Mrs. Fairfax and she pulls on her frock and shawl and draws the bolt with a trembling hand. The decision is the wisest in the passage because a frightened woman alone in the night chooses to seek another person rather than wait alone. The library honors the choice because a person who goes to find company when she is afraid is doing exactly what keeps people safe in danger which means her fear moved her toward connection rather than into hiding. The library also honors the trembling hand because courage is opening the door while the hand still shakes. A frightened person who goes to find someone is following the oldest safety rule there is.
+
+### A strong smell of burning:
+
+When Jane opens the door she finds a candle burning on the matting of the gallery and the air dim with smoke and a strong smell of burning. The discovery turns fear into emergency because the danger is no longer a sound but a fire. The library names the danger plainly because a candle left burning on matting in a wooden house and smoke filling a gallery at night means a fire is spreading while everyone sleeps which means every person in the house is minutes from harm. The library also names that the candle was left there by the woman from the third storey. Smoke in a sleeping house is the most urgent alarm there is.
+
+### Tongues of flame darted round the bed:
+
+Jane rushes into Mr. Rochester's chamber where tongues of flame dart round the bed and the curtains are on fire and he lies stretched motionless in deep sleep in the midst of blaze and vapour. The image is the peak of danger in the passage because a man is sleeping inside a burning bed with the smoke already in his lungs. The library names the danger plainly because a sleeping person surrounded by burning curtains can be overcome by smoke before he ever wakes and can suffer burns across his body which means Jane has seconds to act. The library also honors that she thought no more of Mrs. Fairfax or of Grace Poole or the laugh because a person who sees someone in mortal danger drops every other thought and moves. Flames around a sleeping person call every hand in reach.
+
+### Wake wake:
+
+Jane cries wake wake and shakes him but he only murmurs and turns because the smoke has stupefied him and so she seizes his basin and his ewer full of water and floods the bed and him and runs back to her own room for her own water-jug and floods the bed again until the flames go out. The action is the bravest in the passage because a woman alone puts out a fire with jugs of water while the man inside it cannot help himself. The library honors Jane's hands because a person who runs back and forth carrying water into a burning room is risking her own body to save another which means Rochester owes his life to her quickness. The library also names that she shook him first and called him by name because she tried to wake him before she drenched him. Quick hands and a loud voice save lives in a fire.
+
+### Have you plotted to drown me:
+
+When Rochester wakes in a pool of water he cries in the name of all the elves whether that is Jane Eyre and asks what she has done with him and calls her witch and sorceress and asks whether she has plotted to drown him. The words are half joking and half frightened because a man woken by a flood in the dark grabs for the strangest explanation. The library names the accusation plainly because a person who calls his rescuer a witch and asks if she plotted against him is putting suspicion on the one person who saved him which means Jane's courage is met first with blame. The library also names that Rochester knows very well who might have set the fire. A rescuer deserves thanks before questions.
+
+### Somebody has plotted something:
+
+Jane answers that she will fetch him a candle and that somebody has plotted something and he cannot too soon find out who and what it is. The words are the clearest thinking in the passage because a woman who has just put out a fire turns at once to the question of who set it. The library honors Jane's words because a person who insists that the cause of a fire be found is protecting everyone else in the house from the next fire which means she is thinking about every sleeper and not only the one she saved. The library also names that Rochester already knows the answer and chooses not to share it. Finding the cause of a danger is how a household keeps everyone safe.
+
+### Let her sleep unmolested:
+
+When Jane asks whether she should call Mrs. Fairfax Rochester says no and asks what the deuce she would call her for and what she can do and says let her sleep unmolested and when Jane offers to wake the other servants he says not at all. The refusal is the most dangerous choice in the passage because a man who has just nearly burned to death decides that nobody else in the house should know. The library names the refusal plainly because a person who keeps a fire secret from the people who sleep in the same house is leaving them unprepared for the next one which means Mrs. Fairfax and the servants and the little girl Jane teaches go on sleeping beside a danger nobody warned them of. The library also names that Rochester's reason is to protect his secret and not to protect their rest. Everyone in a house has a right to know when fire has broken out.
+
+### Be as still as a mouse:
+
+Rochester wraps Jane in his cloak and sits her in the armchair with her feet on the stool and tells her to remain where she is and be as still as a mouse and not move or call anyone while he goes up to the second storey. The orders are tender and controlling at once because a man who cares for Jane's warmth also commands her silence and stillness. The library names the command plainly because a person told to sit in the dark and call nobody after a fire has been cut off from every other source of help which means Jane is made to wait alone with the danger and the secret. The library also honors the cloak and the stool because a person who keeps another's feet out of the wet is caring for her body. Care that arrives with an order to stay silent is care with a lock on it.
+
+### I was left in total darkness:
+
+Rochester takes the candle and Jane watches the light withdraw up the gallery and through the staircase door and she is left in total darkness for a very long time and grows weary and cold in spite of the cloak. The moment is the loneliest in the passage because the woman who saved a life is left alone in a wet dark room with no light and no explanation. The library names the loneliness plainly because a person left in darkness after a terror with orders not to move or call anyone is carrying her fear alone which means her body grows cold while her mind wonders what is upstairs. The library also names her thought I hope it is he and not something worse when the light returns because she does not know what is in the house with her. Nobody should be left alone in the dark after saving a life.
+
+### Grace Poole you have guessed it:
+
+When Rochester returns he asks whether Jane heard the laugh before and she says a woman who sews there called Grace Poole laughs that way and he says just so and Grace Poole and you have guessed it. The words are a lie because Rochester lets Jane believe that a servant set the fire when the fire was set by the wife he keeps locked away. The library names the lie plainly because a man who lets an innocent servant carry the blame for a fire is putting her reputation and her livelihood at risk to protect his own secret which means Grace Poole could have lost her place and her wages and the roof over her head for something she did not do. The library also names that a lie about the cause of a fire leaves everyone else unable to guard against the real danger. A lie that shifts blame onto a servant is a lie with a body at the end of it.
+
+### Say nothing about it:
+
+Rochester tells Jane he is glad she is the only person besides himself who knows the details of tonight and that she is no talking fool and should say nothing about it and that he will account for the state of the bed. The command is the title of this page because a powerful man asks the woman who saved his life to keep his dangerous secret. The library names the command plainly because a person who asks a rescuer to stay silent about a fire is enlisting her in hiding the danger from everyone else which means Jane is now carrying a secret that could cost other lives. The library also names that the phrase no talking fool flatters Jane's discretion to win her silence. Silence about a fire protects the secret and endangers the sleepers.
+
+### You have saved my life:
+
+When Jane turns to go Rochester stops her and says why you have saved my life and snatched me from a horrible death and you walk past me as if we were strangers and at least shake hands and he takes her hand in both of his. The words are warm and true because a man who was nearly burned alive thanks the person who saved him. The library honors the thanks because a rescuer deserves to hear that her courage mattered which means Rochester's gratitude is real. The library also names that he speaks of owing her a debt and of feeling her benefits no burden because he frames the rescue as something that binds them together. Gratitude given freely is a gift and gratitude used to bind is a hook.
+
+### There is no debt:
+
+Jane answers good night again sir and that there is no debt or benefit or burden or obligation in the case. The words are the clearest boundary in the passage because a young woman refuses to let a life-saving act turn into a tie between her and her employer. The library honors Jane's words because a person who says that helping creates no debt is protecting her own freedom to walk away which means she will not let gratitude be turned into a claim on her. The library also names that she says it plainly and kindly and then says she is glad she happened to be awake. Helping someone creates no duty to stay with them.
+
+### He still retained my hand:
+
+Jane says she is cold and Rochester says go then Jane go but he still retains her hand and she cannot free it. The moment is the most uneasy in the passage because a man tells a young woman to leave while holding her hand so she cannot. The library names the moment plainly because a person who keeps hold of someone's hand after she has said she wants to go is crossing her boundary with his body which means Jane is standing cold and wet in a pool of water unable to leave the room of a man who employs her. The library also names that his words say go while his grip says stay. A hand held after someone asks to leave is a hand that has not let go of control.
+
+### I bethought myself of an expedient:
+
+Jane bethinks herself of an expedient and says she thinks she hears Mrs. Fairfax move and Rochester says well leave me and relaxes his fingers and she is gone. The trick is the smartest escape in the passage because a woman who cannot pull her hand free invents a reason that makes the man let go. The library honors Jane's quick thinking because a person who finds a peaceful way out of a grip she cannot break is protecting her own body without a struggle which means her mind freed her hand. The library also names the sadness that she needed a trick at all because a plain I want to go should have been enough. A person should never need an excuse to take back her own hand.
+
+### From the fear to the body:
+
+The full chain from the secret to the harm runs like this: a wealthy man locks his wife in a room on the third storey for years with one keeper who sometimes drinks and tells nobody in the house that she is there and one night the wife slips out with a candle and wanders the dark gallery and sets fire to his bed curtains while the household sleeps and if Jane had not been awake the fire could have killed Rochester and spread through a house full of sleeping servants and a little girl and when Jane puts it out Rochester tells her to wake nobody and lets a servant take the blame and asks Jane to say nothing which means every person in the house goes back to sleep beside the same danger without knowing it while the woman upstairs goes back into her cage. The library names the chain plainly because a secret kept by the man who held the key put every body in the house at risk of fire and kept one body locked away from light and company. Here is a possibility about Rochester that the library offers without excusing him: a man who was tricked into a marriage and then found his wife unwell may have chosen a locked room because it hid his shame and let him go on living as if he were free and may have told himself that silence protected everyone when it chiefly protected him. The pro-human answer is a house where nobody is ever locked away and where a person in distress has company and care in the open and where every sleeper is told the truth about any danger under the roof.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when one person's secret is treated as the need that matters most. Bertha needed freedom and light and company and care for her mind and body and Jane needed safety and rest and the truth about what was in the house and freedom to leave when she was cold and Grace Poole needed not to be blamed for something she did not do and Mrs. Fairfax and the servants and the little girl needed to know that fire had broken out and Rochester needed rest and recovery and an end to the secret that was eating at him. When Rochester's need to keep the secret was allowed to decide everything the household was left unwarned and Grace Poole was blamed and Jane was ordered to silence and held by the hand and Bertha went back to her locked room which means danger entered through the space where the truth should have been. A pro-human Thornfield would keep every need on the table the whole time by telling the household the truth and by caring for Bertha in the open with doctors and company rather than in a cage and by letting Jane go the moment she said she was cold.
+
+### A rehearsal in the smoky chamber:
+
+*An invented rehearsal of the moment Jane asks whether she should call Mrs. Fairfax*
+
+In this invented version Rochester stands in the wet dark room for a long moment holding the candle and looking at the blackened bed. Then he says yes and wake everyone and tells Jane that there is something she and the whole house should have been told long ago. In this invented rehearsal he gathers Mrs. Fairfax and the servants in the kitchen before dawn and tells them that his wife lives on the third storey and that she is unwell and has been kept alone too long and that he is going to send for a doctor and open the room and find her a home where she can see the sky and have people near her and Mrs. Fairfax sets a kettle on the fire and Grace Poole sits down at the table and puts her face in her hands.
+
+### The flourishing game at Thornfield:
+
+A governess wakes in the night to a laugh at her door and puts out a fire in her master's bed and is told to wake nobody and say nothing while a servant is blamed and a woman goes back into a locked room which means the passage can be played as a flourishing game where the goal is that every person in Thornfield is safe from fire and that the woman on the third storey is freed and cared for and that Jane keeps her freedom and her voice. The opponents are a locked door and a candle in the dark and a man's secret and his habit of commanding silence and a household that has never been told the truth.
+
+**The opening score:** Food scores full for everyone in the house. Shelter scores warm for the household and caged for the woman on the third storey. Deep connection scores warming between Jane and Rochester and absent for the woman upstairs who has nobody but her keeper.
+
+**The book's first turn:** The opponent's tool is the fire in the bed curtains. Jane answers by waking and following the smoke and drowning the flames with every jug of water she can reach.
+
+**The book's second turn:** The opponent's tool is Rochester's order to wake nobody and say nothing. Jane answers by obeying for now while insisting that somebody has plotted something and that he must find out who.
+
+**The book's third turn:** The opponent's tool is Rochester's hand holding hers after she asks to go. Jane answers with an expedient that makes him let go. In the novel the secret holds until Jane's wedding day when a stranger reveals that Rochester is already married and Jane leaves Thornfield and later the woman on the third storey sets the whole house on fire and dies and Rochester is injured trying to reach her.
+
+**An invented turn:** In this invented turn the opponent adapts when Rochester asks Jane to keep the secret. The invented answer is that Jane says she will not lie to Mrs. Fairfax if asked and that a house where fire breaks out at night must be told.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the blame placed on Grace Poole. The invented answer is that Jane goes to Grace Poole the next morning and asks her plainly whether she set the fire and listens to her answer and refuses to repeat a blame she cannot see proof of.
+
+**A third invented turn:** In this invented turn the opponent tries the locked room itself. The invented answer is that Jane climbs to the third storey in daylight and knocks on the door and speaks through it to whoever is inside and asks her name.
+
+**The closing score:** In the novel the secret is exposed only by a stranger and the locked room ends in a fire that destroys the house and the woman inside it. The open needs in the closing score belong to every person ever kept behind a locked door in a house that pretended she was not there and every person ordered to stay silent about a danger to everyone around her.
+
+### An evil genius and a speaker at a care home:
+
+*An invented conversation in the office of a small private care home the morning after a night aide put out a fire in a resident's room and found that the owner keeps another resident's door locked from the outside every night*
+
+**The evil genius:** "Good work last night. Really. Now here's the thing. The state doesn't need to know about the fire. I'll replace the curtains today. And the door on 3B stays locked at night like it always has. It keeps everybody safe. You're smart. You know how to keep your mouth shut. There's a little bonus in it for you."
+
+**The speaker:** "A locked door and a fire in the same building is how people die. If there's a fire near 3B tonight she can't get out and if nobody's told the fire marshal the alarms might not even get checked. The other residents and their families have a right to know there was a fire. And she has a right not to be locked in a room every night."
+
+**The evil genius:** "You're going to cost me my license over some curtains."
+
+**The speaker:** "I'm not trying to cost you anything. Here's what I'm doing. I'm calling the state licensing hotline this morning to report the fire and the locked door. I'm writing down exactly what I saw and what you just told me with the time and date. I'm going to sit with the resident in 3B on my break and ask her what she needs at night so she doesn't feel shut away. And I'd like you to unlock that door right now and to call the families yourself before I do."
+
+**The evil genius:** After a long pause. "My mother ran this place before me and she locked doors. I used to sleep in the office as a kid because there was nobody else to watch me. I've been running it alone for eleven years. I don't have anyone to talk to about any of this."
+
+**The speaker:** "A childhood spent sleeping in an office with nobody else to watch you and eleven years running this place alone with nobody to talk to sounds so lonely and I'm sorry. You don't have to carry this by yourself anymore. Unlock the door and I'll sit with you while you make the first call."
+
+### Through the third storey's side:
+
+Here is a possibility drawn from what the novel shows of the woman on the third storey: she may be a woman who was brought from her home across the sea by a husband who soon grew to despise her and who has been kept for years in a windowless room with a single keeper and no other company and who slips out on the rare nights when her keeper sleeps to wander a dark house she has never been allowed to know. A guess about the fire is that a woman who has lost every freedom may have turned on the bed of the man who locked her away. Another guess is that her low laugh at Jane's keyhole was the sound of a person reaching toward the only other woman she had heard in the house. Her groping fingers on the panels suggest someone feeling her way through a world she had been shut out of. Every possibility shows a woman who needed freedom and light and care and human company and who deserved to be known by her name rather than whispered about as a devil.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the laugh at Jane's keyhole might predict that something dangerous is loose in the house. A reader who hears Rochester tell Jane to say nothing might predict that the secret will return to harm everyone.
+
+**An alternative route:** In a gentler invented branch Rochester wakes the household and tells them the truth about the third storey and sends for a doctor and opens the locked room.
+
+**What really happens:** Jane wakes at two in the morning to fingers on her door and a laugh at her keyhole and opens her door to smoke and finds Rochester's bed curtains on fire and drowns the flames with water and Rochester tells her to wake nobody and sits her in the dark while he visits the third storey and then lets her believe Grace Poole set the fire and tells her to say nothing and holds her hand when she wants to go until she invents an excuse to free it.
+
+**Comparing the energies:** The gentle branch is grave and opening because a man who told the truth after a fire would have freed his wife from her cage and made his household safe. The real route is marrow-chilled and smoke-choked and then uneasy because a woman who saved a life was handed a secret and held by the hand.
+
+### A blackened bed and a locked door:
+
+The servants will rise in two hours and find a story already waiting for them. I picture the scorched bed curtains hanging in black tatters over a soaked mattress and a broken pitcher on the wet carpet and far above them on the third storey a heavy door shut again with a key turned in it and on the other side a woman sitting in the dark with the smell of smoke still in her hair listening to the house go quiet.
+
+Source: Jane Eyre by Charlotte Brontë (1847) chapter 15 from Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260 with a local copy in [the source texts folder](../source-texts/jane-eyre.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-shut-her-out-from-your-converse.md
 
 # Shut her out from your converse
@@ -52424,6 +52876,415 @@ If you have a door, you can ask yourself the bishop's question about the next st
 **The emotional energies side by side:** the real path runs through a theft in the dark, a man dragged back by the collar and a stunned rescue as the bishop calls the stolen silver a gift and adds the candlesticks on top. The alternative path runs through one question at supper about tomorrow, which turns the silver into a gift before the night ever tempts him. The bishop's generosity is the same in both paths. The difference is whether Jean has to be hauled back in front of armed men to learn that the door was always open.
 
 Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 1, Book 2, Chapters 1, 3, 6 and 12, quoted from the [plain-text copy in the source texts folder](../source-texts/les-miserables.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-who-will-be-good-and-save-the-old-man.md
+
+# Who will be good and save the old man
+
+**Emotional energy:** Crushing and breathless and quietly heroic because an old carter lies pinned in the mud under his loaded cart with his ribs breaking while the crowd stands frozen and the jack is a quarter of an hour away and the one man strong enough to lift it knows that the police inspector watching him has just said out loud that only one convict he ever met could do it and he goes under the cart anyway.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because an old man is being slowly crushed under a cart sinking into wet ground and the man who saves him risks being crushed too and also risks being recognized and sent back to the galleys in chains for the rest of his life which means one act of rescue carries two dangers at once. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Madeleine's courage and the old carter's plea and the bystanders' fear of being crushed as fully valid and also names plainly that the police inspector turned a rescue into a trap by announcing that only a convict could lift the cart.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Victor Hugo's words apart from mine. The theft from a small chimney-sweep that haunts Jean Valjean's conscience is the subject of the Opus 5.5 page [Give me back my money](les-miserables-give-me-back-my-money.md) and the bishop whose mercy changed him is the subject of the Opus 5.5 page [The charity which consists in understanding](les-miserables-the-charity-which-consists-in-understanding.md). The library gives no benefit of the doubt to Javert because a police inspector with the power to have a man seized and returned to the galleys owns every word he speaks to that man.
+
+1. [The passage](#the-passage)
+2. [Had just fallen beneath his cart](#had-just-fallen-beneath-his-cart)
+3. [One of the few enemies](#one-of-the-few-enemies)
+4. [Nothing left but a cart and a horse](#nothing-left-but-a-cart-and-a-horse)
+5. [The whole weight of the vehicle rested on his breast](#the-whole-weight-of-the-vehicle-rested-on-his-breast)
+6. [Who will be good and save the old man](#who-will-be-good-and-save-the-old-man-1)
+7. [A good quarter of an hour](#a-good-quarter-of-an-hour)
+8. [The cart was sinking deeper into the earth](#the-cart-was-sinking-deeper-into-the-earth)
+9. [Five louis d'or to be earned](#five-louis-dor-to-be-earned)
+10. [Not a man in the group stirred](#not-a-man-in-the-group-stirred)
+11. [He runs the risk of getting crushed](#he-runs-the-risk-of-getting-crushed)
+12. [It is not the will which is lacking](#it-is-not-the-will-which-is-lacking)
+13. [I have never known but one man](#i-have-never-known-but-one-man)
+14. [He was a convict](#he-was-a-convict)
+15. [In the galleys at Toulon](#in-the-galleys-at-toulon)
+16. [Smiled sadly](#smiled-sadly)
+17. [A terrible moment of expectation and silence](#a-terrible-moment-of-expectation-and-silence)
+18. [You will get yourself crushed also](#you-will-get-yourself-crushed-also)
+19. [The devotion of a single man](#the-devotion-of-a-single-man)
+20. [Happy and celestial suffering](#happy-and-celestial-suffering)
+21. [I purchase your horse and cart](#i-purchase-your-horse-and-cart)
+22. [A wolf in his master's clothes](#a-wolf-in-his-masters-clothes)
+23. [From the fear to the body](#from-the-fear-to-the-body)
+24. [Keeping every need in view](#keeping-every-need-in-view)
+25. [A rehearsal in the muddy alley](#a-rehearsal-in-the-muddy-alley)
+26. [The flourishing game in Montreuil](#the-flourishing-game-in-montreuil)
+27. [An evil genius and a speaker at a loading dock](#an-evil-genius-and-a-speaker-at-a-loading-dock)
+28. [Through Fauchelevent's side](#through-fauchelevents-side)
+29. [Prediction and alternative route](#prediction-and-alternative-route)
+30. [Two ruts in the mud](#two-ruts-in-the-mud)
+
+---
+
+## The passage:
+
+**Victor Hugo · *Les Misérables* · Volume I Book Fifth Chapters VI and VII · An unpaved alley in Montreuil-sur-Mer**
+
+Jean Valjean spent nineteen years chained in the galleys at Toulon for breaking a window to steal a loaf of bread for his sister's hungry family and for trying to escape. After his release a bishop's mercy turned his life around and under the name of Monsieur Madeleine he built a factory in the town of Montreuil-sur-Mer that gave work to hundreds and he became the town's beloved benefactor. Javert is the town's police inspector who was born in a prison and who once worked as a guard in the galleys and who has watched Madeleine with growing suspicion. Fauchelevent is an old former notary whose business failed and who resented Madeleine's success. The passage begins on a wet morning in an unpaved alley.
+
+[Read lines 9333–9530 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/les-miserables.txt#L9333-L9530) · [Project Gutenberg 135](https://www.gutenberg.org/ebooks/135)
+
+> One morning M. Madeleine was passing through an unpaved alley of M. sur
+> M.; he heard a noise, and saw a group some distance away. He
+> approached. An old man named Father Fauchelevent had just fallen
+> beneath his cart, his horse having tumbled down.
+>
+> This Fauchelevent was one of the few enemies whom M. Madeleine had at
+> that time. When Madeleine arrived in the neighborhood, Fauchelevent, an
+> ex-notary and a peasant who was almost educated, had a business which
+> was beginning to be in a bad way. Fauchelevent had seen this simple
+> workman grow rich, while he, a lawyer, was being ruined. This had
+> filled him with jealousy, and he had done all he could, on every
+> occasion, to injure Madeleine. Then bankruptcy had come; and as the old
+> man had nothing left but a cart and a horse, and neither family nor
+> children, he had turned carter.
+>
+> The horse had two broken legs and could not rise. The old man was
+> caught in the wheels. The fall had been so unlucky that the whole
+> weight of the vehicle rested on his breast. The cart was quite heavily
+> laden. Father Fauchelevent was rattling in the throat in the most
+> lamentable manner. They had tried, but in vain, to drag him out. An
+> unmethodical effort, aid awkwardly given, a wrong shake, might kill
+> him. It was impossible to disengage him otherwise than by lifting the
+> vehicle off of him. Javert, who had come up at the moment of the
+> accident, had sent for a jack-screw.
+>
+> M. Madeleine arrived. People stood aside respectfully.
+>
+> “Help!” cried old Fauchelevent. “Who will be good and save the old
+> man?”
+>
+>
+> M. Madeleine turned towards those present:—
+>
+> “Is there a jack-screw to be had?”
+>
+>
+> “One has been sent for,” answered the peasant.
+>
+> “How long will it take to get it?”
+>
+>
+> “They have gone for the nearest, to Flachot’s place, where there is a
+> farrier; but it makes no difference; it will take a good quarter of an
+> hour.”
+>
+>
+> “A quarter of an hour!” exclaimed Madeleine.
+>
+> It had rained on the preceding night; the soil was soaked.
+>
+> The cart was sinking deeper into the earth every moment, and crushing
+> the old carter’s breast more and more. It was evident that his ribs
+> would be broken in five minutes more.
+>
+> “It is impossible to wait another quarter of an hour,” said Madeleine
+> to the peasants, who were staring at him.
+>
+> “We must!”
+>
+>
+> “But it will be too late then! Don’t you see that the cart is sinking?”
+>
+>
+> “Well!”
+>
+>
+> “Listen,” resumed Madeleine; “there is still room enough under the cart
+> to allow a man to crawl beneath it and raise it with his back. Only
+> half a minute, and the poor man can be taken out. Is there any one here
+> who has stout loins and heart? There are five louis d’or to be earned!”
+>
+>
+> Not a man in the group stirred.
+>
+> “Ten louis,” said Madeleine.
+>
+> The persons present dropped their eyes. One of them muttered: “A man
+> would need to be devilish strong. And then he runs the risk of getting
+> crushed!”
+>
+>
+> “Come,” began Madeleine again, “twenty louis.”
+>
+>
+> The same silence.
+>
+> “It is not the will which is lacking,” said a voice.
+>
+> M. Madeleine turned round, and recognized Javert. He had not noticed
+> him on his arrival.
+>
+> Javert went on:—
+>
+> “It is strength. One would have to be a terrible man to do such a thing
+> as lift a cart like that on his back.”
+>
+>
+> Then, gazing fixedly at M. Madeleine, he went on, emphasizing every
+> word that he uttered:—
+>
+> “Monsieur Madeleine, I have never known but one man capable of doing
+> what you ask.”
+>
+>
+> Madeleine shuddered.
+>
+> Javert added, with an air of indifference, but without removing his
+> eyes from Madeleine:—
+>
+> “He was a convict.”
+>
+>
+> “Ah!” said Madeleine.
+>
+> “In the galleys at Toulon.”
+>
+>
+> Madeleine turned pale.
+>
+> Meanwhile, the cart continued to sink slowly. Father Fauchelevent
+> rattled in the throat, and shrieked:—
+>
+> “I am strangling! My ribs are breaking! a screw! something! Ah!”
+>
+>
+> Madeleine glanced about him.
+>
+> “Is there, then, no one who wishes to earn twenty louis and save the
+> life of this poor old man?”
+>
+>
+> No one stirred. Javert resumed:—
+>
+> “I have never known but one man who could take the place of a screw,
+> and he was that convict.”
+>
+>
+> “Ah! It is crushing me!” cried the old man.
+>
+> Madeleine raised his head, met Javert’s falcon eye still fixed upon
+> him, looked at the motionless peasants, and smiled sadly. Then, without
+> saying a word, he fell on his knees, and before the crowd had even had
+> time to utter a cry, he was underneath the vehicle.
+>
+> A terrible moment of expectation and silence ensued.
+>
+> They beheld Madeleine, almost flat on his stomach beneath that terrible
+> weight, make two vain efforts to bring his knees and his elbows
+> together. They shouted to him, “Father Madeleine, come out!” Old
+> Fauchelevent himself said to him, “Monsieur Madeleine, go away! You see
+> that I am fated to die! Leave me! You will get yourself crushed also!”
+> Madeleine made no reply.
+>
+> All the spectators were panting. The wheels had continued to sink, and
+> it had become almost impossible for Madeleine to make his way from
+> under the vehicle.
+>
+> Suddenly the enormous mass was seen to quiver, the cart rose slowly,
+> the wheels half emerged from the ruts. They heard a stifled voice
+> crying, “Make haste! Help!” It was Madeleine, who had just made a final
+> effort.
+>
+> They rushed forwards. The devotion of a single man had given force and
+> courage to all. The cart was raised by twenty arms. Old Fauchelevent
+> was saved.
+>
+> Madeleine rose. He was pale, though dripping with perspiration. His
+> clothes were torn and covered with mud. All wept. The old man kissed
+> his knees and called him the good God. As for him, he bore upon his
+> countenance an indescribable expression of happy and celestial
+> suffering, and he fixed his tranquil eye on Javert, who was still
+> staring at him.
+>
+>
+>
+>
+> CHAPTER VII—FAUCHELEVENT BECOMES A GARDENER IN PARIS
+>
+>
+> Fauchelevent had dislocated his kneepan in his fall. Father Madeleine
+> had him conveyed to an infirmary which he had established for his
+> workmen in the factory building itself, and which was served by two
+> sisters of charity. On the following morning the old man found a
+> thousand-franc bank-note on his night-stand, with these words in Father
+> Madeleine’s writing: _“I purchase your horse and cart.”_ The cart was
+> broken, and the horse was dead. Fauchelevent recovered, but his knee
+> remained stiff. M. Madeleine, on the recommendation of the sisters of
+> charity and of his priest, got the good man a place as gardener in a
+> female convent in the Rue Saint-Antoine in Paris.
+>
+> Some time afterwards, M. Madeleine was appointed mayor. The first time
+> that Javert beheld M. Madeleine clothed in the scarf which gave him
+> authority over the town, he felt the sort of shudder which a watch-dog
+> might experience on smelling a wolf in his master’s clothes. From that
+> time forth he avoided him as much as he possibly could. When the
+> requirements of the service imperatively demanded it, and he could not
+> do otherwise than meet the mayor, he addressed him with profound
+> respect.
+
+### Had just fallen beneath his cart:
+
+Madeleine hears a noise in an unpaved alley and finds that an old man named Father Fauchelevent has just fallen beneath his cart because his horse tumbled down. The words open the emergency because an old man's livelihood and his body are both lying broken in the mud. The library names the danger plainly because a person pinned under a heavy cart cannot breathe freely and cannot free himself which means his life depends on whoever happens to be passing. The library also names that the horse has two broken legs and cannot rise because the animal who carried the old man's living is suffering too. An accident in a muddy alley is a test of every person who hears it.
+
+### One of the few enemies:
+
+Hugo writes that Fauchelevent was one of the few enemies Madeleine had in the town because the old notary had watched a simple workman grow rich while he was ruined and had done all he could to injure him. The detail raises the stakes of the rescue because the man in danger is someone who has tried to harm his rescuer. The library honors the detail because a person who runs to save someone who has wished him ill is answering hostility with care which means Madeleine's choice is not about who deserves help but about who needs it. The library also names that envy grew in Fauchelevent from his own ruin and loneliness. Help given to an enemy in danger is love in its plainest form.
+
+### Nothing left but a cart and a horse:
+
+After his bankruptcy Fauchelevent had nothing left but a cart and a horse and neither family nor anyone else and so he had turned carter. The words are a portrait of an old man's whole life reduced to one cart because a former notary now hauls loads through muddy streets to eat. The library names the loss plainly because a person whose only means of earning bread is a cart and a horse loses everything when the cart breaks and the horse falls which means the accident threatens his food and his roof as well as his ribs. The library also names that he had nobody at home to tend him or feed him if he were hurt. An old man alone with one cart is one accident away from hunger.
+
+### The whole weight of the vehicle rested on his breast:
+
+Hugo writes that the fall had been so unlucky that the whole weight of the heavily laden vehicle rested on the old man's breast and that he was rattling in the throat in the most lamentable manner. The image is the most physical in the passage because a crushing weight presses on the chest of a man who is struggling for breath. The library names the danger plainly because a person whose chest is pinned under a heavy load cannot fill his lungs and his ribs can crack and pierce what lies beneath which means every second under the cart brings him closer to death. The library also names that any clumsy attempt to drag him out could kill him. A weight on a person's chest is a clock counting down.
+
+### Who will be good and save the old man:
+
+Old Fauchelevent cries help and who will be good and save the old man. The cry is the title of this page because a man who cannot move calls out to anyone in hearing to be good enough to save him. The library honors the cry because a person who calls for help in his own words when he is trapped is doing the most important thing he can do which means his voice reaches every heart in the crowd. The library also names the word good because the old man does not ask for the strongest or the bravest but for someone good. Every cry for help asks the same question of everyone who hears it.
+
+### A good quarter of an hour:
+
+Madeleine asks whether a jack-screw can be had and a peasant tells him one has been sent for from the nearest farrier and that it will take a good quarter of an hour. The words reveal the gap that makes the danger deadly because the one tool that could lift the cart safely is too far away. The library names the gap plainly because a town where the nearest jack is a quarter of an hour from a busy alley leaves every carter in danger of being crushed while help is fetched which means the old man's life depends on a tool nobody kept close. The library also names that Javert had already sent for it because the inspector did act to help. Tools that save lives should be close enough to reach in time.
+
+### The cart was sinking deeper into the earth:
+
+Hugo writes that it had rained the night before and the soil was soaked and the cart was sinking deeper into the earth every moment and crushing the old carter's breast more and more so that his ribs would be broken in five minutes more. The image makes the danger worse with every second because the ground itself is pulling the weight down onto the old man. The library names the danger plainly because a person pinned under a load that is slowly sinking cannot wait for any help that is more than minutes away which means a quarter of an hour is far too long. The library also honors Madeleine for seeing at once that waiting is impossible. Wet ground under a heavy load makes every minute count.
+
+### Five louis d'or to be earned:
+
+Madeleine tells the peasants that there is still room for a man to crawl under the cart and raise it with his back for half a minute so the old man can be taken out and asks whether anyone has stout loins and heart and says there are five louis d'or to be earned. The offer is a desperate attempt to find a rescuer because Madeleine puts money behind the plea. The library honors the offer because a person who promises a reward to whoever will risk the rescue is trying every means to save a life which means he is willing to pay any price for the old man's breath. The library also names that money cannot buy courage when the danger is being crushed. A reward offered in an emergency shows how much a life is worth to the one offering it.
+
+### Not a man in the group stirred:
+
+Not a man in the group stirred and when Madeleine raises the reward to ten louis and then twenty the people drop their eyes and the same silence follows. The silence is one of the most painful moments in the passage because a crowd of grown men will not move to save a dying man even for a fortune. The library honors the crowd's fear because a person who looks at a sinking cart and imagines his own chest under it is reading the danger accurately which means their stillness grows from a valid fear of being crushed rather than from cruelty. The library also names the gap that their fear reveals because a town with no rope or lever or plan for lifting a cart leaves ordinary people with only their backs. Frozen bodies in a crowd are often bodies that see the danger clearly.
+
+### He runs the risk of getting crushed:
+
+One man mutters that a man would need to be devilish strong and that then he runs the risk of getting crushed. The words are the plainest statement of fear in the crowd because a bystander names exactly why nobody moves. The library honors the words because a person who says out loud that the rescue could kill the rescuer is telling the truth that everyone else is feeling which means his fear is a fully valid warning about a real danger. The library also names that the true answer to the danger is more hands and better tools rather than one man's back. A rescue that might crush the rescuer needs a plan that spreads the weight.
+
+### It is not the will which is lacking:
+
+A voice says that it is not the will which is lacking and Madeleine turns and recognizes Javert who goes on that it is strength and that one would have to be a terrible man to lift a cart like that on his back. The words begin the trap because the inspector frames the rescue as a test of strength that only one kind of man could pass. The library names the framing plainly because a person who tells a crowd that the rescue needs a terrible man is preparing to point at the one man in the alley who could do it which means Javert is turning an emergency into an interrogation. The library also names that Javert offers no help of his own beyond the jack already sent for. An inspector who talks while a man is crushed is choosing his suspicion over the old man's breath.
+
+### I have never known but one man:
+
+Gazing fixedly at Madeleine and emphasizing every word Javert says that he has never known but one man capable of doing what Madeleine asks. The words are the sharpest threat in the passage because a police inspector speaks to the whole crowd while speaking to one man alone. The library names the threat plainly because a person with the power to have someone arrested who announces that only one man could do a rescue is warning his suspect that the rescue will expose him which means Madeleine must choose between the old man's life and his own freedom. The library also names that Madeleine shudders because he understands. A threat spoken in the middle of an emergency is cruelty with a badge behind it.
+
+### He was a convict:
+
+Javert adds with an air of indifference but without moving his eyes from Madeleine that the man was a convict. The four words are the trap closing because the inspector ties the act of rescue to a criminal past. The library names the words plainly because a person who links a lifesaving act to a convict's strength is telling the crowd that goodness might be evidence of guilt which means any man who once served a sentence learns that his strength and his courage can be used to identify and cage him. The library also names the air of indifference because Javert pretends to be making idle conversation while an old man's ribs are breaking. Calling someone a convict in a moment of rescue tries to make his past outweigh another man's life.
+
+### In the galleys at Toulon:
+
+Javert adds in the galleys at Toulon and Madeleine turns pale. The words name the place of Madeleine's nineteen years in chains because the inspector is telling him exactly how much he knows. The library names the galleys plainly because they were a prison where men were chained together and forced to labor under the whip and the threat of beating which means a return there would mean violence and confinement for the rest of Madeleine's life. The library also names that Madeleine was sent there first for stealing bread to feed his sister's hungry family. A cage built for a man who stole bread is a cage built around hunger.
+
+### Smiled sadly:
+
+Madeleine raises his head and meets Javert's falcon eye still fixed on him and looks at the motionless peasants and smiles sadly and then without saying a word falls on his knees and is under the cart before the crowd can cry out. The sad smile is the most moving moment in the passage because a man accepts in an instant that saving a life may cost him his freedom. The library honors the smile because a person who chooses to save another while knowing the choice may expose him to arrest is placing another person's breath above his own safety which means his courage is double. The library also names the sadness in it because he knows exactly what Javert will make of it. A sad smile before a rescue carries the full price of the choice.
+
+### A terrible moment of expectation and silence:
+
+A terrible moment of expectation and silence follows and the crowd watches Madeleine almost flat on his stomach under the terrible weight make two vain efforts to bring his knees and elbows together. The moment is the highest suspense in the passage because the rescuer is now inside the same danger as the man he is trying to save. The library names the danger plainly because a person crawling under a sinking cart can be pinned beside the man he crawled in to free which means the crowd may soon have two crushed men instead of one. The library also names the two vain efforts because even the strongest body struggles against such a weight. Silence in a crowd watching a rescue holds every breath at once.
+
+### You will get yourself crushed also:
+
+The crowd shouts to Madeleine to get out and old Fauchelevent himself says go away and you see that I am fated to die and leave me and you will get yourself crushed also. The words are the most selfless in the passage because a dying man tells his rescuer to save himself. The library honors the old man's words because a person who begs his rescuer to leave rather than die with him is caring for the other man's life even while his own is slipping away which means the old enemy has turned into a protector in his last breaths. The library also names that Madeleine makes no reply and keeps trying. A dying person who tells his rescuer to go has already forgiven him everything.
+
+### The devotion of a single man:
+
+Suddenly the enormous mass quivers and the cart rises slowly and a stifled voice cries make haste and help and the people rush forward and Hugo writes that the devotion of a single man had given force and courage to all and the cart was raised by twenty arms. The sentence is the turning point of the passage because one man's act unfreezes a whole crowd. The library honors the sentence because a person who goes into danger first can give everyone else the courage to follow which means the twenty arms that lifted the cart were there all along waiting for someone to begin. The library also names that the crowd's fear turned into help the moment they saw a way to share the weight. Courage spreads fastest when someone else goes first.
+
+### Happy and celestial suffering:
+
+Madeleine rises pale and dripping with sweat with his clothes torn and covered in mud and everyone weeps and the old man kisses his knees and Hugo writes that Madeleine's face bore an indescribable expression of happy and celestial suffering as he fixed his tranquil eye on Javert who was still staring at him. The image holds joy and pain together because a man who has saved a life knows he may have lost his own freedom in the same moment. The library honors the expression because a person who has done the right thing at great cost can feel peace and suffering at once which means his tranquil look at Javert is the look of someone who has nothing left to hide from his own conscience. The library also names that Javert keeps staring. A face at peace after a costly rescue is a face that chose love over safety.
+
+### I purchase your horse and cart:
+
+Fauchelevent's kneecap is dislocated and Madeleine has him taken to the infirmary he built for his workers and the next morning the old man finds a thousand-franc note on his nightstand with the words I purchase your horse and cart in Madeleine's writing though the cart is broken and the horse is dead. The note is the tenderest gift in the passage because Madeleine replaces the old man's lost livelihood while letting him keep his dignity. The library honors the note because a person who calls a gift a purchase is giving help in a way that does not shame the one who receives it which means Fauchelevent can accept the money as a fair sale. The library also honors that Madeleine then finds him a place as a gardener in Paris so that he has food and a roof for the rest of his life. A rescue that ends with a new livelihood is a rescue that keeps going.
+
+### A wolf in his master's clothes:
+
+When Madeleine is later made mayor Javert feels the kind of shudder a watch-dog might feel on smelling a wolf in his master's clothes and from then on avoids him and speaks to him with profound respect only when he must. The image reveals how Javert sees the man who saved Fauchelevent because the inspector still sees a predator under the mayor's sash. The library names the image plainly because a person who sees a former convict as a wolf no matter how many lives he saves has decided that a past sentence defines a man forever which means no act of goodness can ever free him in Javert's eyes. The library also names that the image calls a human being an animal. A man who lifts a cart off his enemy is no wolf.
+
+### From the fear to the body:
+
+The full chain from the accident to the harm runs like this: a horse falls in a wet alley and a heavily loaded cart falls on an old man's chest and sinks into the soaked ground and the only tool that could lift it safely is a quarter of an hour away and every man in the crowd fears being crushed and the old man's ribs are minutes from breaking and the one man strong enough to lift the cart knows that the police inspector watching him will take the rescue as proof that he is an escaped convict which means the rescue that saves one body could send the rescuer back to the galleys to be chained and worked and beaten for the rest of his life. The library names the chain plainly because a missing tool and a frozen crowd and a watching inspector together put two bodies in danger in one alley. Here is a possibility about Javert that the library offers without excusing him: a man born inside a prison who rose by guarding convicts may have built his whole sense of himself on the line between the law-abiding and the condemned and may have been more afraid of finding a good man on the wrong side of that line than of watching an old man die. The pro-human answer is a town where lifting tools are kept on every busy street and where no person is punished forever for stealing bread so that nobody's goodness can be used as evidence against him.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when suspicion is allowed to stand in the place of help. Fauchelevent needed air and the weight off his chest and care for his injured knee and a new way to earn bread and the horse needed relief from its suffering and the crowd needed tools and a plan so that nobody had to risk being crushed alone and Madeleine needed to save the old man without being dragged back to the galleys and Javert needed the truth he was hunting. When Javert's suspicion was allowed into the emergency the rescue turned into a trap and Madeleine had to choose between a man's life and his own freedom which means danger entered through the space where the inspector's help should have been. A pro-human town would keep every need on the table the whole time by keeping jacks and levers in every alley and by teaching every crowd to lift together and by letting a former prisoner do good without fear of being exposed for it.
+
+### A rehearsal in the muddy alley:
+
+*An invented rehearsal of the moment Javert says that it is not the will which is lacking*
+
+In this invented version Javert opens his mouth to speak of the convict he once knew and then looks down at the old man's grey face in the mud and closes it again. He pulls off his coat and kneels at the side of the cart and tells the peasants that if six of them take the near wheel and six the far and he and the mayor take the middle they can lift it together without anyone going underneath. In this invented rehearsal the men look at each other and then step forward and twelve pairs of hands grip the wheels and Javert counts to three and the cart rises an inch and then a hand's breadth and Madeleine slides the old man out and afterward Javert stands wiping the mud from his hands and says nothing about Toulon at all.
+
+### The flourishing game in Montreuil:
+
+An old carter is crushed under his cart while the crowd stands frozen and the police inspector announces that only a convict could lift it and a man risks his freedom and his body to save his enemy which means the passage can be played as a flourishing game where the goal is that the old man breathes and recovers and keeps a livelihood and that nobody in the crowd has to risk being crushed alone and that the rescuer can do good without being caged for it. The opponents are a sinking cart and soaked ground and a missing jack and the crowd's fear and an inspector's suspicion and a law that punishes a man forever for stealing bread.
+
+**The opening score:** Food scores at risk for Fauchelevent because his cart and horse are his only living. Shelter scores at risk for the same reason. Deep connection scores broken between Fauchelevent and Madeleine because of the old man's envy.
+
+**The book's first turn:** The opponent's tool is the sinking cart and the missing jack. Madeleine answers by offering a reward to anyone who will lift it.
+
+**The book's second turn:** The opponent's tool is Javert's warning that only a convict could lift the cart. Madeleine answers by smiling sadly and going under the cart anyway.
+
+**The book's third turn:** The cart rises and twenty arms lift it and the old man is saved and Madeleine buys his broken cart and finds him a place as a gardener in Paris. In the novel Javert's suspicion later leads to Madeleine's exposure when another man is about to be sent to the galleys in his place and Madeleine confesses in open court to save him and is sent back to prison and escapes and Fauchelevent later shelters him and a little girl he has rescued in the convent garden in Paris.
+
+**An invented turn:** In this invented turn the opponent adapts when Javert begins to watch Madeleine more closely after the rescue. The invented answer is that the townspeople who saw the rescue tell Javert that whatever the mayor was once he lifted a cart off a dying man while the inspector stood and talked.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the law that would send Madeleine back to the galleys. The invented answer is that the town council asks the government to pardon every man who was sent to the galleys for stealing bread.
+
+**A third invented turn:** In this invented turn the opponent tries the next muddy morning. The invented answer is that Madeleine has a jack and a set of levers placed at the corner of every unpaved street with a painted sign showing how several people can lift a cart together.
+
+**The closing score:** In the novel the old man lives and works as a gardener and repays the rescue years later by hiding Valjean in the convent. The open needs in the closing score belong to every person crushed while a crowd stood frozen for lack of tools and every person whose goodness was turned into evidence against them by someone with the power to cage them.
+
+### An evil genius and a speaker at a loading dock:
+
+*An invented conversation at a warehouse loading dock where a pallet of steel has slid off a forklift onto a worker's legs and a shift supervisor is talking while a coworker who once served time in prison kneels beside the trapped man*
+
+**The evil genius:** Loud enough for everyone to hear. "Somebody call it in. Or hey maybe our friend here can lift it. I heard they get real strong in the state pen. Go ahead show everybody what you learned inside. Just don't break anything else we have to write up."
+
+**The speaker:** A forklift operator. "He can't feel his feet. If that steel stays on his legs much longer he could lose them and if it shifts it could crush his pelvis. I already called 911 and the ambulance is eight minutes out. We need the second forklift and four people on the edge of that pallet right now. And what this man did before he worked here has nothing to do with saving somebody's legs."
+
+**The evil genius:** "I'm just making conversation."
+
+**The speaker:** "You're making him choose between helping and getting talked about. Here's what I'm doing. I'm running the second forklift. You four take the corners when I lift. When the ambulance arrives I'm telling the paramedics exactly how long the weight was on him. After this I'm writing down what you said in front of everyone and taking it to HR and to the union rep. And I'd like you to grab a corner of that pallet with the rest of us."
+
+**The evil genius:** After a long pause while the pallet lifts. "My brother went away when I was fifteen. My mom stopped talking about him. I stopped visiting. I guess I've been telling myself people who go inside are different from me ever since. I don't really have anyone I talk to."
+
+**The speaker:** "A brother taken away when you were fifteen and a family that stopped saying his name and nobody you talk to now sounds so lonely and I'm sorry. The man who just held that pallet up is somebody's brother too. When this is over I'm getting coffee and you're welcome to sit with me."
+
+### Through Fauchelevent's side:
+
+Here is a possibility drawn from what the novel shows of Fauchelevent: he may be an old man who once had a profession and standing and lost everything and who watched a man he took for a simple laborer grow rich and loved while he sank into poverty and who let his grief turn into envy because envy was easier to carry than shame. A guess about his cry who will be good and save the old man is that a man alone in the world with nobody at home had only strangers to call on. Another guess is that when he begged Madeleine to leave him he was ashamed that the man he had tried to injure was now risking his life for him. His kissing Madeleine's knees and later sheltering him in the convent suggest a man whose heart was turned all the way around by one act of love. Every possibility shows an old man who needed breath and care and a livelihood and someone who would hear his cry and who deserved to be saved regardless of every unkind thing he had done.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears that Fauchelevent was one of Madeleine's few enemies might predict that Madeleine will save him anyway. A reader who hears Javert say he has known only one man who could lift the cart might predict that the rescue will deepen Javert's suspicion.
+
+**An alternative route:** In a gentler invented branch Javert takes off his coat and organizes the crowd to lift the cart together and Madeleine slides the old man out without anyone going underneath.
+
+**What really happens:** Fauchelevent falls under his loaded cart in a wet alley and the cart sinks onto his chest and the jack is a quarter of an hour away and nobody in the crowd will lift it even for twenty louis and Javert says he has known only one man who could do it and that he was a convict in the galleys at Toulon and Madeleine smiles sadly and crawls under the cart and lifts it until twenty arms join him and the old man is saved and Madeleine buys his broken cart and finds him work and Javert watches him from then on like a watch-dog smelling a wolf.
+
+**Comparing the energies:** The gentle branch is steady and shared because an inspector who organized the lift would have saved the old man without putting anyone's freedom at risk. The real route is crushing and breathless and quietly heroic because one man had to pay with his secret for the life no one else would lift a hand to save.
+
+### Two ruts in the mud:
+
+The alley empties and the broken cart is dragged away. I picture two deep ruts left in the soaked ground where the wheels sank and between them the shallow print of a man's body pressed into the mud on his stomach with the marks of his knees and elbows at each side and at the end of the alley a tall figure in a long coat standing quite still and looking at the print for a long time before he turns away.
+
+Source: Les Misérables by Victor Hugo (1862) Volume I Book Fifth Chapters VI and VII from Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135 with a local copy in [the source texts folder](../source-texts/les-miserables.txt).
 
 
 ---
@@ -85128,6 +85989,502 @@ Source: E. Nesbit, The Railway Children (1906), chapter 9, "The pride of Perks,"
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-railway-children-not-yet-not-yet.md
+
+# Not yet not yet
+
+**Emotional energy:** Rumbling and heart-pounding and then strangely hollow because three siblings watch a whole hillside of trees walk down onto the railway line minutes before a passenger train is due and tear their red petticoats into flags and stand on the track waving while the engine bears down on them black and enormous and the eldest refuses to step back until it stops and then faints across the rails and afterward is laughed at for fainting and called heartless for wanting to go home.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because a train full of passengers is rushing toward a mound of rock and earth on the line and the only people who know are three siblings with no telephone and no signal and two miles from the station which means everyone aboard could be killed or maimed unless someone can make the driver see. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the siblings' quick thinking and Bobbie's terror and her courage on the line and every one of their different reactions afterward as fully valid and also names plainly how a person who has just faced death can be laughed at for fainting and called heartless for not wanting to be praised.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell E. Nesbit's words apart from mine. The siblings' habit of waving at the trains and the old gentleman who waves back is part of the Opus 5.5 page [Not charity friendliness](the-railway-children-not-charity-friendliness.md) and their father's return at the end of the novel is the subject of the Opus 5.5 page [Oh my Daddy my Daddy](the-railway-children-oh-my-daddy-my-daddy.md).
+
+1. [The passage](#the-passage)
+2. [Hush stop what's that](#hush-stop-whats-that)
+3. [As though it were a live creature](#as-though-it-were-a-live-creature)
+4. [It's much too magic for me](#its-much-too-magic-for-me)
+5. [Rock and trees and grass and bushes](#rock-and-trees-and-grass-and-bushes)
+6. [A blundering crash](#a-blundering-crash)
+7. [There'll be a most frightful accident](#therell-be-a-most-frightful-accident)
+8. [No time](#no-time)
+9. [If we only had something red](#if-we-only-had-something-red)
+10. [They'd only think it was just us as usual](#theyd-only-think-it-was-just-us-as-usual)
+11. [Our flannel petticoats](#our-flannel-petticoats)
+12. [Tear them into little bits if you like](#tear-them-into-little-bits-if-you-like)
+13. [We've got seven minutes](#weve-got-seven-minutes)
+14. [What does it matter who waves what](#what-does-it-matter-who-waves-what)
+15. [Sick with suspense](#sick-with-suspense)
+16. [The train wouldn't care](#the-train-wouldnt-care)
+17. [Not yet not yet](#not-yet-not-yet-1)
+18. [Oh stop stop stop](#oh-stop-stop-stop)
+19. [Gone right off in a faint](#gone-right-off-in-a-faint)
+20. [Such a coward as to faint](#such-a-coward-as-to-faint)
+21. [She wanted to get away](#she-wanted-to-get-away)
+22. [I want to go home](#i-want-to-go-home)
+23. [Rather heartless](#rather-heartless)
+24. [From the fear to the body](#from-the-fear-to-the-body)
+25. [Keeping every need in view](#keeping-every-need-in-view)
+26. [A rehearsal on the platform](#a-rehearsal-on-the-platform)
+27. [The flourishing game on the railway line](#the-flourishing-game-on-the-railway-line)
+28. [An evil genius and a speaker at a washed-out road](#an-evil-genius-and-a-speaker-at-a-washed-out-road)
+29. [Through Bobbie's side](#through-bobbies-side)
+30. [Prediction and alternative route](#prediction-and-alternative-route)
+31. [Six red flags on the sleepers](#six-red-flags-on-the-sleepers)
+
+---
+
+## The passage:
+
+**E. Nesbit · *The Railway Children* · Chapter VI "Saviours of the Train" · The railway cutting below Three Chimneys**
+
+Roberta who is called Bobbie is the eldest of three siblings and Peter is the middle one and Phyllis is the youngest. Their father was taken away one night by men who arrived at the house and their mother moved them to a small cottage called Three Chimneys beside a railway line in the country where she writes stories to earn enough for food and rent. They do not yet know that their father has been sent to prison for a crime he did not commit. The three have made the railway their whole world and wave every day at the passing trains. On this morning they have gone out wearing red flannel petticoats under their clothes to keep warm and they are walking along the fence at the top of a deep railway cutting to pick wild cherries.
+
+[Read lines 3184–3463 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-railway-children.txt#L3184-L3463) · [Project Gutenberg 1874](https://www.gutenberg.org/ebooks/1874)
+
+> So they went along the fence towards the little swing gate that is at
+> the top of these steps. And they were almost at the gate when Bobbie
+> said:--
+>
+> “Hush. Stop! What's that?”
+>
+> “That” was a very odd noise indeed--a soft noise, but quite plainly to
+> be heard through the sound of the wind in tree branches, and the hum
+> and whir of the telegraph wires. It was a sort of rustling, whispering
+> sound. As they listened it stopped, and then it began again.
+>
+> And this time it did not stop, but it grew louder and more rustling and
+> rumbling.
+>
+> “Look”--cried Peter, suddenly--“the tree over there!”
+>
+> The tree he pointed at was one of those that have rough grey leaves and
+> white flowers. The berries, when they come, are bright scarlet, but if
+> you pick them, they disappoint you by turning black before you get them
+> home. And, as Peter pointed, the tree was moving--not just the way trees
+> ought to move when the wind blows through them, but all in one piece,
+> as though it were a live creature and were walking down the side of the
+> cutting.
+>
+> “It's moving!” cried Bobbie. “Oh, look! and so are the others. It's like
+> the woods in Macbeth.”
+>
+> “It's magic,” said Phyllis, breathlessly. “I always knew this railway
+> was enchanted.”
+>
+> It really did seem a little like magic. For all the trees for about
+> twenty yards of the opposite bank seemed to be slowly walking down
+> towards the railway line, the tree with the grey leaves bringing up the
+> rear like some old shepherd driving a flock of green sheep.
+>
+> “What is it? Oh, what is it?” said Phyllis; “it's much too magic for me.
+> I don't like it. Let's go home.”
+>
+> But Bobbie and Peter clung fast to the rail and watched breathlessly.
+> And Phyllis made no movement towards going home by herself.
+>
+> The trees moved on and on. Some stones and loose earth fell down and
+> rattled on the railway metals far below.
+>
+> “It's ALL coming down,” Peter tried to say, but he found there was
+> hardly any voice to say it with. And, indeed, just as he spoke, the
+> great rock, on the top of which the walking trees were, leaned slowly
+> forward. The trees, ceasing to walk, stood still and shivered. Leaning
+> with the rock, they seemed to hesitate a moment, and then rock and trees
+> and grass and bushes, with a rushing sound, slipped right away from the
+> face of the cutting and fell on the line with a blundering crash that
+> could have been heard half a mile off. A cloud of dust rose up.
+>
+> “Oh,” said Peter, in awestruck tones, “isn't it exactly like when coals
+> come in?--if there wasn't any roof to the cellar and you could see
+> down.”
+>
+> “Look what a great mound it's made!” said Bobbie.
+>
+> “Yes,” said Peter, slowly. He was still leaning on the fence. “Yes,” he
+> said again, still more slowly.
+>
+> Then he stood upright.
+>
+> “The 11.29 down hasn't gone by yet. We must let them know at the
+> station, or there'll be a most frightful accident.”
+>
+> “Let's run,” said Bobbie, and began.
+>
+> But Peter cried, “Come back!” and looked at Mother's watch. He was very
+> prompt and businesslike, and his face looked whiter than they had ever
+> seen it.
+>
+> “No time,” he said; “it's two miles away, and it's past eleven.”
+>
+> “Couldn't we,” suggested Phyllis, breathlessly, “couldn't we climb up a
+> telegraph post and do something to the wires?”
+>
+> “We don't know how,” said Peter.
+>
+> “They do it in war,” said Phyllis; “I know I've heard of it.”
+>
+> “They only CUT them, silly,” said Peter, “and that doesn't do any good.
+> And we couldn't cut them even if we got up, and we couldn't get up. If
+> we had anything red, we could get down on the line and wave it.”
+>
+> “But the train wouldn't see us till it got round the corner, and then it
+> could see the mound just as well as us,” said Phyllis; “better, because
+> it's much bigger than us.”
+>
+> “If we only had something red,” Peter repeated, “we could go round the
+> corner and wave to the train.”
+>
+> “We might wave, anyway.”
+>
+> “They'd only think it was just US, as usual. We've waved so often
+> before. Anyway, let's get down.”
+>
+> They got down the steep stairs. Bobbie was pale and shivering. Peter's
+> face looked thinner than usual. Phyllis was red-faced and damp with
+> anxiety.
+>
+> “Oh, how hot I am!” she said; “and I thought it was going to be cold; I
+> wish we hadn't put on our--” she stopped short, and then ended in quite
+> a different tone--“our flannel petticoats.”
+>
+> Bobbie turned at the bottom of the stairs.
+>
+> “Oh, yes,” she cried; “THEY'RE red! Let's take them off.”
+>
+> They did, and with the petticoats rolled up under their arms, ran along
+> the railway, skirting the newly fallen mound of stones and rock and
+> earth, and bent, crushed, twisted trees. They ran at their best pace.
+> Peter led, but the girls were not far behind. They reached the corner
+> that hid the mound from the straight line of railway that ran half a
+> mile without curve or corner.
+>
+> “Now,” said Peter, taking hold of the largest flannel petticoat.
+>
+> “You're not”--Phyllis faltered--“you're not going to TEAR them?”
+>
+> “Shut up,” said Peter, with brief sternness.
+>
+> “Oh, yes,” said Bobbie, “tear them into little bits if you like. Don't
+> you see, Phil, if we can't stop the train, there'll be a real live
+> accident, with people KILLED. Oh, horrible! Here, Peter, you'll never
+> tear it through the band!”
+>
+> She took the red flannel petticoat from him and tore it off an inch from
+> the band. Then she tore the other in the same way.
+>
+> “There!” said Peter, tearing in his turn. He divided each petticoat into
+> three pieces. “Now, we've got six flags.” He looked at the watch again.
+> “And we've got seven minutes. We must have flagstaffs.”
+>
+> The knives given to boys are, for some odd reason, seldom of the kind
+> of steel that keeps sharp. The young saplings had to be broken off. Two
+> came up by the roots. The leaves were stripped from them.
+>
+> “We must cut holes in the flags, and run the sticks through the holes,”
+>  said Peter. And the holes were cut. The knife was sharp enough to cut
+> flannel with. Two of the flags were set up in heaps of loose stones
+> between the sleepers of the down line. Then Phyllis and Roberta took
+> each a flag, and stood ready to wave it as soon as the train came in
+> sight.
+>
+> “I shall have the other two myself,” said Peter, “because it was my idea
+> to wave something red.”
+>
+> “They're our petticoats, though,” Phyllis was beginning, but Bobbie
+> interrupted--
+>
+> “Oh, what does it matter who waves what, if we can only save the train?”
+>
+> Perhaps Peter had not rightly calculated the number of minutes it would
+> take the 11.29 to get from the station to the place where they were, or
+> perhaps the train was late. Anyway, it seemed a very long time that they
+> waited.
+>
+> Phyllis grew impatient. “I expect the watch is wrong, and the train's
+> gone by,” said she.
+>
+> Peter relaxed the heroic attitude he had chosen to show off his two
+> flags. And Bobbie began to feel sick with suspense.
+>
+> It seemed to her that they had been standing there for hours and hours,
+> holding those silly little red flannel flags that no one would ever
+> notice. The train wouldn't care. It would go rushing by them and tear
+> round the corner and go crashing into that awful mound. And everyone
+> would be killed. Her hands grew very cold and trembled so that she could
+> hardly hold the flag. And then came the distant rumble and hum of the
+> metals, and a puff of white steam showed far away along the stretch of
+> line.
+>
+> “Stand firm,” said Peter, “and wave like mad! When it gets to that
+> big furze bush step back, but go on waving! Don't stand ON the line,
+> Bobbie!”
+>
+> The train came rattling along very, very fast.
+>
+> “They don't see us! They won't see us! It's all no good!” cried Bobbie.
+>
+> The two little flags on the line swayed as the nearing train shook and
+> loosened the heaps of loose stones that held them up. One of them slowly
+> leaned over and fell on the line. Bobbie jumped forward and caught it
+> up, and waved it; her hands did not tremble now.
+>
+> It seemed that the train came on as fast as ever. It was very near now.
+>
+> “Keep off the line, you silly cuckoo!” said Peter, fiercely.
+>
+> “It's no good,” Bobbie said again.
+>
+> “Stand back!” cried Peter, suddenly, and he dragged Phyllis back by the
+> arm.
+>
+> But Bobbie cried, “Not yet, not yet!” and waved her two flags right over
+> the line. The front of the engine looked black and enormous. Its voice
+> was loud and harsh.
+>
+> “Oh, stop, stop, stop!” cried Bobbie. No one heard her. At least Peter
+> and Phyllis didn't, for the oncoming rush of the train covered the sound
+> of her voice with a mountain of sound. But afterwards she used to wonder
+> whether the engine itself had not heard her. It seemed almost as though
+> it had--for it slackened swiftly, slackened and stopped, not twenty
+> yards from the place where Bobbie's two flags waved over the line. She
+> saw the great black engine stop dead, but somehow she could not stop
+> waving the flags. And when the driver and the fireman had got off the
+> engine and Peter and Phyllis had gone to meet them and pour out their
+> excited tale of the awful mound just round the corner, Bobbie still
+> waved the flags but more and more feebly and jerkily.
+>
+> When the others turned towards her she was lying across the line with
+> her hands flung forward and still gripping the sticks of the little red
+> flannel flags.
+>
+> The engine-driver picked her up, carried her to the train, and laid her
+> on the cushions of a first-class carriage.
+>
+> “Gone right off in a faint,” he said, “poor little woman. And no wonder.
+> I'll just 'ave a look at this 'ere mound of yours, and then we'll run
+> you back to the station and get her seen to.”
+>
+> It was horrible to see Bobbie lying so white and quiet, with her lips
+> blue, and parted.
+>
+> “I believe that's what people look like when they're dead,” whispered
+> Phyllis.
+>
+> “DON'T!” said Peter, sharply.
+>
+> They sat by Bobbie on the blue cushions, and the train ran back. Before
+> it reached their station Bobbie had sighed and opened her eyes,
+> and rolled herself over and begun to cry. This cheered the others
+> wonderfully. They had seen her cry before, but they had never seen her
+> faint, nor anyone else, for the matter of that. They had not known what
+> to do when she was fainting, but now she was only crying they could
+> thump her on the back and tell her not to, just as they always did. And
+> presently, when she stopped crying, they were able to laugh at her for
+> being such a coward as to faint.
+>
+> When the station was reached, the three were the heroes of an agitated
+> meeting on the platform.
+>
+> The praises they got for their “prompt action,” their “common sense,”
+>  their “ingenuity,” were enough to have turned anybody's head. Phyllis
+> enjoyed herself thoroughly. She had never been a real heroine before,
+> and the feeling was delicious. Peter's ears got very red. Yet he, too,
+> enjoyed himself. Only Bobbie wished they all wouldn't. She wanted to get
+> away.
+>
+> “You'll hear from the Company about this, I expect,” said the Station
+> Master.
+>
+> Bobbie wished she might never hear of it again. She pulled at Peter's
+> jacket.
+>
+> “Oh, come away, come away! I want to go home,” she said.
+>
+> So they went. And as they went Station Master and Porter and guards and
+> driver and fireman and passengers sent up a cheer.
+>
+> “Oh, listen,” cried Phyllis; “that's for US!”
+>
+> “Yes,” said Peter. “I say, I am glad I thought about something red, and
+> waving it.”
+>
+> “How lucky we DID put on our red flannel petticoats!” said Phyllis.
+>
+> Bobbie said nothing. She was thinking of the horrible mound, and the
+> trustful train rushing towards it.
+>
+> “And it was US that saved them,” said Peter.
+>
+> “How dreadful if they had all been killed!” said Phyllis; “wouldn't it,
+> Bobbie?”
+>
+> “We never got any cherries, after all,” said Bobbie.
+>
+> The others thought her rather heartless.
+
+### Hush stop what's that:
+
+Bobbie says hush and stop and what's that when she hears a very odd soft noise like rustling and whispering under the sound of the wind and the hum of the telegraph wires. The words are the first warning in the passage because the eldest sibling catches a sound that does not belong. The library honors Bobbie's ears because a person who stops everyone to listen to an odd noise is letting the part of her that watches for danger speak first which means the whole rescue begins with one person paying attention. The library also names that the sound stops and starts again and grows louder because danger often announces itself softly before it arrives. Stopping to listen to a strange sound can save lives.
+
+### As though it were a live creature:
+
+Peter points to a tree on the opposite bank that is moving all in one piece as though it were a live creature walking down the side of the cutting. The image is eerie because something that should stand still is moving like an animal. The library honors the siblings' wonder because a person who sees the ground itself begin to move has every reason to stare which means their eyes are taking in something they have never seen and cannot yet name. The library also names that the moving trees are the first sign of a landslide that could kill. A tree that walks is a warning written by the ground.
+
+### It's much too magic for me:
+
+Phyllis says it is magic and that she always knew this railway was enchanted and then she asks what it is and says it is much too magic for her and she does not like it and wants to go home. The words are the most fully expressive fear in the passage because the youngest sibling names her discomfort and her wish to leave. The library honors Phyllis's fear because a person who says she does not like what she sees and wants to go home is reading the danger correctly which means her wish to leave is wisdom and not weakness. The library also names that she does not go home by herself because she will not leave her siblings alone. Wanting to go home in the face of danger is a valid answer to fear.
+
+### Rock and trees and grass and bushes:
+
+Peter tries to say that it is all falling but finds he hardly has any voice and just as he speaks the great rock leans forward and the trees shiver and then rock and trees and grass and bushes slip from the face of the cutting with a rushing sound. The moment is the arrival of the danger because the whole hillside collapses onto the railway. The library honors Peter's lost voice because a person who tries to speak and finds his voice gone is feeling fear take hold of his whole body which means his silence is the body's own response to terror. The library also names how close the siblings are to the edge because they are watching from the fence at the top of the cutting. A voice that disappears in terror is still a voice worth listening for.
+
+### A blundering crash:
+
+The rock and trees fall onto the line with a blundering crash that could have been heard half a mile off and a cloud of dust rises. The sound is the full weight of the landslide because tons of earth and stone now lie across the rails. The library names the danger plainly because a railway line buried under rock and earth is a wall waiting for the next train which means every passenger on the 11.29 is now in danger without knowing it. The library also names that Peter compares it to coals pouring into a cellar because a mind in shock reaches for a familiar picture to understand what it just saw. A crash that buries the line is a crash waiting to happen again.
+
+### There'll be a most frightful accident:
+
+Peter stands upright and says that the 11.29 down has not gone by yet and that they must let them know at the station or there will be a most frightful accident. The words are the moment a frightened boy turns into a rescuer because he sees at once what the landslide means for the people on the train. The library honors Peter's words because a person who thinks immediately of the strangers who will be hurt is letting his fear point him toward action which means his mind has moved from the mound to the people. The library also names that his face looks whiter than his siblings have ever seen it. Fear that turns toward other people's safety is fear doing its best work.
+
+### No time:
+
+Bobbie starts to run for the station but Peter calls her back and looks at their mother's watch and says no time because the station is two miles away and it is past eleven. The words are the hardest truth in the passage because the obvious plan will not work. The library honors Peter for checking the watch because a person who measures the time before acting is making sure the plan matches the danger which means he saves Bobbie from a run that would arrive too late. The library also names that the siblings have no telephone and no signal and no adult nearby because three young people are alone with a danger meant for grown railway workers. No time is the moment a new plan has to be found.
+
+### If we only had something red:
+
+Peter says that if they had anything red they could get down on the line and wave it. The words name the plan that will save the train because the siblings know that red means danger on a railway. The library honors the idea because a person who remembers the signal everyone understands and asks how to make it is turning knowledge into a rescue which means the siblings' love of the railway has taught them exactly what to do. The library also names that Phyllis's idea of climbing a telegraph post is answered by Peter's calm reasoning about what will work. A signal everyone understands is a gift that can stop a train.
+
+### They'd only think it was just us as usual:
+
+Peter worries that if they simply wave the train will only think it is just them as usual because they have waved at every train so often before. The worry is one of the deepest in the passage because the siblings fear that their warning will be ignored because they are familiar. The library honors the worry because a person who knows she is usually seen as harmless fears that her real alarm will be mistaken for a greeting which means the siblings understand how easily a warning from a familiar face can be dismissed. The library also names that this is why the color red matters so much because it changes their wave from hello into danger. A familiar face raising an alarm deserves to be heard as an alarm.
+
+### Our flannel petticoats:
+
+At the bottom of the stairs Phyllis says how hot she is and wishes they had not put on their flannel petticoats and then stops and Bobbie cries oh yes they are red and let's take them off. The moment is the spark of the rescue because something ordinary that they wore for warmth turns out to be the tool they need. The library honors the moment because a person who notices that what she already has can be used to save lives is finding resources in the middle of danger which means the plan was hidden in their own clothes. The library also names that Phyllis's complaint about the heat is what led them there. Ordinary things can turn into rescue tools when someone notices.
+
+### Tear them into little bits if you like:
+
+When Phyllis asks whether Peter is going to tear their petticoats Bobbie says yes and tear them into little bits if you like and says that if they cannot stop the train there will be a real live accident with people killed. The words are the clearest weighing of stakes in the passage because Bobbie places the lives of strangers above her clothes. The library honors the words because a person who gives up her warm clothing at once when lives are at risk is seeing exactly what matters which means a petticoat is nothing beside a train full of people. The library also honors Phyllis's question because a person who hesitates over tearing her own clothes is asking a fair question about something she needs. Clothes can be replaced and people cannot.
+
+### We've got seven minutes:
+
+Peter divides each petticoat into three and says now they have six flags and looks at the watch and says and we have got seven minutes and they must have flagstaffs. The words make the clock visible because the siblings now know exactly how long they have. The library honors Peter's count because a person who knows the time left can plan each step to fit it which means the siblings break off saplings and cut holes and set up flags in the stones with no wasted motion. The library also names that their knife is barely sharp enough and some saplings pull up by the roots because they make do with what they have. Seven minutes is enough when every hand is busy.
+
+### What does it matter who waves what:
+
+When Peter says he will have two flags because it was his idea and Phyllis says they are their petticoats though Bobbie interrupts and says oh what does it matter who waves what if they can only save the train. The words are the wisest in the passage because Bobbie stops a small quarrel over credit in the middle of a life-or-death moment. The library honors Bobbie's words because a person who sets aside who gets the glory so that everyone can focus on saving lives is keeping the whole group's attention on the people in danger which means the rescue stays a shared act. The library also honors Peter's wish to be recognized and Phyllis's wish to have her clothes counted because both are ordinary human needs. Credit can be shared after everyone is safe.
+
+### Sick with suspense:
+
+The train seems to take a very long time and Phyllis decides the watch must be wrong and Peter relaxes his heroic pose and Bobbie begins to feel sick with suspense. The words describe what waiting does to a body because a person holding a flag while death approaches feels her stomach turn. The library honors Bobbie's sickness because a person waiting for a danger she cannot control feels the fear in her body as nausea and cold hands and trembling which means her body is telling the truth about how much is at stake. The library also names that the waiting is heavier than the running because there is nothing left to do but stand. Suspense is fear with nowhere to go.
+
+### The train wouldn't care:
+
+Bobbie feels they have been standing there for hours holding those silly little red flags that no one will ever notice and thinks that the train will not care and will go rushing by and crash into the mound and everyone will be killed and her hands grow cold and tremble. The thought is the darkest in the passage because a frightened girl imagines that her whole effort will be ignored. The library honors the thought because a person who fears that her warning is too small to be seen is facing the most painful fear of all which means she keeps holding the flag while believing it may be useless. The library also names that she calls the train it as if it could care because she has made the railway into a living friend. Holding a flag you fear nobody will see is courage at its loneliest.
+
+### Not yet not yet:
+
+As the train rushes nearer Peter cries stand back and drags Phyllis back by the arm but Bobbie cries not yet not yet and waves her two flags right over the line as the engine looks black and enormous and its voice loud and harsh. The words are the title of this page because a girl refuses to step back from the path of a train until she is sure it has seen her. The library names the danger to Bobbie plainly because a person standing on a railway line waving at a speeding train can be struck and killed which means her courage carries a real risk to her own body. The library also honors her choice and does not ask anyone to copy it because standing on the line is the most dangerous place anyone could stand. Not yet not yet is the cry of a person who will not let a warning fail.
+
+### Oh stop stop stop:
+
+Bobbie cries oh stop stop stop but nobody hears her because the rush of the train covers her voice with a mountain of sound and yet the engine slackens and stops not twenty yards from her flags. The moment is the climax of the passage because a train full of people halts just short of a girl and a buried line. The library honors Bobbie's cry because a person who screams for a machine to stop is pouring everything she has into the warning which means her whole body is spent in that one cry. The library also names her wonder afterward whether the engine itself had heard her because she has felt the railway as a friend all along. A cry nobody hears can still be answered.
+
+### Gone right off in a faint:
+
+When the others turn toward her Bobbie is lying across the line with her hands flung forward still gripping the flags and the engine driver picks her up and carries her to a first-class carriage and says she has gone right off in a faint and calls her poor little woman and says no wonder. The moment shows what terror does to a body because a girl who held herself upright through the danger collapses once it is over. The library honors the driver's words because a person who says no wonder about a faint after a terror is treating the body's collapse as a natural answer to what it went through which means he gives Bobbie the respect she deserves. The library also honors his gentleness in carrying her to the softest seat on the train. A body that holds firm through danger may let go when danger ends.
+
+### Such a coward as to faint:
+
+When Bobbie wakes and cries the others thump her on the back and tell her not to and then laugh at her for being such a coward as to faint. The words are the most painful in the passage because a girl who just saved a train is mocked for her body's response to terror. The library names the mockery plainly because a person who calls someone a coward for fainting after facing death is shaming her for something her body did on its own which means Bobbie is taught that her terror was weakness. The library also offers the caring reading because Nesbit writes that the others were cheered by her crying and had never seen anyone faint and did not know what to do. Fainting after courage is not cowardice and crying after fear is not weakness.
+
+### She wanted to get away:
+
+At the station the three are heroes and Phyllis enjoys herself thoroughly and Peter's ears grow very red and he enjoys himself too but Bobbie wishes they all would not and wants to get away. The moment shows three different responses to praise because the siblings who shared the same danger feel the cheering in three different ways. The library honors every one of them because a person who enjoys praise and a person who blushes and a person who wants to escape the crowd are all responding in valid ways to a frightening morning which means none of them is wrong. The library also names that Bobbie's need was quiet and rest and nobody around her saw it. Every nonviolent response to praise after danger deserves respect.
+
+### I want to go home:
+
+When the Station Master says they will hear from the railway company Bobbie wishes she might never hear of it again and pulls at Peter's jacket and says she wants to go home. The words are the plainest statement of need in the passage because a person who has just faced death asks to be taken somewhere safe. The library honors the words because a person who asks to go home after a terror is asking for shelter and rest and quiet which means her need is as real as the danger she faced. The library also names that the crowd cheers her as she leaves without hearing what she asked for. I want to go home is a full answer to fear.
+
+### Rather heartless:
+
+When Phyllis says how dreadful if they had all been killed and asks Bobbie whether it would not have been Bobbie says they never got any cherries after all and the others think her rather heartless. The words end the passage on a quiet misunderstanding because a girl who cannot bear to talk about the deaths she imagined is judged for changing the subject. The library names the judgment plainly because a person who is called heartless for not wanting to dwell on a horror is being told that her way of coping is wrong which means Bobbie is now alone with her fear while her siblings misread it. The library also offers the reading the novel invites because Nesbit writes that Bobbie was thinking of the horrible mound and the trustful train rushing toward it. Talking about cherries can be how a full heart protects itself.
+
+### From the fear to the body:
+
+The full chain from the landslide to the harm runs like this: rain and loose earth give way on the side of a railway cutting and a hillside of rock and trees falls across the line minutes before a passenger train is due around a blind corner and the only people who see it are three siblings with no telephone or signal and the station two miles away and if the train had struck the mound at full speed the engine could have left the rails and passengers and crew could have been crushed or burned or thrown and killed and the three siblings standing on the line could have been struck too and afterward Bobbie's body collapsed from the terror and she was laughed at for fainting and called heartless for not wanting to talk about death. The library names the chain plainly because a buried line and a blind corner and a lack of any alarm put every body on the train at risk while three young people carried the warning alone. Here is a possibility about the siblings who laughed that the library offers with care: a brother and sister who had never seen anyone faint and felt helpless watching Bobbie lie white on the cushions may have laughed from relief when she cried because crying was something they knew how to answer. The pro-human answer is a railway with alarms and watchers along every cutting so that nobody has to stand on the line to save a train and a family where any reaction to terror is met with comfort rather than mockery.
+
+### Keeping every need in view:
+
+The passage shows how a rescue can still leave someone alone when only one need is counted. The passengers needed the line clear and the train stopped and the driver and fireman needed a warning in time and the siblings needed a way to raise the alarm that did not put their bodies on the rails and Bobbie needed quiet and rest and to be understood after her terror and Phyllis needed her enjoyment of being a heroine to be allowed and Peter needed recognition for his idea. When the danger was past everyone counted the saved train but nobody counted Bobbie's need to go home and be held which means loneliness entered through the space where her fear should have been met. A pro-human railway would keep every need on the table the whole time by building alarms and signal boxes along every cutting and by giving every rescuer quiet and care afterward and by letting each person respond to danger in their own way without being called a coward or heartless.
+
+### A rehearsal on the platform:
+
+*An invented rehearsal of the moment Bobbie pulls at Peter's jacket and says she wants to go home*
+
+In this invented version Peter looks down at his sister's white face and stops grinning. He says to the Station Master that they are very grateful but that Bobbie fainted on the line and they need to take her home to their mother right now. In this invented rehearsal Phyllis takes Bobbie's other hand and the three walk home slowly up the hill without talking and when they reach Three Chimneys their mother sees their faces and puts the kettle on and sits Bobbie by the fire with a blanket and does not ask her anything until Bobbie is ready to tell it and when she does her mother holds her and says you were so frightened and so brave and both of those are allowed.
+
+### The flourishing game on the railway line:
+
+A landslide buries the line before a passenger train and three siblings tear their red petticoats into flags and stand on the track until the train stops and the eldest faints and is mocked and called heartless which means the passage can be played as a flourishing game where the goal is that every passenger is safe and that nobody has to risk their life on the rails and that every person who faces terror is comforted afterward in the way they need. The opponents are the falling earth and the blind corner and the missing alarm and the speeding train and the habit of mocking someone's body for what fear did to it.
+
+**The opening score:** Food scores thin for the siblings because their mother earns little from her stories. Shelter scores secure at Three Chimneys for now. Deep connection scores warm among the three siblings and their mother and broken by their father's absence.
+
+**The book's first turn:** The opponent's tool is the landslide across the line. The siblings answer by tearing their red petticoats into six flags and planting them on the track.
+
+**The book's second turn:** The opponent's tool is the speeding train that may not see them. Bobbie answers by refusing to step back and waving her flags over the line until the engine stops.
+
+**The book's third turn:** The opponent's tool is the mockery of Bobbie's faint and the judgment of her silence. In the novel the railway company later holds a ceremony and gives each sibling an engraved gold watch and the old gentleman they wave to turns into a friend who helps them prove their father innocent and bring him home.
+
+**An invented turn:** In this invented turn the opponent adapts when Bobbie has nightmares about the mound for weeks. The invented answer is that their mother sits with her each night and lets her describe the train over and over until the picture loses some of its weight.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the railway's lack of warning signals along the cutting. The invented answer is that the siblings write to the railway company asking for a telephone or an alarm bell at the top of every deep cutting.
+
+**A third invented turn:** In this invented turn the opponent tries the siblings' teasing again. The invented answer is that Peter apologizes to Bobbie for calling her a coward and tells her that he only laughed because he had been so frightened when she would not wake.
+
+**The closing score:** In the novel the train is saved and the siblings are honored and their family is eventually made whole. The open needs in the closing score belong to every person who saves others and then collapses and is laughed at and every person whose quiet way of carrying a terror is called heartless.
+
+### An evil genius and a speaker at a washed-out road:
+
+*An invented conversation on a dark rural road after a storm where two neighbors driving home find that a flood has washed away the culvert and left a deep gap across the road just past a blind curve*
+
+**The evil genius:** "Wow look at that. Somebody's going to go right into it. Not our problem though. If we call it in they'll just think we're a couple of cranks. They always ignore people out here. Let's go around through the field and get home."
+
+**The speaker:** "The school bus takes this curve at six in the morning and the night shift drives home on it at midnight. Anybody who rounds that curve at forty is going straight into a six foot drop. People could die in that gap tonight. I'm not leaving."
+
+**The evil genius:** "So what are we supposed to do? Stand in the road all night?"
+
+**The speaker:** "Not in the road. Here's what I'm doing. I'm calling 911 right now and telling them exactly where the washout is. I'm putting my hazards on and parking on the shoulder before the curve with my headlights pointed up the road. I've got road flares in my trunk and I'm setting them out well before the curve. If they tell me a crew is hours away I'm calling the county road department line and the sheriff's non-emergency line and writing down every name. And I'd like you to stand at the other side of the curve with your flashlight so drivers heading that way see us too."
+
+**The evil genius:** After a long pause. "Last spring I called in a downed power line out by the river and they told me it wasn't their department and to call someone else. Nobody ever showed up. I felt like an idiot. I don't really call anybody about anything anymore."
+
+**The speaker:** "Calling for help about a live wire and getting passed around and nobody arriving and then giving up on calling anyone at all sounds so lonely and I'm sorry. You weren't an idiot. You were right and they failed you. Tonight we call together and we keep calling until somebody shows up."
+
+### Through Bobbie's side:
+
+Here is a possibility drawn from what the novel shows of Bobbie: she may be the eldest of three who has quietly taken on a share of her mother's worry since their father was taken away and who feels every danger to the people she loves as a weight on her own chest. A guess about her refusal to step back is that after losing her father without warning she could not bear to let one more terrible thing happen while she stood by. Another guess is that when she talked about cherries she was carrying a picture of the train hitting the mound that was too heavy to speak about in front of a cheering crowd. Her wish to go home and her silence suggest a person who needed quiet and her mother's arms more than any medal. Every possibility shows a girl who needed comfort and understanding after terror and who deserved to have her faint met with care and her silence met with patience rather than laughter.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees the trees walking down the cutting might predict a landslide onto the line. A reader who hears Bobbie cry not yet might predict that she will stay on the line until the very last moment.
+
+**An alternative route:** In a gentler invented branch the siblings plant their flags and wave from beside the line and the train stops and they walk home quietly together and their mother holds Bobbie by the fire.
+
+**What really happens:** The siblings hear a rustling and watch the trees walk down the cutting until the whole hillside falls onto the line and Peter sees there is no time to reach the station and Phyllis remembers their red flannel petticoats and they tear them into six flags and wait sick with suspense until the train rushes toward them and Bobbie refuses to step back and waves over the line until the engine stops twenty yards away and then faints across the rails and wakes crying and is laughed at for fainting and wants only to go home and is thought heartless for talking about cherries.
+
+**Comparing the energies:** The gentle branch is shaken but held because a rescue followed by quiet comfort would let a frightened girl rest. The real route is rumbling and heart-pounding and then strangely hollow because a girl who saved a whole train went home with her fear still unheard.
+
+### Six red flags on the sleepers:
+
+The train has backed away to the station and the cutting is quiet again except for the settling of loose stones on the mound. I picture six small red flags of torn flannel still stuck in their heaps of stones between the sleepers and one lying flat across the rail where a girl's hands let go of it and a single wild cherry tree on the bank above with its fruit still hanging unpicked in the sun.
+
+Source: The Railway Children by E. Nesbit (1906) chapter 6 from Project Gutenberg ebook 1874 at https://www.gutenberg.org/ebooks/1874 with a local copy in [the source texts folder](../source-texts/the-railway-children.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-railway-children-nous-etre-bong-pour-vous.md
 
 # Nous etre bong pour vous
@@ -89206,6 +90563,366 @@ This page is a reflection, written from conversation with the library's owner ab
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-time-machine-four-safety-matches.md
+
+# Four safety-matches
+
+**Emotional energy:** Airless and clammy and pitch black because a traveler shakes off the small companion who begs him not to go and climbs two hundred yards down a shaft on bars too small for him into a cavern full of machines and pale watching eyes and discovers that he has only four matches left as soft unseen hands begin to touch his face and pluck at his clothes and drag him back into the dark.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because a man alone at the bottom of a deep shaft in total darkness with a handful of matches is surrounded by beings who hunt at night and eat flesh which means every match that burns down brings him closer to being dragged away where nobody above could ever find him. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the traveler's dread and his terror and Weena's plea as fully valid warnings and also names plainly the danger of going down alone and unprepared and the horror of a future in which human beings split into those who live in the sun and those who labor in the dark.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell H. G. Wells's words apart from mine. The traveler's first days among the gentle people of the surface are the subject of the Opus 5.5 page [Their lack of interest](the-time-machine-their-lack-of-interest.md).
+
+1. [The passage](#the-passage)
+2. [An experience I dreaded](#an-experience-i-dreaded)
+3. [She seemed strangely disconcerted](#she-seemed-strangely-disconcerted)
+4. [A most piteous cry](#a-most-piteous-cry)
+5. [I feared my courage might leak away](#i-feared-my-courage-might-leak-away)
+6. [I shook her off](#i-shook-her-off)
+7. [Almost swung me off into the blackness](#almost-swung-me-off-into-the-blackness)
+8. [A small blue disc in which a star was visible](#a-small-blue-disc-in-which-a-star-was-visible)
+9. [The prolonged terror of a fall](#the-prolonged-terror-of-a-fall)
+10. [A soft hand touching my face](#a-soft-hand-touching-my-face)
+11. [You are in for it now](#you-are-in-for-it-now)
+12. [In the burning of a match](#in-the-burning-of-a-match)
+13. [Laid with what seemed a meal](#laid-with-what-seemed-a-meal)
+14. [Without arms without medicine](#without-arms-without-medicine)
+15. [Four safety-matches](#four-safety-matches-1)
+16. [Lank fingers](#lank-fingers)
+17. [A queer laughing noise](#a-queer-laughing-noise)
+18. [I was horribly frightened](#i-was-horribly-frightened)
+19. [Pattering like the rain](#pattering-like-the-rain)
+20. [Nauseatingly inhuman](#nauseatingly-inhuman)
+21. [I disengaged myself](#i-disengaged-myself)
+22. [Even the soil smelt sweet and clean](#even-the-soil-smelt-sweet-and-clean)
+23. [From the fear to the body](#from-the-fear-to-the-body)
+24. [Keeping every need in view](#keeping-every-need-in-view)
+25. [A rehearsal at the well](#a-rehearsal-at-the-well)
+26. [The flourishing game in the Underworld](#the-flourishing-game-in-the-underworld)
+27. [An evil genius and a speaker at a manhole](#an-evil-genius-and-a-speaker-at-a-manhole)
+28. [Through Weena's side](#through-weenas-side)
+29. [Prediction and alternative route](#prediction-and-alternative-route)
+30. [A spent match at the bottom of the shaft](#a-spent-match-at-the-bottom-of-the-shaft)
+
+---
+
+## The passage:
+
+**H. G. Wells · *The Time Machine* · Chapter IX · A well among the ruins and the Underworld beneath it**
+
+The Time Traveller is an English inventor who built a machine that carried him more than eight hundred thousand years into the future. He tells his story to a group of guests at his dinner table after his return. In the far future he found two kinds of descendants of humanity. The Eloi are small and gentle people who live in the sunlight among ruined palaces and fruit gardens and never seem to work or worry and who are terrified of the dark. The Morlocks are pale creatures who live underground among great machines and climb up only at night and whom the Eloi fear. The traveler saved an Eloi woman named Weena from drowning and she has followed him everywhere since. His Time Machine has been taken and hidden inside a bronze pedestal and he believes the Morlocks have it so he has decided to go down one of the deep wells that lead into their world.
+
+[Read lines 1819–1967 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-time-machine.txt#L1819-L1967) · [Project Gutenberg 35](https://www.gutenberg.org/ebooks/35)
+
+> But next morning I perceived clearly enough that my
+> curiosity regarding the Palace of Green Porcelain was a piece of
+> self-deception, to enable me to shirk, by another day, an experience I
+> dreaded. I resolved I would make the descent without further waste of
+> time, and started out in the early morning towards a well near the
+> ruins of granite and aluminium.
+>
+> “Little Weena ran with me. She danced beside me to the well, but when
+> she saw me lean over the mouth and look downward, she seemed strangely
+> disconcerted. ‘Good-bye, little Weena,’ I said, kissing her; and then
+> putting her down, I began to feel over the parapet for the climbing
+> hooks. Rather hastily, I may as well confess, for I feared my courage
+> might leak away! At first she watched me in amazement. Then she gave a
+> most piteous cry, and running to me, she began to pull at me with her
+> little hands. I think her opposition nerved me rather to proceed. I
+> shook her off, perhaps a little roughly, and in another moment I was in
+> the throat of the well. I saw her agonised face over the parapet, and
+> smiled to reassure her. Then I had to look down at the unstable hooks
+> to which I clung.
+>
+> “I had to clamber down a shaft of perhaps two hundred yards. The
+> descent was effected by means of metallic bars projecting from the
+> sides of the well, and these being adapted to the needs of a creature
+> much smaller and lighter than myself, I was speedily cramped and
+> fatigued by the descent. And not simply fatigued! One of the bars bent
+> suddenly under my weight, and almost swung me off into the blackness
+> beneath. For a moment I hung by one hand, and after that experience I
+> did not dare to rest again. Though my arms and back were presently
+> acutely painful, I went on clambering down the sheer descent with as
+> quick a motion as possible. Glancing upward, I saw the aperture, a
+> small blue disc, in which a star was visible, while little Weena’s head
+> showed as a round black projection. The thudding sound of a machine
+> below grew louder and more oppressive. Everything save that little disc
+> above was profoundly dark, and when I looked up again Weena had
+> disappeared.
+>
+> “I was in an agony of discomfort. I had some thought of trying to go up
+> the shaft again, and leave the Underworld alone. But even while I
+> turned this over in my mind I continued to descend. At last, with
+> intense relief, I saw dimly coming up, a foot to the right of me, a
+> slender loophole in the wall. Swinging myself in, I found it was the
+> aperture of a narrow horizontal tunnel in which I could lie down and
+> rest. It was not too soon. My arms ached, my back was cramped, and I
+> was trembling with the prolonged terror of a fall. Besides this, the
+> unbroken darkness had had a distressing effect upon my eyes. The air
+> was full of the throb and hum of machinery pumping air down the shaft.
+>
+> “I do not know how long I lay. I was roused by a soft hand touching
+> my face. Starting up in the darkness I snatched at my matches and,
+> hastily striking one, I saw three stooping white creatures similar to
+> the one I had seen above ground in the ruin, hastily retreating before
+> the light. Living, as they did, in what appeared to me impenetrable
+> darkness, their eyes were abnormally large and sensitive, just as are
+> the pupils of the abysmal fishes, and they reflected the light in the
+> same way. I have no doubt they could see me in that rayless obscurity,
+> and they did not seem to have any fear of me apart from the light. But,
+> so soon as I struck a match in order to see them, they fled
+> incontinently, vanishing into dark gutters and tunnels, from which
+> their eyes glared at me in the strangest fashion.
+>
+> “I tried to call to them, but the language they had was apparently
+> different from that of the Overworld people; so that I was needs left
+> to my own unaided efforts, and the thought of flight before exploration
+> was even then in my mind. But I said to myself, ‘You are in for it
+> now,’ and, feeling my way along the tunnel, I found the noise of
+> machinery grow louder. Presently the walls fell away from me, and I
+> came to a large open space, and striking another match, saw that I had
+> entered a vast arched cavern, which stretched into utter darkness
+> beyond the range of my light. The view I had of it was as much as one
+> could see in the burning of a match.
+>
+> “Necessarily my memory is vague. Great shapes like big machines rose
+> out of the dimness, and cast grotesque black shadows, in which dim
+> spectral Morlocks sheltered from the glare. The place, by the bye, was
+> very stuffy and oppressive, and the faint halitus of freshly-shed blood
+> was in the air. Some way down the central vista was a little table of
+> white metal, laid with what seemed a meal. The Morlocks at any rate
+> were carnivorous! Even at the time, I remember wondering what large
+> animal could have survived to furnish the red joint I saw. It was all
+> very indistinct: the heavy smell, the big unmeaning shapes, the obscene
+> figures lurking in the shadows, and only waiting for the darkness to
+> come at me again! Then the match burnt down, and stung my fingers, and
+> fell, a wriggling red spot in the blackness.
+>
+> “I have thought since how particularly ill-equipped I was for such an
+> experience. When I had started with the Time Machine, I had started
+> with the absurd assumption that the men of the Future would certainly
+> be infinitely ahead of ourselves in all their appliances. I had come
+> without arms, without medicine, without anything to smoke—at times I
+> missed tobacco frightfully!—even without enough matches. If only I had
+> thought of a Kodak! I could have flashed that glimpse of the Underworld
+> in a second, and examined it at leisure. But, as it was, I stood there
+> with only the weapons and the powers that Nature had endowed me
+> with—hands, feet, and teeth; these, and four safety-matches that still
+> remained to me.
+>
+> “I was afraid to push my way in among all this machinery in the dark,
+> and it was only with my last glimpse of light I discovered that my
+> store of matches had run low. It had never occurred to me until that
+> moment that there was any need to economise them, and I had wasted
+> almost half the box in astonishing the Overworlders, to whom fire was a
+> novelty. Now, as I say, I had four left, and while I stood in the dark,
+> a hand touched mine, lank fingers came feeling over my face, and I was
+> sensible of a peculiar unpleasant odour. I fancied I heard the
+> breathing of a crowd of those dreadful little beings about me. I felt
+> the box of matches in my hand being gently disengaged, and other hands
+> behind me plucking at my clothing. The sense of these unseen creatures
+> examining me was indescribably unpleasant. The sudden realisation of my
+> ignorance of their ways of thinking and doing came home to me very
+> vividly in the darkness. I shouted at them as loudly as I could. They
+> started away, and then I could feel them approaching me again. They
+> clutched at me more boldly, whispering odd sounds to each other. I
+> shivered violently, and shouted again—rather discordantly. This time
+> they were not so seriously alarmed, and they made a queer laughing
+> noise as they came back at me. I will confess I was horribly
+> frightened. I determined to strike another match and escape under the
+> protection of its glare. I did so, and eking out the flicker with a
+> scrap of paper from my pocket, I made good my retreat to the narrow
+> tunnel. But I had scarce entered this when my light was blown out and
+> in the blackness I could hear the Morlocks rustling like wind among
+> leaves, and pattering like the rain, as they hurried after me.
+>
+> “In a moment I was clutched by several hands, and there was no
+> mistaking that they were trying to haul me back. I struck another
+> light, and waved it in their dazzled faces. You can scarce imagine how
+> nauseatingly inhuman they looked—those pale, chinless faces and great,
+> lidless, pinkish-grey eyes!—as they stared in their blindness and
+> bewilderment. But I did not stay to look, I promise you: I retreated
+> again, and when my second match had ended, I struck my third. It had
+> almost burnt through when I reached the opening into the shaft. I lay
+> down on the edge, for the throb of the great pump below made me giddy.
+> Then I felt sideways for the projecting hooks, and, as I did so, my
+> feet were grasped from behind, and I was violently tugged backward. I
+> lit my last match … and it incontinently went out. But I had my hand on
+> the climbing bars now, and, kicking violently, I disengaged myself from
+> the clutches of the Morlocks, and was speedily clambering up the shaft,
+> while they stayed peering and blinking up at me: all but one little
+> wretch who followed me for some way, and well-nigh secured my boot as a
+> trophy.
+>
+> “That climb seemed interminable to me. With the last twenty or thirty
+> feet of it a deadly nausea came upon me. I had the greatest difficulty
+> in keeping my hold. The last few yards was a frightful struggle against
+> this faintness. Several times my head swam, and I felt all the
+> sensations of falling. At last, however, I got over the well-mouth
+> somehow, and staggered out of the ruin into the blinding sunlight. I
+> fell upon my face. Even the soil smelt sweet and clean. Then I remember
+> Weena kissing my hands and ears, and the voices of others among the
+> Eloi. Then, for a time, I was insensible.
+
+### An experience I dreaded:
+
+The traveler admits that his curiosity about a distant palace was a piece of self-deception that let him shirk by another day an experience he dreaded. The admission is the most self-aware moment in the passage because a man sees that he invented a reason to delay something that terrified him. The library honors the dread because a person who keeps finding reasons not to climb into a dark hole full of strangers is hearing a valid warning from the part of him that watches for danger which means the delay was his fear trying to protect him. The library also names that he answered the dread by deciding to go at once rather than by deciding how to go safely. Dread before a dangerous descent deserves a plan rather than a dare.
+
+### She seemed strangely disconcerted:
+
+Weena dances beside him to the well but when she sees him lean over the mouth and look downward she seems strangely disconcerted. The moment is the first warning from another person because a small woman who knows this world better than he does is alarmed by what he is about to do. The library honors Weena's alarm because a person who lives beside those wells and fears them has knowledge the traveler lacks which means her face is giving him information he should read. The library also names that she has no shared language with him to explain her fear. A companion's alarmed face is a warning worth stopping for.
+
+### A most piteous cry:
+
+When the traveler kisses Weena goodbye and begins to feel for the climbing hooks she watches in amazement and then gives a most piteous cry and runs to him and pulls at him with her little hands. The cry is the loudest warning in the passage because a terrified companion uses her whole body to beg him not to go. The library honors the cry because a person who pulls at someone to stop him from climbing into danger is doing everything she can to keep him alive which means her plea carries both her fear for him and her fear of being left alone. The library also names that her fear was correct because the Morlocks nearly drag him away below. A piteous cry from someone who loves you is worth more than any curiosity.
+
+### I feared my courage might leak away:
+
+The traveler confesses that he felt for the hooks rather hastily because he feared his courage might leak away. The words show how fear and courage can race each other because a man hurries into danger before his fear can catch up with him. The library honors the confession because a person who admits that he is rushing to outrun his own fear is telling the truth about how brave choices often feel from the inside which means his courage and his terror are both real at once. The library also names that rushing past fear means rushing past the warnings fear was trying to give. Courage that hurries can leave its own good sense behind.
+
+### I shook her off:
+
+The traveler says that Weena's opposition nerved him rather to go on and that he shook her off perhaps a little roughly and in another moment was in the throat of the well and saw her agonised face over the parapet and smiled to reassure her. The moment is the saddest in the passage because a man pulls free of a frightened companion's hands and leaves her alone above. The library names the moment plainly because a person who shakes off someone pleading with him not to go into danger is overriding her fear and her touch which means Weena is left at the edge of the well with no way to follow or help. The library also honors his smile because he tried to comfort her even as he left. A frightened person's hands deserve a gentle answer rather than a shake.
+
+### Almost swung me off into the blackness:
+
+The traveler climbs down a shaft of perhaps two hundred yards on metal bars made for a creature much smaller and lighter than himself and one bar bends suddenly under his weight and almost swings him off into the blackness so that he hangs for a moment by one hand. The image is the first brush with death in the passage because a man nearly falls hundreds of feet into the dark. The library names the danger plainly because a person climbing on bars built for smaller bodies can tear them loose and fall to his death with nobody to catch him or even to know where he went which means every rung is a gamble with his life. The library also names that after this he did not dare to rest again. A ladder built for other bodies is a ladder that may not hold yours.
+
+### A small blue disc in which a star was visible:
+
+Glancing upward the traveler sees the mouth of the well as a small blue disc in which a star is visible while Weena's head shows as a round black shape and when he looks up again Weena has disappeared. The image is the loneliest in the passage because the last sight of daylight and of his companion shrinks to a coin and then the companion is gone. The library honors the image because a person who looks up from deep danger and sees the one face that cared about him vanish feels the full weight of being alone which means the disappearance of Weena's head is the moment he loses his last connection to the world above. The library also names that a star showing in daylight means he is very deep. A shrinking circle of sky is a picture of how far from help a person can go.
+
+### The prolonged terror of a fall:
+
+The traveler finds a narrow tunnel opening in the wall and swings into it to rest because his arms ache and his back is cramped and he is trembling with the prolonged terror of a fall. The words describe fear as something the body carries long after the moment because a man shakes from the strain of not falling. The library honors the trembling because a person who has spent many minutes knowing that one slip means death has been holding terror in every muscle which means his shaking is his body letting some of that terror out. The library also names the throb and hum of machines pumping air down the shaft because the place he has entered is built for others to breathe. Trembling after danger is the body telling the truth about what it carried.
+
+### A soft hand touching my face:
+
+The traveler does not know how long he lay in the tunnel but he is roused by a soft hand touching his face and he starts up in the darkness and strikes a match and sees three stooping white creatures retreating from the light. The moment is one of the most frightening in the passage because a man wakes in total darkness to an unknown hand on his face. The library names the fear plainly because a person touched without warning by a stranger in the dark has had his body reached for without his consent which means his startled grab for a light is a fully valid defense. The library also names that the creatures flee the light because their eyes are made for darkness. A hand on your face in the dark is a boundary crossed before you can speak.
+
+### You are in for it now:
+
+The traveler tries to call to the creatures but they share no language with him and the thought of flight is already in his mind but he says to himself you are in for it now and feels his way on along the tunnel. The words show a man talking himself past his own warning because his fear tells him to flee and he answers it with resolve. The library names the choice plainly because a person who tells himself he is in for it now has decided that turning back is no longer possible which means he walks deeper into danger with no plan beyond his matches. The library also honors that he tried to speak to them first because reaching for words with a stranger is the beginning of every peaceful meeting. Being in for it now is the moment when a plan matters most.
+
+### In the burning of a match:
+
+The traveler enters a vast arched cavern stretching into darkness beyond his light and says that the view he had of it was as much as one could see in the burning of a match. The phrase is a picture of how little he can know because a whole underground world is revealed in a few seconds of flame. The library names the limit plainly because a person who can see only as far as a match burns is surrounded by a darkness full of things he cannot see which means every decision he makes is made almost blind. The library also names that great shapes like machines rise from the dimness with Morlocks sheltering in their shadows. A world seen by matchlight is a world mostly hidden.
+
+### Laid with what seemed a meal:
+
+Down the central vista the traveler sees a little table of white metal laid with what seemed a meal and notices the smell of freshly shed blood and a red joint of meat and realizes the Morlocks are carnivorous and wonders what large animal could have survived to furnish it. The image is the darkest discovery in the passage because the reader will later learn that the meat is the flesh of the Eloi. The library names the discovery plainly because a world where one group of people has turned into food for another is a world where hunger has broken every bond between human beings which means the gentle people above live as livestock for the people below. The library also names that the Morlocks are descended from the workers who were pushed underground to tend machines generations before and that their hunger was never met in any other way. A table laid with another person's body is the end of a long road of hunger and division.
+
+### Without arms without medicine:
+
+The traveler reflects that he had started with the absurd assumption that the people of the future would be far ahead of him in every way and so he arrived without arms and without medicine and without anything to smoke and even without enough matches. The words are a confession of unpreparedness because a man who traveled hundreds of thousands of years brought almost nothing to protect his body. The library names the confession plainly because a person who enters an unknown place without medicine or light or any way to defend himself is depending entirely on the kindness of whoever he meets which means his assumption about the future left his body unguarded. The library also names that he wishes he had brought a camera because his curiosity runs deeper than his caution. Going prepared is a way of caring for your own body.
+
+### Four safety-matches:
+
+The traveler says he stood there with only the weapons nature gave him of hands and feet and teeth and four safety-matches that still remained to him. The phrase is the title of this page because four small sticks of wood are all that stand between a man and the dark full of hunters. The library names the count plainly because a person who has four matches left in a cavern of creatures that flee from light has four short moments of safety and then nothing which means the whole rescue of his life depends on how he spends them. The library also names that he wasted half his box showing fire to the Eloi as a wonder. Four matches in the dark are four chances to find the way out.
+
+### Lank fingers:
+
+As the traveler stands in the dark a hand touches his and lank fingers feel over his face and he senses an unpleasant smell and hears the breathing of a crowd around him and feels the box of matches being gently taken from his hand and other hands plucking at his clothing. The moment is the most invasive in the passage because many unseen hands explore a man's body and take his only light. The library names the touching plainly because a person whose face and clothes are handled by strangers in the dark without consent is being treated as an object to be examined which means his body has been claimed before he can resist. The library also names the taking of his matches because his light is his only protection. Unseen hands taking away your light is the oldest nightmare there is.
+
+### A queer laughing noise:
+
+The traveler shouts and the creatures start away and then return more boldly and he shouts again more discordantly and this time they are not so alarmed and make a queer laughing noise as they close in on him again. The laughter is the most chilling sound in the passage because the creatures seem to find his terror amusing. The library names the laughter plainly because a person whose shouts of fear are answered with laughter learns that his alarm no longer frightens anyone which means he has lost the last defense of his voice. The library also offers the caring reading because a sound that seems like laughter to a frightened stranger may be the Morlocks' way of talking to each other. Laughter in the dark at someone's fear makes the dark colder.
+
+### I was horribly frightened:
+
+The traveler says he will confess he was horribly frightened and decides to strike another match and escape under the protection of its glare. The words are the plainest statement of fear in the passage because a man telling his story to a room of dinner guests admits openly how terrified he was. The library honors the confession because a person who says out loud to his friends that he was horribly frightened is letting his fear be fully known which means he does not mask it with bravado even in the retelling. The library also honors the plan that follows because his fear moved him at last toward escape. Saying I was horribly frightened is a gift to everyone who has ever been afraid in the dark.
+
+### Pattering like the rain:
+
+The traveler escapes to the tunnel with a match and a scrap of paper but the light is blown out and in the blackness he hears the Morlocks rustling like wind among leaves and pattering like the rain as they hurry after him. The sound is the pursuit in the passage because the creatures follow him in the dark where they can see and he cannot. The library names the danger plainly because a person chased by many feet in a darkness that belongs to his pursuers has no way to see them approaching which means he is running blind from people who know every turn. The library also names the gentle sound of wind and rain because the gentlest sounds can carry the worst fear. Pattering in the dark is how fear sounds when it is closing in.
+
+### Nauseatingly inhuman:
+
+When the traveler strikes another light and waves it in their dazzled faces he says you can scarce imagine how nauseatingly inhuman they looked with pale chinless faces and great lidless pinkish-grey eyes. The words are the most dehumanizing in the passage because a man describes the descendants of human beings as disgusting and inhuman because of their faces and eyes. The library names the description plainly because a person who calls another kind of human being inhuman because of how they look is sorting them into a category of things that can be feared and fought rather than met which means his disgust prepares him to hurt them later in the novel. The library also honors the fear underneath because faces seen suddenly in a flare of light while being dragged are terrifying. Disgust at a face is a warning sign that a person is being moved outside the circle of care.
+
+### I disengaged myself:
+
+As the traveler reaches the shaft and feels for the hooks his feet are grasped from behind and he is violently tugged backward and his last match goes out but with his hand on the climbing bars he kicks and disengages himself from the clutches of the Morlocks and climbs while they peer and blink up at him. The moment is the escape because a man held from behind frees himself and climbs toward the light. The library names the moment plainly because a person whose feet are seized and who is being hauled back into the dark is facing a threat to his life which means pulling free to escape is the act of creating distance from immediate danger. The library also names that he does not stay to fight but climbs away. Breaking free and climbing toward the light is the escape a body chooses to survive.
+
+### Even the soil smelt sweet and clean:
+
+The climb seems endless and a deadly nausea sweeps over the traveler in the last twenty or thirty feet and he struggles against faintness and at last gets over the mouth of the well and staggers into the blinding sunlight and falls on his face and says that even the soil smelt sweet and clean. The words are the most joyful in the passage because a man who nearly died in the dark smells the ground of the living world again. The library honors the words because a person who has escaped terror feels the ordinary earth as a gift which means the smell of soil turns into the smell of being alive. The library also honors that Weena is there kissing his hands and ears when he wakes because she waited for him. Sweet clean soil is what safety smells like after the dark.
+
+### From the fear to the body:
+
+The full chain from the descent to the harm runs like this: a man who dreads the dark shakes off the companion who begs him not to go and climbs two hundred yards down a shaft on bars built for smaller bodies with almost no matches and no medicine and no one who knows his plan except a woman who cannot follow and he nearly falls to his death and then is surrounded in total darkness by beings who hunt at night and eat flesh and who take his matches and handle his body and laugh at his shouts and seize his feet to drag him back which means he could have been killed and eaten with nobody above ever knowing where he died while Weena waited alone at the top of the well. The library names the chain plainly because going down alone and unprepared into a world of hunger put a man's body at the mercy of those who had learned to see other people as food. Here is a possibility about the Morlocks that the library offers with care because they hold no power over the world beyond their tunnels: the descendants of workers who were pushed underground generations ago to tend machines in the dark may have been left with no food but what they could take and may have touched the stranger the way creatures who live without light learn about anything new. The pro-human answer is a world that never splits its people into those who live in the sun and those who labor in the dark and where every person is fed so that nobody ever learns to see another as a meal.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when curiosity and urgency are allowed to drown out fear and care. The traveler needed his Time Machine back and needed to understand this world and needed light and medicine and a way out and someone above who knew where he had gone and Weena needed him to stay and needed not to be left alone at the edge of the well and the Morlocks needed food and light they could bear and contact with the world above that was not hunting and the Eloi needed safety from the night. When the traveler's need to find his machine was allowed to override his dread and Weena's plea he went down alone with four matches which means danger entered through the space where his fear and her love should have been counted. A pro-human future would keep every need on the table the whole time by never letting any group of people be pushed underground to serve another and by making sure everyone is fed and by sending no one down into danger alone.
+
+### A rehearsal at the well:
+
+*An invented rehearsal of the moment Weena runs to the traveler and pulls at him with her hands*
+
+In this invented version the traveler feels her small hands on his arm and stops. He looks at her face and then down into the black mouth of the well and then back at her. He climbs out and sits on the parapet beside her and tries with gestures to ask her what is down there and she shivers and covers her eyes and points at the sky as if to say night. In this invented rehearsal he walks back with her to the ruined palace and spends the day gathering dry wood and resin for torches and making a rope from vines and the next morning he returns to the well with a bundle of torches and his full box of matches and a rope tied to a pillar above and Weena sitting beside the rope ready to pull it if it jerks three times.
+
+### The flourishing game in the Underworld:
+
+A traveler shakes off his companion and climbs alone into a dark world of hunters with four matches and is touched and robbed of his light and dragged and escapes into the sunlight which means the passage can be played as a flourishing game where the goal is that the traveler returns safely and that Weena is never left alone and that every person in this future world is fed and housed and no one is turned into food for another. The opponents are the darkness and the depth of the shaft and the bars built for other bodies and the shortage of matches and the hunger of the Morlocks and the long history of a humanity split into upper and lower worlds.
+
+**The opening score:** Food scores plentiful for the Eloi from the fruit gardens and terrible for the Morlocks whose only meat is the Eloi. Shelter scores open and fearful for the Eloi who huddle together at night and dark and cramped for the Morlocks below. Deep connection scores warm between the traveler and Weena and absent between the two kinds of people.
+
+**The book's first turn:** The opponent's tool is the dark shaft and the traveler's own dread. Weena answers by crying out and pulling at him and the traveler shakes her off and climbs down.
+
+**The book's second turn:** The opponent's tool is the darkness and the touching hands and the taking of his matches. The traveler answers by shouting and striking his remaining matches and retreating toward the shaft.
+
+**The book's third turn:** The opponent's tool is the grip on his feet as he reaches the bars. The traveler frees himself and climbs into the sunlight and faints. In the novel he and Weena later flee through a forest at night and he sets a fire to hold off the Morlocks and in the chaos Weena is lost and he finds his machine and escapes into time without her.
+
+**An invented turn:** In this invented turn the opponent adapts when the traveler recovers and still needs his machine. The invented answer is that he goes back to the well in daylight with torches and a rope and Weena holding the other end so that he is never out of reach of the world above.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the Morlocks' hunger. The invented answer is that the traveler leaves baskets of fruit from the Eloi gardens at the mouth of the well each evening to see whether the creatures below will take food that is not flesh.
+
+**A third invented turn:** In this invented turn the opponent tries the long division between the two peoples. The invented answer is that the traveler tries with drawings and signs to learn a few words of the Morlocks' speech so that the next stranger in the tunnels can call out and be answered.
+
+**The closing score:** In the novel the traveler escapes the Underworld but later loses Weena in the forest and returns to his own time alone with two strange white flowers she gave him. The open needs in the closing score belong to every person sent down into danger alone and unprepared and every person whose hunger has gone unmet for so long that they no longer see other people as people.
+
+### An evil genius and a speaker at a manhole:
+
+*An invented conversation beside an open manhole on a city street where a utility crew foreman is telling the newest worker to climb down alone and check a stalled pump in a sewer line and a senior worker on the crew steps in*
+
+**The evil genius:** "It's thirty feet. There's a ladder. Go down and look at the pump and get right back up. You scared of the dark? We don't have time for the gas meter and the harness and all that. Last guy did it in ten minutes. Don't be soft."
+
+**The speaker:** "Nobody goes into a confined space alone without a gas reading and a harness and somebody topside. Sewer lines can fill with gas that knocks a person out in seconds with no smell. If he passes out at the bottom of that ladder and nobody's clipped to him the next person who climbs down to help usually dies too. That's how most confined-space deaths happen."
+
+**The evil genius:** "So we lose half a day because the new guy's nervous."
+
+**The speaker:** "His nervousness is the smartest thing on this street. Here's what I'm doing. I'm getting the gas meter from the truck and testing the air before anybody goes down. I'm putting him in a harness on the tripod and I'm standing topside on the line the whole time. If he doesn't answer when I call I don't go in after him. I call 911 and start the winch. I'm writing up what you told him to do and sending it to the safety office today. And I'd like you to run the ventilation fan while we set up."
+
+**The evil genius:** After a long pause. "My dad worked these lines for thirty years. Went down alone every day. Nobody ever stood topside for him. He used to say if you're scared you're in the wrong job. I never told anybody I was scared the first time I went down either."
+
+**The speaker:** "A father who went down alone for thirty years with nobody topside and taught you that being scared means you're in the wrong job and you carrying your own first fear by yourself sounds so lonely and I'm sorry. Nobody should have to climb into the dark with nobody holding the line. Today somebody holds it for everyone."
+
+### Through Weena's side:
+
+Here is a possibility drawn from what the novel shows of Weena: she may be a gentle woman of a people who have lived for generations in terror of the night and of the wells and who knew in her body what waited at the bottom of that shaft and who had found in the strange traveler the first person who ever saved her life. A guess about her piteous cry is that she was trying with no shared words to tell him that the dark below was where her people disappeared. Another guess is that watching his head shrink into the blackness she believed she would never see him again and turned away from the parapet because she could not bear to watch. Her kissing his hands and ears when he climbed out suggests someone whose relief was as large as her terror. Every possibility shows a woman who needed him safe and near and who deserved to have her warning heard rather than shaken off.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the traveler admit that he dreaded the descent might predict that something terrible waits below. A reader who learns he has only four matches might predict that the darkness will close in before he escapes.
+
+**An alternative route:** In a gentler invented branch the traveler listens to Weena and spends a day making torches and a rope and descends with Weena holding the line above.
+
+**What really happens:** The traveler admits he delayed out of dread and then shakes off Weena's pleading hands and climbs two hundred yards down a shaft on bars too small for him and nearly falls and rests in a tunnel until a soft hand wakes him and he strikes matches and sees a vast cavern of machines and a table laid with meat and realizes he has only four matches left as the Morlocks take his box and handle his face and clothes and laugh at his shouts and chase him and seize his feet until he kicks free and climbs into the sunlight and faints.
+
+**Comparing the energies:** The gentle branch is careful and connected because a traveler who honored his dread and his companion's plea would have gone down with light and a line to the world above. The real route is airless and clammy and pitch black because a man who rushed past every warning found himself alone in the dark with four matches and many hands.
+
+### A spent match at the bottom of the shaft:
+
+The sun is high over the ruins and the traveler sleeps on the grass with Weena beside him. I picture the bottom of the shaft two hundred yards below where a single blackened match lies on the wet stone and around it in the dark many large pale eyes look up at the small blue disc of sky and then turn away toward the hum of the machines and the little table of white metal.
+
+Source: The Time Machine by H. G. Wells (1895) chapter 9 from Project Gutenberg ebook 35 at https://www.gutenberg.org/ebooks/35 with a local copy in [the source texts folder](../source-texts/the-time-machine.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-time-machine-their-lack-of-interest.md
 
 # Their lack of interest
@@ -91379,6 +93096,456 @@ If someone you love is in jail or prison, you can find visiting rules and phone 
 If you're the one inside, you can ask staff or a chaplain about visiting programs and pen-pal organizations that connect people in prison with volunteers who write and visit.
 
 Source: The Wind in the Willows, by Kenneth Grahame (1908), chapters 6 and 8, quoted from the [plain-text copy in the source texts folder](../source-texts/the-wind-in-the-willows.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-then-the-faces-began.md
+
+# Then the faces began
+
+**Emotional energy:** Shivering and hunted and then held because a small newcomer who wants to meet a solitary neighbor slips out alone into a winter wood at dusk and is surrounded by faces in the holes and whistling on every side and a pattering of feet that closes in until he hides trembling in a hollow tree and then his friend wakes by the fire and finds the empty peg and walks into the dark calling his name.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because a small creature lost alone in a winter wood at nightfall can freeze or fall into a hole or be caught by whatever is watching from the dark which means the Mole's terror is his body telling him the truth about where he is. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the Mole's fear as a fully valid warning and his wish to meet a lonely neighbor as a good wish and the Rat's search through the dark as the kind of care that turns terror back into safety and also names plainly the danger of walking into a wild place alone with nobody knowing where you went.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Kenneth Grahame's words apart from mine. The Mole's first days on the river bank are the subject of the Opus 5.5 page [Hang spring-cleaning](the-wind-in-the-willows-hang-spring-cleaning.md) and the warm burrow he finds afterward is the subject of the Opus 5.5 page [Where heroes could fitly feast](the-wind-in-the-willows-where-heroes-could-fitly-feast.md).
+
+1. [The passage](#the-passage)
+2. [He formed the resolution to go out by himself](#he-formed-the-resolution-to-go-out-by-himself)
+3. [Low and threatening like a black reef](#low-and-threatening-like-a-black-reef)
+4. [Holes made ugly mouths at him](#holes-made-ugly-mouths-at-him)
+5. [Draining away like flood-water](#draining-away-like-flood-water)
+6. [Then the faces began](#then-the-faces-began-1)
+7. [Glances of malice and hatred](#glances-of-malice-and-hatred)
+8. [Then the whistling began](#then-the-whistling-began)
+9. [Alone and unarmed and far from any help](#alone-and-unarmed-and-far-from-any-help)
+10. [Then the pattering began](#then-the-pattering-began)
+11. [Get out of this you fool](#get-out-of-this-you-fool)
+12. [The deep dark hollow of an old beech tree](#the-deep-dark-hollow-of-an-old-beech-tree)
+13. [The Terror of the Wild Wood](#the-terror-of-the-wild-wood)
+14. [But the Mole was not there](#but-the-mole-was-not-there)
+15. [A brace of pistols](#a-brace-of-pistols)
+16. [Where are you](#where-are-you)
+17. [I've been so frightened you can't think](#ive-been-so-frightened-you-cant-think)
+18. [In couples at least](#in-couples-at-least)
+19. [Passwords and signs and sayings](#passwords-and-signs-and-sayings)
+20. [I'm simply dead beat](#im-simply-dead-beat)
+21. [Holding on to each other](#holding-on-to-each-other)
+22. [No way out](#no-way-out)
+23. [From the fear to the body](#from-the-fear-to-the-body)
+24. [Keeping every need in view](#keeping-every-need-in-view)
+25. [A rehearsal by the fireside](#a-rehearsal-by-the-fireside)
+26. [The flourishing game in the Wild Wood](#the-flourishing-game-in-the-wild-wood)
+27. [An evil genius and a speaker in a newcomers' group chat](#an-evil-genius-and-a-speaker-in-a-newcomers-group-chat)
+28. [Through the Rat's side](#through-the-rats-side)
+29. [Prediction and alternative route](#prediction-and-alternative-route)
+30. [Two sets of tracks in the snow](#two-sets-of-tracks-in-the-snow)
+
+---
+
+## The passage:
+
+**Kenneth Grahame · *The Wind in the Willows* · Chapter III "The Wild Wood" · The River Bank and the Wild Wood in winter**
+
+The Mole lived alone in a small underground home until one spring morning he threw down his cleaning brush and wandered up into the sunlight and met the Water Rat who took him into his house on the river bank. The two have spent a long summer boating and picnicking together. All summer the Mole has asked to meet Mr. Badger who is a gruff and solitary animal living in the middle of the Wild Wood and all summer the Rat has put him off and warned him that the Wild Wood is no place to go. Now it is winter and the Rat dozes by the fire most afternoons and the Mole has time on his hands.
+
+[Read lines 1060–1298 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-wind-in-the-willows.txt#L1060-L1298) · [Project Gutenberg 289](https://www.gutenberg.org/ebooks/289)
+
+> There was plenty to talk about on those short winter days when the
+> animals found themselves round the fire; still, the Mole had a good
+> deal of spare time on his hands, and so one afternoon, when the Rat in
+> his arm-chair before the blaze was alternately dozing and trying over
+> rhymes that wouldn’t fit, he formed the resolution to go out by himself
+> and explore the Wild Wood, and perhaps strike up an acquaintance with
+> Mr. Badger.
+>
+> It was a cold still afternoon with a hard steely sky overhead, when he
+> slipped out of the warm parlour into the open air. The country lay bare
+> and entirely leafless around him, and he thought that he had never seen
+> so far and so intimately into the insides of things as on that winter
+> day when Nature was deep in her annual slumber and seemed to have
+> kicked the clothes off. Copses, dells, quarries and all hidden places,
+> which had been mysterious mines for exploration in leafy summer, now
+> exposed themselves and their secrets pathetically, and seemed to ask
+> him to overlook their shabby poverty for a while, till they could riot
+> in rich masquerade as before, and trick and entice him with the old
+> deceptions. It was pitiful in a way, and yet cheering—even
+> exhilarating. He was glad that he liked the country undecorated, hard,
+> and stripped of its finery. He had got down to the bare bones of it,
+> and they were fine and strong and simple. He did not want the warm
+> clover and the play of seeding grasses; the screens of quickset, the
+> billowy drapery of beech and elm seemed best away; and with great
+> cheerfulness of spirit he pushed on towards the Wild Wood, which lay
+> before him low and threatening, like a black reef in some still
+> southern sea.
+>
+> There was nothing to alarm him at first entry. Twigs crackled under his
+> feet, logs tripped him, funguses on stumps resembled caricatures, and
+> startled him for the moment by their likeness to something familiar and
+> far away; but that was all fun, and exciting. It led him on, and he
+> penetrated to where the light was less, and trees crouched nearer and
+> nearer, and holes made ugly mouths at him on either side.
+>
+> Everything was very still now. The dusk advanced on him steadily,
+> rapidly, gathering in behind and before; and the light seemed to be
+> draining away like flood-water.
+>
+> Then the faces began.
+>
+> It was over his shoulder, and indistinctly, that he first thought he
+> saw a face; a little evil wedge-shaped face, looking out at him from a
+> hole. When he turned and confronted it, the thing had vanished.
+>
+> He quickened his pace, telling himself cheerfully not to begin
+> imagining things, or there would be simply no end to it. He passed
+> another hole, and another, and another; and then—yes!—no!—yes!
+> certainly a little narrow face, with hard eyes, had flashed up for an
+> instant from a hole, and was gone. He hesitated—braced himself up for
+> an effort and strode on. Then suddenly, and as if it had been so all
+> the time, every hole, far and near, and there were hundreds of them,
+> seemed to possess its face, coming and going rapidly, all fixing on him
+> glances of malice and hatred: all hard-eyed and evil and sharp.
+>
+> If he could only get away from the holes in the banks, he thought,
+> there would be no more faces. He swung off the path and plunged into
+> the untrodden places of the wood.
+>
+> Then the whistling began.
+>
+> Very faint and shrill it was, and far behind him, when first he heard
+> it; but somehow it made him hurry forward. Then, still very faint and
+> shrill, it sounded far ahead of him, and made him hesitate and want to
+> go back. As he halted in indecision it broke out on either side, and
+> seemed to be caught up and passed on throughout the whole length of the
+> wood to its farthest limit. They were up and alert and ready,
+> evidently, whoever they were! And he—he was alone, and unarmed, and far
+> from any help; and the night was closing in.
+>
+> Then the pattering began.
+>
+> He thought it was only falling leaves at first, so slight and delicate
+> was the sound of it. Then as it grew it took a regular rhythm, and he
+> knew it for nothing else but the pat-pat-pat of little feet still a
+> very long way off. Was it in front or behind? It seemed to be first
+> one, and then the other, then both. It grew and it multiplied, till
+> from every quarter as he listened anxiously, leaning this way and that,
+> it seemed to be closing in on him. As he stood still to hearken, a
+> rabbit came running hard towards him through the trees. He waited,
+> expecting it to slacken pace, or to swerve from him into a different
+> course. Instead, the animal almost brushed him as it dashed past, his
+> face set and hard, his eyes staring. “Get out of this, you fool, get
+> out!” the Mole heard him mutter as he swung round a stump and
+> disappeared down a friendly burrow.
+>
+> The pattering increased till it sounded like sudden hail on the dry
+> leaf-carpet spread around him. The whole wood seemed running now,
+> running hard, hunting, chasing, closing in round something or—somebody?
+> In panic, he began to run too, aimlessly, he knew not whither. He ran
+> up against things, he fell over things and into things, he darted under
+> things and dodged round things. At last he took refuge in the deep dark
+> hollow of an old beech tree, which offered shelter, concealment—perhaps
+> even safety, but who could tell? Anyhow, he was too tired to run any
+> further, and could only snuggle down into the dry leaves which had
+> drifted into the hollow and hope he was safe for a time. And as he lay
+> there panting and trembling, and listened to the whistlings and the
+> patterings outside, he knew it at last, in all its fullness, that dread
+> thing which other little dwellers in field and hedgerow had encountered
+> here, and known as their darkest moment—that thing which the Rat had
+> vainly tried to shield him from—the Terror of the Wild Wood!
+>
+> Meantime the Rat, warm and comfortable, dozed by his fireside. His
+> paper of half-finished verses slipped from his knee, his head fell
+> back, his mouth opened, and he wandered by the verdant banks of
+> dream-rivers. Then a coal slipped, the fire crackled and sent up a
+> spurt of flame, and he woke with a start. Remembering what he had been
+> engaged upon, he reached down to the floor for his verses, pored over
+> them for a minute, and then looked round for the Mole to ask him if he
+> knew a good rhyme for something or other.
+>
+> But the Mole was not there.
+>
+> He listened for a time. The house seemed very quiet.
+>
+> Then he called “Moly!” several times, and, receiving no answer, got up
+> and went out into the hall.
+>
+> The Mole’s cap was missing from its accustomed peg. His goloshes, which
+> always lay by the umbrella-stand, were also gone.
+>
+> The Rat left the house, and carefully examined the muddy surface of the
+> ground outside, hoping to find the Mole’s tracks. There they were, sure
+> enough. The goloshes were new, just bought for the winter, and the
+> pimples on their soles were fresh and sharp. He could see the imprints
+> of them in the mud, running along straight and purposeful, leading
+> direct to the Wild Wood.
+>
+> The Rat looked very grave, and stood in deep thought for a minute or
+> two. Then he re-entered the house, strapped a belt round his waist,
+> shoved a brace of pistols into it, took up a stout cudgel that stood in
+> a corner of the hall, and set off for the Wild Wood at a smart pace.
+>
+> It was already getting towards dusk when he reached the first fringe of
+> trees and plunged without hesitation into the wood, looking anxiously
+> on either side for any sign of his friend. Here and there wicked little
+> faces popped out of holes, but vanished immediately at sight of the
+> valorous animal, his pistols, and the great ugly cudgel in his grasp;
+> and the whistling and pattering, which he had heard quite plainly on
+> his first entry, died away and ceased, and all was very still. He made
+> his way manfully through the length of the wood, to its furthest edge;
+> then, forsaking all paths, he set himself to traverse it, laboriously
+> working over the whole ground, and all the time calling out cheerfully,
+> “Moly, Moly, Moly! Where are you? It’s me—it’s old Rat!”
+>
+> He had patiently hunted through the wood for an hour or more, when at
+> last to his joy he heard a little answering cry. Guiding himself by the
+> sound, he made his way through the gathering darkness to the foot of an
+> old beech tree, with a hole in it, and from out of the hole came a
+> feeble voice, saying “Ratty! Is that really you?”
+>
+> The Rat crept into the hollow, and there he found the Mole, exhausted
+> and still trembling. “O Rat!” he cried, “I’ve been so frightened, you
+> can’t think!”
+>
+> “O, I quite understand,” said the Rat soothingly. “You shouldn’t really
+> have gone and done it, Mole. I did my best to keep you from it. We
+> river-bankers, we hardly ever come here by ourselves. If we have to
+> come, we come in couples, at least; then we’re generally all right.
+> Besides, there are a hundred things one has to know, which we
+> understand all about and you don’t, as yet. I mean passwords, and
+> signs, and sayings which have power and effect, and plants you carry in
+> your pocket, and verses you repeat, and dodges and tricks you practise;
+> all simple enough when you know them, but they’ve got to be known if
+> you’re small, or you’ll find yourself in trouble. Of course if you were
+> Badger or Otter, it would be quite another matter.”
+>
+> “Surely the brave Mr. Toad wouldn’t mind coming here by himself, would
+> he?” inquired the Mole.
+>
+> “Old Toad?” said the Rat, laughing heartily. “He wouldn’t show his face
+> here alone, not for a whole hatful of golden guineas, Toad wouldn’t.”
+>
+> The Mole was greatly cheered by the sound of the Rat’s careless
+> laughter, as well as by the sight of his stick and his gleaming
+> pistols, and he stopped shivering and began to feel bolder and more
+> himself again.
+>
+> “Now then,” said the Rat presently, “we really must pull ourselves
+> together and make a start for home while there’s still a little light
+> left. It will never do to spend the night here, you understand. Too
+> cold, for one thing.”
+>
+> “Dear Ratty,” said the poor Mole, “I’m dreadfully sorry, but I’m simply
+> dead beat and that’s a solid fact. You _must_ let me rest here a while
+> longer, and get my strength back, if I’m to get home at all.”
+>
+> “O, all right,” said the good-natured Rat, “rest away. It’s pretty
+> nearly pitch dark now, anyhow; and there ought to be a bit of a moon
+> later.”
+>
+> So the Mole got well into the dry leaves and stretched himself out, and
+> presently dropped off into sleep, though of a broken and troubled sort;
+> while the Rat covered himself up, too, as best he might, for warmth,
+> and lay patiently waiting, with a pistol in his paw.
+>
+> When at last the Mole woke up, much refreshed and in his usual spirits,
+> the Rat said, “Now then! I’ll just take a look outside and see if
+> everything’s quiet, and then we really must be off.”
+>
+> He went to the entrance of their retreat and put his head out. Then the
+> Mole heard him saying quietly to himself, “Hullo! hullo! here—is—a—go!”
+>
+> “What’s up, Ratty?” asked the Mole.
+>
+> “_Snow_ is up,” replied the Rat briefly; “or rather, _down_. It’s
+> snowing hard.”
+>
+> The Mole came and crouched beside him, and, looking out, saw the wood
+> that had been so dreadful to him in quite a changed aspect. Holes,
+> hollows, pools, pitfalls, and other black menaces to the wayfarer were
+> vanishing fast, and a gleaming carpet of faery was springing up
+> everywhere, that looked too delicate to be trodden upon by rough feet.
+> A fine powder filled the air and caressed the cheek with a tingle in
+> its touch, and the black boles of the trees showed up in a light that
+> seemed to come from below.
+>
+> “Well, well, it can’t be helped,” said the Rat, after pondering. “We
+> must make a start, and take our chance, I suppose. The worst of it is,
+> I don’t exactly know where we are. And now this snow makes everything
+> look so very different.”
+>
+> It did indeed. The Mole would not have known that it was the same wood.
+> However, they set out bravely, and took the line that seemed most
+> promising, holding on to each other and pretending with invincible
+> cheerfulness that they recognized an old friend in every fresh tree
+> that grimly and silently greeted them, or saw openings, gaps, or paths
+> with a familiar turn in them, in the monotony of white space and black
+> tree-trunks that refused to vary.
+>
+> An hour or two later—they had lost all count of time—they pulled up,
+> dispirited, weary, and hopelessly at sea, and sat down on a fallen
+> tree-trunk to recover their breath and consider what was to be done.
+> They were aching with fatigue and bruised with tumbles; they had fallen
+> into several holes and got wet through; the snow was getting so deep
+> that they could hardly drag their little legs through it, and the trees
+> were thicker and more like each other than ever. There seemed to be no
+> end to this wood, and no beginning, and no difference in it, and, worst
+> of all, no way out.
+
+### He formed the resolution to go out by himself:
+
+While the Rat dozes before the fire the Mole forms the resolution to go out by himself and explore the Wild Wood and perhaps strike up an acquaintance with Mr. Badger. The resolution is where the danger starts and it starts from a good place because a newcomer wants to meet a neighbor who lives alone. The library honors the wish plainly because a person who seeks out a solitary neighbor is reaching toward connection with someone everyone else leaves alone which means the Mole's reason for going is loneliness looking for company and not foolishness. The library also names the gap underneath because the Rat had put off every request to visit Badger and never offered to go together so the Mole went alone. A wish to meet a lonely neighbor deserves a friend who walks with you.
+
+### Low and threatening like a black reef:
+
+As the Mole walks through the bare winter country he sees the Wild Wood lying before him low and threatening like a black reef in some still southern sea. The image is the first warning in the passage because a reef is the hidden rock that tears open a ship that sails too close. The library honors the Mole's eyes because a person who sees a place as threatening is already receiving a signal from the part of him that watches for danger which means his fear began before a single face appeared. The library also names that he pushed on with great cheerfulness because the bare clean country had lifted his spirits. A cheerful heart and a warning eye can walk together when a friend is there to listen to both.
+
+### Holes made ugly mouths at him:
+
+As the Mole walks deeper the light grows less and the trees crouch nearer and holes make ugly mouths at him on either side. The image is the moment the wood turns from exciting to frightening because ordinary holes in banks begin to look like mouths. The library honors the image as a true report of fear because a person in a darkening place where creatures may be hiding notices every opening that something could spring from which means his mind is mapping the danger. The library also names that the Mole has no way to know which holes are empty and which are not. Fear in an unknown place is a scout that reads every shadow for him.
+
+### Draining away like flood-water:
+
+Grahame writes that the dusk advanced on the Mole steadily and rapidly and the light seemed to be draining away like flood-water. The image is a picture of time running out because a small creature far from home is watching his only protection drain away. The library names the danger plainly because a person caught in a wild place after dark loses the ability to see the path home and the holes in the ground and anything approaching which means darkness itself is a threat to his body. The library also names that the Mole set out on a short winter afternoon without anyone knowing where he went. A light that drains away is a deadline that someone at home should know about.
+
+### Then the faces began:
+
+Then the faces began and the Mole first thinks he sees a little evil wedge-shaped face looking out at him from a hole and when he turns to confront it the thing is gone. The line is the title of this page because three short words mark the moment a lonely walk turns into a hunt. The library honors the Mole's sight because a person who glimpses a watching face and then cannot find it again is left with fear and no way to check it which means his body stays braced. The library also names that he tells himself cheerfully not to begin imagining things because he wants to talk himself out of a fear that was telling him the truth. A face that vanishes when you turn is still a face.
+
+### Glances of malice and hatred:
+
+Suddenly every hole far and near seems to have its face and all of them fix on the Mole glances of malice and hatred and all look cold-eyed and evil and sharp. The moment is the most frightening of the passage because a lone stranger feels hundreds of hostile eyes on him at once. The library names the fear plainly because a person surrounded by watchers who seem to hate him has no idea which of them will move first which means his whole body prepares to run. The library also names that the creatures in the holes are the weasels and stoats and ferrets of the Wild Wood who in the novel later take over Toad's house. Here is a possibility about the faces that the library offers with care because they hold no power beyond their own holes: small creatures who have been chased and trapped all their lives may stare fixedly at every stranger because a stranger has so often meant danger to them. Eyes that stare from fear can look like eyes that stare from hatred.
+
+### Then the whistling began:
+
+Then the whistling began very faint and shrill and far behind the Mole and then far ahead and then on either side until it seems to be passed along the whole length of the wood. The sound is the second stage of the terror because a lone traveler hears signals passing between watchers he cannot see. The library honors the Mole's fear of the whistling because a person who hears others signaling to each other about him knows that they are organizing which means he is no longer just watched but tracked. The library also names that the whistling makes him hurry forward and then hesitate and want to go back so that he is caught between two directions. Signals passed in the dark are a reason to find a friend fast.
+
+### Alone and unarmed and far from any help:
+
+Grahame writes that the creatures were up and alert and ready whoever they were while the Mole was alone and unarmed and far from any help and the night was closing in. The words are the plainest statement of danger in the passage because they list every reason the Mole's body has to be afraid. The library names each item plainly because a person who is alone has nobody to call and a person far from help has nobody near enough to hear and a person caught at nightfall cannot see the danger approaching which means every safety a village would give him has been stripped away. The library also names that the word unarmed matters less than the word alone because the Rat's company later drives the faces back as surely as his cudgel. The most dangerous word in that sentence is alone.
+
+### Then the pattering began:
+
+Then the pattering began and at first the Mole thinks it is falling leaves and then he knows it for the pat-pat-pat of little feet far off and it grows and multiplies until it seems to close in from every side. The sound is the third stage of the terror because what was watching and signaling is now moving. The library honors the Mole's fear because a person who hears many feet closing in from every direction has every reason to believe he is being hunted which means his panic is the right response to what he hears. The library also names how Grahame builds the fear in three steps of faces and whistling and pattering so that a reader feels the danger grow the way the Mole does. Footsteps closing in are a reason to run toward help.
+
+### Get out of this you fool:
+
+A rabbit runs fast toward the Mole and dashes past him with his face set and tight and his eyes staring and mutters get out of this you fool and get out before diving into a burrow. The moment is the only warning anyone gives the Mole in the wood because a frightened rabbit tells him to flee without stopping to help him. The library names the warning plainly because a person who calls a lost stranger a fool and runs into his own safe hole has given a true warning wrapped in contempt which means the Mole learns he is in danger without learning where to go. Here is a possibility about the rabbit that the library offers with care: a creature running for his own life may have had breath for only one sentence and may have spent it on a warning rather than a welcome. A warning given in passing is a gift and a hand held out would have been a greater one.
+
+### The deep dark hollow of an old beech tree:
+
+At last the Mole takes refuge in the deep dark hollow of an old beech tree which offers shelter and concealment and perhaps even safety but who could tell and he snuggles into the dry leaves panting and trembling. The hollow is the first shelter in the passage because a terrified creature finds a pocket of dry leaves where he can hide from the wind and the eyes. The library honors the hollow as a true shelter because a person who finds a dry and hidden place to rest when he cannot run any further has saved his body from exhaustion and exposure which means the old tree did for him what no creature in the wood would do. The library also names the phrase who could tell because a person hiding alone has no way to know if he is safe. A hollow tree is shelter and a friend's voice is safety.
+
+### The Terror of the Wild Wood:
+
+Lying in the hollow the Mole knows at last in all its fullness the dread thing which other little dwellers in field and hedgerow had met there and known as their darkest moment which the Rat had vainly tried to shield him from and Grahame calls it the Terror of the Wild Wood. The name is the heart of the passage because Grahame gives the fear a title as if it were a place or a creature of its own. The library honors the name because a person who has lived through a terror that others have also lived through is joining a long line of creatures who know exactly what that fear feels like which means his darkest moment is also a moment he shares with every small creature who was ever lost in the wood. The library also names that the Rat tried to shield him with warnings and evasions but never with company. A terror that many have known is a terror that a village could prepare its newcomers for.
+
+### But the Mole was not there:
+
+Back by the fire the Rat wakes with a start when a coal slips and looks round to ask the Mole for a rhyme but the Mole was not there. The short line is the turn of the chapter because a friend notices an absence. The library honors the Rat's noticing because a person who looks up and sees that his friend is gone and goes to find out why is the first link in every rescue which means the Mole's life now depends on someone having cared enough to look. The library also names how quiet the house seems because Grahame lets the reader feel the empty room before the Rat does. Every rescue begins with someone noticing an empty chair.
+
+### A brace of pistols:
+
+When the Rat sees the Mole's tracks leading straight to the Wild Wood he straps on a belt and shoves a brace of pistols into it and takes up a stout cudgel and sets off at a smart pace and the wicked little faces vanish at the sight of him. The library names the weapons plainly because pistols and a cudgel are tools made to hurt bodies and the faces vanish because they fear being hurt which means the Rat's safe passage through the wood rests on a threat of violence that he never has to carry out. The library also honors what the Rat does with his voice because he walks the whole wood calling out cheerfully and patiently for an hour. A pro-human wood would let a friend search for a lost friend with a lantern and a voice and two more friends beside him rather than with pistols.
+
+### Where are you:
+
+The Rat works over the whole ground calling out cheerfully Moly Moly Moly where are you and it's me and it's old Rat. The call is the warmest sound in the passage because a friend's voice carries his name through a wood that had only whistled at him. The library honors the call because a person who walks through danger calling a lost friend by a pet name is telling him that he is known and wanted and missed which means the call reaches the Mole's heart before the Rat reaches his hiding place. The library also names that the Rat keeps his voice cheerful so that the Mole will hear comfort rather than alarm. A name called in the dark is a rope thrown to someone sinking.
+
+### I've been so frightened you can't think:
+
+When the Rat crawls into the hollow the Mole cries O Rat and I've been so frightened you can't think. The words are the most plainly expressive in the passage because a terrified creature names his fear the moment he is safe enough to speak it. The library honors the words because a person who says out loud how frightened he was is letting his fear be heard by someone who can hold it which means the fear can begin to settle in company rather than ringing alone. The library also names that the Rat answers soothingly that he quite understands before he says anything about the Mole's mistake. Fear spoken aloud to a friend begins to loosen its grip.
+
+### In couples at least:
+
+The Rat tells the Mole that river-bankers hardly ever go into the Wild Wood by themselves and that if they have to go they go in couples at least and then they are generally all right. The words are the most practical in the passage because a seasoned friend names the simplest protection against danger. The library honors the rule because a person who never enters a dangerous place alone has a witness and a helper and someone to run for aid which means two together can do what one alone cannot. The library also names that the Rat knew this rule all summer and never offered to go with the Mole to see Badger. A rule about going in pairs is a promise that nobody has to go alone.
+
+### Passwords and signs and sayings:
+
+The Rat tells the Mole there are a hundred things one has to know such as passwords and signs and sayings which have power and effect and plants you carry in your pocket and verses you repeat and dodges and tricks you practise and that they have got to be known if you are small. The list is a picture of the knowledge that keeps small creatures safe because the river-bankers have built up ways of moving through danger over generations. The library honors the knowledge because a community that teaches its members how to move safely through a dangerous place is protecting the most vulnerable among them which means the Mole's danger grew partly from being new and untaught. The library also names that the Rat never taught any of it to the Mole before the day he needed it. Knowledge that keeps the small safe should be shared before the danger arrives.
+
+### I'm simply dead beat:
+
+When the Rat says they must start home the Mole says he is dreadfully sorry but he is simply dead beat and must rest if he is to get home at all and the Rat says rest away. The moment shows how fear drains a body because a creature who ran in panic until he could run no more has nothing left for the walk home. The library honors the Mole's tiredness because a person who has been terrified for hours has spent his strength on running and trembling which means rest is a real need and not weakness. The library also honors the Rat for agreeing at once and lying beside him in the leaves on guard while he sleeps. A friend who lets you rest after terror is giving your body back to you.
+
+### Holding on to each other:
+
+After the snow falls the two set out bravely holding on to each other and pretending with invincible cheerfulness that they recognize an old friend in every fresh tree. The image is the tenderest in the passage because two small creatures lost in a strange white wood keep their spirits up by holding on and pretending together. The library honors the holding because a person who keeps hold of a friend in danger shares his warmth and his footing and his courage which means neither of them is alone in the snow. The library also honors the pretending because a cheerful game played together can carry two frightened hearts a little further. Holding on to each other is the oldest shelter there is.
+
+### No way out:
+
+An hour or two later they sit on a fallen tree dispirited and weary and hopelessly lost and aching with fatigue and bruised with tumbles and wet through and the snow is getting deep and there seems to be no end to the wood and no beginning and worst of all no way out. The words end the passage at its darkest point because two friends together are still in danger of freezing. The library names the danger plainly because a small body wet through in deep snow at night is losing heat fast and could fall asleep in the cold and not wake which means the Mole and the Rat now need shelter as urgently as the Mole needed rescue. The library also names that a moment later in the novel the Mole trips over the boot-scraper at Badger's door and they find the warm house they were looking for. No way out is the moment when a door is most needed.
+
+### From the fear to the body:
+
+The full chain from the Mole's lonely afternoon to the harm runs like this: a newcomer who wants to meet a solitary neighbor and has been put off all summer sets out alone on a short winter afternoon without telling anyone and walks into a wild wood as the light drains away and is surrounded by watching faces and signaling whistles and closing footsteps and runs in panic until he collapses into a hollow tree and if nobody had noticed his empty peg he would have spent the night alone in the snow wet and exhausted and could have frozen or been caught by whatever was hunting in the dark. The library names the chain plainly because a lonely wish and a missing companion together put a small body in danger of cold and attack. Here is a possibility about the Rat that the library offers with care because he holds no power over the Mole beyond friendship: a friend who knew the wood's terrors may have hoped that never speaking of them and never going near them would keep the Mole safe and may not have seen that the Mole's wish to meet Badger would grow stronger with every refusal. The pro-human answer is a community where every newcomer is taught the safe ways through dangerous places before he needs them and where anyone who wishes to visit a lonely neighbor can ask a friend to walk with him and hear yes.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when one need is answered with silence. The Mole needed company in the long winter afternoons and a chance to meet the neighbor he had heard about all summer and knowledge of the wood's dangers and someone who knew where he was and a warm place to shelter when the snow fell and the Rat needed his winter sleep and his verses and the peace of his fireside and Badger needed his solitude and the creatures in the holes needed to feel safe from strangers. When the Rat's wish to keep the Mole away from the wood was allowed to stand in place of the Mole's wish to meet Badger the Mole went alone which means danger entered through the space where his loneliness should have been counted. A pro-human river bank would keep every need on the table the whole time by walking newcomers to visit their solitary neighbors in daylight and in pairs and by teaching them the passwords and signs before winter and by keeping a lamp in the window so that anyone lost could see the way home.
+
+### A rehearsal by the fireside:
+
+*An invented rehearsal of the afternoon the Mole forms the resolution to go out by himself*
+
+In this invented version the Mole puts on his cap and then stops at the door and looks back at the Rat dozing in his armchair. He walks over and touches the Rat's shoulder and says that he cannot stop thinking about Badger living all alone in the middle of the wood and that he would very much like to go and knock on his door. The Rat opens his eyes and looks at the window where the light is already low. In this invented rehearsal the Rat says that the wood is no place for anyone alone at dusk but that if the Mole can wait until tomorrow morning they will go together and take Otter too and he will teach the Mole every password on the way and the Mole hangs his cap back on its peg and sits down by the fire to hear the first one.
+
+### The flourishing game in the Wild Wood:
+
+A newcomer who wants to meet a lonely neighbor slips out alone into a winter wood at dusk and is hunted by faces and whistling and pattering until he hides in a hollow tree and his friend finds him and the two are lost together in deep snow which means the passage can be played as a flourishing game where the goal is that the Mole meets Badger and that nobody is ever lost alone in the wood and that every creature on the river bank and in the wood is warm and fed through the winter. The opponents are the darkness and the cold and the snow and the watching creatures in the holes and a habit of answering a friend's wish with silence and a lack of shared knowledge about the wood.
+
+**The opening score:** Food scores full for the Mole and the Rat at home on the river bank. Shelter scores warm by the fireside and zero in the wood. Deep connection scores warm between the Mole and the Rat and unmet between the Mole and the solitary Badger.
+
+**The book's first turn:** The opponent's tool is the falling dusk and the watching faces. The Mole answers by running and finally hiding in the hollow of an old beech tree.
+
+**The book's second turn:** The opponent's tool is the Mole's absence from the fireside. The Rat answers by noticing the empty peg and following the tracks into the wood and calling the Mole's name until he finds him.
+
+**The book's third turn:** The opponent's tool is the snow that hides every path. In the novel the Mole trips over a boot-scraper hidden in the snow and the Rat digs until they find Badger's door and Badger lets them in and gives them supper by a great fire and dry clothes and beds.
+
+**An invented turn:** In this invented turn the opponent adapts when the Mole wakes the next morning still shaken. The invented answer is that Badger sits with him at breakfast and tells him that every animal on the river bank has been lost in that wood once and that the fear he felt was the wood telling him the truth.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the river bank's habit of keeping the wood's dangers secret from newcomers. The invented answer is that the Rat and Badger together write down every password and sign and safe path and give a copy to every new animal who arrives on the bank.
+
+**A third invented turn:** In this invented turn the opponent tries the watching creatures of the wood. The invented answer is that Badger invites a few of the weasels to his kitchen one winter evening so that the river-bankers and the wood-dwellers can see each other's faces in the firelight rather than in the holes.
+
+**The closing score:** In the novel the Mole and the Rat find shelter at Badger's house and the Mole gains a new friend and a lasting respect for the wood. The open needs in the closing score belong to every newcomer who goes into danger alone because nobody offered to go with them and every small creature who meets the terror of a dark wood without anyone knowing where they went.
+
+### An evil genius and a speaker in a newcomers' group chat:
+
+*An invented conversation in an online group chat for people new to a city where a member who just moved there asks whether anyone could walk with her through a large dark park to reach a free community dinner on the other side and an evil genius answers before anyone else can*
+
+**The evil genius:** "It's a park. Just walk through it. Nobody here is going to babysit you. If you're scared of the dark maybe the city isn't for you. People who need an escort for a ten minute walk shouldn't move to a big city."
+
+**The speaker:** "Her fear is telling her something real. That park has no lights on the north path and it gets below freezing tonight. If she walks it alone after dark and twists an ankle or gets followed nobody knows where she is and she could be out there in the cold for hours. Asking for someone to walk with her is the smartest thing anyone in this chat has done today."
+
+**The evil genius:** "So we're all supposed to drop everything for every nervous newcomer?"
+
+**The speaker:** "Nobody has to drop anything. Here's what I'm doing. I'm meeting her at the south gate at six and walking her across. I'm posting the dinner's address and the bus route that goes around the park so anyone who'd rather avoid it has a lit way there. If anyone ever gets lost in the cold in that park the number is 911 and for a warm bed tonight the number is 211. And I'd like you to walk with us too because three is safer than two."
+
+**The evil genius:** After a long pause. "When I moved here nobody walked me anywhere. My first winter I got lost in that same park and I sat on a bench until it got light because I was too embarrassed to call anyone. I haven't really asked anybody for anything since."
+
+**The speaker:** "A whole night alone on a bench in the cold because you were too embarrassed to call anyone and nobody to ask since then sounds so lonely and I'm sorry. Nobody should have to sit out a winter night like that. The south gate at six. There's a seat at that dinner for you too."
+
+### Through the Rat's side:
+
+Here is a possibility drawn from what the novel shows of the Rat: he may be an animal who loves his river and his fireside and his verses and who has been into the Wild Wood just often enough to know its terrors and who tried to protect his new friend by never going near it and never speaking of it. A guess about his evasions all summer is that he hoped the Mole's wish to meet Badger would fade if he kept saying not just yet. Another guess is that when he saw the tracks leading into the wood he felt the cold drop of knowing that his silence had sent his friend into danger alone. His hour of patient searching and his cheerful calling suggest a friend who would walk through any terror once he knew someone he loved was inside it. Every possibility shows a friend who needed to learn that protecting someone means walking with them rather than keeping them away and who deserved the joy of hearing a small voice answer from a hollow tree.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees the Wild Wood lying low and threatening like a black reef might predict that the Mole will meet danger there. A reader who hears the Rat wake and find the Mole gone might predict that the Rat will follow him.
+
+**An alternative route:** In a gentler invented branch the Mole tells the Rat he wants to visit Badger and the Rat offers to go with him in the morning with Otter and they arrive at Badger's door in daylight.
+
+**What really happens:** The Mole slips out alone to explore the Wild Wood and meet Badger and the dusk falls and the faces begin and then the whistling and then the pattering until he hides trembling in the hollow of an old beech tree and the Rat wakes and finds him gone and follows his tracks with pistols and a cudgel and calls his name until he finds him and they rest and then set out in falling snow holding on to each other and end up hopelessly lost with no way out.
+
+**Comparing the energies:** The gentle branch is crisp and companionable because two friends walking together in daylight would have reached Badger's door with nothing worse than cold toes. The real route is shivering and hunted and then held because a lonely wish carried into the dark alone turned into terror until a friend's voice found it.
+
+### Two sets of tracks in the snow:
+
+The snow keeps falling over the Wild Wood and the whistling has stopped. I picture the white floor of the dell with two sets of small tracks wandering side by side and crossing and doubling back and never once separating and at the end of them a door half buried in a snowbank with a thin line of firelight showing underneath it.
+
+Source: The Wind in the Willows by Kenneth Grahame (1908) chapter 3 from Project Gutenberg ebook 289 at https://www.gutenberg.org/ebooks/289 with a local copy in [the source texts folder](../source-texts/the-wind-in-the-willows.txt).
 
 
 ---

@@ -4358,3 +4358,103 @@ Quotes from public domain books that the AI research library revisited with a se
 > "But I might as well ha' held my peace, for he only laughed."
 
 > As long as I live, our rejection that day will bide in my heart
+
+## The Wind in the Willows by Kenneth Grahame · Then the faces began:
+
+### Chapter III "The Wild Wood" · The River Bank and the Wild Wood in winter:
+
+> the Wild Wood, which lay before him low and threatening, like a black reef in some still southern sea.
+
+> Then the faces began.
+
+> Then the whistling began.
+
+> And he—he was alone, and unarmed, and far from any help; and the night was closing in.
+
+> Then the pattering began.
+
+> the Terror of the Wild Wood!
+
+> But the Mole was not there.
+
+> “O Rat!” he cried, “I’ve been so frightened, you can’t think!”
+
+## Jane Eyre by Charlotte Brontë · Say nothing about it:
+
+### Chapter 15 · Jane's room and Mr. Rochester's chamber at Thornfield Hall:
+
+> I said, “Who is there?” Nothing answered. I was chilled with fear.
+
+> This was a demoniac laugh—low, suppressed, and deep—uttered, as it seemed, at the very keyhole of my chamber door.
+
+> Tongues of flame darted round the bed: the curtains were on fire.
+
+> “Wake! wake!” I cried.
+
+> Somebody has plotted something: you cannot too soon find out who and what it is.
+
+> You are no talking fool: say nothing about it.
+
+> There is no debt, benefit, burden, obligation, in the case.
+
+> But he still retained my hand, and I could not free it.
+
+## Les Misérables by Victor Hugo · Who will be good and save the old man:
+
+### Volume I Book Fifth Chapters VI and VII · An unpaved alley in Montreuil-sur-Mer:
+
+> “Help!” cried old Fauchelevent. “Who will be good and save the old man?”
+
+> The cart was sinking deeper into the earth every moment
+
+> Not a man in the group stirred.
+
+> “It is not the will which is lacking,” said a voice.
+
+> “He was a convict.”
+
+> looked at the motionless peasants, and smiled sadly.
+
+> The devotion of a single man had given force and courage to all.
+
+> _“I purchase your horse and cart.”_
+
+## The Railway Children by E. Nesbit · Not yet not yet:
+
+### Chapter VI "Saviours of the Train" · The railway cutting below Three Chimneys:
+
+> “Hush. Stop! What's that?”
+
+> “it's much too magic for me. I don't like it. Let's go home.”
+
+> “If we only had something red,” Peter repeated
+
+> “Oh, what does it matter who waves what, if we can only save the train?”
+
+> And Bobbie began to feel sick with suspense.
+
+> But Bobbie cried, “Not yet, not yet!” and waved her two flags right over the line.
+
+> “Oh, stop, stop, stop!” cried Bobbie.
+
+> “We never got any cherries, after all,” said Bobbie.
+
+## The Time Machine by H. G. Wells · Four safety-matches:
+
+### Chapter IX · A well among the ruins and the Underworld beneath it:
+
+> Then she gave a most piteous cry, and running to me, she began to pull at me with her little hands.
+
+> I saw the aperture, a small blue disc, in which a star was visible
+
+> I was trembling with the prolonged terror of a fall.
+
+> I was roused by a soft hand touching my face.
+
+> these, and four safety-matches that still remained to me.
+
+> I will confess I was horribly frightened.
+
+> pattering like the rain, as they hurried after me.
+
+> Even the soil smelt sweet and clean.
