@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[The Person Holding the Candle](the-person-holding-the-candle.md) follows the bystanders in five disturbing passages from *Kidnapped*, *A Tale of Two Cities*, *Jane Eyre*, *The War of the Worlds* and *The Jungle*. A ship needs a new cabin boy. A banker wants a workbench destroyed. A child keeps looking when an adult covers her eyes. There’s also [a village where you have to reach a crisis to ask for company](the-person-holding-the-candle.md#a-village-with-a-very-peculiar-rule).
+
 [Two Inches from the Edge](two-inches-from-the-edge.md) follows a boy up an unfinished staircase, an assistant through a schoolroom door, a nurse home with four banknotes, a printer to a railway station and a sailor into solitary confinement. The five readings draw on *Kidnapped*, *Nicholas Nickleby*, *The Woman in White*, *The Marrow of Tradition* and *The Count of Monte Cristo*. What can you do when someone powerful has already thought of your first good idea?
 
 [The Part Where I Was Glad](the-part-where-i-was-glad.md) follows five disturbing scenes in *The Sea-Wolf*, *A Tale of Two Cities*, *Iola Leroy*, *The Red Badge of Courage*, and *The Scarlet Letter*. A witness enjoys a beating. In an imagined conversation, a grieving father explains why an errand for bread took an hour. A woman fears a blessing might come out as a curse. Each reading tries out ways to protect people while anger, grief or shame has plenty left to say.

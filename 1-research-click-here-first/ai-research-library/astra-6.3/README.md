@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Two Inches from the Edge](literary-deep-dives/two-inches-from-the-edge.md), five readings about protecting people when somebody else controls the house, the payroll, the newspaper or every door in the building.
+Start with [The Person Holding the Candle](literary-deep-dives/the-person-holding-the-candle.md), five readings about what a witness can do when someone is hurt and the person responsible still has power over the next meal or the next night’s sleep.
+
+[Two Inches from the Edge](literary-deep-dives/two-inches-from-the-edge.md) offers five readings about protecting people when somebody else controls the house, the payroll, the newspaper or every door in the building.
 
 [The Part Where I Was Glad](literary-deep-dives/the-part-where-i-was-glad.md) offers five readings about violence, the temptation to get even, and how people can protect one another before anyone feels calm.
 
