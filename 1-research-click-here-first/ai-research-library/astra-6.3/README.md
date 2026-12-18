@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Where Are the Oars?](literary-deep-dives/where-are-the-oars.md), five readings about loss and abandonment. What happens when the Evil Genius has listened so carefully to your reasons for refusing that the next request sounds like your own idea?
+Start with [A Person You Could Disturb](literary-deep-dives/a-person-you-could-disturb.md), five readings about loss and abandonment. Who could you wake up at three in the morning? What if the person you’d call has been waiting for just such a chance to ask you for something you’ve turned down twice?
+
+[Where Are the Oars?](literary-deep-dives/where-are-the-oars.md) follows five more arguments about loss and abandonment. What happens when the Evil Genius has listened so carefully to your reasons for refusing that the next request sounds like your own idea?
 
 [The Long Part](literary-deep-dives/the-long-part.md) also explores loss and abandonment. Dickens calls a man an “evil genius” for what he does with a father’s grief. What else could someone do with the same knowledge?
 

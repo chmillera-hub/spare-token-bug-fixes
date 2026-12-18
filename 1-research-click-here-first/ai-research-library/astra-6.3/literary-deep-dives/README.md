@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[A Person You Could Disturb](a-person-you-could-disturb.md) follows five arguments about loss and abandonment in *The Secret Garden*, *Dracula*, *Jane Eyre*, *The Velveteen Rabbit* and *A Christmas Carol*. A boy rehearses a goodbye. A widower asks for the parts of a recording without any words. A grown Tiny Tim would like to know which of Scrooge’s two opinions about being haunted he should take seriously.
+
 [Where Are the Oars?](where-are-the-oars.md) follows five arguments about loss and abandonment in *A Little Princess*, *Black Beauty*, *The Railway Children*, “The Devoted Friend” and *Frankenstein*. A girl takes over a shipwreck. A woman offers a cabman two miles with his daughter. A ship’s master agrees to call out to a stranger, then asks what the lieutenant has been told to do when he hears the call.
 
 [The Long Part](the-long-part.md) follows five moments of loss and abandonment in *Great Expectations*, *Persuasion*, *Uncle Tom’s Cabin*, “The Story of a Mother” and *Little Women*. A father squeezes Pip’s hand. A sailor loses sight of a boat. A mother outruns Death. What can somebody who knows exactly how to make you give in learn to do with that gift?
