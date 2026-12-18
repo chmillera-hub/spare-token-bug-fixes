@@ -385,7 +385,7 @@ A mill owner drowning in debt proposes to the heiress who lent him money while t
 
 **The evil genius:** "My dad's hardware store went under when I was twelve. He sat in the dark kitchen every night after that and never talked to anyone. I'm so scared of ending up like him that I grabbed at the first person who was kind to me."
 
-**The speaker:** "A twelve-year-old watching his dad sit alone in a dark kitchen every night carries that picture for a long time and I'm sorry. You're not him and you don't have to grab at anyone. Join me at the Tuesday small business circle at the library with me because those people have been where you are and they talk about it."
+**The speaker:** "A twelve-year-old watching his dad sit alone in a dark kitchen every night carries that picture for a long time and I'm sorry. You're not him and you don't have to grab at anyone. Join me at the Tuesday small business circle at the library because those people have been where you are and they talk about it."
 
 ### Through Mr. Yorke's side:
 

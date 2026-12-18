@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
  "file_count": 3585,
- "total_bytes": 455212075,
+ "total_bytes": 455212067,
  "files": [
   {
    "path": ".gitignore",
@@ -4519,7 +4519,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/shirley-like-a-brigand-who-demanded-my-purse.md",
    "title": "Like a brigand who demanded my purse",
-   "bytes": 47038,
+   "bytes": 47030,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/shirley-like-a-brigand-who-demanded-my-purse.md",
