@@ -44,6 +44,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - a-workplace-that-holds-every-key.md
 - after-the-door-closes.md
 - aging-out-of-foster-care.md
+- alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md
 - alls-well-that-ends-well-i-say-i-am-your-mother.md
 - andersens-fairy-tales-a-fine-exterior-is-what-people-look-at.md
 - andersens-fairy-tales-black-and-blue-from-three-little-peas.md
@@ -288,6 +289,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - les-miserables-whether-he-has-a-grief.md
 - libraries-as-daytime-shelter.md
 - library-statistics.md
+- little-dorrit-how-not-to-do-it.md
 - little-dorrit-i-have-a-light-hand.md
 - little-dorrit-it-was-nobodys-weakness.md
 - little-dorrit-nothing-for-the-spent-toiler-to-do.md
@@ -378,6 +380,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - pollyanna-well-why-should-she.md
 - posting-a-comment-safely.md
 - power-and-heat-shut-off.md
+- pride-and-prejudice-can-i-speak-plainer.md
 - pride-and-prejudice-preservative-from-want.md
 - recent-reflections-on-human-needs-systems-and-connection.md
 - reporting-only-when-someone-is-being-hurt.md
@@ -514,7 +517,9 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md
 - three-days-to-grieve.md
 - three-men-in-a-boat-the-first-turning-to-the-right.md
+- three-men-in-a-boat-then-we-all-got-mad.md
 - three-men-in-a-boat-you-leave-that-to-me.md
+- through-the-looking-glass-which-is-to-be-master.md
 - timon-of-athens-mouth-friends.md
 - timon-of-athens-we-are-fellows-still.md
 - touch-starvation-and-why-affectionate-touch-matters.md
@@ -601,8 +606,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (49 pages):
+### Added 17 December 2026 (54 pages):
 
+- [Speak roughly to your little boy](alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md): a mega deep dive on Pig and Pepper in Alice's Adventures in Wonderland chapter 6 where a footman lectures on the uselessness of knocking and a cook pelts a duchess and her baby with saucepans and the duchess sings a lullaby about beating the baby until Alice carries him outside and he turns into a pig. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Which is to be master](through-the-looking-glass-which-is-to-be-master.md): a mega deep dive on Humpty Dumpty in Through the Looking-Glass chapter 6 where a lonely egg on a narrow wall insults Alice and hints that she could have stopped growing at seven and declares that words mean whatever he chooses because the question is which is to be master and falls moments after sending her away. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [How not to do it](little-dorrit-how-not-to-do-it.md): a mega deep dive on the Circumlocution Office in Little Dorrit book 1 chapter 10 where a government office perfects the art of not doing anything and Arthur Clennam repeats I want to know through a chain of idle clerks while an old prisoner for debt waits behind the Marshalsea wall. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Then we all got mad](three-men-in-a-boat-then-we-all-got-mad.md): a mega deep dive on Three Men in a Boat chapter 12 where three choosy friends are turned away by every inn in Datchet until a small boy's mother feeds them bacon and gives them a bed and where years later they attack a pineapple tin with a mast until a straw hat saves a friend's life. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Can I speak plainer](pride-and-prejudice-can-i-speak-plainer.md): a mega deep dive on Mr. Collins's proposal in Pride and Prejudice chapters 19 and 20 where a pompous heir to the family house treats every refusal as a hidden yes and warns Elizabeth that her small fortune may leave her unmarried and her parents answer with opposite threats never to see her again. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [It is the face of my soul](the-picture-of-dorian-gray-the-face-of-my-soul.md): a mega deep dive on The Picture of Dorian Gray chapter 13 where Dorian shows his oldest friend the ruined portrait and the painter pleads with him to kneel and pray because it is never too late and Dorian stabs him to death at the table. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [I will never stir from your side](great-expectations-i-will-never-stir-from-your-side.md): a mega deep dive on Great Expectations chapter 54 where an informer and a police galley catch Pip's escape boat on the Thames and a steamer runs them down and the informer drowns and Magwitch is pulled from the water injured and chained while Pip promises never to leave him. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Thou hast robb'd me of my youth](king-henry-iv-part-1-robbd-me-of-my-youth.md): a mega deep dive on King Henry IV Part 1 act 5 scene 4 where Prince Hal kills Hotspur at Shrewsbury and covers the dead face with his favours while Falstaff fakes his own death and then stabs the corpse and claims the kill and the prince agrees to gild the lie. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -1931,6 +1941,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Speak roughly to your little boy](alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md): a mega deep dive on Pig and Pepper in Alice's Adventures in Wonderland chapter 6 where a footman lectures on the uselessness of knocking and a cook pelts a duchess and her baby with saucepans and the duchess sings a lullaby about beating the baby until Alice carries him outside and he turns into a pig. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Which is to be master](through-the-looking-glass-which-is-to-be-master.md): a mega deep dive on Humpty Dumpty in Through the Looking-Glass chapter 6 where a lonely egg on a narrow wall insults Alice and hints that she could have stopped growing at seven and declares that words mean whatever he chooses because the question is which is to be master and falls moments after sending her away. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [How not to do it](little-dorrit-how-not-to-do-it.md): a mega deep dive on the Circumlocution Office in Little Dorrit book 1 chapter 10 where a government office perfects the art of not doing anything and Arthur Clennam repeats I want to know through a chain of idle clerks while an old prisoner for debt waits behind the Marshalsea wall. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Then we all got mad](three-men-in-a-boat-then-we-all-got-mad.md): a mega deep dive on Three Men in a Boat chapter 12 where three choosy friends are turned away by every inn in Datchet until a small boy's mother feeds them bacon and gives them a bed and where years later they attack a pineapple tin with a mast until a straw hat saves a friend's life. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Can I speak plainer](pride-and-prejudice-can-i-speak-plainer.md): a mega deep dive on Mr. Collins's proposal in Pride and Prejudice chapters 19 and 20 where a pompous heir to the family house treats every refusal as a hidden yes and warns Elizabeth that her small fortune may leave her unmarried and her parents answer with opposite threats never to see her again. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [It is the face of my soul](the-picture-of-dorian-gray-the-face-of-my-soul.md): a mega deep dive on The Picture of Dorian Gray chapter 13 where Dorian shows his oldest friend the ruined portrait and the painter pleads with him to kneel and pray because it is never too late and Dorian stabs him to death at the table. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [I will never stir from your side](great-expectations-i-will-never-stir-from-your-side.md): a mega deep dive on Great Expectations chapter 54 where an informer and a police galley catch Pip's escape boat on the Thames and a steamer runs them down and the informer drowns and Magwitch is pulled from the water injured and chained while Pip promises never to leave him. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Thou hast robb'd me of my youth](king-henry-iv-part-1-robbd-me-of-my-youth.md): a mega deep dive on King Henry IV Part 1 act 5 scene 4 where Prince Hal kills Hotspur at Shrewsbury and covers the dead face with his favours while Falstaff fakes his own death and then stabs the corpse and claims the kill and the prince agrees to gild the lie. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -2490,6 +2505,21 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, tenth batch on comedic and absurd and unhinged passages played as flourishing games: a baby called Pig in a kitchen full of flying saucepans and an egg who owns the meaning of words and an office devoted to not doing anything and three friends at war with a pineapple tin and a suitor who hears every no as a yes:
+
+- **A gatekeeper can answer every word of a question and never open the door:** the Footman explains perfectly why knocking is useless while Alice stands outside which means correct logic aimed at the wrong goal leaves a tired person on the step.
+- **Mind your own business is the rule that protects violent households:** the Duchess growls the rule at the one visitor who cries out when saucepans fly at a baby which means a stranger who makes the harm her business is breaking the oldest silence there is.
+- **A care that ends when the cared-for person changes shape has a door that can slam:** Alice rescues the baby and then tells him she will have nothing more to do with him if he turns into a pig which means love with a condition about who a person becomes is love with an exit sign.
+- **Whoever controls the meaning of words controls what people believe is happening:** Humpty Dumpty says the question is which is to be master which means a person who redefines words in private can make any harm sound like glory and the cure is to tie each word to the plain behaviour it points at.
+- **Loneliness can hide inside a joke about loneliness:** Humpty Dumpty answers why he sits alone with because there is nobody with him which means a person can say the truth out loud and turn away the one visitor in the same breath who offered to stay.
+- **Saying the same plain sentence calmly again and again leaves delay nowhere to hide:** Arthur Clennam repeats I want to know at every desk which means a petitioner who refuses to let the question vanish turns a clerk's evasion into a spectacle of helplessness.
+- **The friendliest no can be the most dangerous:** the charming young Barnacle tells Arthur not to bother himself which means a pleasant official who persuades people to give up closes more doors than a rude one.
+- **Judging a shelter by a stranger's boots can cost the bed you later beg for:** three friends reject two hotels over honeysuckle and a man's hair and then spend the night being turned away which means choosiness in comfort can become desperation by midnight.
+- **The poorest house in a village can be the one that opens its door:** a small boy's mother in a four-roomed cottage feeds three strangers and gives up her son's bed after every inn laughs them away which means generosity often lives where there is least to spare.
+- **Rage aimed at an object does not stay with the object when friends stand close:** the mast swung at a pineapple tin nearly crushes George's head which means fury at a failed task needs distance from the people within reach.
+- **Treating a no as a hidden yes makes refusal impossible:** Mr. Collins believes young ladies refuse the men they secretly mean to accept which means a person who holds that belief will keep pressing until the other person escapes and the cure is to take the first no as the whole answer.
+- **Fear of losing a home can turn a mother into a pressure campaign:** Mrs. Bennet coaxes and threatens Elizabeth because the house passes to Mr. Collins which means a plan for shelter is the kindest answer to a parent whose fear is pushing a daughter toward a marriage she refused.
 
 ## Mega deep dives, ninth batch on violent and disturbing passages played as flourishing games: a painter stabbed after offering to pray and a convict chained after a drowning and a corpse stabbed to support a lie and a prisoner who refused his own beheading and a bride shown a weapon in a house with no bed:
 
@@ -8355,6 +8385,432 @@ Some people say support should end at 18 because adults should take care of them
 - Study of homelessness among people aging out of foster care in three Midwestern states: https://pmc.ncbi.nlm.nih.gov/articles/PMC3969135
 - Youth.gov on foster care and homelessness: https://youth.gov/youth-topics/runaway-and-homeless-youth/child-welfare-system
 - HUD summary on housing for youth aging out of foster care: https://huduser.gov/portal/node/5635
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md
+
+# Speak roughly to your little boy
+
+**Emotional energy:** Sneezing and crashing and gleefully unhinged because a girl knocks at a door where a footman tells her knocking is useless and dodges a flying plate without blinking and inside a kitchen full of pepper smoke a cook hurls fire-irons and saucepans at a duchess and the baby on her lap while the duchess bellows Pig at the baby and sings a lullaby about beating him when he sneezes and then flings the baby at the girl and the girl carries the baby outside to save its life and watches it turn into a pig and sets it down in the wood and a grinning cat in a tree tells her that everyone here is mad.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with the madness and also names the flying saucepans and the shaken baby plainly. Each section follows what Alice and the baby and the Duchess and the cook needed and what moves could have turned a smoking kitchen into a place where a crying baby is held.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Lewis Carroll's words apart from mine. The page names the violence aimed at the baby plainly because a joke about beating a baby points at a real baby's body when the joke leaves the book.
+
+1. [The passage](#the-passage)
+2. [There's no sort of use in knocking](#theres-no-sort-of-use-in-knocking)
+3. [I shall sit here on and off for days and days](#i-shall-sit-here-on-and-off-for-days-and-days)
+4. [Too much pepper in that soup](#too-much-pepper-in-that-soup)
+5. [Pig](#pig)
+6. [A shower of saucepans plates and dishes](#a-shower-of-saucepans-plates-and-dishes)
+7. [If everybody minded their own business](#if-everybody-minded-their-own-business)
+8. [Talking of axes](#talking-of-axes)
+9. [Speak roughly to your little boy](#speak-roughly-to-your-little-boy)
+10. [Wouldn't it be murder to leave it behind](#wouldnt-it-be-murder-to-leave-it-behind)
+11. [If you're going to turn into a pig my dear](#if-youre-going-to-turn-into-a-pig-my-dear)
+12. [We're all mad here](#were-all-mad-here)
+13. [It turned into a pig](#it-turned-into-a-pig)
+14. [A rehearsal in the kitchen](#a-rehearsal-in-the-kitchen)
+15. [The flourishing game in the Duchess's kitchen](#the-flourishing-game-in-the-duchesss-kitchen)
+16. [An evil genius and a speaker in an apartment kitchen](#an-evil-genius-and-a-speaker-in-an-apartment-kitchen)
+17. [Through the Duchess's side](#through-the-duchesss-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [A pig in the wood](#a-pig-in-the-wood)
+
+---
+
+## The passage:
+
+**Lewis Carroll · *Alice's Adventures in Wonderland* · Chapter VI · Pig and Pepper**
+
+Alice is a girl who followed a White Rabbit down a rabbit hole into Wonderland where she keeps growing and shrinking by eating and drinking strange things and where every creature she meets argues with her. She has just watched a Fish-Footman deliver an invitation from the Queen to the Duchess to play croquet and a Frog-Footman receive the invitation with a bow so deep that the two footmen's powdered curls tangled together. Alice wants to get inside the house in front of her because she is lost and tired and has nowhere else to go.
+
+[Read lines 1258–1523 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/alices-adventures-in-wonderland.txt#L1258-L1523) · [Project Gutenberg 11](https://www.gutenberg.org/ebooks/11)
+
+> Alice went timidly up to the door, and knocked.
+>
+> “There’s no sort of use in knocking,” said the Footman, “and that for
+> two reasons. First, because I’m on the same side of the door as you
+> are; secondly, because they’re making such a noise inside, no one could
+> possibly hear you.” And certainly there _was_ a most extraordinary
+> noise going on within—a constant howling and sneezing, and every now
+> and then a great crash, as if a dish or kettle had been broken to
+> pieces.
+>
+> “Please, then,” said Alice, “how am I to get in?”
+>
+> “There might be some sense in your knocking,” the Footman went on
+> without attending to her, “if we had the door between us. For instance,
+> if you were _inside_, you might knock, and I could let you out, you
+> know.” He was looking up into the sky all the time he was speaking, and
+> this Alice thought decidedly uncivil. “But perhaps he can’t help it,”
+> she said to herself; “his eyes are so _very_ nearly at the top of his
+> head. But at any rate he might answer questions.—How am I to get in?”
+> she repeated, aloud.
+>
+> “I shall sit here,” the Footman remarked, “till tomorrow—”
+>
+> At this moment the door of the house opened, and a large plate came
+> skimming out, straight at the Footman’s head: it just grazed his nose,
+> and broke to pieces against one of the trees behind him.
+>
+> “—or next day, maybe,” the Footman continued in the same tone, exactly
+> as if nothing had happened.
+>
+> “How am I to get in?” asked Alice again, in a louder tone.
+>
+> “_Are_ you to get in at all?” said the Footman. “That’s the first
+> question, you know.”
+>
+> It was, no doubt: only Alice did not like to be told so. “It’s really
+> dreadful,” she muttered to herself, “the way all the creatures argue.
+> It’s enough to drive one crazy!”
+>
+> The Footman seemed to think this a good opportunity for repeating his
+> remark, with variations. “I shall sit here,” he said, “on and off, for
+> days and days.”
+>
+> “But what am _I_ to do?” said Alice.
+>
+> “Anything you like,” said the Footman, and began whistling.
+>
+> “Oh, there’s no use in talking to him,” said Alice desperately: “he’s
+> perfectly idiotic!” And she opened the door and went in.
+>
+> The door led right into a large kitchen, which was full of smoke from
+> one end to the other: the Duchess was sitting on a three-legged stool
+> in the middle, nursing a baby; the cook was leaning over the fire,
+> stirring a large cauldron which seemed to be full of soup.
+>
+> “There’s certainly too much pepper in that soup!” Alice said to
+> herself, as well as she could for sneezing.
+>
+> There was certainly too much of it in the air. Even the Duchess sneezed
+> occasionally; and as for the baby, it was sneezing and howling
+> alternately without a moment’s pause. The only things in the kitchen
+> that did not sneeze, were the cook, and a large cat which was sitting
+> on the hearth and grinning from ear to ear.
+>
+> “Please would you tell me,” said Alice, a little timidly, for she was
+> not quite sure whether it was good manners for her to speak first, “why
+> your cat grins like that?”
+>
+> “It’s a Cheshire cat,” said the Duchess, “and that’s why. Pig!”
+>
+> She said the last word with such sudden violence that Alice quite
+> jumped; but she saw in another moment that it was addressed to the
+> baby, and not to her, so she took courage, and went on again:—
+>
+> “I didn’t know that Cheshire cats always grinned; in fact, I didn’t
+> know that cats _could_ grin.”
+>
+> “They all can,” said the Duchess; “and most of ’em do.”
+>
+> “I don’t know of any that do,” Alice said very politely, feeling quite
+> pleased to have got into a conversation.
+>
+> “You don’t know much,” said the Duchess; “and that’s a fact.”
+>
+> Alice did not at all like the tone of this remark, and thought it would
+> be as well to introduce some other subject of conversation. While she
+> was trying to fix on one, the cook took the cauldron of soup off the
+> fire, and at once set to work throwing everything within her reach at
+> the Duchess and the baby—the fire-irons came first; then followed a
+> shower of saucepans, plates, and dishes. The Duchess took no notice of
+> them even when they hit her; and the baby was howling so much already,
+> that it was quite impossible to say whether the blows hurt it or not.
+>
+> “Oh, _please_ mind what you’re doing!” cried Alice, jumping up and down
+> in an agony of terror. “Oh, there goes his _precious_ nose!” as an
+> unusually large saucepan flew close by it, and very nearly carried it
+> off.
+>
+> “If everybody minded their own business,” the Duchess said in a hoarse
+> growl, “the world would go round a deal faster than it does.”
+>
+> “Which would _not_ be an advantage,” said Alice, who felt very glad to
+> get an opportunity of showing off a little of her knowledge. “Just
+> think of what work it would make with the day and night! You see the
+> earth takes twenty-four hours to turn round on its axis—”
+>
+> “Talking of axes,” said the Duchess, “chop off her head!”
+>
+> Alice glanced rather anxiously at the cook, to see if she meant to take
+> the hint; but the cook was busily stirring the soup, and seemed not to
+> be listening, so she went on again: “Twenty-four hours, I _think_; or
+> is it twelve? I—”
+>
+> “Oh, don’t bother _me_,” said the Duchess; “I never could abide
+> figures!” And with that she began nursing her child again, singing a
+> sort of lullaby to it as she did so, and giving it a violent shake at
+> the end of every line:
+>
+> “Speak roughly to your little boy,
+>     And beat him when he sneezes:
+> He only does it to annoy,
+>     Because he knows it teases.”
+>
+>
+> CHORUS.
+> (In which the cook and the baby joined):
+>
+>
+> “Wow! wow! wow!”
+>
+>
+> While the Duchess sang the second verse of the song, she kept tossing
+> the baby violently up and down, and the poor little thing howled so,
+> that Alice could hardly hear the words:—
+>
+> “I speak severely to my boy,
+>     I beat him when he sneezes;
+> For he can thoroughly enjoy
+>     The pepper when he pleases!”
+>
+>
+> CHORUS.
+>
+>
+> “Wow! wow! wow!”
+>
+>
+> “Here! you may nurse it a bit, if you like!” the Duchess said to Alice,
+> flinging the baby at her as she spoke. “I must go and get ready to play
+> croquet with the Queen,” and she hurried out of the room. The cook
+> threw a frying-pan after her as she went out, but it just missed her.
+>
+> Alice caught the baby with some difficulty, as it was a queer-shaped
+> little creature, and held out its arms and legs in all directions,
+> “just like a star-fish,” thought Alice. The poor little thing was
+> snorting like a steam-engine when she caught it, and kept doubling
+> itself up and straightening itself out again, so that altogether, for
+> the first minute or two, it was as much as she could do to hold it.
+>
+> As soon as she had made out the proper way of nursing it, (which was to
+> twist it up into a sort of knot, and then keep tight hold of its right
+> ear and left foot, so as to prevent its undoing itself,) she carried it
+> out into the open air. “If I don’t take this child away with me,”
+> thought Alice, “they’re sure to kill it in a day or two: wouldn’t it be
+> murder to leave it behind?” She said the last words out loud, and the
+> little thing grunted in reply (it had left off sneezing by this time).
+> “Don’t grunt,” said Alice; “that’s not at all a proper way of
+> expressing yourself.”
+>
+> The baby grunted again, and Alice looked very anxiously into its face
+> to see what was the matter with it. There could be no doubt that it had
+> a _very_ turn-up nose, much more like a snout than a real nose; also
+> its eyes were getting extremely small for a baby: altogether Alice did
+> not like the look of the thing at all. “But perhaps it was only
+> sobbing,” she thought, and looked into its eyes again, to see if there
+> were any tears.
+>
+> No, there were no tears. “If you’re going to turn into a pig, my dear,”
+> said Alice, seriously, “I’ll have nothing more to do with you. Mind
+> now!” The poor little thing sobbed again (or grunted, it was impossible
+> to say which), and they went on for some while in silence.
+>
+> Alice was just beginning to think to herself, “Now, what am I to do
+> with this creature when I get it home?” when it grunted again, so
+> violently, that she looked down into its face in some alarm. This time
+> there could be _no_ mistake about it: it was neither more nor less than
+> a pig, and she felt that it would be quite absurd for her to carry it
+> further.
+>
+> So she set the little creature down, and felt quite relieved to see it
+> trot away quietly into the wood. “If it had grown up,” she said to
+> herself, “it would have made a dreadfully ugly child: but it makes
+> rather a handsome pig, I think.” And she began thinking over other
+> children she knew, who might do very well as pigs, and was just saying
+> to herself, “if one only knew the right way to change them—” when she
+> was a little startled by seeing the Cheshire Cat sitting on a bough of
+> a tree a few yards off.
+>
+> The Cat only grinned when it saw Alice. It looked good-natured, she
+> thought: still it had _very_ long claws and a great many teeth, so she
+> felt that it ought to be treated with respect.
+>
+> “Cheshire Puss,” she began, rather timidly, as she did not at all know
+> whether it would like the name: however, it only grinned a little
+> wider. “Come, it’s pleased so far,” thought Alice, and she went on.
+> “Would you tell me, please, which way I ought to go from here?”
+>
+> “That depends a good deal on where you want to get to,” said the Cat.
+>
+> “I don’t much care where—” said Alice.
+>
+> “Then it doesn’t matter which way you go,” said the Cat.
+>
+> “—so long as I get _somewhere_,” Alice added as an explanation.
+>
+> “Oh, you’re sure to do that,” said the Cat, “if you only walk long
+> enough.”
+>
+> Alice felt that this could not be denied, so she tried another
+> question. “What sort of people live about here?”
+>
+> “In _that_ direction,” the Cat said, waving its right paw round, “lives
+> a Hatter: and in _that_ direction,” waving the other paw, “lives a
+> March Hare. Visit either you like: they’re both mad.”
+>
+> “But I don’t want to go among mad people,” Alice remarked.
+>
+> “Oh, you can’t help that,” said the Cat: “we’re all mad here. I’m mad.
+> You’re mad.”
+>
+> “How do you know I’m mad?” said Alice.
+>
+> “You must be,” said the Cat, “or you wouldn’t have come here.”
+>
+> Alice didn’t think that proved it at all; however, she went on “And how
+> do you know that you’re mad?”
+>
+> “To begin with,” said the Cat, “a dog’s not mad. You grant that?”
+>
+> “I suppose so,” said Alice.
+>
+> “Well, then,” the Cat went on, “you see, a dog growls when it’s angry,
+> and wags its tail when it’s pleased. Now _I_ growl when I’m pleased,
+> and wag my tail when I’m angry. Therefore I’m mad.”
+>
+> “_I_ call it purring, not growling,” said Alice.
+>
+> “Call it what you like,” said the Cat. “Do you play croquet with the
+> Queen to-day?”
+>
+> “I should like it very much,” said Alice, “but I haven’t been invited
+> yet.”
+>
+> “You’ll see me there,” said the Cat, and vanished.
+>
+> Alice was not much surprised at this, she was getting so used to queer
+> things happening. While she was looking at the place where it had been,
+> it suddenly appeared again.
+>
+> “By-the-bye, what became of the baby?” said the Cat. “I’d nearly
+> forgotten to ask.”
+>
+> “It turned into a pig,” Alice quietly said, just as if it had come back
+> in a natural way.
+>
+> “I thought it would,” said the Cat, and vanished again.
+
+### There's no sort of use in knocking:
+
+Alice knocks at the door and the Footman tells her there is no sort of use in knocking for two reasons because he is on the same side of the door as she is and because the noise inside is so loud that nobody could hear her. The Footman adds that there might be some sense in knocking if they had the door between them because then she could be inside and knock and he could let her out. The logic is perfectly correct and perfectly useless which means a gatekeeper can answer every word of a question about getting in and never once help a person get in. The library laughs at the logic and names the pattern underneath because a tired person asking how to reach shelter and receiving a lecture about the theory of doors is a person left standing outside. Alice decides the Footman is uncivil because he stares at the sky the whole time which means the gatekeeper never once looks at the person in front of him.
+
+### I shall sit here on and off for days and days:
+
+The Footman announces that he will sit there until tomorrow and at that moment the door opens and a large plate flies skimming out and grazes his nose and breaks against a tree and the Footman finishes his sentence with or next day maybe exactly as if nothing had happened. The plate is a flying weapon that nearly breaks a man's nose and the Footman's calm is the calm of a person so used to violence in his household that a plate past his face no longer interrupts his thought. Alice asks again how she is to get in and the Footman answers by asking whether she is to get in at all which means the gatekeeper turns her need into a philosophical question. The library names the plate plainly because broken crockery flying out of a front door shows a reader what kind of house waits inside before Alice ever steps through. Alice says the way all the creatures argue is enough to drive one crazy and then she opens the door herself which means the girl answers endless talk with the simplest move available.
+
+### Too much pepper in that soup:
+
+The door opens into a large kitchen full of smoke where the Duchess sits on a three-legged stool nursing a baby and the cook leans over a cauldron of soup and Alice sneezes and says there is certainly too much pepper in that soup. The pepper fills the air so thickly that the Duchess sneezes and the baby sneezes and howls without a moment's pause which means the air in the room itself is hurting the smallest person in it. The cook and a grinning cat on the hearth are the two creatures who do not sneeze which means the person making the soup has stopped noticing what the soup does to everyone else. The library names the pepper as an environmental harm because a baby breathing air that makes him sneeze and howl nonstop is a baby whose body is under attack from his own home. A reader can feel the pepper in the back of the throat and the sting in the eyes because Carroll fills the kitchen so full of smoke that every sentence seems to sneeze.
+
+### Pig:
+
+Alice asks politely why the cat grins and the Duchess answers that it is a Cheshire cat and that is why and then shouts Pig with such sudden violence that Alice jumps. Alice realizes that the word was aimed at the baby and not at her which means the first name the Duchess gives the baby in the passage is the name of an animal. The library names the word as a dehumanizing label because a person who calls a baby a pig is teaching everyone in the room that the baby is less than human. The sudden violence of the shout is a violence of the voice because the Duchess startles a stranger across the room with a single word aimed at a baby on her own lap. The joke lands later in the chapter because the label turns into a prophecy which means a reader who laughs at the word Pig is also watching a word reshape a living creature.
+
+### A shower of saucepans plates and dishes:
+
+The cook takes the soup off the fire and at once begins throwing everything within reach at the Duchess and the baby beginning with the fire-irons and followed by a shower of saucepans and plates and dishes. The Duchess takes no notice even when the things hit her and the baby is howling so much already that nobody can tell whether the blows hurt him which means a baby is being struck by flying iron and pottery in a room where his crying has become background noise. The library names the shower plainly because heavy kitchen tools thrown at a woman holding a baby are tools that can break bones and crack a small skull. Alice jumps up and down in an agony of terror and cries out for them to mind what they are doing because an unusually large saucepan nearly carries off the baby's precious nose which means the one visitor in the room is the one person who treats the violence as violence. The comedy works because the Duchess and the cook treat the barrage as ordinary weather and the library honours Alice for refusing to treat the barrage as ordinary.
+
+### If everybody minded their own business:
+
+The Duchess answers Alice's cry with a hoarse growl that if everybody minded their own business the world would go round a deal faster than it does. The rule is the rule that protects every violent household because a person who tells a frightened visitor to mind her own business is telling the visitor to stop looking at the harm. Alice answers with a lesson about the earth turning on its axis which means the girl tries to change the subject to something safe and clever. The library names the Duchess's rule plainly because the phrase mind your own business is one of the oldest tools for keeping a harmed person alone. Alice's cry of please mind what you're doing is the opposite rule because a stranger who speaks up for a baby being hit is making the baby her business.
+
+### Talking of axes:
+
+When Alice mentions the earth's axis the Duchess says talking of axes and orders someone to chop off Alice's head. Alice glances anxiously at the cook to see whether the cook means to take the hint but the cook is busy stirring the soup which means a death order is issued in passing and ignored in passing. The library names the order plainly as a death threat because a grown woman orders a girl's head cut off for using a long word. The pun on axis and axes shows how violence in this house rides on whatever words happen to be in the air because a lesson about the planet becomes an excuse for a beheading. The Duchess then says she never could abide figures and goes back to nursing her baby which means the threat vanishes as quickly as it appeared and leaves the girl to wonder whether anyone will act on it.
+
+### Speak roughly to your little boy:
+
+The Duchess sings a lullaby to the baby that tells a parent to speak roughly to a little boy and beat him when he sneezes because he does it just to annoy because he knows it teases and she gives the baby a violent shake at the end of every line. In the second verse she tosses the baby violently up and down while singing that she speaks severely to her boy and beats him when he sneezes because he can thoroughly enjoy the pepper when he pleases and the cook and the baby join the chorus of wow wow wow. The lullaby is a song that teaches beating a baby for sneezing and the library names the song plainly as instructions for violence against a baby even inside a nonsense book. The shaking and tossing are physical harm because a baby's brain can bleed from being shaken and a baby tossed violently can be dropped. The song blames the baby for the pepper that the cook put in the soup which means the Duchess punishes the smallest person in the room for a harm that the grown people created.
+
+### Wouldn't it be murder to leave it behind:
+
+The Duchess flings the baby at Alice and says Alice may nurse it a bit and hurries off to play croquet while the cook throws a frying-pan after her. Alice catches the baby with difficulty because the little creature holds out its arms and legs in every direction like a starfish and snorts like a steam-engine and keeps doubling up and straightening out. Alice works out a way to hold the baby and carries him out into the open air and thinks that if she does not take the baby away they are sure to kill it in a day or two and asks out loud whether it would not be murder to leave it behind. The question is the bravest thought in the chapter because a girl who wandered in looking for shelter takes a stranger's baby out of a violent house to save his life. The library honours the rescue because Alice names the danger plainly and acts on the danger with her own two arms while the adults in the house are busy with croquet and soup.
+
+### If you're going to turn into a pig my dear:
+
+The baby grunts and Alice tells him that grunting is not a proper way of expressing himself and looks into his face and sees that his nose is turning into a snout and his eyes are getting small and wonders whether he is sobbing and finds no tears. Alice tells the baby seriously that if he is going to turn into a pig she will have nothing more to do with him which means her care for the baby carries a condition about what he becomes. The baby turns fully into a pig and Alice sets him down and feels relieved to watch him trot into the wood and says he would have made a dreadfully ugly boy but makes rather a handsome pig. Alice then thinks of other boys and girls she knows who might do very well as pigs and wishes she knew the right way to change them which means the girl who rescued a baby from being called Pig now imagines turning people she dislikes into pigs. The library laughs at the turn and names the lesson underneath because a care that ends when the cared-for person changes shape is a care with a door that can slam shut.
+
+### We're all mad here:
+
+The Cheshire Cat appears in a tree and Alice asks which way she ought to go and the Cat answers that it depends on where she wants to get to and when she says she does not much care the Cat says that then it does not matter which way she goes. Alice asks what sort of people live nearby and the Cat says a Hatter and a March Hare and that both are mad and that Alice cannot help going among mad people because everyone here is mad including the Cat and Alice. The Cat proves Alice is mad because she would not have arrived here otherwise and proves himself mad because he growls when pleased and wags his tail when angry which means the Cat builds the label of madness out of arguments that never touch the truth. The library names the label of madness as a label that can close every door because a person told that everyone around her is mad may stop expecting any sense or care from anyone. The Cat's directions are also a gift because a creature who points out two houses where a tired girl might visit is offering her a next step.
+
+### It turned into a pig:
+
+The Cat vanishes and reappears and asks what became of the baby and Alice says quietly that it turned into a pig and the Cat says that he thought it would and vanishes again. The exchange shows how expectation can shape what people allow to happen because a creature who expected the baby to become a pig shows no surprise and no grief when the baby does. The library names the lesson plainly because a household that calls a baby Pig and a neighbour who expects him to become one together leave the baby no road to being anything else. Alice answers just as if the baby had returned in a natural way which means the girl has already accepted the transformation as ordinary. The Cat later fades away beginning with his tail and ending with his grin which means the last thing left hanging in the air is a smile with nobody behind it.
+
+### A rehearsal in the kitchen:
+
+*An invented rehearsal of the moment the cook takes the soup off the fire*
+
+In this invented version Alice sees the cook lift the first fire-iron and steps between the cook and the Duchess and asks the cook in a loud clear voice what is wrong. The cook stops with the fire-iron in the air and says that nobody in this house has ever asked her that and that she has been cooking pepper soup for the Duchess every day for eleven years with no thanks and no sleep. Alice asks whether she can open the window and the cook shrugs and Alice opens every window in the kitchen until the pepper smoke rolls out into the garden. The baby stops sneezing for the first time in the chapter and looks around the room with wide eyes and the Duchess stops singing and stares at the quiet. Alice sits on the floor by the hearth with the baby on her knees and asks the Duchess and the cook to sit down too and the three of them talk about soup and sleep while the baby falls asleep with a perfectly ordinary nose.
+
+### The flourishing game in the Duchess's kitchen:
+
+A girl looking for shelter finds a baby being shaken and pelted with saucepans in a kitchen full of pepper which means the scene can be played as a flourishing game where the goal is that the baby is held gently and fed and breathes clean air and that the Duchess and the cook are rested and heard and that Alice finds a welcome and a way home and where the opponents are a cook who answers frustration with flying iron and a duchess who believes beating a baby for sneezing is good parenting and a footman who guards a door with useless logic and a pepper-filled room and a label that turns a baby into a pig.
+
+**The opening score:** Food scores low for everyone because the one dish in the kitchen is soup too full of pepper to eat comfortably. Shelter scores low because the house is filled with smoke and flying crockery. Deep conversation scores near nothing because the Footman stares at the sky and the Duchess growls and the cook throws things.
+
+**The book's first turn:** The Footman's tool is logic that answers every question and opens no door. Alice's answer is to open the door herself. The Duchess's counter is a rule that everyone should mind their own business and an order to chop off Alice's head.
+
+**The book's second turn:** The cook's tool is a shower of fire-irons and saucepans aimed at the Duchess and the baby. The Duchess's tool is a lullaby about beating the baby and a violent shake at every line. Alice's answer is to cry out for them to mind what they are doing.
+
+**The book's third turn:** The Duchess flings the baby at Alice and leaves. Alice's answer is to carry the baby outside to save his life. The label of Pig turns into a transformation and Alice sets the pig down in the wood.
+
+**An invented turn:** In this invented turn Alice keeps the baby in her arms when his nose starts to change and tells him that she will hold him whatever shape he takes. The Duchess's invented counter is to return from croquet and demand her baby back which means the opponent adapts by claiming ownership of the baby she flung away.
+
+**The Duchess's invented counter and the answer:** The invented answer is that Alice hands the Duchess the baby and asks to walk back to the house with her and on the way asks the Duchess why she sings that lullaby. The Duchess says it was the song her own nurse sang to her while shaking her and that she has never known another song which means the conversation finds the root of the harm in a song passed down through generations.
+
+**A third invented turn:** In this invented turn the cook bars the kitchen door and threatens to throw the frying-pan at anyone who opens the windows which means the opponent turns the household's violence on the visitors. The invented answer is distance first because Alice and the Duchess sit with the baby on the garden bench outside the window and Alice teaches the Duchess a nonsense song with no beating in it until the cook opens the door to hear the tune.
+
+**The closing score:** In the book the baby becomes a pig and trots into the wood and Alice walks on toward the March Hare's house and the Duchess goes to play croquet with a Queen who orders beheadings at every turn. The baby's score is the strangest in the chapter because a pig in a wood may find more peace than a baby in that kitchen. The open needs in the closing score belong to the cook and the Duchess whose exhaustion and rage the book never asks about and to every baby who hears a lullaby that teaches beating.
+
+### An evil genius and a speaker in an apartment kitchen:
+
+*An invented conversation in a present-day apartment kitchen at two in the morning where an exhausted father is holding a baby who will not stop crying*
+
+**The evil genius:** "Speak roughly to him. A little shake teaches him who's boss. He's only crying to annoy you."
+
+**The speaker:** "A little shake is a soft way of saying shaking a baby and shaking a baby can make his brain bleed. He is crying because his body needs something and he has no words to tell you what."
+
+**The evil genius:** "It's for his own good. Boys have to be toughened up. My father did it to me."
+
+**The speaker:** "Your love for him is real and I can hear it. No boy grows tougher or safer from a bleeding brain. I am here now so hand him to me and go lie down for an hour while I walk him up and down by the window."
+
+**The evil genius:** "You're the parent now and not his friend. Parents don't let babies win."
+
+**The speaker:** "A new title does not change what your hands do to his small body. If I have time to spare tomorrow night I will come back and take the two o'clock shift again so you can sleep and I will write down the number of the nurse line in case the crying means he is sick."
+
+**The evil genius:** "Nobody ever held me when I cried. They just told me to stop."
+
+**The speaker:** "That sounds lonely and I am sorry nobody held you. You stay up all night with him and you keep trying and that persistence is a gift. When he is asleep I will make tea and listen to everything you want to say about the nights when nobody held you."
+
+### Through the Duchess's side:
+
+Here is a possibility drawn from what the book shows of the Duchess: the Duchess may have been raised in a house where shouting and shaking were the ordinary sounds of care and may have learned the lullaby about beating from the people who raised her. A guess about her calm under the shower of saucepans is that a woman who has lived for years in a kitchen where the cook throws things may have stopped flinching because flinching changed nothing. Her eagerness to fling the baby at Alice and hurry off to croquet with the Queen suggests a woman who longs to escape her own household for any invitation that takes her out the door. None of these possibilities makes shaking a baby or calling him Pig anything other than harm and every possibility shows a woman whose own need for rest and deep conversation went so long unmet that she passed the roughness straight down to the baby in her lap.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the Duchess order Alice's head chopped off might predict that the cook will attack Alice next. A reader who watches Alice carry the baby outside might predict that she will bring him home and raise him.
+
+**An alternative route:** In a gentler invented branch the Footman looks down from the sky and opens the door for Alice and walks in beside her and takes the fire-irons away from the cook before the first one flies. The baby keeps his nose and Alice leaves the house with directions to the March Hare and a slice of bread from the Footman's pocket.
+
+**What really happens:** The cook pelts the Duchess and the baby and the Duchess shakes the baby through her lullaby and flings him at Alice and Alice carries him out until he becomes a pig and trots into the wood. The Cheshire Cat tells Alice that everyone is mad and fades away until his grin alone remains and Alice walks on to the Mad Tea-Party.
+
+**Comparing the energies:** The gentle branch is quiet and almost sensible because one gatekeeper who looks at a visitor changes the whole house. The real route is loud and dreamlike and cruel because a baby in a house that calls him Pig becomes a pig and the book lets a reader laugh and shiver at the same moment.
+
+### A pig in the wood:
+
+The Duchess's kitchen falls quiet after the frying-pan hits the doorframe and the pepper smoke drifts out through the open door. I picture a small pig trotting between the trees in the cool air sneezing one last time and then breathing easily for the first time in its life.
+
+Source: Alice's Adventures in Wonderland by Lewis Carroll (1865) chapter 6 from Project Gutenberg ebook 11 at https://www.gutenberg.org/ebooks/11 with a local copy in [the source texts folder](../source-texts/alices-adventures-in-wonderland.txt).
 
 
 ---
@@ -37920,6 +38376,456 @@ Counted from the library folder and its run log on December 16, 2026.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-how-not-to-do-it.md
+
+# How not to do it
+
+**Emotional energy:** Dusty and maddening and absurdly funny because a government office exists to perfect the art of not doing anything and a man trying to learn why an old prisoner remains locked up for debt climbs its stone stairs and says I want to know over and over while a young clerk with an eye-glass begs him not to say he wants to know and two gentlemen polish a gun and spread marmalade and laugh about a drugged dog and three more gentlemen do nothing particular in a row and a charming young official tells him not to bother himself and fills his pockets with forms.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs at the Circumlocution Office and also names the prisoner whose freedom waits behind every form. Each section follows what Arthur Clennam and the imprisoned Mr. Dorrit and the clerks needed and how a family of officials turned delay into a craft and what moves could have opened a prison door with a plain answer.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. The library's rules keep agency with living people so this page names the Barnacle family and their clerks as the people who choose the delay whenever Dickens writes as if the Office itself were acting.
+
+1. [The passage](#the-passage)
+2. [HOW NOT TO DO IT](#how-not-to-do-it)
+3. [The plainest right and the plainest wrong](#the-plainest-right-and-the-plainest-wrong)
+4. [Every new premier](#every-new-premier)
+5. [A letter of instructions that extinguished him](#a-letter-of-instructions-that-extinguished-him)
+6. [Numbers of people were lost](#numbers-of-people-were-lost)
+7. [Mashed potatoes and gravy behind a partition](#mashed-potatoes-and-gravy-behind-a-partition)
+8. [Saying you want to know](#saying-you-want-to-know)
+9. [A wonderful spectacle of failure and helplessness](#a-wonderful-spectacle-of-failure-and-helplessness)
+10. [Polishing a gun-barrel and spreading marmalade](#polishing-a-gun-barrel-and-spreading-marmalade)
+11. [Number one doing nothing particular](#number-one-doing-nothing-particular)
+12. [You had better not bother yourself about it](#you-had-better-not-bother-yourself-about-it)
+13. [You'll ask till they tell you](#youll-ask-till-they-tell-you)
+14. [Give him a lot of forms](#give-him-a-lot-of-forms)
+15. [A rehearsal on the stone staircase](#a-rehearsal-on-the-stone-staircase)
+16. [The flourishing game at the Circumlocution Office](#the-flourishing-game-at-the-circumlocution-office)
+17. [An evil genius and a speaker at a housing office window](#an-evil-genius-and-a-speaker-at-a-housing-office-window)
+18. [Through the messenger's side](#through-the-messengers-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [Forms in a coat pocket](#forms-in-a-coat-pocket)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Little Dorrit* · Book the First Chapter 10 · Containing the Whole Science of Government**
+
+Arthur Clennam has returned to London after twenty years working abroad and has met William Dorrit who has been imprisoned for debt in the Marshalsea prison for more than twenty years and whose daughter Amy was born inside the prison and now sews for Arthur's mother. Arthur wants to help the Dorrit family and has learned that part of Mr. Dorrit's debt may be owed to the Crown so he has gone to the Circumlocution Office to find out what the claim is. The Office is run by the Barnacle family whose members hold its posts and the head of the family Mr. Tite Barnacle has already sent Arthur from his house back to the Office.
+
+[Read lines 4785–5376 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-dorrit.txt#L4785-L5376) · [Project Gutenberg 963](https://www.gutenberg.org/ebooks/963)
+
+> The Circumlocution Office was (as everybody knows without being told)
+> the most important Department under Government. No public business of
+> any kind could possibly be done at any time without the acquiescence of
+> the Circumlocution Office. Its finger was in the largest public pie,
+> and in the smallest public tart. It was equally impossible to do the
+> plainest right and to undo the plainest wrong without the express
+> authority of the Circumlocution Office. If another Gunpowder Plot had
+> been discovered half an hour before the lighting of the match, nobody
+> would have been justified in saving the parliament until there had
+> been half a score of boards, half a bushel of minutes, several sacks
+> of official memoranda, and a family-vault full of ungrammatical
+> correspondence, on the part of the Circumlocution Office.
+>
+> This glorious establishment had been early in the field, when the one
+> sublime principle involving the difficult art of governing a country,
+> was first distinctly revealed to statesmen. It had been foremost to
+> study that bright revelation and to carry its shining influence through
+> the whole of the official proceedings. Whatever was required to be done,
+> the Circumlocution Office was beforehand with all the public departments
+> in the art of perceiving--HOW NOT TO DO IT.
+>
+> Through this delicate perception, through the tact with which it
+> invariably seized it, and through the genius with which it always acted
+> on it, the Circumlocution Office had risen to overtop all the public
+> departments; and the public condition had risen to be--what it was.
+>
+> It is true that How not to do it was the great study and object of
+> all public departments and professional politicians all round the
+> Circumlocution Office. It is true that every new premier and every
+> new government, coming in because they had upheld a certain thing as
+> necessary to be done, were no sooner come in than they applied their
+> utmost faculties to discovering How not to do it. It is true that from
+> the moment when a general election was over, every returned man who had
+> been raving on hustings because it hadn’t been done, and who had been
+> asking the friends of the honourable gentleman in the opposite interest
+> on pain of impeachment to tell him why it hadn’t been done, and who had
+> been asserting that it must be done, and who had been pledging himself
+> that it should be done, began to devise, How it was not to be done. It
+> is true that the debates of both Houses of Parliament the whole session
+> through, uniformly tended to the protracted deliberation, How not to
+> do it. It is true that the royal speech at the opening of such session
+> virtually said, My lords and gentlemen, you have a considerable
+> stroke of work to do, and you will please to retire to your respective
+> chambers, and discuss, How not to do it. It is true that the royal
+> speech, at the close of such session, virtually said, My lords and
+> gentlemen, you have through several laborious months been considering
+> with great loyalty and patriotism, How not to do it, and you have found
+> out; and with the blessing of Providence upon the harvest (natural, not
+> political), I now dismiss you. All this is true, but the Circumlocution
+> Office went beyond it.
+>
+> Because the Circumlocution Office went on mechanically, every day,
+> keeping this wonderful, all-sufficient wheel of statesmanship, How not
+> to do it, in motion. Because the Circumlocution Office was down upon any
+> ill-advised public servant who was going to do it, or who appeared to be
+> by any surprising accident in remote danger of doing it, with a minute,
+> and a memorandum, and a letter of instructions that extinguished him. It
+> was this spirit of national efficiency in the Circumlocution Office
+> that had gradually led to its having something to do with everything.
+> Mechanicians, natural philosophers, soldiers, sailors, petitioners,
+> memorialists, people with grievances, people who wanted to prevent
+> grievances, people who wanted to redress grievances, jobbing people,
+> jobbed people, people who couldn’t get rewarded for merit, and people
+> who couldn’t get punished for demerit, were all indiscriminately tucked
+> up under the foolscap paper of the Circumlocution Office.
+>
+> Numbers of people were lost in the Circumlocution Office. Unfortunates
+> with wrongs, or with projects for the general welfare (and they had
+> better have had wrongs at first, than have taken that bitter English
+> recipe for certainly getting them), who in slow lapse of time and agony
+> had passed safely through other public departments; who, according to
+> rule, had been bullied in this, over-reached by that, and evaded by
+> the other; got referred at last to the Circumlocution Office, and
+> never reappeared in the light of day. Boards sat upon them, secretaries
+> minuted upon them, commissioners gabbled about them, clerks registered,
+> entered, checked, and ticked them off, and they melted away. In short,
+> all the business of the country went through the Circumlocution Office,
+> except the business that never came out of it; and _its_ name was Legion.
+
+*Arthur visits the young clerk Barnacle junior and then Mr. Tite Barnacle at his house and is sent back to the Office:*
+
+> Having got to this pass, he resolved as an exercise in perseverance,
+> to betake himself again to the Circumlocution Office, and try what
+> satisfaction he could get there. So he went back to the Circumlocution
+> Office, and once more sent up his card to Barnacle junior by a messenger
+> who took it very ill indeed that he should come back again, and who was
+> eating mashed potatoes and gravy behind a partition by the hall fire.
+>
+> He was readmitted to the presence of Barnacle junior, and found that
+> young gentleman singeing his knees now, and gaping his weary way on
+> to four o’clock.
+>
+> ‘I say. Look here. You stick to us in a devil of a manner,’ Said
+> Barnacle junior, looking over his shoulder.
+>
+> ‘I want to know--’
+>
+> ‘Look here. Upon my soul you mustn’t come into the place saying you
+> want to know, you know,’ remonstrated Barnacle junior, turning about and
+> putting up the eye-glass.
+>
+> ‘I want to know,’ said Arthur Clennam, who had made up his mind to
+> persistence in one short form of words, ‘the precise nature of the claim
+> of the Crown against a prisoner for debt, named Dorrit.’
+>
+> ‘I say. Look here. You really are going it at a great pace, you know.
+> Egad, you haven’t got an appointment,’ said Barnacle junior, as if the
+> thing were growing serious.
+>
+> ‘I want to know,’ said Arthur, and repeated his case.
+>
+> Barnacle junior stared at him until his eye-glass fell out, and then
+> put it in again and stared at him until it fell out again. ‘You have
+> no right to come this sort of move,’ he then observed with the greatest
+> weakness. ‘Look here. What do you mean? You told me you didn’t know
+> whether it was public business or not.’
+>
+> ‘I have now ascertained that it is public business,’ returned the
+> suitor, ‘and I want to know’--and again repeated his monotonous inquiry.
+>
+> Its effect upon young Barnacle was to make him repeat in a defenceless
+> way, ‘Look here! Upon my SOUL you mustn’t come into the place saying you
+> want to know, you know!’ The effect of that upon Arthur Clennam was
+> to make him repeat his inquiry in exactly the same words and tone
+> as before. The effect of that upon young Barnacle was to make him a
+> wonderful spectacle of failure and helplessness.
+>
+> ‘Well, I tell you what. Look here. You had better try the Secretarial
+> Department,’ he said at last, sidling to the bell and ringing it.
+> ‘Jenkinson,’ to the mashed potatoes messenger, ‘Mr Wobbler!’
+>
+> Arthur Clennam, who now felt that he had devoted himself to the storming
+> of the Circumlocution Office, and must go through with it, accompanied
+> the messenger to another floor of the building, where that functionary
+> pointed out Mr Wobbler’s room. He entered that apartment, and found two
+> gentlemen sitting face to face at a large and easy desk, one of whom was
+> polishing a gun-barrel on his pocket-handkerchief, while the other was
+> spreading marmalade on bread with a paper-knife.
+>
+> ‘Mr Wobbler?’ inquired the suitor.
+>
+> Both gentlemen glanced at him, and seemed surprised at his assurance.
+>
+> ‘So he went,’ said the gentleman with the gun-barrel, who was an
+> extremely deliberate speaker, ‘down to his cousin’s place, and took the
+> Dog with him by rail. Inestimable Dog. Flew at the porter fellow when he
+> was put into the dog-box, and flew at the guard when he was taken out.
+> He got half-a-dozen fellows into a Barn, and a good supply of Rats, and
+> timed the Dog. Finding the Dog able to do it immensely, made the match,
+> and heavily backed the Dog. When the match came off, some devil of
+> a fellow was bought over, Sir, Dog was made drunk, Dog’s master was
+> cleaned out.’
+>
+> ‘Mr Wobbler?’ inquired the suitor.
+>
+> The gentleman who was spreading the marmalade returned, without looking
+> up from that occupation, ‘What did he call the Dog?’
+>
+> ‘Called him Lovely,’ said the other gentleman. ‘Said the Dog was the
+> perfect picture of the old aunt from whom he had expectations. Found him
+> particularly like her when hocussed.’
+>
+> ‘Mr Wobbler?’ said the suitor.
+>
+> Both gentlemen laughed for some time. The gentleman with the gun-barrel,
+> considering it, on inspection, in a satisfactory state, referred it to
+> the other; receiving confirmation of his views, he fitted it into its
+> place in the case before him, and took out the stock and polished that,
+> softly whistling.
+>
+> ‘Mr Wobbler?’ said the suitor.
+>
+> ‘What’s the matter?’ then said Mr Wobbler, with his mouth full.
+>
+> ‘I want to know--’ and Arthur Clennam again mechanically set forth what
+> he wanted to know.
+>
+> ‘Can’t inform you,’ observed Mr Wobbler, apparently to his lunch. ‘Never
+> heard of it. Nothing at all to do with it. Better try Mr Clive, second
+> door on the left in the next passage.’
+>
+> ‘Perhaps he will give me the same answer.’
+>
+> ‘Very likely. Don’t know anything about it,’ said Mr Wobbler.
+>
+> The suitor turned away and had left the room, when the gentleman with
+> the gun called out ‘Mister! Hallo!’
+>
+> He looked in again.
+>
+> ‘Shut the door after you. You’re letting in a devil of a draught here!’
+>
+> A few steps brought him to the second door on the left in the next
+> passage. In that room he found three gentlemen; number one doing nothing
+> particular, number two doing nothing particular, number three doing
+> nothing particular. They seemed, however, to be more directly concerned
+> than the others had been in the effective execution of the great
+> principle of the office, as there was an awful inner apartment with a
+> double door, in which the Circumlocution Sages appeared to be assembled
+> in council, and out of which there was an imposing coming of papers,
+> and into which there was an imposing going of papers, almost constantly;
+> wherein another gentleman, number four, was the active instrument.
+>
+> ‘I want to know,’ said Arthur Clennam,--and again stated his case in the
+> same barrel-organ way. As number one referred him to number two, and
+> as number two referred him to number three, he had occasion to state
+> it three times before they all referred him to number four, to whom he
+> stated it again.
+>
+> Number four was a vivacious, well-looking, well-dressed, agreeable
+> young fellow--he was a Barnacle, but on the more sprightly side of
+> the family--and he said in an easy way, ‘Oh! you had better not bother
+> yourself about it, I think.’
+>
+> ‘Not bother myself about it?’
+>
+> ‘No! I recommend you not to bother yourself about it.’
+>
+> This was such a new point of view that Arthur Clennam found himself at a
+> loss how to receive it.
+>
+> ‘You can if you like. I can give you plenty of forms to fill up. Lots of
+> ‘em here. You can have a dozen if you like. But you’ll never go on with
+> it,’ said number four.
+>
+> ‘Would it be such hopeless work? Excuse me; I am a stranger in England.’
+>
+> ‘_I_ don’t say it would be hopeless,’ returned number four, with a frank
+> smile. ‘I don’t express an opinion about that; I only express an opinion
+> about you. _I_ don’t think you’d go on with it. However, of course, you
+> can do as you like. I suppose there was a failure in the performance of
+> a contract, or something of that kind, was there?’
+>
+> ‘I really don’t know.’
+>
+> ‘Well! That you can find out. Then you’ll find out what Department the
+> contract was in, and then you’ll find out all about it there.’
+>
+> ‘I beg your pardon. How shall I find out?’
+>
+> ‘Why, you’ll--you’ll ask till they tell you. Then you’ll memorialise
+> that Department (according to regular forms which you’ll find out) for
+> leave to memorialise this Department. If you get it (which you may after
+> a time), that memorial must be entered in that Department, sent to
+> be registered in this Department, sent back to be signed by that
+> Department, sent back to be countersigned by this Department, and then
+> it will begin to be regularly before that Department. You’ll find out
+> when the business passes through each of these stages by asking at both
+> Departments till they tell you.’
+>
+> ‘But surely this is not the way to do the business,’ Arthur Clennam
+> could not help saying.
+>
+> This airy young Barnacle was quite entertained by his simplicity in
+> supposing for a moment that it was. This light in hand young Barnacle
+> knew perfectly that it was not. This touch and go young Barnacle had
+> ‘got up’ the Department in a private secretaryship, that he might
+> be ready for any little bit of fat that came to hand; and he fully
+> understood the Department to be a politico-diplomatic hocus pocus piece
+> of machinery for the assistance of the nobs in keeping off the
+> snobs. This dashing young Barnacle, in a word, was likely to become a
+> statesman, and to make a figure.
+>
+> ‘When the business is regularly before that Department, whatever it is,’
+> pursued this bright young Barnacle, ‘then you can watch it from time
+> to time through that Department. When it comes regularly before this
+> Department, then you must watch it from time to time through this
+> Department. We shall have to refer it right and left; and when we refer
+> it anywhere, then you’ll have to look it up. When it comes back to us
+> at any time, then you had better look _us_ up. When it sticks anywhere,
+> you’ll have to try to give it a jog. When you write to another
+> Department about it, and then to this Department about it, and don’t
+> hear anything satisfactory about it, why then you had better--keep on
+> writing.’
+>
+> Arthur Clennam looked very doubtful indeed. ‘But I am obliged to you at
+> any rate,’ said he, ‘for your politeness.’
+>
+> ‘Not at all,’ replied this engaging young Barnacle. ‘Try the thing, and
+> see how you like it. It will be in your power to give it up at any time,
+> if you don’t like it. You had better take a lot of forms away with you.
+> Give him a lot of forms!’ With which instruction to number two, this
+> sparkling young Barnacle took a fresh handful of papers from numbers one
+> and three, and carried them into the sanctuary to offer to the presiding
+> Idol of the Circumlocution Office.
+
+### HOW NOT TO DO IT:
+
+Dickens describes the Circumlocution Office as the most important department under the government and says that it was beforehand with all the public departments in the art of perceiving how not to do it. The phrase how not to do it is printed in capital letters because the whole joke of the chapter rests on a group of officials who have made delay into a fine art. The library's rules keep agency with living people so the plain version is that the Barnacle family and the clerks they appoint choose day after day not to do the public business that people bring to them. Dickens writes that the Office had its finger in the largest public pie and in the smallest public tart which means the officials' choices reach into every corner of every life in the country. A reader can laugh at the capital letters and also feel the weight under them because every not done in that building is a prisoner unreleased or an invention unused or a grievance unheard.
+
+### The plainest right and the plainest wrong:
+
+Dickens writes that it was impossible to do the plainest right or to undo the plainest wrong without the express authority of the Circumlocution Office. Dickens adds that if another Gunpowder Plot had been discovered half an hour before the match was lit nobody would have been justified in saving Parliament until half a score of boards and half a bushel of minutes and several sacks of memoranda had been produced. The joke shows a rule that puts paperwork above human lives because a room full of lawmakers would be allowed to burn while officials gathered the right forms. The library names the rule plainly because a person who requires a form before anyone may stop a harm has chosen the form over the people the harm will reach. The plainest right in this chapter is the freedom of an old man locked up for a debt that nobody in the building can even describe.
+
+### Every new premier:
+
+Dickens writes that every new prime minister and every new government rose to power because they had promised a certain thing must be done and no sooner were they in power than they applied their utmost faculties to discovering how not to do it. Dickens imagines the royal speech at the end of a session thanking the lords and gentlemen for several laborious months of loyal and patriotic consideration of how not to do it and dismissing them with the blessing of Providence upon the harvest. The satire names a pattern the library tracks closely because people who win power by promising action often protect their power by delaying the action they promised. The library does not give the benefit of the doubt to people with massive power so the plain reading is that elected men who campaign on a need and then sit on the need are choosing to leave hungry and imprisoned people where they are. The joke about the harvest lands with a sting because Dickens notes that the harvest was natural and not political which means the one thing that fed the country was the one thing the government had no hand in.
+
+### A letter of instructions that extinguished him:
+
+Dickens writes that the officials of the Office swooped down on any ill-advised public servant who was going to do it or who seemed in remote danger of doing it with a minute and a memorandum and a letter of instructions that extinguished him. The word extinguished is a joke about a candle snuffed out and the plain version is that any clerk who tried to solve a problem was silenced or ruined by his superiors. The library names the punishment plainly because a worker who loses his post for trying to help the public loses the wages that feed his household. The pattern shows how people with power protect delay because they punish the few workers inside the building who try to do the plain right thing. Dickens adds that this spirit had led the Office to have something to do with everything which means the officials grew their reach by making sure that nothing they touched ever finished.
+
+### Numbers of people were lost:
+
+Dickens writes that numbers of people were lost in the Circumlocution Office and describes unfortunates with wrongs or with projects for the general welfare who passed through other departments and were bullied and overreached and evaded and at last referred to the Office and never reappeared in the light of day. Boards sat upon them and secretaries minuted upon them and commissioners gabbled about them and clerks registered and entered and checked and ticked them off and they melted away. The joke treats people as papers that dissolve because a person whose case is filed and ticked and never answered vanishes from public life as completely as if the person had died. The library names the vanishing plainly because a petitioner who spends years waiting for an answer may lose savings and health and home while the clerks tick boxes. Dickens ends the list by saying that all the business of the country went through the Office except the business that never emerged from it and that its name was Legion which means the stuck cases outnumber every finished one.
+
+### Mashed potatoes and gravy behind a partition:
+
+Arthur returns to the Office and sends up his card again by a messenger who takes his return very ill and who is eating mashed potatoes and gravy behind a partition by the hall fire. The detail of the messenger's lunch is the warmest image in the building because a working man eats a hot meal by a fire while a stranger interrupts him for the second time. The library notices the food because the one person in the Office shown eating is the lowest-paid person on the stairs and his lunch is the one need visibly met inside the building. Arthur finds Barnacle junior singeing his knees at the fire and gaping his weary way toward four o'clock which means the young official spends his afternoon warming himself and waiting for the clock to free him. The scene shows a building full of warm fires and hot food and idle afternoons while the prisoner whose case brought Arthur here sits in a cold cell across the river.
+
+### Saying you want to know:
+
+Barnacle junior tells Arthur that he sticks to them in a devil of a manner and Arthur begins I want to know and Barnacle junior protests "upon my soul you mustn't come into the place saying you want to know, you know." Arthur has made up his mind to persist in one short form of words and repeats that he wants to know the precise nature of the Crown's claim against a prisoner for debt named Dorrit. The repetition is a perfect nonviolent tool because a person who says the same plain sentence again and again in the same calm tone leaves the official nowhere to hide. The library honours Arthur's method because he raises no voice and makes no threat and simply refuses to let the question vanish. The young Barnacle's protest that nobody may say they want to know in the Office reveals the whole joke because a public office that forbids the public from asking questions has turned its purpose upside down.
+
+### A wonderful spectacle of failure and helplessness:
+
+Barnacle junior stares at Arthur until his eye-glass falls out and puts it back and stares until it falls out again and tells Arthur that he has no right to try this sort of move. Each time Arthur repeats his question Barnacle junior repeats his protest in a defenceless way until he becomes what Dickens calls a wonderful spectacle of failure and helplessness. The comedy shows how fragile delay becomes when a plain question refuses to go away because the young official has no answer except the rule against asking. The library notes the helplessness without pity for the power behind it because the young man is a member of the family that runs the Office and his helplessness protects a system that keeps a man in prison. Barnacle junior at last sends Arthur to the Secretarial Department which means the official ends the encounter the way the whole building ends every encounter by passing the question to another room.
+
+### Polishing a gun-barrel and spreading marmalade:
+
+Arthur finds Mr. Wobbler's room where two gentlemen sit at a large easy desk and one polishes a gun-barrel on his handkerchief and the other spreads marmalade on bread with a paper-knife. The gentleman with the gun tells a long story about a friend who took his dog to a rat-fighting match and backed it heavily and then someone was bribed and the dog was drugged and the master lost all his money and the two laugh about the dog's name and the old aunt it resembled. Arthur asks for Mr. Wobbler four times before Mr. Wobbler answers with his mouth full that he cannot inform him and never heard of it and has nothing to do with it and sends him to Mr. Clive. The scene shows two public servants paid to serve the public who spend the public's time on a gun and marmalade and a story about a drugged animal while a petitioner waits at the door. The gentleman with the gun calls Arthur back and Arthur hopes for an answer and the gentleman tells him to shut the door because he is letting in a devil of a draught which means the one thing the officials want from the public is that the public leave quietly.
+
+### Number one doing nothing particular:
+
+Arthur finds three gentlemen in the next room with number one doing nothing particular and number two doing nothing particular and number three doing nothing particular while papers go in and out of an inner room with a double door where the Circumlocution sages sit in council. Arthur states his case three times as number one refers him to number two and number two to number three and all three refer him to number four. The numbering turns the clerks into a sequence of identical stations because Dickens strips them of names to show how a referral chain erases both the clerks and the petitioner. The library notes the erasure in both directions because the clerks lose their humanity in a job of doing nothing and the petitioner loses his hours repeating the same words to each station. A reader can picture the papers flowing in and out of the double door like water through a mill wheel that grinds nothing.
+
+### You had better not bother yourself about it:
+
+Number four is a vivacious and well-dressed and agreeable young Barnacle who tells Arthur in an easy way that he had better not bother himself about it and repeats the advice when Arthur asks in surprise. Number four offers Arthur plenty of forms and says that Arthur will never go on with it and adds that he does not say the work would be hopeless but expresses an opinion about Arthur himself. The advice is a smiling discouragement because a charming official tells a petitioner that the petitioner lacks the stamina to finish which means the delay is aimed at the petitioner's spirit and not at the paperwork. The library names the move plainly because advice not to bother is the soft voice of a door being closed and the person behind the door is an old man in the Marshalsea. Number four's charm is the most dangerous thing in the building because a rude clerk provokes resistance while a pleasant one persuades a visitor to give up on his own.
+
+### You'll ask till they tell you:
+
+Arthur asks how he shall find out which department the contract was in and number four answers that he will ask till they tell him and then memorialise that department for leave to memorialise this department and then the memorial will be entered and registered and signed and countersigned back and forth between departments. Number four says that when the business sticks anywhere Arthur will have to give it a jog and that when he hears nothing satisfactory he had better keep on writing. Arthur says that surely this is not the way to do the business and Dickens writes that the young Barnacle knew perfectly that it was not and understood the Department to be a hocus pocus piece of machinery for helping the nobs keep off the snobs. The library names the purpose Dickens reveals because the loop of forms exists to keep people without rank away from the powers that people with rank enjoy. The young Barnacle is likely to become a statesman according to Dickens which means the man who explains the loop with such charm is being trained to run the country.
+
+### Give him a lot of forms:
+
+Arthur thanks number four for his politeness and number four tells him to try the thing and see how he likes it and that he can give it up at any time and calls out to number two to give him a lot of forms. Number four takes a fresh handful of papers from numbers one and three and carries them into the inner room as an offering to what Dickens calls the presiding Idol of the Circumlocution Office. The image of the Idol turns the office into a temple where papers are sacrifices because the officials serve the process itself and not the people the process was meant to help. The library keeps agency with the living people inside the room because the Idol is a joke and the men who carry the papers through the double door are the ones choosing every day to keep the loop turning. Arthur puts his forms in his pocket gloomily and goes down the long stone staircase which means the visitor who said I want to know a dozen times leaves with paper instead of an answer.
+
+### A rehearsal on the stone staircase:
+
+*An invented rehearsal of the moment number four tells Arthur not to bother himself*
+
+In this invented version Arthur answers number four that he will bother himself because an old man has been locked in the Marshalsea for more than twenty years and his daughter was born behind its wall. Number four's smile fades and he asks how old the daughter is now and Arthur tells him that she is a grown woman who sews for a living and climbs the prison stairs every night to bring her father his supper. Number four is silent and then says that he will walk the question through the inner door himself and asks Arthur to wait. Twenty minutes later number four returns with a single sheet of paper that names the contract and the department and the sum and says quietly that the sum is small enough that a friend of the family might pay it. Arthur thanks him and runs down the stone staircase two steps at a time toward the river and the prison gate.
+
+### The flourishing game at the Circumlocution Office:
+
+A man trying to free an old prisoner for debt climbs through a government office built to avoid doing anything which means the scene can be played as a flourishing game where the goal is that Mr. Dorrit walks free and that his daughters and son have food and a roof outside the prison wall and that Arthur gets a plain answer and that the clerks find work that matters and where the opponents are a family of officials who protect their posts by perfecting delay and clerks who refer every question elsewhere and charming advice to give up and forms that loop back on themselves.
+
+**The opening score:** Food and shelter score low for the Dorrit family because Mr. Dorrit lives in a debtors' prison and Amy earns their bread with her needle. Food and shelter score high for every official in the building because they eat by warm fires and go home at four. Deep conversation scores near nothing because no official in the building treats Arthur's question as a question about a human being.
+
+**The book's first turn:** Mr. Tite Barnacle's tool is referral because he sends Arthur from his house back to the Office. Arthur's answer is persistence in one short form of words. Barnacle junior's counter is the rule that nobody may walk in saying they want to know.
+
+**The book's second turn:** The clerks' tool is the referral chain because Mr. Wobbler and numbers one and two and three send Arthur onward. Arthur's answer is to repeat his question at every station. Mr. Wobbler's counter is a laugh and a complaint about the draught.
+
+**The book's third turn:** Number four's tool is charm and the advice not to bother. Arthur's answer is to ask how he can find out. Number four's counter is a loop of memorials and a pocketful of forms.
+
+**An invented turn:** In this invented turn Arthur sits down on the bench outside the inner room and says that he will wait there until someone from behind the double door tells him what the Crown's claim is. The officials' invented counter is to call the porter to remove him for obstructing the business of the Office which means the opponent adapts by threatening physical removal.
+
+**The officials' invented counter and the answer:** The invented answer is that Arthur stands and leaves peacefully before anyone touches him and returns the next morning with Daniel Doyce and Mr. Meagles who have their own long-stuck cases and the three of them sit in a row on the bench and ask the same question in turn. The clerks find that three calm petitioners repeating three questions every morning are harder to ignore than one.
+
+**A third invented turn:** In this invented turn the officials tell Arthur that the Dorrit file has been lost which means the opponent adapts by making the question itself disappear. The invented answer is that Arthur goes to the Marshalsea and asks Mr. Dorrit and the turnkey and the old creditors to tell him everything they remember about the debt and writes the whole story down and brings the written story back to the Office so that the Office has a file again.
+
+**The closing score:** In the novel Arthur never gets an answer from the Circumlocution Office and Mr. Dorrit walks free when the rent collector Pancks discovers that Mr. Dorrit is heir to a great fortune. The Dorrits become rich and later lose their money in a banker's fraud and Arthur himself is imprisoned for debt in the Marshalsea where Amy cares for him. The open needs in the closing score belong to every petitioner who melted away in the Office without a fortune or a Pancks to set them free.
+
+### An evil genius and a speaker at a housing office window:
+
+*An invented conversation at a present-day housing office service window where a mother has asked for the third time about her family's emergency housing application*
+
+**The evil genius:** "Tell her the application is being processed. She needs to fill out the updated form and call back in six to eight weeks."
+
+**The speaker:** "Being processed is a soft way of saying her application has sat in a tray for three months. Six to eight weeks means she and her two little ones sleep in their car for another two months of cold nights."
+
+**The evil genius:** "We have to protect taxpayer money. If we rush applications people will cheat the system."
+
+**The speaker:** "Caring for public money is real and I share it. No taxpayer is fed or housed by a family sleeping in a car while a finished application waits in a tray."
+
+**The evil genius:** "It's just one more form. Have her sign the updated version and we'll see."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. This form is the third version she has signed and each one has restarted the clock. I am going to stand at this window with her until someone writes down the name of the person who decides her case and the date they will decide it. If I have money to spare after my own rent I will pay for a motel room for her family this weekend while we wait."
+
+**The evil genius:** "You think I chose this? I've worked this window eleven years and nobody ever asks how it feels to say no forty times a day."
+
+**The speaker:** "That sounds lonely and I hear it. You know every form and every rule in this building and that knowledge is a gift that could walk her file to the right desk today. When your shift ends I will buy you a coffee and listen to everything you want to say about those eleven years."
+
+### Through the messenger's side:
+
+Here is a possibility drawn from what the novel shows of the messenger Jenkinson: the messenger may earn a small wage carrying cards up and down the stairs for officials who earn many times more and his lunch of mashed potatoes and gravy by the hall fire may be the one warm half hour of his day. A guess about his annoyance when Arthur returns is that a worker interrupted twice during his one meal feels the interruption as a theft of the little rest the building allows him. His trip up the stairs with Arthur's card shows the one person in the chapter who actually moves Arthur's question from one room to another which means the lowest-paid man in the building does more of the Office's real work than the Barnacles above him. None of these possibilities makes the delay his responsibility and every possibility shows a worker whose need for rest and a hot meal was met in a corner by the fire while the people above him were paid to do nothing particular.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Arthur repeat I want to know might predict that his persistence will finally break through. A reader who meets the charming number four might predict that the young Barnacle will quietly help.
+
+**An alternative route:** In a gentler invented branch Barnacle junior hears the name Dorrit and remembers seeing the old man's file in a dusty cupboard and walks Arthur down the hall to the cupboard and reads him the sum aloud. Arthur pays the Crown's claim that afternoon and the Dorrits begin to plan their life outside the wall.
+
+**What really happens:** Arthur leaves with a pocketful of forms and no answer and meets Mr. Meagles at the street door dragging out Daniel Doyce whose invention the Office has ignored for twelve years. Mr. Dorrit is freed later by an inheritance discovered by Pancks and the Circumlocution Office never answers Arthur's question.
+
+**Comparing the energies:** The gentle branch is quick and dusty because one young clerk who opens one cupboard ends twenty years of imprisonment. The real route is slow and farcical because a man's freedom depends on a lucky fortune and not on the plain answer that sat in a building full of idle officials.
+
+### Forms in a coat pocket:
+
+The stone staircase of the Circumlocution Office is empty after four o'clock and the hall fire burns low beside an empty plate. I picture a thick bundle of blank forms folded in the pocket of Arthur's coat as he walks across the bridge toward the Marshalsea where a young woman is carrying her father's supper up the prison stairs.
+
+Source: Little Dorrit by Charles Dickens (1857) book 1 chapter 10 from Project Gutenberg ebook 963 at https://www.gutenberg.org/ebooks/963 with a local copy in [the source texts folder](../source-texts/little-dorrit.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-i-have-a-light-hand.md
 
 # I have a light hand
@@ -49081,6 +49987,461 @@ At one end sits the view that people who don't pay should lose service immediate
 - Texas Tribune on shutoffs in Texas (May 2026): https://www.texastribune.org/2026/05/04/texas-electric-bills-utility-shutoffs-lead-nation/
 - Next City on utilities that reduced shutoffs: https://nextcity.org/urbanist-news/memphis-has-one-of-the-highest-utility-cutoff-rates-in-the-nation-solutions
 - Philadelphia Inquirer on utility executive pay and shutoffs (April 2026): https://www.inquirer.com/news/nation-world/power-shutoffs-electricity-gas-new-data-high-rates-financial-distress-20260426.html
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-can-i-speak-plainer.md
+
+# Can I speak plainer
+
+**Emotional energy:** Squirming and hilarious and quietly alarming because a pompous clergyman corners a young woman after breakfast with her mother's blessing and lists his reasons for marrying in order with his patroness's advice at number three and reminds her that he will inherit her family's house when her father dies and assures her of the violence of his affection and when she says no he explains that young ladies say no as a custom to the man they secretly mean to accept and when she says no again he warns her that her money is so small that nobody else may ever ask her and when she begs to be believed as a rational creature speaking from her heart he calls her uniformly charming and her mother swears never to see her again unless she marries him and her father swears never to see her again if she does.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs at Mr. Collins and also names the moment when a man refuses to hear a woman's no and the fear of losing a home that drives her mother. Each section follows what Elizabeth and Mr. Collins and Mrs. Bennet and Mr. Bennet needed and how an entailed house and a tiny fortune turned a breakfast room into a siege.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Lizzy I insist upon your staying](#lizzy-i-insist-upon-your-staying)
+3. [This little unwillingness](#this-little-unwillingness)
+4. [My reasons for marrying](#my-reasons-for-marrying)
+5. [After the death of your honoured father](#after-the-death-of-your-honoured-father)
+6. [The violence of my affection](#the-violence-of-my-affection)
+7. [Impossible for me to do otherwise than decline them](#impossible-for-me-to-do-otherwise-than-decline-them)
+8. [The man whom they secretly mean to accept](#the-man-whom-they-secretly-mean-to-accept)
+9. [Your portion is unhappily so small](#your-portion-is-unhappily-so-small)
+10. [A rational creature speaking the truth from her heart](#a-rational-creature-speaking-the-truth-from-her-heart)
+11. [You are uniformly charming](#you-are-uniformly-charming)
+12. [I will make her know it](#i-will-make-her-know-it)
+13. [An unhappy alternative](#an-unhappy-alternative)
+14. [Coaxed and threatened her by turns](#coaxed-and-threatened-her-by-turns)
+15. [A rehearsal in the breakfast room](#a-rehearsal-in-the-breakfast-room)
+16. [The flourishing game at Longbourn](#the-flourishing-game-at-longbourn)
+17. [An evil genius and a speaker in a family kitchen](#an-evil-genius-and-a-speaker-in-a-family-kitchen)
+18. [Through Mrs. Bennet's side](#through-mrs-bennets-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A closed library door](#a-closed-library-door)
+
+---
+
+## The passage:
+
+**Jane Austen · *Pride and Prejudice* · Chapters XIX and XX · The breakfast room and the library at Longbourn**
+
+The Bennet family of Longbourn in Hertfordshire has five daughters and no son and the family's house and land are entailed which means that when Mr. Bennet dies the estate passes to his nearest male relative instead of to his wife and daughters. That relative is his cousin Mr. Collins who is a clergyman with a comfortable living given to him by a great lady named Lady Catherine de Bourgh and who has travelled to Longbourn meaning to choose a wife among the Bennet daughters as a kind of amends. Mr. Collins first admired the eldest daughter Jane and when Mrs. Bennet hinted that Jane was likely to be engaged soon he turned his attention to the second daughter Elizabeth. Elizabeth finds Mr. Collins pompous and silly and has no wish to marry him.
+
+[Read lines 4519–4819 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/pride-and-prejudice.txt#L4519-L4819) · [Project Gutenberg 1342](https://www.gutenberg.org/ebooks/1342)
+
+> The next day opened a new scene at Longbourn. Mr. Collins made his
+> declaration in form. Having resolved to do it without loss of time, as
+> his leave of absence extended only to the following Saturday, and having
+> no feelings of diffidence to make it distressing to himself even at the
+> moment, he set about it in a very orderly manner, with all the
+> observances which he supposed a regular part of the business. On finding
+> Mrs. Bennet, Elizabeth, and one of the younger girls together, soon
+> after breakfast, he addressed the mother in these words,--
+>
+> “May I hope, madam, for your interest with your fair daughter Elizabeth,
+> when I solicit for the honour of a private audience with her in the
+> course of this morning?”
+>
+> Before Elizabeth had time for anything but a blush of surprise, Mrs.
+> Bennet instantly answered,--
+>
+> “Oh dear! Yes, certainly. I am sure Lizzy will be very happy--I am sure
+> she can have no objection. Come, Kitty, I want you upstairs.” And
+> gathering her work together, she was hastening away, when Elizabeth
+> called out,--
+>
+> “Dear ma’am, do not go. I beg you will not go. Mr. Collins must excuse
+> me. He can have nothing to say to me that anybody need not hear. I am
+> going away myself.”
+>
+> “No, no, nonsense, Lizzy. I desire you will stay where you are.” And
+> upon Elizabeth’s seeming really, with vexed and embarrassed looks, about
+> to escape, she added, “Lizzy, I _insist_ upon your staying and hearing
+> Mr. Collins.”
+>
+> Elizabeth would not oppose such an injunction; and a moment’s
+> consideration making her also sensible that it would be wisest to get it
+> over as soon and as quietly as possible, she sat down again, and tried
+> to conceal, by incessant employment, the feelings which were divided
+> between distress and diversion. Mrs. Bennet and Kitty walked off, and as
+> soon as they were gone, Mr. Collins began,--
+>
+> “Believe me, my dear Miss Elizabeth, that your modesty, so far from
+> doing you any disservice, rather adds to your other perfections. You
+> would have been less amiable in my eyes had there _not_ been this little
+> unwillingness; but allow me to assure you that I have your respected
+> mother’s permission for this address. You can hardly doubt the purport
+> of my discourse, however your natural delicacy may lead you to
+> dissemble; my attentions have been too marked to be mistaken. Almost as
+> soon as I entered the house I singled you out as the companion of my
+> future life. But before I am run away with by my feelings on this
+> subject, perhaps it will be advisable for me to state my reasons for
+> marrying--and, moreover, for coming into Hertfordshire with the design
+> of selecting a wife, as I certainly did.”
+>
+> The idea of Mr. Collins, with all his solemn composure, being run away
+> with by his feelings, made Elizabeth so near laughing that she could not
+> use the short pause he allowed in any attempt to stop him farther, and
+> he continued,--
+>
+> “My reasons for marrying are, first, that I think it a right thing for
+> every clergyman in easy circumstances (like myself) to set the example
+> of matrimony in his parish; secondly, that I am convinced it will add
+> very greatly to my happiness; and, thirdly, which perhaps I ought to
+> have mentioned earlier, that it is the particular advice and
+> recommendation of the very noble lady whom I have the honour of calling
+> patroness. Twice has she condescended to give me her opinion (unasked
+> too!) on this subject; and it was but the very Saturday night before I
+> left Hunsford,--between our pools at quadrille, while Mrs. Jenkinson was
+> arranging Miss De Bourgh’s footstool,--that she said, ‘Mr. Collins, you
+> must marry. A clergyman like you must marry. Choose properly, choose a
+> gentlewoman for _my_ sake, and for your _own_; let her be an active,
+> useful sort of person, not brought up high, but able to make a small
+> income go a good way. This is my advice. Find such a woman as soon as
+> you can, bring her to Hunsford, and I will visit her.’ Allow me, by the
+> way, to observe, my fair cousin, that I do not reckon the notice and
+> kindness of Lady Catherine de Bourgh as among the least of the
+> advantages in my power to offer. You will find her manners beyond
+> anything I can describe; and your wit and vivacity, I think, must be
+> acceptable to her, especially when tempered with the silence and respect
+> which her rank will inevitably excite. Thus much for my general
+> intention in favour of matrimony; it remains to be told why my views
+> were directed to Longbourn instead of my own neighbourhood, where I
+> assure you there are many amiable young women. But the fact is, that
+> being, as I am, to inherit this estate after the death of your honoured
+> father (who, however, may live many years longer), I could not satisfy
+> myself without resolving to choose a wife from among his daughters, that
+> the loss to them might be as little as possible when the melancholy
+> event takes place--which, however, as I have already said, may not be
+> for several years. This has been my motive, my fair cousin, and I
+> flatter myself it will not sink me in your esteem. And now nothing
+> remains for me but to assure you in the most animated language of the
+> violence of my affection. To fortune I am perfectly indifferent, and
+> shall make no demand of that nature on your father, since I am well
+> aware that it could not be complied with; and that one thousand pounds
+> in the 4 per cents., which will not be yours till after your mother’s
+> decease, is all that you may ever be entitled to. On that head,
+> therefore, I shall be uniformly silent: and you may assure yourself that
+> no ungenerous reproach shall ever pass my lips when we are married.”
+>
+> It was absolutely necessary to interrupt him now.
+>
+> “You are too hasty, sir,” she cried. “You forget that I have made no
+> answer. Let me do it without further loss of time. Accept my thanks for
+> the compliment you are paying me. I am very sensible of the honour of
+> your proposals, but it is impossible for me to do otherwise than decline
+> them.”
+>
+> “I am not now to learn,” replied Mr. Collins, with a formal wave of the
+> hand, “that it is usual with young ladies to reject the addresses of the
+> man whom they secretly mean to accept, when he first applies for their
+> favour; and that sometimes the refusal is repeated a second or even a
+> third time. I am, therefore, by no means discouraged by what you have
+> just said, and shall hope to lead you to the altar ere long.”
+>
+> “Upon my word, sir,” cried Elizabeth, “your hope is rather an
+> extraordinary one after my declaration. I do assure you that I am not
+> one of those young ladies (if such young ladies there are) who are so
+> daring as to risk their happiness on the chance of being asked a second
+> time. I am perfectly serious in my refusal. You could not make _me_
+> happy, and I am convinced that I am the last woman in the world who
+> would make _you_ so. Nay, were your friend Lady Catherine to know me, I
+> am persuaded she would find me in every respect ill qualified for the
+> situation.”
+>
+> “Were it certain that Lady Catherine would think so,” said Mr. Collins,
+> very gravely--“but I cannot imagine that her Ladyship would at all
+> disapprove of you. And you may be certain that when I have the honour of
+> seeing her again I shall speak in the highest terms of your modesty,
+> economy, and other amiable qualifications.”
+>
+> “Indeed, Mr. Collins, all praise of me will be unnecessary. You must
+> give me leave to judge for myself, and pay me the compliment of
+> believing what I say. I wish you very happy and very rich, and by
+> refusing your hand, do all in my power to prevent your being otherwise.
+> In making me the offer, you must have satisfied the delicacy of your
+> feelings with regard to my family, and may take possession of Longbourn
+> estate whenever it falls, without any self-reproach. This matter may be
+> considered, therefore, as finally settled.” And rising as she thus
+> spoke, she would have quitted the room, had not Mr. Collins thus
+> addressed her,--
+>
+> “When I do myself the honour of speaking to you next on the subject, I
+> shall hope to receive a more favourable answer than you have now given
+> me; though I am far from accusing you of cruelty at present, because I
+> know it to be the established custom of your sex to reject a man on the
+> first application, and, perhaps, you have even now said as much to
+> encourage my suit as would be consistent with the true delicacy of the
+> female character.”
+>
+> “Really, Mr. Collins,” cried Elizabeth, with some warmth, “you puzzle me
+> exceedingly. If what I have hitherto said can appear to you in the form
+> of encouragement, I know not how to express my refusal in such a way as
+> may convince you of its being one.”
+>
+> “You must give me leave to flatter myself, my dear cousin, that your
+> refusal of my addresses are merely words of course. My reasons for
+> believing it are briefly these:--It does not appear to me that my hand
+> is unworthy of your acceptance, or that the establishment I can offer
+> would be any other than highly desirable. My situation in life, my
+> connections with the family of De Bourgh, and my relationship to your
+> own, are circumstances highly in my favour; and you should take it into
+> further consideration that, in spite of your manifold attractions, it is
+> by no means certain that another offer of marriage may ever be made you.
+> Your portion is unhappily so small, that it will in all likelihood undo
+> the effects of your loveliness and amiable qualifications. As I must,
+> therefore, conclude that you are not serious in your rejection of me, I
+> shall choose to attribute it to your wish of increasing my love by
+> suspense, according to the usual practice of elegant females.”
+>
+> “I do assure you, sir, that I have no pretensions whatever to that kind
+> of elegance which consists in tormenting a respectable man. I would
+> rather be paid the compliment of being believed sincere. I thank you
+> again and again for the honour you have done me in your proposals, but
+> to accept them is absolutely impossible. My feelings in every respect
+> forbid it. Can I speak plainer? Do not consider me now as an elegant
+> female intending to plague you, but as a rational creature speaking the
+> truth from her heart.”
+>
+> “You are uniformly charming!” cried he, with an air of awkward
+> gallantry; “and I am persuaded that, when sanctioned by the express
+> authority of both your excellent parents, my proposals will not fail of
+> being acceptable.”
+>
+> To such perseverance in wilful self-deception Elizabeth would make no
+> reply, and immediately and in silence withdrew; determined, that if he
+> persisted in considering her repeated refusals as flattering
+> encouragement, to apply to her father, whose negative might be uttered
+> in such a manner as must be decisive, and whose behaviour at least could
+> not be mistaken for the affectation and coquetry of an elegant female.
+
+*Mrs. Bennet has been waiting in the hall to hear the result:*
+
+> Mr. Collins was not left long to the silent contemplation of his
+> successful love; for Mrs. Bennet, having dawdled about in the vestibule
+> to watch for the end of the conference, no sooner saw Elizabeth open the
+> door and with quick step pass her towards the staircase, than she
+> entered the breakfast-room, and congratulated both him and herself in
+> warm terms on the happy prospect of their nearer connection. Mr. Collins
+> received and returned these felicitations with equal pleasure, and then
+> proceeded to relate the particulars of their interview, with the result
+> of which he trusted he had every reason to be satisfied, since the
+> refusal which his cousin had steadfastly given him would naturally flow
+> from her bashful modesty and the genuine delicacy of her character.
+>
+> This information, however, startled Mrs. Bennet: she would have been
+> glad to be equally satisfied that her daughter had meant to encourage
+> him by protesting against his proposals, but she dared not believe it,
+> and could not help saying so.
+>
+> “But depend upon it, Mr. Collins,” she added, “that Lizzy shall be
+> brought to reason. I will speak to her about it myself directly. She is
+> a very headstrong, foolish girl, and does not know her own interest; but
+> I will _make_ her know it.”
+>
+> “Pardon me for interrupting you, madam,” cried Mr. Collins; “but if she
+> is really headstrong and foolish, I know not whether she would
+> altogether be a very desirable wife to a man in my situation, who
+> naturally looks for happiness in the marriage state. If, therefore, she
+> actually persists in rejecting my suit, perhaps it were better not to
+> force her into accepting me, because, if liable to such defects of
+> temper, she could not contribute much to my felicity.”
+>
+> “Sir, you quite misunderstand me,” said Mrs. Bennet, alarmed. “Lizzy is
+> only headstrong in such matters as these. In everything else she is as
+> good-natured a girl as ever lived. I will go directly to Mr. Bennet, and
+> we shall very soon settle it with her, I am sure.”
+>
+> She would not give him time to reply, but hurrying instantly to her
+> husband, called out, as she entered the library,--
+>
+> “Oh, Mr. Bennet, you are wanted immediately; we are all in an uproar.
+> You must come and make Lizzy marry Mr. Collins, for she vows she will
+> not have him; and if you do not make haste he will change his mind and
+> not have _her_.”
+>
+> Mr. Bennet raised his eyes from his book as she entered, and fixed them
+> on her face with a calm unconcern, which was not in the least altered by
+> her communication.
+>
+> “I have not the pleasure of understanding you,” said he, when she had
+> finished her speech. “Of what are you talking?”
+>
+> “Of Mr. Collins and Lizzy. Lizzy declares she will not have Mr. Collins,
+> and Mr. Collins begins to say that he will not have Lizzy.”
+>
+> “And what am I to do on the occasion? It seems a hopeless business.”
+>
+> “Speak to Lizzy about it yourself. Tell her that you insist upon her
+> marrying him.”
+>
+> “Let her be called down. She shall hear my opinion.”
+>
+> Mrs. Bennet rang the bell, and Miss Elizabeth was summoned to the
+> library.
+>
+> “Come here, child,” cried her father as she appeared. “I have sent for
+> you on an affair of importance. I understand that Mr. Collins has made
+> you an offer of marriage. Is it true?”
+>
+> Elizabeth replied that it was.
+>
+> “Very well--and this offer of marriage you have refused?”
+>
+> “I have, sir.”
+>
+> “Very well. We now come to the point. Your mother insists upon your
+> accepting it. Is it not so, Mrs. Bennet?”
+>
+> “Yes, or I will never see her again.”
+>
+> “An unhappy alternative is before you, Elizabeth. From this day you must
+> be a stranger to one of your parents. Your mother will never see you
+> again if you do _not_ marry Mr. Collins, and I will never see you again
+> if you _do_.”
+>
+> Elizabeth could not but smile at such a conclusion of such a beginning;
+> but Mrs. Bennet, who had persuaded herself that her husband regarded the
+> affair as she wished, was excessively disappointed.
+>
+> “What do you mean, Mr. Bennet, by talking in this way? You promised me
+> to _insist_ upon her marrying him.”
+>
+> “My dear,” replied her husband, “I have two small favours to request.
+> First, that you will allow me the free use of my understanding on the
+> present occasion; and, secondly, of my room. I shall be glad to have the
+> library to myself as soon as may be.”
+>
+> Not yet, however, in spite of her disappointment in her husband, did
+> Mrs. Bennet give up the point. She talked to Elizabeth again and again;
+> coaxed and threatened her by turns. She endeavoured to secure Jane in
+> her interest, but Jane, with all possible mildness, declined
+> interfering; and Elizabeth, sometimes with real earnestness, and
+> sometimes with playful gaiety, replied to her attacks. Though her manner
+> varied, however, her determination never did.
+
+### Lizzy I insist upon your staying:
+
+Mr. Collins asks Mrs. Bennet in front of Elizabeth for a private audience with her daughter and Mrs. Bennet answers at once that Lizzy will be very happy and that she can have no objection and gathers her work to leave. Elizabeth begs her mother not to go and says that Mr. Collins can have nothing to say to her that anybody need not hear and that she will go herself and Mrs. Bennet answers that she insists upon Elizabeth staying and hearing Mr. Collins. The scene opens with a mother overruling her daughter's plain wish to leave the room because Mrs. Bennet answers for Elizabeth before Elizabeth has spoken. The library names the move plainly because a person who tells a guest that her daughter has no objection and then orders the daughter to stay is deciding the daughter's answer for her. Elizabeth sits down and tries to hide her feelings behind busy needlework and decides to get the matter over as quickly and quietly as possible which means the young woman chooses calm endurance as the fastest way out of a room she was ordered to stay in.
+
+### This little unwillingness:
+
+Mr. Collins tells Elizabeth that her modesty adds to her other perfections and that she would have been less amiable in his eyes had there not been this little unwillingness and assures her that he has her respected mother's permission for this address. The speech turns Elizabeth's reluctance into a charm which means the first thing Mr. Collins does with her unwillingness is decide that her unwillingness is attractive. The library names the pattern plainly because a man who treats a woman's reluctance as a pleasing part of the courtship has already decided that her no will not count. Mr. Collins says that she can hardly doubt the purport of his discourse however her natural delicacy may lead her to dissemble which means he accuses her of pretending before she has said a word. The idea of Mr. Collins being run away with by his feelings makes Elizabeth so near laughing that she cannot stop him which means the comedy of the scene is the one thing that keeps her from walking out.
+
+### My reasons for marrying:
+
+Mr. Collins lists his reasons for marrying as first that a clergyman in easy circumstances should set an example of matrimony in his parish and secondly that marriage will add very greatly to his happiness and thirdly that it is the particular advice of his patroness Lady Catherine. Mr. Collins quotes Lady Catherine telling him between games of quadrille that he must marry and must choose a gentlewoman for her sake and his own and an active useful sort of person not brought up high but able to make a small income go a good way. The list is comic because a proposal of marriage arrives as a numbered business plan with a great lady's orders at the centre. The library notes that Elizabeth appears nowhere in the list of reasons which means the woman being asked is the one person whose feelings the proposal never mentions. Mr. Collins promises that Elizabeth's wit and vivacity will be acceptable to Lady Catherine when tempered with the silence and respect that her rank will inevitably excite which means he offers Elizabeth a future of keeping quiet in front of his patroness.
+
+### After the death of your honoured father:
+
+Mr. Collins explains that he chose Longbourn because he will inherit the estate after the death of Elizabeth's honoured father who may live many years longer and that he resolved to choose a wife from among the daughters so that their loss might be as little as possible when the melancholy event takes place. The explanation reminds Elizabeth in the middle of a proposal that her family will lose their home when her father dies which means Mr. Collins uses the threat of homelessness as part of his courtship. The library names the stake plainly because an entail that passes the house to a cousin means that Mrs. Bennet and her five daughters could be turned out of the one home they have ever known. Mr. Collins keeps adding that the father may live many years which means he cannot stop mentioning the death even while assuring them it may not be soon. The comedy is uncomfortable because a man asking for a woman's hand discusses her father's funeral and her family's eviction as selling points.
+
+### The violence of my affection:
+
+Mr. Collins says that nothing remains but to assure Elizabeth in the most animated language of the violence of his affection and then says that he is perfectly indifferent to fortune and will make no demand on her father because he knows that one thousand pounds in the four per cents which will not be hers until after her mother's death is all she may ever be entitled to. Mr. Collins promises that on that head he will be uniformly silent and that no ungenerous reproach shall ever pass his lips when they are married. The phrase violence of my affection is the funniest phrase in the chapter because a man who has just recited a list of reasons and a lady's advice claims a passion strong enough to be called violent. The library notes the joke and the promise beneath it because a man who mentions her small fortune and promises never to reproach her for it has reproached her in the very act of promising. Mr. Collins says we when they are married which means he speaks of the marriage as settled before she has answered.
+
+### Impossible for me to do otherwise than decline them:
+
+Elizabeth interrupts and tells Mr. Collins that he is too hasty and that he forgets she has made no answer and thanks him for the compliment and says she is very sensible of the honour of his proposals but that it is impossible for her to do otherwise than decline them. The refusal is courteous and plain because Elizabeth thanks him and gives a clear no in the same breath. The library honours the refusal as a model of a calm and kind no because Elizabeth refuses without insult and without any softening that could be mistaken for maybe. Elizabeth's first words remind Mr. Collins that she has not spoken which means the woman points out that the whole proposal has gone forward without her voice. The no is the hinge of the comedy because everything that follows is a man refusing to hear the clearest word in the language.
+
+### The man whom they secretly mean to accept:
+
+Mr. Collins answers with a formal wave of the hand that he is not now to learn that it is usual with young ladies to reject the addresses of the man whom they secretly mean to accept and that sometimes the refusal is repeated a second or even a third time and that he is by no means discouraged. The answer turns every no into a hidden yes because a man who believes that refusals are a custom of courtship has made it impossible for a woman to refuse him at all. The library names the belief plainly as a boundary push because a person who treats another person's no as a disguised yes will keep pressing until the other person gives in or escapes. Elizabeth answers that she is not one of those young ladies who risk their happiness on the chance of being asked a second time and that she is perfectly serious and that he could not make her happy and she could not make him happy. Mr. Collins answers that Lady Catherine could not disapprove of her and that he will praise her modesty and economy which means he replies to her refusal by planning his report to his patroness.
+
+### Your portion is unhappily so small:
+
+Mr. Collins tells Elizabeth that he must flatter himself that her refusal is merely words of course and lists his reasons for believing so including his situation in life and his connection to Lady Catherine and his relationship to her family. Mr. Collins adds that in spite of her manifold attractions it is by no means certain that another offer of marriage may ever be made her because her portion is unhappily so small that it will in all likelihood undo the effects of her loveliness. The library names the remark plainly as a threat of poverty because a man tells a woman that she will end up unmarried and without means if she refuses the one offer in front of her. The threat lands with real weight in a world where a woman with a tiny fortune and no house after her father's death may face genteel poverty for the rest of her life. Mr. Collins concludes that she must not be serious and that she means to increase his love by suspense according to the usual practice of elegant females which means he blames her refusal on a game he has invented for her.
+
+### A rational creature speaking the truth from her heart:
+
+Elizabeth tells Mr. Collins that she has no pretensions to the kind of elegance that consists in tormenting a respectable man and that she would rather be paid the compliment of being believed sincere and asks whether she can speak plainer. Elizabeth asks him not to consider her an elegant female intending to plague him but a rational creature speaking the truth from her heart. The plea is the deepest line in the passage because a young woman asks a man to believe that her words mean what they say. The library honours the plea because the need to be believed is a need for deep connection and a person whose plain words are treated as a game is a person cut off from being known. The phrase rational creature claims for Elizabeth the same mind that Mr. Collins assumes for himself which means she asks to be treated as a full person whose no is a real no.
+
+### You are uniformly charming:
+
+Mr. Collins cries out with an air of awkward gallantry that she is uniformly charming and says he is persuaded that his proposals will be acceptable when sanctioned by the express authority of both her excellent parents. Elizabeth makes no reply to such perseverance in wilful self-deception and withdraws in silence and resolves to apply to her father whose no will be decisive. The answer shows the final trick of the man who will not hear no because Mr. Collins plans to go over Elizabeth's head to her parents. The library names the plan plainly because a person who seeks another's authority to overrule a woman's refusal is trying to make her choice belong to someone else. Elizabeth's silent exit is a nonviolent move of distance because a woman who has said no four times in plain words leaves the room rather than say it a fifth time to a man who will not listen.
+
+### I will make her know it:
+
+Mrs. Bennet hurries in and congratulates Mr. Collins and when he explains that the refusal flows from Elizabeth's bashful modesty she is startled and promises that Lizzy shall be brought to reason and that she is a headstrong foolish girl who does not know her own interest but that Mrs. Bennet will make her know it. Mr. Collins answers that if Elizabeth is really headstrong and foolish she may not be a desirable wife and that perhaps it were better not to force her into accepting him. The comedy turns because Mrs. Bennet's attack on her daughter's temper nearly frightens away the suitor she wants to keep which means the mother's pressure undercuts her own plan. The library names the words make her know it plainly as a plan to pressure a grown daughter into a marriage she has refused. Mrs. Bennet rushes to Mr. Bennet and cries that he must make Lizzy marry Mr. Collins which means she reaches for her husband's authority as the next tool.
+
+### An unhappy alternative:
+
+Mr. Bennet calls Elizabeth into the library and asks whether she has refused Mr. Collins and confirms that Mrs. Bennet insists on the marriage and Mrs. Bennet says yes or she will never see her daughter again. Mr. Bennet tells Elizabeth that an unhappy alternative is before her because from this day she must be a stranger to one of her parents and that her mother will never see her again if she does not marry Mr. Collins and he will never see her again if she does. The verdict is the funniest line in the novel because a father defeats his wife's ultimatum with a matching ultimatum that lands entirely on Elizabeth's side. The library honours the result because the father's joke protects his daughter's refusal and the library also notes the method because both parents threaten to abandon their daughter and the father's threat is a joke while the mother's threat may be real. Mr. Bennet asks for the free use of his understanding and of his room which means the father protects his daughter with one sentence and then retreats to his books instead of staying to comfort her or face his wife.
+
+### Coaxed and threatened her by turns:
+
+Mrs. Bennet does not give up and talks to Elizabeth again and again and coaxes and threatens her by turns and tries to enlist Jane who mildly declines to interfere. Elizabeth answers her mother sometimes with real earnestness and sometimes with gaiety and her manner varies but her determination never does. The siege shows how persistent pressure works because a person asked again and again in sweet and angry tones is being worn down instead of persuaded. The library honours Jane's mild refusal to join the pressure because a sister who declines to become one more voice against Elizabeth gives her a little shelter inside the family. Mr. Collins meanwhile meditates in solitude and Austen says that his regard for Elizabeth was quite imaginary and that his pride was hurt but he suffered in no other way which means the man who claimed a violent affection feels nothing but wounded pride when the affection is refused.
+
+### A rehearsal in the breakfast room:
+
+*An invented rehearsal of the moment Mrs. Bennet orders Elizabeth to stay*
+
+In this invented version Mrs. Bennet sees Elizabeth's face and stops at the door and asks her daughter whether she would like her mother to stay in the room. Elizabeth says yes and Mrs. Bennet sits down with her needlework and Mr. Collins makes his speech in front of both of them. Elizabeth refuses kindly and Mr. Collins begins to explain about young ladies and secret acceptance and Mrs. Bennet surprises everyone by saying that in her experience a young lady's no means no and that Mr. Collins would do well to believe her daughter. When Mr. Collins leaves to walk in the garden Elizabeth asks her mother what she is so afraid of and Mrs. Bennet bursts into tears and says that she is afraid of being turned out of Longbourn with nowhere to go when Mr. Bennet dies. Elizabeth holds her mother's hands and the two of them talk for the first time about the entail and about what the five sisters might do to keep a roof over their mother's head.
+
+### The flourishing game at Longbourn:
+
+A pompous suitor refuses to hear a young woman's no while her mother pressures her because the family will lose its home when the father dies which means the scene can be played as a flourishing game where the goal is that Elizabeth's refusal is heard and respected and that Mrs. Bennet and her five daughters keep a roof over their heads after Mr. Bennet's death and that Mr. Collins finds a partner who wants to marry him and where the opponents are an entail that hands the house to a cousin and a suitor who treats every no as a hidden yes and a mother whose fear of homelessness turns into pressure on her daughter and a father who answers with jokes instead of plans.
+
+**The opening score:** Food and shelter score high for now because the family lives comfortably at Longbourn. Future shelter scores low because the house passes to Mr. Collins when Mr. Bennet dies. Deep conversation scores low because Mrs. Bennet speaks for her daughter and Mr. Collins hears nothing Elizabeth says.
+
+**The book's first turn:** Mrs. Bennet's tool is an order that Elizabeth stay in the room. Mr. Collins's tool is a numbered list of reasons and a reminder of the entail. Elizabeth's answer is a courteous and clear refusal.
+
+**The book's second turn:** Mr. Collins's counter is the belief that young ladies secretly accept the men they refuse and the warning that her small fortune may leave her unmarried. Elizabeth's answer is a plea to be believed as a rational creature speaking from her heart. Mr. Collins's counter is to call her charming and plan to win her parents' authority.
+
+**The book's third turn:** Mrs. Bennet's tool is a threat never to see her daughter again. Mr. Bennet's answer is a matching threat that cancels hers and protects Elizabeth's refusal. Mrs. Bennet's counter is days of coaxing and threatening and Elizabeth's answer is a determination that never wavers.
+
+**An invented turn:** In this invented turn Elizabeth asks her father after the scene in the library to sit down with her mother and explain what money the family has set aside for after his death. Mr. Bennet's invented counter is a joke and a closed library door which means the opponent adapts by avoiding the conversation altogether.
+
+**Mr. Bennet's invented counter and the answer:** The invented answer is that Elizabeth knocks on the library door every evening for a week and says the same plain sentence each time that her mother is afraid of losing her home and needs a plan. On the seventh evening Mr. Bennet opens the door and sits down with Elizabeth and her mother and writes down every sum he has saved.
+
+**A third invented turn:** In this invented turn Mr. Collins proposes to Elizabeth a second time and reminds her that she will be homeless which means the opponent returns with the threat of poverty. The invented answer is that Elizabeth tells him plainly once more that her answer is no and adds that she hopes he finds a wife who wants to marry him and suggests that he talk with her friend Charlotte who has spoken kindly of him.
+
+**The closing score:** In the novel Mr. Collins proposes to Charlotte Lucas within a few days and she accepts him because she wants a comfortable home and fears being left without one. Elizabeth later refuses a far richer man named Mr. Darcy and then many months afterward accepts him when she has grown to love him. The open needs in the closing score belong to Mrs. Bennet whose fear of losing her home the novel turns into comedy and never fully answers.
+
+### An evil genius and a speaker in a family kitchen:
+
+*An invented conversation in a present-day family kitchen where a mother is pressing her adult daughter to accept a marriage proposal from a man who owns the house the family rents*
+
+**The evil genius:** "Just say yes to him. You'll learn to love him. Think of the house."
+
+**The speaker:** "Learn to love him is a soft way of saying marry a man she does not want and hope the wanting arrives later. Think of the house means the family's rent is being used to pressure her into giving away her life."
+
+**The evil genius:** "Do it for the family. After everything I've sacrificed for you girls you owe us this."
+
+**The speaker:** "Your love for your daughters is real and so are your sacrifices. No family is housed safely by a daughter living inside a marriage she said no to. Guilt and debt are tricks and she owes nobody her body or her future."
+
+**The evil genius:** "Just go on one more date with him. Let him hug you at the door and you'll warm up to him."
+
+**The speaker:** "Touch waits for a clear yes from the person whose body it is and she has said no three times. If the real worry is the rent I will sit down with you tonight and look at your lease and your savings and we can call the tenants' rights clinic in the morning. If I have room to spare I will offer you my guest room if he ever raises the rent to punish her refusal."
+
+**The evil genius:** "I married her father because nobody else ever asked me and I was terrified of ending up with nothing. Nobody ever told me I had a choice."
+
+**The speaker:** "That sounds lonely and frightening and I am sorry nobody told you. You know how to stretch a little money a long way and you have kept this family housed for thirty years and that strength could help all of us build a plan for the rent that does not cost your daughter her yes. I will put the kettle on and listen to everything you want to say about the year you married."
+
+### Through Mrs. Bennet's side:
+
+Here is a possibility drawn from what the novel shows of Mrs. Bennet: Mrs. Bennet may have spent her whole marriage knowing that her home would pass to a stranger the day her husband died and may have watched five daughters grow up while the house beneath them belonged to the entail. A guess about her pressure on Elizabeth is that a mother who cannot inherit her own house sees a daughter's marriage to the heir as the one door that keeps her family under that roof. Her famous nerves suggest a woman living with constant fear that her husband treats as a joke because Mr. Bennet laughs at her worries instead of planning with her. None of these possibilities makes pressuring a daughter into a marriage she refused anything other than a push against her boundary and every possibility shows a frightened woman whose need for secure shelter was turned into comedy by everyone around her.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Mrs. Bennet insist that Elizabeth stay might predict that Elizabeth will be bullied into accepting. A reader who hears Mr. Collins call the refusal a custom of young ladies might predict that he will propose again and again.
+
+**An alternative route:** In a gentler invented branch Mr. Collins hears Elizabeth's first refusal and bows and thanks her for her plain answer and asks whether there is any other way he could help the family keep a home at Longbourn. Elizabeth suggests that he could promise to let her mother live in the house for as long as she lives and Mr. Collins writes the promise down that afternoon.
+
+**What really happens:** Elizabeth refuses Mr. Collins four times and her father protects her refusal with a joke and her mother coaxes and threatens her for days. Mr. Collins proposes to Charlotte Lucas within a few days and is accepted and Elizabeth goes on to refuse and then marry Mr. Darcy.
+
+**Comparing the energies:** The gentle branch is tidy and kind because a refused suitor turns his energy toward the family's real need. The real route is comic and uneasy because a woman's plain no is heard by her father's joke and by no one else and her mother's fear of homelessness stays a punchline.
+
+### A closed library door:
+
+The breakfast room at Longbourn is empty and a basket of needlework sits on a chair where a young woman tried to keep her hands busy. I picture the library door closed and Mr. Bennet's book open on his knee while in the hall his wife paces and rehearses the next speech she will make to her daughter.
+
+Source: Pride and Prejudice by Jane Austen (1813) chapters 19 and 20 from Project Gutenberg ebook 1342 at https://www.gutenberg.org/ebooks/1342 with a local copy in [the source texts folder](../source-texts/pride-and-prejudice.txt).
 
 
 ---
@@ -64697,6 +66058,419 @@ Source: Jerome K. Jerome, Three Men in a Boat (To Say Nothing of the Dog) (1889)
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/three-men-in-a-boat-then-we-all-got-mad.md
+
+# Then we all got mad
+
+**Emotional energy:** Sweaty and ridiculous and gloriously unhinged because three tired friends reject a hotel for lacking honeysuckle and another for a man with ugly boots and then trudge through a whole village on a holiday night being turned away by every inn and beershop and lodging house until one of them sits on the hamper and makes a farewell speech and they ask a small boy whether he knows any lonely old people who could be frightened out of their beds and then on another day they find a tin of pineapple and no tin-opener and attack the tin with a knife and scissors and a boat hook and a sharp stone and the mast until one of them nearly brains his friend and they hurl the grinning tin into the river and curse it.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with the three friends and also names the moments when a joke about scaring old people out of their beds or a rage against a tin points at a real danger. Each section follows what George and Harris and the narrator needed and what the boy's family gave them and how a tired body and a hungry stomach can turn three sensible men into a mob.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jerome K. Jerome's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Let's go on a bit further](#lets-go-on-a-bit-further)
+3. [We haven't got a bed vacant in the whole house](#we-havent-got-a-bed-vacant-in-the-whole-house)
+4. [The fourteenth party she had turned away](#the-fourteenth-party-she-had-turned-away)
+5. [Harris sat down on the hamper](#harris-sat-down-on-the-hamper)
+6. [Easily frightened into giving up their beds](#easily-frightened-into-giving-up-their-beds)
+7. [His mother had a room to spare](#his-mother-had-a-room-to-spare)
+8. [Hot bacon for supper](#hot-bacon-for-supper)
+9. [I would have given worlds for mustard](#i-would-have-given-worlds-for-mustard)
+10. [There was no tin-opener to be found](#there-was-no-tin-opener-to-be-found)
+11. [Then we all got mad](#then-we-all-got-mad)
+12. [The appearance of a mocking grin](#the-appearance-of-a-mocking-grin)
+13. [A rehearsal on the riverbank](#a-rehearsal-on-the-riverbank)
+14. [The flourishing game on the Thames](#the-flourishing-game-on-the-thames)
+15. [An evil genius and a speaker at a shelter intake desk](#an-evil-genius-and-a-speaker-at-a-shelter-intake-desk)
+16. [Through the boy's mother's side](#through-the-boys-mothers-side)
+17. [Prediction and alternative route](#prediction-and-alternative-route)
+18. [A flattened tin on the riverbed](#a-flattened-tin-on-the-riverbed)
+
+---
+
+## The passage:
+
+**Jerome K. Jerome · *Three Men in a Boat* · Chapter XII · Datchet and Monkey Island**
+
+The narrator and his friends George and Harris and a fox-terrier named Montmorency are rowing up the Thames for a holiday with a hamper of food and bags of clothes and rugs. As they pass the village of Datchet George reminds the narrator of their first trip up the river years ago when the three of them landed at Datchet at ten o'clock at night on the Saturday before the August Bank Holiday looking for somewhere to sleep. After the narrator tells the Datchet story he returns to the present trip where the three stop to eat lunch below Monkey Island.
+
+[Read lines 4366–4621 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/three-men-in-a-boat.txt#L4366-L4621) · [Project Gutenberg 308](https://www.gutenberg.org/ebooks/308)
+
+> It was the Saturday before the August Bank Holiday. We were tired and
+> hungry, we same three, and when we got to Datchet we took out the
+> hamper, the two bags, and the rugs and coats, and such like things, and
+> started off to look for diggings. We passed a very pretty little hotel,
+> with clematis and creeper over the porch; but there was no honeysuckle
+> about it, and, for some reason or other, I had got my mind fixed on
+> honeysuckle, and I said:
+>
+> “Oh, don’t let’s go in there! Let’s go on a bit further, and see if
+> there isn’t one with honeysuckle over it.”
+>
+> So we went on till we came to another hotel. That was a very nice
+> hotel, too, and it had honey-suckle on it, round at the side; but
+> Harris did not like the look of a man who was leaning against the front
+> door. He said he didn’t look a nice man at all, and he wore ugly boots:
+> so we went on further. We went a goodish way without coming across any
+> more hotels, and then we met a man, and asked him to direct us to a few.
+>
+> He said:
+>
+> “Why, you are coming away from them. You must turn right round and go
+> back, and then you will come to the Stag.”
+>
+> We said:
+>
+> “Oh, we had been there, and didn’t like it—no honeysuckle over it.”
+>
+> “Well, then,” he said, “there’s the Manor House, just opposite. Have
+> you tried that?”
+>
+> Harris replied that we did not want to go there—didn’t like the looks
+> of a man who was stopping there—Harris did not like the colour of his
+> hair, didn’t like his boots, either.
+>
+> “Well, I don’t know what you’ll do, I’m sure,” said our informant;
+> “because they are the only two inns in the place.”
+>
+> “No other inns!” exclaimed Harris.
+>
+> “None,” replied the man.
+>
+> “What on earth are we to do?” cried Harris.
+>
+> Then George spoke up. He said Harris and I could get an hotel built for
+> us, if we liked, and have some people made to put in. For his part, he
+> was going back to the Stag.
+>
+> The greatest minds never realise their ideals in any matter; and Harris
+> and I sighed over the hollowness of all earthly desires, and followed
+> George.
+>
+> We took our traps into the Stag, and laid them down in the hall.
+>
+> The landlord came up and said:
+>
+> “Good evening, gentlemen.”
+>
+> “Oh, good evening,” said George; “we want three beds, please.”
+>
+> “Very sorry, sir,” said the landlord; “but I’m afraid we can’t manage
+> it.”
+>
+> “Oh, well, never mind,” said George, “two will do. Two of us can sleep
+> in one bed, can’t we?” he continued, turning to Harris and me.
+>
+> Harris said, “Oh, yes;” he thought George and I could sleep in one bed
+> very easily.
+>
+> “Very sorry, sir,” again repeated the landlord: “but we really haven’t
+> got a bed vacant in the whole house. In fact, we are putting two, and
+> even three gentlemen in one bed, as it is.”
+>
+> This staggered us for a bit.
+>
+> But Harris, who is an old traveller, rose to the occasion, and,
+> laughing cheerily, said:
+>
+> “Oh, well, we can’t help it. We must rough it. You must give us a
+> shake-down in the billiard-room.”
+>
+> “Very sorry, sir. Three gentlemen sleeping on the billiard-table
+> already, and two in the coffee-room. Can’t possibly take you in
+> to-night.”
+>
+> We picked up our things, and went over to the Manor House. It was a
+> pretty little place. I said I thought I should like it better than the
+> other house; and Harris said, “Oh, yes,” it would be all right, and we
+> needn’t look at the man with the red hair; besides, the poor fellow
+> couldn’t help having red hair.
+>
+> Harris spoke quite kindly and sensibly about it.
+>
+> The people at the Manor House did not wait to hear us talk. The
+> landlady met us on the doorstep with the greeting that we were the
+> fourteenth party she had turned away within the last hour and a half.
+> As for our meek suggestions of stables, billiard-room, or coal-cellars,
+> she laughed them all to scorn: all these nooks had been snatched up
+> long ago.
+>
+> Did she know of any place in the whole village where we could get
+> shelter for the night?
+>
+> “Well, if we didn’t mind roughing it—she did not recommend it, mind—but
+> there was a little beershop half a mile down the Eton road—”
+>
+> We waited to hear no more; we caught up the hamper and the bags, and
+> the coats and rugs, and parcels, and ran. The distance seemed more like
+> a mile than half a mile, but we reached the place at last, and rushed,
+> panting, into the bar.
+>
+> The people at the beershop were rude. They merely laughed at us.
+> There were only three beds in the whole house, and they had seven
+> single gentlemen and two married couples sleeping there already. A
+> kind-hearted bargeman, however, who happened to be in the tap-room,
+> thought we might try the grocer’s, next door to the Stag, and we went
+> back.
+>
+> The grocer’s was full. An old woman we met in the shop then kindly took
+> us along with her for a quarter of a mile, to a lady friend of hers,
+> who occasionally let rooms to gentlemen.
+>
+> This old woman walked very slowly, and we were twenty minutes getting
+> to her lady friend’s. She enlivened the journey by describing to us, as
+> we trailed along, the various pains she had in her back.
+>
+> Her lady friend’s rooms were let. From there we were recommended to No.
+> 27. No. 27 was full, and sent us to No. 32, and 32 was full.
+>
+> Then we went back into the high road, and Harris sat down on the hamper
+> and said he would go no further. He said it seemed a quiet spot, and he
+> would like to die there. He requested George and me to kiss his mother
+> for him, and to tell all his relations that he forgave them and died
+> happy.
+>
+> At that moment an angel came by in the disguise of a small boy (and
+> I cannot think of any more effective disguise an angel could have
+> assumed), with a can of beer in one hand, and in the other something
+> at the end of a string, which he let down on to every flat stone he
+> came across, and then pulled up again, this producing a peculiarly
+> unattractive sound, suggestive of suffering.
+>
+> We asked this heavenly messenger (as we discovered him afterwards to
+> be) if he knew of any lonely house, whose occupants were few and feeble
+> (old ladies or paralysed gentlemen preferred), who could be easily
+> frightened into giving up their beds for the night to three desperate
+> men; or, if not this, could he recommend us to an empty pigstye, or a
+> disused limekiln, or anything of that sort. He did not know of any such
+> place—at least, not one handy; but he said that, if we liked to come
+> with him, his mother had a room to spare, and could put us up for the
+> night.
+>
+> We fell upon his neck there in the moonlight and blessed him, and it
+> would have made a very beautiful picture if the boy himself had not
+> been so over-powered by our emotion as to be unable to sustain himself
+> under it, and sunk to the ground, letting us all down on top of him.
+> Harris was so overcome with joy that he fainted, and had to seize the
+> boy’s beer-can and half empty it before he could recover consciousness,
+> and then he started off at a run, and left George and me to bring on
+> the luggage.
+>
+> It was a little four-roomed cottage where the boy lived, and his
+> mother—good soul!—gave us hot bacon for supper, and we ate it all—five
+> pounds—and a jam tart afterwards, and two pots of tea, and then we went
+> to bed. There were two beds in the room; one was a 2ft. 6in. truckle
+> bed, and George and I slept in that, and kept in by tying ourselves
+> together with a sheet; and the other was the little boy’s bed, and
+> Harris had that all to himself, and we found him, in the morning, with
+> two feet of bare leg sticking out at the bottom, and George and I used
+> it to hang the towels on while we bathed.
+>
+> We were not so uppish about what sort of hotel we would have, next time
+> we went to Datchet.
+
+*The narrator returns to the present trip:*
+
+> To return to our present trip: nothing exciting happened, and we tugged
+> steadily on to a little below Monkey Island, where we drew up and
+> lunched. We tackled the cold beef for lunch, and then we found that we
+> had forgotten to bring any mustard. I don’t think I ever in my life,
+> before or since, felt I wanted mustard as badly as I felt I wanted it
+> then. I don’t care for mustard as a rule, and it is very seldom that I
+> take it at all, but I would have given worlds for it then.
+>
+> I don’t know how many worlds there may be in the universe, but anyone
+> who had brought me a spoonful of mustard at that precise moment could
+> have had them all. I grow reckless like that when I want a thing and
+> can’t get it.
+>
+> Harris said he would have given worlds for mustard too. It would have
+> been a good thing for anybody who had come up to that spot with a can
+> of mustard, then: he would have been set up in worlds for the rest of
+> his life.
+>
+> But there! I daresay both Harris and I would have tried to back out of
+> the bargain after we had got the mustard. One makes these extravagant
+> offers in moments of excitement, but, of course, when one comes to
+> think of it, one sees how absurdly out of proportion they are with the
+> value of the required article. I heard a man, going up a mountain in
+> Switzerland, once say he would give worlds for a glass of beer, and,
+> when he came to a little shanty where they kept it, he kicked up a most
+> fearful row because they charged him five francs for a bottle of Bass.
+> He said it was a scandalous imposition, and he wrote to the _Times_
+> about it.
+>
+> It cast a gloom over the boat, there being no mustard. We ate our beef
+> in silence. Existence seemed hollow and uninteresting. We thought
+> of the happy days of childhood, and sighed. We brightened up a bit,
+> however, over the apple-tart, and, when George drew out a tin of
+> pine-apple from the bottom of the hamper, and rolled it into the middle
+> of the boat, we felt that life was worth living after all.
+>
+> We are very fond of pine-apple, all three of us. We looked at the
+> picture on the tin; we thought of the juice. We smiled at one another,
+> and Harris got a spoon ready.
+>
+> Then we looked for the knife to open the tin with. We turned out
+> everything in the hamper. We turned out the bags. We pulled up the
+> boards at the bottom of the boat. We took everything out on to the bank
+> and shook it. There was no tin-opener to be found.
+>
+> Then Harris tried to open the tin with a pocket-knife, and broke the
+> knife and cut himself badly; and George tried a pair of scissors, and
+> the scissors flew up, and nearly put his eye out. While they were
+> dressing their wounds, I tried to make a hole in the thing with the
+> spiky end of the hitcher, and the hitcher slipped and jerked me out
+> between the boat and the bank into two feet of muddy water, and the tin
+> rolled over, uninjured, and broke a teacup.
+>
+> Then we all got mad. We took that tin out on the bank, and Harris went
+> up into a field and got a big sharp stone, and I went back into the
+> boat and brought out the mast, and George held the tin and Harris held
+> the sharp end of his stone against the top of it, and I took the mast
+> and poised it high up in the air, and gathered up all my strength and
+> brought it down.
+>
+> It was George’s straw hat that saved his life that day. He keeps that
+> hat now (what is left of it), and, of a winter’s evening, when the
+> pipes are lit and the boys are telling stretchers about the dangers
+> they have passed through, George brings it down and shows it round, and
+> the stirring tale is told anew, with fresh exaggerations every time.
+>
+> Harris got off with merely a flesh wound.
+>
+> After that, I took the tin off myself, and hammered at it with the mast
+> till I was worn out and sick at heart, whereupon Harris took it in hand.
+>
+> We beat it out flat; we beat it back square;
+> we battered it into every form known to geometry—but we could not make
+> a hole in it. Then George went at it, and knocked it into a shape, so
+> strange, so weird, so unearthly in its wild hideousness, that he got
+> frightened and threw away the mast. Then we all three sat round it on
+> the grass and looked at it.
+>
+> There was one great dent across the top that had the appearance of a
+> mocking grin, and it drove us furious, so that Harris rushed at the
+> thing, and caught it up, and flung it far into the middle of the river,
+> and as it sank we hurled our curses at it, and we got into the boat and
+> rowed away from the spot, and never paused till we reached Maidenhead.
+
+### Let's go on a bit further:
+
+The three friends arrive tired and hungry and pass a pretty hotel with clematis over the porch and the narrator insists on going further because he has fixed his mind on honeysuckle. At the next hotel Harris does not like the look of a man leaning against the door because the man wears ugly boots and at the Manor House Harris dislikes a guest's hair and boots so the friends walk on. A man in the street tells them that they are walking away from the two inns in the place and George suggests sarcastically that the others can get a hotel built for them and have some people made to put in. The comedy shows how comfort makes people choosy because three men who have never been refused a bed judge every door by flowers and strangers' boots. The library reads the lesson gently because judging a shelter by a stranger's hair or shoes costs the three friends the very beds they will later beg for.
+
+### We haven't got a bed vacant in the whole house:
+
+The friends return to the Stag and George asks for three beds and the landlord says he cannot manage it and George says two will do and the landlord says there is not a bed vacant in the whole house and that they are already putting two and three gentlemen in one bed. Harris laughs cheerily and asks for a shake-down in the billiard room and the landlord answers that three gentlemen are already sleeping on the billiard table and two in the coffee room. The scene turns a full inn into a farce because grown men are piled onto a billiard table on a holiday night. The library notes the comedy and the need beneath it because every bed and table in the village is taken by people who had nowhere else to sleep. The friends who rejected the Stag for lacking honeysuckle now find that the Stag has no room for them which means the door they turned away from has closed behind them.
+
+### The fourteenth party she had turned away:
+
+The landlady of the Manor House meets them on the doorstep and tells them they are the fourteenth party she has turned away in the last hour and a half and laughs to scorn their meek suggestions of the stables or the billiard room or the coal cellars. The friends try a beershop half a mile down the road where the people laugh at them because the three beds there already hold seven single gentlemen and two married couples. A kind bargeman suggests the grocer's and the grocer's is full and an old woman walks them slowly to a friend who lets rooms and describes her back pains all the way and the friend's rooms are let and number 27 is full and sends them to number 32 which is full. The chain of refusals is a comic version of a search for shelter that many people know in a far colder form because a person sent from door to door at night feels each refusal land in the legs and the back. The library honours the small kindnesses in the chain because the bargeman and the old woman with the bad back each spend their own evening helping three strangers look for a bed.
+
+### Harris sat down on the hamper:
+
+The friends return to the high road and Harris sits down on the hamper and says he will go no further and makes a grand mock farewell asking George and the narrator to kiss his mother for him and to tell his relations that he forgave them. The speech is comic exhaustion because a grown man too tired to walk another step turns his despair into theatre. The library reads the theatre as a fully expressive release because a man who cannot find a bed lets his friends see exactly how done he is in the most extravagant words he can find. The hamper under Harris is the one piece of furniture the three friends own in Datchet that night which means a tired man sits on his own food because there is nowhere else to sit. A reader can feel the aching feet and the moonlit road because the narrator lets the three of them stop in the middle of the village with all their luggage around them.
+
+### Easily frightened into giving up their beds:
+
+A small boy passes by with a can of beer and a string with something rattling on the end and the friends ask him whether he knows of any lonely house whose occupants are few and feeble with old ladies or paralysed gentlemen preferred who could be easily frightened into giving up their beds for the night to three desperate men. The friends add that failing this he might recommend an empty pigsty or a disused limekiln which means the joke swings from frightening helpless people out of their homes to sleeping with the pigs. The library laughs and names the first half of the joke plainly because a plan to frighten old women and paralysed men out of their beds is a plan to take shelter from the people least able to defend it. The joke works because the friends are obviously never going to do it and the library notes the joke because in the real world tired and desperate people with power sometimes do exactly that. The boy answers the absurd request with the plainest kindness because he says his mother has a room to spare and invites them home.
+
+### His mother had a room to spare:
+
+The boy says that if they like to go with him his mother has a room to spare and can put them up for the night and the narrator calls him an angel in the disguise of a small boy. The three men fall upon his neck in the moonlight and bless him and the boy is so overpowered by their emotion that he sinks to the ground and lets them all fall on top of him. The scene turns gratitude into slapstick because three grown men collapse onto a small boy in a heap of relief. Harris is so overcome with joy that he faints and has to drink half the boy's beer to recover and then runs off ahead leaving the others to carry the luggage which means the most dramatic of the three is also the first to leave the work to his friends. The library honours the boy as the hero of the story because the one person in Datchet who offers a bed without being asked is a small boy carrying his family's beer home.
+
+### Hot bacon for supper:
+
+The boy lives in a little four-roomed cottage and his mother gives the three men hot bacon for supper and they eat five pounds of it and a jam tart and two pots of tea and then go to bed. George and the narrator sleep together in a narrow truckle bed and tie themselves together with a sheet to keep from falling out and Harris takes the boy's own bed and in the morning his bare legs stick out two feet past the end so the others hang their towels on them. The narrator says they were not so uppish about what sort of hotel they would have the next time they went to Datchet which means the men who rejected a hotel for lacking honeysuckle learned gratitude from a cottage with a sheet tying two friends into one bed. The library names the generosity plainly because a family in a four-roomed cottage fed three strangers five pounds of bacon and gave up the boy's own bed for the night. A reader can smell the bacon and feel the sheet pulling tight across two sleepers because the narrator makes the cottage the warmest room in the whole chapter.
+
+### I would have given worlds for mustard:
+
+On the present trip the friends stop below Monkey Island to eat cold beef and discover that they have forgotten the mustard and the narrator says he would have given worlds for mustard and that anyone who brought him a spoonful could have had all the worlds in the universe. The narrator admits that he and Harris would both have tried to back out of the bargain once they had the mustard and tells of a man in Switzerland who said he would give worlds for a beer and then made a fearful row over the price and wrote to the Times. The joke about worlds shows how a small want can swell into an enormous one when a hungry person cannot get the thing he wants. The library notes the lesson because the friends who have a full hamper of beef and apple tart feel the missing mustard as a tragedy which means the feeling of lack can outrun the real lack. The three eat their beef in silence and existence seems hollow and they sigh over the happy days of their youth which means a missing condiment casts a mock gloom over a whole boat.
+
+### There was no tin-opener to be found:
+
+George pulls a tin of pineapple from the bottom of the hamper and the friends brighten and look at the picture on the tin and think of the juice and smile at one another and Harris gets a spoon ready. The friends search for a tin-opener and turn out the hamper and the bags and pull up the boards of the boat and carry everything onto the bank and shake it and find no tin-opener. Harris tries a pocket-knife and breaks it and cuts himself badly and George tries a pair of scissors that fly up and nearly put his eye out and the narrator tries the spiky end of the boat hook and slips into two feet of muddy water while the tin rolls over unharmed and breaks a teacup. The comedy shows three men wounded by their own tools in a fight with a sealed can because a hungry person with no right tool reaches for every wrong one. The library names the injuries plainly because a deep knife cut and a pair of scissors near an eye are real dangers even in the middle of a joke.
+
+### Then we all got mad:
+
+The narrator writes that then they all got mad and Harris fetches a big sharp stone and the narrator fetches the mast and George holds the tin while Harris holds the stone against the top and the narrator lifts the mast high and brings it down with all his strength. The narrator says that George's straw hat saved his life that day and that George keeps what is left of the hat and shows it round on winter evenings while the story grows with fresh exaggerations every time. Harris escapes with merely a flesh wound and then the three take turns hammering at the tin with the mast until they are worn out and sick at heart and beat the tin flat and square and into every form known to geometry without making a hole. The library names the rage plainly because three friends swinging a mast at a tin held in a friend's hands are a heartbeat away from breaking a friend's skull. The comedy works because the story turns out well and the library honours the lesson inside the comedy because rage aimed at an object does not stay with the object when friends' hands and heads are in the way.
+
+### The appearance of a mocking grin:
+
+George knocks the tin into a shape so strange and weird and unearthly in its wild hideousness that he gets frightened and throws away the mast and the three sit on the grass around the tin and look at it. One great dent across the top looks like a mocking grin and the grin drives them furious so that Harris rushes at the tin and flings it into the middle of the river and the three hurl curses after it as it sinks. The friends row away and never pause until they reach Maidenhead which means the rage ends in flight from the scene of a battle with a can of fruit. The library reads the mocking grin as the funniest line in the chapter and also as a picture of how rage works because a person who has failed at a task can start to see the failed object as an enemy laughing at him. Nobody ever eats the pineapple which means three hungry men spend all their strength fighting their food and throw the food away untasted.
+
+### A rehearsal on the riverbank:
+
+*An invented rehearsal of the moment the friends discover there is no tin-opener*
+
+In this invented version Harris looks at the sealed tin and laughs and says that the pineapple has beaten them before the fight has started. George suggests they row up to the lock and ask the lock-keeper whether he has a tin-opener and the narrator agrees and they eat their apple tart while they row. The lock-keeper's wife hears the story of the missing tin-opener and laughs so much that she has to sit down and then fetches her own opener and opens the tin on her kitchen table. The three friends share the pineapple with the lock-keeper and his wife and their two daughters and everyone drinks the juice from teacups. George keeps his straw hat whole and Harris keeps all his fingers and the narrator stays dry.
+
+### The flourishing game on the Thames:
+
+Three tired friends search a village for a bed and later fight a tin of pineapple with a mast which means the scene can be played as a flourishing game where the goal is that the three men find a bed and a hot meal and keep their bodies whole and that the families of Datchet keep their own beds and food and that the pineapple is eaten and where the opponents are a holiday crowd that fills every bed in the village and the friends' own choosiness and a missing tin-opener and the rage that hunger and failure stir up in three men with sharp tools.
+
+**The opening score:** Food scores high in the hamper and shelter scores high in the first two hotels the friends pass by. Deep connection scores high because the three friends travel together and joke together. Their choosiness puts all three scores at risk because they turn away from shelter for the sake of honeysuckle and strangers' boots.
+
+**The book's first turn:** The holiday crowd's tool is full beds everywhere in the village. The friends' answer is to try every inn and beershop and lodging house and to ask for billiard tables and stables and coal cellars. The landladies' counter is refusal and laughter.
+
+**The book's second turn:** Harris's answer to the refusals is to sit on the hamper and declare that he will go no further. The friends' joke is a plan to frighten feeble people out of their beds. A small boy's answer to the joke is an invitation to his mother's spare room and the family's answer is five pounds of hot bacon and the boy's own bed.
+
+**The book's third turn:** The missing tin-opener blocks the pineapple. The friends' answer is a knife and scissors and a boat hook and then a stone and a mast. The rage's counter is a broken knife and a deep cut and a near miss with the mast and a tin hurled into the river untasted.
+
+**An invented turn:** In this invented turn the narrator lifts the mast and sees George's face under the straw hat and lowers the mast and says that he would rather keep George than open the tin. The tin's invented counter is the mocking grin of the dent because the shape of a failure can goad a hungry man to try again.
+
+**The tin's invented counter and the answer:** The invented answer is that Harris turns the tin over so the grin faces the grass and says that a tin with no face cannot mock anyone. The three friends laugh until they cry and agree to carry the tin to the next lock and ask for help.
+
+**A third invented turn:** In this invented turn the lock-keeper says he has no tin-opener either and the friends' hunger returns which means the environmental barrier holds firm. The invented answer is to share what they have because the friends offer the lock-keeper a slice of their apple tart and he offers them bread and cheese and the tin goes home with the friends to be opened in London.
+
+**The closing score:** In the book the friends find a bed in the boy's cottage on the Datchet night and eat a huge supper and sleep tied together with a sheet. On the present trip they lose the pineapple and nearly lose a friend's skull and row to Maidenhead in a fury and then enjoy a fine evening of sailing with the wind behind them. The open needs in the closing score belong to the thirteen other parties turned away from the Manor House that night whose search for a bed the book never follows.
+
+### An evil genius and a speaker at a shelter intake desk:
+
+*An invented conversation at a present-day emergency shelter intake desk on a freezing holiday night when every cot is taken and a young family has just arrived at the door*
+
+**The evil genius:** "Just move the old man in cot six to the hallway chair. He's frail and he won't fight it."
+
+**The speaker:** "Move him to the hallway chair is a soft way of saying put a frail old man out of his bed on the coldest night of the year because he is too weak to argue. The fact that he will not fight it is the reason it would be wrong."
+
+**The evil genius:** "Do it for the family with the little ones. Babies come first."
+
+**The speaker:** "Those babies matter enormously and I want them warm tonight. No baby is warmed by taking a bed from a man who could die in a cold hallway."
+
+**The evil genius:** "Just this once. Nobody will ever know and I'll owe you."
+
+**The speaker:** "My answer is a warm and steady no. I am going to set up the folding cots from the storage room in the dining hall right now and call the church hall on Fourth Street to ask whether they can open their basement tonight. If those cots run out I will sit up in the dining hall with the family and keep the urn of hot tea going until morning."
+
+**The evil genius:** "Nobody thanks the volunteer who makes the hard calls. I'm the one who has to say no at the door every night."
+
+**The speaker:** "That sounds lonely and I hear it. You see every face at that door and you remember every name and that care is a gift that could help us find every spare blanket in this building tonight. When the room is quiet I will make you tea and listen to every night you want to tell me about."
+
+### Through the boy's mother's side:
+
+Here is a possibility drawn from what the book shows of the boy's mother: the mother may live in a small four-roomed cottage on a tight budget and may take in lodgers now and then to help pay for food and coal. A guess about her welcome is that a woman who sees three exhausted strangers brought home by her son on a holiday night may remember what it feels like to be turned away and may answer with the hottest supper she can make. Her five pounds of bacon and the boy's own bed suggest a family that gave the best of what it had because the guests needed it more that night than the family did. None of these possibilities is told in the book and every possibility shows a household in a small cottage meeting three strangers' need for food and shelter and warmth when every inn and lodging house in the village had laughed them away.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Harris announce that he will go no further might predict that the three will sleep on the high road. A reader who sees the narrator lift the mast over George's head might predict that someone will be badly hurt.
+
+**An alternative route:** In a gentler invented branch the three friends take the first pretty hotel without honeysuckle and sleep soundly in three beds and never meet the boy or his mother. On the present trip George remembers that he packed a tin-opener in his sock bag and the friends eat the pineapple on the bank in five minutes.
+
+**What really happens:** The friends are turned away by every inn and lodging house in Datchet until a small boy brings them home to his mother's cottage for bacon and a shared bed. Years later on the same river they fight a pineapple tin with a mast until a straw hat saves George's life and they throw the tin into the river and row to Maidenhead.
+
+**Comparing the energies:** The gentle branch is comfortable and forgettable because nothing goes wrong and nobody learns anything. The real route is chaotic and hilarious and a little frightening because a night of refusals teaches three men gratitude and an afternoon of rage nearly costs them a friend.
+
+### A flattened tin on the riverbed:
+
+The bank below Monkey Island is quiet after the boat rows away toward Maidenhead and a few dents of the mast remain pressed into the grass. I picture the flattened tin lying on the muddy riverbed with its dent grinning up through the green water at the passing boats.
+
+Source: Three Men in a Boat (To Say Nothing of the Dog) by Jerome K. Jerome (1889) chapter 12 from Project Gutenberg ebook 308 at https://www.gutenberg.org/ebooks/308 with a local copy in [the source texts folder](../source-texts/three-men-in-a-boat.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/three-men-in-a-boat-you-leave-that-to-me.md
 
 # Oh, you leave that to me
@@ -65087,6 +66861,508 @@ A homely home. Enough to eat. One or two friends worth the name, someone to love
 Somewhere in a house on a quiet street, a picture hangs crooked on a wall that looks as if it was combed with a rake, and the one thing in the room that is perfectly straight is Mr. Goggles's borrowed spirit-level, waiting by the door to be carried home tomorrow with Pa's kind regards.
 
 Source: Jerome K. Jerome, Three Men in a Boat (To Say Nothing of the Dog) (1889), chapter 3, Project Gutenberg ebook 308 at https://www.gutenberg.org/ebooks/308, with a local copy in [the source texts folder](../source-texts/three-men-in-a-boat.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/through-the-looking-glass-which-is-to-be-master.md
+
+# Which is to be master
+
+**Emotional energy:** Wobbly and prickly and gleefully unhinged because a giant egg perched on a wall too narrow to sit on insults a girl's name and talks to a tree instead of to her and boasts that the King has promised to put him together again and hints that with proper assistance she could have stopped growing at seven and then declares that words mean whatever he chooses because the real question is which is to be master and recites a poem about shouting in a messenger's ear and kicking at a locked door with a corkscrew and says goodbye by complaining that her face looks like everyone else's and a moment later a crash shakes the whole forest.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs at the egg on the wall and also names the threats folded inside his jokes. Each section follows what Humpty Dumpty and Alice needed and how a lonely creature's pride and his claim to own the meaning of words shut out the one visitor who worried about his fall.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Lewis Carroll's words apart from mine. The page reads the passage as a story about power over words because the library is built on matching words to the behaviours they point at.
+
+1. [The passage](#the-passage)
+2. [It's very provoking to be called an egg](#its-very-provoking-to-be-called-an-egg)
+3. [Some people have no more sense than a baby](#some-people-have-no-more-sense-than-a-baby)
+4. [My name means the shape I am](#my-name-means-the-shape-i-am)
+5. [Because there's nobody with me](#because-theres-nobody-with-me)
+6. [Don't you think you'd be safer down on the ground](#dont-you-think-youd-be-safer-down-on-the-ground)
+7. [You've been listening at doors](#youve-been-listening-at-doors)
+8. [You might have left off at seven](#you-might-have-left-off-at-seven)
+9. [Un-birthday presents](#un-birthday-presents)
+10. [There's glory for you](#theres-glory-for-you)
+11. [Which is to be master](#which-is-to-be-master)
+12. [I went and shouted in his ear](#i-went-and-shouted-in-his-ear)
+13. [You're so exactly like other people](#youre-so-exactly-like-other-people)
+14. [A rehearsal at the foot of the wall](#a-rehearsal-at-the-foot-of-the-wall)
+15. [The flourishing game on the wall](#the-flourishing-game-on-the-wall)
+16. [An evil genius and a speaker in a company meeting room](#an-evil-genius-and-a-speaker-in-a-company-meeting-room)
+17. [Through Humpty Dumpty's side](#through-humpty-dumptys-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [A cravat in the grass](#a-cravat-in-the-grass)
+
+---
+
+## The passage:
+
+**Lewis Carroll · *Through the Looking-Glass* · Chapter VI · Humpty Dumpty**
+
+Alice is a girl of seven and a half who climbed through the mirror over her mantelpiece into a Looking-Glass land laid out like a giant chessboard where she is a white pawn trying to cross the board to become a queen. In the shop of a knitting Sheep she bought an egg that floated away from her along the shelves and when she followed the egg it grew larger and larger until she saw that it was Humpty Dumpty himself sitting on top of a high and very narrow wall. Alice knows the nursery rhyme about Humpty Dumpty's great fall and the King's horses and men who could not put him together again.
+
+[Read lines 2069–2520 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/through-the-looking-glass.txt#L2069-L2520) · [Project Gutenberg 12](https://www.gutenberg.org/ebooks/12)
+
+> “And how exactly like an egg he is!” she said aloud, standing with her
+> hands ready to catch him, for she was every moment expecting him to
+> fall.
+>
+> “It’s _very_ provoking,” Humpty Dumpty said after a long silence,
+> looking away from Alice as he spoke, “to be called an egg—_Very!_”
+>
+> “I said you _looked_ like an egg, Sir,” Alice gently explained. “And
+> some eggs are very pretty, you know” she added, hoping to turn her
+> remark into a sort of a compliment.
+>
+> “Some people,” said Humpty Dumpty, looking away from her as usual,
+> “have no more sense than a baby!”
+>
+> Alice didn’t know what to say to this: it wasn’t at all like
+> conversation, she thought, as he never said anything to _her_; in fact,
+> his last remark was evidently addressed to a tree—so she stood and
+> softly repeated to herself:—
+>
+> “Humpty Dumpty sat on a wall:
+> Humpty Dumpty had a great fall.
+> All the King’s horses and all the King’s men
+> Couldn’t put Humpty Dumpty in his place again.”
+>
+>
+> “That last line is much too long for the poetry,” she added, almost out
+> loud, forgetting that Humpty Dumpty would hear her.
+>
+> “Don’t stand there chattering to yourself like that,” Humpty Dumpty
+> said, looking at her for the first time, “but tell me your name and
+> your business.”
+>
+> “My _name_ is Alice, but—”
+>
+> “It’s a stupid enough name!” Humpty Dumpty interrupted impatiently.
+> “What does it mean?”
+>
+> “_Must_ a name mean something?” Alice asked doubtfully.
+>
+> “Of course it must,” Humpty Dumpty said with a short laugh: “_my_ name
+> means the shape I am—and a good handsome shape it is, too. With a name
+> like yours, you might be any shape, almost.”
+>
+> “Why do you sit out here all alone?” said Alice, not wishing to begin
+> an argument.
+>
+> “Why, because there’s nobody with me!” cried Humpty Dumpty. “Did you
+> think I didn’t know the answer to _that_? Ask another.”
+>
+> “Don’t you think you’d be safer down on the ground?” Alice went on, not
+> with any idea of making another riddle, but simply in her good-natured
+> anxiety for the queer creature. “That wall is so _very_ narrow!”
+>
+> “What tremendously easy riddles you ask!” Humpty Dumpty growled out.
+> “Of course I don’t think so! Why, if ever I _did_ fall off—which
+> there’s no chance of—but _if_ I did—” Here he pursed his lips and
+> looked so solemn and grand that Alice could hardly help laughing. “_If_
+> I did fall,” he went on, “_The King has promised me—with his very own
+> mouth_—to—to—”
+>
+> “To send all his horses and all his men,” Alice interrupted, rather
+> unwisely.
+>
+> “Now I declare that’s too bad!” Humpty Dumpty cried, breaking into a
+> sudden passion. “You’ve been listening at doors—and behind trees—and
+> down chimneys—or you couldn’t have known it!”
+>
+> “I haven’t, indeed!” Alice said very gently. “It’s in a book.”
+>
+> “Ah, well! They may write such things in a _book_,” Humpty Dumpty said
+> in a calmer tone. “That’s what you call a History of England, that is.
+> Now, take a good look at me! I’m one that has spoken to a King, _I_ am:
+> mayhap you’ll never see such another: and to show you I’m not proud,
+> you may shake hands with me!” And he grinned almost from ear to ear, as
+> he leant forwards (and as nearly as possible fell off the wall in doing
+> so) and offered Alice his hand. She watched him a little anxiously as
+> she took it. “If he smiled much more, the ends of his mouth might meet
+> behind,” she thought: “and then I don’t know what would happen to his
+> head! I’m afraid it would come off!”
+>
+> “Yes, all his horses and all his men,” Humpty Dumpty went on. “They’d
+> pick me up again in a minute, _they_ would! However, this conversation
+> is going on a little too fast: let’s go back to the last remark but
+> one.”
+>
+> “I’m afraid I can’t quite remember it,” Alice said very politely.
+>
+> “In that case we start fresh,” said Humpty Dumpty, “and it’s my turn to
+> choose a subject—” (“He talks about it just as if it was a game!”
+> thought Alice.) “So here’s a question for you. How old did you say you
+> were?”
+>
+> Alice made a short calculation, and said “Seven years and six months.”
+>
+> “Wrong!” Humpty Dumpty exclaimed triumphantly. “You never said a word
+> like it!”
+>
+> “I though you meant ‘How old _are_ you?’” Alice explained.
+>
+> “If I’d meant that, I’d have said it,” said Humpty Dumpty.
+>
+> Alice didn’t want to begin another argument, so she said nothing.
+>
+> “Seven years and six months!” Humpty Dumpty repeated thoughtfully. “An
+> uncomfortable sort of age. Now if you’d asked _my_ advice, I’d have
+> said ‘Leave off at seven’—but it’s too late now.”
+>
+> “I never ask advice about growing,” Alice said indignantly.
+>
+> “Too proud?” the other inquired.
+>
+> Alice felt even more indignant at this suggestion. “I mean,” she said,
+> “that one can’t help growing older.”
+>
+> “_One_ can’t, perhaps,” said Humpty Dumpty, “but _two_ can. With proper
+> assistance, you might have left off at seven.”
+>
+> “What a beautiful belt you’ve got on!” Alice suddenly remarked.
+>
+> (They had had quite enough of the subject of age, she thought: and if
+> they really were to take turns in choosing subjects, it was her turn
+> now.) “At least,” she corrected herself on second thoughts, “a
+> beautiful cravat, I should have said—no, a belt, I mean—I beg your
+> pardon!” she added in dismay, for Humpty Dumpty looked thoroughly
+> offended, and she began to wish she hadn’t chosen that subject. “If I
+> only knew,” she thought to herself, “which was neck and which was
+> waist!”
+>
+> Evidently Humpty Dumpty was very angry, though he said nothing for a
+> minute or two. When he _did_ speak again, it was in a deep growl.
+>
+> “It is a—_most—provoking_—thing,” he said at last, “when a person
+> doesn’t know a cravat from a belt!”
+>
+> “I know it’s very ignorant of me,” Alice said, in so humble a tone that
+> Humpty Dumpty relented.
+>
+> “It’s a cravat, child, and a beautiful one, as you say. It’s a present
+> from the White King and Queen. There now!”
+>
+> “Is it really?” said Alice, quite pleased to find that she _had_ chosen
+> a good subject, after all.
+>
+> “They gave it me,” Humpty Dumpty continued thoughtfully, as he crossed
+> one knee over the other and clasped his hands round it, “they gave it
+> me—for an un-birthday present.”
+>
+> “I beg your pardon?” Alice said with a puzzled air.
+>
+> “I’m not offended,” said Humpty Dumpty.
+>
+> “I mean, what _is_ an un-birthday present?”
+>
+> “A present given when it isn’t your birthday, of course.”
+>
+> Alice considered a little. “I like birthday presents best,” she said at
+> last.
+>
+> “You don’t know what you’re talking about!” cried Humpty Dumpty. “How
+> many days are there in a year?”
+>
+> “Three hundred and sixty-five,” said Alice.
+>
+> “And how many birthdays have you?”
+>
+> “One.”
+>
+> “And if you take one from three hundred and sixty-five, what remains?”
+>
+> “Three hundred and sixty-four, of course.”
+>
+> Humpty Dumpty looked doubtful. “I’d rather see that done on paper,” he
+> said.
+>
+> Alice couldn’t help smiling as she took out her memorandum-book, and
+> worked the sum for him:
+>
+>  365
+>     1
+> ____
+> 364
+> ___
+>
+>
+> Humpty Dumpty took the book, and looked at it carefully. “That seems to
+> be done right—” he began.
+>
+> “You’re holding it upside down!” Alice interrupted.
+>
+> “To be sure I was!” Humpty Dumpty said gaily, as she turned it round
+> for him. “I thought it looked a little queer. As I was saying, that
+> _seems_ to be done right—though I haven’t time to look it over
+> thoroughly just now—and that shows that there are three hundred and
+> sixty-four days when you might get un-birthday presents—”
+>
+> “Certainly,” said Alice.
+>
+> “And only _one_ for birthday presents, you know. There’s glory for
+> you!”
+>
+> “I don’t know what you mean by ‘glory,’” Alice said.
+>
+> Humpty Dumpty smiled contemptuously. “Of course you don’t—till I tell
+> you. I meant ‘there’s a nice knock-down argument for you!’”
+>
+> “But ‘glory’ doesn’t mean ‘a nice knock-down argument,’” Alice
+> objected.
+>
+> “When _I_ use a word,” Humpty Dumpty said in rather a scornful tone,
+> “it means just what I choose it to mean—neither more nor less.”
+>
+> “The question is,” said Alice, “whether you _can_ make words mean so
+> many different things.”
+>
+> “The question is,” said Humpty Dumpty, “which is to be master—that’s
+> all.”
+>
+> Alice was too much puzzled to say anything, so after a minute Humpty
+> Dumpty began again. “They’ve a temper, some of them—particularly verbs,
+> they’re the proudest—adjectives you can do anything with, but not
+> verbs—however, _I_ can manage the whole lot of them! Impenetrability!
+> That’s what _I_ say!”
+>
+> “Would you tell me, please,” said Alice “what that means?”
+>
+> “Now you talk like a reasonable child,” said Humpty Dumpty, looking
+> very much pleased. “I meant by ‘impenetrability’ that we’ve had enough
+> of that subject, and it would be just as well if you’d mention what you
+> mean to do next, as I suppose you don’t mean to stop here all the rest
+> of your life.”
+>
+> “That’s a great deal to make one word mean,” Alice said in a thoughtful
+> tone.
+>
+> “When I make a word do a lot of work like that,” said Humpty Dumpty, “I
+> always pay it extra.”
+>
+> “Oh!” said Alice. She was too much puzzled to make any other remark.
+>
+> “Ah, you should see ’em come round me of a Saturday night,” Humpty
+> Dumpty went on, wagging his head gravely from side to side: “for to get
+> their wages, you know.”
+>
+> (Alice didn’t venture to ask what he paid them with; and so you see I
+> can’t tell _you_.)
+
+*Humpty Dumpty explains the first verse of Jabberwocky word by word and then offers to recite a poem of his own:*
+
+> “I sent a message to the fish:
+> I told them ‘This is what I wish.’
+>
+> The little fishes of the sea,
+> They sent an answer back to me.
+>
+> The little fishes’ answer was
+> ‘We cannot do it, Sir, because—’”
+>
+>
+> “I’m afraid I don’t quite understand,” said Alice.
+>
+> “It gets easier further on,” Humpty Dumpty replied.
+>
+> “I sent to them again to say
+> ‘It will be better to obey.’
+>
+> The fishes answered with a grin,
+> ‘Why, what a temper you are in!’
+>
+> I told them once, I told them twice:
+> They would not listen to advice.
+>
+> I took a kettle large and new,
+> Fit for the deed I had to do.
+>
+> My heart went hop, my heart went thump;
+> I filled the kettle at the pump.
+>
+> Then some one came to me and said,
+> ‘The little fishes are in bed.’
+>
+> I said to him, I said it plain,
+> ‘Then you must wake them up again.’
+>
+> I said it very loud and clear;
+> I went and shouted in his ear.”
+>
+>
+> Humpty Dumpty raised his voice almost to a scream as he repeated this
+> verse, and Alice thought with a shudder, “I wouldn’t have been the
+> messenger for _anything_!”
+>
+> “But he was very stiff and proud;
+> He said ‘You needn’t shout so loud!’
+>
+> And he was very proud and stiff;
+> He said ‘I’d go and wake them, if—’
+>
+> I took a corkscrew from the shelf:
+> I went to wake them up myself.
+>
+> And when I found the door was locked,
+> I pulled and pushed and kicked and knocked.
+>
+> And when I found the door was shut,
+> I tried to turn the handle, but—”
+>
+>
+> There was a long pause.
+>
+> “Is that all?” Alice timidly asked.
+>
+> “That’s all,” said Humpty Dumpty. “Good-bye.”
+>
+> This was rather sudden, Alice thought: but, after such a _very_ strong
+> hint that she ought to be going, she felt that it would hardly be civil
+> to stay. So she got up, and held out her hand. “Good-bye, till we meet
+> again!” she said as cheerfully as she could.
+>
+> “I shouldn’t know you again if we _did_ meet,” Humpty Dumpty replied in
+> a discontented tone, giving her one of his fingers to shake; “you’re so
+> exactly like other people.”
+>
+> “The face is what one goes by, generally,” Alice remarked in a
+> thoughtful tone.
+>
+> “That’s just what I complain of,” said Humpty Dumpty. “Your face is the
+> same as everybody has—the two eyes, so—” (marking their places in the
+> air with this thumb) “nose in the middle, mouth under. It’s always the
+> same. Now if you had the two eyes on the same side of the nose, for
+> instance—or the mouth at the top—that would be _some_ help.”
+>
+> “It wouldn’t look nice,” Alice objected. But Humpty Dumpty only shut
+> his eyes and said “Wait till you’ve tried.”
+>
+> Alice waited a minute to see if he would speak again, but as he never
+> opened his eyes or took any further notice of her, she said “Good-bye!”
+> once more, and, getting no answer to this, she quietly walked away: but
+> she couldn’t help saying to herself as she went, “Of all the
+> unsatisfactory—” (she repeated this aloud, as it was a great comfort to
+> have such a long word to say) “of all the unsatisfactory people I
+> _ever_ met—” She never finished the sentence, for at this moment a
+> heavy crash shook the forest from end to end.
+
+### It's very provoking to be called an egg:
+
+Alice says aloud how exactly like an egg Humpty Dumpty is and stands with her hands ready to catch him because she expects him to fall at any moment. Humpty Dumpty says after a long silence that it is very provoking to be called an egg and Alice gently explains that she said he looked like an egg and adds that some eggs are very pretty. The exchange is the first lesson of the chapter because a creature who is shaped exactly like an egg takes the plain word for his shape as an insult. The library notices the gentleness in Alice's answer because a girl who has offended someone by accident turns her words into a compliment instead of arguing. Alice's hands held ready to catch him show the deepest care in the scene because a stranger walks up to a fragile creature on a wall and prepares to break his fall before she knows his name.
+
+### Some people have no more sense than a baby:
+
+Humpty Dumpty looks away from Alice and says that some people have no more sense than a baby and Alice sees that the remark seems to be addressed to a tree. Alice thinks that this is not at all like conversation because he never says anything to her which means the creature in front of her insults her while refusing to look at her. The library names the move plainly because speaking about a person to a tree while she stands in front of you is a way of erasing her from the conversation. Alice answers by softly repeating the nursery rhyme to herself which means the girl comforts herself with a familiar song when the person in front of her will not speak to her. A reader can picture the girl standing at the foot of the wall reciting quietly while the egg above her stares at a tree because the comedy lies in two creatures talking past each other in the same small clearing.
+
+### My name means the shape I am:
+
+Humpty Dumpty tells Alice not to stand there chattering to herself and demands her name and her business and when she says her name is Alice he calls it a stupid enough name and asks what it means. Alice asks whether a name must mean something and Humpty Dumpty laughs and says that of course it must and that his own name means the shape he is and a good handsome shape it is and that with a name like hers she might be any shape almost. The exchange turns a name into a measure of worth because a creature whose name fits his shape mocks a girl whose name tells nobody what she looks like. The library reads the joke as a lesson about labels because a person who believes that names must describe bodies will judge every stranger by the fit between the name and the shape. Alice's name tells Humpty Dumpty nothing about her shape and that freedom is exactly what he mocks which means the girl's open name becomes the target of a closed mind.
+
+### Because there's nobody with me:
+
+Alice asks Humpty Dumpty why he sits out here all alone and Humpty Dumpty cries out that it is because there is nobody with him and asks whether she thought he did not know the answer and tells her to ask another. The answer is the saddest sentence in the chapter hidden inside a joke because a creature sitting alone on a wall explains his loneliness by naming the loneliness itself. The library hears the answer as a confession because a person who answers why are you alone with because nobody is with me is telling the truth without letting the truth reach his own heart. Humpty Dumpty treats the question as a riddle that is too easy which means he turns an invitation to talk about his solitude into a contest of wits. Alice asked the question in order not to begin an argument which means the girl offered the gentlest possible opening and the egg answered by shutting the door.
+
+### Don't you think you'd be safer down on the ground:
+
+Alice asks out of good-natured anxiety whether Humpty Dumpty would not be safer down on the ground because the wall is so very narrow and Humpty Dumpty growls at the easy riddle and says that if he ever did fall the King has promised him with his very own mouth to send all his horses and all his men. The question is a plain offer of safety because a girl who sees a fragile creature balanced on a narrow ledge suggests that he climb down. Humpty Dumpty answers the offer of safety with a boast about the King's promise which means the creature trusts a powerful man's distant promise more than a girl's present care. The library names the trap of the promise because a king who promises to send soldiers after a fall is promising help that arrives too late to prevent the fall. Humpty Dumpty grins so widely that Alice fears the ends of his mouth might meet behind and his head might fall off which means the creature's pride in the promise threatens to break him in front of her.
+
+### You've been listening at doors:
+
+When Alice finishes his sentence about the King's horses and men Humpty Dumpty bursts into a sudden passion and accuses her of listening at doors and behind trees and down chimneys. Alice answers very gently that she has not and that it is in a book and Humpty Dumpty calms down and says that they may write such things in a book and calls it a History of England. The accusation shows how quickly a frightened and proud creature turns a stranger's knowledge into a sign of spying because a secret that everyone knows from a nursery rhyme feels to Humpty Dumpty like a private promise stolen. The library honours Alice's gentle answer because a person accused of spying who explains plainly where her knowledge began calms the accuser without any fight. Humpty Dumpty then offers Alice his hand to show that he is not proud and leans so far forward that he nearly falls which means the creature's attempt at friendship nearly ends in the fall he insists will never happen.
+
+### You might have left off at seven:
+
+Humpty Dumpty asks how old Alice said she was and when she answers seven years and six months he cries wrong because she never said a word like it and then calls seven and a half an uncomfortable sort of age and says that he would have advised her to leave off at seven. Alice answers indignantly that one cannot help growing older and Humpty Dumpty answers that one cannot perhaps but two can and that with proper assistance she might have left off at seven. The library reads the line plainly as a veiled threat because the one way a girl stops growing at seven is by dying and the phrase with proper assistance points at someone ending her life. The joke is one of the darkest lines in all of Carroll's books because a creature on a wall tells a girl of seven and a half that someone could have stopped her life for her. Alice changes the subject at once to his beautiful belt which means the girl answers a menacing remark the way many people in danger answer one by turning the talk somewhere safe.
+
+### Un-birthday presents:
+
+Alice calls his cravat a belt and Humpty Dumpty is deeply offended until she says humbly that it was ignorant of her and then he relents and tells her that the cravat was an un-birthday present from the White King and Queen. Humpty Dumpty explains that there are three hundred and sixty-four days when one might get un-birthday presents and asks Alice to work the sum on paper and holds her memorandum-book upside down while he checks it. The idea of un-birthday presents is the warmest idea in the chapter because a gift on any ordinary day means a person can be celebrated on three hundred and sixty-four days instead of one. The library honours the idea because the meeting of a need for connection does not have to wait for a special date. Humpty Dumpty's upside-down reading of a simple sum shows a creature who claims mastery over everything and cannot read a number the right way up which means his confidence floats far above his skill.
+
+### There's glory for you:
+
+Humpty Dumpty says that the sum leaves one day for birthday presents and calls this glory for Alice and when Alice says she does not know what he means by glory he smiles contemptuously and says that of course she does not until he tells her. Humpty Dumpty says that he meant there's a nice knock-down argument for you and Alice objects that glory does not mean a nice knock-down argument. The exchange shows a speaker who uses a word in a private sense and then mocks the listener for not knowing his private sense which means the speaker wins every argument by hiding the meaning of his words. The library names the trick plainly because a person who redefines a word without telling anyone can make any listener look foolish and can make any harm sound like glory. Humpty Dumpty's choice of the phrase knock-down argument also reveals what he values because a creature on a wall that could knock him down treasures arguments that knock other people down.
+
+### Which is to be master:
+
+Humpty Dumpty says in a scornful tone that when he uses a word it means just what he chooses it to mean neither more nor less and Alice says the question is whether you can make words mean so many different things. Humpty Dumpty answers that the question is which is to be master and says that verbs have a temper and adjectives can be made to do anything and that he can manage the whole lot of them and announces impenetrability. The line which is to be master names the heart of every fight over language because the person who controls what a word means controls what people believe is happening. The library is built on the opposite rule because the library ties each word to the concrete behaviour it points at so that nobody can hide a cruel act behind a soft word. Humpty Dumpty says that when he makes a word do a lot of work he pays it extra and that the words gather round him on a Saturday night for their wages which means even the egg imagines words as workers who deserve to be paid for their labour.
+
+### I went and shouted in his ear:
+
+Humpty Dumpty recites a poem about sending a message to the fish and being refused and taking a large new kettle fit for the deed and filling it at the pump and then shouting in the ear of a messenger who said the fishes were in bed. Humpty Dumpty raises his voice almost to a scream as he recites the shouting verse and Alice shudders and thinks she would not have been the messenger for anything which means the girl feels the rage in the recitation as a real danger. The poem ends with the speaker taking a corkscrew from the shelf and finding the door locked and pulling and pushing and kicking and knocking and trying to turn the handle but and then the poem stops. The library names the poem's violence plainly because a speaker who fills a kettle for a deed against fish and screams at a messenger and kicks at a locked door is describing rage aimed at creatures who said no. The unfinished line leaves the reader outside the locked door with the speaker's fury which means the poem stops at the exact moment the violence would have reached the fishes.
+
+### You're so exactly like other people:
+
+Humpty Dumpty says that is all and goodbye and Alice gets up and says goodbye till we meet again as cheerfully as she can and Humpty Dumpty gives her one finger to shake and says he would not know her again if they did meet because she is so exactly like other people. Humpty Dumpty complains that her face is the same as everybody's with two eyes and a nose in the middle and a mouth below and says that if she had both eyes on the same side of her nose that would be some help. The farewell refuses Alice the dignity of being remembered because a creature who cannot tell one face from another tells a girl that she does not count as anyone in particular. Alice walks away saying to herself of all the unsatisfactory people she ever met and never finishes the sentence because a heavy crash shakes the forest from end to end. The library holds the crash as both a joke and a grief because the fall that Alice tried to prevent happens the moment the egg sends away the one person who stood ready to catch him.
+
+### A rehearsal at the foot of the wall:
+
+*An invented rehearsal of the moment Alice asks why Humpty Dumpty sits alone*
+
+In this invented version Humpty Dumpty starts to say that it is because there is nobody with him and then stops and looks down at Alice for a long moment. Humpty Dumpty says quietly that the White King and Queen gave him a cravat and a promise and then left him on the wall and that nobody has climbed up to sit with him in years. Alice says she cannot climb the wall but she can sit at the bottom and talk with him for as long as he likes. Humpty Dumpty asks whether she would mind if he climbed down instead and Alice holds out both her hands and guides his feet down the rough stones one at a time. The two of them sit side by side on the grass at the foot of the wall and Humpty Dumpty explains Jabberwocky all over again while Alice listens and nobody falls.
+
+### The flourishing game on the wall:
+
+A lonely egg balances on a wall too narrow for safety and turns away the one visitor who offers to catch him which means the scene can be played as a flourishing game where the goal is that Humpty Dumpty reaches the safe ground with a friend beside him and that Alice is welcomed and remembered and shown the way across the chessboard and that words are shared between them instead of owned by one of them and where the opponents are Humpty Dumpty's pride and his fear of being seen and a king whose promise of horses and men replaces any real help and a narrow wall and the private meanings that turn every conversation into a contest.
+
+**The opening score:** Food and shelter score low for Humpty Dumpty because he sits on a bare wall in the open with no roof and no meal in sight. Safety scores near nothing because the wall is so narrow that any lean could kill him. Deep conversation scores near nothing because he talks to a tree and answers questions with riddles.
+
+**The book's first turn:** Humpty Dumpty's tool is insult because he calls Alice's name stupid and compares her sense to a baby's. Alice's answer is gentleness because she turns her own words into compliments and asks why he sits alone. Humpty Dumpty's counter is to treat the loneliness question as a riddle.
+
+**The book's second turn:** Alice's next move is an offer of safety on the ground. Humpty Dumpty's counter is the King's promise and an accusation of spying and a veiled threat about stopping her growth at seven. Alice's answer is to change the subject to his cravat and to apologise for her mistake.
+
+**The book's third turn:** Humpty Dumpty's tool is ownership of meaning because he declares that words mean what he chooses. His next tool is a poem of rage against creatures who said no. His last move is to dismiss Alice as a face like everyone else's and moments later he falls.
+
+**An invented turn:** In this invented turn Alice answers which is to be master by saying that she would rather the words belonged to both of them and asks Humpty Dumpty to tell her what glory means to him without any argument at all. Humpty Dumpty's invented counter is to declare that the conversation is over and to turn his back which means the opponent adapts by ending the talk the moment he cannot win it.
+
+**Humpty Dumpty's invented counter and the answer:** The invented answer is that Alice sits down at the foot of the wall and stays without speaking because a person who has been shut out can keep a door open by simply remaining nearby. After a long time Humpty Dumpty asks without turning round whether she is there and Alice says yes and that she will stay until he wants to talk.
+
+**A third invented turn:** In this invented turn the wind rises and the wall begins to tremble which means the environmental barrier becomes the next opponent. The invented answer is that Alice calls up to him to slide down on her side and she braces her feet and catches his weight as he slides and the two of them tumble safely into the grass laughing.
+
+**The closing score:** In the book Humpty Dumpty falls with a crash that shakes the forest and the White King tells Alice that he has sent four thousand two hundred and seven of his horses and men running through the wood. The book never shows whether they put him together again which means the promise Humpty Dumpty trusted more than Alice's care leaves his fate unknown. The open needs in the closing score belong to Humpty Dumpty who chose a king's promise and a narrow wall over a girl's open hands.
+
+### An evil genius and a speaker in a company meeting room:
+
+*An invented conversation in a present-day company meeting room where a manager is writing the announcement of layoffs*
+
+**The evil genius:** "When I say right-sizing it means exactly what I choose it to mean. We're right-sizing the warehouse team and nobody is being fired."
+
+**The speaker:** "Right-sizing is a soft way of saying forty people lose their paychecks on Friday. A paycheck is rent and groceries so the plain words are that forty families face missed rent and empty cupboards by next month."
+
+**The evil genius:** "It's for the company family. We all have to sacrifice to keep the family strong."
+
+**The speaker:** "I care about everyone in this building too. No family is fed when forty of its members are sent home without pay while the people writing the memo keep theirs."
+
+**The evil genius:** "All you have to do is approve the wording. Just sign off on the memo."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. The memo ends with forty people reading a word that hides what is happening to them. I am not signing words that hide the harm. If the layoffs go forward I will spend Friday afternoon in the break room with a list of food pantries and rent relief offices and I will listen to anyone who wants to talk."
+
+**The evil genius:** "You think I like this? Nobody in this company ever asks me how I am. I sit up here alone with the numbers."
+
+**The speaker:** "That sounds lonely and I believe you. You are good with words and you can make painful news land gently and that gift could help you tell the truth to these people in plain language and fight for longer notice and severance. I will sit with you right now and help you write the plain version."
+
+### Through Humpty Dumpty's side:
+
+Here is a possibility drawn from what the book shows of Humpty Dumpty: Humpty Dumpty may have climbed onto the wall because a high place made him feel important and may have stayed there because climbing down would mean admitting that the wall was dangerous. A guess about his insults and riddles is that a creature who sits alone with nobody with him may have forgotten how to answer a kind question without turning it into a contest he can win. His love of un-birthday presents and his pride in the King's cravat suggest a creature who longs to be celebrated on ordinary days and who holds onto the one gift that proves somebody once noticed him. None of these possibilities makes the veiled threat about stopping a girl's growth anything other than menace and every possibility shows a lonely creature whose need for deep connection went unmet so long that he mastered words instead of friendships.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who knows the nursery rhyme might predict that Humpty Dumpty will fall while Alice is talking to him. A reader who hears Humpty Dumpty offer his hand might predict that the two will part as friends.
+
+**An alternative route:** In a gentler invented branch Humpty Dumpty accepts Alice's offer of safety at the start and climbs down before saying a single proud word. The two of them walk together to the next square of the chessboard and Humpty Dumpty explains every puzzling word Alice meets on the way and asks her what each word means to her.
+
+**What really happens:** Humpty Dumpty insults Alice and claims mastery over words and recites a poem of rage and dismisses her face and moments after she walks away he falls with a crash. The White King sends thousands of horses and men through the forest and Alice walks on to watch the Lion and the Unicorn fight for the crown.
+
+**Comparing the energies:** The gentle branch is soft and curious because two creatures share words instead of fighting over them. The real route is sharp and funny and sad because a creature who claimed to master every word could not find the plain words to ask a kind girl to stay.
+
+### A cravat in the grass:
+
+The wall stands empty at the edge of the forest and the soldiers' footsteps fade among the trees. I picture a beautiful cravat lying in the grass at the foot of the wall with a few curved white fragments beside it and a small memorandum-book left open to a sum worked the right way up.
+
+Source: Through the Looking-Glass by Lewis Carroll (1871) chapter 6 from Project Gutenberg ebook 12 at https://www.gutenberg.org/ebooks/12 with a local copy in [the source texts folder](../source-texts/through-the-looking-glass.txt).
 
 
 ---

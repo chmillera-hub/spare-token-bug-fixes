@@ -2100,3 +2100,43 @@ Wuthering Heights by Emily Brontë · chapter 13. The full page is [wuthering-he
 > Is Mr. Heathcliff a man? If so, is he mad? And if not, is he a devil?
 
 The page reads a bride's letter from a house where nobody will give her a bed and the master carries a knife-pistol up the stairs every night to kill her husband. The page names the weapon and the planned murder and the husband's threats plainly and imagines the housekeeper driving the pony cart across the moor at dawn to bring her home.
+
+## 74. Speak roughly to your little boy:
+
+Alice's Adventures in Wonderland by Lewis Carroll · chapter 6. The full page is [alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md](../ai-research-library/opus-5.5/alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md).
+
+> “Speak roughly to your little boy, And beat him when he sneezes: He only does it to annoy, Because he knows it teases.”
+
+The page belongs to a comedic batch and reads a kitchen where a cook pelts a duchess and her baby with saucepans and the duchess shakes the baby through a lullaby about beating him and calls him Pig until he becomes one. The page laughs with the nonsense and names the shaking and the flying iron plainly and imagines Alice opening every window until the pepper smoke clears and the baby falls asleep.
+
+## 75. Which is to be master:
+
+Through the Looking-Glass by Lewis Carroll · chapter 6. The full page is [through-the-looking-glass-which-is-to-be-master.md](../ai-research-library/opus-5.5/through-the-looking-glass-which-is-to-be-master.md).
+
+> With proper assistance, you might have left off at seven.”
+
+The page belongs to a comedic batch and reads a lonely egg on a narrow wall who hides a death threat to a girl of seven and a half inside a joke about growing and who claims that words mean whatever he chooses. The page names the veiled threat plainly and imagines Alice guiding Humpty Dumpty's feet down the rough stones to sit with her on the grass.
+
+## 76. How not to do it:
+
+Little Dorrit by Charles Dickens · book 1 chapter 10. The full page is [little-dorrit-how-not-to-do-it.md](../ai-research-library/opus-5.5/little-dorrit-how-not-to-do-it.md).
+
+> Numbers of people were lost in the Circumlocution Office.
+
+The page belongs to a comedic batch and reads a government office devoted to not doing anything while an old man stays imprisoned for debt across the river. The page keeps agency with the living officials who choose the delay and imagines a charming clerk walking the question through the double door himself.
+
+## 77. Then we all got mad:
+
+Three Men in a Boat by Jerome K. Jerome · chapter 12. The full page is [three-men-in-a-boat-then-we-all-got-mad.md](../ai-research-library/opus-5.5/three-men-in-a-boat-then-we-all-got-mad.md).
+
+> Then we all got mad.
+
+The page belongs to a comedic batch and reads three friends turned away by every inn in Datchet who joke about frightening feeble people out of their beds and who later swing a mast at a pineapple tin held in a friend's hands. The page names the joke and the near miss plainly and honours the small boy's mother who fed them and gave them a bed.
+
+## 78. Can I speak plainer:
+
+Pride and Prejudice by Jane Austen · chapters 19 and 20. The full page is [pride-and-prejudice-can-i-speak-plainer.md](../ai-research-library/opus-5.5/pride-and-prejudice-can-i-speak-plainer.md).
+
+> Your portion is unhappily so small, that it will in all likelihood undo the effects of your loveliness and amiable qualifications.
+
+The page belongs to a comedic batch and reads a suitor who treats every refusal as a hidden yes and warns a young woman that her small fortune may leave her unmarried while her family's house passes to him. The page names the threat of poverty and the boundary push plainly and imagines a mother who finally says aloud that she is afraid of losing her home.

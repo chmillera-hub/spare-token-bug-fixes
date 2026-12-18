@@ -2862,3 +2862,65 @@ Quotes from public domain books that the AI research library revisited with a se
 > I’m not going to act the lady among you, for fear I should starve.
 
 > I do hate him—I am wretched—I have been a fool!
+
+## Alice's Adventures in Wonderland by Lewis Carroll · Speak roughly to your little boy:
+
+### Chapter VI · Pig and Pepper:
+
+> “There’s no sort of use in knocking,”
+
+> “If everybody minded their own business,” the Duchess said in a hoarse growl, “the world would go round a deal faster than it does.”
+
+> “Speak roughly to your little boy, And beat him when he sneezes: He only does it to annoy, Because he knows it teases.”
+
+> “If I don’t take this child away with me,” thought Alice, “they’re sure to kill it in a day or two: wouldn’t it be murder to leave it behind?”
+
+> “Oh, you can’t help that,” said the Cat: “we’re all mad here. I’m mad. You’re mad.”
+
+## Through the Looking-Glass by Lewis Carroll · Which is to be master:
+
+### Chapter VI · Humpty Dumpty:
+
+> “Why, because there’s nobody with me!”
+
+> “_One_ can’t, perhaps,” said Humpty Dumpty, “but _two_ can. With proper assistance, you might have left off at seven.”
+
+> “When _I_ use a word,” Humpty Dumpty said in rather a scornful tone, “it means just what I choose it to mean—neither more nor less.”
+
+> “The question is,” said Humpty Dumpty, “which is to be master—that’s all.”
+
+## Little Dorrit by Charles Dickens · How not to do it:
+
+### Book the First Chapter 10 · Containing the Whole Science of Government:
+
+> HOW NOT TO DO IT.
+
+> Numbers of people were lost in the Circumlocution Office.
+
+> ‘Look here. Upon my soul you mustn’t come into the place saying you want to know, you know,’
+
+> ‘Oh! you had better not bother yourself about it, I think.’
+
+## Three Men in a Boat by Jerome K. Jerome · Then we all got mad:
+
+### Chapter XII:
+
+> the fourteenth party she had turned away within the last hour and a half.
+
+> his mother had a room to spare, and could put us up for the night.
+
+> There was no tin-opener to be found.
+
+> Then we all got mad.
+
+## Pride and Prejudice by Jane Austen · Can I speak plainer:
+
+### Chapters XIX and XX:
+
+> it is impossible for me to do otherwise than decline them.
+
+> Your portion is unhappily so small, that it will in all likelihood undo the effects of your loveliness and amiable qualifications.
+
+> Can I speak plainer? Do not consider me now as an elegant female intending to plague you, but as a rational creature speaking the truth from her heart.
+
+> “An unhappy alternative is before you, Elizabeth. From this day you must be a stranger to one of your parents. Your mother will never see you again if you do _not_ marry Mr. Collins, and I will never see you again if you _do_.”

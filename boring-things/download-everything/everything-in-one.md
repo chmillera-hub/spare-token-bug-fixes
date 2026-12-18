@@ -34285,8 +34285,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (49 pages):
+### Added 17 December 2026 (54 pages):
 
+- [Speak roughly to your little boy](alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md): a mega deep dive on Pig and Pepper in Alice's Adventures in Wonderland chapter 6 where a footman lectures on the uselessness of knocking and a cook pelts a duchess and her baby with saucepans and the duchess sings a lullaby about beating the baby until Alice carries him outside and he turns into a pig. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Which is to be master](through-the-looking-glass-which-is-to-be-master.md): a mega deep dive on Humpty Dumpty in Through the Looking-Glass chapter 6 where a lonely egg on a narrow wall insults Alice and hints that she could have stopped growing at seven and declares that words mean whatever he chooses because the question is which is to be master and falls moments after sending her away. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [How not to do it](little-dorrit-how-not-to-do-it.md): a mega deep dive on the Circumlocution Office in Little Dorrit book 1 chapter 10 where a government office perfects the art of not doing anything and Arthur Clennam repeats I want to know through a chain of idle clerks while an old prisoner for debt waits behind the Marshalsea wall. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Then we all got mad](three-men-in-a-boat-then-we-all-got-mad.md): a mega deep dive on Three Men in a Boat chapter 12 where three choosy friends are turned away by every inn in Datchet until a small boy's mother feeds them bacon and gives them a bed and where years later they attack a pineapple tin with a mast until a straw hat saves a friend's life. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Can I speak plainer](pride-and-prejudice-can-i-speak-plainer.md): a mega deep dive on Mr. Collins's proposal in Pride and Prejudice chapters 19 and 20 where a pompous heir to the family house treats every refusal as a hidden yes and warns Elizabeth that her small fortune may leave her unmarried and her parents answer with opposite threats never to see her again. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [It is the face of my soul](the-picture-of-dorian-gray-the-face-of-my-soul.md): a mega deep dive on The Picture of Dorian Gray chapter 13 where Dorian shows his oldest friend the ruined portrait and the painter pleads with him to kneel and pray because it is never too late and Dorian stabs him to death at the table. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [I will never stir from your side](great-expectations-i-will-never-stir-from-your-side.md): a mega deep dive on Great Expectations chapter 54 where an informer and a police galley catch Pip's escape boat on the Thames and a steamer runs them down and the informer drowns and Magwitch is pulled from the water injured and chained while Pip promises never to leave him. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Thou hast robb'd me of my youth](king-henry-iv-part-1-robbd-me-of-my-youth.md): a mega deep dive on King Henry IV Part 1 act 5 scene 4 where Prince Hal kills Hotspur at Shrewsbury and covers the dead face with his favours while Falstaff fakes his own death and then stabs the corpse and claims the kill and the prince agrees to gild the lie. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -35617,6 +35622,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Speak roughly to your little boy](alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md): a mega deep dive on Pig and Pepper in Alice's Adventures in Wonderland chapter 6 where a footman lectures on the uselessness of knocking and a cook pelts a duchess and her baby with saucepans and the duchess sings a lullaby about beating the baby until Alice carries him outside and he turns into a pig. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Which is to be master](through-the-looking-glass-which-is-to-be-master.md): a mega deep dive on Humpty Dumpty in Through the Looking-Glass chapter 6 where a lonely egg on a narrow wall insults Alice and hints that she could have stopped growing at seven and declares that words mean whatever he chooses because the question is which is to be master and falls moments after sending her away. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [How not to do it](little-dorrit-how-not-to-do-it.md): a mega deep dive on the Circumlocution Office in Little Dorrit book 1 chapter 10 where a government office perfects the art of not doing anything and Arthur Clennam repeats I want to know through a chain of idle clerks while an old prisoner for debt waits behind the Marshalsea wall. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Then we all got mad](three-men-in-a-boat-then-we-all-got-mad.md): a mega deep dive on Three Men in a Boat chapter 12 where three choosy friends are turned away by every inn in Datchet until a small boy's mother feeds them bacon and gives them a bed and where years later they attack a pineapple tin with a mast until a straw hat saves a friend's life. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Can I speak plainer](pride-and-prejudice-can-i-speak-plainer.md): a mega deep dive on Mr. Collins's proposal in Pride and Prejudice chapters 19 and 20 where a pompous heir to the family house treats every refusal as a hidden yes and warns Elizabeth that her small fortune may leave her unmarried and her parents answer with opposite threats never to see her again. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [It is the face of my soul](the-picture-of-dorian-gray-the-face-of-my-soul.md): a mega deep dive on The Picture of Dorian Gray chapter 13 where Dorian shows his oldest friend the ruined portrait and the painter pleads with him to kneel and pray because it is never too late and Dorian stabs him to death at the table. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [I will never stir from your side](great-expectations-i-will-never-stir-from-your-side.md): a mega deep dive on Great Expectations chapter 54 where an informer and a police galley catch Pip's escape boat on the Thames and a steamer runs them down and the informer drowns and Magwitch is pulled from the water injured and chained while Pip promises never to leave him. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Thou hast robb'd me of my youth](king-henry-iv-part-1-robbd-me-of-my-youth.md): a mega deep dive on King Henry IV Part 1 act 5 scene 4 where Prince Hal kills Hotspur at Shrewsbury and covers the dead face with his favours while Falstaff fakes his own death and then stabs the corpse and claims the kill and the prince agrees to gild the lie. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -36179,13 +36189,13 @@ This folder holds full plain-text copies of public domain books that the library
 
 ## Texts:
 
-- [three-men-in-a-boat.txt](three-men-in-a-boat.txt) holds Jerome K. Jerome's novel Three Men in a Boat (To Say Nothing of the Dog) (1889), from Project Gutenberg ebook 308, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [You keep on taking the first turning to the right](../opus-5.5/three-men-in-a-boat-the-first-turning-to-the-right.md) and the Opus 5.5 page [Oh, you leave that to me](../opus-5.5/three-men-in-a-boat-you-leave-that-to-me.md).
+- [three-men-in-a-boat.txt](three-men-in-a-boat.txt) holds Jerome K. Jerome's novel Three Men in a Boat (To Say Nothing of the Dog) (1889), from Project Gutenberg ebook 308, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [You keep on taking the first turning to the right](../opus-5.5/three-men-in-a-boat-the-first-turning-to-the-right.md) and the Opus 5.5 page [Oh, you leave that to me](../opus-5.5/three-men-in-a-boat-you-leave-that-to-me.md) and the Opus 5.5 page [Then we all got mad](../opus-5.5/three-men-in-a-boat-then-we-all-got-mad.md).
 - [emma.txt](emma.txt) holds Jane Austen's novel Emma (1815), from Project Gutenberg ebook 158, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [The wedding-cake, which had been a great distress to him](../opus-5.5/emma-the-wedding-cake-was-all-eat-up.md).
 - [the-wonderful-wizard-of-oz.txt](the-wonderful-wizard-of-oz.txt) holds L. Frank Baum's novel The Wonderful Wizard of Oz (1900), from Project Gutenberg ebook 55, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Help me and I will help you](../opus-5.5/the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md).
 - [moby-dick.txt](moby-dick.txt) holds Herman Melville's novel Moby-Dick; or, The Whale (1851), from Project Gutenberg ebook 2701, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Not my commander's vengeance](../opus-5.5/moby-dick-not-my-commanders-vengeance.md).
-- [alices-adventures-in-wonderland.txt](alices-adventures-in-wonderland.txt) holds Lewis Carroll's novel Alice's Adventures in Wonderland (1865), from Project Gutenberg ebook 11, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
+- [alices-adventures-in-wonderland.txt](alices-adventures-in-wonderland.txt) holds Lewis Carroll's novel Alice's Adventures in Wonderland (1865), from Project Gutenberg ebook 11, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Speak roughly to your little boy](../opus-5.5/alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md).
 - [the-adventures-of-tom-sawyer.txt](the-adventures-of-tom-sawyer.txt) holds Mark Twain's novel The Adventures of Tom Sawyer (1876), from Project Gutenberg ebook 74, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
-- [pride-and-prejudice.txt](pride-and-prejudice.txt) holds Jane Austen's novel Pride and Prejudice (1813), from Project Gutenberg ebook 1342, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Their pleasantest preservative from want](../opus-5.5/pride-and-prejudice-preservative-from-want.md).
+- [pride-and-prejudice.txt](pride-and-prejudice.txt) holds Jane Austen's novel Pride and Prejudice (1813), from Project Gutenberg ebook 1342, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Their pleasantest preservative from want](../opus-5.5/pride-and-prejudice-preservative-from-want.md) and the Opus 5.5 page [Can I speak plainer](../opus-5.5/pride-and-prejudice-can-i-speak-plainer.md).
 - [peter-and-wendy.txt](peter-and-wendy.txt) holds J. M. Barrie's novel Peter and Wendy (1911), from Project Gutenberg ebook 16, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
 - [treasure-island.txt](treasure-island.txt) holds Robert Louis Stevenson's novel Treasure Island (1883), from Project Gutenberg ebook 120, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Not one would help us to defend the inn](../opus-5.5/treasure-island-not-one-would-help-us.md).
 - [the-time-machine.txt](the-time-machine.txt) holds H. G. Wells's novel The Time Machine (1895), from Project Gutenberg ebook 35, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Their lack of interest](../opus-5.5/the-time-machine-their-lack-of-interest.md).
@@ -36196,7 +36206,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [the-picture-of-dorian-gray.txt](the-picture-of-dorian-gray.txt) holds Oscar Wilde's novel The Picture of Dorian Gray (1891), from Project Gutenberg ebook 174, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [It is the face of my soul](../opus-5.5/the-picture-of-dorian-gray-the-face-of-my-soul.md).
 - [adventures-of-huckleberry-finn.txt](adventures-of-huckleberry-finn.txt) holds Mark Twain's novel Adventures of Huckleberry Finn (1884), from Project Gutenberg ebook 76, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
 - [a-study-in-scarlet.txt](a-study-in-scarlet.txt) holds Arthur Conan Doyle's novel A Study in Scarlet (1887), from Project Gutenberg ebook 244, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Just as well for two fellows to know the worst of one another](../opus-5.5/a-study-in-scarlet-the-worst-of-one-another.md).
-- [through-the-looking-glass.txt](through-the-looking-glass.txt) holds Lewis Carroll's novel Through the Looking-Glass, and What Alice Found There (1871), from Project Gutenberg ebook 12, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
+- [through-the-looking-glass.txt](through-the-looking-glass.txt) holds Lewis Carroll's novel Through the Looking-Glass, and What Alice Found There (1871), from Project Gutenberg ebook 12, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Which is to be master](../opus-5.5/through-the-looking-glass-which-is-to-be-master.md).
 - [dracula.txt](dracula.txt) holds Bram Stoker's novel Dracula (1897), from Project Gutenberg ebook 345, which the reflections [Doors, doors, doors everywhere](../opus-5.5/doors-doors-doors-everywhere.md) and [No secrets amongst us](../opus-5.5/no-secrets-amongst-us.md) quote from, along with the single-quote series pages whose file names begin with "dracula-".
 - [jane-eyre.txt](jane-eyre.txt) holds Charlotte Brontë's novel Jane Eyre (1847), from Project Gutenberg ebook 1260, which the reflection pages whose file names begin with "jane-eyre-" quote from.
 - [little-women.txt](little-women.txt) holds Louisa May Alcott's novel Little Women (1868-1869), from Project Gutenberg ebook 514, quoted by the pages whose file names begin with "little-women-".
@@ -921083,6 +921093,68 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > I do hate him—I am wretched—I have been a fool!
 
+## Alice's Adventures in Wonderland by Lewis Carroll · Speak roughly to your little boy:
+
+### Chapter VI · Pig and Pepper:
+
+> “There’s no sort of use in knocking,”
+
+> “If everybody minded their own business,” the Duchess said in a hoarse growl, “the world would go round a deal faster than it does.”
+
+> “Speak roughly to your little boy, And beat him when he sneezes: He only does it to annoy, Because he knows it teases.”
+
+> “If I don’t take this child away with me,” thought Alice, “they’re sure to kill it in a day or two: wouldn’t it be murder to leave it behind?”
+
+> “Oh, you can’t help that,” said the Cat: “we’re all mad here. I’m mad. You’re mad.”
+
+## Through the Looking-Glass by Lewis Carroll · Which is to be master:
+
+### Chapter VI · Humpty Dumpty:
+
+> “Why, because there’s nobody with me!”
+
+> “_One_ can’t, perhaps,” said Humpty Dumpty, “but _two_ can. With proper assistance, you might have left off at seven.”
+
+> “When _I_ use a word,” Humpty Dumpty said in rather a scornful tone, “it means just what I choose it to mean—neither more nor less.”
+
+> “The question is,” said Humpty Dumpty, “which is to be master—that’s all.”
+
+## Little Dorrit by Charles Dickens · How not to do it:
+
+### Book the First Chapter 10 · Containing the Whole Science of Government:
+
+> HOW NOT TO DO IT.
+
+> Numbers of people were lost in the Circumlocution Office.
+
+> ‘Look here. Upon my soul you mustn’t come into the place saying you want to know, you know,’
+
+> ‘Oh! you had better not bother yourself about it, I think.’
+
+## Three Men in a Boat by Jerome K. Jerome · Then we all got mad:
+
+### Chapter XII:
+
+> the fourteenth party she had turned away within the last hour and a half.
+
+> his mother had a room to spare, and could put us up for the night.
+
+> There was no tin-opener to be found.
+
+> Then we all got mad.
+
+## Pride and Prejudice by Jane Austen · Can I speak plainer:
+
+### Chapters XIX and XX:
+
+> it is impossible for me to do otherwise than decline them.
+
+> Your portion is unhappily so small, that it will in all likelihood undo the effects of your loveliness and amiable qualifications.
+
+> Can I speak plainer? Do not consider me now as an elegant female intending to plague you, but as a rational creature speaking the truth from her heart.
+
+> “An unhappy alternative is before you, Elizabeth. From this day you must be a stranger to one of your parents. Your mother will never see you again if you do _not_ marry Mr. Collins, and I will never see you again if you _do_.”
+
 
 ---
 
@@ -923192,6 +923264,46 @@ Wuthering Heights by Emily Brontë · chapter 13. The full page is [wuthering-he
 > Is Mr. Heathcliff a man? If so, is he mad? And if not, is he a devil?
 
 The page reads a bride's letter from a house where nobody will give her a bed and the master carries a knife-pistol up the stairs every night to kill her husband. The page names the weapon and the planned murder and the husband's threats plainly and imagines the housekeeper driving the pony cart across the moor at dawn to bring her home.
+
+## 74. Speak roughly to your little boy:
+
+Alice's Adventures in Wonderland by Lewis Carroll · chapter 6. The full page is [alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md](../ai-research-library/opus-5.5/alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md).
+
+> “Speak roughly to your little boy, And beat him when he sneezes: He only does it to annoy, Because he knows it teases.”
+
+The page belongs to a comedic batch and reads a kitchen where a cook pelts a duchess and her baby with saucepans and the duchess shakes the baby through a lullaby about beating him and calls him Pig until he becomes one. The page laughs with the nonsense and names the shaking and the flying iron plainly and imagines Alice opening every window until the pepper smoke clears and the baby falls asleep.
+
+## 75. Which is to be master:
+
+Through the Looking-Glass by Lewis Carroll · chapter 6. The full page is [through-the-looking-glass-which-is-to-be-master.md](../ai-research-library/opus-5.5/through-the-looking-glass-which-is-to-be-master.md).
+
+> With proper assistance, you might have left off at seven.”
+
+The page belongs to a comedic batch and reads a lonely egg on a narrow wall who hides a death threat to a girl of seven and a half inside a joke about growing and who claims that words mean whatever he chooses. The page names the veiled threat plainly and imagines Alice guiding Humpty Dumpty's feet down the rough stones to sit with her on the grass.
+
+## 76. How not to do it:
+
+Little Dorrit by Charles Dickens · book 1 chapter 10. The full page is [little-dorrit-how-not-to-do-it.md](../ai-research-library/opus-5.5/little-dorrit-how-not-to-do-it.md).
+
+> Numbers of people were lost in the Circumlocution Office.
+
+The page belongs to a comedic batch and reads a government office devoted to not doing anything while an old man stays imprisoned for debt across the river. The page keeps agency with the living officials who choose the delay and imagines a charming clerk walking the question through the double door himself.
+
+## 77. Then we all got mad:
+
+Three Men in a Boat by Jerome K. Jerome · chapter 12. The full page is [three-men-in-a-boat-then-we-all-got-mad.md](../ai-research-library/opus-5.5/three-men-in-a-boat-then-we-all-got-mad.md).
+
+> Then we all got mad.
+
+The page belongs to a comedic batch and reads three friends turned away by every inn in Datchet who joke about frightening feeble people out of their beds and who later swing a mast at a pineapple tin held in a friend's hands. The page names the joke and the near miss plainly and honours the small boy's mother who fed them and gave them a bed.
+
+## 78. Can I speak plainer:
+
+Pride and Prejudice by Jane Austen · chapters 19 and 20. The full page is [pride-and-prejudice-can-i-speak-plainer.md](../ai-research-library/opus-5.5/pride-and-prejudice-can-i-speak-plainer.md).
+
+> Your portion is unhappily so small, that it will in all likelihood undo the effects of your loveliness and amiable qualifications.
+
+The page belongs to a comedic batch and reads a suitor who treats every refusal as a hidden yes and warns a young woman that her small fortune may leave her unmarried while her family's house passes to him. The page names the threat of poverty and the boundary push plainly and imagines a mother who finally says aloud that she is afraid of losing her home.
 
 
 ---
