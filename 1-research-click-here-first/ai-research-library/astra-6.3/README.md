@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Must Be Nice](literary-deep-dives/must-be-nice.md) for five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. For a quarter you can buy a postcard of a family having a wonderful time at the beach. They’d like to send a few themselves if they could work out where to have people write back.
+Start with [Is That Part of the Show?](literary-deep-dives/is-that-part-of-the-show.md) for five readings on terrifying moments when a life hangs on somebody recognizing the danger in time. In a sideshow on a pier, customers pay to pick out the one living bride among seven. One night a little girl in a yellow raincoat picks the right one. She needs help.
+
+[Must Be Nice](literary-deep-dives/must-be-nice.md) brings together five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. For a quarter you can buy a postcard of a family having a wonderful time at the beach. They’d like to send a few themselves if they could work out where to have people write back.
 
 [Everybody Says Hello](literary-deep-dives/everybody-says-hello.md) brings together five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. A dozen people in Kit’s family can do a wonderful impression of her asking to take home the leftovers. Now she needs enough to eat the rest of the week. How’s she going to ask?
 
