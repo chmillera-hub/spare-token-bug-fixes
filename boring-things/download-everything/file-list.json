@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-17",
- "file_count": 3469,
- "total_bytes": 436592453,
+ "file_count": 3475,
+ "total_bytes": 436961036,
  "files": [
   {
    "path": ".gitignore",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 3075,
+   "bytes": 3339,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -172,7 +172,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
    "title": "Literary Deep Dives",
-   "bytes": 10378,
+   "bytes": 10780,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
@@ -357,6 +357,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/two-inches-from-the-edge.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/two-inches-from-the-edge.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/we-took-it-for-a-good-sign.md",
+   "title": "We Took It for a Good Sign",
+   "bytes": 79307,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/we-took-it-for-a-good-sign.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/we-took-it-for-a-good-sign.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-i-wanted-of-yours.md",
@@ -654,6 +663,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-midsummer-nights-dream-i-am-your-spaniel.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/a-midsummer-nights-dream-i-am-your-spaniel.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-midsummer-nights-dream-i-may-dispose-of-her.md",
+   "title": "As she is mine I may dispose of her",
+   "bytes": 28099,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-midsummer-nights-dream-i-may-dispose-of-her.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/a-midsummer-nights-dream-i-may-dispose-of-her.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-midsummer-nights-dream-kiss-me-through-the-hole.md",
@@ -1333,7 +1351,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 275694,
+   "bytes": 275703,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -2384,6 +2402,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-a-good-sized-seed-cake.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-a-smart-which-nobody-feels.md",
+   "title": "A smart which nobody feels but yourself",
+   "bytes": 27052,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-a-smart-which-nobody-feels.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-a-smart-which-nobody-feels.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-as-much-soul-as-you.md",
    "title": "As much soul as you",
    "bytes": 16803,
@@ -2636,6 +2663,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-henry-vi-part-2-poor-mens-causes.md",
+   "title": "Long sitting to determine poor men's causes",
+   "bytes": 28466,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-vi-part-2-poor-mens-causes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-vi-part-2-poor-mens-causes.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-henry-vi-part-3-poor-harmless-lambs.md",
    "title": "Poor harmless lambs",
    "bytes": 19689,
@@ -2744,6 +2780,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-richard-iii-if-sorrow-can-admit-society.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-richard-iii-wheres-thy-conscience-now.md",
+   "title": "Where's thy conscience now",
+   "bytes": 28882,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/king-richard-iii-wheres-thy-conscience-now.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-richard-iii-wheres-thy-conscience-now.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-dreadful-not-to-live.md",
    "title": "It is dreadful not to live",
    "bytes": 15244,
@@ -2751,6 +2796,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-dreadful-not-to-live.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-dreadful-not-to-live.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-give-me-back-my-money.md",
+   "title": "Give me back my money",
+   "bytes": 26836,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-give-me-back-my-money.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-give-me-back-my-money.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-in-the-elephant.md",
@@ -3457,7 +3511,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 8296820,
+   "bytes": 8446086,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
