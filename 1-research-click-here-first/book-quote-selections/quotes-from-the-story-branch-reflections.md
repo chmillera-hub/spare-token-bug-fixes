@@ -3386,3 +3386,83 @@ Quotes from public domain books that the AI research library revisited with a se
 > “He’s fired! I heerd him!”
 
 > his mouth tightened into a post-office again.
+
+## Pride and Prejudice by Jane Austen · Are the shades of Pemberley to be thus polluted:
+
+### Chapter LVI:
+
+> “You have a very small park here,” returned Lady Catherine, after a short silence.
+
+> “Miss Bennet, do you know who I am?
+
+> While in their cradles we planned the union
+
+> Your alliance will be a disgrace; your name will never even be mentioned by any of us.”
+
+> “I will make no promise of the kind.”
+
+> Are the shades of Pemberley to be thus polluted?”
+
+## The Prince and the Pauper by Mark Twain · My back is my bread:
+
+### Chapter XIV:
+
+> “Of a surety thou must remember me, my lord.  I am thy whipping-boy.”
+
+> “Why should he whip _thee_ for faults of mine?”
+
+> None may visit the sacred person of the Prince of Wales with blows
+
+> “My back is my bread, O my gracious liege! if it go idle, I starve.
+
+> “Rise, Humphrey Marlow, Hereditary Grand Whipping-Boy to the Royal House of England!
+
+> Now shall I be happy all my days, and all the house of Marlow after me.”
+
+## King Henry IV Part 1 by William Shakespeare · What is honour A word:
+
+### Act V Scenes I and III:
+
+> I would ’twere bedtime, Hal, and all well.
+
+> Can honor set to a leg? No.
+
+> Honour hath no skill in surgery then? No.
+
+> What is honour? A word.
+
+> I have led my ragamuffins where they are peppered.
+
+> Give me life, which if I can save, so
+
+## The Wind in the Willows by Kenneth Grahame · Make it a round twenty years:
+
+### Chapter VI · Mr. Toad:
+
+> “There cannot be any harm,” he said to himself, “in my only just _looking_ at it!”
+
+> Toad the terror, the traffic-queller, the Lord of the lone trail
+
+> Without, of course, giving the prisoner the benefit of any doubt, because there isn’t any.”
+
+> and fifteen years for the cheek
+
+> So you had better make it a round twenty years and be on the safe side,”
+
+> past the turning that led to the private scaffold
+
+## The Adventures of Tom Sawyer by Mark Twain · Somebody's got to be glad to see Huck:
+
+### Chapter XVII:
+
+> “Oh, if I only had a brass andiron-knob again!
+
+> “Well, Tom Sawyer he licked me once.”
+
+> had as persistently seen only faults and flaws in the poor boys.
+
+> They had been hid in the unused gallery listening to their own funeral sermon!
+
+> “Aunt Polly, it ain’t fair. Somebody’s got to be glad to see Huck.”
+
+> Tom got more cuffs and kisses that day

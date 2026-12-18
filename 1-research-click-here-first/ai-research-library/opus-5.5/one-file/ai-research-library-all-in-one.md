@@ -272,6 +272,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - king-henry-iv-part-1-eleven-buckram-men.md
 - king-henry-iv-part-1-food-for-powder.md
 - king-henry-iv-part-1-robbd-me-of-my-youth.md
+- king-henry-iv-part-1-what-is-honour-a-word.md
 - king-henry-iv-part-2-smoky-cribs.md
 - king-henry-v-for-pax-of-little-price.md
 - king-henry-v-if-you-can-mock-a-leek.md
@@ -399,6 +400,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - pollyanna-well-why-should-she.md
 - posting-a-comment-safely.md
 - power-and-heat-shut-off.md
+- pride-and-prejudice-are-the-shades-of-pemberley.md
 - pride-and-prejudice-can-i-speak-plainer.md
 - pride-and-prejudice-preservative-from-want.md
 - recent-reflections-on-human-needs-systems-and-connection.md
@@ -433,6 +435,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - tears-that-call-people-closer.md
 - the-166-hours-outside-the-church-door.md
 - the-adventures-of-tom-sawyer-does-a-boy-get-a-chance-to-whitewash.md
+- the-adventures-of-tom-sawyer-somebodys-got-to-be-glad-to-see-huck.md
 - the-bishops-candlesticks.md
 - the-cage-that-feeds-one-person-and-leaves-a-family-hungry.md
 - the-call-of-the-wild-a-man-with-a-club.md
@@ -479,6 +482,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-prince-and-the-pauper-his-empty-grandeurs.md
 - the-prince-and-the-pauper-if-thou-art-truly-the-king.md
 - the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md
+- the-prince-and-the-pauper-my-back-is-my-bread.md
 - the-prince-and-the-pauper-that-i-and-my-heirs-may-sit.md
 - the-prince-and-the-pauper-there-was-no-hereditary-scratcher.md
 - the-railway-children-io-u-for-all-the-things-mother-wants.md
@@ -522,6 +526,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-vibe-bouncer-and-the-cancelled-game-night.md
 - the-void-under-wanting-to-look-cool.md
 - the-weaver-and-the-open-door.md
+- the-wind-in-the-willows-a-round-twenty-years.md
 - the-wind-in-the-willows-but-a-banging-of-the-door.md
 - the-wind-in-the-willows-hang-spring-cleaning.md
 - the-wind-in-the-willows-just-on-the-chance.md
@@ -644,8 +649,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (84 pages):
+### Added 17 December 2026 (89 pages):
 
+- [What is honour A word](king-henry-iv-part-1-what-is-honour-a-word.md): a mega deep dive on Falstaff at Shrewsbury in King Henry IV Part 1 act 5 where an old knight puts honour on trial and finds it cannot set a leg or heal a wound and belongs only to the man who died on Wednesday and then admits that he led his hundred and fifty ragged soldiers to be shot down until three survivors are left to beg for life and hands the prince a pistol case holding a bottle of wine. Part of a seventeenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Are the shades of Pemberley to be thus polluted](pride-and-prejudice-are-the-shades-of-pemberley.md): a mega deep dive on Lady Catherine's visit in Pride and Prejudice chapter 56 where a titled lady insults the Bennets' small park and refuses their food and marches Elizabeth into the copse to demand a promise never to marry her nephew and threatens her with scorn and silence and calls her family polluting while Elizabeth answers every threat with a calm refusal and walks home. Part of a seventeenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Somebody's got to be glad to see Huck](the-adventures-of-tom-sawyer-somebodys-got-to-be-glad-to-see-huck.md): a mega deep dive on the boys' own funeral in The Adventures of Tom Sawyer chapter 17 where a river town weeps for three boys it believes drowned and discovers their goodness only in the sermon until the three walk up the aisle from the gallery and the families embrace two of them while the third stands alone in his rags until Tom insists that somebody's got to be glad to see Huck. Part of a seventeenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [My back is my bread](the-prince-and-the-pauper-my-back-is-my-bread.md): a mega deep dive on the royal whipping-boy in The Prince and the Pauper chapter 14 where a pauper dressed as king learns that a twelve-year-old is flogged whenever the prince fails his Greek and promises to save him until the boy begs to keep the beatings because his back is his bread for his orphan sisters and the false king knights him Hereditary Grand Whipping-Boy. Part of a seventeenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Make it a round twenty years](the-wind-in-the-willows-a-round-twenty-years.md): a mega deep dive on Toad's sentence in The Wind in the Willows chapter 6 where a toad who only meant to look at a car steals it and roars down the high road and a cheerful magistrate gives him fifteen years for cheeking the police and rounds the total to twenty and he is dragged in chains past jeering crowds and mastiffs and a rack-chamber and a private scaffold into the remotest dungeon in England. Part of a seventeenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Carrots Carrots](anne-of-green-gables-carrots-carrots.md): a mega deep dive on the cracked slate in Anne of Green Gables chapter 15 where a boy who cannot make a dreaming girl look at him holds up her red braid and hisses carrots and she breaks her slate over his head and the teacher ignores his confession and writes her temper on the blackboard above her and reads it aloud so even the youngest children understand. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Three things very dull indeed](emma-three-things-very-dull-indeed.md): a mega deep dive on the picnic on Box Hill in Emma volume 3 chapter 7 where a parlour game asks for one clever thing or three dull things and the richest young woman on the hill tells the poorest older woman she will be limited to three at once until an old friend asks her privately how she could be so unfeeling and she rides home in tears. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [The office is one thing and private life is another](great-expectations-the-office-is-one-thing.md): a mega deep dive on Wemmick's castle in Great Expectations chapter 25 where a dry law clerk who works among prisoners and hangings goes home to a tiny cottage painted like a fortress with a plank drawbridge and a pig and cucumbers and a cannon that fires every night at nine so his deaf old father can hear it while shelves hold the belongings of hanged people and the clerk's warmth vanishes every morning on the walk to work. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -1883,6 +1893,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Are the shades of Pemberley to be thus polluted](pride-and-prejudice-are-the-shades-of-pemberley.md): a mega deep dive on Lady Catherine's visit in Pride and Prejudice chapter 56 where a titled lady insults the Bennets' small park and refuses their food and marches Elizabeth into the copse to demand a promise never to marry her nephew and threatens her with scorn and silence and calls her family polluting while Elizabeth answers every threat with a calm refusal and walks home. Part of a seventeenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [My back is my bread](the-prince-and-the-pauper-my-back-is-my-bread.md): a mega deep dive on the royal whipping-boy in The Prince and the Pauper chapter 14 where a pauper dressed as king learns that a twelve-year-old is flogged whenever the prince fails his Greek and promises to save him until the boy begs to keep the beatings because his back is his bread for his orphan sisters and the false king knights him Hereditary Grand Whipping-Boy. Part of a seventeenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [What is honour A word](king-henry-iv-part-1-what-is-honour-a-word.md): a mega deep dive on Falstaff at Shrewsbury in King Henry IV Part 1 act 5 where an old knight puts honour on trial and finds it cannot set a leg or heal a wound and belongs only to the man who died on Wednesday and then admits that he led his hundred and fifty ragged soldiers to be shot down until three survivors are left to beg for life and hands the prince a pistol case holding a bottle of wine. Part of a seventeenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Make it a round twenty years](the-wind-in-the-willows-a-round-twenty-years.md): a mega deep dive on Toad's sentence in The Wind in the Willows chapter 6 where a toad who only meant to look at a car steals it and roars down the high road and a cheerful magistrate gives him fifteen years for cheeking the police and rounds the total to twenty and he is dragged in chains past jeering crowds and mastiffs and a rack-chamber and a private scaffold into the remotest dungeon in England. Part of a seventeenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Somebody's got to be glad to see Huck](the-adventures-of-tom-sawyer-somebodys-got-to-be-glad-to-see-huck.md): a mega deep dive on the boys' own funeral in The Adventures of Tom Sawyer chapter 17 where a river town weeps for three boys it believes drowned and discovers their goodness only in the sermon until the three walk up the aisle from the gallery and the families embrace two of them while the third stands alone in his rags until Tom insists that somebody's got to be glad to see Huck. Part of a seventeenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Two by two out of the window](little-women-two-by-two-out-of-the-window.md): a mega deep dive on the pickled limes in Little Women chapter 7 where a girl who owes her classmates a dozen limes brings twenty-four to school and is courted by everyone until a rival whispers to the teacher and he makes her throw them out of the window two by two to the cheers of the children in the street and strikes her palm and stands her on a platform until she leaves the school forever. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Carrots Carrots](anne-of-green-gables-carrots-carrots.md): a mega deep dive on the cracked slate in Anne of Green Gables chapter 15 where a boy who cannot make a dreaming girl look at him holds up her red braid and hisses carrots and she breaks her slate over his head and the teacher ignores his confession and writes her temper on the blackboard above her and reads it aloud so even the youngest children understand. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Some have greatness thrust upon them](twelfth-night-some-have-greatness-thrust-upon-them.md): a mega deep dive on the box-tree scene in Twelfth Night act 2 scene 5 where a lonely steward who practises manners to his own shadow daydreams aloud about marrying his lady while hidden pranksters whisper threats to pistol and cudgel him and he finds a forged love letter and reads his own name into its riddle and vows to wear yellow stockings and cross-garters and smile. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -2477,6 +2492,24 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, seventeenth batch on comedic and absurd and unhinged passages played as flourishing games: a titled lady who storms a country house to forbid a marriage and a palace boy whose back is his family's bread and an old knight who puts honour on trial while his ragged soldiers die and a toad sentenced to twenty years for a stolen car and a rude word and three boys who walk into their own funeral:
+
+- **Refusing a family's food refuses its welcome:** Lady Catherine declines everything Mrs. Bennet offers and then measures the park and the windows and the rooms which means a guest who will not share the table has arrived to command and not to visit.
+- **A calm refusal can stand against a powerful person's threats:** Elizabeth answers do you know who I am and the promise of scorn and silence with reasons and a quiet I will make no promise of the kind which means a person without rank or fortune can refuse a demand without raising her voice or giving up anything.
+- **Disgust at people for their parents' work is a warning sign:** Lady Catherine asks whether the shades of Pemberley are to be polluted by Elizabeth's relatives which means contempt for whole families because of their birth is the same contempt that has kept people out of neighbourhoods and homes.
+- **A rule that protects one child's body by sacrificing another's sorts children into sacred and usable:** none may strike the Prince of Wales so Humphrey takes the blows which means a palace decided that a poorer boy's skin did not count.
+- **Poverty can make pain feel like safety:** Humphrey begs to keep his beatings because his back is his bread and his orphan sisters depend on the wage which means a family whose only income flows from a child's suffering will fear the end of the suffering as hunger.
+- **Even a kind person can find it difficult to imagine a way out of a cruel system from inside it:** Tom knights Humphrey Hereditary Grand Whipping-Boy and promises to study badly so his wage triples and never thinks to pay him without the rod which means kindness needs a wider picture to end a harm instead of extending it.
+- **Honour has no skill in surgery:** Falstaff asks whether honour can set a leg or an arm or take away the grief of a wound and answers no each time which means the grand words that send people to fight cannot heal a single injury that fighting causes.
+- **A person can see the value of his own life clearly and stay blind to the lives of the poor:** the same Falstaff who chooses give me life led a hundred and fifty men picked for their poverty into gunfire until three survivors were left to beg which means clear sight about one's own breath must stretch to everyone else's.
+- **A hidden peace offer can start a battle:** the king offers the rebels pardon and Worcester keeps the offer from Hotspur which means one person concealing a way out can send thousands into a fight that never needed to happen.
+- **Only just looking is the first step of a craving:** Toad tells himself there can be no harm in looking at the car and minutes later he is roaring down the high road which means the small step a person promises themselves is often the doorway to the large one.
+- **A court that punishes rudeness to police more than danger to the public protects the badge more than the road:** Toad gets twelve months for the theft and three years for the driving and fifteen years for the cheek which means the harshest cage was built around a few words.
+- **A crowd follows the label and not the person:** the marketplace that hides a wanted man pelts a caught one with jeers and carrots and children cheer at a gentleman in chains which means public sympathy flips the moment someone is officially called guilty.
+- **A town that praises its children only at their funeral has missed the time that mattered:** the congregation weeps to hear the minister describe the boys' goodness and remembers that the same deeds once earned the cowhide which means children seen only for their faults are denied the praise that could help them grow.
+- **A boy who feels unloved may stage his disappearance to prove he matters:** Tom heard Aunt Polly weeping and kept silent for a week so he could walk into his own funeral which means the longing to be missed can cost the people who love you their peace.
+- **Noticing who is left out at the happiest moment is the heart of friendship:** Tom stops his own triumph to say that somebody's got to be glad to see Huck which means the boy with no family was welcomed only because a friend refused to let him stand alone.
 
 ## Mega deep dives, sixteenth batch on comedic and absurd and unhinged passages played as flourishing games: a schoolgirl whose pickled limes go out the window before a ruler strikes her palm and an orphan who cracks a slate over the head of the boy who called her carrots and a lonely steward who reads his own name into a forged love letter and a rich young woman who mocks a poor friend at a picnic and a clerk who hides his tenderness inside a toy fortress:
 
@@ -38542,6 +38575,258 @@ Source: King Henry IV Part 1 by William Shakespeare (around 1597) act 5 scene 4 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-what-is-honour-a-word.md
+
+# What is honour A word
+
+**Emotional energy:** Wheezing and sly and darkly hilarious because a huge old knight on the morning of a battle asks his royal friend to stand over him if he falls and is told that only a colossus could do it and then alone on the field he puts honour on trial in a mock catechism and finds that it cannot set a leg or an arm or take away the grief of a wound and belongs only to the man who died on Wednesday and later he stands sweating beside a dead knight's grinning body and admits that he led his hundred and fifty ragged soldiers where they were shot to pieces and that the three still alive will beg at the town's end for the rest of their lives and when the prince asks for his pistol he hands over a holster with a bottle of wine inside.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with Sir John Falstaff's demolition of honour and agrees with much of what he finds and also names plainly that the same man who loves his own life so dearly led a hundred and fifty poor men to their deaths and left the survivors maimed and begging.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. The passage below joins two short stretches of the play and marks the gap between them because the scenes between are the rebel camp and the start of the battle and do not include Falstaff.
+
+1. [The passage](#the-passage)
+2. [If thou see me down in the battle and bestride me](#if-thou-see-me-down-in-the-battle-and-bestride-me)
+3. [Nothing but a colossus can do thee that friendship](#nothing-but-a-colossus-can-do-thee-that-friendship)
+4. [I would 'twere bedtime Hal and all well](#i-would-twere-bedtime-hal-and-all-well)
+5. [Loth to pay before the day](#loth-to-pay-before-the-day)
+6. [Can honour set to a leg](#can-honour-set-to-a-leg)
+7. [Honour hath no skill in surgery](#honour-hath-no-skill-in-surgery)
+8. [What is honour A word](#what-is-honour-a-word-1)
+9. [He that died o' Wednesday](#he-that-died-o-wednesday)
+10. [Honour is a mere scutcheon](#honour-is-a-mere-scutcheon)
+11. [There's honour for you](#theres-honour-for-you)
+12. [I have led my ragamuffins where they are peppered](#i-have-led-my-ragamuffins-where-they-are-peppered)
+13. [There's that will sack a city](#theres-that-will-sack-a-city)
+14. [Give me life](#give-me-life)
+15. [A rehearsal before the battle](#a-rehearsal-before-the-battle)
+16. [The flourishing game at Shrewsbury](#the-flourishing-game-at-shrewsbury)
+17. [An evil genius and a speaker in a parking lot](#an-evil-genius-and-a-speaker-in-a-parking-lot)
+18. [Through Falstaff's side](#through-falstaffs-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A bottle in a pistol case](#a-bottle-in-a-pistol-case)
+
+---
+
+## The passage:
+
+**William Shakespeare · *King Henry IV Part 1* · Act V Scenes I and III · The King's camp near Shrewsbury and the battlefield**
+
+Sir John Falstaff is an enormous and witty old knight who spends his days drinking sack which is a sweet wine in a London tavern and joking and borrowing money he never repays. His closest companion is Prince Hal who is the son of King Henry IV and who has spent his youth in the taverns with Falstaff. A group of nobles led by the fiery young Harry Percy known as Hotspur has rebelled against the king and the two armies now face each other near the town of Shrewsbury. Falstaff was given money to raise a company of foot soldiers and in an earlier scene he boasted that he let every man who could afford a bribe buy his way out and filled his ranks instead with the poorest and most ragged men he could find whom he called food for powder. Moments before the passage the king sent the rebels an offer of pardon if they lay down their arms and the rebel leader Worcester is about to hide that offer from Hotspur so the battle will happen anyway.
+
+[Read lines 4146–4460 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-iv-part-1.txt#L4146-L4460) · [Project Gutenberg 1516](https://www.gutenberg.org/ebooks/1516)
+
+> FALSTAFF.
+> Hal, if thou see me down in the battle and bestride me, so; ’tis a
+> point of friendship.
+>
+> PRINCE.
+> Nothing but a colossus can do thee that friendship.
+> Say thy prayers, and farewell.
+>
+> FALSTAFF.
+> I would ’twere bedtime, Hal, and all well.
+>
+> PRINCE.
+> Why, thou owest God a death.
+>
+> [_Exit._]
+>
+> FALSTAFF.
+> ’Tis not due yet, I would be loth to pay Him before His day. What need
+> I be so forward with Him that calls not on me? Well, ’tis no matter,
+> honour pricks me on. Yea, but how if honour prick me off when I come
+> on? How then? Can honor set to a leg? No. Or an arm? No. Or take away
+> the grief of a wound? No. Honour hath no skill in surgery then? No.
+> What is honour? A word. What is in that word, “honour”? What is that
+> “honour”? Air. A trim reckoning! Who hath it? He that died o’
+> Wednesday. Doth he feel it? No. Doth be hear it? No. ’Tis insensible,
+> then? Yea, to the dead. But will it not live with the living? No. Why?
+> Detraction will not suffer it. Therefore I’ll none of it. Honour is a
+> mere scutcheon. And so ends my catechism.
+>
+> [_Exit._]
+>
+> [...]
+>
+> Alarums. Enter Falstaff solus.
+>
+> FALSTAFF.
+> Though I could scape shot-free at London, I fear the shot here. Here’s
+> no scoring but upon the pate.—Soft! who are you? Sir Walter Blunt.
+> There’s honour for you. Here’s no vanity. I am as hot as molten lead,
+> and as heavy too. God keep lead out of me, I need no more weight than
+> mine own bowels. I have led my ragamuffins where they are peppered.
+> There’s not three of my hundred and fifty left alive, and they are for
+> the town’s end, to beg during life. But who comes here?
+>
+> Enter Prince Henry.
+>
+> PRINCE.
+> What, stand’st thou idle here? Lend me thy sword.
+> Many a nobleman lies stark and stiff
+> Under the hoofs of vaunting enemies,
+> Whose deaths are yet unrevenged. I prithee
+> Lend me thy sword.
+>
+> FALSTAFF.
+> O Hal, I prithee give me leave to breathe awhile. Turk Gregory never
+> did such deeds in arms as I have done this day. I have paid Percy, I
+> have made him sure.
+>
+> PRINCE.
+> He is indeed, and living to kill thee.
+> I prithee, lend me thy sword.
+>
+> FALSTAFF.
+> Nay, before God, Hal, if Percy be alive, thou gett’st not my sword; but
+> take my pistol, if thou wilt.
+>
+> PRINCE.
+> Give it me. What, is it in the case?
+>
+> FALSTAFF.
+> Ay, Hal, ’tis hot, ’tis hot. There’s that will sack a city.
+>
+> [_The Prince draws out a bottle of sack._]
+>
+> PRINCE.
+> What, is it a time to jest and dally now?
+>
+> [_Throws it at him, and exit._]
+>
+> FALSTAFF.
+> Well, if Percy be alive, I’ll pierce him. If he do come in my way, so;
+> if he do not, if I come in his willingly, let him make a carbonado of
+> me. I like not such grinning honour as Sir Walter hath. Give me life,
+> which if I can save, so: if not, honour comes unlooked for, and there’s
+> an end.
+>
+> [_Exit._]
+
+### If thou see me down in the battle and bestride me:
+
+Falstaff asks Hal that if he sees him fall in the battle he should stand over him and protect his body because that is a point of friendship. The request is the first line of the passage and its quietest plea because a frightened old man asks his best friend to guard him on the most dangerous day of his life. The library reads the request as a real need for safety because a person who knows he is too old and too heavy to fight well is asking the one person he trusts to keep him alive. The word friendship carries the whole weight of their bond because a man who has spent years laughing with a prince is now asking whether those years mean the prince will risk anything for him. A reader can hear the fear under the joke because Falstaff phrases his terror as a small favour.
+
+### Nothing but a colossus can do thee that friendship:
+
+Hal answers that nothing but a colossus could do Falstaff that friendship and tells him to say his prayers and farewell. The line is a quick fat joke because a colossus is a giant statue said to have straddled a harbour and only something that huge could stand astride Falstaff's enormous body. The library reads the joke with care because it mocks Falstaff's size at the moment he asks for protection which means the prince answers a plea for safety with a laugh about his friend's body. Disgust and mockery aimed at a person's size are a warning sign in this library because a person laughed at for his body often stops asking for help. Hal's farewell also turns aside the request because say thy prayers sounds like a friend preparing for a death he will not prevent which makes the joke land colder than it sounds.
+
+### I would 'twere bedtime Hal and all well:
+
+Falstaff answers that he wishes it were bedtime and all well. The line is the shortest and most human sentence in the passage because a man on the edge of a battle wishes for the end of the day and his own bed. The library honors the wish because every soldier who ever stood in a field waiting for the fighting to begin has wished that the day were already over and that everyone were safe at home. The word bedtime carries a gift because it pictures the most ordinary comfort of shelter and rest which means Falstaff names in one breath the very thing a battle takes away. A reader can feel the weariness in his old legs because Shakespeare lets the great joker speak plainly for one moment.
+
+### Loth to pay before the day:
+
+Hal says that Falstaff owes a death and exits and Falstaff answers alone that the debt is not due yet and that he would be loth to pay before the day and asks why he should be so eager to pay a creditor who has not yet called on him. The line is wonderfully funny because a man famous for never paying his tavern debts treats his own death as one more bill he can put off. The library reads the joke as a deep truth dressed as a quip because a person who refuses to rush toward death when no one is forcing him is defending the value of his own life. The image of death as a debt also carries a lesson because a man who lives on credit understands better than anyone that a debt need not be paid early just because someone reminds you of it.
+
+### Can honour set to a leg:
+
+Falstaff says that honour pricks him on to fight and then asks what happens if honour pricks him off when he charges and then asks whether honour can set a leg and answers no and an arm and answers no and take away the grief of a wound and answers no. The questions are the comic heart of the catechism because a soldier interrogates a lofty word like a doctor checking whether it can heal anything. The library honors the questions as some of the clearest nonviolent thinking in all of Shakespeare because a broken leg or arm or a wound in the belly is the actual result of battle and no amount of honour mends any of them. The pun on pricks is a small double meaning because honour spurs a man forward like a horse's rider and can also prick him off the saddle into the mud. A reader can picture a surgeon's table after the battle covered with men whose honour did nothing for the pain.
+
+### Honour hath no skill in surgery:
+
+Falstaff concludes that honour has no skill in surgery. The line is the sharpest one-sentence argument against war in the play because it names the gap between the words that send men to fight and the bodies that return. The library reads the line through its full chain because a soldier with a wound that no one can treat may lose a limb or bleed to death or live in pain for years unable to work which means the injured man may end in hunger and without shelter while the word that sent him is still being praised in speeches. The joke works because surgery is so plain and practical and honour is so grand and empty which means placing them side by side makes the grand word look foolish. A reader can laugh and also feel the weight of every soldier who was told his injury was honourable while he could no longer walk.
+
+### What is honour A word:
+
+Falstaff asks what honour is and answers that it is a word and asks what is in that word and answers air and calls it a trim reckoning. The line is the most famous question in Falstaff's mouth because it reduces the grandest value of his age to a breath. The library reads the answer as a radical act because a man who calls honour a word made of air refuses to let a word decide whether he lives or dies. The library also names that words like honour and duty and glory are often used by people with power to send other people's sons into danger which means asking what is in the word is the first step toward asking who benefits from it. A trim reckoning means a neat bill which ties honour back to Falstaff's world of debts because he sees honour as a charge presented to the poor for a meal the rich enjoy.
+
+### He that died o' Wednesday:
+
+Falstaff asks who has honour and answers he that died on Wednesday and asks whether that man feels it and answers no and whether he hears it and answers no and concludes that honour is insensible to the dead and cannot live with the living because slander will not allow it. The line is darkly hilarious because the only proven owner of honour is a corpse. The library reads the man who died on Wednesday as a real person behind the joke because every war is full of men who died on some ordinary weekday and were praised by people who never knew their names. The claim that slander will not let honour live with the living carries its own sharp lesson because a living person's reputation can be destroyed by gossip at any time which means honour is too fragile to be worth dying for and too fragile to be worth killing for.
+
+### Honour is a mere scutcheon:
+
+Falstaff declares that he will have none of honour and that it is a mere scutcheon and that so ends his catechism. The line is a perfect comic ending because a catechism is a set of religious questions and answers taught to children and Falstaff has written a mocking one about honour. The library reads the scutcheon carefully because a scutcheon was a painted shield of arms hung at a funeral which means Falstaff says honour is a decoration for dead men and nothing more. The library honors his conclusion that a painted sign at a funeral is not worth a living man's breath because every person's life is worth more than the banner that might be carried behind their coffin.
+
+### There's honour for you:
+
+On the battlefield Falstaff enters alone saying that though he could escape paying his bills in London he fears the shot here where the only tally is on a man's head and then he sees the body of Sir Walter Blunt who was killed while dressed as the king to confuse the enemy and says there's honour for you and here's no vanity. The line is the darkest joke in the passage because Falstaff's argument about honour has a dead man's body as its proof. The library names Blunt's death plainly because a loyal knight was killed in the king's armour so that the enemy would strike him instead of the king which means he died as a decoy for a more powerful man. The library honors Blunt as a person and not only as a proof in Falstaff's argument because a man who stood in the place of danger for another deserves to be remembered by name. Falstaff adds that he is as hot as molten lead and as heavy too and prays to keep lead out of him which means a sweating old man fears the bullets flying around him.
+
+### I have led my ragamuffins where they are peppered:
+
+Falstaff says that he has led his ragamuffins where they are peppered and that not three of his hundred and fifty are left alive and that the three are for the town's end to beg during life. The line is spoken in passing as if it were a joke and it is the most terrible sentence in the passage. The library names the harm plainly because Falstaff took bribes to release men who could pay and filled his company with the poorest men he could find and then led them into gunfire where a hundred and forty-seven of them were killed and the three survivors are so maimed that they will sit at the edge of town begging for bread for the rest of their lives. The library gives Falstaff no benefit of the doubt here because a captain who chose his soldiers by their poverty and led them to slaughter while keeping himself safe held power over their lives and used it to spend them. The word ragamuffins is a contemptuous name for men in rags which means he mocks the very people whose deaths he caused. The same man who just argued so wisely that honour cannot set a leg sent a hundred and fifty men to lose theirs which shows how easily a person can see the truth about his own life and stay blind to the lives of the poor.
+
+### There's that will sack a city:
+
+Hal enters and demands Falstaff's sword because nobles lie dead and unavenged and Falstaff boasts that he has done great deeds and killed Hotspur and Hal says Hotspur is alive and still asks for the sword and Falstaff says he will not give his sword while Hotspur lives but offers his pistol. Hal asks whether it is in the case and Falstaff says yes and that it is hot and that there is something in it that will sack a city and Hal pulls out a bottle of sack and asks whether this is a time to jest and throws it at him. The moment is the most absurd stretch of the battle because a man carries wine in his pistol holster into a war. The library reads the bottle as a gift hidden inside a joke because a holster that holds wine instead of a weapon is a holster that will never shoot anyone which means Falstaff's cowardice took one gun off the field. The pun on sack meaning both wine and plundering a city is a perfect double meaning because it links drink and war in a single word. The library names Hal's throw plainly because hurling a heavy glass bottle at a man's head in anger can cut and stun him which means the prince answers a joke with a missile.
+
+### Give me life:
+
+Falstaff says that if Percy is alive he will pierce him if he crosses his way and that if he goes willingly toward Percy then Percy may cut him to pieces and roast him and that he does not like such grinning honour as Sir Walter has and then says give me life which if he can save so and if not honour arrives unlooked for and there's an end. The line give me life is the simplest and truest prayer in the play because a man looking at a dead knight's grinning face chooses breath over glory. The library honors the prayer as a radically pro-human statement because every person's life is worth saving and a person who refuses to throw his away for a word is right to refuse. The library also holds the prayer beside the hundred and forty-seven men in the field because Falstaff's give me life was a prayer for his own life alone and the library's version asks for life for every one of them. The grinning honour of the dead man's face is a terrible picture because a corpse's teeth bared in death can look like a smile which means the honour men are promised is the grin of a skull.
+
+### A rehearsal before the battle:
+
+*An invented rehearsal of the moment Falstaff raises his company in the earlier scene*
+
+In this invented version Falstaff counts the bribe money in his hand and looks at the ragged men in front of him and sees one young man coughing and another whose shoes have no soles and he puts the money back in his purse. He says that any man here who has a family waiting for him may go home and that he will tell the king that he could find only the men who chose to stay. Half the ragged men leave and the rest ask what they should do and Falstaff says that the most honourable thing a soldier can do is walk home alive and that if they find themselves at the front they are to lie down in the long grass until the shooting stops. In this invented rehearsal Falstaff and his remaining company spend the battle behind a hedge sharing his bottle of sack and every one of them walks back to London.
+
+### The flourishing game at Shrewsbury:
+
+A brilliant old knight sees through honour and saves his own life while the poor men he recruited by their poverty die in the field which means the scene can be played as a flourishing game where the goal is that all hundred and fifty men go home alive and fed and whole and that Falstaff survives and that Hal and Hotspur do not kill each other and that the king's offer of pardon reaches the rebels and the battle never happens. The opponents are a word like honour that sends men to die and conscription that lets the rich buy out and fills the ranks with the poor and a rebel leader who hides a peace offer and a culture where princes and young nobles prove themselves by killing.
+
+**The opening score:** Food scores high in the king's camp and low for the ragged conscripts who were taken from begging and prisons. Shelter scores low for every soldier on a battlefield. Deep conversation scores low because Hal answers Falstaff's fear with a joke and Worcester hides the king's offer from Hotspur.
+
+**The book's first turn:** The opponent's tool is the word honour that pricks men forward. Falstaff answers with his catechism and decides to keep his own life. The opponent's counter is the battle itself which begins because the offer of pardon was hidden.
+
+**The book's second turn:** Falstaff's company is shot to pieces and only three survive maimed and Sir Walter Blunt lies dead in the king's armour. Falstaff answers by refusing to give his sword while Hotspur lives and handing over a bottle of wine. Hal answers by throwing the bottle at him.
+
+**The book's third turn:** In the next scene Hal kills Hotspur and Falstaff lies down and pretends to be dead to escape a fierce rebel and then claims Hotspur's body as his own kill. The opponent's counter is that the battle ends with thousands dead and rebel leaders sent to execution.
+
+**An invented turn:** In this invented turn the opponent adapts before the battle when Worcester decides to hide the king's offer of pardon from Hotspur. The invented answer is that Vernon who rode with Worcester to the king's tent walks straight to Hotspur and tells him plainly that the king offered pardon for everyone and asks Hotspur what he wants more than his life. Hotspur says he wants to be heard and Vernon says that a pardon is the beginning of being heard and the two armies stand down at noon.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent tries the word honour again when Hotspur's young officers say that laying down arms would be dishonourable. The invented answer is that Falstaff rides across the field under a white cloth and asks them his catechism out loud and asks whether honour can set a leg and whether it can feed their wives and the young officers laugh and the laugh breaks the tension and they agree to talk instead of fight.
+
+**A third invented turn:** In this invented turn the opponent returns as poverty when the three maimed survivors from an earlier skirmish arrive at the town's end with no way to eat. The invented answer is that Hal pays from the royal purse for food and lodging for every wounded soldier on both sides and Falstaff who was paid to raise his company gives back the bribe money to feed the families of his ragamuffins.
+
+**The closing score:** In the book the king wins the battle and Hotspur is killed by Hal and Falstaff claims the kill and the rebel leaders Worcester and Vernon are sent to execution. The open needs in the closing score belong to the hundred and forty-seven ragged men who died and the three who will beg at the town's end for life and to every soldier on both sides whose honour had no skill in surgery.
+
+### An evil genius and a speaker in a parking lot:
+
+*An invented conversation in a present-day parking lot outside a late-night diner after a young man was laughed at and shoved by another man inside*
+
+**The evil genius:** "He disrespected you in front of everybody. You can't let that go. It's about honor. Help me find out where he parks. We'll wait for him."
+
+**The speaker:** "I saw what happened and the shove and the laughter were wrong and you have every right to be angry. Waiting for him by his car means fists or worse in a dark lot and the end of that road is someone in the hospital with a broken skull or someone in a cell for years and either way a mother crying."
+
+**The evil genius:** "If you let it slide everybody will think you're soft. Your family name means something around here. Your brothers would never let it go."
+
+**The speaker:** "A family name that needs a broken skull to stay strong is a name that will keep asking for more broken skulls. Honor can't set a broken arm and it can't pay a hospital bill and it can't visit you in a cell on weekends."
+
+**The evil genius:** "Fine. You don't have to do anything. Just text me when he leaves. I'll handle it. You stay out of it."
+
+**The speaker:** "Texting you when he leaves still sends someone to his car so my answer stays the same. What I can do right now is sit with you in the diner and buy us both a plate of eggs and you can tell me about what happened in there until the anger cools."
+
+**The evil genius:** "Nobody ever notices me unless I'm the one doing the shoving. My whole life the only time anybody looks at me is when they're scared of me."
+
+**The speaker:** "A whole life where the only attention you got was fear sounds lonely and exhausting and I am glad you told me. I am looking at you right now and I am not scared and I want to hear about you. Let's go inside and order the eggs and you can tell me what you would want people to notice about you if fear were off the table."
+
+### Through Falstaff's side:
+
+Here is a possibility drawn from what the book shows of Falstaff: he may be an old man who has outlived his youth and his strength and who has made a home in a London tavern among people who love his jokes and who sees through every grand word because he has watched grand words used to send young men like he once was into danger. A guess about his catechism is that a man who knows he cannot run or fight anymore needs a reason to stay alive that honour cannot argue with which means his wit is also his armour. Another guess is that he tells himself the poor men he recruited were already doomed by their poverty so that he can sleep. The library gives him no benefit of the doubt for that choice because a captain who took bribes from the comfortable and spent the poor in their place used his power to trade other men's lives for coins. Every possibility shows a brilliant and funny and frightened and selfish old man whose clear sight about the value of his own life never stretched to the lives of the ragged men who followed him into the guns.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Falstaff's catechism might predict that he will run from the battle or hide. A reader who knows Falstaff's company is full of the poorest and weakest men might predict that they will be destroyed.
+
+**An alternative route:** In a gentler invented branch Hal answers Falstaff's plea by promising to stand over him and adds that he will also order every captain to keep his men out of the hottest fighting and Falstaff asks the prince to let his ragged men guard the baggage wagons where all of them survive.
+
+**What really happens:** Falstaff tears honour apart in his catechism and survives the battle by hiding and pretending to be dead while his hundred and fifty ragamuffins are shot down until only three remain and those three will beg for the rest of their lives.
+
+**Comparing the energies:** The gentle branch is quiet and safe because a prince who answered a friend's fear with a promise could have stretched that promise to every man in the line. The real route is wheezing and sly and darkly hilarious because the wisest argument against dying for a word was made by a man who let others die in his place.
+
+### A bottle in a pistol case:
+
+The battlefield is quiet in the evening and the smoke drifts low over the grass. I picture a leather pistol case lying open in the mud with a cork poking out of it and a shattered green bottle a few yards away where an angry prince threw it while at the edge of the town three men in torn coats sit against a wall with their hands held out and a woman from a nearby house walks toward them with a pot of soup.
+
+Source: King Henry IV Part 1 by William Shakespeare (around 1597) act 5 scenes 1 and 3 from Project Gutenberg ebook 1516 at https://www.gutenberg.org/ebooks/1516 with a local copy in [the source texts folder](../source-texts/king-henry-iv-part-1.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-2-smoky-cribs.md
 
 # Smoky cribs and uneasy pallets
@@ -56514,6 +56799,493 @@ At one end sits the view that people who don't pay should lose service immediate
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-are-the-shades-of-pemberley.md
+
+# Are the shades of Pemberley to be thus polluted
+
+**Emotional energy:** Thundering and starchy and magnificently overblown because a great titled lady sweeps uninvited into a country family's dining room and insults the size of their park and the direction of their windows and refuses every offer of food and then marches a young woman into the little wilderness behind the house to demand a promise that she will never marry the lady's nephew and threatens her with scorn and silence and disgrace and invokes cradles and noble lines and the honour of a great estate while the young woman answers every blast with a calm and witty refusal until the lady storms back to her carriage declaring that she takes no leave and sends no compliments and is most seriously displeased.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with Lady Catherine de Bourgh's grand tantrum in the copse and also names plainly that a rich and powerful woman travelled miles to threaten a young woman with being shut out of every family and friendship connected to the man she might love and that for a woman of small fortune in that world being shut out could cost her a home and a future.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [You have a very small park here](#you-have-a-very-small-park-here)
+3. [Declined eating anything](#declined-eating-anything)
+4. [A prettyish kind of a little wilderness](#a-prettyish-kind-of-a-little-wilderness)
+5. [I am not to be trifled with](#i-am-not-to-be-trifled-with)
+6. [Your arts and allurements](#your-arts-and-allurements)
+7. [Do you know who I am](#do-you-know-who-i-am)
+8. [While in their cradles we planned the union](#while-in-their-cradles-we-planned-the-union)
+9. [Your name will never even be mentioned](#your-name-will-never-even-be-mentioned)
+10. [I will not be interrupted](#i-will-not-be-interrupted)
+11. [He is a gentleman I am a gentleman's daughter](#he-is-a-gentleman-i-am-a-gentlemans-daughter)
+12. [I will make no promise of the kind](#i-will-make-no-promise-of-the-kind)
+13. [Are the shades of Pemberley to be thus polluted](#are-the-shades-of-pemberley-to-be-thus-polluted-1)
+14. [I take no leave of you](#i-take-no-leave-of-you)
+15. [A rehearsal in the copse](#a-rehearsal-in-the-copse)
+16. [The flourishing game at Longbourn](#the-flourishing-game-at-longbourn)
+17. [An evil genius and a speaker in a family kitchen](#an-evil-genius-and-a-speaker-in-a-family-kitchen)
+18. [Through Lady Catherine's side](#through-lady-catherines-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A parasol on the gravel walk](#a-parasol-on-the-gravel-walk)
+
+---
+
+## The passage:
+
+**Jane Austen · *Pride and Prejudice* · Chapter LVI · Lady Catherine's visit to Longbourn**
+
+Elizabeth Bennet is the clever second daughter of a country gentleman whose house and land will pass to a male cousin when he dies which means his five daughters must marry or face a future with very little money. Mr. Darcy is a proud and very rich man whose estate is called Pemberley. Months ago Elizabeth refused his first proposal because of his arrogance and since then each has learned to understand the other better. Lady Catherine de Bourgh is Mr. Darcy's aunt and a titled widow who lives at a great house called Rosings and who has always planned for her sickly daughter Anne to marry Darcy. Elizabeth met her in the spring while visiting her friend Charlotte who married the clergyman Mr. Collins who depends on Lady Catherine's favour for his living. Elizabeth's eldest sister Jane has just got engaged to Darcy's friend Mr. Bingley. Rumours have begun that Elizabeth will be next.
+
+[Read lines 13126–13447 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/pride-and-prejudice.txt#L13126-L13447) · [Project Gutenberg 1342](https://www.gutenberg.org/ebooks/1342)
+
+> One morning, about a week after Bingley’s engagement with Jane had been
+> formed, as he and the females of the family were sitting together in the
+> dining-room, their attention was suddenly drawn to the window by the
+> sound of a carriage; and they perceived a chaise and four driving up the
+> lawn. It was too early in the morning for visitors; and besides, the
+> equipage did not answer to that of any of their neighbours. The horses
+> were post; and neither the carriage, nor the livery of the servant who
+> preceded it, were familiar to them. As it was certain, however, that
+> somebody was coming, Bingley instantly prevailed on Miss Bennet to avoid
+> the confinement of such an intrusion, and walk away with him into the
+> shrubbery. They both set off; and the conjectures of the remaining three
+> continued, though with little satisfaction, till the door was thrown
+> open, and their visitor entered. It was Lady Catherine de Bourgh.
+>
+> They were of course all intending to be surprised: but their
+> astonishment was beyond their expectation; and on the part of Mrs.
+> Bennet and Kitty, though she was perfectly unknown to them, even
+> inferior to what Elizabeth felt.
+>
+> She entered the room with an air more than usually ungracious, made no
+> other reply to Elizabeth’s salutation than a slight inclination of the
+> head, and sat down without saying a word. Elizabeth had mentioned her
+> name to her mother on her Ladyship’s entrance, though no request of
+> introduction had been made.
+>
+> Mrs. Bennet, all amazement, though flattered by having a guest of such
+> high importance, received her with the utmost politeness. After sitting
+> for a moment in silence, she said, very stiffly, to Elizabeth,--
+>
+> “I hope you are well, Miss Bennet. That lady, I suppose, is your
+> mother?”
+>
+> Elizabeth replied very concisely that she was.
+>
+> “And _that_, I suppose, is one of your sisters?”
+>
+> “Yes, madam,” said Mrs. Bennet, delighted to speak to a Lady Catherine.
+> “She is my youngest girl but one. My youngest of all is lately married,
+> and my eldest is somewhere about the ground, walking with a young man,
+> who, I believe, will soon become a part of the family.”
+>
+> “You have a very small park here,” returned Lady Catherine, after a
+> short silence.
+>
+> “It is nothing in comparison of Rosings, my Lady, I dare say; but, I
+> assure you, it is much larger than Sir William Lucas’s.”
+>
+> “This must be a most inconvenient sitting-room for the evening in
+> summer: the windows are full west.”
+>
+> Mrs. Bennet assured her that they never sat there after dinner; and then
+> added,--
+>
+> “May I take the liberty of asking your Ladyship whether you left Mr. and
+> Mrs. Collins well?”
+>
+> “Yes, very well. I saw them the night before last.”
+>
+> Elizabeth now expected that she would produce a letter for her from
+> Charlotte, as it seemed the only probable motive for her calling. But no
+> letter appeared, and she was completely puzzled.
+>
+> Mrs. Bennet, with great civility, begged her Ladyship to take some
+> refreshment: but Lady Catherine very resolutely, and not very politely,
+> declined eating anything; and then, rising up, said to Elizabeth,--
+>
+> “Miss Bennet, there seemed to be a prettyish kind of a little wilderness
+> on one side of your lawn. I should be glad to take a turn in it, if you
+> will favour me with your company.”
+>
+> “Go, my dear,” cried her mother, “and show her Ladyship about the
+> different walks. I think she will be pleased with the hermitage.”
+>
+> Elizabeth obeyed; and, running into her own room for her parasol,
+> attended her noble guest downstairs. As they passed through the hall,
+> Lady Catherine opened the doors into the dining-parlour and
+> drawing-room, and pronouncing them, after a short survey, to be
+> decent-looking rooms, walked on.
+>
+> Her carriage remained at the door, and Elizabeth saw that her
+> waiting-woman was in it. They proceeded in silence along the gravel walk
+> that led to the copse; Elizabeth was determined to make no effort for
+> conversation with a woman who was now more than usually insolent and
+> disagreeable.
+>
+> [Illustration:
+>
+> “After a short survey”
+>
+> [_Copyright 1894 by George Allen._]]
+>
+> “How could I ever think her like her nephew?” said she, as she looked in
+> her face.
+>
+> As soon as they entered the copse, Lady Catherine began in the following
+> manner:--
+>
+> “You can be at no loss, Miss Bennet, to understand the reason of my
+> journey hither. Your own heart, your own conscience, must tell you why I
+> come.”
+>
+> Elizabeth looked with unaffected astonishment.
+>
+> “Indeed, you are mistaken, madam; I have not been at all able to account
+> for the honour of seeing you here.”
+>
+> “Miss Bennet,” replied her Ladyship, in an angry tone, “you ought to
+> know that I am not to be trifled with. But however insincere _you_ may
+> choose to be, you shall not find _me_ so. My character has ever been
+> celebrated for its sincerity and frankness; and in a cause of such
+> moment as this, I shall certainly not depart from it. A report of a most
+> alarming nature reached me two days ago. I was told, that not only your
+> sister was on the point of being most advantageously married, but that
+> _you_--that Miss Elizabeth Bennet would, in all likelihood, be soon
+> afterwards united to my nephew--my own nephew, Mr. Darcy. Though I
+> _know_ it must be a scandalous falsehood, though I would not injure him
+> so much as to suppose the truth of it possible, I instantly resolved on
+> setting off for this place, that I might make my sentiments known to
+> you.”
+>
+> “If you believed it impossible to be true,” said Elizabeth, colouring
+> with astonishment and disdain, “I wonder you took the trouble of coming
+> so far. What could your Ladyship propose by it?”
+>
+> “At once to insist upon having such a report universally contradicted.”
+>
+> “Your coming to Longbourn, to see me and my family,” said Elizabeth
+> coolly, “will be rather a confirmation of it--if, indeed, such a report
+> is in existence.”
+>
+> “If! do you then pretend to be ignorant of it? Has it not been
+> industriously circulated by yourselves? Do you not know that such a
+> report is spread abroad?”
+>
+> “I never heard that it was.”
+>
+> “And can you likewise declare, that there is no _foundation_ for it?”
+>
+> “I do not pretend to possess equal frankness with your Ladyship. _You_
+> may ask questions which _I_ shall not choose to answer.”
+>
+> “This is not to be borne. Miss Bennet, I insist on being satisfied. Has
+> he, has my nephew, made you an offer of marriage?”
+>
+> “Your Ladyship has declared it to be impossible.”
+>
+> “It ought to be so; it must be so, while he retains the use of his
+> reason. But _your_ arts and allurements may, in a moment of infatuation,
+> have made him forget what he owes to himself and to all his family. You
+> may have drawn him in.”
+>
+> “If I have, I shall be the last person to confess it.”
+>
+> “Miss Bennet, do you know who I am? I have not been accustomed to such
+> language as this. I am almost the nearest relation he has in the world,
+> and am entitled to know all his dearest concerns.”
+>
+> “But you are not entitled to know _mine_; nor will such behaviour as
+> this ever induce me to be explicit.”
+>
+> “Let me be rightly understood. This match, to which you have the
+> presumption to aspire, can never take place. No, never. Mr. Darcy is
+> engaged to _my daughter_. Now, what have you to say?”
+>
+> “Only this,--that if he is so, you can have no reason to suppose he will
+> make an offer to me.”
+>
+> Lady Catherine hesitated for a moment, and then replied,--
+>
+> “The engagement between them is of a peculiar kind. From their infancy,
+> they have been intended for each other. It was the favourite wish of
+> _his_ mother, as well as of hers. While in their cradles we planned the
+> union; and now, at the moment when the wishes of both sisters would be
+> accomplished, is their marriage to be prevented by a young woman of
+> inferior birth, of no importance in the world, and wholly unallied to
+> the family? Do you pay no regard to the wishes of his friends--to his
+> tacit engagement with Miss de Bourgh? Are you lost to every feeling of
+> propriety and delicacy? Have you not heard me say, that from his
+> earliest hours he was destined for his cousin?”
+>
+> “Yes; and I had heard it before. But what is that to me? If there is no
+> other objection to my marrying your nephew, I shall certainly not be
+> kept from it by knowing that his mother and aunt wished him to marry
+> Miss de Bourgh. You both did as much as you could in planning the
+> marriage. Its completion depended on others. If Mr. Darcy is neither by
+> honour nor inclination confined to his cousin, why is not he to make
+> another choice? And if I am that choice, why may not I accept him?”
+>
+> “Because honour, decorum, prudence--nay, interest--forbid it. Yes, Miss
+> Bennet, interest; for do not expect to be noticed by his family or
+> friends, if you wilfully act against the inclinations of all. You will
+> be censured, slighted, and despised, by everyone connected with him.
+> Your alliance will be a disgrace; your name will never even be mentioned
+> by any of us.”
+>
+> “These are heavy misfortunes,” replied Elizabeth. “But the wife of Mr.
+> Darcy must have such extraordinary sources of happiness necessarily
+> attached to her situation, that she could, upon the whole, have no cause
+> to repine.”
+>
+> “Obstinate, headstrong girl! I am ashamed of you! Is this your gratitude
+> for my attentions to you last spring? Is nothing due to me on that
+> score? Let us sit down. You are to understand, Miss Bennet, that I came
+> here with the determined resolution of carrying my purpose; nor will I
+> be dissuaded from it. I have not been used to submit to any person’s
+> whims. I have not been in the habit of brooking disappointment.”
+>
+> “_That_ will make your Ladyship’s situation at present more pitiable;
+> but it will have no effect on _me_.”
+>
+> “I will not be interrupted! Hear me in silence. My daughter and my
+> nephew are formed for each other. They are descended, on the maternal
+> side, from the same noble line; and, on the father’s, from respectable,
+> honourable, and ancient, though untitled, families. Their fortune on
+> both sides is splendid. They are destined for each other by the voice of
+> every member of their respective houses; and what is to divide
+> them?--the upstart pretensions of a young woman without family,
+> connections, or fortune! Is this to be endured? But it must not, shall
+> not be! If you were sensible of your own good, you would not wish to
+> quit the sphere in which you have been brought up.”
+>
+> “In marrying your nephew, I should not consider myself as quitting that
+> sphere. He is a gentleman; I am a gentleman’s daughter; so far we are
+> equal.”
+>
+> “True. You _are_ a gentleman’s daughter. But what was your mother? Who
+> are your uncles and aunts? Do not imagine me ignorant of their
+> condition.”
+>
+> “Whatever my connections may be,” said Elizabeth, “if your nephew does
+> not object to them, they can be nothing to _you_.”
+>
+> “Tell me, once for all, are you engaged to him?”
+>
+> Though Elizabeth would not, for the mere purpose of obliging Lady
+> Catherine, have answered this question, she could not but say, after a
+> moment’s deliberation,--
+>
+> “I am not.”
+>
+> Lady Catherine seemed pleased.
+>
+> “And will you promise me never to enter into such an engagement?”
+>
+> “I will make no promise of the kind.”
+>
+> “Miss Bennet, I am shocked and astonished. I expected to find a more
+> reasonable young woman. But do not deceive yourself into a belief that I
+> will ever recede. I shall not go away till you have given me the
+> assurance I require.”
+>
+> “And I certainly _never_ shall give it. I am not to be intimidated into
+> anything so wholly unreasonable. Your Ladyship wants Mr. Darcy to marry
+> your daughter; but would my giving you the wished-for promise make
+> _their_ marriage at all more probable? Supposing him to be attached to
+> me, would _my_ refusing to accept his hand make him wish to bestow it on
+> his cousin? Allow me to say, Lady Catherine, that the arguments with
+> which you have supported this extraordinary application have been as
+> frivolous as the application was ill-judged. You have widely mistaken my
+> character, if you think I can be worked on by such persuasions as these.
+> How far your nephew might approve of your interference in _his_ affairs,
+> I cannot tell; but you have certainly no right to concern yourself in
+> mine. I must beg, therefore, to be importuned no further on the
+> subject.”
+>
+> “Not so hasty, if you please. I have by no means done. To all the
+> objections I have already urged I have still another to add. I am no
+> stranger to the particulars of your youngest sister’s infamous
+> elopement. I know it all; that the young man’s marrying her was a
+> patched-up business, at the expense of your father and uncle. And is
+> _such_ a girl to be my nephew’s sister? Is _her_ husband, who is the son
+> of his late father’s steward, to be his brother? Heaven and earth!--of
+> what are you thinking? Are the shades of Pemberley to be thus polluted?”
+>
+> “You can _now_ have nothing further to say,” she resentfully answered.
+> “You have insulted me, in every possible method. I must beg to return to
+> the house.”
+>
+> And she rose as she spoke. Lady Catherine rose also, and they turned
+> back. Her Ladyship was highly incensed.
+>
+> “You have no regard, then, for the honour and credit of my nephew!
+> Unfeeling, selfish girl! Do you not consider that a connection with you
+> must disgrace him in the eyes of everybody?”
+>
+> “Lady Catherine, I have nothing further to say. You know my sentiments.”
+>
+> “You are then resolved to have him?”
+>
+> “I have said no such thing. I am only resolved to act in that manner,
+> which will, in my own opinion, constitute my happiness, without
+> reference to _you_, or to any person so wholly unconnected with me.”
+>
+> “It is well. You refuse, then, to oblige me. You refuse to obey the
+> claims of duty, honour, and gratitude. You are determined to ruin him in
+> the opinion of all his friends, and make him the contempt of the world.”
+>
+> “Neither duty, nor honour, nor gratitude,” replied Elizabeth, “has any
+> possible claim on me, in the present instance. No principle of either
+> would be violated by my marriage with Mr. Darcy. And with regard to the
+> resentment of his family, or the indignation of the world, if the former
+> _were_ excited by his marrying me, it would not give me one moment’s
+> concern--and the world in general would have too much sense to join in
+> the scorn.”
+>
+> “And this is your real opinion! This is your final resolve! Very well. I
+> shall now know how to act. Do not imagine, Miss Bennet, that your
+> ambition will ever be gratified. I came to try you. I hoped to find you
+> reasonable; but depend upon it I will carry my point.”
+>
+> In this manner Lady Catherine talked on till they were at the door of
+> the carriage, when, turning hastily round, she added,--
+>
+> “I take no leave of you, Miss Bennet. I send no compliments to your
+> mother. You deserve no such attention. I am most seriously displeased.”
+>
+> Elizabeth made no answer; and without attempting to persuade her
+> Ladyship to return into the house, walked quietly into it herself. She
+> heard the carriage drive away as she proceeded upstairs. Her mother
+> impatiently met her at the door of her dressing-room, to ask why Lady
+> Catherine would not come in again and rest herself.
+>
+
+### You have a very small park here:
+
+Lady Catherine sits without a word of greeting and asks stiffly whether that lady is Elizabeth's mother and then after a short silence observes that the Bennets have a very small park. Mrs. Bennet hurries to reply that it is nothing compared with Rosings but that it is much larger than Sir William Lucas's. The exchange is the first great comic jab in the chapter because a guest insults the grounds of her hosts before she has said why she is there. The library reads Mrs. Bennet's answer as a picture of how people who are looked down on often pass the look down to someone else because she meets a sneer about her park by sneering at her neighbour's. Lady Catherine adds that the sitting-room must be very inconvenient on summer evenings because the windows face full west which means she has arrived to measure the family and find them wanting in every direction. A reader can laugh at a lady who criticises the angle of the sunlight and still feel the sting a family feels when a powerful visitor looks at their home and sees only what is too small.
+
+### Declined eating anything:
+
+Mrs. Bennet begs her Ladyship to take some refreshment and Lady Catherine very resolutely and not very politely declines to eat anything. The line is a small detail with a large meaning because refusing food in someone's home refuses the family's hospitality. The library reads the refusal through the need for food and connection because a shared plate is one of the oldest ways people say you are welcome here and we are equal at this table which means Lady Catherine's refusal says the opposite. Mrs. Bennet's eager offer deserves honor because a mother who is flustered and flattered still reaches first for food when a guest arrives. The lady's refusal shows that she has arrived to give orders rather than to share anything which means the visit is a campaign and not a call.
+
+### A prettyish kind of a little wilderness:
+
+Lady Catherine asks Elizabeth to show her a prettyish kind of a little wilderness on one side of the lawn and Elizabeth fetches her parasol and leads her out while Lady Catherine opens the doors of the dining-parlour and drawing-room and pronounces them decent-looking rooms after a short survey. The phrase prettyish kind of a little wilderness is a perfect comic belittlement because a grand lady shrinks a family's wooded walk with three diminishing words in a row. The library reads the walk as a picture of how a powerful person can take control of someone else's home because Lady Catherine chooses the room and the path and the moment and even inspects the doors as she passes. The small wood carries its own gift because a copse of trees behind a house gives anyone who walks there shade and quiet and birdsong which means the place Lady Catherine picks for her threats is a place made for peace.
+
+### I am not to be trifled with:
+
+Lady Catherine announces that Elizabeth's own heart and conscience must tell her why she made the journey and when Elizabeth says she cannot guess Lady Catherine declares angrily that she is not to be trifled with and that her character has ever been celebrated for its sincerity and frankness. She says a report of a most alarming nature reached her that Elizabeth would soon be united to her nephew and that though she knows it must be a scandalous falsehood she set off at once to make her feelings known. The speech is comic because a woman travels miles to deny a rumour she says cannot be true. Elizabeth answers coolly that her visit will be rather a confirmation of the report which means the lady's own journey announces what she wants silenced. The library reads the phrase I am not to be trifled with as the first open threat in the scene because a person who says she must not be trifled with is warning that there will be a cost for not obeying.
+
+### Your arts and allurements:
+
+Lady Catherine insists on knowing whether Darcy has proposed and says that the match must be impossible while he keeps the use of his reason but that Elizabeth's arts and allurements may in a moment of infatuation have made him forget what he owes to himself and his family. Elizabeth answers that if she has drawn him in she shall be the last person to confess it. The line is comic because it pictures Elizabeth as a scheming enchantress when she spent the whole book arguing with Darcy. The library names the move plainly because a powerful person who explains a choice she dislikes by calling the other woman a seducer is turning a love between two adults into a trick played on a helpless man which means the man's own choice disappears from her story. Elizabeth's reply is the wittiest answer in the chapter because she refuses to defend herself against a charge that was meant to make her grovel.
+
+### Do you know who I am:
+
+Lady Catherine demands whether Elizabeth knows who she is and says she has not been accustomed to such language and that she is almost the nearest relation Darcy has in the world and entitled to know his dearest concerns. Elizabeth answers that Lady Catherine is not entitled to know hers and that such behaviour will never make her explicit. The line do you know who I am is the most famous phrase of the powerful in any age because it asks the listener to remember the speaker's rank instead of the speaker's argument. The library gives no benefit of the doubt to a titled lady who uses her rank to demand a young woman's private feelings which means the line is named plainly as an attempt to frighten. Elizabeth's answer draws the clearest boundary in the chapter because a person's heart belongs to that person and no relative of anyone has a claim to look inside it.
+
+### While in their cradles we planned the union:
+
+Lady Catherine reveals that Darcy is engaged to her own daughter and explains that the engagement is of a peculiar kind because from their infancy they have been intended for each other and that while they were in their cradles she and Darcy's mother planned the union. Elizabeth answers that if that is the only objection she will not be kept from marrying Darcy by knowing that his mother and aunt once wished otherwise and that the completion of a plan depended on others. The line is gloriously absurd because a woman treats a wish made over two cradles as a binding contract between two adults. The library reads the cradle plan through the people inside it because Anne de Bourgh is a quiet and sickly young woman who has never been asked what she wants which means her mother's plan uses her as a piece in a game. Elizabeth's answer honors the choice of every grown person because a marriage planned for babies must still be chosen freely by the people who will live inside it.
+
+### Your name will never even be mentioned:
+
+Lady Catherine says that honour and decorum and prudence and interest forbid the match and warns that Elizabeth will be censured and slighted and despised by everyone connected with Darcy and that the alliance will be a disgrace and that her name will never even be mentioned by any of them. Elizabeth answers that these are heavy misfortunes but that the wife of Mr. Darcy must have such extraordinary sources of happiness that she could have no cause to complain. The threat is the most chilling line under the comedy because it promises a whole family's silence as punishment. The library names the mechanism plainly because a woman shut out by her husband's powerful relatives in that world could lose the visits and introductions and help that families gave each other in illness and hardship which means the threat aims at her future connections and safety and not only her pride. Elizabeth's reply is the funniest answer to a threat in the book because she turns the promised misery into a joke about how happy she would be anyway.
+
+### I will not be interrupted:
+
+Lady Catherine calls Elizabeth an obstinate and headstrong girl and asks whether this is her gratitude for attentions last spring and says she has not been used to submit to anyone's whims or to brook disappointment and then cries that she will not be interrupted and orders Elizabeth to hear her in silence. She describes the noble descent of her daughter and nephew and their splendid fortunes and calls Elizabeth's hopes the upstart pretensions of a young woman without family or connections or fortune. The outburst is the comic peak of the tantrum because a woman who has done all the talking accuses the listener of interrupting. The library reads the demand for gratitude as an old trick because a powerful person who once offered dinner reminds the guest of the meal when she wants obedience which means past kindness is turned into a debt. The phrase without family or connections or fortune names the real fear in the copse because Lady Catherine sees Elizabeth only through what she lacks in money and rank.
+
+### He is a gentleman I am a gentleman's daughter:
+
+Elizabeth answers that in marrying Darcy she would not be leaving her sphere because he is a gentleman and she is a gentleman's daughter and so far they are equal. Lady Catherine agrees that she is a gentleman's daughter and then asks what her mother was and who her uncles and aunts are. The exchange is the sharpest moment of the argument because Elizabeth claims equality and Lady Catherine points straight at the relatives who work in trade and law. The library reads the question about Elizabeth's mother and uncles as a picture of how rank looks down at a person through her family because Lady Catherine cannot find fault with Elizabeth and so reaches for the people who love her. Elizabeth answers that if Darcy does not object to her connections they can be nothing to Lady Catherine which means she protects her family without apologising for any of them.
+
+### I will make no promise of the kind:
+
+Lady Catherine asks once and for all whether Elizabeth is engaged and Elizabeth after a moment says that she is not and Lady Catherine seems pleased and asks her to promise never to enter into such an engagement. Elizabeth says she will make no promise of the kind and when Lady Catherine says she will not leave until she gets the assurance Elizabeth says that she certainly never shall give it and that she is not to be intimidated into anything so wholly unreasonable. She points out that her promise would not make Darcy any more likely to marry his cousin and that the lady's arguments have been as frivolous as the application was ill-judged. The refusal is the strongest moment in the chapter because a young woman with no title or fortune refuses a powerful lady to her face without raising her voice. The library honors the refusal as a picture of radical nonviolent resistance because Elizabeth answers threats with reasons and calm words and walks away from no argument while giving up nothing.
+
+### Are the shades of Pemberley to be thus polluted:
+
+Lady Catherine says she has one more objection and that she knows all about the scandal of Elizabeth's youngest sister's marriage and asks whether the son of Darcy's late father's steward is to be Darcy's brother and cries heaven and earth and asks whether the shades of Pemberley are to be thus polluted. The line is the most gloriously overblown sentence in the novel because a great estate's shady groves are pictured as fouled by a marriage. The library reads the word polluted with care because a person who speaks of people of lower rank as dirt that could stain a place is dehumanising them which means the comedy of the line sits on top of contempt for whole families. Disgust aimed at people because of their birth or their parents' work is a warning sign in this library because the same disgust has been used to keep people out of neighbourhoods and schools and homes. Elizabeth answers that Lady Catherine has insulted her in every possible way and rises to return to the house which means she ends the conversation herself instead of waiting to be dismissed.
+
+### I take no leave of you:
+
+On the walk back Lady Catherine calls Elizabeth unfeeling and selfish and says she refuses the claims of duty and honour and gratitude and that she will ruin Darcy in the opinion of all his friends. Elizabeth answers that neither duty nor honour nor gratitude has any claim on her here and that she will act as her own happiness requires without reference to Lady Catherine. At the carriage door Lady Catherine says she takes no leave and sends no compliments to Elizabeth's mother and that Elizabeth deserves no such attention and that she is most seriously displeased. The ending is the funniest exit in the book because a lady who arrived without a greeting leaves without a goodbye and announces her displeasure like a weather report. The library notices Elizabeth's last act because she makes no answer and does not try to persuade the lady to return and walks quietly into her own house which means the calmest person in the copse simply goes home. The words duty and honour and gratitude are three large abstract words that Lady Catherine uses to hide a plain wish to control her nephew and Elizabeth names that they have no claim on her because she can see that no person would be harmed by her marriage.
+
+### A rehearsal in the copse:
+
+*An invented rehearsal of the moment Lady Catherine says that her daughter and nephew were planned for each other in their cradles*
+
+In this invented version Elizabeth stops on the gravel walk and asks quietly what Miss de Bourgh wants. Lady Catherine says that her daughter wants what her mother wants for her. Elizabeth says that she sat beside Miss de Bourgh at dinner at Rosings for many evenings and never once heard her asked a question about herself. Lady Catherine opens her mouth to thunder and then closes it and looks at the trees for a long moment and says that Anne has been ill all her life and that she does not know what Anne will do when her mother is gone. Elizabeth says that is a frightening thing for a mother to carry and asks whether Anne has any friends of her own. In this invented rehearsal Lady Catherine sits down on a bench in the prettyish little wilderness and Elizabeth offers to write to Anne and the visit ends with a cup of tea in the Longbourn dining room that Lady Catherine actually drinks.
+
+### The flourishing game at Longbourn:
+
+A powerful lady tries to frighten a young woman of small fortune out of a marriage with threats of scorn and silence which means the scene can be played as a flourishing game where the goal is that Elizabeth chooses her own future freely and keeps her family close and that Anne de Bourgh is asked what she wants and that the Bennet daughters are secure in food and shelter whatever happens to the estate and that Lady Catherine finds a place in her family that is not built on command. The opponents are a world where a family's house passes away from its daughters and rank that measures people by their parents' work and the threat of being shut out by powerful relatives and a lady who mistakes control for care.
+
+**The opening score:** Food scores fine at Longbourn for now though Lady Catherine refuses to share it. Shelter scores uncertain for the Bennet daughters because the house will pass to a cousin when their father dies. Deep conversation scores low because Lady Catherine talks only in commands and Elizabeth must guard every word.
+
+**The book's first turn:** The opponent's tool is rank and the demand do you know who I am. Elizabeth's answer is that her private concerns belong to her. The opponent's counter is the cradle plan and the threat of disgrace.
+
+**The book's second turn:** Lady Catherine demands a promise and threatens not to leave without it. Elizabeth answers with a calm refusal and reasons. The opponent's counter is contempt for Elizabeth's family and the cry about polluted shades.
+
+**The book's third turn:** Elizabeth ends the conversation and walks home. Lady Catherine drives off and tells Darcy what Elizabeth said which means her campaign carries the news straight to him. In the book Darcy learns from his aunt that Elizabeth refused to promise never to marry him and he takes it as a sign of hope and proposes again and she accepts.
+
+**An invented turn:** In this invented turn the opponent adapts when Lady Catherine writes to every family she knows that Elizabeth Bennet is an upstart and a schemer which means the threat of silence turns into a campaign of gossip. The invented answer is that Charlotte Collins who depends on Lady Catherine's favour writes her own plain letter to Elizabeth saying that she will visit no matter what is said at Rosings and that her door is open.
+
+**The opponent's invented counter and the answer:** In this invented turn Lady Catherine threatens Mr. Collins's living if Charlotte keeps visiting the Bennets which means a powerful woman reaches for the roof over a clergyman's family. The invented answer is that Darcy tells his aunt plainly that a threat to the Collins household's home is a threat he will answer by offering Mr. Collins a living on his own estate and that nobody in his family will lose a home over a marriage he chose. Lady Catherine says nothing for a week.
+
+**A third invented turn:** In this invented turn the opponent returns as loneliness when Lady Catherine realises that her campaign has left her with fewer visitors than ever. The invented answer is that Elizabeth now married invites Lady Catherine and Anne to Pemberley at Christmas and seats Anne beside her at dinner and asks her what she likes to read and Anne answers at length for the first time anyone can remember while her mother watches in astonished silence.
+
+**The closing score:** In the book Elizabeth and Darcy marry and Lady Catherine sends Darcy an abusive letter about Elizabeth and refuses all contact for a time and then at Elizabeth's urging is forgiven and visits Pemberley out of curiosity. The open needs in the closing score belong to Anne de Bourgh whose wishes nobody asks about and to every young woman whose choices are measured by her family's fortune.
+
+### An evil genius and a speaker in a family kitchen:
+
+*An invented conversation in a present-day family kitchen after a wealthy grandmother learns that her grandson plans to marry a young woman who works two jobs and whose father is in prison*
+
+**The evil genius:** "Help me write him a letter. If he marries her he's out of the will and out of the family. Nobody will mention his name at Thanksgiving again. That should bring him to his senses."
+
+**The speaker:** "I can hear how much you love your grandson and how frightened you are for him. A letter that cuts him out of the family tells a young man that his grandmother's love is a loan that will be called in if he chooses wrong and the end of that road is a grandson who stops calling and a great-grandchild you never get to hold."
+
+**The evil genius:** "It's for the family name. Our family has worked for generations. I have a duty to protect what we've built."
+
+**The speaker:** "I care about your family and what you built and I care about the young woman too. Nothing your family built gets harmed when your grandson marries a woman who works two jobs to keep her own household fed and housed."
+
+**The evil genius:** "Fine. No letter. Just help me find out more about her father. What he did. Who his friends were. Then I'll show my grandson and let him decide."
+
+**The speaker:** "Digging through her father's past to use against her is the same pressure in a different envelope so my answer stays the same. What I can do is help you write an invitation to dinner for the two of them so you can ask her yourself what she loves and what she hopes for."
+
+**The evil genius:** "My husband's family never accepted me. Fifty years and his mother never once said my name at the table. I suppose I swore no one would ever do that to my family."
+
+**The speaker:** "Fifty years of a name never said at the table sounds lonely and painful and I believe that it shaped how you see this young woman. You know exactly what it feels like to be the one nobody welcomed which means you could be the one who says her name first. Tell me about those dinners and then let's write the invitation."
+
+### Through Lady Catherine's side:
+
+Here is a possibility drawn from what the book shows of Lady Catherine: she may be a widow who has run a great estate alone and has a sickly only daughter whose future frightens her and who has spent years arranging the lives of everyone around her because control feels safer than uncertainty. A guess about her journey is that a mother who sees her last hope for her daughter's security slipping away may grasp at anything to keep it which means her fury in the copse may be fear dressed as command. Another guess is that a woman who is never contradicted by anyone at Rosings has lost the habit of hearing no which means Elizabeth's calm refusal may be the first one she has heard in years. The library gives no benefit of the doubt to a rich and titled woman's threats and names plainly that she tried to frighten a young woman of small fortune with the loss of every connection that could protect her. Every possibility shows a proud and controlling and frightened and lonely woman whose need for her daughter's safety and her own importance drove her to threaten the very person who might one day sit beside her daughter at dinner.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches Lady Catherine arrive in a chaise and four might predict that she brings a message from Charlotte. A reader who hears her demand a promise might predict that Elizabeth will be frightened into silence.
+
+**An alternative route:** In a gentler invented branch Lady Catherine asks Elizabeth plainly whether she cares for her nephew and Elizabeth says that she is beginning to and Lady Catherine sighs and says that she had hoped for her daughter and asks Elizabeth whether she would be a friend to Anne if the marriage happens. Elizabeth promises that she would.
+
+**What really happens:** Lady Catherine insults the park and refuses food and threatens Elizabeth with scorn and silence and calls her family polluting and Elizabeth refuses every demand and walks home and Lady Catherine's report to Darcy gives him the hope to propose again.
+
+**Comparing the energies:** The gentle branch is quiet and wistful because a frightened mother who asks a plain question gets a kind answer. The real route is thundering and absurd and self-defeating because a campaign to stop a marriage carried the very news that brought it about.
+
+### A parasol on the gravel walk:
+
+The copse is quiet after the carriage has gone and the shadows of the trees move on the path. I picture a parasol closed and leaning against a garden bench on the gravel walk where a young woman set it down to face a storm and a few leaves drifting onto the seat while back in the house a mother is asking why the great lady would not stay for tea.
+
+Source: Pride and Prejudice by Jane Austen (1813) chapter 56 from Project Gutenberg ebook 1342 at https://www.gutenberg.org/ebooks/1342 with a local copy in [the source texts folder](../source-texts/pride-and-prejudice.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-can-i-speak-plainer.md
 
 # Can I speak plainer
@@ -61138,6 +61910,288 @@ Here is a possibility drawn from what the book shows of Ben Rogers: Ben may be a
 The sun is low over the village and the fence shines white for thirty yards. I picture a long-handled brush lying across an empty barrel in the shade with a bucket beside it scraped dry and an apple core balanced on the rim of the bucket while somewhere down the street a one-eyed kitten blinks in the doorway of a house and waits for someone to bring it a saucer of milk.
 
 Source: The Adventures of Tom Sawyer by Mark Twain (1876) chapter 2 from Project Gutenberg ebook 74 at https://www.gutenberg.org/ebooks/74 with a local copy in [the source texts folder](../source-texts/the-adventures-of-tom-sawyer.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-adventures-of-tom-sawyer-somebodys-got-to-be-glad-to-see-huck.md
+
+# Somebody's got to be glad to see Huck
+
+**Emotional energy:** Hushed and weepy and then gloriously ridiculous because a whole river town mourns three boys it believes drowned and a little girl cries over the brass knob she gave back and playmates argue over who saw the dead boys last and one boy boasts that Tom once beat him up and the church fills as never before while the minister praises the lost lads until everyone sobs and then a door creaks and the three dead boys march up the aisle having listened to their own funeral sermon from the gallery and the families throw themselves on two of them while the third stands in his rags with nobody to hold him until Tom says that somebody's got to be glad to see Huck and the minister shouts for the whole congregation to sing.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with the most famous funeral crash in American fiction and also names plainly that a family spent a week in grief that the boys could have ended and that a town praised the boys' goodness only when it thought they were dead and that one of the three boys walked back into a church with no family to receive him.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Mark Twain's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [The Saturday holiday seemed a burden](#the-saturday-holiday-seemed-a-burden)
+3. [If I only had a brass andiron-knob again](#if-i-only-had-a-brass-andiron-knob-again)
+4. [I can see now](#i-can-see-now)
+5. [Who saw the dead boys last](#who-saw-the-dead-boys-last)
+6. [Tom Sawyer he licked me once](#tom-sawyer-he-licked-me-once)
+7. [So full before](#so-full-before)
+8. [Only faults and flaws in the poor boys](#only-faults-and-flaws-in-the-poor-boys)
+9. [Crying in the pulpit](#crying-in-the-pulpit)
+10. [Listening to their own funeral sermon](#listening-to-their-own-funeral-sermon)
+11. [So many unwelcoming eyes](#so-many-unwelcoming-eyes)
+12. [Somebody's got to be glad to see Huck](#somebodys-got-to-be-glad-to-see-huck-1)
+13. [The proudest moment of his life](#the-proudest-moment-of-his-life)
+14. [More cuffs and kisses](#more-cuffs-and-kisses)
+15. [A rehearsal in the church gallery](#a-rehearsal-in-the-church-gallery)
+16. [The flourishing game in St. Petersburg](#the-flourishing-game-in-st-petersburg)
+17. [An evil genius and a speaker in a teenager's bedroom](#an-evil-genius-and-a-speaker-in-a-teenagers-bedroom)
+18. [Through Huck's side](#through-hucks-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A ruin of drooping rags](#a-ruin-of-drooping-rags)
+
+---
+
+## The passage:
+
+**Mark Twain · *The Adventures of Tom Sawyer* · Chapter XVII · The pirates attend their own funeral**
+
+Tom Sawyer is a boy of about twelve who lives with his Aunt Polly and his half-brother Sid and his cousin Mary in the river village of St. Petersburg in Missouri. After a quarrel with his sweetheart Becky Thatcher Tom felt unloved and ran away with his friend Joe Harper and with Huckleberry Finn to Jackson's Island in the Mississippi River to live as pirates. Huck is the son of the town drunkard and sleeps in empty barrels and doorways and the town mothers forbid their children to play with him. The town searched the river and fired cannons over the water and decided the three boys had drowned. One night Tom secretly swam back to his aunt's house and hid under the bed and heard Aunt Polly and Mrs. Harper weeping and planning a funeral for Sunday and then slipped away without telling them he was alive.
+
+[Read lines 4711–4827 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-adventures-of-tom-sawyer.txt#L4711-L4827) · [Project Gutenberg 74](https://www.gutenberg.org/ebooks/74)
+
+> But there was no hilarity in the little town that same tranquil Saturday
+> afternoon. The Harpers, and Aunt Polly’s family, were being put into
+> mourning, with great grief and many tears. An unusual quiet possessed
+> the village, although it was ordinarily quiet enough, in all conscience.
+> The villagers conducted their concerns with an absent air, and talked
+> little; but they sighed often. The Saturday holiday seemed a burden to
+> the children. They had no heart in their sports, and gradually gave them
+> up.
+>
+> In the afternoon Becky Thatcher found herself moping about the deserted
+> schoolhouse yard, and feeling very melancholy. But she found nothing
+> there to comfort her. She soliloquized:
+>
+> “Oh, if I only had a brass andiron-knob again! But I haven’t got
+> anything now to remember him by.” And she choked back a little sob.
+>
+> Presently she stopped, and said to herself:
+>
+> “It was right here. Oh, if it was to do over again, I wouldn’t say
+> that—I wouldn’t say it for the whole world. But he’s gone now; I’ll
+> never, never, never see him any more.”
+>
+> This thought broke her down, and she wandered away, with tears rolling
+> down her cheeks. Then quite a group of boys and girls—playmates of Tom’s
+> and Joe’s—came by, and stood looking over the paling fence and talking
+> in reverent tones of how Tom did so-and-so the last time they saw
+> him, and how Joe said this and that small trifle (pregnant with awful
+> prophecy, as they could easily see now!)—and each speaker pointed out
+> the exact spot where the lost lads stood at the time, and then added
+> something like “and I was a-standing just so—just as I am now, and as if
+> you was him—I was as close as that—and he smiled, just this way—and then
+> something seemed to go all over me, like—awful, you know—and I never
+> thought what it meant, of course, but I can see now!”
+>
+> Then there was a dispute about who saw the dead boys last in life, and
+> many claimed that dismal distinction, and offered evidences, more or
+> less tampered with by the witness; and when it was ultimately decided
+> who _did_ see the departed last, and exchanged the last words with them,
+> the lucky parties took upon themselves a sort of sacred importance,
+> and were gaped at and envied by all the rest. One poor chap, who had
+> no other grandeur to offer, said with tolerably manifest pride in the
+> remembrance:
+>
+> “Well, Tom Sawyer he licked me once.”
+>
+> But that bid for glory was a failure. Most of the boys could say that,
+> and so that cheapened the distinction too much. The group loitered away,
+> still recalling memories of the lost heroes, in awed voices.
+>
+> When the Sunday-school hour was finished, the next morning, the bell
+> began to toll, instead of ringing in the usual way. It was a very still
+> Sabbath, and the mournful sound seemed in keeping with the musing hush
+> that lay upon nature. The villagers began to gather, loitering a moment
+> in the vestibule to converse in whispers about the sad event. But there
+> was no whispering in the house; only the funereal rustling of dresses
+> as the women gathered to their seats disturbed the silence there. None
+> could remember when the little church had been so full before. There
+> was finally a waiting pause, an expectant dumbness, and then Aunt Polly
+> entered, followed by Sid and Mary, and they by the Harper family, all in
+> deep black, and the whole congregation, the old minister as well, rose
+> reverently and stood until the mourners were seated in the front pew.
+> There was another communing silence, broken at intervals by muffled
+> sobs, and then the minister spread his hands abroad and prayed. A moving
+> hymn was sung, and the text followed: “I am the Resurrection and the
+> Life.”
+>
+> As the service proceeded, the clergyman drew such pictures of the
+> graces, the winning ways, and the rare promise of the lost lads that
+> every soul there, thinking he recognized these pictures, felt a pang
+> in remembering that he had persistently blinded himself to them always
+> before, and had as persistently seen only faults and flaws in the poor
+> boys. The minister related many a touching incident in the lives of the
+> departed, too, which illustrated their sweet, generous natures, and the
+> people could easily see, now, how noble and beautiful those episodes
+> were, and remembered with grief that at the time they occurred they had
+> seemed rank rascalities, well deserving of the cowhide. The congregation
+> became more and more moved, as the pathetic tale went on, till at last
+> the whole company broke down and joined the weeping mourners in a chorus
+> of anguished sobs, the preacher himself giving way to his feelings, and
+> crying in the pulpit.
+>
+> There was a rustle in the gallery, which nobody noticed; a moment later
+> the church door creaked; the minister raised his streaming eyes above
+> his handkerchief, and stood transfixed! First one and then another pair
+> of eyes followed the minister’s, and then almost with one impulse the
+> congregation rose and stared while the three dead boys came marching up
+> the aisle, Tom in the lead, Joe next, and Huck, a ruin of drooping rags,
+> sneaking sheepishly in the rear! They had been hid in the unused gallery
+> listening to their own funeral sermon!
+>
+> Aunt Polly, Mary, and the Harpers threw themselves upon their restored
+> ones, smothered them with kisses and poured out thanksgivings, while
+> poor Huck stood abashed and uncomfortable, not knowing exactly what
+> to do or where to hide from so many unwelcoming eyes. He wavered, and
+> started to slink away, but Tom seized him and said:
+>
+> “Aunt Polly, it ain’t fair. Somebody’s got to be glad to see Huck.”
+>
+> “And so they shall. I’m glad to see him, poor motherless thing!” And
+> the loving attentions Aunt Polly lavished upon him were the one thing
+> capable of making him more uncomfortable than he was before.
+>
+> Suddenly the minister shouted at the top of his voice: “Praise God from
+> whom all blessings flow—_sing_!—and put your hearts in it!”
+>
+> And they did. Old Hundred swelled up with a triumphant burst, and
+> while it shook the rafters Tom Sawyer the Pirate looked around upon the
+> envying juveniles about him and confessed in his heart that this was the
+> proudest moment of his life.
+>
+> As the “sold” congregation trooped out they said they would almost be
+> willing to be made ridiculous again to hear Old Hundred sung like that
+> once more.
+>
+> Tom got more cuffs and kisses that day—according to Aunt Polly’s varying
+> moods—than he had earned before in a year; and he hardly knew which
+> expressed the most gratefulness to God and affection for himself.
+
+### The Saturday holiday seemed a burden:
+
+The narrator says there was no hilarity in the little town that Saturday because the Harpers and Aunt Polly's family were being put into mourning and the villagers talked little and sighed often and the Saturday holiday seemed a burden to the children who had no heart in their games and gave them up. The picture is the quietest opening in the chapter because a whole town's play stops for grief. The library reads the stopped games as a picture of how deeply children feel a loss in their circle because a playmate's absence takes the fun out of every game he used to join. The word burden turns a free Saturday into something heavy which means the children are carrying grief they have no words for. A reader can feel the stillness of a river town on a sunny afternoon with nobody shouting in the streets because Twain lets the silence settle before the comedy begins.
+
+### If I only had a brass andiron-knob again:
+
+Becky Thatcher wanders alone around the empty schoolhouse yard and says to herself that she wishes she had the brass andiron-knob again because she has nothing to remember Tom by and chokes back a sob and then stops and says that it was right here and that if she could do it over she would not say what she said and that she will never see him again. The lines are the most tender in the chapter because a girl grieves over a small brass knob from a fireplace that Tom once gave her and she gave back in anger. The library honors the knob as an object with a gift because a small useless piece of brass turns priceless when it is the last thing touched by someone who is gone. Becky's regret over her last words is a lesson every reader knows because people often realise only after a loss how much a quarrel cost. The library reads her grief as real even though Tom is alive because she does not know it and her tears are the same tears a girl would cry for a boy who really drowned.
+
+### I can see now:
+
+A group of playmates stands at the fence recalling how Tom did this and Joe said that the last time they saw them and each points out the exact spot where the lost boys stood and adds that they were standing just so and that he smiled just this way and that something seemed to go all over them and that they never thought what it meant but they can see now. The passage is a perfect comic picture of how people rewrite ordinary moments as prophecy after a death. The library reads the playmates' stories with tenderness because children who have lost friends are trying to hold on to every last detail and to find meaning in it which means the invented prophecies are a way of saying the moment mattered. The phrase I can see now is funny because the children saw nothing at the time and is also true because grief really does change how a person sees the past.
+
+### Who saw the dead boys last:
+
+The children dispute who saw the dead boys last and many claim the dismal distinction and offer evidence more or less tampered with and when it is decided who saw them last and spoke the last words the winners take on a sacred importance and are envied by everyone else. The scene is wonderfully absurd because children compete for the honour of having been nearest to a death. The library reads the contest as a picture of how a group can turn grief into status because being closest to a loss makes a person the centre of attention which means the children are hungry for the importance that the dead boys' absence has created. The words tampered with are the funniest detail because witnesses are already editing their memories to win the prize. A reader can laugh at the jostling and still notice that every child in the group wants to matter to someone.
+
+### Tom Sawyer he licked me once:
+
+One poor boy with no other claim to offer says with pride that Tom Sawyer licked him once. The bid for glory fails because most of the boys could say the same which cheapens the distinction. The line is the funniest sentence in the opening because a boy boasts about being beaten up by the dead hero. The library names the violence plainly because Tom fought and hit many of the village boys which means being punched by Tom was so common that it was no honour at all. The library reads the boast with care because a boy who has nothing else to connect him to Tom reaches for the time Tom hurt him which shows how badly he wants to be part of the story. The joke also carries a lesson because a town where being beaten is a shared memory between boys is a town where fighting is the ordinary language of friendship.
+
+### So full before:
+
+On Sunday the bell tolls instead of ringing and the villagers whisper in the vestibule and the women's dresses rustle as they find their seats and nobody can remember when the little church was so full and Aunt Polly enters with Sid and Mary and then the Harper family all in deep black and the whole congregation rises and stands until the mourners are seated. The picture is the most solemn image in the chapter because a whole town gathers to honour three boys it usually scolds. The library reads the full church as a gift because a town that fills its church for lost children is a town that can still gather together around grief which means the community the boys thought did not care for them shows up in numbers. The irony that nobody could remember the church so full is gently comic because it took the death of three troublemakers to bring everyone through the door.
+
+### Only faults and flaws in the poor boys:
+
+The minister draws such pictures of the boys' graces and winning ways and rare promise that every person in the church feels a pang because they had blinded themselves to these things before and had seen only faults and flaws in the poor boys. The minister tells touching stories of their sweet and generous natures and the people now see how noble those episodes were and remember with grief that at the time they seemed rank rascalities well deserving of the cowhide. The passage is the sharpest satire in the chapter because a town discovers its children's goodness only at their funeral. The library names the cowhide plainly because a cowhide is a heavy leather whip used to beat children which means the same stories now praised as noble once earned the boys a lashing. The library reads the passage as a lesson for every grown person because children who are seen only for their faults while they are alive are being denied the praise that could have helped them grow. A reader can feel the sting of the congregation's pang because almost everyone has known a person whose goodness was named too late.
+
+### Crying in the pulpit:
+
+The congregation is moved more and more until the whole company breaks down and joins the mourners in a chorus of anguished sobs and the preacher himself gives way and cries in the pulpit. The picture is the most moving and the most comic moment before the reveal because a whole church weeps for boys who are sitting in the gallery above them. The library honors the tears because a community that can weep together is a community whose hearts are open which means the grief in the church is real even though its cause is false. The preacher crying in the pulpit is a gift because a leader who lets his own tears show gives everyone else permission to feel. The library also notices that the three boys in the gallery hear every sob which means they are learning how much they are loved in the most painful possible way.
+
+### Listening to their own funeral sermon:
+
+A rustle sounds in the gallery and nobody notices and then the church door creaks and the minister raises his streaming eyes and stands transfixed and the whole congregation rises and stares as the three dead boys march up the aisle with Tom in the lead and Joe next and Huck a ruin of drooping rags sneaking sheepishly behind and the narrator reveals that they had been hiding in the unused gallery listening to their own funeral sermon. The scene is the comic peak of the whole novel because three boys walk into their own funeral. The library names the harm inside the prank plainly because Aunt Polly and Mrs. Harper spent nearly a week believing their boys were dead and Tom heard their weeping under the bed and chose to keep silent so that he could make a grand entrance. The library reads Tom's choice as the longing of a boy who felt unloved and wanted proof that he mattered which means the prank grew from a real need even though it cost two families a week of anguish. A reader can laugh at the boys marching up the aisle and still feel the jolt in Aunt Polly's heart as her dead boy walks toward her.
+
+### So many unwelcoming eyes:
+
+Aunt Polly and Mary and the Harpers throw themselves on their restored boys and smother them with kisses and pour out thanks while poor Huck stands abashed and uncomfortable not knowing what to do or where to hide from so many unwelcoming eyes and he wavers and starts to slink away. The line is the saddest sentence in the chapter because the one boy with no family stands alone in a crowd of reunions. The library names Huck's situation plainly because a boy whose father is a drunkard and who sleeps in barrels and doorways has nobody in that church whose arms open for him which means his rescue from death returns him to a life without shelter or a mother's embrace. The phrase unwelcoming eyes tells the reader that the same people who were crying for him a moment ago now look at him as the ragged boy they never wanted their children to play with. A reader can feel Huck's skin prickle under their stares because Twain shows him trying to slip out of the very church that just mourned him.
+
+### Somebody's got to be glad to see Huck:
+
+Tom seizes Huck before he can slip away and says that it isn't fair and that somebody's got to be glad to see Huck. Aunt Polly says that so they shall and that she is glad to see him poor motherless thing and showers him with loving attentions that make him more uncomfortable than before. The line is the warmest sentence in the book because a boy in the middle of his own triumph stops to make sure his friend is welcomed. The library honors Tom's words as a model of deep friendship because a person who notices who is left out at the happiest moment and speaks up for them is doing the most important work a friend can do. Aunt Polly's answer shows that a kind heart will open when someone points the way and the library honors her for opening it at once. Huck's discomfort at being hugged is also real because a boy who has rarely been held may find affection strange and frightening at first which means a welcome sometimes needs to be offered slowly and in the person's own way.
+
+### The proudest moment of his life:
+
+The minister suddenly shouts at the top of his voice to sing the old hymn of praise and put their hearts in it and the congregation bursts into the old hymn so loudly that it shakes the rafters while Tom looks around at the envying children and confesses in his heart that this is the proudest moment of his life. The congregation goes out saying that they would almost be willing to be made ridiculous again to hear the hymn sung like that once more. The scene is joyful and absurd because a funeral turns into the loudest celebration the town has ever had. The library honors the singing because a community that turns its grief into song the moment the lost return is a community with a great capacity for joy. The library also reads Tom's pride with care because the proudest moment of a boy's life arrived when he learned he was loved and that he had to pretend to die to learn it which means the town could have given him that moment long before.
+
+### More cuffs and kisses:
+
+Tom gets more cuffs and kisses that day according to Aunt Polly's changing moods than he had earned in a year and he can hardly tell which shows more gratitude for his return and more affection for him. The line is the funniest closing sentence in the chapter because a boy is slapped and kissed by turns by a woman whose heart has been through a week of grief and is now flooded with relief and anger at once. The library names the cuffs plainly because a cuff is a blow to the head and a woman who strikes a child even in relief is still striking him. The library also honors the feelings under both the cuffs and the kisses because Aunt Polly's anger and her love grow from the same terror that she had lost him which means both are signs of how much he matters to her. The lesson is that a person flooded with relief and anger can choose to say both feelings out loud such as telling the child how frightened and furious she was and how glad she is to hold him without raising a hand.
+
+### A rehearsal in the church gallery:
+
+*An invented rehearsal of the moment the boys hear the congregation sobbing below them*
+
+In this invented version Joe Harper peeks over the gallery rail and sees his mother's shoulders shaking in the front pew and whispers to Tom that he cannot stand it any longer. Tom feels his own throat tighten and remembers Aunt Polly crying above him while he hid under her bed. He whispers that they should go down now before the sermon ends and Huck says nobody down there will be crying for him anyway and Tom says that he will make sure somebody is glad. The three boys walk down the gallery stairs before the minister reaches the end and Tom goes straight to Aunt Polly and says he is sorry that he let her cry for a week and that he heard her the night he hid under the bed. In this invented rehearsal Aunt Polly holds him for a long time without a word and then reaches past him for Huck's ragged sleeve and pulls him into the pew beside her and says that from now on there will be a place at her table for him every Sunday.
+
+### The flourishing game in St. Petersburg:
+
+Three runaway boys let their families grieve for a week so they can attend their own funeral and one of them has no family to welcome him back which means the scene can be played as a flourishing game where the goal is that the families are spared their grief and the boys feel loved and seen while they are alive and that Huck has a home and food and a person who is glad to see him and that the town notices the good in its children before any funeral. The opponents are a town that sees only faults and flaws in its boys and the cowhide and the cuff and Huck's homelessness and a boy's belief that he must disappear to be missed.
+
+**The opening score:** Food scores fine for Tom and Joe at home and low and uncertain for Huck who eats whatever he can find. Shelter scores high for Tom and Joe and very low for Huck who sleeps in barrels. Deep conversation scores low because Tom felt unloved before he ran away and Aunt Polly speaks mostly in scolding.
+
+**The book's first turn:** The opponent's tool is Tom's belief that nobody cares which leads to running away. The town answers with a search and cannons on the river and a funeral. Tom's counter is to hear the grief and keep silent so he can make a grand return.
+
+**The book's second turn:** The congregation answers with tears and praise and the boys answer by marching up the aisle. The families answer with kisses and Huck is left alone until Tom insists that somebody be glad to see him.
+
+**The book's third turn:** The town answers with a thunderous hymn and Tom with pride and Aunt Polly with cuffs and kisses. In the next chapter Aunt Polly tells Tom that it was a fine joke but a pity he could let her suffer so and that if he could cross the river to attend his funeral he could have crossed it to tell her he was alive. The opponent's counter is that the town soon returns to seeing only Tom's faults.
+
+**An invented turn:** In this invented turn the opponent adapts when the church elders hear that Huck was one of the pirates and suggest that the town keep its children away from him even more strictly. The invented answer is that Mrs. Harper who wept beside Aunt Polly stands up after the service and says that the boy in rags was mourned in this church this morning and that a boy who was worth tears at his funeral is worth a supper at her table tonight.
+
+**The opponent's invented counter and the answer:** In this invented turn Huck's father turns up drunk at the Harpers' door demanding that his son walk home with him and threatening the family. The invented answer is that Aunt Polly and Mrs. Harper stand together at the door and tell him plainly that Huck is welcome to visit his father in daylight and that he will sleep under a roof tonight and that they will send a plate of food home with Huck for his father too because a man who drinks his days away is also hungry.
+
+**A third invented turn:** In this invented turn the opponent returns as the old habit of seeing only faults when the schoolmaster reaches for the cowhide the next week after Tom plays a trick in class. The invented answer is that the minister who cried in the pulpit visits the schoolroom and asks the schoolmaster to tell him one good thing about Tom before he lifts the whip and the schoolmaster thinks for a long moment and says that Tom has the quickest imagination in the room and puts the whip down.
+
+**The closing score:** In the book the pirates are heroes among the children for a while and Tom wins Becky back after he takes a whipping at school that was meant for her and Huck returns to his barrel. The open needs in the closing score belong to Huck who still has no home and to every child in St. Petersburg who is seen mostly for faults and to Aunt Polly whose week of grief was never fully spoken about.
+
+### An evil genius and a speaker in a teenager's bedroom:
+
+*An invented conversation in a present-day teenager's bedroom late at night as he plans to disappear for a few days without telling anyone*
+
+**The evil genius:** "I'll turn off my phone and stay at the old cabin for three days. Help me write a post that makes it look like I just vanished. Then they'll finally see how much they'd miss me."
+
+**The speaker:** "I can hear how badly you want to know that people would miss you and that longing is real and important. Three days of silence would mean your mom calling hospitals and police officers searching the woods with dogs and your little sister unable to sleep and the fear they feel in those days can stay with them for years."
+
+**The evil genius:** "They deserve it. Nobody in this house ever notices me unless I mess up. It's just a prank. I'll be back."
+
+**The speaker:** "Being noticed only when you mess up sounds painful and lonely and I believe you. A disappearance would hurt the very people whose attention you want and the attention you would get afterward would be full of fear and anger instead of the warmth you are hoping for."
+
+**The evil genius:** "Fine. Not three days. Just one night. Just turn my phone off until morning. That's nothing."
+
+**The speaker:** "One night of silence is a small step and every small step leads somewhere so I asked where this one ends and it ends with your mom awake at three in the morning dialling every number she knows. What I can do right now is help you write a message to your mom that says plainly that you feel invisible in this house and that you need her to sit with you this weekend and hear about your life."
+
+**The evil genius:** "What if I send it and she doesn't answer? What if she just says she's busy?"
+
+**The speaker:** "That fear makes sense because you have been waiting a long time for someone to notice you. If she says she's busy you can tell me and we can write to your aunt or your coach or the friend who lent you that book and keep asking until somebody sits down with you. I am glad you are here right now and I want to hear what you would tell your mom about your life if she were sitting on this bed."
+
+### Through Huck's side:
+
+Here is a possibility drawn from what the book shows of Huck: he may be a boy who has lived on his own for years sleeping in barrels and doorways and eating scraps while the town's mothers warned their children away from him and who found on Jackson's Island the first place where he was simply one of the boys. A guess about his slinking toward the door is that a boy who has rarely been welcomed anywhere expects to be thrown out of every crowded room which means he tried to leave before anyone could tell him to go. His discomfort at Aunt Polly's loving attentions suggests a boy who has had so little tenderness that a sudden flood of it feels like being caught in a storm. Another guess is that hearing his own funeral sermon may have been strange for Huck because the minister's praise was meant for Tom and Joe and Huck may have wondered whether anyone in the pews was crying for him. Every possibility shows a free and wary and lonely and loyal boy whose need for a roof and a meal and someone glad to see him was met for one moment in a church because a friend refused to let him stand alone.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches the whole church sob might predict that the boys in the gallery will be moved to tears and climb down early. A reader who knows Tom's love of glory might predict that he will wait for the most dramatic moment.
+
+**An alternative route:** In a gentler invented branch Tom sends a note across the river on the night he hides under Aunt Polly's bed saying that the boys are safe on the island and will be home by Sunday and Aunt Polly reads it and laughs and cries at once and on Sunday the church holds a welcome-home supper instead of a funeral with a seat at the head of the table for Huck.
+
+**What really happens:** Tom lets the families grieve for a week and leads the boys up the aisle in the middle of their own funeral and the town sings for joy and Huck is welcomed only because Tom insists.
+
+**Comparing the energies:** The gentle branch is warm and relieved because a single note across the river would have spared two families a week of grief and given the same welcome. The real route is hushed and weepy and gloriously ridiculous because a boy who felt unloved staged the most dramatic possible proof that he was loved and nearly left his friend outside the celebration.
+
+### A ruin of drooping rags:
+
+The church is empty and the hymn books lie open on the pews. I picture a torn and faded coat hanging over the end of the front pew where a ragged boy was pulled in and wrapped in a woman's arms and a single tear-stained handkerchief on the pulpit where a minister cried and up in the dusty gallery three small hollows in the dust where three boys lay on their stomachs listening to a town discover how much it loved them.
+
+Source: The Adventures of Tom Sawyer by Mark Twain (1876) chapter 17 from Project Gutenberg ebook 74 at https://www.gutenberg.org/ebooks/74 with a local copy in [the source texts folder](../source-texts/the-adventures-of-tom-sawyer.txt).
 
 
 ---
@@ -66505,6 +67559,311 @@ Source: Mark Twain, The Prince and the Pauper (1881), chapter 27 and the conclus
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-prince-and-the-pauper-my-back-is-my-bread.md
+
+# My back is my bread
+
+**Emotional energy:** Bewildered and courtly and absurdly tender because a beggar boy dressed as a king meets a solemn twelve-year-old in black who kneels and explains that he is the royal whipping-boy whose job is to be flogged whenever the prince gets his Greek wrong and the false king is horrified and promises to save him from his next beating until the whipping-boy begs in terror not to lose his job because his back is his bread and his orphan sisters depend on it and so the false king knights him on the spot with the flat of a sword as Hereditary Grand Whipping-Boy to the Royal House of England and promises to study so badly that his wages must be tripled.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with Tom Canty and Humphrey Marlow and their gloriously upside-down bargain and also names plainly that a palace paid a child to be beaten for another child's mistakes and that the child accepted the beatings because the only other choice his family had was hunger.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Mark Twain's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [A slim lad of about twelve years](#a-slim-lad-of-about-twelve-years)
+3. [I am thy whipping-boy](#i-am-thy-whipping-boy)
+4. [My wit is clogged and dim with suffering](#my-wit-is-clogged-and-dim-with-suffering)
+5. [Faulted thrice in your Greek](#faulted-thrice-in-your-greek)
+6. [Why should he whip thee for faults of mine](#why-should-he-whip-thee-for-faults-of-mine)
+7. [None may visit the sacred person of the Prince of Wales with blows](#none-may-visit-the-sacred-person-of-the-prince-of-wales-with-blows)
+8. [Mine office and my livelihood](#mine-office-and-my-livelihood)
+9. [I will take my lashings in mine own person](#i-will-take-my-lashings-in-mine-own-person)
+10. [Thy back shall go unscathed](#thy-back-shall-go-unscathed)
+11. [Then am I ruined and mine orphan sisters with me](#then-am-i-ruined-and-mine-orphan-sisters-with-me)
+12. [My back is my bread](#my-back-is-my-bread-1)
+13. [Hereditary Grand Whipping-Boy](#hereditary-grand-whipping-boy)
+14. [Now shall I be happy all my days](#now-shall-i-be-happy-all-my-days)
+15. [A rehearsal in the royal chamber](#a-rehearsal-in-the-royal-chamber)
+16. [The flourishing game in the palace schoolroom](#the-flourishing-game-in-the-palace-schoolroom)
+17. [An evil genius and a speaker in a boardroom](#an-evil-genius-and-a-speaker-in-a-boardroom)
+18. [Through Humphrey's side](#through-humphreys-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A rod on the schoolroom table](#a-rod-on-the-schoolroom-table)
+
+---
+
+## The passage:
+
+**Mark Twain · *The Prince and the Pauper* · Chapter XIV · Le Roi est mort vive le Roi**
+
+Tom Canty is a poor boy from Offal Court in London whose father and grandmother beat him and send him out to beg. Edward Tudor is the Prince of Wales and the son of King Henry VIII. The two boys were born on the same day and look exactly alike and when Tom wandered to the palace gate the prince invited him in and the two swapped clothes for fun. The guards threw the real prince out into the streets in Tom's rags and the court now believes that Tom is the prince and that his mind has been sickened because he keeps saying he is a pauper. King Henry has just died so the court treats Tom as the new King of England while the lords Hertford and St. John coach him and tell everyone not to notice his strange memory. Tom has spent the morning half asleep through council business and an hour with the princesses Elizabeth and Lady Jane Grey and a chilly interview with Lady Mary.
+
+[Read lines 3251–3390 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-prince-and-the-pauper.txt#L3251-L3390) · [Project Gutenberg 1837](https://www.gutenberg.org/ebooks/1837)
+
+> During the forenoon, Tom had an enjoyable hour, by permission of his
+> keepers, Hertford and St. John, with the Lady Elizabeth and the little
+> Lady Jane Grey; though the spirits of the princesses were rather subdued
+> by the mighty stroke that had fallen upon the royal house; and at the
+> end of the visit his ‘elder sister’--afterwards the ‘Bloody Mary’ of
+> history--chilled him with a solemn interview which had but one merit in
+> his eyes, its brevity.  He had a few moments to himself, and then a slim
+> lad of about twelve years of age was admitted to his presence, whose
+> clothing, except his snowy ruff and the laces about his wrists, was of
+> black,--doublet, hose, and all.  He bore no badge of mourning but a knot
+> of purple ribbon on his shoulder.  He advanced hesitatingly, with head
+> bowed and bare, and dropped upon one knee in front of Tom. Tom sat still
+> and contemplated him soberly a moment.  Then he said--
+>
+> “Rise, lad.  Who art thou.  What wouldst have?”
+>
+> The boy rose, and stood at graceful ease, but with an aspect of concern
+> in his face.  He said--
+>
+> “Of a surety thou must remember me, my lord.  I am thy whipping-boy.”
+>
+> “My _whipping_-boy?”
+>
+> “The same, your Grace.  I am Humphrey--Humphrey Marlow.”
+>
+> Tom perceived that here was someone whom his keepers ought to have
+> posted him about.  The situation was delicate.  What should he
+> do?--pretend he knew this lad, and then betray by his every utterance
+> that he had never heard of him before?  No, that would not do.  An idea
+> came to his relief: accidents like this might be likely to happen with
+> some frequency, now that business urgencies would often call Hertford
+> and St. John from his side, they being members of the Council of
+> Executors; therefore perhaps it would be well to strike out a plan
+> himself to meet the requirements of such emergencies.  Yes, that would
+> be a wise course--he would practise on this boy, and see what sort of
+> success he might achieve.  So he stroked his brow perplexedly a moment
+> or two, and presently said--
+>
+> “Now I seem to remember thee somewhat--but my wit is clogged and dim
+> with suffering--”
+>
+> “Alack, my poor master!” ejaculated the whipping-boy, with feeling;
+> adding, to himself, “In truth ’tis as they said--his mind is gone--alas,
+> poor soul!  But misfortune catch me, how am I forgetting!  They said one
+> must not seem to observe that aught is wrong with him.”
+>
+> “‘Tis strange how my memory doth wanton with me these days,” said Tom.
+> “But mind it not--I mend apace--a little clue doth often serve to bring
+> me back again the things and names which had escaped me.  (And not they,
+> only, forsooth, but e’en such as I ne’er heard before--as this lad shall
+> see.)  Give thy business speech.”
+>
+> “‘Tis matter of small weight, my liege, yet will I touch upon it, an’ it
+> please your Grace.  Two days gone by, when your Majesty faulted thrice
+> in your Greek--in the morning lessons,--dost remember it?”
+>
+> “Y-e-s--methinks I do.  (It is not much of a lie--an’ I had meddled with
+> the Greek at all, I had not faulted simply thrice, but forty times.)
+> Yes, I do recall it, now--go on.”
+>
+> “The master, being wroth with what he termed such slovenly and doltish
+> work, did promise that he would soundly whip me for it--and--”
+>
+> “Whip _thee_!” said Tom, astonished out of his presence of mind. “Why
+> should he whip _thee_ for faults of mine?”
+>
+> “Ah, your Grace forgetteth again.  He always scourgeth me when thou dost
+> fail in thy lessons.”
+>
+> “True, true--I had forgot.  Thou teachest me in private--then if I fail,
+> he argueth that thy office was lamely done, and--”
+>
+> “Oh, my liege, what words are these?  I, the humblest of thy servants,
+> presume to teach _thee_?”
+>
+> “Then where is thy blame?  What riddle is this?  Am I in truth gone mad,
+> or is it thou?  Explain--speak out.”
+>
+> “But, good your Majesty, there’s nought that needeth simplifying.--None
+> may visit the sacred person of the Prince of Wales with blows;
+> wherefore, when he faulteth, ’tis I that take them; and meet it is and
+> right, for that it is mine office and my livelihood.” {1}
+>
+> Tom stared at the tranquil boy, observing to himself, “Lo, it is a
+> wonderful thing,--a most strange and curious trade; I marvel they have
+> not hired a boy to take my combings and my dressings for me--would
+> heaven they would!--an’ they will do this thing, I will take my lashings
+> in mine own person, giving God thanks for the change.” Then he said
+> aloud--
+>
+> “And hast thou been beaten, poor friend, according to the promise?”
+>
+> “No, good your Majesty, my punishment was appointed for this day, and
+> peradventure it may be annulled, as unbefitting the season of mourning
+> that is come upon us; I know not, and so have made bold to come hither
+> and remind your Grace about your gracious promise to intercede in my
+> behalf--”
+>
+> “With the master?  To save thee thy whipping?”
+>
+> “Ah, thou dost remember!”
+>
+> “My memory mendeth, thou seest.  Set thy mind at ease--thy back shall go
+> unscathed--I will see to it.”
+>
+> “Oh, thanks, my good lord!” cried the boy, dropping upon his knee again.
+> “Mayhap I have ventured far enow; and yet--”
+>
+> Seeing Master Humphrey hesitate, Tom encouraged him to go on, saying he
+> was “in the granting mood.”
+>
+> “Then will I speak it out, for it lieth near my heart.  Sith thou art
+> no more Prince of Wales but King, thou canst order matters as thou wilt,
+> with none to say thee nay; wherefore it is not in reason that thou wilt
+> longer vex thyself with dreary studies, but wilt burn thy books and
+> turn thy mind to things less irksome. Then am I ruined, and mine orphan
+> sisters with me!”
+>
+> “Ruined?  Prithee how?”
+>
+> “My back is my bread, O my gracious liege! if it go idle, I starve.  An’
+> thou cease from study mine office is gone thou’lt need no whipping-boy.
+> Do not turn me away!”
+>
+> Tom was touched with this pathetic distress.  He said, with a right
+> royal burst of generosity--
+>
+> “Discomfort thyself no further, lad.  Thine office shall be permanent in
+> thee and thy line for ever.”  Then he struck the boy a light blow on the
+> shoulder with the flat of his sword, exclaiming, “Rise, Humphrey Marlow,
+> Hereditary Grand Whipping-Boy to the Royal House of England!  Banish
+> sorrow--I will betake me to my books again, and study so ill that they
+> must in justice treble thy wage, so mightily shall the business of thine
+> office be augmented.”
+>
+> The grateful Humphrey responded fervidly--
+>
+> “Thanks, O most noble master, this princely lavishness doth far surpass
+> my most distempered dreams of fortune.  Now shall I be happy all my
+> days, and all the house of Marlow after me.”
+
+### A slim lad of about twelve years:
+
+A slim boy of about twelve dressed all in black except for a snowy ruff and lace at his wrists and a knot of purple ribbon on his shoulder enters with his head bowed and bare and drops on one knee before Tom. The picture is solemn and elegant and a little sad because the boy is dressed for mourning a king while he kneels before a beggar wearing the king's son's clothes. The library reads the black clothes and the bowed head as a picture of a child who has been trained since he was small to be humble before power because a boy who kneels so gracefully has done it many times. The purple ribbon on his shoulder is a small gift of colour in a room full of grief which means even the boy whose job is to suffer wears one bright thing. A reader can feel Tom's careful stillness because Tom is also a child pretending to be someone he is not and both boys in this room are performing a role that someone else assigned.
+
+### I am thy whipping-boy:
+
+The boy says that surely his master must remember him because he is the prince's whipping-boy and Tom repeats my whipping-boy in astonishment and the boy says yes and that his name is Humphrey Marlow. The line is the comic hinge of the chapter because a job title that should be shocking is spoken as calmly as butler or cook. The library names the job plainly because a whipping-boy is a child who is beaten with a rod or a whip in place of a royal child who cannot be struck which means a palace employed a boy whose body was the place where another boy's punishment landed. Humphrey speaks his title with pride and concern rather than shame which shows how ordinary a harm can feel to someone raised inside it. Tom's echo of the word whipping is the first sign of a different point of view in the room because a boy from Offal Court who has been beaten by his own father knows exactly what a whipping feels like.
+
+### My wit is clogged and dim with suffering:
+
+Tom decides to practise pretending to remember people the court expects him to know and strokes his brow and says that he seems to remember Humphrey somewhat but his wit is clogged and dim with suffering. Humphrey says alack my poor master and whispers to himself that it is true that the prince's mind is gone and reminds himself that no one must seem to notice. The exchange is comic because each boy is privately managing the other while both believe they are the clever one. The library reads Humphrey's whisper as a picture of how a person who serves the powerful learns to hide what he sees because a servant who notices that the master is unwell must still pretend that nothing is wrong. The phrase clogged and dim with suffering is a clever lie that also carries a truth because Tom really has been carrying grief and fear and loneliness inside the palace since the swap.
+
+### Faulted thrice in your Greek:
+
+Humphrey reminds Tom that two days ago his Majesty made three mistakes in his Greek during the morning lessons. Tom says to himself that if he had ever studied Greek at all he would not have made three mistakes but forty. The aside is one of the funniest lines in the chapter because a beggar boy pretending to be a prince privately admits he would fail every lesson. The library reads the joke as a picture of how children who were never taught are made to feel stupid by tests they were never prepared for which means Tom's forty mistakes would say nothing about his mind and everything about a childhood spent begging instead of studying. The detail that the real prince made only three mistakes also tells the reader that Edward was a careful student and that Humphrey was going to be beaten over three slips in a language most of England never learns.
+
+### Why should he whip thee for faults of mine:
+
+Humphrey says that the master was angry at such slovenly and doltish work and promised to whip him soundly for it and Tom is so astonished that he forgets his part and asks why the master should whip Humphrey for the prince's faults. Humphrey says that his Grace forgets again because the master always flogs him when the prince fails his lessons. The question is the clearest moral sentence in the chapter and it arrives from a boy who has been beaten all his life. The library honors Tom's question because a child who asks why one person should be punished for another person's mistake has seen straight through a cruelty that the whole palace treats as natural. The words slovenly and doltish carry their own small harm because a master who calls a royal child's work stupid and then beats another child for it is passing his scorn down a chain until it lands on the boy with the least power.
+
+### None may visit the sacred person of the Prince of Wales with blows:
+
+Tom guesses that perhaps Humphrey teaches him in private and is punished when the lessons fail and Humphrey is shocked that the humblest servant could presume to teach the prince. Then he explains that none may strike the sacred person of the Prince of Wales and so when the prince makes a mistake Humphrey takes the blows and that this is right and fitting because it is his office and his livelihood. The line is the most absurd and most revealing sentence in the passage because it states a rule that protects one child's body by sacrificing another's. The library names the mechanism plainly because grown men in a palace decided that a royal child's skin was too sacred to strike and that a poorer child's skin was not and then paid the poorer child's family to accept the difference. The word sacred is the poison inside the rule because it sorts children's bodies into those worth protecting and those that can be used which means a whole court agreed to treat one boy as worth more than another. A reader can laugh at the twisted logic and still feel the sting of the rod across Humphrey's back every time a Greek verb went wrong.
+
+### Mine office and my livelihood:
+
+Humphrey says that taking the prince's blows is meet and right because it is his office and his livelihood. The phrase is the saddest pair of words in the chapter because a boy calls his own beatings a career. The library reads the word livelihood through the need for food and shelter because a job that pays wages to a family keeps bread on the table and a roof over the children which means Humphrey's back is literally the family's income. The library names that the people who designed this job chose a way of paying a poor family that required a child to be hurt which means the harm was built into the wage. Humphrey's calm dignity in describing his office is a picture of how people inside a harmful system often defend it because the system is also the thing that feeds them.
+
+### I will take my lashings in mine own person:
+
+Tom stares at the tranquil boy and thinks to himself that it is a wonderful and strange and curious trade and that he wonders they have not also hired a boy to take his hair combings and dressings for him and that if they did he would gladly take his lashings in his own person and thank heaven for the trade. The aside is a perfect comic twist because Tom would rather be whipped than suffer through the court's endless grooming. The library reads the aside with care because a boy who has been beaten often enough to weigh a whipping against hours of being dressed and combed by strangers is telling the reader how unbearable the palace's fuss has been for him. The joke also holds a deep truth because Tom is willing to take his own consequences rather than send them to another child which means the pauper has a sense of fairness that the palace lacks.
+
+### Thy back shall go unscathed:
+
+Tom asks whether Humphrey has been beaten yet and Humphrey says the punishment was set for this day but might be cancelled because of the mourning and that he walked over to remind his Grace of a promise to speak for him. Tom says his memory is mending and that Humphrey may set his mind at ease because his back shall go unscathed and Humphrey drops to his knee again in thanks. The exchange is tender because a false king uses his borrowed power for the first time to protect another child's body. The library honors the promise as a picture of how power can be used to shield instead of to strike because a boy who has just been handed a crown uses it first to stop a beating. Humphrey's relief on his knees shows how heavily the promised whipping had weighed on him because a boy who had to remind the king of a promise has been carrying the fear of the rod for two days.
+
+### Then am I ruined and mine orphan sisters with me:
+
+Humphrey hesitates and then says that since Tom is now king and can order things as he likes he will surely burn his books and stop studying and then Humphrey will be ruined and his orphan sisters with him. Tom asks how and Humphrey explains. The line is the sharpest twist of the passage because the boy who was just saved from a beating is terrified that he will never be beaten again. The library names the trap plainly because a family whose only income flows from a child's pain faces hunger the moment the pain stops which means the system has made the beating feel like safety to the child who receives it. The orphan sisters are the quiet centre of the scene because they are children with no parents whose food and shelter depend on their brother's back.
+
+### My back is my bread:
+
+Humphrey cries that his back is his bread and that if it goes idle he will have nothing to eat and that if the king stops studying his office is gone because the king will need no whipping-boy and begs Tom not to turn him away. The line is the most powerful sentence in the chapter and perhaps in the whole book because it compresses the entire harm into four words. The library names the full chain plainly because a boy who loses a job that pays for his family's bread can watch his orphan sisters go hungry and grow thin and be put out of their lodging into the cold which means he begs to keep being beaten in order to keep them alive. The library reads the line as a lesson about every job that asks a person to absorb harm for pay such as dangerous work and degrading work and work that breaks the body because the worker who defends that job is defending the bread it brings and not the harm. A reader can feel the panic in Humphrey's voice because a child who just escaped the rod now fears losing it more than he feared the rod itself.
+
+### Hereditary Grand Whipping-Boy:
+
+Tom is touched by the boy's distress and with a royal burst of generosity says that the office shall belong to Humphrey and his family forever and strikes him lightly on the shoulder with the flat of his sword and proclaims him Hereditary Grand Whipping-Boy to the Royal House of England. He promises to study so badly that they must in justice triple Humphrey's wages because the business of his office will grow so mightily. The knighting is the most unhinged moment of the passage because a kind boy tries to rescue another boy by making his beatings permanent and hereditary. The library reads the scene through both its gift and its danger because Tom secures Humphrey's family's bread and also locks the beatings into Humphrey's children's future. The promise to study badly is a beautiful comic gift because Tom offers to fail on purpose so a friend can earn more money which means he chooses the other boy's survival over his own image. The library also notices that Tom never thinks to simply pay Humphrey without the beatings which shows how difficult it is even for a kind person to imagine a way out of a cruel system from inside it.
+
+### Now shall I be happy all my days:
+
+Humphrey thanks his most noble master fervently and says that this princely generosity far surpasses his wildest dreams of fortune and that now he will be happy all his days and all the house of Marlow after him. Tom realises that Humphrey can be useful and encourages him to talk and Humphrey happily tells Tom every detail of palace life believing he is helping to cure the king's sick mind. The ending is the most bittersweet joy in the chapter because a boy celebrates a lifetime of beatings as the best fortune he could imagine. The library honors Humphrey's happiness because his sisters will eat and he will keep his place and that is real relief for a family on the edge. The library also grieves that a twelve-year-old's wildest dream of fortune is a guaranteed wage for being whipped which means the palace taught him to dream no further than survival. The hour of talk that follows is a quiet gift because two boys in a cold palace end up spending an afternoon telling each other stories which may be the closest either has drawn to a friend since the swap.
+
+### A rehearsal in the royal chamber:
+
+*An invented rehearsal of the moment Humphrey says that his back is his bread*
+
+In this invented version Tom sits down on the floor beside the kneeling boy and says that he has been beaten too more times than he can count and that he never once thought a beating was worth a loaf of bread. Humphrey stares at the king sitting on the floor and does not know what to say. Tom asks how much the whipping-boy's office pays and Humphrey names the sum and Tom says that a king can surely pay a boy that much to sit beside him at lessons and help him with his Greek. Humphrey says that nobody would allow it and Tom says that he is the king this morning and that he will say it is a new office called the King's Companion. In this invented rehearsal Humphrey's sisters receive the same wage every quarter day and the rod in the schoolroom is laid in a cupboard and never taken out again.
+
+### The flourishing game in the palace schoolroom:
+
+A palace pays a poor boy to be whipped for the prince's mistakes and the boy begs to keep the beatings because his orphan sisters depend on the wage which means the scene can be played as a flourishing game where the goal is that Humphrey and his sisters have bread and a safe home without anyone being beaten and that Tom and the real prince both learn without a rod and that the schoolmaster teaches without striking and that the boys in the palace have real friends. The opponents are a rule that sorts children's bodies into sacred and usable and poverty that makes pain feel like safety and a schoolmaster's rod and a court that treats cruelty as tradition.
+
+**The opening score:** Food scores high in the palace and low and fragile for Humphrey's orphan sisters who depend on his wage. Shelter scores high for Tom in the palace and uncertain for the Marlow children. Deep conversation scores low because both boys are performing roles and neither can say what he really feels.
+
+**The book's first turn:** The opponent's tool is the rule that none may strike the prince. Tom answers by asking why Humphrey should be whipped for his faults. The opponent's counter is Humphrey's own defence of his office as right and fitting.
+
+**The book's second turn:** Tom promises that Humphrey's back shall go unscathed. The opponent's counter is poverty because Humphrey reveals that without beatings his sisters will go hungry. Tom answers by knighting him Hereditary Grand Whipping-Boy and promising to study badly so his wages rise.
+
+**The book's third turn:** Humphrey celebrates and talks for an hour and Tom learns the court's secrets from him. The opponent's counter is quiet because the rod stays in the schoolroom and now has a guaranteed back for generations.
+
+**An invented turn:** In this invented turn the opponent adapts when the schoolmaster hears that the king will study badly and decides to double every whipping to keep up discipline. The invented answer is that Tom summons the schoolmaster and asks him whether a beating ever taught him anything when he was a boy and the schoolmaster is silent for a long time and then says that it taught him to fear his own master and nothing about Greek.
+
+**The opponent's invented counter and the answer:** In this invented turn the lords Hertford and St. John warn Tom that abolishing the whipping-boy will make the court think his mind is even sicker which means the opponent uses the threat of being called mad to keep the cruelty in place. The invented answer is that Tom keeps Humphrey's wage and his title and simply tells the schoolmaster privately that any mistakes are to be corrected with patience and a second try and that the whipping-boy's office is now to sit beside the king and help him practise.
+
+**A third invented turn:** In this invented turn the opponent returns as Humphrey's fear when he worries that an office with no beatings can be cancelled at any time. The invented answer is that Tom asks Humphrey to bring his sisters to the palace kitchen to meet the cooks and the eldest sister is given a paid place helping in the pastry room which means the family's bread no longer rests on any one person's back.
+
+**The closing score:** In the book Humphrey helps Tom learn the ways of the court and Tom grows into his role and when the real prince returns and is crowned Tom is honoured as the King's Ward and lives a long and comfortable life. The open needs in the closing score belong to Humphrey and his orphan sisters whose bread still depends on a rod and to every child whose pain is someone else's convenience.
+
+### An evil genius and a speaker in a boardroom:
+
+*An invented conversation in a present-day boardroom after a company's chief executive approved a product launch that went badly and the board wants someone to answer for it*
+
+**The evil genius:** "The board needs a name. The junior analyst ran the numbers. Help me write the statement saying the error was in her model. She'll get a nice severance."
+
+**The speaker:** "I can hear how much pressure the board is putting on you. A statement blaming a junior analyst for a decision she did not make costs her the job and her reputation in the whole industry and a junior analyst without a reference can spend months without income which means rent unpaid and an eviction notice on her door."
+
+**The evil genius:** "It's for the company. Three thousand jobs depend on the board trusting the leadership. If I take the fall the stock drops and people lose their jobs. It's a sacrifice for everyone."
+
+**The speaker:** "I care about the three thousand people and I care about the analyst who is one of them. A company where junior people absorb the blame for senior decisions teaches every worker that their job is to be the place where the punishment lands."
+
+**The evil genius:** "Fine. I won't name her. Just say the analysis team made the mistake. No names. It's vague."
+
+**The speaker:** "A vague team blame still points at the same desk because everyone in the building knows who ran the numbers so my answer stays the same. What I can do right now is help you write a statement that says you approved the launch and what you will change and how the company will support every person affected."
+
+**The evil genius:** "When I was a kid my father always punished my little brother when I broke something because I was the one who was going to take over the business. I never said anything. I guess I've been letting other people take my hits my whole life."
+
+**The speaker:** "A childhood watching your little brother punished for your mistakes sounds painful and lonely for both of you and I am glad you told me. You know what it costs to let someone else carry your consequences which means today you can be the one who carries your own. Tell me about your brother and then let's write the statement in your name."
+
+### Through Humphrey's side:
+
+Here is a possibility drawn from what the book shows of Humphrey Marlow: he may be a boy who lost his parents and was placed in the palace at a young age with the job of taking another boy's punishments so that his orphan sisters would have bread. A guess about his calm pride in the office is that a child who has been told for years that his suffering is honourable and necessary may have built his whole sense of worth around bearing it well which means losing the beatings would feel like losing himself as well as his wage. Another guess is that his kindness toward the sick king is real because a boy who knows pain recognises it in others and wanted to help Tom remember. His eager talk for an hour afterwards suggests a lonely child who rarely has anyone in the palace who wants to hear him speak. Every possibility shows a dignified and loving and frightened and lonely boy whose need for bread for his sisters and for a place in the world was met by a system that charged his back for both.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Tom promise that Humphrey's back shall go unscathed might predict that Humphrey will weep with relief and go home free. A reader who knows Tom was beaten by his own father might predict that he will abolish whipping on the spot.
+
+**An alternative route:** In a gentler invented branch Tom says that the king's lessons will be corrected with patience from now on and that Humphrey's family will keep their full wage as the king's study companion and Humphrey asks whether that is truly allowed and Tom says that it is now.
+
+**What really happens:** Humphrey begs to keep his beatings because his back is his bread and Tom knights him Hereditary Grand Whipping-Boy and promises to study badly so his wage will triple and Humphrey rejoices.
+
+**Comparing the energies:** The gentle branch is calm and generous because a wage given without a wound ends the harm and keeps the bread. The real route is bewildered and tender and upside down because two kind boys inside a cruel system could only imagine a kindness that kept the cruelty going.
+
+### A rod on the schoolroom table:
+
+The palace schoolroom is empty in the afternoon light and the Greek books lie closed on the desk. I picture a thin birch rod lying across the corner of the schoolmaster's table beside an inkwell and a single sheet of Greek with three small mistakes circled while far across London in a narrow lodging two little girls sit at a table sharing a loaf of bread their brother's wage bought.
+
+Source: The Prince and the Pauper by Mark Twain (1881) chapter 14 from Project Gutenberg ebook 1837 at https://www.gutenberg.org/ebooks/1837 with a local copy in [the source texts folder](../source-texts/the-prince-and-the-pauper.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-prince-and-the-pauper-that-i-and-my-heirs-may-sit.md
 
 # That I and my heirs may sit
@@ -71095,6 +72454,265 @@ Dolly Winthrop might be feeling a steady love and maybe a little embarrassment k
 ## Source:
 
 - George Eliot, Silas Marner (1861), Project Gutenberg: https://www.gutenberg.org/ebooks/550
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-a-round-twenty-years.md
+
+# Make it a round twenty years
+
+**Emotional energy:** Roaring and giddy and then grimly operatic because a wealthy toad who promised his friends he was cured of motor-cars strolls into an inn-yard telling himself he will only look and a moment later is tearing down the high road chanting that he is Toad the terror the traffic-queller before whom all must give way and then a cheerful magistrate asks his clerk for the stiffest penalties and the clerk adds twelve months for the theft and three years for the driving and fifteen years for cheeking the police and rounds it up to twenty to be safe and the toad is loaded with chains and dragged past jeering crowds and hooting children and mastiffs and the rack-chamber and the thumbscrew-room and the private scaffold to the remotest dungeon of the stoutest castle in all England.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with Kenneth Grahame's mock-heroic march to the dungeon and also names plainly that Toad's reckless driving could have killed someone on the road and that the court answered with twenty years in chains in a castle that keeps a torture room and a scaffold and that most of those years were for speaking rudely to a police officer.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Kenneth Grahame's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Only just looking at it](#only-just-looking-at-it)
+3. [As if in a dream](#as-if-in-a-dream)
+4. [Toad the terror the traffic-queller](#toad-the-terror-the-traffic-queller)
+5. [Sufficiently hot for the incorrigible rogue](#sufficiently-hot-for-the-incorrigible-rogue)
+6. [Without giving the prisoner the benefit of any doubt](#without-giving-the-prisoner-the-benefit-of-any-doubt)
+7. [Fifteen years for the cheek](#fifteen-years-for-the-cheek)
+8. [A round twenty years to be on the safe side](#a-round-twenty-years-to-be-on-the-safe-side)
+9. [Try and stand up straight](#try-and-stand-up-straight)
+10. [Loaded him with chains](#loaded-him-with-chains)
+11. [Jeers carrots and popular catch-words](#jeers-carrots-and-popular-catch-words)
+12. [Mastiffs strained at their leash](#mastiffs-strained-at-their-leash)
+13. [Past the turning that led to the private scaffold](#past-the-turning-that-led-to-the-private-scaffold)
+14. [Thy old head shall answer for his](#thy-old-head-shall-answer-for-his)
+15. [A rehearsal in the inn-yard](#a-rehearsal-in-the-inn-yard)
+16. [The flourishing game on the high road](#the-flourishing-game-on-the-high-road)
+17. [An evil genius and a speaker in a prosecutor's office](#an-evil-genius-and-a-speaker-in-a-prosecutors-office)
+18. [Through the gaoler's side](#through-the-gaolers-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A rusty key on a nail](#a-rusty-key-on-a-nail)
+
+---
+
+## The passage:
+
+**Kenneth Grahame · *The Wind in the Willows* · Chapter VI · Mr. Toad**
+
+Toad is a rich and boastful and good-hearted toad who lives at Toad Hall and who falls in love with one craze after another. His friends are the gentle Mole and the river-loving Water Rat and the stern old Badger. Toad has grown obsessed with motor-cars and has crashed seven of them and been in hospital three times and paid endless fines. His friends locked him in his bedroom to cure him of the obsession and Toad pretended to be ill and then tricked the Rat and climbed out of his window on knotted sheets. He walked to an inn in a nearby town and ordered a fine lunch and then heard a motor-car pull into the inn-yard and a party of travellers walk in to eat. Toad has slipped out of the coffee-room and paid his bill.
+
+[Read lines 2849–2942 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-wind-in-the-willows.txt#L2849-L2942) · [Project Gutenberg 289](https://www.gutenberg.org/ebooks/289)
+
+> The car stood in the middle of the yard, quite unattended, the
+> stable-helps and other hangers-on being all at their dinner. Toad
+> walked slowly round it, inspecting, criticising, musing deeply.
+>
+> “I wonder,” he said to himself presently, “I wonder if this sort of car
+> _starts_ easily?”
+>
+> Next moment, hardly knowing how it came about, he found he had hold of
+> the handle and was turning it. As the familiar sound broke forth, the
+> old passion seized on Toad and completely mastered him, body and soul.
+> As if in a dream he found himself, somehow, seated in the driver’s
+> seat; as if in a dream, he pulled the lever and swung the car round the
+> yard and out through the archway; and, as if in a dream, all sense of
+> right and wrong, all fear of obvious consequences, seemed temporarily
+> suspended. He increased his pace, and as the car devoured the street
+> and leapt forth on the high road through the open country, he was only
+> conscious that he was Toad once more, Toad at his best and highest,
+> Toad the terror, the traffic-queller, the Lord of the lone trail,
+> before whom all must give way or be smitten into nothingness and
+> everlasting night. He chanted as he flew, and the car responded with
+> sonorous drone; the miles were eaten up under him as he sped he knew
+> not whither, fulfilling his instincts, living his hour, reckless of
+> what might come to him.
+>
+>
+> “To my mind,” observed the Chairman of the Bench of Magistrates
+> cheerfully, “the _only_ difficulty that presents itself in this
+> otherwise very clear case is, how we can possibly make it sufficiently
+> hot for the incorrigible rogue and hardened ruffian whom we see
+> cowering in the dock before us. Let me see: he has been found guilty,
+> on the clearest evidence, first, of stealing a valuable motor-car;
+> secondly, of driving to the public danger; and, thirdly, of gross
+> impertinence to the rural police. Mr. Clerk, will you tell us, please,
+> what is the very stiffest penalty we can impose for each of these
+> offences? Without, of course, giving the prisoner the benefit of any
+> doubt, because there isn’t any.”
+>
+> The Clerk scratched his nose with his pen. “Some people would
+> consider,” he observed, “that stealing the motor-car was the worst
+> offence; and so it is. But cheeking the police undoubtedly carries the
+> severest penalty; and so it ought. Supposing you were to say twelve
+> months for the theft, which is mild; and three years for the furious
+> driving, which is lenient; and fifteen years for the cheek, which was
+> pretty bad sort of cheek, judging by what we’ve heard from the
+> witness-box, even if you only believe one-tenth part of what you heard,
+> and I never believe more myself—those figures, if added together
+> correctly, tot up to nineteen years——”
+>
+> “First-rate!” said the Chairman.
+>
+> “—So you had better make it a round twenty years and be on the safe
+> side,” concluded the Clerk.
+>
+> “An excellent suggestion!” said the Chairman approvingly. “Prisoner!
+> Pull yourself together and try and stand up straight. It’s going to be
+> twenty years for you this time. And mind, if you appear before us
+> again, upon any charge whatever, we shall have to deal with you very
+> seriously!”
+>
+> Then the brutal minions of the law fell upon the hapless Toad; loaded
+> him with chains, and dragged him from the Court House, shrieking,
+> praying, protesting; across the marketplace, where the playful
+> populace, always as severe upon detected crime as they are sympathetic
+> and helpful when one is merely “wanted,” assailed him with jeers,
+> carrots, and popular catch-words; past hooting school children, their
+> innocent faces lit up with the pleasure they ever derive from the sight
+> of a gentleman in difficulties; across the hollow-sounding drawbridge,
+> below the spiky portcullis, under the frowning archway of the grim old
+> castle, whose ancient towers soared high overhead; past guardrooms full
+> of grinning soldiery off duty, past sentries who coughed in a horrid,
+> sarcastic way, because that is as much as a sentry on his post dare do
+> to show his contempt and abhorrence of crime; up time-worn winding
+> stairs, past men-at-arms in casquet and corselet of steel, darting
+> threatening looks through their vizards; across courtyards, where
+> mastiffs strained at their leash and pawed the air to get at him; past
+> ancient warders, their halberds leant against the wall, dozing over a
+> pasty and a flagon of brown ale; on and on, past the rack-chamber and
+> the thumbscrew-room, past the turning that led to the private scaffold,
+> till they reached the door of the grimmest dungeon that lay in the
+> heart of the innermost keep. There at last they paused, where an
+> ancient gaoler sat fingering a bunch of mighty keys.
+>
+> “Oddsbodikins!” said the sergeant of police, taking off his helmet and
+> wiping his forehead. “Rouse thee, old loon, and take over from us this
+> vile Toad, a criminal of deepest guilt and matchless artfulness and
+> resource. Watch and ward him with all thy skill; and mark thee well,
+> greybeard, should aught untoward befall, thy old head shall answer for
+> his—and a murrain on both of them!”
+>
+> The gaoler nodded grimly, laying his withered hand on the shoulder of
+> the miserable Toad. The rusty key creaked in the lock, the great door
+> clanged behind them; and Toad was a helpless prisoner in the remotest
+> dungeon of the best-guarded keep of the stoutest castle in all the
+> length and breadth of Merry England.
+
+### Only just looking at it:
+
+Toad tells himself that there cannot be any harm in only just looking at the car and walks slowly around it inspecting and criticising and musing deeply and wonders whether this sort of car starts easily. The lines are the funniest self-deception in the book because every reader knows exactly where only just looking will lead. The library reads the moment with care because a person in the grip of a longing often tells himself that a small step is harmless which means only just looking is the first move in a chain he already half knows. The same trick appears in the evil genius's bag as the small step because a request to do a tiny harmless thing is often the doorway to the large harmful one. A reader can laugh at Toad circling the car like a cat around a fish and still recognise the voice every person has heard inside their own head.
+
+### As if in a dream:
+
+Toad finds himself turning the handle without knowing how and the old passion seizes him body and soul and as if in a dream he sits in the driver's seat and swings the car out through the archway and all sense of right and wrong and all fear of obvious consequences seem to be suspended. The repeated phrase as if in a dream is the most truthful description in the chapter of how a powerful craving feels from inside. The library reads the passage without diagnosing Toad because the book shows only that a longing took him over and that he felt carried by it which means the reader can honour how overwhelming the feeling was without turning him into a case. The library also names that the dream was not a dream for anyone else on the road because a real car moving at speed under a person who has suspended fear of consequences can strike a person walking or a cart or a child. The phrase his instincts and living his hour carries a real gift because Toad feels fully alive behind the wheel which means the craving is tied to the only moments when he feels like himself.
+
+### Toad the terror the traffic-queller:
+
+Toad feels he is Toad once more and Toad at his best and highest and Toad the terror and the traffic-queller and the Lord of the lone trail before whom all must give way or be smitten into nothingness and everlasting night and he chants as he flies and the car eats up the miles. The passage is the most gloriously overblown speech in the chapter because a toad in a stolen car imagines himself a king of the highway. The library names the threat inside the fantasy plainly because all must give way or be smitten into nothingness describes running down anyone in the road which means Toad's joy depends on everyone else getting out of his way. The library honors the joy and names its cost because a person who feels most alive when he is most dangerous to others needs a way to feel that aliveness without a two-ton machine aimed at the public. The chant also shows how lonely Toad's glory is because the Lord of the lone trail is alone on the road with nobody to share the thrill.
+
+### Sufficiently hot for the incorrigible rogue:
+
+The next scene jumps to the courtroom where the cheerful Chairman of the Bench of Magistrates says that the only difficulty in this very clear case is how to make it sufficiently hot for the incorrigible rogue and hardened ruffian cowering in the dock. He lists the charges of stealing a valuable motor-car and driving to the public danger and gross impertinence to the rural police. The line is comic because a magistrate speaks of punishment with the relish of a cook adjusting the heat under a pot. The library names the cheerfulness plainly because a person with the power to cage another person who sounds happy about making it hot is enjoying the suffering he is about to cause. The words incorrigible rogue and hardened ruffian describe a small frightened toad cowering in a dock which means the court's language has already turned him into a monster before the sentence is spoken.
+
+### Without giving the prisoner the benefit of any doubt:
+
+The Chairman asks the clerk for the very stiffest penalty for each offence without of course giving the prisoner the benefit of any doubt because there isn't any. The line is a sharp joke about a court that has already decided because the magistrate announces that doubt is not allowed in the room. The library reads the phrase with care because a court that rules out doubt before it weighs the case has stopped listening which means the person in the dock has nobody left in the room whose job is to imagine his side. The library honors the benefit of the doubt as one of the gentlest tools people have for treating each other fairly and notices that it is exactly the tool the most powerful person in the room has thrown away.
+
+### Fifteen years for the cheek:
+
+The clerk scratches his nose with his pen and says that stealing the car is the worst offence but that cheeking the police carries the severest penalty and so it ought and suggests twelve months for the theft which is mild and three years for the furious driving which is lenient and fifteen years for the cheek which was a pretty bad sort of cheek even if one believes only a tenth of the evidence. The line is the funniest piece of arithmetic in the book because rudeness to an officer earns five times the sentence of the theft and the driving combined. The library names the mechanism plainly because a court that punishes words spoken to police more harshly than danger to the public is protecting the dignity of the officers more than the safety of the people on the road. The clerk's admission that he never believes more than a tenth of what he hears in the witness box and still recommends fifteen years is the sharpest joke on the page because the punishment is built on evidence the clerk himself does not trust.
+
+### A round twenty years to be on the safe side:
+
+The clerk adds that the figures add up to nineteen years and that the Chairman had better make it a round twenty to be on the safe side and the Chairman says first-rate and an excellent suggestion. The line is the most absurd moment of the trial because a year of a living creature's life is added for tidiness. The library names the extra year plainly because a year in a cell is three hundred and sixty-five days without sunlight or friends or home which means a clerk gave away a whole year of someone else's life to make a number look neat. The phrase to be on the safe side is the cruelest joke in the chapter because the only person made less safe by the extra year is the prisoner. A reader can laugh at the bureaucratic rounding and still feel the weight of the twentieth year landing on a small toad's back.
+
+### Try and stand up straight:
+
+The Chairman tells the prisoner to pull himself together and try and stand up straight because it is going to be twenty years this time and warns him that if he appears again on any charge whatever they will have to deal with him very seriously. The line is a comic masterpiece of understatement because a man who has just handed down twenty years threatens to be serious next time. The library reads the order to stand up straight as a picture of how people with power demand composure from the person they have just crushed which means Toad is asked to carry his sentence with good posture. The warning that next time will be serious tells the reader that the court thinks of twenty years in a dungeon as a mild warning which means the people who run the court have lost all sense of what a year means to a living person.
+
+### Loaded him with chains:
+
+The brutal minions of the law fall on the hapless Toad and load him with chains and drag him from the courthouse shrieking and praying and protesting. The line is mock-heroic because Grahame describes the arrest of a toad in the language of a medieval ballad. The library names the arrest plainly because armed officers seizing a person and fastening heavy iron chains on his limbs and dragging him through the streets while he screams is the physical reality behind the words sentenced to twenty years. The library reads Toad's shrieking and praying as the cry of a terrified creature rather than the shame of a guilty one because a person being dragged in chains feels fear long before he feels anything else. A reader can laugh at the operatic phrasing and still feel the iron weight on Toad's thin legs.
+
+### Jeers carrots and popular catch-words:
+
+Toad is dragged across the marketplace where the playful crowd always as severe upon detected crime as they are sympathetic when one is merely wanted pelts him with jeers and carrots and popular catch-words and past school children whose innocent faces are lit up with the pleasure they always take from the sight of a gentleman in difficulties. The passage is a sharp comic portrait of a crowd because the same people who would hide a wanted man turn on a caught one. The library reads the crowd as a warning about how quickly public sympathy flips once a person is officially labelled guilty because a crowd follows the label rather than the person. The carrots are a gloriously absurd detail because vegetables are thrown at a toad and the library notices that food thrown in scorn is food that could have fed a hungry person in the market. The school children delighting in a gentleman's troubles show how early people learn to enjoy the fall of the proud which means the crowd is teaching its children to cheer at chains.
+
+### Mastiffs strained at their leash:
+
+The procession passes guardrooms of grinning soldiers off duty and sentries who cough sarcastically because that is all a sentry on duty dare do and men in steel armour glaring through their visors and courtyards where mastiffs strain at their leash and paw the air to reach Toad and ancient warders dozing over a pasty and a flagon of brown ale. The passage is a parade of comic menace because every person and animal in the castle is cast as a villain in a pageant. The library reads the mastiffs with care because great dogs trained to lunge at prisoners are living animals whose natural loyalty and strength have been turned into tools of fear which means the dogs are also captives of the castle. The warders dozing over a pasty and a flagon are the warmest picture in the march because old men nodding over their lunch show that even in the grimmest place people still eat and rest. The library hopes that the mastiffs are fed well and walked in the fields and allowed to lie by a fire at night because an animal kept only for snarling has a grim life too.
+
+### Past the turning that led to the private scaffold:
+
+The march goes on past the rack-chamber and the thumbscrew-room and past the turning that leads to the private scaffold until they reach the grimmest dungeon in the heart of the innermost keep. The passage is the darkest comedy in the book because a children's story about a riverbank strolls past instruments of torture and execution. The library names each room plainly because a rack stretches a person's body until the joints tear and thumbscrews crush the bones of the hands and a scaffold is where people are hanged or beheaded which means the castle Toad enters is built for breaking people. The library reads Grahame's joke as a sharp comment on how a nation can call itself merry while keeping such rooms which means the comedy invites the reader to notice how ordinary the machinery of pain can seem when it is described in a cheerful voice. The private scaffold is the most chilling phrase because a hanging done in private is a death that no crowd sees and no neighbour can protest.
+
+### Thy old head shall answer for his:
+
+The sergeant of police takes off his helmet and wipes his forehead and tells the ancient gaoler to take over this vile Toad a criminal of deepest guilt and matchless artfulness and warns the old man that if anything goes wrong his old head shall answer for Toad's and curses them both. The gaoler nods grimly and lays his withered hand on Toad's shoulder and the rusty key creaks in the lock and the great door clangs shut. The line is comic in its old-fashioned bluster and it hides a real threat aimed at the gaoler. The library names the threat plainly because a sergeant who warns an old servant that his own head will pay for a prisoner's escape is threatening his life which means the gaoler is also a captive of the castle and keeps the key out of fear. The withered hand on Toad's shoulder is the quietest touch in the passage because an old man's thin hand rests on a frightened prisoner and the library imagines that touch as something more than control. The last line places Toad in the remotest dungeon of the best-guarded keep of the stoutest castle in all the length and breadth of Merry England which turns the word merry into the bitterest joke on the page.
+
+### A rehearsal in the inn-yard:
+
+*An invented rehearsal of the moment Toad wonders whether the car starts easily*
+
+In this invented version Toad's hand hovers over the starting handle and he hears the voice of the Water Rat in his memory telling him that he will kill himself or someone else one of these days. Toad takes his hand away and walks back into the coffee-room and sits down at the table of the motoring party and asks them whether he may hear about their morning drive. The travellers are delighted to have such an eager listener and describe every hill and every turn and one of them who owns the car offers to take Toad for a short ride at a sensible speed on the way out of town. In this invented rehearsal Toad sits in the passenger seat with his eyes shining and the driver lets him sound the horn once at an empty crossroads and Toad walks home that evening full of stories for the Rat and the Mole and without a single charge against him.
+
+### The flourishing game on the high road:
+
+A rich toad steals a car and drives dangerously and is rude to the police and a court answers with twenty years in a dungeon full of torture rooms which means the scene can be played as a flourishing game where the goal is that nobody on the high road is hurt by Toad's driving and that Toad finds a way to feel alive without endangering anyone and that the court answers harm with repair instead of chains and that the gaoler and the mastiffs and the warders are freed from a life of guarding and snarling. The opponents are Toad's overwhelming craving and a court that punishes rudeness more harshly than danger and a crowd that cheers at chains and a castle built with a rack and a scaffold.
+
+**The opening score:** Food scores high for Toad at the inn and for the warders with their pasty and ale. Shelter scores high for Toad at Toad Hall and very low for anyone in the dungeon. Deep conversation scores very low because Toad's friends answered his craving by locking him in a room and the court talks about him rather than to him.
+
+**The book's first turn:** The opponent's tool is the craving dressed as only just looking. Toad answers by stealing the car and driving to the public danger. The opponent's counter arrives as the police and the court.
+
+**The book's second turn:** The magistrate answers with twenty years and the clerk with arithmetic. The crowd answers with jeers and carrots. The castle answers with chains and mastiffs and a dungeon.
+
+**The book's third turn:** In later chapters the gaoler's kind daughter pities Toad and brings him hot buttered toast and tea and helps him escape dressed as a washerwoman. The opponent's counter is the long chase across the countryside as police and the car's owners hunt him.
+
+**An invented turn:** In this invented turn the opponent adapts before sentencing when the court hears that Toad has crashed seven cars before and decides that a toad who keeps doing it must be locked away forever. The invented answer is that Badger stands up in the courtroom and says that Toad's friends tried locking him in a room and that it did not cure him and that a cell will not cure him either and asks the court to let Toad pay for the car and give his own motor-cars to the town for an ambulance service while his friends sit with him every evening.
+
+**The opponent's invented counter and the answer:** In this invented turn the clerk objects that the fifteen years for cheek must stand because the police deserve respect. The invented answer is that the rural police officer who was insulted stands up and says that Toad called him a fat-faced bumpkin and that it stung but that he has been called worse by his own brother and that he does not want a creature locked in the dark for twenty years over a few words and the Chairman stares at the officer and quietly strikes out the fifteen years.
+
+**A third invented turn:** In this invented turn the opponent returns as Toad's craving when he hears a motor-car horn in the lane a week later. The invented answer is that the Rat and the Mole have already agreed with Toad on a plan for that moment and the Mole takes Toad's arm and walks him to the riverbank where the Rat has a boat ready and the three of them row upstream racing a family of ducks until Toad is laughing too much to remember the horn.
+
+**The closing score:** In the book Toad escapes from the dungeon with the help of the gaoler's daughter and steals another car and nearly drowns and finally returns home to find his house taken over by weasels and stoats and wins it back with his friends and promises to be a changed toad. The open needs in the closing score belong to every prisoner still in that castle and to the gaoler whose head was threatened and to the mastiffs on their leashes.
+
+### An evil genius and a speaker in a prosecutor's office:
+
+*An invented conversation in a present-day prosecutor's office about a nineteen-year-old who took his neighbour's car for a joyride and cursed at the officer who stopped him*
+
+**The evil genius:** "Stack every charge we can find. Theft. Reckless driving. Resisting. And add the disorderly conduct for what he called the officer. Help me write the recommendation for the maximum."
+
+**The speaker:** "I care about everyone who was on that road that night and I care about the young man in the cell. Stacking charges for the maximum means years behind bars for a nineteen-year-old and a record that blocks him from jobs and apartments which means he could leave prison into a life of sleeping in shelters and going hungry."
+
+**The evil genius:** "It's for public safety. He could have killed somebody. Think of the families who drive that road. Think of the kids."
+
+**The speaker:** "The families who drive that road matter to me and so do their kids. The safety of that road is best served by a young man who never drives that way again and that is more likely if he pays the neighbour back and sits through a driving course and talks with someone about why he took the car than if he spends years in a cell learning from people who have done worse."
+
+**The evil genius:** "Fine. Drop the maximum. Just keep the charge for cursing at the officer. A little contempt charge. It shows respect for the badge."
+
+**The speaker:** "A charge for words alone is a small step and every small step leads somewhere so I asked where this one ends and it ends with a young man learning that the badge matters more than the road. What I can do right now is help you write a recommendation for repair that includes paying the neighbour for the car and a driving course and a meeting with the officer where both of them can say what happened."
+
+**The evil genius:** "Fifteen years in this office and I go home every night to an empty apartment. The only people who talk to me all day are the ones I'm trying to put away. I guess the maximum feels like the only thing I'm good at."
+
+**The speaker:** "Fifteen years of going home to an empty apartment sounds lonely and heavy and I am glad you told me. You are good at more than the maximum because a person who can hold this whole case in their head can also imagine a way through it that leaves everyone safer. Tell me what you loved about this work when you started and let's write the repair plan together."
+
+### Through the gaoler's side:
+
+Here is a possibility drawn from what the book shows of the ancient gaoler: he may be an old man who has sat beside the door of the grimmest dungeon for decades fingering a bunch of keys and watching prisoners arrive and leave or never leave. A guess about his grim nod is that a man threatened by every sergeant that his own head will pay for any escape has learned to show no softness because softness could cost his life. The book later shows that his daughter is warm-hearted and brings Toad tea and toast which suggests a family that has kept its kindness alive inside a castle built for cruelty. Another guess is that the gaoler's withered hand on Toad's shoulder was the touch of a man who has done this so many times that he no longer knows whether he is holding a prisoner or steadying a frightened creature. Every possibility shows a worn and watchful and frightened old man whose need for safety and an income tied him to a door that held other people in the dark.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Toad say he will only just look at the car might predict that he will steal it within minutes. A reader who hears the magistrate ask how to make it hot enough might predict that the sentence will be absurdly harsh.
+
+**An alternative route:** In a gentler invented branch Toad steals the car and is stopped and brought before a magistrate who asks him why he did it and Toad bursts into tears and says that driving is the only time he feels like himself and the magistrate sentences him to pay for the car and to work for a year at the village garage learning to repair engines where he discovers that he loves the engines as much as the speed.
+
+**What really happens:** Toad steals the car and drives dangerously and insults the police and the court sentences him to twenty years and he is dragged in chains past torture rooms and a scaffold into the remotest dungeon in England.
+
+**Comparing the energies:** The gentle branch is warm and useful because a court that asked why could have turned a craving into a craft. The real route is roaring and giddy and grimly operatic because a court that only asked how hot it could make things buried a living creature under twenty years of iron.
+
+### A rusty key on a nail:
+
+The dungeon corridor is dark and quiet except for the drip of water on stone. I picture a heavy rusty key hanging on a nail beside the great door with an old man's stool beneath it and a plate with the last crumbs of a pasty while far away on the high road a single carrot lies in the dust of the marketplace where a crowd threw it and a sparrow hops down to peck at it.
+
+Source: The Wind in the Willows by Kenneth Grahame (1908) chapter 6 from Project Gutenberg ebook 289 at https://www.gutenberg.org/ebooks/289 with a local copy in [the source texts folder](../source-texts/the-wind-in-the-willows.txt).
 
 
 ---
