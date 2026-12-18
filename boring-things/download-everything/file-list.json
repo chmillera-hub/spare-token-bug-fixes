@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-17",
- "file_count": 3506,
- "total_bytes": 439071249,
+ "file_count": 3512,
+ "total_bytes": 439528294,
  "files": [
   {
    "path": ".gitignore",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 4375,
+   "bytes": 4601,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -208,7 +208,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
    "title": "Literary Deep Dives",
-   "bytes": 12734,
+   "bytes": 13100,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
@@ -357,6 +357,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-day-after-the-rescue.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-day-after-the-rescue.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-long-part.md",
+   "title": "The Long Part",
+   "bytes": 108395,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-long-part.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-long-part.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-names-we-still-say.md",
@@ -519,6 +528,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-ignorance-and-want.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-ignorance-and-want.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-its-your-uncle-scrooge.md",
+   "title": "It's your Uncle Scrooge",
+   "bytes": 33586,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-its-your-uncle-scrooge.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-its-your-uncle-scrooge.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-light-hearts-caroline.md",
@@ -737,6 +755,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/a-midsummer-nights-dream-kiss-me-through-the-hole.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-midsummer-nights-dream-let-me-play-the-lion-too.md",
+   "title": "Let me play the lion too",
+   "bytes": 28263,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-midsummer-nights-dream-let-me-play-the-lion-too.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/a-midsummer-nights-dream-let-me-play-the-lion-too.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-midsummer-nights-dream-like-to-a-double-cherry.md",
    "title": "Like to a double cherry",
    "bytes": 10524,
@@ -816,6 +843,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/alices-adventures-in-wonderland-no-room-no-room.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/alices-adventures-in-wonderland-no-room-no-room.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/alices-adventures-in-wonderland-off-with-her-head.md",
+   "title": "Off with her head",
+   "bytes": 39626,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/alices-adventures-in-wonderland-off-with-her-head.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/alices-adventures-in-wonderland-off-with-her-head.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md",
@@ -3709,7 +3745,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 9351691,
+   "bytes": 9532077,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -4616,6 +4652,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-prince-and-the-pauper-that-i-and-my-heirs-may-sit.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-prince-and-the-pauper-there-was-no-hereditary-scratcher.md",
+   "title": "There was no Hereditary Scratcher",
+   "bytes": 33237,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-prince-and-the-pauper-there-was-no-hereditary-scratcher.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-prince-and-the-pauper-there-was-no-hereditary-scratcher.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-railway-children-io-u-for-all-the-things-mother-wants.md",
    "title": "I.O.U. for all the things Mother wants",
    "bytes": 9295,
@@ -5163,6 +5208,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/through-the-looking-glass-i-am-real.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/through-the-looking-glass-i-am-real.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/through-the-looking-glass-never-jam-to-day.md",
+   "title": "Never jam to-day",
+   "bytes": 32960,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/through-the-looking-glass-never-jam-to-day.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/through-the-looking-glass-never-jam-to-day.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/through-the-looking-glass-which-is-to-be-master.md",
