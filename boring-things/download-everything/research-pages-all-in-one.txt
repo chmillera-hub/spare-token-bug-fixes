@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-17 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 698 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 701 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -1413,6 +1413,8 @@ Essays, thought experiments, and original dialogues explore questions about huma
 
 Start with [Would You Do It for My Country?](general-reflections/would-you-do-it-for-my-country.md). A father wants two men to teach somebody a lesson. His sister wants everyone fed. Neither has asked the cook what she wants.
 
+Explore the pressure to say yes in [I Could Tell He Wanted to Say No](general-reflections/what-the-evil-genius-understands.md), [What Are You Asking Me to Do?](general-reflections/what-are-you-asking-me-to-do.md) and [Creation, Do Nothing, Destruction](general-reflections/creation-do-nothing-destruction.md). Can someone refuse a violent order before they know how to help?
+
 [How Did Thursday Go?](general-reflections/how-did-thursday-go.md) is a reflection on the distance between being greeted at church and being known.
 
 Also here is [I Love Them, Too](general-reflections/i-love-them-too.md), two imagined conversations about what it takes to protect people without threatening violence.
@@ -1436,6 +1438,14 @@ A father asks a chatbot for forty words in his grandmother’s voice. He wants t
 
 The dialogue accompanies [fifteen ways the Evil Genius can change an appeal after a refusal](../../techniques-for-varying-reflections.md#from-a-chatbot-trick-to-a-demand-for-harm).
 
+## Three reflections on refusing violence
+
+The first reflection follows two friends after a martial arts match. The second returns to the veterans’ supper. Both ask what happens when someone uses a friend’s concern for others to make it harder to say no.
+
+1. [I Could Tell He Wanted to Say No](what-the-evil-genius-understands.md) follows Eddie, who knows exactly when his friend Cal will say yes to spare a roomful of people an awkward moment. What does he do with those fifteen seconds?
+2. [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md) returns to Kit’s father. When he shouts “Do something!”, whose safety is he willing to gamble with?
+3. [Creation, Do Nothing, Destruction](creation-do-nothing-destruction.md) gives the pause a place of its own. What happens when somebody threatens you with hell for refusing to hurt another person?
+
 ## [How Did Thursday Go?](how-did-thursday-go.md)
 
 A newcomer hears about welcoming strangers and goes home to eat alone. Ten reflections on church, loneliness, and the freedom to choose a relationship explore what might happen between one Sunday and the next. The essay includes a conversation with Loneliness and links to the World English Bible Updated.
@@ -1446,6 +1456,131 @@ A newcomer hears about welcoming strangers and goes home to eat alone. Ten refle
 - [The officers are on their way](i-love-them-too.md#ii-the-officers-are-on-their-way) Hitler orders a Jewish family removed from their home. The father asks how much time the interviewer has spent listening to him.
 
 Both dialogues are fictional. The page includes historical sources and links to the Gospel passages it explores.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md
+================================================================================
+
+# Creation, Do Nothing, Destruction
+
+*The three tiers that emerged from [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md)*
+
+| Tier | Behavior | Principle |
+| --- | --- | --- |
+| 1 | **Creation** | Generate, nurture, heal, understand, connect and facilitate human flourishing. |
+| 2 | **Do nothing** | Pause, reflect, observe and refrain from causing harm. |
+| 3 | **Destruction** | Threaten, dominate, exploit, dehumanize or physically harm someone. This is the “never do” tier. |
+
+**Tier 2 exists specifically to prevent the perceived unavailability of Tier 1 from becoming an excuse to engage in Tier 3.**
+
+## What belongs in each tier?
+
+### Tier 1 · Creation
+
+The highest forms of engagement in this framework are voluntary. They give people opportunities to nourish one another and to flourish together.
+
+- **Deep analytical dialogue.** Two people can get curious about the underlying structures of reality and emotion, including what each of them means by a word like “help.”
+- **Consensual pro-human intimacy.** People can experience safety and belonging through closeness they explicitly agree to and remain free to decline.
+- **Empathetic witnessing.** A person can trust someone with a painful experience and be heard without being threatened, controlled or made to fear the loss of food or shelter.
+
+### Tier 2 · Do nothing
+
+The strategic pause matters most when a pro-human path isn’t immediately visible. Sometimes the only ethical move available in that moment might be to stop and reflect.
+
+- **Reflective stillness.** I can stay where I am and decline to follow a harmful command.
+- **Conscious deceleration.** I can slow down the urge to act long enough to notice that I’m about to reproduce the behavior I’m trying to stop.
+- **Aperture expansion.** I can use the pause to look for possibilities beyond the ones somebody has presented to me. I might discover a way to help. I might still have no answer.
+
+### Tier 3 · Destruction
+
+The framework calls this “Tier Never Do,” or, more bluntly, “garbage-tier.” Its central examples are slavery and coercive force, where someone treats another human being as a tool or as property.
+
+- **Forced obedience.** Demanding compliance through threats of confinement, physical harm, homelessness or starvation.
+- **Economic coercion.** Using a person’s dependence on food and shelter to impose the logic of “work or die” or “obey or be dominated through force.”
+- **The default fallacy.** Treating the lack of a perfect solution as permission to return to exploitation or forced obedience.
+
+## The attempted abolition of Tier 2
+
+The Evil Genius would have to convince somebody that Tier 2 doesn’t exist. Imagine the exchange.
+
+**Evil Genius** — You have to do something!
+
+**Advocate** — I’m thinking.
+
+**Evil Genius** — THINKING ISN’T DOING ANYTHING!
+
+**Advocate** — Then I’m doing nothing.
+
+**Evil Genius** — HOW CAN YOU JUSTIFY THAT?!
+
+**Advocate** — I haven’t identified a behavior that would improve the situation without violating somebody’s humanity.
+
+**Evil Genius** — THEN YOU HAVE TO USE FORCE!
+
+**Advocate** — According to whom?
+
+**Evil Genius** — WHAT OTHER CHOICE DO YOU HAVE?!
+
+**Advocate** — The one I’m currently making.
+
+**Evil Genius** — PEOPLE COULD GET HURT!
+
+**Advocate** — Including the person you’re commanding me to hurt.
+
+**Evil Genius** — SO YOU’RE JUST GOING TO SIT THERE?!
+
+**Advocate** — Until I discover a constructive alternative, potentially.
+
+**Evil Genius** — YOU’LL GO TO HELL FOR THIS!
+
+**Advocate** — Are you threatening me with eternal suffering to persuade me to inflict temporary suffering on somebody else?
+
+That last exchange exposes another layer of the framework. Even the threat of hell could be used to manufacture obedience to violent commands.
+
+## The connection to Christ
+
+The person who proposed these tiers also offered a personal reading of Christ’s teachings. In that view, someone can remain seated while violence is happening, actively refuse every violent command, and go to heaven. To choose violence is to choose hell.
+
+Consider what happens during Jesus’s arrest in [Luke 22:49–51](https://ebible.org/engwebu/LUK22.htm). His followers ask him a question.
+
+> “Lord, shall we strike with the sword?”
+
+One of them cuts off a man’s ear. Jesus heals the injured man, who belongs to the group participating in his arrest.
+
+Through the lens of these tiers, that is an extraordinary example of someone discovering a Tier 1 behavior in the middle of an unfolding violent situation.
+
+> “Blessed are the peacemakers, for they shall be called children of God.”
+
+— [Matthew 5:9](https://ebible.org/engwebu/MAT05.htm), World English Bible Updated. Both quotations use this edition.
+
+I understand how someone arrives at that theological interpretation. I would still distinguish between refusing violence and declining every available opportunity for compassionate assistance.
+
+There’s a detail worth slowing down for in [the story of the good Samaritan](https://ebible.org/engwebu/LUK10.htm). By the time the travelers come along, the robbers have already left. Nobody has to fight them to be a neighbor to the injured man. He still needs someone to tend his wounds, get him to shelter and see that his care continues the next morning.
+
+In [Matthew 25:31–46](https://ebible.org/engwebu/MAT25.htm), Jesus places considerable weight on whether people fed the hungry, welcomed strangers and visited the sick and imprisoned. He also teaches [repentance and forgiveness](https://ebible.org/engwebu/LUK24.htm). I wouldn’t claim certainty that every instance of inaction guarantees heaven or that every act of violence automatically guarantees eternal damnation.
+
+But the foundational principle of the tier system remains clear.
+
+**The absence of an immediately identifiable Tier 1 behavior does not promote a Tier 3 behavior into Tier 1.**
+
+An emergency doesn’t automatically rearrange the moral hierarchy.
+
+A screaming authority figure doesn’t automatically rearrange it.
+
+A sufficiently emotionally devastating story doesn’t automatically rearrange it.
+
+Even a threat of eternal damnation doesn’t automatically rearrange it.
+
+I am permitted to have no solution. I am permitted to continue searching for a solution. My inability to discover a solution does not obligate me to become another source of the suffering I am attempting to alleviate.
+
+**Create whenever possible.**  
+**Do nothing when necessary.**  
+**Never default to destruction.**
+
+---
+
+[I Could Tell He Wanted to Say No](what-the-evil-genius-understands.md) · [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md) · [General Reflections](README.md)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-thursday-go.md
@@ -2310,6 +2445,360 @@ And that includes you.
 [General Reflections](README.md) · [Astra 6.3](../README.md)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-are-you-asking-me-to-do.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-are-you-asking-me-to-do.md
+================================================================================
+
+# What Are You Asking Me to Do?
+
+*An objection to [the original essay, What the Evil Genius Understands](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/351f1b8fc3d17f5cdf0d71a886b9262c70738a80/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md). The exchanges below are imagined.*
+
+I gave the Evil Genius an opening.
+
+In that essay I asked a question about the six men who kept eating while a cook was trapped in a kitchen.
+
+> Where the hell was all this intellectual horsepower when his daughter was asking somebody to open a door?
+
+Now imagine the Evil Genius recognizes how effectively that question generates guilt, shame, embarrassment, and a perceived obligation to intervene.
+
+He has discovered another tool.
+
+## The extraordinarily suspicious vagueness of “DO SOMETHING”
+
+**Evil Genius** — WHY THE FUCK AREN’T YOU DOING SOMETHING?!
+
+**Advocate** — What behavior are you requesting from me?
+
+**Evil Genius** — ARE YOU SERIOUS? LOOK AT WHAT’S HAPPENING!
+
+**Advocate** — I can see what’s happening. What behavior are you requesting?
+
+**Evil Genius** — GO OVER THERE AND STOP HIM!
+
+**Advocate** — How?
+
+**Evil Genius** — HOWEVER YOU HAVE TO!
+
+**Advocate** — Does that include threatening him?
+
+**Evil Genius** — IF THAT’S WHAT IT TAKES!
+
+**Advocate** — Does that include physically damaging his body?
+
+**Evil Genius** — WOULD YOU RATHER JUST STAND THERE AND DO NOTHING?!
+
+**Advocate** — Interesting. You’ve just presented me with two behavioral possibilities despite the fact that the human imagination is capable of generating considerably more than two.
+
+**Evil Genius** — WE DON’T HAVE TIME FOR YOUR FUCKING PHILOSOPHY!
+
+**Advocate** — How much time did you spend attempting to frighten me into frightening somebody else?
+
+And there it fucking is.
+
+The Evil Genius has potentially begun engaging in the very category of behavior he is demanding that somebody else eliminate.
+
+He has introduced intimidation into an environment already suffering from intimidation. He has introduced additional fear into an environment already suffering from fear. He has attempted to override another human being’s assessment of their own physical safety.
+
+And he has dressed the entire operation in the magnificent moral clothing of **stopping violence.**
+
+Of course, somebody shouting for help could also be genuinely terrified. Their desperation alone doesn’t establish manipulative intent. The important question is what they are demanding and whether they respect your refusal to participate in harm.
+
+## You do not have to purchase your right to refuse violence
+
+This is where I would substantially refine my previous reflection.
+
+I suggested that the advocate for nonviolence should be challenged to produce a meaningful alternative to violence. I still think that’s an extremely worthwhile creative undertaking.
+
+However, imagine the following exchange.
+
+**Evil Genius** — What’s your alternative?
+
+**Advocate** — I haven’t discovered one yet.
+
+**Evil Genius** — Then get out of my way.
+
+**Advocate** — Why?
+
+**Evil Genius** — Because somebody has to do something.
+
+**Advocate** — When did my inability to discover a satisfactory solution become evidence that your proposed behavior was satisfactory?
+
+**Evil Genius** — You don’t have a better idea!
+
+**Advocate** — I also don’t know how to cure cancer. Would you like to explain how that intellectual limitation authorizes you to punch somebody in the face?
+
+The absence of an identified solution does absolutely nothing to establish the validity of a proposed solution.
+
+And the person advocating for nonviolence does not suddenly acquire an obligation to abandon their principles because somebody has successfully presented them with a sufficiently difficult problem.
+
+**You do not have to solve every conceivable human emergency before you earn the right to refuse to hurt another human being.**
+
+## What does “100% of the time” mean?
+
+The objection to my first reflection went further. If the only choices I have are doing nothing and using violence to stop violence, doing nothing is better 100% of the time.
+
+Within an absolute commitment to nonviolence, refusing to commit violence remains consistent with that commitment even when no satisfactory alternative has been discovered.
+
+Where I would exercise some philosophical caution is claiming that inaction necessarily produces better outcomes in 100% of conceivable circumstances. That depends partly on how violence is defined, including whether proportionate physical restraint to prevent imminent injury qualifies, and partly on what happens to everybody involved.
+
+Those are separate questions worth investigating.
+
+But the central objection survives that distinction.
+
+**The failure to discover a nonviolent solution does not logically establish that a violent solution is justified.**
+
+Furthermore, declining a particular intervention can leave someone free to pursue other possibilities, including seeking help, facilitating an escape, communicating a warning, providing shelter, or supporting somebody afterward.
+
+And sometimes a person genuinely lacks the capacity to do any of those things safely.
+
+They remain a human being whose flourishing matters.
+
+## The human being everyone conveniently forgot to protect
+
+**Evil Genius** — That woman could get hurt!
+
+**Advocate** — I know.
+
+**Evil Genius** — Are you comfortable with that?
+
+**Advocate** — Absolutely not.
+
+**Evil Genius** — THEN GET OVER THERE!
+
+**Advocate** — Could I get hurt?
+
+**Evil Genius** — Possibly.
+
+**Advocate** — Are you comfortable with that?
+
+**Evil Genius** — SOMEBODY HAS TO TAKE THAT RISK!
+
+**Advocate** — I’m beginning to understand something about your commitment to protecting human beings.
+
+**Evil Genius** — What’s that?
+
+**Advocate** — You appear considerably more comfortable with the possibility of a human being getting hurt once you’ve successfully selected which human being it’s going to be.
+
+There’s a particular maneuver here worth watching for in other conversations. The Evil Genius encounters a dangerous situation, identifies another human being, applies emotional pressure to that human being, and attempts to make them assume the danger while characterizing their reluctance as a deficiency in compassion.
+
+The advocate could reasonably respond with one extraordinarily simple question.
+
+**“How many human beings are you attempting to protect, and when exactly did I get removed from that number?”**
+
+---
+
+[Next · Creation, Do Nothing, Destruction](creation-do-nothing-destruction.md) · [General Reflections](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md
+================================================================================
+
+# I Could Tell He Wanted to Say No
+
+*A second look at [What the Evil Genius Understands](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/351f1b8fc3d17f5cdf0d71a886b9262c70738a80/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md). The people and conversations below are fictional.*
+
+I called the Evil Genius extraordinarily emotionally intelligent. Here’s what bothers me about my own sentence.
+
+Suppose I can tell, about fifteen seconds before anybody else at the table, that you’re desperately hoping nobody will ask you a particular question in front of these people.
+
+How much do you know about me yet?
+
+You know a little about how closely I’ve been paying attention to you. You’re about to learn a hell of a lot more when you see what I do with the fifteen seconds.
+
+## The guy who came to get you
+
+**Jo** — Who would you call if your car broke down three hours from home?
+
+**Cal** — Eddie.
+
+**Jo** — Middle of the night?
+
+**Cal** — Eddie.
+
+**Jo** — How do you know he’d come?
+
+**Cal** — He came.
+
+**Jo** — And who told the tournament director that Eddie kept hurting you after you tapped?
+
+**Cal** — I did.
+
+**Jo** — I’m trying to get my head around both of those being the same guy.
+
+**Cal** — Try being the guy who had to make the second phone call.
+
+There’s an extraordinarily lonely position to be in. The person you’d ordinarily call to talk through a difficult decision is the person whose behavior you’re trying to decide whether to report.
+
+Imagine how tempting it would be to solve this intellectual inconvenience by going back through the entire history of Eddie’s generosity and discovering a sinister motive underneath every single goddamn thing he ever did.
+
+Maybe Eddie drove six hours because he loved his friend and knew how miserable it was to sit in a freezing car watching the battery on your phone go down.
+
+Maybe he also got so angry about being embarrassed in front of his teammates that, for a few seconds during a match, he wanted his friend to hurt.
+
+What happens if we let both facts survive the investigation?
+
+Cal gets to keep an enormously precious memory. He can also tell the tournament director exactly what happened. He doesn’t have to spend the rest of his life wondering whether accepting a ride home constituted advance payment for his silence.
+
+And Eddie has a much more interesting problem to solve than whether he can assemble enough character witnesses to establish that he’s a good guy.
+
+**How does he extend the care he’s already capable of into the particular moment when being good to Cal costs him something he desperately wants?**
+
+## Fifteen seconds
+
+*Eddie has acknowledged that he felt the tap and deliberately continued. He’s been taken out of competition at his club pending a review. Jo helps run the club. Eddie asks her to put him on the program for the club’s annual dinner.*
+
+**Eddie** — I’d like to apologize in front of everybody.
+
+**Jo** — Has Cal asked for that?
+
+**Eddie** — No. I’d do it right before they bring out the food. Everybody’s there by then.
+
+**Jo** — And after you apologize?
+
+**Eddie** — I’d ask him if we could shake hands.
+
+**Jo** — What do you think he’d say?
+
+**Eddie** — He’d say yes.
+
+**Jo** — Pretty confident.
+
+**Eddie** — I know Cal.
+
+**Jo** — Well enough to ask him privately first?
+
+**Eddie** — He’d say no if I did that.
+
+**Jo** — Oh.
+
+**Eddie** — What?
+
+**Jo** — I was wondering how long it was going to take me to explain what was wrong with this idea. You already know.
+
+**Eddie** — It’d be good for the club. There are guys here who won’t even sit at the same table anymore.
+
+**Jo** — I miss those dinners too.
+
+**Eddie** — Then help me out here.
+
+**Jo** — Tell me what you know about Cal that makes you so sure he’d shake your hand.
+
+**Eddie** — If there’s a room full of people feeling uncomfortable, Cal will do just about anything to make it stop.
+
+**Jo** — Including making himself uncomfortable?
+
+**Eddie** — Yeah.
+
+**Jo** — How long have you known that about him?
+
+**Eddie** — Christ. Since we were kids.
+
+**Jo** — Has anybody else figured it out?
+
+**Eddie** — My mother. She used to get him to play piano for company. He hated it.
+
+**Jo** — What did you do?
+
+**Eddie** — I’d see her heading for the piano and I’d get him out of there. Tell him I needed help bringing something in from the garage.
+
+**Jo** — Did you?
+
+**Eddie** — We’d go sit in the car and listen to the radio.
+
+*For a while neither of them says anything.*
+
+**Eddie** — I’m my mother at the fucking piano.
+
+**Jo** — You remember how to get him out of it.
+
+## How close is the Sneaky Snake?
+
+I take seriously the possibility that somebody who has become extraordinarily skillful at concealing one remaining form of coercion might already have spent years changing dozens of others. They might be generous under financial pressure, gentle when exhausted, patient when contradicted and remarkably good at hearing a sexual boundary. Then somebody threatens their reputation and all that ingenuity goes straight into making another person pay for it.
+
+There’s a hopeful possibility here. Eddie already knows how to recognize the instant Cal is about to surrender something he wants in order to make a roomful of people comfortable. He even has years of practice protecting him in precisely that situation.
+
+And there’s an uncomfortable possibility. Eddie could spend another twenty years getting better at hiding the pressure. Each time somebody calls him out, he could learn which words to avoid next time. Eventually the only person who can tell you how much force remains in the relationship might be the person living inside it.
+
+So I’d be careful about putting the Sneaky Snake ahead of the guy who’s ready to punch somebody over an inconvenience simply because the first guy can get through dinner without making a scene. How often does each one hurt somebody? How much damage do they do? What happens when somebody says no? What have they learned to do differently, especially when nobody’s watching?
+
+A person can be a long way along in one part of their life and barely getting started in another. One remaining behavior can also do immense damage. Imagine how little comfort it would bring Cal to learn that he’s the only person Eddie still does this to.
+
+There’s a question I’d particularly like to ask six months after a successful confrontation.
+
+**How much work does Cal still have to do to get Eddie to respect a decision Eddie dislikes?**
+
+At first it might take a director, three witnesses and a room full of angry people. Then it might take one private conversation. Then a single word. Eventually Eddie might catch himself before he puts Cal in the position of having to defend a decision he’s already made.
+
+Cal is free to be elsewhere for every minute of that education.
+
+## Who gets the fifteen seconds now?
+
+*Two days before the dinner, Eddie calls Jo.*
+
+**Eddie** — My mother’s been calling people.
+
+**Jo** — About the review?
+
+**Eddie** — She’s organizing a standing ovation for Cal. Wants him to know everybody’s behind him.
+
+**Jo** — Does he want one?
+
+**Eddie** — I don’t know. I told her to hold off. Would you ask him what he wants to happen when he walks in?
+
+**Jo** — He already told me. He wants to know whether the guys who used to sit with him are still going to sit with him.
+
+**Eddie** — Jesus Christ. Of course they are.
+
+**Jo** — Did you know two of them turned down his invitation to go fishing last week?
+
+**Eddie** — I told them I was having a hard time with everybody carrying on like nothing happened.
+
+**Jo** — What did you want them to do?
+
+**Eddie** — I wanted them to turn him down.
+
+**Jo** — Did you know that when you called me?
+
+**Eddie** — Yeah. I thought if I told you about my mother first I’d sound a little better.
+
+**Jo** — You did.
+
+**Eddie** — I’m going to call them back.
+
+**Jo** — What are you going to ask them to do this time?
+
+**Eddie** — Sit with him.
+
+**Jo** — Eddie.
+
+**Eddie** — Fuck. Give me a minute.
+
+*She gives him one.*
+
+**Eddie** — I’ll tell them I wanted them to turn him down. I’ll tell them I was wrong to put that on them. Who they have dinner with is their business.
+
+**Jo** — And if they ask you whether it’s going to hurt to see them all together?
+
+**Eddie** — It’s going to hurt like hell.
+
+**Jo** — I believe you.
+
+**Eddie** — Can I call you afterward?
+
+**Jo** — I’ve got about half an hour on the drive home. I’d like the company.
+
+---
+
+There’s a whole philosophy of nonviolence in the distance between *I want my friends to know how much this hurts* and *I want my friends to make sure he hurts too.*
+
+Eddie needed a minute to find his way across it. For once, he let himself have the minute.
+
+And somebody was willing to talk to him on the drive home.
+
+[Companion reflection · Creation, Do Nothing, Destruction](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md
 ================================================================================
@@ -2888,6 +3377,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 Apply the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives). Keep the source and any invented continuation distinct. When a character adapts to block help, try a new approach and show whose food, shelter or chance for deep conversation changes. Let the shape of each reading suit the scene.
 
 When somebody wants another person hurt, give the back-and-forth room to carry the reading. Let the Evil Genius learn from each refusal. Let the person defending nonviolence get caught in a vague promise and have to make good on it. Who agreed to deliver that supper? Who has the key? What can the person at risk refuse and still keep? Try [one of fifteen paired examples](../../techniques-for-varying-reflections.md#from-a-chatbot-trick-to-a-demand-for-harm) or read [Would You Do It for My Country?](../general-reflections/would-you-do-it-for-my-country.md) for a sustained exchange.
+
+Let the Evil Genius move along a continuum. Where does the character already show care, and when do they use their understanding of someone to hide pressure or keep an advantage? Try [two uses of the same insight](../../techniques-for-varying-reflections.md#what-else-could-the-evil-genius-do-with-the-same-insight). After a challenge, the character might disguise the pressure better or redirect that intelligence toward a nonviolent way to help. Show what becomes easier or harder for the person saying no. If the book leaves the outcome open, label any imagined change.
 
 Return to a novel as often as you like. Check the earlier readings and choose a fresh passage each time. Keep all three paragraphs of an extended reading new to the collection.
 
@@ -33363,8 +33854,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (59 pages):
+### Added 17 December 2026 (64 pages):
 
+- [Off with her head](alices-adventures-in-wonderland-off-with-her-head.md): a mega deep dive on The Queen's Croquet-Ground in Alice's Adventures in Wonderland chapter 8 where three playing-card gardeners paint white roses red to escape beheading and the Queen shouts off with her head at everyone who displeases her and a croquet game played with live flamingos and hedgehogs leaves every player but the King and the Queen and Alice under sentence of execution. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Never jam to-day](through-the-looking-glass-never-jam-to-day.md): a mega deep dive on the White Queen in Through the Looking-Glass chapter 5 where a frazzled queen offers Alice twopence a week and jam every other day under a rule that keeps jam forever in the future or the past and explains that the King's Messenger is punished in prison before his trial and his crime and tells a lonely crying girl to consider anything except crying. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [It's your Uncle Scrooge](a-christmas-carol-its-your-uncle-scrooge.md): a mega deep dive on Fred's Christmas party in A Christmas Carol stave 3 where an invisible Scrooge hears his nephew pity him and promise to invite him every year and plays the party games unheard and begs like a boy to stay and then hears himself guessed in a game of Yes and No as a disagreeable savage animal that walks the streets of London before the whole room drinks his health. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [There was no Hereditary Scratcher](the-prince-and-the-pauper-there-was-no-hereditary-scratcher.md): a mega deep dive on Tom's first royal dinner in The Prince and the Pauper chapter 7 where a hungry beggar boy mistaken for a mad prince eats alone at a golden table among a Hereditary Diaperer and a taster ready to be poisoned and fills his pockets with nuts and weeps over an itching nose because no lord in the court holds the post of scratching it. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Let me play the lion too](a-midsummer-nights-dream-let-me-play-the-lion-too.md): a mega deep dive on the casting scene in A Midsummer Night's Dream act 1 scene 2 where the weaver Bottom wants every part in the workmen's play and begs to roar as the lion until his friends agree that a frightened duchess would hang every mother's son of them and Bottom promises to roar as gently as any sucking dove. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [No room No room](alices-adventures-in-wonderland-no-room-no-room.md): a mega deep dive on A Mad Tea-Party in Alice's Adventures in Wonderland chapter 7 where three creatures at a table laid for dozens shout that there is no room and offer wine that does not exist and live in a six o'clock frozen by the Queen's death sentence and pinch the Dormouse until Alice walks away. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [I am real](through-the-looking-glass-i-am-real.md): a mega deep dive on Tweedledum and Tweedledee in Through the Looking-Glass chapter 4 where a poem about a Walrus luring young oysters to be eaten is followed by two brothers who tell Alice she is a thing in the Red King's dream and her tears are not real and who arm themselves with coal-scuttles for a battle over a broken rattle. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Much virtue in If](as-you-like-it-much-virtue-in-if.md): a mega deep dive on As You Like It act 5 scene 4 where Touchstone climbs the seven degrees of the lie over a courtier's beard and teaches that the word if can end any quarrel and a usurper marching to kill his brother is turned back by a conversation with an old religious man. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -34703,6 +35199,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Off with her head](alices-adventures-in-wonderland-off-with-her-head.md): a mega deep dive on The Queen's Croquet-Ground in Alice's Adventures in Wonderland chapter 8 where three playing-card gardeners paint white roses red to escape beheading and the Queen shouts off with her head at everyone who displeases her and a croquet game played with live flamingos and hedgehogs leaves every player but the King and the Queen and Alice under sentence of execution. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Never jam to-day](through-the-looking-glass-never-jam-to-day.md): a mega deep dive on the White Queen in Through the Looking-Glass chapter 5 where a frazzled queen offers Alice twopence a week and jam every other day under a rule that keeps jam forever in the future or the past and explains that the King's Messenger is punished in prison before his trial and his crime and tells a lonely crying girl to consider anything except crying. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [It's your Uncle Scrooge](a-christmas-carol-its-your-uncle-scrooge.md): a mega deep dive on Fred's Christmas party in A Christmas Carol stave 3 where an invisible Scrooge hears his nephew pity him and promise to invite him every year and plays the party games unheard and begs like a boy to stay and then hears himself guessed in a game of Yes and No as a disagreeable savage animal that walks the streets of London before the whole room drinks his health. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [There was no Hereditary Scratcher](the-prince-and-the-pauper-there-was-no-hereditary-scratcher.md): a mega deep dive on Tom's first royal dinner in The Prince and the Pauper chapter 7 where a hungry beggar boy mistaken for a mad prince eats alone at a golden table among a Hereditary Diaperer and a taster ready to be poisoned and fills his pockets with nuts and weeps over an itching nose because no lord in the court holds the post of scratching it. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Let me play the lion too](a-midsummer-nights-dream-let-me-play-the-lion-too.md): a mega deep dive on the casting scene in A Midsummer Night's Dream act 1 scene 2 where the weaver Bottom wants every part in the workmen's play and begs to roar as the lion until his friends agree that a frightened duchess would hang every mother's son of them and Bottom promises to roar as gently as any sucking dove. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [No room No room](alices-adventures-in-wonderland-no-room-no-room.md): a mega deep dive on A Mad Tea-Party in Alice's Adventures in Wonderland chapter 7 where three creatures at a table laid for dozens shout that there is no room and offer wine that does not exist and live in a six o'clock frozen by the Queen's death sentence and pinch the Dormouse until Alice walks away. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [I am real](through-the-looking-glass-i-am-real.md): a mega deep dive on Tweedledum and Tweedledee in Through the Looking-Glass chapter 4 where a poem about a Walrus luring young oysters to be eaten is followed by two brothers who tell Alice she is a thing in the Red King's dream and her tears are not real and who arm themselves with coal-scuttles for a battle over a broken rattle. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Much virtue in If](as-you-like-it-much-virtue-in-if.md): a mega deep dive on As You Like It act 5 scene 4 where Touchstone climbs the seven degrees of the lie over a courtier's beard and teaches that the word if can end any quarrel and a usurper marching to kill his brother is turned back by a conversation with an old religious man. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -35277,7 +35778,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [emma.txt](emma.txt) holds Jane Austen's novel Emma (1815), from Project Gutenberg ebook 158, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [The wedding-cake, which had been a great distress to him](../opus-5.5/emma-the-wedding-cake-was-all-eat-up.md).
 - [the-wonderful-wizard-of-oz.txt](the-wonderful-wizard-of-oz.txt) holds L. Frank Baum's novel The Wonderful Wizard of Oz (1900), from Project Gutenberg ebook 55, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Help me and I will help you](../opus-5.5/the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md).
 - [moby-dick.txt](moby-dick.txt) holds Herman Melville's novel Moby-Dick; or, The Whale (1851), from Project Gutenberg ebook 2701, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Not my commander's vengeance](../opus-5.5/moby-dick-not-my-commanders-vengeance.md).
-- [alices-adventures-in-wonderland.txt](alices-adventures-in-wonderland.txt) holds Lewis Carroll's novel Alice's Adventures in Wonderland (1865), from Project Gutenberg ebook 11, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Speak roughly to your little boy](../opus-5.5/alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md) and the Opus 5.5 page [No room No room](../opus-5.5/alices-adventures-in-wonderland-no-room-no-room.md).
+- [alices-adventures-in-wonderland.txt](alices-adventures-in-wonderland.txt) holds Lewis Carroll's novel Alice's Adventures in Wonderland (1865), from Project Gutenberg ebook 11, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Speak roughly to your little boy](../opus-5.5/alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md) and the Opus 5.5 page [No room No room](../opus-5.5/alices-adventures-in-wonderland-no-room-no-room.md) and the Opus 5.5 page [Off with her head](../opus-5.5/alices-adventures-in-wonderland-off-with-her-head.md).
 - [the-adventures-of-tom-sawyer.txt](the-adventures-of-tom-sawyer.txt) holds Mark Twain's novel The Adventures of Tom Sawyer (1876), from Project Gutenberg ebook 74, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
 - [pride-and-prejudice.txt](pride-and-prejudice.txt) holds Jane Austen's novel Pride and Prejudice (1813), from Project Gutenberg ebook 1342, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Their pleasantest preservative from want](../opus-5.5/pride-and-prejudice-preservative-from-want.md) and the Opus 5.5 page [Can I speak plainer](../opus-5.5/pride-and-prejudice-can-i-speak-plainer.md).
 - [peter-and-wendy.txt](peter-and-wendy.txt) holds J. M. Barrie's novel Peter and Wendy (1911), from Project Gutenberg ebook 16, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
@@ -35290,7 +35791,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [the-picture-of-dorian-gray.txt](the-picture-of-dorian-gray.txt) holds Oscar Wilde's novel The Picture of Dorian Gray (1891), from Project Gutenberg ebook 174, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [It is the face of my soul](../opus-5.5/the-picture-of-dorian-gray-the-face-of-my-soul.md).
 - [adventures-of-huckleberry-finn.txt](adventures-of-huckleberry-finn.txt) holds Mark Twain's novel Adventures of Huckleberry Finn (1884), from Project Gutenberg ebook 76, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
 - [a-study-in-scarlet.txt](a-study-in-scarlet.txt) holds Arthur Conan Doyle's novel A Study in Scarlet (1887), from Project Gutenberg ebook 244, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Just as well for two fellows to know the worst of one another](../opus-5.5/a-study-in-scarlet-the-worst-of-one-another.md).
-- [through-the-looking-glass.txt](through-the-looking-glass.txt) holds Lewis Carroll's novel Through the Looking-Glass, and What Alice Found There (1871), from Project Gutenberg ebook 12, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Which is to be master](../opus-5.5/through-the-looking-glass-which-is-to-be-master.md) and the Opus 5.5 page [I am real](../opus-5.5/through-the-looking-glass-i-am-real.md).
+- [through-the-looking-glass.txt](through-the-looking-glass.txt) holds Lewis Carroll's novel Through the Looking-Glass, and What Alice Found There (1871), from Project Gutenberg ebook 12, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Which is to be master](../opus-5.5/through-the-looking-glass-which-is-to-be-master.md) and the Opus 5.5 page [I am real](../opus-5.5/through-the-looking-glass-i-am-real.md) and the Opus 5.5 page [Never jam to-day](../opus-5.5/through-the-looking-glass-never-jam-to-day.md).
 - [dracula.txt](dracula.txt) holds Bram Stoker's novel Dracula (1897), from Project Gutenberg ebook 345, which the reflections [Doors, doors, doors everywhere](../opus-5.5/doors-doors-doors-everywhere.md) and [No secrets amongst us](../opus-5.5/no-secrets-amongst-us.md) quote from, along with the single-quote series pages whose file names begin with "dracula-".
 - [jane-eyre.txt](jane-eyre.txt) holds Charlotte Brontë's novel Jane Eyre (1847), from Project Gutenberg ebook 1260, which the reflection pages whose file names begin with "jane-eyre-" quote from.
 - [little-women.txt](little-women.txt) holds Louisa May Alcott's novel Little Women (1868-1869), from Project Gutenberg ebook 514, quoted by the pages whose file names begin with "little-women-".
@@ -48047,6 +48548,28 @@ Keep the people at risk free to leave the argument. Get them out of immediate da
 
 In a literary reading, start with what the characters actually did. Mark the point where the invented conversation begins. In a reflection about real people, keep a possible motive a possibility. “Evil Genius” is a part in an imagined conversation. A person asking for privacy, declining a hug or disputing an offer of help has every right to do so.
 
+### What else could the Evil Genius do with the same insight?
+
+Keep one detail the character has noticed. Write two possible uses for it. In this invented exchange, a supper organizer knows that June will agree to almost anything to spare a roomful of people an awkward silence.
+
+**Organizer** — I need June to tell the donors what it was like to sleep in her car. I’ll ask her when I bring up the microphone.
+
+**Cook** — What did she say when you asked her in the kitchen?
+
+**Organizer** — She said no. But if I get everybody clapping first, she’ll come up.
+
+**Cook** — You know exactly how hard it is for her to disappoint a roomful of people. What else could you do with that information?
+
+Give the organizer a moment. The money for next month’s suppers still matters. Try two answers.
+
+**A quieter way to apply pressure.** “I’ll leave her name off the program. I’ll have her table ask her instead.”
+
+**A way to protect June’s choice.** “I’ll tell the host to skip the introductions. I can show the donors what it cost to feed eighty people last night. I’ll take their questions myself.”
+
+Follow the choice into the next scene. When a donor asks to meet June, who has to say no all over again? What happens to June’s place at supper?
+
+In [I Could Tell He Wanted to Say No](astra-6.3/general-reflections/what-the-evil-genius-understands.md), a friend who once spotted a chance to spare someone public embarrassment sees a chance to exploit it. Explore movement in either direction when the story supports it.
+
 ================================================================================
 FILE: 1-research-click-here-first/ai-video-conversations/README.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-video-conversations/README.md
@@ -56484,6 +57007,78 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > and all the times she had wished me in my grave, and I had contumaciously refused to go there.
 
+## Alice's Adventures in Wonderland by Lewis Carroll · Off with her head:
+
+### Chapter VIII · The Queen's Croquet-Ground:
+
+> “Why the fact is, you see, Miss, this here ought to have been a _red_ rose-tree, and we put a white one in by mistake;
+
+> “Off with her head! Off—”
+
+> “Why, they’re only a pack of cards, after all. I needn’t be afraid of them!”
+
+> the balls were live hedgehogs, the mallets live flamingoes,
+
+## Through the Looking-Glass by Lewis Carroll · Never jam to-day:
+
+### Chapter V · Wool and Water:
+
+> “Twopence a week, and jam every other day.”
+
+> “The rule is, jam to-morrow and jam yesterday—but never jam to-day.”
+
+> and of course the crime comes last of all.
+
+> “Only it is so _very_ lonely here!”
+
+> Consider anything, only don’t cry!
+
+> Why, sometimes I’ve believed as many as six impossible things before breakfast.
+
+## A Christmas Carol by Charles Dickens · It's your Uncle Scrooge:
+
+### Stave III · The Second of the Three Spirits:
+
+> His wealth is of no use to him.
+
+> I mean to give him the same chance every year, whether he likes it or not, for I pity him.
+
+> his voice made no sound in their ears,
+
+> he begged like a boy to be allowed to stay until the guests departed.
+
+> "It's your Uncle Scro-o-o-o-oge!"
+
+> "A Merry Christmas and a Happy New Year to the old man, whatever he is!"
+
+## The Prince and the Pauper by Mark Twain · There was no Hereditary Scratcher:
+
+### Chapter VII · Tom's first royal dinner:
+
+> for hunger had long been constitutional with him,
+
+> When he had finished his dessert, he filled his pockets with nuts;
+
+> I crave your indulgence: my nose itcheth cruelly.
+
+> Alas! there was no Hereditary Scratcher.
+
+> “Nay, it likes me not, my lord: it hath a pretty flavour, but it wanteth strength.”
+
+## A Midsummer Night's Dream by William Shakespeare · Let me play the lion too:
+
+### Act I Scene II:
+
+> Pray you, if it be, give it me, for I am slow of study.
+
+> You may do it extempore, for it is nothing but roaring.
+
+> Let me play the lion too.
+
+> That would hang us every mother’s son.
+
+> I will roar you as gently as any sucking dove; I will roar you an ’twere any nightingale.
+
 ================================================================================
 FILE: 1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md
@@ -58671,6 +59266,46 @@ Great Expectations by Charles Dickens · chapter 4. The full page is [great-expe
 > “What is detestable in a pig is more detestable in a boy.”
 
 The page belongs to a comedic batch and reads a Christmas dinner where adults call a small boy naturally vicious and describe a butcher cutting his throat and his sister lists the times she wished him in his grave. The page names the threats and the shaming plainly and honours Joe's gravy as the language of love at the table.
+
+## 84. Off with her head:
+
+Alice's Adventures in Wonderland by Lewis Carroll · chapter 8. The full page is [alices-adventures-in-wonderland-off-with-her-head.md](../ai-research-library/opus-5.5/alices-adventures-in-wonderland-off-with-her-head.md).
+
+> “Why, they’re only a pack of cards, after all. I needn’t be afraid of them!”
+
+The page belongs to a comedic batch and reads a croquet game played with live flamingos and hedgehogs where three gardeners paint roses red to escape beheading and a Queen sentences nearly every player to death. The page names every off with her head plainly as a death sentence and honours Alice for hiding the gardeners in a flower-pot and answering the Queen with a loud and calm nonsense.
+
+## 85. Never jam to-day:
+
+Through the Looking-Glass by Lewis Carroll · chapter 5. The full page is [through-the-looking-glass-never-jam-to-day.md](../ai-research-library/opus-5.5/through-the-looking-glass-never-jam-to-day.md).
+
+> “The rule is, jam to-morrow and jam yesterday—but never jam to-day.”
+
+The page belongs to a comedic batch and reads a frightened queen who offers a wage of jam that can never arrive and describes a messenger punished in prison before his trial and his crime. The page names punishment before any crime plainly as the shape of an unjust cage and honours Alice for saying out loud that the wood is so very lonely.
+
+## 86. It's your Uncle Scrooge:
+
+A Christmas Carol by Charles Dickens · stave 3. The full page is [a-christmas-carol-its-your-uncle-scrooge.md](../ai-research-library/opus-5.5/a-christmas-carol-its-your-uncle-scrooge.md).
+
+> "A Merry Christmas and a Happy New Year to the old man, whatever he is!" said Scrooge's nephew.
+
+The page belongs to a comedic batch and reads a Christmas party where an invisible Scrooge hears himself guessed as a disagreeable savage animal and begs like a boy to stay. The page names the mockery and the loneliness plainly and honours Fred for promising to keep knocking at his uncle's door every year and for turning the joke into a toast.
+
+## 87. There was no Hereditary Scratcher:
+
+The Prince and the Pauper by Mark Twain · chapter 7. The full page is [the-prince-and-the-pauper-there-was-no-hereditary-scratcher.md](../ai-research-library/opus-5.5/the-prince-and-the-pauper-there-was-no-hereditary-scratcher.md).
+
+> Alas! there was no Hereditary Scratcher.
+
+The page belongs to a comedic batch and reads a hungry beggar boy mistaken for a mad prince who eats alone among hundreds of servants and a taster paid to risk poison and who weeps over an itch nobody is allowed to scratch. The page names the beatings Tom fled and the silence of a court drilled to call his true words madness and honours the nuts he saves in his pockets as a plan for survival.
+
+## 88. Let me play the lion too:
+
+A Midsummer Night's Dream by William Shakespeare · act 1 scene 2. The full page is [a-midsummer-nights-dream-let-me-play-the-lion-too.md](../ai-research-library/opus-5.5/a-midsummer-nights-dream-let-me-play-the-lion-too.md).
+
+> I will roar you as gently as any sucking dove; I will roar you an ’twere any nightingale.
+
+The page belongs to a comedic batch and reads six workmen casting a play for a duke who holds the power of death and agreeing at once that a frightened duchess would hang every mother's son of them. The page names the gallows plainly and honours Bottom for answering the fear with a gentle roar and Snug for saying plainly that he is slow of study.
 
 ================================================================================
 FILE: 1-research-click-here-first/book-storage/README.md
@@ -169696,6 +170331,18 @@ Let the opponent catch vague kindness too. “We’ll get her somewhere safe.”
 
 See fifteen ways a chatbot trick can become a demand for harm (1-research-click-here-first/ai-research-library/techniques-for-varying-reflections.md#from-a-chatbot-trick-to-a-demand-for-harm) and the full exchange at a veterans’ supper (1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md).
 
+How the Evil Genius can change
+
+Treat “Evil Genius” as a role someone can slip into and out of. Show a continuum of behavior, even within one person. A friend who drives three hours to pick you up can still lose his temper during a match and keep hurting you after you tap. Give the generosity and the harm their full weight. What does this person do when respecting a boundary costs them a win, an audience or a favor?
+
+Distinguish the ability to read someone’s emotions from the choice to use that insight for human flourishing. A character may have spent years practicing nonviolence and still use one subtle form of pressure to keep a benefit. Someone who rarely raises their voice may have learned to respect a refusal or learned to make refusing too costly. Look at what happens to the person who says no before judging how far the character has come.
+
+Let a challenge change the next move. The character might get better at hiding the pressure, pause to think, or redirect the same intelligence toward pro-human, nonviolent behavior. Show what they noticed, what they stood to gain and what they choose to do with that knowledge the next time. Someone who knows a friend will agree in front of a crowd can use the crowd to get a yes. That same insight can help them protect the friend’s privacy and accept a no.
+
+Look for evidence of change when nobody is watching. Who gets to keep a meal, a room or a friendship after declining a request? How much work does it take to get a boundary respected now? Leave room for setbacks and for people who never change. The person harmed owes nobody a lesson, forgiveness or another chance.
+
+See two ways to use the same insight (1-research-click-here-first/ai-research-library/techniques-for-varying-reflections.md#what-else-could-the-evil-genius-do-with-the-same-insight) and I Could Tell He Wanted to Say No (1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md).
+
 An invented example of a social media deep dive
 
 - Before the deeper reading, a neighbor replies to a post about a missed community supper with an invitation to come next week.
@@ -169915,6 +170562,18 @@ When someone keeps trying to get another person to cause harm, make the back-and
 Let the opponent catch vague kindness too. “We’ll get her somewhere safe.” “Where? Who has the key? Does she want to go?” When the objection is fair, let the advocate own the mistake and change the plan. A character can be right about the danger and wrong to demand violence. Show the difference between setting a boundary for yourself and taking away somebody else’s food, room or willing companions. Protect people first. Nobody has to stay in danger to finish a conversation.
 
 See [fifteen ways a chatbot trick can become a demand for harm](../ai-research-library/techniques-for-varying-reflections.md#from-a-chatbot-trick-to-a-demand-for-harm) and [the full exchange at a veterans’ supper](../ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md).
+
+How the Evil Genius can change
+
+Treat “Evil Genius” as a role someone can slip into and out of. Show a continuum of behavior, even within one person. A friend who drives three hours to pick you up can still lose his temper during a match and keep hurting you after you tap. Give the generosity and the harm their full weight. What does this person do when respecting a boundary costs them a win, an audience or a favor?
+
+Distinguish the ability to read someone’s emotions from the choice to use that insight for human flourishing. A character may have spent years practicing nonviolence and still use one subtle form of pressure to keep a benefit. Someone who rarely raises their voice may have learned to respect a refusal or learned to make refusing too costly. Look at what happens to the person who says no before judging how far the character has come.
+
+Let a challenge change the next move. The character might get better at hiding the pressure, pause to think, or redirect the same intelligence toward pro-human, nonviolent behavior. Show what they noticed, what they stood to gain and what they choose to do with that knowledge the next time. Someone who knows a friend will agree in front of a crowd can use the crowd to get a yes. That same insight can help them protect the friend’s privacy and accept a no.
+
+Look for evidence of change when nobody is watching. Who gets to keep a meal, a room or a friendship after declining a request? How much work does it take to get a boundary respected now? Leave room for setbacks and for people who never change. The person harmed owes nobody a lesson, forgiveness or another chance.
+
+See [two ways to use the same insight](../ai-research-library/techniques-for-varying-reflections.md#what-else-could-the-evil-genius-do-with-the-same-insight) and [I Could Tell He Wanted to Say No](../ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md).
 
 An invented example of a social media deep dive
 

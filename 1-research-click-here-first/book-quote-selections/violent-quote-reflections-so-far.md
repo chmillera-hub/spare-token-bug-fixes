@@ -2180,3 +2180,43 @@ Great Expectations by Charles Dickens · chapter 4. The full page is [great-expe
 > “What is detestable in a pig is more detestable in a boy.”
 
 The page belongs to a comedic batch and reads a Christmas dinner where adults call a small boy naturally vicious and describe a butcher cutting his throat and his sister lists the times she wished him in his grave. The page names the threats and the shaming plainly and honours Joe's gravy as the language of love at the table.
+
+## 84. Off with her head:
+
+Alice's Adventures in Wonderland by Lewis Carroll · chapter 8. The full page is [alices-adventures-in-wonderland-off-with-her-head.md](../ai-research-library/opus-5.5/alices-adventures-in-wonderland-off-with-her-head.md).
+
+> “Why, they’re only a pack of cards, after all. I needn’t be afraid of them!”
+
+The page belongs to a comedic batch and reads a croquet game played with live flamingos and hedgehogs where three gardeners paint roses red to escape beheading and a Queen sentences nearly every player to death. The page names every off with her head plainly as a death sentence and honours Alice for hiding the gardeners in a flower-pot and answering the Queen with a loud and calm nonsense.
+
+## 85. Never jam to-day:
+
+Through the Looking-Glass by Lewis Carroll · chapter 5. The full page is [through-the-looking-glass-never-jam-to-day.md](../ai-research-library/opus-5.5/through-the-looking-glass-never-jam-to-day.md).
+
+> “The rule is, jam to-morrow and jam yesterday—but never jam to-day.”
+
+The page belongs to a comedic batch and reads a frightened queen who offers a wage of jam that can never arrive and describes a messenger punished in prison before his trial and his crime. The page names punishment before any crime plainly as the shape of an unjust cage and honours Alice for saying out loud that the wood is so very lonely.
+
+## 86. It's your Uncle Scrooge:
+
+A Christmas Carol by Charles Dickens · stave 3. The full page is [a-christmas-carol-its-your-uncle-scrooge.md](../ai-research-library/opus-5.5/a-christmas-carol-its-your-uncle-scrooge.md).
+
+> "A Merry Christmas and a Happy New Year to the old man, whatever he is!" said Scrooge's nephew.
+
+The page belongs to a comedic batch and reads a Christmas party where an invisible Scrooge hears himself guessed as a disagreeable savage animal and begs like a boy to stay. The page names the mockery and the loneliness plainly and honours Fred for promising to keep knocking at his uncle's door every year and for turning the joke into a toast.
+
+## 87. There was no Hereditary Scratcher:
+
+The Prince and the Pauper by Mark Twain · chapter 7. The full page is [the-prince-and-the-pauper-there-was-no-hereditary-scratcher.md](../ai-research-library/opus-5.5/the-prince-and-the-pauper-there-was-no-hereditary-scratcher.md).
+
+> Alas! there was no Hereditary Scratcher.
+
+The page belongs to a comedic batch and reads a hungry beggar boy mistaken for a mad prince who eats alone among hundreds of servants and a taster paid to risk poison and who weeps over an itch nobody is allowed to scratch. The page names the beatings Tom fled and the silence of a court drilled to call his true words madness and honours the nuts he saves in his pockets as a plan for survival.
+
+## 88. Let me play the lion too:
+
+A Midsummer Night's Dream by William Shakespeare · act 1 scene 2. The full page is [a-midsummer-nights-dream-let-me-play-the-lion-too.md](../ai-research-library/opus-5.5/a-midsummer-nights-dream-let-me-play-the-lion-too.md).
+
+> I will roar you as gently as any sucking dove; I will roar you an ’twere any nightingale.
+
+The page belongs to a comedic batch and reads six workmen casting a play for a duke who holds the power of death and agreeing at once that a frightened duchess would hang every mother's son of them. The page names the gallows plainly and honours Bottom for answering the fear with a gentle roar and Snug for saying plainly that he is slow of study.

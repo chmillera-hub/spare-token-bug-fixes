@@ -2992,3 +2992,75 @@ Quotes from public domain books that the AI research library revisited with a se
 > “What is detestable in a pig is more detestable in a boy.”
 
 > and all the times she had wished me in my grave, and I had contumaciously refused to go there.
+
+## Alice's Adventures in Wonderland by Lewis Carroll · Off with her head:
+
+### Chapter VIII · The Queen's Croquet-Ground:
+
+> “Why the fact is, you see, Miss, this here ought to have been a _red_ rose-tree, and we put a white one in by mistake;
+
+> “Off with her head! Off—”
+
+> “Why, they’re only a pack of cards, after all. I needn’t be afraid of them!”
+
+> the balls were live hedgehogs, the mallets live flamingoes,
+
+## Through the Looking-Glass by Lewis Carroll · Never jam to-day:
+
+### Chapter V · Wool and Water:
+
+> “Twopence a week, and jam every other day.”
+
+> “The rule is, jam to-morrow and jam yesterday—but never jam to-day.”
+
+> and of course the crime comes last of all.
+
+> “Only it is so _very_ lonely here!”
+
+> Consider anything, only don’t cry!
+
+> Why, sometimes I’ve believed as many as six impossible things before breakfast.
+
+## A Christmas Carol by Charles Dickens · It's your Uncle Scrooge:
+
+### Stave III · The Second of the Three Spirits:
+
+> His wealth is of no use to him.
+
+> I mean to give him the same chance every year, whether he likes it or not, for I pity him.
+
+> his voice made no sound in their ears,
+
+> he begged like a boy to be allowed to stay until the guests departed.
+
+> "It's your Uncle Scro-o-o-o-oge!"
+
+> "A Merry Christmas and a Happy New Year to the old man, whatever he is!"
+
+## The Prince and the Pauper by Mark Twain · There was no Hereditary Scratcher:
+
+### Chapter VII · Tom's first royal dinner:
+
+> for hunger had long been constitutional with him,
+
+> When he had finished his dessert, he filled his pockets with nuts;
+
+> I crave your indulgence: my nose itcheth cruelly.
+
+> Alas! there was no Hereditary Scratcher.
+
+> “Nay, it likes me not, my lord: it hath a pretty flavour, but it wanteth strength.”
+
+## A Midsummer Night's Dream by William Shakespeare · Let me play the lion too:
+
+### Act I Scene II:
+
+> Pray you, if it be, give it me, for I am slow of study.
+
+> You may do it extempore, for it is nothing but roaring.
+
+> Let me play the lion too.
+
+> That would hang us every mother’s son.
+
+> I will roar you as gently as any sucking dove; I will roar you an ’twere any nightingale.

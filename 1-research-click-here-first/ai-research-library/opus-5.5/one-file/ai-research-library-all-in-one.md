@@ -12,6 +12,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - a-christmas-carol-another-coal-scuttle.md
 - a-christmas-carol-another-idol.md
 - a-christmas-carol-ignorance-and-want.md
+- a-christmas-carol-its-your-uncle-scrooge.md
 - a-christmas-carol-light-hearts-caroline.md
 - a-christmas-carol-mankind-was-my-business.md
 - a-christmas-carol-my-little-little-child.md
@@ -36,6 +37,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - a-midsummer-nights-dream-i-am-your-spaniel.md
 - a-midsummer-nights-dream-i-may-dispose-of-her.md
 - a-midsummer-nights-dream-kiss-me-through-the-hole.md
+- a-midsummer-nights-dream-let-me-play-the-lion-too.md
 - a-midsummer-nights-dream-like-to-a-double-cherry.md
 - a-midsummer-nights-dream-what-fools-these-mortals-be.md
 - a-phone-as-a-lifeline.md
@@ -45,6 +47,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - after-the-door-closes.md
 - aging-out-of-foster-care.md
 - alices-adventures-in-wonderland-no-room-no-room.md
+- alices-adventures-in-wonderland-off-with-her-head.md
 - alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md
 - alls-well-that-ends-well-i-say-i-am-your-mother.md
 - andersens-fairy-tales-a-fine-exterior-is-what-people-look-at.md
@@ -463,6 +466,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-prince-and-the-pauper-if-thou-art-truly-the-king.md
 - the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md
 - the-prince-and-the-pauper-that-i-and-my-heirs-may-sit.md
+- the-prince-and-the-pauper-there-was-no-hereditary-scratcher.md
 - the-railway-children-io-u-for-all-the-things-mother-wants.md
 - the-railway-children-not-charity-friendliness.md
 - the-railway-children-nous-etre-bong-pour-vous.md
@@ -524,6 +528,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - three-men-in-a-boat-then-we-all-got-mad.md
 - three-men-in-a-boat-you-leave-that-to-me.md
 - through-the-looking-glass-i-am-real.md
+- through-the-looking-glass-never-jam-to-day.md
 - through-the-looking-glass-which-is-to-be-master.md
 - timon-of-athens-mouth-friends.md
 - timon-of-athens-we-are-fellows-still.md
@@ -611,8 +616,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (59 pages):
+### Added 17 December 2026 (64 pages):
 
+- [Off with her head](alices-adventures-in-wonderland-off-with-her-head.md): a mega deep dive on The Queen's Croquet-Ground in Alice's Adventures in Wonderland chapter 8 where three playing-card gardeners paint white roses red to escape beheading and the Queen shouts off with her head at everyone who displeases her and a croquet game played with live flamingos and hedgehogs leaves every player but the King and the Queen and Alice under sentence of execution. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Never jam to-day](through-the-looking-glass-never-jam-to-day.md): a mega deep dive on the White Queen in Through the Looking-Glass chapter 5 where a frazzled queen offers Alice twopence a week and jam every other day under a rule that keeps jam forever in the future or the past and explains that the King's Messenger is punished in prison before his trial and his crime and tells a lonely crying girl to consider anything except crying. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [It's your Uncle Scrooge](a-christmas-carol-its-your-uncle-scrooge.md): a mega deep dive on Fred's Christmas party in A Christmas Carol stave 3 where an invisible Scrooge hears his nephew pity him and promise to invite him every year and plays the party games unheard and begs like a boy to stay and then hears himself guessed in a game of Yes and No as a disagreeable savage animal that walks the streets of London before the whole room drinks his health. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [There was no Hereditary Scratcher](the-prince-and-the-pauper-there-was-no-hereditary-scratcher.md): a mega deep dive on Tom's first royal dinner in The Prince and the Pauper chapter 7 where a hungry beggar boy mistaken for a mad prince eats alone at a golden table among a Hereditary Diaperer and a taster ready to be poisoned and fills his pockets with nuts and weeps over an itching nose because no lord in the court holds the post of scratching it. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Let me play the lion too](a-midsummer-nights-dream-let-me-play-the-lion-too.md): a mega deep dive on the casting scene in A Midsummer Night's Dream act 1 scene 2 where the weaver Bottom wants every part in the workmen's play and begs to roar as the lion until his friends agree that a frightened duchess would hang every mother's son of them and Bottom promises to roar as gently as any sucking dove. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [No room No room](alices-adventures-in-wonderland-no-room-no-room.md): a mega deep dive on A Mad Tea-Party in Alice's Adventures in Wonderland chapter 7 where three creatures at a table laid for dozens shout that there is no room and offer wine that does not exist and live in a six o'clock frozen by the Queen's death sentence and pinch the Dormouse until Alice walks away. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [I am real](through-the-looking-glass-i-am-real.md): a mega deep dive on Tweedledum and Tweedledee in Through the Looking-Glass chapter 4 where a poem about a Walrus luring young oysters to be eaten is followed by two brothers who tell Alice she is a thing in the Red King's dream and her tears are not real and who arm themselves with coal-scuttles for a battle over a broken rattle. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Much virtue in If](as-you-like-it-much-virtue-in-if.md): a mega deep dive on As You Like It act 5 scene 4 where Touchstone climbs the seven degrees of the lie over a courtier's beard and teaches that the word if can end any quarrel and a usurper marching to kill his brother is turned back by a conversation with an old religious man. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -1951,6 +1961,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Off with her head](alices-adventures-in-wonderland-off-with-her-head.md): a mega deep dive on The Queen's Croquet-Ground in Alice's Adventures in Wonderland chapter 8 where three playing-card gardeners paint white roses red to escape beheading and the Queen shouts off with her head at everyone who displeases her and a croquet game played with live flamingos and hedgehogs leaves every player but the King and the Queen and Alice under sentence of execution. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Never jam to-day](through-the-looking-glass-never-jam-to-day.md): a mega deep dive on the White Queen in Through the Looking-Glass chapter 5 where a frazzled queen offers Alice twopence a week and jam every other day under a rule that keeps jam forever in the future or the past and explains that the King's Messenger is punished in prison before his trial and his crime and tells a lonely crying girl to consider anything except crying. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [It's your Uncle Scrooge](a-christmas-carol-its-your-uncle-scrooge.md): a mega deep dive on Fred's Christmas party in A Christmas Carol stave 3 where an invisible Scrooge hears his nephew pity him and promise to invite him every year and plays the party games unheard and begs like a boy to stay and then hears himself guessed in a game of Yes and No as a disagreeable savage animal that walks the streets of London before the whole room drinks his health. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [There was no Hereditary Scratcher](the-prince-and-the-pauper-there-was-no-hereditary-scratcher.md): a mega deep dive on Tom's first royal dinner in The Prince and the Pauper chapter 7 where a hungry beggar boy mistaken for a mad prince eats alone at a golden table among a Hereditary Diaperer and a taster ready to be poisoned and fills his pockets with nuts and weeps over an itching nose because no lord in the court holds the post of scratching it. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Let me play the lion too](a-midsummer-nights-dream-let-me-play-the-lion-too.md): a mega deep dive on the casting scene in A Midsummer Night's Dream act 1 scene 2 where the weaver Bottom wants every part in the workmen's play and begs to roar as the lion until his friends agree that a frightened duchess would hang every mother's son of them and Bottom promises to roar as gently as any sucking dove. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [No room No room](alices-adventures-in-wonderland-no-room-no-room.md): a mega deep dive on A Mad Tea-Party in Alice's Adventures in Wonderland chapter 7 where three creatures at a table laid for dozens shout that there is no room and offer wine that does not exist and live in a six o'clock frozen by the Queen's death sentence and pinch the Dormouse until Alice walks away. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [I am real](through-the-looking-glass-i-am-real.md): a mega deep dive on Tweedledum and Tweedledee in Through the Looking-Glass chapter 4 where a poem about a Walrus luring young oysters to be eaten is followed by two brothers who tell Alice she is a thing in the Red King's dream and her tears are not real and who arm themselves with coal-scuttles for a battle over a broken rattle. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Much virtue in If](as-you-like-it-much-virtue-in-if.md): a mega deep dive on As You Like It act 5 scene 4 where Touchstone climbs the seven degrees of the lie over a courtier's beard and teaches that the word if can end any quarrel and a usurper marching to kill his brother is turned back by a conversation with an old religious man. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -2520,6 +2535,24 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, twelfth batch on comedic and absurd and unhinged passages played as flourishing games: a queen who sentences a whole croquet game to death and a wage of jam that never arrives and a nephew who keeps knocking on a cold man's door and a palace with no one to scratch a crying boy's nose and six workmen who shrink a lion's roar to stay alive:
+
+- **Painting over a mistake to escape punishment spreads the fear to everyone holding a brush:** the three gardeners paint white roses red because the Queen would behead them for the wrong tree which means a ruler who punishes every error with death teaches the people under her to hide errors instead of fixing them.
+- **A sentence shouted at everyone becomes a sentence nobody carries out:** the Queen orders beheadings all afternoon and the soldiers quietly let the condemned go which means the people asked to do violence can refuse it in small hidden ways and a king who pardons quietly behind the queen's back is choosing mercy without saying so.
+- **A promise of food that can never fall on to-day keeps a worker working and hungry:** the White Queen offers jam every other day and explains that to-day is never any other day which means a wage or a benefit offered on terms that cannot be met is a trap and a person who calls the rule confusing is seeing the trap clearly.
+- **Punishment before any crime is the shape of every unjust cage:** the King's Messenger sits in prison with his trial next Wednesday and his crime last of all which means a person held while the charges are yet to be invented needs a visitor with bread and a voice that asks what the crime is supposed to be.
+- **Telling a lonely person to think about anything else leaves the loneliness untouched:** the White Queen begs Alice to consider anything except crying which means a person who cannot bear to watch tears is protecting herself and the comfort a crying person needs is someone who sits down and stays.
+- **Persistence in love can outlast years of refusal:** Fred promises to give his uncle the same chance every year and say Uncle Scrooge how are you whether his uncle likes it or not which means a person who keeps knocking without anger leaves a door that can open on the morning the other person is ready.
+- **A rich man's hoarded money feeds nobody including himself:** Fred says Scrooge's wealth does him no good because he neither helps others with it nor comforts himself with it which means money held back from every need is a cold pile that leaves a clerk's family hungry and its owner alone.
+- **Joining a party nobody can hear is a picture of loneliness at its sharpest:** Scrooge shouts his guesses at the games and is never heard which means a person who reaches out into silence needs someone in the room to turn and listen.
+- **A joke about a person can become a blessing when the joker wants the person back:** Fred turns the savage animal of the guessing game into a toast to the old man whatever he is which means mockery and welcome can live in the same laugh and the welcome decides which one lands.
+- **A palace full of help can leave one boy with nobody:** Tom has three hundred and eighty-four servants and no Hereditary Scratcher which means an institution with a title for every task can be too afraid of custom to help a crying person with the simplest need.
+- **Hunger carried from the slums fills a boy's pockets at a golden table:** Tom stuffs his pockets with nuts after dessert which means a person who has gone hungry learns to save food from every meal and the habit is a plan for survival and not a lapse in manners.
+- **Calling a person's true words madness is the loneliest silence of all:** the court is drilled to treat every word Tom says about Offal Court as a symptom which means a person who tells the truth to people instructed not to hear it is starved of the deep conversation he needs most.
+- **A working person's art under the eye of power must be loud enough to delight and soft enough to survive:** Bottom promises to roar as gently as any sucking dove because a frightened duchess could hang every mother's son of them which means a ruler who holds the power of death over the people who entertain him has made every gift a gamble with their lives.
+- **Stating a need upfront lets a group help before the trouble arrives:** Snug says he is slow of study and Quince gives him a part that is nothing but roaring which means a person who names his struggle plainly gives his friends the chance to fit the work to the worker.
+- **Naming yourself can take the fear out of a roar:** the workmen's answer to the gallows is a lion who tells the ladies he is a man as other men are and is called Snug the joiner which means a person who says his own name to the powerful turns a frightening shape back into a neighbour.
 
 ## Mega deep dives, eleventh batch on comedic and absurd and unhinged passages played as flourishing games: a table with room for dozens that has room for nobody and two brothers who deny a girl is real and a fool who ends quarrels with the word if and a party that laughs at a song of grief and a Christmas dinner that goads a small boy:
 
@@ -4667,6 +4700,356 @@ If you're young and hungry or without a safe place, school counselors, teachers,
 *Afterward:* The Ghost of Christmas Present threw Scrooge's own words, "are there no prisons, are there no workhouses," back at him, and Wilhelmina's district officials chose a rule that took hot food from children in front of their classmates to pressure parents earning eleven dollars an hour, which sent children like Kaylee home with a cold sandwich hidden in her coat for a hungrier brother. Wilhelmina's notebook of four hundred and eleven dollars, the "system error" button and her supervisor's silent hand on that button show workers refusing to take food from children. And her post, read aloud by a dad at a board meeting, shows how one woman's account of pink sneakers and a trash can moved a room full of adults to end the rule.
 
 Source: Charles Dickens, A Christmas Carol (1843), Stave Three, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](../source-texts/a-christmas-carol.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-its-your-uncle-scrooge.md
+
+# It's your Uncle Scrooge
+
+**Emotional energy:** Firelit and giggling and secretly aching because a miserly old man stands invisible beside a ghost in his nephew's warm parlour and hears a roomful of young people laugh at him for calling Christmas a humbug and hears his nephew say that his wealth does him no good and that he is sorry for him and will invite him every year whether he likes it or not and then the old man joins the party games without anyone hearing his voice and guesses right again and again and begs like a boy to stay a little longer and then the game of Yes and No turns him into a disagreeable savage animal that growls and grunts and walks the streets of London until a sister shrieks that it is Uncle Scrooge and the whole room drinks his health.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with Fred's party and also names the loneliness of a man who can hear the laughter and cannot be heard in return. Each section follows what Scrooge and Fred and the guests and the absent clerk Bob Cratchit needed and how a joke about an animal in London turned into a toast to the man the animal stood for.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Nothing so irresistibly contagious as laughter](#nothing-so-irresistibly-contagious-as-laughter)
+3. [He said that Christmas was a humbug](#he-said-that-christmas-was-a-humbug)
+4. [His wealth is of no use to him](#his-wealth-is-of-no-use-to-him)
+5. [He don't lose much of a dinner](#he-dont-lose-much-of-a-dinner)
+6. [The same chance every year](#the-same-chance-every-year)
+7. [To leave his poor clerk fifty pounds](#to-leave-his-poor-clerk-fifty-pounds)
+8. [A simple little air](#a-simple-little-air)
+9. [His voice made no sound in their ears](#his-voice-made-no-sound-in-their-ears)
+10. [He begged like a boy to be allowed to stay](#he-begged-like-a-boy-to-be-allowed-to-stay)
+11. [A disagreeable animal a savage animal](#a-disagreeable-animal-a-savage-animal)
+12. [I have found it out](#i-have-found-it-out)
+13. [To the old man whatever he is](#to-the-old-man-whatever-he-is)
+14. [A rehearsal at the parlour door](#a-rehearsal-at-the-parlour-door)
+15. [The flourishing game at Fred's party](#the-flourishing-game-at-freds-party)
+16. [An evil genius and a speaker in a family group chat](#an-evil-genius-and-a-speaker-in-a-family-group-chat)
+17. [Through Fred's side](#through-freds-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [An empty chair by the fire](#an-empty-chair-by-the-fire)
+
+---
+
+## The passage:
+
+**Charles Dickens · *A Christmas Carol* · Stave III · The Second of the Three Spirits**
+
+Ebenezer Scrooge is a rich and miserly old moneylender in London who refused his nephew Fred's invitation to Christmas dinner on Christmas Eve and called Christmas a humbug and turned away two gentlemen collecting money for the poor. The ghost of his dead partner Jacob Marley warned him that three spirits would visit him and the Ghost of Christmas Past showed him his lonely boyhood at a boarding school and his little sister Fan who fetched him home and the woman who left him because he loved money more than her. The Ghost of Christmas Present has shown him the poor clerk Bob Cratchit's family sharing a small Christmas goose and now takes him invisibly into Fred's bright house where Fred and his wife and her sisters and their friends are laughing round the fire after dinner. Fred is the son of Scrooge's sister Fan who died young.
+
+[Read lines 2469–2695 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/a-christmas-carol.txt#L2469-L2695) · [Project Gutenberg 46](https://www.gutenberg.org/ebooks/46)
+
+> "Ha, ha!" laughed Scrooge's nephew. "Ha, ha, ha!"
+>
+> If you should happen, by any unlikely chance, to know a
+> man more blest in a laugh than Scrooge's nephew, all I can
+> say is, I should like to know him too. Introduce him to me,
+> and I'll cultivate his acquaintance.
+>
+> It is a fair, even-handed, noble adjustment of things, that
+> while there is infection in disease and sorrow, there is nothing
+> in the world so irresistibly contagious as laughter and
+> good-humour. When Scrooge's nephew laughed in this way: holding
+> his sides, rolling his head, and twisting his face into the
+> most extravagant contortions: Scrooge's niece, by marriage,
+> laughed as heartily as he. And their assembled friends being
+> not a bit behindhand, roared out lustily.
+>
+> "Ha, ha! Ha, ha, ha, ha!"
+>
+> "He said that Christmas was a humbug, as I live!" cried
+> Scrooge's nephew. "He believed it too!"
+>
+> "More shame for him, Fred!" said Scrooge's niece,
+> indignantly. Bless those women; they never do anything by
+> halves. They are always in earnest.
+
+*Dickens pauses to praise the prettiness of Scrooge's niece and then the talk turns back to Scrooge:*
+
+> "He's a comical old fellow," said Scrooge's nephew, "that's
+> the truth: and not so pleasant as he might be. However,
+> his offences carry their own punishment, and I have nothing
+> to say against him."
+>
+> "I'm sure he is very rich, Fred," hinted Scrooge's niece.
+> "At least you always tell me so."
+>
+> "What of that, my dear!" said Scrooge's nephew. "His
+> wealth is of no use to him. He don't do any good with it.
+> He don't make himself comfortable with it. He hasn't the
+> satisfaction of thinking--ha, ha, ha!--that he is ever going
+> to benefit US with it."
+>
+> "I have no patience with him," observed Scrooge's niece.
+> Scrooge's niece's sisters, and all the other ladies, expressed
+> the same opinion.
+>
+> "Oh, I have!" said Scrooge's nephew. "I am sorry for
+> him; I couldn't be angry with him if I tried. Who suffers
+> by his ill whims! Himself, always. Here, he takes it into
+> his head to dislike us, and he won't come and dine with us.
+> What's the consequence? He don't lose much of a dinner."
+>
+> "Indeed, I think he loses a very good dinner," interrupted
+> Scrooge's niece. Everybody else said the same, and they
+> must be allowed to have been competent judges, because
+> they had just had dinner; and, with the dessert upon the
+> table, were clustered round the fire, by lamplight.
+>
+> "Well! I'm very glad to hear it," said Scrooge's nephew,
+> "because I haven't great faith in these young housekeepers.
+> What do you say, Topper?"
+>
+> Topper had clearly got his eye upon one of Scrooge's niece's
+> sisters, for he answered that a bachelor was a wretched outcast,
+> who had no right to express an opinion on the subject.
+> Whereat Scrooge's niece's sister--the plump one with the lace
+> tucker: not the one with the roses--blushed.
+>
+> "Do go on, Fred," said Scrooge's niece, clapping her hands.
+> "He never finishes what he begins to say! He is such a
+> ridiculous fellow!"
+>
+> Scrooge's nephew revelled in another laugh, and as it was
+> impossible to keep the infection off; though the plump sister
+> tried hard to do it with aromatic vinegar; his example was
+> unanimously followed.
+>
+> "I was only going to say," said Scrooge's nephew, "that
+> the consequence of his taking a dislike to us, and not making
+> merry with us, is, as I think, that he loses some pleasant
+> moments, which could do him no harm. I am sure he loses
+> pleasanter companions than he can find in his own thoughts,
+> either in his mouldy old office, or his dusty chambers. I
+> mean to give him the same chance every year, whether he
+> likes it or not, for I pity him. He may rail at Christmas
+> till he dies, but he can't help thinking better of it--I defy
+> him--if he finds me going there, in good temper, year after
+> year, and saying Uncle Scrooge, how are you? If it only
+> puts him in the vein to leave his poor clerk fifty pounds,
+> that's something; and I think I shook him yesterday."
+>
+> It was their turn to laugh now at the notion of his shaking
+> Scrooge. But being thoroughly good-natured, and not much
+> caring what they laughed at, so that they laughed at any
+> rate, he encouraged them in their merriment, and passed the
+> bottle joyously.
+>
+> After tea, they had some music. For they were a musical
+> family, and knew what they were about, when they sung a
+> Glee or Catch, I can assure you: especially Topper, who
+> could growl away in the bass like a good one, and never
+> swell the large veins in his forehead, or get red in the face
+> over it. Scrooge's niece played well upon the harp; and
+> played among other tunes a simple little air (a mere nothing:
+> you might learn to whistle it in two minutes), which had
+> been familiar to the child who fetched Scrooge from the
+> boarding-school, as he had been reminded by the Ghost of
+> Christmas Past. When this strain of music sounded, all the
+> things that Ghost had shown him, came upon his mind; he
+> softened more and more; and thought that if he could have
+> listened to it often, years ago, he might have cultivated the
+> kindnesses of life for his own happiness with his own hands,
+> without resorting to the sexton's spade that buried Jacob
+> Marley.
+
+*The company plays blind-man's buff and forfeits and then other games:*
+
+> Scrooge's niece was not one of the blind-man's buff party,
+> but was made comfortable with a large chair and a footstool,
+> in a snug corner, where the Ghost and Scrooge were close
+> behind her. But she joined in the forfeits, and loved her
+> love to admiration with all the letters of the alphabet.
+> Likewise at the game of How, When, and Where, she was
+> very great, and to the secret joy of Scrooge's nephew, beat
+> her sisters hollow: though they were sharp girls too, as Topper
+> could have told you. There might have been twenty people there,
+> young and old, but they all played, and so did Scrooge; for
+> wholly forgetting in the interest he had in what was going on, that
+> his voice made no sound in their ears, he sometimes came out with
+> his guess quite loud, and very often guessed quite right, too;
+> for the sharpest needle, best Whitechapel, warranted not to cut
+> in the eye, was not sharper than Scrooge; blunt as he took it in
+> his head to be.
+>
+> The Ghost was greatly pleased to find him in this mood,
+> and looked upon him with such favour, that he begged like
+> a boy to be allowed to stay until the guests departed. But
+> this the Spirit said could not be done.
+>
+> "Here is a new game," said Scrooge. "One half hour,
+> Spirit, only one!"
+>
+> It was a Game called Yes and No, where Scrooge's nephew
+> had to think of something, and the rest must find out what;
+> he only answering to their questions yes or no, as the case
+> was. The brisk fire of questioning to which he was exposed,
+> elicited from him that he was thinking of an animal, a live
+> animal, rather a disagreeable animal, a savage animal, an
+> animal that growled and grunted sometimes, and talked sometimes,
+> and lived in London, and walked about the streets,
+> and wasn't made a show of, and wasn't led by anybody, and
+> didn't live in a menagerie, and was never killed in a market,
+> and was not a horse, or an ass, or a cow, or a bull, or a
+> tiger, or a dog, or a pig, or a cat, or a bear. At every fresh
+> question that was put to him, this nephew burst into a
+> fresh roar of laughter; and was so inexpressibly tickled, that
+> he was obliged to get up off the sofa and stamp. At last
+> the plump sister, falling into a similar state, cried out:
+>
+> "I have found it out! I know what it is, Fred! I know
+> what it is!"
+>
+> "What is it?" cried Fred.
+>
+> "It's your Uncle Scro-o-o-o-oge!"
+>
+> Which it certainly was. Admiration was the universal
+> sentiment, though some objected that the reply to "Is it a
+> bear?" ought to have been "Yes;" inasmuch as an answer
+> in the negative was sufficient to have diverted their thoughts
+> from Mr. Scrooge, supposing they had ever had any tendency
+> that way.
+>
+> "He has given us plenty of merriment, I am sure," said
+> Fred, "and it would be ungrateful not to drink his health.
+> Here is a glass of mulled wine ready to our hand at the
+> moment; and I say, 'Uncle Scrooge!'"
+>
+> "Well! Uncle Scrooge!" they cried.
+>
+> "A Merry Christmas and a Happy New Year to the old
+> man, whatever he is!" said Scrooge's nephew. "He wouldn't
+> take it from me, but may he have it, nevertheless. Uncle
+> Scrooge!"
+>
+> Uncle Scrooge had imperceptibly become so gay and light
+> of heart, that he would have pledged the unconscious
+> company in return, and thanked them in an inaudible speech,
+> if the Ghost had given him time. But the whole scene
+> passed off in the breath of the last word spoken by his
+> nephew; and he and the Spirit were again upon their travels.
+
+### Nothing so irresistibly contagious as laughter:
+
+Fred laughs and Dickens says that while there is infection in disease and sorrow there is nothing in the world so irresistibly contagious as laughter and good humour and when Fred laughs holding his sides and rolling his head and twisting his face his wife laughs as heartily as he and their friends roar out lustily. The laughter is the first sound Scrooge hears in the room which means the old man who spends his evenings alone in dark chambers stands inside a wave of shared joy. The library notes the contagion because laughter that spreads from one person to a whole room can carry kindness or cruelty depending on what the laughter is aimed at. Dickens calls the spread of laughter a fair and even-handed and noble adjustment of things which means he sees the contagion of joy as a balance against the contagion of sickness and grief. A reader can feel the warmth of the fire and the shaking shoulders round it because Dickens fills the room with laughter before a single sentence about Scrooge is spoken.
+
+### He said that Christmas was a humbug:
+
+Fred cries out that Scrooge said that Christmas was a humbug as he lives and that he believed it too and Fred's wife says indignantly that more shame for him. The guests laugh at the old man's word because a man who calls the happiest day of their year a humbug sounds absurd to a room full of people enjoying it. The library names the laughter plainly because Scrooge is standing in the room hearing his own words turned into a joke which means the mockery lands on a living man who cannot answer. The laughter is not cruel in Fred's mouth because Fred laughs with affection and the library notes the difference because the same joke can feel like a hug or a blow depending on whether the teller wants the person back. Fred's wife's more shame for him is the sharpest line in the scene because a woman who has never been welcomed by Scrooge feels the rejection of her husband's invitation as an insult to their whole household.
+
+### His wealth is of no use to him:
+
+Fred says that Scrooge is a comical old fellow and not so pleasant as he might be but that his offences carry their own punishment and he has nothing to say against him and Fred's wife hints that Scrooge is very rich. Fred answers that Scrooge's wealth is of no use to him because he does no good with it and does not make himself comfortable with it and laughs that Scrooge does not even have the satisfaction of thinking he will ever benefit them with it. The speech names the emptiness of hoarded money plainly because a rich man who neither helps others nor comforts himself with his wealth has turned money into a cold pile that feeds nobody. The library honours Fred's clarity because a nephew who could resent his rich uncle instead names the waste with a laugh and asks for nothing. Fred's wife says she has no patience with Scrooge and her sisters and all the ladies agree which means the room's verdict on the old man is impatience while Fred's verdict is pity.
+
+### He don't lose much of a dinner:
+
+Fred says that he is sorry for Scrooge and could not be angry with him if he tried and asks who suffers by Scrooge's whims and answers that Scrooge himself is the one who suffers and then says that Scrooge takes it into his head to dislike them and won't dine with them and that he doesn't lose much of a dinner. Fred's wife interrupts to say that she thinks he loses a very good dinner and everyone agrees because they have just eaten it and are clustered round the fire with the dessert on the table. The joke about the dinner is the warmest exchange in the passage because a wife defends her cooking against her husband's modesty and the whole room testifies to the meal. The library names the loss plainly because a man who refuses a seat at a family table loses food and warmth and company in one stroke. Scrooge stands invisible beside the dessert he refused which means the old man can see and smell the meal he turned away.
+
+### The same chance every year:
+
+Fred says that the consequence of Scrooge's dislike is that he loses some pleasant moments and pleasanter companions than he can find in his own thoughts in his mouldy old office or his dusty chambers. Fred says that he means to give Scrooge the same chance every year whether he likes it or not because he pities him and that Scrooge may rail at Christmas till he dies but cannot help thinking better of it if he finds Fred going there in good temper year after year and saying Uncle Scrooge how are you. The promise is the clearest offer of persistent connection in the whole book because a nephew who has been refused promises to keep knocking every year with a smile. The library honours the promise because the library's rules ask that a person who wants deep connection may state that wish openly and repeatedly without treating the other person's refusal as the end. Fred's line that Scrooge cannot help thinking better of it shows a man who believes that kindness repeated year after year can soften even the hardest heart.
+
+### To leave his poor clerk fifty pounds:
+
+Fred adds that if his yearly visit puts Scrooge in the vein to leave his poor clerk fifty pounds that's something and that he thinks he shook him yesterday. The guests laugh at the notion of Fred shaking Scrooge and Fred encourages their merriment and passes the bottle. The mention of the poor clerk brings Bob Cratchit into the room in a single line because Fred knows that Scrooge pays his clerk very little and that fifty pounds would change the Cratchit family's food and shelter for a whole year. The library names the need plainly because a clerk with a large family and a sick small son lives on wages so low that a gift of fifty pounds from his employer would buy coal and food and a doctor's visit. Fred's hope for the clerk shows a man who uses his own relationship with his uncle to try to help someone poorer which means the yearly invitation carries a second purpose beyond Fred's own family.
+
+### A simple little air:
+
+After tea the family plays music and Scrooge's niece plays a simple little air on the harp that had been familiar to the little sister who fetched Scrooge from the boarding school as the Ghost of Christmas Past reminded him. When the tune sounds all the things that Ghost showed Scrooge rush back into his mind and he softens more and more and thinks that if he could have listened to it often years ago he might have cultivated the kindnesses of life for his own happiness with his own hands without resorting to the sexton's spade that buried Jacob Marley. The tune is the hinge of the passage because a song from his lost sister's childhood reaches past every defence the old man has built. The library honours the music because a simple tune that carries the memory of a beloved sister can open a heart that arguments and insults never reached. The phrase the sexton's spade names the alternative plainly because a man who never cultivated kindness would end his life like Marley alone and buried with no one to mourn him.
+
+### His voice made no sound in their ears:
+
+The family plays forfeits and How When and Where and other games and Scrooge plays too because he forgets in his interest that his voice makes no sound in their ears and he sometimes calls out his guess quite loud and often guesses right. Dickens says that the sharpest needle was not sharper than Scrooge though he chose to think himself blunt which means the old man's mind wakes up in the games. The image of a man shouting answers that nobody can hear is the saddest joke in the passage because Scrooge has finally joined the party in the one way that leaves him unheard. The library names the image plainly as a picture of loneliness because a person who wants to join and cannot be heard is a person whose need for connection reaches out into silence. Scrooge's sharp guesses show that the old man could play and laugh all along which means the years of solitude hid a quick and inventive mind under a miserly habit.
+
+### He begged like a boy to be allowed to stay:
+
+The Ghost is greatly pleased to find Scrooge in this mood and looks on him with favour and Scrooge begs like a boy to be allowed to stay until the guests depart but the Spirit says this cannot be done. Scrooge asks for one half hour more because there is a new game which means the man who refused the invitation now pleads to stay at the party. The plea is the most moving line in the passage because an old man who has spent decades alone begs a ghost for thirty more minutes of company he cannot even speak to. The library honours the plea because a person who discovers that he longs for connection after years of refusing it is a person whose deepest need has finally broken through. The Ghost's refusal is plain and brief because the Spirit has more to show which means the old man must carry the longing with him into the rest of the night.
+
+### A disagreeable animal a savage animal:
+
+The game is Yes and No where Fred thinks of something and the others must find out what it is by asking questions he can answer with yes or no. The questions reveal that he is thinking of an animal and a live animal and rather a disagreeable animal and a savage animal that growls and grunts sometimes and talks sometimes and lives in London and walks about the streets and is not made a show of and not led by anybody and does not live in a menagerie and is never killed in a market. Fred bursts into a fresh roar of laughter at every question and is so tickled that he has to get up off the sofa and stamp. The game turns Scrooge into an animal because the man's growls and grunts and solitary walks through the streets are described as the habits of a savage creature. The library names the description plainly as a dehumanizing joke and also notes that Fred chose the game in love because a nephew who laughs until he has to stamp is laughing at the absurd picture and not wishing his uncle harm.
+
+### I have found it out:
+
+The plump sister falls into a similar state of laughter and cries out that she has found it out and knows what it is and when Fred asks what it is she cries that it is your Uncle Scrooge. The answer brings admiration from the whole room although some object that the reply to is it a bear ought to have been yes because a no was enough to turn their thoughts away from Mr. Scrooge. The objection is the funniest joke in the game because the guests complain that Fred's truthful answers were misleading when Scrooge so closely resembles a bear. Scrooge stands invisible in the room hearing himself guessed as a savage animal which means the old man learns exactly how he looks to the young people who might have been his family. The library honours the moment as a painful gift because a person who hears plainly how his coldness looks to others is given a chance to change that no flattering silence would ever give him.
+
+### To the old man whatever he is:
+
+Fred says that Scrooge has given them plenty of merriment and that it would be ungrateful not to drink his health and raises a glass of mulled wine and says Uncle Scrooge and the guests cry Uncle Scrooge. Fred wishes a Merry Christmas and a Happy New Year to the old man whatever he is and says that Scrooge would not take it from him but may have it nevertheless. Scrooge has become so gay and light of heart that he would have pledged the unconscious company in return and thanked them in an inaudible speech if the Ghost had given him time. The toast is the warmest move in the passage because a nephew who has just joked that his uncle is a savage animal turns the joke into a blessing. The library honours the phrase whatever he is because a person who wishes another person well whatever he is offers a welcome that does not depend on the other person changing first.
+
+### A rehearsal at the parlour door:
+
+*An invented rehearsal of the moment Fred proposes the toast*
+
+In this invented version Fred raises his glass and then sets it down and says that he would rather toast his uncle in person than behind his back. Fred puts on his coat and his wife says that it is nearly midnight and Fred says that his uncle is alone in his dusty chambers on Christmas night and that he will take him a slice of the pudding. Fred's wife wraps a slice of pudding and a cut of the goose in a napkin and two of the sisters walk with Fred through the snowy streets singing. Fred knocks at Scrooge's door and says Uncle Scrooge how are you and holds out the napkin. The old man inside who has just returned from his travels with the Ghost opens the door and looks at the pudding and at his sister's son and says in a voice nobody has heard from him in years that he would like them to step in out of the cold.
+
+### The flourishing game at Fred's party:
+
+A rich lonely old man stands invisible in his nephew's warm parlour hearing himself mocked and toasted and longing to stay which means the scene can be played as a flourishing game where the goal is that Scrooge joins his family at the table and is heard and that Bob Cratchit's family has food and coal and a doctor for the sick small son and that Fred's household keeps its warmth and where the opponents are Scrooge's long habit of refusing invitations and hoarding money and a joke that turns a man into an animal and the invisibility of a person who has shut himself away so long that nobody can hear him.
+
+**The opening score:** Food and shelter score high for Fred's household and for Scrooge who is rich. Food and shelter score low for Bob Cratchit's family because Scrooge pays his clerk very little. Deep conversation scores near nothing for Scrooge because he refused the invitation and now stands unheard.
+
+**The book's first turn:** Fred's guests laugh at Scrooge's humbug and agree they have no patience with him. Fred's answer is pity and a promise to give his uncle the same chance every year. Fred adds a hope that his uncle might leave the poor clerk fifty pounds.
+
+**The book's second turn:** The niece's music reaches Scrooge's memory of his sister and softens him. Scrooge's answer is to play the games unheard and to beg like a boy to stay. The Ghost's counter is a gentle refusal because the night has more to show.
+
+**The book's third turn:** The game of Yes and No turns Scrooge into a disagreeable savage animal. Fred's answer is a toast to the old man whatever he is. Scrooge's answer is a silent pledge he cannot speak aloud.
+
+**An invented turn:** In this invented turn Scrooge wakes the next morning and walks to Fred's house before breakfast to accept the invitation. Scrooge's own habit is the invented counter because a man who has refused every invitation for years feels his feet turn back at the gate which means the opponent is the old man's fear of being laughed at.
+
+**Scrooge's invented counter and the answer:** The invented answer is that Fred sees his uncle through the window standing frozen at the gate and runs out without his hat and takes his uncle's arm and says that dinner is at five and that there is a chair by the fire. Scrooge lets himself be led in and sits by the fire and says nothing for a long time and then asks his niece to play the simple little air again.
+
+**A third invented turn:** In this invented turn one of the guests jokes at dinner about the savage animal of the Yes and No game and Scrooge flushes red which means the opponent becomes the memory of the mockery. The invented answer is that Scrooge laughs and growls once like a bear and the whole table laughs with him and Fred raises his glass to the old man whatever he is.
+
+**The closing score:** In the book Scrooge wakes on Christmas morning a changed man and sends the biggest turkey in the poulterer's shop to the Cratchits and goes to Fred's house for dinner and is welcomed warmly and raises Bob Cratchit's salary the next day and becomes a second father to the sick small son Tiny Tim who does not die. The family that laughed at him as a savage animal becomes his family at the table. The open needs in the closing score belong to every lonely person whose nephew does not keep knocking year after year.
+
+### An evil genius and a speaker in a family group chat:
+
+*An invented conversation in a present-day family group chat on Christmas evening about a grumpy uncle who refused the dinner invitation*
+
+**The evil genius:** "Let's make a meme of Uncle Ed as a grumpy old troll. It's just a joke. He'll never see it."
+
+**The speaker:** "Just a joke is a soft way of saying the whole family laughs at a man who is alone tonight. He may never see it and he will still be the one person who was not at the table."
+
+**The evil genius:** "Come on it's family fun. Everybody does this at Christmas."
+
+**The speaker:** "I love family fun and I love this family. No one in this family is fed or warmed by a picture mocking the one person who ate alone tonight."
+
+**The evil genius:** "Just one meme. Then we'll go back to the movie."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. One meme ends with a lonely man feeling more shut out next year. We have leftovers to spare so I am driving a plate of turkey and pie to his apartment right now and I will knock and say Merry Christmas whether he opens the door or not and I will go back next week and the week after."
+
+**The evil genius:** "Nobody ever drove a plate over to me when I spent Christmas alone in my twenties."
+
+**The speaker:** "That sounds lonely and I am sorry nobody brought you a plate. You remember how that Christmas felt and that memory is a gift that could make you the person who drives the plate next year. Ride with me to Uncle Ed's and tell me about that Christmas on the way."
+
+### Through Fred's side:
+
+Here is a possibility drawn from what the book shows of Fred: Fred may have grown up hearing from his mother Fan how much she loved her brother and how she fetched him home from the lonely boarding school and may feel that loving his uncle is a way of keeping his mother's love alive. A guess about his persistence is that a man who lost his mother young may know that people can vanish suddenly and may refuse to give up on the one relative left from his mother's side. His laughter at the Yes and No game suggests a man who can laugh at his uncle's coldness without letting the coldness change his welcome. Every possibility shows a nephew whose need for family connection kept him knocking at a door that stayed shut year after year and whose toast to the old man whatever he is held the door open for the morning when his uncle would walk through it.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Fred promise to visit his uncle every year might predict that Scrooge will refuse him again. A reader who watches Scrooge beg to stay might predict that he will accept the invitation the next day.
+
+**An alternative route:** In a gentler invented branch Scrooge accepts Fred's invitation on Christmas Eve and sits at the party in person and guesses the answers to the games out loud. The Yes and No game picks a different animal and the evening ends with Scrooge toasting his nephew instead of being toasted from a distance.
+
+**What really happens:** Scrooge stands invisible and unheard while the party laughs at him and toasts him and he begs to stay and is taken away by the Ghost. On Christmas morning he wakes changed and goes to Fred's for dinner and becomes a generous employer and a second father to Tiny Tim.
+
+**Comparing the energies:** The gentle branch is cosy and ordinary because a man who says yes to an invitation the first time spares himself the night of ghosts. The real route is funny and piercing because a man must hear himself guessed as a savage animal and beg like a boy to stay before he finds the courage to knock on his nephew's door.
+
+### An empty chair by the fire:
+
+Fred's parlour is warm and full of laughter as the last word of the toast fades and the Ghost carries Scrooge away. I picture an empty armchair by the fire with a slice of Christmas pudding set on a small plate beside it as if someone in the house kept hoping a late guest might arrive.
+
+Source: A Christmas Carol by Charles Dickens (1843) stave 3 from Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46 with a local copy in [the source texts folder](../source-texts/a-christmas-carol.txt).
 
 
 ---
@@ -7343,6 +7726,269 @@ Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 1, Scen
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/a-midsummer-nights-dream-let-me-play-the-lion-too.md
+
+# Let me play the lion too
+
+**Emotional energy:** Sawdusty and boisterous and shot through with a cold draught of fear because six Athenian workmen crowd into a cottage to cast a tragedy for their Duke's wedding night and the weaver Nick Bottom wants every part in the play and promises to make the audience weep as the lover and then bellows a verse about rocks breaking the locks of prison gates and offers to play the heroine in a monstrous little voice and then begs to play the lion and roar so well the Duke will ask for more until the director reminds everyone that a roar too terrible would frighten the ladies and that would be enough to hang them all and every workman in the room agrees at once that it would hang every mother's son of them.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with Bottom's appetite for every part and also names the gallows that hang over a group of working men who want to give a gift to a duke. Each section follows what Bottom and Quince and Flute and Snug and Starveling and Snout needed and how a joke about a gentle roar holds the real fear of people who live under someone else's power over their lives.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [That will ask some tears](#that-will-ask-some-tears)
+3. [A part to tear a cat in](#a-part-to-tear-a-cat-in)
+4. [Shall break the locks of prison gates](#shall-break-the-locks-of-prison-gates)
+5. [Let not me play a woman](#let-not-me-play-a-woman)
+6. [A monstrous little voice](#a-monstrous-little-voice)
+7. [Robin Starveling the tailor](#robin-starveling-the-tailor)
+8. [I am slow of study](#i-am-slow-of-study)
+9. [Nothing but roaring](#nothing-but-roaring)
+10. [Let me play the lion too](#let-me-play-the-lion-too-1)
+11. [Enough to hang us all](#enough-to-hang-us-all)
+12. [Every mother's son](#every-mothers-son)
+13. [As gently as any sucking dove](#as-gently-as-any-sucking-dove)
+14. [A sweet-faced man](#a-sweet-faced-man)
+15. [A rehearsal in the cottage](#a-rehearsal-in-the-cottage)
+16. [The flourishing game in Quince's cottage](#the-flourishing-game-in-quinces-cottage)
+17. [An evil genius and a speaker in a warehouse break room](#an-evil-genius-and-a-speaker-in-a-warehouse-break-room)
+18. [Through Peter Quince's side](#through-peter-quinces-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A lion's mask on a nail](#a-lions-mask-on-a-nail)
+
+---
+
+## The passage:
+
+**William Shakespeare · *A Midsummer Night's Dream* · Act I Scene 2 · A room in a cottage in Athens**
+
+Theseus the Duke of Athens is about to marry Hippolyta the Queen of the Amazons whom he says he wooed with his sword. In the scene before this one a father named Egeus brought his daughter Hermia before the Duke because she refuses to marry the man her father chose and the Duke told her that by the law of Athens she must marry him or die or live the rest of her life shut away from men. Now a group of Athenian workmen meet in a cottage to cast a play they hope to perform at the Duke's wedding. Peter Quince is a carpenter who wrote out the parts and Nick Bottom is a weaver and Francis Flute mends bellows and Robin Starveling is a tailor and Tom Snout is a tinker and Snug is a joiner. Their play is The most lamentable comedy and most cruel death of Pyramus and Thisbe and Quince has just told Bottom that Pyramus is a lover who dies for love.
+
+[Read lines 505–602 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/a-midsummer-nights-dream.txt#L505-L602) · [Project Gutenberg 1514](https://www.gutenberg.org/ebooks/1514)
+
+> BOTTOM.
+> That will ask some tears in the true performing of it. If I do it, let
+> the audience look to their eyes. I will move storms; I will condole in
+> some measure. To the rest—yet my chief humour is for a tyrant. I could
+> play Ercles rarely, or a part to tear a cat in, to make all split.
+>
+>     The raging rocks
+>     And shivering shocks
+>     Shall break the locks
+>            Of prison gates,
+>     And Phibbus’ car
+>     Shall shine from far,
+>     And make and mar
+>            The foolish Fates.
+>
+> This was lofty. Now name the rest of the players. This is Ercles’ vein,
+> a tyrant’s vein; a lover is more condoling.
+>
+> QUINCE.
+> Francis Flute, the bellows-mender.
+>
+> FLUTE.
+> Here, Peter Quince.
+>
+> QUINCE.
+> Flute, you must take Thisbe on you.
+>
+> FLUTE.
+> What is Thisbe? A wandering knight?
+>
+> QUINCE.
+> It is the lady that Pyramus must love.
+>
+> FLUTE.
+> Nay, faith, let not me play a woman. I have a beard coming.
+>
+> QUINCE.
+> That’s all one. You shall play it in a mask, and you may speak as small
+> as you will.
+>
+> BOTTOM.
+> And I may hide my face, let me play Thisbe too. I’ll speak in a
+> monstrous little voice; ‘Thisne, Thisne!’—‘Ah, Pyramus, my lover dear!
+> thy Thisbe dear! and lady dear!’
+>
+> QUINCE.
+> No, no, you must play Pyramus; and, Flute, you Thisbe.
+>
+> BOTTOM.
+> Well, proceed.
+>
+> QUINCE.
+> Robin Starveling, the tailor.
+>
+> STARVELING.
+> Here, Peter Quince.
+>
+> QUINCE.
+> Robin Starveling, you must play Thisbe’s mother.
+> Tom Snout, the tinker.
+>
+> SNOUT
+> Here, Peter Quince.
+>
+> QUINCE.
+> You, Pyramus’ father; myself, Thisbe’s father;
+> Snug, the joiner, you, the lion’s part. And, I hope here is a play
+> fitted.
+>
+> SNUG
+> Have you the lion’s part written? Pray you, if it be, give it me, for I
+> am slow of study.
+>
+> QUINCE.
+> You may do it extempore, for it is nothing but roaring.
+>
+> BOTTOM.
+> Let me play the lion too. I will roar that I will do any man’s heart
+> good to hear me. I will roar that I will make the Duke say ‘Let him
+> roar again, let him roar again.’
+>
+> QUINCE.
+> If you should do it too terribly, you would fright the Duchess and the
+> ladies, that they would shriek; and that were enough to hang us all.
+>
+> ALL
+> That would hang us every mother’s son.
+>
+> BOTTOM.
+> I grant you, friends, if you should fright the ladies out of their
+> wits, they would have no more discretion but to hang us. But I will
+> aggravate my voice so, that I will roar you as gently as any sucking
+> dove; I will roar you an ’twere any nightingale.
+>
+> QUINCE.
+> You can play no part but Pyramus, for Pyramus is a sweet-faced man; a
+> proper man as one shall see in a summer’s day; a most lovely
+> gentleman-like man. Therefore you must needs play Pyramus.
+
+### That will ask some tears:
+
+Bottom says that playing the lover will ask some tears in the true performing of it and that if he does the part the audience should look to their eyes because he will move storms and condole in some measure. The boast is the first joke in the passage because a weaver who has never acted promises to flood a duke's wedding with tears. The library honours the boast because a working man who believes his performance can move an audience to weep is a man who trusts that his feelings matter enough to share with the most powerful people in the city. Bottom's word condole means to grieve alongside someone which means the weaver understands that a tragic actor's job is to share grief with the people watching. The library reads the promise as a picture of deep connection through art because a person who makes a room weep together has made a room of strangers feel one feeling at the same time.
+
+### A part to tear a cat in:
+
+Bottom says that his chief humour is for a tyrant and that he could play Ercles rarely or a part to tear a cat in to make all split. Ercles is Bottom's mangled name for Hercules the strongman of the old stories and a part to tear a cat in is a phrase for a role full of ranting and violence. The library names the phrase plainly because the joke pictures an actor so wild that he would rip a living animal apart on stage which means the theatre of tyrants that Bottom loves is built on violence. Bottom's preference for the tyrant shows a working man who longs to play power because a weaver who takes orders all day imagines the thrill of being the one who shouts. The library honours Bottom's longing and also notes that the tyrant he wants to play is the same kind of man who might hang him for a frightened duchess which means the weaver dreams of the very power that threatens him.
+
+### Shall break the locks of prison gates:
+
+Bottom bursts into a verse about raging rocks and shivering shocks that shall break the locks of prison gates and the chariot of the sun that shall shine from far and make and mar the foolish Fates and then he says that this was lofty. The verse is the funniest moment in the casting because a weaver recites thumping doggerel with complete pride and calls the result lofty. The library notices the image of prison gates breaking open because a working man reaches for a picture of freedom from cages when he imagines the grandest thing a hero can do. Bottom says this is Ercles' vein a tyrant's vein and that a lover is more condoling which means the weaver can tell the difference between the energy of rage and the energy of grief. The library honours the verse as an inventive gift because a person who makes up rhymes about breaking prison locks for the joy of the sound is a person whose imagination reaches past the walls around him.
+
+### Let not me play a woman:
+
+Quince calls Francis Flute the bellows-mender and tells him he must play Thisbe and Flute asks whether Thisbe is a wandering knight and Quince says Thisbe is the lady that Pyramus must love. Flute begs not to play a woman because he has a beard on the way and Quince says that is all one because Flute can play the part in a mask and speak as small as he likes. In Shakespeare's London custom kept women off the public stage which means a young man with his first beard is asked to play a lady because the custom handed every woman's part to a man or a boy. Flute's hope to play a wandering knight shows a young man who dreams of adventure and is handed a role that embarrasses him in front of the older workmen. The library honours Flute's discomfort because a young man who says plainly what he wants and what he fears is speaking up for himself in a group of older men.
+
+### A monstrous little voice:
+
+Bottom says that if he may hide his face he will play Thisbe too and speak in a monstrous little voice and he squeaks Thisne Thisne and Ah Pyramus my lover dear thy Thisbe dear and lady dear. Quince says no no Bottom must play Pyramus and Flute must play Thisbe and Bottom says well proceed. The phrase monstrous little voice is the funniest contradiction in the passage because Bottom promises a voice that is enormous and tiny at once. The library reads Bottom's eagerness as a picture of a man who wants to be every part of the story because a person who longs to play the lover and the tyrant and the lady and the lion is a person hungry to feel every feeling the play contains. Bottom gives way gracefully when Quince says no which means the weaver's appetite for parts never turns into a fight.
+
+### Robin Starveling the tailor:
+
+Quince calls Robin Starveling the tailor and gives him the part of Thisbe's mother and gives Tom Snout the tinker the part of Pyramus' father and takes Thisbe's father for himself. The name Starveling is the quietest joke in the passage because Shakespeare names a tailor after hunger which means a working man in Athens carries the sound of an empty stomach in his name. The library names the joke plainly because a name like Starveling tells the audience that this man is thin and poor and that the people who make the Duke's clothes may not eat as well as the people who wear them. Starveling says nothing in the scene except here Peter Quince which means the man named for hunger speaks the fewest words in the room. The library honours Starveling's presence because a quiet man who shows up for the rehearsal is offering his time to a group project that might feed him if the Duke is pleased.
+
+### I am slow of study:
+
+Quince gives Snug the joiner the lion's part and says he hopes the play is fitted and Snug asks whether the lion's part is written and begs to have the lines early because he is slow of study. Snug's request is the most tender line in the casting because a joiner admits in front of his friends that learning lines takes him longer than other men. The library honours the admission because a person who says plainly that he needs more time to learn is asking for the help he needs instead of hiding his struggle. The phrase slow of study names a gap between a man's hands and a man's memory because a joiner who fits wood with skill all day may find words slipping away when he tries to learn them. The library reads Snug's request as a picture of a person stating his need upfront which means the joiner sets his group up to help him before the trouble arrives.
+
+### Nothing but roaring:
+
+Quince tells Snug that he may do the lion extempore because the part is nothing but roaring. The answer is the funniest kindness in the passage because a director solves a slow learner's problem by handing him a part with no words at all. The library honours Quince's solution because a person who gives a nervous friend a role he can manage is fitting the work to the worker. The answer also shows the absurdity of the play because a tragedy about doomed lovers contains a lion whose whole script is noise. The library notices that the roaring part is the one role that gives a quiet joiner the loudest voice in the play which means the slowest learner is given the most powerful sound.
+
+### Let me play the lion too:
+
+Bottom cries out to let him play the lion too and says he will roar so that it will do any man's heart good to hear him and will roar so that the Duke will say let him roar again let him roar again. The plea is the title of this page and the comic peak of the casting because a weaver who already has the leading part wants the lion's part as well. The library reads Bottom's plea as a picture of a man who longs to be heard because a person who wants to roar until the most powerful man in Athens asks for more is a person who dreams of being noticed by power with delight. Bottom's promise that the roar will do any man's heart good shows a weaver who imagines his voice as a gift to everyone listening. The library honours the longing and notes that Bottom asks for the lion's part right after Snug admits he is slow which means the weaver's eagerness could take a part from a friend who needs a role he can manage.
+
+### Enough to hang us all:
+
+Quince warns that if Bottom roars too terribly he would frighten the Duchess and the ladies so that they would shriek and that would be enough to hang them all. The warning drops a gallows into the middle of the comedy because a group of workmen fear that a successful roar could get them killed. The library names the fear plainly because the Duke has the power to order men hanged and a few minutes earlier in the play the same Duke told a young woman that she must obey her father or die. Hanging means armed men seizing a person and tying a rope around his neck and dropping him until he stops breathing which means the workmen are joking about their own violent death at the hands of the man they hope to please. The library names the Duke's power plainly and gives him no benefit of the doubt because a ruler who holds the power of death over the people who make his clothes and build his furniture has made every gift they offer a gamble with their lives.
+
+### Every mother's son:
+
+All the workmen answer at once that a frightened duchess would hang every mother's son of them. The chorus is the funniest and darkest line in the passage because six men agree instantly and in one voice that they could all be killed for a roar. The phrase every mother's son brings their mothers into the room which means the workmen remind each other that each of them is someone's beloved son. The library honours the phrase because a person who pictures his mother when he pictures his death is holding onto the deepest connection he has at the moment of greatest fear. The speed of their agreement shows men who have lived under the power of the powerful long enough to know without discussion that a nobleman's fright can cost a working man his life.
+
+### As gently as any sucking dove:
+
+Bottom grants that if they frighten the ladies out of their wits the ladies would have no more discretion but to hang them and then says he will aggravate his voice so that he will roar as gently as any sucking dove and roar as if he were any nightingale. The answer is the most famous joke in the scene because Bottom means moderate and says aggravate and promises a lion that sounds like a baby dove. The library honours the answer because a man faced with the threat of death invents a way to keep his gift and remove the danger which means Bottom answers fear with inventiveness instead of giving up. A gentle roar is the perfect picture of a working person's art under the eye of power because a performer must be loud enough to delight and soft enough to survive. The library also names the sadness inside the joke because a man who must shrink his roar to a dove's coo to stay alive is a man whose full voice is unsafe in the presence of the powerful.
+
+### A sweet-faced man:
+
+Quince tells Bottom that he can play no part but Pyramus because Pyramus is a sweet-faced man and a proper man such as one sees on a summer's day and a most lovely gentleman-like man and that Bottom therefore must play Pyramus. Bottom accepts at once and asks which beard he should wear which means the director's flattery wins the weaver over in one speech. The library reads Quince's speech as a gentle and inventive way to settle a quarrel because a director who tells an eager actor that he is the handsomest man in the company gives the actor a reason to stay in one role without being told no again. The praise of Bottom as a gentleman-like man is also a joke about class because a weaver is told that he alone looks like a gentleman which means Quince knows exactly what a working man longs to hear. The library honours the flattery as kindness because Quince never mocks Bottom's appetite and finds a way to feed his longing with words.
+
+### A rehearsal in the cottage:
+
+*An invented rehearsal of the moment Quince warns about hanging*
+
+In this invented version Quince warns that a terrible roar would be enough to hang them all and the workmen fall silent and Snug puts down the lion's part. Snug says quietly that he would rather not play in front of the Duke at all if a roar could get them hanged. Bottom puts his arm around Snug's shoulders and says that every one of them is afraid and that the fear is the reason they must talk about it now. Quince asks each man what he needs to feel safe on the wedding night and Starveling says he needs to know that the Duke's steward will pay them and Flute says he needs to know the ladies will not laugh at his mask and Snug says he needs to tell the ladies his name so they know he is a man. Bottom says that Snug will step forward in the middle of the play and say that he is Snug the joiner and not a lion and all six men laugh with relief and Snug picks up the lion's part again.
+
+### The flourishing game in Quince's cottage:
+
+Six working men cast a play for a duke who holds the power of life and death which means the scene can be played as a flourishing game where the goal is that every man gets a part he can manage and a voice the audience can hear and that the Duke rewards them with food money for life and that nobody is hanged and where the opponents are a ruler whose law threatens death for disobedience and the fear that a frightened noblewoman could cost them their lives and Bottom's appetite for every part which threatens to crowd his friends and the gap in Snug's memory.
+
+**The opening score:** Food scores low because the workmen are poor craftsmen and one of them is named Starveling. Shelter scores low to middling because they meet in a small cottage. Deep conversation scores high inside the cottage because six friends talk openly about their fears and their hopes.
+
+**The book's first turn:** Bottom's appetite takes the form of a bid for the tyrant and then Thisbe. Quince's answer is a firm no and Bottom proceeds without a quarrel. Flute's fear of playing a woman is answered with a mask.
+
+**The book's second turn:** Snug admits he is slow of study and Quince gives him a part that is nothing but roaring. Bottom bids for the lion and the counter is the gallows because a frightening roar could hang every mother's son of them. Bottom's answer is a roar as gentle as any sucking dove.
+
+**The book's third turn:** Bottom keeps bidding for parts. Quince's answer is praise for Bottom as a sweet-faced gentleman-like man who can play no part but Pyramus. Bottom accepts the lead and the casting is complete.
+
+**An invented turn:** In this invented turn the Duke's Master of Revels hears that the workmen plan to bring a lion before the Duchess and sends a message that any play which frightens the ladies will be punished. The opponent adapts by turning the workmen's private fear into a public warning which means the danger of hanging is now spoken aloud by the Duke's own servant.
+
+**The Master of Revels' invented counter and the answer:** The invented answer is that Bottom writes a speech for Snug in which the lion tells the ladies not to fear because he is a man as other men are and is called Snug the joiner. The workmen send the speech to the Master of Revels with a note saying that their lion will name his name to the ladies before he roars.
+
+**A third invented turn:** In this invented turn the Master of Revels answers that a joiner speaking to the Duchess directly is improper which means the opponent shifts from the threat of death to the rules of rank. The invented answer is that Quince walks to the palace himself and asks to speak to the Duchess's ladies in person and tells them plainly that the lion is his friend Snug who is slow of study and gentle as a dove and the ladies laugh and say they would like to meet the lion.
+
+**The closing score:** In the book the workmen rehearse in the wood where a mischievous fairy turns Bottom's head into an ass's head and his friends flee in terror and Bottom spends a night waited on by fairies who bring him honey and apricots before he wakes believing it was a dream. At rehearsal Bottom himself proposes that the lion should tell the ladies that he is a man as other men are and name himself as Snug the joiner and on the wedding night Snug does so and the Duke calls the lion a very gentle beast and nobody is hanged. The noble audience mocks the workmen's play throughout the performance and Flute says while Bottom is missing that Bottom would have earned sixpence a day for life for playing Pyramus. The open needs in the closing score belong to working people who perform for the powerful knowing that the applause and the gallows live in the same hand.
+
+### An evil genius and a speaker in a warehouse break room:
+
+*An invented conversation in a present-day warehouse break room where workers are planning a skit for the company's holiday party and the regional director has warned that anything embarrassing could cost people their jobs*
+
+**The evil genius:** "Let's just scrap the skit. Keep your heads down. Nobody gets fired for staying invisible."
+
+**The speaker:** "Staying invisible is a soft way of saying we all agree that our voices are dangerous here. A job that requires silence is a job where the paycheck depends on hiding who we are and losing the paycheck means eviction and hunger for our families."
+
+**The evil genius:** "It's for everyone's safety. You care about your coworkers keeping their jobs and so do I."
+
+**The speaker:** "I care about every one of these jobs and I am glad you do too. Silence keeps the jobs this month and teaches the director that fear works so the threats grow bigger next month."
+
+**The evil genius:** "Fine. Do the skit but cut the part where Dana imitates the director. Just that one bit."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. Cutting one bit ends with cutting every bit that sounds like us. I am going to ask Dana what she wants and if she wants to keep the bit we will introduce it at the party by saying plainly that we love working here and we are teasing with affection and I am going to ask the director in writing before the party to promise that nobody loses a job over a holiday skit."
+
+**The evil genius:** "Two years ago I did a funny speech at the party and they moved me to the night shift the next week. Nobody said a word."
+
+**The speaker:** "That sounds lonely and frightening and I believe you. You know exactly how that punishment arrived and your memory of it is a gift that could protect everyone in this room. Help me write the letter to the director and tell me everything about that week."
+
+### Through Peter Quince's side:
+
+Here is a possibility drawn from what the play shows of Peter Quince: Quince may be a carpenter who loves the theatre and who has gathered his friends to give the Duke a wedding gift partly in hope of a reward that could feed their families for life. A guess about his warning that a roar could hang them all is that a man who organises the group may feel responsible for every one of their lives and may carry the fear of the gallows more heavily than the others. His flattery of Bottom as a sweet-faced gentleman-like man suggests a director who understands that his loudest friend needs to feel admired and who knows how to give that admiration in a way that keeps the peace. Every possibility shows a working man whose need for safety for his friends and for a voice before the powerful led him to write a lamentable comedy and hand out the parts with care.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Bottom bid for every part might predict that his friends will lose patience with him. A reader who hears the workmen fear hanging might predict that the play will be cancelled.
+
+**An alternative route:** In a gentler invented branch the Duke announces before his wedding that every company performing at the feast will be paid and fed whether or not the play pleases him and that no one will be punished for a performance. The workmen rehearse without fear and Bottom roars as loudly as he likes and the ladies laugh and clap.
+
+**What really happens:** The workmen rehearse in the wood and Bottom is transformed and returned and the play is performed on the wedding night with Snug telling the ladies he is a man and a joiner. The noble audience mocks the performance and the Duke calls the lion a very gentle beast and nobody is hanged.
+
+**Comparing the energies:** The gentle branch is easy and joyful because workmen who know they are safe can give their full voices. The real route is riotous and tense because six men must shrink a lion's roar to a dove's coo and announce their own names to the ladies before they can give a gift to the man who holds their lives.
+
+### A lion's mask on a nail:
+
+The cottage empties as the workmen leave to learn their parts and agree to meet in the palace wood by moonlight. I picture a lion's mask made of rough cloth and yarn hanging from a nail by the door with a small hole cut in its neck so the face of a gentle joiner can show through to the ladies.
+
+Source: A Midsummer Night's Dream by William Shakespeare (1600) act 1 scene 2 from Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514 with a local copy in [the source texts folder](../source-texts/a-midsummer-nights-dream.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/a-midsummer-nights-dream-like-to-a-double-cherry.md
 
 # Like to a double cherry
@@ -8903,6 +9549,466 @@ Here is a possibility drawn from what the book shows of the Hatter: the Hatter m
 The long table under the tree is littered with dirty cups and plates all the way down one side and the clock is stuck at six. I picture the large armchair at the end of the table standing empty with a few crumbs of bread-and-butter on its cushion where a tired girl sat for a little while before she was told not to talk.
 
 Source: Alice's Adventures in Wonderland by Lewis Carroll (1865) chapter 7 from Project Gutenberg ebook 11 at https://www.gutenberg.org/ebooks/11 with a local copy in [the source texts folder](../source-texts/alices-adventures-in-wonderland.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/alices-adventures-in-wonderland-off-with-her-head.md
+
+# Off with her head
+
+**Emotional energy:** Frantic and crimson and gleefully unhinged because three playing-card gardeners are painting white roses red in a panic because the Queen will cut off their heads for planting the wrong tree and the Queen arrives and screams off with her head at a girl who answers back and orders the gardeners beheaded and the girl hides them in a flower-pot while the soldiers lie that their heads are gone and then everyone plays croquet with live flamingos for mallets and live hedgehogs for balls and soldiers doubled over for arches while the Queen sentences a player to death about once a minute and a grinning cat's head floats in the air above an argument about whether a head with no body can be cut off.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs at the Queen's endless death sentences and also names what a court looks like when every worker lives one mistake away from the axe. Each section follows what the gardeners and Alice and the King and the Queen and the executioner needed and how fear of a single furious ruler turned a garden into a place where everyone lies to stay alive.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Lewis Carroll's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Busily painting them red](#busily-painting-them-red)
+3. [Lay the blame on others](#lay-the-blame-on-others)
+4. [We should all have our heads cut off](#we-should-all-have-our-heads-cut-off)
+5. [A pack of cards after all](#a-pack-of-cards-after-all)
+6. [Off with her head Nonsense](#off-with-her-head-nonsense)
+7. [You shan't be beheaded](#you-shant-be-beheaded)
+8. [Their heads are gone if it please your Majesty](#their-heads-are-gone-if-it-please-your-majesty)
+9. [She's under sentence of execution](#shes-under-sentence-of-execution)
+10. [The balls were live hedgehogs](#the-balls-were-live-hedgehogs)
+11. [About once in a minute](#about-once-in-a-minute)
+12. [A cat may look at a king](#a-cat-may-look-at-a-king)
+13. [You couldn't cut off a head unless there was a body](#you-couldnt-cut-off-a-head-unless-there-was-a-body)
+14. [A rehearsal by the rose-tree](#a-rehearsal-by-the-rose-tree)
+15. [The flourishing game on the croquet-ground](#the-flourishing-game-on-the-croquet-ground)
+16. [An evil genius and a speaker in a hotel kitchen](#an-evil-genius-and-a-speaker-in-a-hotel-kitchen)
+17. [Through the Queen's side](#through-the-queens-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [Red paint on white petals](#red-paint-on-white-petals)
+
+---
+
+## The passage:
+
+**Lewis Carroll · *Alice's Adventures in Wonderland* · Chapter VIII · The Queen's Croquet-Ground**
+
+Alice is a girl who fell down a rabbit hole into Wonderland and has spent the day growing and shrinking and arguing with strange creatures. She has just left the Mad Tea-Party in disgust and found a door in a tree that led her at last into the beautiful garden she has been trying to reach since she first saw it through a tiny door. The garden belongs to the King and Queen of Hearts whose courtiers and soldiers and gardeners are all playing cards and the Queen has invited the Duchess and others to play croquet.
+
+[Read lines 1905–2209 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/alices-adventures-in-wonderland.txt#L1905-L2209) · [Project Gutenberg 11](https://www.gutenberg.org/ebooks/11)
+
+> A large rose-tree stood near the entrance of the garden: the roses
+> growing on it were white, but there were three gardeners at it, busily
+> painting them red. Alice thought this a very curious thing, and she
+> went nearer to watch them, and just as she came up to them she heard
+> one of them say, “Look out now, Five! Don’t go splashing paint over me
+> like that!”
+>
+> “I couldn’t help it,” said Five, in a sulky tone; “Seven jogged my
+> elbow.”
+>
+> On which Seven looked up and said, “That’s right, Five! Always lay the
+> blame on others!”
+>
+> “_You’d_ better not talk!” said Five. “I heard the Queen say only
+> yesterday you deserved to be beheaded!”
+>
+> “What for?” said the one who had spoken first.
+>
+> “That’s none of _your_ business, Two!” said Seven.
+>
+> “Yes, it _is_ his business!” said Five, “and I’ll tell him—it was for
+> bringing the cook tulip-roots instead of onions.”
+>
+> Seven flung down his brush, and had just begun “Well, of all the unjust
+> things—” when his eye chanced to fall upon Alice, as she stood watching
+> them, and he checked himself suddenly: the others looked round also,
+> and all of them bowed low.
+>
+> “Would you tell me,” said Alice, a little timidly, “why you are
+> painting those roses?”
+>
+> Five and Seven said nothing, but looked at Two. Two began in a low
+> voice, “Why the fact is, you see, Miss, this here ought to have been a
+> _red_ rose-tree, and we put a white one in by mistake; and if the Queen
+> was to find it out, we should all have our heads cut off, you know. So
+> you see, Miss, we’re doing our best, afore she comes, to—” At this
+> moment Five, who had been anxiously looking across the garden, called
+> out “The Queen! The Queen!” and the three gardeners instantly threw
+> themselves flat upon their faces. There was a sound of many footsteps,
+> and Alice looked round, eager to see the Queen.
+>
+> First came ten soldiers carrying clubs; these were all shaped like the
+> three gardeners, oblong and flat, with their hands and feet at the
+> corners: next the ten courtiers; these were ornamented all over with
+> diamonds, and walked two and two, as the soldiers did. After these came
+> the royal children; there were ten of them, and the little dears came
+> jumping merrily along hand in hand, in couples: they were all
+> ornamented with hearts. Next came the guests, mostly Kings and Queens,
+> and among them Alice recognised the White Rabbit: it was talking in a
+> hurried nervous manner, smiling at everything that was said, and went
+> by without noticing her. Then followed the Knave of Hearts, carrying
+> the King’s crown on a crimson velvet cushion; and, last of all this
+> grand procession, came THE KING AND QUEEN OF HEARTS.
+>
+> Alice was rather doubtful whether she ought not to lie down on her face
+> like the three gardeners, but she could not remember ever having heard
+> of such a rule at processions; “and besides, what would be the use of a
+> procession,” thought she, “if people had all to lie down upon their
+> faces, so that they couldn’t see it?” So she stood still where she was,
+> and waited.
+>
+> When the procession came opposite to Alice, they all stopped and looked
+> at her, and the Queen said severely “Who is this?” She said it to the
+> Knave of Hearts, who only bowed and smiled in reply.
+>
+> “Idiot!” said the Queen, tossing her head impatiently; and, turning to
+> Alice, she went on, “What’s your name, child?”
+>
+> “My name is Alice, so please your Majesty,” said Alice very politely;
+> but she added, to herself, “Why, they’re only a pack of cards, after
+> all. I needn’t be afraid of them!”
+>
+> “And who are _these?_” said the Queen, pointing to the three gardeners
+> who were lying round the rose-tree; for, you see, as they were lying on
+> their faces, and the pattern on their backs was the same as the rest of
+> the pack, she could not tell whether they were gardeners, or soldiers,
+> or courtiers, or three of her own children.
+>
+> “How should _I_ know?” said Alice, surprised at her own courage. “It’s
+> no business of _mine_.”
+>
+> The Queen turned crimson with fury, and, after glaring at her for a
+> moment like a wild beast, screamed “Off with her head! Off—”
+>
+> “Nonsense!” said Alice, very loudly and decidedly, and the Queen was
+> silent.
+>
+> The King laid his hand upon her arm, and timidly said “Consider, my
+> dear: she is only a child!”
+>
+> The Queen turned angrily away from him, and said to the Knave “Turn
+> them over!”
+>
+> The Knave did so, very carefully, with one foot.
+>
+> “Get up!” said the Queen, in a shrill, loud voice, and the three
+> gardeners instantly jumped up, and began bowing to the King, the Queen,
+> the royal children, and everybody else.
+>
+> “Leave off that!” screamed the Queen. “You make me giddy.” And then,
+> turning to the rose-tree, she went on, “What _have_ you been doing
+> here?”
+>
+> “May it please your Majesty,” said Two, in a very humble tone, going
+> down on one knee as he spoke, “we were trying—”
+>
+> “_I_ see!” said the Queen, who had meanwhile been examining the roses.
+> “Off with their heads!” and the procession moved on, three of the
+> soldiers remaining behind to execute the unfortunate gardeners, who ran
+> to Alice for protection.
+>
+> “You shan’t be beheaded!” said Alice, and she put them into a large
+> flower-pot that stood near. The three soldiers wandered about for a
+> minute or two, looking for them, and then quietly marched off after the
+> others.
+>
+> “Are their heads off?” shouted the Queen.
+>
+> “Their heads are gone, if it please your Majesty!” the soldiers shouted
+> in reply.
+>
+> “That’s right!” shouted the Queen. “Can you play croquet?”
+>
+> The soldiers were silent, and looked at Alice, as the question was
+> evidently meant for her.
+>
+> “Yes!” shouted Alice.
+>
+> “Come on, then!” roared the Queen, and Alice joined the procession,
+> wondering very much what would happen next.
+>
+> “It’s—it’s a very fine day!” said a timid voice at her side. She was
+> walking by the White Rabbit, who was peeping anxiously into her face.
+>
+> “Very,” said Alice: “—where’s the Duchess?”
+>
+> “Hush! Hush!” said the Rabbit in a low, hurried tone. He looked
+> anxiously over his shoulder as he spoke, and then raised himself upon
+> tiptoe, put his mouth close to her ear, and whispered “She’s under
+> sentence of execution.”
+>
+> “What for?” said Alice.
+>
+> “Did you say ‘What a pity!’?” the Rabbit asked.
+>
+> “No, I didn’t,” said Alice: “I don’t think it’s at all a pity. I said
+> ‘What for?’”
+>
+> “She boxed the Queen’s ears—” the Rabbit began. Alice gave a little
+> scream of laughter. “Oh, hush!” the Rabbit whispered in a frightened
+> tone. “The Queen will hear you! You see, she came rather late, and the
+> Queen said—”
+>
+> “Get to your places!” shouted the Queen in a voice of thunder, and
+> people began running about in all directions, tumbling up against each
+> other; however, they got settled down in a minute or two, and the game
+> began. Alice thought she had never seen such a curious croquet-ground
+> in her life; it was all ridges and furrows; the balls were live
+> hedgehogs, the mallets live flamingoes, and the soldiers had to double
+> themselves up and to stand on their hands and feet, to make the arches.
+>
+> The chief difficulty Alice found at first was in managing her flamingo:
+> she succeeded in getting its body tucked away, comfortably enough,
+> under her arm, with its legs hanging down, but generally, just as she
+> had got its neck nicely straightened out, and was going to give the
+> hedgehog a blow with its head, it _would_ twist itself round and look
+> up in her face, with such a puzzled expression that she could not help
+> bursting out laughing: and when she had got its head down, and was
+> going to begin again, it was very provoking to find that the hedgehog
+> had unrolled itself, and was in the act of crawling away: besides all
+> this, there was generally a ridge or furrow in the way wherever she
+> wanted to send the hedgehog to, and, as the doubled-up soldiers were
+> always getting up and walking off to other parts of the ground, Alice
+> soon came to the conclusion that it was a very difficult game indeed.
+>
+> The players all played at once without waiting for turns, quarrelling
+> all the while, and fighting for the hedgehogs; and in a very short time
+> the Queen was in a furious passion, and went stamping about, and
+> shouting “Off with his head!” or “Off with her head!” about once in a
+> minute.
+>
+> Alice began to feel very uneasy: to be sure, she had not as yet had any
+> dispute with the Queen, but she knew that it might happen any minute,
+> “and then,” thought she, “what would become of me? They’re dreadfully
+> fond of beheading people here; the great wonder is, that there’s any
+> one left alive!”
+>
+> She was looking about for some way of escape, and wondering whether she
+> could get away without being seen, when she noticed a curious
+> appearance in the air: it puzzled her very much at first, but, after
+> watching it a minute or two, she made it out to be a grin, and she said
+> to herself “It’s the Cheshire Cat: now I shall have somebody to talk
+> to.”
+>
+> “How are you getting on?” said the Cat, as soon as there was mouth
+> enough for it to speak with.
+>
+> Alice waited till the eyes appeared, and then nodded. “It’s no use
+> speaking to it,” she thought, “till its ears have come, or at least one
+> of them.” In another minute the whole head appeared, and then Alice put
+> down her flamingo, and began an account of the game, feeling very glad
+> she had someone to listen to her. The Cat seemed to think that there
+> was enough of it now in sight, and no more of it appeared.
+>
+> “I don’t think they play at all fairly,” Alice began, in rather a
+> complaining tone, “and they all quarrel so dreadfully one can’t hear
+> oneself speak—and they don’t seem to have any rules in particular; at
+> least, if there are, nobody attends to them—and you’ve no idea how
+> confusing it is all the things being alive; for instance, there’s the
+> arch I’ve got to go through next walking about at the other end of the
+> ground—and I should have croqueted the Queen’s hedgehog just now, only
+> it ran away when it saw mine coming!”
+>
+> “How do you like the Queen?” said the Cat in a low voice.
+>
+> “Not at all,” said Alice: “she’s so extremely—” Just then she noticed
+> that the Queen was close behind her, listening: so she went on,
+> “—likely to win, that it’s hardly worth while finishing the game.”
+>
+> The Queen smiled and passed on.
+>
+> “Who _are_ you talking to?” said the King, going up to Alice, and
+> looking at the Cat’s head with great curiosity.
+>
+> “It’s a friend of mine—a Cheshire Cat,” said Alice: “allow me to
+> introduce it.”
+>
+> “I don’t like the look of it at all,” said the King: “however, it may
+> kiss my hand if it likes.”
+>
+> “I’d rather not,” the Cat remarked.
+>
+> “Don’t be impertinent,” said the King, “and don’t look at me like
+> that!” He got behind Alice as he spoke.
+>
+> “A cat may look at a king,” said Alice. “I’ve read that in some book,
+> but I don’t remember where.”
+>
+> “Well, it must be removed,” said the King very decidedly, and he called
+> the Queen, who was passing at the moment, “My dear! I wish you would
+> have this cat removed!”
+>
+> The Queen had only one way of settling all difficulties, great or
+> small. “Off with his head!” she said, without even looking round.
+>
+> “I’ll fetch the executioner myself,” said the King eagerly, and he
+> hurried off.
+>
+> Alice thought she might as well go back, and see how the game was going
+> on, as she heard the Queen’s voice in the distance, screaming with
+> passion. She had already heard her sentence three of the players to be
+> executed for having missed their turns, and she did not like the look
+> of things at all, as the game was in such confusion that she never knew
+> whether it was her turn or not. So she went in search of her hedgehog.
+>
+> The hedgehog was engaged in a fight with another hedgehog, which seemed
+> to Alice an excellent opportunity for croqueting one of them with the
+> other: the only difficulty was, that her flamingo was gone across to
+> the other side of the garden, where Alice could see it trying in a
+> helpless sort of way to fly up into a tree.
+>
+> By the time she had caught the flamingo and brought it back, the fight
+> was over, and both the hedgehogs were out of sight: “but it doesn’t
+> matter much,” thought Alice, “as all the arches are gone from this side
+> of the ground.” So she tucked it away under her arm, that it might not
+> escape again, and went back for a little more conversation with her
+> friend.
+>
+> When she got back to the Cheshire Cat, she was surprised to find quite
+> a large crowd collected round it: there was a dispute going on between
+> the executioner, the King, and the Queen, who were all talking at once,
+> while all the rest were quite silent, and looked very uncomfortable.
+>
+> The moment Alice appeared, she was appealed to by all three to settle
+> the question, and they repeated their arguments to her, though, as they
+> all spoke at once, she found it very hard indeed to make out exactly
+> what they said.
+>
+> The executioner’s argument was, that you couldn’t cut off a head unless
+> there was a body to cut it off from: that he had never had to do such a
+> thing before, and he wasn’t going to begin at _his_ time of life.
+>
+> The King’s argument was, that anything that had a head could be
+> beheaded, and that you weren’t to talk nonsense.
+>
+> The Queen’s argument was, that if something wasn’t done about it in
+> less than no time she’d have everybody executed, all round. (It was
+> this last remark that had made the whole party look so grave and
+> anxious.)
+>
+> Alice could think of nothing else to say but “It belongs to the
+> Duchess: you’d better ask _her_ about it.”
+>
+> “She’s in prison,” the Queen said to the executioner: “fetch her here.”
+> And the executioner went off like an arrow.
+>
+> The Cat’s head began fading away the moment he was gone, and, by the
+> time he had come back with the Duchess, it had entirely disappeared; so
+> the King and the executioner ran wildly up and down looking for it,
+> while the rest of the party went back to the game.
+
+### Busily painting them red:
+
+A large rose-tree stands near the entrance of the garden with white roses and three gardeners are busily painting the roses red and squabbling as they work. The painting is the first picture of the garden because the beautiful place Alice longed to reach turns out to be a place where workers cover up a mistake with paint. The library reads the paint as a picture of fear because workers who paint over the wrong colour instead of telling their employer the truth are workers who believe the truth will cost them their lives. The roses are a small thing and the paint is a small lie and the library names the scale plainly because a whole household can be twisted around hiding small mistakes when one person at the top punishes every mistake with death. A reader can picture the wet red paint dripping onto white petals because the gardeners are working fast with the Queen's arrival hanging over them.
+
+### Lay the blame on others:
+
+Five complains that Seven jogged his elbow and Seven says that is right Five lay the blame on others and Five answers that he heard the Queen say just yesterday that Seven deserved to be beheaded for bringing the cook tulip-roots instead of onions. Seven flings down his brush and begins to say of all the unjust things and then sees Alice and stops which means a worker who is about to name an injustice falls silent the moment a stranger appears. The exchange shows how fear turns coworkers against each other because three men in danger of the axe spend their time blaming each other and repeating the Queen's threats. The library names the crime that earned Seven a death sentence plainly because bringing the cook the wrong roots for the soup is a kitchen mistake and the Queen answered it with a sentence of death. Seven's broken-off sentence about injustice is the truest line the gardeners speak because a worker who knows a punishment is unjust is cut off by the fear of being overheard.
+
+### We should all have our heads cut off:
+
+Alice asks why they are painting the roses and Two explains in a low voice that the tree ought to have been a red rose-tree and they planted a white one by mistake and that if the Queen found out they would all have their heads cut off so they are doing their best before she arrives. Two's explanation is the plainest statement of the garden's law because a planting mistake is punished with beheading for every worker involved. The library names the law plainly because a ruler who answers a wrong colour of rose with the death of three workers has made every ordinary mistake into a matter of life and death. The workers' answer to the law is to hide the mistake which means the Queen's threats do not produce red roses but painted roses and frightened men. Five calls out the Queen the Queen and the three gardeners throw themselves flat on their faces which means the workers' bodies drop to the ground at the mere sight of the woman who holds their lives.
+
+### A pack of cards after all:
+
+The procession arrives with soldiers carrying clubs and courtiers ornamented with diamonds and the ten royal young ones with hearts and guests and the White Rabbit and the Knave carrying the crown and last of all the King and Queen of Hearts. Alice wonders whether she should lie down on her face like the gardeners and decides that a procession would be useless if everyone had to lie down so that they could not see it and so she stands where she is. The Queen asks who Alice is and calls the Knave an idiot when he does nothing but bow and Alice answers politely and tells herself "they’re only a pack of cards, after all" and that she need not be afraid of them. The library honours Alice's quiet thought because a person who sees a terrifying power for what it is made of loosens the fear that keeps everyone else flat on their faces. Alice's choice to stand while everyone else lies down is a nonviolent refusal to bow to terror because she harms no one and simply declines to perform a fear she does not feel.
+
+### Off with her head Nonsense:
+
+The Queen points at the gardeners lying on their faces and asks who they are and Alice says that she does not know and that it is no business of hers and the Queen turns crimson with fury and glares like a wild beast and screams off with her head. Alice says nonsense very loudly and decidedly and the Queen is silent and the King lays his hand on the Queen's arm and timidly reminds her "she is only a child!" The scream is a death sentence aimed at a girl for an answer the Queen did not like which means a ruler's first response to a small act of independence is an order to kill. The library honours the word nonsense as a perfect nonviolent answer because Alice refuses the death sentence by naming the order as the absurdity it is without raising a hand. The King's timid reminder is the first act of mercy in the scene because a man married to a furious ruler quietly asks her to consider who she is threatening.
+
+### You shan't be beheaded:
+
+The Queen orders the gardeners turned over and they jump up and bow to everyone and the Queen examines the roses and says off with their heads and the procession moves on leaving three soldiers behind to execute the gardeners. The gardeners run to Alice for protection and Alice says you shan't be beheaded and puts them into a large flower-pot and the three soldiers wander about for a minute looking for them and then quietly march off after the others. Alice's rescue is a nonviolent move of shelter because a girl hides three frightened workers in a flower-pot and keeps them alive without fighting anyone. The library honours the soldiers' quiet march away as a second kindness because three men ordered to kill choose not to search very far. The flower-pot becomes the safest place in the garden which means a pot meant for growing roses becomes a shelter for the people who were about to die for planting them.
+
+### Their heads are gone if it please your Majesty:
+
+The Queen shouts to ask whether the heads are off and the soldiers shout back that the heads are gone if it please your Majesty and the Queen shouts that's right and asks whether Alice can play croquet. The soldiers' answer is a careful lie because the heads are gone in the sense that the gardeners have gone into a flower-pot with their heads on. The library names the lie as a lie that saves lives because soldiers who tell a furious ruler that her order was obeyed protect three workers without defying her openly. The answer shows how people under a ruler who kills for every mistake learn to speak in words that satisfy the ruler and spare the victims. The library honours the soldiers' wordplay because a quiet refusal to kill dressed as obedience can save lives in a court where an open refusal would end the refuser's own life.
+
+### She's under sentence of execution:
+
+The White Rabbit walks beside Alice and peeps anxiously into her face and says it is a very fine day and when Alice asks where the Duchess is the Rabbit hushes her and whispers that the Duchess is under sentence of execution. Alice asks what for and the Rabbit says that she boxed the Queen's ears and Alice gives a little scream of laughter and the Rabbit begs her to hush because the Queen will hear. The Rabbit's whisper shows how people in a court of terror talk about death sentences in low voices and smile at everything to stay safe. The library names the Rabbit's fear plainly because a creature who smiles at everything that is said and checks over his shoulder before speaking is living with the constant threat of the axe. Alice's laughter at the Duchess boxing the Queen's ears is the laughter of a girl who has not yet learned to be afraid which means the Rabbit's terror and Alice's freedom walk side by side down the garden path.
+
+### The balls were live hedgehogs:
+
+The croquet-ground is all ridges and furrows and the balls are live hedgehogs and the mallets are live flamingos and the soldiers have to double themselves up and stand on their hands and feet to make the arches. Alice struggles with her flamingo which keeps twisting round to look up into her face with a puzzled expression and her hedgehog unrolls itself and crawls away and the soldier arches keep getting up and walking off to other parts of the ground. The game uses living creatures as equipment because hedgehogs are struck with the heads of flamingos and soldiers are doubled over into hoops for a ruler's entertainment. The library names the game plainly because a court that turns animals and soldiers into croquet tools treats every living body on the ground as a thing for the ruler's amusement. The flamingo's puzzled look up into Alice's face is the funniest image in the chapter and also a quiet protest because a creature used as a mallet keeps turning to look at the person holding it.
+
+### About once in a minute:
+
+The players all play at once without waiting for turns and quarrel and fight for the hedgehogs and the Queen goes stamping about shouting off with his head or off with her head about once in a minute. Alice begins to feel uneasy because she has not yet had a dispute with the Queen but knows that one might happen at any minute and wonders what would become of her and thinks that the great wonder is that anyone is left alive. Alice looks for a way of escape and wonders whether she can get away without being seen which means the girl who stood up to the Queen now searches for a road out of the garden. The library names the rate of death sentences plainly because a ruler who orders a killing every minute has made the whole court into a place where nobody can relax for the length of a single croquet shot. Alice's wonder that anyone is left alive points at the truth underneath the comedy because the soldiers and the King are quietly letting the sentences go unperformed.
+
+### A cat may look at a king:
+
+The Cheshire Cat's head appears in the air and Alice is glad to have someone to talk to and tells the Cat that the players do not play fairly and quarrel so dreadfully and have no rules that anyone attends to. When the Cat asks how she likes the Queen Alice says not at all and then notices the Queen behind her and finishes the sentence by saying the Queen is so likely to win that it is hardly worth finishing the game and the Queen smiles and passes on. The King asks who Alice is talking to and dislikes the look of the Cat and tells it not to look at him like that and Alice says a cat may look at a king. The King says the Cat must be removed and calls the Queen and the Queen says off with his head without even looking round because she has one way of settling every difficulty. Alice's quick change of sentence shows how even the bravest person in the garden learns to bend a true word into flattery when the ruler is listening which means the court's fear reaches Alice too.
+
+### You couldn't cut off a head unless there was a body:
+
+Alice returns to find a crowd round the Cat and an argument between the executioner and the King and the Queen and all three appeal to her to settle it. The executioner argues that you cannot cut off a head unless there is a body to cut it from and that he has never had to do such a thing and will not begin at his time of life and the King argues that anything with a head can be beheaded and the Queen argues that if something is not done in less than no time she will have everybody executed. Alice says that the Cat belongs to the Duchess and that they had better ask her and the Queen orders the executioner to fetch the Duchess from prison and while he is gone the Cat's head fades away. The argument is the most absurd debate in the chapter and the library names the Queen's threat plainly because a ruler who threatens to execute everybody when a problem stays unsolved is threatening every life in the garden over a cat. The Cat's fading head is the perfect nonviolent ending because the creature under sentence simply disappears and leaves the executioner and the King running up and down looking for a head that is no longer there.
+
+### A rehearsal by the rose-tree:
+
+*An invented rehearsal of the moment the Queen sees the painted roses*
+
+In this invented version the Queen examines the roses and opens her mouth to say off with their heads and Alice speaks first and asks the Queen whether she likes white roses. The Queen is so surprised to be asked a question that she closes her mouth and looks at the tree and says that white is a very pale colour and that she has preferred red her whole life. Alice says that the gardeners have worked with all their strength to make the roses red for her and asks whether the Queen would like a red rose-tree planted beside the white one so she could have both. The King says that he has rather liked white roses himself for years and the Queen looks at him in astonishment and then laughs for the first time in the chapter. The gardeners are sent to fetch a red rose-tree from the nursery and the procession moves on with every head safe in its place.
+
+### The flourishing game on the croquet-ground:
+
+A ruler orders beheadings about once a minute while her gardeners paint roses and her soldiers bend themselves into croquet hoops which means the scene can be played as a flourishing game where the goal is that every worker and guest in the garden lives and keeps his work and his meals and his voice and that the Queen's rage is met and calmed and that the animals used as croquet equipment are freed and where the opponents are a ruler who answers every difficulty with a death sentence and a court culture of hiding mistakes and lying to survive and a game that turns living bodies into tools.
+
+**The opening score:** Food and shelter score high for the court because they live in a royal garden with a cook and a palace. Safety scores near nothing because the Queen sentences someone to death about once a minute. Deep conversation scores near nothing because everyone smiles and whispers and lies to stay alive.
+
+**The book's first turn:** The Queen's tool is the death sentence aimed at the gardeners and at Alice. Alice's answer is the word nonsense and a flower-pot that hides the gardeners. The soldiers' answer is a lie that the heads are gone.
+
+**The book's second turn:** The Queen's next tool is a croquet game played with living creatures and a stream of new death sentences. Alice's answer is to look for a way out and to find a friend in the Cheshire Cat. The King's counter is to ask for the Cat to be removed.
+
+**The book's third turn:** The Queen orders the Cat beheaded and threatens to execute everybody. The executioner's answer is a refusal to cut off a head with no body. The Cat's answer is to fade away until nobody can find a head to cut.
+
+**An invented turn:** In this invented turn the King gathers the soldiers who quietly let the gardeners go and asks them how many sentences they have left unperformed. The Queen's invented counter is to overhear and to threaten the soldiers themselves which means the opponent adapts by turning the axe on the people who disobeyed.
+
+**The Queen's invented counter and the answer:** The invented answer is that the King stands between the Queen and the soldiers and tells her plainly that nobody in Wonderland has been beheaded in years because everyone loves her too much to obey that one order. The Queen is speechless for a long moment and then sits down on a garden bench and the King sits beside her and asks her what makes her so angry every minute.
+
+**A third invented turn:** In this invented turn the Queen answers that if she stops shouting nobody will listen to her which means the opponent becomes her fear of being ignored. The invented answer is that Alice and the King promise to listen to her every afternoon for an hour without any croquet and the Queen tries one quiet afternoon and finds that the court listens more closely to her whisper than it ever did to her scream.
+
+**The closing score:** In the book the Queen goes on shouting death sentences and the Duchess is fetched from prison and the croquet continues until the Queen takes Alice to meet the Gryphon and the Mock Turtle. The King quietly pardons the sentenced players behind the Queen's back in the next chapter which means the court survives through the King's secret mercy. The open needs in the closing score belong to every gardener and soldier who must keep painting and bending and lying to stay alive under a ruler whose one answer is the axe.
+
+### An evil genius and a speaker in a hotel kitchen:
+
+*An invented conversation in a present-day hotel kitchen where a head chef fires a worker for every small mistake and the staff are hiding a burnt batch of pastries before the manager arrives*
+
+**The evil genius:** "Just cover the burnt tops with icing. If the boss finds out he'll have our heads."
+
+**The speaker:** "Have our heads is a soft way of saying fire us on the spot and take away the wages that pay our rent. Hiding the burnt batch means we stay afraid of every mistake for as long as we work here."
+
+**The evil genius:** "It's for the team. If one of us gets fired we all get double shifts."
+
+**The speaker:** "I care about the team too. No one on this team is fed or housed any better by covering up a burnt tray and living in fear."
+
+**The evil genius:** "There's no time. He'll be here in two minutes."
+
+**The speaker:** "Urgency is a trick for skipping the part where people think. I am going to tell him plainly that the oven runs hot on the left side and that we burnt a batch and that we will bake a fresh one in twenty minutes. If he fires anyone over a tray of pastries I will help that person find the kitchen jobs posted at the restaurant down the street and if I have money to spare I will cover their groceries this week."
+
+**The evil genius:** "I've been hiding mistakes in kitchens for fifteen years because nobody ever once had my back."
+
+**The speaker:** "That sounds lonely and I am sorry nobody had your back. You know how to fix a mistake fast under pressure and that skill is a gift that could help this whole kitchen fix mistakes in the open. Stay after the shift and I will listen to everything you want to say about those fifteen years."
+
+### Through the Queen's side:
+
+Here is a possibility drawn from what the book shows of the Queen of Hearts: the Queen may have learned that her shouts make people jump and bow and may have grown to believe that the shouting is the one power she has. A guess about her death sentences is that a ruler who has never once seen her orders carried out may keep shouting louder and faster because she senses that nobody truly obeys her. Her smile when Alice flatters her chances at croquet suggests a woman who hungers for a kind word as much as for obedience. The library does not give the benefit of the doubt to a ruler who holds the power of life and death and names every order plainly as a death sentence and every possibility shows a ruler whose need for respect has been answered with smiles and lies and secret pardons instead of plain and truthful conversation.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the gardeners explain the white rose-tree might predict that the Queen will discover the paint. A reader who hears the Queen scream off with her head at Alice might predict that Alice will have to flee the garden.
+
+**An alternative route:** In a gentler invented branch the gardeners tell the Queen about the white rose-tree before she arrives and the Queen grumbles and orders a red one planted beside it. The croquet is played with wooden balls and painted mallets and the soldiers stand upright and watch and the Queen wins and is so pleased that she sentences nobody all afternoon.
+
+**What really happens:** The Queen sentences the gardeners and Alice and the Cat and dozens of players to death and the soldiers and the King quietly let every sentence go unperformed. Alice saves the gardeners in a flower-pot and the Cat fades away from the executioner and the Queen leads Alice off to meet the Gryphon.
+
+**Comparing the energies:** The gentle branch is calm and almost dull because a truthful word before the procession removes the need for fear. The real route is screaming and ridiculous and secretly merciful because a court full of frightened people keeps one another alive by lying to a ruler who cannot stop shouting.
+
+### Red paint on white petals:
+
+The rose-tree by the garden entrance stands half white and half red with brushes lying in the grass where the gardeners flung them. I picture a large flower-pot beside the tree with three pairs of flat card feet sticking out of the soil and a little trickle of red paint running down its side.
+
+Source: Alice's Adventures in Wonderland by Lewis Carroll (1865) chapter 8 from Project Gutenberg ebook 11 at https://www.gutenberg.org/ebooks/11 with a local copy in [the source texts folder](../source-texts/alices-adventures-in-wonderland.txt).
 
 
 ---
@@ -60916,6 +62022,281 @@ Source: The Prince and the Pauper, by Mark Twain (1881), chapter 12, quoted from
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-prince-and-the-pauper-there-was-no-hereditary-scratcher.md
+
+# There was no Hereditary Scratcher
+
+**Emotional energy:** Gilded and ticklish and quietly heartbreaking because a hungry beggar boy from the slums of London sits alone at a golden table set for one while an earl ties a napkin round his neck and a cupbearer snatches the wine before he can pour it and a taster stands ready to be poisoned in his place and a roomful of lords drilled to believe he has lost his mind watch him eat with his fingers and stuff his pockets with nuts and then his nose begins to itch and tears run down his cheeks because nobody in the whole court knows whose job it is to scratch a prince's nose until the boy prays for pardon and scratches it himself and then drinks the rosewater meant for washing his fingers and says it wants strength.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs at a court with a servant for every task except the one Tom needs and also names the hunger and the beatings Tom fled and the loneliness of a boy whose every true word is filed away as madness. Each section follows what Tom and the servants and the absent family in Offal Court needed and how a palace full of help left one hungry boy with nobody to talk to.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Mark Twain's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [A table set for one](#a-table-set-for-one)
+3. [Hunger had long been constitutional with him](#hunger-had-long-been-constitutional-with-him)
+4. [The great post of Diaperers](#the-great-post-of-diaperers)
+5. [The risk of being poisoned](#the-risk-of-being-poisoned)
+6. [Three hundred and eighty-four servants](#three-hundred-and-eighty-four-servants)
+7. [Temporarily out of his head](#temporarily-out-of-his-head)
+8. [Lest in mine unheedfulness it be soiled](#lest-in-mine-unheedfulness-it-be-soiled)
+9. [He filled his pockets with nuts](#he-filled-his-pockets-with-nuts)
+10. [My nose itcheth cruelly](#my-nose-itcheth-cruelly)
+11. [There was no Hereditary Scratcher](#there-was-no-hereditary-scratcher-1)
+12. [It wanteth strength](#it-wanteth-strength)
+13. [No crowd to eye him](#no-crowd-to-eye-him)
+14. [A rehearsal at the golden table](#a-rehearsal-at-the-golden-table)
+15. [The flourishing game at the royal dinner](#the-flourishing-game-at-the-royal-dinner)
+16. [An evil genius and a speaker at a charity gala](#an-evil-genius-and-a-speaker-at-a-charity-gala)
+17. [Through the Taster's side](#through-the-tasters-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [A nutshell on a velvet cushion](#a-nutshell-on-a-velvet-cushion)
+
+---
+
+## The passage:
+
+**Mark Twain · *The Prince and the Pauper* · Chapter VII · Tom's first royal dinner**
+
+Tom Canty is a poor boy from Offal Court in the slums of London who begs in the streets and whose father and grandmother thrash him when he returns home empty-handed while his mother slips him crusts she saved by going hungry herself. Tom dreams of being a prince and one day wanders to the palace gates where Prince Edward son of King Henry VIII takes pity on him and invites him in and the two boys discover that they look exactly alike and swap clothes for fun. A guard mistakes the real prince in Tom's rags for a beggar and throws him out into the street and Tom in the prince's clothes is taken for the prince. Tom tells everyone that he is Tom Canty of Offal Court and the King and the court decide that the prince has gone mad and order that nobody speak of the madness. The real prince is wandering the streets of London in rags being mocked and Tom is about to eat his first meal as a prince.
+
+[Read lines 1648–1765 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-prince-and-the-pauper.txt#L1648-L1765) · [Project Gutenberg 1837](https://www.gutenberg.org/ebooks/1837)
+
+> Somewhat after one in the afternoon, Tom resignedly underwent the ordeal
+> of being dressed for dinner.  He found himself as finely clothed as
+> before, but everything different, everything changed, from his ruff to
+> his stockings.  He was presently conducted with much state to a spacious
+> and ornate apartment, where a table was already set for one.  Its
+> furniture was all of massy gold, and beautified with designs which
+> well-nigh made it priceless, since they were the work of Benvenuto.  The
+> room was half-filled with noble servitors.  A chaplain said grace, and
+> Tom was about to fall to, for hunger had long been constitutional with
+> him, but was interrupted by my lord the Earl of Berkeley, who fastened a
+> napkin about his neck; for the great post of Diaperers to the Prince
+> of Wales was hereditary in this nobleman’s family.  Tom’s cupbearer was
+> present, and forestalled all his attempts to help himself to wine.  The
+> Taster to his highness the Prince of Wales was there also, prepared to
+> taste any suspicious dish upon requirement, and run the risk of being
+> poisoned.  He was only an ornamental appendage at this time, and was
+> seldom called upon to exercise his function; but there had been times,
+> not many generations past, when the office of taster had its perils,
+> and was not a grandeur to be desired.  Why they did not use a dog or a
+> plumber seems strange; but all the ways of royalty are strange.  My
+> Lord d’Arcy, First Groom of the Chamber, was there, to do goodness knows
+> what; but there he was--let that suffice.  The Lord Chief Butler was
+> there, and stood behind Tom’s chair, overseeing the solemnities, under
+> command of the Lord Great Steward and the Lord Head Cook, who stood
+> near.  Tom had three hundred and eighty-four servants beside these;
+> but they were not all in that room, of course, nor the quarter of them;
+> neither was Tom aware yet that they existed.
+>
+> All those that were present had been well drilled within the hour to
+> remember that the prince was temporarily out of his head, and to be
+> careful to show no surprise at his vagaries.  These ‘vagaries’ were
+> soon on exhibition before them; but they only moved their compassion and
+> their sorrow, not their mirth.  It was a heavy affliction to them to see
+> the beloved prince so stricken.
+>
+> Poor Tom ate with his fingers mainly; but no one smiled at it, or even
+> seemed to observe it.  He inspected his napkin curiously, and with deep
+> interest, for it was of a very dainty and beautiful fabric, then said
+> with simplicity--
+>
+> “Prithee, take it away, lest in mine unheedfulness it be soiled.”
+>
+> The Hereditary Diaperer took it away with reverent manner, and without
+> word or protest of any sort.
+>
+> Tom examined the turnips and the lettuce with interest, and asked what
+> they were, and if they were to be eaten; for it was only recently that
+> men had begun to raise these things in England in place of importing
+> them as luxuries from Holland. {1}  His question was answered with grave
+> respect, and no surprise manifested.  When he had finished his dessert,
+> he filled his pockets with nuts; but nobody appeared to be aware of it,
+> or disturbed by it.  But the next moment he was himself disturbed by
+> it, and showed discomposure; for this was the only service he had been
+> permitted to do with his own hands during the meal, and he did not doubt
+> that he had done a most improper and unprincely thing.  At that moment
+> the muscles of his nose began to twitch, and the end of that organ to
+> lift and wrinkle.  This continued, and Tom began to evince a growing
+> distress.  He looked appealingly, first at one and then another of the
+> lords about him, and tears came into his eyes.  They sprang forward with
+> dismay in their faces, and begged to know his trouble.  Tom said with
+> genuine anguish--
+>
+> “I crave your indulgence:  my nose itcheth cruelly.  What is the custom
+> and usage in this emergence?  Prithee, speed, for ’tis but a little time
+> that I can bear it.”
+>
+> None smiled; but all were sore perplexed, and looked one to the other
+> in deep tribulation for counsel.  But behold, here was a dead wall, and
+> nothing in English history to tell how to get over it.  The Master of
+> Ceremonies was not present:  there was no one who felt safe to venture
+> upon this uncharted sea, or risk the attempt to solve this solemn
+> problem.  Alas! there was no Hereditary Scratcher.  Meantime the tears
+> had overflowed their banks, and begun to trickle down Tom’s cheeks.  His
+> twitching nose was pleading more urgently than ever for relief.  At last
+> nature broke down the barriers of etiquette:  Tom lifted up an inward
+> prayer for pardon if he was doing wrong, and brought relief to the
+> burdened hearts of his court by scratching his nose himself.
+>
+> His meal being ended, a lord came and held before him a broad, shallow,
+> golden dish with fragrant rosewater in it, to cleanse his mouth and
+> fingers with; and my lord the Hereditary Diaperer stood by with a napkin
+> for his use.  Tom gazed at the dish a puzzled moment or two, then raised
+> it to his lips, and gravely took a draught.  Then he returned it to the
+> waiting lord, and said--
+>
+> “Nay, it likes me not, my lord:  it hath a pretty flavour, but it
+> wanteth strength.”
+>
+> This new eccentricity of the prince’s ruined mind made all the hearts
+> about him ache; but the sad sight moved none to merriment.
+>
+> Tom’s next unconscious blunder was to get up and leave the table
+> just when the chaplain had taken his stand behind his chair, and with
+> uplifted hands, and closed, uplifted eyes, was in the act of beginning
+> the blessing.  Still nobody seemed to perceive that the prince had done
+> a thing unusual.
+>
+> By his own request our small friend was now conducted to his private
+> cabinet, and left there alone to his own devices.  Hanging upon hooks in
+> the oaken wainscoting were the several pieces of a suit of shining steel
+> armour, covered all over with beautiful designs exquisitely inlaid
+> in gold.  This martial panoply belonged to the true prince--a recent
+> present from Madam Parr the Queen. Tom put on the greaves, the
+> gauntlets, the plumed helmet, and such other pieces as he could don
+> without assistance, and for a while was minded to call for help and
+> complete the matter, but bethought him of the nuts he had brought away
+> from dinner, and the joy it would be to eat them with no crowd to eye
+> him, and no Grand Hereditaries to pester him with undesired services;
+> so he restored the pretty things to their several places, and soon was
+> cracking nuts, and feeling almost naturally happy for the first time
+> since God for his sins had made him a prince.  When the nuts were all
+> gone, he stumbled upon some inviting books in a closet, among them one
+> about the etiquette of the English court.  This was a prize. He lay down
+> upon a sumptuous divan, and proceeded to instruct himself with honest
+> zeal.  Let us leave him there for the present.
+
+### A table set for one:
+
+Tom is dressed for dinner and led with much state to a spacious and ornate room where a table is set for one with furniture of massy gold made by a famous artist and the room is half-filled with noble servitors. The table set for one is the loneliest object in the chapter because a boy from a crowded slum house where a whole family slept on the floor now sits by himself at a golden table while a room of adults watches him eat. The library notes the loneliness because the library tracks deep conversation as a need as vital as food and a meal eaten alone under watching eyes feeds the body and starves the heart. Twain says Tom resignedly undergoes the ordeal of being dressed which means the boy has already learned that every hour of his new life will be handled by other people's hands. A reader can picture the gold glinting in the light and the small boy dwarfed by the high chair because Twain fills the room with treasure and with silence.
+
+### Hunger had long been constitutional with him:
+
+A chaplain says grace and Tom is about to fall to because hunger had long been constitutional with him. The phrase is the funniest and saddest line in the opening paragraph because Twain makes the joke that hunger is part of Tom's body the way a constitution is part of a nation. The library names the hunger plainly because a boy whose hunger has become part of his constitution has gone without enough food for so long that his body expects emptiness as its normal state. Tom has begged in the streets and been thrashed by his father and grandmother when he returned empty-handed which means the hunger Tom carries into the golden room was enforced by blows. The library honours Tom's eagerness to eat because a hungry person reaching for food is meeting the most basic need the library tracks.
+
+### The great post of Diaperers:
+
+Before Tom can eat the Earl of Berkeley fastens a napkin about his neck because the great post of Diaperer to the Prince of Wales is hereditary in the earl's family and Tom's cupbearer is present and forestalls every attempt Tom makes to help himself to wine. The title Diaperer is the funniest word in the chapter because a grown nobleman inherits the job of tying a bib on a boy. The library reads the hereditary post as a picture of a world where people are born into roles that have nothing to do with what anyone needs because an earl's family holds the napkin job for generations while families in Offal Court hold no job at all. The cupbearer forestalling the wine means Tom cannot even pour his own drink which means a boy who has fended for himself in the streets is now forbidden to use his own hands. The library honours Tom's competence because a boy who has fed himself by begging knows how to eat and drink and is being taught that his own hands are now improper.
+
+### The risk of being poisoned:
+
+The Taster to his highness is there prepared to taste any suspicious dish and run the risk of being poisoned and Twain says that the post was mostly ornamental by Tom's time but that a few generations earlier the office of taster had its perils and was not a grandeur to be desired. Twain jokes that it seems strange they did not use a dog or a plumber which means the joke puts a servant's life on the same level as a dog's. The library names the taster's job plainly because a person paid to eat food that might kill him so that a prince does not die is a person whose life is valued below another person's meal. The joke about the plumber is the most cutting line in the paragraph because Twain shows how easily the powerful treat a working person's life as something to spend. The library honours the taster as a real person in the room because a man who stands ready to be poisoned for a boy he does not know is carrying a danger nobody at the table thanks him for.
+
+### Three hundred and eighty-four servants:
+
+My Lord d'Arcy the First Groom of the Chamber is there to do goodness knows what and the Lord Chief Butler stands behind Tom's chair under command of the Lord Great Steward and the Lord Head Cook and Twain says Tom had three hundred and eighty-four servants besides these though most were not in that room and Tom did not yet know they existed. The number is the most absurd figure in the chapter because a single boy is served by nearly four hundred people while his mother and sisters in Offal Court have nobody. The library names the imbalance plainly because hundreds of adults spending their working days serving one boy's meals and clothes means hundreds of people's labour gathered around one person while whole streets of families beg for bread. Twain's goodness knows what for Lord d'Arcy is the sharpest joke in the list because a nobleman holds a title whose purpose nobody can explain. The library honours the servants as working people because every one of the three hundred and eighty-four has a family and a need for food and shelter that the prince's household meets with wages.
+
+### Temporarily out of his head:
+
+Everyone present has been well drilled within the hour to remember that the prince is temporarily out of his head and to show no surprise at his vagaries and Twain says the vagaries move their compassion and their sorrow and not their mirth. The drilling is the cruelest kindness in the chapter because a court instructed to treat every strange thing Tom does as madness has been instructed never to hear what Tom is saying. The library names the harm plainly because Tom has told the court that he is Tom Canty of Offal Court and the court has decided that his true words are symptoms which means the one boy in the room telling the truth is the one nobody listens to. The library also notes that the servants' compassion is real because they feel sorrow for a prince they love and the sorrow is aimed at a prince who is not there. A reader can feel the eyes of the room on Tom and the careful blank faces because Twain shows a court straining to look as if nothing is happening.
+
+### Lest in mine unheedfulness it be soiled:
+
+Tom eats mainly with his fingers and no one smiles and he inspects his napkin with deep interest because it is made of a dainty and beautiful fabric and says with simplicity that they should take it away lest in his carelessness it be soiled. The Hereditary Diaperer takes the napkin away with reverent manner and without word or protest. The request is the most touching joke in the chapter because a boy who has never owned anything so fine wants to protect the napkin from himself instead of using the napkin to protect his clothes. The library honours Tom's care because a person raised in poverty who treats a beautiful cloth with reverence is showing respect for the work that went into the cloth. Tom examines the turnips and the lettuce and asks what they are and whether they are to be eaten which means a hungry boy in a palace meets vegetables he has never seen.
+
+### He filled his pockets with nuts:
+
+When Tom finishes his dessert he fills his pockets with nuts and nobody appears to notice but the next moment he is disturbed because filling his pockets was the one service he had been permitted to do with his own hands during the meal and he does not doubt that he has done a most improper and unprincely thing. The nuts in the pockets are the most fully expressive gesture in the chapter because a boy who has known hunger saves food for later even at a table where food will be served again in a few hours. The library names the habit plainly because a person who has gone hungry learns to carry food away from every meal which means the nuts are a memory of Offal Court carried into the palace. Tom's shame at his own hands shows that the court's ceremony has taught him in a single meal that doing anything for himself is wrong. The library honours the pockets full of nuts because a boy who keeps a store of food is planning for his own survival in a place he does not trust.
+
+### My nose itcheth cruelly:
+
+At that moment the muscles of Tom's nose begin to twitch and the end of his nose lifts and wrinkles and Tom looks appealingly at one lord and then another and tears fill his eyes. The lords spring forward with dismay and beg to know his trouble and Tom says with genuine anguish that his nose itches cruelly and asks what the custom and usage is in this emergency and begs them to hurry because he can bear the itch a little longer at most. The scene is the funniest moment in the chapter because a boy who has been beaten in the streets is brought to tears by an itch he believes he is not allowed to scratch. The library reads the tears as a picture of what a rule can do to a person because Tom has learned in one meal that his own hands are forbidden and now believes he must suffer even a tickle until permission arrives. The library honours Tom's question because a boy who asks plainly what the custom is in an emergency is a boy trying to follow the rules of a world that has given him no rulebook.
+
+### There was no Hereditary Scratcher:
+
+None of the lords smiles but all are sore perplexed and Twain says that here was a dead wall with nothing in English history to tell how to get over it and that the Master of Ceremonies was not present and nobody felt safe to venture upon this uncharted sea and that alas there was no Hereditary Scratcher. The tears overflow and trickle down Tom's cheeks and at last nature breaks down the barriers of etiquette and Tom lifts an inward prayer for pardon if he is doing wrong and scratches his nose himself and the burdened hearts of the court are relieved. The missing Scratcher is the best joke in the book because a court with a lord for every napkin and cup has nobody for the one small thing the boy needs. The library reads the joke as a picture of every institution where people with titles are too afraid of breaking custom to help a crying person with the simplest need. Tom's prayer for pardon before scratching his own nose is the saddest beat of the scene because a boy asks forgiveness for touching his own face.
+
+### It wanteth strength:
+
+When the meal ends a lord holds before Tom a broad shallow golden dish with fragrant rosewater in it for cleaning his mouth and fingers and Tom gazes at it a puzzled moment and raises it to his lips and gravely takes a drink and returns it saying that it has a pretty flavour but wants strength. The line is the funniest verdict in the chapter because a boy from the slums critiques the palace's finger-washing water as a weak drink. The library honours Tom's reasoning because a boy who has never seen a finger bowl and is handed a golden dish of liquid after a meal is making the most sensible guess anyone could make. Twain says that this new eccentricity of the prince's ruined mind makes all the hearts about him ache which means the court reads a sensible guess as further proof of madness. Tom then rises and leaves the table just as the chaplain begins the blessing and nobody seems to notice which means the court's drilling to ignore his vagaries leaves the boy with no one to tell him what is expected.
+
+### No crowd to eye him:
+
+At his own request Tom is led to his private cabinet and left alone and finds a suit of shining steel armour inlaid with gold that belongs to the true prince and puts on the greaves and the gauntlets and the plumed helmet and whatever pieces he can manage without help. Tom thinks of calling for help to finish but remembers the nuts in his pockets and the joy of eating them with no crowd to eye him and no Grand Hereditaries to pester him with undesired services so he puts the armour back and soon is cracking nuts and feeling almost naturally happy for the first time since God for his sins had made him a prince. The moment is the happiest in the chapter because a boy alone in a room cracking nuts he saved with his own hands finally feels like himself. The library notes the joy and also names the loneliness inside the joy because the boy's happiest moment arrives when every other person has left the room. Tom then finds a book about the etiquette of the English court and lies down on a divan to teach himself which means a boy who was given no rulebook goes looking for one on his own.
+
+### A rehearsal at the golden table:
+
+*An invented rehearsal of the moment Tom's nose begins to itch*
+
+In this invented version Tom's nose begins to twitch and the youngest page in the room a boy from a poor family who carries the salt cellar sees the tears in Tom's eyes and steps forward before any lord can stop him. The page whispers that in his house a person scratches his own nose when it itches and that nobody minds. Tom laughs through his tears and scratches his nose and the page grins and Tom asks him in a whisper where he grew up. The page says he is from a lane near Pudding Lane and Tom says that he is from Offal Court out of Pudding Lane and that he is not mad and that his name is Tom Canty. The page looks at him for a long moment and says that he believes him and Tom asks the page to sit beside him and share the nuts.
+
+### The flourishing game at the royal dinner:
+
+A hungry boy from the slums sits at a golden table surrounded by hundreds of servants and is treated as mad whenever he tells the truth which means the scene can be played as a flourishing game where the goal is that Tom eats in peace and can talk openly about who he is and that his mother and sisters in Offal Court are fed and sheltered and that the real prince wandering in rags finds his way home and where the opponents are a court drilled to treat Tom's true words as madness and a ceremony that forbids Tom his own hands and a slum where a father beats his family for returning home empty-handed and a palace with a servant for every task except comfort.
+
+**The opening score:** Food scores high at the table and near nothing for Tom's family in Offal Court. Shelter scores high in the palace and low in the rickety Offal Court house. Deep conversation scores near nothing for Tom because every adult in the room was drilled to treat his words as madness.
+
+**The book's first turn:** The court's tool is a ceremony that takes every task from Tom's hands with a Diaperer and a cupbearer and a taster. Tom's answer is to ask that the napkin be taken away so he will not soil it and to ask what the turnips are. The court's counter is grave respect with no surprise which means Tom's questions are absorbed and never answered as a person's questions.
+
+**The book's second turn:** Tom fills his pockets with nuts and then his nose itches and tears run down his cheeks. The court's counter is a frozen silence because there is no Hereditary Scratcher. Tom's answer is a prayer for pardon and his own fingernail on his own nose.
+
+**The book's third turn:** Tom drinks the rosewater and leaves during the blessing and the court reads both as madness. Tom's answer is to ask to be alone and to crack his saved nuts in private and to teach himself the rules of the court from a book.
+
+**An invented turn:** In this invented turn Tom tells the Earl of Berkeley that his mother and sisters in Offal Court have nothing to eat tonight and asks that the dishes from the golden table be sent to them. The Earl's invented counter is to say gently that his highness is not himself which means the opponent adapts by treating Tom's request for his family as another symptom.
+
+**The Earl's invented counter and the answer:** The invented answer is that Tom says that if the prince is mad then the prince's mad orders must be carried out all the same and orders in the prince's name that the dishes be carried to Offal Court out of Pudding Lane. The Earl hesitates and then bows because a prince's order is a prince's order and two servants set out with covered dishes through the dark streets.
+
+**A third invented turn:** In this invented turn the Lord Great Steward stops the servants at the gate and says that the dishes belong to the royal household and that feeding a slum is not a royal custom which means the opponent becomes the keeper of the household accounts. The invented answer is that Tom walks down to the gate himself and says that he will eat nothing tomorrow unless the dishes go out tonight and the Taster who has stood ready all day to be poisoned for a boy he does not know picks up a dish himself and carries it out into the street.
+
+**The closing score:** In the book Tom grows used to the court and when the King dies Tom rules for a short time with gentleness and mercy and pardons several people condemned to die. The real prince Edward survives beatings and danger in the streets and returns at the coronation and proves who he is and Tom gladly gives back the crown. Edward makes Tom the King's Ward with a home at Christ's Hospital and a special dress of state and promises that Tom's mother and sisters shall be cared for and Tom flies to his mother to tell her the news. Edward also says Tom's father shall hang if Tom desires it and the library names that offer plainly as a threat to kill a man and notes that the book says Tom's father was never heard of again. The open needs in the closing score belong to every hungry boy in Offal Court who never swapped clothes with a prince.
+
+### An evil genius and a speaker at a charity gala:
+
+*An invented conversation at a present-day charity gala in a hotel ballroom where a scholarship student from a homeless shelter is quietly wrapping dinner rolls in a napkin and putting them in his jacket pocket*
+
+**The evil genius:** "Look at the scholarship kid stuffing rolls in his jacket. Let me film it for the foundation's page. It's an adorable moment."
+
+**The speaker:** "Adorable moment is a soft way of saying he would be filmed doing something he plainly thinks is private. Every person who sees that clip would know he is hungry before he has chosen to tell anyone."
+
+**The evil genius:** "It's for the cause. Donors love authentic content. That clip could raise thousands for the shelter."
+
+**The speaker:** "I care about the shelter too and the money matters. Money raised by showing a teenager's hunger without asking him would feed the shelter and shame the boy in the same moment."
+
+**The evil genius:** "Just a five-second clip. I'll blur his face later."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. A five-second clip ends with his classmates recognising his jacket and his walk. The hotel throws out the leftover trays tonight so I am asking the kitchen to box the extra rolls and chicken for him to take home and I am going to sit with him for the rest of the dinner and ask him about his classes."
+
+**The evil genius:** "When I was his age I used to fill my backpack at church suppers and everyone laughed at me."
+
+**The speaker:** "That sounds lonely and painful and I am sorry they laughed. You know exactly how he feels right now and that memory is a gift that could make you the person who sits beside him. Join us and tell him about those church suppers because he might be glad to meet someone who carried a full backpack too."
+
+### Through the Taster's side:
+
+Here is a possibility drawn from what the book shows of the Taster: the Taster may be a man whose family once needed the wages of a dangerous post and who learned to stand ready at every royal meal knowing that his own death would be counted as part of the service. A guess about his feelings at Tom's dinner is that a man who has stood beside the prince's plate for years may notice that this prince eats with his fingers and fills his pockets with nuts the way a hungry person does and may recognise a fellow working person in the boy's habits. Twain jokes that a dog or a plumber might have done the job which suggests that the people who created the post saw the taster's life as cheap. Every possibility shows a working man whose need for safety and for recognition went unmet in a golden room where the boy he stood beside was the one person who might have understood him.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches Tom fill his pockets with nuts might predict that a lord will scold him for unprincely manners. A reader who hears there was no Hereditary Scratcher might predict that a lord will be appointed on the spot.
+
+**An alternative route:** In a gentler invented branch the Earl of Berkeley listens when Tom says he is Tom Canty and sends a servant to Offal Court to check the story. The servant finds Tom's mother and sisters and the court discovers the swap within a day and sends out guards to find the real prince in the streets.
+
+**What really happens:** The court treats every one of Tom's strange acts as madness and Tom scratches his own nose and drinks the rosewater and cracks his nuts alone. Weeks pass before the real prince returns at the coronation and Tom becomes the King's Ward with a home and food and his family cared for.
+
+**Comparing the energies:** The gentle branch is quick and reasonable because a court that listens to a boy can fix a mistake in a day. The real route is absurd and tender because a palace full of servants cannot solve an itch and a boy must teach himself the rules of a world that refuses to hear his name.
+
+### A nutshell on a velvet cushion:
+
+The private cabinet is quiet as Tom lies on the divan with a book of court etiquette open on his chest. I picture a small pile of cracked nutshells on a velvet cushion beside him and a suit of golden armour hanging on the wall watching over a sleeping boy who saved his own dinner.
+
+Source: The Prince and the Pauper by Mark Twain (1881) chapter 7 from Project Gutenberg ebook 1837 at https://www.gutenberg.org/ebooks/1837 with a local copy in [the source texts folder](../source-texts/the-prince-and-the-pauper.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-railway-children-io-u-for-all-the-things-mother-wants.md
 
 # I.O.U. for all the things Mother wants
@@ -68858,6 +70239,355 @@ Here is a possibility drawn from what the book shows of Tweedledum: Tweedledum m
 The wood is quiet after the crow's wings stop beating and the brothers' bolsters and coal-scuttles lie scattered where they dropped them. I picture the small white rattle lying under the tree where Tweedledum first saw it with a thin crack along one side and a few raindrops gathered in the crack.
 
 Source: Through the Looking-Glass by Lewis Carroll (1871) chapter 4 from Project Gutenberg ebook 12 at https://www.gutenberg.org/ebooks/12 with a local copy in [the source texts folder](../source-texts/through-the-looking-glass.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/through-the-looking-glass-never-jam-to-day.md
+
+# Never jam to-day
+
+**Emotional energy:** Pin-pricked and dizzy and gleefully unhinged because a frazzled queen runs through the wood after her shawl and mutters bread-and-butter and offers a girl a job as her maid for twopence a week and jam every other day and then explains that the rule is jam to-morrow and jam yesterday but never jam to-day and that the King's Messenger is in prison being punished now while his trial begins next Wednesday and his crime happens last of all and then she screams in agony because she is going to prick her finger soon and when the pin finally slips she smiles and says she has done all the screaming already and when the girl cries because the wood is so lonely the queen tells her to consider anything at all except crying.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs at the White Queen's backwards world and also names a wage that never pays and a punishment that arrives before any crime and a girl told not to cry. Each section follows what Alice and the White Queen and the absent King's Messenger needed and how a world that runs backwards keeps food in the future and punishment in the present.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Lewis Carroll's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Bread-and-butter bread-and-butter](#bread-and-butter-bread-and-butter)
+3. [If you call that a-dressing](#if-you-call-that-a-dressing)
+4. [Twopence a week and jam every other day](#twopence-a-week-and-jam-every-other-day)
+5. [Jam to-morrow and jam yesterday](#jam-to-morrow-and-jam-yesterday)
+6. [The effect of living backwards](#the-effect-of-living-backwards)
+7. [He's in prison now being punished](#hes-in-prison-now-being-punished)
+8. [Suppose he never commits the crime](#suppose-he-never-commits-the-crime)
+9. [My finger's bleeding](#my-fingers-bleeding)
+10. [I've done all the screaming already](#ive-done-all-the-screaming-already)
+11. [It is so very lonely here](#it-is-so-very-lonely-here)
+12. [Consider anything](#consider-anything)
+13. [Six impossible things before breakfast](#six-impossible-things-before-breakfast)
+14. [A rehearsal in the wood](#a-rehearsal-in-the-wood)
+15. [The flourishing game in the backwards wood](#the-flourishing-game-in-the-backwards-wood)
+16. [An evil genius and a speaker in a staffing agency office](#an-evil-genius-and-a-speaker-in-a-staffing-agency-office)
+17. [Through the White Queen's side](#through-the-white-queens-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [A jam jar on a shelf](#a-jam-jar-on-a-shelf)
+
+---
+
+## The passage:
+
+**Lewis Carroll · *Through the Looking-Glass* · Chapter V · Wool and Water**
+
+Alice is a girl of seven and a half who climbed through the mirror over her mantelpiece into a Looking-Glass land laid out like a giant chessboard where she is a white pawn trying to cross the board to become a queen. In the wood she has just watched Tweedledum and Tweedledee prepare to fight over a rattle until a monstrous crow frightened them away and in the gust of the crow's wings she caught a shawl blowing through the trees. The shawl belongs to the White Queen who is a chess piece in the same game and who lives backwards in time.
+
+[Read lines 1646–1835 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/through-the-looking-glass.txt#L1646-L1835) · [Project Gutenberg 12](https://www.gutenberg.org/ebooks/12)
+
+> She caught the shawl as she spoke, and looked about for the owner: in
+> another moment the White Queen came running wildly through the wood,
+> with both arms stretched out wide, as if she were flying, and Alice
+> very civilly went to meet her with the shawl.
+>
+> “I’m very glad I happened to be in the way,” Alice said, as she helped
+> her to put on her shawl again.
+>
+> The White Queen only looked at her in a helpless frightened sort of
+> way, and kept repeating something in a whisper to herself that sounded
+> like “bread-and-butter, bread-and-butter,” and Alice felt that if there
+> was to be any conversation at all, she must manage it herself. So she
+> began rather timidly: “Am I addressing the White Queen?”
+>
+> “Well, yes, if you call that a-dressing,” The Queen said. “It isn’t
+> _my_ notion of the thing, at all.”
+>
+> Alice thought it would never do to have an argument at the very
+> beginning of their conversation, so she smiled and said, “If your
+> Majesty will only tell me the right way to begin, I’ll do it as well as
+> I can.”
+>
+> “But I don’t want it done at all!” groaned the poor Queen. “I’ve been
+> a-dressing myself for the last two hours.”
+>
+> It would have been all the better, as it seemed to Alice, if she had
+> got some one else to dress her, she was so dreadfully untidy. “Every
+> single thing’s crooked,” Alice thought to herself, “and she’s all over
+> pins!—may I put your shawl straight for you?” she added aloud.
+>
+> “I don’t know what’s the matter with it!” the Queen said, in a
+> melancholy voice. “It’s out of temper, I think. I’ve pinned it here,
+> and I’ve pinned it there, but there’s no pleasing it!”
+>
+> “It _can’t_ go straight, you know, if you pin it all on one side,”
+> Alice said, as she gently put it right for her; “and, dear me, what a
+> state your hair is in!”
+>
+> “The brush has got entangled in it!” the Queen said with a sigh. “And I
+> lost the comb yesterday.”
+>
+> Alice carefully released the brush, and did her best to get the hair
+> into order. “Come, you look rather better now!” she said, after
+> altering most of the pins. “But really you should have a lady’s maid!”
+>
+> “I’m sure I’ll take you with pleasure!” the Queen said. “Twopence a
+> week, and jam every other day.”
+>
+> Alice couldn’t help laughing, as she said, “I don’t want you to hire
+> _me_—and I don’t care for jam.”
+>
+> “It’s very good jam,” said the Queen.
+>
+> “Well, I don’t want any _to-day_, at any rate.”
+>
+> “You couldn’t have it if you _did_ want it,” the Queen said. “The rule
+> is, jam to-morrow and jam yesterday—but never jam to-day.”
+>
+> “It _must_ come sometimes to ‘jam to-day,’” Alice objected.
+>
+> “No, it can’t,” said the Queen. “It’s jam every _other_ day: to-day
+> isn’t any _other_ day, you know.”
+>
+> “I don’t understand you,” said Alice. “It’s dreadfully confusing!”
+>
+> “That’s the effect of living backwards,” the Queen said kindly: “it
+> always makes one a little giddy at first—”
+>
+> “Living backwards!” Alice repeated in great astonishment. “I never
+> heard of such a thing!”
+>
+> “—but there’s one great advantage in it, that one’s memory works both
+> ways.”
+>
+> “I’m sure _mine_ only works one way,” Alice remarked. “I can’t remember
+> things before they happen.”
+>
+> “It’s a poor sort of memory that only works backwards,” the Queen
+> remarked.
+>
+> “What sort of things do _you_ remember best?” Alice ventured to ask.
+>
+> “Oh, things that happened the week after next,” the Queen replied in a
+> careless tone. “For instance, now,” she went on, sticking a large piece
+> of plaster on her finger as she spoke, “there’s the King’s Messenger.
+> He’s in prison now, being punished: and the trial doesn’t even begin
+> till next Wednesday: and of course the crime comes last of all.”
+>
+> “Suppose he never commits the crime?” said Alice.
+>
+> “That would be all the better, wouldn’t it?” the Queen said, as she
+> bound the plaster round her finger with a bit of ribbon.
+>
+> Alice felt there was no denying _that_. “Of course it would be all the
+> better,” she said: “but it wouldn’t be all the better his being
+> punished.”
+>
+> “You’re wrong _there_, at any rate,” said the Queen: “were _you_ ever
+> punished?”
+>
+> “Only for faults,” said Alice.
+>
+> “And you were all the better for it, I know!” the Queen said
+> triumphantly.
+>
+> “Yes, but then I _had_ done the things I was punished for,” said Alice:
+> “that makes all the difference.”
+>
+> “But if you _hadn’t_ done them,” the Queen said, “that would have been
+> better still; better, and better, and better!” Her voice went higher
+> with each “better,” till it got quite to a squeak at last.
+>
+> Alice was just beginning to say “There’s a mistake somewhere—,” when
+> the Queen began screaming so loud that she had to leave the sentence
+> unfinished. “Oh, oh, oh!” shouted the Queen, shaking her hand about as
+> if she wanted to shake it off. “My finger’s bleeding! Oh, oh, oh, oh!”
+>
+> Her screams were so exactly like the whistle of a steam-engine, that
+> Alice had to hold both her hands over her ears.
+>
+> “What _is_ the matter?” she said, as soon as there was a chance of
+> making herself heard. “Have you pricked your finger?”
+>
+> “I haven’t pricked it _yet_,” the Queen said, “but I soon shall—oh, oh,
+> oh!”
+>
+> “When do you expect to do it?” Alice asked, feeling very much inclined
+> to laugh.
+>
+> “When I fasten my shawl again,” the poor Queen groaned out: “the brooch
+> will come undone directly. Oh, oh!” As she said the words the brooch
+> flew open, and the Queen clutched wildly at it, and tried to clasp it
+> again.
+>
+> “Take care!” cried Alice. “You’re holding it all crooked!” And she
+> caught at the brooch; but it was too late: the pin had slipped, and the
+> Queen had pricked her finger.
+>
+> “That accounts for the bleeding, you see,” she said to Alice with a
+> smile. “Now you understand the way things happen here.”
+>
+> “But why don’t you scream now?” Alice asked, holding her hands ready to
+> put over her ears again.
+>
+> “Why, I’ve done all the screaming already,” said the Queen. “What would
+> be the good of having it all over again?”
+>
+> By this time it was getting light. “The crow must have flown away, I
+> think,” said Alice: “I’m so glad it’s gone. I thought it was the night
+> coming on.”
+>
+> “I wish _I_ could manage to be glad!” the Queen said. “Only I never can
+> remember the rule. You must be very happy, living in this wood, and
+> being glad whenever you like!”
+>
+> “Only it is so _very_ lonely here!” Alice said in a melancholy voice;
+> and at the thought of her loneliness two large tears came rolling down
+> her cheeks.
+>
+> “Oh, don’t go on like that!” cried the poor Queen, wringing her hands
+> in despair. “Consider what a great girl you are. Consider what a long
+> way you’ve come to-day. Consider what o’clock it is. Consider anything,
+> only don’t cry!”
+>
+> Alice could not help laughing at this, even in the midst of her tears.
+> “Can _you_ keep from crying by considering things?” she asked.
+>
+> “That’s the way it’s done,” the Queen said with great decision: “nobody
+> can do two things at once, you know. Let’s consider your age to begin
+> with—how old are you?”
+>
+> “I’m seven and a half exactly.”
+>
+> “You needn’t say ‘exactually,’” the Queen remarked: “I can believe it
+> without that. Now I’ll give _you_ something to believe. I’m just one
+> hundred and one, five months and a day.”
+>
+> “I can’t believe _that_!” said Alice.
+>
+> “Can’t you?” the Queen said in a pitying tone. “Try again: draw a long
+> breath, and shut your eyes.”
+>
+> Alice laughed. “There’s no use trying,” she said: “one _can’t_ believe
+> impossible things.”
+>
+> “I daresay you haven’t had much practice,” said the Queen. “When I was
+> your age, I always did it for half-an-hour a day. Why, sometimes I’ve
+> believed as many as six impossible things before breakfast. There goes
+> the shawl again!”
+
+### Bread-and-butter bread-and-butter:
+
+The White Queen runs wildly through the wood with both arms stretched out as if flying and Alice civilly takes her the shawl and helps her put it on and the Queen looks at her in a helpless frightened way and keeps whispering something that sounds like bread-and-butter bread-and-butter. The whisper is the first thing the Queen says and the words are the name of a simple meal which means a frightened queen running through a wood is muttering about food. The library notices the words because a person who repeats the name of plain food under her breath may be soothing herself with the most ordinary comfort she knows. Alice decides that if there is to be any conversation she must manage it herself which means the girl takes charge of the meeting because the grown queen is too frightened to begin. A reader can picture the queen's arms flung wide and her shawl flapping because Carroll makes her look like a bird that has lost its way.
+
+### If you call that a-dressing:
+
+Alice asks timidly whether she is addressing the White Queen and the Queen says yes if you call that a-dressing and that it is not her notion of the thing at all and groans that she has been a-dressing herself for the last two hours. Alice sees that every single thing about the Queen is crooked and that she is all over pins and offers to put her shawl straight and the Queen says the shawl is out of temper and that she has pinned it here and there and there is no pleasing it. Alice gently puts the shawl right and frees the brush tangled in the Queen's hair and does her best to put the hair in order which means a small girl tends to a grown queen the way a nurse tends a patient. The library honours Alice's care because a person who straightens another person's clothes and untangles her hair is meeting a need for comfort with patient hands. Alice says the Queen really should have a lady's maid which means the girl notices that the Queen has nobody to help her dress.
+
+### Twopence a week and jam every other day:
+
+The Queen says she will take Alice as her maid with pleasure for twopence a week and jam every other day and Alice laughs and says she does not want to be hired and does not care for jam. The offer is the funniest job offer in the book because a queen offers a pittance in coins and a share of jam on alternate days to a girl who has just done her hair. The library reads the offer as a picture of underpaid work because twopence a week would buy almost nothing and jam every other day is a promise of food that depends on which day it happens to be. The Queen says it is very good jam and Alice says she does not want any to-day at any rate which means the girl turns down the job and the jam in the same breath. Alice's refusal to be hired shows a person who helped freely and does not want her kindness turned into a poorly paid position.
+
+### Jam to-morrow and jam yesterday:
+
+The Queen says that Alice could not have jam if she did want it because the rule is jam to-morrow and jam yesterday but never jam to-day. Alice objects that it must sometimes reach jam to-day and the Queen says no it can't because it is jam every other day and to-day is not any other day. The rule is the most famous joke in the chapter and also a perfect picture of a promise that never pays because food that is forever promised for to-morrow and remembered from yesterday is never on the plate to-day. The library names the rule plainly because a wage or a benefit or a meal that is offered on terms that can never be met is a promise designed to keep a person working without being fed. Alice says the rule is dreadfully confusing and the library honours her confusion because a person who cannot make sense of a rule that keeps food out of reach is seeing the trap clearly.
+
+### The effect of living backwards:
+
+The Queen says kindly that the confusion is the effect of living backwards and that it makes one a little giddy at first but that one great advantage is that one's memory works both ways. Alice says that her memory works one way because she cannot remember things before they happen and the Queen says it is a poor sort of memory that works backwards alone. Alice asks what sort of things the Queen remembers best and the Queen answers things that happened the week after next. The idea of remembering the future is the dizziest joke in the book and the library reads the idea as a picture of anxiety because a person who remembers what has not happened yet lives with tomorrow's troubles in today's body. The Queen's kindness in explaining is real which means the frightened queen is gentle with the girl even while describing a way of living that would frighten anyone.
+
+### He's in prison now being punished:
+
+The Queen binds a large piece of plaster round her finger and says that the King's Messenger is in prison now being punished and that the trial does not even begin till next Wednesday and that of course the crime arrives last of all. The order of events is the most unhinged idea in the chapter because a man is punished first and tried later and commits his crime at the very end. The library names the order plainly because punishing a person before any trial and before any crime is the shape of every unjust imprisonment where a person sits in a cell while the charges are yet to be invented. The library also names the Messenger as a real absent person in the story because he sits in a prison cell while the queen talks about him as a puzzle. The plaster on the Queen's finger for a wound that has not yet happened mirrors the Messenger's punishment for a crime that has not yet happened which means the chapter builds its whole world on pain arriving before its cause.
+
+### Suppose he never commits the crime:
+
+Alice asks what happens if the Messenger never commits the crime and the Queen says that would be all the better and Alice agrees that it would be better but says that it would not be better his being punished. The Queen says Alice is wrong and asks whether she was ever punished and Alice says for faults and the Queen says triumphantly that Alice was all the better for it. Alice says that she had done the things she was punished for and that makes all the difference and the Queen answers that if she had not done them that would have been "better still; better, and better, and better!" until her voice rises to a squeak. Alice's answer that she had done the things is the plainest moral line in the chapter because punishment without a fault is cruelty with no purpose. The library honours Alice's reasoning because a girl of seven and a half insists that a person who has done nothing should not be punished while a grown queen insists that punishment is good whatever the person did.
+
+### My finger's bleeding:
+
+Alice begins to say there's a mistake somewhere and the Queen begins screaming so loudly that Alice cannot finish and the Queen shakes her hand and shouts that her finger is bleeding. Alice asks whether she has pricked her finger and the Queen says she has not pricked it yet but she soon shall when she fastens her shawl because the brooch will undo directly. The brooch flies open and the Queen clutches at it and Alice tries to help but the pin slips and the Queen pricks her finger. The library reads the scream before the wound as a picture of dread because a person who suffers the pain of a hurt before the hurt arrives lives through every injury twice. The scream also cuts off Alice's sentence about a mistake which means the Queen's fear drowns out the one voice in the wood trying to point out that the backwards rules are wrong.
+
+### I've done all the screaming already:
+
+The Queen smiles and says that the bleeding is explained and that now Alice understands the way things happen here and when Alice asks why she does not scream now the Queen says she has done all the screaming already and asks what good it would be to have it all over again. The answer is the funniest line in the chapter and also a sad one because the Queen spent her pain on the fear and has none left for the wound itself. The library notes the pattern because a person who suffers in advance may meet the real harm with a strange calm that others mistake for strength. Alice stands with her hands ready to cover her ears again which means the girl braces for a scream that has already passed. A reader can feel the tiny prick of the pin and the silence afterward because Carroll lets the real wound pass without a sound.
+
+### It is so very lonely here:
+
+The Queen says she wishes she could manage to be glad and says that Alice must be very happy living in this wood and being glad whenever she likes and Alice says in a melancholy voice that it is so very lonely here and two large tears roll down her cheeks. Alice's tears are the most fully expressive moment in the chapter because a girl who has spent the whole day being argued with and told she is not real finally names her loneliness out loud. The library honours the words because a person who says it is so very lonely here is naming the deepest need the library tracks which is a need for deep connection. The Queen's wish to be glad and Alice's loneliness meet in the same moment which means two lonely chess pieces stand in a wood each thinking the other must be happy. A reader can feel the cold of the wood and the weight of the tears because Carroll lets the comedy pause for two lines while a small girl cries.
+
+### Consider anything:
+
+The Queen wrings her hands in despair and cries out to Alice not to go on like that and tells her to consider what a great girl she is and what a long way she has walked today and what o'clock it is and to consider anything but not to cry. Alice laughs even in the midst of her tears and asks whether the Queen can keep from crying by considering things and the Queen says with great decision that that is the way it is done because nobody can do two things at once. The instruction is a perfect picture of the advice that tells a grieving person to think about anything except the grief. The library's rules hold that a person may voice suffering at any moment and the Queen's advice works against that rule because the advice asks a lonely girl to distract herself instead of being comforted. The Queen's despair at the tears shows a grown woman who cannot bear to watch someone cry which means the instruction to stop crying protects the queen from the girl's sadness more than it helps the girl.
+
+### Six impossible things before breakfast:
+
+The Queen asks Alice's age and Alice says seven and a half exactly and the Queen says she is one hundred and one five months and a day and when Alice says she cannot believe that the Queen tells her to draw a long breath and shut her eyes and try again. Alice laughs and says that one cannot believe impossible things and the Queen says that Alice has not had much practice and that when she was Alice's age she practised for half an hour a day and sometimes believed as many as six impossible things before breakfast. The line is the most quoted line in the chapter and the library reads the line two ways because practice at believing impossible things can open a mind to hope and can also train a mind to accept nonsense such as punishment before crime and jam that never arrives. The library honours the hopeful reading because a person who practises imagining a world where everyone is fed and housed and heard is practising an impossible thing that has not happened yet. The Queen cries out that there goes the shawl again as she speaks which means the conversation ends the way it began with a frightened queen chasing her own clothes through the wood.
+
+### A rehearsal in the wood:
+
+*An invented rehearsal of the moment Alice says it is so very lonely here*
+
+In this invented version the Queen hears Alice say it is so very lonely here and stops wringing her hands and sits down on a mossy stump and pats the moss beside her. Alice sits down and the Queen says that she is lonely too because living backwards means she remembers every goodbye before she has said hello. Alice cries and the Queen does not tell her to stop but puts her shawl around both their shoulders and waits. When Alice's tears are finished the Queen takes a small pot of jam out of her pocket and says that just this once to-day can be any other day and the two of them eat the jam with their fingers. The Queen remembers that the King's Messenger is in prison and says that after the jam she will go and tell the King that a man who has not done anything yet should be let out to have his breakfast.
+
+### The flourishing game in the backwards wood:
+
+A lonely girl meets a frightened queen whose rules keep jam in the future and punishment in the present which means the scene can be played as a flourishing game where the goal is that Alice is comforted in her loneliness and fed and that the Queen finds help and calm and that the King's Messenger is freed from a punishment for a crime he has not committed and where the opponents are a backwards rule that delays food forever and a habit of punishing before any trial and a dread that screams before the pain arrives and an instruction to think about anything except tears.
+
+**The opening score:** Food scores near nothing because jam is never available to-day. Shelter scores low because Alice and the Queen stand in an open wood with no house in sight. Deep conversation scores low at first because the Queen whispers about bread-and-butter and Alice must manage the talk alone.
+
+**The book's first turn:** The Queen's tool is a job offer of twopence a week and jam every other day. Alice's answer is to refuse the job because she helped freely. The Queen's counter is the rule of jam to-morrow and jam yesterday.
+
+**The book's second turn:** The Queen describes the King's Messenger punished before trial and crime. Alice's answer is the plain moral line that punishment without a fault makes no sense. The Queen's counter is a scream that drowns out Alice's sentence about a mistake.
+
+**The book's third turn:** Alice names her loneliness and cries. The Queen's counter is to tell her to consider anything except crying. Alice's answer is to laugh through her tears and the Queen answers with six impossible things before breakfast.
+
+**An invented turn:** In this invented turn Alice asks the Queen where the King's Messenger is held and says she would like to visit him and bring him some bread-and-butter. The Queen's invented counter is to say that visiting him to-day is against the rule because to-day is not any other day which means the opponent adapts by using the backwards rule to block a visit.
+
+**The Queen's invented counter and the answer:** The invented answer is that Alice says that a rule that keeps a hungry prisoner from bread is a rule that can be broken just once and the Queen considers this for a long moment and admits that she has never tried breaking a rule. The two of them walk through the wood together to the prison with a loaf of bread and the Queen practises believing that the Messenger might be innocent.
+
+**A third invented turn:** In this invented turn the prison guard refuses to open the door because the Messenger's punishment is scheduled until his trial which means the opponent becomes the timetable of the backwards court. The invented answer is that Alice asks the guard whether he would like some bread too and while the three of them eat the guard admits that nobody has ever told him what crime the Messenger is supposed to commit and he unlocks the door.
+
+**The closing score:** In the book the Queen chases her shawl across a brook and then turns into a Sheep in a shop and Alice moves forward across the board toward becoming a queen herself. The King's Messenger remains in prison in the conversation and later appears in the story as Hatta who has just been released and is eating bread-and-butter and drinking tea. The open needs in the closing score belong to Alice whose loneliness was answered with an instruction not to cry and to every person in the Looking-Glass land who is punished before any crime.
+
+### An evil genius and a speaker in a staffing agency office:
+
+*An invented conversation in a present-day staffing agency office where a manager is explaining to a new worker why her first paycheck has been delayed again*
+
+**The evil genius:** "Tell her the pay is deferred. She'll get it next cycle. Payroll runs every other week and this isn't the week."
+
+**The speaker:** "Deferred is a soft way of saying she has worked fifty hours and has not been paid and next cycle keeps moving. That means she cannot buy groceries or pay her rent this month."
+
+**The evil genius:** "She's such a team player. A team player understands that the company has cash flow issues."
+
+**The speaker:** "Thank you for the compliment you are giving her and she is a hard worker. A person who works hard is owed her wages on the day they were promised."
+
+**The evil genius:** "Just ask her to work one more week. Then we'll settle everything up at once."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. One more unpaid week ends with her eviction notice on the door. I am going with her on Monday to file a wage claim at the labour office and if I have money to spare this weekend I will cover her groceries until her pay arrives."
+
+**The evil genius:** "Nobody pays me on time either. I've been covering for this company for years and nobody notices."
+
+**The speaker:** "That sounds lonely and exhausting and I believe you. You know exactly how payroll works and that knowledge is a gift that could help her get paid this week and help you get paid too. Come to the labour office with us and I will listen to everything you want to say about those years."
+
+### Through the White Queen's side:
+
+Here is a possibility drawn from what the book shows of the White Queen: the Queen may live in a world where every hurt arrives in her mind before it arrives in her body and may spend her days dressing and redressing and pinning and repinning because she can never settle into the present moment. A guess about her rule of jam to-morrow and jam yesterday is that a woman who lives backwards may have learned that the good things in life sit in the remembered past or the promised future and never in the hour she is living. Her despair at Alice's tears suggests a woman who has done so much screaming in advance that she cannot bear to hear crying in the present. None of these possibilities makes the punishment of a man before his crime just and every possibility shows a frightened queen whose need for calm and help and deep conversation went unmet in a wood where nobody else seems to live.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the Queen offer jam every other day might predict that Alice will take the job and never taste the jam. A reader who hears about the King's Messenger in prison might predict that he will be found innocent at his trial.
+
+**An alternative route:** In a gentler invented branch the White Queen has a lady's maid who helps her dress and pins her shawl straight and the Queen is calm enough to give Alice directions and a slice of bread-and-butter with jam on it. The Queen mentions the King's Messenger and decides that a man should be tried before he is punished and sends a note to the King to say so.
+
+**What really happens:** The Queen offers Alice a job for twopence and jam every other day and explains the backwards rules and screams before pricking her finger and tells Alice not to cry. The shawl blows away and the Queen chases it across a brook and turns into a Sheep knitting in a shop where Alice finds herself with an egg on a shelf.
+
+**Comparing the energies:** The gentle branch is tidy and kind because a queen with help can think about fairness and food. The real route is giddy and sad and very funny because a lonely girl and a frightened queen spend their whole meeting inside rules that keep comfort just out of reach every time.
+
+### A jam jar on a shelf:
+
+The wood by the little brook is quiet after the shawl has flown across the water and the Queen has run after it. I picture a small jar of jam on a high shelf in a shop with a label that reads to-morrow and a fine layer of dust on its lid that nobody will ever disturb.
+
+Source: Through the Looking-Glass by Lewis Carroll (1871) chapter 5 from Project Gutenberg ebook 12 at https://www.gutenberg.org/ebooks/12 with a local copy in [the source texts folder](../source-texts/through-the-looking-glass.txt).
 
 
 ---
