@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Can We Talk About Something Else?](can-we-talk-about-something-else.md) follows the conversation after a refusal through *Through the Looking-Glass*, “The Nightingale and the Rose,” *Great Expectations*, *The Merchant of Venice* and *Mary Barton*. A pianist gets orders to keep playing until a couple starts dancing. A man gives away a ring after the person asking for it has left. A woman changes her mind and needs the use of a jury to tell her sweetheart.
+
 [Tell Them How We Met](tell-them-how-we-met.md) follows five confidences through *Dracula*, *Sense and Sensibility*, *The Winter’s Tale*, *Little Dorrit* and *Far from the Madding Crowd*. A bride seals a diary with her wedding ring. A king asks his wife to make an old friend welcome, then watches her hands. A woman would like an honest opinion from someone she’s just threatened to fire.
 
 [How Many People Did I Just Break Up With?](how-many-people-did-i-just-break-up-with.md) follows the friends, relatives and fellow workers in *Emma*, *Othello*, *The Tenant of Wildfell Hall*, *David Copperfield* and *As You Like It*. Harriet gets fourteen minutes at a farmhouse. A trumpeter would like a speaking part. Two people who wrote a novel together in the parking lot of a swimming pool wonder if they’ll get to finish it.

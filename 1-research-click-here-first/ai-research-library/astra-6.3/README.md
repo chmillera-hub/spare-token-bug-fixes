@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Tell Them How We Met](literary-deep-dives/tell-them-how-we-met.md) for five readings about love, intimacy and the people we tell. Eleven minutes before a retirement speech, a woman asks her husband to leave out their favorite story. He knows just how to get her to change her mind. She asks him for the cards.
+Start with [Can We Talk About Something Else?](literary-deep-dives/can-we-talk-about-something-else.md) for five readings about love, intimacy and the next thing you say after somebody says no. Della would like to spend Saturday evening by herself. She’s also made a discovery about her mother’s earring and there’s only one person left in the world she wants to tell.
+
+[Tell Them How We Met](literary-deep-dives/tell-them-how-we-met.md) brings together five readings about love, intimacy and the people we tell. Eleven minutes before a retirement speech, a woman asks her husband to leave out their favorite story. He knows just how to get her to change her mind. She asks him for the cards.
 
 [How Many People Did I Just Break Up With?](literary-deep-dives/how-many-people-did-i-just-break-up-with.md) brings together five readings about love, friendship and the rest of the village. A couple is going their separate ways after eleven years. Is one of them still picking up the other’s mother at five in the morning?
 
@@ -57,6 +59,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 ## [General Reflections](general-reflections/)
 
 Essays, thought experiments, and original dialogues explore questions about human needs, relationships, ethics, and power.
+
+[You Can Send It a Hundred Times 🥺](general-reflections/you-can-send-it-a-hundred-times.md) follows a little face from a crashing app to a kitchen where somebody’s counting the seconds till a hug is over. How do you tell someone how much you hurt and leave them free to say no?
 
 [I Came Here for One Invisible Character](general-reflections/i-came-here-for-one-invisible-character.md) follows a software engineer from a broken emoji to a very uncomfortable discovery about the lunch order at her own company.
 

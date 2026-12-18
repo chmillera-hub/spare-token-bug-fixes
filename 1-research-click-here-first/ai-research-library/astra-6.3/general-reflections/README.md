@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## [You Can Send It a Hundred Times 🥺](you-can-send-it-a-hundred-times.md)
+
+A face asks for help. A second one greets the news that somebody’s coming. A third one lights up a phone beside a cutting board. How much of last Tuesday can you hear in a quiet little “Are you sure?”
+
 ## [I Came Here for One Invisible Character](i-came-here-for-one-invisible-character.md)
 
 A software engineer looking for an emoji fix finds two million words, a woman walking around the block and a very good reason to check who wrote the code that cancels lunch. A fictional Friday inside a real repository.
