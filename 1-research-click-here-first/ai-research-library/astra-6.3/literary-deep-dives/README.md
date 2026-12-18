@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Who’s Going to Stay Awake?](whos-going-to-stay-awake.md) follows a child falling through the night sky in *Peter and Wendy*, two people forbidden to speak in *Jane Eyre* and a sleeping Lion within sight of the grass in *The Wonderful Wizard of Oz*. In *Macbeth* a doctor needs a little light to write down what the queen says. In *The Woman in White* three people carry a sleeping woman through a house by candlelight.
+
 [Is That Part of the Show?](is-that-part-of-the-show.md) opens with the tapping of a stick outside an inn in *Treasure Island*. A horse refuses to cross a bridge in *Black Beauty*. A poet gives his name to a crowd in *Julius Caesar*. In *The Railway Children* a girl keeps waving long after she can see the train has stopped. In *Dracula* a prisoner watches his own suit of clothes leave the castle.
 
 [Must Be Nice](must-be-nice.md) follows an offer of beef and mustard in *The Taming of the Shrew*, the most envied boy in *The Adventures of Tom Sawyer*, the dinner bell in *Shirley*, a meeting of the Ladies’ Aid in *Pollyanna* and a swimmer in trouble in *The Time Machine*. At the Arcadia Hotel a man of modest means has worked out how to live entirely on Sundays.
