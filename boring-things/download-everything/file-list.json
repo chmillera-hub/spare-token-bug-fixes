@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3647,
- "total_bytes": 461224386,
+ "file_count": 3649,
+ "total_bytes": 461237921,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 607686,
+   "bytes": 608610,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -897,6 +897,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-will-you-let-me-in.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-will-you-let-me-in.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-complaint-that-says-stop-and-offers-no-door.md",
+   "title": "A complaint that says stop and offers no door",
+   "bytes": 5361,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-complaint-that-says-stop-and-offers-no-door.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/a-complaint-that-says-stop-and-offers-no-door.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-desert-of-styrofoam-after-the-rent-is-paid.md",
@@ -3095,6 +3104,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/i-would-prefer-not-to.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/if-jesus-agreed-to-stop-the-god-stuff.md",
+   "title": "If Jesus agreed to stop the God stuff",
+   "bytes": 5865,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/if-jesus-agreed-to-stop-the-god-stuff.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/if-jesus-agreed-to-stop-the-god-stuff.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/if-these-two-folders-were-the-floor.md",
    "title": "If these two folders were the floor",
    "bytes": 11288,
@@ -3106,7 +3124,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 307839,
+   "bytes": 308763,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -3961,7 +3979,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 211901,
+   "bytes": 212362,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
