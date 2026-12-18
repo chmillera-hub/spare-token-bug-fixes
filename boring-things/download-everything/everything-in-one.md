@@ -34285,8 +34285,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (44 pages):
+### Added 17 December 2026 (49 pages):
 
+- [It is the face of my soul](the-picture-of-dorian-gray-the-face-of-my-soul.md): a mega deep dive on The Picture of Dorian Gray chapter 13 where Dorian shows his oldest friend the ruined portrait and the painter pleads with him to kneel and pray because it is never too late and Dorian stabs him to death at the table. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [I will never stir from your side](great-expectations-i-will-never-stir-from-your-side.md): a mega deep dive on Great Expectations chapter 54 where an informer and a police galley catch Pip's escape boat on the Thames and a steamer runs them down and the informer drowns and Magwitch is pulled from the water injured and chained while Pip promises never to leave him. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Thou hast robb'd me of my youth](king-henry-iv-part-1-robbd-me-of-my-youth.md): a mega deep dive on King Henry IV Part 1 act 5 scene 4 where Prince Hal kills Hotspur at Shrewsbury and covers the dead face with his favours while Falstaff fakes his own death and then stabs the corpse and claims the kill and the prince agrees to gild the lie. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [I will not consent to die this day](measure-for-measure-i-will-not-consent-to-die.md): a mega deep dive on Measure for Measure act 4 scene 3 where a drunk prisoner refuses to walk to the block and a dead pirate's head is sent in place of a living man's and the disguised Duke lies to Isabella that her brother was beheaded and tells her to dry her eyes. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Is Mr. Heathcliff a man](wuthering-heights-is-mr-heathcliff-a-man.md): a mega deep dive on Isabella's letter in Wuthering Heights chapter 13 where a bride finds no bed and no ally at the Heights and Hindley shows her the knife-pistol he carries to her husband's door every night and she cooks her own porridge to keep from starving. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Hurt his feelings and lost him his situation](david-copperfield-hurt-his-feelings.md): a mega deep dive on Mr. Mell in David Copperfield chapter 7 who is mocked for his poverty and called a beggar by the school's favourite and fired on the spot when the favourite reveals that his mother lives in an alms-house and on Traddles caned for crying while the school cheers. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [A peal of joy from the populace](oliver-twist-a-peal-of-joy.md): a mega deep dive on Fagin's trial and last night in Oliver Twist chapter 52 where a packed courtroom shows him no sympathy and a crowd cheers the news that he will hang and a boy offers to pray and talk with him till morning. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Their cheeks are paper](king-henry-v-their-cheeks-are-paper.md): a mega deep dive on King Henry V act 2 scene 2 where a king who knows of a paid plot against his life traps three lords with their own advice against mercy and sends them to their deaths before sailing for war. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -35612,6 +35617,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [It is the face of my soul](the-picture-of-dorian-gray-the-face-of-my-soul.md): a mega deep dive on The Picture of Dorian Gray chapter 13 where Dorian shows his oldest friend the ruined portrait and the painter pleads with him to kneel and pray because it is never too late and Dorian stabs him to death at the table. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [I will never stir from your side](great-expectations-i-will-never-stir-from-your-side.md): a mega deep dive on Great Expectations chapter 54 where an informer and a police galley catch Pip's escape boat on the Thames and a steamer runs them down and the informer drowns and Magwitch is pulled from the water injured and chained while Pip promises never to leave him. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Thou hast robb'd me of my youth](king-henry-iv-part-1-robbd-me-of-my-youth.md): a mega deep dive on King Henry IV Part 1 act 5 scene 4 where Prince Hal kills Hotspur at Shrewsbury and covers the dead face with his favours while Falstaff fakes his own death and then stabs the corpse and claims the kill and the prince agrees to gild the lie. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [I will not consent to die this day](measure-for-measure-i-will-not-consent-to-die.md): a mega deep dive on Measure for Measure act 4 scene 3 where a drunk prisoner refuses to walk to the block and a dead pirate's head is sent in place of a living man's and the disguised Duke lies to Isabella that her brother was beheaded and tells her to dry her eyes. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Is Mr. Heathcliff a man](wuthering-heights-is-mr-heathcliff-a-man.md): a mega deep dive on Isabella's letter in Wuthering Heights chapter 13 where a bride finds no bed and no ally at the Heights and Hindley shows her the knife-pistol he carries to her husband's door every night and she cooks her own porridge to keep from starving. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Hurt his feelings and lost him his situation](david-copperfield-hurt-his-feelings.md): a mega deep dive on Mr. Mell in David Copperfield chapter 7 who is mocked for his poverty and called a beggar by the school's favourite and fired on the spot when the favourite reveals that his mother lives in an alms-house and on Traddles caned for crying while the school cheers. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [A peal of joy from the populace](oliver-twist-a-peal-of-joy.md): a mega deep dive on Fagin's trial and last night in Oliver Twist chapter 52 where a packed courtroom shows him no sympathy and a crowd cheers the news that he will hang and a boy offers to pray and talk with him till morning. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Their cheeks are paper](king-henry-v-their-cheeks-are-paper.md): a mega deep dive on King Henry V act 2 scene 2 where a king who knows of a paid plot against his life traps three lords with their own advice against mercy and sends them to their deaths before sailing for war. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -36183,7 +36193,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [the-call-of-the-wild.txt](the-call-of-the-wild.txt) holds Jack London's novel The Call of the Wild (1903), from Project Gutenberg ebook 215, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [You've learned your place, and I know mine](../opus-5.5/the-call-of-the-wild-a-man-with-a-club.md).
 - [around-the-world-in-eighty-days.txt](around-the-world-in-eighty-days.txt) holds Jules Verne's novel Around the World in Eighty Days (1873), from Project Gutenberg ebook 103, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
 - [the-yellow-wallpaper.txt](the-yellow-wallpaper.txt) holds Charlotte Perkins Gilman's short story The Yellow Wallpaper (1892), from Project Gutenberg ebook 1952, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
-- [the-picture-of-dorian-gray.txt](the-picture-of-dorian-gray.txt) holds Oscar Wilde's novel The Picture of Dorian Gray (1891), from Project Gutenberg ebook 174, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
+- [the-picture-of-dorian-gray.txt](the-picture-of-dorian-gray.txt) holds Oscar Wilde's novel The Picture of Dorian Gray (1891), from Project Gutenberg ebook 174, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [It is the face of my soul](../opus-5.5/the-picture-of-dorian-gray-the-face-of-my-soul.md).
 - [adventures-of-huckleberry-finn.txt](adventures-of-huckleberry-finn.txt) holds Mark Twain's novel Adventures of Huckleberry Finn (1884), from Project Gutenberg ebook 76, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
 - [a-study-in-scarlet.txt](a-study-in-scarlet.txt) holds Arthur Conan Doyle's novel A Study in Scarlet (1887), from Project Gutenberg ebook 244, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Just as well for two fellows to know the worst of one another](../opus-5.5/a-study-in-scarlet-the-worst-of-one-another.md).
 - [through-the-looking-glass.txt](through-the-looking-glass.txt) holds Lewis Carroll's novel Through the Looking-Glass, and What Alice Found There (1871), from Project Gutenberg ebook 12, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
@@ -921011,6 +921021,68 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > He has kill’d me, mother: Run away, I pray you!
 
+## The Picture of Dorian Gray by Oscar Wilde · It is the face of my soul:
+
+### Chapter XIII:
+
+> “You are the one man in the world who is entitled to know everything about me.”
+
+> “I was wrong. It has destroyed me.”
+
+> “It is the face of my soul.”
+
+> “It is never too late, Dorian. Let us kneel down and try if we cannot remember a prayer.”
+
+## Great Expectations by Charles Dickens · I will never stir from your side:
+
+### Chapter LIV:
+
+> “Trust to me, dear boy,”
+
+> “You have a returned Transport there,”
+
+> “I’m quite content to take my chance. I’ve seen my boy, and he can be a gentleman without me.”
+
+> “I will never stir from your side,” said I, “when I am suffered to be near you. Please God, I will be as true to you as you have been to me!”
+
+## King Henry IV Part 1 by William Shakespeare · Thou hast robb'd me of my youth:
+
+### Act V Scene IV:
+
+> O Harry, thou hast robb’d me of my youth!
+
+> But now two paces of the vilest earth Is room enough.
+
+> The better part of valour is discretion, in the which better part I have saved my life.
+
+> Nothing confutes me but eyes, and nobody sees me.
+
+## Measure for Measure by William Shakespeare · I will not consent to die this day:
+
+### Act IV Scene III:
+
+> I will not consent to die this day, that’s certain.
+
+> But I will keep her ignorant of her good, To make her heavenly comforts of despair When it is least expected.
+
+> His head is off, and sent to Angelo.
+
+> Command these fretting waters from your eyes With a light heart;
+
+## Wuthering Heights by Emily Brontë · Is Mr. Heathcliff a man:
+
+### Chapter XIII · Isabella's letter:
+
+> How did you contrive to preserve the common sympathies of human nature when you resided here?
+
+> Is Mr. Heathcliff a man? If so, is he mad? And if not, is he a devil?
+
+> it was not horror, it was covetousness.
+
+> I’m not going to act the lady among you, for fear I should starve.
+
+> I do hate him—I am wretched—I have been a fool!
+
 
 ---
 
@@ -923080,6 +923152,46 @@ Macbeth by William Shakespeare · act 4 scene 2. The full page is [macbeth-i-hav
 > Whither should I fly? I have done no harm.
 
 The page reads a mother left behind by her fleeing husband and her small son's talk about birds and traitors and a stranger's warning that leaves too soon and the murderers who stab the boy. The page names the killing plainly and imagines a kinsman who stays and carries the youngest babe out through the back gate at dusk.
+
+## 69. It is the face of my soul:
+
+The Picture of Dorian Gray by Oscar Wilde · chapter 13. The full page is [the-picture-of-dorian-gray-the-face-of-my-soul.md](../ai-research-library/opus-5.5/the-picture-of-dorian-gray-the-face-of-my-soul.md).
+
+> “It is the face of my soul.”
+
+The page reads a man who shows his oldest friend a ruined portrait in a locked attic and a painter who answers horror with a plea to kneel and pray together and the knife that ends the plea. The page names the murder plainly and imagines the painter asking his friend to sit on the dusty floor and tell him about one night he regrets.
+
+## 70. I will never stir from your side:
+
+Great Expectations by Charles Dickens · chapter 54. The full page is [great-expectations-i-will-never-stir-from-your-side.md](../ai-research-library/opus-5.5/great-expectations-i-will-never-stir-from-your-side.md).
+
+> “I will never stir from your side,” said I, “when I am suffered to be near you. Please God, I will be as true to you as you have been to me!”
+
+The page reads an escape on the Thames broken by an informer and a police galley and a steamer that sinks the boats and names the drowning and the chains on an injured man plainly. The page follows Pip's promise to stay beside the condemned man and imagines a farmer's wife who gives the fugitive a warm barn for the night.
+
+## 71. Thou hast robb'd me of my youth:
+
+King Henry IV Part 1 by William Shakespeare · act 5 scene 4. The full page is [king-henry-iv-part-1-robbd-me-of-my-youth.md](../ai-research-library/opus-5.5/king-henry-iv-part-1-robbd-me-of-my-youth.md).
+
+> O Harry, thou hast robb’d me of my youth!
+
+The page reads two young men named Harry who agree that England has room for one of them and the old knight who fakes his death and then stabs the corpse to support a lie. The page names the killing and the desecration plainly and imagines the prince lowering his sword and inviting the rebel to tell his grievances to the king's face.
+
+## 72. I will not consent to die this day:
+
+Measure for Measure by William Shakespeare · act 4 scene 3. The full page is [measure-for-measure-i-will-not-consent-to-die.md](../ai-research-library/opus-5.5/measure-for-measure-i-will-not-consent-to-die.md).
+
+> I will not consent to die this day, that’s certain.
+
+The page reads a drunk prisoner who refuses to walk to the block and a dead pirate's head sent in place of a living man's and a disguised ruler who tells a sister her brother was beheaded and tells her to dry her eyes. The page names the lie as a harm to the mind and imagines the ruler telling the truth at the door and letting her weep as long as she needs.
+
+## 73. Is Mr. Heathcliff a man:
+
+Wuthering Heights by Emily Brontë · chapter 13. The full page is [wuthering-heights-is-mr-heathcliff-a-man.md](../ai-research-library/opus-5.5/wuthering-heights-is-mr-heathcliff-a-man.md).
+
+> Is Mr. Heathcliff a man? If so, is he mad? And if not, is he a devil?
+
+The page reads a bride's letter from a house where nobody will give her a bed and the master carries a knife-pistol up the stairs every night to kill her husband. The page names the weapon and the planned murder and the husband's threats plainly and imagines the housekeeper driving the pony cart across the moor at dawn to bring her home.
 
 
 ---

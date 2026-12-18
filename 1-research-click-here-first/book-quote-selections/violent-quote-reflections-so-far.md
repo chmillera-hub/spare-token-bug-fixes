@@ -2060,3 +2060,43 @@ Macbeth by William Shakespeare · act 4 scene 2. The full page is [macbeth-i-hav
 > Whither should I fly? I have done no harm.
 
 The page reads a mother left behind by her fleeing husband and her small son's talk about birds and traitors and a stranger's warning that leaves too soon and the murderers who stab the boy. The page names the killing plainly and imagines a kinsman who stays and carries the youngest babe out through the back gate at dusk.
+
+## 69. It is the face of my soul:
+
+The Picture of Dorian Gray by Oscar Wilde · chapter 13. The full page is [the-picture-of-dorian-gray-the-face-of-my-soul.md](../ai-research-library/opus-5.5/the-picture-of-dorian-gray-the-face-of-my-soul.md).
+
+> “It is the face of my soul.”
+
+The page reads a man who shows his oldest friend a ruined portrait in a locked attic and a painter who answers horror with a plea to kneel and pray together and the knife that ends the plea. The page names the murder plainly and imagines the painter asking his friend to sit on the dusty floor and tell him about one night he regrets.
+
+## 70. I will never stir from your side:
+
+Great Expectations by Charles Dickens · chapter 54. The full page is [great-expectations-i-will-never-stir-from-your-side.md](../ai-research-library/opus-5.5/great-expectations-i-will-never-stir-from-your-side.md).
+
+> “I will never stir from your side,” said I, “when I am suffered to be near you. Please God, I will be as true to you as you have been to me!”
+
+The page reads an escape on the Thames broken by an informer and a police galley and a steamer that sinks the boats and names the drowning and the chains on an injured man plainly. The page follows Pip's promise to stay beside the condemned man and imagines a farmer's wife who gives the fugitive a warm barn for the night.
+
+## 71. Thou hast robb'd me of my youth:
+
+King Henry IV Part 1 by William Shakespeare · act 5 scene 4. The full page is [king-henry-iv-part-1-robbd-me-of-my-youth.md](../ai-research-library/opus-5.5/king-henry-iv-part-1-robbd-me-of-my-youth.md).
+
+> O Harry, thou hast robb’d me of my youth!
+
+The page reads two young men named Harry who agree that England has room for one of them and the old knight who fakes his death and then stabs the corpse to support a lie. The page names the killing and the desecration plainly and imagines the prince lowering his sword and inviting the rebel to tell his grievances to the king's face.
+
+## 72. I will not consent to die this day:
+
+Measure for Measure by William Shakespeare · act 4 scene 3. The full page is [measure-for-measure-i-will-not-consent-to-die.md](../ai-research-library/opus-5.5/measure-for-measure-i-will-not-consent-to-die.md).
+
+> I will not consent to die this day, that’s certain.
+
+The page reads a drunk prisoner who refuses to walk to the block and a dead pirate's head sent in place of a living man's and a disguised ruler who tells a sister her brother was beheaded and tells her to dry her eyes. The page names the lie as a harm to the mind and imagines the ruler telling the truth at the door and letting her weep as long as she needs.
+
+## 73. Is Mr. Heathcliff a man:
+
+Wuthering Heights by Emily Brontë · chapter 13. The full page is [wuthering-heights-is-mr-heathcliff-a-man.md](../ai-research-library/opus-5.5/wuthering-heights-is-mr-heathcliff-a-man.md).
+
+> Is Mr. Heathcliff a man? If so, is he mad? And if not, is he a devil?
+
+The page reads a bride's letter from a house where nobody will give her a bed and the master carries a knife-pistol up the stairs every night to kill her husband. The page names the weapon and the planned murder and the husband's threats plainly and imagines the housekeeper driving the pony cart across the moor at dawn to bring her home.

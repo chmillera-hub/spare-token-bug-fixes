@@ -191,6 +191,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - great-expectations-ever-so-many-partings.md
 - great-expectations-faces-of-sheep.md
 - great-expectations-glad-you-enjoy-it.md
+- great-expectations-i-will-never-stir-from-your-side.md
 - great-expectations-into-a-better-shape.md
 - great-expectations-my-walworth-sentiments.md
 - great-expectations-poor-miserable-fellow-creatur.md
@@ -254,6 +255,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - king-henry-iv-part-1-banish-plump-jack.md
 - king-henry-iv-part-1-eleven-buckram-men.md
 - king-henry-iv-part-1-food-for-powder.md
+- king-henry-iv-part-1-robbd-me-of-my-youth.md
 - king-henry-iv-part-2-smoky-cribs.md
 - king-henry-v-for-pax-of-little-price.md
 - king-henry-v-the-king-is-but-a-man.md
@@ -321,6 +323,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - mary-barton-we-mun-do-summut-for-em.md
 - mary-barton-which-we-are-accustomed-to-call-valueless.md
 - measure-for-measure-a-little-brief-authority.md
+- measure-for-measure-i-will-not-consent-to-die.md
 - measure-for-measure-like-unscoured-armour-hung-by-the-wall.md
 - medical-debt-and-the-fear-of-getting-care.md
 - meeting-a-partner-online.md
@@ -448,6 +451,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-people-of-the-abyss-the-large-white-jug-and-corkscrew.md
 - the-people-of-the-abyss-the-rules-of-the-spike.md
 - the-people-of-the-abyss-you-may-eat-or-go-hungry-as-i-elect.md
+- the-picture-of-dorian-gray-the-face-of-my-soul.md
 - the-prince-and-the-pauper-call-the-pig-eightpence.md
 - the-prince-and-the-pauper-his-empty-grandeurs.md
 - the-prince-and-the-pauper-if-thou-art-truly-the-king.md
@@ -546,6 +550,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - wuthering-heights-he-stayed-to-hear-no-further.md
 - wuthering-heights-i-didnt-know-you-took-my-part.md
 - wuthering-heights-i-wont-hear-it.md
+- wuthering-heights-is-mr-heathcliff-a-man.md
 - wuthering-heights-pay-hindley-back.md
 - wuthering-heights-starving-and-houseless.md
 - wuthering-heights-the-same-wind-to-twist-it.md
@@ -596,8 +601,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (44 pages):
+### Added 17 December 2026 (49 pages):
 
+- [It is the face of my soul](the-picture-of-dorian-gray-the-face-of-my-soul.md): a mega deep dive on The Picture of Dorian Gray chapter 13 where Dorian shows his oldest friend the ruined portrait and the painter pleads with him to kneel and pray because it is never too late and Dorian stabs him to death at the table. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [I will never stir from your side](great-expectations-i-will-never-stir-from-your-side.md): a mega deep dive on Great Expectations chapter 54 where an informer and a police galley catch Pip's escape boat on the Thames and a steamer runs them down and the informer drowns and Magwitch is pulled from the water injured and chained while Pip promises never to leave him. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Thou hast robb'd me of my youth](king-henry-iv-part-1-robbd-me-of-my-youth.md): a mega deep dive on King Henry IV Part 1 act 5 scene 4 where Prince Hal kills Hotspur at Shrewsbury and covers the dead face with his favours while Falstaff fakes his own death and then stabs the corpse and claims the kill and the prince agrees to gild the lie. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [I will not consent to die this day](measure-for-measure-i-will-not-consent-to-die.md): a mega deep dive on Measure for Measure act 4 scene 3 where a drunk prisoner refuses to walk to the block and a dead pirate's head is sent in place of a living man's and the disguised Duke lies to Isabella that her brother was beheaded and tells her to dry her eyes. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Is Mr. Heathcliff a man](wuthering-heights-is-mr-heathcliff-a-man.md): a mega deep dive on Isabella's letter in Wuthering Heights chapter 13 where a bride finds no bed and no ally at the Heights and Hindley shows her the knife-pistol he carries to her husband's door every night and she cooks her own porridge to keep from starving. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Hurt his feelings and lost him his situation](david-copperfield-hurt-his-feelings.md): a mega deep dive on Mr. Mell in David Copperfield chapter 7 who is mocked for his poverty and called a beggar by the school's favourite and fired on the spot when the favourite reveals that his mother lives in an alms-house and on Traddles caned for crying while the school cheers. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [A peal of joy from the populace](oliver-twist-a-peal-of-joy.md): a mega deep dive on Fagin's trial and last night in Oliver Twist chapter 52 where a packed courtroom shows him no sympathy and a crowd cheers the news that he will hang and a boy offers to pray and talk with him till morning. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Their cheeks are paper](king-henry-v-their-cheeks-are-paper.md): a mega deep dive on King Henry V act 2 scene 2 where a king who knows of a paid plot against his life traps three lords with their own advice against mercy and sends them to their deaths before sailing for war. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -1921,6 +1931,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [It is the face of my soul](the-picture-of-dorian-gray-the-face-of-my-soul.md): a mega deep dive on The Picture of Dorian Gray chapter 13 where Dorian shows his oldest friend the ruined portrait and the painter pleads with him to kneel and pray because it is never too late and Dorian stabs him to death at the table. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [I will never stir from your side](great-expectations-i-will-never-stir-from-your-side.md): a mega deep dive on Great Expectations chapter 54 where an informer and a police galley catch Pip's escape boat on the Thames and a steamer runs them down and the informer drowns and Magwitch is pulled from the water injured and chained while Pip promises never to leave him. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Thou hast robb'd me of my youth](king-henry-iv-part-1-robbd-me-of-my-youth.md): a mega deep dive on King Henry IV Part 1 act 5 scene 4 where Prince Hal kills Hotspur at Shrewsbury and covers the dead face with his favours while Falstaff fakes his own death and then stabs the corpse and claims the kill and the prince agrees to gild the lie. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [I will not consent to die this day](measure-for-measure-i-will-not-consent-to-die.md): a mega deep dive on Measure for Measure act 4 scene 3 where a drunk prisoner refuses to walk to the block and a dead pirate's head is sent in place of a living man's and the disguised Duke lies to Isabella that her brother was beheaded and tells her to dry her eyes. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Is Mr. Heathcliff a man](wuthering-heights-is-mr-heathcliff-a-man.md): a mega deep dive on Isabella's letter in Wuthering Heights chapter 13 where a bride finds no bed and no ally at the Heights and Hindley shows her the knife-pistol he carries to her husband's door every night and she cooks her own porridge to keep from starving. Part of a ninth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Hurt his feelings and lost him his situation](david-copperfield-hurt-his-feelings.md): a mega deep dive on Mr. Mell in David Copperfield chapter 7 who is mocked for his poverty and called a beggar by the school's favourite and fired on the spot when the favourite reveals that his mother lives in an alms-house and on Traddles caned for crying while the school cheers. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [A peal of joy from the populace](oliver-twist-a-peal-of-joy.md): a mega deep dive on Fagin's trial and last night in Oliver Twist chapter 52 where a packed courtroom shows him no sympathy and a crowd cheers the news that he will hang and a boy offers to pray and talk with him till morning. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Their cheeks are paper](king-henry-v-their-cheeks-are-paper.md): a mega deep dive on King Henry V act 2 scene 2 where a king who knows of a paid plot against his life traps three lords with their own advice against mercy and sends them to their deaths before sailing for war. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -2475,6 +2490,20 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, ninth batch on violent and disturbing passages played as flourishing games: a painter stabbed after offering to pray and a convict chained after a drowning and a corpse stabbed to support a lie and a prisoner who refused his own beheading and a bride shown a weapon in a house with no bed:
+
+- **A confession delivered as an ambush leaves the listener reeling instead of ready to listen:** Dorian tears the curtain off the portrait instead of telling Basil his story which means a person who shows the worst truth as a shock gets a cry of horror where a slower telling might have earned a hearing.
+- **The person who offers to stay can become the target of the shame:** Dorian's hatred rises against Basil in the minute after Basil offers to kneel and pray beside him which means a friend's offer of deep connection can feel to a cornered person like the trap closing and the friend needs distance and calm as much as courage.
+- **Chaining a rescued person turns rescue into capture:** the officers pull Magwitch half drowned from the Thames and manacle him at once which means a hand that saves a body and a hand that chains the body can be the same hand in the same motion.
+- **A promise to stay is the one need no court can forfeit:** Magwitch's money goes to the Crown and his life goes to the sentence and Pip's promise never to leave his side stays with him to the end which means presence is the one gift that survives every seizure.
+- **Faking death can be a nonviolent survival move and a selfish one at the same time:** Falstaff lies down to escape Douglas and saves his life while his poor soldiers have already died in his service which means the same refusal to die for honour can be wisdom for one person and a betrayal of others.
+- **A harm without a witness is a harm all the same:** Falstaff stabs a corpse because nobody sees him which means the belief that an unseen act costs nothing is the belief that lets people desecrate the dead and lie about killings.
+- **Saying I do not consent names the truth every execution covers:** Barnardine tells the hangman he will not die today for any man's persuasion which means a condemned person's plain refusal exposes that the killing happens against the will of the one being killed.
+- **Withholding good news on purpose is a harm to the mind:** the Duke lets Isabella believe her brother was beheaded so that her joy will be greater later which means a person with power who stages another person's grief is spending that person's agony to buy a better moment for himself.
+- **Telling a grieving person to dry her eyes serves the plan more than the person:** the Duke tells Isabella to command her tears with a light heart while he guides her toward his public scene which means an instruction to stop crying often protects the speaker's goals and not the mourner.
+- **Cooking your own food is a nonviolent answer to a house that will not feed you:** Isabella takes the porridge pan from Joseph and feeds the whole table because nobody will serve her which means taking charge of one's own food can restore a little power in a place where every other power has been taken.
+- **Terror can make a frightened person hungry for a weapon:** Isabella feels covetousness and not horror when she touches Hindley's knife-pistol which means weeks of fear with no ally can turn a gentle person's mind toward violence and the answer is an ally and a door out before the weapon is ever in reach.
 
 ## Mega deep dives, eighth batch on violent and disturbing passages played as flourishing games: a poor teacher fired for his mother's poverty and an old man cheered toward the gallows and three lords trapped by their own advice and drunk plotters hunted by spirit hounds and a mother and son left alone with murderers:
 
@@ -24326,6 +24355,336 @@ Source: Charles Dickens, Great Expectations (1860-1861), chapters 1 and 3, Proje
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-i-will-never-stir-from-your-side.md
+
+# I will never stir from your side
+
+**Emotional energy:** Wet and gasping and breaking because a young man and his friends row a returned convict down the river toward a steamer that could carry him to safety and a police galley shoots out from the bank and the convict tears the cloak off the informer who betrayed him and a steamer drives down on all of them and the boats go under and the convict is pulled from the water with a crushed chest and a cut head and chained at the wrists and ankles while the informer drowns and that night the young man holds the chained man's hand in the bottom of a boat and promises never to leave his side.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what Pip and Magwitch and the informer Compeyson and the officers needed and how a betrayal and an arrest and a collision on the river turned an escape into a drowning and a death sentence and what moves could have kept every person in the two boats alive and free.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. The page names the arrest and the drowning and the planned execution plainly because each one aims at a human mind and body.
+
+1. [The passage](#the-passage)
+2. [Neither Herbert's eyes nor mine were quite dry](#neither-herberts-eyes-nor-mine-were-quite-dry)
+3. [Trust to me dear boy](#trust-to-me-dear-boy)
+4. [You have a returned Transport there](#you-have-a-returned-transport-there)
+5. [The face of the other convict of long ago](#the-face-of-the-other-convict-of-long-ago)
+6. [Felt the boat sink from under me](#felt-the-boat-sink-from-under-me)
+7. [Instantly manacled at the wrists and ankles](#instantly-manacled-at-the-wrists-and-ankles)
+8. [Fiercely locked in each other's arms](#fiercely-locked-in-each-others-arms)
+9. [Take charge of everything his prisoner had about him](#take-charge-of-everything-his-prisoner-had-about-him)
+10. [It had stockings on](#it-had-stockings-on)
+11. [My repugnance to him had all melted away](#my-repugnance-to-him-had-all-melted-away)
+12. [Unquestionably best that he should die](#unquestionably-best-that-he-should-die)
+13. [I've seen my boy](#ive-seen-my-boy)
+14. [I will never stir from your side](#i-will-never-stir-from-your-side)
+15. [A rehearsal on the river](#a-rehearsal-on-the-river)
+16. [The flourishing game on the Thames](#the-flourishing-game-on-the-thames)
+17. [An evil genius and a speaker in a hospital hallway](#an-evil-genius-and-a-speaker-in-a-hospital-hallway)
+18. [Through Compeyson's side](#through-compeysons-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [Two hands in the bottom of a boat](#two-hands-in-the-bottom-of-a-boat)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Great Expectations* · Chapter LIV · On the Thames below London**
+
+Pip grew up in the Kent marshes with his sister and her husband Joe the blacksmith and as a small boy he brought food and a file to an escaped convict hiding in a churchyard. Years later Pip learned that the secret benefactor paying for him to live as a gentleman in London is that same convict Abel Magwitch who was transported to Australia for life and who returned to England to see Pip although the punishment for returning is hanging. Pip first recoiled from Magwitch and then grew to care for him and now Pip and his friends Herbert and Startop are rowing Magwitch who goes by the name Provis down the Thames to board a steamer bound for Hamburg or Rotterdam. Compeyson is the convict who led Magwitch into crime long ago and testified against him and who has now informed the authorities that Magwitch is back. Pip's own arms were badly burned recently when he pulled Miss Havisham from a fire which is why he can use one arm alone.
+
+[Read lines 18634–18806 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/great-expectations.txt#L18634-L18806) · [Project Gutenberg 1400](https://www.gutenberg.org/ebooks/1400)
+
+> But, it was half-past one before we saw her smoke, and soon afterwards
+> we saw behind it the smoke of another steamer. As they were coming on
+> at full speed, we got the two bags ready, and took that opportunity of
+> saying good-bye to Herbert and Startop. We had all shaken hands
+> cordially, and neither Herbert’s eyes nor mine were quite dry, when I
+> saw a four-oared galley shoot out from under the bank but a little way
+> ahead of us, and row out into the same track.
+>
+> A stretch of shore had been as yet between us and the steamer’s smoke,
+> by reason of the bend and wind of the river; but now she was visible,
+> coming head on. I called to Herbert and Startop to keep before the
+> tide, that she might see us lying by for her, and I adjured Provis to
+> sit quite still, wrapped in his cloak. He answered cheerily, “Trust to
+> me, dear boy,” and sat like a statue. Meantime the galley, which was
+> very skilfully handled, had crossed us, let us come up with her, and
+> fallen alongside. Leaving just room enough for the play of the oars,
+> she kept alongside, drifting when we drifted, and pulling a stroke or
+> two when we pulled. Of the two sitters one held the rudder-lines, and
+> looked at us attentively,—as did all the rowers; the other sitter was
+> wrapped up, much as Provis was, and seemed to shrink, and whisper some
+> instruction to the steerer as he looked at us. Not a word was spoken in
+> either boat.
+>
+> Startop could make out, after a few minutes, which steamer was first,
+> and gave me the word “Hamburg,” in a low voice, as we sat face to face.
+> She was nearing us very fast, and the beating of her peddles grew
+> louder and louder. I felt as if her shadow were absolutely upon us,
+> when the galley hailed us. I answered.
+>
+> “You have a returned Transport there,” said the man who held the lines.
+> “That’s the man, wrapped in the cloak. His name is Abel Magwitch,
+> otherwise Provis. I apprehend that man, and call upon him to surrender,
+> and you to assist.”
+>
+> At the same moment, without giving any audible direction to his crew,
+> he ran the galley abroad of us. They had pulled one sudden stroke
+> ahead, had got their oars in, had run athwart us, and were holding on
+> to our gunwale, before we knew what they were doing. This caused great
+> confusion on board the steamer, and I heard them calling to us, and
+> heard the order given to stop the paddles, and heard them stop, but
+> felt her driving down upon us irresistibly. In the same moment, I saw
+> the steersman of the galley lay his hand on his prisoner’s shoulder,
+> and saw that both boats were swinging round with the force of the tide,
+> and saw that all hands on board the steamer were running forward quite
+> frantically. Still, in the same moment, I saw the prisoner start up,
+> lean across his captor, and pull the cloak from the neck of the
+> shrinking sitter in the galley. Still in the same moment, I saw that
+> the face disclosed, was the face of the other convict of long ago.
+> Still, in the same moment, I saw the face tilt backward with a white
+> terror on it that I shall never forget, and heard a great cry on board
+> the steamer, and a loud splash in the water, and felt the boat sink
+> from under me.
+>
+> It was but for an instant that I seemed to struggle with a thousand
+> mill-weirs and a thousand flashes of light; that instant past, I was
+> taken on board the galley. Herbert was there, and Startop was there;
+> but our boat was gone, and the two convicts were gone.
+>
+> What with the cries aboard the steamer, and the furious blowing off of
+> her steam, and her driving on, and our driving on, I could not at first
+> distinguish sky from water or shore from shore; but the crew of the
+> galley righted her with great speed, and, pulling certain swift strong
+> strokes ahead, lay upon their oars, every man looking silently and
+> eagerly at the water astern. Presently a dark object was seen in it,
+> bearing towards us on the tide. No man spoke, but the steersman held up
+> his hand, and all softly backed water, and kept the boat straight and
+> true before it. As it came nearer, I saw it to be Magwitch, swimming,
+> but not swimming freely. He was taken on board, and instantly manacled
+> at the wrists and ankles.
+>
+> The galley was kept steady, and the silent, eager look-out at the water
+> was resumed. But, the Rotterdam steamer now came up, and apparently not
+> understanding what had happened, came on at speed. By the time she had
+> been hailed and stopped, both steamers were drifting away from us, and
+> we were rising and falling in a troubled wake of water. The look-out
+> was kept, long after all was still again and the two steamers were
+> gone; but everybody knew that it was hopeless now.
+>
+> At length we gave it up, and pulled under the shore towards the tavern
+> we had lately left, where we were received with no little surprise.
+> Here I was able to get some comforts for Magwitch,—Provis no
+> longer,—who had received some very severe injury in the chest, and a
+> deep cut in the head.
+>
+> He told me that he believed himself to have gone under the keel of the
+> steamer, and to have been struck on the head in rising. The injury to
+> his chest (which rendered his breathing extremely painful) he thought
+> he had received against the side of the galley. He added that he did
+> not pretend to say what he might or might not have done to Compeyson,
+> but that, in the moment of his laying his hand on his cloak to identify
+> him, that villain had staggered up and staggered back, and they had
+> both gone overboard together, when the sudden wrenching of him
+> (Magwitch) out of our boat, and the endeavour of his captor to keep him
+> in it, had capsized us. He told me in a whisper that they had gone down
+> fiercely locked in each other’s arms, and that there had been a
+> struggle under water, and that he had disengaged himself, struck out,
+> and swum away.
+>
+> I never had any reason to doubt the exact truth of what he thus told
+> me. The officer who steered the galley gave the same account of their
+> going overboard.
+>
+> When I asked this officer’s permission to change the prisoner’s wet
+> clothes by purchasing any spare garments I could get at the
+> public-house, he gave it readily: merely observing that he must take
+> charge of everything his prisoner had about him. So the pocket-book
+> which had once been in my hands passed into the officer’s. He further
+> gave me leave to accompany the prisoner to London; but declined to
+> accord that grace to my two friends.
+>
+> The Jack at the Ship was instructed where the drowned man had gone
+> down, and undertook to search for the body in the places where it was
+> likeliest to come ashore. His interest in its recovery seemed to me to
+> be much heightened when he heard that it had stockings on. Probably, it
+> took about a dozen drowned men to fit him out completely; and that may
+> have been the reason why the different articles of his dress were in
+> various stages of decay.
+>
+> We remained at the public-house until the tide turned, and then
+> Magwitch was carried down to the galley and put on board. Herbert and
+> Startop were to get to London by land, as soon as they could. We had a
+> doleful parting, and when I took my place by Magwitch’s side, I felt
+> that that was my place henceforth while he lived.
+>
+> For now, my repugnance to him had all melted away; and in the hunted,
+> wounded, shackled creature who held my hand in his, I only saw a man
+> who had meant to be my benefactor, and who had felt affectionately,
+> gratefully, and generously, towards me with great constancy through a
+> series of years. I only saw in him a much better man than I had been to
+> Joe.
+>
+> His breathing became more difficult and painful as the night drew on,
+> and often he could not repress a groan. I tried to rest him on the arm
+> I could use, in any easy position; but it was dreadful to think that I
+> could not be sorry at heart for his being badly hurt, since it was
+> unquestionably best that he should die. That there were, still living,
+> people enough who were able and willing to identify him, I could not
+> doubt. That he would be leniently treated, I could not hope. He who had
+> been presented in the worst light at his trial, who had since broken
+> prison and had been tried again, who had returned from transportation
+> under a life sentence, and who had occasioned the death of the man who
+> was the cause of his arrest.
+>
+> As we returned towards the setting sun we had yesterday left behind us,
+> and as the stream of our hopes seemed all running back, I told him how
+> grieved I was to think that he had come home for my sake.
+>
+> “Dear boy,” he answered, “I’m quite content to take my chance. I’ve
+> seen my boy, and he can be a gentleman without me.”
+>
+> No. I had thought about that, while we had been there side by side. No.
+> Apart from any inclinations of my own, I understood Wemmick’s hint now.
+> I foresaw that, being convicted, his possessions would be forfeited to
+> the Crown.
+>
+> “Lookee here, dear boy,” said he “It’s best as a gentleman should not
+> be knowed to belong to me now. Only come to see me as if you come by
+> chance alonger Wemmick. Sit where I can see you when I am swore to, for
+> the last o’ many times, and I don’t ask no more.”
+>
+> “I will never stir from your side,” said I, “when I am suffered to be
+> near you. Please God, I will be as true to you as you have been to me!”
+>
+> I felt his hand tremble as it held mine, and he turned his face away as
+> he lay in the bottom of the boat, and I heard that old sound in his
+> throat,—softened now, like all the rest of him. It was a good thing
+> that he had touched this point, for it put into my mind what I might
+> not otherwise have thought of until too late,—that he need never know
+> how his hopes of enriching me had perished.
+
+### Neither Herbert's eyes nor mine were quite dry:
+
+The friends see the steamer's smoke at half past one and get the two bags ready and say goodbye to Herbert and Startop and Pip says that neither Herbert's eyes nor his own were quite dry. The farewell is a moment of deep connection between friends because three young men who risked the river for a hunted man shake hands knowing they may never sit together again. The tears are fully expressive because Pip lets the reader see that two grown friends wept openly at parting. In the same moment a four-oared galley shoots out from under the bank and rows into the same track which means the danger arrives in the middle of the goodbye. A reader can feel the cold of the long wait on the riverbank because the friends spent the night lying wrapped in their coats and moving about to keep warm before the smoke appeared.
+
+### Trust to me dear boy:
+
+Pip tells Magwitch to sit without moving wrapped in his cloak and Magwitch answers cheerily that Pip can trust to him and sits like a statue. The answer shows a man who has spent his life hunted and has learned to wait in silence while danger passes. Magwitch's cheerfulness at the edge of capture is the cheerfulness of a man who has already seen the person he crossed the world to see which means his deepest need has been met and the rest feels like a bonus. The galley falls alongside and drifts when they drift and pulls a stroke when they pull and the second sitter in the galley is wrapped up like Magwitch and shrinks and whispers to the steerer which means the informer sits a few feet away watching his old companion. Not a word is spoken in either boat which means two boats full of people sit side by side in a silence heavy with an arrest about to happen.
+
+### You have a returned Transport there:
+
+The steerer of the galley calls out that they have a returned Transport in the boat and names the man in the cloak as Abel Magwitch otherwise Provis and says that he apprehends him and calls on him to surrender and on the others to assist. The word Transport turns a man into a category because the law that sent Magwitch to Australia for life also made his return to England a crime punished by hanging. The library asks that enforcement be named plainly so the translation is that officers of the law have rowed out to seize a man so that he can be tried and hanged for the act of crossing the ocean to see the boy he raised from afar. The galley runs athwart them and the rowers seize the gunwale before anyone knows what is happening which means the arrest uses speed and surprise to take away every choice the fugitives had. The call to assist asks Pip and his friends to help capture the man they were trying to save which means the officers ask the friends to turn against their own loyalty.
+
+### The face of the other convict of long ago:
+
+Magwitch starts up and leans across his captor and pulls the cloak from the neck of the shrinking sitter in the galley and Pip sees that the face is the face of the other convict of long ago. The face tilts back with a white terror on it that Pip says he will never forget which means the informer's fear is the last clear thing Pip sees before the collision. Magwitch's move is a move to expose the man who betrayed him because a hunted man wants the face of the informer seen by everyone in the boats. The library names the move plainly because the grab at the cloak is a physical lunge at another man in a crowded boat on a fast tide and the lunge sets off the chain of events that sinks the boats. A reader can feel the paddles of the steamer beating louder and louder because the book stacks every action of the moment into a single breathless paragraph.
+
+### Felt the boat sink from under me:
+
+The steamer's crew shout and stop the paddles but the steamer drives down on them and the boats swing round in the tide and Pip hears a great cry and a loud splash and feels the boat sink from under him. Pip struggles for an instant with what feels like a thousand mill-weirs and a thousand flashes of light and then finds himself pulled aboard the galley with Herbert and Startop and sees that their boat is gone and the two convicts are gone. The collision shows how quickly violence on the water spreads beyond the people who started it because a lunge between two men capsizes a boat full of friends under a steamer's bow. The steamer's crew tried to stop which means the harm here grows from many hands moving at once in fear and haste. The library names the danger plainly because three friends who rowed to save a life nearly drowned in a river churned by paddles and panic.
+
+### Instantly manacled at the wrists and ankles:
+
+The galley crew watches the water in silence until a dark object appears on the tide and the object is Magwitch swimming but not swimming freely and he is taken on board and instantly manacled at the wrists and ankles. The manacles go on a man who is half drowned and badly hurt which means the officers' first act toward a rescued man is to chain his body. The library names the chains plainly because iron closed around the wrists and ankles of an injured man in a boat on a cold river so that he could be delivered to a court and to the gallows. The silent eager look-out continues long after the steamers are gone and everybody knows the search for the second convict is hopeless which means the officers search the water for the informer they relied on and find nothing. The scene shows the officers holding two needs at once because they pulled a drowning man from the water and chained him in the same motion.
+
+### Fiercely locked in each other's arms:
+
+Magwitch tells Pip in a whisper that when he laid his hand on Compeyson's cloak to identify him Compeyson staggered up and back and the two went overboard together and went down fiercely locked in each other's arms and struggled under water until Magwitch freed himself and swam away. Magwitch says he does not pretend to say what he might or might not have done to Compeyson which means the injured man refuses to claim innocence or guilt for the drowning. The struggle under water is a struggle between two men who have hated each other for decades and the river ends the struggle by taking one of them. The library holds Compeyson's death as a real loss of a human life because a man drowned in the dark water of the Thames whatever harm he had done. Magwitch's chest injury and the cut on his head show that the struggle and the keel of the steamer broke his body too which means the man who survived the water carries the river's violence in every painful breath.
+
+### Take charge of everything his prisoner had about him:
+
+Pip asks the officer for permission to buy dry clothes for Magwitch at the public-house and the officer grants the request readily but says that he must take charge of everything the prisoner has about him and so the pocket-book that once passed through Pip's hands passes into the officer's. The officer also gives Pip leave to go with the prisoner to London but refuses the same grace to Pip's two friends which means the officer decides who may stay near the injured man. The pocket-book holds the money Magwitch brought for his escape which means the arrest strips the hunted man of his last means to buy food or shelter. The officer's readiness to allow dry clothes shows a person in authority granting a small mercy within a larger harm which means a wet injured man gets dry clothes on his way to a death sentence. The library names the larger harm plainly because the dry clothes are a kindness and the chains and the waiting trial are the reason he needs the kindness.
+
+### It had stockings on:
+
+The Jack at the Ship is told where the drowned man went down and agrees to search for the body and Pip notices that the man's interest in the recovery grows when he hears that the body had stockings on. Pip adds that it probably took about a dozen drowned men to fit the Jack out completely which means the man earns his clothes by stripping the drowned. The grim joke shows how poverty along the river turns the dead into a source of stockings and coats because a man with no other way to clothe himself searches the water for the bodies of strangers. The library names the hunger beneath the joke because a person who dresses in the clothes of the drowned is a person whose need for clothing goes unmet by the living. A reader can picture the Jack's patched clothes in various stages of decay because the book makes his coat and stockings a record of every body he has pulled from the tide.
+
+### My repugnance to him had all melted away:
+
+Pip takes his place by Magwitch's side in the galley and feels that his place is there henceforth while Magwitch lives and says that his repugnance to Magwitch has all melted away. Pip sees in the hunted and wounded and shackled man who holds his hand a man who meant to be his benefactor and who felt affectionately and gratefully and generously toward him with great constancy through many years. Pip adds that he sees in Magwitch a much better man than Pip had been to Joe which means the young man's turn toward the convict also opens his eyes to his own neglect of the blacksmith who raised him. The melting is the deepest change in the passage because a young man who once recoiled from the convict's hands now holds one of those hands through the night. The library honours the change because a person who lets disgust give way to love in the presence of the one he once despised has made the steepest climb a heart can make.
+
+### Unquestionably best that he should die:
+
+Magwitch's breathing grows more painful as night falls and he cannot hold back his groans and Pip tries to rest him on the arm Pip can use and says it was dreadful to think that he could not be sorry at heart for Magwitch's injuries since it was unquestionably best that he should die. The thought is the darkest thought in the passage because a young man who loves the injured convict hopes the injuries will kill him before the gallows can. The library never validates harm to anyone and names the thought plainly because Pip's hope for a quick death grows directly from the certainty that the court will hang Magwitch. Pip lists the reasons he expects no mercy because Magwitch was presented in the worst light at his first trial and broke prison and was tried again and returned from transportation under a life sentence and caused the death of the informer. The list shows how a court's record of a person's worst moments can stack up until even the person who loves him sees no road to survival except an earlier death.
+
+### I've seen my boy:
+
+Pip tells Magwitch how grieved he is that Magwitch returned home for his sake and Magwitch answers that he is quite content to take his chance because he has seen his boy and his boy can be a gentleman without him. The answer shows a man whose need for deep connection has been met so fully that he accepts the cost of his life for the meeting. Pip understands that Magwitch's possessions will be forfeited to the Crown and that Pip will receive nothing which means the money that paid for Pip's food and lodging in London is about to vanish. Magwitch asks Pip to visit as if by chance with Wemmick and to sit where Magwitch can see him when he is sworn to for the last of many times which means the condemned man asks for one face in the courtroom that looks at him with love. The request is small and enormous at once because a man facing death asks for nothing but a friend's eyes during his trial.
+
+### I will never stir from your side:
+
+Pip answers that he will never stir from Magwitch's side when he is allowed to be near him and prays to be as true to Magwitch as Magwitch has been to him and feels Magwitch's hand tremble and hears the old sound in his throat softened now. The promise is the clearest offer of deep connection in the whole novel because a young man pledges to stay beside a condemned man through every hour the officers allow. Pip decides never to tell Magwitch that the money he meant for Pip will be lost which means Pip chooses to protect the dying man's joy instead of burdening him with a loss he cannot change. Here is a possibility since the book does not explain the old sound: the sound in Magwitch's throat may be the sound of a man holding back tears for the first time in the story. The library honours the promise because a person who stays beside someone the world has chained and condemned gives that person the one need no court can forfeit.
+
+### A rehearsal on the river:
+
+*An invented rehearsal of the moment the galley falls alongside*
+
+In this invented version Pip sees the galley shadowing them and tells Herbert and Startop to row for the near bank instead of the steamer. The friends beach the boat in the reeds below a small farmhouse and Pip asks the farmer's wife whether a sick old man can rest in her barn for one night and offers her every coin in his pocket. The farmer's wife looks at Magwitch's grey face and says the barn is warm and brings bread and hot milk and asks no questions. The galley searches the river until dark and rows back to London and in the morning Pip and Magwitch walk inland to a coaching inn and take the coach to a fishing town on the coast where a captain is willing to carry two passengers to Holland. Magwitch sits in the bow of the fishing boat with his hand on Pip's shoulder and watches England disappear behind the waves.
+
+### The flourishing game on the Thames:
+
+A young man tries to carry the convict who raised him from afar out of the country before the officers can seize him which means the scene can be played as a flourishing game where the goal is that Magwitch lives and reaches safe shelter abroad with Pip beside him and that Pip keeps food and a roof and that Compeyson lives and that the friends in the boat cross the river unharmed and where the opponents are an informer who uses betrayal and officers who use chains and a court that uses the gallows and a law that forfeits a condemned man's property and the river and the steamer that turn a struggle into a drowning.
+
+**The opening score:** Food and shelter score low for Magwitch because he is a hunted man in a small boat on a cold river with two bags. Safety scores near nothing because the punishment for his return is hanging. Deep conversation scores high because Pip and Herbert and Startop have risked their freedom to carry him and Pip has learned to love him.
+
+**The book's first turn:** Compeyson's tool is betrayal because he informs the officers and rides in the galley to point out his old companion. The officers' tool is a fast galley and a public demand for surrender. Magwitch's answer is to expose the informer by pulling the cloak from his face.
+
+**The book's second turn:** The steamer's crew stop the paddles too late and the boats capsize and the two convicts go under together. Magwitch's answer is to free himself and swim. The officers' counter is to pull him from the water and chain him at once.
+
+**The book's third turn:** The officers take the pocket-book and refuse to let Pip's friends travel with the prisoner. Pip's answer is to buy dry clothes and sit beside Magwitch and hold his hand. Magwitch's answer is contentment because he has seen his boy.
+
+**An invented turn:** In this invented turn Pip hails the steamer the moment the galley appears and begs the captain to take all four of them aboard at once. The officers' invented counter is to row across the steamer's bow and threaten the captain with charges for harbouring a fugitive which means the opponent adapts by turning the threat on the people who might help.
+
+**The officers' invented counter and the answer:** The invented answer is distance first because Startop steers the small boat into the shallows where the galley cannot follow at speed and the friends carry Magwitch up the bank to a farmhouse. The farmer's wife gives Magwitch a dry bed and listens to his story of the churchyard and the file and the boy who fed him.
+
+**A third invented turn:** In this invented turn Compeyson leads the officers to the farmhouse the next day which means the informer keeps betraying. The invented answer is that Pip walks out alone to meet Compeyson on the path and asks him what Compeyson wants for himself because a man who spends his life selling other people may be hungry for something no reward can give.
+
+**The closing score:** In the book Magwitch is tried and sentenced to death along with many other prisoners and Pip visits him every day in the prison infirmary and holds his hand. Magwitch dies of his injuries before the hanging can take place and in his last moments Pip tells him that the daughter he thought lost is alive and a lady and that Pip loves her. Pip falls ill and into debt and Joe nurses him and pays his debts which means the blacksmith Pip neglected becomes the person who keeps Pip fed and housed. The open needs in the closing score belong to every prisoner sentenced alongside Magwitch because the court killed or caged them with no friend like Pip at their side.
+
+### An evil genius and a speaker in a hospital hallway:
+
+*An invented conversation in a present-day hospital hallway where a man arrested on an old warrant lies chained to a bed after a crash during the arrest*
+
+**The evil genius:** "He knew the risk when he came back. Rules are rules."
+
+**The speaker:** "Rules are rules means officers chained the ankles of a man with broken ribs to a hospital bed. Knew the risk means he crossed an ocean to see the person he raised from afar and he got caught."
+
+**The evil genius:** "Somebody called it in. That person did the right thing."
+
+**The speaker:** "Somebody sold him out and nearly drowned doing it. I am sitting with him tonight for as long as the guard allows and I am bringing him dry clothes from home. If I have money to spare after my own rent I will pay for an hour with a lawyer tomorrow so he knows what his choices are."
+
+**The evil genius:** "Nobody visits people like him."
+
+**The speaker:** "Then I will be the face in the courtroom he can look at when they read the charges. I will sit where he can see me every single day."
+
+### Through Compeyson's side:
+
+Here is a possibility drawn from what the book shows of Compeyson: Compeyson may have learned young that a gentleman's manners could win him trust and money and may have spent his life selling that trust because he never found anyone who valued him without a price. A guess about his informing is that a man who once let Magwitch take the heavier sentence may have feared Magwitch's return more than anything and may have believed that the gallows was the one safe place for his old partner. His white terror when the cloak was pulled from his face suggests a man who wanted to point out his enemy from hiding and never to meet his enemy's eyes. None of these possibilities makes the betrayal anything other than a plan to send a man to the gallows and every possibility shows a man who drowned in the cold river without a single friend in either boat to reach for him.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees the steamer's smoke might predict that the friends will reach it before the galley does. A reader who sees Magwitch pull the cloak from the informer's face might predict that the officers will arrest Compeyson instead.
+
+**An alternative route:** In a gentler invented branch the galley arrives ten minutes late and the friends hand Magwitch up the side of the Hamburg steamer and wave from the small boat as the paddles turn. Pip joins Magwitch in Hamburg a month later and the two live in rented rooms near the harbour where Pip reads to Magwitch in the evenings.
+
+**What really happens:** Compeyson drowns and Magwitch is chained and tried and sentenced to death and dies of his injuries in the prison infirmary with Pip holding his hand. Magwitch's money is forfeited to the Crown and Pip falls ill and into debt until Joe nurses him back to health and pays what Pip owes.
+
+**Comparing the energies:** The gentle branch is quick and hopeful because ten minutes on a river decide the whole fate of a man. The real route is slow and tender because the chains and the court take Magwitch's life while Pip's promise keeps him company until the end.
+
+### Two hands in the bottom of a boat:
+
+The galley rows upriver toward London against the setting sun with its rowers silent and its prisoner lying chained in the bottom. I picture Pip's bandaged hand and Magwitch's trembling hand clasped together on the wet boards while the river runs back toward the city behind them.
+
+Source: Great Expectations by Charles Dickens (1861) chapter 54 from Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400 with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-into-a-better-shape.md
 
 # Into a better shape
@@ -32219,6 +32578,329 @@ In Part 1, Falstaff admits the same scheme even more plainly. He's taken money f
 Falstaff's cynicism is shocking because he says the quiet part out loud: the poor are chosen to fill the graves because they can't pay to avoid them. Survivors end up begging at the town's end. The library's call-out applies directly: the people who send others into danger owe them full pay, full care for every wound, and an end to any arrangement that lets the comfortable buy their way out at a poorer person's expense.
 
 Source: King Henry IV, Part 1, by William Shakespeare (around 1597), Act 4, Scene 2, and Act 5, Scene 3, quoted from the [plain-text copy in the source texts folder](../source-texts/king-henry-iv-part-1.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-robbd-me-of-my-youth.md
+
+# Thou hast robb'd me of my youth
+
+**Emotional energy:** Smoky and bleeding and sour because two young men named Harry meet on a battlefield and agree that England has room for one of them and fight until the prince kills the rebel and the rebel dies mid-sentence saying he is food for worms and the prince covers the dead face with his own favours and then mourns an old drinking friend lying nearby who is not dead at all but faking and the old knight rises and stabs the corpse in the thigh and hoists it on his back and claims the kill while the prince agrees to gild the lie.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what Hotspur and Prince Hal and Falstaff and the soldiers on the field at Shrewsbury needed and how a hunger for glory and a single throne turned two young men into killers of each other and what moves could have sent every man on that field home to food and shelter and deep conversation.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. The page names the killing and the stabbing of the corpse plainly because each one is violence against a human being living or dead.
+
+1. [The passage](#the-passage)
+2. [Thou speak'st as if I would deny my name](#thou-speakst-as-if-i-would-deny-my-name)
+3. [Two stars keep not their motion in one sphere](#two-stars-keep-not-their-motion-in-one-sphere)
+4. [Falls down as if he were dead](#falls-down-as-if-he-were-dead)
+5. [Thou hast robb'd me of my youth](#thou-hast-robbd-me-of-my-youth)
+6. [Two paces of the vilest earth](#two-paces-of-the-vilest-earth)
+7. [Let my favours hide thy mangled face](#let-my-favours-hide-thy-mangled-face)
+8. [I could have better spared a better man](#i-could-have-better-spared-a-better-man)
+9. [The better part of valour is discretion](#the-better-part-of-valour-is-discretion)
+10. [With a new wound in your thigh](#with-a-new-wound-in-your-thigh)
+11. [How this world is given to lying](#how-this-world-is-given-to-lying)
+12. [To see what friends are living who are dead](#to-see-what-friends-are-living-who-are-dead)
+13. [I'll purge and leave sack](#ill-purge-and-leave-sack)
+14. [A rehearsal on the field](#a-rehearsal-on-the-field)
+15. [The flourishing game at Shrewsbury](#the-flourishing-game-at-shrewsbury)
+16. [An evil genius and a speaker at a recruiting table](#an-evil-genius-and-a-speaker-at-a-recruiting-table)
+17. [Through Hotspur's side](#through-hotspurs-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [Favours on a dead face](#favours-on-a-dead-face)
+
+---
+
+## The passage:
+
+**William Shakespeare · *King Henry IV Part 1* · Act V Scene IV · Another part of the field near Shrewsbury**
+
+King Henry the Fourth took the crown from King Richard the Second with the help of the Percy family and now the young lord Henry Percy whom everyone calls Hotspur has rebelled against the king with his uncle Worcester and the Scottish lord Douglas. The king's son Prince Hal spent his youth drinking in London taverns with Sir John Falstaff who is an old knight full of jokes and appetites and the king has long feared that Hal would never rise to his duties. Falstaff was given a company of foot soldiers for the war and took bribes to release the men who could pay and filled his ranks with the poorest men he could find and most of them have already died in the battle. At the battle of Shrewsbury Hal has just saved his father from Douglas and now Hotspur finds Hal alone on the field.
+
+[Read lines 4572–4738 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-iv-part-1.txt#L4572-L4738) · [Project Gutenberg 1516](https://www.gutenberg.org/ebooks/1516)
+
+> Enter Hotspur.
+>
+> HOTSPUR.
+> If I mistake not, thou art Harry Monmouth.
+>
+> PRINCE.
+> Thou speak’st as if I would deny my name.
+>
+> HOTSPUR.
+> My name is Harry Percy.
+>
+> PRINCE.
+> Why then I see
+> A very valiant rebel of the name.
+> I am the Prince of Wales; and think not, Percy,
+> To share with me in glory any more.
+> Two stars keep not their motion in one sphere,
+> Nor can one England brook a double reign,
+> Of Harry Percy and the Prince of Wales.
+>
+> HOTSPUR.
+> Nor shall it, Harry, for the hour is come
+> To end the one of us, and would to God
+> Thy name in arms were now as great as mine!
+>
+> PRINCE.
+> I’ll make it greater ere I part from thee,
+> And all the budding honours on thy crest
+> I’ll crop to make a garland for my head.
+>
+> HOTSPUR.
+> I can no longer brook thy vanities.
+>
+> [_They fight._]
+>
+> Enter Falstaff.
+>
+> FALSTAFF.
+> Well said, Hal! To it, Hal! Nay, you shall find no boy’s play here, I
+> can tell you.
+>
+> Enter Douglas. He fights with Falstaff, who falls down as if he were
+> dead, and exit Douglas. The Prince kills Hotspur.
+>
+> HOTSPUR.
+> O Harry, thou hast robb’d me of my youth!
+> I better brook the loss of brittle life
+> Than those proud titles thou hast won of me;
+> They wound my thoughts worse than thy sword my flesh.
+> But thoughts, the slaves of life, and life, time’s fool,
+> And time, that takes survey of all the world,
+> Must have a stop. O, I could prophesy,
+> But that the earthy and cold hand of death
+> Lies on my tongue. No, Percy, thou art dust,
+> And food for—
+>
+> [_Dies._]
+>
+> PRINCE.
+> For worms, brave Percy. Fare thee well, great heart!
+> Ill-weaved ambition, how much art thou shrunk!
+> When that this body did contain a spirit,
+> A kingdom for it was too small a bound;
+> But now two paces of the vilest earth
+> Is room enough. This earth that bears thee dead
+> Bears not alive so stout a gentleman.
+> If thou wert sensible of courtesy,
+> I should not make so dear a show of zeal.
+> But let my favours hide thy mangled face;
+> And even in thy behalf I’ll thank myself
+> For doing these fair rites of tenderness.
+> Adieu, and take thy praise with thee to heaven!
+> Thy ignominy sleep with thee in the grave,
+> But not remember’d in thy epitaph!
+>
+> [_Sees Falstaff on the ground._]
+>
+> What, old acquaintance, could not all this flesh
+> Keep in a little life? Poor Jack, farewell!
+> I could have better spared a better man.
+> O, I should have a heavy miss of thee
+> If I were much in love with vanity.
+> Death hath not struck so fat a deer today,
+> Though many dearer, in this bloody fray.
+> Embowell’d will I see thee by and by,
+> Till then in blood by noble Percy lie.
+>
+> [_Exit._]
+>
+> Falstaff rises up.
+>
+> FALSTAFF.
+> Embowell’d! If thou embowel me today, I’ll give you leave to powder me
+> and eat me too tomorrow. ’Sblood, ’twas time to counterfeit, or that
+> hot termagant Scot had paid me scot and lot too. Counterfeit? I lie, I
+> am no counterfeit. To die, is to be a counterfeit, for he is but the
+> counterfeit of a man who hath not the life of a man: but to counterfeit
+> dying, when a man thereby liveth, is to be no counterfeit, but the true
+> and perfect image of life indeed. The better part of valour is
+> discretion, in the which better part I have saved my life. Zounds, I am
+> afraid of this gunpowder Percy, though he be dead. How if he should
+> counterfeit too, and rise? By my faith, I am afraid he would prove the
+> better counterfeit. Therefore I’ll make him sure, yea, and I’ll swear I
+> killed him. Why may not he rise as well as I? Nothing confutes me but
+> eyes, and nobody sees me. Therefore, sirrah, with a new wound in your
+> thigh, come you along with me.
+>
+> [_Takes Hotspur on his back._]
+>
+> Enter Prince Henry and Lancaster.
+>
+> PRINCE.
+> Come, brother John, full bravely hast thou flesh’d
+> Thy maiden sword.
+>
+> LANCASTER.
+> But soft, whom have we here?
+> Did you not tell me this fat man was dead?
+>
+> PRINCE.
+> I did; I saw him dead,
+> Breathless and bleeding on the ground.—Art thou alive?
+> Or is it fantasy that plays upon our eyesight?
+> I prithee, speak, we will not trust our eyes
+> Without our ears. Thou art not what thou seem’st.
+>
+> FALSTAFF.
+> No, that’s certain, I am not a double man. But if I be not Jack
+> Falstaff, then am I a Jack. There is Percy! [_Throwing the body down._]
+> If your father will do me any honour, so; if not, let him kill the next
+> Percy himself. I look to be either earl or duke, I can assure you.
+>
+> PRINCE.
+> Why, Percy I kill’d myself, and saw thee dead.
+>
+> FALSTAFF.
+> Didst thou? Lord, Lord, how this world is given to lying! I grant you I
+> was down and out of breath, and so was he, but we rose both at an
+> instant, and fought a long hour by Shrewsbury clock. If I may be
+> believed, so; if not, let them that should reward valour bear the sin
+> upon their own heads. I’ll take it upon my death, I gave him this wound
+> in the thigh. If the man were alive, and would deny it, zounds, I would
+> make him eat a piece of my sword.
+>
+> LANCASTER.
+> This is the strangest tale that ever I heard.
+>
+> PRINCE.
+> This is the strangest fellow, brother John.—
+> Come, bring your luggage nobly on your back.
+> For my part, if a lie may do thee grace,
+> I’ll gild it with the happiest terms I have.
+>
+> [_A retreat is sounded._]
+>
+> The trumpet sounds retreat; the day is ours.
+> Come, brother, let us to the highest of the field,
+> To see what friends are living, who are dead.
+>
+> [_Exeunt Prince Henry and Lancaster._]
+>
+> FALSTAFF.
+> I’ll follow, as they say, for reward. He that rewards me, God reward
+> him! If I do grow great, I’ll grow less, for I’ll purge, and leave
+> sack, and live cleanly as a nobleman should do.
+>
+> [_Exit, bearing off the body._]
+
+### Thou speak'st as if I would deny my name:
+
+Hotspur says that if he does not mistake the man in front of him is Harry Monmouth and Hal answers that Hotspur speaks as if Hal would deny his own name. Hotspur answers that his name is Harry Percy which means two young men who share the same first name meet face to face on a field full of the dead. The exchange of names is the last ordinary conversation the two men will have because the next lines turn the names into a contest. Hal calls Hotspur a very valiant rebel of the name which means the prince offers the rebel a measure of respect even as he prepares to fight him. A reader can feel the two men circling each other in the smoke because the short lines snap back and forth like the first touches of two blades.
+
+### Two stars keep not their motion in one sphere:
+
+Hal tells Hotspur not to think to share glory with him any more because two stars keep not their motion in one sphere and one England cannot brook a double reign of Harry Percy and the Prince of Wales. Hotspur answers that the hour has struck to end one of them and wishes that Hal's name in arms were as great as his own and Hal promises to crop the honours on Hotspur's crest to make a garland for his own head. The image of two stars in one sphere treats glory as a thing so scarce that one young man must die for the other to shine which means the two men accept a rule that turns fame into a reason to kill. The library names the rule plainly because a belief that a country has room for one famous man sends two living people at each other with swords. Hotspur says he can no longer brook Hal's vanities and the two fight which means the conversation ends the moment the boast runs out of words.
+
+### Falls down as if he were dead:
+
+Falstaff enters cheering Hal on and saying that Hal will find no boy's play here and then Douglas enters and fights Falstaff and Falstaff falls down as if he were dead and Douglas leaves. The fall is a trick because Falstaff fakes his own death to escape a man who would have killed him. The library notes the trick as a nonviolent survival move because an old man who cannot win a sword fight chooses to lie on the ground and let the killer walk away instead of dying for a word like honour. The same trick also shows Falstaff's habit of saving himself first because the old knight lies safe on the grass while Hal fights for his life a few paces away. A reader can picture the heavy old body dropping onto the trampled grass because the stage direction lets Falstaff hit the ground in the middle of the clash of swords.
+
+### Thou hast robb'd me of my youth:
+
+Hal kills Hotspur and Hotspur cries out that Hal has robbed him of his youth and says that he can bear the loss of brittle life better than the loss of the proud titles Hal has won from him and that those losses wound his thoughts worse than the sword wounds his flesh. The page names the killing plainly because a prince drove a sword into a young man who will never grow old. Hotspur's dying words show what the battle was about for him because a man bleeding to death grieves his titles more than his life. Hotspur begins to prophesy and says that the earthy cold hand of death lies on his tongue and says that he is dust and food for and dies before he can finish the sentence. The library holds the broken sentence as one of the most painful lines in the play because a young man's voice stops in the middle of a word and his last thought is about being eaten.
+
+### Two paces of the vilest earth:
+
+Hal finishes Hotspur's sentence with the word worms and calls him great heart and says that when this body held a spirit a whole kingdom was too small a bound for it and now two paces of the vilest earth is room enough. The speech measures a man's life by the shelter he needs because a young man whose ambition could not fit inside a kingdom now fits inside a grave two steps long. Hal adds that the earth that bears Hotspur dead bears not alive so stout a gentleman which means the man who killed him praises him in the same breath. The image of two paces of earth is a sharp lesson about scarcity because the hunger for a crown that drove the rebellion ends with a body that needs almost no room at all. The library reads the speech as grief and praise at once because Hal admires the man he has just killed and has no way to undo the killing.
+
+### Let my favours hide thy mangled face:
+
+Hal takes his own favours which are the ribbons or scarves he wears and lays them over Hotspur's mangled face and says that he thanks himself for doing these fair rites of tenderness and bids Hotspur take his praise to heaven and let his shame sleep with him in the grave. The gesture is the tenderest act on the battlefield because the man who wounded the face covers the face so that nobody will stare at the damage. Hal says that if Hotspur could feel courtesy Hal would not make so dear a show of zeal which means the prince knows the tenderness arrives too late for the man to receive it. The library honours the gesture and names its limit because a covering laid on a mangled face shows respect for a person whose life has already been taken by the same hand. A reader can picture the bright cloth settling over the torn skin because Hal's words slow down after the fight and linger over the body.
+
+### I could have better spared a better man:
+
+Hal sees Falstaff on the ground and asks whether all that flesh could not keep in a little life and says poor Jack farewell and that he could have better spared a better man and that he would miss Falstaff heavily if he were much in love with vanity. Hal jokes that death has not struck so fat a deer today though many dearer have fallen and promises to see Falstaff disembowelled for embalming soon and to leave him lying in blood beside noble Percy until then. The farewell mixes love and mockery because the prince grieves his old friend with jokes about his size and his worth in the same breath. The library notes the jokes because a friend who mourns someone by mocking his body keeps the grief at arm's length. The farewell shows a young man who has just killed one Harry and now believes he has lost the old companion of his youth which means the battle has stripped Hal of both his rival and his friend in a few minutes.
+
+### The better part of valour is discretion:
+
+Falstaff rises the moment Hal leaves and says that if Hal disembowels him today Hal can salt him and eat him tomorrow and says that it was time to counterfeit or the Scot would have killed him. Falstaff argues that to die is to be a counterfeit of a man because a dead man lacks the life of a man while to counterfeit dying and live is to be the true and perfect image of life which means the old knight turns his trick into a philosophy of survival. Falstaff says that the better part of valour is discretion and that by discretion he has saved his life which means he declares that staying alive matters more than looking brave. The library takes the argument seriously because a person who refuses to die for a word like honour has made a choice that every soldier on the field might have been glad to make. The same argument also hides the soldiers Falstaff led to their deaths because the old knight saved his own life with discretion after spending other men's lives for money.
+
+### With a new wound in your thigh:
+
+Falstaff says that he is afraid of the dead Percy and wonders what if Percy should counterfeit too and rise and so he will make Percy sure and swear that he killed him and says that nothing can contradict him but eyes and nobody sees him. Falstaff stabs Hotspur's corpse in the thigh and takes the body on his back which means an old man drives a blade into a dead man's leg so that the wound will support his lie. The page names the stabbing plainly because a living man cut the body of a young man who lay dead under the covering of an enemy's favours. The words nobody sees me show the logic of the act because Falstaff believes a harm without a witness is a harm without a cost. The library names the desecration because a body deserves care after death and Falstaff uses the body as a prop to win a reward.
+
+### How this world is given to lying:
+
+Hal and his brother John return and find Falstaff alive with Hotspur on his back and Falstaff throws the body down and says that if the king will honour him so be it and if not the king can kill the next Percy himself and that he expects to be made an earl or a duke. Hal says that he killed Percy himself and saw Falstaff dead and Falstaff answers how this world is given to lying and claims that he and Percy both rose at an instant and fought a long hour by Shrewsbury clock. Falstaff swears that he gave Percy the wound in the thigh which means the old knight uses the true wound he made on a corpse as proof of a false fight. Hal tells his brother that this is the strangest fellow and tells Falstaff that if a lie may do him grace Hal will gild the lie with the happiest terms he has which means the prince agrees to let his friend take credit for the killing. The library names the agreement plainly because a prince chooses to let a lie about a killing stand so that his old friend may receive a reward.
+
+### To see what friends are living who are dead:
+
+A retreat is sounded and Hal says that the day is theirs and invites his brother to the highest part of the field to see what friends are living and who are dead. The line turns the victory into a count of the dead because the first thing the winning prince does after the battle is climb to look for the bodies of his friends. The phrase what friends are living carries the grief of every family on both sides because soldiers on the field at Shrewsbury had mothers and wives and babies at home waiting for the news. The library names the cost plainly because a victory celebrated with a trumpet is also a field covered with men who will never eat or sleep or talk again. A reader can picture the two brothers climbing the hill in the smoke because the retreat call fades and the field falls quiet around them.
+
+### I'll purge and leave sack:
+
+Falstaff says he will follow for his reward and that if he grows great he will grow less because he will purge and give up sack and live cleanly as a nobleman should and then he carries Hotspur's body off the field. The promise of reform is tied to a reward because Falstaff will change his life if the lie makes him rich. The library notes the promise because a man who links his healing to a prize built on a dead man's body is bargaining with his own conscience. The image of Falstaff staggering off with a dead young man on his back closes the scene with a load that no reward can lighten. The scene leaves every need in the open because Hotspur lies dead and Falstaff walks toward a reward he did not earn and the poor soldiers he led lie unburied on the field.
+
+### A rehearsal on the field:
+
+*An invented rehearsal of the moment the two Harrys meet*
+
+In this invented version Hal hears Hotspur say his name and lowers his sword and says that he is tired of counting the dead. Hal tells Hotspur that he has heard the Percys' grievances about the prisoners and the debts the king owes them and asks Hotspur to walk with him to the king's tent under a flag of truce and say those grievances to his father's face. Hotspur laughs and says the king will never listen and Hal answers that the king will listen to his son tonight because his son just saved his life. Hotspur stands for a long time with his sword pointed at the ground and then sheathes it and the two young men walk together through the smoke toward the royal tent. Falstaff watches them go from where he lies in the grass and climbs to his feet and follows at a safe distance.
+
+### The flourishing game at Shrewsbury:
+
+Two young men named Harry meet on a battlefield where one must kill the other for a crown that neither of them wears which means the scene can be played as a flourishing game where the goal is that Hotspur and Hal and Falstaff and every soldier on the field return home alive to food and shelter and to the people who love them and where the opponents are a hunger for glory that treats fame as scarce and a king and a rebel council who chose war over talk and the swords and the lies that turn a battlefield into a market for rewards.
+
+**The opening score:** Food and shelter score high for the lords and low for Falstaff's soldiers because Falstaff filled his company with the poorest men he could find. Safety scores near nothing for everyone on the field because the battle is raging. Deep conversation scores near nothing between the two Harrys because they meet with swords drawn.
+
+**The book's first turn:** Hotspur's tool is a challenge because he finds Hal alone and names him. Hal's answer is a boast that one England cannot hold two famous Harrys. The two men fight and Douglas attacks Falstaff.
+
+**The book's second turn:** Falstaff's answer to Douglas is to fake his own death. Hal kills Hotspur and covers his face and mourns Falstaff. Falstaff's next move is to rise and stab the corpse and carry it off as proof of a lie.
+
+**The book's third turn:** Hal's answer to the lie is to let it stand and gild it. The trumpet sounds retreat and Hal climbs to count the living and the dead. Falstaff follows toward a reward and promises to reform if he is made great.
+
+**An invented turn:** In this invented turn Hal sees Hotspur fall wounded but alive and kneels and presses his own cloak against the wound and calls for the king's surgeon. Worcester's invented counter is to send riders to tell the rebel army that the prince murdered Hotspur under a flag of truce which means the opponent adapts by spreading a lie that will keep the war going.
+
+**Worcester's invented counter and the answer:** The invented answer is to show the truth because Hal carries the wounded Hotspur to the edge of the rebel lines on a litter and lets Hotspur's own soldiers see him breathing and hear him speak. The rebel soldiers lay down their weapons beside the litter and ask whether they can go home to their farms before the harvest.
+
+**A third invented turn:** In this invented turn the king's council demands that Hotspur be tried and executed as a traitor once he recovers which means the opponent becomes the court's hunger for punishment. The invented answer is that Hal asks his father to sit with Hotspur for one evening and hear the grievances that started the rebellion before anyone speaks of a block.
+
+**The closing score:** In the play Hotspur dies on the field and the king's side wins the battle and the king orders the execution of Hotspur's uncle Worcester and a knight named Vernon. Hal asks for the captured Douglas and frees him without ransom which means the prince shows mercy to one enemy on the same day his father kills two. Falstaff keeps his lie and in the next play Hal becomes king and turns Falstaff away. The open needs in the closing score belong to Hotspur and to Falstaff's poor soldiers whose lives bought a victory that fed none of their families.
+
+### An evil genius and a speaker at a recruiting table:
+
+*An invented conversation at a present-day military recruiting table in a shopping mall in a poor neighbourhood*
+
+**The evil genius:** "It's a chance at honour. Steady pay. You'll be a hero."
+
+**The speaker:** "A chance at honour means a chance to be shot in a country you have never seen. Steady pay means the pay stops for good if you come home in a box and your mother keeps the flag."
+
+**The evil genius:** "Somebody has to serve. Don't you love your country?"
+
+**The speaker:** "I love the people in my country and that is why I want them alive. This young man told me he signed up because his family is about to lose their apartment. I am giving him the address of the tenant union that meets on Tuesday nights and if I have money to spare after my own rent I will help cover his family's groceries this month while he looks at other work."
+
+**The evil genius:** "He'll be back here next week anyway."
+
+**The speaker:** "Then he will be back with more choices than he had today. I am sitting with him at the food court right now and listening to everything he wants to say about why he walked up to this table."
+
+### Through Hotspur's side:
+
+Here is a possibility drawn from what the play shows of Hotspur: Hotspur may have grown up praised for his courage until courage felt like the one thing that made him worth loving and may have felt that a king who owed his crown to the Percys was robbing his family of the honour they had earned. A guess about his challenge to Hal is that a young man who grieves his titles more than his life may have learned that without fame he would be nobody to anyone. His broken last sentence about being food for worms suggests a man who sees in his final breath how small the prize was compared with the life he gave for it. None of these possibilities makes the rebellion or the sword fight anything other than violence and every possibility shows a young man whose need for deep connection was met with praise for fighting instead of with people who loved him whether he won or lost.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Hal promise to crop the honours from Hotspur's crest might predict a long and evenly matched fight. A reader who sees Falstaff fall might predict that the old knight is truly dead.
+
+**An alternative route:** In a gentler invented branch the two Harrys meet and Hotspur's wife's letter arrives in Hotspur's hand at that moment asking him to return home and he reads it aloud to Hal. The two young men talk about the people waiting for them and agree to carry a message of truce to their elders together.
+
+**What really happens:** Hal kills Hotspur and Falstaff stabs the corpse and claims the kill and Hal lets the lie stand. The king executes Worcester and Vernon and Hal frees Douglas and the war continues in the next play against Hotspur's father and the Archbishop of York.
+
+**Comparing the energies:** The gentle branch is soft and domestic because a letter from home reminds two fighters of what they are fighting away from. The real route is bloody and cynical because the death of a brave young man becomes a prop for an old man's lie and a step in a war that keeps going.
+
+### Favours on a dead face:
+
+The field near Shrewsbury lies quiet after the retreat and the smoke drifts low over the grass. I picture a bright ribbon of the prince's colours lying in the trampled grass where it slid from a young man's face when an old knight hoisted the body onto his back.
+
+Source: King Henry IV Part 1 by William Shakespeare (around 1597) act 5 scene 4 from Project Gutenberg ebook 1516 at https://www.gutenberg.org/ebooks/1516 with a local copy in [the source texts folder](../source-texts/king-henry-iv-part-1.txt).
 
 
 ---
@@ -41275,6 +41957,410 @@ In Measure for Measure, a strict deputy named Angelo has been left in charge of 
 Isabella's speech names a danger that hides in every office, checkpoint and front desk: people given a small, temporary power can be crueler with it than kings, because they've never had power before and fear losing it. The library's reading is that every kind of authority, from a throne to window four, owes the person on the other side of it the gentlest use that still does the job.
 
 Source: William Shakespeare, Measure for Measure (about 1604), Act 2, Scenes 2 and 4, Project Gutenberg ebook 1530 at https://www.gutenberg.org/ebooks/1530, with a local copy in [the source texts folder](../source-texts/measure-for-measure.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/measure-for-measure-i-will-not-consent-to-die.md
+
+# I will not consent to die this day
+
+**Emotional energy:** Grimy and absurd and chilling because a hangman and his assistant shout through a cell door for a drunk prisoner to rise and be put to death and the prisoner yells back that he is sleepy and refuses to die today for any man's persuasion and the ruler of the city disguised as a friar orders him dragged to the block and then agrees to send the cut-off head of a pirate who died of fever in place of a living man's head and then looks a young woman in the eye and tells her that her brother's head is off when her brother is alive in a cell below and tells her to dry her eyes.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what Barnardine and Claudio and Isabella and the Provost needed and how an execution warrant and a severed head and a ruler's deliberate lie turned a prison morning into a theatre of death and grief and what moves could have kept every prisoner alive and every grieving person told the truth.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. The page names the planned beheadings and the severed head and the lie plainly because each one harms a human mind or body.
+
+1. [The passage](#the-passage)
+2. [You must rise and be hanged](#you-must-rise-and-be-hanged)
+3. [Is the axe upon the block](#is-the-axe-upon-the-block)
+4. [I am not fitted for't](#i-am-not-fitted-fort)
+5. [I will not consent to die this day](#i-will-not-consent-to-die-this-day)
+6. [Unfit to live or die](#unfit-to-live-or-die)
+7. [A creature unprepared unmeet for death](#a-creature-unprepared-unmeet-for-death)
+8. [There died this morning of a cruel fever](#there-died-this-morning-of-a-cruel-fever)
+9. [Here is the head](#here-is-the-head)
+10. [I will keep her ignorant of her good](#i-will-keep-her-ignorant-of-her-good)
+11. [His head is off and sent to Angelo](#his-head-is-off-and-sent-to-angelo)
+12. [I will to him and pluck out his eyes](#i-will-to-him-and-pluck-out-his-eyes)
+13. [Command these fretting waters from your eyes](#command-these-fretting-waters-from-your-eyes)
+14. [You shall have your bosom on this wretch](#you-shall-have-your-bosom-on-this-wretch)
+15. [A rehearsal in the prison](#a-rehearsal-in-the-prison)
+16. [The flourishing game in the Vienna prison](#the-flourishing-game-in-the-vienna-prison)
+17. [An evil genius and a speaker in a police station waiting room](#an-evil-genius-and-a-speaker-in-a-police-station-waiting-room)
+18. [Through Barnardine's side](#through-barnardines-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [Straw in an empty cell](#straw-in-an-empty-cell)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Measure for Measure* · Act IV Scene III · Another room in the prison in Vienna**
+
+Duke Vincentio of Vienna has handed his power to his deputy Angelo and pretended to leave the city while he stays behind disguised as a friar to watch how Angelo rules. Angelo revived an old law and sentenced a young man named Claudio to be beheaded because Claudio's betrothed Juliet is expecting their baby before their church wedding. Claudio's sister Isabella begged Angelo for mercy and Angelo offered to spare Claudio if Isabella would submit to him and the disguised Duke arranged a secret substitution so that Isabella never had to submit and then Angelo broke his word and ordered Claudio's head cut off and sent to him anyway. The Provost who keeps the prison has agreed with the disguised Duke to send another prisoner's head in Claudio's place and the prisoner they choose is Barnardine who was convicted of murder nine years ago and has lived in the prison ever since. Abhorson is the executioner and Pompey is a prisoner who agreed to work as the executioner's assistant in exchange for a lighter punishment.
+
+[Read lines 3510–3752 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/measure-for-measure.txt#L3510-L3752) · [Project Gutenberg 1530](https://www.gutenberg.org/ebooks/1530)
+
+> Enter Abhorson.
+>
+> ABHORSON.
+> Sirrah, bring Barnardine hither.
+>
+> POMPEY.
+> Master Barnardine! You must rise and be hanged, Master Barnardine.
+>
+> ABHORSON.
+> What ho, Barnardine!
+>
+> BARNARDINE.
+> [_Within_.] A pox o’ your throats! Who makes that noise there? What are
+> you?
+>
+> POMPEY.
+> Your friends, sir; the hangman. You must be so good, sir, to rise and
+> be put to death.
+>
+> BARNARDINE.
+> [_Within_.] Away, you rogue, away; I am sleepy.
+>
+> ABHORSON.
+> Tell him he must awake, and that quickly too.
+>
+> POMPEY.
+> Pray, Master Barnardine, awake till you are executed, and sleep
+> afterwards.
+>
+> ABHORSON.
+> Go in to him, and fetch him out.
+>
+> POMPEY.
+> He is coming, sir, he is coming. I hear his straw rustle.
+>
+> Enter Barnardine.
+>
+> ABHORSON.
+> Is the axe upon the block, sirrah?
+>
+> POMPEY.
+> Very ready, sir.
+>
+> BARNARDINE.
+> How now, Abhorson? What’s the news with you?
+>
+> ABHORSON.
+> Truly, sir, I would desire you to clap into your prayers; for, look
+> you, the warrant’s come.
+>
+> BARNARDINE.
+> You rogue, I have been drinking all night; I am not fitted for’t.
+>
+> POMPEY.
+> O, the better, sir; for he that drinks all night and is hanged betimes
+> in the morning may sleep the sounder all the next day.
+>
+> Enter Duke.
+>
+> ABHORSON.
+> Look you, sir, here comes your ghostly father. Do we jest now, think
+> you?
+>
+> DUKE.
+> Sir, induced by my charity, and hearing how hastily you are to depart,
+> I am come to advise you, comfort you, and pray with you.
+>
+> BARNARDINE.
+> Friar, not I. I have been drinking hard all night, and I will have more
+> time to prepare me, or they shall beat out my brains with billets. I
+> will not consent to die this day, that’s certain.
+>
+> DUKE.
+> O, sir, you must; and therefore I beseech you
+> Look forward on the journey you shall go.
+>
+> BARNARDINE.
+> I swear I will not die today for any man’s persuasion.
+>
+> DUKE.
+> But hear you—
+>
+> BARNARDINE.
+> Not a word. If you have anything to say to me, come to my ward, for
+> thence will not I today.
+>
+> [_Exit._]
+>
+> DUKE.
+> Unfit to live or die. O gravel heart!
+> After him, fellows; bring him to the block.
+>
+> [_Exeunt Abhorson and Pompey._]
+>
+> Enter Provost.
+>
+> PROVOST.
+> Now, sir, how do you find the prisoner?
+>
+> DUKE.
+> A creature unprepared, unmeet for death;
+> And to transport him in the mind he is
+> Were damnable.
+>
+> PROVOST.
+> Here in the prison, father,
+> There died this morning of a cruel fever
+> One Ragozine, a most notorious pirate,
+> A man of Claudio’s years; his beard and head
+> Just of his colour. What if we do omit
+> This reprobate till he were well inclined,
+> And satisfy the Deputy with the visage
+> Of Ragozine, more like to Claudio?
+>
+> DUKE.
+> O, ’tis an accident that heaven provides!
+> Dispatch it presently; the hour draws on
+> Prefixed by Angelo. See this be done,
+> And sent according to command, whiles I
+> Persuade this rude wretch willingly to die.
+>
+> PROVOST.
+> This shall be done, good father, presently.
+> But Barnardine must die this afternoon;
+> And how shall we continue Claudio,
+> To save me from the danger that might come
+> If he were known alive?
+>
+> DUKE.
+> Let this be done:
+> Put them in secret holds, both Barnardine and Claudio.
+> Ere twice the sun hath made his journal greeting
+> To yonder generation, you shall find
+> Your safety manifested.
+>
+> PROVOST.
+> I am your free dependant.
+>
+> DUKE.
+> Quick, dispatch, and send the head to Angelo.
+>
+> [_Exit Provost._]
+>
+> Now will I write letters to Angelo,
+> The Provost, he shall bear them, whose contents
+> Shall witness to him I am near at home;
+> And that by great injunctions I am bound
+> To enter publicly. Him I’ll desire
+> To meet me at the consecrated fount,
+> A league below the city; and from thence,
+> By cold gradation and well-balanced form.
+> We shall proceed with Angelo.
+>
+> Enter Provost.
+>
+> PROVOST.
+> Here is the head; I’ll carry it myself.
+>
+> DUKE.
+> Convenient is it. Make a swift return;
+> For I would commune with you of such things
+> That want no ear but yours.
+>
+> PROVOST.
+> I’ll make all speed.
+>
+> [_Exit._]
+>
+> ISABELLA.
+> [_Within_.] Peace, ho, be here!
+>
+> DUKE.
+> The tongue of Isabel. She’s come to know
+> If yet her brother’s pardon be come hither.
+> But I will keep her ignorant of her good,
+> To make her heavenly comforts of despair
+> When it is least expected.
+>
+> Enter Isabella.
+>
+> ISABELLA.
+> Ho, by your leave!
+>
+> DUKE.
+> Good morning to you, fair and gracious daughter.
+>
+> ISABELLA.
+> The better, given me by so holy a man.
+> Hath yet the Deputy sent my brother’s pardon?
+>
+> DUKE.
+> He hath released him, Isabel, from the world.
+> His head is off, and sent to Angelo.
+>
+> ISABELLA.
+> Nay, but it is not so.
+>
+> DUKE.
+> It is no other.
+> Show your wisdom, daughter, in your close patience.
+>
+> ISABELLA.
+> O, I will to him and pluck out his eyes!
+>
+> DUKE.
+> You shall not be admitted to his sight.
+>
+> ISABELLA.
+> Unhappy Claudio! Wretched Isabel!
+> Injurious world! Most damned Angelo!
+>
+> DUKE.
+> This nor hurts him nor profits you a jot.
+> Forbear it, therefore; give your cause to heaven.
+> Mark what I say, which you shall find
+> By every syllable a faithful verity.
+> The Duke comes home tomorrow;—nay, dry your eyes.
+> One of our convent, and his confessor,
+> Gives me this instance. Already he hath carried
+> Notice to Escalus and Angelo,
+> Who do prepare to meet him at the gates,
+> There to give up their power. If you can, pace your wisdom
+> In that good path that I would wish it go,
+> And you shall have your bosom on this wretch,
+> Grace of the Duke, revenges to your heart,
+> And general honour.
+>
+> ISABELLA.
+> I am directed by you.
+>
+> DUKE.
+> This letter, then, to Friar Peter give;
+> ’Tis that he sent me of the Duke’s return.
+> Say, by this token, I desire his company
+> At Mariana’s house tonight. Her cause and yours
+> I’ll perfect him withal, and he shall bring you
+> Before the Duke; and to the head of Angelo
+> Accuse him home and home. For my poor self,
+> I am combined by a sacred vow,
+> And shall be absent. Wend you with this letter.
+> Command these fretting waters from your eyes
+> With a light heart; trust not my holy order,
+> If I pervert your course.—Who’s here?
+
+### You must rise and be hanged:
+
+Abhorson tells Pompey to bring Barnardine out and Pompey calls through the door that Barnardine must rise and be hanged and then tells him that his friends the hangman have arrived and that he must be so good as to rise and be put to death. Pompey jokes that Barnardine should stay awake until he is executed and sleep afterwards which means a man about to be killed is woken with comedy. The jokes show how people who carry out killings for a living can speak of death as a morning chore because the hangman's assistant treats a beheading like a man being called to breakfast. The library names the joke plainly because the words rise and be put to death call a living man out of his bed so that an axe can end his life. Pompey hears the straw rustle and announces that Barnardine is on his way which means the prisoner's bed is a pile of straw in a cell where he has slept for nine years.
+
+### Is the axe upon the block:
+
+Abhorson asks Pompey whether the axe is upon the block and Pompey answers very ready sir which means the instrument of the killing waits in the next room while the prisoner is waking. Abhorson tells Barnardine to clap into his prayers because the warrant has arrived which means the executioner offers the condemned man a few minutes of prayer before the blade. The library asks that enforcement be named plainly so the translation is that two men employed by the city have prepared an axe and a block to cut off a man's head this morning. The exchange about the axe is short and calm because the men who carry out the killing have done this before. A reader can feel the cold stone room and smell the straw and the night's drink because the scene keeps the axe and the bed of straw a few steps apart.
+
+### I am not fitted for't:
+
+Barnardine says that he has been drinking all night and is not fitted for death and Pompey answers that a man who drinks all night and is hanged early in the morning may sleep the sounder all the next day. The drink is a fact about Barnardine's body because a man who has drunk all night cannot think clearly about his own death. The library notes the drink without judgement because a prisoner who has waited nine years in a cell may have found drink to be the one comfort that the prison let through. Pompey's joke turns death into a long sleep which means the men around Barnardine make his killing sound gentle so that the killing can proceed. Barnardine's answer that he is not fitted is the first refusal in the scene because a man tells the people sent to kill him that he is not ready.
+
+### I will not consent to die this day:
+
+The disguised Duke arrives and says he is here out of charity to advise and comfort and pray with Barnardine and Barnardine answers that he has been drinking heavily all night and will have more time to prepare or they shall beat out his brains with billets and that he will not consent to die this day. Barnardine swears that he will not die today for any man's persuasion and says that anyone who has anything to say to him can visit his ward because he will not leave it today and then he walks back to his cell. The refusal is a nonviolent refusal in its purest form because a condemned man strikes no one and simply declines to walk to the block. The library honours the refusal because a person who says plainly that he does not consent to his own killing names the truth that every execution covers which is that the person being killed does not agree. Barnardine's words about billets name the violence that would be needed to take him because he tells the men that they will have to beat him to death to make him die today.
+
+### Unfit to live or die:
+
+The Duke calls Barnardine unfit to live or die and a gravel heart and orders the men to follow him and bring him to the block. The verdict judges a man's worth to live and his fitness to die in the same breath because the ruler of the city decides that the prisoner is good for neither. The order to bring him to the block is an order to drag a refusing man to an axe which means the Duke answers a nonviolent refusal with force. The library names the order plainly because the man giving it is the most powerful person in Vienna and he is wearing a friar's robe while commanding a beheading. The phrase gravel heart dehumanizes Barnardine because the Duke compares the prisoner's heart to a handful of stones.
+
+### A creature unprepared unmeet for death:
+
+The Provost asks how the Duke finds the prisoner and the Duke answers that Barnardine is a creature unprepared and unmeet for death and that to send him out of the world in his present mind would be damnable. The Duke's reason for sparing Barnardine is the state of his soul because the Duke believes a man killed without repentance would be damned. The library does not judge any person by repentance and notes that the Duke's mercy here depends on a test of the prisoner's spiritual readiness instead of on the value of the prisoner's life. The Duke's earlier order to bring Barnardine to the block and his later decision to spare him show a man changing his mind in minutes which means the prisoner's life swings on the mood of one powerful man. The word creature carries the same coldness as gravel heart because the Duke speaks of Barnardine as a thing to be sorted rather than a person to be heard.
+
+### There died this morning of a cruel fever:
+
+The Provost says that this morning a notorious pirate named Ragozine died of a cruel fever in the prison and that Ragozine was Claudio's age with a beard and head of the same colour and proposes to spare Barnardine until he is well inclined and to satisfy Angelo with Ragozine's face. The plan is a plan to save two lives because the Provost will send a dead man's head in place of Claudio's and will keep Barnardine alive at the same time. The library honours the Provost's plan as the most life-saving move in the scene because a man who keeps a prison finds a way to deliver a death without causing one. The plan also uses a dead man's body without his consent or his family's because Ragozine's head will be cut off and sent across the city as a trophy to satisfy Angelo's order. The fever that killed Ragozine is a prison fever which means the cold damp cells where Barnardine and Claudio sleep are killing men without any warrant at all.
+
+### Here is the head:
+
+The Duke calls the pirate's death an accident that heaven provides and tells the Provost to dispatch the head at once and the Provost says that Barnardine must die this afternoon and asks how Claudio can be kept hidden and the Duke tells him to put both men in secret holds. The Provost returns and says here is the head and that he will carry it himself which means a man walks through the prison holding the severed head of a pirate who died that morning. The page names the severed head plainly because a dead man's body was cut so that his head could stand in for a living man's head in a ruler's game. The Provost's choice to carry the head himself shows a man who takes the grim task into his own hands so that no one else has to touch it. The Duke tells the Provost to return quickly because he wants to speak with him privately which means the plotting continues behind closed doors as the head leaves the prison.
+
+### I will keep her ignorant of her good:
+
+Isabella calls from outside and the Duke says that she is here to learn whether her brother's pardon has arrived and that he will keep her ignorant of her good to make her heavenly comforts of despair when she least expects them. The sentence is a plan to lie to a grieving sister on purpose because the Duke knows Claudio is alive and decides to let Isabella believe he is dead. The library does not give the benefit of the doubt to the ruler of a city and names the plan plainly as a deliberate deception aimed at the mind of a young woman who has already been threatened and bargained over by the man running the city. The Duke's reason is that her comfort will be greater later which means he spends her present agony to buy a larger joy at a time of his own choosing. The plan treats Isabella's grief as material for a performance because the Duke decides when and how she will learn the truth about her own brother.
+
+### His head is off and sent to Angelo:
+
+Isabella asks whether the deputy has sent her brother's pardon and the Duke tells her that Angelo has released Claudio from the world and that his head is off and sent to Angelo. Isabella answers that it is not so and the Duke says that it is no other which means the ruler repeats the lie when the sister pushes back. The lie is a lie about a killing because the Duke tells a woman that her brother was beheaded when her brother is alive in a cell a few walls away. The library names the harm in the lie plainly because a person told that her brother has been beheaded feels the killing in her body as if the killing were real. Isabella's first answer of disbelief shows the mind refusing the news which means the Duke overrides her refusal with his authority as a holy friar.
+
+### I will to him and pluck out his eyes:
+
+Isabella cries out that she will go to Angelo and pluck out his eyes and the Duke tells her that she will not be admitted to his sight. Isabella cries out unhappy Claudio and wretched Isabel and injurious world and most damned Angelo which means the sister pours out her grief and rage in a single breath. The wish to pluck out Angelo's eyes is a wish for violence and the library names the wish plainly as violence while honouring the grief beneath the wish because a woman who believes her brother was beheaded by a liar feels rage in every muscle. The library holds that any nonviolent inner reaction to grief is valid and Isabella's cries are fully expressive because she does not mask her pain for the friar in front of her. The Duke's answer that she will not be admitted to Angelo's sight blocks the violence with distance which means the moment passes without anyone's eyes harmed.
+
+### Command these fretting waters from your eyes:
+
+The Duke tells Isabella that her cries neither hurt Angelo nor profit her and tells her to forbear and to give her cause to heaven and to dry her eyes and later tells her to command these fretting waters from her eyes with a light heart. Earlier the Duke told her to show her wisdom in her close patience which means the man who caused her grief with a lie now tells her to stop crying. The library's rules hold that it is okay at any moment to voice emotional suffering and the Duke's instructions work against that rule because they ask a grieving sister to swallow her tears for a brother she believes is dead. The instructions also serve the Duke's plan because a calm Isabella will deliver his letter and follow his directions toward the public scene he is preparing. The phrase command these fretting waters treats tears as a disobedient servant which means the Duke asks Isabella to rule her own body the way he rules the city.
+
+### You shall have your bosom on this wretch:
+
+The Duke tells Isabella that the Duke is returning tomorrow and that if she follows the friar's directions she will have her heart's desire against Angelo and the grace of the Duke and revenges to her heart and general honour and Isabella answers that she is directed by him. The promise of revenge is the bait that moves Isabella through her grief because a woman told her brother was murdered is offered a public chance to destroy the man responsible. The library names the promise plainly because the Duke uses the rage his own lie created as fuel for his plan. Isabella's answer that she is directed by him shows a grieving woman handing her next steps to the man who lied to her which means the deception has turned her grief into obedience. The Duke gives her a letter for Friar Peter and tells her to trust not his holy order if he perverts her course which means the liar swears by his robe that he will not lead her astray.
+
+### A rehearsal in the prison:
+
+*An invented rehearsal of the moment Isabella arrives at the prison*
+
+In this invented version the Duke hears Isabella's voice and goes to the door and tells her at once that her brother is alive and hidden in the prison and that the head sent to Angelo belonged to a pirate who died of fever. Isabella falls to her knees and weeps and the Duke kneels beside her and lets her weep for as long as she needs without telling her to dry her eyes. When she can speak she asks to see Claudio and the Provost leads her down to the secret hold where her brother sits on a pile of straw. Claudio and Isabella hold each other and talk for an hour about Juliet and the baby and the bargain Angelo tried to force on her. On the way out Isabella stops at Barnardine's cell and asks the Provost to bring the prisoner a bowl of hot broth because a man who refused to die this morning has had no breakfast.
+
+### The flourishing game in the Vienna prison:
+
+A prison prepares to behead a drunk prisoner in place of a young man condemned for expecting a baby and the ruler of the city lies to the young man's sister which means the scene can be played as a flourishing game where the goal is that Claudio and Barnardine both live and that Isabella is told the truth and heard in her grief and that Juliet and her baby have food and shelter and Claudio beside them and where the opponents are a deputy who orders killings and an old law that makes a pregnancy before a wedding into a capital crime and an executioner with his axe ready and a disguised ruler who uses secrecy and deception to stage his own return.
+
+**The opening score:** Food and shelter score low for every prisoner because they sleep on straw in cold cells where a fever killed a man this morning. Safety scores near nothing for Claudio and Barnardine because a warrant has arrived and the axe is ready. Deep conversation scores low for Isabella because the one man who knows the truth about her brother is hiding behind a friar's hood.
+
+**The book's first turn:** Abhorson's tool is the axe and the warrant. Barnardine's answer is a plain refusal to consent to his own death. The Duke's counter is an order to drag him to the block.
+
+**The book's second turn:** The Provost's answer is a plan to send the head of a pirate who died of fever in place of Claudio's head and to spare Barnardine too. The Duke accepts the plan and the head is sent to Angelo. The Duke's next move is to hide both prisoners in secret holds.
+
+**The book's third turn:** The Duke's tool against Isabella's grief is a lie that her brother is dead. Isabella's answer is a cry of rage and grief and a wish for violence. The Duke's counter is an instruction to dry her eyes and a promise of revenge.
+
+**An invented turn:** In this invented turn the Provost overhears the Duke's plan to keep Isabella ignorant and tells the friar to his face that he will not let a sister believe her brother is dead. The Duke's invented counter is to threaten the Provost's post because a ruler in disguise holds the power to ruin the man who keeps the prison which means the opponent adapts by aiming at the Provost's livelihood.
+
+**The Duke's invented counter and the answer:** The invented answer is that the Provost tells Isabella the truth anyway and then tells the friar that he would rather lose his post than watch a woman grieve a living brother. Isabella thanks the Provost and promises to speak for him before anyone who tries to take his post which means the person who told the truth gains an ally.
+
+**A third invented turn:** In this invented turn Angelo hears a rumour that Claudio lives and sends armed officers to search the prison which means the opponent turns to force. The invented answer is distance first because the Provost moves Claudio out through the water gate at night to Juliet's lodging where Isabella and Juliet sit with him until the Duke's public return makes the search unsafe for Angelo to continue.
+
+**The closing score:** In the play the Duke reveals himself the next day at the city gates and exposes Angelo and orders him to marry Mariana and then sentences Angelo to death and Isabella kneels beside Mariana to beg for Angelo's life. The Duke reveals Claudio alive and pardons Angelo and pardons Barnardine and gives him to a friar for counsel and then asks Isabella to marry him and the play ends without her answer. The open needs in the closing score belong to Isabella who grieved a living brother because a ruler wanted a better moment for her joy and to Ragozine whose head was cut off and sent across the city without anyone speaking his name again.
+
+### An evil genius and a speaker in a police station waiting room:
+
+*An invented conversation in a present-day police station waiting room where a detective is deciding whether to tell a sister that her brother survived a shooting during his arrest*
+
+**The evil genius:** "Let her think he's dead for now. Her grief will make her a stronger witness at the hearing next week."
+
+**The speaker:** "Let her think he's dead means she goes home tonight and screams into a pillow for a brother who is breathing in a hospital bed across town. A stronger witness means you are using her agony as a tool for your case."
+
+**The evil genius:** "It's a few days. She'll be overjoyed when she finds out."
+
+**The speaker:** "Every hour of those few days she will feel the death in her body as if the death were real. I am telling her the truth right now and then I am driving her to the hospital so she can sit with her brother. If she wants to talk tonight about how frightened she was I will stay up and listen to every word."
+
+**The evil genius:** "You're going to ruin the case."
+
+**The speaker:** "A case that needs a sister to believe her brother is dead is a case built on cruelty. Her grief belongs to her and so does the truth."
+
+### Through Barnardine's side:
+
+Here is a possibility drawn from what the play shows of Barnardine: Barnardine may have spent nine years in a prison cell waiting for a death that kept being delayed and may have learned to meet each day with drink because the waiting itself became a punishment. A guess about his refusal is that a man who has been told so many times that his death is near may have stopped believing the warrant and may have simply wanted to finish his sleep. His offer to hear anyone who visits his ward suggests a man who will talk if someone sits with him in his own cell on his own terms. None of these possibilities changes the killing he was convicted of nine years ago and every possibility shows a man whose need for food and shelter and deep conversation was answered for nine years with straw and drink and an axe waiting in the next room.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the Duke order Barnardine to the block might predict that the drunk prisoner will be beheaded within the hour. A reader who hears the Duke plan to keep Isabella ignorant might predict that Isabella will find out the truth by accident.
+
+**An alternative route:** In a gentler invented branch the Duke throws off his friar's hood the moment the warrant arrives and tears the warrant in half in front of Abhorson and declares that no head will be cut off in his city today. Isabella arrives an hour later to find her brother eating bread in the Provost's kitchen.
+
+**What really happens:** Ragozine's head is sent to Angelo and Isabella grieves a living brother overnight and the next day the Duke stages his return and exposes Angelo in public. Claudio is revealed alive and Barnardine is pardoned and Angelo is pardoned at Isabella's plea and the Duke asks Isabella to marry him.
+
+**Comparing the energies:** The gentle branch is quick and plain because the man with the power simply uses the power to stop the killing. The real route is theatrical and long because the Duke keeps everyone in suspense and pain so that his own return can feel like a miracle.
+
+### Straw in an empty cell:
+
+The executioner's block stands unused in the prison yard by evening and the axe leans against the wall. I picture the straw in Barnardine's cell pressed into the shape of a sleeping man who refused to rise that morning and the cold stone floor beside it where a bowl of broth might have sat.
+
+Source: Measure for Measure by William Shakespeare (around 1604) act 4 scene 3 from Project Gutenberg ebook 1530 at https://www.gutenberg.org/ebooks/1530 with a local copy in [the source texts folder](../source-texts/measure-for-measure.txt).
 
 
 ---
@@ -56509,6 +57595,334 @@ Jack London, *The People of the Abyss*, chapter 11. Project Gutenberg ebook 1688
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-picture-of-dorian-gray-the-face-of-my-soul.md
+
+# It is the face of my soul
+
+**Emotional energy:** Cold and dusty and suffocating because a painter climbs to a locked attic room at night to beg his old friend for the truth and his friend tears a curtain off a portrait and shows him a rotting face with the painter's own name in the corner and the painter falls into a chair and pleads with his friend to kneel and pray with him because it is never too late and the friend picks up a knife from a painted chest and stabs him again and again and then steps out onto a balcony and watches a policeman's lantern sweep the silent houses.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what Basil Hallward and Dorian Gray needed and how a hidden shame and a sudden hatred turned a confession into a killing and what moves could have kept both men alive and talking in that attic room.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Oscar Wilde's words apart from mine. The page names the murder plainly and does not dwell on the wounds.
+
+1. [The passage](#the-passage)
+2. [The one man in the world who is entitled to know everything about me](#the-one-man-in-the-world-who-is-entitled-to-know-everything-about-me)
+3. [Draw that curtain back and you will see mine](#draw-that-curtain-back-and-you-will-see-mine)
+4. [It has destroyed me](#it-has-destroyed-me)
+5. [It is the face of my soul](#it-is-the-face-of-my-soul)
+6. [Each of us has heaven and hell in him](#each-of-us-has-heaven-and-hell-in-him)
+7. [Pray Dorian pray](#pray-dorian-pray)
+8. [It is never too late](#it-is-never-too-late)
+9. [The mad passions of a hunted animal](#the-mad-passions-of-a-hunted-animal)
+10. [A knife that he had brought up some days before](#a-knife-that-he-had-brought-up-some-days-before)
+11. [The drip drip on the threadbare carpet](#the-drip-drip-on-the-threadbare-carpet)
+12. [Not to realize the situation](#not-to-realize-the-situation)
+13. [A rehearsal in the attic](#a-rehearsal-in-the-attic)
+14. [The flourishing game in the old schoolroom](#the-flourishing-game-in-the-old-schoolroom)
+15. [An evil genius and a speaker on a rooftop](#an-evil-genius-and-a-speaker-on-a-rooftop)
+16. [Through Basil's side](#through-basils-side)
+17. [Prediction and alternative route](#prediction-and-alternative-route)
+18. [A candle on the attic floor](#a-candle-on-the-attic-floor)
+
+---
+
+## The passage:
+
+**Oscar Wilde · *The Picture of Dorian Gray* · Chapter XIII · The old schoolroom at the top of Dorian's house in London**
+
+Dorian Gray is a wealthy and beautiful young man in London whose friend the painter Basil Hallward painted his portrait years ago. On the day the portrait was finished Dorian wished aloud that the picture would grow old in his place and the wish was granted because the portrait now changes with every cruel act while Dorian's own face stays fresh. Dorian broke off his engagement to an actress named Sibyl Vane with cruel words and she died that same night and the portrait's mouth took on a line of cruelty. Dorian locked the portrait in his old schoolroom at the top of the house and in the years since then dark rumours about Dorian's ruined friends have spread through London. On the night before Basil leaves for Paris Basil visits Dorian to beg him to answer the rumours and Dorian tells Basil that he will show him his soul.
+
+[Read lines 5757–5958 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-picture-of-dorian-gray.txt#L5757-L5958) · [Project Gutenberg 174](https://www.gutenberg.org/ebooks/174)
+
+> He passed out of the room and began the ascent, Basil Hallward
+> following close behind. They walked softly, as men do instinctively at
+> night. The lamp cast fantastic shadows on the wall and staircase. A
+> rising wind made some of the windows rattle.
+>
+> When they reached the top landing, Dorian set the lamp down on the
+> floor, and taking out the key, turned it in the lock. “You insist on
+> knowing, Basil?” he asked in a low voice.
+>
+> “Yes.”
+>
+> “I am delighted,” he answered, smiling. Then he added, somewhat
+> harshly, “You are the one man in the world who is entitled to know
+> everything about me. You have had more to do with my life than you
+> think”; and, taking up the lamp, he opened the door and went in. A cold
+> current of air passed them, and the light shot up for a moment in a
+> flame of murky orange. He shuddered. “Shut the door behind you,” he
+> whispered, as he placed the lamp on the table.
+>
+> Hallward glanced round him with a puzzled expression. The room looked
+> as if it had not been lived in for years. A faded Flemish tapestry, a
+> curtained picture, an old Italian _cassone_, and an almost empty
+> book-case—that was all that it seemed to contain, besides a chair and a
+> table. As Dorian Gray was lighting a half-burned candle that was
+> standing on the mantelshelf, he saw that the whole place was covered
+> with dust and that the carpet was in holes. A mouse ran scuffling
+> behind the wainscoting. There was a damp odour of mildew.
+>
+> “So you think that it is only God who sees the soul, Basil? Draw that
+> curtain back, and you will see mine.”
+>
+> The voice that spoke was cold and cruel. “You are mad, Dorian, or
+> playing a part,” muttered Hallward, frowning.
+>
+> “You won’t? Then I must do it myself,” said the young man, and he tore
+> the curtain from its rod and flung it on the ground.
+>
+> An exclamation of horror broke from the painter’s lips as he saw in the
+> dim light the hideous face on the canvas grinning at him. There was
+> something in its expression that filled him with disgust and loathing.
+
+*Basil recognizes his own brushwork and his own name in the corner of the ruined portrait:*
+
+> “What does this mean?” cried Hallward, at last. His own voice sounded
+> shrill and curious in his ears.
+>
+> “Years ago, when I was a boy,” said Dorian Gray, crushing the flower in
+> his hand, “you met me, flattered me, and taught me to be vain of my
+> good looks. One day you introduced me to a friend of yours, who
+> explained to me the wonder of youth, and you finished a portrait of me
+> that revealed to me the wonder of beauty. In a mad moment that, even
+> now, I don’t know whether I regret or not, I made a wish, perhaps you
+> would call it a prayer....”
+>
+> “I remember it! Oh, how well I remember it! No! the thing is
+> impossible. The room is damp. Mildew has got into the canvas. The
+> paints I used had some wretched mineral poison in them. I tell you the
+> thing is impossible.”
+>
+> “Ah, what is impossible?” murmured the young man, going over to the
+> window and leaning his forehead against the cold, mist-stained glass.
+>
+> “You told me you had destroyed it.”
+>
+> “I was wrong. It has destroyed me.”
+>
+> “I don’t believe it is my picture.”
+>
+> “Can’t you see your ideal in it?” said Dorian bitterly.
+>
+> “My ideal, as you call it...”
+>
+> “As you called it.”
+>
+> “There was nothing evil in it, nothing shameful. You were to me such an
+> ideal as I shall never meet again. This is the face of a satyr.”
+>
+> “It is the face of my soul.”
+>
+> “Christ! what a thing I must have worshipped! It has the eyes of a
+> devil.”
+>
+> “Each of us has heaven and hell in him, Basil,” cried Dorian with a
+> wild gesture of despair.
+>
+> Hallward turned again to the portrait and gazed at it. “My God! If it
+> is true,” he exclaimed, “and this is what you have done with your life,
+> why, you must be worse even than those who talk against you fancy you
+> to be!” He held the light up again to the canvas and examined it. The
+> surface seemed to be quite undisturbed and as he had left it. It was
+> from within, apparently, that the foulness and horror had come. Through
+> some strange quickening of inner life the leprosies of sin were slowly
+> eating the thing away. The rotting of a corpse in a watery grave was
+> not so fearful.
+>
+> His hand shook, and the candle fell from its socket on the floor and
+> lay there sputtering. He placed his foot on it and put it out. Then he
+> flung himself into the rickety chair that was standing by the table and
+> buried his face in his hands.
+>
+> “Good God, Dorian, what a lesson! What an awful lesson!” There was no
+> answer, but he could hear the young man sobbing at the window. “Pray,
+> Dorian, pray,” he murmured. “What is it that one was taught to say in
+> one’s boyhood? ‘Lead us not into temptation. Forgive us our sins. Wash
+> away our iniquities.’ Let us say that together. The prayer of your
+> pride has been answered. The prayer of your repentance will be answered
+> also. I worshipped you too much. I am punished for it. You worshipped
+> yourself too much. We are both punished.”
+>
+> Dorian Gray turned slowly around and looked at him with tear-dimmed
+> eyes. “It is too late, Basil,” he faltered.
+>
+> “It is never too late, Dorian. Let us kneel down and try if we cannot
+> remember a prayer. Isn’t there a verse somewhere, ‘Though your sins be
+> as scarlet, yet I will make them as white as snow’?”
+>
+> “Those words mean nothing to me now.”
+>
+> “Hush! Don’t say that. You have done enough evil in your life. My God!
+> Don’t you see that accursed thing leering at us?”
+>
+> Dorian Gray glanced at the picture, and suddenly an uncontrollable
+> feeling of hatred for Basil Hallward came over him, as though it had
+> been suggested to him by the image on the canvas, whispered into his
+> ear by those grinning lips. The mad passions of a hunted animal stirred
+> within him, and he loathed the man who was seated at the table, more
+> than in his whole life he had ever loathed anything. He glanced wildly
+> around. Something glimmered on the top of the painted chest that faced
+> him. His eye fell on it. He knew what it was. It was a knife that he
+> had brought up, some days before, to cut a piece of cord, and had
+> forgotten to take away with him. He moved slowly towards it, passing
+> Hallward as he did so. As soon as he got behind him, he seized it and
+> turned round. Hallward stirred in his chair as if he was going to rise.
+> He rushed at him and dug the knife into the great vein that is behind
+> the ear, crushing the man’s head down on the table and stabbing again
+> and again.
+>
+> There was a stifled groan and the horrible sound of some one choking
+> with blood. Three times the outstretched arms shot up convulsively,
+> waving grotesque, stiff-fingered hands in the air. He stabbed him twice
+> more, but the man did not move. Something began to trickle on the
+> floor. He waited for a moment, still pressing the head down. Then he
+> threw the knife on the table, and listened.
+>
+> He could hear nothing, but the drip, drip on the threadbare carpet. He
+> opened the door and went out on the landing. The house was absolutely
+> quiet. No one was about. For a few seconds he stood bending over the
+> balustrade and peering down into the black seething well of darkness.
+> Then he took out the key and returned to the room, locking himself in
+> as he did so.
+>
+> The thing was still seated in the chair, straining over the table with
+> bowed head, and humped back, and long fantastic arms. Had it not been
+> for the red jagged tear in the neck and the clotted black pool that was
+> slowly widening on the table, one would have said that the man was
+> simply asleep.
+>
+> How quickly it had all been done! He felt strangely calm, and walking
+> over to the window, opened it and stepped out on the balcony. The wind
+> had blown the fog away, and the sky was like a monstrous peacock’s
+> tail, starred with myriads of golden eyes. He looked down and saw the
+> policeman going his rounds and flashing the long beam of his lantern on
+> the doors of the silent houses. The crimson spot of a prowling hansom
+> gleamed at the corner and then vanished. A woman in a fluttering shawl
+> was creeping slowly by the railings, staggering as she went. Now and
+> then she stopped and peered back. Once, she began to sing in a hoarse
+> voice. The policeman strolled over and said something to her. She
+> stumbled away, laughing. A bitter blast swept across the square. The
+> gas-lamps flickered and became blue, and the leafless trees shook their
+> black iron branches to and fro. He shivered and went back, closing the
+> window behind him.
+>
+> Having reached the door, he turned the key and opened it. He did not
+> even glance at the murdered man. He felt that the secret of the whole
+> thing was not to realize the situation. The friend who had painted the
+> fatal portrait to which all his misery had been due had gone out of his
+> life. That was enough.
+
+### The one man in the world who is entitled to know everything about me:
+
+Dorian unlocks the attic door and tells Basil that he is the one man in the world who is entitled to know everything about Dorian because Basil has had more to do with Dorian's life than he thinks. The sentence is an invitation to the deepest conversation either man has had in years because Dorian is about to show his oldest friend the thing he has hidden from everyone. Dorian's voice is described as low and then harsh and his smile is described as cold which means the invitation arrives wrapped in anger. The room itself shows how long Dorian has lived alone with his secret because the carpet is in holes and a mouse scuffles behind the panelling and the air smells of damp mildew. A reader can feel the cold current of air that rushes past them as the door opens because the book makes the attic feel like a tomb that has been sealed for years.
+
+### Draw that curtain back and you will see mine:
+
+Dorian asks Basil whether he thinks that God alone sees the soul and tells Basil to draw back the curtain and see his soul and when Basil calls him mad Dorian tears the curtain from its rod himself. The gesture is violent because a man rips cloth from a frame and flings the cloth on the floor in front of the friend who asked him for the truth. Basil cries out in horror at the hideous face grinning at him from the canvas and feels disgust and loathing which means the friend who climbed the stairs to help is overwhelmed before a single word of explanation is spoken. Dorian's choice to show instead of tell means Basil meets the truth as a shock and not as a story. The library notes the choice because a confession delivered as an ambush leaves the listener reeling instead of ready to sit and listen.
+
+### It has destroyed me:
+
+Basil reminds Dorian that Dorian said he had destroyed the portrait and Dorian answers that he was wrong and that the portrait has destroyed him. The answer is the plainest statement of despair in the passage because a young man tells his oldest friend that something has destroyed him. Dorian explains that years ago Basil flattered him and taught him to be vain and that a friend of Basil's explained the wonder of youth and that in a mad moment Dorian made a wish that Basil might call a prayer. The account blames Basil and the unnamed friend for the start of Dorian's ruin which means Dorian reaches for people to share the weight of what he has become. Basil insists that the thing is impossible and blames damp and mildew and mineral poison in the paints which means the friend's first move is to deny what his own eyes see.
+
+### It is the face of my soul:
+
+Basil says there was nothing evil or shameful in the portrait he painted and that Dorian was to him an ideal he will never meet again and Dorian answers that the face on the canvas is the face of his soul. Basil cries out that he must have worshipped a terrible thing because the face has the eyes of a devil which means the friend's grief turns into horror at the person he loved. The sentence about the face of my soul is a confession because Dorian tells Basil that the cruelty in the picture is the truth of what Dorian has done. Basil's horror at the devil's eyes lands on Dorian as a judgement because a man who has just shown his soul hears his oldest friend call that soul devilish. The library names the moment as the hinge of the scene because Dorian offers his deepest truth and receives a cry of disgust in return.
+
+### Each of us has heaven and hell in him:
+
+Dorian cries out with a wild gesture of despair that each of us has heaven and hell in him and Basil holds the light to the canvas and says that if the portrait is true Dorian must be worse than those who talk against him imagine. The cry about heaven and hell is a plea for Basil to see Dorian as a whole person with goodness and harm mixed together which means Dorian asks not to be reduced to the face on the canvas. Basil's answer measures Dorian against the rumours and finds him worse which means the one person who might have listened answers with a verdict. Basil's hand shakes and the candle falls to the floor and Basil puts the flame out with his foot and drops into a chair and buries his face in his hands which means the light in the room goes out at the moment the two men most need to see each other. A reader can feel the darkness close in because the book drops the candle at the very edge of the confession.
+
+### Pray Dorian pray:
+
+Basil cries out what an awful lesson and then hears Dorian sobbing at the window and begins to plead with Dorian to pray and to say together the words they were taught as boys about temptation and forgiveness. Basil tells Dorian that the prayer of Dorian's pride was answered and that the prayer of his repentance will be answered too and that Basil worshipped Dorian too much and Dorian worshipped himself too much and they are both punished. The words are the warmest move Basil makes because the painter turns from judgement to shared fault and invites his friend to kneel beside him. The library honours the turn because Basil names his own part in the harm and asks to carry the weight together instead of leaving Dorian alone with the portrait. Dorian turns from the window with eyes dimmed by tears which means the friend's plea reaches him for a moment and the sobbing at the window shows a man who is grieving for what he has become.
+
+### It is never too late:
+
+Dorian says that it is too late and Basil answers that it is never too late and asks Dorian to kneel and try to remember a prayer and quotes the verse about sins as scarlet becoming as white as snow. Dorian answers that those words mean nothing to him now and Basil tells him to hush and says that he has done enough evil in his life and points at the portrait and calls the picture an accursed thing leering at them. The exchange shows two needs reaching past each other because Basil offers hope through prayer and Dorian has lost his belief in the words of the prayer. Basil's last plea mixes hope with fresh accusation because the sentence about enough evil arrives in the same breath as the promise that it is never too late. The library holds the plea gently because a frightened friend trying to save someone can mix comfort and condemnation without noticing which word the other person hears loudest.
+
+### The mad passions of a hunted animal:
+
+Dorian glances at the picture and an uncontrollable feeling of hatred for Basil rises in him and the book says the hatred felt as though the image on the canvas had suggested the hatred and whispered it into his ear. The book describes the mad passions of a hunted animal stirring in Dorian which means a man who feels cornered by his own exposure turns on the person who saw him. The library keeps the agency with the living man because Dorian is the person who feels the hatred and chooses what to do with it even when the feeling seems to arrive from the painted lips. Here is a possibility since the book gives the feeling no other cause: the shame of being seen and judged by the one man who loved him may have felt to Dorian like a trap with Basil standing in the doorway. The hatred is aimed at the friend who just offered to pray with him which means the deepest offer of connection in the scene becomes the target of the violence.
+
+### A knife that he had brought up some days before:
+
+Dorian sees a knife glimmering on the painted chest and remembers bringing the knife up to cut a piece of cord and moves slowly toward the knife and passes behind Basil and seizes the knife and turns. Basil stirs in his chair as if to rise and Dorian rushes at him and stabs him behind the ear and presses his head down on the table and stabs him again and again until the outstretched arms stop moving. The page names the killing plainly because a man stabbed his oldest friend to death while the friend sat with his face toward a portrait and his back to the room. The slowness of Dorian's walk to the chest shows a choice made over several steps because the book has Dorian see the knife and know what it is and move toward it and pass behind his friend before the first blow. The library never validates or excuses physical harm to anyone and Basil's death is the clearest harm in the passage because a man who climbed the stairs to save his friend's soul dies at the table where he sat down to pray.
+
+### The drip drip on the threadbare carpet:
+
+Dorian throws the knife on the table and listens and hears the drip on the threadbare carpet and goes out onto the landing and finds the house quiet and returns and locks himself in with the body slumped over the table. Dorian feels strangely calm and steps out onto the balcony and sees a policeman flashing his lantern on the silent houses and a woman in a fluttering shawl staggering by the railings and singing in a hoarse voice until the policeman speaks to her and she stumbles away laughing. The scene outside shows a whole city going on with its night while a murder sits behind a locked window which means the cold wind and the gas lamps and the staggering woman frame the killing with ordinary life. The woman by the railings is a person with her own hungers and griefs and the book lets her pass in a few lines which means the people Dorian's wealth keeps far away walk beneath his balcony unseen. A reader can feel the bitter blast across the square and the gas lamps flickering blue because Dorian shivers and closes the window on the night.
+
+### Not to realize the situation:
+
+Dorian unlocks the door and does not glance at the murdered man and feels that the secret of the whole thing is not to realize the situation and tells himself that the friend who painted the fatal portrait has gone out of his life and that this is enough. The thought is a decision to numb himself because a man who has just killed his friend chooses not to feel what he has done so that he can keep moving. The book calls Basil the friend who painted the portrait to which all his misery had been due which means Dorian blames the dead man for the harm Dorian chose to do. The library names the blame plainly because a person who kills and then tells himself that the victim caused the misery has built a story where the killing looks like an escape. The numbness is the last move in the passage because Dorian walks down the creaking stairs into a life where every remaining conversation must hide what happened in the attic.
+
+### A rehearsal in the attic:
+
+*An invented rehearsal of the moment Basil asks Dorian to pray*
+
+In this invented version Dorian turns from the window and says that the words of the prayer mean nothing to him and Basil answers that he does not need Dorian to believe the words tonight. Basil asks Dorian to sit beside him instead and tell him about one night that Dorian regrets and promises to listen without calling anything evil until Dorian has finished. Dorian sits on the dusty floor with his back against the painted chest and begins to talk about Sibyl Vane and the night he broke her heart with cruel words. Basil listens until the candle on the mantelshelf burns down and then lights another and asks Dorian whether he would travel to Paris with him for a month and talk every evening. Dorian says yes in a whisper and the two men go down the stairs together and leave the portrait facing the wall.
+
+### The flourishing game in the old schoolroom:
+
+A man shows his hidden shame to his oldest friend and kills the friend minutes later which means the scene can be played as a flourishing game where the goal is that Basil lives and that Dorian finds deep conversation that helps him change and that the people harmed by Dorian's past are heard and where the opponents are Dorian's sudden hatred and the shame that fuels it and the rumour-spreaders of London who use ostracization and a lifetime of flattery that taught Dorian his worth was his face.
+
+**The opening score:** Food and shelter score high for both men because they are wealthy and stand in a large London house. Deep conversation scores near nothing for Dorian because he has hidden the portrait for years and lives surrounded by rumours. Basil scores higher on connection because he has climbed the stairs to offer his friend a hearing.
+
+**The book's first turn:** The rumour-spreaders' tool is ostracization because society closes its doors on Dorian's name. Basil's answer is a visit at night to ask Dorian for the truth. Dorian's counter is to show the portrait as an ambush instead of telling his story.
+
+**The book's second turn:** Basil's first answer to the portrait is denial and then a verdict that Dorian is worse than the rumours. Dorian's answer is a cry that each person holds heaven and hell. Basil's next move is the strongest because he shares the blame and pleads with Dorian to pray beside him.
+
+**The book's third turn:** Dorian's hatred rises and he picks up the knife and kills Basil. Dorian's next move is numbness and locked doors. The city outside answers with silence because no one hears.
+
+**An invented turn:** In this invented turn Dorian feels the hatred rise and says out loud that he feels hatred toward Basil and that he does not want to feel it. The hatred's invented counter is the knife glinting on the chest because the means of violence sit within reach of a man in a rage.
+
+**The knife's invented counter and the answer:** The invented answer is distance first because Basil hears the confession of hatred and stands and walks to the door and says he will wait on the landing until Dorian feels safe to talk again. Dorian throws the knife out of the window into the garden and sits with his head in his hands and calls through the door that he is ready.
+
+**A third invented turn:** In this invented turn the next morning a friend from Dorian's circle mocks Basil for wasting pity on a ruined man and threatens to spread the story of the portrait which means the opponent becomes the gossip that ostracizes. The invented answer is that Basil refuses to repeat a word of the night and tells the gossip that Dorian is his friend and that anyone who wants to know about Dorian can sit with Dorian and ask him.
+
+**The closing score:** In the book Basil dies in the chair and Dorian blackmails a former friend into destroying the body with chemicals and Basil's disappearance becomes a mystery in the London papers. Dorian lives on in fear and in the last chapter attacks the portrait with the same knife and his servants find an old withered man dead on the floor beneath a portrait restored to youth. The open needs in the closing score belong to Basil whose offer of shared prayer ended in his death and to every person whom Dorian harmed and never sat with.
+
+### An evil genius and a speaker on a rooftop:
+
+*An invented conversation on a present-day apartment rooftop at night where an old friend has just confronted a man about rumours of the harm he has done*
+
+**The evil genius:** "He knows too much now. You have to make sure he never tells anyone."
+
+**The speaker:** "Make sure he never tells means hurting the one person who climbed up here to save you. A friend who knows your secret is the friend who can sit with you while you face it."
+
+**The evil genius:** "He called you evil. He doesn't care about you."
+
+**The speaker:** "He said harsh words because he is frightened and heartbroken. He also asked you to pray with him which means he wants to stay. I am staying up here with both of you until the anger in your chest settles and I will drive him home myself."
+
+**The evil genius:** "And then what? Everyone will know."
+
+**The speaker:** "Then you will be a man who told the truth and kept his friend alive. Tomorrow I will meet you at the diner on the corner and listen to every regret you want to say out loud for as long as the talk takes."
+
+### Through Basil's side:
+
+Here is a possibility drawn from what the book shows of Basil: Basil may have loved the young Dorian as the ideal that gave his painting new life and may have felt for years that the portrait held something of Basil's own soul as well as Dorian's. A guess about his first cry of disgust is that a painter who sees his greatest work turned into a rotting face feels his own art and his own love mocked at once. His turn toward shared blame suggests a man who recovers from the shock fast enough to see his own part in the harm because he says aloud that he worshipped Dorian too much. None of these possibilities makes Basil responsible for his own killing and every possibility shows a man who offered deep conversation and shared repentance in the last minutes of his life and who needed one more hour of calm to be heard.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees Dorian sobbing at the window might predict that he will kneel and pray with Basil. A reader who hears Dorian call Basil the one man entitled to know everything might predict that the confession will draw the two friends closer.
+
+**An alternative route:** In a gentler invented branch Basil sees the portrait and says nothing at all and sits down on the dusty floor and waits for Dorian to speak first. Dorian talks for an hour and Basil listens and the two men leave the attic before dawn and take the morning train to Paris together.
+
+**What really happens:** Dorian kills Basil at the table and hides the body and later forces a former friend to destroy it. Dorian lives for years with the portrait growing worse and at last attacks the portrait with the same knife and is found dead and withered beneath it.
+
+**Comparing the energies:** The gentle branch is quiet and patient because a friend lets silence do the work that a cry of horror undid. The real route is swift and cold because a single surge of hatred ends a friendship and a life in less time than the prayer would have taken to say.
+
+### A candle on the attic floor:
+
+The attic door is locked again and the house below is silent. I picture the candle that fell from Basil's shaking hand lying on its side on the dusty carpet with a thin curl of wax where his foot pressed the flame out.
+
+Source: The Picture of Dorian Gray by Oscar Wilde (1890) chapter 13 from Project Gutenberg ebook 174 at https://www.gutenberg.org/ebooks/174 with a local copy in [the source texts folder](../source-texts/the-picture-of-dorian-gray.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-prince-and-the-pauper-call-the-pig-eightpence.md
 
 # Call the pig eightpence
@@ -67451,6 +68865,332 @@ The kitchen fire burns low. The baby sleeps in his cradle, smiling. Nelly sits i
 Up the hill, above the house, the wind moves through the heather on the open heath, in the exact spot where a young woman in a dream once landed after the angels threw her out of heaven, and woke, and wept because she was home.
 
 Source: Emily Brontë, Wuthering Heights (1847), chapters 3, 8 and 9, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](../source-texts/wuthering-heights.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-is-mr-heathcliff-a-man.md
+
+# Is Mr. Heathcliff a man
+
+**Emotional energy:** Cold and filthy and terrifying because a young bride writes home from her husband's house four miles from everyone she loves and asks whether the man she married is a man or a madman or a devil and tells how she sat weeping by a fire while the master of the house paced in silence and then showed her a pistol with a double-edged knife fixed to the barrel that he carries up to her husband's door every night hoping to find it unlocked and how she felt not horror but a hunger for the weapon and how she cooked her own porridge to keep from starving and flung the tray down the stairs and cried in the dark.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what Isabella and Hindley and the small boy Hareton and the servant Joseph needed and how a cruel marriage and a house full of hatred and a loaded weapon left a young woman with no bed and no ally and what moves could have brought her food and shelter and a person who would listen.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Emily Brontë's words apart from mine. The page names the weapon and the planned murder and Heathcliff's terrorizing of his wife plainly because each one aims at a human mind and body.
+
+1. [The passage](#the-passage)
+2. [Is Mr. Heathcliff a man](#is-mr-heathcliff-a-man)
+3. [The common sympathies of human nature](#the-common-sympathies-of-human-nature)
+4. [Worse than solitude on that inhospitable hearth](#worse-than-solitude-on-that-inhospitable-hearth)
+5. [You must wait on yourself](#you-must-wait-on-yourself)
+6. [Turn your lock and draw your bolt](#turn-your-lock-and-draw-your-bolt)
+7. [A double-edged spring knife](#a-double-edged-spring-knife)
+8. [It was not horror it was covetousness](#it-was-not-horror-it-was-covetousness)
+9. [Is Hareton to be a beggar](#is-hareton-to-be-a-beggar)
+10. [I'll make the porridge](#ill-make-the-porridge)
+11. [I flung my tray](#i-flung-my-tray)
+12. [A tiger or a venomous serpent](#a-tiger-or-a-venomous-serpent)
+13. [I do hate him I am wretched I have been a fool](#i-do-hate-him-i-am-wretched-i-have-been-a-fool)
+14. [A rehearsal at the Grange](#a-rehearsal-at-the-grange)
+15. [The flourishing game at Wuthering Heights](#the-flourishing-game-at-wuthering-heights)
+16. [An evil genius and a speaker on a phone call](#an-evil-genius-and-a-speaker-on-a-phone-call)
+17. [Through Hindley's side](#through-hindleys-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [Spilled milk on the banister](#spilled-milk-on-the-banister)
+
+---
+
+## The passage:
+
+**Emily Brontë · *Wuthering Heights* · Chapter XIII · Isabella's letter to Ellen Dean**
+
+Isabella Linton grew up at Thrushcross Grange with her brother Edgar who married Catherine Earnshaw of Wuthering Heights four miles away across the moor. Heathcliff was a foundling raised at the Heights who loved Catherine and left in fury when she married Edgar and he returned rich and set out to take revenge on the families who had wronged him. Heathcliff eloped with Isabella though he despised her and on the night they ran away he hung her little dog by a handkerchief and the housekeeper found the dog nearly dead. Catherine's brother Hindley Earnshaw has drunk and gambled since his wife died and has been losing his money and land to Heathcliff at cards and Hindley's small son Hareton has been left to grow up wild with the old servant Joseph. After two months away Heathcliff has brought Isabella back to live at the Heights and Isabella writes this letter to Ellen Dean who is the housekeeper at the Grange.
+
+[Read lines 4953–5316 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/wuthering-heights.txt#L4953-L5316) · [Project Gutenberg 768](https://www.gutenberg.org/ebooks/768)
+
+> DEAR ELLEN, it begins,—I came last night to Wuthering Heights, and
+> heard, for the first time, that Catherine has been, and is yet, very
+> ill. I must not write to her, I suppose, and my brother is either too
+> angry or too distressed to answer what I sent him. Still, I must write
+> to somebody, and the only choice left me is you.
+>
+> Inform Edgar that I’d give the world to see his face again—that my
+> heart returned to Thrushcross Grange in twenty-four hours after I left
+> it, and is there at this moment, full of warm feelings for him, and
+> Catherine! _I can’t follow it though_—(these words are underlined)—they
+> need not expect me, and they may draw what conclusions they please;
+> taking care, however, to lay nothing at the door of my weak will or
+> deficient affection.
+>
+> The remainder of the letter is for yourself alone. I want to ask you
+> two questions: the first is,—How did you contrive to preserve the
+> common sympathies of human nature when you resided here? I cannot
+> recognise any sentiment which those around share with me.
+>
+> The second question I have great interest in; it is this—Is Mr.
+> Heathcliff a man? If so, is he mad? And if not, is he a devil? I
+> sha’n’t tell my reasons for making this inquiry; but I beseech you to
+> explain, if you can, what I have married: that is, when you call to see
+> me; and you must call, Ellen, very soon. Don’t write, but come, and
+> bring me something from Edgar.
+
+*Isabella tells how Hareton threatened to set a dog on her at the kitchen door and Joseph mocked her and Hindley let her in and then she writes:*
+
+> You’ll not be surprised, Ellen, at my feeling particularly cheerless,
+> seated in worse than solitude on that inhospitable hearth, and
+> remembering that four miles distant lay my delightful home, containing
+> the only people I loved on earth; and there might as well be the
+> Atlantic to part us, instead of those four miles: I could not overpass
+> them! I questioned with myself—where must I turn for comfort? and—mind
+> you don’t tell Edgar, or Catherine—above every sorrow beside, this rose
+> pre-eminent: despair at finding nobody who could or would be my ally
+> against Heathcliff! I had sought shelter at Wuthering Heights, almost
+> gladly, because I was secured by that arrangement from living alone
+> with him; but he knew the people we were coming amongst, and he did not
+> fear their intermeddling.
+>
+> I sat and thought a doleful time: the clock struck eight, and nine, and
+> still my companion paced to and fro, his head bent on his breast, and
+> perfectly silent, unless a groan or a bitter ejaculation forced itself
+> out at intervals. I listened to detect a woman’s voice in the house,
+> and filled the interim with wild regrets and dismal anticipations,
+> which, at last, spoke audibly in irrepressible sighing and weeping. I
+> was not aware how openly I grieved, till Earnshaw halted opposite, in
+> his measured walk, and gave me a stare of newly-awakened surprise.
+> Taking advantage of his recovered attention, I exclaimed—“I’m tired
+> with my journey, and I want to go to bed! Where is the maid-servant?
+> Direct me to her, as she won’t come to me!”
+>
+> “We have none,” he answered; “you must wait on yourself!”
+>
+> “Where must I sleep, then?” I sobbed; I was beyond regarding
+> self-respect, weighed down by fatigue and wretchedness.
+>
+> “Joseph will show you Heathcliff’s chamber,” said he; “open that
+> door—he’s in there.”
+>
+> I was going to obey, but he suddenly arrested me, and added in the
+> strangest tone—“Be so good as to turn your lock, and draw your
+> bolt—don’t omit it!”
+>
+> “Well!” I said. “But why, Mr. Earnshaw?” I did not relish the notion of
+> deliberately fastening myself in with Heathcliff.
+>
+> “Look here!” he replied, pulling from his waistcoat a
+> curiously-constructed pistol, having a double-edged spring knife
+> attached to the barrel. “That’s a great tempter to a desperate man, is
+> it not? I cannot resist going up with this every night, and trying his
+> door. If once I find it open he’s done for; I do it invariably, even
+> though the minute before I have been recalling a hundred reasons that
+> should make me refrain: it is some devil that urges me to thwart my own
+> schemes by killing him. You fight against that devil for love as long
+> as you may; when the time comes, not all the angels in heaven shall
+> save him!”
+>
+> I surveyed the weapon inquisitively. A hideous notion struck me: how
+> powerful I should be possessing such an instrument! I took it from his
+> hand, and touched the blade. He looked astonished at the expression my
+> face assumed during a brief second: it was not horror, it was
+> covetousness. He snatched the pistol back, jealously; shut the knife,
+> and returned it to its concealment.
+>
+> “I don’t care if you tell him,” said he. “Put him on his guard, and
+> watch for him. You know the terms we are on, I see: his danger does not
+> shock you.”
+>
+> “What has Heathcliff done to you?” I asked. “In what has he wronged
+> you, to warrant this appalling hatred? Wouldn’t it be wiser to bid him
+> quit the house?”
+>
+> “No!” thundered Earnshaw; “should he offer to leave me, he’s a dead
+> man: persuade him to attempt it, and you are a murderess! Am I to lose
+> _all_, without a chance of retrieval? Is Hareton to be a beggar? Oh,
+> damnation! I _will_ have it back; and I’ll have _his_ gold too; and
+> then his blood; and hell shall have his soul! It will be ten times
+> blacker with that guest than ever it was before!”
+>
+> You’ve acquainted me, Ellen, with your old master’s habits. He is
+> clearly on the verge of madness: he was so last night at least. I
+> shuddered to be near him, and thought on the servant’s ill-bred
+> moroseness as comparatively agreeable. He now recommenced his moody
+> walk, and I raised the latch, and escaped into the kitchen. Joseph was
+> bending over the fire, peering into a large pan that swung above it;
+> and a wooden bowl of oatmeal stood on the settle close by. The contents
+> of the pan began to boil, and he turned to plunge his hand into the
+> bowl; I conjectured that this preparation was probably for our supper,
+> and, being hungry, I resolved it should be eatable; so, crying out
+> sharply, “_I’ll_ make the porridge!” I removed the vessel out of his
+> reach, and proceeded to take off my hat and riding-habit. “Mr.
+> Earnshaw,” I continued, “directs me to wait on myself: I will. I’m not
+> going to act the lady among you, for fear I should starve.”
+
+*Joseph mocks her cooking and leads her past a grain loft and his own bed and his master's locked chamber and offers her no room to sleep in:*
+
+> I was so vexed, I flung my tray and its contents on the ground; and
+> then seated myself at the stairs’-head, hid my face in my hands, and
+> cried.
+>
+> “Ech! ech!” exclaimed Joseph. “Weel done, Miss Cathy! weel done, Miss
+> Cathy! Howsiver, t’ maister sall just tum’le o’er them brocken pots;
+> un’ then we’s hear summut; we’s hear how it’s to be. Gooid-for-naught
+> madling! ye desarve pining fro’ this to Churstmas, flinging t’ precious
+> gifts uh God under fooit i’ yer flaysome rages! But I’m mista’en if ye
+> shew yer sperrit lang. Will Hathecliff bide sich bonny ways, think ye?
+> I nobbut wish he may catch ye i’ that plisky. I nobbut wish he may.”
+>
+> And so he went on scolding to his den beneath, taking the candle with
+> him; and I remained in the dark. The period of reflection succeeding
+> this silly action compelled me to admit the necessity of smothering my
+> pride and choking my wrath, and bestirring myself to remove its
+> effects. An unexpected aid presently appeared in the shape of
+> Throttler, whom I now recognised as a son of our old Skulker: it had
+> spent its whelphood at the Grange, and was given by my father to Mr.
+> Hindley. I fancy it knew me: it pushed its nose against mine by way of
+> salute, and then hastened to devour the porridge; while I groped from
+> step to step, collecting the shattered earthenware, and drying the
+> spatters of milk from the banister with my pocket-handkerchief. Our
+> labours were scarcely over when I heard Earnshaw’s tread in the
+> passage; my assistant tucked in his tail, and pressed to the wall; I
+> stole into the nearest doorway. The dog’s endeavour to avoid him was
+> unsuccessful; as I guessed by a scutter downstairs, and a prolonged,
+> piteous yelping. I had better luck: he passed on, entered his chamber,
+> and shut the door. Directly after Joseph came up with Hareton, to put
+> him to bed. I had found shelter in Hareton’s room, and the old man, on
+> seeing me, said,—“They’s rahm for boath ye un’ yer pride, now, I sud
+> think i’ the hahse. It’s empty; ye may hev’ it all to yerseln, un’ Him
+> as allas maks a third, i’ sich ill company!”
+>
+> Gladly did I take advantage of this intimation; and the minute I flung
+> myself into a chair, by the fire, I nodded, and slept. My slumber was
+> deep and sweet, though over far too soon. Mr. Heathcliff awoke me; he
+> had just come in, and demanded, in his loving manner, what I was doing
+> there? I told him the cause of my staying up so late—that he had the
+> key of our room in his pocket. The adjective _our_ gave mortal offence.
+> He swore it was not, nor ever should be, mine; and he’d—but I’ll not
+> repeat his language, nor describe his habitual conduct: he is ingenious
+> and unresting in seeking to gain my abhorrence! I sometimes wonder at
+> him with an intensity that deadens my fear: yet, I assure you, a tiger
+> or a venomous serpent could not rouse terror in me equal to that which
+> he wakens. He told me of Catherine’s illness, and accused my brother of
+> causing it; promising that I should be Edgar’s proxy in suffering, till
+> he could get hold of him.
+>
+> I do hate him—I am wretched—I have been a fool! Beware of uttering one
+> breath of this to any one at the Grange. I shall expect you every
+> day—don’t disappoint me!—ISABELLA.
+
+### Is Mr. Heathcliff a man:
+
+Isabella asks Ellen whether Mr. Heathcliff is a man and if so whether he is mad and if not whether he is a devil and begs Ellen to explain what she has married. The question is the question of a bride who no longer recognizes the person she chose because a woman a few weeks into her marriage cannot tell whether her husband is human. The library honours the question as a cry for help because Isabella asks the one person who knows the household to tell her what she is living with. Isabella says she will not give her reasons for asking which means she hides the worst of what has happened even from her friend. Isabella begs Ellen to call very soon and not to write but to visit and to bring something from Edgar which means the young wife asks for a face and a token from home more than for advice.
+
+### The common sympathies of human nature:
+
+Isabella's first question to Ellen is how Ellen managed to preserve the common sympathies of human nature while she lived at the Heights because Isabella cannot recognize any feeling that the people around her share with her. The question names the loss of deep connection in the plainest terms because a woman surrounded by people finds nobody who feels what she feels. Isabella writes that her heart returned to the Grange within a day of leaving and is there now full of warm feelings for Edgar and Catherine which means the bride's heart has already fled the marriage she cannot physically leave. The library honours the question because a person asking how to stay human in a house without sympathy is asking how to survive loneliness itself. Isabella insists that Edgar and Catherine must not blame her weak will or a lack of love for her absence which means she hopes her family will understand that something holds her where she is.
+
+### Worse than solitude on that inhospitable hearth:
+
+Isabella sits by the fire in the huge grey room while Hindley paces in silence and she writes that she felt worse than solitude on that inhospitable hearth remembering that four miles away lay her delightful home with the people she loved. Isabella says the four miles might as well have been the Atlantic because she could not cross them and that above every sorrow she felt despair at finding nobody who could or would be her ally against Heathcliff. Isabella explains that she sought shelter at the Heights almost gladly because living with Hindley and Joseph would keep her from living alone with Heathcliff and that Heathcliff knew the people they were going among and did not fear their meddling. The passage shows how a cruel spouse isolates a person by choosing a house where nobody will step in which means the shelter Isabella hoped for turns into a trap. A reader can feel the clock striking eight and nine and the fire burning low because Isabella's sighs and tears break out into the silence before anyone notices her.
+
+### You must wait on yourself:
+
+Isabella cries out to Hindley that she is tired from her journey and wants to go to bed and asks where the maid-servant is and Hindley answers that they have none and that she must wait on herself. Isabella asks where she must sleep and sobs as she asks because she is beyond caring about her pride and weighed down by fatigue and misery. The answer leaves a woman who arrived as a bride with no bed and no help in a house that belongs to her husband's world which means her need for shelter goes unanswered on her first night. The library names the harm plainly because a person who has travelled all day and has no place to lie down is a person whose body has been left without rest in a cold house. Hindley tells her that Joseph will show her Heathcliff's chamber which means the one bed offered to her is in the room of the man she fears.
+
+### Turn your lock and draw your bolt:
+
+Isabella starts to obey and Hindley stops her and tells her in the strangest tone to turn her lock and draw her bolt and not to forget. Isabella asks why and says she does not like the idea of deliberately fastening herself in with Heathcliff which means the bride fears being locked in a room with her own husband. Hindley's warning is a warning against himself because the man who tells her to lock the door is the man who will try that door with a weapon. The library names the double danger plainly because Isabella stands between a husband who terrifies her and a housemate who wants to kill her husband and both dangers sit behind the same bedroom door. The warning also shows a strange care in Hindley because a man planning a killing takes a moment to protect the woman who will sleep near the target.
+
+### A double-edged spring knife:
+
+Hindley pulls from his waistcoat a curiously made pistol with a double-edged spring knife fixed to the barrel and tells Isabella that the weapon is a great tempter to a desperate man. Hindley says he cannot resist going up with the weapon every night and trying Heathcliff's door and that if he ever finds the door open Heathcliff is done for which means the master of the house plans a murder every single night. Hindley says that some devil urges him to thwart his own schemes by killing Heathcliff and that when the time arrives not all the angels in heaven shall save him which means the man describes his urge to kill as a force he cannot resist. The library keeps the agency with Hindley because a man who climbs the stairs with a loaded weapon every night is making a choice each night even when the choice feels to him like a devil's push. The page names the plan plainly because a pistol with a blade attached to the barrel is a tool built to kill a person at close range.
+
+### It was not horror it was covetousness:
+
+Isabella looks at the weapon and a hideous notion strikes her about how powerful she would be with such an instrument and she takes the weapon from Hindley's hand and touches the blade. Hindley sees her face and is astonished because the expression on her face for a brief second is not horror but covetousness which means the terrified bride feels a hunger to hold the power to kill. Hindley snatches the pistol back jealously and hides it again and tells her that he does not care if she tells Heathcliff and that her husband's danger does not seem to shock her. The library names Isabella's covetousness plainly as violence in the mind because a person who wishes for a weapon to use against someone is imagining a killing. The library also honours the fear beneath the wish because a woman who has been terrorized for weeks with no ally reaches in her mind for the one kind of power that seems to answer terror.
+
+### Is Hareton to be a beggar:
+
+Isabella asks Hindley what Heathcliff has done to him and whether it would be wiser to ask him to leave the house and Hindley thunders that if Heathcliff offers to leave he is a dead man and asks whether he is to lose everything and whether Hareton is to be a beggar. Hindley swears that he will have his property back and Heathcliff's gold too and then his blood which means the man's fear of poverty for his son has turned into a plan for murder and robbery. The question about Hareton shows the root of Hindley's rage because a father who has gambled away his land fears that his small son will grow up with no house and no food. The library names the chain plainly because a man's lost money becomes a threat to his son's shelter and that threat becomes a nightly walk up the stairs with a weapon. Isabella writes that Hindley is clearly on the verge of madness and that she shuddered to be near him which means the one housemate who shares her hatred of Heathcliff frightens her almost as much.
+
+### I'll make the porridge:
+
+Isabella escapes into the kitchen where Joseph is stirring a pan over the fire and she is hungry and resolves that the supper should be eatable so she cries out that she will make the porridge and takes the pan from his reach. Isabella tells Joseph that since Mr. Earnshaw tells her to wait on herself she will and that she is not going to act the lady among them for fear she should starve. The move is the strongest move Isabella makes in the passage because a woman with no servant and no ally takes her own food into her own hands. The library honours the move as a nonviolent answer to neglect because Isabella answers a house that will not feed her by cooking for herself and for everyone at the table. A reader can feel the heat of the pan and the handfuls of meal falling into the boiling water because Isabella works briskly to keep memories of happier days from rising.
+
+### I flung my tray:
+
+After Joseph has led her through the garrets and offered her no room Isabella is so vexed that she flings her tray and its contents on the ground and sits at the head of the stairs and hides her face in her hands and cries. Joseph scolds her and takes the candle and leaves her in the dark which means the old servant answers a woman's tears with mockery and darkness. A dog named Throttler that Isabella recognizes as a son of her family's old dog pushes its nose against hers and eats the spilled porridge while she gathers the broken dishes and wipes the spilled milk from the banister with her handkerchief. The dog is the one creature in the house that greets Isabella with affection because the animal remembers her from the Grange. Isabella hears Hindley's step and hides in a doorway and hears the dog's prolonged piteous yelping as Hindley passes which means the master of the house strikes the dog that just comforted her.
+
+### A tiger or a venomous serpent:
+
+Isabella falls asleep by the fire and Heathcliff wakes her and demands what she is doing there and she tells him she cannot go to their room because he has the key and Heathcliff takes mortal offence at the word our and swears the room will never be hers. Isabella writes that she will not repeat his language or describe his habitual conduct and that a tiger or a venomous serpent could not rouse terror in her equal to the terror he wakens which means a wife describes her husband as more frightening than a wild animal. Heathcliff tells her about Catherine's illness and blames her brother and promises that Isabella will be Edgar's proxy in suffering until Heathcliff can get hold of Edgar which means the husband threatens to make his wife suffer in place of her brother. The library names the threat plainly as a promise of abuse because a man tells the woman in his house that he will hurt her to punish someone else. The page names Heathcliff's conduct as terrorizing because a person who keeps his spouse in fear and promises her suffering is aiming at her mind and body every day.
+
+### I do hate him I am wretched I have been a fool:
+
+Isabella ends her letter by writing that she hates Heathcliff and is wretched and has been a fool and begs Ellen to tell nobody at the Grange and to visit every day and not to disappoint her. The closing lines are fully expressive because a young woman names her hatred and her misery and her shame in three short cries. The library holds that any nonviolent inner reaction is valid and Isabella's hatred stays inside her letter where it harms nobody which means she uses the page to carry what she cannot say aloud in the house. Isabella's plea for a daily visit is the plainest statement of her need because a woman trapped four miles from home asks for one friend's face every day. The secrecy she asks for also shows the trap closing because a woman who asks her friend to hide her suffering from her brother cuts off the one family member who might take her in.
+
+### A rehearsal at the Grange:
+
+*An invented rehearsal of the day Ellen receives the letter*
+
+In this invented version Ellen reads the letter in the kitchen at the Grange and puts on her shawl at once and walks to Edgar's study and tells him that his sister is sleeping by a fire in a house with a man who carries a loaded weapon up the stairs every night. Edgar is angry and says that Isabella chose her marriage and Ellen answers that a choice made in a day should not cost a woman her life and that the guest room is cold and empty. Edgar sits for a long time and then tells Ellen to have the room aired and a fire lit and to take the pony cart to the Heights in the morning. Ellen drives across the moor at dawn and finds Isabella in the kitchen stirring porridge and tells her that her old room is ready. Isabella leaves the pan on the fire and climbs into the cart without her bonnet and the two women drive home across the four miles while the sun rises behind them.
+
+### The flourishing game at Wuthering Heights:
+
+A young wife is brought to a house where nobody will give her a bed and the master carries a weapon up the stairs every night to kill her husband which means the scene can be played as a flourishing game where the goal is that Isabella has a safe bed and food and a person who listens and that Hareton grows up fed and cared for and that Hindley and Heathcliff both live and where the opponents are a husband who terrorizes his wife and isolates her from her family and a housemate who plans a murder every night and a servant who answers tears with mockery and a brother who stays silent four miles away.
+
+**The opening score:** Food scores low for Isabella because nobody cooks for her and shelter scores near nothing because nobody offers her a room except her husband's locked chamber. Safety scores near nothing because Hindley carries a weapon up the stairs every night and Heathcliff promises her suffering. Deep conversation scores nothing because Isabella finds nobody in the house who shares a single feeling with her.
+
+**The book's first turn:** Heathcliff's tool is isolation because he brings his wife to a house where nobody will help her. Hareton's tool is a threat to set a dog on her at the door and Joseph's tool is contempt. Isabella's answer is to ask Hindley for a bed.
+
+**The book's second turn:** Hindley's answer is to tell her to wait on herself and to show her the weapon he plans to use on her husband. Isabella's inner answer is a moment of hunger for the weapon. Isabella's outer answer is to escape to the kitchen and make the porridge herself.
+
+**The book's third turn:** Joseph's counter is to offer her no room and to leave her in the dark when she cries. Isabella's answer is to gather the broken dishes and find shelter in Hareton's room and sleep by the fire. Heathcliff's counter is to wake her and threaten her with suffering in Edgar's place.
+
+**An invented turn:** In this invented turn Isabella writes a second letter to Edgar himself and sends it with the boy who brings the milk and asks her brother plainly for a bed at the Grange. Heathcliff's invented counter is to intercept the boy on the road and read the letter and burn it which means the opponent adapts by cutting off her line to home.
+
+**Heathcliff's invented counter and the answer:** The invented answer is that Isabella walks the four miles herself the next morning while Heathcliff is out on the moor and knocks on the kitchen door at the Grange and asks Ellen to let her in. Ellen gives her tea and bread by the fire and sits with her all afternoon and listens to the whole story of the weapon and the porridge and the tray.
+
+**A third invented turn:** In this invented turn Heathcliff rides to the Grange that evening and demands his wife back at the gate and threatens Edgar which means the opponent turns to intimidation at the door. The invented answer is distance first because Edgar keeps the gate locked and sends Isabella that night by coach to a cousin in a town far to the south where Heathcliff does not know the address.
+
+**The closing score:** In the novel Ellen visits the Heights and Heathcliff forces her to carry a letter to Catherine and Catherine dies on the night her daughter is born. On the night after Catherine's funeral Hindley tries to use the weapon on Heathcliff and Heathcliff beats Hindley badly and Isabella flees the Heights through the snow and runs to the Grange and then far to the south where she gives birth to Heathcliff's son and never returns. Hindley dies six months after Catherine and Heathcliff takes the Heights and raises Hareton as an unschooled servant. The open needs in the closing score belong to Hareton who grows up in the house of the man who ruined his father and to Isabella whose safety lay far from everyone she loved.
+
+### An evil genius and a speaker on a phone call:
+
+*An invented phone call in the present day between a woman who has just moved into her new husband's shared farmhouse and two people she calls for advice*
+
+**The evil genius:** "Every marriage has a rough start. Keep your head down and make it work. You chose him."
+
+**The speaker:** "A rough start means she has no bed of her own and her husband's housemate showed her a gun he keeps for killing her husband. Make it work means she stays in a house where two men threaten violence every night."
+
+**The evil genius:** "If she leaves now everyone will say I told you so."
+
+**The speaker:** "Let them say it. She needs a locked door and a warm meal tonight more than she needs to protect her pride. My spare room is empty and I am getting in my car right now. The drive is twenty minutes and I will be outside her door before dark."
+
+**The evil genius:** "Her husband will be furious."
+
+**The speaker:** "Then she will be twenty minutes away from his fury with a friend beside her. When we get to my place I will make tea and sit up with her and listen to everything she has been holding in since the wedding."
+
+### Through Hindley's side:
+
+Here is a possibility drawn from what the novel shows of Hindley: Hindley may have loved his wife Frances so deeply that her death from consumption soon after Hareton was born broke something in him and may have turned to drink and cards because the house without her felt empty of every reason to stay sober. A guess about his nightly walk with the weapon is that a man who watched the boy he once bullied return and win his land at cards may feel that killing Heathcliff is the one way left to save his son from begging. His warning to Isabella to lock her door suggests a man with a flicker of care left for someone weaker than himself. None of these possibilities makes the nightly plan to kill anything other than a plan for murder and every possibility shows a man whose need for deep connection died with his wife and whose need for shelter for his son turned into a loaded weapon on the stairs.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees Isabella's hunger for the weapon might predict that she will take the pistol and use it herself. A reader who hears Hindley swear to try the door every night might predict that one night he will find the door open.
+
+**An alternative route:** In a gentler invented branch Ellen reads the letter and walks to the Heights the same evening with a basket of bread and cold meat and brings Isabella back to the Grange before Heathcliff returns from the moor. Edgar opens the door himself and takes his sister's hands and says nothing about the marriage.
+
+**What really happens:** Ellen visits but leaves Isabella at the Heights and Catherine dies and Hindley attacks Heathcliff with the weapon and is beaten. Isabella flees through the snow and escapes to the south and raises her son far away until her death years later.
+
+**Comparing the energies:** The gentle branch is warm and immediate because one friend with a basket and a brother with an open door are all Isabella needs. The real route is long and frozen because Isabella has to run through snow with a knife cut beneath her ear before anyone helps her leave.
+
+### Spilled milk on the banister:
+
+The stairs at Wuthering Heights are dark and the candle has gone down with Joseph to his den. I picture a smear of milk drying on the old banister where a young bride wiped it with her handkerchief and a few shards of broken earthenware swept into the corner by her shaking hands.
+
+Source: Wuthering Heights by Emily Brontë (1847) chapter 13 from Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768 with a local copy in [the source texts folder](../source-texts/wuthering-heights.txt).
 
 
 ---

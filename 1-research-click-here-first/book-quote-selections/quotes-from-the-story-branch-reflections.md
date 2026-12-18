@@ -2800,3 +2800,65 @@ Quotes from public domain books that the AI research library revisited with a se
 > Whither should I fly? I have done no harm.
 
 > He has kill’d me, mother: Run away, I pray you!
+
+## The Picture of Dorian Gray by Oscar Wilde · It is the face of my soul:
+
+### Chapter XIII:
+
+> “You are the one man in the world who is entitled to know everything about me.”
+
+> “I was wrong. It has destroyed me.”
+
+> “It is the face of my soul.”
+
+> “It is never too late, Dorian. Let us kneel down and try if we cannot remember a prayer.”
+
+## Great Expectations by Charles Dickens · I will never stir from your side:
+
+### Chapter LIV:
+
+> “Trust to me, dear boy,”
+
+> “You have a returned Transport there,”
+
+> “I’m quite content to take my chance. I’ve seen my boy, and he can be a gentleman without me.”
+
+> “I will never stir from your side,” said I, “when I am suffered to be near you. Please God, I will be as true to you as you have been to me!”
+
+## King Henry IV Part 1 by William Shakespeare · Thou hast robb'd me of my youth:
+
+### Act V Scene IV:
+
+> O Harry, thou hast robb’d me of my youth!
+
+> But now two paces of the vilest earth Is room enough.
+
+> The better part of valour is discretion, in the which better part I have saved my life.
+
+> Nothing confutes me but eyes, and nobody sees me.
+
+## Measure for Measure by William Shakespeare · I will not consent to die this day:
+
+### Act IV Scene III:
+
+> I will not consent to die this day, that’s certain.
+
+> But I will keep her ignorant of her good, To make her heavenly comforts of despair When it is least expected.
+
+> His head is off, and sent to Angelo.
+
+> Command these fretting waters from your eyes With a light heart;
+
+## Wuthering Heights by Emily Brontë · Is Mr. Heathcliff a man:
+
+### Chapter XIII · Isabella's letter:
+
+> How did you contrive to preserve the common sympathies of human nature when you resided here?
+
+> Is Mr. Heathcliff a man? If so, is he mad? And if not, is he a devil?
+
+> it was not horror, it was covetousness.
+
+> I’m not going to act the lady among you, for fear I should starve.
+
+> I do hate him—I am wretched—I have been a fool!
