@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [A Person You Could Disturb](literary-deep-dives/a-person-you-could-disturb.md), five readings about loss and abandonment. Who could you wake up at three in the morning? What if the person you’d call has been waiting for just such a chance to ask you for something you’ve turned down twice?
+Start with [Come All the Way Back and Get Me](literary-deep-dives/come-all-the-way-back-and-get-me.md), five readings about loss and abandonment. A kid spends the day in his swim trunks waiting for his friends to come get him. A woman wants to laugh at her sister’s act without giving away where she’s sitting. Who do you hope comes looking for you?
+
+[A Person You Could Disturb](literary-deep-dives/a-person-you-could-disturb.md) takes up the question in five other books. Who could you wake up at three in the morning? What if the person you’d call has been waiting for just such a chance to ask you for something you’ve turned down twice?
 
 [Where Are the Oars?](literary-deep-dives/where-are-the-oars.md) follows five more arguments about loss and abandonment. What happens when the Evil Genius has listened so carefully to your reasons for refusing that the next request sounds like your own idea?
 
