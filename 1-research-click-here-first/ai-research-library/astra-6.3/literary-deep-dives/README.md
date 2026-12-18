@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[The Long Part](the-long-part.md) follows five moments of loss and abandonment in *Great Expectations*, *Persuasion*, *Uncle Tom’s Cabin*, “The Story of a Mother” and *Little Women*. A father squeezes Pip’s hand. A sailor loses sight of a boat. A mother outruns Death. What can somebody who knows exactly how to make you give in learn to do with that gift?
+
 [Put Me Nearer to You](put-me-nearer-to-you.md) explores loss and abandonment in *David Copperfield*, *Peter and Wendy*, *Silas Marner*, *Mary Barton* and *Anne of Green Gables*. A boy imagines himself in his dead brother’s place. A weaver needs his closest friend to answer one question. A mother wakes up and feels for a locket. What would she lose if her worst years turned out to be a dream?
 
 [I Thought the Other Boat Would Stop](i-thought-the-other-boat-would-stop.md) follows people left behind in *Moby-Dick*, *Wuthering Heights*, *The Time Machine*, *Hard Times* and *The Marrow of Tradition*. Count the boats that might pick up a boy, put two chairs on a bare stage, change the light at a dinner party, follow a rescue down a mine and set two watches for a visit between sisters.
