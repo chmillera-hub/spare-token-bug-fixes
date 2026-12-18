@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3624,
- "total_bytes": 459216015,
+ "file_count": 3630,
+ "total_bytes": 459625929,
  "files": [
   {
    "path": ".gitignore",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 12405,
+   "bytes": 12764,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -280,7 +280,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
    "title": "Literary Deep Dives",
-   "bytes": 21202,
+   "bytes": 21603,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
@@ -474,6 +474,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-id-be-worse-at-this.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-id-be-worse-at-this.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-that-part-of-the-show.md",
+   "title": "Is That Part of the Show?",
+   "bytes": 182041,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-that-part-of-the-show.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-that-part-of-the-show.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/must-be-nice.md",
@@ -703,7 +712,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 594633,
+   "bytes": 598876,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -1846,7 +1855,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 366253,
+   "bytes": 371783,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -2184,6 +2193,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/family-caregivers-carrying-it-alone.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/family-caregivers-carrying-it-alone.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/far-from-the-madding-crowd-hold-on.md",
+   "title": "Hold on",
+   "bytes": 48043,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/far-from-the-madding-crowd-hold-on.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/far-from-the-madding-crowd-hold-on.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/far-from-the-madding-crowd-only-a-little-promise.md",
@@ -3007,7 +3025,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 294786,
+   "bytes": 299029,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -3853,7 +3871,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 209541,
+   "bytes": 210275,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -5255,6 +5273,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-master-list-of-excuses-for-keeping-the-door-shut.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-the-mainstay-and-the-terror.md",
+   "title": "The mainstay and the terror",
+   "bytes": 43230,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-the-mainstay-and-the-terror.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-the-mainstay-and-the-terror.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-you-cannot-in-honour-refuse-me.md",
    "title": "You cannot in honour refuse me",
    "bytes": 43828,
@@ -5732,6 +5759,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-tempest-to-feed-my-innocent-people.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-tempest-we-split-we-split.md",
+   "title": "We split we split",
+   "bytes": 35987,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-tempest-we-split-we-split.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-tempest-we-split-we-split.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-tenant-of-wildfell-hall-a-confiscation-of-property.md",
    "title": "A confiscation of property",
    "bytes": 46664,
@@ -6020,6 +6056,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-wonderful-wizard-of-oz-much-too-heavy-to-lift.md",
+   "title": "Much too heavy to lift",
+   "bytes": 41829,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-wonderful-wizard-of-oz-much-too-heavy-to-lift.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-wonderful-wizard-of-oz-much-too-heavy-to-lift.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/three-days-to-grieve.md",
    "title": "Three days to grieve",
    "bytes": 8774,
@@ -6135,6 +6180,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/touch-starvation-and-why-affectionate-touch-matters.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/touch-starvation-and-why-affectionate-touch-matters.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/treasure-island-blacker-than-darkness.md",
+   "title": "Blacker than darkness",
+   "bytes": 39821,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/treasure-island-blacker-than-darkness.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/treasure-island-blacker-than-darkness.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/treasure-island-not-one-would-help-us.md",
@@ -6499,7 +6553,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 30875,
+   "bytes": 31293,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -7921,7 +7975,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 204757,
+   "bytes": 207792,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",

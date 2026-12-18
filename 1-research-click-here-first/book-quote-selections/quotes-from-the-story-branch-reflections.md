@@ -4458,3 +4458,101 @@ Quotes from public domain books that the AI research library revisited with a se
 > pattering like the rain, as they hurried after me.
 
 > Even the soil smelt sweet and clean.
+
+## The Tempest by William Shakespeare · We split we split:
+
+### Act I Scene I · On a ship at sea:
+
+> I pray now, keep below.
+
+> What cares these roarers for the name of king?
+
+> None that I more love than myself.
+
+> A pox o’ your throat, you bawling, blasphemous, incharitable dog!
+
+> All lost! to prayers, to prayers! all lost!
+
+> What, must our mouths be cold?
+
+> “We split, we split!”—“Farewell, my wife and children!”—
+
+> Now would I give a thousand furlongs of sea for an acre of barren ground.
+
+## Far from the Madding Crowd by Thomas Hardy · Hold on:
+
+### Chapter XXXVII "The Storm—the Two Together" · The rickyard at night:
+
+> It was the first arrow from the approaching storm, and it fell wide.
+
+> I cannot find my husband. Is he with you?”
+
+> “Asleep in the barn.”
+
+> “I’ll do anything!” she said, resolutely.
+
+> “Hold on!” said Gabriel, taking the sheaf from her shoulder, and grasping her arm again.
+
+> It was a perfect dance of death.
+
+> “We had a narrow escape!” said Gabriel, hurriedly.
+
+> “And then, between jealousy and distraction, I married him!” she whispered
+
+> “But oh, if your life should be lost!”
+
+## The Mayor of Casterbridge by Thomas Hardy · The mainstay and the terror:
+
+### Chapter XXIX · The Port-Bredy road and a barn beside it:
+
+> She sighed one word—“Donald!”
+
+> cattle were at once the mainstay and the terror of families about Casterbridge
+
+> everything done that was likely to infuriate the viciously disposed and terrify the mild.
+
+> “We must climb up there,” she said.
+
+> and all three were imprisoned in the barn together.
+
+> “You—have saved me!” she cried, as soon as she could speak.
+
+> now rather to be pitied with his bleeding nose, having perhaps rather intended a practical joke than a murder.
+
+## The Wonderful Wizard of Oz by L. Frank Baum · Much too heavy to lift:
+
+### Chapter VIII "The Deadly Poppy Field" · A river and a meadow of poppies:
+
+> “Good-bye!” he called after them, and they were very sorry to leave him.
+
+> looking very lonely and sad.
+
+> “I always like to help anyone in trouble.
+
+> he sleeps on and on forever.
+
+> “If we leave her here she will die,” said the Lion.
+
+> “Let us make a chair with our hands and carry her,” said the Scarecrow.
+
+> for he is much too heavy to lift.
+
+> perhaps he will dream that he has found courage at last.”
+
+## Treasure Island by Robert Louis Stevenson · Blacker than darkness:
+
+### Chapter XXIII "The Ebb-tide Runs" · The anchorage off Treasure Island at night:
+
+> First she loomed before me like a blot of something yet blacker than darkness
+
+> The hawser was as taut as a bowstring
+
+> a taut hawser, suddenly cut, is a thing as dangerous as a kicking horse.
+
+> all these buccaneers were as callous as the sea they sailed on.
+
+> I glanced over my shoulder, and my heart jumped against my ribs.
+
+> though I could, perhaps, bear to die, I could not bear to look upon my fate as it approached.
+
+> I lay and dreamed of home and the old Admiral Benbow.

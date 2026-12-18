@@ -170,6 +170,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - emma-three-things-very-dull-indeed.md
 - eviction-records-follow-people.md
 - family-caregivers-carrying-it-alone.md
+- far-from-the-madding-crowd-hold-on.md
 - far-from-the-madding-crowd-only-a-little-promise.md
 - fines-and-cages-for-sleeping-outside.md
 - food-shelter-and-connection-under-every-online-pile-on.md
@@ -508,6 +509,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-jungle-we-dont-feed-tramps-here.md
 - the-little-match-girl.md
 - the-master-list-of-excuses-for-keeping-the-door-shut.md
+- the-mayor-of-casterbridge-the-mainstay-and-the-terror.md
 - the-mayor-of-casterbridge-you-cannot-in-honour-refuse-me.md
 - the-menu-of-thirty-to-fifty-distractions.md
 - the-merchant-of-venice-hath-not-a-jew-eyes.md
@@ -561,6 +563,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-tempest-strange-bed-fellows.md
 - the-tempest-the-isle-is-full-of-noises.md
 - the-tempest-to-feed-my-innocent-people.md
+- the-tempest-we-split-we-split.md
 - the-tenant-of-wildfell-hall-a-confiscation-of-property.md
 - the-tenant-of-wildfell-hall-i-must-not-be-denied.md
 - the-threat-scale-and-the-witness-who-holds-a-key.md
@@ -593,6 +596,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-woman-in-white-i-am-your-husband.md
 - the-wonderful-wizard-of-oz-a-very-bad-wizard.md
 - the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md
+- the-wonderful-wizard-of-oz-much-too-heavy-to-lift.md
 - three-days-to-grieve.md
 - three-men-in-a-boat-not-a-comic-song-at-all.md
 - three-men-in-a-boat-rather-have-the-headache.md
@@ -606,6 +610,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - timon-of-athens-mouth-friends.md
 - timon-of-athens-we-are-fellows-still.md
 - touch-starvation-and-why-affectionate-touch-matters.md
+- treasure-island-blacker-than-darkness.md
 - treasure-island-not-one-would-help-us.md
 - troilus-and-cressida-alms-for-oblivion.md
 - turned-away-for-keeping-a-pet.md
@@ -670,8 +675,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (52 pages):
+### Added 18 December 2026 (57 pages):
 
+- [Hold on](far-from-the-madding-crowd-hold-on.md): a mega deep dive on Far from the Madding Crowd chapter 37 where Gabriel Oak thatches the farm's whole harvest alone in a lightning storm because Sergeant Troy got every worker drunk and Bathsheba climbs the ladder with sheaves beside him until a bolt splits a tree near them and she trembles in his grip and then tells him that Troy pressed her into marriage by threatening to leave her for someone more beautiful. Part of a twenty-eighth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [The mainstay and the terror](the-mayor-of-casterbridge-the-mainstay-and-the-terror.md): a mega deep dive on The Mayor of Casterbridge chapter 29 where an escaped bull made savage by the town's custom of driving cattle with shouting and sticks chases Lucetta and Elizabeth-Jane into a barn and the door slams shut until Henchard wrenches the bull's nose ring until it bleeds and carries Lucetta out though he recently pressed her into a promise of marriage. Part of a twenty-eighth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [We split we split](the-tempest-we-split-we-split.md): a mega deep dive on The Tempest Act 1 Scene 1 where a storm raised by Prospero drives the king's ship toward the rocks and the boatswain orders the king and his lords below while they curse him as a dog and wish him hanged and drowned and an old counsellor jokes that he looks born for the gallows until the sailors cry all lost and voices below call farewell as the ship splits. Part of a twenty-eighth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Much too heavy to lift](the-wonderful-wizard-of-oz-much-too-heavy-to-lift.md): a mega deep dive on The Wonderful Wizard of Oz chapter 8 where the river strands the Scarecrow on a pole until a kind Stork fetches him and then a meadow of poppies puts Dorothy and Toto and the Lion into a sleep that never ends and the Scarecrow and the Tin Woodman carry Dorothy out on a chair of hands but say the Lion is much too heavy to lift and leave him to sleep forever. Part of a twenty-eighth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Blacker than darkness](treasure-island-blacker-than-darkness.md): a mega deep dive on Treasure Island chapter 23 where Jim slips away alone at night in Ben Gunn's coracle and cuts the Hispaniola's taut anchor cable strand by strand while two drunk guards fight with their hands on each other's throats in the cabin and then the current sweeps the ship and the boy toward the open sea where he lies expecting death until he falls asleep dreaming of home. Part of a twenty-eighth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [Say nothing about it](jane-eyre-say-nothing-about-it.md): a mega deep dive on Jane Eyre chapter 15 where Jane wakes at two in the morning to fingers on her door and a laugh at her keyhole and finds Mr. Rochester's bed curtains on fire and drowns the flames and is then told to wake nobody and sit in the dark and say nothing while he lets a servant take the blame for the woman he keeps locked on the third storey and holds Jane's hand when she asks to go. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [Who will be good and save the old man](les-miserables-who-will-be-good-and-save-the-old-man.md): a mega deep dive on Les Misérables Volume I Book Fifth chapters 6 and 7 where an old carter is crushed under his sinking cart while the crowd stands frozen and the police inspector Javert announces that he has known only one man strong enough to lift it and that he was a convict in the galleys and Monsieur Madeleine smiles sadly and crawls under the cart anyway and lifts it until twenty arms join him. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [Not yet not yet](the-railway-children-not-yet-not-yet.md): a mega deep dive on The Railway Children chapter 6 where three siblings watch a hillside fall onto the line minutes before a passenger train and tear their red flannel petticoats into flags and Bobbie refuses to step back until the engine stops twenty yards away and then faints across the rails and is laughed at for fainting and thought heartless for wanting only to go home. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
@@ -2006,6 +2016,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [We split we split](the-tempest-we-split-we-split.md): a mega deep dive on The Tempest Act 1 Scene 1 where a storm raised by Prospero drives the king's ship toward the rocks and the boatswain orders the king and his lords below while they curse him as a dog and wish him hanged and drowned and an old counsellor jokes that he looks born for the gallows until the sailors cry all lost and voices below call farewell as the ship splits. Part of a twenty-eighth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Hold on](far-from-the-madding-crowd-hold-on.md): a mega deep dive on Far from the Madding Crowd chapter 37 where Gabriel Oak thatches the farm's whole harvest alone in a lightning storm because Sergeant Troy got every worker drunk and Bathsheba climbs the ladder with sheaves beside him until a bolt splits a tree near them and she trembles in his grip and then tells him that Troy pressed her into marriage by threatening to leave her for someone more beautiful. Part of a twenty-eighth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [The mainstay and the terror](the-mayor-of-casterbridge-the-mainstay-and-the-terror.md): a mega deep dive on The Mayor of Casterbridge chapter 29 where an escaped bull made savage by the town's custom of driving cattle with shouting and sticks chases Lucetta and Elizabeth-Jane into a barn and the door slams shut until Henchard wrenches the bull's nose ring until it bleeds and carries Lucetta out though he recently pressed her into a promise of marriage. Part of a twenty-eighth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Much too heavy to lift](the-wonderful-wizard-of-oz-much-too-heavy-to-lift.md): a mega deep dive on The Wonderful Wizard of Oz chapter 8 where the river strands the Scarecrow on a pole until a kind Stork fetches him and then a meadow of poppies puts Dorothy and Toto and the Lion into a sleep that never ends and the Scarecrow and the Tin Woodman carry Dorothy out on a chair of hands but say the Lion is much too heavy to lift and leave him to sleep forever. Part of a twenty-eighth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Blacker than darkness](treasure-island-blacker-than-darkness.md): a mega deep dive on Treasure Island chapter 23 where Jim slips away alone at night in Ben Gunn's coracle and cuts the Hispaniola's taut anchor cable strand by strand while two drunk guards fight with their hands on each other's throats in the cabin and then the current sweeps the ship and the boy toward the open sea where he lies expecting death until he falls asleep dreaming of home. Part of a twenty-eighth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [Then the faces began](the-wind-in-the-willows-then-the-faces-began.md): a mega deep dive on The Wind in the Willows chapter 3 where the Mole slips out alone on a winter afternoon to meet the solitary Badger and is surrounded in the darkening Wild Wood by watching faces and whistling and the pattering of feet until he hides trembling in a hollow beech tree and the Rat wakes by the fire and finds the empty peg and walks into the wood calling his name and the two end up lost together in deep snow. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [Say nothing about it](jane-eyre-say-nothing-about-it.md): a mega deep dive on Jane Eyre chapter 15 where Jane wakes at two in the morning to fingers on her door and a laugh at her keyhole and finds Mr. Rochester's bed curtains on fire and drowns the flames and is then told to wake nobody and sit in the dark and say nothing while he lets a servant take the blame for the woman he keeps locked on the third storey and holds Jane's hand when she asks to go. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [Who will be good and save the old man](les-miserables-who-will-be-good-and-save-the-old-man.md): a mega deep dive on Les Misérables Volume I Book Fifth chapters 6 and 7 where an old carter is crushed under his sinking cart while the crowd stands frozen and the police inspector Javert announces that he has known only one man strong enough to lift it and that he was a convict in the galleys and Monsieur Madeleine smiles sadly and crawls under the cart anyway and lifts it until twenty arms join him. Part of a twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
@@ -2657,6 +2672,29 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, twenty-eighth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder: a boatswain who fights a storm while the lords he is saving curse him and joke about his hanging and a shepherd and a farm owner who thatch the harvest in a lightning storm while every worker lies drunk in the barn and two women trapped in a barn with an escaped bull until a man who once pressured one of them carries her out and four friends who lose a companion to a river and then leave the lion asleep in a deadly meadow because he is too heavy to lift and a boy alone at night who cuts a pirate ship loose and is swept toward the open sea:
+
+- **In a storm every person is simply a person who needs to breathe:** The boatswain asks what the roaring waves care for the name of king which means the sea erases rank and leaves only bodies that can drown.
+- **A worker who tells the powerful they are in the way during a disaster is protecting them from themselves:** The boatswain tells the lords that they mar the sailors' labour and assist the storm which means bluntness in an emergency can be a form of care.
+- **A joke about hanging a worker is a joke about state violence against the poor:** Gonzalo says the boatswain's face is perfect gallows while the man is saving his life which means a powerful person can picture a worker's execution as a natural fate.
+- **Blaming the workers for a disaster lets the powerful feel blameless:** Antonio says they are cheated of their lives by drunkards with no sign the sailors drank which means fear in the powerful can turn into blame aimed downward.
+- **Farewell cried in the dark is love trying to reach home before the water closes over it:** Unnamed voices call farewell to wives and children and brothers as the ship splits which means the last words of many people are reaching toward the ones they love.
+- **Every person's life is worth more than any harvest:** Gabriel asks whether his life is so valuable after all and resolves to stay on the stack in the lightning which means poverty can teach a worker that his breath matters less than the grain and the library names that lesson as false.
+- **Asleep in the barn while the storm breaks is abandonment with the door shut:** Troy gets every worker drunk on the night a storm is coming which means the person with the power to protect a harvest can leave it to the weather for a night of pleasure.
+- **Courage that climbs the ladder beside a worker honors his life:** Bathsheba carries sheaves up the stack all through the lightning which means an owner who shares the danger treats the worker as an equal.
+- **A marriage won by a threat of leaving is love with a hook in it:** Bathsheba married Troy after he said his constancy could not be counted on unless she married him at once which means fear of abandonment can force a lifelong choice.
+- **Cruelty handed down as tradition is still cruelty:** The drovers of Casterbridge drive cattle with hideous cries and sticks and dogs which means a custom can manufacture the very danger a town fears.
+- **A shelter that turns into a trap is the cruelest turn a frightened person can face:** The barn door slams behind the bull and the women are imprisoned with him which means a refuge can close around the danger it was meant to keep out.
+- **A rescue that hurts an animal is still a rescue and the hurt still deserves to be named:** Henchard wrenches the bull's nose ring until it bleeds which means saving people can carry a cost that falls on another living creature.
+- **Gratitude to someone who has also frightened you is one of the most confusing feelings a heart can carry:** Lucetta cries you have saved me to the man who pressed her into a promise which means a rescue and a threat can live in the same person.
+- **A friend left behind while trying to help the group deserves to be fetched:** The Scarecrow is stranded on his pole after pushing hard to save everyone which means the person who gave the most can be the one the current takes.
+- **Sitting with a problem you cannot solve keeps the door open for help to arrive:** The friends stay on the bank gazing at the Scarecrow until the Stork lands which means staying close can bring rescue even without a plan.
+- **Too heavy to lift is the moment a group most needs another plan:** The Tin Woodman says they can do nothing for the Lion and must leave him to sleep forever which means a group that runs out of hands may give up on the friend who saved them.
+- **A friend who risked his life for you deserves to be called brave:** The Scarecrow calls the Lion a good comrade for one so cowardly after the Lion swam the raft to shore which means a label a person gives himself can follow him even into a farewell.
+- **Being swept toward the open sea is being swept away from every possible rescue:** Jim lies flat in his coracle expecting death as the current carries him out through the narrows which means acting alone and in secret leaves nobody who knows where to look.
+- **Hands on a throat are violence at its most intimate and its most deadly:** Jim sees the two drunk guards locked together with their hands on each other's throats which means grief soaked in drink and left alone can turn into an attempt to kill.
+- **A dream of home is the heart's way of finding shelter when the body cannot:** Jim falls asleep in the tossing boat dreaming of the Admiral Benbow which means a terrified person reaches for the place where they were loved.
 
 ## Mega deep dives, twenty-seventh batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder: a newcomer lost alone in a winter wood among watching faces until a friend walks in calling his name and a governess who puts out a fire in her master's bed and is told to say nothing while a woman stays locked upstairs and a mayor who lifts a cart off his old enemy while a police inspector announces that only a convict could do it and three siblings who stop a train with torn red petticoats and are then laughed at for fainting and a traveler who climbs alone into a dark world of hunters with four matches:
 
@@ -28222,6 +28260,501 @@ Some people say families should handle caregiving entirely on their own. A fearf
 - AARP report page with health and financial findings: https://www.aarp.org/caregivingintheus2025
 - AARP release on state-by-state caregiving data (October 2025): https://www.aarp.org/press/releases/2025-10-28-new-data-expose-financial-strain-of-family-caregiving.html
 - Civil Beat on the caregiving report (July 2025): https://www.civilbeat.org/2025/07/the-number-of-family-caregivers-is-surging/
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/far-from-the-madding-crowd-hold-on.md
+
+# Hold on
+
+**Emotional energy:** Crackling and blinding and close because a lone shepherd thatching a farm's whole harvest on top of a tall stack in the dark while lightning walks the sky is joined by the farm's owner who climbs the ladder with sheaves on her shoulder because every man on the farm lies drunk asleep in the barn and when the brightest flash of all splits a tree beside them she trembles in his grip and then tells him in the dying flicker how she was pushed into marrying the man who left her harvest to the storm.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because lightning can kill a person standing on top of a stack with an iron rod in his hand and because the uncovered stacks hold the farm's whole year of wheat and barley which means the storm threatens two lives on the rick and the winter bread and wages of everyone who works the farm. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Gabriel's steadiness and Bathsheba's courage on the ladder and her fear as fully valid and also names plainly that the man who should have protected the harvest got every worker drunk and left them asleep while the storm broke and that he won his marriage with a threat of leaving.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Thomas Hardy's words apart from mine. Bathsheba's later struggle with a man who presses her for a promise of marriage is the subject of the Opus 5.5 page [It is only a little promise](far-from-the-madding-crowd-only-a-little-promise.md). The library gives no benefit of the doubt to Sergeant Troy because a man who gains mastery of a farm through marriage owns every choice he makes about the harvest that feeds its workers.
+
+1. [The passage](#the-passage)
+2. [The first arrow from the approaching storm](#the-first-arrow-from-the-approaching-storm)
+3. [In the wildest and maddest confusion](#in-the-wildest-and-maddest-confusion)
+4. [Anything but a safe one](#anything-but-a-safe-one)
+5. [He resolved to stick to the stack](#he-resolved-to-stick-to-the-stack)
+6. [Extemporized lightning-conductor](#extemporized-lightning-conductor)
+7. [The spring of a serpent and the shout of a fiend](#the-spring-of-a-serpent-and-the-shout-of-a-fiend)
+8. [I cannot find my husband](#i-cannot-find-my-husband)
+9. [Asleep in the barn](#asleep-in-the-barn)
+10. [Every moment is precious now](#every-moment-is-precious-now)
+11. [I'll do anything](#ill-do-anything)
+12. [Clutched him by the sleeve](#clutched-him-by-the-sleeve)
+13. [Hold on](#hold-on-1)
+14. [A perfect dance of death](#a-perfect-dance-of-death)
+15. [Love life everything human](#love-life-everything-human)
+16. [The lightning had struck the tree](#the-lightning-had-struck-the-tree)
+17. [We had a narrow escape](#we-had-a-narrow-escape)
+18. [In a drunken sleep](#in-a-drunken-sleep)
+19. [Don't think I am a timid woman](#dont-think-i-am-a-timid-woman)
+20. [For if I were to die](#for-if-i-were-to-die)
+21. [Between jealousy and distraction](#between-jealousy-and-distraction)
+22. [If your life should be lost](#if-your-life-should-be-lost)
+23. [The signal for a disastrous rain](#the-signal-for-a-disastrous-rain)
+24. [From the fear to the body](#from-the-fear-to-the-body)
+25. [Keeping every need in view](#keeping-every-need-in-view)
+26. [A rehearsal at the harvest supper](#a-rehearsal-at-the-harvest-supper)
+27. [The flourishing game at Weatherbury](#the-flourishing-game-at-weatherbury)
+28. [An evil genius and a speaker at a barn party](#an-evil-genius-and-a-speaker-at-a-barn-party)
+29. [Through Bathsheba's side](#through-bathshebas-side)
+30. [Prediction and alternative route](#prediction-and-alternative-route)
+31. [A split tree in the grey light](#a-split-tree-in-the-grey-light)
+
+---
+
+## The passage:
+
+**Thomas Hardy · *Far from the Madding Crowd* · Chapter XXXVII "The Storm—the Two Together" · The rickyard of Weatherbury Upper Farm at night**
+
+Bathsheba Everdene inherited her uncle's farm at Weatherbury and runs it herself. Gabriel Oak is a shepherd who once had his own farm until his flock was lost over a cliff and who now works for Bathsheba as her bailiff and who loved her years ago when she turned down his proposal. Bathsheba has just married Sergeant Frank Troy who is handsome and reckless. That evening at the harvest supper Gabriel warned Troy that a great storm was on its way and that the ricks of wheat and barley standing in the yard were uncovered. Troy laughed at him and gave every farm worker brandy until they all fell asleep drunk in the barn. Gabriel has gone out alone in the dark to thatch the ricks before the storm breaks because they hold the whole year's harvest.
+
+[Read lines 10391–10669 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/far-from-the-madding-crowd.txt#L10391-L10669) · [Project Gutenberg 27](https://www.gutenberg.org/ebooks/27)
+
+> A light flapped over the scene, as if reflected from phosphorescent
+> wings crossing the sky, and a rumble filled the air. It was the first
+> arrow from the approaching storm, and it fell wide.
+>
+> The second peal was noisy, with comparatively little visible lightning.
+> Gabriel saw a candle shining in Bathsheba’s bedroom, and soon a shadow
+> moved to and fro upon the blind.
+>
+> Then there came a third flash. Manœuvres of a most extraordinary kind
+> were going on in the vast firmamental hollows overhead. The lightning
+> now was the colour of silver, and gleamed in the heavens like a mailed
+> army. Rumbles became rattles. Gabriel from his elevated position could
+> see over the landscape at least half-a-dozen miles in front. Every
+> hedge, bush, and tree was distinct as in a line engraving. In a paddock
+> in the same direction was a herd of heifers, and the forms of these
+> were visible at this moment in the act of galloping about in the
+> wildest and maddest confusion, flinging their heels and tails high into
+> the air, their heads to earth. A poplar in the immediate foreground was
+> like an ink stroke on burnished tin. Then the picture vanished, leaving
+> the darkness so intense that Gabriel worked entirely by feeling with
+> his hands.
+>
+> He had stuck his ricking-rod, or poignard, as it was indifferently
+> called—a long iron lance, sharp at the extremity and polished by
+> handling—into the stack to support the sheaves. A blue light appeared
+> in the zenith, and in some indescribable manner flickered down near the
+> top of the rod. It was the fourth of the larger flashes. A moment later
+> and there was a smack—smart, clear, and short. Gabriel felt his
+> position to be anything but a safe one, and he resolved to descend.
+>
+> Not a drop of rain had fallen as yet. He wiped his weary brow, and
+> looked again at the black forms of the unprotected stacks. Was his life
+> so valuable to him after all? What were his prospects that he should be
+> so chary of running risk, when important and urgent labour could not be
+> carried on without such risk? He resolved to stick to the stack.
+> However, he took a precaution. Under the staddles was a long tethering
+> chain, used to prevent the escape of errant horses. This he carried up
+> the ladder, and sticking his rod through the clog at one end, allowed
+> the other end of the chain to trail upon the ground. The spike attached
+> to it he drove in. Under the shadow of this extemporized
+> lightning-conductor he felt himself comparatively safe.
+>
+> Before Oak had laid his hands upon his tools again out leapt the fifth
+> flash, with the spring of a serpent and the shout of a fiend. It was
+> green as an emerald, and the reverberation was stunning. What was this
+> the light revealed to him? In the open ground before him, as he looked
+> over the ridge of the rick, was a dark and apparently female form.
+> Could it be that of the only venturesome woman in the parish—Bathsheba?
+> The form moved on a step: then he could see no more.
+>
+> “Is that you, ma’am?” said Gabriel to the darkness.
+>
+> “Who is there?” said the voice of Bathsheba.
+>
+> “Gabriel. I am on the rick, thatching.”
+>
+> “Oh, Gabriel!—and are you? I have come about them. The weather awoke
+> me, and I thought of the corn. I am so distressed about it—can we save
+> it anyhow? I cannot find my husband. Is he with you?”
+>
+> “He is not here.”
+>
+> “Do you know where he is?”
+>
+> “Asleep in the barn.”
+>
+> “He promised that the stacks should be seen to, and now they are all
+> neglected! Can I do anything to help? Liddy is afraid to come out.
+> Fancy finding you here at such an hour! Surely I can do something?”
+>
+> “You can bring up some reed-sheaves to me, one by one, ma’am; if you
+> are not afraid to come up the ladder in the dark,” said Gabriel. “Every
+> moment is precious now, and that would save a good deal of time. It is
+> not very dark when the lightning has been gone a bit.”
+>
+> “I’ll do anything!” she said, resolutely. She instantly took a sheaf
+> upon her shoulder, clambered up close to his heels, placed it behind
+> the rod, and descended for another. At her third ascent the rick
+> suddenly brightened with the brazen glare of shining majolica—every
+> knot in every straw was visible. On the slope in front of him appeared
+> two human shapes, black as jet. The rick lost its sheen—the shapes
+> vanished. Gabriel turned his head. It had been the sixth flash which
+> had come from the east behind him, and the two dark forms on the slope
+> had been the shadows of himself and Bathsheba.
+>
+> Then came the peal. It hardly was credible that such a heavenly light
+> could be the parent of such a diabolical sound.
+>
+> “How terrible!” she exclaimed, and clutched him by the sleeve. Gabriel
+> turned, and steadied her on her aërial perch by holding her arm. At the
+> same moment, while he was still reversed in his attitude, there was
+> more light, and he saw, as it were, a copy of the tall poplar tree on
+> the hill drawn in black on the wall of the barn. It was the shadow of
+> that tree, thrown across by a secondary flash in the west.
+>
+> The next flare came. Bathsheba was on the ground now, shouldering
+> another sheaf, and she bore its dazzle without flinching—thunder and
+> all—and again ascended with the load. There was then a silence
+> everywhere for four or five minutes, and the crunch of the spars, as
+> Gabriel hastily drove them in, could again be distinctly heard. He
+> thought the crisis of the storm had passed. But there came a burst of
+> light.
+>
+> “Hold on!” said Gabriel, taking the sheaf from her shoulder, and
+> grasping her arm again.
+>
+> Heaven opened then, indeed. The flash was almost too novel for its
+> inexpressibly dangerous nature to be at once realized, and they could
+> only comprehend the magnificence of its beauty. It sprang from east,
+> west, north, south. It was a perfect dance of death. The forms of
+> skeletons appeared in the air, shaped with blue fire for bones—dancing,
+> leaping, striding, racing around, and mingling altogether in
+> unparalleled confusion. With these were intertwined undulating snakes
+> of green. Behind these was a broad mass of lesser light. Simultaneously
+> came from every part of the tumbling sky what may be called a shout;
+> since, though no shout ever came near it, it was more of the nature of
+> a shout than of anything else earthly. In the meantime one of the
+> grisly forms had alighted upon the point of Gabriel’s rod, to run
+> invisibly down it, down the chain, and into the earth. Gabriel was
+> almost blinded, and he could feel Bathsheba’s warm arm tremble in his
+> hand—a sensation novel and thrilling enough; but love, life, everything
+> human, seemed small and trifling in such close juxtaposition with an
+> infuriated universe.
+>
+> Oak had hardly time to gather up these impressions into a thought, and
+> to see how strangely the red feather of her hat shone in this light,
+> when the tall tree on the hill before-mentioned seemed on fire to a
+> white heat, and a new one among these terrible voices mingled with the
+> last crash of those preceding. It was a stupefying blast, harsh and
+> pitiless, and it fell upon their ears in a dead, flat blow, without
+> that reverberation which lends the tones of a drum to more distant
+> thunder. By the lustre reflected from every part of the earth and from
+> the wide domical scoop above it, he saw that the tree was sliced down
+> the whole length of its tall, straight stem, a huge riband of bark
+> being apparently flung off. The other portion remained erect, and
+> revealed the bared surface as a strip of white down the front. The
+> lightning had struck the tree. A sulphurous smell filled the air; then
+> all was silent, and black as a cave in Hinnom.
+>
+> “We had a narrow escape!” said Gabriel, hurriedly. “You had better go
+> down.”
+>
+> Bathsheba said nothing; but he could distinctly hear her rhythmical
+> pants, and the recurrent rustle of the sheaf beside her in response to
+> her frightened pulsations. She descended the ladder, and, on second
+> thoughts, he followed her. The darkness was now impenetrable by the
+> sharpest vision. They both stood still at the bottom, side by side.
+> Bathsheba appeared to think only of the weather—Oak thought only of her
+> just then. At last he said,—
+>
+> “The storm seems to have passed now, at any rate.”
+>
+> “I think so too,” said Bathsheba. “Though there are multitudes of
+> gleams, look!”
+>
+> The sky was now filled with an incessant light, frequent repetition
+> melting into complete continuity, as an unbroken sound results from the
+> successive strokes on a gong.
+>
+> “Nothing serious,” said he. “I cannot understand no rain falling. But,
+> Heaven be praised, it is all the better for us. I am now going up
+> again.”
+>
+> “Gabriel, you are kinder than I deserve! I will stay and help you yet.
+> Oh, why are not some of the others here!”
+>
+> “They would have been here if they could,” said Oak, in a hesitating
+> way.
+>
+> “Oh, I know it all—all,” she said, adding slowly: “They are all asleep
+> in the barn, in a drunken sleep, and my husband among them. That’s it,
+> is it not? Don’t think I am a timid woman, and can’t endure things.”
+>
+> “I am not certain,” said Gabriel. “I will go and see.”
+>
+> He crossed to the barn, leaving her there alone. He looked through the
+> chinks of the door. All was in total darkness, as he had left it, and
+> there still arose, as at the former time, the steady buzz of many
+> snores.
+>
+> He felt a zephyr curling about his cheek, and turned. It was
+> Bathsheba’s breath—she had followed him, and was looking into the same
+> chink.
+>
+> He endeavoured to put off the immediate and painful subject of their
+> thoughts by remarking gently, “If you’ll come back again, miss—ma’am,
+> and hand up a few more; it would save much time.”
+>
+> Then Oak went back again, ascended to the top, stepped off the ladder
+> for greater expedition, and went on thatching. She followed, but
+> without a sheaf
+>
+> “Gabriel,” she said, in a strange and impressive voice.
+>
+> Oak looked up at her. She had not spoken since he left the barn. The
+> soft and continual shimmer of the dying lightning showed a marble face
+> high against the black sky of the opposite quarter. Bathsheba was
+> sitting almost on the apex of the stack, her feet gathered up beneath
+> her, and resting on the top round of the ladder.
+>
+> “Yes, mistress,” he said.
+>
+> “I suppose you thought that when I galloped away to Bath that night it
+> was on purpose to be married?”
+>
+> “I did at last—not at first,” he answered, somewhat surprised at the
+> abruptness with which this new subject was broached.
+>
+> “And others thought so, too?”
+>
+> “Yes.”
+>
+> “And you blamed me for it?”
+>
+> “Well—a little.”
+>
+> “I thought so. Now, I care a little for your good opinion, and I want
+> to explain something—I have longed to do it ever since I returned, and
+> you looked so gravely at me. For if I were to die—and I may die soon—it
+> would be dreadful that you should always think mistakingly of me. Now,
+> listen.”
+>
+> Gabriel ceased his rustling.
+>
+> “I went to Bath that night in the full intention of breaking off my
+> engagement to Mr. Troy. It was owing to circumstances which occurred
+> after I got there that—that we were married. Now, do you see the matter
+> in a new light?”
+>
+> “I do—somewhat.”
+>
+> “I must, I suppose, say more, now that I have begun. And perhaps it’s
+> no harm, for you are certainly under no delusion that I ever loved you,
+> or that I can have any object in speaking, more than that object I have
+> mentioned. Well, I was alone in a strange city, and the horse was lame.
+> And at last I didn’t know what to do. I saw, when it was too late, that
+> scandal might seize hold of me for meeting him alone in that way. But I
+> was coming away, when he suddenly said he had that day seen a woman
+> more beautiful than I, and that his constancy could not be counted on
+> unless I at once became his…. And I was grieved and troubled….” She
+> cleared her voice, and waited a moment, as if to gather breath. “And
+> then, between jealousy and distraction, I married him!” she whispered,
+> with desperate impetuosity.
+>
+> Gabriel made no reply.
+>
+> “He was not to blame, for it was perfectly true about—about his seeing
+> somebody else,” she quickly added. “And now I don’t wish for a single
+> remark from you upon the subject—indeed, I forbid it. I only wanted you
+> to know that misunderstood bit of my history before a time comes when
+> you could never know it.—You want some more sheaves?”
+>
+> She went down the ladder, and the work proceeded. Gabriel soon
+> perceived a languor in the movements of his mistress up and down, and
+> he said to her, gently as a mother,—
+>
+> “I think you had better go indoors now, you are tired. I can finish the
+> rest alone. If the wind does not change the rain is likely to keep
+> off.”
+>
+> “If I am useless I will go,” said Bathsheba, in a flagging cadence.
+> “But oh, if your life should be lost!”
+>
+> “You are not useless; but I would rather not tire you longer. You have
+> done well.”
+>
+> “And you better!” she said, gratefully. “Thank you for your devotion, a
+> thousand times, Gabriel! Good-night—I know you are doing your very best
+> for me.”
+>
+> She diminished in the gloom, and vanished, and he heard the latch of
+> the gate fall as she passed through. He worked in a reverie now, musing
+> upon her story, and upon the contradictoriness of that feminine heart
+> which had caused her to speak more warmly to him to-night than she ever
+> had done whilst unmarried and free to speak as warmly as she chose.
+>
+> He was disturbed in his meditation by a grating noise from the
+> coach-house. It was the vane on the roof turning round, and this change
+> in the wind was the signal for a disastrous rain.
+
+### The first arrow from the approaching storm:
+
+Hardy writes that a light flapped over the scene as if from glowing wings crossing the sky and a rumble filled the air and that it was the first arrow from the approaching storm and it fell wide. The image is the first warning in the passage because the storm is pictured as an army firing at the farm. The library honors the warning because a person who sees the first flash and hears the first rumble knows that the danger is close and growing which means Gabriel's hurry is fully justified. The library also names that the first arrow fell wide because the storm is still finding its range. A first flash in the dark is a message to every person outside to make ready.
+
+### In the wildest and maddest confusion:
+
+In the third flash Gabriel sees across six miles of country and in a paddock a herd of heifers galloping about in the wildest and maddest confusion flinging their heels and tails into the air with their heads to the ground. The image is a picture of fear in animals because the heifers feel the storm in their bodies and run without direction. The library honors the heifers' panic because creatures who gallop wildly at the sound of thunder are responding to a real danger in the only way they know which means their fear is a true reading of the sky. The library also names that the cattle are part of the farm's living too. Animals running wild in a storm are showing the fear every body feels.
+
+### Anything but a safe one:
+
+When a blue light flickers down near the top of Gabriel's iron rod and a sharp crack follows he feels his position to be anything but a safe one and resolves to climb down. The moment is the closest brush with death so far because lightning has touched the metal tool he is using on top of a tall stack. The library honors Gabriel's fear because a person standing high in a storm holding an iron rod while lightning plays around its tip is in mortal danger which means his first resolve to climb down is wisdom. The library also names how quickly he feels the danger because his body knew before his mind finished the thought. A crack of lightning near your hand is the plainest warning there is.
+
+### He resolved to stick to the stack:
+
+Gabriel wipes his brow and looks at the black shapes of the unprotected stacks and asks himself whether his life is so valuable to him after all and what his prospects are that he should be so careful of risk when urgent work cannot be done without it and he resolves to stick to the stack. The decision is the most troubling in the passage because a working man weighs his own life against the harvest and decides the harvest matters more. The library names the weighing plainly because a person whose poverty has taught him that his own life is worth little next to a stack of grain is carrying a lie that work and hardship teach to many workers which means no harvest is ever worth more than the person standing on it. The library also honors his care for the grain because that grain is the winter bread and wages of everyone on the farm. Every person's life is worth more than any harvest and a plan that protects both is always worth seeking.
+
+### Extemporized lightning-conductor:
+
+Gabriel takes a long chain used to tether horses and carries it up the ladder and threads it through his rod and lets the other end trail to the ground and drives in the spike and under the shadow of this extemporized lightning-conductor he feels himself comparatively safe. The act is the smartest in the passage because a shepherd who has no proper protection builds one from what he has. The library honors the act because a person who turns a horse chain into a path for lightning to reach the earth is using knowledge and quick hands to protect his own body which means his decision to stay is joined by a real plan for safety. The library also names that the chain later carries a bolt harmlessly into the ground. A chain to the earth is fear turned into a plan.
+
+### The spring of a serpent and the shout of a fiend:
+
+The fifth flash leaps out with the spring of a serpent and the shout of a fiend and is green as an emerald with a stunning echo. The image is one of the most frightening in the passage because the lightning is pictured as a striking snake and a shouting devil. The library honors the image because a person who sees the sky turn green and hears thunder like a shout is feeling the storm as something alive and hostile which means his body is braced against an attacker he cannot fight. The library also names that in this flash Gabriel sees a dark figure in the field below. A storm that strikes like a serpent leaves every heart racing.
+
+### I cannot find my husband:
+
+Bathsheba calls up from the darkness that the weather woke her and she thought of the corn and is so distressed about it and asks whether they can save it and says she cannot find her husband and asks whether he is with Gabriel. The words reveal the first piece of the night's abandonment because a wife who woke in a storm has looked for her husband and found nobody. The library honors Bathsheba's distress because a person who runs out into a lightning storm to save her workers' harvest is carrying the weight of the farm alone which means her fear for the corn is fear for everyone who depends on it. The library also names her question because she already suspects where her husband is. A wife searching the dark for a husband who should have been there is already alone.
+
+### Asleep in the barn:
+
+When Bathsheba asks whether Gabriel knows where her husband is he answers asleep in the barn. The three words are the plainest statement of the night's failure because the man who should have protected the harvest is lying drunk among the workers he made drunk. The library names the failure plainly because a person who gets every worker on a farm drunk on the night a storm is approaching and then sleeps while the year's grain lies uncovered has left the harvest and the people who depend on it to the weather which means Troy's carelessness could cost a whole community its winter bread. The library also names Gabriel's restraint because he answers only the question asked. Asleep in the barn while the storm breaks is abandonment with the door shut.
+
+### Every moment is precious now:
+
+Gabriel tells Bathsheba that she can bring reed-sheaves up to him one by one if she is not afraid to climb the ladder in the dark because every moment is precious now. The words are the plan that saves the harvest because a shepherd who has been working alone asks for the one pair of hands available. The library honors Gabriel's words because a person who offers someone a real task in an emergency and names the danger plainly is giving her both respect and a choice which means Bathsheba is treated as a capable partner rather than someone to be sent indoors. The library also names that he tells her it is not very dark between flashes because he wants her to feel safe enough to try. Every moment shared in an emergency is a moment of connection.
+
+### I'll do anything:
+
+Bathsheba says resolutely that she will do anything and instantly takes a sheaf on her shoulder and climbs close behind his heels and places it and goes down for another. The words are the bravest in the passage because a woman who owns the farm climbs a tall stack in a lightning storm to carry straw. The library honors Bathsheba's courage because a person who throws herself into dangerous work beside her worker is sharing his risk rather than ordering him to bear it alone which means the owner and the bailiff are now equals on the ladder. The library also names that she owns the harvest she is saving while her husband sleeps. Courage that climbs the ladder beside a worker is courage that honors his life.
+
+### Clutched him by the sleeve:
+
+When a great peal follows the sixth flash Bathsheba exclaims how terrible and clutches Gabriel by the sleeve and he turns and steadies her on her high perch by holding her arm. The moment is the first touch in the passage because a frightened woman reaches for the nearest steady person and he holds her so she will not fall. The library honors the touch because a person who grabs someone's sleeve in terror is asking for safety with her body and a person who steadies her arm on a high stack is keeping her from falling which means the touch is care in a moment of mortal danger. The library also honors her words how terrible because she names her fear out loud. A hand that steadies another on a high ladder is a hand keeping her alive.
+
+### Hold on:
+
+When a burst of light flares Gabriel says hold on and takes the sheaf from her shoulder and grasps her arm again. The words are the title of this page because two words in a storm keep a frightened person from falling. The library honors the words because a person who tells someone to hold on and takes her burden and holds her arm is doing three things at once to keep her safe which means his care is complete and immediate. The library also names that hold on is what every person in danger needs to hear from someone beside them. Hold on is the shortest promise of safety there is.
+
+### A perfect dance of death:
+
+Hardy writes that the heavens opened and the flash was almost too new for its terrible danger to be understood and that it sprang from every direction and was a perfect dance of death with skeleton shapes of blue fire dancing and leaping and snakes of green woven through them and a shout from every part of the sky. The image is the peak of terror in the passage because the lightning is pictured as dancing skeletons all around two people on a stack. The library honors the image because a person who sees death dancing in the sky above her is feeling the full presence of mortal danger which means the trembling of Bathsheba's arm is the body's true answer. The library also names that one of those bolts ran down Gabriel's chain into the earth because his plan saved them. A dance of death in the sky is the moment every body wants to be held.
+
+### Love life everything human:
+
+Gabriel feels Bathsheba's warm arm tremble in his hand but Hardy writes that love and life and everything human seemed small and trifling in such close nearness to an infuriated universe. The words are the most humbling in the passage because two people in a lightning storm feel how tiny every human feeling is beside the power of the sky. The library honors the feeling because a person who feels small before a vast danger is seeing truly how fragile a human life is which means the storm has stripped away every pretense. The library also names that the universe is pictured as furious because Hardy gives the storm a mood the way people often do when facing something too large to understand. Feeling small in a storm is the body telling the truth about its size.
+
+### The lightning had struck the tree:
+
+The tall poplar on the hill seems on fire to a white heat and a stupefying blast falls on their ears with no echo and Gabriel sees the tree sliced down its whole length with a huge ribbon of bark flung off and a sulphurous smell fills the air and all is silent and black. The image shows what the lightning could have done to them because a living tree near the stack is split from top to bottom in an instant. The library names the danger plainly because a bolt that can split a tall tree would kill a person instantly which means Gabriel and Bathsheba were a short distance from death. The library also names the silence after because the moment after a near miss is when the body begins to shake. A split tree beside you is a picture of the death that passed you by.
+
+### We had a narrow escape:
+
+Gabriel says hurriedly that they had a narrow escape and that she had better go down. The words are the plainest naming of danger in the passage because a man who has just watched a tree split tells the truth about how close they were. The library honors Gabriel's words because a person who names a narrow escape out loud is letting the fear be shared which means neither of them has to pretend it was nothing. The library also names that Bathsheba says nothing but he can hear her quick breathing because her body speaks for her. A narrow escape named aloud is a fear shared between two hearts.
+
+### In a drunken sleep:
+
+When Bathsheba asks why none of the others are there and Gabriel says hesitantly that they would have been if they could she says she knows it all and that they are all asleep in the barn in a drunken sleep and her husband among them. The words are the moment Bathsheba faces the full abandonment because she names plainly what her husband has done. The library names the abandonment plainly because a person who discovers that her husband made every worker drunk and left her to save the harvest alone in a storm has learned that the man who should share her burdens has walked away from them which means her loneliness in this marriage is now visible to her. The library also honors Gabriel's attempt to soften it because he does not want to wound her further. A drunken sleep in the barn while the storm rages is a choice made by the man who poured the brandy.
+
+### Don't think I am a timid woman:
+
+Bathsheba adds don't think I am a timid woman and can't endure things. The words are the most guarded in the passage because a woman who has just trembled in the lightning asks not to be seen as weak. The library honors the words because a person who asks not to be thought timid is protecting her dignity at a moment when she feels most exposed which means she fears being pitied as much as she fears the storm. The library also names that her trembling and her courage are both true because a person can shake in the lightning and still climb the ladder. Fear and endurance live in the same body without contradiction.
+
+### For if I were to die:
+
+On top of the stack Bathsheba tells Gabriel that she cares for his good opinion and wants to explain something because if she were to die and she may die soon it would be dreadful for him always to think wrongly of her. The words are the most vulnerable in the passage because a woman who has just faced death in the lightning wants to be truly known by one person before it is too late. The library honors the words because a person who feels the nearness of death and reaches out to be understood is following the deepest need of the heart which means the storm has opened a door she had kept shut. The library also names that she fears she may die soon because her marriage has already shown her its danger. Facing death makes a person want to be known.
+
+### Between jealousy and distraction:
+
+Bathsheba tells Gabriel that she went to Bath meaning to break off her engagement to Troy but that he told her he had that day seen a woman more beautiful than she and that his constancy could not be counted on unless she married him at once and that between jealousy and distraction she married him. The words reveal the coercion behind the marriage because a man pressured a woman into marrying him by threatening to leave her for someone else. The library names the coercion plainly because a person who tells his partner that he will leave unless she marries him immediately is using the fear of abandonment to force a lifelong choice which means Bathsheba married in panic rather than in freedom. The library also names that she quickly defends him by saying it was true that he had seen someone else because a person caught in coercion often protects the one who pressed her. A marriage won by a threat of leaving is love with a hook in it.
+
+### If your life should be lost:
+
+When Gabriel gently suggests she go indoors because she is tired Bathsheba says if she is useless she will go and then cries but oh if your life should be lost and thanks him a thousand times for his devotion. The words are the tenderest in the passage because a frightened woman leaving the stack thinks first of the man she is leaving in danger. The library honors her words because a person who fears for the life of someone still in danger is carrying him in her heart as she goes which means her care for Gabriel is as real as his care for her. The library also honors Gabriel's answer that she is not useless and has done well because he sends her away with dignity. Fear for someone else's life is love speaking in its plainest form.
+
+### The signal for a disastrous rain:
+
+Gabriel works on in a reverie and is disturbed by a grating noise from the vane on the coach-house roof turning round and this change in the wind is the signal for a disastrous rain. The image ends the passage with a new danger because the lightning has passed but the rain that will ruin uncovered grain is approaching. The library names the danger plainly because a heavy rain on unthatched ricks would rot the wheat and barley and leave the farm without its harvest which means the workers would face a winter without wages and families without bread. The library also names that Gabriel is still alone on the stack because the others are still asleep. A turning vane in the dark is a warning that the work is not done.
+
+### From the fear to the body:
+
+The full chain from the storm to the harm runs like this: a storm gathers over a farm whose whole harvest of wheat and barley stands uncovered in the yard and the shepherd warns the new master and the master laughs and gets every worker drunk and the workers fall asleep in the barn and the shepherd goes out alone to thatch the stacks in the dark holding an iron rod on top of a tall stack while lightning strikes all around him and the farm's owner climbs the ladder beside him and a bolt splits a tree a short distance away which means two people nearly died to save a harvest that a careless man left to the weather and if the rain had ruined the ricks the farm would have lost its year and its workers their wages and their winter bread and their homes. The library names the chain plainly because a drunken party ordered by the man with power left two bodies on a stack in the lightning and a community's food in the rain. Here is a possibility about Troy that the library offers without excusing him: a soldier who has lived for pleasure and admiration may have felt that a harvest supper was his chance to win the farmhands' affection and may have laughed at Gabriel's warning because a shepherd's caution reminded him of every duty he wanted to forget. The pro-human answer is a farm where every warning of danger is heeded and where no one is pressed to choose between their life and the harvest and where a marriage is entered freely without any threat of leaving.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when one person's pleasure is allowed to stand in the place of everyone's safety. Gabriel needed help on the stack and protection from the lightning and someone to heed his warning and Bathsheba needed her husband beside her and the truth about her marriage spoken and someone to understand her and the farm workers needed a sober night and their harvest safe and their winter wages and the heifers needed shelter from the storm and Troy needed admiration and pleasure. When Troy's pleasure was allowed to decide the night the workers slept drunk and two people faced the lightning alone which means danger entered through the space where Gabriel's warning should have been counted. A pro-human farm would keep every need on the table the whole time by covering the ricks before any celebration and by never leaving one person to face a storm alone and by letting every person choose a marriage without fear.
+
+### A rehearsal at the harvest supper:
+
+*An invented rehearsal of the moment Gabriel warns Troy that a great storm is on its way*
+
+In this invented version Troy laughs and raises his glass and then sees the faces of the oldest farmhands at the table go still. One of them sets down his cup and says that Gabriel has never been wrong about weather. Troy looks round the table and puts the brandy back on the sideboard. In this invented rehearsal he says that the supper can wait an hour and every man at the table follows Gabriel out into the yard with lanterns and ladders and reed-sheaves and they thatch every stack before the first flash and then go back inside wet and laughing to a supper that tastes better for the work and Bathsheba sits beside Gabriel and asks him to tell her how he knew.
+
+### The flourishing game at Weatherbury:
+
+A shepherd thatches a farm's whole harvest alone in a lightning storm while the farm's new master and all its workers lie drunk in the barn and the farm's owner climbs the ladder beside him and tells him how she was pressured into marriage which means the passage can be played as a flourishing game where the goal is that every person on the farm is safe from the storm and that the harvest is saved for everyone's winter bread and that Bathsheba is free to be known and to choose her own life. The opponents are the lightning and the approaching rain and a careless master's drunken supper and a habit of ignoring warnings and a marriage made under the threat of leaving.
+
+**The opening score:** Food scores at risk for everyone on the farm because the harvest stands uncovered. Shelter scores secure for the household but exposed for the grain. Deep connection scores broken between Bathsheba and her husband and quietly deep between Bathsheba and Gabriel.
+
+**The book's first turn:** The opponent's tool is the lightning on the stack. Gabriel answers by building a lightning conductor from a horse chain.
+
+**The book's second turn:** The opponent's tool is the empty farmyard and the drunken barn. Bathsheba answers by climbing the ladder with sheaves on her shoulder all through the lightning.
+
+**The book's third turn:** The opponent's tool is the rain that follows the lightning. In the novel Gabriel works on alone through the rain until dawn and saves the ricks and in the morning the workers and Troy wake and walk home past the stacks he covered and later Troy's cruelty and absence bring Bathsheba great sorrow until at last she and Gabriel marry quietly years afterward as equals and friends.
+
+**An invented turn:** In this invented turn the opponent adapts when the rain arrives. The invented answer is that Bathsheba goes to the barn and wakes the soberest of the workers and asks them to help Gabriel and three of them stumble out with ladders.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Troy's carelessness the next season. The invented answer is that Bathsheba makes it a rule on the farm that the ricks are thatched before any harvest supper begins.
+
+**A third invented turn:** In this invented turn the opponent tries the coercion that made the marriage. The invented answer is that Bathsheba tells Troy plainly that a love that has to be won with a threat of leaving is not love and that she will no longer be moved by it.
+
+**The closing score:** In the novel the harvest is saved by one man's labor and Bathsheba's marriage brings her grief until she finds her way to a partnership freely chosen. The open needs in the closing score belong to every worker who has to choose between their life and their work in a storm and every person pressed into a lifelong choice by the fear of being left.
+
+### An evil genius and a speaker at a barn party:
+
+*An invented conversation at a party in a hay barn on a farm while a severe thunderstorm warning flashes on everyone's phones and a hired hand is trying to cover the round bales stacked outside*
+
+**The evil genius:** The owner's new husband. "Put the tarp down and have a beer. The weather app always says severe. Look at you up on that stack like a hero. Nobody's paying you overtime for this. Everybody in here is having a good time except you."
+
+**The speaker:** The hired hand. "If this rain soaks those bales they mold and the cattle can't eat them all winter and we'll be buying hay we can't afford and somebody gets laid off by February. And standing on that stack in lightning with a metal hook could kill me. That's why I need help now while there's still a gap between flashes."
+
+**The evil genius:** "So get inside and wait it out."
+
+**The speaker:** "The rain hits before the lightning stops. Here's what I'm doing. I'm only going up in the gaps between strikes and I'm off the stack the second I hear thunder close. I've got the weather radio on and I'm counting the seconds after each flash. If anybody gets hit the number is 911 and somebody needs to know CPR. I'm asking three sober people in that barn to pull the tarps from the ground with ropes so nobody has to stand on top. And I'd like you to be one of them."
+
+**The evil genius:** After a long pause. "My dad ran a dairy and lost it in a hailstorm when I was twelve. After that he drank every time the sky went dark. I think I learned that storms are something you drink through. I don't have anybody I talk to about that."
+
+**The speaker:** "A father who lost his dairy to a hailstorm and drank through every dark sky after and you learning to do the same with nobody to talk to about it sounds so lonely and I'm sorry. Tonight you don't have to drink through it. Grab a rope and stand next to me."
+
+### Through Bathsheba's side:
+
+Here is a possibility drawn from what the novel shows of Bathsheba: she may be a proud and independent woman who took over a farm that most people thought no woman could run and who married in a moment of panic when the man she was drawn to threatened to leave her for someone more beautiful and who woke on this night to find that her new husband had abandoned her harvest and her workers to the storm. A guess about her climb up the ladder is that working beside Gabriel in danger let her feel useful and unafraid in a marriage that had already made her feel small. Another guess is that when she told him how she was pressured into marrying she was telling the first person who might understand that she had not chosen freely. Her fear for Gabriel's life as she left suggests a heart that knew which man had stood beside her in the storm. Every possibility shows a woman who needed to be known and to have her choices freely made and who deserved a husband who would hold the ladder rather than sleep through the storm.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who learns that every worker is drunk in the barn might predict that Gabriel will face the storm alone. A reader who hears Bathsheba say she wants to explain something before she dies might predict a confession about her marriage.
+
+**An alternative route:** In a gentler invented branch Troy heeds Gabriel's warning and every worker helps thatch the ricks before the storm and the harvest supper follows the work.
+
+**What really happens:** Gabriel thatches the ricks alone as the storm arrives and lightning touches his iron rod and he builds a conductor from a horse chain and Bathsheba appears and says she cannot find her husband and learns he is asleep in the barn and climbs the ladder with sheaves until a great flash splits a tree beside them and she trembles in Gabriel's grip and then tells him how Troy pressed her into marriage by threatening to leave her for someone more beautiful and leaves fearing for his life as the vane turns and the rain approaches.
+
+**Comparing the energies:** The gentle branch is busy and safe because a farm that heeded its shepherd would have covered its harvest before the first flash. The real route is crackling and blinding and close because two people faced the lightning alone while the man who should have stood with them slept.
+
+### A split tree in the grey light:
+
+The storm has moved on and the rain is falling steadily over Weatherbury. I picture the tall poplar on the hill in the first grey light standing split down its whole length with its white inner wood shining wet and below it in the rickyard a long horse chain trailing from the top of a thatched stack to a spike driven into the mud and a single red feather from a woman's hat caught in the straw at the top of the ladder.
+
+Source: Far from the Madding Crowd by Thomas Hardy (1874) chapter 37 from Project Gutenberg ebook 27 at https://www.gutenberg.org/ebooks/27 with a local copy in [the source texts folder](../source-texts/far-from-the-madding-crowd.txt).
 
 
 ---
@@ -82443,6 +82976,394 @@ Source: the call-out sections of the Gutenberg reflections in this library, gath
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-the-mainstay-and-the-terror.md
+
+# The mainstay and the terror
+
+**Emotional energy:** Pounding and hot-breathed and tangled because two women on a lonely road see an escaped bull with brass-tipped horns rambling toward them and run for a barn and the door slams shut behind the bull so that all three are trapped inside while they dodge from wall to wall with his breath blowing over them until a man bursts in and wrenches the bull's nose ring so violently that it bleeds and then carries one of the women out in his arms although she is the woman he once threatened into promising to marry him.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because an old bull too savage to be driven can gore and trample a person to death and the two women are trapped with him in a closed barn which means every second of dodging is a second away from being crushed against a wall. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the women's terror and Elizabeth-Jane's quick thinking and Henchard's rescue as fully real and also names plainly the custom of driving cattle with shouts and sticks that made the animals dangerous and the pain inflicted on the bull and the earlier coercion that shadows the rescue.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Thomas Hardy's words apart from mine. Henchard's earlier pressure on Lucetta to keep a promise of marriage by threatening to expose her past is the subject of the Opus 5.5 page [You cannot in honour refuse me](the-mayor-of-casterbridge-you-cannot-in-honour-refuse-me.md). The library gives no benefit of the doubt to Henchard because a former mayor and wealthy merchant who used his knowledge of a woman's past to press her into marriage owns every choice he made about her.
+
+1. [The passage](#the-passage)
+2. [She sighed one word](#she-sighed-one-word)
+3. [In spite of her loneliness](#in-spite-of-her-loneliness)
+4. [The mainstay and the terror](#the-mainstay-and-the-terror-1)
+5. [Hideous cries](#hideous-cries)
+6. [To infuriate the viciously disposed and terrify the mild](#to-infuriate-the-viciously-disposed-and-terrify-the-mild)
+7. [A bull passing down street from the sale](#a-bull-passing-down-street-from-the-sale)
+8. [A stout copper ring](#a-stout-copper-ring)
+9. [Too savage to be driven](#too-savage-to-be-driven)
+10. [To thoroughly terrify them](#to-thoroughly-terrify-them)
+11. [We must climb up there](#we-must-climb-up-there)
+12. [All three were imprisoned in the barn together](#all-three-were-imprisoned-in-the-barn-together)
+13. [Like a sirocco](#like-a-sirocco)
+14. [Wrenched the animal's head](#wrenched-the-animals-head)
+15. [The nose dropped blood](#the-nose-dropped-blood)
+16. [You have saved me](#you-have-saved-me)
+17. [I have returned your kindness](#i-have-returned-your-kindness)
+18. [I have been wanting to tell you something](#i-have-been-wanting-to-tell-you-something)
+19. [Here am I](#here-am-i)
+20. [Rather to be pitied](#rather-to-be-pitied)
+21. [A practical joke than a murder](#a-practical-joke-than-a-murder)
+22. [Your stepfather saved her](#your-stepfather-saved-her)
+23. [Farfrae checked his horse's pace](#farfrae-checked-his-horses-pace)
+24. [From the fear to the body](#from-the-fear-to-the-body)
+25. [Keeping every need in view](#keeping-every-need-in-view)
+26. [A rehearsal on the Port-Bredy road](#a-rehearsal-on-the-port-bredy-road)
+27. [The flourishing game outside Casterbridge](#the-flourishing-game-outside-casterbridge)
+28. [An evil genius and a speaker at a county fair](#an-evil-genius-and-a-speaker-at-a-county-fair)
+29. [Through Lucetta's side](#through-lucettas-side)
+30. [Prediction and alternative route](#prediction-and-alternative-route)
+31. [A muff on the threshing floor](#a-muff-on-the-threshing-floor)
+
+---
+
+## The passage:
+
+**Thomas Hardy · *The Mayor of Casterbridge* · Chapter XXIX · The Port-Bredy road outside Casterbridge and a barn beside it**
+
+Michael Henchard is a corn merchant who rose to be mayor of the market town of Casterbridge though years before he sold his wife and baby daughter to a sailor at a country fair while drunk. Lucetta Templeman is a woman with whom Henchard had a close relationship years ago on the island of Jersey which caused a scandal that harmed her name. She has inherited money and moved to Casterbridge where she has fallen in love with Donald Farfrae who is a Scottish corn merchant and Henchard's bitter rival. Henchard recently forced Lucetta to promise to marry him by threatening to reveal her old letters. Elizabeth-Jane is the woman Henchard believes to be his stepdaughter and she lives with Lucetta as her companion and once hoped Farfrae would love her. On this day Lucetta has secretly married Farfrae in another town and has walked out along the road hoping to meet him on his way home.
+
+[Read lines 8009–8180 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-mayor-of-casterbridge.txt#L8009-L8180) · [Project Gutenberg 143](https://www.gutenberg.org/ebooks/143)
+
+> At this hour Lucetta was bounding along the road to Port-Bredy just as
+> Elizabeth had announced. That she had chosen for her afternoon walk the
+> road along which she had returned to Casterbridge three hours earlier
+> in a carriage was curious—if anything should be called curious in
+> concatenations of phenomena wherein each is known to have its
+> accounting cause. It was the day of the chief market—Saturday—and
+> Farfrae for once had been missed from his corn-stand in the dealers’
+> room. Nevertheless, it was known that he would be home that night—“for
+> Sunday,” as Casterbridge expressed it.
+>
+> Lucetta, in continuing her walk, had at length reached the end of the
+> ranked trees which bordered the highway in this and other directions
+> out of the town. This end marked a mile; and here she stopped.
+>
+> The spot was a vale between two gentle acclivities, and the road, still
+> adhering to its Roman foundation, stretched onward straight as a
+> surveyor’s line till lost to sight on the most distant ridge. There was
+> neither hedge nor tree in the prospect now, the road clinging to the
+> stubby expanse of corn-land like a strip to an undulating garment. Near
+> her was a barn—the single building of any kind within her horizon.
+>
+> She strained her eyes up the lessening road, but nothing appeared
+> thereon—not so much as a speck. She sighed one word—“Donald!” and
+> turned her face to the town for retreat.
+>
+> Here the case was different. A single figure was approaching
+> her—Elizabeth-Jane’s.
+>
+> Lucetta, in spite of her loneliness, seemed a little vexed. Elizabeth’s
+> face, as soon as she recognized her friend, shaped itself into
+> affectionate lines while yet beyond speaking distance. “I suddenly
+> thought I would come and meet you,” she said, smiling.
+>
+> Lucetta’s reply was taken from her lips by an unexpected diversion. A
+> by-road on her right hand descended from the fields into the highway at
+> the point where she stood, and down the track a bull was rambling
+> uncertainly towards her and Elizabeth, who, facing the other way, did
+> not observe him.
+>
+> In the latter quarter of each year cattle were at once the mainstay and
+> the terror of families about Casterbridge and its neighbourhood, where
+> breeding was carried on with Abrahamic success. The head of stock
+> driven into and out of the town at this season to be sold by the local
+> auctioneer was very large; and all these horned beasts, in travelling
+> to and fro, sent women and children to shelter as nothing else could
+> do. In the main the animals would have walked along quietly enough; but
+> the Casterbridge tradition was that to drive stock it was indispensable
+> that hideous cries, coupled with Yahoo antics and gestures, should be
+> used, large sticks flourished, stray dogs called in, and in general
+> everything done that was likely to infuriate the viciously disposed and
+> terrify the mild. Nothing was commoner than for a house-holder on going
+> out of his parlour to find his hall or passage full of little children,
+> nursemaids, aged women, or a ladies’ school, who apologized for their
+> presence by saying, “A bull passing down street from the sale.”
+>
+> Lucetta and Elizabeth regarded the animal in doubt, he meanwhile
+> drawing vaguely towards them. It was a large specimen of the breed, in
+> colour rich dun, though disfigured at present by splotches of mud about
+> his seamy sides. His horns were thick and tipped with brass; his two
+> nostrils like the Thames Tunnel as seen in the perspective toys of
+> yore. Between them, through the gristle of his nose, was a stout copper
+> ring, welded on, and irremovable as Gurth’s collar of brass. To the
+> ring was attached an ash staff about a yard long, which the bull with
+> the motions of his head flung about like a flail.
+>
+> It was not till they observed this dangling stick that the young women
+> were really alarmed; for it revealed to them that the bull was an old
+> one, too savage to be driven, which had in some way escaped, the staff
+> being the means by which the drover controlled him and kept his horns
+> at arms’ length.
+>
+> They looked round for some shelter or hiding-place, and thought of the
+> barn hard by. As long as they had kept their eyes on the bull he had
+> shown some deference in his manner of approach; but no sooner did they
+> turn their backs to seek the barn than he tossed his head and decided
+> to thoroughly terrify them. This caused the two helpless girls to run
+> wildly, whereupon the bull advanced in a deliberate charge.
+>
+> The barn stood behind a green slimy pond, and it was closed save as to
+> one of the usual pair of doors facing them, which had been propped open
+> by a hurdle-stick, and for this opening they made. The interior had
+> been cleared by a recent bout of threshing except at one end, where
+> there was a stack of dry clover. Elizabeth-Jane took in the situation.
+> “We must climb up there,” she said.
+>
+> But before they had even approached it they heard the bull scampering
+> through the pond without, and in a second he dashed into the barn,
+> knocking down the hurdle-stake in passing; the heavy door slammed
+> behind him; and all three were imprisoned in the barn together. The
+> mistaken creature saw them, and stalked towards the end of the barn
+> into which they had fled. The girls doubled so adroitly that their
+> pursuer was against the wall when the fugitives were already half way
+> to the other end. By the time that his length would allow him to turn
+> and follow them thither they had crossed over; thus the pursuit went
+> on, the hot air from his nostrils blowing over them like a sirocco, and
+> not a moment being attainable by Elizabeth or Lucetta in which to open
+> the door. What might have happened had their situation continued cannot
+> be said; but in a few moments a rattling of the door distracted their
+> adversary’s attention, and a man appeared. He ran forward towards the
+> leading-staff, seized it, and wrenched the animal’s head as if he would
+> snap it off. The wrench was in reality so violent that the thick neck
+> seemed to have lost its stiffness and to become half-paralyzed, whilst
+> the nose dropped blood. The premeditated human contrivance of the
+> nose-ring was too cunning for impulsive brute force, and the creature
+> flinched.
+>
+> The man was seen in the partial gloom to be large-framed and
+> unhesitating. He led the bull to the door, and the light revealed
+> Henchard. He made the bull fast without, and re-entered to the succour
+> of Lucetta; for he had not perceived Elizabeth, who had climbed on to
+> the clover-heap. Lucetta was hysterical, and Henchard took her in his
+> arms and carried her to the door.
+>
+> “You—have saved me!” she cried, as soon as she could speak.
+>
+> “I have returned your kindness,” he responded tenderly. “You once saved
+> me.”
+>
+> “How—comes it to be you—you?” she asked, not heeding his reply.
+>
+> “I came out here to look for you. I have been wanting to tell you
+> something these two or three days; but you have been away, and I could
+> not. Perhaps you cannot talk now?”
+>
+> “Oh—no! Where is Elizabeth?”
+>
+> “Here am I!” cried the missing one cheerfully; and without waiting for
+> the ladder to be placed she slid down the face of the clover-stack to
+> the floor.
+>
+> Henchard supporting Lucetta on one side, and Elizabeth-Jane on the
+> other, they went slowly along the rising road. They had reached the top
+> and were descending again when Lucetta, now much recovered, recollected
+> that she had dropped her muff in the barn.
+>
+> “I’ll run back,” said Elizabeth-Jane. “I don’t mind it at all, as I am
+> not tired as you are.” She thereupon hastened down again to the barn,
+> the others pursuing their way.
+>
+> Elizabeth soon found the muff, such an article being by no means small
+> at that time. Coming out she paused to look for a moment at the bull,
+> now rather to be pitied with his bleeding nose, having perhaps rather
+> intended a practical joke than a murder. Henchard had secured him by
+> jamming the staff into the hinge of the barn-door, and wedging it there
+> with a stake. At length she turned to hasten onward after her
+> contemplation, when she saw a green-and-black gig approaching from the
+> contrary direction, the vehicle being driven by Farfrae.
+>
+> His presence here seemed to explain Lucetta’s walk that way. Donald saw
+> her, drew up, and was hastily made acquainted with what had occurred.
+> At Elizabeth-Jane mentioning how greatly Lucetta had been jeopardized,
+> he exhibited an agitation different in kind no less than in intensity
+> from any she had seen in him before. He became so absorbed in the
+> circumstance that he scarcely had sufficient knowledge of what he was
+> doing to think of helping her up beside him.
+>
+> “She has gone on with Mr. Henchard, you say?” he inquired at last.
+>
+> “Yes. He is taking her home. They are almost there by this time.”
+>
+> “And you are sure she can get home?”
+>
+> Elizabeth-Jane was quite sure.
+>
+> “Your stepfather saved her?”
+>
+> “Entirely.”
+>
+> Farfrae checked his horse’s pace; she guessed why. He was thinking that
+> it would be best not to intrude on the other two just now. Henchard had
+> saved Lucetta, and to provoke a possible exhibition of her deeper
+> affection for himself was as ungenerous as it was unwise.
+
+### She sighed one word:
+
+Lucetta stands at the end of the line of trees a mile out of town and strains her eyes up the empty road and sees nothing and sighs one word which is Donald and turns back toward the town. The moment is the loneliest in the passage because a woman who has just secretly married is standing alone on an empty road calling her husband's name to nobody. The library honors the moment because a person who walks a mile out of town to meet the one she loves and finds the road empty is feeling the full weight of waiting which means her single word carries her whole heart. The library also names that she has kept her marriage secret because she is afraid of Henchard. A name sighed on an empty road is love waiting to be answered.
+
+### In spite of her loneliness:
+
+When Lucetta sees Elizabeth-Jane approaching Hardy writes that in spite of her loneliness she seemed a little vexed. The words reveal a tangle of feelings because a lonely woman is annoyed to see the friend who walks out to meet her. The library honors both feelings because a person who is lonely and also vexed at company is wishing for one particular person rather than any person which means her loneliness is for her husband and her vexation is that her secret may be discovered. The library also honors Elizabeth-Jane who smiles affectionately and says she suddenly thought she would walk out to meet her friend. A friend who walks out to meet you is offering company even when it is not the company you hoped for.
+
+### The mainstay and the terror:
+
+Hardy writes that in the last part of each year cattle were at once the mainstay and the terror of families about Casterbridge because great herds were driven into and out of the town to be sold. The phrase is the title of this page because the same animals that feed and enrich the town also frighten its people. The library names the double nature plainly because cattle are food and wealth and the living of farmers and drovers and butchers and also large strong animals who can kill a person which means the town depends on what it fears. The library also names that much of the fear grows from how the cattle are handled. The animals that feed a town deserve to be handled in a way that keeps everyone safe including the animals themselves.
+
+### Hideous cries:
+
+Hardy writes that the Casterbridge tradition was that to drive stock it was indispensable that hideous cries and wild antics and gestures should be used and large sticks flourished and stray dogs called in. The custom is a picture of how fear is manufactured because drovers who could walk the cattle quietly choose to scream and wave sticks and set dogs on them. The library names the custom plainly because people who drive animals with shouting and sticks and dogs are tormenting creatures who would otherwise walk calmly which means the danger in the streets is made by human hands. The library also names that the tradition is passed from one drover to the next as if there were no other way. Cruelty handed down as tradition is still cruelty.
+
+### To infuriate the viciously disposed and terrify the mild:
+
+Hardy writes that the drovers did everything likely to infuriate the viciously disposed and terrify the mild. The phrase names the result of the custom because shouting and sticks turn an angry animal angrier and a gentle animal frightened. The library names the result plainly because an animal driven into fury or terror is far more likely to charge and trample whoever is near which means the drovers' habits put every person in the street at risk. The library also names that the animals have no choice about being driven and no way to escape the noise. Frightened animals in a crowded street are a danger that calm hands could prevent.
+
+### A bull passing down street from the sale:
+
+Hardy writes that nothing was commoner than for a householder to find his hall full of small children and nursemaids and old women or a ladies' school who apologized by saying a bull passing down street from the sale. The image is almost comic and also revealing because whole groups of people routinely take shelter in strangers' homes to escape the cattle. The library honors the householders who opened their doors because a person who lets frightened strangers shelter in her hallway is offering the simplest kind of safety which means the town has quietly built a habit of mutual refuge. The library also names that the people who most often needed shelter were the smallest and oldest and least able to run. A town where any door opens to someone fleeing danger is a town with a village in it.
+
+### A stout copper ring:
+
+The bull is a large dun animal splashed with mud with thick horns tipped with brass and through the gristle of his nose a stout copper ring welded on and irremovable with an ash staff about a yard long attached to it which he flings about with his head. The image is the first close look at the danger because the women see the bull's horns and the ring and the swinging staff. The library names the ring plainly because a metal ring welded through the sensitive flesh of an animal's nose is a tool of control through pain which means the bull has lived his life being led by the most tender part of his face. The library also names that the brass tips on his horns were put there to blunt them because people already knew he was dangerous. A ring through a nose is control written in the body of an animal.
+
+### Too savage to be driven:
+
+Only when they notice the dangling staff do the women grow truly alarmed because it reveals that the bull is an old one too savage to be driven and has somehow escaped since the staff is how a drover kept his horns at arm's length. The realization is the moment fear arrives in full because the women understand that this is not an ordinary animal from the sale. The library honors their alarm because a person who reads the signs of danger correctly and grows frightened is responding wisely which means their fear is information about a real threat. The library also names the question underneath because an old bull too savage to be driven may have been made that way by years of the shouting and sticks the town considered normal. A savage animal may be a frightened animal with a long memory.
+
+### To thoroughly terrify them:
+
+As long as the women keep their eyes on the bull he approaches with some deference but as soon as they turn their backs to seek the barn he tosses his head and decides to thoroughly terrify them and when they run he charges. The moment is the turn from tension to terror because the bull breaks into a deliberate charge the instant the women flee. The library honors the women's flight because people who run from a charging bull toward the only shelter in sight are making the best choice they can see which means their terror moves them toward safety. The library also names that turning their backs may have triggered the charge because many animals chase what runs. Running from danger is the body's oldest answer even when standing still might have been safer.
+
+### We must climb up there:
+
+The women run into the barn which is empty except for a stack of dry clover at one end and Elizabeth-Jane takes in the situation and says we must climb up there. The words are the smartest plan in the passage because a woman in terror looks around the barn and finds the one place the bull cannot reach. The library honors Elizabeth-Jane's thinking because a person who stays clear-headed enough to find high ground in a crisis is turning fear into a plan which means her words could save both their lives. The library also names that she later does climb the clover heap and stays safe there. A clear mind in a crisis is a gift to everyone nearby.
+
+### All three were imprisoned in the barn together:
+
+Before they can reach the clover the bull splashes through the pond and dashes into the barn knocking down the stake that held the door and the heavy door slams behind him and all three are imprisoned in the barn together. The words are the peak of danger in the passage because the shelter has turned into a trap with the bull inside it. The library names the danger plainly because two people shut in a closed space with a charging bull have nowhere to run that the bull cannot follow which means every second they stay inside they could be gored or crushed against the walls. The library also names that the slamming door was nobody's choice because danger can close the exits by accident. A shelter that turns into a trap is the cruelest turn a frightened person can face.
+
+### Like a sirocco:
+
+The women double back so cleverly that the bull is against one wall when they are already halfway to the other and the pursuit goes on with the hot air from his nostrils blowing over them like a sirocco which is a hot desert wind and not a moment can be found to open the door. The image is the most physical in the passage because the women can feel the bull's breath on their skin as he chases them. The library honors the women's endurance because people who keep dodging a charging animal back and forth across a barn are using every bit of strength and quickness they have which means they are fighting for their lives without any weapon at all. The library also names that Hardy says nobody can say what would have happened if the chase had gone on. Hot breath on the back of your neck is the body's final warning.
+
+### Wrenched the animal's head:
+
+A rattling at the door distracts the bull and a man runs in and seizes the staff and wrenches the animal's head as if he would snap it off so violently that the thick neck seems half paralyzed. The act is the rescue and it is also violent because the man saves the women by causing the bull great pain through the ring in his nose. The library honors the rescue because a person who runs into a closed barn with a charging bull to save two women is risking his own body for theirs which means his courage is real. The library also names the pain plainly because a wrench so violent that the neck goes limp is a violent act against the animal's body even when it is done to save lives. A rescue that hurts an animal is still a rescue and the hurt still deserves to be named.
+
+### The nose dropped blood:
+
+Hardy writes that the nose dropped blood and that the cunning human invention of the nose ring was too much for the animal's impulsive strength and the creature flinched. The image is the bluntest in the passage because the bull is subdued by being made to bleed. The library names the blood plainly because a ring that can make a nose bleed and a neck go weak is a tool built to control through pain which means the bull is defeated not by calm handling but by injury. The library also names that Hardy calls the ring a premeditated contrivance because people planned this pain long before the bull ever escaped. Blood dropping from a nose ring is the price an animal pays for human control.
+
+### You have saved me:
+
+Henchard leads the bull outside and ties him and returns for Lucetta who is hysterical and he takes her in his arms and carries her to the door and as soon as she can speak she cries you have saved me. The words are the most heartfelt in the passage because a terrified woman thanks the man who carried her out. The library honors Lucetta's words because a person who has just escaped death and says plainly that someone saved her is naming the truth of what happened which means her gratitude is real. The library also names the tangle beneath because the man who saved her is the man who recently threatened her into a promise of marriage. Gratitude to someone who has also frightened you is one of the most confusing feelings a heart can carry.
+
+### I have returned your kindness:
+
+Henchard answers tenderly that he has returned her kindness because she once saved him. The words point back to their shared past because years ago on Jersey Lucetta nursed Henchard through an illness. The library honors the memory because a person who repays a kindness from long ago is keeping faith with a bond that still matters to him which means Henchard sees the rescue as part of their history. The library also names that the kindness he returned does not erase the pressure he put on her because a rescue and a threat can arrive from the same person. Returning a kindness is a good act that does not cancel a harm.
+
+### I have been wanting to tell you something:
+
+Henchard says he walked out to look for her and that he has been wanting to tell her something for two or three days but she has been away and asks whether perhaps she cannot talk now. The words are full of hidden pressure because a man who has just carried a woman out of a barn immediately raises the business he has been waiting to discuss with her. The library names the moment plainly because a person who uses the moment after a rescue to press a frightened person about his own concerns is speaking to her when she is least able to refuse which means even his gentle question carries weight. The library also names that Lucetta answers only oh no and where is Elizabeth because she turns away from his question toward her friend. A person who has just been rescued needs rest before any request.
+
+### Here am I:
+
+When Lucetta asks where Elizabeth is Elizabeth-Jane cries here am I cheerfully and slides down the face of the clover-stack without waiting for a ladder. The words are the brightest in the passage because a woman who was forgotten during the rescue announces herself safe and well. The library honors Elizabeth-Jane's cheerfulness because a person who climbed to safety on her own and was not even noticed by the rescuer is answering the moment with good spirit which means she carries her own safety without asking for credit. The library also names that Henchard had not seen her at all because he was looking for Lucetta. A person who saves herself deserves to be seen as much as anyone who was carried.
+
+### Rather to be pitied:
+
+When Elizabeth-Jane goes back for Lucetta's muff she pauses to look at the bull now rather to be pitied with his bleeding nose. The words are the most compassionate in the passage because a woman who was chased by the bull minutes ago stops to feel sorry for him. The library honors Elizabeth-Jane's pity because a person who can feel compassion for the creature that nearly hurt her is seeing the animal's suffering as clearly as her own danger which means her heart has room for both. The library also names that the bull is left tied to a barn door with a staff jammed into the hinge and his nose bleeding. Pity for the one who frightened you is a sign of a large heart.
+
+### A practical joke than a murder:
+
+Hardy writes that the bull had perhaps rather intended a practical joke than a murder. The phrase is a gentle and surprising reading because the narrator suggests that the bull may have been playing rather than trying to kill. The library honors the reading because a person who wonders whether a frightening creature meant to hurt anyone is offering the most caring interpretation of its behavior which means the bull is given the benefit of the doubt that the drovers never gave him. The library also names that the women's terror was fully real whatever the bull intended because a playful bull can kill as easily as an angry one. A frightening act may arise from a creature that never meant harm.
+
+### Your stepfather saved her:
+
+When Farfrae drives up and hears what happened he is so agitated that he scarcely knows what he is doing and asks whether Elizabeth-Jane is sure Lucetta can get home and asks your stepfather saved her and she answers entirely. The words reveal Farfrae's fear for his secret wife because his agitation is different in kind from anything Elizabeth-Jane has seen in him before. The library honors Farfrae's fear because a man who learns that the woman he just married was nearly killed is shaken to his core which means his agitation is love showing itself. The library also names that Elizabeth-Jane is sitting beside the man she once hoped would love her while he trembles for another woman. A question asked in fear reveals where a person's heart lives.
+
+### Farfrae checked his horse's pace:
+
+Farfrae checks his horse's pace and Elizabeth-Jane guesses that he is thinking it best not to intrude on the other two because Henchard has saved Lucetta and to show her deeper affection for himself now would be ungenerous and unwise. The moment is quietly painful because a new husband holds back from his wife after her rescue so as not to wound the man who saved her. The library honors Farfrae's restraint because a person who gives a rescuer his moment rather than rushing in is showing consideration for another man's feelings which means he chooses kindness over his own wish to hold his wife. The library also names that this restraint leaves Lucetta walking beside the man she fears while her husband drives slowly behind. Kindness to a rescuer can leave the rescued person alone with the very person she fears.
+
+### From the fear to the body:
+
+The full chain from the custom to the harm runs like this: drovers in Casterbridge drive cattle through the streets with screaming and sticks and dogs until the angry animals grow angrier and the gentle ones grow frightened and an old bull too savage to be driven escapes with a ring through his nose and wanders onto a lonely road where two women are standing and charges when they run and follows them into a barn and the door slams shut and the women dodge his horns and his hot breath back and forth until a man rushes in and wrenches the bull's nose until it bleeds and carries one woman out which means two women nearly died and a bull was hurt because of a custom of handling animals with cruelty and because nobody had secured an old dangerous animal. The library names the chain plainly because the shouting of drovers and a welded ring and a slammed door together put two bodies within reach of brass-tipped horns. Here is a possibility about Henchard that the library offers without excusing him: a proud man who has lost his standing and is losing his wealth may have rushed into that barn out of real care for Lucetta and also out of a hunger to be needed by her again and may not have seen how his rescue and his old threat lived in the same frightened heart. The pro-human answer is a town where cattle are walked calmly by people who know them and where every lonely road has a shelter and where no rescue is ever used as leverage over the person rescued.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when tradition is allowed to stand in the place of care. Lucetta needed her husband and safety from the bull and freedom from Henchard's pressure and Elizabeth-Jane needed safety and to be seen and to have her own heart considered and the bull needed calm handling and relief from pain and the townspeople needed safe streets and the drovers needed a way to move cattle that did not put everyone at risk and Henchard needed to be valued and Farfrae needed his wife safe. When the old custom of driving cattle with fury was allowed to stand the animals became dangerous and the women were trapped and the bull was hurt which means danger entered through the space where calm handling should have been. A pro-human Casterbridge would keep every need on the table the whole time by teaching drovers to move cattle quietly and by building safe refuges on every road out of town and by letting a rescued person rest before anyone asks her for anything.
+
+### A rehearsal on the Port-Bredy road:
+
+*An invented rehearsal of the moment the bull starts rambling down the by-road toward the two women*
+
+In this invented version Elizabeth-Jane sees the bull first and takes Lucetta's hand and says quietly that they must not run. The two women stand still at the edge of the road and keep their eyes on the bull and back slowly toward the barn one step at a time while Elizabeth-Jane talks in a low steady voice to the bull the way she has heard the old shepherds talk. In this invented rehearsal the bull stops and swings his heavy head and snorts and then lowers it to graze on the verge and the women reach the barn and close the door behind them and climb the clover heap and wait there holding hands until they hear the drover's voice calling the bull's name in the distance.
+
+### The flourishing game outside Casterbridge:
+
+Two women on a lonely road are chased into a barn by an escaped bull and trapped inside with him until a man wrenches the bull's nose until it bleeds and carries one of them out though he once pressed her into a promise which means the passage can be played as a flourishing game where the goal is that every person on the road is safe from the bull and that the bull himself is handled without pain and that Lucetta is free of every threat and pressure. The opponents are a custom of driving cattle with shouting and sticks and a ring welded into a bull's nose and a door that slams shut and a man's habit of using a woman's past to control her.
+
+**The opening score:** Food scores secure for the women and plentiful for the town in the cattle season. Shelter scores secure in town and absent on the open road. Deep connection scores secret between Lucetta and Farfrae and strained between Lucetta and Henchard and quietly lonely for Elizabeth-Jane.
+
+**The book's first turn:** The opponent's tool is the charging bull. The women answer by running for the barn and Elizabeth-Jane finds the clover heap.
+
+**The book's second turn:** The opponent's tool is the slammed door that traps them with the bull. The women answer by dodging back and forth across the barn until help arrives.
+
+**The book's third turn:** The opponent's tool is the bull's strength. Henchard wrenches the nose ring and leads the bull out and carries Lucetta to the door. In the novel Henchard soon learns that Lucetta has married Farfrae and his old letters from her later fall into the hands of townspeople who parade effigies of Henchard and Lucetta through the streets to shame her and the shock brings on an illness from which she dies.
+
+**An invented turn:** In this invented turn the opponent adapts when Henchard raises his business with Lucetta on the walk home. The invented answer is that Elizabeth-Jane says that Lucetta has had a terrible fright and needs to rest and that any talk can wait until tomorrow in daylight with her present.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Henchard's hold over Lucetta through her old letters. The invented answer is that Lucetta asks Henchard to return every letter as thanks for the day he saved her and he does.
+
+**A third invented turn:** In this invented turn the opponent tries the drovers' custom. The invented answer is that the town council asks the drovers to walk the cattle quietly and pays an old herdsman to teach them how.
+
+**The closing score:** In the novel the rescue does not stop the secrets and the shaming that later destroy Lucetta. The open needs in the closing score belong to every animal handled through pain and every person rescued by someone who also holds power over them.
+
+### An evil genius and a speaker at a county fair:
+
+*An invented conversation behind the livestock barn at a county fair where a cattle handler is yelling and jabbing a steer with an electric prod in a pen beside the walkway where families are passing and a youth livestock leader stops to speak with him*
+
+**The evil genius:** "This one's got an attitude. You gotta show him who's boss. Watch this. Ha look at him jump. If they're scared of you they behave. Don't tell me how to do my job."
+
+**The speaker:** "Every time you jab him he gets more frantic and that gate is the only thing between a twelve hundred pound animal and a walkway full of strollers. If he hits it with enough force and it gives people could be trampled. And he's in pain. Scared animals don't behave. They bolt."
+
+**The evil genius:** "So what am I supposed to do? Ask him nicely?"
+
+**The speaker:** "Pretty close. Here's what I'm doing. I'm asking the fair staff to close this walkway until he's calm. I'm getting two of our leaders who handle cattle quietly to move him with flags and their bodies instead of a prod. If he gets loose the number is 911 and everybody gets behind a gate. I'm writing down what I saw and taking it to the fair board this afternoon. And I'd like you to put the prod in your truck and help us move him slowly."
+
+**The evil genius:** After a long pause. "My dad yelled at every animal and every person he ever worked with. That's how I learned you stay in charge. I eat lunch alone in my truck every day of this fair. Nobody really talks to me."
+
+**The speaker:** "A father who yelled at every animal and every person and you eating alone in your truck with nobody talking to you sounds so lonely and I'm sorry. The leaders I'm bringing over grew up with fathers like that too. Eat lunch with us at the 4-H tent today."
+
+### Through Lucetta's side:
+
+Here is a possibility drawn from what the novel shows of Lucetta: she may be a woman whose reputation was damaged long ago by her closeness to Henchard and who has spent years trying to make a new life and who has just married the man she loves in secret because she is terrified that Henchard will expose her and who was chased into a barn and saved by the very man she fears most. A guess about her hysterical fear in the barn is that the bull's charge and Henchard's arms carrying her out were two kinds of danger arriving at once. Another guess is that when she cried you have saved me she was grateful and trapped in the same breath. Her turning at once to ask where Elizabeth was suggests a woman reaching for the friend who would not ask anything of her. Every possibility shows a woman who needed safety and freedom from pressure and a life she could choose without fear and who deserved a rescue that asked nothing of her afterward.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees the staff dangling from the bull's nose might predict that the animal is dangerous. A reader who hears Henchard say he has been wanting to tell Lucetta something might predict trouble about her secret marriage.
+
+**An alternative route:** In a gentler invented branch the women back away slowly and calmly and the bull grazes and they wait safely in the barn until the drover arrives.
+
+**What really happens:** Lucetta waits on the empty road for her new husband and Elizabeth-Jane walks out to meet her and an escaped bull too savage to be driven rambles toward them and charges when they run and follows them into the barn where the door slams shut and they dodge his horns and breath until Henchard bursts in and wrenches the bull's nose until it bleeds and carries Lucetta out and raises his business with her while Elizabeth-Jane slides down from the clover heap and later pities the bleeding bull and Farfrae slows his horse so as not to intrude.
+
+**Comparing the energies:** The gentle branch is quiet and watchful because two women who stood still and backed away slowly might have let the bull lose interest. The real route is pounding and hot-breathed and tangled because a rescue from a bull arrived in the arms of a man who already held a frightened woman's past in his hands.
+
+### A muff on the threshing floor:
+
+The barn is empty again and the light is fading over the stubble fields. I picture the bare threshing floor marked with the scuffs of running feet and the heavy prints of hooves and a single woman's muff of soft fur lying where it fell near the clover heap and outside by the hinge of the door an old bull standing very still with a staff wedged beside him and a dark drop gathering at the copper ring in his nose.
+
+Source: The Mayor of Casterbridge by Thomas Hardy (1886) chapter 29 from Project Gutenberg ebook 143 at https://www.gutenberg.org/ebooks/143 with a local copy in [the source texts folder](../source-texts/the-mayor-of-casterbridge.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-you-cannot-in-honour-refuse-me.md
 
 # You cannot in honour refuse me
@@ -89628,6 +90549,367 @@ Source: William Shakespeare, The Tempest (about 1611), Act 2, Scene 1, with a re
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-tempest-we-split-we-split.md
+
+# We split we split
+
+**Emotional energy:** Roaring and drenched and furious because a ship carrying a king and his court is driven toward the rocks by a storm that thunders over every rank aboard and a boatswain fighting to save every life orders the noblemen below while they curse him as a dog and wish him drowned and an old counsellor jokes that the man is born to be hanged until the cry goes up that the ship is splitting and voices call farewell to wives and children and brothers in the dark.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because a ship breaking apart on rocks in a storm can drown every person aboard in minutes and the passengers believe they are about to die which means every word spoken on this deck is spoken in the face of death. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the boatswain's fierce work and the sailors' terror and the cries of farewell as fully valid and also names plainly how the powerful men aboard insulted the worker trying to save them and joked about his hanging and how the storm itself was raised on purpose by a man with the power to frighten his enemies half to death.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. The passage below leaves out two insults that turn on sexual slang and marks each gap because the library keeps such language out. The scene that follows on the island where Miranda grieves for the people she saw suffer is the subject of the Opus 5.5 page [I have suffered with those that I saw suffer](the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md). The library gives no benefit of the doubt to the king and his lords or to Prospero because men who rule cities and command storms own every choice they make about the lives of the people below them.
+
+1. [The passage](#the-passage)
+2. [Or we run ourselves aground](#or-we-run-ourselves-aground)
+3. [Good boatswain have care](#good-boatswain-have-care)
+4. [You mar our labour](#you-mar-our-labour)
+5. [You do assist the storm](#you-do-assist-the-storm)
+6. [What cares these roarers for the name of king](#what-cares-these-roarers-for-the-name-of-king)
+7. [Remember whom thou hast aboard](#remember-whom-thou-hast-aboard)
+8. [None that I more love than myself](#none-that-i-more-love-than-myself)
+9. [If you can command these elements to silence](#if-you-can-command-these-elements-to-silence)
+10. [His complexion is perfect gallows](#his-complexion-is-perfect-gallows)
+11. [A plague upon this howling](#a-plague-upon-this-howling)
+12. [Shall we give o'er and drown](#shall-we-give-oer-and-drown)
+13. [Incharitable dog](#incharitable-dog)
+14. [Less afraid to be drowned than thou art](#less-afraid-to-be-drowned-than-thou-art)
+15. [All lost to prayers to prayers](#all-lost-to-prayers-to-prayers)
+16. [What must our mouths be cold](#what-must-our-mouths-be-cold)
+17. [Cheated of our lives by drunkards](#cheated-of-our-lives-by-drunkards)
+18. [Farewell my wife and children](#farewell-my-wife-and-children)
+19. [We split we split](#we-split-we-split-1)
+20. [Let's all sink wi' th' King](#lets-all-sink-wi-th-king)
+21. [An acre of barren ground](#an-acre-of-barren-ground)
+22. [I would fain die a dry death](#i-would-fain-die-a-dry-death)
+23. [From the fear to the body](#from-the-fear-to-the-body)
+24. [Keeping every need in view](#keeping-every-need-in-view)
+25. [A rehearsal on the deck](#a-rehearsal-on-the-deck)
+26. [The flourishing game at sea](#the-flourishing-game-at-sea)
+27. [An evil genius and a speaker in a flooding basement](#an-evil-genius-and-a-speaker-in-a-flooding-basement)
+28. [Through the boatswain's side](#through-the-boatswains-side)
+29. [Prediction and alternative route](#prediction-and-alternative-route)
+30. [A rope on a wet deck](#a-rope-on-a-wet-deck)
+
+---
+
+## The passage:
+
+**William Shakespeare · *The Tempest* · Act I Scene I · On a ship at sea**
+
+Twelve years before the play begins Prospero was the Duke of Milan until his brother Antonio plotted with Alonso the King of Naples to seize his dukedom and set Prospero and his small daughter Miranda adrift at sea in a rotten boat. They survived and landed on a remote island where Prospero has learned powerful magic. Now Alonso and his son Ferdinand and his brother Sebastian and Antonio and an old counsellor named Gonzalo are sailing home from a wedding in Tunis and their ship passes near the island. Prospero raises a storm with his magic and drives the ship toward the rocks. The play opens in the middle of the storm with the ship's master and the boatswain who commands the sailors on deck.
+
+[Read lines 71–220 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-tempest.txt#L71-L220) · [Project Gutenberg 1540](https://www.gutenberg.org/ebooks/1540)
+
+> SCENE I. On a ship at sea; a tempestuous noise of thunder and lightning
+> heard.
+>
+>  Enter a Shipmaster and a Boatswain severally.
+>
+> MASTER.
+> Boatswain!
+>
+> BOATSWAIN.
+> Here, master: what cheer?
+>
+> MASTER.
+> Good! Speak to the mariners: fall to ’t yarely, or we run ourselves
+> aground: bestir, bestir.
+>
+>  [_Exit._]
+>
+>  Enter Mariners.
+>
+> BOATSWAIN.
+> Heigh, my hearts! cheerly, cheerly, my hearts! yare, yare! Take in the
+> topsail. Tend to th’ master’s whistle. Blow till thou burst thy wind,
+> if room enough.
+>
+>  Enter Alonso, Sebastian, Antonio, Ferdinand, Gonzalo and others.
+>
+> ALONSO.
+> Good boatswain, have care. Where’s the master?
+> Play the men.
+>
+> BOATSWAIN.
+> I pray now, keep below.
+>
+> ANTONIO.
+> Where is the master, boson?
+>
+> BOATSWAIN.
+> Do you not hear him? You mar our labour: keep your cabins: you do
+> assist the storm.
+>
+> GONZALO.
+> Nay, good, be patient.
+>
+> BOATSWAIN.
+> When the sea is. Hence! What cares these roarers for the name of king?
+> To cabin! silence! Trouble us not.
+>
+> GONZALO.
+> Good, yet remember whom thou hast aboard.
+>
+> BOATSWAIN.
+> None that I more love than myself. You are a counsellor: if you can
+> command these elements to silence, and work the peace of the present,
+> we will not hand a rope more. Use your authority: if you cannot, give
+> thanks you have lived so long, and make yourself ready in your cabin
+> for the mischance of the hour, if it so hap.—Cheerly, good hearts!—Out
+> of our way, I say.
+>
+>  [_Exit._]
+>
+> GONZALO.
+> I have great comfort from this fellow. Methinks he hath no drowning
+> mark upon him. His complexion is perfect gallows. Stand fast, good
+> Fate, to his hanging! Make the rope of his destiny our cable, for our
+> own doth little advantage! If he be not born to be hang’d, our case is
+> miserable.
+>
+>  [_Exeunt._]
+>
+>  Re-enter Boatswain.
+>
+> BOATSWAIN.
+> Down with the topmast! yare! lower, lower! Bring her to try wi’ th’
+> maincourse.
+>
+>  [_A cry within._]
+>
+>  A plague upon this howling! They are louder than the weather or our
+>  office.
+>
+>  Enter Sebastian, Antonio and Gonzalo.
+>
+> Yet again! What do you here? Shall we give o’er, and drown? Have you a
+> mind to sink?
+>
+> SEBASTIAN.
+> A pox o’ your throat, you bawling, blasphemous, incharitable dog!
+>
+> BOATSWAIN.
+> Work you, then.
+>
+> ANTONIO.
+> Hang, cur, hang, [...] insolent noisemaker! We are less afraid
+> to be drowned than thou art.
+>
+> GONZALO.
+> I’ll warrant him for drowning, though the ship were no stronger than a
+> nutshell [...]
+>
+> BOATSWAIN.
+> Lay her a-hold, a-hold! Set her two courses: off to sea again: lay her
+> off.
+>
+>  Enter Mariners, wet.
+>
+> MARINERS.
+> All lost! to prayers, to prayers! all lost!
+>
+>  [_Exeunt._]
+>
+> BOATSWAIN.
+> What, must our mouths be cold?
+>
+> GONZALO.
+> The King and Prince at prayers! Let’s assist them,
+> For our case is as theirs.
+>
+> SEBASTIAN.
+> I am out of patience.
+>
+> ANTONIO.
+> We are merely cheated of our lives by drunkards.
+> This wide-chapp’d rascal—would thou might’st lie drowning
+> The washing of ten tides!
+>
+> GONZALO.
+> He’ll be hang’d yet,
+> Though every drop of water swear against it,
+> And gape at wid’st to glut him.
+>
+> _A confused noise within: _“Mercy on us!”—
+> “We split, we split!”—“Farewell, my wife and children!”—
+> “Farewell, brother!”—“We split, we split, we split!”
+>
+> ANTONIO.
+> Let’s all sink wi’ th’ King.
+>
+>  [_Exit._]
+>
+> SEBASTIAN.
+> Let’s take leave of him.
+>
+>  [_Exit._]
+>
+> GONZALO.
+> Now would I give a thousand furlongs of sea for an acre of barren
+> ground. Long heath, brown furze, anything. The wills above be done! but
+> I would fain die a dry death.
+>
+>  [_Exit._]
+
+### Or we run ourselves aground:
+
+The master calls the boatswain and tells him to speak to the mariners and fall to it quickly or they run themselves aground and then hurries away. The words open the play in the middle of an emergency because a ship's captain has seconds to give orders before the rocks take the hull. The library names the danger plainly because a ship that runs aground in a storm can be broken apart by the waves while every person aboard is thrown into a freezing sea which means the master's few words carry everyone's lives. The library also names how little time he spends on speech because emergencies leave no room for anything but the next order. A captain's short words in a storm are a lifeline thrown to every person aboard.
+
+### Good boatswain have care:
+
+When the king and his lords climb on deck Alonso says good boatswain have care and asks where the master is and tells him to play the men. The words are a king's attempt to give orders in a place where he knows nothing because a ruler who has never handled a sail tells a working sailor how to do his job. The library names the moment plainly because a person with rank who steps into an emergency and starts giving orders can slow down the people who actually know what to do which means the king's presence on deck makes the danger worse. The library also offers the caring reading because a frightened father on a sinking ship with his son aboard may simply want to feel that someone is in charge. Fear can make the powerful forget where their power ends.
+
+### You mar our labour:
+
+The boatswain asks the lords whether they do not hear the master's whistle and tells them they mar our labour and should keep to their cabins. The words are the first time a worker speaks plainly to his rulers in the play because a sailor fighting for everyone's life tells the most powerful men aboard that they are in the way. The library honors the boatswain's words because a person who tells powerful people to get out of the way in an emergency is putting everyone's survival above politeness which means his bluntness is a form of care. The library also names that he risks his own position by speaking this way to a king. A worker who tells the powerful they are in the way during a disaster is protecting them from themselves.
+
+### You do assist the storm:
+
+The boatswain tells the lords that by staying on deck they do assist the storm. The phrase is one of the sharpest in the scene because a sailor tells noblemen that their presence is helping to sink the ship. The library honors the phrase because a person who points out that the powerful are adding to the danger by refusing to step back is naming a truth that the powerful rarely hear which means the boatswain is fighting the storm and the lords at the same time. The library also names how often people with rank make emergencies more dangerous by insisting on being in the middle of them. A storm needs no help from those who will not listen.
+
+### What cares these roarers for the name of king:
+
+When Gonzalo asks the boatswain to be patient the boatswain answers when the sea is and asks what cares these roarers for the name of king and orders them to their cabins and silence. The line is the most famous in the scene because a common sailor tells a king's counsellor that the waves do not care about royal titles. The library honors the line because a person who reminds the powerful that a storm treats every body the same is telling the plainest truth about mortality which means the king will drown as easily as the cabin boy if the ship breaks. The library also names that the roaring waves have no ears for rank because the sea is the same for everyone. In a storm every person is simply a person who needs to breathe.
+
+### Remember whom thou hast aboard:
+
+Gonzalo tells the boatswain to remember whom he has aboard which means to remember that the king himself is on this ship. The words are a reminder of rank in the middle of a disaster because an old courtier expects a sailor to show more respect to royalty. The library names the reminder plainly because a person who asks a rescuer to remember the importance of the people he is saving is suggesting that some lives matter more than others which means the sailors' own lives are quietly ranked below the king's. The library also offers the caring reading because an old man who has served a king all his life may reach for the only kind of order he knows when he is terrified. Every life aboard is worth the same to the sea.
+
+### None that I more love than myself:
+
+The boatswain answers that there is none aboard he loves more than himself. The words are startling and plainly human because a working man in a storm says that his own life matters to him as much as any king's. The library honors the words because a person who refuses to rank his own breath below a ruler's is claiming the equal worth of every human life which means the boatswain is speaking for every sailor who ever risked his body for passengers who looked down on him. The library also names that he goes on fighting to save them all anyway. A worker who values his own life is no less willing to save others.
+
+### If you can command these elements to silence:
+
+The boatswain tells Gonzalo that he is a counsellor and that if he can command the elements to silence and bring peace to the present moment the sailors will not handle another rope and he should use his authority but if he cannot he should give thanks that he has lived so long and go below and make himself ready for whatever the storm brings. The words are the most pointed in the scene because a sailor dares a powerful man to use his power against the storm. The library honors the challenge because a person who reminds a counsellor that his authority means nothing to the wind is showing exactly where real power lies in an emergency which means the hands on the ropes matter more than the voices in the council chamber. The library also names the tenderness under the boatswain's harshness because he tells the old man to make himself ready in case he dies. Authority that cannot calm a storm should step aside for those who can steer through it.
+
+### His complexion is perfect gallows:
+
+After the boatswain leaves Gonzalo says he takes great comfort from the fellow because he has no drowning mark upon him and his complexion is perfect gallows and if he was not born to be hanged their case is miserable. The joke is the cruellest moment in the old man's speech because a counsellor jokes that the sailor saving his life will one day be executed. The library names the joke plainly because a hanging is a killing carried out by the government with a rope around a person's neck and a powerful man who jokes that a worker looks born for the gallows is treating that killing as a natural fate for a common man which means the boatswain's courage is answered with a picture of his death. The library also names the fear underneath because Gonzalo clings to the old saying that a man born to be hanged cannot drown so that the ship might be spared. A joke about hanging a worker is a joke about state violence against the poor.
+
+### A plague upon this howling:
+
+The boatswain returns shouting orders to bring down the topmast and hears a cry from below and says a plague upon this howling and that the passengers are louder than the weather or the sailors' commands. The words are the cry of a worker overwhelmed because a man trying to keep a ship afloat cannot hear his own orders over the screams of frightened people. The library honors the boatswain's frustration because a person doing life-or-death work in chaos needs to be able to hear and be heard which means the passengers' terror is making his work more dangerous. The library also honors the passengers' howling as a fully valid expression of fear because people who believe they are about to drown are going to scream. Screams of fear and shouts of command both belong to a sinking ship.
+
+### Shall we give o'er and drown:
+
+When Sebastian and Antonio and Gonzalo return to the deck the boatswain asks what they are doing there and whether they want to give over and drown and whether they have a mind to sink. The questions are the boatswain at his most desperate because the powerful men have ignored every order to go below. The library honors the questions because a person who asks the powerful whether they want to die is trying to shock them into getting out of the way which means his harshness is the last tool he has left. The library also names that the lords keep returning to the deck because terror makes it impossible to sit below in the dark and wait. People who cannot bear to wait below in a storm need somewhere to put their fear.
+
+### Incharitable dog:
+
+Sebastian answers the boatswain with a pox on your throat and you bawling blasphemous incharitable dog. The insult is one of the ugliest moments in the scene because a nobleman calls the man trying to save his life a dog. The library names the insult plainly because a person who calls a worker a dog is placing him among animals to be kicked and commanded which means Sebastian is answering the boatswain's courage with contempt for his humanity. The library also names that the boatswain answers only work you then because he has no time to argue. A man who calls his rescuer a dog has shown where he places the people who serve him.
+
+### Less afraid to be drowned than thou art:
+
+Antonio tells the boatswain to hang and calls him a cur and an insolent noisemaker and says we are less afraid to be drowned than thou art. The words are a boast and an insult together because a nobleman claims to be braver than the sailor while wishing the sailor dead by hanging. The library names the words plainly because a person who tells a worker to hang while claiming to fear nothing is turning his own terror into cruelty toward the one person working to save him which means the insult is a frightened man's way of feeling powerful. The library also names that Antonio is the brother who set Prospero and Miranda adrift because his contempt for those beneath him runs through his whole life. Calling for a worker's hanging in a storm is cruelty dressed as courage.
+
+### All lost to prayers to prayers:
+
+The mariners climb on deck soaking wet and cry all lost and to prayers to prayers and all lost. The cry is the turning point of the scene because the sailors themselves have given up hope of saving the ship. The library honors the cry because a person who has fought the sea and lost and turns to prayer is expressing the deepest fear a human being can feel which means their words carry every body aboard toward the edge of death. The library also names that when even the sailors stop working the passengers know the end has arrived. A cry of all lost from the people who know the sea is the most terrifying sound on any ship.
+
+### What must our mouths be cold:
+
+The boatswain asks what and whether their mouths must be cold. The words are the boatswain's own fear breaking through because a man who has shouted orders all through the storm now faces the thought of his own drowned body. The library honors the words because a person who pictures his mouth turning cold in death is naming the physical end of his life in the plainest terms which means even the bravest worker aboard is afraid. The library also names how short the line is because a person facing death has few words left. A cold mouth is the body's last picture of drowning.
+
+### Cheated of our lives by drunkards:
+
+Antonio says they are merely cheated of their lives by drunkards and calls the boatswain a wide-chapped rascal and wishes he might lie drowning the washing of ten tides. The words are Antonio's last insult because a nobleman about to drown blames the sailors and wishes the boatswain a long and lingering death in the water. The library names the wish plainly because a person who wishes another to drown slowly through ten tides is wishing a terrible death on the man who fought to save him which means Antonio's fear has turned fully into hatred. The library also names that there is no sign in the play that the sailors were drunk because the accusation is a way to put the blame for the storm on the workers. Blaming the workers for a disaster lets the powerful feel blameless.
+
+### Farewell my wife and children:
+
+A confused noise rises from below with cries of mercy on us and we split we split and farewell my wife and children and farewell brother. The cries are the most heartbreaking in the scene because unseen voices call out to the people they love as the ship breaks. The library honors the cries because a person who uses his last breath to say farewell to his wife and children is reaching toward love at the moment of death which means the last thing on many lips aboard is the name of someone they will never see again. The library also names that these voices belong to the sailors and servants whose names the play never gives. Farewell cried in the dark is love trying to reach home before the water closes over it.
+
+### We split we split:
+
+The cry we split we split we split rises again from the dark below. The words are the title of this page because they name the moment the hull cracks open and the sea pours in. The library names the danger plainly because a ship splitting on rocks in a storm throws every person aboard into the waves where the cold and the weight of wet clothes and the force of the water can drown them in minutes which means the cry is the sound of every life aboard reaching the edge. The library also names that in the play every person aboard survives because Prospero's spirit Ariel brings them safely to shore though none of them knows it yet. We split is the sound of the floor of the world breaking.
+
+### Let's all sink wi' th' King:
+
+Antonio says let's all sink with the king and leaves and Sebastian says let's take leave of him and follows. The words are the lords' last choice because two powerful men decide to go down beside their king. The library names the choice plainly because a person who chooses to die beside a ruler is showing that rank still shapes his last act even when the sea has erased it which means the lords seek their place at the king's side in death as in life. The library also names that Antonio and Sebastian will later plot to murder Alonso on the island because their loyalty in the storm is thin. People who stand beside the powerful in danger may be standing there for many reasons.
+
+### An acre of barren ground:
+
+Gonzalo says now would he give a thousand furlongs of sea for an acre of barren ground with long heath and brown furze and anything. The words are the most human in his speech because an old man who joked about hanging now longs for any patch of dry earth. The library honors the longing because a person facing drowning who would trade an ocean for a bare field is naming the simplest need of the body which is solid ground under the feet which means his fear has stripped away every grand wish until only safety is left. The library also names that the barren ground he longs for is the kind of land the poor are often given. In the face of death the barest ground is worth more than any kingdom.
+
+### I would fain die a dry death:
+
+Gonzalo says the wills above be done but he would fain die a dry death. The words end the scene with the old man's plainest wish because a person who knows he may die asks only that it not be by drowning. The library honors the wish because a person who hopes to die on land is naming a deep fear of the water closing over him which means even his acceptance of death carries a plea for mercy. The library also names that Gonzalo is the only lord who later shows kindness because in the play he secretly gave Prospero food and water and books when he was set adrift. A wish for a dry death is a wish to meet the end with earth beneath you.
+
+### From the fear to the body:
+
+The full chain from the storm to the harm runs like this: a powerful man raises a storm with his magic to bring his enemies to his island and the storm drives a ship toward the rocks while the sailors fight to keep it off and the noblemen aboard refuse to go below and get in the way and insult the boatswain and wish him hanged and drowned and the sailors are overwhelmed and cry all lost and the hull splits and every person aboard is thrown toward the cold sea believing they will drown and calling farewell to their wives and children which means the terror of death is inflicted on everyone aboard including sailors and servants who never harmed Prospero at all. The library names the chain plainly because a storm raised on purpose and contempt aboard the ship together put every body in the water. Here is a possibility about Prospero that the library offers without excusing him: a man who was set adrift with his small daughter in a rotten boat by these very lords may have wanted them to feel the same terror he felt and may not have counted the sailors who would suffer beside them. The pro-human answer is a world where no one uses terror as a tool against another person and where the workers who keep everyone alive in a storm are given authority and respect and where no person's rank is ever placed above another person's breath.
+
+### Keeping every need in view:
+
+The scene shows how danger grows when rank is allowed to stand in the place of a working plan. The sailors needed the deck clear and the passengers below and their commands heard and their own lives valued and the king and his son needed to survive and to feel some control and Gonzalo needed solid ground and the hidden voices below needed to reach their families and Prospero needed justice for the harm done to him and Miranda twelve years before. When rank and contempt were allowed onto the deck the boatswain was cursed and wished dead and the lords got in the way of the people saving them which means danger entered through the space where the workers' authority should have been. A pro-human ship would keep every need on the table the whole time by giving the crew full command in a storm and by treating every person aboard as equally worth saving and by seeking justice for an old wrong through words rather than through terror.
+
+### A rehearsal on the deck:
+
+*An invented rehearsal of the moment the boatswain asks what cares these roarers for the name of king*
+
+In this invented version Alonso stands in the rain for a long moment looking at the sailor's face. Then he puts his hand on his son's shoulder and says that the boatswain is right and that the deck belongs to the crew tonight. He turns to Sebastian and Antonio and Gonzalo and tells them to go below and hold on and keep silent so the sailors can hear their orders. In this invented rehearsal the king and his lords climb down into the dark cabin and sit together holding the posts and Gonzalo starts to pray aloud and Ferdinand takes his father's hand and up on deck the boatswain finally hears the master's whistle clear above the wind.
+
+### The flourishing game at sea:
+
+A ship carrying a king and his court is driven toward the rocks by a storm raised on purpose and the noblemen curse and get in the way of the sailors until the hull splits which means the scene can be played as a flourishing game where the goal is that every person aboard reaches shore alive and that the crew is respected and that the old wrong between Prospero and the lords is answered without terror. The opponents are the storm and the rocks and a magician's anger and the lords' habit of treating sailors as dogs and their refusal to step aside for the people who know the sea.
+
+**The opening score:** Food scores full for the king's court and plain for the sailors. Shelter scores in danger for everyone aboard. Deep connection scores thin between the lords and the crew and broken between Prospero and the men who set him adrift.
+
+**The book's first turn:** The opponent's tool is the storm driving the ship toward the rocks. The boatswain answers by ordering the topsail taken in and the topmast lowered and the passengers below.
+
+**The book's second turn:** The opponent's tool is the lords' interference and insults. The boatswain answers by telling them plainly that they mar the sailors' labour and assist the storm and that the waves care nothing for the name of king.
+
+**The book's third turn:** The opponent's tool is the splitting hull. In the play Prospero's spirit Ariel brings every person safely to shore and scatters them across the island and the ship is hidden whole in a harbor with the sailors asleep below and at the end of the play Prospero forgives his enemies and sets down his magic.
+
+**An invented turn:** In this invented turn the opponent adapts when the lords reach the island believing everyone else drowned. The invented answer is that Gonzalo seeks out the boatswain when the crew is found alive and thanks him and apologizes for the joke about the gallows.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Antonio's contempt for those beneath him. The invented answer is that the king orders that on every ship of Naples the crew's word is law in a storm no matter who is aboard.
+
+**A third invented turn:** In this invented turn the opponent tries Prospero's anger. The invented answer is that Miranda asks her father to calm the sea before the ship breaks and Prospero listens to her and lets the storm fall to a breeze.
+
+**The closing score:** In the play everyone survives and Prospero forgives his enemies and returns to Milan. The open needs in the closing score belong to every worker cursed by the people they were saving and every person thrown into terror by someone powerful who wanted their enemies to suffer.
+
+### An evil genius and a speaker in a flooding basement:
+
+*An invented conversation in the basement of an apartment building during a flash flood where the building's owner arrives shouting at the maintenance worker who is pumping water and getting basement tenants out*
+
+**The evil genius:** "Forget the tenants for a second. My storage room is down there with ten years of records. Get the pump on that first. Do you know who signs your check? And somebody shut those people up. All that screaming isn't helping anybody."
+
+**The speaker:** The maintenance worker. "The water is at the outlets in units B2 and B4. If it reaches the panel while people are still down there someone could be electrocuted. The tenant in B4 uses a walker and she can't climb those stairs fast. The screaming is people who are scared they're going to drown in their own bedrooms. Your records are paper. They can't die."
+
+**The evil genius:** "I own this building. I decide what gets saved."
+
+**The speaker:** "Tonight the water decides and I decide what keeps people breathing. Here's what I'm doing. I already called 911 and the fire department is on the way. I'm shutting off the main breaker now. I'm carrying the tenant from B4 up the stairs and then I'm going back for the others. I'm calling 211 so every basement family has a bed somewhere dry tonight. I'm writing down every word you said in front of these tenants. And I'd like you to take her other arm on the stairs."
+
+**The evil genius:** After a long pause. "My father had a hardware store that flooded when I was a kid. He lost everything and he never got it back. I've spent my whole life making sure nothing I own ever washes away. I don't really have anyone. Just the buildings."
+
+**The speaker:** "A father who lost everything in a flood and you spending your whole life guarding what you own with nobody but the buildings sounds so lonely and I'm sorry. The people in those units are the closest thing to neighbors you've got. Take her arm and let's get her upstairs."
+
+### Through the boatswain's side:
+
+Here is a possibility drawn from what the play shows of the boatswain: he may be a man who has spent his whole life at sea commanding sailors through storms and who knows that in a tempest the only thing that matters is whether the ropes are hauled in time and who has seen what happens when passengers who know nothing of ships get in the way. A guess about his harsh words to the lords is that he loved his own life and his crew's lives too much to let rank cost them. Another guess is that when the lords called him dog and cur and wished him hanged he heard the same contempt that workers hear from the powerful on calm days too. His question about cold mouths suggests that underneath the shouting he was as frightened as anyone aboard. Every possibility shows a man who needed respect and room to work and his own life valued and who deserved thanks from the people he was trying to save rather than curses.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the master warn that they will run aground might predict a shipwreck. A reader who hears the boatswain tell the lords that the waves care nothing for the name of king might predict that the lords will ignore him.
+
+**An alternative route:** In a gentler invented branch the king hears the boatswain and orders his lords below and the crew keeps the ship off the rocks until the storm passes.
+
+**What really happens:** The master orders the sailors to work quickly or run aground and the boatswain drives the crew and orders the king and his lords below and they keep returning to the deck and the boatswain tells them that the roarers care nothing for the name of king and Gonzalo jokes that he looks born to be hanged and Sebastian calls him a dog and Antonio wishes him hanged and drowned and the sailors cry all lost and voices below call farewell as the ship splits and the lords go to sink with the king while Gonzalo wishes for an acre of barren ground.
+
+**Comparing the energies:** The gentle branch is tense but steady because a king who let the crew command would have helped every life aboard. The real route is roaring and drenched and furious because powerful men turned their terror into contempt for the man fighting to save them.
+
+### A rope on a wet deck:
+
+The ship has vanished into the dark and the waves are already quieting. I picture a coil of rope left on a wet deck washed smooth by the sea with a sailor's hand-print still pressed into the tar along one strand and far off across the water a single small fire burning on the shore of an island where a girl stands watching the place where the ship went down.
+
+Source: The Tempest by William Shakespeare (written about 1611) Act 1 Scene 1 from Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540 with a local copy in [the source texts folder](../source-texts/the-tempest.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-tenant-of-wildfell-hall-a-confiscation-of-property.md
 
 # A confiscation of property
@@ -95374,6 +96656,436 @@ Source: The Wonderful Wizard of Oz by L. Frank Baum (1900) chapter 11 from Proje
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-wonderful-wizard-of-oz-much-too-heavy-to-lift.md
+
+# Much too heavy to lift
+
+**Emotional energy:** Drifting and drowsy and quietly heartbroken because four friends lose one of their own to a river current and then walk into a meadow of scarlet flowers whose scent puts every living body to sleep forever and the two friends who are not made of flesh carry the girl and her dog out but cannot lift the great lion who falls asleep a few steps from the edge and they say sadly that they can do nothing for him and must leave him there to sleep on forever.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because a sleep that never ends is death and a friend stranded on a pole in a river can be lost forever which means the travelers face two kinds of losing someone in one afternoon. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors every traveler's fear and love and the Stork's kindness and also names plainly the moment when a group decides that a friend is too heavy to carry and leaves him behind.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell L. Frank Baum's words apart from mine. The friends' later meeting with the Wizard himself is the subject of the Opus 5.5 page [A very good man but a very bad Wizard](the-wonderful-wizard-of-oz-a-very-bad-wizard.md).
+
+1. [The passage](#the-passage)
+2. [Full of hope](#full-of-hope)
+3. [Farther and farther away from the road of yellow brick](#farther-and-farther-away-from-the-road-of-yellow-brick)
+4. [Make us her slaves](#make-us-her-slaves)
+5. [Left clinging to the pole in the middle of the river](#left-clinging-to-the-pole-in-the-middle-of-the-river)
+6. [Good-bye he called after them](#good-bye-he-called-after-them)
+7. [He might rust](#he-might-rust)
+8. [Worse off than when I first met Dorothy](#worse-off-than-when-i-first-met-dorothy)
+9. [Hold fast to the tip of my tail](#hold-fast-to-the-tip-of-my-tail)
+10. [Looking very lonely and sad](#looking-very-lonely-and-sad)
+11. [For they did not know](#for-they-did-not-know)
+12. [He isn't heavy a bit](#he-isnt-heavy-a-bit)
+13. [I always like to help anyone in trouble](#i-always-like-to-help-anyone-in-trouble)
+14. [He sleeps on and on forever](#he-sleeps-on-and-on-forever)
+15. [Dorothy did not know this](#dorothy-did-not-know-this)
+16. [If we leave her here she will die](#if-we-leave-her-here-she-will-die)
+17. [Not being made of flesh](#not-being-made-of-flesh)
+18. [Make a chair with our hands](#make-a-chair-with-our-hands)
+19. [Too strong for the huge beast](#too-strong-for-the-huge-beast)
+20. [Much too heavy to lift](#much-too-heavy-to-lift-1)
+21. [He will dream that he has found courage at last](#he-will-dream-that-he-has-found-courage-at-last)
+22. [A very good comrade](#a-very-good-comrade)
+23. [From the fear to the body](#from-the-fear-to-the-body)
+24. [Keeping every need in view](#keeping-every-need-in-view)
+25. [A rehearsal at the edge of the poppies](#a-rehearsal-at-the-edge-of-the-poppies)
+26. [The flourishing game on the way to the Emerald City](#the-flourishing-game-on-the-way-to-the-emerald-city)
+27. [An evil genius and a speaker on a mountain trail](#an-evil-genius-and-a-speaker-on-a-mountain-trail)
+28. [Through the Lion's side](#through-the-lions-side)
+29. [Prediction and alternative route](#prediction-and-alternative-route)
+30. [A dent in the scarlet flowers](#a-dent-in-the-scarlet-flowers)
+
+---
+
+## The passage:
+
+**L. Frank Baum · *The Wonderful Wizard of Oz* · Chapter VIII "The Deadly Poppy Field" · A river and a meadow of poppies on the way to the Emerald City**
+
+Dorothy is a girl from Kansas whose house was carried by a cyclone into the magical Land of Oz with her little dog Toto. She was told that the great Wizard of Oz in the Emerald City could send her home. On the road of yellow brick she met three companions who joined her. The Scarecrow wants a brain. The Tin Woodman who is made entirely of tin wants a heart. The Cowardly Lion wants courage. The four have just passed through a dark forest and built a raft to cross a wide river toward the Emerald City.
+
+[Read lines 1466–1684 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-wonderful-wizard-of-oz.txt#L1466-L1684) · [Project Gutenberg 55](https://www.gutenberg.org/ebooks/55)
+
+> Our little party of travelers awakened the next morning refreshed and
+> full of hope, and Dorothy breakfasted like a princess off peaches and
+> plums from the trees beside the river. Behind them was the dark forest
+> they had passed safely through, although they had suffered many
+> discouragements; but before them was a lovely, sunny country that
+> seemed to beckon them on to the Emerald City.
+>
+> To be sure, the broad river now cut them off from this beautiful land.
+> But the raft was nearly done, and after the Tin Woodman had cut a few
+> more logs and fastened them together with wooden pins, they were ready
+> to start. Dorothy sat down in the middle of the raft and held Toto in
+> her arms. When the Cowardly Lion stepped upon the raft it tipped badly,
+> for he was big and heavy; but the Scarecrow and the Tin Woodman stood
+> upon the other end to steady it, and they had long poles in their hands
+> to push the raft through the water.
+>
+> They got along quite well at first, but when they reached the middle of
+> the river the swift current swept the raft downstream, farther and
+> farther away from the road of yellow brick. And the water grew so deep
+> that the long poles would not touch the bottom.
+>
+> “This is bad,” said the Tin Woodman, “for if we cannot get to the land
+> we shall be carried into the country of the Wicked Witch of the West,
+> and she will enchant us and make us her slaves.”
+>
+> “And then I should get no brains,” said the Scarecrow.
+>
+> “And I should get no courage,” said the Cowardly Lion.
+>
+> “And I should get no heart,” said the Tin Woodman.
+>
+> “And I should never get back to Kansas,” said Dorothy.
+>
+> “We must certainly get to the Emerald City if we can,” the Scarecrow
+> continued, and he pushed so hard on his long pole that it stuck fast in
+> the mud at the bottom of the river. Then, before he could pull it out
+> again—or let go—the raft was swept away, and the poor Scarecrow was
+> left clinging to the pole in the middle of the river.
+>
+> “Good-bye!” he called after them, and they were very sorry to leave
+> him. Indeed, the Tin Woodman began to cry, but fortunately remembered
+> that he might rust, and so dried his tears on Dorothy’s apron.
+>
+> Of course this was a bad thing for the Scarecrow.
+>
+> “I am now worse off than when I first met Dorothy,” he thought. “Then,
+> I was stuck on a pole in a cornfield, where I could make-believe scare
+> the crows, at any rate. But surely there is no use for a Scarecrow
+> stuck on a pole in the middle of a river. I am afraid I shall never
+> have any brains, after all!”
+>
+> Down the stream the raft floated, and the poor Scarecrow was left far
+> behind. Then the Lion said:
+>
+> “Something must be done to save us. I think I can swim to the shore and
+> pull the raft after me, if you will only hold fast to the tip of my
+> tail.”
+>
+> So he sprang into the water, and the Tin Woodman caught fast hold of
+> his tail. Then the Lion began to swim with all his might toward the
+> shore. It was hard work, although he was so big; but by and by they
+> were drawn out of the current, and then Dorothy took the Tin Woodman’s
+> long pole and helped push the raft to the land.
+>
+> They were all tired out when they reached the shore at last and stepped
+> off upon the pretty green grass, and they also knew that the stream had
+> carried them a long way past the road of yellow brick that led to the
+> Emerald City.
+>
+> “What shall we do now?” asked the Tin Woodman, as the Lion lay down on
+> the grass to let the sun dry him.
+>
+> “We must get back to the road, in some way,” said Dorothy.
+>
+> “The best plan will be to walk along the riverbank until we come to the
+> road again,” remarked the Lion.
+>
+> So, when they were rested, Dorothy picked up her basket and they
+> started along the grassy bank, to the road from which the river had
+> carried them. It was a lovely country, with plenty of flowers and fruit
+> trees and sunshine to cheer them, and had they not felt so sorry for
+> the poor Scarecrow, they could have been very happy.
+>
+> They walked along as fast as they could, Dorothy only stopping once to
+> pick a beautiful flower; and after a time the Tin Woodman cried out:
+> “Look!”
+>
+> Then they all looked at the river and saw the Scarecrow perched upon
+> his pole in the middle of the water, looking very lonely and sad.
+>
+> “What can we do to save him?” asked Dorothy.
+>
+> The Lion and the Woodman both shook their heads, for they did not know.
+> So they sat down upon the bank and gazed wistfully at the Scarecrow
+> until a Stork flew by, who, upon seeing them, stopped to rest at the
+> water’s edge.
+>
+> “Who are you and where are you going?” asked the Stork.
+>
+> “I am Dorothy,” answered the girl, “and these are my friends, the Tin
+> Woodman and the Cowardly Lion; and we are going to the Emerald City.”
+>
+> “This isn’t the road,” said the Stork, as she twisted her long neck and
+> looked sharply at the queer party.
+>
+> “I know it,” returned Dorothy, “but we have lost the Scarecrow, and are
+> wondering how we shall get him again.”
+>
+> “Where is he?” asked the Stork.
+>
+> “Over there in the river,” answered the little girl.
+>
+> “If he wasn’t so big and heavy I would get him for you,” remarked the
+> Stork.
+>
+> “He isn’t heavy a bit,” said Dorothy eagerly, “for he is stuffed with
+> straw; and if you will bring him back to us, we shall thank you ever
+> and ever so much.”
+>
+> “Well, I’ll try,” said the Stork, “but if I find he is too heavy to
+> carry I shall have to drop him in the river again.”
+>
+> So the big bird flew into the air and over the water till she came to
+> where the Scarecrow was perched upon his pole. Then the Stork with her
+> great claws grabbed the Scarecrow by the arm and carried him up into
+> the air and back to the bank, where Dorothy and the Lion and the Tin
+> Woodman and Toto were sitting.
+>
+> When the Scarecrow found himself among his friends again, he was so
+> happy that he hugged them all, even the Lion and Toto; and as they
+> walked along he sang “Tol-de-ri-de-oh!” at every step, he felt so gay.
+>
+> “I was afraid I should have to stay in the river forever,” he said,
+> “but the kind Stork saved me, and if I ever get any brains I shall find
+> the Stork again and do her some kindness in return.”
+>
+> “That’s all right,” said the Stork, who was flying along beside them.
+> “I always like to help anyone in trouble. But I must go now, for my
+> babies are waiting in the nest for me. I hope you will find the Emerald
+> City and that Oz will help you.”
+>
+> “Thank you,” replied Dorothy, and then the kind Stork flew into the air
+> and was soon out of sight.
+>
+> They walked along listening to the singing of the brightly colored
+> birds and looking at the lovely flowers which now became so thick that
+> the ground was carpeted with them. There were big yellow and white and
+> blue and purple blossoms, besides great clusters of scarlet poppies,
+> which were so brilliant in color they almost dazzled Dorothy’s eyes.
+>
+> “Aren’t they beautiful?” the girl asked, as she breathed in the spicy
+> scent of the bright flowers.
+>
+> “I suppose so,” answered the Scarecrow. “When I have brains, I shall
+> probably like them better.”
+>
+> “If I only had a heart, I should love them,” added the Tin Woodman.
+>
+> “I always did like flowers,” said the Lion. “They seem so helpless and
+> frail. But there are none in the forest so bright as these.”
+>
+> They now came upon more and more of the big scarlet poppies, and fewer
+> and fewer of the other flowers; and soon they found themselves in the
+> midst of a great meadow of poppies. Now it is well known that when
+> there are many of these flowers together their odor is so powerful that
+> anyone who breathes it falls asleep, and if the sleeper is not carried
+> away from the scent of the flowers, he sleeps on and on forever. But
+> Dorothy did not know this, nor could she get away from the bright red
+> flowers that were everywhere about; so presently her eyes grew heavy
+> and she felt she must sit down to rest and to sleep.
+>
+> But the Tin Woodman would not let her do this.
+>
+> “We must hurry and get back to the road of yellow brick before dark,”
+> he said; and the Scarecrow agreed with him. So they kept walking until
+> Dorothy could stand no longer. Her eyes closed in spite of herself and
+> she forgot where she was and fell among the poppies, fast asleep.
+>
+> “What shall we do?” asked the Tin Woodman.
+>
+> “If we leave her here she will die,” said the Lion. “The smell of the
+> flowers is killing us all. I myself can scarcely keep my eyes open, and
+> the dog is asleep already.”
+>
+> It was true; Toto had fallen down beside his little mistress. But the
+> Scarecrow and the Tin Woodman, not being made of flesh, were not
+> troubled by the scent of the flowers.
+>
+> “Run fast,” said the Scarecrow to the Lion, “and get out of this deadly
+> flower bed as soon as you can. We will bring the little girl with us,
+> but if you should fall asleep you are too big to be carried.”
+>
+> So the Lion aroused himself and bounded forward as fast as he could go.
+> In a moment he was out of sight.
+>
+> “Let us make a chair with our hands and carry her,” said the Scarecrow.
+> So they picked up Toto and put the dog in Dorothy’s lap, and then they
+> made a chair with their hands for the seat and their arms for the arms
+> and carried the sleeping girl between them through the flowers.
+>
+> On and on they walked, and it seemed that the great carpet of deadly
+> flowers that surrounded them would never end. They followed the bend of
+> the river, and at last came upon their friend the Lion, lying fast
+> asleep among the poppies. The flowers had been too strong for the huge
+> beast and he had given up at last, and fallen only a short distance
+> from the end of the poppy bed, where the sweet grass spread in
+> beautiful green fields before them.
+>
+> “We can do nothing for him,” said the Tin Woodman, sadly; “for he is
+> much too heavy to lift. We must leave him here to sleep on forever, and
+> perhaps he will dream that he has found courage at last.”
+>
+> “I’m sorry,” said the Scarecrow. “The Lion was a very good comrade for
+> one so cowardly. But let us go on.”
+>
+> They carried the sleeping girl to a pretty spot beside the river, far
+> enough from the poppy field to prevent her breathing any more of the
+> poison of the flowers, and here they laid her gently on the soft grass
+> and waited for the fresh breeze to waken her.
+
+### Full of hope:
+
+The travelers wake refreshed and full of hope and Dorothy breakfasts like a princess on peaches and plums from the trees beside the river with the dark forest behind them and a lovely sunny country ahead. The words open the chapter in peace because four friends who have survived danger together feel the morning promise of safety. The library honors the hope because a person who wakes fed and rested beside friends after a frightening journey is feeling what safety feels like in the body which means the morning is a real gift. The library also names that danger often arrives when people feel safest. Hope at breakfast is worth honoring even when the day turns.
+
+### Farther and farther away from the road of yellow brick:
+
+In the middle of the river the swift current sweeps the raft downstream farther and farther away from the road of yellow brick and the water grows so deep that the poles cannot touch bottom. The image is the first danger in the passage because the friends lose control of where they are going. The library names the danger plainly because a raft caught in a current with no way to steer can carry its riders anywhere including into worse danger which means the friends are now at the mercy of the water. The library also names that the yellow brick road is their only known path to help. Being swept away from the road you know is the start of being lost.
+
+### Make us her slaves:
+
+The Tin Woodman says that if they cannot reach land they will be carried into the country of the Wicked Witch of the West who will enchant them and make them her slaves. The words name the worst fear of the passage because the current could deliver the friends into the hands of someone who would own them. The library names the fear plainly because being enslaved means losing control of one's own body and labor and life which means the river is carrying them toward captivity as well as away from help. The library also honors how each friend names what he would lose because the Scarecrow says no brains and the Lion no courage and the Woodman no heart and Dorothy no home. A current toward captivity is a current every body fights.
+
+### Left clinging to the pole in the middle of the river:
+
+The Scarecrow pushes so forcefully on his pole that it sticks in the mud and before he can pull it out or let go the raft is swept away and he is left clinging to the pole in the middle of the river. The moment is the first loss of the passage because a friend is separated from the group by a single unlucky push. The library names the separation plainly because a person stranded alone in the middle of a river with no way to reach either bank is cut off from every source of help which means the Scarecrow's life now depends on someone finding a way to reach him. The library also names that he was pushing with all his strength to save everyone when he was stranded. A friend left behind while trying to help the group deserves to be fetched.
+
+### Good-bye he called after them:
+
+The Scarecrow calls good-bye after them and they are very sorry to leave him. The word is the saddest in the passage because a stranded friend says farewell as the others drift away. The library honors the word because a person who says good-bye as he is left behind is accepting a loss he cannot change while still reaching toward his friends which means the farewell carries both grief and love. The library also names that the others had no way to turn the raft back. A good-bye called across water is a heart still holding on.
+
+### He might rust:
+
+The Tin Woodman begins to cry but fortunately remembers that he might rust and so dries his tears on Dorothy's apron. The moment is gentle and painful because a friend who longs for a heart weeps for his lost companion and then has to stop because tears can harm his body. The library honors the Tin Woodman's tears because a person who cries for a friend left behind is showing exactly the heart he believes he lacks which means his grief is love made visible. The library also names that he has to dry his tears quickly because his body cannot bear them. Tears that must be dried quickly are still tears of love.
+
+### Worse off than when I first met Dorothy:
+
+Alone on his pole the Scarecrow thinks that he is now worse off than when he first met Dorothy because then he was stuck on a pole in a cornfield where he could at least pretend to scare the crows but there is no use for a Scarecrow stuck on a pole in the middle of a river and he fears he will never have any brains after all. The thoughts are the loneliest in the passage because a stranded friend measures his worth by whether he is useful and finds himself useless. The library names the thought plainly because a person left alone who decides he has no use has lost not only his friends but his sense of his own worth which means abandonment wounds the heart as well as the body. The library also names that the Scarecrow's worth never depended on scaring crows. Every person stranded alone is worth fetching whether or not they are useful.
+
+### Hold fast to the tip of my tail:
+
+The Lion says something must be done to save them and that he thinks he can swim to shore and pull the raft after him if they will hold fast to the tip of his tail and he springs into the water and swims with all his might. The act is the bravest in the passage because the companion who believes he has no courage throws himself into the river to save the others. The library honors the Lion's courage because a person who leaps into a swift current to pull his friends to shore is risking his life for theirs which means he has courage even though he does not know it. The library also names that the Tin Woodman holds his tail and Dorothy helps push with a pole because the rescue takes everyone. Courage often looks like a frightened person doing the brave thing anyway.
+
+### Looking very lonely and sad:
+
+Walking back along the bank the Tin Woodman cries look and they all see the Scarecrow perched on his pole in the middle of the water looking very lonely and sad. The image is the most poignant in the passage because the friends can see their companion but cannot reach him. The library honors the sight because a person who looks across water at a friend alone on a pole is feeling the ache of a bond that distance has broken which means the friends' sorrow is as real as his loneliness. The library also names that seeing someone suffer without being able to reach them is its own kind of pain. A friend visible across water is a friend still waiting to be reached.
+
+### For they did not know:
+
+When Dorothy asks what they can do to save him the Lion and the Woodman both shake their heads for they did not know and they sit on the bank and gaze wistfully at the Scarecrow. The words are the most helpless in the passage because three friends who love the stranded one have no plan to save him. The library honors their helplessness because a person who does not know how to help someone in danger and stays close rather than walking away is keeping faith even without a plan which means their sitting on the bank is a kind of vigil. The library also names that staying near is what lets the Stork find them. Sitting with a problem you cannot solve keeps the door open for help to arrive.
+
+### He isn't heavy a bit:
+
+The Stork says that if the Scarecrow were not so big and heavy she would get him and Dorothy says eagerly that he isn't heavy a bit because he is stuffed with straw and asks the Stork to bring him back. The words are the turning point of the rescue because Dorothy knows something about her friend that makes the rescue possible. The library honors Dorothy's words because a person who knows her friend well enough to tell a stranger exactly how to help him is turning love into practical knowledge which means the Stork can now see that the rescue is within her power. The library also names that the same question of weight will decide the Lion's fate later in the chapter. Knowing a friend's true weight can be the key to saving him.
+
+### I always like to help anyone in trouble:
+
+When the Scarecrow thanks the Stork she says that is all right and that she always likes to help anyone in trouble but must go now because her babies are waiting in the nest. The words are the kindest in the passage because a stranger flying by stops to save someone she has never met and asks for nothing in return. The library honors the Stork because a person who helps anyone in trouble and then returns to her own family is showing care that does not demand anything back which means her help is a gift freely given. The library also names that she was plain about her limits because she warned she might have to drop him if he was too heavy. A stranger who stops to help is a piece of a village passing overhead.
+
+### He sleeps on and on forever:
+
+Baum writes that it is well known that when many poppies grow together their odor is so powerful that anyone who breathes it falls asleep and if the sleeper is not carried away from the scent he sleeps on and on forever. The words name the danger of the poppy field because a beautiful meadow is in fact a place of death. The library names the danger plainly because a sleep that never ends is death and a person who falls asleep in a place that keeps them asleep cannot save themselves which means the only rescue is to be carried out by someone who is not affected. The library also names how gentle the danger looks because the field is bright and sweet-smelling. The most dangerous places can look like gardens.
+
+### Dorothy did not know this:
+
+Baum writes that Dorothy did not know this nor could she get away from the bright red flowers everywhere and so her eyes grew heavy and she felt she must sit down to rest and sleep. The words name the trap of ignorance because a girl who does not know the danger walks deeper into it while her body slowly gives way. The library names the trap plainly because a person who does not know that a place is deadly cannot protect herself from it which means the knowledge that would have saved her was held by no one in her group. The library also names that the Tin Woodman urges her to keep walking because he senses she must not stop. Knowledge of danger shared before it is needed is one of the deepest kinds of care.
+
+### If we leave her here she will die:
+
+When Dorothy falls asleep among the poppies the Lion says that if they leave her there she will die and that the smell is killing them all and that he can scarcely keep his eyes open and the dog is asleep already. The words are the plainest naming of mortal danger in the passage because the Lion sees clearly that the flowers are a death trap even as they are pulling him under. The library honors the Lion's words because a person who names the danger to a friend while feeling it in his own body is thinking of her before himself which means his fear is fully focused on her life. The library also names that he is the most at risk because he is the biggest body in the group. Saying she will die out loud is the first step to keeping her alive.
+
+### Not being made of flesh:
+
+Baum writes that the Scarecrow and the Tin Woodman not being made of flesh were not troubled by the scent of the flowers. The words name the gift of difference because the two friends who were made differently are the only ones who can walk through the danger. The library honors the difference because a group whose members have different strengths and weaknesses can save each other in ways that a group of identical people could not which means the Scarecrow and Woodman's bodies are exactly what Dorothy needs now. The library also names that the Scarecrow was nearly left behind in the river and is now the one who carries her. The friend who was rescued an hour ago is now the rescuer.
+
+### Make a chair with our hands:
+
+The Scarecrow tells the Lion to run fast out of the deadly flower bed because they will bring Dorothy but cannot carry him if he falls asleep and then says let us make a chair with our hands and carry her and they put Toto in her lap and carry her between them through the flowers. The plan is the most tender in the passage because two friends make a seat of their own arms to carry a sleeping girl to safety. The library honors the plan because a person who uses his own body as a chair for a friend who cannot move is carrying her with nothing but care and strength which means Dorothy is held the whole way out. The library also names the cruel math of the plan because the Scarecrow knows from the start that the Lion cannot be carried. A chair made of hands is the oldest way of carrying someone home.
+
+### Too strong for the huge beast:
+
+The Scarecrow and the Tin Woodman carry Dorothy on and on through a carpet of deadly flowers that seems never to end and at last they find the Lion fast asleep among the poppies because the flowers were too strong for the huge beast and he had given up only a short distance from the end of the poppy bed where green fields spread out before them. The image is heartbreaking because the Lion ran with all his strength and fell asleep a few steps from safety. The library names the danger plainly because a body that collapses just short of safety is still in mortal danger which means the Lion will die in his sleep unless he can be moved those last few steps. The library also names that he ran ahead so that his friends would not have to choose between him and Dorothy. Falling a short distance from safety is one of the cruelest shapes of danger.
+
+### Much too heavy to lift:
+
+The Tin Woodman says sadly that they can do nothing for him because he is much too heavy to lift and that they must leave him there to sleep on forever. The words are the title of this page because two friends decide that a beloved companion cannot be saved because of his weight. The library names the decision plainly because a group that leaves a sleeping friend in a field where he will never wake is leaving him to die which means the Tin Woodman is speaking the hardest sentence anyone can speak about someone they love. The library also names that the two friends have no tools and no other help in sight. Too heavy to lift is the moment a group most needs another plan.
+
+### He will dream that he has found courage at last:
+
+The Tin Woodman adds that perhaps the Lion will dream that he has found courage at last. The words are the most tender and the most painful in the passage because a friend who cannot save the Lion hopes at least that his dreams will be kind. The library honors the hope because a person who wishes a dying friend a peaceful dream is offering the only gift he has left which means his love reaches past what his hands can do. The library also names the sorrow beneath because the Lion's courage was proven in the river that very morning and he never knew it. A kind dream wished for a friend you must leave is love with nowhere else to go.
+
+### A very good comrade:
+
+The Scarecrow says he is sorry and that the Lion was a very good comrade for one so cowardly and that they should go on. The words are an epitaph spoken over a sleeping friend because the Scarecrow honors the Lion while still calling him cowardly. The library names the words plainly because a person who calls a friend cowardly in the same breath as praising him is still seeing him through the label the friend gave himself which means even in farewell the Lion is not seen as the brave creature he is. The library also names that the Lion leapt into the river and ran ahead so others could be saved. A friend who risked his life for you deserves to be called brave.
+
+### From the fear to the body:
+
+The full chain from the river to the harm runs like this: four friends set out on a raft and a swift current sweeps them away from the road and strands one friend alone on a pole in the middle of the river and the friend who believes he is a coward leaps in and pulls the raft to shore and a passing stranger rescues the stranded one and then the group walks into a beautiful meadow whose scent puts every body of flesh into a sleep that never ends and the girl and her dog fall asleep and the two friends who are not made of flesh carry them out and find the lion asleep a few steps from safety and decide he is too heavy to lift which means a friend who saved them all that morning is left to sleep forever in a field of flowers. The library names the chain plainly because a current and a deadly meadow and a group with no tools and no knowledge together put two friends at the edge of being lost forever. Here is a possibility about the Tin Woodman that the library offers with care because he holds no power over anyone: a friend made of tin who longs for a heart may have felt the full grief of leaving the Lion and may have chosen gentle words about dreams because he could not bear to say the plainer truth. The pro-human answer is a world where every dangerous place is marked and known and where no group ever has to decide that a friend is too heavy to carry because there is always another pair of hands or another tool or another plan within reach.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when a group runs out of hands and knowledge at the same moment. Dorothy needed to reach the Emerald City and to be carried out of the poppies and to know the danger before she walked into it and the Scarecrow needed to be fetched from the river and to know his worth without being useful and the Tin Woodman needed to grieve without rusting and the Lion needed to be carried and to know his own courage and the Stork needed to return to her babies and every one of them needed a map of the dangers ahead. When the group's strength ran out at the Lion's weight the friends left him which means danger entered through the space where one more pair of hands should have been. A pro-human Oz would keep every need on the table the whole time by marking the poppy fields and by teaching every traveler the dangers of the road and by gathering enough helpers that no friend is ever too heavy to carry.
+
+### A rehearsal at the edge of the poppies:
+
+*An invented rehearsal of the moment the Tin Woodman says they can do nothing for the Lion*
+
+In this invented version the Scarecrow sets Dorothy down on the grass and looks back at the great tawny shape lying among the scarlet flowers. He says that the Lion is a few steps from the edge and that they do not need to lift him all at once. In this invented rehearsal the Tin Woodman takes his axe and cuts a long straight branch and the two friends walk back into the poppies and slide the branch under the Lion's shoulders and lever him forward a hand's breadth at a time and rest and lever again until his great head lies on the green grass beyond the last flower and the fresh breeze reaches his nose and he sneezes and opens one eye.
+
+### The flourishing game on the way to the Emerald City:
+
+Four friends lose one to a river current and then walk into a meadow of sleep where the girl and her dog are carried out and the lion is left behind because he is too heavy to lift which means the passage can be played as a flourishing game where the goal is that every friend reaches the Emerald City and that nobody is left behind on a pole or in the poppies and that every traveler knows the dangers before they arrive. The opponents are a swift current and a deadly meadow and a lack of knowledge about the road and the weight of the biggest friend and a group with no tools.
+
+**The opening score:** Food scores full with peaches and plums from the riverbank. Shelter scores open sky for everyone. Deep connection scores warm among the four friends who have risked their lives for each other.
+
+**The book's first turn:** The opponent's tool is the river current that strands the Scarecrow. The Lion answers by swimming the raft to shore and the Stork answers by flying the Scarecrow back to his friends.
+
+**The book's second turn:** The opponent's tool is the poppy scent that puts Dorothy and Toto to sleep. The Scarecrow and the Tin Woodman answer by making a chair of their hands and carrying her out.
+
+**The book's third turn:** The opponent's tool is the Lion's weight. In the novel the Tin Woodman soon saves the Queen of the Field Mice and she gathers thousands of mice who pull the Lion out of the poppy field on a wooden truck the Tin Woodman builds and the Lion wakes in the green grass and the friends go on to the Emerald City together.
+
+**An invented turn:** In this invented turn the opponent adapts when the friends reach the next stretch of road. The invented answer is that the Scarecrow carves a sign at the edge of the poppy field warning every traveler to hold their breath and cross quickly with friends who are not made of flesh.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the Lion's belief that he has no courage. The invented answer is that Dorothy tells the Lion that he leapt into the river and ran ahead to save them and that a coward would not have done either.
+
+**A third invented turn:** In this invented turn the opponent tries the river again on the way home. The invented answer is that the friends build a raft with a rope tied to a tree on each bank so that nobody can be swept away from the road.
+
+**The closing score:** In the novel the Lion is saved and every friend reaches the Wizard. The open needs in the closing score belong to every person ever judged too heavy to carry and every friend left behind because the group ran out of hands.
+
+### An evil genius and a speaker on a mountain trail:
+
+*An invented conversation on a mountain trail at dusk in early winter where a hiking group's leader wants to leave a slow member who has collapsed from exhaustion near a trail shelter while the rest go down*
+
+**The evil genius:** "He's too heavy to carry and he's slowing everyone down. We'll leave him in the shelter with a granola bar and somebody can head back up tomorrow. We're losing light. He should've trained for this."
+
+**The speaker:** Another hiker. "It's going below freezing tonight and he's already shaking. If we leave him alone he could slip into hypothermia and fall asleep and never wake up. Nobody gets left alone on a mountain at night. That's how people die out here."
+
+**The evil genius:** "So we all freeze?"
+
+**The speaker:** "Nobody freezes. Here's what I'm doing. I'm calling 911 now for search and rescue and sharing our exact location. Two of the fastest go down to the trailhead to meet the rescuers. The rest of us stay with him in the shelter. We put every spare layer on him and share body heat and get warm water into him. And I'd like you to stay with us and help keep him talking."
+
+**The evil genius:** After a long pause. "On a scout trip when I was eleven I got left at a campsite because I was too slow. I sat there alone until a ranger found me at midnight. I've been the one in front ever since. I don't let anybody slow me down and I don't let anybody close."
+
+**The speaker:** "Being left alone at a campsite at eleven until midnight and spending every trip since out in front so nobody can leave you behind again sounds so lonely and I'm sorry. Tonight nobody gets left. Sit next to him and tell him about that ranger."
+
+### Through the Lion's side:
+
+Here is a possibility drawn from what the novel shows of the Lion: he may be a great creature who has always been ashamed of his own fear and who joined the journey to ask the Wizard for the courage he believes he lacks and who leapt into a river and ran ahead through the poppies without ever noticing that each act was brave. A guess about his run through the flowers is that he knew he was too big to be carried and chose to spare his friends the choice of whom to save. Another guess is that as the scent pulled him down a few steps from the grass he felt he had failed once again. His saying that the smell was killing them all and that they must not leave Dorothy suggests a heart that thought first of others. Every possibility shows a friend who needed to be carried and to know his own courage and who deserved never to be left behind.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees the raft swept away from the road might predict that someone will be separated. A reader who hears the Scarecrow say the Lion is too big to be carried might predict that the Lion will be left in the poppies.
+
+**An alternative route:** In a gentler invented branch the Scarecrow and the Tin Woodman lever the Lion forward a little at a time with a long branch until his head lies on the green grass beyond the flowers.
+
+**What really happens:** The friends build a raft and the current sweeps them away from the road and the Scarecrow is stranded on his pole and the Lion swims the raft to shore and a Stork flies the Scarecrow back and the friends walk into a field of poppies whose scent puts Dorothy and Toto to sleep and the Scarecrow and the Tin Woodman carry them out on a chair of hands and find the Lion asleep a short distance from the edge and say he is much too heavy to lift and leave him to sleep forever hoping he will dream that he has found courage.
+
+**Comparing the energies:** The gentle branch is slow and stubborn because two friends who refused to leave the Lion would have found a way to move him inch by inch. The real route is drifting and drowsy and quietly heartbroken because a group that ran out of strength left behind the friend who had saved them.
+
+### A dent in the scarlet flowers:
+
+The sun moves over the meadow and the scent hangs sweet and heavy in the warm air. I picture the edge of the poppy field where scarlet flowers give way to green grass and a few steps inside it a great dent in the flowers the shape of a sleeping lion with his tail curled and one paw stretched out toward the grass as if he had been reaching for it when sleep took him.
+
+Source: The Wonderful Wizard of Oz by L. Frank Baum (1900) chapter 8 from Project Gutenberg ebook 55 at https://www.gutenberg.org/ebooks/55 with a local copy in [the source texts folder](../source-texts/the-wonderful-wizard-of-oz.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/three-days-to-grieve.md
 
 # Three days to grieve
@@ -99265,6 +100977,372 @@ Some people say touch is healthy, so people should touch more and anyone who res
 - Science Focus article on touch and health: https://www.sciencefocus.com/wellbeing/touch-deprivation-health-wellbeing
 - The Nightly reprint of a New York Times article on being touch starved: https://thenightly.com.au/society/health/the-new-york-times-what-it-means-to-be-touch-starved-and-how-to-fix-it-c-21552783
 - Texas Medical Center article on touch starvation: https://www.tmc.edu/news/2020/05/touch-starvation/
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/treasure-island-blacker-than-darkness.md
+
+# Blacker than darkness
+
+**Emotional energy:** Black and rocking and alone because a boy who has slipped away from his friends without telling anyone paddles a tiny homemade boat through the night to a pirate ship and cuts her anchor cable strand by strand while two drunken men fight with their hands on each other's throats in the cabin above him and then the current turns and sweeps the ship and the boy out through the narrows toward the breakers where he lies flat in the bottom of the boat expecting to die and at last falls asleep dreaming of home.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because a boy alone at night in a boat made of skins and sticks can be knocked into the water by a snapping cable or swamped by a turning ship or drowned in the breakers at the mouth of a channel and nobody on the island knows where he is which means every choice he makes in the dark could be his last. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Jim's courage and his terror and his dream of home as fully valid and also names plainly the danger of setting out alone in secret and the violence of the drunken fight he witnesses through the cabin window.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Robert Louis Stevenson's words apart from mine. The night the pirates first arrive at Jim's mother's inn and the neighbors refuse to help defend it is the subject of the Opus 5.5 page [Not one would help us to defend the inn](treasure-island-not-one-would-help-us.md).
+
+1. [The passage](#the-passage)
+2. [Queer to handle till you knew her way](#queer-to-handle-till-you-knew-her-way)
+3. [Blacker than darkness](#blacker-than-darkness-1)
+4. [As taut as a bowstring](#as-taut-as-a-bowstring)
+5. [As dangerous as a kicking horse](#as-dangerous-as-a-kicking-horse)
+6. [Cut one strand after another](#cut-one-strand-after-another)
+7. [Plainly the worse of drink](#plainly-the-worse-of-drink)
+8. [Oaths flew like hailstones](#oaths-flew-like-hailstones)
+9. [But one man of her crew alive](#but-one-man-of-her-crew-alive)
+10. [As callous as the sea they sailed on](#as-callous-as-the-sea-they-sailed-on)
+11. [I wrought like a fiend](#i-wrought-like-a-fiend)
+12. [Curiosity began to get the upper hand](#curiosity-began-to-get-the-upper-hand)
+13. [Locked together in deadly wrestle](#locked-together-in-deadly-wrestle)
+14. [I shut my eyes](#i-shut-my-eyes)
+15. [Drink and the devil had done for the rest](#drink-and-the-devil-had-done-for-the-rest)
+16. [My heart jumped against my ribs](#my-heart-jumped-against-my-ribs)
+17. [Spinning through the narrows for the open sea](#spinning-through-the-narrows-for-the-open-sea)
+18. [Awakened to a sense of their disaster](#awakened-to-a-sense-of-their-disaster)
+19. [I could not bear to look upon my fate](#i-could-not-bear-to-look-upon-my-fate)
+20. [Never ceasing to expect death at the next plunge](#never-ceasing-to-expect-death-at-the-next-plunge)
+21. [Dreamed of home and the old Admiral Benbow](#dreamed-of-home-and-the-old-admiral-benbow)
+22. [From the fear to the body](#from-the-fear-to-the-body)
+23. [Keeping every need in view](#keeping-every-need-in-view)
+24. [A rehearsal at the stockade gate](#a-rehearsal-at-the-stockade-gate)
+25. [The flourishing game on Treasure Island](#the-flourishing-game-on-treasure-island)
+26. [An evil genius and a speaker on a fishing boat](#an-evil-genius-and-a-speaker-on-a-fishing-boat)
+27. [Through Jim's side](#through-jims-side)
+28. [Prediction and alternative route](#prediction-and-alternative-route)
+29. [A cut hawser in the dark water](#a-cut-hawser-in-the-dark-water)
+
+---
+
+## The passage:
+
+**Robert Louis Stevenson · *Treasure Island* · Chapter XXIII "The Ebb-tide Runs" · The anchorage off Treasure Island at night**
+
+Jim Hawkins grew up helping his mother run the Admiral Benbow inn on the English coast until an old pirate's treasure map sent him to sea as a cabin boy on the ship Hispaniola. Long John Silver the ship's cook turned out to be the leader of a band of pirates among the crew and on the island the pirates have turned against Jim's friends who are now holding out in an old stockade after a fight that left men dead on both sides that very morning. The pirates hold the ship and most of them are camped on the shore with two left aboard as guards. Jim has slipped away from the stockade without telling anyone and found a tiny boat of goatskin stretched over a wooden frame made by Ben Gunn who is a man who was marooned on the island years ago. Jim has decided to paddle out in the dark and cut the ship loose from her anchor so the pirates cannot sail away in her.
+
+[Read lines 4784–4943 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/treasure-island.txt#L4784-L4943) · [Project Gutenberg 120](https://www.gutenberg.org/ebooks/120)
+
+> The coracle--as I had ample reason to know before I was done with
+> her--was a very safe boat for a person of my height and weight, both
+> buoyant and clever in a seaway; but she was the most cross-grained,
+> lop-sided craft to manage. Do as you pleased, she always made more
+> leeway than anything else, and turning round and round was the manoeuvre
+> she was best at. Even Ben Gunn himself has admitted that she was “queer
+> to handle till you knew her way.”
+>
+> Certainly I did not know her way. She turned in every direction but the
+> one I was bound to go; the most part of the time we were broadside on,
+> and I am very sure I never should have made the ship at all but for the
+> tide. By good fortune, paddle as I pleased, the tide was still sweeping
+> me down; and there lay the HISPANIOLA right in the fairway, hardly to be
+> missed.
+>
+> First she loomed before me like a blot of something yet blacker than
+> darkness, then her spars and hull began to take shape, and the next
+> moment, as it seemed (for, the farther I went, the brisker grew the
+> current of the ebb), I was alongside of her hawser and had laid hold.
+>
+> The hawser was as taut as a bowstring, and the current so strong she
+> pulled upon her anchor. All round the hull, in the blackness, the
+> rippling current bubbled and chattered like a little mountain stream.
+> One cut with my sea-gully and the HISPANIOLA would go humming down the
+> tide.
+>
+> So far so good, but it next occurred to my recollection that a taut
+> hawser, suddenly cut, is a thing as dangerous as a kicking horse. Ten to
+> one, if I were so foolhardy as to cut the HISPANIOLA from her anchor, I
+> and the coracle would be knocked clean out of the water.
+>
+> This brought me to a full stop, and if fortune had not again
+> particularly favoured me, I should have had to abandon my design. But
+> the light airs which had begun blowing from the south-east and south
+> had hauled round after nightfall into the south-west. Just while I was
+> meditating, a puff came, caught the HISPANIOLA, and forced her up into
+> the current; and to my great joy, I felt the hawser slacken in my grasp,
+> and the hand by which I held it dip for a second under water.
+>
+> With that I made my mind up, took out my gully, opened it with my teeth,
+> and cut one strand after another, till the vessel swung only by two.
+> Then I lay quiet, waiting to sever these last when the strain should be
+> once more lightened by a breath of wind.
+>
+> All this time I had heard the sound of loud voices from the cabin, but
+> to say truth, my mind had been so entirely taken up with other thoughts
+> that I had scarcely given ear. Now, however, when I had nothing else to
+> do, I began to pay more heed.
+>
+> One I recognized for the coxswain’s, Israel Hands, that had been Flint’s
+> gunner in former days. The other was, of course, my friend of the red
+> night-cap. Both men were plainly the worse of drink, and they were still
+> drinking, for even while I was listening, one of them, with a drunken
+> cry, opened the stern window and threw out something, which I divined to
+> be an empty bottle. But they were not only tipsy; it was plain that they
+> were furiously angry. Oaths flew like hailstones, and every now and
+> then there came forth such an explosion as I thought was sure to end
+> in blows. But each time the quarrel passed off and the voices grumbled
+> lower for a while, until the next crisis came and in its turn passed
+> away without result.
+>
+> On shore, I could see the glow of the great camp-fire burning warmly
+> through the shore-side trees. Someone was singing, a dull, old, droning
+> sailor’s song, with a droop and a quaver at the end of every verse,
+> and seemingly no end to it at all but the patience of the singer. I had
+> heard it on the voyage more than once and remembered these words:
+>
+>      “But one man of her crew alive,
+>      What put to sea with seventy-five.”
+>
+> And I thought it was a ditty rather too dolefully appropriate for a
+> company that had met such cruel losses in the morning. But, indeed, from
+> what I saw, all these buccaneers were as callous as the sea they sailed
+> on.
+>
+> At last the breeze came; the schooner sidled and drew nearer in the
+> dark; I felt the hawser slacken once more, and with a good, tough
+> effort, cut the last fibres through.
+>
+> The breeze had but little action on the coracle, and I was almost
+> instantly swept against the bows of the HISPANIOLA. At the same time,
+> the schooner began to turn upon her heel, spinning slowly, end for end,
+> across the current.
+>
+> I wrought like a fiend, for I expected every moment to be swamped; and
+> since I found I could not push the coracle directly off, I now shoved
+> straight astern. At length I was clear of my dangerous neighbour, and
+> just as I gave the last impulsion, my hands came across a light cord
+> that was trailing overboard across the stern bulwarks. Instantly I
+> grasped it.
+>
+> Why I should have done so I can hardly say. It was at first mere
+> instinct, but once I had it in my hands and found it fast, curiosity
+> began to get the upper hand, and I determined I should have one look
+> through the cabin window.
+>
+> I pulled in hand over hand on the cord, and when I judged myself near
+> enough, rose at infinite risk to about half my height and thus commanded
+> the roof and a slice of the interior of the cabin.
+>
+> By this time the schooner and her little consort were gliding pretty
+> swiftly through the water; indeed, we had already fetched up level with
+> the camp-fire. The ship was talking, as sailors say, loudly, treading
+> the innumerable ripples with an incessant weltering splash; and until I
+> got my eye above the window-sill I could not comprehend why the watchmen
+> had taken no alarm. One glance, however, was sufficient; and it was
+> only one glance that I durst take from that unsteady skiff. It showed me
+> Hands and his companion locked together in deadly wrestle, each with a
+> hand upon the other’s throat.
+>
+> I dropped upon the thwart again, none too soon, for I was near
+> overboard. I could see nothing for the moment but these two furious,
+> encrimsoned faces swaying together under the smoky lamp, and I shut my
+> eyes to let them grow once more familiar with the darkness.
+>
+> The endless ballad had come to an end at last, and the whole diminished
+> company about the camp-fire had broken into the chorus I had heard so
+> often:
+>
+>           “Fifteen men on the dead man’s chest--
+>               Yo-ho-ho, and a bottle of rum!
+>            Drink and the devil had done for the rest--
+>               Yo-ho-ho, and a bottle of rum!”
+>
+> I was just thinking how busy drink and the devil were at that very
+> moment in the cabin of the HISPANIOLA, when I was surprised by a sudden
+> lurch of the coracle. At the same moment, she yawed sharply and seemed
+> to change her course. The speed in the meantime had strangely increased.
+>
+> I opened my eyes at once. All round me were little ripples, combing
+> over with a sharp, bristling sound and slightly phosphorescent. The
+> HISPANIOLA herself, a few yards in whose wake I was still being whirled
+> along, seemed to stagger in her course, and I saw her spars toss a
+> little against the blackness of the night; nay, as I looked longer, I
+> made sure she also was wheeling to the southward.
+>
+> I glanced over my shoulder, and my heart jumped against my ribs. There,
+> right behind me, was the glow of the camp-fire. The current had turned
+> at right angles, sweeping round along with it the tall schooner and
+> the little dancing coracle; ever quickening, ever bubbling higher, ever
+> muttering louder, it went spinning through the narrows for the open sea.
+>
+> Suddenly the schooner in front of me gave a violent yaw, turning,
+> perhaps, through twenty degrees; and almost at the same moment one
+> shout followed another from on board; I could hear feet pounding on
+> the companion ladder and I knew that the two drunkards had at last been
+> interrupted in their quarrel and awakened to a sense of their disaster.
+>
+> I lay down flat in the bottom of that wretched skiff and devoutly
+> recommended my spirit to its Maker. At the end of the straits, I
+> made sure we must fall into some bar of raging breakers, where all my
+> troubles would be ended speedily; and though I could, perhaps, bear to
+> die, I could not bear to look upon my fate as it approached.
+>
+> So I must have lain for hours, continually beaten to and fro upon the
+> billows, now and again wetted with flying sprays, and never ceasing to
+> expect death at the next plunge. Gradually weariness grew upon me; a
+> numbness, an occasional stupor, fell upon my mind even in the midst of
+> my terrors, until sleep at last supervened and in my sea-tossed coracle
+> I lay and dreamed of home and the old Admiral Benbow.
+
+### Queer to handle till you knew her way:
+
+Jim writes that the coracle was a very safe boat for someone his size but the most cross-grained lopsided craft to manage and turned in every direction except the one he wanted and Ben Gunn himself admitted she was queer to handle till you knew her way. The words name the first danger because a boy alone at night is steering a boat he does not know how to steer. The library names the danger plainly because a person in an unfamiliar boat on a dark tidal water cannot reliably go where he needs to go which means the tide and not Jim decides where he ends up. The library also names that the boat was made by a marooned man from whatever he could find. A boat you do not know is a boat that may take you somewhere you never meant to go.
+
+### Blacker than darkness:
+
+Jim writes that the ship first loomed before him like a blot of something yet blacker than darkness and then her masts and hull took shape. The image is the title of this page because the pirate ship rises out of the night as a deeper darkness than the dark itself. The library honors the image because a person approaching a dangerous place alone at night sees it first as a shape of pure threat which means Jim's eyes are giving him a true sense of what he is paddling toward. The library also names that the ship holds two armed men who would harm him if they saw him. A shape blacker than darkness is fear given a form.
+
+### As taut as a bowstring:
+
+Jim grabs the anchor cable and finds it as taut as a bowstring with the current pulling so strongly that the ship strains against her anchor and the water bubbling around the hull like a mountain stream. The image is a picture of stored danger because a cable pulled that tight holds enormous force. The library names the danger plainly because a rope under that much strain can snap or whip with enough force to break bones or throw a person out of a small boat which means the cable Jim wants to cut is itself a weapon. The library also names that the current which makes the cable taut is the same current that will later sweep Jim out to sea. A taut rope in the dark is a danger waiting for a blade.
+
+### As dangerous as a kicking horse:
+
+Jim remembers that a taut cable suddenly cut is as dangerous as a kicking horse and that if he cut it he and the coracle would probably be knocked clean out of the water and this brings him to a full stop. The moment is the wisest pause in the passage because a boy acting alone stops to think about what could kill him. The library honors the pause because a person who stops in the middle of a dangerous plan to consider how it could hurt him is letting his fear do its proper work which means he waits rather than acting blindly. The library also names that only luck in the form of a shift in the wind lets him go ahead. A pause in the dark to imagine the danger is fear protecting the body.
+
+### Cut one strand after another:
+
+When a puff of wind slackens the cable Jim takes out his knife and opens it with his teeth and cuts one strand after another until the ship swings by only two and then lies quiet waiting for the wind to ease the strain again. The act is the most careful in the passage because a boy alone does a dangerous task slowly and patiently. The library honors Jim's care because a person who cuts a dangerous cable a strand at a time and waits for the right moment is managing risk with his hands and his timing which means his courage is joined to caution. The library also names that he opens the knife with his teeth because one hand is holding the cable. Careful hands in the dark are how a frightened person survives a dangerous task.
+
+### Plainly the worse of drink:
+
+As he waits Jim begins to listen to the loud voices from the cabin and recognizes Israel Hands who was once a pirate gunner and the man in the red night-cap and both are plainly the worse of drink and still drinking and one throws an empty bottle out the window. The words reveal a new danger above Jim because the two men guarding the ship are drunk and angry. The library names the danger plainly because drunk men with weapons who are already furious with each other can turn on anyone they find which means Jim must stay silent and unseen just below them. The library also names that drink is the men's way of facing a day when many of their companions died. Drunk and furious voices above you in the dark are a reason to keep very still.
+
+### Oaths flew like hailstones:
+
+Jim writes that the two men were furiously angry and oaths flew like hailstones and every now and then an explosion broke out that he thought would surely end in blows but each time the quarrel passed off until the next crisis. The image is the sound of rising violence because two men curse each other again and again on the edge of fighting. The library names the danger plainly because a quarrel that keeps rising and falling between drunk armed men is moving toward physical harm which means Jim is listening to violence gather. The library also names that Jim is a boy alone beneath them with no one to call. Oaths like hailstones are a storm of a different kind.
+
+### But one man of her crew alive:
+
+On shore someone sings a droning old sailor's song with the words but one man of her crew alive what put to sea with seventy-five. The song is chilling because the pirates sing about a crew almost entirely dead on the night after their own losses. The library names the song plainly because a song about only one survivor out of seventy-five is a song about death on a massive scale which means the men around the camp-fire are singing their own fear into the dark. The library also names that Jim finds the song too dolefully fitting for men who lost companions that morning. A song about the dead sung by the living is grief that has nowhere else to go.
+
+### As callous as the sea they sailed on:
+
+Jim writes that from what he saw all these buccaneers were as callous as the sea they sailed on. The words are Jim's judgment of the pirates because a boy who has watched them fight and kill and sing about death sees no softness in them. The library names the judgment plainly because a person who sees others as callous as the sea is describing how harsh their lives have made them which means the pirates seem to Jim to feel nothing. The library also offers the caring reading because men who sing about death the night after their friends died may be feeling a great deal and showing none of it. Callousness can be a shell over grief that has never been tended.
+
+### I wrought like a fiend:
+
+When Jim cuts the last fibers the coracle is swept against the ship's bows as the ship begins to turn across the current and Jim writes that he wrought like a fiend because he expected every moment to be swamped and shoved off with all his strength. The words describe a body working at its limit because a boy fights to keep his tiny boat from being crushed or overturned by the turning ship. The library honors Jim's struggle because a person working with all his might to avoid being swamped is fighting for his life with nothing but his hands which means every push is a push away from drowning. The library also names that he calls himself a fiend because terror made him work more fiercely than he had ever worked. Working like a fiend in the dark is fear turned into strength.
+
+### Curiosity began to get the upper hand:
+
+As Jim clears the ship his hand finds a light cord trailing over the stern and he grasps it at first by instinct and then curiosity begins to get the upper hand and he decides to have one look through the cabin window. The choice is the most dangerous in the passage because a boy who has just escaped the ship pulls himself back toward the men who would harm him. The library names the danger plainly because a person who rises in a tiny unstable boat beside a moving ship to look into a cabin full of drunk armed men could be seen or could fall overboard which means curiosity has led him into fresh risk. The library also names that he rises at infinite risk to about half his height. Curiosity in danger can pull a person back toward the very thing he escaped.
+
+### Locked together in deadly wrestle:
+
+Through the cabin window Jim sees Hands and his companion locked together in deadly wrestle each with a hand on the other's throat. The image is the most violent in the passage because two men are trying to strangle each other under a smoky lamp. The library names the violence plainly because hands around a throat can crush the windpipe and stop the breath and kill which means Jim is watching two men try to end each other's lives. The library also names that Jim drops back down at once and shuts his eyes because a boy should never have to see such a thing. Hands on a throat are violence at its most intimate and its most deadly.
+
+### I shut my eyes:
+
+Jim drops back onto the seat of the coracle nearly falling overboard and sees nothing for a moment but the two furious crimson faces swaying under the lamp and shuts his eyes to let them grow used to the darkness again. The words describe how violence stays in the eyes because a boy who glimpsed a fight to the death sees the faces even after he looks away. The library honors Jim's shutting his eyes because a person who has seen violence needs a moment of darkness to steady himself which means his body is protecting him from the picture. The library also names that the faces stay with him because seeing violence leaves a mark. Shutting your eyes after seeing violence is the mind asking for a moment of mercy.
+
+### Drink and the devil had done for the rest:
+
+The singers on shore break into the chorus fifteen men on the dead man's chest and drink and the devil had done for the rest and Jim thinks how busy drink and the devil are at that very moment in the cabin of the Hispaniola. The words connect the song to the fight because the pirates sing about drink killing men while two of them try to kill each other drunk. The library names the connection plainly because drink that turns grief into fury and fury into fighting is drink that can kill which means the song is describing the scene above Jim's head. The library also names that the song makes death sound jolly because a merry tune can hide the horror of what it describes. A cheerful song about death can be a way of not feeling it.
+
+### My heart jumped against my ribs:
+
+Jim glances over his shoulder and his heart jumps against his ribs because the glow of the camp-fire is now behind him and the current has turned at right angles and is sweeping the ship and the coracle through the narrows toward the open sea. The words are the moment terror returns because a boy realizes he is being carried away from the island entirely. The library honors the leap of Jim's heart because a person who suddenly sees that he is being carried out to sea is feeling the full shock of mortal danger in his body which means his heart is right to pound. The library also names that the current is ever quickening and bubbling higher and muttering louder. A heart that jumps against the ribs is the body's alarm bell.
+
+### Spinning through the narrows for the open sea:
+
+The current goes spinning through the narrows for the open sea ever quickening and bubbling higher and muttering louder and carrying the tall ship and the little dancing coracle with it. The image is the most helpless in the passage because a boy in a tiny boat is swept along with a huge ship toward the ocean. The library names the danger plainly because a small boat carried out through a channel into open water at night can be lost at sea or overturned in rough water far from any shore which means Jim may never see land again. The library also names that the ship and the coracle are carried together because the same force has taken them both. Being swept toward the open sea is being swept away from every possible rescue.
+
+### Awakened to a sense of their disaster:
+
+The ship yaws violently and Jim hears shouts and feet pounding on the ladder and knows that the two drunkards have at last been interrupted in their quarrel and awakened to a sense of their disaster. The words mark the end of the fight because the danger to the ship has finally pulled the men out of their violence. The library names the moment plainly because two men who were trying to strangle each other stop only when the ship itself is in danger which means the shared threat interrupted what nothing else could. The library also names that Jim is now in danger from the same men if they spot him. A shared danger can stop a fight that nothing else could reach.
+
+### I could not bear to look upon my fate:
+
+Jim lies down flat in the bottom of the boat and commends his spirit to its Maker and is sure they will fall into breakers at the end of the straits and writes that though he could perhaps bear to die he could not bear to look upon his fate as it approached. The words are the most frightening in the passage because a boy alone in the dark prepares to die. The library honors Jim's fear because a person who lies down in the bottom of a tiny boat expecting to drown is feeling the deepest terror a human being can feel which means his inability to watch is the mind protecting itself from a horror it cannot change. The library also names that he turns to prayer because a person alone at the edge of death reaches for whatever comfort he has. Not being able to look at your own fate is how terror feels when there is nowhere left to run.
+
+### Never ceasing to expect death at the next plunge:
+
+Jim lies for hours beaten to and fro by the waves and wetted with spray and never ceasing to expect death at the next plunge until weariness and numbness fall on him even in the middle of his terror. The words describe what hours of fear do to a body because a boy who expects to die with every wave slowly loses the strength even to be afraid. The library names the exhaustion plainly because a person kept in terror for hours wears out every muscle and nerve which means numbness arrives as the body's last protection. The library also names that he is cold and wet and alone with nobody knowing where he is. Hours of expecting death drain a body until even fear grows tired.
+
+### Dreamed of home and the old Admiral Benbow:
+
+At last sleep arrives and in his sea-tossed coracle Jim lies and dreams of home and the old Admiral Benbow. The words are the gentlest in the passage because a terrified boy alone at sea dreams of his mother's inn. The library honors the dream because a person who dreams of home in the middle of danger is reaching for the place where he was loved and safe which means his heart goes home even while his body drifts. The library also names that his mother does not know where he is or what he is facing. A dream of home is the heart's way of finding shelter when the body cannot.
+
+### From the fear to the body:
+
+The full chain from the secret plan to the harm runs like this: a boy slips away from his friends without telling anyone and finds a tiny homemade boat he does not know how to steer and paddles alone through the dark to a pirate ship held by two drunk and furious armed men and cuts the strained anchor cable that could have thrown him into the water and then rises at great risk to look through the cabin window and sees the two men strangling each other and then the current sweeps the ship and the boat out through the narrows toward the breakers where he lies for hours expecting to drown which means a boy's whole life hung on a boat of skins and a cable and a current while nobody on the island knew where he was. The library names the chain plainly because a secret plan carried out alone at night put a body in the path of a snapping cable and two violent men and the open sea. Here is a possibility about Israel Hands and his companion that the library offers with care because the library does not excuse their violence: two men who lost companions that morning and were left alone to guard a ship may have drunk to numb their grief and fear and turned their fury on each other because there was no one else there. The pro-human answer is a world where no one has to set out alone in the dark to fix a danger and where people grieving their dead are given company and care rather than a bottle and a quarrel.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when a person feels he must act alone and in secret. Jim needed his friends to know where he was and someone to share the plan and a boat he knew how to handle and a way home and the friends in the stockade needed to know that one of their own had slipped away and the two men aboard needed grief and rest and something other than drink and each other's throats and the pirates on shore needed a way to mourn their dead that was not a song about drink and the devil. When Jim's plan was carried out alone the danger fell on him without any help in reach which means danger entered through the space where a shared plan should have been. A pro-human island would keep every need on the table the whole time by letting every person who has an idea say it out loud to the group and by never sending anyone into the dark alone and by giving the grieving company rather than a bottle.
+
+### A rehearsal at the stockade gate:
+
+*An invented rehearsal of the moment Jim decides to slip away from the stockade*
+
+In this invented version Jim stops at the gap in the palisade with his pistols in his belt and his heart thudding and then turns back. He finds the doctor sitting by the fire and tells him that he knows where there is a little boat and that he thinks the ship could be cut loose on the ebb tide tonight. The doctor listens to the whole plan without interrupting. In this invented rehearsal the doctor says that the plan is clever and also dangerous and that if it is to be done it will be done with a second person on the shore holding a lantern and a long line tied to the boat and that nobody goes alone and Jim feels the weight of a secret lift from his chest.
+
+### The flourishing game on Treasure Island:
+
+A boy alone in a homemade boat cuts a pirate ship loose at night while two drunk men try to strangle each other above him and then the current sweeps him toward the open sea where he expects to die which means the passage can be played as a flourishing game where the goal is that Jim returns safely and that the pirates and his friends alike survive the island and that no one faces the dark alone. The opponents are the night and the strong tide and a boat that will not steer and the drink and fury aboard the ship and a plan made in secret.
+
+**The opening score:** Food scores scarce for Jim's friends in the stockade and for the pirates on shore. Shelter scores a rough stockade for one side and a camp-fire for the other and a tiny boat for Jim. Deep connection scores strained between Jim and his friends because he slipped away without a word.
+
+**The book's first turn:** The opponent's tool is the taut cable. Jim answers by waiting for the wind to slacken it and cutting the strands one at a time.
+
+**The book's second turn:** The opponent's tool is Jim's curiosity pulling him toward the cabin window. Jim answers by looking once and dropping back and shutting his eyes.
+
+**The book's third turn:** The opponent's tool is the current sweeping him toward the open sea. Jim lies flat and falls asleep dreaming of home. In the novel he wakes at dawn alive off the coast of the island and finds the ship drifting unmanned and climbs aboard and later faces Israel Hands alone on the ship in a deadly struggle and eventually returns to his friends and to England.
+
+**An invented turn:** In this invented turn the opponent adapts when Jim wakes far from the stockade. The invented answer is that the friends in the stockade notice his absence at dusk and send someone to the shore with a lantern to watch for any small boat.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the drink and fury aboard the ship. The invented answer is that Long John Silver calls the two guards ashore before nightfall and sits them by the fire with the others so nobody is left to grieve alone with a bottle.
+
+**A third invented turn:** In this invented turn the opponent tries the next secret plan. The invented answer is that Jim makes a promise to the doctor to say every plan out loud before he acts on it.
+
+**The closing score:** In the novel Jim survives the night and the voyage and returns home with part of the treasure. The open needs in the closing score belong to every person who feels they must face danger alone and in secret and every person left alone with their grief and a bottle in the dark.
+
+### An evil genius and a speaker on a fishing boat:
+
+*An invented conversation on the deck of a fishing boat anchored offshore at night where the captain who has been drinking tells the newest deckhand to take the small skiff out alone in the dark to cut a tangled net loose from a buoy line*
+
+**The evil genius:** "Just take the skiff over and cut it. Ten minutes. No need to wake anybody. Don't bother with the radio. If you can't handle a little water in the dark you're on the wrong boat."
+
+**The speaker:** Another deckhand who wakes and climbs on deck. "That line is under strain from the current. If it snaps when it's cut it can whip back and knock somebody out of a skiff and nobody will see it happen in the dark. The water's fifty degrees. Ten minutes in that water and a person can't use their hands to climb out."
+
+**The evil genius:** "It's always been done like this."
+
+**The speaker:** "And people have always drowned doing it. Here's what I'm doing. Nobody goes out in the skiff tonight. If the net has to be cut it waits until daylight with two people in the skiff and life jackets and a radio on channel 16 and a line back to this boat. If anyone goes in the water the call is the Coast Guard on 16 or 911 by phone. I'm writing in the log that the captain ordered a solo night skiff run after drinking. And I'd like you to put down the bottle and get some sleep."
+
+**The evil genius:** After a long pause. "Twelve years ago I lost two crew in a storm off this coast. I was the one who sent them out. I've been drinking alone on this deck every night since. Nobody on this boat even knows their names."
+
+**The speaker:** "Losing two crew you sent out and drinking alone every night for twelve years with nobody knowing their names sounds so lonely and I'm sorry. Tell me their names. I'll sit up with you while you do."
+
+### Through Jim's side:
+
+Here is a possibility drawn from what the novel shows of Jim: he may be a boy who lost his father and left his mother to go to sea and who has watched men die on both sides of a fight that morning and who could not bear to sit still in the stockade feeling useless while the pirates held the ship. A guess about his slipping away is that he feared the grown men would forbid his plan if he spoke it aloud. Another guess is that his curiosity at the cabin window grew from a need to see the danger rather than only imagine it. His dream of the Admiral Benbow suggests a heart that never stopped reaching for home even in the darkest hour. Every possibility shows a boy who needed company in his courage and a plan shared with others and a way home and who deserved never to face the open sea alone.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears that a taut cable is as dangerous as a kicking horse might predict that cutting it will be perilous. A reader who sees the current turn toward the narrows might predict that Jim will be swept out to sea.
+
+**An alternative route:** In a gentler invented branch Jim tells the doctor his plan and the ship is cut loose with a second person on shore holding a lantern and a line tied to the coracle.
+
+**What really happens:** Jim paddles the unwieldy coracle through the dark to the ship and finds the cable taut as a bowstring and waits for the wind to ease it and cuts it strand by strand while two drunk men quarrel in the cabin and then pulls himself up on a trailing cord to look through the window and sees them locked together with their hands on each other's throats and drops back as the current turns and sweeps the ship and the coracle toward the open sea and lies flat in the bottom of the boat for hours expecting death until he falls asleep dreaming of home.
+
+**Comparing the energies:** The gentle branch is quiet and tethered because a boy with a line to the shore and a friend with a lantern could cut the ship loose and return home. The real route is black and rocking and alone because a boy who told no one ended up alone with the sea.
+
+### A cut hawser in the dark water:
+
+The ship is gone from the anchorage and the camp-fire still burns on the shore. I picture the cut end of a thick hawser hanging down into the black water from the anchor buoy with its frayed strands moving gently in the current and far out beyond the mouth of the narrows a tiny round boat of goatskin turning slowly on the swell with a sleeping boy curled in the bottom of it.
+
+Source: Treasure Island by Robert Louis Stevenson (1883) chapter 23 from Project Gutenberg ebook 120 at https://www.gutenberg.org/ebooks/120 with a local copy in [the source texts folder](../source-texts/treasure-island.txt).
 
 
 ---
