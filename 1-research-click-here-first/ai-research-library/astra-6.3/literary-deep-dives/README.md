@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[A Chance of Doing Right](a-chance-of-doing-right.md) opens with an exhausted cabman in *Black Beauty*. Try keeping the horse’s accounts, solving a mystery in *The Hound of the Baskervilles*, listening to one cry from three places in *Treasure Island*, staging a riot in *North and South* and finding a better use for an hour spent waiting for a burial in *Oliver Twist*.
+
 [The Person Holding the Candle](the-person-holding-the-candle.md) follows the bystanders in five disturbing passages from *Kidnapped*, *A Tale of Two Cities*, *Jane Eyre*, *The War of the Worlds* and *The Jungle*. A ship needs a new cabin boy. A banker wants a workbench destroyed. A child keeps looking when an adult covers her eyes. There’s also [a village where you have to reach a crisis to ask for company](the-person-holding-the-candle.md#a-village-with-a-very-peculiar-rule).
 
 [Two Inches from the Edge](two-inches-from-the-edge.md) follows a boy up an unfinished staircase, an assistant through a schoolroom door, a nurse home with four banknotes, a printer to a railway station and a sailor into solitary confinement. The five readings draw on *Kidnapped*, *Nicholas Nickleby*, *The Woman in White*, *The Marrow of Tradition* and *The Count of Monte Cristo*. What can you do when someone powerful has already thought of your first good idea?

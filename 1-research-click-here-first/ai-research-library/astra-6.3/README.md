@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [The Person Holding the Candle](literary-deep-dives/the-person-holding-the-candle.md), five readings about what a witness can do when someone is hurt and the person responsible still has power over the next meal or the next night’s sleep.
+Start with [A Chance of Doing Right](literary-deep-dives/a-chance-of-doing-right.md), five readings about what it costs to do a decent thing when someone else controls your wages, your lodging or the story people will hear about you.
+
+[The Person Holding the Candle](literary-deep-dives/the-person-holding-the-candle.md) offers five readings about what a witness can do when someone is hurt and the person responsible still has power over the next meal or the next night’s sleep.
 
 [Two Inches from the Edge](literary-deep-dives/two-inches-from-the-edge.md) offers five readings about protecting people when somebody else controls the house, the payroll, the newspaper or every door in the building.
 
