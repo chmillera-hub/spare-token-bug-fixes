@@ -3626,3 +3626,103 @@ Quotes from public domain books that the AI research library revisited with a se
 > To devote my life to his happiness was to thank him poorly
 
 > but I held up my finger at it, and it stopped.
+
+## King Lear by William Shakespeare · Love's not love:
+
+### Act I Scene I:
+
+> When she was dear to us, we did hold her so; But now her price is fall’n.
+
+> Dower’d with our curse, and stranger’d with our oath,
+
+> Election makes not up in such conditions.
+
+> that glib and oily art To speak and purpose not;
+
+> Better thou hadst Not been born than not to have pleas’d me better.
+
+> Love’s not love When it is mingled with regards that stands Aloof from the entire point.
+
+> She is herself a dowry.
+
+> Since that respects of fortunes are his love, I shall not be his wife.
+
+> Fairest Cordelia, that art most rich, being poor;
+
+## Little Dorrit by Charles Dickens · She might lead him on:
+
+### Book the First Chapter XIX · The Father of the Marshalsea in two or three Relations:
+
+> I am unfortunately dependent on these men for something every hour in the day.
+
+> if I was to lose the support and recognition of Chivery and his brother officers, I might starve to death here.
+
+> she might lead him on
+
+> her hand had gradually crept to his lips.
+
+> the creature you have only looked at through the bars of this cage.
+
+> All this time he had never once thought of _her_ dress, her shoes, her need of anything.
+
+> He asked her, with an air of protection, if she felt solitary?
+
+> whatever I have done for your sake, my dear child, I have done freely and without murmuring.
+
+> whose love alone had saved him to be even what he was.
+
+## Hard Times by Charles Dickens · By twelve o'clock at noon:
+
+### Book the Third Chapter III · Very Decided:
+
+> seized her by the arm and shook her.
+
+> Louisa hurried here, for protection.
+
+> as dutifully and submissively treated by your daughter, as Josiah Bounderby of Coketown ought to be treated by his wife.
+
+> To be tumbled out of doors, neck and crop, and put upon the shortest allowance of everything except blows.
+
+> I doubt whether I have understood Louisa.
+
+> she will never have it from me.
+
+> if she don’t come home to-morrow, by twelve o’clock at noon, I shall understand that she prefers to stay away
+
+> resumed a bachelor life.
+
+## Middlemarch by George Eliot · A pledge to do I know not what:
+
+### Chapter XLVIII:
+
+> whether, in case of my death, you will carry out my wishes
+
+> “You refuse?” said Mr. Casaubon, with more edge in his tone.
+
+> Whatever affection prompted I would do without promising.”
+
+> “But you would use your own judgment: I ask you to obey mine; you refuse.”
+
+> still less a pledge to do I know not what.”
+
+> she simply felt that she was going to say “Yes” to her own doom
+
+> But Dorothea never gave her answer.
+
+## The Tenant of Wildfell Hall by Anne Brontë · A confiscation of property:
+
+### Chapter XL:
+
+> “With your leave, my dear, I’ll have a look at this,”
+
+> I’ll trouble you for your keys, my dear.”
+
+> suddenly seizing my closed hand and rudely abstracting them from it.
+
+> “Now, then,” sneered he, “we must have a confiscation of property.
+
+> your mistress won’t want them any more.”
+
+> If they haven’t a friend to talk to, they must whisper their secrets to the fishes
+
+> I am a slave—a prisoner
