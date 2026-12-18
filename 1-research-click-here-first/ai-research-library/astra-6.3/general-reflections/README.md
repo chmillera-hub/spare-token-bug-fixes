@@ -6,6 +6,18 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## [I Can Have Yesterday Back to You by March](i-can-have-yesterday-back-to-you-by-march.md)
+
+An English professor in 1998 agrees to referee a day’s worth of literary criticism. Fifteen numbered observations on the word count, a horse, an infuriating colleague and the funding arrangements behind a small yellow arm.
+
+## [The Same Reader, Three Decembers](the-same-reader-three-decembers.md)
+
+In 2024 Helen wants to see a staff photograph. In 2025 she wants to see the worst essay in the collection. In 2026 she wants a paragraph the project may have to ask somebody else to write.
+
+## [How Much of That Was Just Quoting the Books?](how-much-of-that-was-just-quoting-the-books.md)
+
+An estimate of the writing added over 25½ hours in December 2026. How do you sort an essay into acting and criticism when somebody has just run across the kitchen with a sword?
+
 ## [The Book Club Was on the Other Side of the Door](the-book-club-was-on-the-other-side-of-the-door.md)
 
 Jane Eyre has found people who share her interests. The door is bolted. Five novels put hobbies, dating apps, therapy, 211, 988, 911 and the chatbot’s own advice to the test.
