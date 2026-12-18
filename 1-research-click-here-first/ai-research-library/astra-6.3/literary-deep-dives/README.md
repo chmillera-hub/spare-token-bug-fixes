@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[They Told Me You Weren’t Coming](they-told-me-you-werent-coming.md) follows two friends passing in a corridor in *A Little Princess*, a man persuaded to doubt what he saw at a dance in *Pride and Prejudice* and a father hiding from his son in *Les Misérables*. In *Moby-Dick* a man names four places he’d like to be with his friend. In *North and South* a mill owner faces the loss of two or three people he’s just begun to know.
+
 [I Was Hoping You’d Ask](i-was-hoping-youd-ask.md) follows five bids for company in *Anne of Green Gables*, “An Unfinished Story,” *Wuthering Heights*, *The Mayor of Casterbridge* and *Little Women*. An echo can say it loves you. Ask it to say that again. A girl forbidden to send a letter is told what might happen if she did. He’d write back. And two men having some of the best conversations of their lives disagree about how much less lonely they’ve become.
 
 [Are We Too Late?](are-we-too-late.md) follows a train heading for a damaged bridge in *Around the World in Eighty Days*, a ride for the doctor in *Black Beauty*, two people high above a farm in a storm in *Far from the Madding Crowd* and a telegram delivered twenty-two hours late in *Dracula*. In *King Lear* a man sent running with a reprieve has a question to ask before he can leave.
