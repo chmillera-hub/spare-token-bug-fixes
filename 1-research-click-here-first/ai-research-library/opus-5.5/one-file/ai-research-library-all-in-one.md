@@ -170,10 +170,12 @@ This file joins every page of the AI research library at https://github.com/chmi
 - dying-of-heat-outside.md
 - eating-every-meal-alone.md
 - emma-if-i-loved-you-less.md
+- emma-the-little-zigzags-of-embarrassment.md
 - emma-the-wedding-cake-was-all-eat-up.md
 - emma-three-things-very-dull-indeed.md
 - eviction-records-follow-people.md
 - family-caregivers-carrying-it-alone.md
+- far-from-the-madding-crowd-a-terrible-wooden-story.md
 - far-from-the-madding-crowd-hold-on.md
 - far-from-the-madding-crowd-only-a-little-promise.md
 - fines-and-cages-for-sleeping-outside.md
@@ -224,6 +226,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - great-expectations-glad-you-enjoy-it.md
 - great-expectations-i-will-never-stir-from-your-side.md
 - great-expectations-into-a-better-shape.md
+- great-expectations-like-a-birds-nest-with-eggs-in-it.md
 - great-expectations-my-walworth-sentiments.md
 - great-expectations-naterally-wicious.md
 - great-expectations-part-of-my-existence.md
@@ -460,6 +463,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - power-and-heat-shut-off.md
 - pride-and-prejudice-are-the-shades-of-pemberley.md
 - pride-and-prejudice-can-i-speak-plainer.md
+- pride-and-prejudice-elizabeth-was-in-agonies.md
 - pride-and-prejudice-in-vain-have-i-struggled.md
 - pride-and-prejudice-preservative-from-want.md
 - recent-reflections-on-human-needs-systems-and-connection.md
@@ -536,6 +540,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-jungle-we-dont-feed-tramps-here.md
 - the-little-match-girl.md
 - the-master-list-of-excuses-for-keeping-the-door-shut.md
+- the-mayor-of-casterbridge-a-joke-is-a-joke.md
 - the-mayor-of-casterbridge-the-mainstay-and-the-terror.md
 - the-mayor-of-casterbridge-you-cannot-in-honour-refuse-me.md
 - the-menu-of-thirty-to-fifty-distractions.md
@@ -707,8 +712,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (89 pages):
+### Added 18 December 2026 (94 pages):
 
+- [A terrible wooden story](far-from-the-madding-crowd-a-terrible-wooden-story.md): a mega deep dive on Far from the Madding Crowd chapter 4 where Bathsheba Everdene runs across a field waving a handkerchief to tell Gabriel Oak that her aunt lied about her dozen suitors and he hears a yes and reaches for her hand and she circles a holly bush while he promises a piano and hens and a cucumber frame and she says she would like to be a bride without a husband and he calls it a terrible wooden story
+- [The little zigzags of embarrassment](emma-the-little-zigzags-of-embarrassment.md): a mega deep dive on Emma volume one chapters 15 and 16 where Emma is shut into a carriage on a snowy night with Mr. Elton whom she meant for her friend Harriet and he seizes her hand and declares himself and says everybody has their level and she refuses him and they crawl home at a foot's pace in furious silence before she sits down alone to think and be miserable
+- [A joke is a joke](the-mayor-of-casterbridge-a-joke-is-a-joke.md): a mega deep dive on The Mayor of Casterbridge chapter 1 where a drunken hay-trusser in a fair tent keeps joking that he would sell his wife while the crowd laughs and a swallow distracts them and a volunteer auctioneer calls prices and one woman protests and a sailor lays real money on the table and the laughter dies and Susan throws her ring and leaves with her baby
+- [Elizabeth was in agonies](pride-and-prejudice-elizabeth-was-in-agonies.md): a mega deep dive on Pride and Prejudice chapter 18 where at the Netherfield ball Elizabeth watches her cousin Mr. Collins introduce himself uninvited to Mr. Darcy and her mother boast loudly at supper about a wedding not yet proposed and her sister Mary sing two songs while Bingley's sisters sneer and her father end the singing with a public joke
+- [Like a bird's-nest with eggs in it](great-expectations-like-a-birds-nest-with-eggs-in-it.md): a mega deep dive on Great Expectations chapter 27 where Joe Gargery visits Pip's fine London rooms and clutches his hat like a bird's-nest and stands it on the corner of the mantel where it falls again and again and calls Pip sir and agrees to coffee and then asks whether it isn't heating while Pip sits stiff with shame until a single look of dignity from Joe shows him whose fault the awkwardness was
 - [I'm all alone](little-women-im-all-alone.md): a mega deep dive on Little Women part second chapter 42 where Jo March admits to her mother that she is lonely and that her heart grows more elastic the more love she pours into it and then reads her sister Amy's letter about being loved and finds in the garret a note from Professor Bhaer that says wait for me my friend and cries on a rag bag against the rain because everyone seems to be going away from her
 - [All by my lonely self](the-four-million-all-by-my-lonely-self.md): a mega deep dive on O. Henry's story Lost on Dress Parade where a clerk earning eighteen dollars a week saves for ten weeks to rent one evening of looking rich and invites a kind young woman who slipped on the ice to dine with him because he was dining all by his lonely self and then hides his love of architecture behind an invented yacht while she hides her wealth behind a borrowed hat and each walks home to describe the person the other was hiding
 - [A smile and a dinner](les-miserables-a-smile-and-a-dinner.md): a mega deep dive on Les Misérables volume three book five chapters 1 and 2 where Marius estranged from his rich grandfather lives three days on one mutton cutlet and returns every coin his aunt sends and goes out after dark so his turned green coat looks like mourning while his grandfather tears his letter in four pieces and talks aloud to him in an empty room and the one warmth in Marius's day is the smile he gets with his sixteen-sou dinner
@@ -2080,6 +2090,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [A terrible wooden story](far-from-the-madding-crowd-a-terrible-wooden-story.md): a mega deep dive on Far from the Madding Crowd chapter 4 where Bathsheba Everdene runs across a field waving a handkerchief to tell Gabriel Oak that her aunt lied about her dozen suitors and he hears a yes and reaches for her hand and she circles a holly bush while he promises a piano and hens and a cucumber frame and she says she would like to be a bride without a husband and he calls it a terrible wooden story
+- [The little zigzags of embarrassment](emma-the-little-zigzags-of-embarrassment.md): a mega deep dive on Emma volume one chapters 15 and 16 where Emma is shut into a carriage on a snowy night with Mr. Elton whom she meant for her friend Harriet and he seizes her hand and declares himself and says everybody has their level and she refuses him and they crawl home at a foot's pace in furious silence before she sits down alone to think and be miserable
+- [A joke is a joke](the-mayor-of-casterbridge-a-joke-is-a-joke.md): a mega deep dive on The Mayor of Casterbridge chapter 1 where a drunken hay-trusser in a fair tent keeps joking that he would sell his wife while the crowd laughs and a swallow distracts them and a volunteer auctioneer calls prices and one woman protests and a sailor lays real money on the table and the laughter dies and Susan throws her ring and leaves with her baby
+- [Elizabeth was in agonies](pride-and-prejudice-elizabeth-was-in-agonies.md): a mega deep dive on Pride and Prejudice chapter 18 where at the Netherfield ball Elizabeth watches her cousin Mr. Collins introduce himself uninvited to Mr. Darcy and her mother boast loudly at supper about a wedding not yet proposed and her sister Mary sing two songs while Bingley's sisters sneer and her father end the singing with a public joke
+- [Like a bird's-nest with eggs in it](great-expectations-like-a-birds-nest-with-eggs-in-it.md): a mega deep dive on Great Expectations chapter 27 where Joe Gargery visits Pip's fine London rooms and clutches his hat like a bird's-nest and stands it on the corner of the mantel where it falls again and again and calls Pip sir and agrees to coffee and then asks whether it isn't heating while Pip sits stiff with shame until a single look of dignity from Joe shows him whose fault the awkwardness was
 - [I'm all alone](little-women-im-all-alone.md): a mega deep dive on Little Women part second chapter 42 where Jo March admits to her mother that she is lonely and that her heart grows more elastic the more love she pours into it and then reads her sister Amy's letter about being loved and finds in the garret a note from Professor Bhaer that says wait for me my friend and cries on a rag bag against the rain because everyone seems to be going away from her
 - [All by my lonely self](the-four-million-all-by-my-lonely-self.md): a mega deep dive on O. Henry's story Lost on Dress Parade where a clerk earning eighteen dollars a week saves for ten weeks to rent one evening of looking rich and invites a kind young woman who slipped on the ice to dine with him because he was dining all by his lonely self and then hides his love of architecture behind an invented yacht while she hides her wealth behind a borrowed hat and each walks home to describe the person the other was hiding
 - [A smile and a dinner](les-miserables-a-smile-and-a-dinner.md): a mega deep dive on Les Misérables volume three book five chapters 1 and 2 where Marius estranged from his rich grandfather lives three days on one mutton cutlet and returns every coin his aunt sends and goes out after dark so his turned green coat looks like mourning while his grandfather tears his letter in four pieces and talks aloud to him in an empty room and the one warmth in Marius's day is the smile he gets with his sixteen-sou dinner
@@ -2768,6 +2783,25 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, thirty-fifth batch on social awkwardness and the fallout after someone crosses a line drawn only from books already in the source texts folder: a blacksmith who cannot find a safe place for his hat in the fine rooms of the young man he raised and a ballroom where one family embarrasses itself member by member while wealthy guests sneer and a drunken laborer whose joke about selling his wife turns real in a laughing tent and a carriage ride where a vicar declares himself to the wrong woman and a proposal conducted around a holly bush:
+
+- **Ease travels from person to person and so does stiffness:** Pip wrote that if he had been easier with Joe then Joe would have been easier with him which means the cure for another person's awkwardness often begins with relaxing one's own judgment.
+- **A nervous person may cling to one familiar object as an anchor:** Joe held his hat like a bird's-nest with eggs in it and would not hand it over which means the thing a guest will not put down may be the one piece of home he carried into a strange room.
+- **Agreeing aloud and regretting in the same breath is the purest sound of awkwardness:** Joe said he would take coffee since Herbert chose it and then asked whether it wasn't a little heating which means a kind host who hears the hesitation and says tea then can rescue the whole moment.
+- **A single calm look can carry more dignity than any speech:** Joe answered Pip's pettish question about being called sir with one look of quiet reproach which means a person can refuse to shrink without striking back.
+- **Secondhand embarrassment lives in the body of the watcher:** Elizabeth could not hear a word of Mr. Collins's speech to Darcy and felt as if hearing it all which means empathy can turn into blushing pain across a whole ballroom.
+- **The watchers decide how much an awkward moment hurts:** Elizabeth could not decide whether Darcy's silent contempt or the Bingley sisters' insolent smiles were worse which means sneering witnesses turn ordinary flaws into humiliation.
+- **A rescue delivered as a public joke wounds the person rescued:** Mr. Bennet stopped Mary's singing by saying she had delighted them long enough which means ending an awkward moment kindly takes gentler hands than a punchline.
+- **Loud boasting can be the sound of fear:** Mrs. Bennet listed the advantages of Jane's match at supper while the entail threatened her daughters' home which means a mother shouting her hopes may be a mother afraid of poverty.
+- **A crowd's laughter can carry a cruel joke all the way into reality:** the furmity drinkers laughed each time Henchard offered his wife for sale which means every laugh adds fuel to a line that should have been refused at its first telling.
+- **One person who names the cruelty out loud changes the record of the room:** the staylace dealer cried out what a cruelty the poor soul was married to which means a lone protest matters even when the crowd keeps laughing.
+- **A distraction can save a moment when someone uses it:** a swallow flew through the tent and the subject dropped and then returned a quarter hour later which means a pause in a cruel conversation is a door that somebody has to walk through.
+- **Silence never means yes:** Mr. Elton read Emma's stunned silence as interesting and reached for her hand again which means a person who does not answer is giving no permission at all.
+- **Strong anger can crowd out embarrassment until later:** the narrator said Emma and Mr. Elton were too angry for the little zigzags of embarrassment which means the cringing often arrives afterward when a person sits alone with what happened.
+- **A plain correction can sound exactly like an invitation:** Bathsheba ran after Gabriel to say her aunt made a mistake in sending him away from courting her which means a person correcting a rumor is wise to add plainly what she is not saying.
+- **A no is a complete answer even after a person ran a quarter mile:** Bathsheba said because I don't love you and Gabriel answered I'll ask you no more which means accepting a refusal is the dignified end of an awkward proposal.
+- **The single moment that stood out most in this batch:** Joe Gargery agreed aloud to drink coffee he did not want and then in the very same sentence asked whether Herbert didn't find it a little heating which means Dickens caught the exact sound of a person saying sure thing while an inner voice shouts why did you say that.
 
 ## Mega deep dives, thirty-fourth batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder: an old woman who spends her savings once a year to stand across from her rich son's door for one glimpse and a sharp-tongued old maid who nursed the dying and never spoke of herself because no one cared to listen and a young man estranged from his grandfather whose one daily warmth is a smile at a restaurant desk and a lonely clerk who rents one evening of looking rich and loses the woman who wanted his real life and a writer in a full house who finds a note that says wait for me and cries that she is all alone:
 
@@ -28836,6 +28870,486 @@ Source: Emma by Jane Austen (1815) volume 3 chapter 13 from Project Gutenberg eb
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/emma-the-little-zigzags-of-embarrassment.md
+
+# The little zigzags of embarrassment
+
+**Emotional energy:** Trapped and furious and absurdly slow because a confident young woman is shut into a carriage on a snowy night with the vicar she has been steering toward her friend and he seizes her hand and declares that he loves her and has never cared for the friend at all and she refuses him and the horses crawl at a foot's pace for the rest of the drive with two people seething in silence and then she sits alone at night working out how badly she misread everything.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to social awkwardness which means the hesitating and stumbling scenes where a person does not know what to say and says something stiff aloud while an inner voice shouts what did I just do and also the scenes where somebody crosses a line and everyone scrambles to handle the fallout. Emma Woodhouse and Mr. Elton spend a short carriage ride discovering that each has completely misread the other and the narrator says the anger was so strong it left no room for the little zigzags of embarrassment which means the awkwardness arrives afterward when Emma sits alone with her mistake. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Emma's refusal and Harriet's worth as fully valid and names plainly how a hand seized without asking and a remark about knowing one's level turned a misunderstanding into a wound.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with emma.
+
+1. [The passage](#the-passage)
+2. [John Knightley forgetting that he did not belong to their party](#john-knightley-forgetting-that-he-did-not-belong-to-their-party)
+3. [The door was to be lawfully shut on them](#the-door-was-to-be-lawfully-shut-on-them)
+4. [It would not have been the awkwardness of a moment](#it-would-not-have-been-the-awkwardness-of-a-moment)
+5. [Drinking too much of Mr. Weston's good wine](#drinking-too-much-of-mr-westons-good-wine)
+6. [To speak with exquisite calmness and gravity of the weather](#to-speak-with-exquisite-calmness-and-gravity-of-the-weather)
+7. [Her subject cut up her hand seized](#her-subject-cut-up-her-hand-seized)
+8. [Ready to die if she refused him](#ready-to-die-if-she-refused-him)
+9. [Without scruple without apology](#without-scruple-without-apology)
+10. [Half this folly must be drunkenness](#half-this-folly-must-be-drunkenness)
+11. [You take me for my friend](#you-take-me-for-my-friend)
+12. [Such boastful pretence of amazement](#such-boastful-pretence-of-amazement)
+13. [Command yourself enough to say no more](#command-yourself-enough-to-say-no-more)
+14. [Only drunk wine enough to elevate his spirits](#only-drunk-wine-enough-to-elevate-his-spirits)
+15. [This is an unsteadiness of character indeed](#this-is-an-unsteadiness-of-character-indeed)
+16. [Never cared whether she were dead or alive but as your friend](#never-cared-whether-she-were-dead-or-alive-but-as-your-friend)
+17. [Her own wishes have misled her](#her-own-wishes-have-misled-her)
+18. [Allow me to interpret this interesting silence](#allow-me-to-interpret-this-interesting-silence)
+19. [It confesses no such thing](#it-confesses-no-such-thing)
+20. [Every body has their level](#every-body-has-their-level)
+21. [I need not so totally despair of an equal alliance](#i-need-not-so-totally-despair-of-an-equal-alliance)
+22. [Encouragement I give you encouragement](#encouragement-i-give-you-encouragement)
+23. [The disappointment is single](#the-disappointment-is-single)
+24. [Mutually deep mortification](#mutually-deep-mortification)
+25. [The little zigzags of embarrassment](#the-little-zigzags-of-embarrassment-1)
+26. [He was out before another syllable passed](#he-was-out-before-another-syllable-passed)
+27. [Trembling for the dangers of a solitary drive](#trembling-for-the-dangers-of-a-solitary-drive)
+28. [If not quite ready to join him in a basin of gruel](#if-not-quite-ready-to-join-him-in-a-basin-of-gruel)
+29. [Except herself](#except-herself)
+30. [Emma sat down to think and be miserable](#emma-sat-down-to-think-and-be-miserable)
+31. [Compared with the evil to Harriet all was light](#compared-with-the-evil-to-harriet-all-was-light)
+32. [If I had not persuaded Harriet into liking the man](#if-i-had-not-persuaded-harriet-into-liking-the-man)
+33. [Made every thing bend to it](#made-every-thing-bend-to-it)
+34. [Thick-headed nonsense](#thick-headed-nonsense)
+35. [From the awkward moment to the body](#from-the-awkward-moment-to-the-body)
+36. [The inner monologue](#the-inner-monologue)
+37. [Keeping every need in view](#keeping-every-need-in-view)
+38. [A rehearsal at the carriage door](#a-rehearsal-at-the-carriage-door)
+39. [The flourishing game in the carriage](#the-flourishing-game-in-the-carriage)
+40. [An evil genius and a speaker after an office party](#an-evil-genius-and-a-speaker-after-an-office-party)
+41. [Through Mr. Elton's side](#through-mr-eltons-side)
+42. [A walk home with Mr. Collins](#a-walk-home-with-mr-collins)
+43. [The same carriage on a phone screen](#the-same-carriage-on-a-phone-screen)
+44. [The emotional family in Emma's room](#the-emotional-family-in-emmas-room)
+45. [Prediction and alternative route](#prediction-and-alternative-route)
+46. [A note on the dressing table](#a-note-on-the-dressing-table)
+
+---
+
+## The passage:
+
+**Jane Austen · *Emma* · Volume I Chapters XV and XVI · A carriage on a snowy road from Randalls to Hartfield and Emma's room afterward**
+
+Emma Woodhouse is a wealthy and clever young woman who lives with her anxious father at Hartfield and loves arranging other people's romances. She has taken up Harriet Smith who is a sweet young woman of unknown parentage boarding at a local school and has persuaded Harriet to refuse a kind farmer named Robert Martin and to set her hopes on the handsome vicar Mr. Elton whom Emma is sure admires Harriet. Earlier on this Christmas Eve Emma's brother-in-law John Knightley warned her that Mr. Elton seemed to admire Emma herself and she laughed it off. Now the party at the Westons' home is breaking up early because of snow. The chapter heading between the two chapters is left out.
+
+[Read lines 4416–4600 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/emma.txt#L4416-L4600) · [Project Gutenberg 158](https://www.gutenberg.org/ebooks/158)
+
+> Isabella stept in after her father; John Knightley, forgetting that he
+> did not belong to their party, stept in after his wife very naturally;
+> so that Emma found, on being escorted and followed into the second
+> carriage by Mr. Elton, that the door was to be lawfully shut on them,
+> and that they were to have a tête-à-tête drive. It would not have been
+> the awkwardness of a moment, it would have been rather a pleasure,
+> previous to the suspicions of this very day; she could have talked to
+> him of Harriet, and the three-quarters of a mile would have seemed but
+> one. But now, she would rather it had not happened. She believed he had
+> been drinking too much of Mr. Weston’s good wine, and felt sure that he
+> would want to be talking nonsense.
+>
+> To restrain him as much as might be, by her own manners, she was
+> immediately preparing to speak with exquisite calmness and gravity of
+> the weather and the night; but scarcely had she begun, scarcely had
+> they passed the sweep-gate and joined the other carriage, than she
+> found her subject cut up—her hand seized—her attention demanded, and
+> Mr. Elton actually making violent love to her: availing himself of the
+> precious opportunity, declaring sentiments which must be already well
+> known, hoping—fearing—adoring—ready to die if she refused him; but
+> flattering himself that his ardent attachment and unequalled love and
+> unexampled passion could not fail of having some effect, and in short,
+> very much resolved on being seriously accepted as soon as possible. It
+> really was so. Without scruple—without apology—without much apparent
+> diffidence, Mr. Elton, the lover of Harriet, was professing himself
+> _her_ lover. She tried to stop him; but vainly; he would go on, and say
+> it all. Angry as she was, the thought of the moment made her resolve to
+> restrain herself when she did speak. She felt that half this folly must
+> be drunkenness, and therefore could hope that it might belong only to
+> the passing hour. Accordingly, with a mixture of the serious and the
+> playful, which she hoped would best suit his half and half state, she
+> replied,
+>
+> “I am very much astonished, Mr. Elton. This to _me_! you forget
+> yourself—you take me for my friend—any message to Miss Smith I shall be
+> happy to deliver; but no more of this to _me_, if you please.”
+>
+> “Miss Smith!—message to Miss Smith!—What could she possibly mean!”—And
+> he repeated her words with such assurance of accent, such boastful
+> pretence of amazement, that she could not help replying with quickness,
+>
+> “Mr. Elton, this is the most extraordinary conduct! and I can account
+> for it only in one way; you are not yourself, or you could not speak
+> either to me, or of Harriet, in such a manner. Command yourself enough
+> to say no more, and I will endeavour to forget it.”
+>
+> But Mr. Elton had only drunk wine enough to elevate his spirits, not at
+> all to confuse his intellects. He perfectly knew his own meaning; and
+> having warmly protested against her suspicion as most injurious, and
+> slightly touched upon his respect for Miss Smith as her friend,—but
+> acknowledging his wonder that Miss Smith should be mentioned at all,—he
+> resumed the subject of his own passion, and was very urgent for a
+> favourable answer.
+>
+> As she thought less of his inebriety, she thought more of his
+> inconstancy and presumption; and with fewer struggles for politeness,
+> replied,
+>
+> “It is impossible for me to doubt any longer. You have made yourself
+> too clear. Mr. Elton, my astonishment is much beyond any thing I can
+> express. After such behaviour, as I have witnessed during the last
+> month, to Miss Smith—such attentions as I have been in the daily habit
+> of observing—to be addressing me in this manner—this is an unsteadiness
+> of character, indeed, which I had not supposed possible! Believe me,
+> sir, I am far, very far, from gratified in being the object of such
+> professions.”
+>
+> “Good Heaven!” cried Mr. Elton, “what can be the meaning of this?—Miss
+> Smith!—I never thought of Miss Smith in the whole course of my
+> existence—never paid her any attentions, but as your friend: never
+> cared whether she were dead or alive, but as your friend. If she has
+> fancied otherwise, her own wishes have misled her, and I am very
+> sorry—extremely sorry—But, Miss Smith, indeed!—Oh! Miss Woodhouse! who
+> can think of Miss Smith, when Miss Woodhouse is near! No, upon my
+> honour, there is no unsteadiness of character. I have thought only of
+> you. I protest against having paid the smallest attention to any one
+> else. Every thing that I have said or done, for many weeks past, has
+> been with the sole view of marking my adoration of yourself. You cannot
+> really, seriously, doubt it. No!—(in an accent meant to be
+> insinuating)—I am sure you have seen and understood me.”
+>
+> It would be impossible to say what Emma felt, on hearing this—which of
+> all her unpleasant sensations was uppermost. She was too completely
+> overpowered to be immediately able to reply: and two moments of silence
+> being ample encouragement for Mr. Elton’s sanguine state of mind, he
+> tried to take her hand again, as he joyously exclaimed—
+>
+> “Charming Miss Woodhouse! allow me to interpret this interesting
+> silence. It confesses that you have long understood me.”
+>
+> “No, sir,” cried Emma, “it confesses no such thing. So far from having
+> long understood you, I have been in a most complete error with respect
+> to your views, till this moment. As to myself, I am very sorry that you
+> should have been giving way to any feelings—Nothing could be farther
+> from my wishes—your attachment to my friend Harriet—your pursuit of
+> her, (pursuit, it appeared,) gave me great pleasure, and I have been
+> very earnestly wishing you success: but had I supposed that she were
+> not your attraction to Hartfield, I should certainly have thought you
+> judged ill in making your visits so frequent. Am I to believe that you
+> have never sought to recommend yourself particularly to Miss
+> Smith?—that you have never thought seriously of her?”
+>
+> “Never, madam,” cried he, affronted in his turn: “never, I assure you.
+> _I_ think seriously of Miss Smith!—Miss Smith is a very good sort of
+> girl; and I should be happy to see her respectably settled. I wish her
+> extremely well: and, no doubt, there are men who might not object
+> to—Every body has their level: but as for myself, I am not, I think,
+> quite so much at a loss. I need not so totally despair of an equal
+> alliance, as to be addressing myself to Miss Smith!—No, madam, my
+> visits to Hartfield have been for yourself only; and the encouragement
+> I received—”
+>
+> “Encouragement!—I give you encouragement!—Sir, you have been entirely
+> mistaken in supposing it. I have seen you only as the admirer of my
+> friend. In no other light could you have been more to me than a common
+> acquaintance. I am exceedingly sorry: but it is well that the mistake
+> ends where it does. Had the same behaviour continued, Miss Smith might
+> have been led into a misconception of your views; not being aware,
+> probably, any more than myself, of the very great inequality which you
+> are so sensible of. But, as it is, the disappointment is single, and, I
+> trust, will not be lasting. I have no thoughts of matrimony at
+> present.”
+>
+> He was too angry to say another word; her manner too decided to invite
+> supplication; and in this state of swelling resentment, and mutually
+> deep mortification, they had to continue together a few minutes longer,
+> for the fears of Mr. Woodhouse had confined them to a foot-pace. If
+> there had not been so much anger, there would have been desperate
+> awkwardness; but their straightforward emotions left no room for the
+> little zigzags of embarrassment. Without knowing when the carriage
+> turned into Vicarage Lane, or when it stopped, they found themselves,
+> all at once, at the door of his house; and he was out before another
+> syllable passed.—Emma then felt it indispensable to wish him a good
+> night. The compliment was just returned, coldly and proudly; and, under
+> indescribable irritation of spirits, she was then conveyed to
+> Hartfield.
+>
+> There she was welcomed, with the utmost delight, by her father, who had
+> been trembling for the dangers of a solitary drive from Vicarage
+> Lane—turning a corner which he could never bear to think of—and in
+> strange hands—a mere common coachman—no James; and there it seemed as
+> if her return only were wanted to make every thing go well: for Mr.
+> John Knightley, ashamed of his ill-humour, was now all kindness and
+> attention; and so particularly solicitous for the comfort of her
+> father, as to seem—if not quite ready to join him in a basin of
+> gruel—perfectly sensible of its being exceedingly wholesome; and the
+> day was concluding in peace and comfort to all their little party,
+> except herself.—But her mind had never been in such perturbation; and
+> it needed a very strong effort to appear attentive and cheerful till
+> the usual hour of separating allowed her the relief of quiet
+> reflection.
+>
+> [...]
+>
+> The hair was curled, and the maid sent away, and Emma sat down to think
+> and be miserable.—It was a wretched business indeed!—Such an overthrow
+> of every thing she had been wishing for!—Such a development of every
+> thing most unwelcome!—Such a blow for Harriet!—that was the worst of
+> all. Every part of it brought pain and humiliation, of some sort or
+> other; but, compared with the evil to Harriet, all was light; and she
+> would gladly have submitted to feel yet more mistaken—more in
+> error—more disgraced by mis-judgment, than she actually was, could the
+> effects of her blunders have been confined to herself.
+>
+> “If I had not persuaded Harriet into liking the man, I could have borne
+> any thing. He might have doubled his presumption to me—but poor
+> Harriet!”
+>
+> How she could have been so deceived!—He protested that he had never
+> thought seriously of Harriet—never! She looked back as well as she
+> could; but it was all confusion. She had taken up the idea, she
+> supposed, and made every thing bend to it. His manners, however, must
+> have been unmarked, wavering, dubious, or she could not have been so
+> misled.
+>
+> The picture!—How eager he had been about the picture!—and the
+> charade!—and an hundred other circumstances;—how clearly they had
+> seemed to point at Harriet. To be sure, the charade, with its “ready
+> wit”—but then the “soft eyes”—in fact it suited neither; it was a
+> jumble without taste or truth. Who could have seen through such
+> thick-headed nonsense?
+
+### John Knightley forgetting that he did not belong to their party:
+
+Isabella steps into the first carriage after her father and John Knightley forgetting that he does not belong to their party steps in after his wife very naturally so Emma finds herself escorted into the second carriage by Mr. Elton. The words show the trap closing by accident because one person's absent-minded step changes the seating. The library laughs with the mix-up because every awkward ride in history has begun with someone climbing into the wrong car. The library also names that nobody planned the arrangement which means the awkwardness grows from chance. Forgetting that he did not belong to their party is one careless step that seals two people into a box.
+
+### The door was to be lawfully shut on them:
+
+Emma realizes that the door is to be lawfully shut on them and that they will have a private drive. The words carry comedy because lawfully makes the carriage door sound like a sentence being passed. The library laughs with the word because Emma feels the click of the door like the judgment of a court. The library also honors her dread because a person who suspects that someone has been drinking and may say something unwelcome feels trapped when the door closes. The door lawfully shut is the sound of a three-quarter-mile sentence beginning.
+
+### It would not have been the awkwardness of a moment:
+
+Emma thinks that before her suspicions of this very day the drive would not have been the awkwardness of a moment but rather a pleasure because she could have talked to him of Harriet. The words show how knowledge changes a room because the same ride feels safe or dangerous depending on what she suspects. The library honors the insight because a person who learns something new about another person can never ride beside them the same way again. The library also names that her suspicions grew from John Knightley's warning which she dismissed earlier. Not the awkwardness of a moment is a comfortable past colliding with an uneasy present.
+
+### Drinking too much of Mr. Weston's good wine:
+
+Emma believes Mr. Elton has been drinking too much of Mr. Weston's good wine and feels sure he will want to talk nonsense. The words show Emma bracing for a tipsy companion because she expects his judgment to be loose. The library honors her caution because a person who notices that a companion has been drinking reads the warning signs before anything happens. The library also names that wine can lower a person's restraint and lead them to say what they would otherwise keep private. Mr. Weston's good wine is the fuel in a carriage already full of misunderstanding.
+
+### To speak with exquisite calmness and gravity of the weather:
+
+To restrain him Emma prepares to speak with exquisite calmness and gravity about the weather and the night. The words show Emma using small talk as a shield because she hopes that a cool topic will keep him from warm ones. The library laughs with the strategy because the weather has saved countless people from awkward conversations and here it fails within seconds. The library also honors her calm as a deliberate tool because a person who sets a steady tone is trying to steer a conversation away from trouble. Exquisite calmness about the weather is a shield made of snow.
+
+### Her subject cut up her hand seized:
+
+Scarcely have they passed the gate before she finds her subject cut off and her hand seized and her attention demanded and Mr. Elton actually making violent love to her which in the language of the time means pouring out ardent declarations. The words show the conversation hijacked because Elton grabs her hand and her attention at once. The library names the hand-seizing plainly because a man who seizes a woman's hand in a closed carriage without asking is touching her without her yes which means the moment crosses a line before he says a word. The library also names that the old phrase violent love meant passionate words and not physical violence in Austen's day though the grabbed hand shows how pressing his manner was. Her hand seized is a touch that never waited for permission.
+
+### Ready to die if she refused him:
+
+Elton declares sentiments he assumes she already knows hoping and fearing and adoring and ready to die if she refuses him yet flattering himself that his ardent attachment and unequaled love and unexampled passion must have some effect and resolved to be accepted as soon as possible. The words show a declaration so extravagant that it turns comic because the narrator stacks his superlatives one on top of another. The library laughs with the pile of adjectives because unequaled love and unexampled passion from a man who was courting someone else days ago is absurd. The library also names that ready to die if refused is a pressure tactic because it puts the weight of his survival on her answer. Ready to die if she refused him is a dramatic line that asks her to carry his feelings for him.
+
+### Without scruple without apology:
+
+Without scruple or apology or much apparent shyness Mr. Elton the lover of Harriet is professing himself Emma's lover and she tries to stop him but he goes on and says it all. The words show a person who will not be interrupted because Elton talks over Emma's attempts to stop him. The library names the talking over plainly because a person who keeps declaring love while the other person is trying to stop him is ignoring her voice which means her no begins before she even speaks it fully. The library also names the bitter twist in the lover of Harriet because Emma believed him devoted to her friend. Without scruple without apology is a declaration that leaves no room for the listener.
+
+### Half this folly must be drunkenness:
+
+Angry as she is Emma resolves to restrain herself because she feels half this folly must be drunkenness and hopes it may belong to the passing hour and no longer and she answers with a mixture of the serious and the light. The words show Emma choosing a gentle exit because she hopes to give him a way to save face. The library honors her restraint because a person who answers an unwelcome declaration with a light touch is offering the other person a chance to back away without humiliation. The library also names that she shoulders the work of managing his feelings while he pressed her hand. Half this folly must be drunkenness is a generous excuse offered to a man who does not take it.
+
+### You take me for my friend:
+
+Emma says she is very much astonished and that he forgets himself and takes her for her friend and that she will gladly deliver any message to Miss Smith but no more of this to her. The words show Emma offering the easiest possible way out because she pretends he has mistaken the person. The library laughs with the offer because Emma hands him a face-saving script and he refuses it. The library also honors her firmness because she says no more of this to me plainly. You take me for my friend is an exit ramp built in seconds and ignored at once.
+
+### Such boastful pretence of amazement:
+
+Elton repeats Miss Smith message to Miss Smith what could she possibly mean with such assurance and such boastful pretense of amazement that Emma replies quickly. The words show Elton turning her offer back on her because he acts astonished that Harriet would be mentioned. The library names the pretense plainly because a person who feigns amazement to make the other person feel foolish is shifting the embarrassment onto her which means he answers her kindness with a performance. The library also names that his amazement may be partly real because the book shows he never thought of Harriet as a possible wife. Boastful pretense of amazement is a man pretending surprise at the very thing everyone assumed.
+
+### Command yourself enough to say no more:
+
+Emma says this is the most extraordinary conduct and that he is not himself or he could not speak so of her or of Harriet and that if he commands himself enough to say no more she will try to forget it. The words show Emma offering a second chance because she promises to forget if he stops now. The library honors the offer because a person who promises to erase an awkward moment if the other stops is giving the kindest possible way out. The library also names that Elton refuses this second door too. Command yourself enough to say no more is a second exit held open in a moving carriage.
+
+### Only drunk wine enough to elevate his spirits:
+
+The narrator says Mr. Elton had drunk wine enough to elevate his spirits but not to confuse his mind and that he perfectly knew his own meaning and resumed his passion and urged for a favorable answer. The words take away the drunkenness excuse because the narrator says he is clear-headed. The library names the clarity plainly because a person who knows exactly what he is doing and keeps pressing after two refusals is choosing to ignore a no which means the moment is pressure and never a tipsy slip. The library also honors the narrator for closing the excuse because readers often blame wine for what a person meant. Wine enough to elevate his spirits is the narrator refusing to let the bottle take the blame.
+
+### This is an unsteadiness of character indeed:
+
+Emma's patience wears thin and she says she can doubt no longer and that after his behavior to Miss Smith for the last month this is an unsteadiness of character she had not supposed possible and that she is far very far from gratified to be the object of such professions. The words show Emma's anger rising because she now sees him as fickle. The library honors her directness because a person who states plainly that she does not welcome someone's declarations is giving the clearest possible answer. The library also names that the unsteadiness Emma accuses him of is partly her own misreading which the next lines reveal. Far very far from gratified is a no said three times in one sentence.
+
+### Never cared whether she were dead or alive but as your friend:
+
+Elton cries good heaven and says he never thought of Miss Smith in his whole existence and never paid her attention except as Emma's friend and never cared whether she were dead or alive except as Emma's friend and if she fancied otherwise her own wishes misled her. The words show Elton dismissing Harriet with shocking coldness because he says her life or death meant nothing to him. The library names the coldness plainly because a man who says he never cared whether a young woman lived or died is speaking of a real person who has been hoping for his love which means his words wound someone who is not even in the carriage. The library also names that the dismissal grows from his sense of rank. Not caring whether she were dead or alive is the cruelest sentence in the carriage.
+
+### Her own wishes have misled her:
+
+Elton says that if Harriet fancied otherwise her own wishes have misled her and that he is sorry extremely sorry. The words shift the blame to Harriet because Elton says she misled herself. The library names the shift plainly because Harriet's hopes were built by Emma's encouragement and Elton's friendliness which means blaming her wishes alone is unfair. The library also honors the partial truth because Harriet did hope beyond what Elton offered. Her own wishes have misled her is a man stepping out of the blame while a young woman stands in it alone.
+
+### Allow me to interpret this interesting silence:
+
+Emma is too overpowered to reply at once and two moments of silence are ample encouragement to Mr. Elton who tries to take her hand again and exclaims charming Miss Woodhouse allow me to interpret this interesting silence and says it confesses that she has long understood him. The words show Elton reading silence as consent because he takes her speechlessness as a yes. The library names the misreading plainly because a person who treats silence as agreement and reaches for a hand again is ignoring every no she has spoken which means silence never means yes. The library laughs grimly at interesting silence because Emma is silent from astonishment and he hears romance. Interpreting this interesting silence is the most dangerous mistake a pursuer can make.
+
+### It confesses no such thing:
+
+Emma cries no sir it confesses no such thing and says that she has been in a complete error about his views until this moment and was earnestly wishing him success with Harriet and asks whether he never sought to recommend himself to Miss Smith. The words show Emma correcting the misreading at once because she refuses to let silence speak for her. The library honors her answer because a person who says plainly that her silence meant no is protecting her own voice. The library also names that she admits her own error which shows she is beginning to see the misunderstanding. It confesses no such thing is a woman taking her silence back from a man who claimed it.
+
+### Every body has their level:
+
+Elton affronted says never and that he should be happy to see Miss Smith respectably settled and that there are men who might not object to her but that every body has their level and as for himself he is not so much at a loss. The words reveal the root of his coldness because he believes Harriet is beneath him. The library names the sorting plainly because a person who measures others by their level and places a young woman of unknown birth below himself is using rank to decide who is worthy of love. The library also names that this ranking is the same one Emma used to push Harriet away from the farmer Robert Martin which means the carriage is full of people sorting others by status. Every body has their level is a vicar's snobbery spoken out loud.
+
+### I need not so totally despair of an equal alliance:
+
+Elton says he need not so totally despair of an equal alliance as to address himself to Miss Smith and that his visits to Hartfield were for Emma alone and that he received encouragement. The words show Elton seeing marriage as a match of rank and money because he wants an equal alliance. The library names plainly that Emma's large fortune of thirty thousand pounds makes her the equal alliance he means which suggests his love may be partly ambition. The library also honors that ambition is common and human and names that it is a poor foundation for the love he claims. An equal alliance is a marriage proposal written in a ledger.
+
+### Encouragement I give you encouragement:
+
+Emma exclaims encouragement and says she gave him none and saw him as nothing more than the admirer of her friend and that in no other light could he have been more to her than a common acquaintance and that it is well the mistake ends here. The words show Emma rejecting the claim of encouragement because she never meant to signal interest. The library honors her refusal because a person who has been friendly is never thereby promising romance which means friendliness is not encouragement. The library also names that Emma's warmth toward Elton was meant to draw him to Harriet which means both people read the same smiles in opposite ways. Encouragement I give you encouragement is the moment two misreadings crash into each other.
+
+### The disappointment is single:
+
+Emma says that Miss Smith might otherwise have been misled not knowing the great inequality he is so aware of but that as it is the disappointment is single and will not be lasting and that she has no thoughts of marriage at present. The words show Emma throwing his ranking back at him with irony because she mocks the great inequality he values. The library laughs with the sharp edge of very great inequality which you are so sensible of because Emma uses his snobbery as a blade. The library also names that the disappointment is single is not true because Harriet will be heartbroken which Emma will soon realize. The disappointment is single is a hope that the harm stops with the man in the carriage.
+
+### Mutually deep mortification:
+
+Elton is too angry to say another word and Emma too decided to invite pleading and in swelling resentment and mutually deep mortification they must continue together a few minutes longer because Mr. Woodhouse's fears have confined the horses to a foot's pace. The words show two people trapped in a slow carriage because the anxious father ordered the driver to go slowly. The library laughs with the image because two furious people inching through the snow at walking pace is comedy at its most painful. The library also honors the mortification as shared because each person has been embarrassed by the other's misreading. A foot's pace is the slowest possible exit from the most awkward ride in Highbury.
+
+### The little zigzags of embarrassment:
+
+The narrator says that if there had not been so much anger there would have been desperate awkwardness but their straightforward emotions left no room for the little zigzags of embarrassment. The words are the title of this page because they describe exactly what awkwardness feels like. The library honors the picture because embarrassment does zigzag through a person as glances dart away and words start and stop and thoughts swerve which means the narrator has drawn the shape of social awkwardness in two words. The library also names the insight that strong anger can crowd out embarrassment because a person who is furious feels no need to apologize or hedge. The little zigzags of embarrassment are the dance a body does when it does not know where to look.
+
+### He was out before another syllable passed:
+
+Without noticing when the carriage turns into Vicarage Lane they find themselves suddenly at his door and he is out before another syllable passes and Emma feels she must wish him good night and the courtesy is returned coldly and proudly. The words show the ride ending abruptly because Elton leaps out without a word. The library laughs gently at the speed of his exit because a man who leaps from a carriage the instant it stops is fleeing the scene of his embarrassment. The library also honors Emma's good night because she keeps her courtesy even after the ugliest conversation of her life. Out before another syllable passed is the fastest exit in the whole novel.
+
+### Trembling for the dangers of a solitary drive:
+
+At Hartfield Emma's father welcomes her with delight because he has been trembling for the dangers of a solitary drive from Vicarage Lane with a strange coachman around a corner he cannot bear to think of. The words carry comedy because Mr. Woodhouse worries about the road while the real danger was inside the carriage. The library laughs with the irony because the father fears a corner when his daughter has just endured a hand-seizing declaration. The library also honors Mr. Woodhouse's anxious love because his trembling is care. Trembling for the dangers of a solitary drive is a father fearing the wrong thing with his whole heart.
+
+### If not quite ready to join him in a basin of gruel:
+
+John Knightley ashamed of his earlier bad mood is all kindness to Mr. Woodhouse and seems if not quite ready to join him in a basin of gruel at least sensible of its being very wholesome. The words carry Austen's gentle comedy because John's kindness stops just short of eating gruel. The library laughs with the gruel because a grown man agreeing that gruel is wholesome while refusing to eat it is the definition of polite family peace. The library also honors John's repair because a person who is grumpy and then turns extra kind is making amends. Not quite ready to join him in a basin of gruel is kindness with a limit.
+
+### Except herself:
+
+The day ends in peace and comfort for all their little party except Emma whose mind has never been in such turmoil and who needs a strong effort to seem attentive and cheerful until the usual hour of parting. The words show Emma masking her turmoil because she smiles through the evening. The library honors her masking as a choice to protect her family's peace and also names that a person who hides her distress for hours carries it alone. The library also names that nobody at Hartfield knows what happened in the carriage. Except herself is a happy room with one person silently in agony.
+
+### Emma sat down to think and be miserable:
+
+When her hair is curled and the maid sent away Emma sits down to think and be miserable and says it is a wretched business and an overthrow of everything she wished. The words show Emma alone at last with her feelings because she finally lets herself be miserable. The library honors the misery because a person who gives herself time to feel bad after a humiliating night is processing instead of masking which means this is the moment the zigzags finally arrive. The library laughs gently at the order of events because Emma first has her hair curled and then sits down to be miserable. Sitting down to think and be miserable is the inner monologue the carriage ride had no room for.
+
+### Compared with the evil to Harriet all was light:
+
+Emma thinks that every part of it brought pain and humiliation but compared with the harm to Harriet all was light and that she would gladly have felt yet more mistaken and disgraced if the effects of her blunders could have stayed with herself. The words show Emma's thoughts turning to her friend because Harriet will suffer most. The library honors the turn because a person who realizes that her own embarrassment is small beside the pain she has caused another is growing in empathy which means Emma's misery points outward. The library also names that Harriet's heartbreak is real because she has been hoping for Mr. Elton for weeks. Compared with the evil to Harriet all was light is Emma measuring her blunder by its cost to someone else.
+
+### If I had not persuaded Harriet into liking the man:
+
+Emma says that if she had not persuaded Harriet into liking the man she could have borne anything and that he might have doubled his presumption to her but poor Harriet. The words show Emma owning her part because she sees that she created Harriet's hope. The library honors the ownership because a person who admits she persuaded a friend into a hopeless attachment is taking responsibility without hiding behind the vicar's behavior. The library also names that Emma had also persuaded Harriet to refuse Robert Martin who truly loved her which means the harm runs deeper than tonight. Persuading Harriet into liking the man is a matchmaker seeing her own hand in a friend's heartbreak.
+
+### Made every thing bend to it:
+
+Emma looks back and sees that she took up the idea and made everything bend to it and that his manners must have been unclear or she could not have been so misled. The words show Emma discovering her own bias because she fit every clue to her theory. The library honors the discovery because a person who sees that she bent every fact to fit her wish has learned something true about how people deceive themselves. The library also names that Emma quickly shifts part of the blame to his unclear manners which is a very human way of softening a painful truth about oneself. Making everything bend to it is the confession of a mind that saw what it wanted to see.
+
+### Thick-headed nonsense:
+
+Emma remembers the portrait and the riddle about ready wit and soft eyes and sees that the riddle suited neither of them and calls it a jumble without taste or truth and asks who could have seen through such thick-headed nonsense. The words end the passage in comic self-defense because Emma calls the riddle foolish to excuse her misreading of it. The library laughs with thick-headed nonsense because Emma is right that the riddle was bad and also using its badness to cover her own mistake. The library also honors her honesty in the earlier lines because she did admit her error before reaching for excuses. Thick-headed nonsense is a person blaming the clues for the detective's mistake.
+
+### From the awkward moment to the body:
+
+The full chain from the awkward moment to the body runs like this: a wealthy young woman persuades her friend to refuse a farmer who loves her and to hope for a vicar who is courting the wealthy young woman for her fortune and the vicar drinks wine and seizes her hand in a closed carriage and declares himself and dismisses the friend as beneath his level which means the friend will be heartbroken and has already lost the farmer whose marriage would have given her a secure home on a prosperous farm. The library names plainly that the carriage ride harms no body beyond a hand grabbed without permission though that grab is a real crossing of a boundary. The library also names that Harriet's lost chance at a secure home with Robert Martin was a real threat to her future because a young woman of unknown birth with no fortune had few safe paths to shelter in that world. The pro-human answer is a world where a friend respects a friend's own choice of love and where a declaration waits for a yes before reaching for a hand.
+
+### The inner monologue:
+
+*An invented inner monologue for Mr. Elton as he stands inside his own front door after leaping from the carriage*
+
+Close the door. Close it. Don't slam it. She'll hear. She heard everything else. Every body has their level. Every body has their level. Did I say that out loud. I said it out loud. To her. About her friend. About the girl whose portrait I carried to London in my own hands. Oh Lord I carried the portrait. I praised the portrait. I said it was exquisite. She thought. Of course she thought. Everybody must have thought. And I said I never cared whether she was dead or alive. Who says that. Who says that about anybody. And I took her hand. Twice. She said no and I took her hand again. Interesting silence. I called it an interesting silence. It was not interesting. It was horrified. She was horrified. I will see her at church on Sunday. I will have to preach. Every face in Highbury. Sit down. Take off the coat. Breathe. Write nothing tonight. Go to Bath. Go to Bath for a few weeks. Bath is full of people who have never heard of Miss Woodhouse.
+
+### Keeping every need in view:
+
+The passage shows how two people's misreadings and one person's ambition can collide in a closed space with nowhere to go. Emma needed her friend to be happy and her own matchmaking to be right and her hand left alone and Mr. Elton needed a wealthy wife and to feel his attentions had been noticed and his pride intact and Harriet needed a person who loved her and a secure future and Robert Martin needed the woman he loved. When Emma answered her need to arrange things by steering Harriet and Elton answered his need for an equal alliance by pursuing Emma's fortune every person's need for a true match went unmet which means harm entered through the space where plain questions should have been. A pro-human Highbury would keep every need on the table the whole time by letting Harriet choose for herself and letting Elton say plainly whom he admired and letting Emma ask instead of assume.
+
+### A rehearsal at the carriage door:
+
+*An invented rehearsal of the moment Emma sees she will ride alone with Mr. Elton*
+
+In this invented version Emma pauses at the carriage step and says to John Knightley that she would like him to ride with her because the snow makes her nervous. John looks puzzled and then sees her face and climbs in without a word. Mr. Elton rides on the box seat or in the other carriage. In this invented rehearsal Emma speaks to Mr. Elton the next morning in her own drawing room with Mrs. Weston present and says plainly that she has seen him from the start as Harriet's admirer and asks him plainly whether she has been mistaken. He flushes and says she has. The rehearsal ends with Emma apologizing to Harriet that afternoon and saying that she made a terrible error and that Harriet's feelings are her own to choose from now on.
+
+### The flourishing game in the carriage:
+
+A matchmaker is shut in a slow carriage with the vicar she meant for her friend and he declares himself to her instead which means the passage can be played as a flourishing game where the goal is that Emma and Mr. Elton and Harriet all keep food and a safe home and deep conversation. The opponents are wine and ambition and the habit of sorting people by their level and Emma's confidence in her own reading of hearts.
+
+**The opening score:** Food and shelter score very well for Emma and well for Mr. Elton and fair for Harriet whose future home is uncertain. Deep conversation between Emma and Mr. Elton scores near zero because each has misread the other for weeks.
+
+**The book's first turn:** The opponent's tool is chance because John Knightley steps into the wrong carriage. Emma answers by planning to talk calmly about the weather.
+
+**The book's second turn:** The opponent's tool is wine and ambition because Elton seizes her hand and declares himself. Emma answers with a light excuse and then a firm refusal and then a plain correction of his reading of her silence.
+
+**The book's third turn:** The opponent's tool is Elton's ranking of Harriet as beneath his level. Emma answers with irony and a final no and the ride ends in mutual mortification which means Emma keeps her freedom while Harriet's heart is about to break.
+
+**An invented turn:** In this invented turn Emma tells Harriet the next day exactly what happened and apologizes for persuading her. The invented answer is that Harriet cries and then says she is glad to know the truth.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Harriet's shame at being called beneath his level. The invented answer is that Emma tells Harriet that a man who measures people by their level has shown his own smallness and that Harriet's kindness is worth more than any vicarage.
+
+**A third invented turn:** In this invented turn the opponent tries the loss of Robert Martin because Harriet refused him on Emma's advice. The invented answer is that Emma admits she was wrong about him too and tells Harriet that she is free to write to him if her heart says so.
+
+**The closing score:** In the book Mr. Elton marries a wealthy woman from Bath within weeks and Harriet suffers and Emma learns slowly to stop arranging other people's hearts and Harriet finally marries Robert Martin. The open need in the closing score belongs to every person whose love is decided for them by someone sure she knows best.
+
+### An evil genius and a speaker after an office party:
+
+*An invented conversation in a group chat on the way home from an office holiday party where a coworker has been texting about the rideshare he is sharing with his manager's best friend*
+
+**The evil genius:** A coworker in the group chat. "Bro you're in the car ALONE with her?? This is your moment. Grab her hand. Tell her she's the real reason you kept showing up at the team lunches. If she goes quiet that means yes. Also forget her friend that you were flirting with all month. She's not your level anyway. Send updates!!"
+
+**The speaker:** Another coworker in the same chat. "Grab her hand is a way of saying touch her before she's said yes. If she goes quiet that means yes turns silence into a permission slip nobody signed. And she's not your level anyway is going to get screenshotted and sent to the friend you were flirting with which will make tonight ten times more awkward for everyone at work on Monday."
+
+**The evil genius:** "Look you're smart enough to know women play hard to get."
+
+**The speaker:** "Thank you and a smart person can see that a quiet person in a car at night may be frozen and never flirting. Here's what I'd do. Keep your hands to yourself. If you have feelings say them once and plainly and ask whether she feels the same and if she says no say thank you for telling me and talk about the snow. If she seems uncomfortable offer to get out at the next stop and take a separate car. And tomorrow tell the friend you were flirting with the truth kindly before she hears it from somebody else."
+
+**The evil genius:** After a long pause. "In college I told a guy at a party that a girl who wasn't answering was just shy and he should keep going. She left the party crying. Her roommate told everyone what I said. I got called out in front of the whole floor. I've told myself for years she was overreacting."
+
+**The speaker:** "A party where you told a guy to keep going and a woman who left crying and a whole floor calling you out and years of telling yourself she overreacted sounds so lonely and I'm sorry. You notice who's interested in whom and you're quick and funny in a chat and those are real gifts. You could use them to tell him tonight to ask instead of grab. And someday you could find her and say you were wrong."
+
+### Through Mr. Elton's side:
+
+Here is a possibility drawn from what the book shows of Mr. Elton: he may be an ambitious young clergyman with a modest income who believed Emma's warm interest in his visits and his portrait of Harriet were signs that she welcomed him. A guess about his declaration is that the wine gave him courage to say what he had been planning for weeks and that he truly believed she understood him. Another guess is that his cold remark about Harriet's level grew from fear that his own position was not secure enough to marry a woman of unknown birth. The library gives Mr. Elton the caring reading about his confusion and also names plainly that seizing a hand twice after a refusal and saying he never cared whether Harriet lived or died are choices that harm. The book shows him marrying a rich woman from Bath within a month which suggests his heart followed fortune more than love.
+
+### A walk home with Mr. Collins:
+
+*An invented crossover where Mr. Collins from Pride and Prejudice falls into step beside Mr. Elton on Vicarage Lane in the snow*
+
+Mr. Collins is a solemn and flattering clergyman from another novel in this library who proposed to Elizabeth Bennet and refused to believe her no because he thought elegant women refuse the first time as a rule and who then proposed to her friend Charlotte three days later and was accepted.
+
+Mr. Collins bows deeply in the snow and says "A fellow clergyman. And you look as though you have been refused." Elton stops and stares. Collins nods solemnly. "I was refused by a young lady at Longbourn. I assured her that elegant females reject a man the first time as a rule to increase his love by suspense. I told her she would never receive another offer. She said no again." Elton asks whether Collins believed her. Collins clears his throat. "Not at first. I persisted. She told me plainly that she was not one of those young ladies who say no when they mean yes. It took her father's support for me to accept it. I proposed to her friend three days later and she said yes and meant it." Elton says the lady in his carriage said no three times. Collins says "Then I am sorry to tell you that three times is quite certain. I have since found that a lady who says no means precisely no and that silence means she is thinking of a way out." Elton laughs bitterly. Collins adds "And if I may advise you as a clergyman do not call the other young lady beneath your level. My patroness says such things about me and I assure you it is most unpleasant."
+
+### The same carriage on a phone screen:
+
+The carriage ride has a modern twin in a rideshare home from a party where a person sends a long late-night message to a friend declaring feelings while the friend thought he was interested in her roommate and the reply is a stunned no and he sends three more messages saying she must have known and that the roommate was never his type anyway and the friend screenshots the thread to show the roommate. The roommate may read never his type over breakfast and feel her stomach drop. The library names the screen version plainly because a message that dismisses one person while declaring love for another can be forwarded instantly which means the screen carries the cruelest line straight to the person it hurts. The nearest better behavior is one message that says plainly how he feels and asks whether she feels the same and then accepts the answer and says nothing about anyone else's level. A person afraid of sending the wrong message can rehearse with a chatbot what to write and what to say if the answer is no.
+
+### The emotional family in Emma's room:
+
+*An invented scene among Emma's feelings after the maid leaves*
+
+Anger paces in front of the fire and replays Mr. Elton seizing her hand twice and calling her silence interesting. Embarrassment sits at the dressing table with freshly curled hair and covers her face and remembers how eagerly Emma praised his poem for Harriet. Guilt sits on the edge of the bed with her hands folded and says Harriet will cry tomorrow and it is Emma's doing. Fear whispers that everyone in Highbury will know and laugh. Love has been standing at the window looking toward the school where Harriet sleeps and now turns and says the plan is to visit Harriet first thing in the morning and tell her plainly what happened and say I was wrong and I am so sorry and to never again tell Harriet whom she should love. Anger says Mr. Elton deserves the blame. Love says he deserves his share and Emma will carry her own share because Harriet trusted her. Embarrassment lowers her hands and says it will be humiliating. Love says yes and that humiliation is lighter than a friend's broken trust.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who heard John Knightley warn Emma that Mr. Elton admires her might predict that the carriage ride will prove him right. A reader who sees Emma prepare to talk about the weather might predict that her shield will fail.
+
+**An alternative route:** In a gentler invented branch Emma asks John Knightley to ride with her and speaks with Mr. Elton the next morning in daylight with a friend present and asks plainly whether she has misread him.
+
+**What really happens:** John Knightley steps into the wrong carriage and Emma rides alone with Mr. Elton who has drunk Mr. Weston's wine and she prepares to talk of the weather but he seizes her hand and declares himself her lover and she tries to give him an excuse and a message for Harriet and he acts amazed and says he never cared whether Harriet lived or died and reads her silence as consent and reaches for her hand again and she says it confesses no such thing and he says everybody has their level and she refuses him firmly and they ride on at a foot's pace in furious silence and he leaps out at his door and at home her father fears the road and she smiles through the evening and then sits down to think and be miserable about Harriet.
+
+**Comparing the energies:** The gentle branch is careful and daylit and humbling because a question asked plainly with a friend nearby would have uncovered both mistakes without a grabbed hand. The real route is trapped and furious and absurdly slow because two people who misread each other for weeks found out the truth in a box on wheels crawling through the snow.
+
+### A note on the dressing table:
+
+Long after that snowy night the dressing table at Hartfield stands neat in the morning light. I picture a sheet of paper beside the hairbrush with a single sentence in Emma's quick hand that says ask her what she wants instead of telling her because one matchmaker decided after a carriage ride that every heart in Highbury could speak for itself.
+
+Source: Emma by Jane Austen (1815) volume 1 chapters 15 and 16 from Project Gutenberg ebook 158 at https://www.gutenberg.org/ebooks/158 with a local copy in [the source texts folder](../source-texts/emma.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/emma-the-wedding-cake-was-all-eat-up.md
 
 # The wedding-cake, which had been a great distress to him
@@ -29613,6 +30127,556 @@ Some people say families should handle caregiving entirely on their own. A fearf
 - AARP report page with health and financial findings: https://www.aarp.org/caregivingintheus2025
 - AARP release on state-by-state caregiving data (October 2025): https://www.aarp.org/press/releases/2025-10-28-new-data-expose-financial-strain-of-family-caregiving.html
 - Civil Beat on the caregiving report (July 2025): https://www.civilbeat.org/2025/07/the-number-of-family-caregivers-is-surging/
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/far-from-the-madding-crowd-a-terrible-wooden-story.md
+
+# A terrible wooden story
+
+**Emotional energy:** Breathless and bumbling and sweetly ridiculous because a young woman sprints across a field waving a handkerchief to tell a farmer that she does not have a sweetheart after all and he takes it as a yes and reaches for her hand and she circles a holly bush to keep out of his arms while he promises her a piano and a cucumber frame and babies in the newspaper and she says she would love to be a bride if she did not need a husband.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to social awkwardness which means the hesitating and stumbling scenes where a person does not know what to say and says something stiff aloud while an inner voice shouts what did I just do and also the scenes where somebody crosses a line and everyone scrambles to handle the fallout. Gabriel Oak and Bathsheba Everdene hold an entire marriage proposal across a holly bush after a misunderstanding sends her running after him which means every sentence either of them speaks is half a step out of rhythm with the other. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Gabriel's love and Bathsheba's freedom as fully valid and names plainly that a no is a complete answer even when the person saying it ran a quarter mile to deliver some other news.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Thomas Hardy's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with far-from-the-madding-crowd.
+
+1. [The passage](#the-passage)
+2. [Waving a white handkerchief](#waving-a-white-handkerchief)
+3. [Gabriel's colour deepened](#gabriels-colour-deepened)
+4. [Panting like a robin](#panting-like-a-robin)
+5. [My aunt made a mistake in sending you away from courting me](#my-aunt-made-a-mistake-in-sending-you-away-from-courting-me)
+6. [Gabriel expanded](#gabriel-expanded)
+7. [I haven't a sweetheart at all](#i-havent-a-sweetheart-at-all)
+8. [Slipped through his fingers like an eel](#slipped-through-his-fingers-like-an-eel)
+9. [With half a degree less assurance](#with-half-a-degree-less-assurance)
+10. [I have got on a little since I was a boy](#i-have-got-on-a-little-since-i-was-a-boy)
+11. [She edged off round the bush](#she-edged-off-round-the-bush)
+12. [I never said I was going to marry you](#i-never-said-i-was-going-to-marry-you)
+13. [To run after anybody like this and then say you don't want me](#to-run-after-anybody-like-this-and-then-say-you-dont-want-me)
+14. [Half conscious of the absurdity of the position she had made for herself](#half-conscious-of-the-absurdity-of-the-position-she-had-made-for-herself)
+15. [I hate to be thought men's property in that way](#i-hate-to-be-thought-mens-property-in-that-way)
+16. [I am not quite certain it was no harm](#i-am-not-quite-certain-it-was-no-harm)
+17. [I love you far more than common](#i-love-you-far-more-than-common)
+18. [My mind spreads away so](#my-mind-spreads-away-so)
+19. [Feeling balanced between poetry and verse](#feeling-balanced-between-poetry-and-verse)
+20. [A frame for cucumbers like a gentleman and lady](#a-frame-for-cucumbers-like-a-gentleman-and-lady)
+21. [Whenever you look up there I shall be](#whenever-you-look-up-there-i-shall-be)
+22. [Wait wait and don't be improper](#wait-wait-and-dont-be-improper)
+23. [Holly seemed in his after-life to be a cypher signifying a proposal of marriage](#holly-seemed-in-his-after-life-to-be-a-cypher-signifying-a-proposal-of-marriage)
+24. [I shouldn't mind being a bride at a wedding if I could be one without having a husband](#i-shouldnt-mind-being-a-bride-at-a-wedding-if-i-could-be-one-without-having-a-husband)
+25. [That's a terrible wooden story](#thats-a-terrible-wooden-story)
+26. [Like the sigh of a pine plantation](#like-the-sigh-of-a-pine-plantation)
+27. [Creeping round the holly to reach her side](#creeping-round-the-holly-to-reach-her-side)
+28. [Because I don't love you](#because-i-dont-love-you)
+29. [She contracted a yawn to an inoffensive smallness](#she-contracted-a-yawn-to-an-inoffensive-smallness)
+30. [I am content to be liked](#i-am-content-to-be-liked)
+31. [Love you and long for you and keep wanting you till I die](#love-you-and-long-for-you-and-keep-wanting-you-till-i-die)
+32. [How I wish I hadn't run after you](#how-i-wish-i-hadnt-run-after-you)
+33. [I want somebody to tame me](#i-want-somebody-to-tame-me)
+34. [That's the very thing I had been thinking myself](#thats-the-very-thing-i-had-been-thinking-myself)
+35. [One-and-a-half Christian characteristics too many](#one-and-a-half-christian-characteristics-too-many)
+36. [No: wise](#no-wise)
+37. [Then I'll ask you no more](#then-ill-ask-you-no-more)
+38. [From the awkward moment to the body](#from-the-awkward-moment-to-the-body)
+39. [The inner monologue](#the-inner-monologue)
+40. [Keeping every need in view](#keeping-every-need-in-view)
+41. [A rehearsal on the down](#a-rehearsal-on-the-down)
+42. [The flourishing game beside the holly bush](#the-flourishing-game-beside-the-holly-bush)
+43. [An evil genius and a speaker at a farmers market](#an-evil-genius-and-a-speaker-at-a-farmers-market)
+44. [Through Bathsheba's side](#through-bathshebas-side)
+45. [A walk home with Jo March](#a-walk-home-with-jo-march)
+46. [The same holly bush on a phone screen](#the-same-holly-bush-on-a-phone-screen)
+47. [The emotional family on the down](#the-emotional-family-on-the-down)
+48. [Prediction and alternative route](#prediction-and-alternative-route)
+49. [Red berries on the down](#red-berries-on-the-down)
+
+---
+
+## The passage:
+
+**Thomas Hardy · *Far from the Madding Crowd* · Chapter IV Gabriel's Resolve The Visit The Mistake · An open down beside a holly bush near Norcombe in Wessex**
+
+Gabriel Oak is a steady young shepherd who has borrowed money to lease and stock his own small sheep farm. He has fallen for Bathsheba Everdene who is a bold and lively young woman with almost no money who is staying with her aunt nearby. Gabriel dressed in his best and carried a lamb as a gift to her aunt's cottage to ask to court her and her aunt told him that Bathsheba had a dozen young men already so he walked away disappointed.
+
+[Read lines 1131–1366 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/far-from-the-madding-crowd.txt#L1131-L1366) · [Project Gutenberg 27](https://www.gutenberg.org/ebooks/27)
+
+> When Gabriel had gone about two hundred yards along the down, he heard
+> a “hoi-hoi!” uttered behind him, in a piping note of more treble
+> quality than that in which the exclamation usually embodies itself when
+> shouted across a field. He looked round, and saw a girl racing after
+> him, waving a white handkerchief.
+>
+> Oak stood still—and the runner drew nearer. It was Bathsheba Everdene.
+> Gabriel’s colour deepened: hers was already deep, not, as it appeared,
+> from emotion, but from running.
+>
+> “Farmer Oak—I—” she said, pausing for want of breath pulling up in
+> front of him with a slanted face, and putting her hand to her side.
+>
+> “I have just called to see you,” said Gabriel, pending her further
+> speech.
+>
+> “Yes—I know that!” she said, panting like a robin, her face red and
+> moist from her exertions, like a peony petal before the sun dries off
+> the dew. “I didn’t know you had come (pant) to ask to have me, or I
+> should have come in from the garden instantly. I ran after you to say
+> (pant) that my aunt made a mistake in sending you away from courting me
+> (pant)——”
+>
+> Gabriel expanded. “I’m sorry to have made you run so fast, my dear,” he
+> said, with a grateful sense of favours to come. “Wait a bit till you’ve
+> found your breath.”
+>
+> “—It was quite a mistake—aunt’s telling you I had a young man already.”
+> Bathsheba went on. “I haven’t a sweetheart at all (pant), and I never
+> had one, and I thought that, as times go with women, it was _such_ a
+> pity to send you away thinking that I had several.”
+>
+> “Really and trewly I am glad to hear that!” said Farmer Oak, smiling
+> one of his long special smiles, and blushing with gladness. He held out
+> his hand to take hers, which, when she had eased her side by pressing
+> it there, was prettily extended upon her bosom to still her
+> loud-beating heart. Directly he seized it she put it behind her, so
+> that it slipped through his fingers like an eel.
+>
+> “I have a nice snug little farm,” said Gabriel, with half a degree less
+> assurance than when he had seized her hand.
+>
+> “Yes; you have.”
+>
+> “A man has advanced me money to begin with, but still, it will soon be
+> paid off, and, though I am only an every-day sort of man, I have got on
+> a little since I was a boy.” Gabriel uttered “a little” in a tone to
+> show her that it was the complacent form of “a great deal.” He
+> continued: “When we are married, I am quite sure I can work twice as
+> hard as I do now.”
+>
+> He went forward and stretched out his arm again. Bathsheba had
+> overtaken him at a point beside which stood a low, stunted holly-bush,
+> now laden with red berries. Seeing his advance take the form of an
+> attitude threatening a possible enclosure, if not compression, of her
+> person she edged off round the bush.
+>
+> “Why, Farmer Oak,” she said, over the top, looking at him with rounded
+> eyes, “I never said I was going to marry you.”
+>
+> “Well—that _is_ a tale!” said Oak, with dismay.” To run after anybody
+> like this, and then say you don’t want me!”
+>
+> “What I meant to tell you was only this,” she said eagerly, and yet
+> half conscious of the absurdity of the position she had made for
+> herself; “that nobody has got me yet as a sweetheart, instead of my
+> having a dozen, as my aunt said; I _hate_ to be thought men’s property
+> in that way, though possibly I shall be had some day. Why, if I’d
+> wanted you I shouldn’t have run after you like this; ’twould have been
+> the _forwardest_ thing! But there was no harm in hurrying to correct a
+> piece of false news that had been told you.”
+>
+> “Oh, no—no harm at all.” But there is such a thing as being too
+> generous in expressing a judgment impulsively, and Oak added with a
+> more appreciative sense of all the circumstances—“Well, I am not quite
+> certain it was no harm.”
+>
+> “Indeed, I hadn’t time to think before starting whether I wanted to
+> marry or not, for you’d have been gone over the hill.”
+>
+> “Come,” said Gabriel, freshening again; “think a minute or two. I’ll
+> wait awhile, Miss Everdene. Will you marry me? Do, Bathsheba. I love
+> you far more than common!”
+>
+> “I’ll try to think,” she observed, rather more timorously; “if I can
+> think out of doors; but my mind spreads away so.”
+>
+> “But you can give a guess.”
+>
+> “Then give me time.” Bathsheba looked thoughtfully into the distance,
+> away from the direction in which Gabriel stood.
+>
+> “I can make you happy,” said he to the back of her head, across the
+> bush. “You shall have a piano in a year or two—farmers’ wives are
+> getting to have pianos now—and I’ll practise up the flute right well to
+> play with you in the evenings.”
+>
+> “Yes; I should like that.”
+>
+> “And have one of those little ten-pound gigs for market—and nice
+> flowers, and birds—cocks and hens I mean, because they are useful,”
+> continued Gabriel, feeling balanced between poetry and verse.
+>
+> “I should like it very much.”
+>
+> “And a frame for cucumbers—like a gentleman and lady.”
+>
+> “Yes.”
+>
+> “And when the wedding was over, we’d have it put in the newspaper list
+> of marriages.”
+>
+> “Dearly I should like that.”
+>
+> “And the babies in the births—every man jack of ’em! And at home by the
+> fire, whenever you look up, there I shall be—and whenever I look up,
+> there will be you.”
+>
+> “Wait, wait, and don’t be improper!”
+>
+> Her countenance fell, and she was silent awhile. He contemplated the
+> red berries between them over and over again, to such an extent, that
+> holly seemed in his after-life to be a cypher signifying a proposal of
+> marriage. Bathsheba decisively turned to him.
+>
+> “No;” ’tis no use,” she said. “I don’t want to marry you.”
+>
+> “Try.”
+>
+> “I have tried hard all the time I’ve been thinking; for a marriage
+> would be very nice in one sense. People would talk about me, and think
+> I had won my battle, and I should feel triumphant, and all that, But a
+> husband——”
+>
+> “Well!”
+>
+> “Why, he’d always be there, as you say; whenever I looked up, there
+> he’d be.”
+>
+> “Of course he would—I, that is.”
+>
+> “Well, what I mean is that I shouldn’t mind being a bride at a wedding,
+> if I could be one without having a husband. But since a woman can’t
+> show off in that way by herself, I shan’t marry—at least yet.”
+>
+> “That’s a terrible wooden story.”
+>
+> At this elegant criticism of her statement, Bathsheba made an addition
+> to her dignity by a slight sweep away from him.
+>
+> “Upon my heart and soul, I don’t know what a maid can say stupider than
+> that,” said Oak. “But dearest,” he continued in a palliative voice,
+> “don’t be like it!” Oak sighed a deep honest sigh—none the less so in
+> that, being like the sigh of a pine plantation, it was rather
+> noticeable as a disturbance of the atmosphere. “Why won’t you have me?”
+> he said appealingly, creeping round the holly to reach her side.
+>
+> “I cannot,” she said, retreating.
+>
+> “But why?” he persisted, standing still at last in despair of ever
+> reaching her, and facing over the bush.
+>
+> “Because I don’t love you.”
+>
+> “Yes, but——”
+>
+> She contracted a yawn to an inoffensive smallness, so that it was
+> hardly ill-mannered at all. “I don’t love you,” she said.”
+>
+> “But I love you—and, as for myself, I am content to be liked.”
+>
+> “Oh, Mr. Oak—that’s very fine! You’d get to despise me.”
+>
+> “Never,” said Mr. Oak, so earnestly that he seemed to be coming, by the
+> force of his words, straight through the bush and into her arms. “I
+> shall do one thing in this life—one thing certain—that is, love you,
+> and long for you, and _keep wanting you_ till I die.” His voice had a
+> genuine pathos now, and his large brown hands perceptibly trembled.
+>
+> “It seems dreadfully wrong not to have you when you feel so much,” she
+> said with a little distress, and looking hopelessly around for some
+> means of escape from her moral dilemma. “How I wish I hadn’t run after
+> you!” However, she seemed to have a short cut for getting back to
+> cheerfulness, and set her face to signify archness. “It wouldn’t do,
+> Mr. Oak. I want somebody to tame me; I am too independent; and you
+> would never be able to, I know.”
+>
+> Oak cast his eyes down the field in a way implying that it was useless
+> to attempt argument.
+>
+> “Mr. Oak,” she said, with luminous distinctness and common sense, “you
+> are better off than I. I have hardly a penny in the world—I am staying
+> with my aunt for my bare sustenance. I am better educated than you—and
+> I don’t love you a bit: that’s my side of the case. Now yours: you are
+> a farmer just begining, and you ought in common prudence, if you marry
+> at all (which you should certainly not think of doing at present) to
+> marry a woman with money, who would stock a larger farm for you than
+> you have now.”
+>
+> Gabriel looked at her with a little surprise and much admiration.
+>
+> “That’s the very thing I had been thinking myself!” he naïvely said.
+>
+> Farmer Oak had one-and-a-half Christian characteristics too many to
+> succeed with Bathsheba: his humility, and a superfluous moiety of
+> honesty. Bathsheba was decidedly disconcerted.
+>
+> “Well, then, why did you come and disturb me?” she said, almost
+> angrily, if not quite, an enlarging red spot rising in each cheek.
+>
+> “I can’t do what I think would be—would be——”
+>
+> “Right?”
+>
+> “No: wise.”
+>
+> “You have made an admission _now_, Mr. Oak,” she exclaimed, with even
+> more hauteur, and rocking her head disdainfully. “After that, do you
+> think I could marry you? Not if I know it.”
+>
+> He broke in passionately: “But don’t mistake me like that! Because I am
+> open enough to own what every man in my position would have thought of,
+> you make your colours come up your face, and get crabbed with me. That
+> about your not being good enough for me is nonsense. You speak like a
+> lady—all the parish notice it, and your uncle at Weatherbury is, I have
+> heard, a large farmer—much larger than ever I shall be. May I call in
+> the evening, or will you walk along with me on Sundays? I don’t want
+> you to make up your mind at once, if you’d rather not.”
+>
+> “No—no—I cannot. Don’t press me any more—don’t. I don’t love you—so
+> ’twould be ridiculous!” she said, with a laugh.
+>
+> No man likes to see his emotions the sport of a merry-go-round of
+> skittishness. “Very well,” said Oak, firmly, with the bearing of one
+> who was going to give his days and nights to Ecclesiastes for ever.
+> “Then I’ll ask you no more.”
+
+### Waving a white handkerchief:
+
+Gabriel has walked about two hundred yards along the down when he hears a high-pitched hoi-hoi behind him and turns and sees a young woman racing after him waving a white handkerchief. The words open with a chase because Bathsheba sprints after the man her aunt just sent away. The library laughs with the picture because a white handkerchief usually signals surrender and here it signals a correction of the facts. The library also honors the energy because a person who runs across a field to fix a misunderstanding is acting on impulse and good faith. Waving a white handkerchief is a flag that means something different to the person waving it and the person watching.
+
+### Gabriel's colour deepened:
+
+Gabriel stands motionless as she draws near and his color deepens while hers is already deep from running and not from emotion. The words show two red faces for two different reasons because Gabriel blushes from hope and Bathsheba from exercise. The library laughs with the mismatch because the awkward comedy of the whole scene begins in these two blushes which mean opposite things. The library also honors Gabriel's blush because a person whose face reddens at the sight of someone he loves is showing his heart without a word. Two red faces for different reasons are the first sign that this conversation will be a misunderstanding.
+
+### Panting like a robin:
+
+Bathsheba says she knows he called and pants like a robin with her face red and moist like a peony petal before the sun dries the dew and says she did not know he had come to ask for her or she would have hurried in from the garden at once. The words carry the narrator's tender comedy because her breathless speech is broken by pants. The library laughs with the robin because a small bird puffing its chest is exactly the picture of a person catching her breath while trying to talk. The library also honors the haste because a person who runs to correct a mistake is valuing the truth above her own dignity. Panting like a robin is a breathless honesty that will be badly misread.
+
+### My aunt made a mistake in sending you away from courting me:
+
+Bathsheba says between pants that she ran after him to say that her aunt made a mistake in sending him away from courting her. The words carry an enormous ambiguity because Gabriel hears an invitation and Bathsheba means a correction. The library names the ambiguity plainly because a person who tells a suitor that sending him away was a mistake is saying something that sounds exactly like yes which means Bathsheba's words outrun her meaning. The library also laughs with the sentence because it is the most misleading thing she could possibly say. My aunt made a mistake is a correction that sounds exactly like a welcome.
+
+### Gabriel expanded:
+
+The narrator says simply that Gabriel expanded and that he tells her he is sorry to make her run so fast and calls her my dear with a grateful sense of favors ahead and asks her to wait until she has her breath. The words show Gabriel swelling with hope because two words capture his whole chest filling up. The library laughs with Gabriel expanded because the image of a man growing larger with happiness is perfect comedy. The library also names that my dear arrives far too soon because Gabriel is already treating the conversation as accepted. Gabriel expanded is hope inflating faster than the facts allow.
+
+### I haven't a sweetheart at all:
+
+Bathsheba says it was quite a mistake for her aunt to say she had a young man already because she has no sweetheart at all and never had one and thought it a pity to send him away believing she had several. The words show her real reason for running because she wants to correct a false impression about herself. The library honors her reason because a person who cares that a false story about her not spread is protecting her own reputation and truth. The library also names that I haven't a sweetheart at all sounds to a hopeful suitor like the door is wide open. I haven't a sweetheart at all is the truth that sounds like an invitation.
+
+### Slipped through his fingers like an eel:
+
+Gabriel says he is truly glad to hear it and smiles a long smile and blushes with gladness and holds out his hand to take hers which she has pressed to her chest to quiet her beating heart and the instant he seizes it she puts it behind her so that it slips through his fingers like an eel. The words show the first physical misstep because Gabriel reaches and Bathsheba withdraws. The library names the moment plainly because a person who takes another person's hand before she has said yes is reaching past her consent and her pulling back is a clear no. The library also laughs with the eel because a hand slipping away like a wet fish is comic and true. Slipping through his fingers like an eel is a boundary drawn with a quick hand.
+
+### With half a degree less assurance:
+
+Gabriel says he has a nice snug little farm with half a degree less assurance than when he seized her hand. The words show his confidence dropping slightly because the slipped hand has shaken him. The library laughs with half a degree because the narrator measures Gabriel's confidence like a thermometer falling. The library also honors Gabriel's pivot because a person who feels a little rejection and turns to describing what he can offer is trying to show his worth. Half a degree less assurance is a suitor's thermometer dropping by one notch.
+
+### I have got on a little since I was a boy:
+
+Gabriel says a man lent him money to begin and that he will soon pay it off and that though he is an everyday sort of man he has got on a little and the narrator says he said a little in a tone meant to show it meant a great deal. The words carry gentle comedy because Gabriel tries to boast modestly. The library laughs with a little meaning a great deal because every person who has tried to sound humble while impressing someone knows that tone. The library also honors his honesty because he admits he borrowed money which means he does not hide his situation. Getting on a little is a humble man trying to brag with his eyebrows.
+
+### She edged off round the bush:
+
+Gabriel steps forward and stretches out his arm again and Bathsheba seeing that his advance threatens to enclose or squeeze her edges off around a low holly bush laden with red berries. The words show Bathsheba using a holly bush as a barrier because she will not be embraced. The library names the moment plainly because a person who reaches to embrace someone who has not agreed is advancing on her body and her stepping behind a bush is a clear refusal. The library also laughs with the image of a proposal conducted around a prickly shrub because the comedy and the boundary arrive together. Edging off round the bush is a woman putting a holly hedge between herself and an unasked embrace.
+
+### I never said I was going to marry you:
+
+Over the top of the bush with round eyes Bathsheba says why Farmer Oak I never said I was going to marry you. The words reveal the misunderstanding at last because Bathsheba states plainly what she did not mean. The library honors her clarity because a person who corrects a mistaken assumption plainly is protecting herself from being swept into a commitment she never made. The library also laughs with the round eyes because her astonishment matches his. I never said I was going to marry you is the sentence that pops Gabriel's expanded chest.
+
+### To run after anybody like this and then say you don't want me:
+
+Gabriel says with dismay that this is a fine tale and that she ran after him like this and now says she does not want him. The words show Gabriel's hurt and confusion because her running seemed like a clear sign. The library honors his confusion because a person who sees someone run a quarter mile to tell him she has no sweetheart may reasonably feel encouraged which means his dismay is natural. The library also names that her running did not promise anything which means the feeling of being misled is real and the promise was never made. To run after anybody and then say no is a heart tripping over a misread signal.
+
+### Half conscious of the absurdity of the position she had made for herself:
+
+Bathsheba says eagerly though half aware of the absurd position she has made for herself that she meant to tell him nothing more than that nobody has her yet as a sweetheart instead of a dozen as her aunt said. The words show Bathsheba seeing her own awkwardness because she realizes how her chase looked. The library honors the half consciousness because a person who sees halfway through a conversation that her actions sent the wrong signal is beginning to understand the misunderstanding. The library also laughs with the position she made for herself because she ran into this awkwardness at full speed. Half conscious of the absurdity is the moment the zigzags of embarrassment begin.
+
+### I hate to be thought men's property in that way:
+
+Bathsheba says she hates to be thought men's property in that way though possibly she shall be had some day and that if she had wanted him she would never have run after him like this because that would have been the most forward thing. The words show Bathsheba asserting her independence because she refuses the idea that a woman belongs to a man. The library honors the refusal because a person who rejects being seen as property is claiming herself as her own which means her outburst is a declaration of freedom in a world that treated wives as belongings. The library also names the bitter joke in shall be had some day because she knows the world expects her to marry eventually. Hating to be thought men's property is a young woman defending her own name.
+
+### I am not quite certain it was no harm:
+
+Bathsheba says there was no harm in hurrying to correct false news and Gabriel says no harm at all and then on reflection adds that he is not quite certain it was no harm. The words carry gentle comedy because Gabriel's politeness gives way to honesty. The library laughs with the correction because every person who has said it's fine and then added well actually knows this moment. The library also honors Gabriel's honesty because a person who admits that a misunderstanding hurt him is telling the truth about his feelings. Not quite certain it was no harm is a kind man unable to pretend his hope was not raised.
+
+### I love you far more than common:
+
+Gabriel freshens and asks her to think a minute or two and says he will wait and asks will you marry me and says do Bathsheba and says I love you far more than common. The words are the heart of his proposal because he tells her plainly how much he loves her. The library honors the plain declaration because a person who says I love you far more than common is stating his need and his intention without games which means Gabriel is an example of speaking upfront. The library also laughs tenderly at far more than common because it is a farmer's careful measure of love. Far more than common is love described by a man who weighs wool for a living.
+
+### My mind spreads away so:
+
+Bathsheba says more timidly that she will try to think if she can think out of doors but her mind spreads away so. The words show her struggling to focus because the open air and the pressure scatter her thoughts. The library honors the confession because a person asked to decide her whole future in a field may find her mind wandering in every direction which means her scattering is a natural response to pressure. The library also names that Gabriel's request to think a minute or two asks a great deal of a person who ran here for a different reason. My mind spreads away so is a person asked to decide a lifetime in the space of a breath.
+
+### Feeling balanced between poetry and verse:
+
+Gabriel promises a piano in a year or two because farmers' wives are getting pianos now and that he will practice his flute to play with her in the evenings and a little ten-pound carriage for market and nice flowers and birds which he corrects to cocks and hens because they are useful and the narrator says he feels balanced between poetry and verse. The words show Gabriel's romance and practicality wrestling because he offers birds and then corrects to chickens. The library laughs with the correction because a man whose romantic flourish of birds turns into hens because they lay eggs is delightful. The library also honors the offers because a person who imagines evenings of music together is dreaming of deep shared life. Balanced between poetry and verse is a farmer's love song with chickens in the chorus.
+
+### A frame for cucumbers like a gentleman and lady:
+
+Gabriel adds a frame for growing cucumbers like a gentleman and lady and Bathsheba says yes to each item. The words carry comedy because a cucumber frame is offered as a mark of refinement. The library laughs with the cucumber frame because it is the most specific and least romantic item in the list. The library also names that Bathsheba says yes to each item which means she likes the things while she is unsure about the man. A frame for cucumbers is a hopeful man offering the small luxuries he can actually afford.
+
+### Whenever you look up there I shall be:
+
+Gabriel says that after the wedding they will be in the newspaper's list of marriages and the babies in the births every one of them and at home by the fire whenever she looks up there he will be and whenever he looks up there she will be. The words show Gabriel's dream of constant closeness because he pictures them looking up at each other for life. The library honors the dream because a person who longs to look up and see his beloved every evening is describing the deepest daily connection which means his vision is beautiful. The library also honors the babies in his vision as a joy he looks forward to. Whenever you look up there I shall be is a promise of presence that Bathsheba will hear very differently.
+
+### Wait wait and don't be improper:
+
+Bathsheba says wait wait and don't be improper and her face falls and she is silent a while. The words show her embarrassment because the mention of babies makes her blush and stop him. The library laughs with the interruption because a person who scolds a suitor for impropriety after he mentions birth announcements is caught between modesty and alarm. The library also names that her falling face shows the dream has frightened her. Don't be improper is a young woman stopping a conversation that has run far past where she meant to go.
+
+### Holly seemed in his after-life to be a cypher signifying a proposal of marriage:
+
+Gabriel stares at the red berries between them over and over until holly seems in his later life to be a code signifying a proposal of marriage. The words show the awkwardness burning itself into his memory because the bush is forever linked to this moment. The library laughs with the image because every person has an object that brings back an awkward moment the instant they see it. The library also honors the memory because a moment of great hope and great embarrassment can mark a person for life. Holly as a cypher for proposals is a man who can never look at Christmas decorations again without wincing.
+
+### I shouldn't mind being a bride at a wedding if I could be one without having a husband:
+
+Bathsheba says she does not want to marry him and that marriage would be nice in one sense because people would talk and think she had won her battle but a husband would be there at every turn and that she would not mind being a bride at a wedding if she could be one without having a husband. The words carry pure comedy because Bathsheba wants the celebration without the marriage. The library laughs with the confession because a person who wants the attention of a wedding without the lifelong partner is admitting something many people feel and few say. The library also honors her honesty because she tells Gabriel plainly that his dream of being there at every turn sounds to her like a cage. A bride without a husband is a young woman choosing her freedom with a joke.
+
+### That's a terrible wooden story:
+
+Gabriel says that's a terrible wooden story and Bathsheba adds to her dignity by sweeping slightly away. The words are the title of this page because Gabriel's blunt criticism of her reason is so clumsy and so funny. The library laughs with wooden story because calling someone's reason for refusing you wooden is the opposite of a winning strategy. The library also honors Gabriel's frankness because he says exactly what he thinks even when it does not help him. A terrible wooden story is the least romantic sentence ever spoken during a proposal.
+
+### Like the sigh of a pine plantation:
+
+Gabriel says he does not know what a maid could say more foolish than that and then softens and says dearest don't be like it and sighs a deep sigh like the sigh of a pine plantation that disturbs the atmosphere. The words carry comedy because his sigh is so large that it moves the air like wind through a forest. The library laughs with the pine plantation because a lovesick shepherd sighing as loudly as a whole forest is perfect Hardy humor. The library also honors the sigh because a deep sigh is a body releasing sadness. The sigh of a pine plantation is heartbreak with its own weather.
+
+### Creeping round the holly to reach her side:
+
+Gabriel asks appealingly why she will not have him and creeps round the holly to reach her side and she says she cannot and retreats and he stands motionless at last in despair of ever reaching her. The words show the bush turning into a slow chase because he circles and she circles away. The library names the chase plainly because a person who keeps moving toward someone who keeps moving away is not hearing her body's answer which means Gabriel needs to stop. The library honors that he does stop because standing motionless at last is the right choice. Creeping round the holly is a love chase that ends when the lover finally stops moving.
+
+### Because I don't love you:
+
+Gabriel asks why and Bathsheba says because I don't love you. The words are the clearest answer in the passage because she gives her real reason in four words. The library honors the answer because a person who says plainly I don't love you is giving the most truthful reason anyone can give for refusing a proposal which means her answer is complete. The library also names that Gabriel's yes but that follows shows how painful it is for a person in love to accept a simple no. Because I don't love you is a complete sentence.
+
+### She contracted a yawn to an inoffensive smallness:
+
+Bathsheba squeezes a yawn into a small inoffensive size so that it is barely rude at all and says again I don't love you. The words carry comedy because she yawns in the middle of a passionate proposal. The library laughs with the yawn because a person trying to suppress a yawn while refusing someone is the very picture of an awkward moment. The library also honors the yawn as a valid response because a person tired of going in circles may yawn whatever the setting. Contracting a yawn to an inoffensive smallness is politeness wrestling with boredom.
+
+### I am content to be liked:
+
+Gabriel says but I love you and that for himself he is content to be liked and Bathsheba says that's very fine and that he would grow to despise her. The words show Gabriel offering to accept less than love because he would be satisfied with her liking. The library honors his offer as generous and also names that a marriage where one person loves and the other merely likes can leave both lonely which means Bathsheba's warning is wise. The library also names that Gabriel is offering to shrink his own need to fit hers. Content to be liked is a lover offering to accept half a heart.
+
+### Love you and long for you and keep wanting you till I die:
+
+Gabriel says so earnestly that he seems to be pushing straight through the bush into her arms that he will do one thing certain in this life and that is love her and long for her and keep wanting her till he dies and his voice has real pathos and his large brown hands tremble. The words are the most moving lines in the passage because Gabriel's whole heart is in them. The library honors the declaration because a person who promises lifelong love with trembling hands is speaking from his deepest truth. The library also names that a lifelong promise is offered to someone who has said no four times which means his love is real and his listening needs to catch up. Keep wanting you till I die is a vow the book shows Gabriel keeping for years.
+
+### How I wish I hadn't run after you:
+
+Bathsheba says with a little distress that it seems dreadfully wrong not to have him when he feels so much and looks around hopelessly for some way to escape her moral dilemma and says how she wishes she had not run after him. The words show Bathsheba's guilt because his strong feelings make her refusal feel cruel. The library honors her distress and also names plainly that another person's strong feelings never create a duty to marry because love cannot be owed which means her no is right even when it hurts him. The library also laughs gently with how I wish I hadn't run after you because every person who started a conversation that went sideways has felt that wish. How I wish I hadn't run after you is the regret at the heart of every awkward scene.
+
+### I want somebody to tame me:
+
+Bathsheba finds a short cut back to cheerfulness and says with an arch face that it would not do because she wants somebody to tame her since she is too independent and that he would never manage it. The words show Bathsheba using a joke to escape because she turns the refusal into a teasing excuse. The library honors the escape as a natural way to ease tension because a person stuck in a painful conversation may reach for a light remark. The library also names that the idea of a woman needing to be tamed treats her spirit as a wild animal to be broken which means even her joke carries a harmful picture of marriage. I want somebody to tame me is a joke the book will later turn to sorrow.
+
+### That's the very thing I had been thinking myself:
+
+Bathsheba says with clear good sense that he is better off than she is because she has hardly a penny and stays with her aunt for bare support and that he should marry a woman with money who could stock a larger farm and Gabriel says naively that's the very thing he had been thinking himself. The words carry the funniest blunder in the passage because Gabriel agrees with her reason for refusing him. The library laughs with the blunder because a suitor who says I was thinking that too when told he should marry someone richer has handed her the perfect exit. The library also honors Gabriel's honesty because he cannot pretend he never thought about money. The very thing I had been thinking myself is truth spoken at exactly the wrong moment.
+
+### One-and-a-half Christian characteristics too many:
+
+The narrator says Farmer Oak had one and a half Christian characteristics too many to succeed with Bathsheba which were his humility and an extra half portion of honesty. The words carry the narrator's dry wit because Gabriel's virtues are the very things that sink his proposal. The library laughs with the fraction because measuring honesty in half portions is delightful. The library also honors the narrator's point because a person whose humility and honesty cost him in the moment may win in the long run which the book eventually shows. One and a half characteristics too many is goodness arriving too early for its reward.
+
+### No: wise:
+
+Bathsheba asks almost angrily why he bothered to disturb her and Gabriel says he cannot do what he thinks would be and she suggests right and he says no wise. The words show Gabriel correcting her guess because he means that marrying her would be unwise in money but he wants it anyway. The library laughs with the correction because Gabriel insists on the precise word even when the precise word insults her. The library also names that Bathsheba takes wise as an admission that she is not good enough which means one word turns hurt into pride. No wise is a careful man choosing the most accurate and least helpful word.
+
+### Then I'll ask you no more:
+
+Gabriel pleads that she not mistake him and says she speaks like a lady and asks whether he may call or walk with her on Sundays and she says no and laughs and says it would be ridiculous and Gabriel says firmly very well then I'll ask you no more. The words end the passage with Gabriel accepting the refusal because he stops asking. The library honors the acceptance because a person who hears a final no and says I'll ask you no more is respecting the other person's answer which means Gabriel ends the scene with dignity. The library also laughs gently at the narrator's note that Gabriel looks like a man who will spend his days and nights reading Ecclesiastes forever because heartbreak can feel that bleak. I'll ask you no more is the right answer after a no.
+
+### From the awkward moment to the body:
+
+The full chain from the awkward moment to the body runs like this: a woman's aunt tells a false story that she has many suitors and the woman runs to correct it and her correction sounds like a yes and the farmer reaches for her hand and tries to embrace her and she circles a holly bush and refuses him because she does not love him which means two people part with bruised pride and nothing more. The library names plainly that this awkward proposal harms no body because a slipped hand and a holly bush and a bruised heart are discomforts and never injuries. The library also names that Gabriel's reaching for her hand and trying to embrace her before she agreed were crossings of her boundary which she answered by stepping away. The book shows that Bathsheba with hardly a penny and Gabriel with a borrowed farm both face real money danger and that Gabriel loses his whole flock soon after in a disaster which leaves him with nothing. The pro-human answer is a world where a woman can correct a false story without being read as giving consent and where a man asks before he reaches.
+
+### The inner monologue:
+
+*An invented inner monologue for Bathsheba as she stands behind the holly bush*
+
+Why did I run. Why did I run. I could have written a note. I could have told Aunt to tell him. Instead I ran across the whole down waving a handkerchief like a ship in distress. And then I said my aunt made a mistake in sending you away. That sounds like yes. That sounds exactly like yes. Oh he thinks I said yes. He's reaching for my hand. Behind the back. Hide it. Good. Now he's reaching for the rest of me. Bush. Get behind the bush. Holly. Prickly. Fine. Prickly is good. He wants a piano. He'll play the flute. That's sweet. Chickens. He said birds and then chickens. Don't laugh. And babies in the newspaper. Every one of them. Don't be improper. I said don't be improper. To a man promising me babies. Oh my word. And now I've said I'd like to be a bride without a husband. Why do I say these things out loud. He called it a terrible wooden story. It is a terrible wooden story. Yawn. Not now. Make it small. Smaller. Good. He's trembling. His hands are trembling. Say something kind. Say something true. I don't love you. There. That was true. Now walk home slowly so it doesn't look like running.
+
+### Keeping every need in view:
+
+The passage shows how a correction delivered with too much eagerness can open a door its speaker never meant to open. Bathsheba needed the false story about her suitors corrected and her freedom respected and her body left unembraced and her no heard and Gabriel needed to know whether she was free and to say his love plainly and to be refused gently and the aunt needed to protect her niece from an early match. When Bathsheba answered her need for truth by running after Gabriel and Gabriel answered his hope by reaching for her the needs crossed which means awkwardness entered through the space where one clear sentence should have been. A pro-human meadow would keep every need on the table the whole time by letting Bathsheba begin with I have no sweetheart and I am also not saying yes and letting Gabriel ask may I take your hand.
+
+### A rehearsal on the down:
+
+*An invented rehearsal of the moment Bathsheba catches up to Gabriel*
+
+In this invented version Bathsheba catches her breath and says before anything else that she wants to correct something and also wants to be clear that she is not saying yes to courting. Gabriel's face falls a little and then he laughs and says he is glad she told him both at once. She says her aunt invented the dozen suitors and that she has none and dislikes being talked about like a prize. Gabriel says he understands and asks whether she would like to walk with him to the top of the hill since she ran all this way. In this invented rehearsal they walk and talk about sheep and pianos and she tells him she wants to run her own farm someday. The rehearsal ends with Gabriel saying that if she ever wants a shepherd who plays the flute he knows where to find one and Bathsheba laughing and walking home with her handkerchief in her pocket.
+
+### The flourishing game beside the holly bush:
+
+A young woman runs to correct a false story and a farmer takes her correction as a yes and proposes across a holly bush which means the passage can be played as a flourishing game where the goal is that Bathsheba and Gabriel both keep food and a safe home and deep conversation. The opponents are the aunt's false story and the ambiguity of Bathsheba's words and Gabriel's hope racing ahead of the facts.
+
+**The opening score:** Food and shelter score fair for both because Gabriel has a farm on borrowed money and Bathsheba lives with her aunt for bare support. Deep conversation scores low because the two have met a few times and misread each other at once.
+
+**The book's first turn:** The opponent's tool is the aunt's invented dozen suitors. Bathsheba answers by running after Gabriel to correct the story which sends a mixed signal.
+
+**The book's second turn:** The opponent's tool is Gabriel's hope as he reaches for her hand and tries to embrace her. Bathsheba answers by slipping her hand away and stepping behind a holly bush and saying she never agreed to marry him.
+
+**The book's third turn:** The opponent's tool is Gabriel's persistence through promises of pianos and babies and a lifetime of love. Bathsheba answers by saying plainly that she does not love him and Gabriel answers by saying I'll ask you no more which means both keep their dignity and the conversation ends truthfully.
+
+**An invented turn:** In this invented turn Gabriel asks may I take your hand before reaching. The invented answer is that Bathsheba says not today and Gabriel nods and keeps his hands at his sides.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Gabriel's wounded pride when he calls her reason a wooden story. The invented answer is that Gabriel hears his own words and says that was unkind and he is sorry.
+
+**A third invented turn:** In this invented turn the opponent tries money because Bathsheba says he should marry someone richer. The invented answer is that Gabriel says that what he wants is a person to look up and see by the fire and not a person to stock a farm.
+
+**The closing score:** In the book Gabriel loses his flock soon after and becomes a hired shepherd and years later after many trials Bathsheba marries him because she has grown to love him. The open need in the closing score belongs to every person whose plain words were read as a promise they never made.
+
+### An evil genius and a speaker at a farmers market:
+
+*An invented conversation at a farmers market where a vendor's friends have just filmed him asking a regular customer on a date in front of his stall and she has said kindly that she is not interested*
+
+**The evil genius:** The vendor's friend holding the phone. "Okay that was brutal but we can save it. Get on one knee. I'll play music from my phone. Everybody's watching now. Ask her again louder so people start clapping. She'll feel bad saying no twice in front of a crowd. And I'm posting this either way. She said no is going to get millions of views."
+
+**The speaker:** The vendor at the next stall who sells honey. "Get on one knee is a way of saying turn her no into a show. Ask her again louder so people start clapping turns a crowd into pressure. And posting she said no grows past today because she'll be recognized in the grocery store as the woman from the video and he'll be the guy who got turned down forever."
+
+**The evil genius:** "Look you're a smart lady. Grand gestures work."
+
+**The speaker:** "Thank you and a smart person can see a grand gesture after a no is a cage made of people. Here's what I'm doing. I'm telling him to say thank you for being straight with me and hand her the tomatoes she paid for. I'm telling everyone gathering that there's nothing to see. I'm asking you to delete that video right now because she didn't agree to be in it. And I'm telling him he's welcome to sit behind my table for ten minutes with a jar of honey until his face cools down."
+
+**The evil genius:** After a long pause. "In high school my friends made a whole hallway sign for me to ask a girl to prom. She said no in front of everybody. Somebody posted it. For a year people would yell no at me in the hall. I started taking a different route to every class. I flinch to this day when somebody says no to anything."
+
+**The speaker:** "A hallway sign and a no in front of everybody and a year of people yelling no at you and a different route to every class sounds so lonely and I'm sorry. You know how to get a crowd's attention and you want your friend to be happy and those are real gifts. You could use that crowd energy to tell people to keep walking. And you could stop by tomorrow and I'll give you a jar too."
+
+### Through Bathsheba's side:
+
+Here is a possibility drawn from what the book shows of Bathsheba: she may be a spirited young woman with almost no money who has heard her whole life that a woman's future depends on marrying and who bristles at the idea of being any man's property. A guess about her running is that she cared fiercely about the truth of her own story and wanted no one believing she collected suitors. Another guess is that a part of her enjoyed being wanted and ran partly for the thrill of it before she thought through what it would mean. The library gives Bathsheba the caring reading because her impulse was good and her no was true. The library also names that her joke about wanting someone to tame her carries a harmful picture of love which the book later turns to sorrow when she marries a reckless soldier who tries to dominate her.
+
+### A walk home with Jo March:
+
+*An invented crossover where Jo March from Little Women walks beside Bathsheba on the way back to her aunt's cottage*
+
+Jo March is a fiercely independent young writer from another novel in this library who refused her dearest friend Laurie when he proposed because she did not love him that way and who felt guilty for years because he loved her so much.
+
+Jo falls into step beside Bathsheba and nods back toward the holly bush. "I saw that from the hill. You said no to a man who loves you." Bathsheba flushes and says it seems dreadfully wrong not to marry someone who feels so much. Jo kicks a stone along the path. "I said no to my best friend. He'd loved me for years and he asked me on a walk by the river and I said no. I cried for days because I'd hurt the one person I'd never want to hurt." Bathsheba asks whether she regretted it. Jo shakes her head. "I regretted hurting him. I never regretted the no. You can't marry someone because his feelings are big. That would be lying to him every day." Bathsheba says she told him she wanted someone to tame her. Jo makes a face. "Don't wish for that. Wish for someone who likes you wild. The right person won't want a tame you." Bathsheba laughs and says she also told him she would like to be a bride without a husband. Jo grins. "That's the most sensible thing anyone's said about weddings."
+
+### The same holly bush on a phone screen:
+
+The holly bush has a modern twin in a message exchange where a woman sends a quick text to a man her friend falsely told was out of her league saying she is actually single and was not seeing anyone and he replies with three heart emojis and a long message about how he knew it and wants to take her to dinner and meet her parents and she replies wait I just meant the rumor was wrong. He may send several more messages explaining his feelings while she types and deletes until she finally writes I don't feel that way. The library names the screen version plainly because a correction sent without a clear boundary can read as an invitation on a small screen which means the misunderstanding spreads faster than a person can run. The nearest better behavior is a single message that says I wanted to clear up the rumor and I'm also not looking to date right now and the nearest better behavior for the person replying is a question before any plans. A person afraid of hurting someone with a no can rehearse with a chatbot how to say it kindly and clearly.
+
+### The emotional family on the down:
+
+*An invented scene among Gabriel's feelings as he walks home alone over the hill*
+
+Sadness walks with heavy steps beside Gabriel and lets his big hands hang empty at his sides. Embarrassment burns at his ears and replays my dear and the babies in the births and the cucumber frame. Hope trails behind on a long string and whispers that she did run after him and that must mean something. Love walks steadily in front with her face toward the setting sun and says the vow was true and stays true. Anger kicks at the grass and says she should never have run if she meant no. Love turns and says she ran to tell the truth and told the truth twice and that is something to admire. Love says the plan is to keep his word and ask her no more and to tend his sheep well and to greet her kindly if they meet so that she never feels his love as a weight. Hope says what if she changes her mind. Love says then she will say so herself and he will be there whenever she looks up. Sadness lifts his chin a little toward the hill.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees Bathsheba run waving a handkerchief might predict that she is about to accept him. A reader who hears her say she hates to be thought men's property might predict that she will refuse.
+
+**An alternative route:** In a gentler invented branch Bathsheba says at once that she has no sweetheart and is also not saying yes and Gabriel laughs and asks to walk her up the hill.
+
+**What really happens:** Bathsheba runs after Gabriel waving a handkerchief and pants that her aunt made a mistake in sending him away from courting her and that she has no sweetheart at all and Gabriel expands and calls her my dear and seizes her hand which slips away like an eel and describes his farm with half a degree less confidence and reaches to embrace her and she edges round a holly bush and says she never said she would marry him and he protests that she ran after him and she says she hates being thought men's property and he proposes saying he loves her far more than common and promises a piano and flute and hens and a cucumber frame and babies in the newspaper and being there whenever she looks up and she says don't be improper and refuses because she would like to be a bride without a husband and he calls it a terrible wooden story and creeps round the holly and she says she does not love him and stifles a yawn and he vows to love her till he dies and she wishes she had not run and says she needs taming and that he should marry money and he says he was thinking that himself and she grows angry at the word wise and he says he will ask her no more.
+
+**Comparing the energies:** The gentle branch is light and laughing and full of open sky because a clear sentence at the start would have turned a proposal into a walk. The real route is breathless and bumbling and sweetly ridiculous because two good-hearted people misread each other around a prickly bush and both left with their dignity and a story neither would ever forget.
+
+### Red berries on the down:
+
+Long after that afternoon the holly bush stands low and stubborn on the open down with its leaves dark and glossy. I picture a single sprig of red berries tucked into the band of a shepherd's hat years later because the man who wore it learned to smile at holly and the woman who once circled that bush learned to look up and find him there by her own choice.
+
+Source: Far from the Madding Crowd by Thomas Hardy (1874) chapter 4 from Project Gutenberg ebook 27 at https://www.gutenberg.org/ebooks/27 with a local copy in [the source texts folder](../source-texts/far-from-the-madding-crowd.txt).
 
 
 ---
@@ -36383,6 +37447,514 @@ If you hurt someone long ago and now understand their heart, you can reach out p
 *Afterward:* Miss Havisham chose to raise Estella cold, and Thaddeus inherited coldness from a father who was the same, which shows how emotional distance can be handed down through generations until someone breaks the chain. "We grew apart" can protect a person from naming the harm of withholding themselves, while leaving the other person blaming herself for decades. Pip taking Estella's hand in the ruined garden, Thaddeus's apology during the M's, Margie's "I always thought it was me" and their daughter stopping mid-stage to see her parents happy at the same time show that a long-delayed sentence can still free two people, even when it doesn't bring them back together.
 
 Source: Charles Dickens, Great Expectations (1860-1861), chapter 59, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-like-a-birds-nest-with-eggs-in-it.md
+
+# Like a bird's-nest with eggs in it
+
+**Emotional energy:** Squirming and comic and secretly aching because a kind blacksmith in his stiff holiday collar climbs the stairs to visit the young man he raised and cannot find a safe place for his hat and calls him sir and agrees to coffee he does not want while the young man who is ashamed of him sits stiff and impatient until a single look of quiet dignity tells him whose fault the awkwardness was.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to social awkwardness which means the hesitating and stumbling scenes where a person does not know what to say and says something stiff aloud while an inner voice shouts what did I just do and also the scenes where somebody breaks a taboo and everyone else scrambles to handle the fallout. Joe Gargery cannot find a place for his hat in Pip's fine rooms and Pip cannot find a way to be easy with the man who raised him which means both men spend a whole breakfast performing politeness while their hearts sit unspoken under the table. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Joe's nervousness and his dignity as fully valid and names plainly how a young man's shame about his family turned a loving visit into a breakfast of stiff collars.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with great-expectations.
+
+1. [The passage](#the-passage)
+2. [Not with pleasure though I was bound to him by so many ties](#not-with-pleasure-though-i-was-bound-to-him-by-so-many-ties)
+3. [If I could have kept him away by paying money](#if-i-could-have-kept-him-away-by-paying-money)
+4. [Our worst weaknesses and meannesses are usually committed for the sake of the people whom we most despise](#our-worst-weaknesses-and-meannesses-are-usually-committed-for-the-sake-of-the-people-whom-we-most-despise)
+5. [Barnard was shedding sooty tears](#barnard-was-shedding-sooty-tears)
+6. [I should have liked to run away](#i-should-have-liked-to-run-away)
+7. [His state boots being always too big for him](#his-state-boots-being-always-too-big-for-him)
+8. [I could hear his finger tracing over the painted letters of my name](#i-could-hear-his-finger-tracing-over-the-painted-letters-of-my-name)
+9. [I thought he never would have done wiping his feet](#i-thought-he-never-would-have-done-wiping-his-feet)
+10. [Pip how AIR you Pip](#pip-how-air-you-pip)
+11. [As if I had been the last-patented Pump](#as-if-i-had-been-the-last-patented-pump)
+12. [Like a bird's-nest with eggs in it](#like-a-birds-nest-with-eggs-in-it-1)
+13. [That gentle-folked](#that-gentle-folked)
+14. [He's had a drop](#hes-had-a-drop)
+15. [A peck of orange-peel](#a-peck-of-orange-peel)
+16. [If the ghost of a man's own father cannot be allowed to claim his attention](#if-the-ghost-of-a-mans-own-father-cannot-be-allowed-to-claim-his-attention)
+17. [Joe backed from it and held on by the bird's-nest](#joe-backed-from-it-and-held-on-by-the-birds-nest)
+18. [I wouldn't keep a pig in it myself](#i-wouldnt-keep-a-pig-in-it-myself)
+19. [Stood it on an extreme corner of the chimney-piece](#stood-it-on-an-extreme-corner-of-the-chimney-piece)
+20. [I'll take whichever is most agreeable to yourself](#ill-take-whichever-is-most-agreeable-to-yourself)
+21. [Don't you never find it a little 'eating](#dont-you-never-find-it-a-little-eating)
+22. [No it were not. Yes it were](#no-it-were-not-yes-it-were)
+23. [Architectooralooral](#architectooralooral)
+24. [Very like that exacted by wicket-keeping](#very-like-that-exacted-by-wicket-keeping)
+25. [Finally splashing it into the slop-basin](#finally-splashing-it-into-the-slop-basin)
+26. [Purified by suffering for his holiday clothes](#purified-by-suffering-for-his-holiday-clothes)
+27. [Dropped so much more than he ate and pretended that he hadn't dropped it](#dropped-so-much-more-than-he-ate-and-pretended-that-he-hadnt-dropped-it)
+28. [If I had been easier with Joe Joe would have been easier with me](#if-i-had-been-easier-with-joe-joe-would-have-been-easier-with-me)
+29. [How can you call me sir](#how-can-you-call-me-sir)
+30. [A sort of dignity in the look](#a-sort-of-dignity-in-the-look)
+31. [Breaking wittles in the company and abode of gentlemen](#breaking-wittles-in-the-company-and-abode-of-gentlemen)
+32. [Whenever he subsided into affection he called me Pip](#whenever-he-subsided-into-affection-he-called-me-pip)
+33. [From the awkward moment to the body](#from-the-awkward-moment-to-the-body)
+34. [The inner monologue](#the-inner-monologue)
+35. [Keeping every need in view](#keeping-every-need-in-view)
+36. [A rehearsal at the door](#a-rehearsal-at-the-door)
+37. [The flourishing game at Barnard's Inn](#the-flourishing-game-at-barnards-inn)
+38. [An evil genius and a speaker at a graduation party](#an-evil-genius-and-a-speaker-at-a-graduation-party)
+39. [Through Joe's side](#through-joes-side)
+40. [A bench outside Barnard's Inn shared with Mrs. Pegler](#a-bench-outside-barnards-inn-shared-with-mrs-pegler)
+41. [The same hat on a phone screen](#the-same-hat-on-a-phone-screen)
+42. [The emotional family at the breakfast table](#the-emotional-family-at-the-breakfast-table)
+43. [Prediction and alternative route](#prediction-and-alternative-route)
+44. [A peg by the door](#a-peg-by-the-door)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Great Expectations* · Chapter XXVII · Pip's rooms at Barnard's Inn in London**
+
+Pip was raised in a country village by his harsh older sister and her husband Joe Gargery who is a gentle and loving blacksmith. When money from a secret benefactor arrived to turn Pip into a gentleman he moved to London to share rooms with his friend Herbert Pocket. Pip has spent his new money freely on decorating his rooms and has hired a servant boy whom he nicknames the Avenger. Joe has written through his friend Biddy that he is visiting London and will call on Pip with a message. One paragraph about Pip's spending and the servant boy is left out here because Pip describes the boy in demeaning words.
+
+[Read lines 9130–9369 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/great-expectations.txt#L9130-L9369) · [Project Gutenberg 1400](https://www.gutenberg.org/ebooks/1400)
+
+> Not with pleasure, though I was bound to him by so many ties; no; with
+> considerable disturbance, some mortification, and a keen sense of
+> incongruity. If I could have kept him away by paying money, I certainly
+> would have paid money. My greatest reassurance was that he was coming
+> to Barnard’s Inn, not to Hammersmith, and consequently would not fall
+> in Bentley Drummle’s way. I had little objection to his being seen by
+> Herbert or his father, for both of whom I had a respect; but I had the
+> sharpest sensitiveness as to his being seen by Drummle, whom I held in
+> contempt. So, throughout life, our worst weaknesses and meannesses are
+> usually committed for the sake of the people whom we most despise.
+>
+> [...]
+>
+> However, I came into town on the Monday night to be ready for Joe, and
+> I got up early in the morning, and caused the sitting-room and
+> breakfast-table to assume their most splendid appearance. Unfortunately
+> the morning was drizzly, and an angel could not have concealed the fact
+> that Barnard was shedding sooty tears outside the window, like some
+> weak giant of a Sweep.
+>
+> As the time approached I should have liked to run away, but the Avenger
+> pursuant to orders was in the hall, and presently I heard Joe on the
+> staircase. I knew it was Joe, by his clumsy manner of coming
+> upstairs,—his state boots being always too big for him,—and by the time
+> it took him to read the names on the other floors in the course of his
+> ascent. When at last he stopped outside our door, I could hear his
+> finger tracing over the painted letters of my name, and I afterwards
+> distinctly heard him breathing in at the keyhole. Finally he gave a
+> faint single rap, and Pepper—such was the compromising name of the
+> avenging boy—announced “Mr. Gargery!” I thought he never would have
+> done wiping his feet, and that I must have gone out to lift him off the
+> mat, but at last he came in.
+>
+> “Joe, how are you, Joe?”
+>
+> “Pip, how AIR you, Pip?”
+>
+> With his good honest face all glowing and shining, and his hat put down
+> on the floor between us, he caught both my hands and worked them
+> straight up and down, as if I had been the last-patented Pump.
+>
+> “I am glad to see you, Joe. Give me your hat.”
+>
+> But Joe, taking it up carefully with both hands, like a bird’s-nest
+> with eggs in it, wouldn’t hear of parting with that piece of property,
+> and persisted in standing talking over it in a most uncomfortable way.
+>
+> “Which you have that growed,” said Joe, “and that swelled, and that
+> gentle-folked;” Joe considered a little before he discovered this word;
+> “as to be sure you are a honour to your king and country.”
+>
+> “And you, Joe, look wonderfully well.”
+>
+> “Thank God,” said Joe, “I’m ekerval to most. And your sister, she’s no
+> worse than she were. And Biddy, she’s ever right and ready. And all
+> friends is no backerder, if not no forarder. ’Ceptin Wopsle; he’s had a
+> drop.”
+>
+> All this time (still with both hands taking great care of the
+> bird’s-nest), Joe was rolling his eyes round and round the room, and
+> round and round the flowered pattern of my dressing-gown.
+>
+> “Had a drop, Joe?”
+>
+> “Why yes,” said Joe, lowering his voice, “he’s left the Church and went
+> into the playacting. Which the playacting have likeways brought him to
+> London along with me. And his wish were,” said Joe, getting the
+> bird’s-nest under his left arm for the moment, and groping in it for an
+> egg with his right; “if no offence, as I would ’and you that.”
+>
+> I took what Joe gave me, and found it to be the crumpled play-bill of a
+> small metropolitan theatre, announcing the first appearance, in that
+> very week, of “the celebrated Provincial Amateur of Roscian renown,
+> whose unique performance in the highest tragic walk of our National
+> Bard has lately occasioned so great a sensation in local dramatic
+> circles.”
+>
+> “Were you at his performance, Joe?” I inquired.
+>
+> “I _were_,” said Joe, with emphasis and solemnity.
+>
+> “Was there a great sensation?”
+>
+> “Why,” said Joe, “yes, there certainly were a peck of orange-peel.
+> Partickler when he see the ghost. Though I put it to yourself, sir,
+> whether it were calc’lated to keep a man up to his work with a good
+> hart, to be continiwally cutting in betwixt him and the Ghost with
+> “Amen!” A man may have had a misfortun’ and been in the Church,” said
+> Joe, lowering his voice to an argumentative and feeling tone, “but that
+> is no reason why you should put him out at such a time. Which I
+> meantersay, if the ghost of a man’s own father cannot be allowed to
+> claim his attention, what can, Sir? Still more, when his mourning ’at
+> is unfortunately made so small as that the weight of the black feathers
+> brings it off, try to keep it on how you may.”
+>
+> A ghost-seeing effect in Joe’s own countenance informed me that Herbert
+> had entered the room. So, I presented Joe to Herbert, who held out his
+> hand; but Joe backed from it, and held on by the bird’s-nest.
+>
+> “Your servant, Sir,” said Joe, “which I hope as you and Pip”—here his
+> eye fell on the Avenger, who was putting some toast on table, and so
+> plainly denoted an intention to make that young gentleman one of the
+> family, that I frowned it down and confused him more—“I meantersay, you
+> two gentlemen,—which I hope as you get your elths in this close spot?
+> For the present may be a werry good inn, according to London opinions,”
+> said Joe, confidentially, “and I believe its character do stand it; but
+> I wouldn’t keep a pig in it myself,—not in the case that I wished him
+> to fatten wholesome and to eat with a meller flavour on him.”
+>
+> Having borne this flattering testimony to the merits of our
+> dwelling-place, and having incidentally shown this tendency to call me
+> “sir,” Joe, being invited to sit down to table, looked all round the
+> room for a suitable spot on which to deposit his hat,—as if it were
+> only on some very few rare substances in nature that it could find a
+> resting place,—and ultimately stood it on an extreme corner of the
+> chimney-piece, from which it ever afterwards fell off at intervals.
+>
+> “Do you take tea, or coffee, Mr. Gargery?” asked Herbert, who always
+> presided of a morning.
+>
+> “Thankee, Sir,” said Joe, stiff from head to foot, “I’ll take whichever
+> is most agreeable to yourself.”
+>
+> “What do you say to coffee?”
+>
+> “Thankee, Sir,” returned Joe, evidently dispirited by the proposal,
+> “since you _are_ so kind as make chice of coffee, I will not run
+> contrairy to your own opinions. But don’t you never find it a little
+> ’eating?”
+>
+> “Say tea then,” said Herbert, pouring it out.
+>
+> Here Joe’s hat tumbled off the mantel-piece, and he started out of his
+> chair and picked it up, and fitted it to the same exact spot. As if it
+> were an absolute point of good breeding that it should tumble off again
+> soon.
+>
+> “When did you come to town, Mr. Gargery?”
+>
+> “Were it yesterday afternoon?” said Joe, after coughing behind his
+> hand, as if he had had time to catch the whooping-cough since he came.
+> “No it were not. Yes it were. Yes. It were yesterday afternoon” (with
+> an appearance of mingled wisdom, relief, and strict impartiality).
+>
+> “Have you seen anything of London yet?”
+>
+> “Why, yes, Sir,” said Joe, “me and Wopsle went off straight to look at
+> the Blacking Ware’us. But we didn’t find that it come up to its
+> likeness in the red bills at the shop doors; which I meantersay,” added
+> Joe, in an explanatory manner, “as it is there drawd too
+> architectooralooral.”
+>
+> I really believe Joe would have prolonged this word (mightily
+> expressive to my mind of some architecture that I know) into a perfect
+> Chorus, but for his attention being providentially attracted by his
+> hat, which was toppling. Indeed, it demanded from him a constant
+> attention, and a quickness of eye and hand, very like that exacted by
+> wicket-keeping. He made extraordinary play with it, and showed the
+> greatest skill; now, rushing at it and catching it neatly as it
+> dropped; now, merely stopping it midway, beating it up, and humouring
+> it in various parts of the room and against a good deal of the pattern
+> of the paper on the wall, before he felt it safe to close with it;
+> finally splashing it into the slop-basin, where I took the liberty of
+> laying hands upon it.
+>
+> [Illustration]
+>
+> As to his shirt-collar, and his coat-collar, they were perplexing to
+> reflect upon,—insoluble mysteries both. Why should a man scrape himself
+> to that extent, before he could consider himself full dressed? Why
+> should he suppose it necessary to be purified by suffering for his
+> holiday clothes? Then he fell into such unaccountable fits of
+> meditation, with his fork midway between his plate and his mouth; had
+> his eyes attracted in such strange directions; was afflicted with such
+> remarkable coughs; sat so far from the table, and dropped so much more
+> than he ate, and pretended that he hadn’t dropped it; that I was
+> heartily glad when Herbert left us for the City.
+>
+> I had neither the good sense nor the good feeling to know that this was
+> all my fault, and that if I had been easier with Joe, Joe would have
+> been easier with me. I felt impatient of him and out of temper with
+> him; in which condition he heaped coals of fire on my head.
+>
+> “Us two being now alone, sir,”—began Joe.
+>
+> “Joe,” I interrupted, pettishly, “how can you call me, sir?”
+>
+> Joe looked at me for a single instant with something faintly like
+> reproach. Utterly preposterous as his cravat was, and as his collars
+> were, I was conscious of a sort of dignity in the look.
+>
+> “Us two being now alone,” resumed Joe, “and me having the intentions
+> and abilities to stay not many minutes more, I will now
+> conclude—leastways begin—to mention what have led to my having had the
+> present honour. For was it not,” said Joe, with his old air of lucid
+> exposition, “that my only wish were to be useful to you, I should not
+> have had the honour of breaking wittles in the company and abode of
+> gentlemen.”
+>
+> I was so unwilling to see the look again, that I made no remonstrance
+> against this tone.
+>
+> “Well, sir,” pursued Joe, “this is how it were. I were at the Bargemen
+> t’other night, Pip;”—whenever he subsided into affection, he called me
+> Pip, and whenever he relapsed into politeness he called me sir; “when
+> there come up in his shay-cart, Pumblechook. Which that same
+> identical,” said Joe, going down a new track, “do comb my ’air the
+> wrong way sometimes, awful, by giving out up and down town as it were
+> him which ever had your infant companionation and were looked upon as a
+> playfellow by yourself.”
+>
+> “Nonsense. It was you, Joe.”
+>
+> “Which I fully believed it were, Pip,” said Joe, slightly tossing his
+> head, “though it signify little now, sir. Well, Pip; this same
+> identical, which his manners is given to blusterous, come to me at the
+> Bargemen (wot a pipe and a pint of beer do give refreshment to the
+> workingman, sir, and do not over stimilate), and his word were,
+> ‘Joseph, Miss Havisham she wish to speak to you.’”
+
+### Not with pleasure though I was bound to him by so many ties:
+
+Pip confesses that he looked forward to Joe's arrival not with pleasure though he was bound to him by so many ties but with considerable disturbance and some mortification and a keen sense of things not fitting together. The words open with dread because Pip fears the visit of the man who loved him most. The library honors Pip's confession because a person who admits that he dreaded a loving visitor is telling the truth about his shame which means the older Pip writing the story is facing what the younger Pip hid. The library also names that so many ties means Joe protected him from his sister's beatings and taught him and loved him which makes the dread a betrayal of a deep bond. Not with pleasure is the first sign that shame has moved into the space where gratitude should live.
+
+### If I could have kept him away by paying money:
+
+Pip says that if he could have kept Joe away by paying money he certainly would have paid. The words are startling because Pip would buy his way out of seeing the man who raised him. The library names the wish plainly because a young man with new money who would pay to keep a loving parent away is treating that parent as an embarrassment to be managed which means money has given him a tool for distance. The library also connects the wish to the old woman in Hard Times whose rich son kept her away to protect his story because the pattern repeats wherever a person rises and fears his roots. Paying money to keep him away is shame looking for a door it can lock.
+
+### Our worst weaknesses and meannesses are usually committed for the sake of the people whom we most despise:
+
+Pip says his greatest fear was that Joe would be seen by Bentley Drummle whom he held in contempt and that throughout life the worst weaknesses and meannesses are usually committed for the sake of the people a person most despises. The words carry a sharp insight because Pip wounds the man he loves to impress a man he scorns. The library honors the insight because a person who sees that he betrays his loved ones to look good before people he does not respect has found the root of much social cruelty. The library also names that Drummle never appears in the scene which means Pip's shame performs for an audience that is not even present. Meannesses committed for the sake of people a person despises is a whole theory of awkwardness in one sentence.
+
+### Barnard was shedding sooty tears:
+
+Pip gets up early and sets out the sitting room and breakfast table in splendor but the morning is drizzly and nothing could hide that Barnard's Inn was shedding sooty tears outside the window like a weak giant of a chimney sweep. The words give the building its own sorrow because the narrator turns the rain into tears. The library laughs with the picture because a grimy old building weeping soot is a funny and gloomy image. The library also hears the picture as Pip's mood because a person dreading a visit sees sadness in the weather. Sooty tears on the windows are the gloom Pip cannot say aloud.
+
+### I should have liked to run away:
+
+As the time approaches Pip would have liked to run away but the servant boy is posted in the hall and presently Pip hears Joe on the staircase. The words show the urge to flee because Pip's body wants to escape the meeting. The library honors the urge as a common human response because fear of an awkward moment sends many people looking for the exit which means Pip's wish to run is a body bracing for discomfort. The library also names that running away from Joe would have wounded Joe more than any awkwardness. Wanting to run away is dread reaching the legs before the door opens.
+
+### His state boots being always too big for him:
+
+Pip knows it is Joe by his clumsy way of climbing the stairs because his state boots are too big for him every time and by the time he takes to read the names on every floor. The words show Joe dressed in boots that do not fit because he wore his finest for the visit. The library honors the boots because a person who puts on his best clothes even when they pinch is showing respect for the person he visits which means Joe's clumsiness is love in uncomfortable shoes. The library also names that Pip hears the clumsiness with embarrassment instead of tenderness. Boots too big for him are a working man's holiday clothes climbing toward his boy.
+
+### I could hear his finger tracing over the painted letters of my name:
+
+When Joe stops outside the door Pip can hear his finger tracing over the painted letters of Pip's name and then hears him breathing in at the keyhole. The words show Joe's careful slowness because he traces each letter to be sure of the door. The library honors the tracing because a man who learned to read late and with difficulty runs his finger over his boy's name with something like reverence which means the gesture is tender. The library laughs gently at the breathing at the keyhole because it is clumsy and endearing at once. Tracing the letters of Pip's name is a loving man touching the sign of the boy he raised.
+
+### I thought he never would have done wiping his feet:
+
+The servant announces Mr. Gargery and Pip thinks Joe would never finish wiping his feet and that he would have to go out and lift him off the mat but at last Joe steps in. The words carry comedy because Joe wipes his feet as if the mat were a sacred threshold. The library laughs with the scene because a man so anxious not to dirty a fine room that he cannot stop wiping is both funny and touching. The library also hears the wiping as hesitation because Joe himself may dread stepping into a world where he does not know the rules. Wiping his feet forever is a nervous man stalling at the edge of an unfamiliar room.
+
+### Pip how AIR you Pip:
+
+Pip says Joe how are you Joe and Joe answers Pip how AIR you Pip with his good face glowing and shining and his hat on the floor between them and catches both of Pip's hands and pumps them up and down. The words show Joe's joy because his whole face shines at seeing his boy. The library honors the greeting because a person who pumps both hands with a glowing face is pouring out love without any restraint which means Joe arrives open-hearted. The library also notes that the capital letters in AIR show Joe pushing his voice into an unfamiliar polish because he wants to sound right in this fine place. How AIR you is love trying on a city accent.
+
+### As if I had been the last-patented Pump:
+
+Joe works Pip's hands straight up and down as if Pip had been the last-patented pump. The words carry pure comedy because Joe's handshake is compared to a new machine for pumping water. The library laughs with the picture because a blacksmith used to working a bellows pumps his boy's hands with the same steady strength. The library also honors the vigor because a handshake that cannot stop is a greeting that cannot contain its gladness. The last-patented Pump is a joke about the most enthusiastic handshake in London.
+
+### Like a bird's-nest with eggs in it:
+
+Pip offers to take Joe's hat but Joe picks it up carefully with both hands like a bird's-nest with eggs in it and will not hear of parting with that piece of property and stands talking over it in a most uncomfortable way. The words are the title of this page because the hat turns into the symbol of Joe's nervousness. The library honors the hat because a person in an unfamiliar place may cling to one familiar object as an anchor which means the hat is Joe's safe harbor in a strange room. The library also laughs tenderly because a grown blacksmith guarding his hat like fragile eggs is one of the most endearing images in the book. A bird's-nest with eggs in it is a nervous heart held in two careful hands.
+
+### That gentle-folked:
+
+Joe says Pip has grown and swelled and gentle-folked so much that he is an honor to his king and country and the narrator notes that Joe thought a little before he discovered the word. The words show Joe inventing language to praise Pip because he has no ready word for what Pip has turned into. The library honors the invention because a person searching for a word to praise someone he loves is giving his best effort which means gentle-folked is a compliment built by hand. The library also hears a sadness inside the word because gentle-folked names the distance between Joe and the boy who used to sit by his forge. Gentle-folked is a blacksmith forging a new word for the gap between them.
+
+### He's had a drop:
+
+Joe says that everyone at home is no worse except Mr. Wopsle who has had a drop and when Pip asks what he means Joe lowers his voice and says Wopsle has left the church and gone into play-acting. The words carry comedy because a drop usually means a drink and Joe uses it to mean a fall from respectable work. The library laughs with the misunderstanding because Joe's hushed tone treats acting as a scandal. The library also honors Joe's discretion because he lowers his voice to protect his friend's reputation even in a private room. Had a drop is gossip delivered with a blacksmith's gentle discretion.
+
+### A peck of orange-peel:
+
+Pip asks whether there was a great sensation at Wopsle's performance and Joe says yes there certainly was a peck of orange-peel especially when Wopsle saw the ghost. The words reveal that the audience threw orange peel at Wopsle which means the sensation was mockery. The library laughs with Joe's dry report because a peck of orange-peel is a funny measure of failure. The library also names that throwing things at a performer is an act that can sting a person's body and spirit. A peck of orange-peel is a crowd's cruelty measured in fruit skins.
+
+### If the ghost of a man's own father cannot be allowed to claim his attention:
+
+Joe complains warmly that the audience kept shouting amen at Wopsle while he spoke with the ghost and asks what can claim a man's attention if the ghost of his own father cannot. The words show Joe defending his friend because he feels the audience was unfair. The library honors the defense because a person who stands up for a friend's dignity even while reporting his failure is a loyal friend which means Joe's anger is loyalty. The library also hears an echo because Joe speaks of a father's claim on a son's attention while sitting with a son who has turned away from him. A father's ghost claiming attention is Joe describing exactly what he longs for from Pip.
+
+### Joe backed from it and held on by the bird's-nest:
+
+When Herbert enters Pip presents Joe and Herbert holds out his hand but Joe backs from it and holds on to his hat. The words show Joe's shyness with a stranger because he retreats from an offered handshake. The library honors the shyness because a person who feels out of place may freeze when a gentleman offers his hand which means Joe's retreat is nervousness and never rudeness. The library also names that Herbert's open hand is kind and that Joe's backing away shows how unsafe the room feels to him. Holding on by the bird's-nest is a shy man choosing his hat over a stranger's hand.
+
+### I wouldn't keep a pig in it myself:
+
+Joe hopes the two gentlemen keep their health in this close spot and says the inn may be very good by London opinion but that he would not keep a pig in it himself if he wanted the pig to grow plump and wholesome. The words carry comedy because Joe insults the fine rooms with complete sincerity. The library laughs with the remark because a blacksmith judging a gentleman's chambers by whether a pig would thrive there is gloriously out of place. The library also honors the remark because Joe is worried about Pip's health in a cramped and sooty inn which means his tactless words carry care. Not keeping a pig in it is concern for Pip's lungs dressed as farm wisdom.
+
+### Stood it on an extreme corner of the chimney-piece:
+
+Invited to sit at table Joe looks all round the room for a suitable spot for his hat as if it could rest on very few rare substances and finally stands it on an extreme corner of the chimney-piece from which it falls off at intervals for the rest of the visit. The words begin the great comedy of the hat because Joe chooses the worst possible spot. The library laughs with the image because a hat perched on a mantel corner tumbling again and again is slapstick of the finest kind. The library also hears the choice as Joe's sense of his own place because he puts his belonging at the very edge of the room. An extreme corner of the chimney-piece is a nervous man's hat balancing where he feels he belongs.
+
+### I'll take whichever is most agreeable to yourself:
+
+Herbert asks whether Joe takes tea or coffee and Joe stiff from head to foot says thank you sir and that he will take whichever is most agreeable to Herbert. The words show Joe refusing to state a preference because he fears offending his host. The library honors the deference as social anxiety because a person who will not say what he wants is protecting himself from making a mistake which means whichever is most agreeable is a shield. The library also names that hiding a simple preference costs Joe the drink he would enjoy. Whichever is most agreeable is a nervous guest handing his own wishes to someone else.
+
+### Don't you never find it a little 'eating:
+
+Herbert suggests coffee and Joe visibly dispirited says that since Herbert is so kind as to choose coffee he will not go against his opinion but asks whether Herbert never finds it a little heating. The words are the purest moment of awkward inner monologue in the passage because Joe agrees aloud and objects in the very same breath. The library laughs with the moment because a man who says sure thing and then immediately adds but don't you find it heating is every person who agreed to something and regretted it before the sentence ended. The library also honors Herbert because he hears the hesitation and says say tea then which means a kind host can rescue an awkward guest. A little heating is a regret escaping before the agreement finishes.
+
+### No it were not. Yes it were:
+
+Herbert asks when Joe arrived and Joe coughs behind his hand and says was it yesterday afternoon then no it was not then yes it was then yes it was yesterday afternoon with an air of mingled wisdom and relief and strict fairness. The words show nerves scrambling a simple answer because Joe cannot trust his own memory under pressure. The library laughs with the stumble because anyone who has forgotten their own name while being introduced knows this feeling. The library also honors the relief because Joe finds his answer in the end. No it were not and yes it were is a nervous mind arguing with itself out loud.
+
+### Architectooralooral:
+
+Joe says he and Wopsle went to see the Blacking Warehouse but found it did not match its picture on the bills because there it was drawn too architectooralooral and Pip believes Joe would have stretched the word into a perfect chorus if his hat had not started toppling. The words carry comedy because Joe reaches for a grand word and keeps adding syllables. The library laughs with the word because architectooralooral is a word a nervous man builds when he wants to sound educated in fine company. The library also notes that Pip admits the word was expressive which means the older Pip sees Joe's wit even in his stumbles. Architectooralooral is a word with too many rooms built by a man trying to fit in.
+
+### Very like that exacted by wicket-keeping:
+
+The hat demands constant attention and quickness of eye and hand very like the skill of a cricket wicket-keeper and Joe shows the greatest skill rushing at it and catching it and stopping it midway and beating it up and humoring it against the wallpaper. The words turn the hat into a sports match because Joe defends it like a keeper guarding the wicket. The library laughs with the whole sequence because a grown man chasing a falling hat around a fine sitting room is glorious slapstick. The library also names that each tumble deepens Joe's embarrassment because every catch is a public reminder that he does not fit here. Wicket-keeping with a hat is awkwardness turned into athletics.
+
+### Finally splashing it into the slop-basin:
+
+The hat chase ends with the hat splashing into the slop-basin where Pip takes the liberty of laying hands upon it. The words bring the comedy to its peak because the hat lands in the dirty tea water. The library laughs with the splash because it is the perfect slapstick ending. The library also names that Pip finally takes the hat which he offered to take at the start and Joe refused which means the hat ends where Pip wanted it after a long struggle. The slop-basin is where Joe's anchor finally lands in a puddle of tea.
+
+### Purified by suffering for his holiday clothes:
+
+Pip wonders why Joe would scrape himself so much with his stiff collars before thinking himself fully dressed and why he would think it necessary to be purified by suffering for his holiday clothes. The words show Pip mocking Joe's discomfort while also seeing it because Joe's collars clearly chafe his neck. The library honors Joe's suffering because a man who wears painful clothes to honor a visit is giving his body to show respect which means his scraped neck is a gift to Pip. The library also names that Pip's wonder carries a sneer that the older narrator is confessing. Being purified by suffering for his holiday clothes is love wearing a collar that cuts.
+
+### Dropped so much more than he ate and pretended that he hadn't dropped it:
+
+Joe falls into fits of meditation with his fork midway to his mouth and has his eyes drawn in strange directions and coughs and sits too far from the table and drops more than he eats and pretends he has not dropped it and Pip is glad when Herbert leaves for the City. The words show a man too nervous to eat because his body is consumed by watching himself. The library honors Joe's struggle because a person who drops his food and pretends nothing happened is trying to protect his dignity in a place where he feels watched which means his pretending is courage. The library also names that a nervous guest who cannot eat goes home with an empty stomach after a long journey. Dropping more than he ate is anxiety taking the food off a man's fork.
+
+### If I had been easier with Joe Joe would have been easier with me:
+
+Pip says he had neither the good sense nor the good feeling to know that this was all his fault and that if he had been easier with Joe then Joe would have been easier with him. The words are the heart of the passage because the older Pip names the cause of the whole awkward breakfast. The library honors the insight because a person who sees that his own stiffness made the other person stiff has discovered how awkwardness travels between people which means ease is contagious and so is shame. The library also names that this is a gift for every reader because the cure for another's discomfort often starts with relaxing one's own judgment. If I had been easier with Joe is the key that unlocks every awkward room.
+
+### How can you call me sir:
+
+When they are alone Joe begins us two being now alone sir and Pip interrupts pettishly and asks how Joe can call him sir. The words show Pip irritated by the very distance he created because he made the room so formal that Joe now treats him as a master. The library names the irony plainly because a young man who makes his family feel small cannot complain when they bow. The library also honors Pip's protest as a hidden wish because a person who asks why someone calls him sir may long for the old closeness he pushed away. How can you call me sir is a young man scolding the distance he built.
+
+### A sort of dignity in the look:
+
+Joe looks at Pip for a single instant with something faintly like reproach and Pip in spite of Joe's preposterous cravat and collars is aware of a sort of dignity in the look. The words show Joe's quiet strength because one look says everything Joe will not say aloud. The library honors the look because a person who answers rudeness with a calm look of reproach is refusing to shrink or to strike back which means Joe's dignity is nonviolent and complete. The library also names that Pip is so unwilling to see the look again that he lets Joe call him sir which means the look reached him. A sort of dignity in the look is a whole sermon delivered by a blacksmith's eyes.
+
+### Breaking wittles in the company and abode of gentlemen:
+
+Joe says that he means to stay a few minutes and no more and that if his one wish were not to be useful to Pip he would not have had the honor of breaking bread in the company and home of gentlemen. The words show Joe explaining that he traveled to serve Pip and for nothing else because he senses he is not wanted. The library honors Joe's purpose because a person who travels to London to deliver a message for someone he loves is giving his time and comfort which means his visit was a gift. The library also names the pain in the phrase because Joe calls his own breakfast an honor he would not have sought which means Pip's coldness has taught him he is a guest instead of family. Breaking wittles in the company of gentlemen is a father figure speaking like a servant.
+
+### Whenever he subsided into affection he called me Pip:
+
+Pip notices that whenever Joe slips into affection he calls him Pip and whenever he relapses into politeness he calls him sir. The words map Joe's feelings in his choice of name because Pip and sir trade places as Joe's heart opens and closes. The library honors the noticing because a person who hears love in the use of his name is learning to read the heart behind the words. The library also names that Joe's affection keeps breaking through his politeness which shows that his love is stronger than the stiff manners the room demands. Pip and sir trading places is a heart flickering between home and London.
+
+### From the awkward moment to the body:
+
+The full chain from the awkward moment to the body runs like this: a young man given sudden money feels ashamed of the blacksmith who raised him and spends lavishly on fine rooms and a servant to look like a gentleman and makes his loving visitor so uncomfortable that the visitor cannot eat and leaves early and keeps his distance afterward which means Pip loses the closeness of the person who would have stood by him while his spending grows. The book shows where the chain leads because Pip later falls into heavy debt and serious illness and men arrive to arrest him for debt and Joe is the one who nurses him back to health and pays the debt in secret. The library names plainly that the awkward breakfast itself harms no body because a falling hat and a scraped collar are discomforts and never injuries. The library also names that shame which pushes away the people who would help in a crisis can leave a person alone when debt and illness arrive. The pro-human answer is a young man who greets the man who raised him with an easy hug and takes him to a tavern where Joe can order what he likes.
+
+### The inner monologue:
+
+*An invented inner monologue for Joe in the moment he agrees to coffee*
+
+Coffee he says. Coffee. Thankee sir I'll take whichever you like. Why did you say that. You don't like coffee Joe Gargery. You have never once liked coffee. It sits in your chest like a hot coal from the forge. Say something. Say tea. No you can't say tea now he already said coffee and he's a gentleman and you've said yes and a man keeps his word. But don't you never find it a little heating. There. You said it. Oh dear Lord you said it out loud. Now he'll think you're a country fool who can't take his coffee. And the hat. Where's the hat. The hat's moving. Don't look at the hat. Look at the gentleman. He's pouring tea. He said say tea then. Bless him. He heard you. He's a kind one that Herbert. Breathe. You traveled here to say one thing for Pip. Just one thing. Then you can go home where the hat has a peg and the coffee is tea and Pip used to sit by the fire and call you Joe.
+
+### Keeping every need in view:
+
+The passage shows how shame on one side and nervousness on the other can turn a visit of love into a breakfast of strangers. Joe needed to feel welcome and to deliver his message and to see that Pip was well and to be called Joe and Pip needed to feel he belonged in his new world and to hide his roots from people he feared and to keep the love of the man who raised him and Herbert needed a pleasant breakfast. When Pip answered his need to belong by treating Joe as an embarrassment Joe's need to be welcome went unmet which means harm entered through the space where an easy greeting should have been. A pro-human breakfast would keep every need on the table the whole time by letting Pip hug Joe at the door and take his hat to a peg and ask what he likes to drink and laugh with him about Wopsle.
+
+### A rehearsal at the door:
+
+*An invented rehearsal of the moment Joe steps into the room*
+
+In this invented version Pip hears Joe's finger tracing the letters of his name and opens the door himself before Joe can knock. He says Joe and puts his arms around him and Joe stands stiff for a moment and then laughs and thumps his back. Pip takes the hat and hangs it on the hook behind the door where it cannot fall. He says the room is too fancy and he has missed the forge. In this invented rehearsal Herbert asks tea or coffee and Pip says Joe hates coffee and Joe says Pip remembered. The rehearsal ends with Joe telling the whole story of Wopsle and the orange-peel and all three men laughing until the servant boy peeks in to see what the noise is.
+
+### The flourishing game at Barnard's Inn:
+
+A loving blacksmith visits the young man he raised and both spend breakfast stiff with awkwardness which means the passage can be played as a flourishing game where the goal is that Joe and Pip and Herbert all keep food and a safe home and deep conversation. The opponents are Pip's shame and Joe's nervousness and the formality of the room.
+
+**The opening score:** Food scores well for everyone because the breakfast table is full though Joe drops more than he eats. Shelter scores well because Pip has fine rooms and Joe has his forge at home. Deep conversation between Joe and Pip scores low because Pip dreads the visit and Joe feels out of place.
+
+**The book's first turn:** The opponent's tool is Pip's dread and his wish to keep Joe away. Joe answers by climbing the stairs in his too-big boots and pumping Pip's hands with a glowing face.
+
+**The book's second turn:** The opponent's tool is the formality of the room and the hat that will not rest. Joe answers with sincere comments about pigs and coffee and a heroic defense of the hat while Herbert answers with kindness by switching to tea.
+
+**The book's third turn:** The opponent's tool is Pip's pettish rebuke about being called sir. Joe answers with a single look of dignity that makes Pip ashamed and then delivers his message with his old clarity which means Joe keeps his self-respect even while the connection score stays low. Later in the chapter Joe leaves early saying that he is wrong out of the forge and that Pip should visit him there where he is himself.
+
+**An invented turn:** In this invented turn Pip walks Joe down the stairs and says he was stiff and sorry for it. The invented answer is that Joe says he understood and asks Pip to visit the forge where they can sit by the fire as before.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Bentley Drummle passing in the street just as Pip and Joe step outside. The invented answer is that Pip introduces Joe as the man who raised him and Drummle sneers and Pip says he is proud of Joe and walks on.
+
+**A third invented turn:** In this invented turn the opponent tries Pip's spending because the rooms are draining his money. The invented answer is that Pip asks Joe for advice about money because a blacksmith who keeps his accounts carefully knows more about thrift than any fine gentleman.
+
+**The closing score:** In the book Pip's shame keeps him away from the forge for a long time and the connection heals at last when Joe nurses him through illness and Pip finally sees him clearly. The open need in the closing score belongs to every person who visits family that has risen in the world and is made to feel like a stranger at their table.
+
+### An evil genius and a speaker at a graduation party:
+
+*An invented conversation at a university graduation party where a first-generation graduate is about to introduce her father who drove six hours in his work truck*
+
+**The evil genius:** The graduate's roommate. "Okay so your dad's here and that's sweet but maybe keep him by the snack table? Everyone here has parents who are surgeons and lawyers. If he tells the story about the forklift again people will film it. Just say he's a contractor. It's one afternoon."
+
+**The speaker:** The graduate's cousin who rode along in the truck. "Keep him by the snack table is a way of saying hide the man who paid your tuition with his overtime. Say he's a contractor turns his real work into a costume. And just one afternoon grows because next it's the wedding and then it's the holidays and then he's the guy you see once a year."
+
+**The evil genius:** "Look. You're smart. You know how people judge."
+
+**The speaker:** "Thank you and a smart person can see that people judge less when you stand next to the person proudly. Here's what I'm doing. I'm walking her dad over to her professor and saying this is the man who drove six hours and worked doubles for four years so she could be here. If he tells the forklift story I'm laughing loudest. And if anyone films him I'm asking them kindly to delete it because a proud father deserves a day without being turned into a joke."
+
+**The evil genius:** After a long pause. "My mom cleaned the dorms at my school. Freshman year she was mopping the hall outside my room and I walked past her with my friends and didn't say hi. She never mentioned it. She brought me soup when I had the flu that winter and left it at the front desk so she wouldn't embarrass me."
+
+**The speaker:** "A mom who mopped the hall outside your room and a hello you held back and soup left at the front desk so she wouldn't embarrass you sounds so lonely and I'm sorry. You know exactly how a room works and who's watching and you can make anyone feel included when you choose to and those are real gifts. You could call her tonight and tell her about the soup. She might like to know you remember."
+
+### Through Joe's side:
+
+Here is a possibility drawn from what the book shows of Joe: he may have felt the awkwardness as keenly as Pip did and chosen to bear it because he wanted to see his boy and deliver Miss Havisham's message. A guess about the hat is that Joe held onto it because it was the one thing in the room that belonged to his own world. Another guess is that Joe called Pip sir because he could see that Pip wanted to be a gentleman and he did not want to embarrass him by acting like family. The library gives Joe the caring reading because everything he does in the scene is aimed at respecting Pip even when Pip is not respecting him. The book shows Joe saying before he leaves that he is wrong in these clothes and out of the forge and the kitchen and that Pip should visit him there where he is himself which means Joe names the awkwardness with perfect grace and invites Pip back to where they can both be easy.
+
+### A bench outside Barnard's Inn shared with Mrs. Pegler:
+
+*An invented crossover where Mrs. Pegler from Hard Times sits beside Joe on a bench outside Barnard's Inn after the visit*
+
+Mrs. Pegler is an old woman from another novel in this library whose rich son asked her to keep away so he could tell everyone he was abandoned and who travels once a year to glimpse him from across the street.
+
+Joe sits down heavily with his hat on his knee and wipes his forehead. The tall old woman beside him in her country clothes and long gloves nods at the hat and says "You've been visiting somebody fine." Joe says yes ma'am the boy he raised and he is a gentleman now. She asks whether the boy was glad. Joe turns the hat around in his big hands and says "He were glad in a sort of a way. I couldn't find a place for my hat. I called him sir. I don't rightly know why." Mrs. Pegler is quiet and then says "My son asked me to keep away entirely. He's a rich man in Coketown. I travel once a year to look at his door." Joe stares at her. "Your own son?" She says yes and that she is proud of him. Joe shakes his head slowly. "Ma'am I'd sooner walk into the river than ask my Pip to keep away. But maybe I shouldn't make him have me in his fine rooms. I told him to visit the forge. A man's himself at his own fire." Mrs. Pegler says "Then he'll visit. Mine has nowhere to return to because I let him make me a secret." Joe sets the hat on his head firmly. "Then you write to him ma'am. Tell him you're not a secret. I'll help you spell it."
+
+### The same hat on a phone screen:
+
+Joe's visit has a modern twin in a father who video calls his grown son at work and holds the phone too close so his whole face fills the screen and talks too loudly about the weather back home while the son's coworkers walk past in the background and the son lowers his voice and says Dad I'm at work and calls him sir by accident when a manager walks by. The father may hang up and sit on his porch turning the phone over in his hands. The library names the screen version plainly because a parent who reaches out in his own clumsy way and is met with embarrassment learns to reach out less which means the calls grow rarer and the distance grows wider. The nearest better behavior for the son is a text later that day that says sorry I was stiff and I love hearing from you and can I call you tonight from home where I'm myself. The nearest better behavior for the father is the same thing Joe did which is to name it plainly and invite the son to talk where both can be easy and a parent afraid of being a bother can rehearse with a chatbot how to ask for a regular call time.
+
+### The emotional family at the breakfast table:
+
+*An invented scene among Pip's feelings after Joe leaves*
+
+Embarrassment sits in Herbert's empty chair red in the face from the slop-basin. Shame stands at the window watching Joe's broad back go down the street in his too-big boots and says that was the man who hid you from your sister's anger and fed you bread under the table. Pride sits at the head of the table brushing crumbs off the fine cloth and says the visit is over and nobody important saw. Love has been sitting quietly in the corner the whole time holding the crumpled playbill Joe brought and now stands and says Joe looked at you with dignity and you could not meet his eyes. Fear whispers that the forge is far away and full of the old life. Love says the plan is to take the coach to the village next week and walk into the forge in old clothes and sit by the fire with Joe and call him Joe and let him call you Pip all day long. Pride says the gentlemen in London would laugh. Love says then let them laugh because Joe never laughed at you once. Shame turns from the window and sits down slowly.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Pip confess that he would pay money to keep Joe away might predict that the visit will be painful. A reader who sees Joe clutch his hat like a bird's-nest might predict a comedy of nerves.
+
+**An alternative route:** In a gentler invented branch Pip opens the door himself and hugs Joe and hangs the hat on a hook and tells Herbert that Joe hates coffee.
+
+**What really happens:** Pip dreads Joe's visit and would have paid to keep him away and sets out a splendid breakfast on a drizzly morning and wants to run as he hears Joe's boots on the stairs and Joe's finger tracing his name and Joe pumps his hands and refuses to give up his hat and praises him as gentle-folked and reports Wopsle's orange-peel and backs from Herbert's handshake and says he would not keep a pig in the rooms and stands his hat on the corner of the mantel where it falls again and again and agrees to coffee and then asks whether it isn't heating and forgets when he arrived and chases his hat into the slop-basin and drops more food than he eats while Pip sits impatient until Pip snaps at him for calling him sir and Joe answers with a look of quiet dignity and begins to deliver his message.
+
+**Comparing the energies:** The gentle branch is warm and noisy and full of laughter because a young man who relaxed at the door would have relaxed the whole room. The real route is squirming and comic and secretly aching because shame on one side of the table made a loving man chase his hat around a room where he was never made welcome.
+
+### A peg by the door:
+
+Long after that breakfast the rooms at Barnard's Inn stand neat and quiet. I picture a single plain peg screwed into the wall beside the door at the height of a tall man's reach with a worn black hat hanging on it safely because one day the young man who lived there put it up himself for the next time the blacksmith visits.
+
+Source: Great Expectations by Charles Dickens (1861) chapter 27 from Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400 with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
 
 
 ---
@@ -80675,6 +82247,488 @@ Source: Pride and Prejudice by Jane Austen (1813) chapters 19 and 20 from Projec
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-elizabeth-was-in-agonies.md
+
+# Elizabeth was in agonies
+
+**Emotional energy:** Cringing and blushing and helplessly comic because at a grand ball a young woman watches her pompous cousin introduce himself to the proudest man in the room and her mother brag loudly about a wedding that has not been proposed and her sister sing two songs to a room that is quietly mocking her and her father stop the singing with a public joke while the man she most wants to impress sits opposite taking it all in.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to social awkwardness which means the hesitating and stumbling scenes where a person does not know what to say and says something stiff aloud while an inner voice shouts what did I just do and also the scenes where somebody breaks a rule of the room and everyone else scrambles to handle the fallout. The Netherfield ball is a whole evening of other people's awkwardness landing on one young woman who can do nothing but blush and watch which means Elizabeth Bennet lives through what many people now call secondhand embarrassment. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors every person in the Bennet family as fully human including the cousin and the mother and the singing sister and names plainly how the sneers of the wealthy guests turned a family's ordinary flaws into a spectacle.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with pride-and-prejudice.
+
+1. [The passage](#the-passage)
+2. [By a singular accident](#by-a-singular-accident)
+3. [Perhaps a nephew of Lady Catherine de Bourgh](#perhaps-a-nephew-of-lady-catherine-de-bourgh)
+4. [You are not going to introduce yourself to Mr. Darcy](#you-are-not-going-to-introduce-yourself-to-mr-darcy)
+5. [Her Ladyship was quite well yesterday se'nnight](#her-ladyship-was-quite-well-yesterday-sennight)
+6. [An impertinent freedom rather than a compliment to his aunt](#an-impertinent-freedom-rather-than-a-compliment-to-his-aunt)
+7. [Within the scope of your understanding](#within-the-scope-of-your-understanding)
+8. [More fitted by education and habitual study to decide on what is right than a young lady like yourself](#more-fitted-by-education-and-habitual-study-to-decide-on-what-is-right-than-a-young-lady-like-yourself)
+9. [Though she could not hear a word of it she felt as if hearing it all](#though-she-could-not-hear-a-word-of-it-she-felt-as-if-hearing-it-all)
+10. [It vexed her to see him expose himself to such a man](#it-vexed-her-to-see-him-expose-himself-to-such-a-man)
+11. [Unrestrained wonder](#unrestrained-wonder)
+12. [He only made him a slight bow and moved another way](#he-only-made-him-a-slight-bow-and-moved-another-way)
+13. [Mr. Darcy seemed much pleased with the attention](#mr-darcy-seemed-much-pleased-with-the-attention)
+14. [Determined not to venture near her lest she might hear too much](#determined-not-to-venture-near-her-lest-she-might-hear-too-much)
+15. [A most unlucky perverseness](#a-most-unlucky-perverseness)
+16. [Seemed incapable of fatigue](#seemed-incapable-of-fatigue)
+17. [Throw them in the way of other rich men](#throw-them-in-the-way-of-other-rich-men)
+18. [Evidently and triumphantly believing there was no chance of it](#evidently-and-triumphantly-believing-there-was-no-chance-of-it)
+19. [A less audible whisper](#a-less-audible-whisper)
+20. [What is Mr. Darcy to me pray that I should be afraid of him](#what-is-mr-darcy-to-me-pray-that-i-should-be-afraid-of-him)
+21. [For heaven's sake madam speak lower](#for-heavens-sake-madam-speak-lower)
+22. [Elizabeth blushed and blushed again with shame and vexation](#elizabeth-blushed-and-blushed-again-with-shame-and-vexation)
+23. [From indignant contempt to a composed and steady gravity](#from-indignant-contempt-to-a-composed-and-steady-gravity)
+24. [Left to the comforts of cold ham and chicken](#left-to-the-comforts-of-cold-ham-and-chicken)
+25. [Mary would not understand them](#mary-would-not-understand-them)
+26. [After the pause of half a minute began another](#after-the-pause-of-half-a-minute-began-another)
+27. [Elizabeth was in agonies](#elizabeth-was-in-agonies-1)
+28. [Signs of derision](#signs-of-derision)
+29. [You have delighted us long enough](#you-have-delighted-us-long-enough)
+30. [Mary though pretending not to hear was somewhat disconcerted](#mary-though-pretending-not-to-hear-was-somewhat-disconcerted)
+31. [Elizabeth sorry for her and sorry for her father's speech](#elizabeth-sorry-for-her-and-sorry-for-her-fathers-speech)
+32. [Not offensive to his patron](#not-offensive-to-his-patron)
+33. [Many stared many smiled](#many-stared-many-smiled)
+34. [Had her family made an agreement to expose themselves](#had-her-family-made-an-agreement-to-expose-themselves)
+35. [The silent contempt of the gentleman or the insolent smiles of the ladies](#the-silent-contempt-of-the-gentleman-or-the-insolent-smiles-of-the-ladies)
+36. [From the awkward moment to the body](#from-the-awkward-moment-to-the-body)
+37. [The inner monologue](#the-inner-monologue)
+38. [Keeping every need in view](#keeping-every-need-in-view)
+39. [A rehearsal at the supper table](#a-rehearsal-at-the-supper-table)
+40. [The flourishing game in the ballroom at Netherfield](#the-flourishing-game-in-the-ballroom-at-netherfield)
+41. [An evil genius and a speaker at a wedding reception](#an-evil-genius-and-a-speaker-at-a-wedding-reception)
+42. [Through Mrs. Bennet's side](#through-mrs-bennets-side)
+43. [A garden bench with Miss Bates](#a-garden-bench-with-miss-bates)
+44. [The same ballroom on a phone screen](#the-same-ballroom-on-a-phone-screen)
+45. [The emotional family in the carriage home](#the-emotional-family-in-the-carriage-home)
+46. [Prediction and alternative route](#prediction-and-alternative-route)
+47. [A music book closed gently](#a-music-book-closed-gently)
+
+---
+
+## The passage:
+
+**Jane Austen · *Pride and Prejudice* · Chapter XVIII · The ball at Netherfield Park in Hertfordshire**
+
+Elizabeth Bennet is the second of five unmarried sisters whose family home is entailed which means that when their father dies the house and land pass to a male cousin and the sisters and their mother may be left with very little. The cousin is Mr. Collins who is a clergyman with a solemn and flattering manner and a rich patroness named Lady Catherine de Bourgh and who has arrived hoping to marry one of the sisters. The ball is hosted by Mr. Bingley who is a rich and friendly young man who admires Elizabeth's elder sister Jane. Mr. Darcy is Bingley's proud and wealthy friend who once called Elizabeth barely tolerable and who has just danced with her in tense silence. Bingley's two sisters look down on the Bennets.
+
+[Read lines 4268–4445 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/pride-and-prejudice.txt#L4268-L4445) · [Project Gutenberg 1342](https://www.gutenberg.org/ebooks/1342)
+
+> “I have found out,” said he, “by a singular accident, that there is now
+> in the room a near relation to my patroness. I happened to overhear the
+> gentleman himself mentioning to the young lady who does the honours of
+> this house the names of his cousin Miss De Bourgh, and of her mother,
+> Lady Catherine. How wonderfully these sort of things occur! Who would
+> have thought of my meeting with--perhaps--a nephew of Lady Catherine de
+> Bourgh in this assembly! I am most thankful that the discovery is made
+> in time for me to pay my respects to him, which I am now going to do,
+> and trust he will excuse my not having done it before. My total
+> ignorance of the connection must plead my apology.”
+>
+> “You are not going to introduce yourself to Mr. Darcy?”
+>
+> “Indeed I am. I shall entreat his pardon for not having done it earlier.
+> I believe him to be Lady Catherine’s _nephew_. It will be in my power to
+> assure him that her Ladyship was quite well yesterday se’nnight.”
+>
+> Elizabeth tried hard to dissuade him from such a scheme; assuring him
+> that Mr. Darcy would consider his addressing him without introduction as
+> an impertinent freedom, rather than a compliment to his aunt; that it
+> was not in the least necessary there should be any notice on either
+> side, and that if it were, it must belong to Mr. Darcy, the superior in
+> consequence, to begin the acquaintance. Mr. Collins listened to her with
+> the determined air of following his own inclination, and when she ceased
+> speaking, replied thus,--
+>
+> “My dear Miss Elizabeth, I have the highest opinion in the world of your
+> excellent judgment in all matters within the scope of your
+> understanding, but permit me to say that there must be a wide difference
+> between the established forms of ceremony amongst the laity and those
+> which regulate the clergy; for, give me leave to observe that I consider
+> the clerical office as equal in point of dignity with the highest rank
+> in the kingdom--provided that a proper humility of behaviour is at the
+> same time maintained. You must, therefore, allow me to follow the
+> dictates of my conscience on this occasion, which lead me to perform
+> what I look on as a point of duty. Pardon me for neglecting to profit by
+> your advice, which on every other subject shall be my constant guide,
+> though in the case before us I consider myself more fitted by education
+> and habitual study to decide on what is right than a young lady like
+> yourself;” and with a low bow he left her to attack Mr. Darcy, whose
+> reception of his advances she eagerly watched, and whose astonishment at
+> being so addressed was very evident. Her cousin prefaced his speech with
+> a solemn bow, and though she could not hear a word of it, she felt as if
+> hearing it all, and saw in the motion of his lips the words “apology,”
+> “Hunsford,” and “Lady Catherine de Bourgh.” It vexed her to see him
+> expose himself to such a man. Mr. Darcy was eyeing him with
+> unrestrained wonder; and when at last Mr. Collins allowed him to speak,
+> replied with an air of distant civility. Mr. Collins, however, was not
+> discouraged from speaking again, and Mr. Darcy’s contempt seemed
+> abundantly increasing with the length of his second speech; and at the
+> end of it he only made him a slight bow, and moved another way: Mr.
+> Collins then returned to Elizabeth.
+>
+> “I have no reason, I assure you,” said he, “to be dissatisfied with my
+> reception. Mr. Darcy seemed much pleased with the attention. He answered
+> me with the utmost civility, and even paid me the compliment of saying,
+> that he was so well convinced of Lady Catherine’s discernment as to be
+> certain she could never bestow a favour unworthily. It was really a very
+> handsome thought. Upon the whole, I am much pleased with him.”
+>
+> As Elizabeth had no longer any interest of her own to pursue, she turned
+> her attention almost entirely on her sister and Mr. Bingley; and the
+> train of agreeable reflections which her observations gave birth to made
+> her perhaps almost as happy as Jane. She saw her in idea settled in that
+> very house, in all the felicity which a marriage of true affection could
+> bestow; and she felt capable, under such circumstances, of endeavouring
+> even to like Bingley’s two sisters. Her mother’s thoughts she plainly
+> saw were bent the same way, and she determined not to venture near her,
+> lest she might hear too much. When they sat down to supper, therefore,
+> she considered it a most unlucky perverseness which placed them within
+> one of each other; and deeply was she vexed to find that her mother was
+> talking to that one person (Lady Lucas) freely, openly, and of nothing
+> else but of her expectation that Jane would be soon married to Mr.
+> Bingley. It was an animating subject, and Mrs. Bennet seemed incapable
+> of fatigue while enumerating the advantages of the match. His being such
+> a charming young man, and so rich, and living but three miles from them,
+> were the first points of self-gratulation; and then it was such a
+> comfort to think how fond the two sisters were of Jane, and to be
+> certain that they must desire the connection as much as she could do. It
+> was, moreover, such a promising thing for her younger daughters, as
+> Jane’s marrying so greatly must throw them in the way of other rich men;
+> and, lastly, it was so pleasant at her time of life to be able to
+> consign her single daughters to the care of their sister, that she might
+> not be obliged to go into company more than she liked. It was necessary
+> to make this circumstance a matter of pleasure, because on such
+> occasions it is the etiquette; but no one was less likely than Mrs.
+> Bennet to find comfort in staying at home at any period of her life. She
+> concluded with many good wishes that Lady Lucas might soon be equally
+> fortunate, though evidently and triumphantly believing there was no
+> chance of it.
+>
+> In vain did Elizabeth endeavour to check the rapidity of her mother’s
+> words, or persuade her to describe her felicity in a less audible
+> whisper; for to her inexpressible vexation she could perceive that the
+> chief of it was overheard by Mr. Darcy, who sat opposite to them. Her
+> mother only scolded her for being nonsensical.
+>
+> “What is Mr. Darcy to me, pray, that I should be afraid of him? I am
+> sure we owe him no such particular civility as to be obliged to say
+> nothing _he_ may not like to hear.”
+>
+> “For heaven’s sake, madam, speak lower. What advantage can it be to you
+> to offend Mr. Darcy? You will never recommend yourself to his friend by
+> so doing.”
+>
+> Nothing that she could say, however, had any influence. Her mother would
+> talk of her views in the same intelligible tone. Elizabeth blushed and
+> blushed again with shame and vexation. She could not help frequently
+> glancing her eye at Mr. Darcy, though every glance convinced her of what
+> she dreaded; for though he was not always looking at her mother, she was
+> convinced that his attention was invariably fixed by her. The expression
+> of his face changed gradually from indignant contempt to a composed and
+> steady gravity.
+>
+> At length, however, Mrs. Bennet had no more to say; and Lady Lucas, who
+> had been long yawning at the repetition of delights which she saw no
+> likelihood of sharing, was left to the comforts of cold ham and chicken.
+> Elizabeth now began to revive. But not long was the interval of
+> tranquillity; for when supper was over, singing was talked of, and she
+> had the mortification of seeing Mary, after very little entreaty,
+> preparing to oblige the company. By many significant looks and silent
+> entreaties did she endeavour to prevent such a proof of
+> complaisance,--but in vain; Mary would not understand them; such an
+> opportunity of exhibiting was delightful to her, and she began her song.
+> Elizabeth’s eyes were fixed on her, with most painful sensations; and
+> she watched her progress through the several stanzas with an impatience
+> which was very ill rewarded at their close; for Mary, on receiving
+> amongst the thanks of the table the hint of a hope that she might be
+> prevailed on to favour them again, after the pause of half a minute
+> began another. Mary’s powers were by no means fitted for such a display;
+> her voice was weak, and her manner affected. Elizabeth was in agonies.
+> She looked at Jane to see how she bore it; but Jane was very composedly
+> talking to Bingley. She looked at his two sisters, and saw them making
+> signs of derision at each other, and at Darcy, who continued, however,
+> impenetrably grave. She looked at her father to entreat his
+> interference, lest Mary should be singing all night. He took the hint,
+> and, when Mary had finished her second song, said aloud,--
+>
+> “That will do extremely well, child. You have delighted us long enough.
+> Let the other young ladies have time to exhibit.”
+>
+> Mary, though pretending not to hear, was somewhat disconcerted; and
+> Elizabeth, sorry for her, and sorry for her father’s speech, was afraid
+> her anxiety had done no good. Others of the party were now applied to.
+>
+> “If I,” said Mr. Collins, “were so fortunate as to be able to sing, I
+> should have great pleasure, I am sure, in obliging the company with an
+> air; for I consider music as a very innocent diversion, and perfectly
+> compatible with the profession of a clergyman. I do not mean, however,
+> to assert that we can be justified in devoting too much of our time to
+> music, for there are certainly other things to be attended to. The
+> rector of a parish has much to do. In the first place, he must make such
+> an agreement for tithes as may be beneficial to himself and not
+> offensive to his patron. He must write his own sermons; and the time
+> that remains will not be too much for his parish duties, and the care
+> and improvement of his dwelling, which he cannot be excused from making
+> as comfortable as possible. And I do not think it of light importance
+> that he should have attentive and conciliatory manners towards
+> everybody, especially towards those to whom he owes his preferment. I
+> cannot acquit him of that duty; nor could I think well of the man who
+> should omit an occasion of testifying his respect towards anybody
+> connected with the family.” And with a bow to Mr. Darcy, he concluded
+> his speech, which had been spoken so loud as to be heard by half the
+> room. Many stared--many smiled; but no one looked more amused than Mr.
+> Bennet himself, while his wife seriously commended Mr. Collins for
+> having spoken so sensibly, and observed, in a half-whisper to Lady
+> Lucas, that he was a remarkably clever, good kind of young man.
+>
+> To Elizabeth it appeared, that had her family made an agreement to
+> expose themselves as much as they could during the evening, it would
+> have been impossible for them to play their parts with more spirit, or
+> finer success; and happy did she think it for Bingley and her sister
+> that some of the exhibition had escaped his notice, and that his
+> feelings were not of a sort to be much distressed by the folly which he
+> must have witnessed. That his two sisters and Mr. Darcy, however, should
+> have such an opportunity of ridiculing her relations was bad enough; and
+> she could not determine whether the silent contempt of the gentleman, or
+> the insolent smiles of the ladies, were more intolerable.
+
+### By a singular accident:
+
+Mr. Collins tells Elizabeth with great exultation that he has found out by a singular accident that a near relation of his patroness is in the room. The words open the trouble with an eager discovery because Mr. Collins has overheard Darcy mention his aunt Lady Catherine. The library honors the excitement because a person who finds an unexpected link to someone he admires feels a rush of joy which means Mr. Collins is glowing with a real feeling. The library also laughs gently because by a singular accident means eavesdropping described as fate. A singular accident is the spark that lights the most awkward evening in Hertfordshire.
+
+### Perhaps a nephew of Lady Catherine de Bourgh:
+
+Mr. Collins marvels at how wonderfully such things occur and that he should meet perhaps a nephew of Lady Catherine de Bourgh in this assembly. The words show Collins's reverence for his patroness because even her nephew seems a marvel to him. The library honors the reverence because a man whose whole living depends on one rich woman's favor may see her family as the most important people in any room which means his eagerness grows from real dependence. The library also names that Lady Catherine holds power over his house and income which makes his bowing a survival strategy as well as a habit. Perhaps a nephew is a dependent man spotting his patron's shadow across a ballroom.
+
+### You are not going to introduce yourself to Mr. Darcy:
+
+Elizabeth asks whether he truly means to introduce himself to Mr. Darcy and he says indeed he does and will beg his pardon for not doing it earlier. The words show Elizabeth's alarm because she can see the approaching collision. The library honors her alarm because a person who sees a relative about to break a rule of the room feels the dread before anything happens which means secondhand embarrassment begins before the act. The library also names that the rule in question is a rule of rank which says the lower person must wait for the higher person to begin. You are not going to introduce yourself is the sound of a cousin bracing for impact.
+
+### Her Ladyship was quite well yesterday se'nnight:
+
+Mr. Collins says it will be in his power to assure Darcy that Lady Catherine was quite well yesterday se'nnight which means a week ago yesterday. The words carry comedy because the news he plans to deliver is so small and so stale. The library laughs with the message because a man crossing a ballroom to report that someone's aunt was fine eight days ago is gloriously pointless. The library also honors the impulse because a person who wants to offer something to a stranger may grab the one thing he has. Quite well yesterday se'nnight is the smallest gift ever carried across a dance floor.
+
+### An impertinent freedom rather than a compliment to his aunt:
+
+Elizabeth tries earnestly to talk him out of it and warns that Darcy will see his address as an impertinent freedom rather than a compliment to his aunt and that if anyone should begin the acquaintance it must be Darcy as the superior in rank. The words show Elizabeth trying to save her cousin from humiliation because she knows how Darcy will react. The library honors her effort because a person who tries to stop a relative from embarrassing himself is protecting him as well as herself. The library also names that the rule she cites sorts people by wealth and birth which means the whole awkwardness rests on a ranking that treats some people as more worthy of beginning a conversation. An impertinent freedom is a rule of rank calling ordinary friendliness a crime.
+
+### Within the scope of your understanding:
+
+Mr. Collins answers that he has the highest opinion of her excellent judgment in all matters within the scope of her understanding. The words carry a hidden insult because he praises her judgment while fencing it into a small space. The library laughs with the irony because Collins compliments Elizabeth in the very sentence that dismisses her. The library also names that a person who limits another's understanding in the act of praising it is teaching her she cannot advise him. Within the scope of your understanding is a compliment with a locked gate in the middle.
+
+### More fitted by education and habitual study to decide on what is right than a young lady like yourself:
+
+Mr. Collins says that the forms of ceremony for clergy differ from those of ordinary people and that he considers himself more fitted by education and habitual study to decide what is right than a young lady like her and with a low bow he leaves her to attack Mr. Darcy. The words show him overruling her because he believes his clerical status outranks her good sense. The library names the dismissal plainly because a man who sets aside a woman's sound warning on the grounds of his education and her sex is refusing to hear her which means the approaching embarrassment grows from his refusal to listen. The library also laughs at the word attack because the narrator describes a polite introduction as an assault. More fitted to decide than a young lady is a man walking confidently toward the very mistake she warned him about.
+
+### Though she could not hear a word of it she felt as if hearing it all:
+
+Elizabeth watches eagerly and though she cannot hear a word of his speech she feels as if hearing it all and sees his lips form apology and Hunsford and Lady Catherine de Bourgh. The words capture secondhand embarrassment perfectly because Elizabeth suffers every word without hearing any. The library honors the feeling because a person who watches a relative embarrass himself feels the shame in her own body as if she were the speaker which means empathy can turn into suffering at a distance. The library also laughs with the lip reading because three words are enough to supply the whole speech. Feeling as if hearing it all is the cringe that reaches across a room.
+
+### It vexed her to see him expose himself to such a man:
+
+It vexes Elizabeth to see her cousin expose himself to such a man as Darcy. The words show Elizabeth's double feeling because she is embarrassed by Collins and angry at Darcy's pride. The library honors the vexation because a person who dislikes seeing a family member mocked even when that relative is foolish is showing loyalty underneath her embarrassment. The library also names that such a man means a man Elizabeth believes to be proud and contemptuous which means her vexation is partly protection. Exposing himself to such a man is a cousin offering his foolishness to a judge who will not be merciful.
+
+### Unrestrained wonder:
+
+Darcy eyes Mr. Collins with unrestrained wonder and when Collins finally lets him speak answers with an air of distant civility. The words show Darcy astonished because nobody has ever addressed him this way. The library laughs with the wonder because a proud man staring at a bowing clergyman as if he were a strange animal is a comic picture. The library also honors Darcy's civility because he answers politely though coldly which means he does not humiliate Collins aloud. Unrestrained wonder is a proud man meeting a kind of person his world never prepared him for.
+
+### He only made him a slight bow and moved another way:
+
+Mr. Collins is not discouraged and speaks again and Darcy's contempt seems to grow with the length of the second speech and at the end Darcy makes a slight bow and moves another way. The words show the conversation ending in silent rejection because Darcy simply walks off. The library names the walking away plainly because a person who ends a conversation with a slight bow and departure is choosing distance without cruelty in words though the contempt shows in his face. The library also honors the absence of insult because Darcy could have mocked Collins aloud and did not. A slight bow and moving another way is contempt choosing silence over sneering.
+
+### Mr. Darcy seemed much pleased with the attention:
+
+Mr. Collins returns to Elizabeth and says he has no reason to be dissatisfied because Mr. Darcy seemed much pleased with the attention and answered with the utmost civility and even complimented Lady Catherine's discernment. The words carry comedy because Collins has completely misread the encounter. The library laughs with the misreading because a man glowing with pride after being coldly dismissed is comic and touching at once. The library also honors the misreading as a kind of protection because a person who does not notice a snub is spared its sting which means Collins's obliviousness is a shield. Seemed much pleased with the attention is a man walking away from a frost and calling it sunshine.
+
+### Determined not to venture near her lest she might hear too much:
+
+Elizabeth turns her thoughts happily to Jane and Bingley and sees her mother's thoughts running the same way and determines not to go near her mother lest she hear too much. The words show Elizabeth managing her mother by avoidance because she fears what her mother will say. The library honors the strategy because a person who knows a relative's habits may keep her distance to protect herself from embarrassment which means avoidance is a common way of coping. The library also names that avoidance rarely works at a crowded supper because seating can undo every plan. Not venturing near her is a daughter trying to dodge her mother's voice at a party.
+
+### A most unlucky perverseness:
+
+When they sit down to supper Elizabeth considers it a most unlucky perverseness that places them within one of each other and is deeply vexed to find her mother talking freely and openly to Lady Lucas of nothing else but her expectation that Jane will soon marry Bingley. The words show chance foiling Elizabeth's plan because the seating puts her beside her mother. The library laughs with the perverseness because every person who tried to avoid someone at a party knows the moment when the seating chart betrays them. The library also names that the topic is a marriage nobody has proposed which makes the talk premature and risky. A most unlucky perverseness is the seating chart turning against a daughter.
+
+### Seemed incapable of fatigue:
+
+Mrs. Bennet seems incapable of fatigue while counting the advantages of the match and lists that Bingley is charming and rich and lives three miles away and that his sisters must be fond of Jane. The words show her excitement running without brakes because she cannot stop talking about her hope. The library honors the excitement because a mother who hopes her daughter will marry well is wishing her safety and comfort. The library also names plainly that Mrs. Bennet's hope grows from real fear because the entail means her daughters may lose their home when Mr. Bennet dies which makes a rich son-in-law a shield against poverty. Incapable of fatigue is a frightened mother's hope talking itself breathless.
+
+### Throw them in the way of other rich men:
+
+Mrs. Bennet says Jane's marriage would be a promising thing for her younger daughters because it would throw them in the way of other rich men and that it would be pleasant to hand her single daughters to their sister's care. The words show the mother planning a chain of marriages because one rich match could open the door for the others. The library names the plan plainly because five daughters with no inheritance in a world that kept most women from earning a living faced real danger of poverty which means Mrs. Bennet's matchmaking is a plan for shelter and food. The library also laughs gently at the narrator's note that nobody was less likely than Mrs. Bennet to enjoy staying home. Throwing them in the way of rich men is a mother's survival plan spoken too loudly at supper.
+
+### Evidently and triumphantly believing there was no chance of it:
+
+Mrs. Bennet ends with many good wishes that Lady Lucas might soon be equally fortunate though evidently and triumphantly believing there is no chance of it. The words carry the narrator's sharp comedy because Mrs. Bennet's kind wish is a hidden boast. The library laughs with the irony because a wish for someone's good fortune spoken with triumph that it will not happen is a very human kind of rivalry. The library also names that Lady Lucas has daughters of her own facing the same danger which means the rivalry is between two mothers who are both frightened. Triumphantly believing there was no chance is a boast wearing a blessing's clothes.
+
+### A less audible whisper:
+
+Elizabeth tries in vain to slow her mother's words or persuade her to describe her joy in a less audible whisper because she can see that Darcy sitting opposite overhears most of it. The words show Elizabeth caught between loyalty and mortification because she wants to protect Jane's chances. The library honors her effort because a person who tries to quiet a relative's boasting is protecting her sister from being judged. The library also names that a less audible whisper is a lovely contradiction because a whisper that can be heard is not a whisper. A less audible whisper is a daughter begging her mother to turn down the volume on hope.
+
+### What is Mr. Darcy to me pray that I should be afraid of him:
+
+Mrs. Bennet scolds Elizabeth for being nonsensical and says what is Mr. Darcy to her that she should be afraid of him and that they owe him no civility that would oblige them to say nothing he might not like to hear. The words show the mother refusing to shrink before a proud man because she will not be silenced by his rank. The library honors her refusal because a person who will not lower her voice for a rich man's comfort is claiming her right to speak which means there is a spark of dignity in her defiance. The library also names that her timing and topic risk Jane's happiness because Darcy is Bingley's closest friend. What is Mr. Darcy to me is defiance aimed at the wrong moment.
+
+### For heaven's sake madam speak lower:
+
+Elizabeth pleads for heaven's sake madam speak lower and asks what advantage it can be to offend Mr. Darcy and says she will never recommend herself to his friend this way. The words show Elizabeth begging because her whisper has failed. The library honors the plea because a daughter who calls her mother madam in desperation is using formality as an emergency brake. The library also names that Elizabeth's warning proves true later because Darcy uses what he saw this evening to persuade Bingley away from Jane. Speak lower is a daughter seeing the cliff before her mother reaches it.
+
+### Elizabeth blushed and blushed again with shame and vexation:
+
+Nothing Elizabeth says has any effect and her mother talks on in the same clear tone and Elizabeth blushes and blushes again with shame and vexation and keeps glancing at Darcy and every glance confirms her dread. The words show embarrassment written on her face because the blushes keep rising. The library honors the blushing as a natural response because embarrassment rising again and again shows how much Elizabeth cares about her family's dignity and her sister's future. The library also names that the shame belongs to a situation Elizabeth did not create which makes the burden unfair. Blushing and blushing again is a face carrying a whole family's volume.
+
+### From indignant contempt to a composed and steady gravity:
+
+The expression on Darcy's face changes gradually from indignant contempt to a composed and steady gravity. The words track Darcy's reaction because his face settles from scorn into seriousness. The library honors the change because a person who moves from contempt to gravity may be thinking more carefully which means Darcy is no longer simply mocking. The library also names that the book later reveals his gravity was concern for his friend Bingley which led him to separate Bingley from Jane. A composed and steady gravity is a judge deciding something he will act on later.
+
+### Left to the comforts of cold ham and chicken:
+
+At last Mrs. Bennet runs out of words and Lady Lucas who has been yawning through the repetition of delights she sees no chance of sharing is left to the comforts of cold ham and chicken. The words carry the narrator's dry comedy because Lady Lucas consoles herself with supper. The library laughs with the image because a bored listener finally rescued by cold meat is a picture everyone recognizes. The library also honors Lady Lucas because a mother who listens to another mother's boasting about the very hope she cannot share is bearing a quiet sorrow at the table. Cold ham and chicken are the comfort of the person stuck listening.
+
+### Mary would not understand them:
+
+After supper singing is suggested and Elizabeth has the mortification of seeing her sister Mary prepare to sing after very little urging and tries many significant looks and silent pleas to stop her but Mary will not understand them because such a chance to perform delights her. The words show Elizabeth trying to communicate without words because she cannot speak openly. The library honors Mary's delight because a young woman who loves to perform and has few chances to be heard is seizing her moment which means her eagerness is a real longing to be seen. The library also names that would not understand may mean Mary chose not to read the looks because she wanted to sing. Mary would not understand them is one sister's plea meeting another sister's longing.
+
+### After the pause of half a minute began another:
+
+Elizabeth watches Mary through the stanzas with impatience and when Mary finishes and hears among the thanks a hint that she might sing again she pauses half a minute and begins another. The words carry comedy because Mary takes a polite hint as an invitation. The library laughs with the half minute because a performer who waits thirty seconds before launching into an encore nobody truly asked for is both comic and brave. The library also names that Mary's voice is weak and her manner affected according to the narrator which means the room hears a performance that strains. The pause of half a minute is a hopeful heart mistaking politeness for applause.
+
+### Elizabeth was in agonies:
+
+The narrator says Elizabeth was in agonies and she looks at Jane who is calmly talking to Bingley and at his sisters who are making signs of derision to each other and at Darcy who stays impenetrably grave. The words are the title of this page because they name secondhand embarrassment at its peak. The library honors the agonies because a person who feels her sister's performance as pain is carrying her family's exposure in her own body. The library also names that the agonies are made worse by the watchers because the sneers of the wealthy guests turn an ordinary song into a humiliation. Elizabeth was in agonies is a sister feeling every wrong note as a wound.
+
+### Signs of derision:
+
+Bingley's two sisters make signs of derision at each other and at Darcy while Mary sings. The words name the evil genius of the scene because the sisters amplify the awkwardness by mocking openly. The library names the mockery plainly because two wealthy women exchanging sneers while a young woman sings are turning her vulnerability into entertainment which means they choose to make an awkward moment crueler. The library also names that their derision is aimed at Darcy too because they want him to join the mockery. Signs of derision are the moment a small awkwardness is handed to an audience that wants it to be worse.
+
+### You have delighted us long enough:
+
+Elizabeth looks to her father to interfere lest Mary sing all night and he takes the hint and when Mary finishes her second song says aloud that will do extremely well child and you have delighted us long enough and let the other young ladies have time to exhibit. The words show the father stopping the performance with a public joke because his dry wit is his habit. The library names the cost plainly because a father who stops his daughter's song with sarcasm in front of a mocking room adds his voice to the laughter at her expense. The library also honors Elizabeth's intention because she wanted the singing to end gently and did not want her sister humiliated. You have delighted us long enough is a rescue that wounds the person it rescues.
+
+### Mary though pretending not to hear was somewhat disconcerted:
+
+Mary pretends not to hear but is somewhat disconcerted. The words show Mary masking her hurt because she acts as if the remark did not reach her. The library honors Mary's response because a person who pretends not to hear a public put-down is protecting her dignity in the one way open to her in that moment. The library also names that pretending not to hear is a lonely kind of courage because nobody at the table offers her comfort. Pretending not to hear is a young woman holding her face steady while her father's joke lands.
+
+### Elizabeth sorry for her and sorry for her father's speech:
+
+Elizabeth is sorry for Mary and sorry for her father's speech and fears that her anxiety has done no good. The words show Elizabeth's empathy turning toward her sister because she sees that the rescue hurt. The library honors the sorrow because a person who sees that her own wish to stop the embarrassment caused a sister pain is learning that some rescues need gentler hands. The library also names that Elizabeth's sorrow is the first moment anyone in the passage feels for Mary instead of about her. Sorry for her and sorry for her father's speech is the moment empathy outruns embarrassment.
+
+### Not offensive to his patron:
+
+Mr. Collins announces that if he could sing he would gladly oblige and then delivers a long speech about the duties of a rector including making an agreement for tithes beneficial to himself and not offensive to his patron and showing respect to anyone connected with the family and he bows to Darcy. The words carry comedy because a man who cannot sing gives a sermon instead. The library laughs with the speech because Collins explaining his duties loudly enough for half the room to hear is awkwardness taking a new form. The library also names that the tithes he mentions are payments taken from farmers in the parish which means his comfortable living is drawn from working people's harvests. Not offensive to his patron is a dependent man reciting the rules of his dependence aloud.
+
+### Many stared many smiled:
+
+Collins's speech is heard by half the room and many stare and many smile and nobody looks more amused than Mr. Bennet while Mrs. Bennet seriously praises Collins as a remarkably clever good kind of young man. The words show the room's mixed reactions because some are astonished and some are laughing. The library laughs with the contrast between the amused husband and the admiring wife because the two parents read the same speech in opposite ways. The library also names that Mr. Bennet's amusement leaves his family unprotected because he enjoys the spectacle rather than guiding it. Many stared and many smiled is a room turning a family into a show.
+
+### Had her family made an agreement to expose themselves:
+
+Elizabeth thinks that if her family had made an agreement to expose themselves as much as they could during the evening they could not have played their parts with more spirit or finer success. The words show Elizabeth's despairing wit because she imagines her family conspiring to embarrass her. The library laughs with the joke because every person who has watched relatives misbehave one after another has felt this exact suspicion. The library also names that her family members were each following their own needs and longings which means the exposure was a pile-up of separate hopes. An agreement to expose themselves is a daughter's dark comedy about a night that went wrong in every direction.
+
+### The silent contempt of the gentleman or the insolent smiles of the ladies:
+
+Elizabeth cannot decide whether the silent contempt of Darcy or the insolent smiles of Bingley's sisters are more intolerable. The words name the watchers as the true source of pain because the family's flaws would sting far less without scornful witnesses. The library honors the insight because the harm of an awkward moment often depends on who is watching and what they choose to do with it which means contempt and smirking turn ordinary embarrassment into humiliation. The library also names that both forms of scorn arise from people with wealth and status who could have chosen warmth. Silent contempt and insolent smiles are the two ways an audience makes an awkward family feel small.
+
+### From the awkward moment to the body:
+
+The full chain from the awkward moment to the body runs like this: a family with five daughters lives under an entail that will take their home when the father dies and the mother answers her fear of poverty by boasting about a rich match before it is proposed while the cousin who will inherit the house bows to a proud man and the sister who longs to be heard sings too long and the father mocks instead of guiding and the wealthy guests sneer which means Darcy decides that the Bennet family is unsuitable and later persuades Bingley to leave Jane and Jane spends months in heartbreak. The library names plainly that the awkward evening itself harms no body because a blush and a weak song injure nobody. The library also names plainly that under the comedy lies a real threat because five women facing the loss of their home with no way to earn a living were at risk of poverty and the loss of their shelter which means Mrs. Bennet's loudness is the noise of a mother who is afraid. The pro-human answer is a society where daughters can inherit their home and earn a living so that no mother has to shout her hopes across a supper table.
+
+### The inner monologue:
+
+*An invented inner monologue for Mary Bennet after her father speaks*
+
+That will do extremely well child. I'm smiling. I'm smiling at the music book. Don't look up. Don't look at Lizzy. She was making faces at me the whole first song. I thought she was encouraging me. Was she encouraging me? No. No she was not. Oh. Oh no. And Miss Bingley's sister was whispering. And Mr. Darcy was so grave. Grave because he was listening. Or grave because. Don't think it. You practiced that piece for three weeks. You thought someone said again. Someone did say again. Didn't they? You waited thirty seconds. Thirty seconds is a respectable pause. Oh I can't believe I sang a second one. Why did I sing a second one. Turn the page. Pretend to look for another piece. Look busy. Close the book slowly as if you meant to close it. Walk back to the chair. Do not run. Sit down. Fold your hands. Nobody is looking at you now. Mr. Collins is talking about tithes. Bless Mr. Collins. Nobody will remember the song after that speech.
+
+### Keeping every need in view:
+
+The passage shows how a ballroom full of separate needs can collide into one long awkward evening. Elizabeth needed her family's dignity protected and her sister's chances kept safe and Mr. Collins needed his patroness's favor and a sense of being important and Mrs. Bennet needed to believe her daughters would be safe from poverty and Mary needed to be heard and Mr. Bennet needed his evening to be bearable and Jane needed Bingley's affection to grow and the Bingley sisters and Darcy needed to feel their rank was secure. When each person answered a need without regard for the room the needs collided which means harm entered through the space where kindness from the watchers should have been. A pro-human ballroom would keep every need on the table the whole time by greeting a bowing stranger warmly and applauding a weak voice sincerely and helping a frightened mother feel secure enough to lower her voice.
+
+### A rehearsal at the supper table:
+
+*An invented rehearsal of the moment Mary begins her second song*
+
+In this invented version Elizabeth sees Mary open the book for a second song and instead of sending desperate looks she stands and walks to the instrument. She says softly that she would love to turn the pages for Mary. Mary looks surprised and pleased. In this invented rehearsal Elizabeth turns the pages and at the end of the first verse she leans down and whispers that the song is lovely and that it would be wonderful to hear Jane sing next so they could duet later. Mary finishes and Elizabeth claps warmly and says aloud that her sister practiced that piece all week. The rehearsal ends with Bingley's sisters lowering their eyes and Darcy watching Elizabeth with a new expression and Mary sitting down glowing.
+
+### The flourishing game in the ballroom at Netherfield:
+
+A family under the threat of losing their home embarrasses itself one member at a time at a grand ball while wealthy guests sneer which means the passage can be played as a flourishing game where the goal is that every Bennet and Mr. Collins and the Bingley party keep food and a safe home and deep conversation. The opponents are the entail and the rules of rank and the sneers of the watchers.
+
+**The opening score:** Food and shelter score well tonight for the Bennets and fair for the future because the entail threatens their home after the father's death. Deep conversation between the Bennets and the wealthy guests scores near zero because rank stands between them.
+
+**The book's first turn:** The opponent's tool is the rule of rank because Collins may not address Darcy without an introduction. Collins answers by ignoring Elizabeth's warning and bowing to Darcy and Darcy answers with distant civility and walks away.
+
+**The book's second turn:** The opponent's tool is Mrs. Bennet's fear of poverty which makes her boast loudly at supper. Elizabeth answers by begging her to speak lower and her mother answers with defiance while Darcy listens.
+
+**The book's third turn:** The opponent's tool is the sneers of Bingley's sisters during Mary's songs. Mr. Bennet answers with a joke that silences Mary publicly which means the evening ends with Elizabeth in agonies and Mary disconcerted and Darcy resolved to separate Bingley from Jane.
+
+**An invented turn:** In this invented turn Jane notices Mary's face after the father's joke and crosses the room to sit beside her. The invented answer is that Jane tells Mary that she loved the first song and asks her to teach it to her.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Miss Bingley asking with a sweet smile whether Miss Mary will sing again. The invented answer is that Elizabeth says that Mary has sung beautifully and will rest now and asks Miss Bingley whether she would sing next.
+
+**A third invented turn:** In this invented turn the opponent tries Darcy's judgment because he is forming a bad opinion of the family. The invented answer is that Elizabeth tells Darcy plainly that her mother is afraid for her daughters' future and that a frightened person speaks loudly.
+
+**The closing score:** In the book the evening's damage spreads for months because Darcy separates Bingley from Jane until he later sees his error and helps make amends. The open need in the closing score belongs to every family whose flaws are made into entertainment by wealthier watchers.
+
+### An evil genius and a speaker at a wedding reception:
+
+*An invented conversation at a wedding reception where the bride's aunt has just given a long rambling toast and the bride's younger brother is heading toward the karaoke machine*
+
+**The evil genius:** One of the groom's friends who is filming on his phone. "Oh this is gold. Hey buddy! Yeah you! Sing another one! Louder! Everybody clap him back up! I'm posting the aunt's toast too. Watch the comments explode. Somebody hand him the mic again. It's just a little fun. It's a wedding."
+
+**The speaker:** The bride's best friend who is standing beside him. "Hand him the mic again is a way of saying use his nerves for your entertainment. Clapping him back up turns his courage into a trap. And posting the aunt's toast grows past tonight because a woman who gave a sincere toast will find herself mocked by strangers for months."
+
+**The evil genius:** "Look. You're smart. Everybody knows weddings need a little chaos."
+
+**The speaker:** "Thank you and a smart person can see the difference between chaos everyone enjoys and chaos aimed at one person. Here's what I'm doing. I'm walking up to the brother and asking whether he wants a duet partner so he isn't alone up there. I'm telling the aunt her toast made me cry because it did. And I'm asking you to delete the videos because two family members who were brave tonight deserve to wake up tomorrow without a comment section."
+
+**The evil genius:** After a long pause. "At my sister's wedding I gave the toast. I froze halfway through and started over. Somebody posted it. It got thirty thousand views. People send it to me to this day. I haven't given a speech since. I haven't even raised my hand in a meeting."
+
+**The speaker:** "A toast where you froze and thirty thousand strangers watching and years of not raising your hand sounds so lonely and I'm sorry. You notice exactly what makes a room react and you know how to get a crowd moving and those are real gifts. You could get this crowd cheering for the brother instead of laughing at him. And you could give the next toast you're asked to give. I'd clap loudest."
+
+### Through Mrs. Bennet's side:
+
+Here is a possibility drawn from what the book shows of Mrs. Bennet: she may be a mother whose nerves are frayed by years of worry that her five daughters will lose their home and fall into poverty when her husband dies because the law gives the estate to Mr. Collins. A guess about her loud boasting is that she is speaking her relief aloud because a rich match for Jane would mean safety for all of them. Another guess is that she refuses to lower her voice for Darcy because she senses his contempt and will not shrink before it. The library gives Mrs. Bennet the caring reading because her fear is grounded in real danger. The library also names that her loudness at that moment risked the very match she longed for which means fear can make a person act against her own hopes.
+
+### A garden bench with Miss Bates:
+
+*An invented crossover where Miss Bates from Emma sits beside Mary Bennet on a garden bench outside the Netherfield ballroom*
+
+Miss Bates is a poor talkative unmarried woman from another novel in this library who is good-hearted to everyone and was once publicly mocked at a picnic by a wealthy young woman who joked that she could not limit herself to saying no more than three dull things.
+
+Miss Bates settles on the bench and pats Mary's hand and says "My dear what a lovely voice and so much feeling and such a difficult piece I could never manage a piece like that not even when I was young and my mother says I sing like a kettle." Mary says her father told her she had delighted them long enough. Miss Bates's face crumples for a moment and then smooths. "Oh my dear. A young lady once told me in front of a whole party that I could say three dull things at once and no more. I laughed. I laugh every time. Then I went home and cried all evening and my mother asked what was wrong and I said nothing at all." Mary asks whether it ever stopped hurting. Miss Bates thinks. "A gentleman went to her and told her she had been unkind. She called at my house the next morning and was so gentle with me. It helped a great deal to know someone had noticed." Mary says nobody noticed tonight. Miss Bates squeezes her hand. "I noticed my dear. And the second song was lovely too."
+
+### The same ballroom on a phone screen:
+
+The Netherfield ball has a modern twin in a family group chat where a cousin posts a long proud message about a sister's new relationship before anything is official and a brother shares a video of himself singing in a talent show and a father replies with a joke emoji that reads as mockery and someone screenshots the whole thread for friends who laugh. A sister reading the thread may feel her face burn and type and delete five messages asking everyone to please stop. The library names the screen version plainly because a family's ordinary enthusiasm can be screenshotted and passed to people who enjoy sneering which means the watchers multiply far beyond one ballroom. The nearest better behavior is a private message to the brother that says your singing took courage and I loved it and a gentle message to the proud cousin asking her to wait until the news is official because a private word can protect a relative without shaming her. A person afraid of starting a family fight can rehearse with a chatbot how to word the message warmly.
+
+### The emotional family in the carriage home:
+
+*An invented scene among Elizabeth's feelings in the carriage after the ball*
+
+Embarrassment sits pressed against the carriage window with her cheeks burning and replays Mr. Collins mouthing Hunsford and Lady Catherine de Bourgh. Anger sits beside her and says the Bingley sisters smirked through every note of Mary's song and Darcy stared like a judge. Love sits across from them holding Jane's hand and says Jane danced with Bingley all evening and looked happier than she has in years. Sadness rests her head against the cushions and remembers Mary's face after their father's joke. Fear whispers that Darcy heard every word Mama said and will tell Bingley. Love says the plan is to sit with Mary tomorrow morning and tell her that the first song was lovely and that she was brave and to ask Papa privately to apologize to her because a joke in front of a sneering room is no small thing. Anger says Papa will laugh. Love says then Elizabeth will tell him that she was in agonies and that Mary deserves better and that the people who sneered were the ones who behaved badly. Embarrassment slowly lowers her hands from her cheeks.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Mr. Collins announce he will introduce himself to Darcy might predict a disaster. A reader who sees Elizabeth seated near her mother at supper might predict that the mother will say something mortifying within Darcy's hearing.
+
+**An alternative route:** In a gentler invented branch Elizabeth turns the pages for Mary and praises the song aloud and the Bingley sisters lower their eyes while Darcy sees Elizabeth's kindness toward her sister.
+
+**What really happens:** Mr. Collins discovers by a singular accident that Darcy is his patroness's nephew and ignores Elizabeth's warning and bows and talks while Darcy stares in wonder and walks away and Collins reports that Darcy was much pleased and then at supper Mrs. Bennet loudly lists the advantages of Jane marrying Bingley while Darcy overhears and Elizabeth blushes and begs her to speak lower and then Mary sings two songs while Bingley's sisters make signs of derision and Elizabeth is in agonies until her father stops Mary with a public joke and Mary pretends not to hear and Mr. Collins gives a loud speech about tithes and patrons and Elizabeth thinks her family could not have exposed themselves more if they had planned it.
+
+**Comparing the energies:** The gentle branch is warm and steadying and full of quiet applause because one sister standing beside another would have turned derision into respect. The real route is cringing and blushing and helplessly comic because every member of a frightened family reached for what they needed while the wealthy watchers chose to sneer.
+
+### A music book closed gently:
+
+Long after that ball the music room at Longbourn stands quiet in the afternoon light. I picture a worn music book on the pianoforte closed with a single ribbon marking the second song and a small note tucked inside the cover in Elizabeth's handwriting that says the first song was lovely and the second was brave because one sister decided the next morning that Mary should not be left alone with that evening.
+
+Source: Pride and Prejudice by Jane Austen (1813) chapter 18 from Project Gutenberg ebook 1342 at https://www.gutenberg.org/ebooks/1342 with a local copy in [the source texts folder](../source-texts/pride-and-prejudice.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-in-vain-have-i-struggled.md
 
 # In vain have I struggled
@@ -93392,6 +95446,537 @@ A reader might use this list to sort people into villains and heroes. Many chara
 If you've been turned away with one of these lines, you can name it plainly: "You're telling me there's a program somewhere. Can you call them with me right now and check if there's room tonight?" In the United States, 211 can tell you what food and shelter programs actually have space, and a hospital emergency room must screen anyone who arrives in danger from cold, hunger or illness, regardless of ability to pay. There are risks: pushing back at an office, a store or a shelter can sometimes lead staff to call security or police, so many people say their request calmly, write down names and times, and take a refusal to a supervisor, a legal aid office or a local reporter afterward.
 
 Source: the call-out sections of the Gutenberg reflections in this library, gathered by Claude on 15 December 2026 at the request of the author of this repository.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-a-joke-is-a-joke.md
+
+# A joke is a joke
+
+**Emotional energy:** Smoky and uneasy and then suddenly cold because a drunken young hay-trusser in a fair tent keeps joking that he would sell his wife to anyone who would buy her and the crowd laughs and a swallow distracts everyone and he says it again and his wife says a joke is a joke and then stands up with her head down while a volunteer auctioneer calls out prices and a sailor lays real banknotes on the table and the laughter dies all at once.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to social awkwardness which means the hesitating and stumbling scenes where a person does not know what to say and says something stiff aloud while an inner voice shouts what did I just do and also the scenes where somebody breaks a taboo and everyone else scrambles to handle the fallout. Michael Henchard breaks one of the deepest taboos a person can break because he offers his wife for sale in front of a tent full of strangers and the passage shows every way a crowd can respond to a line being crossed from laughter and silence to protest and complicity. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Susan's courage and her baby's worth as fully valid and names plainly that treating a person as property is harm and that the crowd's laughter helped a joke turn into a sale.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Thomas Hardy's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with the-mayor-of-casterbridge.
+
+1. [The passage](#the-passage)
+2. [The conversation took a high turn](#the-conversation-took-a-high-turn)
+3. [I married at eighteen like the fool that I was](#i-married-at-eighteen-like-the-fool-that-i-was)
+4. [Acted as if she did not hear them](#acted-as-if-she-did-not-hear-them)
+5. [Intermittent private words of tender trifles](#intermittent-private-words-of-tender-trifles)
+6. [If I were a free man again I'd be worth a thousand pound](#if-i-were-a-free-man-again-id-be-worth-a-thousand-pound)
+7. [Who'll take the last lot for a song](#wholl-take-the-last-lot-for-a-song)
+8. [There's them that would do that](#theres-them-that-would-do-that)
+9. [I know true cultivation or nobody do](#i-know-true-cultivation-or-nobody-do)
+10. [Half in doubt of the wisdom of his own attitude](#half-in-doubt-of-the-wisdom-of-his-own-attitude)
+11. [A joke is a joke but you may make it once too often](#a-joke-is-a-joke-but-you-may-make-it-once-too-often)
+12. [A swallow one among the last of the season](#a-swallow-one-among-the-last-of-the-season)
+13. [Received with a laugh of appreciation](#received-with-a-laugh-of-appreciation)
+14. [If you don't come along I shall go without you](#if-you-dont-come-along-i-shall-go-without-you)
+15. [This is getting serious O too serious](#this-is-getting-serious-o-too-serious)
+16. [I wish somebody would](#i-wish-somebody-would)
+17. [Yer good man don't know what he's saying](#yer-good-man-dont-know-what-hes-saying)
+18. [As if she maintained her position by a supreme effort of will](#as-if-she-maintained-her-position-by-a-supreme-effort-of-will)
+19. [Five shillings said someone at which there was a laugh](#five-shillings-said-someone-at-which-there-was-a-laugh)
+20. [Ah what a cruelty is the poor soul married to](#ah-what-a-cruelty-is-the-poor-soul-married-to)
+21. [Treat her well](#treat-her-well)
+22. [She bowed her head with absolute indifference](#she-bowed-her-head-with-absolute-indifference)
+23. [A dead silence followed his affirmation](#a-dead-silence-followed-his-affirmation)
+24. [Five crisp pieces of paper](#five-crisp-pieces-of-paper)
+25. [A piece of mirthful irony carried to extremes](#a-piece-of-mirthful-irony-carried-to-extremes)
+26. [The mirth-wrinkles left the listeners' faces](#the-mirth-wrinkles-left-the-listeners-faces)
+27. [It is a joke no longer](#it-is-a-joke-no-longer)
+28. [I wouldn't hurt her feelings for the world](#i-wouldnt-hurt-her-feelings-for-the-world)
+29. [The more the merrier](#the-more-the-merrier)
+30. [Flung it across the booth in the hay-trusser's face](#flung-it-across-the-booth-in-the-hay-trussers-face)
+31. [I've lived with thee a couple of years and had nothing but temper](#ive-lived-with-thee-a-couple-of-years-and-had-nothing-but-temper)
+32. [As if after all he had not quite anticipated this ending](#as-if-after-all-he-had-not-quite-anticipated-this-ending)
+33. [Is she gone](#is-she-gone)
+34. [From the taboo to the body](#from-the-taboo-to-the-body)
+35. [The inner monologue](#the-inner-monologue)
+36. [Keeping every need in view](#keeping-every-need-in-view)
+37. [A rehearsal in the furmity tent](#a-rehearsal-in-the-furmity-tent)
+38. [The flourishing game at Weydon-Priors](#the-flourishing-game-at-weydon-priors)
+39. [An evil genius and a speaker at a bar](#an-evil-genius-and-a-speaker-at-a-bar)
+40. [Through Susan's side](#through-susans-side)
+41. [A cart on the road with Peggotty](#a-cart-on-the-road-with-peggotty)
+42. [The same tent on a phone screen](#the-same-tent-on-a-phone-screen)
+43. [The emotional family on the road](#the-emotional-family-on-the-road)
+44. [Prediction and alternative route](#prediction-and-alternative-route)
+45. [A ring in the straw](#a-ring-in-the-straw)
+
+---
+
+## The passage:
+
+**Thomas Hardy · *The Mayor of Casterbridge* · Chapter I · A furmity tent at the fair at Weydon-Priors in Wessex**
+
+Michael Henchard is a young hay-trusser out of work who walks into a country fair with his wife Susan and their baby daughter Elizabeth-Jane looking for work and lodging. To avoid the beer tent they enter a tent selling furmity which is a hot porridge of wheat and milk but the old woman running it secretly laces it with rum for customers who pay extra and Henchard drinks four basins. One paragraph is left out here in which Henchard says aloud that men who no longer want their wives should be able to sell them by auction as horse dealers sell old horses because his words use a slur for Romani people.
+
+[Read lines 273–513 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-mayor-of-casterbridge.txt#L273-L513) · [Project Gutenberg 143](https://www.gutenberg.org/ebooks/143)
+
+> The conversation took a high turn, as it often does on such occasions.
+> The ruin of good men by bad wives, and, more particularly, the
+> frustration of many a promising youth’s high aims and hopes and the
+> extinction of his energies by an early imprudent marriage, was the
+> theme.
+>
+> “I did for myself that way thoroughly,” said the trusser with a
+> contemplative bitterness that was well-nigh resentful. “I married at
+> eighteen, like the fool that I was; and this is the consequence o’t.”
+> He pointed at himself and family with a wave of the hand intended to
+> bring out the penuriousness of the exhibition.
+>
+> The young woman his wife, who seemed accustomed to such remarks, acted
+> as if she did not hear them, and continued her intermittent private
+> words of tender trifles to the sleeping and waking child, who was just
+> big enough to be placed for a moment on the bench beside her when she
+> wished to ease her arms. The man continued—
+>
+> “I haven’t more than fifteen shillings in the world, and yet I am a
+> good experienced hand in my line. I’d challenge England to beat me in
+> the fodder business; and if I were a free man again I’d be worth a
+> thousand pound before I’d done o’t. But a fellow never knows these
+> little things till all chance of acting upon ’em is past.”
+>
+> The auctioneer selling the old horses in the field outside could be
+> heard saying, “Now this is the last lot—now who’ll take the last lot
+> for a song? Shall I say forty shillings? ’Tis a very promising
+> broodmare, a trifle over five years old, and nothing the matter with
+> the hoss at all, except that she’s a little holler in the back and had
+> her left eye knocked out by the kick of another, her own sister, coming
+> along the road.”
+>
+> [...]
+>
+> “There’s them that would do that,” some of the guests replied, looking
+> at the woman, who was by no means ill-favoured.
+>
+> “True,” said a smoking gentleman, whose coat had the fine polish about
+> the collar, elbows, seams, and shoulder-blades that long-continued
+> friction with grimy surfaces will produce, and which is usually more
+> desired on furniture than on clothes. From his appearance he had
+> possibly been in former time groom or coachman to some neighbouring
+> county family. “I’ve had my breedings in as good circles, I may say, as
+> any man,” he added, “and I know true cultivation, or nobody do; and I
+> can declare she’s got it—in the bone, mind ye, I say—as much as any
+> female in the fair—though it may want a little bringing out.” Then,
+> crossing his legs, he resumed his pipe with a nicely-adjusted gaze at a
+> point in the air.
+>
+> The fuddled young husband stared for a few seconds at this unexpected
+> praise of his wife, half in doubt of the wisdom of his own attitude
+> towards the possessor of such qualities. But he speedily lapsed into
+> his former conviction, and said harshly—
+>
+> “Well, then, now is your chance; I am open to an offer for this gem o’
+> creation.”
+>
+> She turned to her husband and murmured, “Michael, you have talked this
+> nonsense in public places before. A joke is a joke, but you may make it
+> once too often, mind!”
+>
+> “I know I’ve said it before; I meant it. All I want is a buyer.”
+>
+> At the moment a swallow, one among the last of the season, which had by
+> chance found its way through an opening into the upper part of the
+> tent, flew to and fro quick curves above their heads, causing all eyes
+> to follow it absently. In watching the bird till it made its escape the
+> assembled company neglected to respond to the workman’s offer, and the
+> subject dropped.
+>
+> But a quarter of an hour later the man, who had gone on lacing his
+> furmity more and more heavily, though he was either so strong-minded or
+> such an intrepid toper that he still appeared fairly sober, recurred to
+> the old strain, as in a musical fantasy the instrument fetches up the
+> original theme. “Here—I am waiting to know about this offer of mine.
+> The woman is no good to me. Who’ll have her?”
+>
+> The company had by this time decidedly degenerated, and the renewed
+> inquiry was received with a laugh of appreciation. The woman whispered;
+> she was imploring and anxious: “Come, come, it is getting dark, and
+> this nonsense won’t do. If you don’t come along, I shall go without
+> you. Come!”
+>
+> She waited and waited; yet he did not move. In ten minutes the man
+> broke in upon the desultory conversation of the furmity drinkers with,
+> “I asked this question, and nobody answered to ’t. Will any Jack Rag or
+> Tom Straw among ye buy my goods?”
+>
+> The woman’s manner changed, and her face assumed the grim shape and
+> colour of which mention has been made.
+>
+> “Mike, Mike,” she said; “this is getting serious. O!—too serious!”
+>
+> “Will anybody buy her?” said the man.
+>
+> “I wish somebody would,” said she firmly. “Her present owner is not at
+> all to her liking!”
+>
+> “Nor you to mine,” said he. “So we are agreed about that. Gentlemen,
+> you hear? It’s an agreement to part. She shall take the girl if she
+> wants to, and go her ways. I’ll take my tools, and go my ways. ’Tis
+> simple as Scripture history. Now then, stand up, Susan, and show
+> yourself.”
+>
+> “Don’t, my chiel,” whispered a buxom staylace dealer in voluminous
+> petticoats, who sat near the woman; “yer good man don’t know what he’s
+> saying.”
+>
+> The woman, however, did stand up. “Now, who’s auctioneer?” cried the
+> hay-trusser.
+>
+> “I be,” promptly answered a short man, with a nose resembling a copper
+> knob, a damp voice, and eyes like button-holes. “Who’ll make an offer
+> for this lady?”
+>
+> The woman looked on the ground, as if she maintained her position by a
+> supreme effort of will.
+>
+> “Five shillings,” said someone, at which there was a laugh.
+>
+> “No insults,” said the husband. “Who’ll say a guinea?”
+>
+> Nobody answered; and the female dealer in staylaces interposed.
+>
+> “Behave yerself moral, good man, for Heaven’s love! Ah, what a cruelty
+> is the poor soul married to! Bed and board is dear at some figures ’pon
+> my ’vation ’tis!”
+>
+> “Set it higher, auctioneer,” said the trusser.
+>
+> “Two guineas!” said the auctioneer; and no one replied.
+>
+> “If they don’t take her for that, in ten seconds they’ll have to give
+> more,” said the husband. “Very well. Now auctioneer, add another.”
+>
+> “Three guineas—going for three guineas!” said the rheumy man.
+>
+> “No bid?” said the husband. “Good Lord, why she’s cost me fifty times
+> the money, if a penny. Go on.”
+>
+> “Four guineas!” cried the auctioneer.
+>
+> “I’ll tell ye what—I won’t sell her for less than five,” said the
+> husband, bringing down his fist so that the basins danced. “I’ll sell
+> her for five guineas to any man that will pay me the money, and treat
+> her well; and he shall have her for ever, and never hear aught o’ me.
+> But she shan’t go for less. Now then—five guineas—and she’s yours.
+> Susan, you agree?”
+>
+> She bowed her head with absolute indifference.
+>
+> “Five guineas,” said the auctioneer, “or she’ll be withdrawn. Do
+> anybody give it? The last time. Yes or no?”
+>
+> “Yes,” said a loud voice from the doorway.
+>
+> All eyes were turned. Standing in the triangular opening which formed
+> the door of the tent was a sailor, who, unobserved by the rest, had
+> arrived there within the last two or three minutes. A dead silence
+> followed his affirmation.
+>
+> “You say you do?” asked the husband, staring at him.
+>
+> “I say so,” replied the sailor.
+>
+> “Saying is one thing, and paying is another. Where’s the money?”
+>
+> The sailor hesitated a moment, looked anew at the woman, came in,
+> unfolded five crisp pieces of paper, and threw them down upon the
+> tablecloth. They were Bank-of-England notes for five pounds. Upon the
+> face of this he clinked down the shillings severally—one, two, three,
+> four, five.
+>
+> The sight of real money in full amount, in answer to a challenge for
+> the same till then deemed slightly hypothetical had a great effect upon
+> the spectators. Their eyes became riveted upon the faces of the chief
+> actors, and then upon the notes as they lay, weighted by the shillings,
+> on the table.
+>
+> Up to this moment it could not positively have been asserted that the
+> man, in spite of his tantalizing declaration, was really in earnest.
+> The spectators had indeed taken the proceedings throughout as a piece
+> of mirthful irony carried to extremes; and had assumed that, being out
+> of work, he was, as a consequence, out of temper with the world, and
+> society, and his nearest kin. But with the demand and response of real
+> cash the jovial frivolity of the scene departed. A lurid colour seemed
+> to fill the tent, and change the aspect of all therein. The
+> mirth-wrinkles left the listeners’ faces, and they waited with parting
+> lips.
+>
+> “Now,” said the woman, breaking the silence, so that her low dry voice
+> sounded quite loud, “before you go further, Michael, listen to me. If
+> you touch that money, I and this girl go with the man. Mind, it is a
+> joke no longer.”
+>
+> “A joke? Of course it is not a joke!” shouted her husband, his
+> resentment rising at her suggestion. “I take the money; the sailor
+> takes you. That’s plain enough. It has been done elsewhere—and why not
+> here?”
+>
+> “’Tis quite on the understanding that the young woman is willing,” said
+> the sailor blandly. “I wouldn’t hurt her feelings for the world.”
+>
+> “Faith, nor I,” said her husband. “But she is willing, provided she can
+> have the child. She said so only the other day when I talked o’t!”
+>
+> “That you swear?” said the sailor to her.
+>
+> “I do,” said she, after glancing at her husband’s face and seeing no
+> repentance there.
+>
+> “Very well, she shall have the child, and the bargain’s complete,” said
+> the trusser. He took the sailor’s notes and deliberately folded them,
+> and put them with the shillings in a high remote pocket, with an air of
+> finality.
+>
+> The sailor looked at the woman and smiled. “Come along!” he said
+> kindly. “The little one too—the more the merrier!” She paused for an
+> instant, with a close glance at him. Then dropping her eyes again, and
+> saying nothing, she took up the child and followed him as he made
+> towards the door. On reaching it, she turned, and pulling off her
+> wedding-ring, flung it across the booth in the hay-trusser’s face.
+>
+> “Mike,” she said, “I’ve lived with thee a couple of years, and had
+> nothing but temper! Now I’m no more to ’ee; I’ll try my luck elsewhere.
+> ’Twill be better for me and Elizabeth-Jane, both. So good-bye!”
+>
+> Seizing the sailor’s arm with her right hand, and mounting the little
+> girl on her left, she went out of the tent sobbing bitterly.
+>
+> A stolid look of concern filled the husband’s face, as if, after all,
+> he had not quite anticipated this ending; and some of the guests
+> laughed.
+>
+> “Is she gone?” he said.
+>
+> “Faith, ay! she’s gone clane enough,” said some rustics near the door.
+
+### The conversation took a high turn:
+
+The conversation in the tent takes a high turn as it often does on such occasions and the theme turns to the ruin of good men by bad wives and the wasted hopes of young men who married early. The words set the mood because a tent full of men drinking rum begins blaming wives for their failures. The library names the theme plainly because a room where men blame women for their own disappointments is a room where a woman sitting in it is being talked about as a problem which means Susan is sitting inside a conversation that treats her as the cause of her husband's poverty. The library also notes the narrator's irony because high turn describes a conversation sinking low. A high turn is a drunken room climbing toward its cruelest idea.
+
+### I married at eighteen like the fool that I was:
+
+Henchard says with bitterness that he ruined himself by marrying at eighteen like the fool he was and that this is the consequence and he waves his hand at himself and his family to show how poor they look. The words show a man blaming his marriage and his family for his poverty because he points at his wife and baby as proof. The library names the blame plainly because a baby and a wife are never the cause of a man's failures and pointing at them as the consequence of a mistake teaches the whole room to see them as a burden. The library also honors the pain inside the bitterness because a young man who feels his chances slipping away is suffering. Married at eighteen like a fool is a man's disappointment aimed at the two people who depend on him.
+
+### Acted as if she did not hear them:
+
+Susan who seems used to such remarks acts as if she does not hear them and keeps whispering tender small words to the baby who is big enough to be set on the bench beside her for a moment when her arms need rest. The words show a woman masking her hurt because she has heard this before. The library honors her pretending because a person who acts deaf to her husband's public complaints is protecting her dignity and her baby's calm in the one way open to her in that moment which means her silence is a shield. The library also names that seemed accustomed means this cruelty has happened many times. Acting as if she did not hear is a woman holding her baby and her face steady at the same time.
+
+### Intermittent private words of tender trifles:
+
+Susan continues her intermittent private words of tender trifles to the baby who drifts between sleep and waking. The words show love continuing beneath the cruelty because Susan talks softly to her daughter while her husband complains. The library honors the whispering because a mother who keeps murmuring loving nonsense to her baby in a room full of drunken men is building a small warm world inside a cold one. The library also names that the baby is the gentlest presence in the tent and the one with the most at stake. Tender trifles are a mother's lullaby against a room's bitterness.
+
+### If I were a free man again I'd be worth a thousand pound:
+
+Henchard says he has no more than fifteen shillings in the world though he is an expert in his trade and that if he were a free man again he would be worth a thousand pounds before he was done. The words show a fantasy of escape because Henchard imagines that freedom from his family would bring wealth. The library names the fantasy plainly because a man who believes his wife and baby are all that stand between him and fortune is building a story that makes them disposable. The library also names that fifteen shillings for a family of three on the road means real danger of a night without lodging and meals going thin which means his worry about money is grounded in real need. A free man worth a thousand pound is a frustrated dream looking for someone to blame.
+
+### Who'll take the last lot for a song:
+
+Outside the auctioneer selling old horses calls for a buyer for the last lot for a song and describes a mare with a hollow back and an eye knocked out by her own sister. The words bring the horse auction into the tent because the selling voice drifts through the canvas. The library honors the narrator's craft because the horse auction outside plants the idea that the drunken man inside will seize. The library also names that the mare is described by her flaws and her price which shows how a market sees a living creature. The last lot for a song is the sound of selling drifting into a room ready to hear it.
+
+### There's them that would do that:
+
+After Henchard says aloud that men should be able to sell unwanted wives at auction some of the guests reply that there are those who would buy and they look at Susan who is by no means plain. The words show the crowd joining the joke because they turn their eyes to the woman. The library names the looking plainly because a group of men who look at a woman to judge her worth as a purchase are treating her as goods which means the crowd takes the first step from listening to participating. The library also names that this is the moment an awkward remark turns into a shared game. There's them that would do that is a crowd accepting a cruel joke by playing along.
+
+### I know true cultivation or nobody do:
+
+A smoking gentleman with a coat worn shiny from long use who may once have been a groom says he knows true cultivation and that Susan has it in the bone though it may need a little bringing out. The words show a stranger appraising Susan aloud because he praises her as if inspecting an animal. The library names the appraisal plainly because a man who judges a woman's quality like a horse's breeding in front of her husband and strangers is joining the sale whether he means to or not. The library also laughs gently at the narrator's description of his coat polished by friction with grimy surfaces because the man claiming refinement wears his poverty on his elbows. True cultivation in the bone is praise that lands like a price tag.
+
+### Half in doubt of the wisdom of his own attitude:
+
+Henchard stares a few seconds at this unexpected praise of his wife half in doubt of the wisdom of his own attitude toward a person with such qualities but he soon returns to his conviction and says harshly that now is the buyer's chance. The words show a flicker of reconsideration because the praise makes Henchard wonder whether he undervalues his wife. The library honors the flicker because a person who pauses to doubt himself is close to stopping which means the moment holds a door that he does not walk through. The library also names that his doubt is triggered by another man's interest instead of by Susan's own worth. Half in doubt is a man glimpsing his wife's value and turning away from the glimpse.
+
+### A joke is a joke but you may make it once too often:
+
+Susan turns to her husband and murmurs that he has talked this nonsense in public places before and that a joke is a joke but he may make it once too often. The words are the title of this page because Susan names the danger before it arrives. The library honors her warning because a person who tells a partner privately that a repeated cruel joke can turn real is trying to stop harm before it happens. The library also names that he has made this joke before which means Susan has endured the humiliation of being offered for sale in public more than once. A joke is a joke is a wife drawing the line her husband will cross.
+
+### A swallow one among the last of the season:
+
+At that moment a swallow among the last of the season flies into the upper part of the tent and darts in quick curves above their heads and everyone follows it with their eyes and nobody answers Henchard's offer and the subject drops. The words show a small bird interrupting a cruel moment because the crowd's attention flies away. The library honors the swallow because a distraction that breaks a dangerous mood can save a situation which means the bird gives everyone a chance to let the joke die. The library also names that the reprieve is lost because nobody uses it to change the subject for good. The swallow is grace flying through a tent that does not take the hint.
+
+### Received with a laugh of appreciation:
+
+A quarter of an hour later Henchard drinking ever more heavily returns to the old theme and says the woman is no good to him and asks who will have her and the crowd which has by now degenerated receives the renewed offer with a laugh of appreciation. The words show the crowd's laughter feeding the cruelty because they reward the repeated joke. The library names the laughter plainly because a crowd that laughs at a man offering his wife for sale is encouraging him to go further which means each laugh adds fuel. The library also names that the narrator says the company had degenerated which means the rum has lowered everyone's restraint. A laugh of appreciation is the audience that makes a cruel joke feel like a performance worth continuing.
+
+### If you don't come along I shall go without you:
+
+Susan whispers anxiously that it is getting dark and this nonsense will not do and that if he does not walk out with her she will go without him. The words show Susan trying to remove herself and her baby from danger because she offers a plain way out. The library honors her plea because a person who tells a drunken partner that she is leaving the room is choosing safety for herself and her baby. The library also names that she waits and waits and he does not move which means she stays in the tent hoping he will follow. If you don't come along is a woman offering one last exit to a man who will not take it.
+
+### This is getting serious O too serious:
+
+Henchard asks again whether any Jack Rag or Tom Straw will buy his goods and Susan's manner changes and her face turns grim and she says Mike Mike this is getting serious and too serious. The words show the moment Susan realizes the joke has crossed into reality because her face hardens. The library honors her alarm because a person who sees a cruel joke turning real names it plainly which is the bravest thing she can do in that moment. The library also names that calling her my goods shows how far Henchard has gone in treating her as property. Too serious is a wife watching the floor fall away.
+
+### I wish somebody would:
+
+Henchard asks will anybody buy her and Susan says firmly that she wishes somebody would because her present owner is not at all to her liking. The words show Susan answering cruelty with defiance because she turns the sale against him. The library honors her defiance because a person who refuses to plead and instead says she would gladly leave is claiming her dignity which means her firm answer is courage. The library also names the bitter irony in present owner because Susan uses his own language of property to show how he treats her. I wish somebody would is a wife refusing to beg a man who has offered her away.
+
+### Yer good man don't know what he's saying:
+
+As Henchard tells Susan to stand up and show herself a large woman who sells corset laces whispers to Susan not to do it and says her husband does not know what he is saying. The words show one bystander trying to stop the harm because she speaks directly to the woman. The library honors the staylace dealer because a person who leans in to warn the target of a public cruelty is the first protector in the tent. The library also names that she speaks to Susan instead of confronting Henchard which shows how frightening it can be to challenge a drunken man directly. Yer good man don't know what he's saying is a stranger offering Susan an excuse to stay seated.
+
+### As if she maintained her position by a supreme effort of will:
+
+Susan stands up anyway and a short man with a nose like a copper knob and a damp voice and eyes like buttonholes volunteers to be auctioneer and asks who will make an offer and Susan looks at the ground as if she held her place by a supreme effort of will. The words show Susan enduring public humiliation with her whole strength because she does not collapse or flee. The library honors her endurance because a person who stands through the worst moment of her life with her eyes down is gathering all her will to survive it. The library also names the volunteer auctioneer plainly because a man who steps forward to run the sale turns a drunken joke into a ceremony which means he amplifies the cruelty tenfold. A supreme effort of will is a woman standing upright while a room sells her.
+
+### Five shillings said someone at which there was a laugh:
+
+Someone calls out five shillings and there is a laugh and Henchard says no insults and asks for a guinea. The words show the crowd turning the sale into comedy because the lowball offer is a joke at Susan's expense. The library names the laugh plainly because a crowd that laughs at a woman's price is mocking her worth in front of her. The library also names the grim comedy in Henchard's no insults because the man selling his wife is offended that the price is too low. Five shillings and a laugh is the crowd making Susan's humiliation into sport.
+
+### Ah what a cruelty is the poor soul married to:
+
+The staylace dealer cries out for Henchard to behave himself for Heaven's love and says what a cruelty the poor soul is married to and that bed and board are dear at some prices. The words show the protector raising her voice because whispering did not work. The library honors her outcry because a bystander who publicly names a man's behavior as cruelty is refusing to let the crowd pretend it is harmless. The library also names that she is the one voice of protest in the whole tent which means everyone else chose laughter or silence. What a cruelty is a lone woman naming the harm while the crowd watches.
+
+### Treat her well:
+
+The price rises with no bids until Henchard pounds the table so the basins dance and says he will sell her for five guineas to any man who will pay and treat her well and that the buyer shall have her forever and never hear from him. The words show a flicker of care inside the cruelty because Henchard adds a condition that she be treated well. The library honors the condition as a crack in his armor because a man who asks for his wife's good treatment even while selling her may feel responsible for her. The library also names plainly that no condition makes selling a person acceptable because a human being can never be owned or transferred. Treat her well is conscience whispering inside an act that should never happen.
+
+### She bowed her head with absolute indifference:
+
+Henchard asks whether Susan agrees and she bows her head with absolute indifference. The words show Susan withdrawing her feelings because she will not give the crowd her tears. The library honors the indifference as a valid response because a person who goes numb in the worst moment is protecting herself from a pain too large to show in public which means her stillness is a form of survival. The library also names that indifference here may mean she has decided that leaving with anyone is better than staying with a man who would do this. Bowing her head with absolute indifference is a woman closing her heart to a room that has closed itself to her.
+
+### A dead silence followed his affirmation:
+
+The auctioneer calls for five guineas for the last time and a loud voice from the doorway says yes and everyone turns to see a sailor standing in the triangular opening of the tent and a dead silence follows. The words show the joke collapsing because a real buyer appears. The library honors the silence because a crowd that suddenly stops laughing has realized that their fun has turned into something real which means silence is the first sign of collective conscience. The library also names that the sailor arrived unseen which means he heard a part of the scene and no more before stepping in. A dead silence is the sound of a room waking up too late.
+
+### Five crisp pieces of paper:
+
+The sailor hesitates and looks at Susan again and steps in and unfolds five crisp banknotes for five pounds and lays them on the tablecloth and clinks down five shillings one by one. The words show the money making the sale real because paper and coins land on the table. The library names the moment plainly because money placed on a table for a person turns a cruel joke into a transaction which means the crowd is now witnessing a sale. The library also names that the sailor hesitates which shows he too may feel uneasy. Five crisp pieces of paper are the weight that drops a joke into reality.
+
+### A piece of mirthful irony carried to extremes:
+
+The narrator says the spectators had taken the whole proceeding as a piece of mirthful irony carried to extremes and assumed that a man out of work was out of temper with the world and society and his nearest family. The words reveal the crowd's excuse because they thought they were watching a joke. The library names the excuse plainly because people who laugh along with a cruel act and assume it is irony are participating all the same which means mirthful irony is how a crowd tells itself it is innocent. The library also honors the narrator's insight that the crowd guessed Henchard's anger came from losing work because unemployment can sour a person's whole world. Mirthful irony carried to extremes is the crowd's alibi.
+
+### The mirth-wrinkles left the listeners' faces:
+
+With the real money on the table the jovial mood departs and a lurid color seems to fill the tent and the laugh lines leave the listeners' faces and they wait with parted lips. The words show the whole room changing because the spectators finally see what they have been watching. The library honors the change because a crowd whose smiles vanish has recognized harm which means their faces now tell the truth their laughter hid. The library also names that recognition without action leaves the harm in motion because nobody stands up to stop the sale. The mirth-wrinkles leaving is a room's conscience arriving after the fact.
+
+### It is a joke no longer:
+
+Susan breaks the silence with her low dry voice and says before he goes further to listen to her because if he touches that money she and the baby will go with the man and that it is a joke no longer. The words show Susan giving Henchard one last chance because she names the consequence plainly. The library honors her warning because a person who tells her partner exactly what will happen if he crosses the line is giving him the clearest possible choice. The library also names that Henchard shouts that of course it is no joke which means he chooses the sale with full knowledge. It is a joke no longer is the last door Susan holds open.
+
+### I wouldn't hurt her feelings for the world:
+
+The sailor says blandly that the deal stands on the understanding that the young woman is willing and that he would not hurt her feelings for the world and Henchard says she is willing provided she can keep the baby and the sailor asks Susan whether she swears it and she glances at her husband and sees no repentance and says she does. The words show the sailor seeking her consent because he asks Susan directly. The library honors the question because a person who asks the woman herself whether she agrees is treating her as a person with a choice which means the sailor alone in the tent addresses her as someone who can decide. The library also names that her yes arrives after seeing no repentance on her husband's face which means she chooses leaving over staying with a man who would sell her. I wouldn't hurt her feelings is the one gentle voice in a cruel transaction.
+
+### The more the merrier:
+
+Henchard folds the notes into a high pocket with an air of finality and the sailor looks at Susan and smiles and says kindly to come along with him and to bring the little one too and the more the merrier. The words show the sailor welcoming the baby because he invites both mother and daughter warmly. The library honors the welcome because a man who greets a baby as a joy instead of a burden is the opposite of the room's earlier talk which means the more the merrier is a small cure for Henchard's blame. The library also names that Susan pauses and glances closely at the stranger because she is judging whether she and her baby will be safe. The more the merrier is the first sentence all evening that treats the baby as a blessing.
+
+### Flung it across the booth in the hay-trusser's face:
+
+Susan takes up the baby and follows the sailor to the door and there she turns and pulls off her wedding ring and flings it across the booth in Henchard's face. The words show Susan's anger finally released because she throws back the symbol of her marriage. The library honors her anger because a person who has been sold in public and throws the ring that bound her is making her own statement in a room that gave her no voice which means the ring is her reply. The library also names that a thrown ring is a small object and that her act is a release of fury and never an attempt to injure. Flinging the ring is a woman ending the marriage herself.
+
+### I've lived with thee a couple of years and had nothing but temper:
+
+Susan says she has lived with him a couple of years and had nothing but temper and that she is no more to him and will try her luck elsewhere and that it will be better for her and Elizabeth-Jane and says goodbye and goes out sobbing bitterly on the sailor's arm with the baby on her other arm. The words give Susan the last word because she names what the marriage gave her. The library honors her words because a woman who leaves saying she had nothing but temper is telling the truth about years of harshness which means her departure is also an escape. The library honors her sobbing too because leaving the father of her baby in this way is grief as well as relief. Nothing but temper is a two-year marriage summed up in four words.
+
+### As if after all he had not quite anticipated this ending:
+
+A stolid look of concern fills Henchard's face as if he had not quite anticipated this ending and some of the guests laugh. The words show the moment of realization because Henchard's face changes when she is truly gone. The library honors the concern because a person who sees the consequence of his act arrive is beginning the long road of regret which means this flicker is the seed of his later remorse. The library also names that some guests laugh even now which means part of the crowd never recognized the harm. Not quite anticipating this ending is a man surprised by the exact thing his wife warned him about.
+
+### Is she gone:
+
+Henchard asks is she gone and some country people near the door say yes she's gone clean enough. The words end the passage on a simple question because Henchard can barely believe what he did. The library honors the question because a person who asks whether someone has really left is beginning to feel the weight of the loss. The library also names that the answer arrives from strangers which shows how alone Henchard is in the aftermath. Is she gone is the first question of a lifetime of regret.
+
+### From the taboo to the body:
+
+The full chain from the taboo to the body runs like this: a young laborer out of work with fifteen shillings drinks rum-laced porridge and blames his wife and baby for his poverty and jokes repeatedly that he would sell his wife and a crowd laughs and a volunteer runs an auction and a sailor pays five guineas and the wife takes the baby and leaves with a stranger into the twilight which means a woman and her baby lose their home with Henchard and go into the world with a man they have just met while Henchard loses his family. The library names plainly that treating a person as property is harm because selling a human being denies her right to decide her own life and puts her body under another person's control. The library also names that Susan and the baby faced real risk because a woman leaving a fair at dusk with a stranger has no assurance of safe shelter. The book shows that the sailor Newson treats them kindly and supports them for years which means this ending was luck and never something the crowd ensured. The pro-human answer is a crowd that stops laughing at the first joke and a friend who walks the drunken man out into the air and a lodging found for Susan and the baby before dark.
+
+### The inner monologue:
+
+*An invented inner monologue for Henchard as he wakes in the empty tent the next morning*
+
+Light. Canvas. Where am I. The tent. The furmity tent. Why is it empty. Susan. Where's Susan. My head. The rum. Oh. Oh no. There's paper in my pocket. Banknotes. Five pound notes. Why do I have. A sailor. A sailor in the doorway. I said. I didn't. I did. I said who'll buy her. I said it three times. Everyone laughed. Why did they laugh. Why didn't somebody stop me. Why didn't I stop me. She said a joke is a joke. She said it's getting serious. She said it plain. And I shouted of course it's no joke. What is wrong with you Michael. And the ring. There's a ring in the straw. Her ring. She threw it at me. She was crying. She had the baby in her arms. The baby. Elizabeth-Jane. Where are they. Get up. Get up. Find them. Don't tell anyone why you're looking. Nobody can know. Find them and fall on your knees and say anything she wants. And never touch rum again. Never. Not for as many years as you have lived.
+
+### Keeping every need in view:
+
+The passage shows how a crowd's laughter and a man's bitterness can carry a cruel joke all the way to a real sale. Susan needed safety and lodging for the night and respect as a person and a husband who would stop and her baby needed her mother's arms and a safe place to sleep and Henchard needed work and money and relief from his frustration and the crowd needed entertainment and the staylace dealer needed someone to hear her. When Henchard answered his frustration with a joke that treated his wife as goods and the crowd answered with laughter every need for safety went unmet which means harm entered through the space where one bystander standing up should have been. A pro-human tent would keep every need on the table the whole time by refusing the joke at its first telling and walking Henchard out for fresh air and helping the family find lodging and work.
+
+### A rehearsal in the furmity tent:
+
+*An invented rehearsal of the first time Henchard makes the joke*
+
+In this invented version Henchard says men should be able to sell their wives and the smoking gentleman with the shiny coat sets down his pipe. He says that is the rum talking and that a man with a skill like hay-trussing should not be blaming his wife for a bad season. The staylace dealer says loudly that Susan is the best thing in this tent. In this invented rehearsal the furmity woman refuses to pour Henchard another basin and says he has had enough. Henchard grumbles and Susan says it is dark and they must find lodging and he stands. The rehearsal ends with the staylace dealer telling Susan of a cottage at the edge of the fair where a widow lets a room cheaply and walking with them to the door.
+
+### The flourishing game at Weydon-Priors:
+
+A drunken young laborer jokes that he would sell his wife until a stranger pays real money and she leaves with their baby which means the passage can be played as a flourishing game where the goal is that Susan and the baby and Henchard all keep food and a safe home and deep conversation. The opponents are the rum and Henchard's bitterness and the crowd's laughter and the volunteer auctioneer.
+
+**The opening score:** Food scores thin because Henchard has fifteen shillings and is out of work. Shelter scores poor because the family has not found lodging for the night. Deep connection between Susan and Henchard scores very low because he blames her publicly and she has heard it many times.
+
+**The book's first turn:** The opponent's tool is rum laced in the porridge. Susan answers by watching uneasily and accepting a milder dose while Henchard drinks four strong basins.
+
+**The book's second turn:** The opponent's tool is the crowd's laughter and appraisal. A swallow answers by distracting everyone and the staylace dealer answers by whispering and then crying out against the cruelty.
+
+**The book's third turn:** The opponent's tool is the sailor's real money. Susan answers by warning that it is a joke no longer and then by choosing to leave with her baby and throwing her ring which means she takes control of her own departure while the shelter score for her and the baby depends on a stranger's kindness.
+
+**An invented turn:** In this invented turn the furmity woman refuses to pour more rum after the second basin. The invented answer is that Henchard argues and grumbles but the joke never grows past a sour remark.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the man with the copper-knob nose eagerly volunteering to auction. The invented answer is that the staylace dealer stands up and says loudly that any man who calls a price for a woman will answer to her and the tent goes quiet.
+
+**A third invented turn:** In this invented turn the opponent tries Henchard's pride because he will not back down in front of the crowd. The invented answer is that the sailor in the doorway says he will buy the man a cup of tea outside instead and walks him into the cold air where the rum begins to lift.
+
+**The closing score:** In the book Susan and the baby leave with the sailor and Henchard wakes in shame and vows to drink no rum for twenty-one years and searches for them in vain. The open need in the closing score belongs to every person who is made the target of a cruel joke while a crowd laughs.
+
+### An evil genius and a speaker at a bar:
+
+*An invented conversation at a crowded bar where a man who has had too many drinks keeps joking that anyone can have his girlfriend for the price of a beer while she sits beside him looking at the floor*
+
+**The evil genius:** A man at the next table who stands up and raises his glass. "Okay okay okay! We've got an auction! Bidding starts at one beer! Who's got two? Somebody get the bartender's bell! Hey sweetheart stand up so the bidders can see you! I'm live streaming this. It's a joke. Everybody's laughing."
+
+**The speaker:** The bartender who has walked over from behind the bar. "Bidding starts at one beer is a way of saying turn a person into a prize. Stand up so the bidders can see you takes a hurtful joke and puts her body on display. And it's a joke with everybody laughing makes the laughter the excuse when it's the fuel."
+
+**The evil genius:** "Relax. You're a smart guy. You know nobody means it."
+
+**The speaker:** "Thank you and a smart person can see that a joke one person in the room is not laughing at isn't a joke for her. Here's what I'm doing. I'm turning off the music for a second and saying the auction's over. I'm asking her whether she wants me to call her a ride or a friend and I'm paying for it from the tip jar. I'm cutting him off and getting him water. If anyone touches her or won't let her leave I'm calling 911 right now. And I'm asking you to end the stream because the person in your video didn't agree to be in it."
+
+**The evil genius:** After a long pause. "When I was nineteen my dad used to joke at parties that he'd trade my mom for a riding mower. Everybody laughed. She laughed too. One day she just left. Took the bus to her sister's. He told everybody she ran off. I thought it was funny for years. I don't know to this day what to say to her."
+
+**The speaker:** "A dad who joked about trading your mom and a crowd that laughed and a bus to her sister's and years of not knowing what to say sounds so lonely and I'm sorry. You know exactly how to get a whole room's attention and you notice what makes people react and those are real gifts. You could use that voice to tell this room the auction's over. And you could call your mom and tell her you understand now why she got on that bus."
+
+### Through Susan's side:
+
+Here is a possibility drawn from what the book shows of Susan: she may be a quiet woman who has endured her husband's temper and public complaints for two years and who has learned to go silent to keep her baby calm. A guess about her I wish somebody would is that after hearing this joke many times she has reached the end of her patience and decided that if he means it she would rather go. Another guess is that she believed the sale was binding because she was simple and trusting as the book later suggests and so she felt she had truly been sold. The library honors Susan's warnings because she named the danger three times and was not heard. The library also names that she chose to leave with her baby rather than stay with a man who would offer her for sale which means her departure is courage under the worst conditions.
+
+### A cart on the road with Peggotty:
+
+*An invented crossover where Peggotty from David Copperfield gives Susan and the baby a lift on the road out of the fair*
+
+Peggotty is a warm and fiercely loyal servant from another novel in this library who cared for a young boy and his mother through cruel years and who married a carrier named Barkis after he sent her a message that said nothing but Barkis is willing.
+
+Peggotty pulls her husband's cart to a stop beside the sailor and the sobbing young woman and says "Up you get love and the little one too. Barkis won't mind. He's willing." Susan climbs into the cart clutching the baby and Peggotty tucks a shawl around them both and asks what happened. Susan tells her about the tent and the rum and the auction and the ring. Peggotty's face turns red to the roots of her hair. "Sold you. In front of people. And they laughed." Susan nods. Peggotty says "My Barkis took years to say three words and every one of them was kind. A man who'd sell his wife for a laugh isn't a husband. He's a drunk with a bad joke." Susan asks whether she did wrong to go. Peggotty shakes her head so hard her cap slips. "You did right by that baby. You warned him three times. I heard less and I'd have thrown more than a ring." Susan almost laughs through her tears. Peggotty hands her a slice of bread from a basket and says "Eat. Tomorrow you decide. Tonight you sleep under a roof at the next inn and Barkis pays."
+
+### The same tent on a phone screen:
+
+The furmity tent has a modern twin in a group chat where a man posts a photo of his partner with the caption for sale cheap as a joke and his friends pile on with offers and laughing emojis and one friend creates a mock listing with a price and the partner sees the whole thread over his shoulder. She may laugh along to keep the peace and then lie awake that night reading every message again. The library names the screen version plainly because a joke that treats a partner as goods can spread through a group chat with every laugh adding fuel which means the screen gives a cruel joke a crowd of hundreds. The nearest better behavior for a friend in the chat is one plain message that says this one's not funny and she can see it because a single voice breaking the pile-on can do what the swallow did in the tent. A person afraid of being the one who spoils the fun can rehearse with a chatbot how to say it kindly and firmly.
+
+### The emotional family on the road:
+
+*An invented scene among Susan's feelings as she walks away from the tent in the twilight*
+
+Grief walks beside Susan with tears running down her face and says two years of marriage ended in a tent full of laughing strangers. Anger strides ahead with her fists clenched and says he heard every warning and did it anyway and the ring was not enough. Fear clutches the baby a little tighter and watches the sailor's broad back and whispers that nobody knows this man. Shame walks behind with her head down and remembers standing while the copper-nosed man called out prices. Love holds the baby's warm head against her neck and says Elizabeth-Jane is asleep and safe and that is what matters tonight. Love says the plan is to ask the sailor plainly where they will sleep tonight and to ask him for a little money for food and to write to her family tomorrow so somebody knows where she is. Fear says what if the sailor is cruel. Love says then she will leave him too because she has learned tonight that she can walk out of a tent with her baby and her head up. Anger unclenches one fist and takes Susan's free hand.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Henchard blame his early marriage might predict that his bitterness will lead somewhere cruel. A reader who hears Susan say a joke is a joke but you may make it once too often might predict that this is the night he makes it once too often.
+
+**An alternative route:** In a gentler invented branch the furmity woman refuses to pour more rum and the smoking gentleman tells Henchard to stop blaming his wife and the staylace dealer walks Susan and the baby to a cheap room for the night.
+
+**What really happens:** In a tent where rum is secretly poured into porridge Henchard drinks four basins and blames his marriage for his poverty and proposes that men should sell unwanted wives and guests look at Susan and a shabby gentleman praises her quality and Susan warns him that a joke may be made once too often and a swallow distracts the crowd and the subject drops until Henchard raises it again to laughter and Susan warns that it is getting too serious and says she wishes somebody would buy her and stands while a volunteer auctioneer calls out prices and the staylace dealer protests and the price rises to five guineas and a sailor says yes from the doorway and lays real money on the table and the laughter dies and Susan warns that it is a joke no longer and Henchard takes the money and Susan takes the baby and throws her ring in his face and leaves sobbing on the sailor's arm and Henchard asks whether she is gone.
+
+**Comparing the energies:** The gentle branch is grumbling and sobering and safe because one firm voice at the first joke would have ended the cruelty before it grew. The real route is smoky and uneasy and then suddenly cold because a crowd laughed a joke all the way into a sale and fell silent too late.
+
+### A ring in the straw:
+
+Long after that night the fair at Weydon-Priors is quiet and the furmity tent is folded away. I picture a thin wedding ring lying in the trampled straw where it landed beside an empty basin catching the last light of the setting sun because the woman who threw it walked out of that tent with her baby and her dignity and never let anyone sell her again.
+
+Source: The Mayor of Casterbridge by Thomas Hardy (1886) chapter 1 from Project Gutenberg ebook 143 at https://www.gutenberg.org/ebooks/143 with a local copy in [the source texts folder](../source-texts/the-mayor-of-casterbridge.txt).
 
 
 ---

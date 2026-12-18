@@ -5363,3 +5363,138 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > as if it were a promise yet to be fulfilled,
 
+
+## Great Expectations by Charles Dickens · Like a bird's-nest with eggs in it:
+
+### Chapter XXVII · Pip's rooms at Barnard's Inn in London:
+
+> If I could have kept him away by paying money, I certainly would have paid money.
+
+> our worst weaknesses and meannesses are usually committed for the sake of the people whom we most despise.
+
+> I could hear his finger tracing over the painted letters of my name,
+
+> “Pip, how AIR you, Pip?”
+
+> like a bird’s-nest with eggs in it,
+
+> I wouldn’t keep a pig in it myself,
+
+> stood it on an extreme corner of the chimney-piece, from which it ever afterwards fell off at intervals.
+
+> I’ll take whichever is most agreeable to yourself.
+
+> But don’t you never find it a little ’eating?
+
+> “No it were not. Yes it were. Yes. It were yesterday afternoon”
+
+> finally splashing it into the slop-basin,
+
+> if I had been easier with Joe, Joe would have been easier with me.
+
+> I was conscious of a sort of dignity in the look.
+
+## Pride and Prejudice by Jane Austen · Elizabeth was in agonies:
+
+### Chapter XVIII · The ball at Netherfield Park:
+
+> by a singular accident,
+
+> I consider myself more fitted by education and habitual study to decide on what is right than a young lady like yourself;
+
+> though she could not hear a word of it, she felt as if hearing it all,
+
+> Mr. Darcy seemed much pleased with the attention.
+
+> For heaven’s sake, madam, speak lower.
+
+> Elizabeth blushed and blushed again with shame and vexation.
+
+> after the pause of half a minute began another.
+
+> Elizabeth was in agonies.
+
+> You have delighted us long enough.
+
+> Mary, though pretending not to hear, was somewhat disconcerted;
+
+> she could not determine whether the silent contempt of the gentleman, or the insolent smiles of the ladies, were more intolerable.
+
+## The Mayor of Casterbridge by Thomas Hardy · A joke is a joke:
+
+### Chapter I · A furmity tent at the fair at Weydon-Priors:
+
+> continued her intermittent private words of tender trifles
+
+> A joke is a joke, but you may make it once too often, mind!
+
+> In watching the bird till it made its escape the assembled company neglected to respond to the workman’s offer, and the subject dropped.
+
+> “I wish somebody would,” said she firmly.
+
+> “Behave yerself moral, good man, for Heaven’s love! Ah, what a cruelty is the poor soul married to!
+
+> A dead silence followed his affirmation.
+
+> The mirth-wrinkles left the listeners’ faces, and they waited with parting lips.
+
+> Mind, it is a joke no longer.
+
+> “The little one too—the more the merrier!”
+
+> I’ve lived with thee a couple of years, and had nothing but temper!
+
+> “Is she gone?” he said.
+
+## Emma by Jane Austen · The little zigzags of embarrassment:
+
+### Volume I Chapters XV and XVI · A carriage on a snowy road and Emma's room at Hartfield:
+
+> the door was to be lawfully shut on them,
+
+> to speak with exquisite calmness and gravity of the weather and the night;
+
+> Charming Miss Woodhouse! allow me to interpret this interesting silence.
+
+> “No, sir,” cried Emma, “it confesses no such thing.
+
+> Every body has their level:
+
+> If there had not been so much anger, there would have been desperate awkwardness; but their straightforward emotions left no room for the little zigzags of embarrassment.
+
+> he was out before another syllable passed.
+
+> Emma sat down to think and be miserable.
+
+> She had taken up the idea, she supposed, and made every thing bend to it.
+
+## Far from the Madding Crowd by Thomas Hardy · A terrible wooden story:
+
+### Chapter IV · An open down beside a holly bush near Norcombe:
+
+> panting like a robin,
+
+> Gabriel expanded.
+
+> she put it behind her, so that it slipped through his fingers like an eel.
+
+> she edged off round the bush.
+
+> I never said I was going to marry you.
+
+> I love you far more than common!
+
+> And a frame for cucumbers—like a gentleman and lady.
+
+> Wait, wait, and don’t be improper!
+
+> I shouldn’t mind being a bride at a wedding, if I could be one without having a husband.
+
+> That’s a terrible wooden story.
+
+> She contracted a yawn to an inoffensive smallness, so that it was hardly ill-mannered at all.
+
+> That’s the very thing I had been thinking myself!
+
+> Then I’ll ask you no more.
+
