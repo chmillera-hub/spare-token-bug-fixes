@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[The Part Where You Fell in Love with Me](the-part-where-you-fell-in-love-with-me.md) follows five couples through *Pride and Prejudice*, “Springtime à la Carte,” *Little Women*, *Much Ado About Nothing* and *Middlemarch*. Elizabeth wants to see the look she missed on the day she accepted Darcy. Jo and Friedrich start housekeeping by post. A husband wants to lend a young man a fine specimen of handwriting. His wife would like her love letter left where it is.
+
 [Come All the Way Back and Get Me](come-all-the-way-back-and-get-me.md) explores loss and abandonment in *The Adventures of Tom Sawyer*, *North and South*, “The Furnished Room”, *Heidi* and *The Call of the Wild*. Sid takes the minutes as Tom’s gang considers an oath of revenge. A man asks his daughter to wait five extra seconds before she sneezes on stage. At a memorial weekend two coaches argue over the second it takes to blow their father’s whistle.
 
 [A Person You Could Disturb](a-person-you-could-disturb.md) follows five arguments about loss and abandonment in *The Secret Garden*, *Dracula*, *Jane Eyre*, *The Velveteen Rabbit* and *A Christmas Carol*. A boy rehearses a goodbye. A widower asks for the parts of a recording without any words. A grown Tiny Tim would like to know which of Scrooge’s two opinions about being haunted he should take seriously.

@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Come All the Way Back and Get Me](literary-deep-dives/come-all-the-way-back-and-get-me.md), five readings about loss and abandonment. A kid spends the day in his swim trunks waiting for his friends to come get him. A woman wants to laugh at her sister’s act without giving away where she’s sitting. Who do you hope comes looking for you?
+Start with [The Part Where You Fell in Love with Me](literary-deep-dives/the-part-where-you-fell-in-love-with-me.md) for five romantic readings. Elizabeth and Darcy secretly hire the same painter. Beatrice and Benedick have been married a week when the man who got them together comes to ask for his friend back on Wednesdays.
+
+[Come All the Way Back and Get Me](literary-deep-dives/come-all-the-way-back-and-get-me.md) explores loss and abandonment in five books. A kid spends the day in his swim trunks waiting for his friends to come get him. A woman wants to laugh at her sister’s act without giving away where she’s sitting. Who do you hope comes looking for you?
 
 [A Person You Could Disturb](literary-deep-dives/a-person-you-could-disturb.md) takes up the question in five other books. Who could you wake up at three in the morning? What if the person you’d call has been waiting for just such a chance to ask you for something you’ve turned down twice?
 
