@@ -5498,3 +5498,130 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > Then I’ll ask you no more.
 
+
+## Little Dorrit by Charles Dickens · Struck into the conversation like a clock:
+
+### Book the First Chapter XIII Patriarchal · Dinner at Mr Casby's house:
+
+> she had no name but Mr F.’s Aunt.
+
+> but he had left her as a separate legacy, his Aunt.
+
+> confounded and terrified the Mind.
+
+> but the key to it was wanted.
+
+> ‘When we lived at Henley, Barnes’s gander was stole by tinkers.’
+
+> Every man retired from the spoon, as Clennam did, cowed and baffled.
+
+> the dinner went on like a disenchanted feast, as it truly was.
+
+> struck into the conversation like a clock, without consulting anybody.
+
+> ‘I hate a fool!’
+
+> ‘What he come there for, then?’ with implacable animosity.
+
+## David Copperfield by Charles Dickens · The meekest of the meek:
+
+### Chapter 28 Mr. Micawber's Gauntlet · David's rooms in the Adelphi:
+
+> The pigeon-pie was not bad, but it was a delusive pie:
+
+> accidents will occur in the best-regulated families;
+
+> as the crisp slices came off the gridiron hot and hot,
+
+> I really believe I forgot Dora for a little while.
+
+> we became in a moment the meekest of the meek before his respectable serving-man.
+
+> with the handle of a hastily concealed fork sticking out of the bosom of his coat,
+
+> Mrs. Micawber put on her brown gloves, and assumed a genteel languor.
+
+> As for me, I was a mere infant at the head of my own table;
+
+> Yet his very elbows, when he had his back towards me, seemed to teem with the expression of his fixed opinion that I was extremely young.
+
+> in a forlorn hope of saying something naturally--which I never could, to this man--
+
+> How was it, having so little in reality to conceal, that I always DID feel as if this man were finding me out?
+
+## Middlemarch by George Eliot · All eyes avoided meeting other eyes:
+
+### Chapter XXXV · The wainscoted parlour at Stone Court:
+
+> crying at funerals, however dry, was customarily served up in lawn.
+
+> all eyes avoided meeting other eyes,
+
+> When all the rest were trying to look nowhere in particular, it was safe for her to look at them.
+
+> One likes to be done well by in every tense, past, present, and future.
+
+> a sort of legacy that left a man nowhere;
+
+> All emotion must be conditional, and might turn out to be the wrong thing.
+
+> according to the habit of their muscles.
+
+> Nobody present had a farthing; but Mr. Trumbull had the gold-headed cane.
+
+> For my part, I wish there was no such thing as a will.
+
+> One fool’s will is enough in a family.
+
+## The Wind in the Willows by Kenneth Grahame · Any fool can wash:
+
+### Chapter X The Further Adventures of Toad · A canal tow-path and a barge:
+
+> “Toad’s luck again!” thought he.
+
+> “I love it,” said Toad. “I simply dote on it.
+
+> “What a bit of luck, meeting you!” observed the barge-woman, thoughtfully.
+
+> “O, never mind about the washing,” said Toad, not liking the subject.
+
+> Got any onions?
+
+> I won’t venture to describe them to a lady like you,
+
+> Don’t try and deprive me of the pleasure of giving you a treat!
+
+> Toad was fairly cornered.
+
+> “I suppose any fool can _wash!_”
+
+> they smiled back at him out of the tub unconverted, happy in their original sin.
+
+> his paws were beginning to get all crinkly.
+
+> I thought you must be a humbug all along, from the conceited way you talked.
+
+## Persuasion by Jane Austen · Nothing worth my staying for:
+
+### Chapter XX · The concert room in Bath:
+
+> she had feelings for the tender, spirits for the gay, attention for the scientific, and patience for the wearisome;
+
+> He delighted in being asked, but he would not tell.
+
+> It seemed as if she had been one moment too late;
+
+> after a period of nothing-saying amongst the party,
+
+> She could not do so, without comparing herself with Miss Larolles, the inimitable Miss Larolles;
+
+> he even looked down towards the bench, as if he saw a place on it well worth occupying;
+
+> never had she sacrificed to politeness with a more suffering spirit.
+
+> “Is not this song worth staying for?”
+
+> “No!” he replied impressively, “there is nothing worth my staying for;”
+
+> How was the truth to reach him?
+

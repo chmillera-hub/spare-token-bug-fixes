@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3687,
- "total_bytes": 465666035,
+ "file_count": 3692,
+ "total_bytes": 466207743,
  "files": [
   {
    "path": ".gitignore",
@@ -892,7 +892,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 628318,
+   "bytes": 630607,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -2024,6 +2024,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-the-kings-bench-prison.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-the-meekest-of-the-meek.md",
+   "title": "The meekest of the meek",
+   "bytes": 52437,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-the-meekest-of-the-meek.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-the-meekest-of-the-meek.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-will-you-go-for-twopence-more.md",
    "title": "Will you go for twopence more",
    "bytes": 36922,
@@ -2071,7 +2080,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 402673,
+   "bytes": 407111,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -3304,7 +3313,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 328471,
+   "bytes": 330760,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -4013,6 +4022,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-she-might-lead-him-on.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-struck-into-the-conversation-like-a-clock.md",
+   "title": "Struck into the conversation like a clock",
+   "bytes": 51633,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-struck-into-the-conversation-like-a-clock.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-struck-into-the-conversation-like-a-clock.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-such-a-evnly-place.md",
    "title": "Such a Ev'nly place",
    "bytes": 10907,
@@ -4195,7 +4213,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 219188,
+   "bytes": 220772,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -4425,6 +4443,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-a-pledge-to-do-i-know-not-what.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-a-pledge-to-do-i-know-not-what.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-all-eyes-avoided-meeting-other-eyes.md",
+   "title": "All eyes avoided meeting other eyes",
+   "bytes": 55888,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-all-eyes-avoided-meeting-other-eyes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-all-eyes-avoided-meeting-other-eyes.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-anterooms-and-winding-passages.md",
@@ -4762,7 +4789,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 14777680,
+   "bytes": 15046108,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -4893,6 +4920,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-is-there-no-one-to-help-me.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-is-there-no-one-to-help-me.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/persuasion-nothing-worth-my-staying-for.md",
+   "title": "Nothing worth my staying for",
+   "bytes": 52590,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-nothing-worth-my-staying-for.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-nothing-worth-my-staying-for.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/persuasion-she-had-hardly-anybody-to-love.md",
@@ -6387,6 +6423,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-a-round-twenty-years.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-a-round-twenty-years.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-any-fool-can-wash.md",
+   "title": "Any fool can wash",
+   "bytes": 46003,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-any-fool-can-wash.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-any-fool-can-wash.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-but-a-banging-of-the-door.md",
@@ -8488,7 +8533,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 235567,
+   "bytes": 239696,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",

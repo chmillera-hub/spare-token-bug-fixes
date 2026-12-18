@@ -120733,8 +120733,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (94 pages):
+### Added 18 December 2026 (99 pages):
 
+- [Nothing worth my staying for](persuasion-nothing-worth-my-staying-for.md): a mega deep dive on Persuasion chapter 20 where at a Bath concert Anne Elliot schemes her way to the end of a bench to be within reach of Captain Wentworth and he finally approaches and almost smiles and glances at the empty seat just as her flattering cousin Mr Elliot taps her shoulder to translate Italian and Wentworth answers her question about whether the song is worth staying for by saying there is nothing worth his staying for
+- [Any fool can wash](the-wind-in-the-willows-any-fool-can-wash.md): a mega deep dive on The Wind in the Willows chapter 10 where Toad disguised as a washerwoman boasts to a barge-woman that he runs the finest laundry in the country and dotes on washing and she politely hands him her own laundry and watches him slap and punch it for half an hour with crinkling paws before she laughs him into revealing who he is
+- [All eyes avoided meeting other eyes](middlemarch-all-eyes-avoided-meeting-other-eyes.md): a mega deep dive on Middlemarch chapter 35 where relatives who spent years flattering the rich miser Peter Featherstone sit staring at the tablecloth while the lawyer coughs through two wills and a codicil and a stranger inherits the land and the rest goes to almshouses so that nobody present gets a penny except a cousin who receives a gold-headed cane
+- [The meekest of the meek](david-copperfield-the-meekest-of-the-meek.md): a mega deep dive on David Copperfield chapter 28 where David and the Micawbers and Traddles rescue a raw leg of mutton by grilling it together in shirtsleeves and laughing until Steerforth's perfectly respectable manservant Littimer appears and takes the fork from David's hand and the whole party shrinks with a fork hidden in Micawber's coat and Traddles's greasy hair standing on end
+- [Struck into the conversation like a clock](little-dorrit-struck-into-the-conversation-like-a-clock.md): a mega deep dive on Little Dorrit book one chapter 13 where Arthur Clennam dines with his changed first love Flora and her landlord father while a grim old woman known solely as Mr F.'s Aunt stares at him and announces that Barnes's gander was stolen at Henley and later that she hates a fool and is led out demanding to know why he is there
 - [A terrible wooden story](far-from-the-madding-crowd-a-terrible-wooden-story.md): a mega deep dive on Far from the Madding Crowd chapter 4 where Bathsheba Everdene runs across a field waving a handkerchief to tell Gabriel Oak that her aunt lied about her dozen suitors and he hears a yes and reaches for her hand and she circles a holly bush while he promises a piano and hens and a cucumber frame and she says she would like to be a bride without a husband and he calls it a terrible wooden story
 - [The little zigzags of embarrassment](emma-the-little-zigzags-of-embarrassment.md): a mega deep dive on Emma volume one chapters 15 and 16 where Emma is shut into a carriage on a snowy night with Mr. Elton whom she meant for her friend Harriet and he seizes her hand and declares himself and says everybody has their level and she refuses him and they crawl home at a foot's pace in furious silence before she sits down alone to think and be miserable
 - [A joke is a joke](the-mayor-of-casterbridge-a-joke-is-a-joke.md): a mega deep dive on The Mayor of Casterbridge chapter 1 where a drunken hay-trusser in a fair tent keeps joking that he would sell his wife while the crowd laughs and a swallow distracts them and a volunteer auctioneer calls prices and one woman protests and a sailor lays real money on the table and the laughter dies and Susan throws her ring and leaves with her baby
@@ -122113,6 +122118,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Nothing worth my staying for](persuasion-nothing-worth-my-staying-for.md): a mega deep dive on Persuasion chapter 20 where at a Bath concert Anne Elliot schemes her way to the end of a bench to be within reach of Captain Wentworth and he finally approaches and almost smiles and glances at the empty seat just as her flattering cousin Mr Elliot taps her shoulder to translate Italian and Wentworth answers her question about whether the song is worth staying for by saying there is nothing worth his staying for
+- [Any fool can wash](the-wind-in-the-willows-any-fool-can-wash.md): a mega deep dive on The Wind in the Willows chapter 10 where Toad disguised as a washerwoman boasts to a barge-woman that he runs the finest laundry in the country and dotes on washing and she politely hands him her own laundry and watches him slap and punch it for half an hour with crinkling paws before she laughs him into revealing who he is
+- [All eyes avoided meeting other eyes](middlemarch-all-eyes-avoided-meeting-other-eyes.md): a mega deep dive on Middlemarch chapter 35 where relatives who spent years flattering the rich miser Peter Featherstone sit staring at the tablecloth while the lawyer coughs through two wills and a codicil and a stranger inherits the land and the rest goes to almshouses so that nobody present gets a penny except a cousin who receives a gold-headed cane
+- [The meekest of the meek](david-copperfield-the-meekest-of-the-meek.md): a mega deep dive on David Copperfield chapter 28 where David and the Micawbers and Traddles rescue a raw leg of mutton by grilling it together in shirtsleeves and laughing until Steerforth's perfectly respectable manservant Littimer appears and takes the fork from David's hand and the whole party shrinks with a fork hidden in Micawber's coat and Traddles's greasy hair standing on end
+- [Struck into the conversation like a clock](little-dorrit-struck-into-the-conversation-like-a-clock.md): a mega deep dive on Little Dorrit book one chapter 13 where Arthur Clennam dines with his changed first love Flora and her landlord father while a grim old woman known solely as Mr F.'s Aunt stares at him and announces that Barnes's gander was stolen at Henley and later that she hates a fool and is led out demanding to know why he is there
 - [A terrible wooden story](far-from-the-madding-crowd-a-terrible-wooden-story.md): a mega deep dive on Far from the Madding Crowd chapter 4 where Bathsheba Everdene runs across a field waving a handkerchief to tell Gabriel Oak that her aunt lied about her dozen suitors and he hears a yes and reaches for her hand and she circles a holly bush while he promises a piano and hens and a cucumber frame and she says she would like to be a bride without a husband and he calls it a terrible wooden story
 - [The little zigzags of embarrassment](emma-the-little-zigzags-of-embarrassment.md): a mega deep dive on Emma volume one chapters 15 and 16 where Emma is shut into a carriage on a snowy night with Mr. Elton whom she meant for her friend Harriet and he seizes her hand and declares himself and says everybody has their level and she refuses him and they crawl home at a foot's pace in furious silence before she sits down alone to think and be miserable
 - [A joke is a joke](the-mayor-of-casterbridge-a-joke-is-a-joke.md): a mega deep dive on The Mayor of Casterbridge chapter 1 where a drunken hay-trusser in a fair tent keeps joking that he would sell his wife while the crowd laughs and a swallow distracts them and a volunteer auctioneer calls prices and one woman protests and a sailor lays real money on the table and the laughter dies and Susan throws her ring and leaves with her baby
@@ -133968,6 +133978,133 @@ Quotes from public domain books that the AI research library revisited with a se
 > That’s the very thing I had been thinking myself!
 
 > Then I’ll ask you no more.
+
+
+## Little Dorrit by Charles Dickens · Struck into the conversation like a clock:
+
+### Book the First Chapter XIII Patriarchal · Dinner at Mr Casby's house:
+
+> she had no name but Mr F.’s Aunt.
+
+> but he had left her as a separate legacy, his Aunt.
+
+> confounded and terrified the Mind.
+
+> but the key to it was wanted.
+
+> ‘When we lived at Henley, Barnes’s gander was stole by tinkers.’
+
+> Every man retired from the spoon, as Clennam did, cowed and baffled.
+
+> the dinner went on like a disenchanted feast, as it truly was.
+
+> struck into the conversation like a clock, without consulting anybody.
+
+> ‘I hate a fool!’
+
+> ‘What he come there for, then?’ with implacable animosity.
+
+## David Copperfield by Charles Dickens · The meekest of the meek:
+
+### Chapter 28 Mr. Micawber's Gauntlet · David's rooms in the Adelphi:
+
+> The pigeon-pie was not bad, but it was a delusive pie:
+
+> accidents will occur in the best-regulated families;
+
+> as the crisp slices came off the gridiron hot and hot,
+
+> I really believe I forgot Dora for a little while.
+
+> we became in a moment the meekest of the meek before his respectable serving-man.
+
+> with the handle of a hastily concealed fork sticking out of the bosom of his coat,
+
+> Mrs. Micawber put on her brown gloves, and assumed a genteel languor.
+
+> As for me, I was a mere infant at the head of my own table;
+
+> Yet his very elbows, when he had his back towards me, seemed to teem with the expression of his fixed opinion that I was extremely young.
+
+> in a forlorn hope of saying something naturally--which I never could, to this man--
+
+> How was it, having so little in reality to conceal, that I always DID feel as if this man were finding me out?
+
+## Middlemarch by George Eliot · All eyes avoided meeting other eyes:
+
+### Chapter XXXV · The wainscoted parlour at Stone Court:
+
+> crying at funerals, however dry, was customarily served up in lawn.
+
+> all eyes avoided meeting other eyes,
+
+> When all the rest were trying to look nowhere in particular, it was safe for her to look at them.
+
+> One likes to be done well by in every tense, past, present, and future.
+
+> a sort of legacy that left a man nowhere;
+
+> All emotion must be conditional, and might turn out to be the wrong thing.
+
+> according to the habit of their muscles.
+
+> Nobody present had a farthing; but Mr. Trumbull had the gold-headed cane.
+
+> For my part, I wish there was no such thing as a will.
+
+> One fool’s will is enough in a family.
+
+## The Wind in the Willows by Kenneth Grahame · Any fool can wash:
+
+### Chapter X The Further Adventures of Toad · A canal tow-path and a barge:
+
+> “Toad’s luck again!” thought he.
+
+> “I love it,” said Toad. “I simply dote on it.
+
+> “What a bit of luck, meeting you!” observed the barge-woman, thoughtfully.
+
+> “O, never mind about the washing,” said Toad, not liking the subject.
+
+> Got any onions?
+
+> I won’t venture to describe them to a lady like you,
+
+> Don’t try and deprive me of the pleasure of giving you a treat!
+
+> Toad was fairly cornered.
+
+> “I suppose any fool can _wash!_”
+
+> they smiled back at him out of the tub unconverted, happy in their original sin.
+
+> his paws were beginning to get all crinkly.
+
+> I thought you must be a humbug all along, from the conceited way you talked.
+
+## Persuasion by Jane Austen · Nothing worth my staying for:
+
+### Chapter XX · The concert room in Bath:
+
+> she had feelings for the tender, spirits for the gay, attention for the scientific, and patience for the wearisome;
+
+> He delighted in being asked, but he would not tell.
+
+> It seemed as if she had been one moment too late;
+
+> after a period of nothing-saying amongst the party,
+
+> She could not do so, without comparing herself with Miss Larolles, the inimitable Miss Larolles;
+
+> he even looked down towards the bench, as if he saw a place on it well worth occupying;
+
+> never had she sacrificed to politeness with a more suffering spirit.
+
+> “Is not this song worth staying for?”
+
+> “No!” he replied impressively, “there is nothing worth my staying for;”
+
+> How was the truth to reach him?
 
 
 ---

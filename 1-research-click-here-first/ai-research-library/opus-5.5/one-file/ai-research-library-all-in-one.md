@@ -132,6 +132,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - david-copperfield-no-advice-no-counsel-no-encouragement.md
 - david-copperfield-that-mans-been-a-waitin-for-a-answer.md
 - david-copperfield-the-kings-bench-prison.md
+- david-copperfield-the-meekest-of-the-meek.md
 - david-copperfield-will-you-go-for-twopence-more.md
 - deep-conversation-with-strangers-goes-better-than-expected.md
 - defending-the-last-thread-why-people-try-to-silence-and-shame.md
@@ -351,6 +352,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - little-dorrit-it-was-nobodys-weakness.md
 - little-dorrit-nothing-for-the-spent-toiler-to-do.md
 - little-dorrit-she-might-lead-him-on.md
+- little-dorrit-struck-into-the-conversation-like-a-clock.md
 - little-dorrit-such-a-evnly-place.md
 - little-dorrit-talk-beef-into-him.md
 - little-dorrit-the-child-of-the-marshalsea.md
@@ -396,6 +398,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - meeting-a-partner-online.md
 - men-losing-close-friends.md
 - middlemarch-a-pledge-to-do-i-know-not-what.md
+- middlemarch-all-eyes-avoided-meeting-other-eyes.md
 - middlemarch-anterooms-and-winding-passages.md
 - middlemarch-i-will-learn-what-everything-costs.md
 - middlemarch-look-up-nicholas.md
@@ -447,6 +450,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - persuasion-a-mere-mrs-smith.md
 - persuasion-half-agony-half-hope.md
 - persuasion-is-there-no-one-to-help-me.md
+- persuasion-nothing-worth-my-staying-for.md
 - persuasion-she-had-hardly-anybody-to-love.md
 - persuasion-she-was-only-anne.md
 - persuasion-too-proud-to-enjoy-a-welcome-which-depends-on-place.md
@@ -613,6 +617,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-void-under-wanting-to-look-cool.md
 - the-weaver-and-the-open-door.md
 - the-wind-in-the-willows-a-round-twenty-years.md
+- the-wind-in-the-willows-any-fool-can-wash.md
 - the-wind-in-the-willows-but-a-banging-of-the-door.md
 - the-wind-in-the-willows-hang-spring-cleaning.md
 - the-wind-in-the-willows-just-on-the-chance.md
@@ -712,8 +717,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (94 pages):
+### Added 18 December 2026 (99 pages):
 
+- [Nothing worth my staying for](persuasion-nothing-worth-my-staying-for.md): a mega deep dive on Persuasion chapter 20 where at a Bath concert Anne Elliot schemes her way to the end of a bench to be within reach of Captain Wentworth and he finally approaches and almost smiles and glances at the empty seat just as her flattering cousin Mr Elliot taps her shoulder to translate Italian and Wentworth answers her question about whether the song is worth staying for by saying there is nothing worth his staying for
+- [Any fool can wash](the-wind-in-the-willows-any-fool-can-wash.md): a mega deep dive on The Wind in the Willows chapter 10 where Toad disguised as a washerwoman boasts to a barge-woman that he runs the finest laundry in the country and dotes on washing and she politely hands him her own laundry and watches him slap and punch it for half an hour with crinkling paws before she laughs him into revealing who he is
+- [All eyes avoided meeting other eyes](middlemarch-all-eyes-avoided-meeting-other-eyes.md): a mega deep dive on Middlemarch chapter 35 where relatives who spent years flattering the rich miser Peter Featherstone sit staring at the tablecloth while the lawyer coughs through two wills and a codicil and a stranger inherits the land and the rest goes to almshouses so that nobody present gets a penny except a cousin who receives a gold-headed cane
+- [The meekest of the meek](david-copperfield-the-meekest-of-the-meek.md): a mega deep dive on David Copperfield chapter 28 where David and the Micawbers and Traddles rescue a raw leg of mutton by grilling it together in shirtsleeves and laughing until Steerforth's perfectly respectable manservant Littimer appears and takes the fork from David's hand and the whole party shrinks with a fork hidden in Micawber's coat and Traddles's greasy hair standing on end
+- [Struck into the conversation like a clock](little-dorrit-struck-into-the-conversation-like-a-clock.md): a mega deep dive on Little Dorrit book one chapter 13 where Arthur Clennam dines with his changed first love Flora and her landlord father while a grim old woman known solely as Mr F.'s Aunt stares at him and announces that Barnes's gander was stolen at Henley and later that she hates a fool and is led out demanding to know why he is there
 - [A terrible wooden story](far-from-the-madding-crowd-a-terrible-wooden-story.md): a mega deep dive on Far from the Madding Crowd chapter 4 where Bathsheba Everdene runs across a field waving a handkerchief to tell Gabriel Oak that her aunt lied about her dozen suitors and he hears a yes and reaches for her hand and she circles a holly bush while he promises a piano and hens and a cucumber frame and she says she would like to be a bride without a husband and he calls it a terrible wooden story
 - [The little zigzags of embarrassment](emma-the-little-zigzags-of-embarrassment.md): a mega deep dive on Emma volume one chapters 15 and 16 where Emma is shut into a carriage on a snowy night with Mr. Elton whom she meant for her friend Harriet and he seizes her hand and declares himself and says everybody has their level and she refuses him and they crawl home at a foot's pace in furious silence before she sits down alone to think and be miserable
 - [A joke is a joke](the-mayor-of-casterbridge-a-joke-is-a-joke.md): a mega deep dive on The Mayor of Casterbridge chapter 1 where a drunken hay-trusser in a fair tent keeps joking that he would sell his wife while the crowd laughs and a swallow distracts them and a volunteer auctioneer calls prices and one woman protests and a sailor lays real money on the table and the laughter dies and Susan throws her ring and leaves with her baby
@@ -2090,6 +2100,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Nothing worth my staying for](persuasion-nothing-worth-my-staying-for.md): a mega deep dive on Persuasion chapter 20 where at a Bath concert Anne Elliot schemes her way to the end of a bench to be within reach of Captain Wentworth and he finally approaches and almost smiles and glances at the empty seat just as her flattering cousin Mr Elliot taps her shoulder to translate Italian and Wentworth answers her question about whether the song is worth staying for by saying there is nothing worth his staying for
+- [Any fool can wash](the-wind-in-the-willows-any-fool-can-wash.md): a mega deep dive on The Wind in the Willows chapter 10 where Toad disguised as a washerwoman boasts to a barge-woman that he runs the finest laundry in the country and dotes on washing and she politely hands him her own laundry and watches him slap and punch it for half an hour with crinkling paws before she laughs him into revealing who he is
+- [All eyes avoided meeting other eyes](middlemarch-all-eyes-avoided-meeting-other-eyes.md): a mega deep dive on Middlemarch chapter 35 where relatives who spent years flattering the rich miser Peter Featherstone sit staring at the tablecloth while the lawyer coughs through two wills and a codicil and a stranger inherits the land and the rest goes to almshouses so that nobody present gets a penny except a cousin who receives a gold-headed cane
+- [The meekest of the meek](david-copperfield-the-meekest-of-the-meek.md): a mega deep dive on David Copperfield chapter 28 where David and the Micawbers and Traddles rescue a raw leg of mutton by grilling it together in shirtsleeves and laughing until Steerforth's perfectly respectable manservant Littimer appears and takes the fork from David's hand and the whole party shrinks with a fork hidden in Micawber's coat and Traddles's greasy hair standing on end
+- [Struck into the conversation like a clock](little-dorrit-struck-into-the-conversation-like-a-clock.md): a mega deep dive on Little Dorrit book one chapter 13 where Arthur Clennam dines with his changed first love Flora and her landlord father while a grim old woman known solely as Mr F.'s Aunt stares at him and announces that Barnes's gander was stolen at Henley and later that she hates a fool and is led out demanding to know why he is there
 - [A terrible wooden story](far-from-the-madding-crowd-a-terrible-wooden-story.md): a mega deep dive on Far from the Madding Crowd chapter 4 where Bathsheba Everdene runs across a field waving a handkerchief to tell Gabriel Oak that her aunt lied about her dozen suitors and he hears a yes and reaches for her hand and she circles a holly bush while he promises a piano and hens and a cucumber frame and she says she would like to be a bride without a husband and he calls it a terrible wooden story
 - [The little zigzags of embarrassment](emma-the-little-zigzags-of-embarrassment.md): a mega deep dive on Emma volume one chapters 15 and 16 where Emma is shut into a carriage on a snowy night with Mr. Elton whom she meant for her friend Harriet and he seizes her hand and declares himself and says everybody has their level and she refuses him and they crawl home at a foot's pace in furious silence before she sits down alone to think and be miserable
 - [A joke is a joke](the-mayor-of-casterbridge-a-joke-is-a-joke.md): a mega deep dive on The Mayor of Casterbridge chapter 1 where a drunken hay-trusser in a fair tent keeps joking that he would sell his wife while the crowd laughs and a swallow distracts them and a volunteer auctioneer calls prices and one woman protests and a sailor lays real money on the table and the laughter dies and Susan throws her ring and leaves with her baby
@@ -2783,6 +2798,25 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, thirty-sixth batch on social awkwardness and the evil geniuses who make an already awkward situation ten times more awkward drawn only from books already in the source texts folder: a dinner where a grim old woman known by a dead man's name fires remarks at a guest like a clock striking and a joyful rescue of raw mutton frozen by a respectable manservant in the doorway and a will reading where every relative stares at the tablecloth and a braggart disguised as a washerwoman handed a tub of laundry by a woman who sees through him and a concert where a tap on the shoulder costs a woman her moment with the man she loves:
+
+- **A person known by someone else's name has already been pushed to the edge of the room:** Mr F.'s Aunt had no name but her dead nephew's which means a household that never uses a person's own name is telling her she belongs to someone else.
+- **Strange remarks may be memories nobody asked for:** the old woman announced that Barnes's gander was stolen at Henley which means a sudden unconnected sentence can be a piece of a life story spoken by someone who has nobody to tell it to.
+- **One calm all right can be the kindest answer at a table:** Mr Pancks nodded and said all right ma'am to every strange remark which means answering an odd speaker as if she matters is a small rescue.
+- **Shared work turns a ruined meal into connection:** David and the Micawbers and Traddles grilled the raw mutton together in shirtsleeves which means a failure handled side by side can turn into the best part of an evening.
+- **A single judging presence can drain joy from a room without a word:** Littimer took the fork and served perfectly and David read contempt in his very elbows which means awkwardness often lives in the eyes of the watched more than the words of the watcher.
+- **The urge to hide the evidence of fun is a sign of a world built on rank:** Micawber hid a fork in his coat and Mrs Micawber put on her gloves the moment a rich man's servant appeared which means people learn to be ashamed of their joy in front of anyone who stands higher.
+- **Hoping for money in front of each other makes everyone look away:** all eyes avoided meeting other eyes at the will reading which means a family trained to compete for an inheritance hides the same wish from every face in the room.
+- **A dead man can be the evil genius of a room:** Featherstone imagined the lawyer's surprise for years and planned the disappointment which means a person with money can use a will to make one last awkward joke at the living.
+- **The one calm voice belongs to the person who wants nothing:** Caleb Garth wished there were no such thing as a will which means a person outside the game can say what everyone inside it cannot.
+- **Taking a boaster at his word is the quietest way to escalate:** the barge-woman never accused Toad and simply asked the finest washerwoman in the country to do some washing which means a polite request can be a trap.
+- **People who have glimpsed labor through a window and nowhere else underestimate it:** Toad thought any fool can wash and was defeated by the laundry in half an hour which means the skill behind ordinary work shows itself the moment someone tries it.
+- **Laughing at someone you set up turns awkwardness into humiliation and humiliation can turn into violence:** the barge-woman laughed till she cried and Toad insulted her body and she threw him in the canal which means each step past kindness made the next step worse.
+- **Small maneuvers for love take real courage:** Anne schemed her way to the end of the bench like Miss Larolles which means a shy person arranging to be reachable is acting bravely for her own heart.
+- **The evil genius often strikes at the moment of greatest hope:** Mr Elliot tapped Anne's shoulder just as Wentworth looked at the empty seat which means an interruption timed to the second can undo eight years of waiting.
+- **A jealous sentence can say the opposite of what it means:** Wentworth said there was nothing worth his staying for to the woman asking him to stay which means a cruel-sounding line can be a love letter written in pain.
+- **The single moment that stood out most in this batch:** Dickens wrote that Littimer's very elbows seemed to teem with the expression of his fixed opinion that David was extremely young which means a nervous host can read a whole judgment in the back of a silent man's sleeves.
 
 ## Mega deep dives, thirty-fifth batch on social awkwardness and the fallout after someone crosses a line drawn only from books already in the source texts folder: a blacksmith who cannot find a safe place for his hat in the fine rooms of the young man he raised and a ballroom where one family embarrasses itself member by member while wealthy guests sneer and a drunken laborer whose joke about selling his wife turns real in a laughing tent and a carriage ride where a vicar declares himself to the wrong woman and a proposal conducted around a holly bush:
 
@@ -24666,6 +24700,486 @@ If you're drowning in debt, or facing jail, eviction, or license loss over fines
 *Afterward:* The creditors who had Mr. Micawber locked in a debtors' prison chose cages for a six-pence gap, and in Reggie's story the dealership owners who pay salespeople only by commission let a father's income swing six hundred dollars short for a year, and the mortgage company's red notices pushed his family toward the day deputies could tape an eviction to their door. "Something will turn up" can keep a family laughing over supper while the gap grows in the dark. Mrs. Micawber's "I will never desert Mr. Micawber," Nkiru's "you don't get to drown alone," the free housing counselor on speakerphone and an eleven-year-old's forty dollars in a Hello Kitty envelope show what turns up once the secret is laid on the kitchen table.
 
 Source: Charles Dickens, David Copperfield (1850), chapters 11 and 12, Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766, with a local copy in [the source texts folder](../source-texts/david-copperfield.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-the-meekest-of-the-meek.md
+
+# The meekest of the meek
+
+**Emotional energy:** Smoky and merry and then instantly frozen because a young host rescues a ruined dinner by grilling slices of raw mutton with his poor and delighted friends in shirtsleeves laughing over a sputtering gridiron until a silent and perfectly respectable manservant appears in the doorway and takes the fork from his hand and the whole joyful party shrinks into meek and greasy embarrassment while one guest hides a fork in his coat.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to social awkwardness and to the evil geniuses who take an already awkward situation and make it ten times more awkward which means every page includes an invented ladder where an evil genius drives the scene up ten rungs of discomfort and a speaker walks it back down. David Copperfield's little dinner has already failed once when the mutton arrives raw and gritty and then it triumphs and then a single correct servant walks in and makes everyone feel they have been caught doing something shameful which means the scene shows how one judging presence can drain the joy from a room without saying a single unkind word. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the friends' laughter and their poverty as fully valid and names plainly how a household built on rank teaches people to feel small in front of a servant's silence.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with david-copperfield.
+
+1. [The passage](#the-passage)
+2. [I never ventured to inquire](#i-never-ventured-to-inquire)
+3. [Very red within and very pale without](#very-red-within-and-very-pale-without)
+4. [In a long train until it was worn out](#in-a-long-train-until-it-was-worn-out)
+5. [It was a delusive pie](#it-was-a-delusive-pie)
+6. [Accidents will occur in the best-regulated families](#accidents-will-occur-in-the-best-regulated-families)
+7. [There are few comestibles better in their way than a Devil](#there-are-few-comestibles-better-in-their-way-than-a-devil)
+8. [The division of labour](#the-division-of-labour)
+9. [With our sleeves still tucked up at the wrist](#with-our-sleeves-still-tucked-up-at-the-wrist)
+10. [Hot and hot](#hot-and-hot)
+11. [I really believe I forgot Dora for a little while](#i-really-believe-i-forgot-dora-for-a-little-while)
+12. [If they had sold a bed to provide it](#if-they-had-sold-a-bed-to-provide-it)
+13. [There was never a greater success](#there-was-never-a-greater-success)
+14. [A strange presence in the room](#a-strange-presence-in-the-room)
+15. [Not exactly so sir](#not-exactly-so-sir)
+16. [He took the fork from my unresisting hand](#he-took-the-fork-from-my-unresisting-hand)
+17. [The meekest of the meek](#the-meekest-of-the-meek-1)
+18. [With the handle of a hastily concealed fork sticking out of the bosom of his coat](#with-the-handle-of-a-hastily-concealed-fork-sticking-out-of-the-bosom-of-his-coat)
+19. [Mrs. Micawber put on her brown gloves and assumed a genteel languor](#mrs-micawber-put-on-her-brown-gloves-and-assumed-a-genteel-languor)
+20. [Traddles ran his greasy hands through his hair](#traddles-ran-his-greasy-hands-through-his-hair)
+21. [A mere infant at the head of my own table](#a-mere-infant-at-the-head-of-my-own-table)
+22. [We merely made a show of eating it](#we-merely-made-a-show-of-eating-it)
+23. [His very elbows](#his-very-elbows)
+24. [The mistake is mine no doubt sir](#the-mistake-is-mine-no-doubt-sir)
+25. [I don't think I shall see him first](#i-dont-think-i-shall-see-him-first)
+26. [In a forlorn hope of saying something naturally](#in-a-forlorn-hope-of-saying-something-naturally)
+27. [I remained behind on purpose to see the boat completed](#i-remained-behind-on-purpose-to-see-the-boat-completed)
+28. [That extraordinary sense of being at a disadvantage](#that-extraordinary-sense-of-being-at-a-disadvantage)
+29. [I always DID feel as if this man were finding me out](#i-always-did-feel-as-if-this-man-were-finding-me-out)
+30. [A most respectable fellow and a thoroughly admirable servant](#a-most-respectable-fellow-and-a-thoroughly-admirable-servant)
+31. [Received it with infinite condescension](#received-it-with-infinite-condescension)
+32. [From the awkward moment to the body](#from-the-awkward-moment-to-the-body)
+33. [The inner monologue](#the-inner-monologue)
+34. [The evil genius ladder to ten times more awkward](#the-evil-genius-ladder-to-ten-times-more-awkward)
+35. [Keeping every need in view](#keeping-every-need-in-view)
+36. [A rehearsal at the gridiron](#a-rehearsal-at-the-gridiron)
+37. [The flourishing game at the gridiron](#the-flourishing-game-at-the-gridiron)
+38. [An evil genius and a speaker at a dorm dinner](#an-evil-genius-and-a-speaker-at-a-dorm-dinner)
+39. [Through Littimer's side](#through-littimers-side)
+40. [A walk on the Strand with Joe Gargery](#a-walk-on-the-strand-with-joe-gargery)
+41. [The same gridiron on a phone screen](#the-same-gridiron-on-a-phone-screen)
+42. [The emotional family at the gridiron](#the-emotional-family-at-the-gridiron)
+43. [Prediction and alternative route](#prediction-and-alternative-route)
+44. [A fork on the mantel](#a-fork-on-the-mantel)
+
+---
+
+## The passage:
+
+**Charles Dickens · *David Copperfield* · Chapter 28 Mr. Micawber's Gauntlet · David's rooms in the Adelphi in London**
+
+David Copperfield is a young man training as a proctor in London who rents rooms from a grumbling landlady named Mrs. Crupp and who is hopelessly in love with a young woman named Dora. He has invited to dinner his old friends Mr. and Mrs. Micawber who are cheerful and generous and forever in debt and Tommy Traddles who was his schoolfellow and is a poor and good-natured law student. Mrs. Crupp has cooked the dinner with her usual carelessness. Littimer is the extremely proper manservant of David's wealthy friend James Steerforth and makes David feel foolish and young every time they meet.
+
+[Read lines 17894–18062 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/david-copperfield.txt#L17894-L18062) · [Project Gutenberg 766](https://www.gutenberg.org/ebooks/766)
+
+> I suppose--I never ventured to inquire, but I suppose--that Mrs. Crupp,
+> after frying the soles, was taken ill. Because we broke down at that
+> point. The leg of mutton came up very red within, and very pale without:
+> besides having a foreign substance of a gritty nature sprinkled over
+> it, as if if had had a fall into the ashes of that remarkable kitchen
+> fireplace. But we were not in condition to judge of this fact from the
+> appearance of the gravy, forasmuch as the ‘young gal’ had dropped it all
+> upon the stairs--where it remained, by the by, in a long train, until it
+> was worn out. The pigeon-pie was not bad, but it was a delusive pie: the
+> crust being like a disappointing head, phrenologically speaking: full
+> of lumps and bumps, with nothing particular underneath. In short, the
+> banquet was such a failure that I should have been quite unhappy--about
+> the failure, I mean, for I was always unhappy about Dora--if I had not
+> been relieved by the great good humour of my company, and by a bright
+> suggestion from Mr. Micawber.
+>
+> ‘My dear friend Copperfield,’ said Mr. Micawber, ‘accidents will occur
+> in the best-regulated families; and in families not regulated by that
+> pervading influence which sanctifies while it enhances the--a--I would
+> say, in short, by the influence of Woman, in the lofty character of
+> Wife, they may be expected with confidence, and must be borne with
+> philosophy. If you will allow me to take the liberty of remarking that
+> there are few comestibles better, in their way, than a Devil, and that
+> I believe, with a little division of labour, we could accomplish a good
+> one if the young person in attendance could produce a gridiron, I would
+> put it to you, that this little misfortune may be easily repaired.’
+>
+> There was a gridiron in the pantry, on which my morning rasher of
+> bacon was cooked. We had it in, in a twinkling, and immediately applied
+> ourselves to carrying Mr. Micawber’s idea into effect. The division of
+> labour to which he had referred was this:--Traddles cut the mutton into
+> slices; Mr. Micawber (who could do anything of this sort to perfection)
+> covered them with pepper, mustard, salt, and cayenne; I put them on
+> the gridiron, turned them with a fork, and took them off, under Mr.
+> Micawber’s direction; and Mrs. Micawber heated, and continually stirred,
+> some mushroom ketchup in a little saucepan. When we had slices enough
+> done to begin upon, we fell-to, with our sleeves still tucked up at the
+> wrist, more slices sputtering and blazing on the fire, and our attention
+> divided between the mutton on our plates, and the mutton then preparing.
+>
+> What with the novelty of this cookery, the excellence of it, the bustle
+> of it, the frequent starting up to look after it, the frequent sitting
+> down to dispose of it as the crisp slices came off the gridiron hot and
+> hot, the being so busy, so flushed with the fire, so amused, and in the
+> midst of such a tempting noise and savour, we reduced the leg of mutton
+> to the bone. My own appetite came back miraculously. I am ashamed to
+> record it, but I really believe I forgot Dora for a little while. I am
+> satisfied that Mr. and Mrs. Micawber could not have enjoyed the
+> feast more, if they had sold a bed to provide it. Traddles laughed as
+> heartily, almost the whole time, as he ate and worked. Indeed we all
+> did, all at once; and I dare say there was never a greater success.
+>
+> We were at the height of our enjoyment, and were all busily engaged, in
+> our several departments, endeavouring to bring the last batch of slices
+> to a state of perfection that should crown the feast, when I was aware
+> of a strange presence in the room, and my eyes encountered those of the
+> staid Littimer, standing hat in hand before me.
+>
+> ‘What’s the matter?’ I involuntarily asked.
+>
+> ‘I beg your pardon, sir, I was directed to come in. Is my master not
+> here, sir?’
+>
+> ‘No.’
+>
+> ‘Have you not seen him, sir?’
+>
+> ‘No; don’t you come from him?’
+>
+> ‘Not immediately so, sir.’
+>
+> ‘Did he tell you you would find him here?’
+>
+> ‘Not exactly so, sir. But I should think he might be here tomorrow, as
+> he has not been here today.’
+>
+> ‘Is he coming up from Oxford?’
+>
+> ‘I beg, sir,’ he returned respectfully, ‘that you will be seated, and
+> allow me to do this.’ With which he took the fork from my unresisting
+> hand, and bent over the gridiron, as if his whole attention were
+> concentrated on it.
+>
+> We should not have been much discomposed, I dare say, by the appearance
+> of Steerforth himself, but we became in a moment the meekest of the meek
+> before his respectable serving-man. Mr. Micawber, humming a tune, to
+> show that he was quite at ease, subsided into his chair, with the handle
+> of a hastily concealed fork sticking out of the bosom of his coat, as
+> if he had stabbed himself. Mrs. Micawber put on her brown gloves, and
+> assumed a genteel languor. Traddles ran his greasy hands through
+> his hair, and stood it bolt upright, and stared in confusion on the
+> table-cloth. As for me, I was a mere infant at the head of my own table;
+> and hardly ventured to glance at the respectable phenomenon, who had
+> come from Heaven knows where, to put my establishment to rights.
+>
+> Meanwhile he took the mutton off the gridiron, and gravely handed it
+> round. We all took some, but our appreciation of it was gone, and we
+> merely made a show of eating it. As we severally pushed away our plates,
+> he noiselessly removed them, and set on the cheese. He took that off,
+> too, when it was done with; cleared the table; piled everything on the
+> dumb-waiter; gave us our wine-glasses; and, of his own accord, wheeled
+> the dumb-waiter into the pantry. All this was done in a perfect manner,
+> and he never raised his eyes from what he was about. Yet his very
+> elbows, when he had his back towards me, seemed to teem with the
+> expression of his fixed opinion that I was extremely young.
+>
+> ‘Can I do anything more, sir?’
+>
+> I thanked him and said, No; but would he take no dinner himself?
+>
+> ‘None, I am obliged to you, sir.’
+>
+> ‘Is Mr. Steerforth coming from Oxford?’
+>
+> ‘I beg your pardon, sir?’
+>
+> ‘Is Mr. Steerforth coming from Oxford?’
+>
+> ‘I should imagine that he might be here tomorrow, sir. I rather thought
+> he might have been here today, sir. The mistake is mine, no doubt, sir.’
+>
+> ‘If you should see him first--’ said I.
+>
+> ‘If you’ll excuse me, sir, I don’t think I shall see him first.’
+>
+> ‘In case you do,’ said I, ‘pray say that I am sorry he was not here
+> today, as an old schoolfellow of his was here.’
+>
+> ‘Indeed, sir!’ and he divided a bow between me and Traddles, with a
+> glance at the latter.
+>
+> He was moving softly to the door, when, in a forlorn hope of saying
+> something naturally--which I never could, to this man--I said:
+>
+> ‘Oh! Littimer!’
+>
+> ‘Sir!’
+>
+> ‘Did you remain long at Yarmouth, that time?’
+>
+> ‘Not particularly so, sir.’
+>
+> ‘You saw the boat completed?’
+>
+> ‘Yes, sir. I remained behind on purpose to see the boat completed.’
+>
+> ‘I know!’ He raised his eyes to mine respectfully.
+>
+> ‘Mr. Steerforth has not seen it yet, I suppose?’
+>
+> ‘I really can’t say, sir. I think--but I really can’t say, sir. I wish
+> you good night, sir.’
+>
+> He comprehended everybody present, in the respectful bow with which he
+> followed these words, and disappeared. My visitors seemed to breathe
+> more freely when he was gone; but my own relief was very great, for
+> besides the constraint, arising from that extraordinary sense of
+> being at a disadvantage which I always had in this man’s presence, my
+> conscience had embarrassed me with whispers that I had mistrusted his
+> master, and I could not repress a vague uneasy dread that he might
+> find it out. How was it, having so little in reality to conceal, that I
+> always DID feel as if this man were finding me out?
+>
+> Mr. Micawber roused me from this reflection, which was blended with
+> a certain remorseful apprehension of seeing Steerforth himself, by
+> bestowing many encomiums on the absent Littimer as a most respectable
+> fellow, and a thoroughly admirable servant. Mr. Micawber, I may remark,
+> had taken his full share of the general bow, and had received it with
+> infinite condescension.
+
+### I never ventured to inquire:
+
+David says he supposes though he never ventured to inquire that Mrs. Crupp was taken ill after frying the soles because the dinner broke down at that point. The words carry comedy because David is too timid to ask his own landlady what happened. The library laughs with the never ventured to inquire because a young man afraid of his landlady is a familiar comedy. The library also names that David's timidity before Mrs. Crupp sets up the whole evening because he is a host who feels like a guest in his own rooms. Never venturing to inquire is a renter afraid of the woman who cooks his dinner.
+
+### Very red within and very pale without:
+
+The leg of mutton arrives very red within and very pale without with a gritty substance sprinkled over it as if it had fallen into the ashes of the kitchen fireplace. The words describe a culinary disaster because the meat is raw inside and dirty outside. The library laughs with the description because red within and pale without is a perfect picture of a meat cooked by someone who gave up halfway. The library also names that undercooked mutton dusted with ashes is a meal that could upset a stomach which means the hosts are right to rescue it. Very red within and very pale without is a dinner that failed before it reached the table.
+
+### In a long train until it was worn out:
+
+The gravy cannot be judged because the hired helper dropped it all on the stairs where it stays in a long train until it is worn away by feet. The words carry comedy because the gravy turns into a permanent feature of the staircase. The library laughs with the long train because the picture of gravy slowly vanishing under weeks of footsteps is absurd and true to every shared house. The library also honors the hired helper because a person carrying hot gravy up a narrow staircase in a hurry can easily spill it which means the accident deserves sympathy. A long train of gravy is the stairs keeping the evening's first failure as a souvenir.
+
+### It was a delusive pie:
+
+The pigeon pie is not bad but delusive with a crust like a disappointing head full of lumps and bumps and nothing much underneath. The words carry Dickens's comedy because he compares the pie to the skull readings of phrenology which claimed to read a person's mind from bumps on the head. The library laughs with the delusive pie because a pie that promises much and holds little is a perfect symbol of a dinner gone wrong. The library also names that phrenology was a false science used to sort people by the shapes of their heads which means the joke borrows from a practice that harmed many. A delusive pie is a crust making promises its filling cannot keep.
+
+### Accidents will occur in the best-regulated families:
+
+Mr. Micawber declares that accidents will occur in the best-regulated families and in families not regulated by the influence of Woman as Wife they must be borne with philosophy. The words show Micawber turning disaster into a speech because he cannot help orating. The library laughs with the phrase because accidents will occur in the best-regulated families grew into a famous saying for every household mishap. The library also honors Micawber's grace because a guest who reassures a mortified host with a cheerful maxim is easing the host's embarrassment. Accidents will occur is a poor man's gift of comfort to a younger friend.
+
+### There are few comestibles better in their way than a Devil:
+
+Micawber suggests that few foods are better than a Devil and that with some division of labor they could make a good one if there is a gridiron which means grilling the mutton in slices with hot spices. The words turn the failure into an adventure because Micawber proposes cooking at the table. The library honors the idea because a person who looks at a ruined dinner and sees a chance for shared work and fun is changing the whole mood of the room. The library also laughs with the word Devil because the hot spicy dish is named for its fiery seasoning. A Devil is a rescue plan with cayenne pepper.
+
+### The division of labour:
+
+Traddles slices the mutton and Micawber seasons it with pepper and mustard and salt and cayenne and David grills it on the gridiron under Micawber's direction and Mrs. Micawber stirs mushroom ketchup in a little saucepan. The words show friends working together because each person takes a job. The library honors the shared work because people who cook side by side in shirtsleeves are building connection through cooperation which means the ruined dinner has turned into a team. The library also notes that Micawber who cannot manage his own money manages the kitchen to perfection which shows that everyone has a gift. The division of labour is friendship made into a kitchen line.
+
+### With our sleeves still tucked up at the wrist:
+
+When enough slices are done they fall to eating with their sleeves tucked up at the wrist while more slices sputter on the fire and their attention is divided between the mutton on their plates and the mutton cooking. The words show joyful informality because nobody bothers to roll down their sleeves. The library honors the informality because a dinner where the guests eat in shirtsleeves beside the fire is a dinner where nobody is performing which means everyone can relax. The library also laughs with the divided attention because the eaters keep jumping up to tend the grill. Sleeves tucked up at the wrist are the uniform of a dinner where everyone belongs.
+
+### Hot and hot:
+
+The narrator delights in the novelty and excellence and bustle of the cooking and the frequent starting up and sitting down as the crisp slices leave the gridiron hot and hot until they reduce the leg of mutton to the bone. The words capture the rhythm of happy chaos because the friends eat as fast as the meat cooks. The library honors the abundance because poor friends eating a whole leg of mutton until they are full is real nourishment for bodies that often go short. The library also laughs with hot and hot because the doubled word carries the sizzle of the grill. Hot and hot is a feast made from a failure.
+
+### I really believe I forgot Dora for a little while:
+
+David says he is ashamed to record it but believes he forgot Dora for a little while. The words carry gentle comedy because a lovesick young man feels guilty for enjoying his dinner. The library laughs with the guilt because a person who thinks it disloyal to his beloved to have an appetite is a perfect picture of young love's extravagance. The library also honors the forgetting because a person consumed by longing who finds relief in laughter with friends is getting the rest his heart needs. Forgetting Dora for a little while is friendship giving a lovesick heart a holiday.
+
+### If they had sold a bed to provide it:
+
+David says he is satisfied that Mr. and Mrs. Micawber could not have enjoyed the feast more if they had sold a bed to provide it. The words carry a bittersweet joke because the Micawbers have often sold their furniture to pay debts. The library names the joke plainly because a family that has sold its beds to survive has lived close to the edge of losing the basics which means their delight in a free dinner is the delight of people who know empty stomachs. The library honors their joy because a family that keeps laughing through poverty is showing great spirit. Selling a bed to provide it is a joke with real hardship underneath.
+
+### There was never a greater success:
+
+Traddles laughs heartily the whole time he eats and works and David says they all did at once and that there was never a greater success. The words show the dinner's triumph because laughter fills the room. The library honors the laughter because people laughing together while they cook and eat are building the deep connection of shared delight. The library also names that a greater success arrives right before the awkward turn which makes the fall sharper. There was never a greater success is the high point just before the door opens.
+
+### A strange presence in the room:
+
+At the height of their enjoyment as they work to perfect the last batch David grows aware of a strange presence in the room and his eyes meet those of the staid Littimer standing hat in hand. The words show the turn of the scene because a silent figure appears without warning. The library laughs with a strange presence because Littimer arrives like a ghost in a horror story. The library also names that the strangeness lies in the contrast because a proper manservant standing in a room full of greasy laughing friends makes everyone suddenly see themselves through his eyes. A strange presence in the room is the moment a party realizes it is being watched.
+
+### Not exactly so sir:
+
+David asks what is the matter and Littimer says he was told to enter and asks whether his master is here and when David asks whether Steerforth told him he would be here Littimer says not exactly so sir. The words show Littimer's evasive precision because he never quite answers. The library laughs with not exactly so sir because the phrase manages to be polite and uninformative at once. The library also names that Littimer's vagueness makes David feel he is missing something which adds unease to the awkwardness. Not exactly so sir is a servant's polite fog.
+
+### He took the fork from my unresisting hand:
+
+When David asks whether Steerforth is coming from Oxford Littimer begs him to be seated and allow him to do this and takes the fork from David's unresisting hand and stoops over the gridiron as if his whole attention were on it. The words show Littimer taking over the host's role because he removes the very tool of the evening's fun. The library honors David's surrender as a natural response because a young person faced with a confident older figure may let go without thinking. The library also names that taking the fork ends the shared cooking because the work that made everyone equal now belongs to a servant. Taking the fork from an unresisting hand is a party's joy handed over to propriety.
+
+### The meekest of the meek:
+
+David says they would not have been much disturbed by Steerforth himself but turned in a moment into the meekest of the meek before his respectable serving-man. The words are the title of this page because they name the whole party's collapse into timidity. The library laughs with the meekest of the meek because a room of laughing adults shrinking before a valet is perfect social comedy. The library also names plainly that the shrinking grows from a world built on rank because a servant trained to perfection in a rich man's house carries that house's judgment into a poor man's dinner. The meekest of the meek is a party of friends suddenly afraid of being seen enjoying themselves.
+
+### With the handle of a hastily concealed fork sticking out of the bosom of his coat:
+
+Mr. Micawber hums a tune to show he is at ease and sinks into his chair with the handle of a hastily hidden fork sticking out of the front of his coat. The words carry comedy because Micawber's attempt to look casual reveals his panic. The library laughs with the fork in the coat because a man pretending everything is normal while a fork pokes out of his chest is unforgettable. The library also honors the humming because a person who hums to look relaxed is trying to protect his dignity. A fork sticking out of his coat is the evidence of a crime that was nothing but grilling.
+
+### Mrs. Micawber put on her brown gloves and assumed a genteel languor:
+
+Mrs. Micawber puts on her brown gloves and assumes a genteel languor. The words carry comedy because she instantly performs the role of a lady at leisure. The library laughs with the gloves because a woman who was stirring mushroom ketchup seconds ago now sits gloved and languid as if she had never seen a saucepan. The library also honors the gloves as a shield because a person who has known poverty may reach for the signs of gentility when a judging eye appears. Brown gloves and genteel languor are a poor woman's armor against a rich man's servant.
+
+### Traddles ran his greasy hands through his hair:
+
+Traddles runs his greasy hands through his hair and makes it stand bolt upright and stares in confusion at the tablecloth. The words carry comedy because Traddles's nervous gesture makes his already wild hair stand straight up. The library laughs with the hair because Traddles is famous in the book for hair that will not lie down and now grease has made it worse. The library also honors the confusion because a kind man who does not know where to look is showing pure social awkwardness. Greasy hair standing upright is nervousness made visible on top of a good man's head.
+
+### A mere infant at the head of my own table:
+
+David says he was a mere infant at the head of his own table and barely dared glance at the respectable phenomenon who had arrived to put his household to rights. The words show David shrinking because he feels like a small boy in his own home. The library honors the feeling because a young person who feels childish before a confident adult is experiencing a very common kind of awkwardness. The library also names that nothing Littimer says justifies the feeling which means the shrinking grows from David's own sense of being judged. A mere infant at the head of his own table is a host who has lost his chair without leaving it.
+
+### We merely made a show of eating it:
+
+Littimer takes the mutton off the gridiron and gravely hands it round and they all take some but their enjoyment of it is gone and they merely make a show of eating it. The words show how awkwardness kills appetite because the same food tastes different under observation. The library honors the insight because a person who feels watched may lose the pleasure of eating which means judgment can take the joy out of a meal. The library also names that Littimer serves the food perfectly and that perfection itself turns into the problem. Making a show of eating is a feast turned into a performance.
+
+### His very elbows:
+
+Littimer clears the table and sets out cheese and removes it and wheels everything into the pantry all in a perfect manner without raising his eyes and yet his very elbows when his back is turned seem to teem with his fixed opinion that David is extremely young. The words carry some of Dickens's sharpest comedy because David reads judgment in the back of a man's arms. The library laughs with the elbows because a person so anxious about being judged that he sees disapproval in someone's elbows is the very heart of social awkwardness. The library also names that the opinion may live entirely in David's mind because Littimer has said nothing unkind. His very elbows are a nervous host reading contempt in the shape of a sleeve.
+
+### The mistake is mine no doubt sir:
+
+David asks again whether Steerforth is coming from Oxford and Littimer begs his pardon and then says he should imagine he might be here tomorrow and rather thought he might have been here today and that the mistake is his no doubt. The words show Littimer's perfect evasion because he takes the blame while revealing nothing. The library laughs with the mistake is mine no doubt sir because it sounds humble and leaves David feeling that the mistake is somehow his. The library also names that a person who apologizes in a way that makes the other feel foolish has mastered a quiet kind of power. The mistake is mine no doubt is humility used as a mirror.
+
+### I don't think I shall see him first:
+
+David begins if you should see him first and Littimer says that if David will excuse him he does not think he shall see him first. The words carry comedy because Littimer corrects even a polite conditional. The library laughs with the correction because a servant who refuses to accept a hypothetical is impossible to have a casual conversation with. The library also names that Littimer seems to know more about Steerforth's plans than he admits which adds a shadow to the awkwardness. I don't think I shall see him first is a servant declining to pretend.
+
+### In a forlorn hope of saying something naturally:
+
+As Littimer moves softly to the door David in a forlorn hope of saying something naturally which he never could to this man calls out oh Littimer and asks whether he stayed long at Yarmouth. The words show David trying one last time to break the stiffness because he wants to seem at ease. The library honors the effort because a person who keeps trying to sound natural with someone who makes him nervous is fighting his awkwardness with courage. The library also laughs with forlorn hope because the attempt is doomed from the start. A forlorn hope of saying something naturally is every awkward person's last try at the door.
+
+### I remained behind on purpose to see the boat completed:
+
+Littimer says not particularly so and that he remained behind on purpose to see the boat completed and raises his eyes respectfully to David's and says he cannot say whether Mr. Steerforth has seen it. The words carry a hidden warning because the boat Steerforth bought at Yarmouth is named after the young woman he will later lure away. The library names the shadow plainly because the book later shows Littimer helping Steerforth take Emily from her family and abandon her which means the respectable servant is a quiet partner in a serious harm. The library also names that David senses something wrong without knowing what it is. Seeing the boat completed is a respectable man guarding a secret that will break a family.
+
+### That extraordinary sense of being at a disadvantage:
+
+After Littimer leaves the visitors breathe more freely but David's relief is greatest because of the extraordinary sense of being at a disadvantage he feels every time he is in this man's presence and because his conscience whispers that he has mistrusted Steerforth and dreads that Littimer might find it out. The words show the deeper source of David's awkwardness because his unease about Steerforth makes him feel exposed. The library honors the insight because a person who feels found out by someone may be carrying a doubt he has not admitted to himself. The library also names that David's mistrust of Steerforth is well founded which means his awkwardness is partly wisdom. That extraordinary sense of being at a disadvantage is a conscience flinching before a witness.
+
+### I always DID feel as if this man were finding me out:
+
+David asks how it was that with so little to hide he did feel as if this man were finding him out. The words capture a universal feeling because everyone has met someone who makes them feel guilty for no reason. The library honors the question because a person who wonders why he feels exposed before a certain person is beginning to understand his own anxiety. The library also laughs with the capital letters in DID because David insists on the feeling years later as he writes. Feeling as if this man were finding me out is the haunting sense of being seen through by someone who never says a word.
+
+### A most respectable fellow and a thoroughly admirable servant:
+
+Mr. Micawber rouses David by praising the absent Littimer as a most respectable fellow and a thoroughly admirable servant. The words carry comedy because Micawber who hid a fork in his coat now praises the man who frightened him. The library laughs with the praise because a guest who was trembling a minute ago is now generous about the cause of his trembling. The library also honors Micawber's generosity because a person who speaks well of someone after an awkward encounter is choosing kindness over resentment. A thoroughly admirable servant is Micawber forgiving the elbows.
+
+### Received it with infinite condescension:
+
+The narrator remarks that Mr. Micawber had taken his full share of the general bow and received it with infinite condescension. The words end the passage with Micawber's dignity restored because he remembers the bow as a tribute to himself. The library laughs with infinite condescension because the poorest man at the table now plays the grand gentleman accepting a servant's respect. The library also honors the restoration because a person who recovers his self-respect after a moment of shrinking is showing resilience. Infinite condescension is a fork-hiding guest promoting himself back to gentleman.
+
+### From the awkward moment to the body:
+
+The full chain from the awkward moment to the body runs like this: a careless landlady sends up raw mutton and spilled gravy and poor friends who have sold their beds in the past rescue the meal by grilling it together and eat until they are full and laugh until a rich man's servant arrives and they shrink and stop enjoying their food which means a feast that was nourishing bodies and hearts turns into a show of eating under a judging eye. The library names plainly that the awkward moment harms no body because a fork hidden in a coat and greasy hair standing upright are discomforts. The library also names plainly that the Micawbers live close to losing their shelter and food because debts have already sent them to prison which means a full dinner matters for their bodies. The library also names that the servant at the door is quietly helping his master plan the ruin of a young woman named Emily who will be taken from her home and abandoned. The pro-human answer is a world where a poor family's feast is never interrupted by shame and where a servant's loyalty never extends to helping harm anyone.
+
+### The inner monologue:
+
+*An invented inner monologue for Traddles as Littimer takes the fork*
+
+Oh. Oh no. Who is that. That is a very respectable man. Why is there a very respectable man. Copperfield said his name. Littimer. Steerforth's man. Steerforth's man is in the room and I have mutton grease up to my elbows. Don't touch your hair. Don't touch your hair. You touched your hair. Now it's standing up. It stands up every day but now it's standing up with grease. Look at the tablecloth. The tablecloth is safe. The tablecloth does not judge. Micawber is humming. Why is Micawber humming. There is a fork sticking out of his coat. Don't laugh. Do not laugh. Mrs. Micawber has gloves on. When did she put on gloves. Copperfield looks about nine years old. He's handing over the fork. Eat the mutton. Act like a person who eats mutton respectably. This is very good mutton and I cannot taste it at all. He's clearing the plates. He hasn't looked at anyone once. How does he make a dumb-waiter look disappointed. He's bowing. He's gone. Breathe. Micawber says he's admirable. Fine. He's admirable. Pass the punch.
+
+### The evil genius ladder to ten times more awkward:
+
+*An invented escalation where a sneering young clerk from Doctors' Commons who has invited himself to the dinner stands near the door when Littimer arrives*
+
+**Once as awkward:** The clerk says loudly that Mr. Steerforth's man must be shocked to see a gentleman doing a cook's work.
+
+**Twice as awkward:** He asks Littimer whether his master ever eats mutton that has been dropped in the ashes.
+
+**Three times as awkward:** He points out the fork sticking out of Micawber's coat and asks whether he means to steal the cutlery.
+
+**Four times as awkward:** He tells Littimer that Mrs. Micawber's gloves are the one pair she owns.
+
+**Five times as awkward:** He asks Traddles in front of the servant whether his hair has ever met a comb.
+
+**Six times as awkward:** He mentions that the Micawbers sold their beds last year to pay a debt.
+
+**Seven times as awkward:** He asks Littimer to tell the table what Mr. Steerforth says about Copperfield behind his back.
+
+**Eight times as awkward:** He asks David whether he is mooning over a young woman named Dora and whether Littimer has heard about it.
+
+**Nine times as awkward:** He invites Littimer to sit down and judge the punch and tells Micawber to make it properly this time.
+
+**Ten times as awkward:** He bets Littimer a shilling that the landlady will fall down drunk on the stairs before the night is over and goes to the door to call for her.
+
+**The way back down:** A speaker in the room who is Traddles sets down his plate and says plainly that the dinner was a success and that every person at the table is his friend and that the clerk can say goodnight. He turns to Littimer and thanks him for his help and says the friends will finish the cooking themselves because it was the best part of the evening. He takes the fork back gently and hands it to David. Mrs. Micawber takes off one glove. Micawber pulls the fork out of his coat and laughs. The last batch of slices sizzles on the gridiron and nobody pretends to eat it.
+
+### Keeping every need in view:
+
+The passage shows how one judging presence can drain a room of the joy that friends built together. David needed to be a good host and to forget his heartache for an evening and to feel at ease in his own rooms and the Micawbers needed a full dinner and a merry evening and respect despite their poverty and Traddles needed company and a laugh and Littimer needed to find his master and do his work and Mrs. Crupp needed perhaps a rest from cooking. When Littimer answered his need to work perfectly by taking over the cooking every person at the table felt watched which means awkwardness entered through the space where a word of welcome should have been. A pro-human evening would keep every need on the table the whole time by letting Littimer join the cooking or step aside with a smile and letting the friends finish their feast in shirtsleeves.
+
+### A rehearsal at the gridiron:
+
+*An invented rehearsal of the moment Littimer asks to take the fork*
+
+In this invented version Littimer begs David to be seated and allow him to take over and David holds onto the fork and says thank you but this is the best part of the evening. He asks Littimer whether he has eaten. Littimer says he has not and David hands him a plate of hot slices and says that Micawber's devil is the finest dish in London. In this invented rehearsal Littimer pauses and then eats standing up and says with perfect gravity that it is a very good devil. Micawber beams. The rehearsal ends with Littimer bowing and leaving and Traddles laughing so hard that his hair stands up even higher.
+
+### The flourishing game at the gridiron:
+
+A young host and his poor friends rescue a ruined dinner by grilling it together until a rich man's servant arrives and makes them all feel small which means the passage can be played as a flourishing game where the goal is that David and the Micawbers and Traddles and even Littimer keep food and a safe home and deep conversation. The opponents are Mrs. Crupp's carelessness and the household rules of rank and David's fear of being judged.
+
+**The opening score:** Food scores poorly at first because the mutton is raw and the gravy spilled. Shelter scores well tonight for everyone though the Micawbers' shelter is forever at risk from debt. Deep conversation scores well among the friends.
+
+**The book's first turn:** The opponent's tool is the ruined dinner. Micawber answers with a maxim and a plan for a devil and the friends answer with shared work which means food and connection both rise.
+
+**The book's second turn:** The opponent's tool is Littimer's sudden presence. Each friend answers by shrinking with a hidden fork and gloves and greasy hair and a tablecloth stare which means the shared joy drops.
+
+**The book's third turn:** The opponent's tool is Littimer's evasive answers and his perfect service. David answers with a forlorn attempt to speak naturally and the friends answer by breathing freely once he leaves and Micawber answers by praising him which means the evening recovers with punch.
+
+**An invented turn:** In this invented turn David keeps the fork and offers Littimer a plate. The invented answer is that Littimer eats and the party never loses its warmth.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as David's unease about Steerforth. The invented answer is that David asks Littimer plainly whether his master is up to something at Yarmouth and Littimer's silence warns him to visit the Peggotty family soon.
+
+**A third invented turn:** In this invented turn the opponent tries the Micawbers' debts. The invented answer is that Traddles offers to help Micawber find steady work and Micawber says something will turn up and both laugh.
+
+**The closing score:** In the book Steerforth soon takes Emily away with Littimer's help and the Micawbers' troubles continue until they emigrate and find success abroad. The open need in the closing score belongs to every host who has felt small in his own home under someone else's gaze.
+
+### An evil genius and a speaker at a dorm dinner:
+
+*An invented conversation in a shared kitchen where four roommates are laughing over burnt pasta they rescued with garlic and cheese when a roommate's wealthy parent arrives unannounced to pick something up*
+
+**The evil genius:** The roommate's older brother who arrived with the parent. "Oh wow. Is this dinner? Mom look they're eating burnt pasta out of the pot. Somebody's sleeve is in the sauce. Let me get a picture for the family group chat. Hey you with the hair what's your major? And is that a boxed wine? Classy. Should I order you real food?"
+
+**The speaker:** The roommate's friend who is holding the wooden spoon. "Let me get a picture for the family group chat is a way of saying turn this dinner into a joke for people who weren't here. Hey you with the hair singles out a person to feel small. And should I order you real food tells four people their meal isn't good enough while they're eating it."
+
+**The evil genius:** "Relax. You're clearly smart. You can take a joke."
+
+**The speaker:** "Thank you and a smart person can tell a joke from a review of somebody's dinner. Here's what I'm doing. I'm handing you a fork and asking whether you'd like some because the four of them rescued it themselves and it's truly good. I'm asking your mom whether she wants to sit down for five minutes. And if you post a picture I'm asking you to post the one where everyone's laughing because that's the true picture of tonight."
+
+**The evil genius:** After a long pause. "When I was in college I lived with three guys who did this every Sunday. Cooking disasters and laughing. I ate out every Sunday because I thought it was beneath me. I graduated without a single friend from that apartment. They have a group chat to this day. I'm not in it."
+
+**The speaker:** "Three roommates and every Sunday and dinners you skipped and a group chat you're not in sounds so lonely and I'm sorry. You notice everything in a room and you're quick with words and those are real gifts. Sit down. Here's a fork. Tell me the worst thing those guys ever cooked."
+
+### Through Littimer's side:
+
+Here is a possibility drawn from what the book shows of Littimer: he may be a servant who built his whole sense of himself on being perfectly respectable because a servant's job and roof depend on never making a mistake. A guess about his taking the fork is that he truly believed it was improper for a gentleman to cook and that serving was the one correct thing for him to do. Another guess is that his evasive answers protect his master's secret plan for Emily which means his perfection serves a harm he knows about. The library gives Littimer the caring reading for his work and his manners because his livelihood depended on his master. The library also names plainly that the book shows him helping Steerforth lure Emily away and later caught for theft which means a respectable manner can hide complicity in serious harm.
+
+### A walk on the Strand with Joe Gargery:
+
+*An invented crossover where Joe Gargery from Great Expectations meets David on the street the morning after the dinner*
+
+Joe Gargery is a kind blacksmith from another novel in this library who once visited the fine rooms of the young man he raised and could not find a place for his hat and was so nervous that he dropped more food than he ate.
+
+David is walking to work rubbing his eyes when a big man in stiff holiday clothes asks him the way to Barnard's Inn. David points and then sees that the man is holding his hat in both hands like a bird's nest. He asks whether the man is visiting someone grand. Joe says "My boy Pip. He's a gentleman now. Last time I visited I couldn't find a place for my hat and I called him sir." David laughs and says he had a manservant walk into his dinner last night and he felt like an infant at his own table. Joe nods gravely. "There's some folks as make you feel you've been caught at something when you've been doing nothing but eating." David asks how to stop feeling that way. Joe thinks a long moment. "I reckon you be your own self louder than they're being theirs. If I was to visit Pip again I'd bring a peg and hammer it in by the door myself." David laughs and says next time he will keep the fork. Joe says "Keep the fork. A man should cook his own dinner if he likes."
+
+### The same gridiron on a phone screen:
+
+The dinner has a modern twin in a video call where friends in a small apartment are cooking a rescue meal together and laughing when a polished acquaintance joins the call unexpectedly from a gleaming kitchen with a professional chef in the background and says nothing unkind but watches with a slight smile while everyone suddenly straightens up and stops laughing and someone hides the boxed wine off camera. The library names the screen version plainly because a single polished face on a screen can make a room of friends feel judged which means the joy can drain away without a single unkind word. The nearest better behavior for the friends is to keep cooking and invite the newcomer to share the recipe and the nearest better behavior for the newcomer is one sentence that says that looks amazing I wish I were there. A person who freezes in front of someone who seems to judge them can rehearse with a chatbot a few easy sentences to keep their own voice.
+
+### The emotional family at the gridiron:
+
+*An invented scene among David's feelings after Littimer leaves*
+
+Joy sits by the fire holding a slice of devilled mutton and says the best dinner of his life was ten minutes ago. Embarrassment sits at the head of the table shrinking smaller and smaller and remembers handing over the fork without a word. Fear stands by the door listening for Littimer's soft step and whispers that the servant saw everything. Suspicion leans against the window and says the boat at Yarmouth and the vague answers mean something is wrong with Steerforth. Love sits between Micawber and Traddles with an arm around each and says these are true friends and they rescued a ruined dinner and laughed until their faces hurt. Love says the plan is to pour the punch and toast the friends and tell them plainly that tonight was wonderful and that he will cook a devil again next week and then to write to the Peggotty family at Yarmouth tomorrow. Embarrassment sits up a little taller. Fear sits down by the fire.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees the ruined mutton might predict an awkward evening. A reader who sees the friends laughing over the gridiron might predict that the evening has been saved for good.
+
+**An alternative route:** In a gentler invented branch David keeps the fork and hands Littimer a plate of hot slices and the servant eats standing and calls it a very good devil.
+
+**What really happens:** Mrs. Crupp sends up soles and then raw gritty mutton and spilled gravy and a delusive pie and Micawber declares that accidents occur in the best-regulated families and proposes a devil and the friends grill the mutton together with sleeves tucked up and eat it hot and hot to the bone laughing until Littimer appears in the doorway and answers vaguely and takes the fork from David's hand and the friends shrink with a fork in Micawber's coat and gloves on Mrs. Micawber and Traddles's greasy hair on end and David feeling an infant at his own table and they make a show of eating while Littimer serves and clears perfectly and his very elbows seem to say David is young and David tries to speak naturally and asks about the boat at Yarmouth and Littimer bows and leaves and everyone breathes and Micawber praises him and receives the bow with infinite condescension.
+
+**Comparing the energies:** The gentle branch is greasy and warm and proud because a host who kept the fork would have kept the evening his own. The real route is smoky and merry and then instantly frozen because one perfectly respectable man in a doorway taught a room of happy friends to be ashamed of their joy.
+
+### A fork on the mantel:
+
+Long after that dinner David's rooms in the Adelphi are quiet and the gridiron hangs in the pantry. I picture a single bent fork lying on the mantelpiece with its tines blackened from the fire because the young man who lived there kept it as a reminder of the night his friends made a feast out of a failure and he decided never again to hand over his fork to anyone who made him feel small.
+
+Source: David Copperfield by Charles Dickens (1850) chapter 28 from Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766 with a local copy in [the source texts folder](../source-texts/david-copperfield.txt).
 
 
 ---
@@ -61043,6 +61557,435 @@ Source: Little Dorrit by Charles Dickens (1857) book 1 chapter 19 from Project G
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-struck-into-the-conversation-like-a-clock.md
+
+# Struck into the conversation like a clock
+
+**Emotional energy:** Baffled and nervous and wildly comic because a man returning to dinner at the house of his first love finds her chattering and flirting with the past while her landlord father eats enormously and his rent collector snorts and a grim old woman nobody calls by her own name stares at the guest for ten minutes and then announces that a gander was stolen at Henley and later declares that she hates a fool and is led away demanding to know why he is there.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to social awkwardness and to the evil geniuses who take an already awkward situation and make it ten times more awkward which means every page includes an invented ladder where an evil genius drives the scene up ten rungs of discomfort and a speaker walks it back down. Arthur Clennam sits through a dinner where every guest is awkward in a different direction and one old woman fires remarks into the conversation like a clock striking which means the table is already a minefield before any evil genius arrives. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Mr F.'s Aunt as a full person whose name nobody uses and names plainly that the polite talk of rents at this table is talk about poor families who may be put out of their homes.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with little-dorrit.
+
+1. [The passage](#the-passage)
+2. [A fourth and most original figure in the Patriarchal tent](#a-fourth-and-most-original-figure-in-the-patriarchal-tent)
+3. [She had no name but Mr F.'s Aunt](#she-had-no-name-but-mr-fs-aunt)
+4. [Mr F. had left her a legacy](#mr-f-had-left-her-a-legacy)
+5. [Rather triumphantly presented](#rather-triumphantly-presented)
+6. [Extreme severity and grim taciturnity](#extreme-severity-and-grim-taciturnity)
+7. [Confounded and terrified the Mind](#confounded-and-terrified-the-mind)
+8. [The key to it was wanted](#the-key-to-it-was-wanted)
+9. [The conversation still turned on the receipt of rents](#the-conversation-still-turned-on-the-receipt-of-rents)
+10. [After regarding the company for ten minutes with a malevolent gaze](#after-regarding-the-company-for-ten-minutes-with-a-malevolent-gaze)
+11. [When we lived at Henley Barnes's gander was stole by tinkers](#when-we-lived-at-henley-barness-gander-was-stole-by-tinkers)
+12. [Mr Pancks courageously nodded his head and said All right ma'am](#mr-pancks-courageously-nodded-his-head-and-said-all-right-maam)
+13. [She never acknowledged that she saw any individual](#she-never-acknowledged-that-she-saw-any-individual)
+14. [Every man retired from the spoon](#every-man-retired-from-the-spoon)
+15. [Nothing in the remotest way connected with ganders](#nothing-in-the-remotest-way-connected-with-ganders)
+16. [Like a disenchanted feast](#like-a-disenchanted-feast)
+17. [She combined a great deal of sherry with sentiment](#she-combined-a-great-deal-of-sherry-with-sentiment)
+18. [The benignity of a good soul who was feeding some one else](#the-benignity-of-a-good-soul-who-was-feeding-some-one-else)
+19. [As if he were coaling](#as-if-he-were-coaling)
+20. [Afraid to lift his eyes from his plate](#afraid-to-lift-his-eyes-from-his-plate)
+21. [Struck into the conversation like a clock](#struck-into-the-conversation-like-a-clock-1)
+22. [The Great Fire of London was not the fire in which your uncle George's workshops was burned down](#the-great-fire-of-london-was-not-the-fire-in-which-your-uncle-georges-workshops-was-burned-down)
+23. [I hate a fool](#i-hate-a-fool)
+24. [Inquiring on her way out](#inquiring-on-her-way-out)
+25. [Took dislikes](#took-dislikes)
+26. [The past was a yawning gulf](#the-past-was-a-yawning-gulf)
+27. [At exactly four o'clock in the afternoon](#at-exactly-four-oclock-in-the-afternoon)
+28. [Flora wouldn't have it](#flora-wouldnt-have-it)
+29. [If it had not been his good fortune to be towed away](#if-it-had-not-been-his-good-fortune-to-be-towed-away)
+30. [From the awkward moment to the body](#from-the-awkward-moment-to-the-body)
+31. [The inner monologue](#the-inner-monologue)
+32. [The evil genius ladder to ten times more awkward](#the-evil-genius-ladder-to-ten-times-more-awkward)
+33. [Keeping every need in view](#keeping-every-need-in-view)
+34. [A rehearsal at the soup course](#a-rehearsal-at-the-soup-course)
+35. [The flourishing game at the Patriarch's table](#the-flourishing-game-at-the-patriarchs-table)
+36. [An evil genius and a speaker at a holiday dinner](#an-evil-genius-and-a-speaker-at-a-holiday-dinner)
+37. [Through Mr F.'s Aunt's side](#through-mr-fs-aunts-side)
+38. [A seat in the hall with Mr Dick](#a-seat-in-the-hall-with-mr-dick)
+39. [The same dinner on a phone screen](#the-same-dinner-on-a-phone-screen)
+40. [The emotional family in Arthur's head on the walk home](#the-emotional-family-in-arthurs-head-on-the-walk-home)
+41. [Prediction and alternative route](#prediction-and-alternative-route)
+42. [A goose feather on the windowsill](#a-goose-feather-on-the-windowsill)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Little Dorrit* · Book the First Chapter XIII Patriarchal · Dinner at Mr Casby's house in London**
+
+Arthur Clennam has returned to London after twenty years abroad and has called at the home of Christopher Casby whose daughter Flora was his sweetheart when they were young before their parents broke them apart. Mr Casby is a wealthy landlord with flowing white hair and a gentle face whom people call the Patriarch though his rent collector Mr Pancks squeezes the poor tenants of his slum properties for every penny. Flora is now Mrs Finching which means she is the widow of a man she calls Mr F. and she greets Arthur with a torrent of breathless talk that keeps sliding back into their old romance. Arthur is shocked by how much she has changed and is invited to stay for dinner.
+
+[Read lines 7136–7263 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-dorrit.txt#L7136-L7263) · [Project Gutenberg 963](https://www.gutenberg.org/ebooks/963)
+
+> There was a fourth and most original figure in the Patriarchal tent, who
+> also appeared before dinner. This was an amazing little old woman, with
+> a face like a staring wooden doll too cheap for expression, and a stiff
+> yellow wig perched unevenly on the top of her head, as if the child who
+> owned the doll had driven a tack through it anywhere, so that it only
+> got fastened on. Another remarkable thing in this little old woman was,
+> that the same child seemed to have damaged her face in two or three
+> places with some blunt instrument in the nature of a spoon; her
+> countenance, and particularly the tip of her nose, presenting the
+> phenomena of several dints, generally answering to the bowl of that
+> article. A further remarkable thing in this little old woman was, that
+> she had no name but Mr F.’s Aunt.
+>
+> She broke upon the visitor’s view under the following circumstances:
+> Flora said when the first dish was being put on the table, perhaps Mr
+> Clennam might not have heard that Mr F. had left her a legacy? Clennam
+> in return implied his hope that Mr F. had endowed the wife whom he
+> adored, with the greater part of his worldly substance, if not with all.
+> Flora said, oh yes, she didn’t mean that, Mr F. had made a beautiful
+> will, but he had left her as a separate legacy, his Aunt. She then
+> went out of the room to fetch the legacy, and, on her return, rather
+> triumphantly presented ‘Mr F.’s Aunt.’
+>
+> The major characteristics discoverable by the stranger in Mr F.’s Aunt,
+> were extreme severity and grim taciturnity; sometimes interrupted by
+> a propensity to offer remarks in a deep warning voice, which, being
+> totally uncalled for by anything said by anybody, and traceable to no
+> association of ideas, confounded and terrified the Mind. Mr F.’s Aunt
+> may have thrown in these observations on some system of her own, and it
+> may have been ingenious, or even subtle: but the key to it was wanted.
+>
+> The neatly-served and well-cooked dinner (for everything about the
+> Patriarchal household promoted quiet digestion) began with some soup,
+> some fried soles, a butter-boat of shrimp sauce, and a dish of potatoes.
+> The conversation still turned on the receipt of rents. Mr F.’s Aunt,
+> after regarding the company for ten minutes with a malevolent gaze,
+> delivered the following fearful remark:
+>
+> ‘When we lived at Henley, Barnes’s gander was stole by tinkers.’
+>
+> Mr Pancks courageously nodded his head and said, ‘All right, ma’am.’ But
+> the effect of this mysterious communication upon Clennam was absolutely
+> to frighten him. And another circumstance invested this old lady with
+> peculiar terrors. Though she was always staring, she never acknowledged
+> that she saw any individual. The polite and attentive stranger would
+> desire, say, to consult her inclinations on the subject of potatoes. His
+> expressive action would be hopelessly lost upon her, and what could he
+> do? No man could say, ‘Mr F.’s Aunt, will you permit me?’ Every man
+> retired from the spoon, as Clennam did, cowed and baffled.
+>
+> There was mutton, a steak, and an apple-pie--nothing in the remotest
+> way connected with ganders--and the dinner went on like a disenchanted
+> feast, as it truly was. Once upon a time Clennam had sat at that table
+> taking no heed of anything but Flora; now the principal heed he took
+> of Flora was to observe, against his will, that she was very fond of
+> porter, that she combined a great deal of sherry with sentiment, and
+> that if she were a little overgrown, it was upon substantial grounds.
+> The last of the Patriarchs had always been a mighty eater, and he
+> disposed of an immense quantity of solid food with the benignity of a
+> good soul who was feeding some one else. Mr Pancks, who was always in a
+> hurry, and who referred at intervals to a little dirty notebook which he
+> kept beside him (perhaps containing the names of the defaulters he meant
+> to look up by way of dessert), took in his victuals much as if he were
+> coaling; with a good deal of noise, a good deal of dropping about, and a
+> puff and a snort occasionally, as if he were nearly ready to steam away.
+>
+> All through dinner, Flora combined her present appetite for eating and
+> drinking with her past appetite for romantic love, in a way that made
+> Clennam afraid to lift his eyes from his plate; since he could not
+> look towards her without receiving some glance of mysterious meaning or
+> warning, as if they were engaged in a plot. Mr F.’s Aunt sat silently
+> defying him with an aspect of the greatest bitterness, until the removal
+> of the cloth and the appearance of the decanters, when she originated
+> another observation--struck into the conversation like a clock, without
+> consulting anybody.
+>
+> Flora had just said, ‘Mr Clennam, will you give me a glass of port for
+> Mr F.’s Aunt?’
+>
+> ‘The Monument near London Bridge,’ that lady instantly proclaimed, ‘was
+> put up arter the Great Fire of London; and the Great Fire of London was
+> not the fire in which your uncle George’s workshops was burned down.’
+>
+> Mr Pancks, with his former courage, said, ‘Indeed, ma’am? All right!’
+> But appearing to be incensed by imaginary contradiction, or other
+> ill-usage, Mr F.’s Aunt, instead of relapsing into silence, made the
+> following additional proclamation:
+>
+> ‘I hate a fool!’
+>
+> She imparted to this sentiment, in itself almost Solomonic, so extremely
+> injurious and personal a character by levelling it straight at the
+> visitor’s head, that it became necessary to lead Mr F.’s Aunt from
+> the room. This was quietly done by Flora; Mr F.’s Aunt offering no
+> resistance, but inquiring on her way out, ‘What he come there for,
+> then?’ with implacable animosity.
+>
+> When Flora returned, she explained that her legacy was a clever
+> old lady, but was sometimes a little singular, and ‘took
+> dislikes’--peculiarities of which Flora seemed to be proud rather than
+> otherwise. As Flora’s good nature shone in the case, Clennam had no
+> fault to find with the old lady for eliciting it, now that he was
+> relieved from the terrors of her presence; and they took a glass or
+> two of wine in peace. Foreseeing then that the Pancks would shortly get
+> under weigh, and that the Patriarch would go to sleep, he pleaded the
+> necessity of visiting his mother, and asked Mr Pancks in which direction
+> he was going?
+>
+> ‘Citywards, sir,’ said Pancks.
+>
+> ‘Shall we walk together?’ said Arthur.
+>
+> ‘Quite agreeable,’ said Pancks.
+>
+> Meanwhile Flora was murmuring in rapid snatches for his ear, that there
+> was a time and that the past was a yawning gulf however and that a
+> golden chain no longer bound him and that she revered the memory of the
+> late Mr F. and that she should be at home to-morrow at half-past one
+> and that the decrees of Fate were beyond recall and that she considered
+> nothing so improbable as that he ever walked on the north-west side of
+> Gray’s-Inn Gardens at exactly four o’clock in the afternoon. He tried
+> at parting to give his hand in frankness to the existing Flora--not the
+> vanished Flora, or the mermaid--but Flora wouldn’t have it, couldn’t
+> have it, was wholly destitute of the power of separating herself and him
+> from their bygone characters. He left the house miserably enough; and
+> so much more light-headed than ever, that if it had not been his good
+> fortune to be towed away, he might, for the first quarter of an hour,
+> have drifted anywhere.
+
+### A fourth and most original figure in the Patriarchal tent:
+
+The narrator introduces a fourth and most original figure in the household who appears before dinner as an amazing little old woman with a face like a cheap staring wooden doll and a stiff yellow wig perched unevenly on her head. The words carry the narrator's mocking comedy because he describes an elderly woman as a damaged toy. The library laughs with the word original because she is truly unlike anyone else in the book. The library also names plainly that describing an old woman's face as a battered doll invites readers to see her as an object instead of a person which means the narration itself treats her the way the household does. A most original figure is a real person the narrator turns into a toy.
+
+### She had no name but Mr F.'s Aunt:
+
+The narrator says a remarkable thing about this old woman is that she has no name but Mr F.'s Aunt. The words reveal her deepest loneliness because nobody in the house uses her own name. The library names the namelessness plainly because a person known solely as a relation of a dead man has lost her own identity in the eyes of everyone around her which means she is defined by someone who is gone. The library also asks the question the book never answers which is what her name was and who last called her by it. No name but Mr F.'s Aunt is a whole person filed under a dead nephew's initial.
+
+### Mr F. had left her a legacy:
+
+When the first dish arrives Flora asks whether Arthur has heard that Mr F. left her a legacy and Arthur hopes politely that Mr F. left most of his property to his adored wife and Flora says yes but that he also left her as a separate legacy his Aunt. The words carry pure comedy because Flora describes inheriting an aunt like inheriting a teapot. The library laughs with the joke because a widow presenting a person as an item in a will is absurd. The library also names that being passed from one household to another as a legacy is a lonely way to live because nobody chose her and she had no say. A legacy is an old woman inherited like furniture.
+
+### Rather triumphantly presented:
+
+Flora goes out to fetch the legacy and returns and rather triumphantly presents Mr F.'s Aunt. The words show Flora proud of her unusual possession because she brings her in like a prize. The library honors Flora's pride as a kind of affection because a person who shows off a difficult relative with triumph instead of shame is claiming her as part of the family. The library also names that presenting someone triumphantly is presenting her all the same as a thing to be shown. Rather triumphantly presented is affection with a showroom flourish.
+
+### Extreme severity and grim taciturnity:
+
+The narrator says the main features a stranger notices in Mr F.'s Aunt are extreme severity and grim silence interrupted by remarks in a deep warning voice that nobody has prompted and that follow no association of ideas. The words describe her conversational style because she is silent and then suddenly oracular. The library honors her silence as a valid way of being because a person who speaks rarely and gravely is choosing her own rhythm in a room that does not ask her opinion. The library also laughs with the deep warning voice because it makes every remark sound like a prophecy. Extreme severity and grim taciturnity are the armor of a woman nobody consults.
+
+### Confounded and terrified the Mind:
+
+The narrator says her remarks totally uncalled for and traceable to no association of ideas confounded and terrified the Mind. The words carry comedy because the narrator capitalizes Mind as if all human reason were helpless before her. The library laughs with the capital letter because it makes one old woman's non sequiturs into a cosmic threat. The library also honors the confusion because a person who cannot follow someone's train of thought feels lost and anxious in conversation. Confounding and terrifying the Mind is a narrator's grand joke about an old woman's unpredictable tongue.
+
+### The key to it was wanted:
+
+The narrator says she may have offered her remarks on some system of her own and that it may have been ingenious or even subtle but the key to it was wanted. The words leave room for a hidden logic because the narrator admits her remarks may make sense to her. The library honors the possibility because a person whose words seem random to others may be following memories and connections nobody else can see which means the missing key belongs to listeners who never asked. The library gives the caring reading that her remarks may be fragments of her own life story spoken aloud. The key to it was wanted is an invitation nobody at the table accepts.
+
+### The conversation still turned on the receipt of rents:
+
+The dinner begins with soup and fried sole and shrimp sauce and potatoes and the conversation keeps turning on the receipt of rents. The words show the table's real business because the landlord's household talks about collecting money even over dinner. The library names the topic plainly because talk of rents at a wealthy man's table is talk about poor tenants in the slums who must pay or be put out which means the polite dinner rests on families struggling to keep their rooms. The library gives no benefit of the doubt to a wealthy landlord who profits from squeezing the poor while appearing benevolent. The receipt of rents is the quiet engine under the soup tureen.
+
+### After regarding the company for ten minutes with a malevolent gaze:
+
+Mr F.'s Aunt regards the company for ten minutes with a malevolent gaze and then delivers a fearful remark. The words build suspense because her long stare promises something terrible. The library laughs with the ten-minute stare because a silent glare stretched over a fish course is magnificent comic timing. The library also gives the caring reading that a stare which looks malevolent to a nervous guest may be the watchfulness of a person who has learned that nobody will speak to her. Ten minutes of malevolent gaze is the longest wind-up in literature.
+
+### When we lived at Henley Barnes's gander was stole by tinkers:
+
+Mr F.'s Aunt announces that when we lived at Henley Barnes's gander was stolen by tinkers. The words are the most famous non sequitur in the novel because nothing at the table connects to geese or Henley. The library laughs with the line because its seriousness and its irrelevance collide perfectly. The library also honors the line as a memory because a person who suddenly speaks of a goose stolen long ago at Henley may be reliving a vivid moment from her own past which means the remark is a piece of her history. The library names gently that blaming tinkers repeats an old prejudice against traveling workers. Barnes's gander is an old woman's memory dropped into a stranger's dinner.
+
+### Mr Pancks courageously nodded his head and said All right ma'am:
+
+Mr Pancks courageously nods and says all right ma'am but the remark absolutely frightens Arthur. The words show two different responses because Pancks accepts the remark and Arthur is terrified. The library honors Pancks's response because a person who answers a strange remark with a calm all right is treating the speaker as someone worth answering which means his brief nod is the kindest response at the table. The library also laughs with the word courageously because answering an old woman about a goose is treated as bravery. All right ma'am is the one reply in the room that lets her be heard.
+
+### She never acknowledged that she saw any individual:
+
+Though she is forever staring she never acknowledges that she sees any individual so that when a polite guest tries to offer her potatoes his gesture is lost on her and no man can say Mr F.'s Aunt will you permit me. The words show the awkwardness of serving a person who will not look back because every courtesy bounces off. The library laughs with the image of a man holding a potato spoon with nowhere to direct it. The library also names that a person who does not acknowledge others may be returning the same treatment she receives because she lives among people who look past her. Never acknowledging any individual is an old woman refusing a world that refused her first.
+
+### Every man retired from the spoon:
+
+The narrator says every man retires from the spoon as Arthur did cowed and baffled. The words carry comedy because men are defeated by the simple act of serving potatoes. The library laughs with retired from the spoon because it sounds like a military retreat. The library also honors the bafflement because a person who cannot figure out how to be polite to someone is experiencing social awkwardness at its purest. Retiring from the spoon is a guest's surrender to a woman who will not be served.
+
+### Nothing in the remotest way connected with ganders:
+
+There is mutton and steak and an apple pie and the narrator notes that nothing was in the remotest way connected with ganders. The words carry dry comedy because the narrator assures readers the menu gave no reason for the goose remark. The library laughs with the reassurance because it treats the gander as a mystery a detective could solve. The library also names the abundance of the table because mutton and steak and pie at one meal are a rich spread while the tenants whose rents are discussed may eat far less. Nothing connected with ganders is the narrator closing every exit from the mystery.
+
+### Like a disenchanted feast:
+
+The narrator says the dinner went on like a disenchanted feast as it truly was because once Arthur sat at that table seeing nothing but Flora and now he notices against his will that she is fond of porter and mixes a great deal of sherry with sentiment. The words show the death of a romantic memory because the magic of the past has worn off. The library honors the disenchantment as a real grief because a person who returns to the scene of his first love and finds the spell broken is mourning a piece of himself. The library also names gently that noticing Flora's drinking and her size against his will is Arthur's sadness and not a judgment Flora deserves. A disenchanted feast is a dinner where the past refuses to sit down.
+
+### She combined a great deal of sherry with sentiment:
+
+The narrator observes that Flora combines a great deal of sherry with sentiment and that if she is a little overgrown it is on substantial grounds. The words carry the narrator's teasing because he links Flora's sentiment to her wine and her size to her appetite. The library laughs with the pairing of sherry and sentiment because many tearful reminiscences are helped along by a glass. The library also names that joking about a woman's size invites readers to judge her body which means the library honors Flora's appetite as her own and never a flaw. Sherry with sentiment is a widow toasting a romance that ended twenty years ago.
+
+### The benignity of a good soul who was feeding some one else:
+
+The Patriarch eats an immense quantity of solid food with the benignity of a good soul who was feeding someone else. The words carry sharp irony because Casby eats as if his eating were charity. The library names the irony plainly because a rich landlord who looks benevolent while devouring a huge meal paid for by squeezing poor tenants is the very picture of hidden harm which means his gentle face hides the people he feeds on. The library gives Casby no benefit of the doubt because his money and his power over tenants' homes make his kindly look a mask. The benignity of a good soul is the most dangerous smile at the table.
+
+### As if he were coaling:
+
+Mr Pancks forever in a hurry consults a dirty little notebook beside him that may list the tenants who owe money and eats as if he were coaling with noise and dropping and puffs and snorts as if ready to steam away. The words carry comedy because Pancks eats like a steam engine taking on fuel. The library laughs with coaling because the picture of a small man shoveling food like coal into a boiler is vivid. The library also names the notebook plainly because a list of defaulters beside the dinner plate means families who may soon lose their homes are being planned for between bites. Eating as if he were coaling is a rent collector refueling for tomorrow's rounds.
+
+### Afraid to lift his eyes from his plate:
+
+All through dinner Flora mixes her present appetite for food and drink with her past appetite for romance so that Arthur is afraid to lift his eyes from his plate because every glance he gets back is full of mysterious meaning as if they were in a plot together. The words show Arthur trapped by Flora's flirting because every look turns into a secret signal. The library laughs with the image of a grown man staring at his mutton to avoid a widow's meaningful glances. The library also honors Flora's longing because a woman reaching back for the romance of her youth is longing for a time when she felt cherished. Afraid to lift his eyes from his plate is a guest hiding from the past in a plate of steak.
+
+### Struck into the conversation like a clock:
+
+Mr F.'s Aunt sits silently defying Arthur with an aspect of great bitterness until the cloth is removed and the decanters appear when she originates another observation that strikes into the conversation like a clock without consulting anybody. The words picture her remarks as chimes because they arrive on their own schedule. The library laughs with the clock because everyone at the table jumps when it strikes. The library also honors the regularity because a person whose speech arrives like a chime is keeping her own time in a household that never asks her the hour. Striking like a clock is a voice that refuses to wait for permission.
+
+### The Great Fire of London was not the fire in which your uncle George's workshops was burned down:
+
+When Flora asks Arthur to pour port for Mr F.'s Aunt the old lady proclaims that the Monument near London Bridge was put up after the Great Fire of London and that the Great Fire of London was not the fire in which your uncle George's workshops were burned down. The words carry glorious comedy because she corrects a mistake nobody made about a relative nobody mentioned. The library laughs with the correction because it is the funniest unrequested clarification in Dickens. The library also honors the remark as a memory because uncle George's burned workshops may be a real loss from her past that matters to her to this day. The Great Fire and uncle George's workshops are history and family grief tumbling out together.
+
+### I hate a fool:
+
+Pancks again says indeed ma'am all right but Mr F.'s Aunt seems incensed by some imaginary contradiction and makes an additional proclamation that she hates a fool and aims it straight at the visitor's head so that it is necessary to lead her from the room. The words are the peak of the dinner's awkwardness because the old woman insults the guest directly. The library laughs with the bluntness because I hate a fool aimed at a polite visitor is shocking and hilarious. The library also gives the caring reading that a person who senses she is being humored and not truly heard may lash out at the person who seems most uncomfortable with her. I hate a fool is three words that end the dinner.
+
+### Inquiring on her way out:
+
+Flora leads her out quietly and Mr F.'s Aunt offers no resistance but inquires on her way out with implacable hostility why the visitor is there at all. The words question the guest's whole presence because she demands his reason for sitting at her table. The library laughs with the question because a parting shot demanding the visitor's purpose is the perfect ending to her campaign. The library also honors the question as a real one because Arthur himself may be wondering why he walked into a house where his old love has changed and his memories have died. Inquiring on her way out is the old woman asking the question the whole evening has been asking.
+
+### Took dislikes:
+
+When Flora returns she explains that her legacy is a clever old lady but sometimes a little singular and takes dislikes which Flora seems proud of rather than otherwise. The words show Flora defending her aunt by marriage because she frames the outburst as a charming quirk. The library honors Flora's loyalty because a person who stands up for a difficult relative with pride instead of apology is showing love. The library also names that Flora's good nature shines in the moment which means Arthur sees something to admire in her at last. Took dislikes is a widow's fond excuse for a fierce old woman.
+
+### The past was a yawning gulf:
+
+As the evening ends Flora murmurs in rapid snatches that there was a time and that the past was a yawning gulf and a golden chain no longer bound him and that she revered the late Mr F. and that she would be home tomorrow at half past one and that the decrees of Fate were beyond recall. The words show Flora tangled in her own romance because she says the past is over while inviting him back. The library laughs with the contradiction because a woman declaring the past dead and naming tomorrow's hour in the same breath is perfectly human. The library also honors her loneliness because a widow who keeps reaching for the romance of her youth may have little warmth in her present. A yawning gulf is a widow pointing at the abyss and inviting him to cross it.
+
+### At exactly four o'clock in the afternoon:
+
+Flora adds that she considers nothing so improbable as that he ever walked on the north-west side of Gray's Inn Gardens at exactly four o'clock in the afternoon. The words carry comedy because Flora sets a secret meeting by pretending it is impossible. The library laughs with the coded invitation because it is the least secret secret in the novel. The library also honors the courage under the code because a person who longs for contact may invent clumsy indirect ways to ask for it when asking plainly feels too frightening. At exactly four o'clock is a lonely woman's invitation wrapped in a denial.
+
+### Flora wouldn't have it:
+
+At parting Arthur tries to give his hand frankly to the Flora of the present and not the vanished Flora but Flora will not have it and cannot separate herself and him from their old roles. The words show the impossibility of a fresh start because Flora clings to the old romance. The library honors Arthur's attempt because a person who offers friendship to the person someone has turned into instead of the person she used to be is giving her a real gift. The library also names that Flora's refusal may grow from fear because the old romance was the time she felt most loved. Flora wouldn't have it is a hand of friendship refused because a hand of romance was once held.
+
+### If it had not been his good fortune to be towed away:
+
+Arthur leaves the house miserable and so light-headed that if it had not been his good fortune to be towed away by Pancks he might have drifted anywhere for the first quarter of an hour. The words carry the narrator's ship comedy because Pancks is called a tugboat throughout the chapter. The library laughs with the picture because a dazed man being towed down the street by a snorting rent collector is pure Dickens. The library also honors the image because a person who is overwhelmed after an awkward evening may need someone to walk beside him while his head clears. Towed away is a dazed guest rescued by a steam tug of a man.
+
+### From the awkward moment to the body:
+
+The full chain from the awkward moment to the body runs like this: a wealthy landlord with a gentle face sends his collector to squeeze every penny of rent from poor families in his slum houses and the collector keeps a notebook of those who cannot pay and the dinner where these rents are discussed is rich with soup and fish and mutton and steak and pie which means the comfort at this awkward table is paid for by tenants who may be pushed out of their rooms into the cold. The library names plainly that the dinner's awkwardness harms no body because a stolen gander and a muttered insult hurt nobody. The library also names plainly that the rents discussed between courses lead to real harm because families who cannot pay may be evicted and left without shelter. The library also names that Mr F.'s Aunt lives as an inherited dependent with no name of her own which means her food and shelter rest on others' willingness to keep her. The pro-human answer is a landlord who lowers the rents his tenants cannot pay and a household that calls an old woman by her own name.
+
+### The inner monologue:
+
+*An invented inner monologue for Mr F.'s Aunt during the fish course*
+
+There he sits. The traveler. The one she wept over before she married my nephew. Eating our sole. Smiling at Flora's nonsense. Not looking at me. None of them look at me. Pass the potatoes to the doll. Don't speak to the doll. My name is not Mr F.'s Aunt. My name is. It was. Mother used to call it across the meadow at Henley. Barnes kept geese by the river. The gander was the fiercest bird in the parish and I loved him. Tinkers took him one night and I cried till morning. Nobody remembers Barnes's gander. I'll tell them. They should know. There. Pancks says all right ma'am. Good Pancks. The traveler's gone white as the tablecloth. Good. Let him be frightened. He frightened Flora once by going away. Now port. Flora's asking for port for me. The Monument. Uncle George's workshops burned the winter I was nineteen and nobody believes it was a different fire. It was a different fire. Look at him nodding at me like I'm a simpleton. I hate a fool. I'll say it. I said it. Now Flora's taking my arm. Fine. Take me out. But I'll ask him. I'll ask why he's here.
+
+### The evil genius ladder to ten times more awkward:
+
+*An invented escalation where a young cousin of the Casby family who loves stirring trouble sits at the dinner table*
+
+**Once as awkward:** The cousin leans toward Arthur and whispers that Flora has kept every letter he ever wrote her in a box under her bed.
+
+**Twice as awkward:** He asks Flora loudly whether she has kept the lock of Arthur's hair she wore in a locket.
+
+**Three times as awkward:** He asks Mr F.'s Aunt whether she remembers the night Arthur's mother arrived to break off the romance and sat facing Mr Casby with her parasol between them.
+
+**Four times as awkward:** He tells Arthur that the old lady once threw a teacup at a curate who spoke over her.
+
+**Five times as awkward:** He passes Arthur the potatoes and whispers to offer them to the aunt and watches him try.
+
+**Six times as awkward:** He asks Pancks to read aloud from his notebook the names of tenants who owe rent this week.
+
+**Seven times as awkward:** He proposes a toast to old flames and refills Flora's sherry.
+
+**Eight times as awkward:** He asks Arthur in front of everyone whether he is married and why not and whether he returned for Flora.
+
+**Nine times as awkward:** He tells Mr F.'s Aunt that Arthur called her a doll in the hallway.
+
+**Ten times as awkward:** He bets the table a shilling that the aunt will throw her glass at the guest before dessert and starts counting down.
+
+**The way back down:** A speaker at the table who is Flora's old maid Rose sets down the dish she is carrying and says plainly that the young gentleman has had his fun and can carry his plate to the kitchen. She turns to the old lady and asks her by her own name whether she would like the window opened because the room is close and the old lady looks at her sharply and nods. Rose asks Arthur whether he knew Henley and he says he once rowed there and the old lady says Barnes kept geese by the river and Arthur says he would like to hear about them. Pancks closes his notebook without being asked. Flora puts down the sherry. The rest of the dinner is quiet and odd and almost warm.
+
+### Keeping every need in view:
+
+The passage shows how a table full of separate longings and one ignored old woman can turn a dinner into a gauntlet. Arthur needed to make peace with his past and to be treated as a guest and not a ghost and Flora needed to feel the romance of her youth had mattered and Mr F.'s Aunt needed to be addressed by her own name and heard as a person and the Patriarch needed his comfort and his rents and Pancks needed to get on with his rounds and the tenants in the slums needed their rents lowered and their homes secure. When each person answered a need without seeing the others the evening turned into a disenchanted feast which means harm entered through the space where a single kind question to the old woman should have been. A pro-human dinner would keep every need on the table the whole time by asking the old woman to tell the story of the gander and letting Flora mourn the past aloud and talking about the tenants as neighbors instead of rents.
+
+### A rehearsal at the soup course:
+
+*An invented rehearsal of the moment Flora presents Mr F.'s Aunt*
+
+In this invented version Flora presents her legacy triumphantly and Arthur stands and bows and asks the old lady her name. There is a long silence and everyone stares and then the old lady tells him. Arthur repeats it and says he is glad to meet her. In this invented rehearsal she regards him for ten minutes during the soup and then says that Barnes's gander was stolen at Henley and Arthur asks whether it was a fine bird and she says the finest in the parish. The rehearsal ends with the old lady telling a long story about the river at Henley while Flora listens with her mouth open because she has never heard it and Pancks forgets his notebook for the whole of the fish course.
+
+### The flourishing game at the Patriarch's table:
+
+A returning traveler dines with his changed first love and her landlord father and a fierce old woman nobody calls by name which means the passage can be played as a flourishing game where the goal is that Arthur and Flora and Mr F.'s Aunt and the tenants all keep food and a safe home and deep conversation. The opponents are the rent collector's notebook and Flora's hold on the past and the household's habit of treating the old woman as a legacy.
+
+**The opening score:** Food and shelter score very well for everyone at the table and poorly for the tenants whose rents are being collected. Deep conversation scores near zero because Arthur is frightened and Flora is lost in the past and the old woman is never asked a question.
+
+**The book's first turn:** The opponent's tool is the old woman's silence and her strange remark about the gander. Pancks answers with a brave all right ma'am and Arthur answers by freezing.
+
+**The book's second turn:** The opponent's tool is Flora's flirting with the past through every glance. Arthur answers by staring at his plate.
+
+**The book's third turn:** The opponent's tool is the remark about the Great Fire and I hate a fool. Flora answers by leading the old woman out gently and defending her as clever and Arthur leaves the house miserable and light-headed which means the evening's deep conversation stays near zero though Arthur sees Flora's good nature.
+
+**An invented turn:** In this invented turn Arthur asks Flora the next day what the old lady's name is. The invented answer is that Flora is startled to realize she has barely used it in years and says it aloud.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Pancks's notebook full of tenants who cannot pay. The invented answer is that Arthur asks Pancks to take him to Bleeding Heart Yard so he can see the families for himself.
+
+**A third invented turn:** In this invented turn the opponent tries Flora's longing for the past. The invented answer is that Arthur tells Flora plainly that he treasures their old romance and would like to be her friend now and Flora cries and then laughs and agrees.
+
+**The closing score:** In the book Flora grows into a loyal and comic friend to Arthur and Pancks later turns against Casby and shears off his long white hair in the street in front of the tenants he exploited. The open need in the closing score belongs to every older person in a household who is known by someone else's name.
+
+### An evil genius and a speaker at a holiday dinner:
+
+*An invented conversation at a holiday dinner where a grown woman has brought her new partner to meet the family and her elderly great-aunt keeps saying sharp unrelated things*
+
+**The evil genius:** The woman's brother who is filming under the table. "Okay new guy watch this. Aunt Mildred! Tell him about the time the neighbors stole your chickens! Tell him what you think of men with beards! Somebody pour her more wine. This is going in the family chat. Oh and ask him about his ex. She loves that."
+
+**The speaker:** The woman's mother who is carving the turkey. "Tell him about the chickens is a way of saying turn a person's memories into a sideshow. Pour her more wine aims an old woman at a guest like a cannon. And filming for the family chat takes an awkward dinner and plays it on repeat for thirty relatives who weren't even here."
+
+**The evil genius:** "Look Mom you're smart. You know she's the best part of every holiday."
+
+**The speaker:** "Thank you and a smart person can see the difference between enjoying her and using her. Here's what I'm doing. I'm asking Aunt Mildred to sit next to me and telling the guest that she grew up on a farm and knows more about chickens than anyone at this table. I'm asking him whether he'd like to hear about it because if he says yes he'll get a real story. And I'm asking you to put the phone in the kitchen because your aunt didn't agree to be in a video and the guest deserves a dinner instead of a test."
+
+**The evil genius:** After a long pause. "The first time I brought somebody home Grandpa asked her whether she was after my money in front of everybody. Dad laughed and filmed it. She left before dessert. I never brought anybody home again. I guess I wanted somebody else to feel how that felt."
+
+**The speaker:** "A grandpa who asked about money in front of everybody and a dad who filmed it and someone who left before dessert sounds so lonely and I'm sorry. You notice exactly what makes a room tense and you're funny and quick and those are real gifts. You could use them to make the guest laugh along with the family instead of at anyone. And you could bring somebody home next year and I promise I'll put every phone in a drawer."
+
+### Through Mr F.'s Aunt's side:
+
+Here is a possibility drawn from what the book shows of Mr F.'s Aunt: she may be an elderly woman who lost her nephew and her standing in the same death and now lives in a stranger's house as part of a will. A guess about her strange remarks is that they are pieces of her own life story about Henley and a gander and an uncle's burned workshops spoken by a woman who has nobody to tell them to. Another guess is that her hostility toward Arthur grows from loyalty to Flora because she may know that Arthur's mother broke off the romance and may see him as the man who once made Flora suffer. The library gives her the caring reading because a woman with no name and no one to talk to may speak in sudden bursts to make sure she exists at all in other people's eyes. The book shows her fierce attachment to Flora and her steady dislike of Arthur throughout the novel which means her loyalty is real even when her words are strange.
+
+### A seat in the hall with Mr Dick:
+
+*An invented crossover where Mr Dick from David Copperfield sits beside Mr F.'s Aunt on a bench in the hall after she is led from the dining room*
+
+Mr Dick is a kind and gentle man from another novel in this library whom others think simple and who lives with David Copperfield's aunt and keeps trying to write a memorial about his life but finds that the head of King Charles the First keeps getting into it no matter what he writes.
+
+Mr Dick sits down on the hall bench beside the old lady and folds his hands and says nothing for a long while. She glares at him. He says "I heard you say a gander was stolen." She says by tinkers at Henley. Mr Dick nods slowly and seriously. "I have a trouble like that. I'm writing about my life and King Charles the First keeps getting into it. People laugh. My friend Miss Trotwood says it's my way of saying something about my own troubles." The old lady stares at him and asks what troubles. Mr Dick says "My brother wanted to put me away. She took me in instead. She calls me by my name. Mr Dick. Do people call you by yours?" The old lady's face twitches and she says nobody has in nine years. Mr Dick asks what it is. She tells him. He repeats it carefully and says "That's a fine name. Would you like to fly a kite tomorrow? I make very large ones. You can tell me about the gander while it's up." She glares at him for a full minute and then says she hates a fool. Mr Dick smiles and says "So do I. I'll bring string."
+
+### The same dinner on a phone screen:
+
+The Patriarch's dinner has a modern twin in a family video call where a grown son introduces a new partner to his mother and grandmother and the grandmother says one sharp sentence and nothing more every ten minutes about something unrelated like a neighbor's stolen bicycle in 1974 while the mother flirts with memories of the son's old girlfriend and the partner stares at their own little window trying not to laugh or cry. Someone may screenshot the grandmother's face mid-glare and post it with a caption. The library names the screen version plainly because a call where one older person is treated as background noise can turn her into a meme which means the screen does to her what the household did. The nearest better behavior is for someone on the call to ask the grandmother about the bicycle and listen to the whole story because a question in front of the new partner tells everyone that she belongs. A person who feels unsure how to include an older relative can rehearse with a chatbot a few questions to ask.
+
+### The emotional family in Arthur's head on the walk home:
+
+*An invented scene among Arthur's feelings as Pancks tows him down the street*
+
+Embarrassment walks with his hat pulled low and replays every meaningful glance he dodged by staring at his mutton. Sadness walks beside him and says the Flora he loved is gone and he did not even get to say goodbye to her because she was replaced while he was away. Fear jumps at every shadow and hears a deep voice saying I hate a fool. Curiosity skips ahead and asks who the old woman truly is and what Henley was like. Love has been quiet all evening and now speaks up and says Flora led the old woman out kindly and defended her and that was the real Flora showing through. Love says the plan is to visit again and to ask the old woman her name and to tell Flora plainly that he would like to be her friend now and to ask Pancks about the families in Bleeding Heart Yard. Fear says the old woman will hate him even more. Love says she may and he will greet her anyway because a person who hates a fool may be waiting to meet someone who isn't one. Embarrassment pushes his hat back up.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who meets an old woman known solely as a legacy with a face like a doll might predict comic trouble at dinner. A reader who hears Flora's breathless talk of the past might predict that Arthur will spend the evening trapped between two difficult women.
+
+**An alternative route:** In a gentler invented branch Arthur asks the old lady her name at the soup course and listens to her story of the gander and Flora hears it too for the first time.
+
+**What really happens:** A grim little old woman with a stiff wig is presented triumphantly by Flora as the legacy Mr F. left her and sits in silence through soup and sole while the table talks of rents and after ten minutes of glaring announces that Barnes's gander was stolen by tinkers at Henley and Pancks says all right ma'am and Arthur is terrified and cannot offer her potatoes because she never acknowledges anyone and Flora mixes sherry with sentiment and sends Arthur meaningful glances while the Patriarch eats enormously and Pancks eats like coaling and after the cloth is removed the old woman declares that the Great Fire was not the fire that burned uncle George's workshops and then that she hates a fool and is led out demanding to know why he is there and Flora explains that she takes dislikes and murmurs a secret appointment and Arthur leaves light-headed and is towed away by Pancks.
+
+**Comparing the energies:** The gentle branch is odd and quiet and almost warm because one question about a gander would have turned a fierce stranger into a storyteller. The real route is baffled and nervous and wildly comic because a whole table talked past an old woman until she struck the conversation like a clock.
+
+### A goose feather on the windowsill:
+
+Long after that dinner the Patriarch's dining room is quiet and polished. I picture a single grey goose feather on the windowsill beside the old woman's chair because one day someone at that table asked her about Barnes's gander at Henley and she told the whole story from beginning to end and kept the feather afterward as proof that somebody listened.
+
+Source: Little Dorrit by Charles Dickens (1855–1857) book 1 chapter 13 from Project Gutenberg ebook 963 at https://www.gutenberg.org/ebooks/963 with a local copy in [the source texts folder](../source-texts/little-dorrit.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-such-a-evnly-place.md
 
 # Such a Ev'nly place
@@ -69021,6 +69964,510 @@ Here is a possibility drawn from what the novel shows of Tantripp: she may be a 
 The yew walk is quiet and the air is mild for the first time in days. I picture a blue cloak on a stone bench and a velvet cap in a young woman's hand and her cheek pressed against a gray head while a maid in the breakfast room tells the butler what she thinks of the master's books and far away in town a young man who has been forbidden the house walks past the gate without knowing that the woman he cannot visit has just been spared a promise.
 
 Source: Middlemarch by George Eliot (1871 and 1872) chapter 48 from Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145 with a local copy in [the source texts folder](../source-texts/middlemarch.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-all-eyes-avoided-meeting-other-eyes.md
+
+# All eyes avoided meeting other eyes
+
+**Emotional energy:** Stuffy and greedy and darkly hilarious because a parlour full of relatives who spent years flattering a rich old miser sit in their funeral clothes staring at the tablecloth while the lawyer clears his throat and reads out bequests of a hundred pounds and a gold-headed cane and then a stranger with a frog-like face inherits the land and a second will gives the rest to almshouses so that nobody present gets a penny except the man with the cane.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to social awkwardness and to the evil geniuses who take an already awkward situation and make it ten times more awkward which means every page includes an invented ladder where an evil genius drives the scene up ten rungs of discomfort and a speaker walks it back down. The reading of Peter Featherstone's will is a room where everyone is pretending to grieve while hoping to inherit which means every face is already a mask and the dead man himself seems to have planned the evening for maximum embarrassment. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors each relative's real fear about money as fully valid and names plainly how a rich old man used his fortune to keep his family circling him in flattery until the very end.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell George Eliot's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with middlemarch.
+
+1. [The passage](#the-passage)
+2. [Believing that he knew thoroughly well who would be pleased and who disappointed](#believing-that-he-knew-thoroughly-well-who-would-be-pleased-and-who-disappointed)
+3. [The same deep-voiced off-hand civility to everybody](#the-same-deep-voiced-off-hand-civility-to-everybody)
+4. [Standish would be surprised some day](#standish-would-be-surprised-some-day)
+5. [The zest of a little curiosity](#the-zest-of-a-little-curiosity)
+6. [Crying at funerals however dry was customarily served up in lawn](#crying-at-funerals-however-dry-was-customarily-served-up-in-lawn)
+7. [No soul except herself knew what had passed on that final night](#no-soul-except-herself-knew-what-had-passed-on-that-final-night)
+8. [Took his time about everything including the coughs](#took-his-time-about-everything-including-the-coughs)
+9. [Dear dear said sister Martha not meaning to be audible](#dear-dear-said-sister-martha-not-meaning-to-be-audible)
+10. [All eyes avoided meeting other eyes](#all-eyes-avoided-meeting-other-eyes-1)
+11. [It was safe for her to look at them](#it-was-safe-for-her-to-look-at-them)
+12. [Some faint vibration were passing through them](#some-faint-vibration-were-passing-through-them)
+13. [Found it impossible to do without his snuff-box](#found-it-impossible-to-do-without-his-snuff-box)
+14. [One likes to be done well by in every tense past present and future](#one-likes-to-be-done-well-by-in-every-tense-past-present-and-future)
+15. [A sort of legacy that left a man nowhere](#a-sort-of-legacy-that-left-a-man-nowhere)
+16. [All emotion must be conditional](#all-emotion-must-be-conditional)
+17. [According to the habit of their muscles](#according-to-the-habit-of-their-muscles)
+18. [Without working for them](#without-working-for-them)
+19. [Fred bit his lips](#fred-bit-his-lips)
+20. [O endless vocatives](#o-endless-vocatives)
+21. [A rustling which seemed like a shudder running round the room](#a-rustling-which-seemed-like-a-shudder-running-round-the-room)
+22. [Preferring for once that he should be considered ignorant in the past](#preferring-for-once-that-he-should-be-considered-ignorant-in-the-past)
+23. [To please God Almighty](#to-please-god-almighty)
+24. [Nobody present had a farthing but Mr. Trumbull had the gold-headed cane](#nobody-present-had-a-farthing-but-mr-trumbull-had-the-gold-headed-cane)
+25. [He was not in his right mind](#he-was-not-in-his-right-mind)
+26. [Happily I am above mercenary considerations](#happily-i-am-above-mercenary-considerations)
+27. [For my part I wish there was no such thing as a will](#for-my-part-i-wish-there-was-no-such-thing-as-a-will)
+28. [I'll put a white hat and drab coat on to-morrow](#ill-put-a-white-hat-and-drab-coat-on-to-morrow)
+29. [We've been at the expense of travelling](#weve-been-at-the-expense-of-travelling)
+30. [One fool's will is enough in a family](#one-fools-will-is-enough-in-a-family)
+31. [From the awkward moment to the body](#from-the-awkward-moment-to-the-body)
+32. [The inner monologue](#the-inner-monologue)
+33. [The evil genius ladder to ten times more awkward](#the-evil-genius-ladder-to-ten-times-more-awkward)
+34. [Keeping every need in view](#keeping-every-need-in-view)
+35. [A rehearsal at the old man's bedside](#a-rehearsal-at-the-old-mans-bedside)
+36. [The flourishing game in the wainscoted parlour](#the-flourishing-game-in-the-wainscoted-parlour)
+37. [An evil genius and a speaker at a lawyer's office](#an-evil-genius-and-a-speaker-at-a-lawyers-office)
+38. [Through Joshua Rigg's side](#through-joshua-riggs-side)
+39. [A seat by the fire with Ebenezer Scrooge](#a-seat-by-the-fire-with-ebenezer-scrooge)
+40. [The same will reading on a phone screen](#the-same-will-reading-on-a-phone-screen)
+41. [The emotional family in the parlour](#the-emotional-family-in-the-parlour)
+42. [Prediction and alternative route](#prediction-and-alternative-route)
+43. [A cane by the door](#a-cane-by-the-door)
+
+---
+
+## The passage:
+
+**George Eliot · *Middlemarch* · Chapter XXXV · The wainscoted parlour at Stone Court**
+
+Peter Featherstone was a rich and spiteful old landowner who spent his last years enjoying the way his brothers and sisters and cousins hovered around his house hoping to be named in his will. His young nephew by marriage Fred Vincy expected to inherit a fortune and has debts he hoped to pay with it. On Featherstone's final night he asked his nurse and housekeeper Mary Garth to burn one of his two wills and she refused because she did not want to be accused of tampering and so the later will survives. Now the family has gathered after the funeral with the lawyer Mr. Standish. A quiet stranger named Joshua Rigg has also arrived and nobody knows why.
+
+[Read lines 13304–13501 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/middlemarch.txt#L13304-L13501) · [Project Gutenberg 145](https://www.gutenberg.org/ebooks/145)
+
+> But the entrance of the lawyer and the two brothers drew every one’s
+> attention. The lawyer was Mr. Standish, and he had come to Stone Court
+> this morning believing that he knew thoroughly well who would be
+> pleased and who disappointed before the day was over. The will he
+> expected to read was the last of three which he had drawn up for Mr.
+> Featherstone. Mr. Standish was not a man who varied his manners: he
+> behaved with the same deep-voiced, off-hand civility to everybody, as
+> if he saw no difference in them, and talked chiefly of the hay-crop,
+> which would be “very fine, by God!” of the last bulletins concerning
+> the King, and of the Duke of Clarence, who was a sailor every inch of
+> him, and just the man to rule over an island like Britain.
+>
+> Old Featherstone had often reflected as he sat looking at the fire that
+> Standish would be surprised some day: it is true that if he had done as
+> he liked at the last, and burnt the will drawn up by another lawyer, he
+> would not have secured that minor end; still he had had his pleasure in
+> ruminating on it. And certainly Mr. Standish was surprised, but not at
+> all sorry; on the contrary, he rather enjoyed the zest of a little
+> curiosity in his own mind, which the discovery of a second will added
+> to the prospective amazement on the part of the Featherstone family.
+>
+> As to the sentiments of Solomon and Jonah, they were held in utter
+> suspense: it seemed to them that the old will would have a certain
+> validity, and that there might be such an interlacement of poor Peter’s
+> former and latter intentions as to create endless “lawing” before
+> anybody came by their own—an inconvenience which would have at least
+> the advantage of going all round. Hence the brothers showed a
+> thoroughly neutral gravity as they re-entered with Mr. Standish; but
+> Solomon took out his white handkerchief again with a sense that in any
+> case there would be affecting passages, and crying at funerals, however
+> dry, was customarily served up in lawn.
+>
+> Perhaps the person who felt the most throbbing excitement at this
+> moment was Mary Garth, in the consciousness that it was she who had
+> virtually determined the production of this second will, which might
+> have momentous effects on the lot of some persons present. No soul
+> except herself knew what had passed on that final night.
+>
+> “The will I hold in my hand,” said Mr. Standish, who, seated at the
+> table in the middle of the room, took his time about everything,
+> including the coughs with which he showed a disposition to clear his
+> voice, “was drawn up by myself and executed by our deceased friend on
+> the 9th of August, 1825. But I find that there is a subsequent
+> instrument hitherto unknown to me, bearing date the 20th of July, 1826,
+> hardly a year later than the previous one. And there is farther, I
+> see”—Mr. Standish was cautiously travelling over the document with his
+> spectacles—“a codicil to this latter will, bearing date March 1, 1828.”
+>
+> “Dear, dear!” said sister Martha, not meaning to be audible, but driven
+> to some articulation under this pressure of dates.
+>
+> “I shall begin by reading the earlier will,” continued Mr. Standish,
+> “since such, as appears by his not having destroyed the document, was
+> the intention of the deceased.”
+>
+> The preamble was felt to be rather long, and several besides Solomon
+> shook their heads pathetically, looking on the ground: all eyes avoided
+> meeting other eyes, and were chiefly fixed either on the spots in the
+> table-cloth or on Mr. Standish’s bald head; excepting Mary Garth’s.
+> When all the rest were trying to look nowhere in particular, it was
+> safe for her to look at them. And at the sound of the first “give and
+> bequeath” she could see all complexions changing subtly, as if some
+> faint vibration were passing through them, save that of Mr. Rigg. He
+> sat in unaltered calm, and, in fact, the company, preoccupied with more
+> important problems, and with the complication of listening to bequests
+> which might or might not be revoked, had ceased to think of him. Fred
+> blushed, and Mr. Vincy found it impossible to do without his snuff-box
+> in his hand, though he kept it closed.
+>
+> The small bequests came first, and even the recollection that there was
+> another will and that poor Peter might have thought better of it, could
+> not quell the rising disgust and indignation. One likes to be done well
+> by in every tense, past, present, and future. And here was Peter
+> capable five years ago of leaving only two hundred apiece to his own
+> brothers and sisters, and only a hundred apiece to his own nephews and
+> nieces: the Garths were not mentioned, but Mrs. Vincy and Rosamond were
+> each to have a hundred. Mr. Trumbull was to have the gold-headed cane
+> and fifty pounds; the other second cousins and the cousins present were
+> each to have the like handsome sum, which, as the saturnine cousin
+> observed, was a sort of legacy that left a man nowhere; and there was
+> much more of such offensive dribbling in favor of persons not
+> present—problematical, and, it was to be feared, low connections.
+> Altogether, reckoning hastily, here were about three thousand disposed
+> of. Where then had Peter meant the rest of the money to go—and where
+> the land? and what was revoked and what not revoked—and was the
+> revocation for better or for worse? All emotion must be conditional,
+> and might turn out to be the wrong thing. The men were strong enough to
+> bear up and keep quiet under this confused suspense; some letting their
+> lower lip fall, others pursing it up, according to the habit of their
+> muscles. But Jane and Martha sank under the rush of questions, and
+> began to cry; poor Mrs. Cranch being half moved with the consolation of
+> getting any hundreds at all without working for them, and half aware
+> that her share was scanty; whereas Mrs. Waule’s mind was entirely
+> flooded with the sense of being an own sister and getting little, while
+> somebody else was to have much. The general expectation now was that
+> the “much” would fall to Fred Vincy, but the Vincys themselves were
+> surprised when ten thousand pounds in specified investments were
+> declared to be bequeathed to him:—was the land coming too? Fred bit his
+> lips: it was difficult to help smiling, and Mrs. Vincy felt herself the
+> happiest of women—possible revocation shrinking out of sight in this
+> dazzling vision.
+>
+> There was still a residue of personal property as well as the land, but
+> the whole was left to one person, and that person was—O possibilities!
+> O expectations founded on the favor of “close” old gentlemen! O endless
+> vocatives that would still leave expression slipping helpless from the
+> measurement of mortal folly!—that residuary legatee was Joshua Rigg,
+> who was also sole executor, and who was to take thenceforth the name of
+> Featherstone.
+>
+> There was a rustling which seemed like a shudder running round the
+> room. Every one stared afresh at Mr. Rigg, who apparently experienced
+> no surprise.
+>
+> “A most singular testamentary disposition!” exclaimed Mr. Trumbull,
+> preferring for once that he should be considered ignorant in the past.
+> “But there is a second will—there is a further document. We have not
+> yet heard the final wishes of the deceased.”
+>
+> Mary Garth was feeling that what they had yet to hear were not the
+> final wishes. The second will revoked everything except the legacies to
+> the low persons before mentioned (some alterations in these being the
+> occasion of the codicil), and the bequest of all the land lying in
+> Lowick parish with all the stock and household furniture, to Joshua
+> Rigg. The residue of the property was to be devoted to the erection and
+> endowment of almshouses for old men, to be called Featherstone’s
+> Alms-Houses, and to be built on a piece of land near Middlemarch
+> already bought for the purpose by the testator, he wishing—so the
+> document declared—to please God Almighty. Nobody present had a
+> farthing; but Mr. Trumbull had the gold-headed cane. It took some time
+> for the company to recover the power of expression. Mary dared not look
+> at Fred.
+>
+> Mr. Vincy was the first to speak—after using his snuff-box
+> energetically—and he spoke with loud indignation. “The most
+> unaccountable will I ever heard! I should say he was not in his right
+> mind when he made it. I should say this last will was void,” added Mr.
+> Vincy, feeling that this expression put the thing in the true light.
+> “Eh Standish?”
+>
+> “Our deceased friend always knew what he was about, I think,” said Mr.
+> Standish. “Everything is quite regular. Here is a letter from Clemmens
+> of Brassing tied with the will. He drew it up. A very respectable
+> solicitor.”
+>
+> “I never noticed any alienation of mind—any aberration of intellect in
+> the late Mr. Featherstone,” said Borthrop Trumbull, “but I call this
+> will eccentric. I was always willingly of service to the old soul; and
+> he intimated pretty plainly a sense of obligation which would show
+> itself in his will. The gold-headed cane is farcical considered as an
+> acknowledgment to me; but happily I am above mercenary considerations.”
+>
+> “There’s nothing very surprising in the matter that I can see,” said
+> Caleb Garth. “Anybody might have had more reason for wondering if the
+> will had been what you might expect from an open-minded straightforward
+> man. For my part, I wish there was no such thing as a will.”
+>
+> “That’s a strange sentiment to come from a Christian man, by God!” said
+> the lawyer. “I should like to know how you will back that up, Garth!”
+>
+> “Oh,” said Caleb, leaning forward, adjusting his finger-tips with
+> nicety and looking meditatively on the ground. It always seemed to him
+> that words were the hardest part of “business.”
+>
+> But here Mr. Jonah Featherstone made himself heard. “Well, he always
+> was a fine hypocrite, was my brother Peter. But this will cuts out
+> everything. If I’d known, a wagon and six horses shouldn’t have drawn
+> me from Brassing. I’ll put a white hat and drab coat on to-morrow.”
+>
+> “Dear, dear,” wept Mrs. Cranch, “and we’ve been at the expense of
+> travelling, and that poor lad sitting idle here so long! It’s the first
+> time I ever heard my brother Peter was so wishful to please God
+> Almighty; but if I was to be struck helpless I must say it’s hard—I can
+> think no other.”
+>
+> “It’ll do him no good where he’s gone, that’s my belief,” said Solomon,
+> with a bitterness which was remarkably genuine, though his tone could
+> not help being sly. “Peter was a bad liver, and almshouses won’t cover
+> it, when he’s had the impudence to show it at the last.”
+>
+> “And all the while had got his own lawful family—brothers and sisters
+> and nephews and nieces—and has sat in church with ’em whenever he
+> thought well to come,” said Mrs. Waule. “And might have left his
+> property so respectable, to them that’s never been used to extravagance
+> or unsteadiness in no manner of way—and not so poor but what they could
+> have saved every penny and made more of it. And me—the trouble I’ve
+> been at, times and times, to come here and be sisterly—and him with
+> things on his mind all the while that might make anybody’s flesh creep.
+> But if the Almighty’s allowed it, he means to punish him for it.
+> Brother Solomon, I shall be going, if you’ll drive me.”
+>
+> “I’ve no desire to put my foot on the premises again,” said Solomon.
+> “I’ve got land of my own and property of my own to will away.”
+>
+> “It’s a poor tale how luck goes in the world,” said Jonah. “It never
+> answers to have a bit of spirit in you. You’d better be a dog in the
+> manger. But those above ground might learn a lesson. One fool’s will is
+> enough in a family.”
+
+### Believing that he knew thoroughly well who would be pleased and who disappointed:
+
+The lawyer Mr. Standish arrives believing he knows thoroughly well who will be pleased and who disappointed by the end of the day because he drew up the will he expects to read. The words set up a twist because the lawyer's certainty is about to be overturned. The library laughs with the certainty because a professional sure he knows the ending of the story is the perfect person to be surprised. The library also names that the lawyer's expectation means the outcome was planned to disappoint some of the people in the room. Knowing who would be pleased and who disappointed is the calm before a parlour full of surprises.
+
+### The same deep-voiced off-hand civility to everybody:
+
+Mr. Standish never varies his manners and treats everybody with the same deep-voiced offhand civility as if he saw no difference in them and talks chiefly of the hay crop and the King and the Duke of Clarence. The words show a man who refuses to perform grief because he chats about hay at a funeral gathering. The library laughs with the hay crop because a lawyer discussing the harvest while a room of anxious heirs waits for him to read is magnificent indifference. The library also honors his evenhandedness because a person who treats everyone in a tense room the same is refusing to favor anyone. The same civility to everybody is the one steady tone in a room full of nerves.
+
+### Standish would be surprised some day:
+
+Old Featherstone often reflected by the fire that Standish would be surprised some day and took pleasure in imagining it. The words reveal the dead man's pleasure in planning the awkwardness because he looked forward to everyone's astonishment. The library names the pleasure plainly because a wealthy man who enjoys picturing his relatives' disappointment after his death is using his money to wound people who cannot answer back which means the will is a prank with real consequences. The library gives Featherstone no benefit of the doubt because his fortune gave him power over his family's hopes and he chose to toy with them. Standish would be surprised some day is a miser chuckling over a joke he would not live to see.
+
+### The zest of a little curiosity:
+
+Mr. Standish is surprised but not sorry and rather enjoys the zest of a little curiosity which the discovery of a second will adds to the family's approaching amazement. The words show the lawyer enjoying the drama because he is curious how the relatives will react. The library laughs with the zest because a lawyer quietly delighted by a messy inheritance is a familiar figure. The library also names that his curiosity is a spectator's pleasure while the relatives' hopes and fears are real. The zest of a little curiosity is the audience settling in before the show.
+
+### Crying at funerals however dry was customarily served up in lawn:
+
+Brother Solomon takes out his white handkerchief because there will be affecting passages and crying at funerals however dry was customarily served up in fine linen. The words carry Eliot's sharp comedy because Solomon prepares to perform tears that may never fall. The library laughs with the dry crying served up in lawn because a man bringing out his best handkerchief for tears he does not feel is perfect social satire. The library also honors whatever grief Solomon may truly feel because a brother can mourn a difficult sibling and hope for money at the same time. Dry crying served up in lawn is grief dressed for an audience.
+
+### No soul except herself knew what had passed on that final night:
+
+The narrator says the person most excited is Mary Garth because she knows that she virtually decided the survival of this second will and no soul except herself knows what passed on that final night. The words show Mary carrying a secret into the room because she refused Featherstone's request to burn a will. The library honors Mary's refusal because a young woman who would not burn a document in the middle of the night to avoid being accused of fraud protected herself from real danger. The library also names the weight she carries because her refusal may cost Fred whom she loves a fortune. No soul except herself knew is a young woman sitting in a room full of people whose fate she unknowingly shaped.
+
+### Took his time about everything including the coughs:
+
+Mr. Standish seated at the table takes his time about everything including the coughs with which he clears his voice and announces that he holds a will from 1825 and has found a later will from 1826 and a codicil from 1828. The words show the lawyer stretching the suspense because every cough delays the news. The library laughs with the coughs because a slow throat-clearing in front of desperate heirs is excruciating comedy. The library also names that the dates multiplying in front of the family make everyone's hopes tremble at once. Taking his time about the coughs is the slowest drumroll in Middlemarch.
+
+### Dear dear said sister Martha not meaning to be audible:
+
+Sister Martha says dear dear not meaning to be heard but driven to some sound by the pressure of all these dates. The words show a nervous person leaking her feelings because the tension squeezes a sound out of her. The library laughs with the escaped dear dear because everyone has made an involuntary noise in a silent room. The library also honors Martha's anxiety because a sister who is poor and hoping for help is feeling real fear as the documents multiply. Dear dear not meaning to be audible is anxiety slipping out through a crack.
+
+### All eyes avoided meeting other eyes:
+
+As the preamble drags on several shake their heads sadly and look at the ground and all eyes avoid meeting other eyes and stare at spots in the tablecloth or at Mr. Standish's bald head. The words are the title of this page because they capture the purest moment of social awkwardness. The library laughs with the image of a whole room staring at a bald head to avoid each other's gaze. The library also honors the avoidance because people who are hoping for money in front of each other feel ashamed of their own hope which means looking away hides a feeling they do not want seen. All eyes avoiding other eyes is a room full of people hiding the same wish from each other.
+
+### It was safe for her to look at them:
+
+The narrator says that when all the rest were trying to look nowhere in particular it was safe for Mary Garth to look at them. The words show Mary as the room's quiet observer because she alone hopes for nothing for herself. The library honors Mary's gaze because a person with no stake in the outcome can see the others clearly which means she watches the room's feelings like a witness. The library also names that her safety in looking grows from her freedom from greed. Safe for her to look at them is the clear sight of the one person not hoping for money.
+
+### Some faint vibration were passing through them:
+
+At the sound of the first give and bequeath Mary sees all their faces change subtly as if a faint vibration passed through them except Mr. Rigg who sits unaltered. The words show hope passing through the room like a tremor because every listener leans toward the words. The library honors the vibration because people whose futures hang on a few lines of a will feel the words in their bodies. The library also names that Rigg's calm means he knows something the others do not. A faint vibration is hope rippling through a row of anxious faces.
+
+### Found it impossible to do without his snuff-box:
+
+Fred blushes and Mr. Vincy finds it impossible to do without his snuff-box in his hand though he keeps it closed. The words show nervous hands reaching for comfort because Mr. Vincy holds his snuffbox like a talisman. The library laughs with the closed snuffbox because a man clutching something he will not open is a perfect picture of nerves. The library also honors Fred's blush because a young man whose debts depend on this reading feels his hope and shame at once. The snuff-box in his hand is a father's nerves holding on to something small.
+
+### One likes to be done well by in every tense past present and future:
+
+The small bequests are read first and the narrator says the recollection that there is another will cannot quell the rising disgust and indignation because one likes to be done well by in every tense past and present and future. The words carry Eliot's dry wit because the relatives resent being slighted even in a will that may be cancelled. The library laughs with every tense because a person offended by a past version of someone's intentions is very human. The library also honors the hurt because being given a small amount by a brother you visited for years feels like a public judgment of your worth. Being done well by in every tense is the wish to be valued at all times by everyone.
+
+### A sort of legacy that left a man nowhere:
+
+The will leaves two hundred pounds to each brother and sister and one hundred to each nephew and niece and fifty pounds to each cousin which as one gloomy cousin observes is a sort of legacy that left a man nowhere. The words carry comedy because the cousin sums up the disappointment perfectly. The library laughs with left a man nowhere because a gift too small to change a life and too large to refuse is a unique kind of insult. The library also names that for a poor relative even fifty pounds may mean real help with food and rent which means the disappointment is mixed with need. A legacy that leaves a man nowhere is generosity measured to sting.
+
+### All emotion must be conditional:
+
+The narrator says that since nobody knows what has been revoked all emotion must be conditional and might turn out to be the wrong thing. The words carry pure comedy because the relatives cannot decide what to feel until they hear the second will. The library laughs with conditional emotion because people trying to calibrate their faces to an unknown future are absurd and sympathetic. The library also honors the confusion because a person who does not know whether to grieve or rejoice is caught in a real bind. All emotion must be conditional is a room holding its feelings in escrow.
+
+### According to the habit of their muscles:
+
+The men are strong enough to keep quiet under the confused suspense some letting their lower lip fall and others pursing it according to the habit of their muscles. The words carry comedy because the narrator describes expressions as reflexes. The library laughs with the habit of their muscles because faces falling into their usual shapes under stress is something every reader has seen. The library also honors the restraint because people keeping their feelings in check during a public reading are trying to keep their dignity. The habit of their muscles is a row of faces doing what they do every day.
+
+### Without working for them:
+
+Jane and Martha sink under the rush of questions and begin to cry and poor Mrs. Cranch is half moved by the comfort of getting any hundreds at all without working for them and half aware her share is small while Mrs. Waule is flooded with the sense of being a full sister getting little while somebody else gets much. The words show two sisters crying for different reasons because one is relieved and one is resentful. The library honors Mrs. Cranch's relief because a poor woman who receives money without having to work for it may be able to rest her body and feed her family. The library also names that Mrs. Waule's resentment grows from a real sense of fairness because a sister who gave years of visits expected to be valued. Without working for them is a poor sister's plain relief at a small gift.
+
+### Fred bit his lips:
+
+The Vincys are surprised when ten thousand pounds in investments are left to Fred and Fred bites his lips because it is difficult not to smile and Mrs. Vincy feels the happiest of women. The words show Fred trying not to grin because the money would pay his debts. The library honors the joy because a young man with debts who suddenly sees a way out feels enormous relief. The library also names that the joy is premature because a second will is yet to be read which makes the approaching drop more painful. Fred biting his lips is a smile held back by the knowledge that the story isn't over.
+
+### O endless vocatives:
+
+The narrator says the rest of the property and the land go to one person and then cries out O possibilities and O expectations founded on the favor of close old gentlemen and O endless vocatives that leave expression helpless before the measure of mortal folly and names Joshua Rigg as the heir. The words carry Eliot's mock-heroic comedy because the narrator bursts into dramatic exclamations at the twist. The library laughs with the vocatives because the narrator's theatrical outburst matches the room's stunned silence. The library also names that expectations founded on a stingy old man's favor were a gamble from the start. O endless vocatives is the narrator gasping on behalf of the whole family.
+
+### A rustling which seemed like a shudder running round the room:
+
+A rustling like a shudder runs round the room and everyone stares afresh at Mr. Rigg who apparently experiences no surprise. The words show the room's collective astonishment because everyone moves at once. The library laughs with the shudder because a dozen people turning to stare at one stranger is a perfect picture of an awkward revelation. The library also names that Rigg's calm makes the others feel foolish because he knew all along. A rustling like a shudder is a room rearranging itself around a stranger.
+
+### Preferring for once that he should be considered ignorant in the past:
+
+Mr. Trumbull exclaims that this is a most singular testamentary disposition preferring for once to be considered ignorant of what lay ahead and reminds everyone of the second will. The words carry comedy because Trumbull who prides himself on knowing everything now prefers to have known nothing. The library laughs with the reversal because a man who claims at every turn to be well informed suddenly wants credit for ignorance. The library also honors his reminder because it gives everyone a last thread of hope. Preferring to be considered ignorant is a know-it-all choosing surprise to save face.
+
+### To please God Almighty:
+
+The second will revokes almost everything and leaves the land and stock and furniture to Joshua Rigg and the rest of the property to build almshouses for old men to be called Featherstone's Alms-Houses because he wished to please God Almighty. The words show the final twist because the money goes to a charity and a stranger. The library names plainly that almshouses for old men mean shelter and food for elderly people who have nowhere else to live which means this part of the will could do real good. The library also names the irony that a man who spent his life tormenting his family hoped to please God at the very last. To please God Almighty is a miser's late bargain written into a document.
+
+### Nobody present had a farthing but Mr. Trumbull had the gold-headed cane:
+
+Nobody present gets a farthing except that Mr. Trumbull gets the gold-headed cane and it takes some time for the company to recover the power of speech and Mary dares not look at Fred. The words carry the punchline of the whole scene because after all the hope the single prize is a cane. The library laughs with the cane because a room of disappointed heirs and one man holding a walking stick is a perfect comic image. The library also honors Mary's averted eyes because she knows her refusal to burn the will may have cost Fred his fortune. Nobody present had a farthing is a punchline delivered by a dead man.
+
+### He was not in his right mind:
+
+Mr. Vincy speaks first with loud indignation and calls it the most unaccountable will he ever heard and says Featherstone was not in his right mind and the will must be void. The words show anger reaching for an excuse because Vincy wants the will overturned. The library honors the anger because a father whose son just lost ten thousand pounds feels real disappointment. The library also names that calling a person not in his right mind to cancel his wishes is a way of using illness as a weapon which means the accusation needs care. Not in his right mind is a disappointed father trying to argue with a dead man.
+
+### Happily I am above mercenary considerations:
+
+Mr. Trumbull says he never noticed any loss of mind in the late Mr. Featherstone but calls the will eccentric and says the gold-headed cane is farcical as a thanks for his service but that happily he is above mercenary considerations. The words carry comedy because Trumbull complains about his reward while claiming not to care about rewards. The library laughs with the contradiction because a man grumbling about a cane while declaring himself above money is perfectly human. The library also honors the wish behind the grumble because a person who served someone faithfully wants to feel appreciated. Above mercenary considerations is a man who cares very much insisting that he doesn't.
+
+### For my part I wish there was no such thing as a will:
+
+Caleb Garth says there is nothing surprising in the matter and that anyone might have wondered more if the will had been what you would expect from an open and straightforward man and says for his part he wishes there was no such thing as a will. The words show the one calm voice in the room because Caleb is not hoping for anything. The library honors Caleb's wish because a person who sees how wills can be used to control and torment families may wish they did not exist. The library also names that the lawyer challenges Caleb as if his view were strange which shows how deeply the room accepts money as the measure of love. Wishing there was no such thing as a will is a good man refusing to play the game.
+
+### I'll put a white hat and drab coat on to-morrow:
+
+Jonah Featherstone says his brother Peter was a fine hypocrite his whole life and that this will cuts out everything and that if he had known a wagon and six horses could not have dragged him from Brassing and that he will put on a white hat and drab coat tomorrow. The words show Jonah throwing off mourning because he will wear light colors instead of black to show he no longer grieves. The library laughs with the white hat because a brother who changes his mourning clothes the day after a disappointing will is gloriously petty. The library also names that Jonah's mourning was tied to his hope which means the grief and the greed were the same garment. A white hat and drab coat tomorrow is mourning cancelled by a codicil.
+
+### We've been at the expense of travelling:
+
+Mrs. Cranch weeps that they have been at the expense of traveling and that poor lad sitting idle so long and that she never knew her brother Peter wanted to please God Almighty and that if she were struck helpless she must say it is cruel. The words show real loss because a poor woman spent money she could not spare to attend. The library names the cost plainly because a poor relative who pays for travel hoping for help and receives nothing has lost money she needed for food and fuel. The library also honors her weeping because disappointment after hope is a real grief. Being at the expense of travelling is a poor woman counting what the trip cost her.
+
+### One fool's will is enough in a family:
+
+After Solomon and Mrs. Waule rail against their brother Jonah says it is a poor tale how luck goes in the world and that a person had better be a dog in the manger and that one fool's will is enough in a family. The words end the passage with bitter wit because Jonah warns that nobody else should make such a will. The library laughs with one fool's will because the joke is sharp and true. The library also names that the relatives are already planning their own wills which means the cycle of using money to judge family may continue. One fool's will is enough in a family is a lesson learned too bitterly to be wise.
+
+### From the awkward moment to the body:
+
+The full chain from the awkward moment to the body runs like this: a rich old man keeps his relatives circling for years with hints of inheritance and then leaves them almost nothing and gives his land to a secret son and his money to almshouses so that a nephew with debts loses the ten thousand pounds he was counting on and poor sisters who paid for travel lose money they needed which means some of the people in the room face real strain on their food and shelter. The library names plainly that the awkward reading harms no body directly because silent stares and dry handkerchiefs hurt nobody. The library also names that years of using money to make relatives perform flattery is a harm because it trains people to hide their true feelings and compete for scraps. The library also names that the almshouses for old men could shelter people who have nowhere to live which means part of the will points toward care. The pro-human answer is a family where money is shared openly while people are alive and nobody has to perform grief to keep a roof over their heads.
+
+### The inner monologue:
+
+*An invented inner monologue for Mary Garth as Mr. Standish begins to read*
+
+Don't look at Fred. Don't look at anyone. Look at them. Everyone else is staring at the tablecloth so you can look. Mrs. Waule is already crying and he hasn't read a single name. He asked me to burn it. In the dark with the candle shaking in his hand. Burn the newer one he said and take the money in the box. I said no. I said I would not touch his will or his money because they would say I stole it. I was right to say no. I was right. Wasn't I. The second will. What's in the second will. Ten thousand to Fred. Oh. Oh good. His face. He's trying not to smile. Now the rest. Rigg. Who is Rigg. Rigg gets everything. And the second will. The almshouses. Nothing. Nothing for anyone. Fred has nothing. Did I do that. If I had burned it. No. If I had burned it someone would have said I forged it and Father would have lost his name. Don't look at Fred. Mr. Trumbull has the cane. Somebody laugh. No. Nobody laugh. Breathe. Fred will need to work now. Maybe that's not the worst thing that could happen to him.
+
+### The evil genius ladder to ten times more awkward:
+
+*An invented escalation where the ghost of old Peter Featherstone sits in his favorite armchair by the fire watching the reading and making it worse*
+
+**Once as awkward:** The ghost knocks his stick against the floor each time a small bequest is read so that every relative jumps.
+
+**Twice as awkward:** He whispers into Solomon's ear that Jane has been stealing silver spoons on her visits.
+
+**Three times as awkward:** He makes the lawyer cough twice as long before every name.
+
+**Four times as awkward:** He blows out a candle each time someone sheds a tear so that the room grows dimmer as the grief grows more theatrical.
+
+**Five times as awkward:** He makes Mrs. Waule's handkerchief slip so that everyone sees her eyes are dry.
+
+**Six times as awkward:** He nudges Mr. Rigg to smile very slightly at each relative in turn.
+
+**Seven times as awkward:** He whispers to Mr. Vincy that Fred lost money at billiards last week.
+
+**Eight times as awkward:** He makes Mr. Trumbull's gold-headed cane fall over with a loud clatter just as the almshouses are announced.
+
+**Nine times as awkward:** He hisses into Fred's ear that Mary Garth could have made him rich and refused.
+
+**Ten times as awkward:** He bangs his stick and laughs out loud so that Mary alone hears him and turns pale in front of everyone.
+
+**The way back down:** A speaker in the room who is Caleb Garth stands up and says plainly that a man who used his money to keep his family guessing has had his last joke and that the living people in this room are what matters now. He turns to the poor sisters and says that if their travel has cost them more than they can spare he will help them get home. He looks at Fred and says that a young man with two good hands can earn his own way and that he will teach him. He looks at Mary and says that she did right that night. The ghost's chair stays empty after that and the fire burns steadily.
+
+### Keeping every need in view:
+
+The passage shows how a dead man's will can turn a family gathering into a contest of masks. Fred needed to pay his debts and to learn to earn his own way and Mary needed to know she had done right and to keep her honor and the poor sisters needed help with food and travel costs and the brothers needed to feel their years of visits had meant something and Joshua Rigg needed a place in a family that never knew him and old men without homes needed shelter. When Featherstone answered his need for power by toying with his family through his will every relative's need to be valued was turned into competition which means awkwardness entered through the space where open generosity should have been. A pro-human family would keep every need on the table the whole time by talking openly about money while the old man lived and sharing what could be shared without strings.
+
+### A rehearsal at the old man's bedside:
+
+*An invented rehearsal of a visit by Fred to his uncle a year before the death*
+
+In this invented version Fred sits beside the old man's bed and says plainly that he does not want to spend years hoping for an inheritance and that he would rather find work and visit because he likes the old man's stories. The old man glares and says nobody visits him for his stories. Fred says then let him be the first. In this invented rehearsal the old man is silent and then tells a long story about buying Stone Court as a young man and Fred listens. The rehearsal ends with Fred taking a position with Caleb Garth learning to manage land and visiting his uncle each week without a word about wills while the old man pretends to scowl and listens for his footsteps.
+
+### The flourishing game in the wainscoted parlour:
+
+A family gathers to hear a rich old man's will and every hope is dashed by a stranger and a charity which means the passage can be played as a flourishing game where the goal is that Fred and Mary and the poor relatives and the old men in need all keep food and a safe home and deep conversation. The opponents are the old man's spite and the relatives' habit of flattery and the silence that money creates in families.
+
+**The opening score:** Food and shelter score well for most of the room and fair for the poorer sisters and poorly for Fred whose debts weigh on him. Deep conversation scores near zero because everyone is hiding their hopes.
+
+**The book's first turn:** The opponent's tool is the slow reading and the small bequests. The relatives answer with dry tears and conditional feelings and stares at the tablecloth.
+
+**The book's second turn:** The opponent's tool is the twist that gives everything to Rigg. Trumbull answers by reminding everyone of the second will which keeps hope alive for a moment.
+
+**The book's third turn:** The opponent's tool is the second will that gives the money to almshouses. The relatives answer with anger and accusations and white hats and Caleb answers by wishing there were no wills which means the connection score stays near zero while the shelter score for poor old men rises.
+
+**An invented turn:** In this invented turn Caleb offers to drive the poor sisters home at no cost. The invented answer is that Mrs. Cranch weeps again and this time from relief.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Fred's despair over his debts. The invented answer is that Caleb offers Fred work and Fred accepts which is close to what happens in the book.
+
+**A third invented turn:** In this invented turn the opponent tries Mary's guilt about the will. The invented answer is that Mary tells Fred the whole story of that night and Fred says she did right and that he would not want money that arrived by fire.
+
+**The closing score:** In the book Fred eventually works with Caleb Garth and marries Mary and Rigg sells Stone Court and the relatives go home disappointed. The open need in the closing score belongs to every family that waits on a rich relative's death instead of living fully with each other.
+
+### An evil genius and a speaker at a lawyer's office:
+
+*An invented conversation in a lawyer's waiting room where siblings and cousins have gathered to hear the will of a wealthy grandmother*
+
+**The evil genius:** A cousin scrolling on his phone. "Okay everybody. I'm going to livestream the reading. People love this stuff. Grandma Inheritance Drama Part One. Aunt Linda you go first. Tell the chat how many Sunday dinners you sat through hoping for the lake house. Uncle Ray look sadder. And when they read the names I'll zoom in on whoever gets nothing."
+
+**The speaker:** The grandmother's longtime neighbor who was invited as a witness. "Livestream the reading is a way of saying turn your family's grief and worry into content. Tell the chat how many dinners you sat through takes a woman's love for her mother and calls it a scheme. And zooming in on whoever gets nothing makes one person's disappointment a show for strangers."
+
+**The evil genius:** "Look you're smart. Everyone's thinking it."
+
+**The speaker:** "Thank you and a smart person can tell the difference between what people are afraid of and what they deserve to have filmed. Here's what I'm doing. I'm asking you to put your phone in your pocket. I'm sitting next to Linda because she drove her mother to every appointment for six years and I watched her do it. And after the reading whatever it says I'm inviting all of you to my kitchen for coffee so you can talk about your grandmother as a person and not as a list."
+
+**The evil genius:** After a long pause. "When my dad died my uncles filmed the reading of his will. They were laughing about what he left me. A coin collection. I sold it the next week because I couldn't look at it. I think I've been trying to make other people feel what that room felt like."
+
+**The speaker:** "A dad who died and uncles who laughed on camera and a coin collection you sold because you couldn't look at it sounds so lonely and I'm sorry. You know how to hold a room's attention and you notice what people are hiding and those are real gifts. Walk over to my kitchen after. Tell me about your dad. I bet he picked out those coins one at a time."
+
+### Through Joshua Rigg's side:
+
+Here is a possibility drawn from what the book shows of Joshua Rigg: he may be a man who grew up without a known father and arrived at a funeral among people who had never acknowledged him and sat in perfect calm because he had learned early to show nothing. A guess about his lack of surprise is that the old man had told him privately of the will which means he knew he was walking into a room that would resent him. Another guess is that his cool manner protects him from the stares of people who see him as a stranger stealing their inheritance. The library gives Rigg the caring reading because a person treated as an outsider in a room of relatives has good reason to hold his face still. The book reveals that he is Featherstone's secret son and that he soon sells Stone Court to start his own business which suggests he wanted independence more than a place in this family.
+
+### A seat by the fire with Ebenezer Scrooge:
+
+*An invented crossover where Ebenezer Scrooge from A Christmas Carol after his change of heart sits beside Fred Vincy in the emptying parlour*
+
+Ebenezer Scrooge is a man from another story in this library who hoarded his money for decades and was shown in a vision how his own servants and neighbors would pick over his belongings and sell his bed curtains after his death and who changed his whole life the next morning.
+
+Scrooge sits down heavily in Featherstone's empty armchair and looks around at the scattered teacups and the cane leaning by the door. Fred says bitterly that he got nothing. Scrooge nods. "I saw my own will once in a dream. Nobody cried. A woman sold my bed curtains while I lay cold. A man said he'd go to my funeral if lunch was provided." Fred stares at him. Scrooge says "Your uncle kept you all guessing because he enjoyed watching you guess. I kept my nephew at arm's length for the same reason. It's a lonely sort of fun." Fred asks what changed Scrooge. Scrooge smiles. "I gave it away while I was alive to see their faces. Best money I ever spent. I raised my clerk's wages and sat at my nephew's table and played forfeits." He looks at Fred. "You've lost a fortune you never had. That's a good place to start. Go earn your own and spend it on the living."
+
+### The same will reading on a phone screen:
+
+The will reading has a modern twin in a family group chat where the news of a relative's will is shared as a photo of a document and immediately the messages pile up with question marks and long silences and one cousin posting a single gif of someone fainting and an aunt typing and deleting for ten minutes and somebody privately texting a screenshot to a friend with a laughing face. People avoid replying to each other the way the relatives in the parlour avoid each other's eyes. The library names the screen version plainly because a group chat can turn a family's disappointment into a public spectacle that lingers forever which means the awkwardness never ends. The nearest better behavior is one message that says I know this is a lot and money aside I miss her and I'd like to share a story about her because a story pulls the family back toward the person. A person afraid of setting off a fight can rehearse with a chatbot a calm message to send.
+
+### The emotional family in the parlour:
+
+*An invented scene among Fred Vincy's feelings after the reading*
+
+Hope sits slumped against the wainscoting like a deflated balloon and says ten thousand pounds was in his hand for one whole minute. Shame stands by the window and remembers every visit made with an eye on the will. Anger kicks at the leg of the table and says the old man enjoyed every moment of this. Fear counts the debts on his fingers and whispers about the Garths who already lost their savings because of him. Love sits quietly by the door watching Mary Garth who has not looked at him once. Love says the plan is to stop waiting for someone else's money and to ask Caleb Garth for work tomorrow and to tell Mary that he does not blame her for whatever happened that night. Anger says the old man ruined everything. Love says the old man ruined his own last years and Fred does not have to let him ruin the next fifty. Hope sits up slowly and finds a smaller and sturdier shape.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who knows Featherstone enjoyed imagining Standish's surprise might predict a twist. A reader who sees Rigg sitting calm and unexplained might predict that he will inherit.
+
+**An alternative route:** In a gentler invented branch Fred spends the last year of his uncle's life visiting for stories instead of hopes and walks into the reading without needing anything from it.
+
+**What really happens:** The lawyer arrives sure of the outcome and chats about hay and reveals a second will and a codicil and clears his throat slowly while Martha says dear dear and everyone stares at the tablecloth or the lawyer's head except Mary who watches them all and the small bequests anger everyone and Fred bites his lips when ten thousand pounds are left to him and then the narrator cries out that the rest goes to Joshua Rigg and the room shudders and Trumbull reminds them of the second will which gives the land to Rigg and the rest to almshouses for old men so that nobody present gets anything except Trumbull's cane and Mr. Vincy calls the will mad and Trumbull claims to be above money and Caleb wishes there were no wills and Jonah plans to wear a white hat tomorrow and Mrs. Cranch weeps about the cost of travel and Jonah declares that one fool's will is enough in a family.
+
+**Comparing the energies:** The gentle branch is quiet and warm and storied because a nephew who visited for love would have lost nothing at the reading. The real route is stuffy and greedy and darkly hilarious because a rich man spent his last years turning his family into an audience and left them staring at a gold-headed cane.
+
+### A cane by the door:
+
+Long after that afternoon the wainscoted parlour at Stone Court belongs to new owners and the furniture has been moved. I picture a gold-headed cane leaning alone by the door with its knob gleaming in the firelight because the man who received it left it behind that day and nobody else wanted the one prize that a dead man had left to prove that money had been the game all along.
+
+Source: Middlemarch by George Eliot (1871–1872) chapter 35 from Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145 with a local copy in [the source texts folder](../source-texts/middlemarch.txt).
 
 
 ---
@@ -78804,6 +80251,485 @@ Here is a possibility drawn from what the novel shows of Anne: she may be a woma
 The lower Cobb is empty again in the gray afternoon wind. I picture a small bottle of smelling salts left lying on the stone pavement at the foot of the steep steps and the sea wind turning the pages of a forgotten guidebook beside it and in a narrow house up the street a woman lying still under a quilt in a borrowed bed while a quiet woman in the next room sits upright and awake with her hands folded and her eyes on the door.
 
 Source: Persuasion by Jane Austen (1817) chapter 12 from Project Gutenberg ebook 105 at https://www.gutenberg.org/ebooks/105 with a local copy in [the source texts folder](../source-texts/persuasion.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/persuasion-nothing-worth-my-staying-for.md
+
+# Nothing worth my staying for
+
+**Emotional energy:** Hushed and fluttering and agonizingly near because at an evening concert a quiet woman who has loved one man for eight years inches her way to the end of a bench to be within reach of him and he finally walks over and almost smiles and glances at the empty seat beside her just as her flattering cousin taps her shoulder to translate an Italian song and when she turns back the man she loves says a stiff goodnight and that there is nothing worth his staying for and is gone.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to social awkwardness and to the evil geniuses who take an already awkward situation and make it ten times more awkward which means every page includes an invented ladder where an evil genius drives the scene up ten rungs of discomfort and a speaker walks it back down. Anne Elliot and Captain Wentworth spend an entire concert trying to reach each other across benches and relatives and the rules of a crowded room while Mr Elliot leans close with compliments and a tap on the shoulder which means the scene is a masterclass in hesitation and interruption and the words that tumble out wrong. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Anne's quiet maneuvering and Wentworth's jealousy as fully valid and names plainly how a charming man with money and schemes can stand between two people at exactly the wrong moment.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with persuasion.
+
+1. [The passage](#the-passage)
+2. [Patience for the wearisome](#patience-for-the-wearisome)
+3. [I am a very poor Italian scholar](#i-am-a-very-poor-italian-scholar)
+4. [You need not say anything more of your ignorance](#you-need-not-say-anything-more-of-your-ignorance)
+5. [Too modest for the world in general to be aware of half her accomplishments](#too-modest-for-the-world-in-general-to-be-aware-of-half-her-accomplishments)
+6. [For shame for shame this is too much flattery](#for-shame-for-shame-this-is-too-much-flattery)
+7. [I have had a longer acquaintance with your character than you are aware of](#i-have-had-a-longer-acquaintance-with-your-character-than-you-are-aware-of)
+8. [He delighted in being asked but he would not tell](#he-delighted-in-being-asked-but-he-would-not-tell)
+9. [She had not courage to ask the question](#she-had-not-courage-to-ask-the-question)
+10. [I would breathe my wishes that the name might never change](#i-would-breathe-my-wishes-that-the-name-might-never-change)
+11. [A very well-looking man](#a-very-well-looking-man)
+12. [A bowing acquaintance](#a-bowing-acquaintance)
+13. [As if she had been one moment too late](#as-if-she-had-been-one-moment-too-late)
+14. [So surrounded and shut in](#so-surrounded-and-shut-in)
+15. [A period of nothing-saying](#a-period-of-nothing-saying)
+16. [The anxious interval wore away unproductively](#the-anxious-interval-wore-away-unproductively)
+17. [Another hour of pleasure or of penance](#another-hour-of-pleasure-or-of-penance)
+18. [A little scheming of her own](#a-little-scheming-of-her-own)
+19. [Comparing herself with Miss Larolles](#comparing-herself-with-miss-larolles)
+20. [Seemed irresolute](#seemed-irresolute)
+21. [Owned himself disappointed had expected singing](#owned-himself-disappointed-had-expected-singing)
+22. [With almost a smile](#with-almost-a-smile)
+23. [As if he saw a place on it well worth occupying](#as-if-he-saw-a-place-on-it-well-worth-occupying)
+24. [A touch on her shoulder](#a-touch-on-her-shoulder)
+25. [Never had she sacrificed to politeness with a more suffering spirit](#never-had-she-sacrificed-to-politeness-with-a-more-suffering-spirit)
+26. [A reserved yet hurried sort of farewell](#a-reserved-yet-hurried-sort-of-farewell)
+27. [Is not this song worth staying for](#is-not-this-song-worth-staying-for)
+28. [There is nothing worth my staying for](#there-is-nothing-worth-my-staying-for)
+29. [Jealousy of Mr Elliot](#jealousy-of-mr-elliot)
+30. [How was the truth to reach him](#how-was-the-truth-to-reach-him)
+31. [Their evil was incalculable](#their-evil-was-incalculable)
+32. [From the awkward moment to the body](#from-the-awkward-moment-to-the-body)
+33. [The inner monologue](#the-inner-monologue)
+34. [The evil genius ladder to ten times more awkward](#the-evil-genius-ladder-to-ten-times-more-awkward)
+35. [Keeping every need in view](#keeping-every-need-in-view)
+36. [A rehearsal at the end of the bench](#a-rehearsal-at-the-end-of-the-bench)
+37. [The flourishing game in the concert room](#the-flourishing-game-in-the-concert-room)
+38. [An evil genius and a speaker at a wedding reception](#an-evil-genius-and-a-speaker-at-a-wedding-reception)
+39. [Through Mr Elliot's side](#through-mr-elliots-side)
+40. [A walk across the Bath pavement with Gabriel Oak](#a-walk-across-the-bath-pavement-with-gabriel-oak)
+41. [The same concert on a phone screen](#the-same-concert-on-a-phone-screen)
+42. [The emotional family in Anne's chair](#the-emotional-family-in-annes-chair)
+43. [Prediction and alternative route](#prediction-and-alternative-route)
+44. [A concert bill on the bench](#a-concert-bill-on-the-bench)
+
+---
+
+## The passage:
+
+**Jane Austen · *Persuasion* · Chapter XX · The Octagon Room and the concert room in Bath**
+
+Anne Elliot is a gentle and thoughtful woman of twenty-seven who at nineteen was persuaded by her family's friend Lady Russell to break her engagement to Frederick Wentworth who was then a poor young naval officer. Eight years later Wentworth has returned as a wealthy captain and Anne has never stopped loving him. In Bath her vain father Sir Walter and her sister Elizabeth are courting the favor of their grand cousin Lady Dalrymple and her daughter Miss Carteret. Anne's cousin Mr William Elliot who will inherit her father's estate has been paying her flattering attention. Just before the concert Wentworth spoke warmly to Anne in the Octagon Room and she has begun to hope.
+
+[Read lines 6092–6259 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/persuasion.txt#L6092-L6259) · [Project Gutenberg 105](https://www.gutenberg.org/ebooks/105)
+
+> Anne’s mind was in a most favourable state for the entertainment of the
+> evening; it was just occupation enough: she had feelings for the
+> tender, spirits for the gay, attention for the scientific, and patience
+> for the wearisome; and had never liked a concert better, at least
+> during the first act. Towards the close of it, in the interval
+> succeeding an Italian song, she explained the words of the song to Mr
+> Elliot. They had a concert bill between them.
+>
+> “This,” said she, “is nearly the sense, or rather the meaning of the
+> words, for certainly the sense of an Italian love-song must not be
+> talked of, but it is as nearly the meaning as I can give; for I do not
+> pretend to understand the language. I am a very poor Italian scholar.”
+>
+> “Yes, yes, I see you are. I see you know nothing of the matter. You
+> have only knowledge enough of the language to translate at sight these
+> inverted, transposed, curtailed Italian lines, into clear,
+> comprehensible, elegant English. You need not say anything more of your
+> ignorance. Here is complete proof.”
+>
+> “I will not oppose such kind politeness; but I should be sorry to be
+> examined by a real proficient.”
+>
+> “I have not had the pleasure of visiting in Camden Place so long,”
+> replied he, “without knowing something of Miss Anne Elliot; and I do
+> regard her as one who is too modest for the world in general to be
+> aware of half her accomplishments, and too highly accomplished for
+> modesty to be natural in any other woman.”
+>
+> “For shame! for shame! this is too much flattery. I forget what we are
+> to have next,” turning to the bill.
+>
+> “Perhaps,” said Mr Elliot, speaking low, “I have had a longer
+> acquaintance with your character than you are aware of.”
+>
+> “Indeed! How so? You can have been acquainted with it only since I came
+> to Bath, excepting as you might hear me previously spoken of in my own
+> family.”
+>
+> “I knew you by report long before you came to Bath. I had heard you
+> described by those who knew you intimately. I have been acquainted with
+> you by character many years. Your person, your disposition,
+> accomplishments, manner; they were all present to me.”
+>
+> Mr Elliot was not disappointed in the interest he hoped to raise. No
+> one can withstand the charm of such a mystery. To have been described
+> long ago to a recent acquaintance, by nameless people, is irresistible;
+> and Anne was all curiosity. She wondered, and questioned him eagerly;
+> but in vain. He delighted in being asked, but he would not tell.
+>
+> “No, no, some time or other, perhaps, but not now. He would mention no
+> names now; but such, he could assure her, had been the fact. He had
+> many years ago received such a description of Miss Anne Elliot as had
+> inspired him with the highest idea of her merit, and excited the
+> warmest curiosity to know her.”
+>
+> Anne could think of no one so likely to have spoken with partiality of
+> her many years ago as the Mr Wentworth of Monkford, Captain Wentworth’s
+> brother. He might have been in Mr Elliot’s company, but she had not
+> courage to ask the question.
+>
+> “The name of Anne Elliot,” said he, “has long had an interesting sound
+> to me. Very long has it possessed a charm over my fancy; and, if I
+> dared, I would breathe my wishes that the name might never change.”
+>
+> Such, she believed, were his words; but scarcely had she received their
+> sound, than her attention was caught by other sounds immediately behind
+> her, which rendered every thing else trivial. Her father and Lady
+> Dalrymple were speaking.
+>
+> “A well-looking man,” said Sir Walter, “a very well-looking man.”
+>
+> “A very fine young man indeed!” said Lady Dalrymple. “More air than one
+> often sees in Bath. Irish, I dare say.”
+>
+> “No, I just know his name. A bowing acquaintance. Wentworth; Captain
+> Wentworth of the navy. His sister married my tenant in Somersetshire,
+> the Croft, who rents Kellynch.”
+>
+> Before Sir Walter had reached this point, Anne’s eyes had caught the
+> right direction, and distinguished Captain Wentworth standing among a
+> cluster of men at a little distance. As her eyes fell on him, his
+> seemed to be withdrawn from her. It had that appearance. It seemed as
+> if she had been one moment too late; and as long as she dared observe,
+> he did not look again: but the performance was recommencing, and she
+> was forced to seem to restore her attention to the orchestra and look
+> straight forward.
+>
+> When she could give another glance, he had moved away. He could not
+> have come nearer to her if he would; she was so surrounded and shut in:
+> but she would rather have caught his eye.
+>
+> Mr Elliot’s speech, too, distressed her. She had no longer any
+> inclination to talk to him. She wished him not so near her.
+>
+> The first act was over. Now she hoped for some beneficial change; and,
+> after a period of nothing-saying amongst the party, some of them did
+> decide on going in quest of tea. Anne was one of the few who did not
+> choose to move. She remained in her seat, and so did Lady Russell; but
+> she had the pleasure of getting rid of Mr Elliot; and she did not mean,
+> whatever she might feel on Lady Russell’s account, to shrink from
+> conversation with Captain Wentworth, if he gave her the opportunity.
+> She was persuaded by Lady Russell’s countenance that she had seen him.
+>
+> He did not come however. Anne sometimes fancied she discerned him at a
+> distance, but he never came. The anxious interval wore away
+> unproductively. The others returned, the room filled again, benches
+> were reclaimed and repossessed, and another hour of pleasure or of
+> penance was to be sat out, another hour of music was to give delight or
+> the gapes, as real or affected taste for it prevailed. To Anne, it
+> chiefly wore the prospect of an hour of agitation. She could not quit
+> that room in peace without seeing Captain Wentworth once more, without
+> the interchange of one friendly look.
+>
+> In re-settling themselves there were now many changes, the result of
+> which was favourable for her. Colonel Wallis declined sitting down
+> again, and Mr Elliot was invited by Elizabeth and Miss Carteret, in a
+> manner not to be refused, to sit between them; and by some other
+> removals, and a little scheming of her own, Anne was enabled to place
+> herself much nearer the end of the bench than she had been before, much
+> more within reach of a passer-by. She could not do so, without
+> comparing herself with Miss Larolles, the inimitable Miss Larolles; but
+> still she did it, and not with much happier effect; though by what
+> seemed prosperity in the shape of an early abdication in her next
+> neighbours, she found herself at the very end of the bench before the
+> concert closed.
+>
+> Such was her situation, with a vacant space at hand, when Captain
+> Wentworth was again in sight. She saw him not far off. He saw her too;
+> yet he looked grave, and seemed irresolute, and only by very slow
+> degrees came at last near enough to speak to her. She felt that
+> something must be the matter. The change was indubitable. The
+> difference between his present air and what it had been in the Octagon
+> Room was strikingly great. Why was it? She thought of her father, of
+> Lady Russell. Could there have been any unpleasant glances? He began by
+> speaking of the concert gravely, more like the Captain Wentworth of
+> Uppercross; owned himself disappointed, had expected singing; and in
+> short, must confess that he should not be sorry when it was over. Anne
+> replied, and spoke in defence of the performance so well, and yet in
+> allowance for his feelings so pleasantly, that his countenance
+> improved, and he replied again with almost a smile. They talked for a
+> few minutes more; the improvement held; he even looked down towards the
+> bench, as if he saw a place on it well worth occupying; when at that
+> moment a touch on her shoulder obliged Anne to turn round. It came from
+> Mr Elliot. He begged her pardon, but she must be applied to, to explain
+> Italian again. Miss Carteret was very anxious to have a general idea of
+> what was next to be sung. Anne could not refuse; but never had she
+> sacrificed to politeness with a more suffering spirit.
+>
+> A few minutes, though as few as possible, were inevitably consumed; and
+> when her own mistress again, when able to turn and look as she had done
+> before, she found herself accosted by Captain Wentworth, in a reserved
+> yet hurried sort of farewell. “He must wish her good night; he was
+> going; he should get home as fast as he could.”
+>
+> “Is not this song worth staying for?” said Anne, suddenly struck by an
+> idea which made her yet more anxious to be encouraging.
+>
+> “No!” he replied impressively, “there is nothing worth my staying for;”
+> and he was gone directly.
+>
+> Jealousy of Mr Elliot! It was the only intelligible motive. Captain
+> Wentworth jealous of her affection! Could she have believed it a week
+> ago; three hours ago! For a moment the gratification was exquisite.
+> But, alas! there were very different thoughts to succeed. How was such
+> jealousy to be quieted? How was the truth to reach him? How, in all the
+> peculiar disadvantages of their respective situations, would he ever
+> learn of her real sentiments? It was misery to think of Mr Elliot’s
+> attentions. Their evil was incalculable.
+
+### Patience for the wearisome:
+
+Anne's mind is in a most favorable state for the evening because she has feelings for the tender and spirits for the gay and attention for the scientific and patience for the wearisome and has never liked a concert better at least during the first act. The words show a woman glowing with hope because her conversation with Wentworth has lit her up. The library honors the glow because a person who has just been spoken to warmly by the one she loves finds everything delightful which means even the dull pieces sound sweet. The library also laughs with patience for the wearisome because Austen admits that some concert music is boring. Patience for the wearisome is a hopeful heart enjoying even the dull parts.
+
+### I am a very poor Italian scholar:
+
+During an interval Anne explains the words of an Italian song to Mr Elliot and says she gives the meaning as near as she can and that she is a very poor Italian scholar. The words show Anne's modesty because she downplays a real skill. The library honors her modesty as her natural way of speaking because a person who has long been overlooked by her family may have learned to make herself small. The library also names that her skill makes her useful to the others which is why she will be interrupted later. A very poor Italian scholar is a gifted woman refusing her own praise.
+
+### You need not say anything more of your ignorance:
+
+Mr Elliot answers that he sees she knows nothing of the matter and has just enough of the language to translate at sight inverted and curtailed Italian lines into clear and elegant English and that she need not say anything more of her ignorance because here is complete proof. The words carry flattery wrapped in a joke because Mr Elliot pretends to agree in order to praise her. The library laughs with the ironic compliment because it is witty. The library also names that a person who flatters with practiced skill may be using charm as a tool which the book later shows is true of Mr Elliot. You need not say anything more of your ignorance is a compliment polished to a shine.
+
+### Too modest for the world in general to be aware of half her accomplishments:
+
+Mr Elliot says he regards Anne as too modest for the world to know half her accomplishments and too accomplished for modesty to seem natural in any other woman. The words pile praise higher because the flattery grows more elaborate. The library honors Anne's right to hear herself praised because a woman whose family overlooks her deserves to be told her worth. The library also names that praise delivered to win something can be a form of pressure because it asks the person to feel grateful. Too modest to be known is a cousin building a pedestal under someone he wants.
+
+### For shame for shame this is too much flattery:
+
+Anne says for shame for shame this is too much flattery and turns to the concert bill saying she forgets what is next. The words show Anne deflecting because the praise makes her uncomfortable. The library honors the deflection because a person who changes the subject when flattery grows thick is protecting herself from a pressure she cannot name. The library also laughs with her claim to forget what is next because turning to a printed program is the oldest escape at any concert. For shame for shame is an awkward woman hiding behind a concert bill.
+
+### I have had a longer acquaintance with your character than you are aware of:
+
+Mr Elliot speaks low and says he has had a longer acquaintance with her character than she knows and that he knew her by report long before she arrived in Bath from people who knew her well. The words create a mystery because he hints at a secret source. The library names the tactic plainly because a person who hints at secret knowledge to make someone curious is using mystery to bind the listener to him which means the hint is a hook. The library also honors Anne's curiosity because anyone would want to know who described her. A longer acquaintance than you are aware of is a secret dangled to keep her leaning in.
+
+### He delighted in being asked but he would not tell:
+
+Anne questions him eagerly but in vain because he delights in being asked but will not tell. The words show the game Mr Elliot plays because he enjoys her eagerness. The library names the game plainly because a person who enjoys withholding information that someone wants is taking pleasure in her suspense which means his charm has a cold edge. The library also names that the narrator says nobody can resist such a mystery which shows how well the tactic works on anyone. Delighting in being asked but not telling is power disguised as playfulness.
+
+### She had not courage to ask the question:
+
+Anne guesses that Wentworth's brother in Monkford may have spoken of her and might have met Mr Elliot but she has not the courage to ask. The words show Anne hesitating because asking would reveal her interest in the Wentworth family. The library honors her hesitation because a person who fears that a question will expose her heart may stay silent which means awkwardness keeps her from the very information she wants. The library also names that her silence keeps her secret safe from a man who is watching her closely. Not having courage to ask is the first of many unspoken words this evening.
+
+### I would breathe my wishes that the name might never change:
+
+Mr Elliot says the name of Anne Elliot has long had an interesting sound and charm over his fancy and that if he dared he would breathe his wish that the name might never change. The words carry a veiled proposal because her name would stay Elliot if she married him. The library names the moment plainly because a man who hints at marriage through a pun on a woman's name is making a bid while keeping a way to deny it which means the proposal is deniable pressure. The library also laughs at the cleverness because the pun is indeed clever. The name might never change is a proposal hidden inside a surname.
+
+### A very well-looking man:
+
+Before Anne can answer she hears her father and Lady Dalrymple behind her and Sir Walter says a well-looking man a very well-looking man and Lady Dalrymple says a very fine young man with more air than one sees in Bath. The words show Wentworth being judged by appearance because Anne's father measures everyone by looks. The library laughs with Sir Walter's well-looking because the vain baronet can describe a man by his face and nothing else. The library also names that the conversation behind Anne is about the man she loves which makes Mr Elliot's veiled proposal instantly trivial to her. A very well-looking man is the sound of Anne's whole attention turning away.
+
+### A bowing acquaintance:
+
+Sir Walter says he just knows his name and has a bowing acquaintance with Captain Wentworth of the navy whose sister married his tenant at Kellynch. The words show Sir Walter's coldness because he reduces Wentworth to a nodding connection and his tenant's relative. The library names the coldness plainly because a baronet who describes a man his daughter loves as a bowing acquaintance is showing the snobbery that broke their engagement eight years ago. The library also names that Sir Walter rents his ancestral home to the Crofts because he spent beyond his means which means his rank is shakier than his manner. A bowing acquaintance is a vain man measuring a hero by a nod.
+
+### As if she had been one moment too late:
+
+Anne's eyes find Wentworth standing among a cluster of men and as her eyes fall on him his seem to be withdrawn from her and it seems as if she had been one moment too late. The words capture a missed glance because she looks just as he looks away. The library honors the moment because a person who catches someone's gaze an instant after it leaves knows the ache of nearly connecting. The library also names that Wentworth may have seen her leaning toward Mr Elliot which would explain the look away. One moment too late is the most painful second in the concert.
+
+### So surrounded and shut in:
+
+When Anne can glance again he has moved away and she reflects that he could not have drawn nearer to her if he wished because she was so surrounded and shut in but she would rather have caught his eye. The words show Anne trapped by her seating because her family and their grand cousins wall her in. The library honors her longing because a person boxed in by relatives at a public event cannot move toward the person she wants to see. The library also names that being shut in by family is a picture of Anne's whole life because her family has hemmed her in for years. So surrounded and shut in is a woman walled into a bench by rank.
+
+### A period of nothing-saying:
+
+The first act ends and Anne hopes for some change and after a period of nothing-saying among the party some go for tea while Anne stays in her seat. The words carry comedy because Austen names the dead silence of a party with nothing to say. The library laughs with nothing-saying because every group has had that pause where nobody speaks and everyone shifts. The library also honors Anne's choice to stay because a person who remains seated in hope that someone will approach is putting herself where she can be found. A period of nothing-saying is the awkward silence between acts.
+
+### The anxious interval wore away unproductively:
+
+Anne sometimes fancies she sees Wentworth at a distance but he never approaches and the anxious interval wears away unproductively. The words show hope draining away because the interval ends without a meeting. The library honors the anxiety because a person waiting for someone who does not walk over feels every minute stretch. The library also laughs gently with unproductively because Austen describes a missed romantic chance like a failed business venture. The anxious interval wearing away is hope running out of minutes.
+
+### Another hour of pleasure or of penance:
+
+The others return and the room fills and another hour of music is to be sat out giving delight or yawns as real or pretended taste prevails and to Anne it promises an hour of agitation because she cannot leave in peace without one friendly look from Wentworth. The words show the concert as a trial because Anne cannot enjoy the music while her heart is waiting. The library laughs with pleasure or penance because every concert has listeners who are enduring it. The library also honors Anne's need for one friendly look because a single glance of warmth would be enough to carry her through. Another hour of pleasure or of penance is music played to a heart that cannot hear it.
+
+### A little scheming of her own:
+
+When people resettle Mr Elliot is invited to sit between Elizabeth and Miss Carteret and by some other moves and a little scheming of her own Anne places herself near the end of the bench within reach of a passerby. The words show Anne quietly maneuvering because she wants to be reachable. The library honors the scheming because a shy person who arranges her seat to make an approach easy is taking action for her own heart which means her small plot is courage. The library also laughs with a little scheming because gentle Anne is suddenly a strategist. A little scheming of her own is a quiet woman clearing a path to her own happiness.
+
+### Comparing herself with Miss Larolles:
+
+Anne cannot move to the end of the bench without comparing herself to Miss Larolles who is a character from a popular novel of the time famous for maneuvering to the end of benches to catch admirers. The words carry self-mocking comedy because Anne recognizes her own move as a known trick. The library laughs with the comparison because a person who catches herself doing something silly for love and does it anyway is completely human. The library also honors her choice because she risks looking foolish for a chance at connection. Comparing herself with Miss Larolles is a woman laughing at herself and moving to the end of the bench anyway.
+
+### Seemed irresolute:
+
+Wentworth appears again and sees her but looks grave and seems irresolute and by very slow degrees at last draws near enough to speak. The words show his hesitation because he approaches step by uncertain step. The library honors the hesitation because a person unsure of his welcome may move slowly toward someone he cares about. The library also names that Anne senses something is wrong because the change from his warm manner in the Octagon Room is great. Seeming irresolute is a man walking toward a hope he is afraid to trust.
+
+### Owned himself disappointed had expected singing:
+
+Wentworth speaks gravely about the concert and owns himself disappointed because he expected singing and confesses he will not be sorry when it is over. The words show him making stiff small talk because he cannot say what he feels. The library laughs with expected singing because a naval captain complaining about the program is a charming bit of awkwardness. The library also honors Anne's response because she defends the performance well and yet pleasantly allows for his feelings which softens his face. Owning himself disappointed is a man talking about music because he cannot talk about her.
+
+### With almost a smile:
+
+Anne replies so well and so pleasantly that his face improves and he answers again with almost a smile and they talk a few minutes more and the improvement holds. The words show connection returning because her warmth draws him back. The library honors almost a smile because a small thaw in a guarded face is a big event for two people who have been frozen for eight years. The library also names that Anne's gift for easing someone's discomfort is exactly what helps here. With almost a smile is the ice beginning to crack.
+
+### As if he saw a place on it well worth occupying:
+
+Wentworth even looks down toward the bench as if he sees a place on it well worth occupying. The words show the moment of greatest hope because he seems about to sit beside her. The library honors the glance because a person looking at an empty seat beside someone he loves is about to choose closeness. The library also names that this is the exact moment the evil genius of the scene strikes. A place well worth occupying is an empty seat that almost changed everything.
+
+### A touch on her shoulder:
+
+At that moment a touch on her shoulder obliges Anne to turn round and it is Mr Elliot who begs her pardon and says she must explain Italian again because Miss Carteret wants to know what is to be sung next. The words show the interruption that destroys the moment because Mr Elliot pulls her away just as Wentworth was about to sit. The library names the interruption plainly because a man who touches a woman's shoulder to summon her back to his group at the very moment another man is approaching is claiming her attention in front of a rival. The library also names that the request is trivial because the next song's meaning could wait. A touch on her shoulder is the evil genius's perfect timing.
+
+### Never had she sacrificed to politeness with a more suffering spirit:
+
+Anne cannot refuse but never had she sacrificed to politeness with a more suffering spirit. The words show Anne trapped by manners because refusing would be rude to her grand cousin. The library honors her suffering because a person forced by etiquette to turn away from the person she loves is enduring a real loss. The library also names that the rules of politeness in her world gave a cousin's request more weight than her own heart. Sacrificing to politeness with a suffering spirit is good manners costing a woman her chance.
+
+### A reserved yet hurried sort of farewell:
+
+When Anne can turn back she is met by Wentworth in a reserved yet hurried farewell saying he must wish her good night and is going and should get home as fast as he can. The words show the chance lost because he is already leaving. The library honors Wentworth's hurt because a man who saw the woman he loves turn away to another man's request may feel he has been chosen against. The library also names that his hurry hides his pain because leaving quickly is easier than staying hurt. A reserved yet hurried farewell is a wounded man leaving before he can be wounded more.
+
+### Is not this song worth staying for:
+
+Anne struck by an idea that makes her more anxious to encourage him asks is not this song worth staying for. The words show Anne reaching out in the one way manners allow because she cannot say stay for me. The library honors the question because a person who asks someone to stay using the music as an excuse is saying stay for me in a code. The library also names that the question is brave for Anne because she has been taught to hide her feelings. Is not this song worth staying for is I want you here in the language of a concert hall.
+
+### There is nothing worth my staying for:
+
+Wentworth replies impressively no and says there is nothing worth his staying for and is gone at once. The words are the title of this page because they are the sharpest awkward line in the passage. The library names the sting plainly because a man who says there is nothing worth staying for to the woman asking him to stay is saying the opposite of what he means which means jealousy has made him cruel by accident. The library also honors the reading Anne makes next because she understands that the line is jealousy and not indifference. Nothing worth my staying for is a man speaking pain while meaning love.
+
+### Jealousy of Mr Elliot:
+
+Anne realizes it is jealousy of Mr Elliot and that no other motive makes sense and that Captain Wentworth is jealous of her affection and for a moment the gratification is exquisite. The words show Anne decoding his words because she reads the hurt underneath. The library honors the exquisite gratification because a person who learns that the one she loves is jealous learns that he loves her to this day which means the cruel line carried good news. The library also names that jealousy is a feeling that signals love and fear together. Jealousy of Mr Elliot is a sting that turns out to be a love letter.
+
+### How was the truth to reach him:
+
+Anne wonders how such jealousy can be quieted and how the truth is to reach him and how in all the peculiar disadvantages of their situations he will ever learn her real feelings. The words show the awkward trap of their world because the rules keep her from simply telling him. The library honors the question because a woman who cannot say I love you without breaking the rules of her class is stuck in silence that hurts both of them. The library also names that the book answers the question later when Wentworth overhears Anne speaking of a woman's constancy and writes her a letter. How was the truth to reach him is a heart searching for a door the rules have locked.
+
+### Their evil was incalculable:
+
+Anne thinks it is misery to think of Mr Elliot's attentions and that their evil is incalculable. The words end the passage by naming the cost of the cousin's flattery because his attentions have pushed away the man she loves. The library honors the word evil because Anne sees that Mr Elliot's charm is doing real harm to her chance at happiness. The library also names that the book later reveals Mr Elliot's deeper wrongs because he helped ruin his friend Mr Smith and left Mrs Smith a poor widow too ill to walk which means Anne's instinct is right. Their evil was incalculable is Anne naming the harm before she knows its full size.
+
+### From the awkward moment to the body:
+
+The full chain from the awkward moment to the body runs like this: a woman who was persuaded at nineteen to give up a poor sailor has waited eight years and at a concert she maneuvers to the end of a bench and the man she loves approaches and almost sits and her cousin who wants to marry her for the family estate taps her shoulder at the perfect moment to pull her away and the man leaves saying there is nothing worth staying for which means two people who love each other are pushed further apart by one well-timed touch. The library names plainly that the concert harms no body because a tap on the shoulder and a stiff goodnight are discomforts. The library also names that the cousin in this scene had already helped ruin a friend's finances and left a widow poor and too ill to walk which shows that the charm interrupting Anne belongs to a man whose choices caused real bodily suffering. The pro-human answer is a world where Anne could say plainly to Wentworth that she wants him to sit beside her and could tell her cousin that the song's meaning can wait.
+
+### The inner monologue:
+
+*An invented inner monologue for Captain Wentworth as he walks out of the concert room*
+
+Nothing worth my staying for. Nothing worth my staying for. Did I say that. To her. She asked me to stay. Is not this song worth staying for. She asked. She looked up at me and asked. And I said no. Impressively. I said it impressively like a fool on a quarterdeck. Keep walking. Don't turn around. He touched her shoulder. Elliot. Her cousin. The heir. Of course it's Elliot. Her father approves. Lady Russell approves. Everybody in Bath approves. She turned to him. She translated for him. She smiled at him earlier during the Italian. I saw it. I was one moment too late to see what happened next. Maybe nothing happened. Maybe she was being polite. She's polite to everyone. That's the whole trouble with Anne. She's polite to everyone and I can never tell. But she sat at the end of the bench. Why did she sit at the end of the bench. Was that. Was that for me. Oh good Lord. Keep walking. No. Stop walking. Turn around. You can't turn around now. You said nothing was worth staying for. Go home and write something. Write it down. Say it on paper where nobody can tap anybody's shoulder.
+
+### The evil genius ladder to ten times more awkward:
+
+*An invented escalation where Mr Elliot notices Captain Wentworth approaching Anne and decides to make the moment as uncomfortable as possible*
+
+**Once as awkward:** He taps Anne's shoulder for a translation just as Wentworth glances at the empty seat.
+
+**Twice as awkward:** He leans across Anne to introduce himself to Wentworth as Anne's cousin and the heir to Kellynch.
+
+**Three times as awkward:** He mentions loudly that Anne knows Italian beautifully and that he has been enjoying her translations all evening.
+
+**Four times as awkward:** He asks Wentworth whether the navy teaches any languages besides shouting.
+
+**Five times as awkward:** He calls Sir Walter over to remind him of his bowing acquaintance with the captain.
+
+**Six times as awkward:** He tells Wentworth that Lady Russell speaks of Anne's good sense in refusing a hasty engagement years ago.
+
+**Seven times as awkward:** He puts his gloves on the empty seat beside Anne as though saving it for himself.
+
+**Eight times as awkward:** He asks Anne to sing the next Italian song for the party.
+
+**Nine times as awkward:** He invites Wentworth to call on Camden Place to see how well Anne pours tea for her family.
+
+**Ten times as awkward:** He says in Wentworth's hearing that he hopes the name of Anne Elliot will never change.
+
+**The way back down:** A speaker in the room who is Admiral Croft lumbers over from the next bench with his wife on his arm and says loudly that the concert is a bore and that he would rather hear Captain Wentworth's story about the gale off Gibraltar. He takes the gloves off the empty seat and hands them back to Mr Elliot with a wink. He tells Wentworth to sit down because the bench has a good place at the end. He tells Anne that his sailor brother-in-law has been asking about her all week. Mrs Croft smiles at Anne. Wentworth sits. Mr Elliot turns back to Miss Carteret and explains the Italian himself.
+
+### Keeping every need in view:
+
+The passage shows how two people's needs to reach each other can be blocked by manners and family and one interrupting charmer. Anne needed one friendly look and a chance to speak and the freedom to turn away from her cousin and Wentworth needed a sign of welcome and a seat beside her and Mr Elliot needed to secure Anne and the family estate and Miss Carteret needed to know the song and the family needed to keep up their grand connections. When Mr Elliot answered his need by tapping Anne's shoulder at the perfect moment every need for open connection was knocked aside which means awkwardness entered through the space where Anne's own voice should have been. A pro-human concert would keep every need on the table the whole time by letting Anne say that she will explain the song in a moment and letting Wentworth sit down without waiting for permission.
+
+### A rehearsal at the end of the bench:
+
+*An invented rehearsal of the moment Mr Elliot taps Anne's shoulder*
+
+In this invented version Anne feels the touch and turns her head halfway and says with a gentle smile that she will explain the next song in a moment and then turns back to Wentworth. She says the place beside her is free if he would like it. Wentworth hesitates and sits. In this invented rehearsal they talk through the next song about nothing in particular and he tells her that the singing is better than he expected. Mr Elliot explains the Italian badly to Miss Carteret. The rehearsal ends with Wentworth asking whether he may call on her at Camden Place and Anne saying yes in a clear voice that her father hears.
+
+### The flourishing game in the concert room:
+
+A woman who has waited eight years for the man she loves maneuvers to be within reach of him at a concert and loses him to a cousin's well-timed interruption which means the passage can be played as a flourishing game where the goal is that Anne and Wentworth keep food and a safe home and deep conversation. The opponents are the rules of politeness and Anne's family's grand connections and Mr Elliot's schemes and Wentworth's jealousy.
+
+**The opening score:** Food and shelter score well for both. Deep conversation between Anne and Wentworth scores low because eight years of silence lie between them though the Octagon Room conversation has begun to raise it.
+
+**The book's first turn:** The opponent's tool is Mr Elliot's flattery and mysterious hints. Anne answers by deflecting with the concert bill and turning toward her father's conversation about Wentworth.
+
+**The book's second turn:** The opponent's tool is the seating that shuts Anne in. Anne answers with a little scheming of her own to reach the end of the bench which means the chance of conversation rises.
+
+**The book's third turn:** The opponent's tool is Mr Elliot's tap on the shoulder. Anne answers by trying to keep Wentworth with a question about the song and Wentworth answers with jealousy and leaves which means the connection score falls back though Anne now knows he loves her.
+
+**An invented turn:** In this invented turn Anne writes Wentworth a short note that night saying she hopes he will call. The invented answer is that he reads it twice and calls the next morning.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Mr Elliot calling at Camden Place at the same hour. The invented answer is that Anne asks her maid to say she is engaged with another visitor.
+
+**A third invented turn:** In this invented turn the opponent tries Lady Russell's old disapproval. The invented answer is that Anne tells Lady Russell plainly that she was persuaded once and will not be persuaded again.
+
+**The closing score:** In the book Wentworth overhears Anne defending women's constancy and writes her a letter that says he has loved none but her and they are engaged at last. The open need in the closing score belongs to every person who has been interrupted at the one moment they were about to connect.
+
+### An evil genius and a speaker at a wedding reception:
+
+*An invented conversation at a wedding reception where two people who once dated are finally talking at the bar and a mutual friend notices*
+
+**The evil genius:** The mutual friend who has long liked one of them. "Oh my gosh you two together again! Hey everybody look! Remember when they broke up at Jake's party? Sorry sorry. Hey can I borrow you for a sec? There's someone you have to meet. Like right now. It's urgent. It's just a quick thing."
+
+**The speaker:** The bartender who has been listening while drying glasses. "Remember when they broke up at Jake's party is a way of saying drag their pain into the middle of a happy moment. Hey everybody look turns two people's private conversation into a spectacle. And it's urgent is the oldest trick for pulling someone away from the one person they were finally talking to."
+
+**The evil genius:** "Look you're clearly smart. You know weddings are for mingling."
+
+**The speaker:** "Thank you and a smart person can see when somebody doesn't want to mingle. Here's what I'm doing. I'm pouring these two a drink and saying the next song is a slow one. I'm telling you that whoever you want them to meet can wait ten minutes. And if you want company I'm happy to talk to you right here because you seem like you need someone to talk to too."
+
+**The evil genius:** After a long pause. "I liked him in college. He was dating her. I found a reason every time to pull him away. A game or a friend or an emergency. They broke up and he never dated me either. Six years. I keep doing it."
+
+**The speaker:** "Liking someone for six years and pulling him away from her every time and never being chosen either sounds so lonely and I'm sorry. You know how to get anyone's attention in a room and you care fiercely about the people you love and those are real gifts. You could tell him the truth someday. Or you could let them have this song and tell me about yourself."
+
+### Through Mr Elliot's side:
+
+Mr Elliot is the wealthy heir to Anne's father's title and estate and a man of polished manners whose fortune and future rank give him power which means the library gives him no benefit of the doubt for his schemes. The book reveals that he courted Anne partly to keep watch over the family and secure his inheritance and that years earlier he led his friend Mr Smith into ruinous spending and refused to help the widow Mrs Smith who was left poor and unable to walk from illness. The library names his tap on the shoulder plainly because a man who interrupts at exactly the moment a rival approaches may be acting by design. The library also names that his flattery of Anne was real enough to please her and calculated enough to bind her which means charm and scheme lived together in him. The library honors Anne for sensing that his attentions were doing harm before she learned the full story.
+
+### A walk across the Bath pavement with Gabriel Oak:
+
+*An invented crossover where Gabriel Oak from Far from the Madding Crowd falls into step beside Captain Wentworth as he storms out of the concert*
+
+Gabriel Oak is a patient shepherd from another novel in this library who proposed to the woman he loved across a holly bush and was refused and kept loving her steadily for years until she finally saw him clearly and chose him.
+
+Gabriel keeps pace with the angry captain and says in his slow country voice "You've the look of a man who left a room too fast." Wentworth snaps that there was nothing worth staying for. Gabriel nods. "I said a terrible thing to the woman I love once. Called her reason for refusing me a wooden story. Then I told her I'd ask her no more." Wentworth asks whether he kept his word. Gabriel says "I kept it for years. Never asked her again. Just stayed near and did my work and helped her when she needed it. She asked me in the end." Wentworth stops walking. "She asked me to stay tonight. She asked whether the song was worth staying for." Gabriel looks at him a long moment. "Then the song was worth staying for. Go back. Or write to her. A man who's been waiting eight years can say one plain sentence." Wentworth laughs bitterly and says that is easy for a shepherd. Gabriel says "No. It's the bravest thing I know. And it's the thing that works."
+
+### The same concert on a phone screen:
+
+The concert has a modern twin in a group video call among old friends where a woman finally gets a moment to chat privately with the man she once loved in a side chat and he types something warm and she sees three dots as he types more and then a mutual friend pings her with an urgent question about the group's dinner reservation and by the time she answers and returns the man has left the call with a short message that says gotta run nothing much going on here anyway. She may stare at the message for an hour. The library names the screen version plainly because interruptions online arrive in a single tap and a hurt person can leave a call before anyone can explain which means a moment of connection can vanish in a notification. The nearest better behavior is a plain message that night that says I didn't want you to go I was answering a question about dinner and I'd love to finish the conversation. A person afraid of seeming too eager can rehearse with a chatbot exactly how to write it.
+
+### The emotional family in Anne's chair:
+
+*An invented scene among Anne's feelings after Wentworth leaves the concert*
+
+Sadness sits at the end of the bench in the place Wentworth looked at and touches the empty seat. Joy sits right beside her glowing because he was jealous and jealousy means he cares to this day. Anger glares at Mr Elliot's back and remembers the tap on the shoulder at the worst possible second. Embarrassment covers her face because she moved to the end of the bench like Miss Larolles. Fear whispers that he may never approach her again. Love has been sitting quietly with her hands folded the whole evening and now says the plan is to find a way to show Wentworth her heart plainly even if the rules of Bath make it awkward and to stop translating songs for Mr Elliot and to spend tomorrow with Mrs Smith who needs company. Fear says he may leave Bath. Love says then she will find a way to speak before he does because she has waited eight years and will not wait for politeness again. Joy takes Sadness's hand.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees Mr Elliot hinting at marriage might predict trouble when Wentworth appears. A reader who sees Anne move to the end of the bench might predict that Wentworth will approach.
+
+**An alternative route:** In a gentler invented branch Anne tells Mr Elliot she will explain the song in a moment and invites Wentworth to sit and they talk through the next song.
+
+**What really happens:** Anne enjoys the concert in a hopeful mood and translates an Italian song for Mr Elliot who flatters her and hints at a secret source of knowledge about her and wishes her name might never change until Anne hears her father call Wentworth a well-looking man and a bowing acquaintance and sees Wentworth look away one moment too late and cannot reach him because she is shut in and waits through the interval in vain and schemes her way to the end of the bench like Miss Larolles and Wentworth slowly approaches looking grave and talks of being disappointed in the music and almost smiles and looks at the seat beside her just as Mr Elliot taps her shoulder to translate Italian for Miss Carteret and when Anne turns back Wentworth says a hurried goodnight and answers her question about the song by saying there is nothing worth his staying for and leaves and Anne realizes with joy and then misery that he is jealous of Mr Elliot.
+
+**Comparing the energies:** The gentle branch is soft and steady and full of quiet music because one sentence from Anne would have kept him in his seat. The real route is hushed and fluttering and agonizingly near because a woman who had waited eight years lost her moment to a tap on the shoulder and a sentence spoken in jealousy.
+
+### A concert bill on the bench:
+
+Long after that evening the concert room in Bath stands empty and the benches are pushed back against the wall. I picture a folded concert bill left on the very end of one bench with a single Italian line underlined in pencil and a note in Anne's careful hand beside it that says worth staying for because the next time she saw him she said it plainly and he stayed.
+
+Source: Persuasion by Jane Austen (1817) chapter 20 from Project Gutenberg ebook 105 at https://www.gutenberg.org/ebooks/105 with a local copy in [the source texts folder](../source-texts/persuasion.txt).
 
 
 ---
@@ -107749,6 +109675,427 @@ Here is a possibility drawn from what the book shows of the ancient gaoler: he m
 The dungeon corridor is dark and quiet except for the drip of water on stone. I picture a heavy rusty key hanging on a nail beside the great door with an old man's stool beneath it and a plate with the last crumbs of a pasty while far away on the high road a single carrot lies in the dust of the marketplace where a crowd threw it and a sparrow hops down to peck at it.
 
 Source: The Wind in the Willows by Kenneth Grahame (1908) chapter 6 from Project Gutenberg ebook 289 at https://www.gutenberg.org/ebooks/289 with a local copy in [the source texts folder](../source-texts/the-wind-in-the-willows.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-any-fool-can-wash.md
+
+# Any fool can wash
+
+**Emotional energy:** Sunny and squirming and riotously comic because an escaped braggart disguised as a washerwoman boasts to a barge-woman that he runs the finest laundry in the country and dotes on washing and she cheerfully hands him a tub of her own clothes and watches him slap and punch the laundry for half an hour with crinkling paws until she bursts out laughing and calls him a humbug and he loses his temper and reveals exactly who he is.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to social awkwardness and to the evil geniuses who take an already awkward situation and make it ten times more awkward which means every page includes an invented ladder where an evil genius drives the scene up ten rungs of discomfort and a speaker walks it back down. Toad's lie about being a washerwoman is already wobbling when the barge-woman calmly offers him the chance to prove it which means the scene shows how a person who suspects a bluff can turn the screw simply by taking the bluffer at his word. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Toad's panic and the barge-woman's weariness as fully valid and names plainly that mocking working people from above and throwing anyone into deep water are both harms.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Kenneth Grahame's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with the-wind-in-the-willows.
+
+1. [The passage](#the-passage)
+2. [One brawny arm laid along the tiller](#one-brawny-arm-laid-along-the-tiller)
+3. [To them that's not in sore trouble like what I am](#to-them-thats-not-in-sore-trouble-like-what-i-am)
+4. [I'm in the washing and laundering line](#im-in-the-washing-and-laundering-line)
+5. [Toad's luck again](#toads-luck-again)
+6. [Finest business in the whole country](#finest-business-in-the-whole-country)
+7. [I simply dote on it](#i-simply-dote-on-it)
+8. [What a bit of luck meeting you](#what-a-bit-of-luck-meeting-you)
+9. [Gone off with the dog](#gone-off-with-the-dog)
+10. [Never mind about the washing said Toad not liking the subject](#never-mind-about-the-washing-said-toad-not-liking-the-subject)
+11. [I won't venture to describe them to a lady like you](#i-wont-venture-to-describe-them-to-a-lady-like-you)
+12. [Yawning your head off](#yawning-your-head-off)
+13. [Here you let me steer](#here-you-let-me-steer)
+14. [Don't try and deprive me of the pleasure of giving you a treat](#dont-try-and-deprive-me-of-the-pleasure-of-giving-you-a-treat)
+15. [Toad was fairly cornered](#toad-was-fairly-cornered)
+16. [I suppose any fool can wash](#i-suppose-any-fool-can-wash)
+17. [Tried to recollect what he had seen in casual glances through laundry windows](#tried-to-recollect-what-he-had-seen-in-casual-glances-through-laundry-windows)
+18. [Happy in their original sin](#happy-in-their-original-sin)
+19. [His paws were beginning to get all crinkly](#his-paws-were-beginning-to-get-all-crinkly)
+20. [Lost the soap for the fiftieth time](#lost-the-soap-for-the-fiftieth-time)
+21. [Laughing unrestrainedly till the tears ran down her cheeks](#laughing-unrestrainedly-till-the-tears-ran-down-her-cheeks)
+22. [I thought you must be a humbug all along](#i-thought-you-must-be-a-humbug-all-along)
+23. [Don't you dare to talk to your betters like that](#dont-you-dare-to-talk-to-your-betters-like-that)
+24. [Peered under his bonnet keenly and closely](#peered-under-his-bonnet-keenly-and-closely)
+25. [From the awkward moment to the body](#from-the-awkward-moment-to-the-body)
+26. [The inner monologue](#the-inner-monologue)
+27. [The evil genius ladder to ten times more awkward](#the-evil-genius-ladder-to-ten-times-more-awkward)
+28. [Keeping every need in view](#keeping-every-need-in-view)
+29. [A rehearsal on the tow-path](#a-rehearsal-on-the-tow-path)
+30. [The flourishing game on the canal](#the-flourishing-game-on-the-canal)
+31. [An evil genius and a speaker at a job site](#an-evil-genius-and-a-speaker-at-a-job-site)
+32. [Through the barge-woman's side](#through-the-barge-womans-side)
+33. [A dry bench with Mr. Micawber](#a-dry-bench-with-mr-micawber)
+34. [The same wash-tub on a phone screen](#the-same-wash-tub-on-a-phone-screen)
+35. [The emotional family in the wet gown](#the-emotional-family-in-the-wet-gown)
+36. [Prediction and alternative route](#prediction-and-alternative-route)
+37. [A cake of soap on the gunwale](#a-cake-of-soap-on-the-gunwale)
+
+---
+
+## The passage:
+
+**Kenneth Grahame · *The Wind in the Willows* · Chapter X The Further Adventures of Toad · A canal tow-path and a barge**
+
+Toad is a wealthy and boastful animal who owns the grand house called Toad Hall and who was sentenced to twenty years in a dungeon for stealing a motor car and insulting the police. With the help of the jailer's kind daughter he escaped disguised in the cotton gown and bonnet of her aunt who is a washerwoman. Now he is walking along a canal tow-path with no money trying to get home to Toad Hall. One short exchange is left out here in which Toad and the barge-woman insult the young women who work in laundries with crude names.
+
+[Read lines 4458–4608 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-wind-in-the-willows.txt#L4458-L4608) · [Project Gutenberg 289](https://www.gutenberg.org/ebooks/289)
+
+> With a pleasant swirl of quiet water at its blunt bow the barge slid up
+> alongside of him, its gaily painted gunwale level with the towing-path,
+> its sole occupant a big stout woman wearing a linen sun-bonnet, one
+> brawny arm laid along the tiller.
+>
+> “A nice morning, ma’am!” she remarked to Toad, as she drew up level
+> with him.
+>
+> “I dare say it is, ma’am!” responded Toad politely, as he walked along
+> the tow-path abreast of her. “I dare it _is_ a nice morning to them
+> that’s not in sore trouble, like what I am. Here’s my married daughter,
+> she sends off to me post-haste to come to her at once; so off I comes,
+> not knowing what may be happening or going to happen, but fearing the
+> worst, as you will understand, ma’am, if you’re a mother, too. And I’ve
+> left my business to look after itself—I’m in the washing and laundering
+> line, you must know, ma’am—and I’ve left my young children to look
+> after themselves, and a more mischievous and troublesome set of young
+> imps doesn’t exist, ma’am; and I’ve lost all my money, and lost my way,
+> and as for what may be happening to my married daughter, why, I don’t
+> like to think of it, ma’am!”
+>
+> “Where might your married daughter be living, ma’am?” asked the
+> barge-woman.
+>
+> “She lives near to the river, ma’am,” replied Toad. “Close to a fine
+> house called Toad Hall, that’s somewheres hereabouts in these parts.
+> Perhaps you may have heard of it.”
+>
+> “Toad Hall? Why, I’m going that way myself,” replied the barge-woman.
+> “This canal joins the river some miles further on, a little above Toad
+> Hall; and then it’s an easy walk. You come along in the barge with me,
+> and I’ll give you a lift.”
+>
+> She steered the barge close to the bank, and Toad, with many humble and
+> grateful acknowledgments, stepped lightly on board and sat down with
+> great satisfaction. “Toad’s luck again!” thought he. “I always come out
+> on top!”
+>
+> “So you’re in the washing business, ma’am?” said the barge-woman
+> politely, as they glided along. “And a very good business you’ve got
+> too, I dare say, if I’m not making too free in saying so.”
+>
+> “Finest business in the whole country,” said Toad airily. “All the
+> gentry come to me—wouldn’t go to any one else if they were paid, they
+> know me so well. You see, I understand my work thoroughly, and attend
+> to it all myself. Washing, ironing, clear-starching, making up gents’
+> fine shirts for evening wear—everything’s done under my own eye!”
+>
+> “But surely you don’t _do_ all that work yourself, ma’am?” asked the
+> barge-woman respectfully.
+>
+> [...]
+>
+> “I love it,” said Toad. “I simply dote on it. Never so happy as when
+> I’ve got both arms in the wash-tub. But, then, it comes so easy to me!
+> No trouble at all! A real pleasure, I assure you, ma’am!”
+>
+> “What a bit of luck, meeting you!” observed the barge-woman,
+> thoughtfully. “A regular piece of good fortune for both of us!”
+>
+> “Why, what do you mean?” asked Toad, nervously.
+>
+> “Well, look at me, now,” replied the barge-woman. “_I_ like washing,
+> too, just the same as you do; and for that matter, whether I like it or
+> not I have got to do all my own, naturally, moving about as I do. Now
+> my husband, he’s such a fellow for shirking his work and leaving the
+> barge to me, that never a moment do I get for seeing to my own affairs.
+> By rights he ought to be here now, either steering or attending to the
+> horse, though luckily the horse has sense enough to attend to himself.
+> Instead of which, he’s gone off with the dog, to see if they can’t pick
+> up a rabbit for dinner somewhere. Says he’ll catch me up at the next
+> lock. Well, that’s as may be—I don’t trust him, once he gets off with
+> that dog, who’s worse than he is. But meantime, how am I to get on with
+> my washing?”
+>
+> “O, never mind about the washing,” said Toad, not liking the subject.
+> “Try and fix your mind on that rabbit. A nice fat young rabbit, I’ll be
+> bound. Got any onions?”
+>
+> “I can’t fix my mind on anything but my washing,” said the barge-woman,
+> “and I wonder you can be talking of rabbits, with such a joyful
+> prospect before you. There’s a heap of things of mine that you’ll find
+> in a corner of the cabin. If you’ll just take one or two of the most
+> necessary sort—I won’t venture to describe them to a lady like you, but
+> you’ll recognise them at a glance—and put them through the wash-tub as
+> we go along, why, it’ll be a pleasure to you, as you rightly say, and a
+> real help to me. You’ll find a tub handy, and soap, and a kettle on the
+> stove, and a bucket to haul up water from the canal with. Then I shall
+> know you’re enjoying yourself, instead of sitting here idle, looking at
+> the scenery and yawning your head off.”
+>
+> “Here, you let me steer!” said Toad, now thoroughly frightened, “and
+> then you can get on with your washing your own way. I might spoil your
+> things, or not do ’em as you like. I’m more used to gentlemen’s things
+> myself. It’s my special line.”
+>
+> “Let you steer?” replied the barge-woman, laughing. “It takes some
+> practice to steer a barge properly. Besides, it’s dull work, and I want
+> you to be happy. No, you shall do the washing you are so fond of, and
+> I’ll stick to the steering that I understand. Don’t try and deprive me
+> of the pleasure of giving you a treat!”
+>
+> Toad was fairly cornered. He looked for escape this way and that, saw
+> that he was too far from the bank for a flying leap, and sullenly
+> resigned himself to his fate. “If it comes to that,” he thought in
+> desperation, “I suppose any fool can _wash!_”
+>
+> He fetched tub, soap, and other necessaries from the cabin, selected a
+> few garments at random, tried to recollect what he had seen in casual
+> glances through laundry windows, and set to.
+>
+> A long half-hour passed, and every minute of it saw Toad getting
+> crosser and crosser. Nothing that he could do to the things seemed to
+> please them or do them good. He tried coaxing, he tried slapping, he
+> tried punching; they smiled back at him out of the tub unconverted,
+> happy in their original sin. Once or twice he looked nervously over his
+> shoulder at the barge-woman, but she appeared to be gazing out in front
+> of her, absorbed in her steering. His back ached badly, and he noticed
+> with dismay that his paws were beginning to get all crinkly. Now Toad
+> was very proud of his paws. He muttered under his breath words that
+> should never pass the lips of either washerwomen or Toads; and lost the
+> soap, for the fiftieth time.
+>
+> A burst of laughter made him straighten himself and look round. The
+> barge-woman was leaning back and laughing unrestrainedly, till the
+> tears ran down her cheeks.
+>
+> “I’ve been watching you all the time,” she gasped. “I thought you must
+> be a humbug all along, from the conceited way you talked. Pretty
+> washerwoman you are! Never washed so much as a dish-clout in your life,
+> I’ll lay!”
+>
+> Toad’s temper which had been simmering viciously for some time, now
+> fairly boiled over, and he lost all control of himself.
+>
+> “You common, low, _fat_ barge-woman!” he shouted; “don’t you dare to
+> talk to your betters like that! Washerwoman indeed! I would have you to
+> know that I am a Toad, a very well-known, respected, distinguished
+> Toad! I may be under a bit of a cloud at present, but I will _not_ be
+> laughed at by a bargewoman!”
+>
+> The woman moved nearer to him and peered under his bonnet keenly and
+> closely. “Why, so you are!” she cried. “Well, I never! A horrid, nasty,
+> crawly Toad! And in my nice clean barge, too! Now that is a thing that
+> I will _not_ have.”
+
+### One brawny arm laid along the tiller:
+
+The barge slides alongside Toad with its gaily painted gunwale level with the path and its one occupant a big stout woman in a linen sunbonnet with one brawny arm laid along the tiller. The words introduce a strong working woman because her arm rests easily on the heavy steering bar. The library honors the brawny arm because a person whose muscles grew from years of steering and hauling and washing is showing the strength of daily labor. The library also notes that the narrator gives her no name which means she is known by her work. One brawny arm along the tiller is a portrait of a woman who does everything herself.
+
+### To them that's not in sore trouble like what I am:
+
+The barge-woman says it is a nice morning and Toad answers that it is a nice morning for those not in sore trouble like him and pours out a story of a married daughter who sent for him and a laundry business left to itself and mischievous young ones left at home and all his money lost and his way lost. The words show Toad inventing a sad tale on the spot because he needs a ride. The library laughs with the torrent because a toad in a bonnet spinning a tale of motherly woe is pure comedy. The library also honors the need under the lie because a person who has escaped prison with no money and no way home is truly in sore trouble even if every detail is false. Not in sore trouble like what I am is a true feeling wrapped in an invented story.
+
+### I'm in the washing and laundering line:
+
+Toad tells her that he is in the washing and laundering line and that he has left his business to look after itself. The words plant the lie that will trap him because he claims a trade he knows nothing about. The library laughs with the confident claim because the reader knows that Toad has never washed anything in his life. The library also names that claiming a skill you lack is the seed of much social awkwardness because sooner or later someone asks you to use it. The washing and laundering line is a bluff waiting for a wash-tub.
+
+### Toad's luck again:
+
+The barge-woman offers him a ride toward Toad Hall and Toad steps aboard with many humble thanks and thinks to himself that this is Toad's luck again. The words show Toad congratulating himself because he believes his lie has worked perfectly. The library laughs with the self-congratulation because pride in a lie the moment before it unravels is the funniest kind of pride. The library also honors the barge-woman's generosity because a working woman who offers a stranger a free ride is being kind. Toad's luck again is the boast that invites the fall.
+
+### Finest business in the whole country:
+
+The barge-woman politely asks about his washing business and Toad says it is the finest business in the whole country and that all the gentry bring him their linen and that he does washing and ironing and clear-starching and gentlemen's fine shirts all under his own eye. The words show Toad's boasting swelling because he cannot resist exaggeration. The library laughs with the list of laundry terms because Toad recites words he has heard without knowing what they mean. The library also names that a boaster who keeps adding details is building his own trap one brick at a time. The finest business in the whole country is a lie too large to carry.
+
+### I simply dote on it:
+
+When asked whether he is very fond of washing Toad says he loves it and simply dotes on it and is never so happy as when he has both arms in the wash-tub and that it is no trouble at all. The words show the lie reaching its peak because Toad declares a passion for work he has never done. The library laughs with simply dote on it because a person declaring his love for something he has never tried is a perfect setup for a reveal. The library also names that the barge-woman who does her own washing every day can hear that nobody truly dotes on scrubbing laundry. I simply dote on it is the lie that springs the trap.
+
+### What a bit of luck meeting you:
+
+The barge-woman observes thoughtfully that it is a bit of luck meeting him and a regular piece of good fortune for both of them and Toad asks nervously what she means. The words show the trap closing because her thoughtful tone hints at a plan. The library laughs with the thoughtfully because a reader can almost see her eyes narrowing. The library also names that this is the moment the barge-woman turns into the evil genius of the scene because she takes Toad's words at face value to make him squirm. What a bit of luck meeting you is a calm voice holding the door of a trap.
+
+### Gone off with the dog:
+
+She explains that she too likes washing and must do all her own and that her husband shirks his work and has gone off with the dog to catch a rabbit for dinner and says he will catch up at the next lock but she does not trust him once he is off with the dog who is worse than he is. The words show a working woman's real burden because she does all the steering and washing alone. The library honors her complaint because a woman who carries every task while her partner wanders off is describing real unpaid labor that wears on her body. The library also laughs with the dog who is worse than he is because blaming the dog is a beautiful bit of household comedy. Gone off with the dog is the sound of a tired woman managing a barge alone.
+
+### Never mind about the washing said Toad not liking the subject:
+
+Toad says never mind about the washing and urges her to fix her mind on the rabbit and asks whether she has any onions. The words carry comedy because Toad desperately changes the subject to food. The library laughs with got any onions because a panicking liar suggesting a rabbit stew is a perfect escape attempt. The library also names that changing the subject is the oldest awkward escape and rarely works when the other person has a plan. Never mind about the washing is a liar backing toward the nearest exit.
+
+### I won't venture to describe them to a lady like you:
+
+The barge-woman says she cannot think of anything but her washing and that there is a heap of her things in the cabin and that she will not venture to describe the most necessary ones to a lady like him but he will recognize them at a glance and he can put them through the wash-tub with the soap and kettle and bucket. The words carry delicious comedy because she politely refers to her underclothes and asks the false washerwoman to wash them. The library laughs with a lady like you because the barge-woman is using Toad's disguise against him with perfect manners. The library also names that her politeness is the sharpest tool in the scene because she never accuses him and simply asks him to do what he claimed. A lady like you is a phrase that turns a disguise into a sentence.
+
+### Yawning your head off:
+
+She adds that she will know he is enjoying himself instead of sitting idle looking at the scenery and yawning his head off. The words carry teasing because she pretends to be doing him a favor. The library laughs with the reverse favor because she frames heavy labor as a treat for a lover of washing. The library also honors her perspective because a person who works every minute may truly see sitting idle as wasted time. Yawning your head off is a working woman's view of a passenger's leisure.
+
+### Here you let me steer:
+
+Toad thoroughly frightened says let him steer so she can get on with her own washing because he might spoil her things and is more used to gentlemen's things which are his special line. The words show Toad's second escape attempt because he offers to swap jobs. The library laughs with his special line because Toad invents a specialty to avoid the task in front of him. The library also names that offering to steer a barge he has never steered is a second bluff piled on the first. Here you let me steer is a frightened bluffer reaching for the tiller.
+
+### Don't try and deprive me of the pleasure of giving you a treat:
+
+The barge-woman laughs and says steering takes practice and is dull work and that she wants him to be happy and that he must not try to deprive her of the pleasure of giving him a treat. The words close the last escape because she insists on her kindness. The library laughs with the treat because the cruelest thing she can do is insist on doing him a favor. The library also names that she seems to know he is lying and is choosing to let the lie collapse on its own which means she escalates the awkwardness without a single unkind word. Depriving her of the pleasure of giving a treat is a trap padded with politeness.
+
+### Toad was fairly cornered:
+
+Toad is fairly cornered and looks for escape this way and that and sees he is too far from the bank to leap and sullenly resigns himself to his fate. The words show the moment of surrender because every exit is closed. The library honors the cornered feeling because a person trapped in a lie with no way out feels the panic of a small animal which means Toad's sullen resignation is real distress. The library also laughs with the thought of Toad measuring the leap to the bank. Fairly cornered is a liar out of exits.
+
+### I suppose any fool can wash:
+
+Toad thinks in desperation that if it has to be done he supposes any fool can wash. The words are the title of this page because they show Toad's arrogance surviving even in defeat. The library laughs with any fool can wash because the sentence carries the contempt of a rich creature who has never done a day's labor. The library also names plainly that the people who wash clothes for a living do skilled and exhausting work that keeps others clean and healthy which means the scene is about to teach Toad that skill. Any fool can wash is a rich man's insult to work he is about to fail at.
+
+### Tried to recollect what he had seen in casual glances through laundry windows:
+
+Toad fetches tub and soap and picks a few garments at random and tries to recall what he has seen in casual glances through laundry windows and sets to. The words show Toad's entire training because he has glimpsed washing from outside and nothing more. The library laughs with casual glances through laundry windows because a whole career is being attempted on the strength of a few peeks. The library also names that a wealthy person who has seen labor through a window and nowhere else has no idea how much skill it takes. Casual glances through laundry windows are the single qualification of the finest washerwoman in the country.
+
+### Happy in their original sin:
+
+For a long half hour Toad grows crosser and crosser because nothing he does pleases the clothes and he tries coaxing and slapping and punching and they smile back at him out of the tub unconverted and happy in their original sin. The words carry comic grandeur because the dirty laundry is described as stubborn sinners refusing to repent. The library laughs with the image of clothes smiling at their tormentor from the soapy water. The library also notes that coaxing and slapping are useless on laundry which is a gentle joke about how Toad treats every problem. Happy in their original sin is a pile of dirty linen winning an argument.
+
+### His paws were beginning to get all crinkly:
+
+Toad's back aches badly and he notices with dismay that his paws are beginning to get all crinkly and he is very proud of his paws. The words show labor marking the body because the water wrinkles his skin. The library laughs with Toad's vanity because a creature more upset about wrinkled paws than his aching back is perfect Toad. The library also honors the aching back because washing by hand bending over a tub for hours is real physical strain that many workers endured every day. Crinkly paws are a rich creature's first lesson in what labor does to a body.
+
+### Lost the soap for the fiftieth time:
+
+Toad mutters words that should never pass the lips of washerwomen or Toads and loses the soap for the fiftieth time. The words carry comedy because his frustration bursts into cursing. The library laughs with the fiftieth time because the lost soap is the symbol of every fumbled task. The library also honors the frustration because a person failing at something in front of a watcher feels his temper rise. Losing the soap for the fiftieth time is incompetence counting itself.
+
+### Laughing unrestrainedly till the tears ran down her cheeks:
+
+A burst of laughter makes Toad straighten up and he sees the barge-woman leaning back and laughing unrestrainedly till the tears run down her cheeks. The words show the trap springing because she has been enjoying his struggle. The library laughs with her because the scene is genuinely funny. The library also names plainly that laughing at someone after deliberately setting them up is the move that turns awkwardness into humiliation which means the barge-woman has played the evil genius role completely. Laughing till the tears ran is the sound of a bluff exploding.
+
+### I thought you must be a humbug all along:
+
+She gasps that she has been watching him all the time and thought he must be a humbug all along from the conceited way he talked and says he has never washed so much as a dish-clout in his life. The words reveal that she saw through him from the start because his boasting gave him away. The library honors her insight because a working person can hear immediately when someone claims to love work they have never done. The library also names that she chose to let him suffer for half an hour instead of calling the bluff at once which means her test was a deliberate escalation. A humbug all along is a working woman exposing a liar by his own boasts.
+
+### Don't you dare to talk to your betters like that:
+
+Toad's temper boils over and he shouts at her calling her common and low and fat and tells her not to dare talk to her betters like that and declares that he is a well-known and respected and distinguished Toad who will not be laughed at. The words show Toad's mask falling because pride bursts out in insults. The library names the insults plainly because a wealthy creature who calls a working woman common and low and fat and calls himself her better is using his rank and her body to demean her which means his temper exposes the contempt under his disguise. The library also laughs at the irony because Toad blows his own disguise in a fit of pride. Don't you dare talk to your betters is a rich creature's true face appearing through a washerwoman's bonnet.
+
+### Peered under his bonnet keenly and closely:
+
+The woman moves nearer and peers under his bonnet keenly and closely and cries why so you are and calls him a horrid nasty crawly Toad in her clean barge and says that is a thing she will not have. The words show the final reveal because she sees exactly what he is. The library laughs with well I never because her surprise is genuine after all her suspicion. The library also names that her insult horrid nasty crawly answers his insult with one of her own which means two people trading cruel names have both stepped past the point of kindness. Peering under his bonnet is the moment the disguise falls away completely.
+
+### From the awkward moment to the body:
+
+The full chain from the awkward moment to the body runs like this: a rich creature imprisoned for twenty years escapes in disguise and lies to a working woman for a free ride and boasts of loving work he has never done and she tests the lie by handing him her laundry and laughs at his failure and he insults her rank and body and she seizes him by the legs and throws him into the canal and he nearly cannot climb out because the wet gown drags him down and then he steals her horse and kicks it into a gallop which means the awkward moment ends in real danger to a body in deep water and pain for an animal. The library names plainly that throwing any person into deep water risks drowning and is never a fitting answer to an insult. The library also names plainly that kicking a horse to make it run is causing pain to a living creature. The library also names that a twenty-year sentence for stealing a car and insulting the police caged Toad far beyond any harm he did. The pro-human answer is a barge-woman who calls the bluff kindly in the first minute and a Toad who says plainly he is in trouble and needs a ride home.
+
+### The inner monologue:
+
+*An invented inner monologue for Toad at the wash-tub*
+
+Any fool can wash. Any fool. You are not any fool. You are Toad. Toad of Toad Hall. Grab a thing. That thing. What is that thing. Don't look at what that thing is. Into the water. Soap. Where's the soap. There's the soap. Rub. Rub harder. Why won't it get clean. Slap it. Slap it again. Punch it. It's smiling at you. The petticoat is smiling at you. Don't look at the barge-woman. She's steering. She's not watching. She's absorbed in steering. Rub. My back. My back is breaking. Look at my paws. My beautiful paws are wrinkling like old apples. Where's the soap. The soap's gone again. That's fifty. Oh I said a word. I said a very bad word out loud. Did she hear. She didn't hear. She's steering. Why did I say I doted on washing. Why did I say I had twenty employees. Why did I say gentlemen's shirts were my special line. I could have said I was a poor widow going to her sister's. Simple. Sad. Nobody makes a sad widow do laundry. What's that noise. Is she laughing. She's laughing. She's crying with laughing. Oh no.
+
+### The evil genius ladder to ten times more awkward:
+
+*An invented escalation where the barge-woman's husband returns early with the dog and joins in*
+
+**Once as awkward:** The husband climbs aboard with a dead rabbit and says how lucky that they have a professional washerwoman aboard.
+
+**Twice as awkward:** He adds his own muddy shirts to the tub and asks for them starched.
+
+**Three times as awkward:** He calls to the lock-keeper's wife on the bank to watch the finest washerwoman in the country at work.
+
+**Four times as awkward:** He asks Toad to show the proper way to clear-starch a collar for the crowd now gathering at the lock.
+
+**Five times as awkward:** The dog sits beside the tub and stares at Toad and growls every time he loses the soap.
+
+**Six times as awkward:** The husband asks Toad to name the gentry families he washes for and nods at each invented name as if writing it down.
+
+**Seven times as awkward:** He offers Toad the job of washing for the whole canal at a penny a shirt and calls the other barges over.
+
+**Eight times as awkward:** He asks Toad to sing a washerwoman's work song to keep the rhythm.
+
+**Nine times as awkward:** He invites the onlookers to bet on whether the washerwoman can get one sock clean before the next lock.
+
+**Ten times as awkward:** He lifts the bonnet with a stick while the whole lock crowd watches.
+
+**The way back down:** A speaker on the bank who is the lock-keeper's wife steps forward and tells the husband to put the stick down and leave the poor creature alone. She looks at Toad and says plainly that she can see he is no washerwoman and that whatever trouble he is in he does not have to scrub anything to get home. She tells the crowd to go about their business. She asks Toad where he is going and he says Toad Hall in a small voice and she says the towpath leads there in four miles and gives him a heel of bread and a dry shawl. The barge-woman laughs one last time but this time with him and tells him that nobody dotes on washing.
+
+### Keeping every need in view:
+
+The passage shows how a lie told to meet a real need can trap the liar in an awkward bind that both people then make worse. Toad needed a ride home and safety from recapture and food and rest and the barge-woman needed help with her laundry and respect for her labor and a husband who did his share and the horse needed to be treated gently. When Toad answered his need with a boastful lie and the barge-woman answered her suspicion with a test designed to humiliate every need for honesty and respect went unmet which means awkwardness turned into insults and then into a throw into the canal. A pro-human tow-path would keep every need on the table the whole time by letting Toad say plainly that he is lost and penniless and letting the barge-woman say plainly that she doubts his story and offer the ride all the same.
+
+### A rehearsal on the tow-path:
+
+*An invented rehearsal of the moment the barge-woman asks about his washing business*
+
+In this invented version Toad hears the question and hesitates and then sighs and says that he is not much of a washerwoman and that he is in a great deal of trouble and needs to get home. The barge-woman looks at him for a long moment and says she thought as much. She asks whether he is running from something and he says yes and that he has been very foolish. In this invented rehearsal she says that her husband has been very foolish too and is off chasing rabbits and that a foolish passenger is welcome on her barge so long as he helps her coil the rope at the next lock. The rehearsal ends with Toad coiling rope badly and the barge-woman laughing with him while the horse plods on toward the river.
+
+### The flourishing game on the canal:
+
+A disguised and penniless Toad lies his way onto a barge and is trapped by his own boast into washing laundry until his disguise collapses which means the passage can be played as a flourishing game where the goal is that Toad and the barge-woman and even the horse keep food and safety and deep conversation. The opponents are Toad's pride and his lie and the barge-woman's wish to see him squirm and her husband's absence.
+
+**The opening score:** Food scores poor for Toad who has no money and fair for the barge-woman. Shelter scores poor for Toad who is on the run and fair for her. Deep conversation scores near zero because the whole exchange rests on a lie.
+
+**The book's first turn:** The opponent's tool is Toad's need for a ride. Toad answers with a sad invented story and the barge-woman answers with a kind offer.
+
+**The book's second turn:** The opponent's tool is Toad's boasting about his laundry business. The barge-woman answers with a polite request for him to wash her things which corners him.
+
+**The book's third turn:** The opponent's tool is the half hour of failed washing and her laughter. Toad answers with insults and reveals himself and the barge-woman answers by throwing him into the canal which means the safety score drops sharply for Toad and the connection score falls to nothing.
+
+**An invented turn:** In this invented turn Toad admits the truth when first asked about his business. The invented answer is that the barge-woman gives him a ride anyway and they talk about her husband and his dog.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Toad's pride when she laughs at his attempt to coil rope. The invented answer is that Toad laughs too because she is laughing with him and not at him.
+
+**A third invented turn:** In this invented turn the opponent tries the fear of recapture. The invented answer is that the barge-woman lets Toad hide in the cabin as the police pass the lock because she has her own reasons to dislike the law's heavy hand.
+
+**The closing score:** In the book Toad climbs out of the canal and steals her horse and later sells it to a traveling man and eventually reaches his friends. The open need in the closing score belongs to every person who has trapped himself in a boast and could not find the courage to say I don't know how.
+
+### An evil genius and a speaker at a job site:
+
+*An invented conversation at a construction site where a new hire who lied on his résumé about knowing how to operate a forklift is standing beside one*
+
+**The evil genius:** A coworker who suspects the lie. "Oh great you're the forklift guy. Your résumé said ten years right? Perfect. Move those pallets. Everybody stop and watch. This guy's the best. Hey let me film this for the safety training video. Go on. Any fool can drive a forklift."
+
+**The speaker:** The site supervisor who has just walked up. "Everybody stop and watch is a way of saying turn a person's mistake into a show. Let me film this for the safety video turns his panic into content. And any fool can drive a forklift is how a person gets crushed by a pallet because a forklift handled wrong can kill someone standing nearby."
+
+**The evil genius:** "Look you're smart. If he lied he deserves to be caught."
+
+**The speaker:** "Thank you and a smart person can see that catching a lie by putting a machine in his hands puts everyone's body at risk. Here's what I'm doing. I'm turning off the forklift and asking him plainly whether he has driven one before. If he says no I'm thanking him for telling me and signing him up for the training on Monday. Today he's carrying lumber with the crew. And I'm asking you to delete that video because the next person who sees it might be his own family."
+
+**The evil genius:** After a long pause. "My first job I said I knew how to weld. The foreman knew I was lying and handed me the torch in front of everybody. I burned my hand. They called me Sparky for two years. I never told anyone that it scarred."
+
+**The speaker:** "A first job and a torch handed to you in front of everyone and a burned hand and two years of a nickname sounds so lonely and I'm sorry. You notice when people are bluffing and you know what can go wrong on a site and those are real gifts. You could be the person who teaches him the forklift on Monday. You'd make sure nobody gets hurt."
+
+### Through the barge-woman's side:
+
+Here is a possibility drawn from what the book shows of the barge-woman: she may be a hardworking woman who steers and washes and manages the whole barge while her husband wanders off and who hears a passenger boast of loving work she does every exhausting day. A guess about her test is that she was weary of rich people who look down on labor and wanted to see the boaster try. Another guess is that she laughed so hard because she seldom gets a moment of relief from her work. The library gives the barge-woman the caring reading about her weariness and her laughter. The library also names plainly that throwing anyone into deep water is a dangerous harm because a person tangled in a heavy gown could drown which means her anger crossed into violence that no insult justifies.
+
+### A dry bench with Mr. Micawber:
+
+*An invented crossover where Mr. Micawber from David Copperfield finds Toad dripping on a bench by the canal*
+
+Mr. Micawber is a cheerful and grandly spoken man from another novel in this library who is perpetually in debt and forever expecting something to turn up and who never hides his money troubles from his friends.
+
+Mr. Micawber sits down beside the dripping figure in the soaked cotton gown and says "Madam or sir as the case may be you appear to be in temporary difficulties." Toad says he was thrown into the canal by a fat barge-woman. Micawber raises an eyebrow. "And how did the conversation arrive at that point?" Toad admits that he said he was a washerwoman and had twenty employees and doted on washing. Micawber nods gravely. "Ah. I have often been in difficulties of a financial nature. My dear friend Copperfield will tell you so. But I have found time and again that announcing my difficulties in plain terms produces more sympathy than pretending to wealth." Toad says that is easy for him to say. Micawber says "It is never easy. But consider. Had you said madam I am a fugitive and wet and penniless and need a ride she might have pitied you. Instead you said you were the finest washerwoman in the country and she pitied the laundry." Toad laughs despite himself. Micawber hands him a handkerchief and says "Something will turn up. It usually does when one stops pretending."
+
+### The same wash-tub on a phone screen:
+
+The barge scene has a modern twin in a person who brags online about being an expert cook with a restaurant background to impress a new group of friends and then gets invited to cook dinner for everyone and posts a video of the attempt while the host films the burnt pan and the smoke alarm and the friends laughing until the person snaps and insults the host. The video may circulate in the friend group with a caption calling the person a humbug. The library names the screen version plainly because a bluff on social media can be tested in public and the failure can be filmed forever which means the awkwardness never washes out. The nearest better behavior for the bragger is a message that says I exaggerated and I'm actually just learning and would love some help in the kitchen because admitting it early saves everyone the smoke alarm. A person afraid of looking foolish can rehearse with a chatbot how to admit an exaggeration gracefully.
+
+### The emotional family in the wet gown:
+
+*An invented scene among Toad's feelings as he sits dripping on the bank*
+
+Anger stomps up and down the tow-path shaking his fists at the barge and shouting that he will be even with her. Embarrassment sits in the reeds with the bonnet pulled down over his eyes and replays every word about doting on washing. Pride stands on a stump with his chest puffed out and declares that a distinguished Toad should never have been laughed at. Fear shivers in the wet cotton and whispers that the police are looking for him. Sadness sits quietly and looks at his crinkled paws. Love has been waiting by the water the whole time thinking of Ratty and Mole and Badger and now says the plan is to get home to his friends and tell them the truth about the barge and the washing and the canal and let them laugh because they will laugh with him. Pride says he will tell them he outwitted the barge-woman. Love says they will know he didn't and they will love him anyway. Anger stops stomping and sits down in the reeds beside Embarrassment.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Toad boast that he dotes on washing might predict that he will be asked to wash something. A reader who sees the barge-woman grow thoughtful might predict that she suspects him.
+
+**An alternative route:** In a gentler invented branch Toad admits that he is no washerwoman and is in great trouble and the barge-woman gives him a ride anyway in exchange for coiling rope at the locks.
+
+**What really happens:** A big barge-woman with a brawny arm on the tiller greets Toad and he tells her a tale of a married daughter in trouble and claims to be in the laundry business and she offers him a ride toward Toad Hall and he thinks it is Toad's luck again and boasts that his is the finest laundry in the country and that he dotes on washing and she says what luck because her husband has gone off with the dog and she needs her own washing done and she won't describe the most necessary things to a lady like him and he tries to change the subject to rabbits and onions and offers to steer and she insists on giving him the treat and he is cornered and thinks any fool can wash and for half an hour slaps and punches the laundry while it smiles back in its original sin and his paws crinkle and he loses the soap fifty times until she bursts out laughing and calls him a humbug and he loses his temper and insults her and announces that he is a distinguished Toad and she peers under his bonnet and calls him a horrid crawly Toad.
+
+**Comparing the energies:** The gentle branch is damp and humble and laughing together because a Toad who admitted the truth at once would have ridden home dry. The real route is sunny and squirming and riotously comic because a braggart's boast handed a tired woman the perfect revenge and both of them pushed it too far.
+
+### A cake of soap on the gunwale:
+
+Long after that morning the gaily painted barge slides down the canal with its tiller worn smooth. I picture a cake of yellow soap sitting on the gunwale by the wash-tub with a little paw print pressed into one corner because one day a boastful passenger returned to that barge in his own clothes and asked the barge-woman to teach him how to wash properly and she laughed and handed him the soap.
+
+Source: The Wind in the Willows by Kenneth Grahame (1908) chapter 10 from Project Gutenberg ebook 289 at https://www.gutenberg.org/ebooks/289 with a local copy in [the source texts folder](../source-texts/the-wind-in-the-willows.txt).
 
 
 ---
