@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [How Long Was It Funny?](literary-deep-dives/how-long-was-it-funny.md) for five readings on casual mockery, hunger, homelessness and existential isolation. At a radio station the staff bet on how long it takes a regular caller to mention his wife. The new hire wins on her third night. Then she hears him in her headphones.
+Start with [Where Would You Like Me to Go?](literary-deep-dives/where-would-you-like-me-to-go.md) for five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. A congregation votes nineteen to four to let Dennis sleep in somebody else’s parking lot. He comes back after the meeting to ask for the name of the place.
+
+[How Long Was It Funny?](literary-deep-dives/how-long-was-it-funny.md) brings together five readings on casual mockery, hunger, homelessness and existential isolation. At a radio station the staff bet on how long it takes a regular caller to mention his wife. The new hire wins on her third night. Then she hears him in her headphones.
 
 [I Didn’t Know We Liked Her](literary-deep-dives/i-didnt-know-we-liked-her.md) brings together five readings on how people learn to laugh at hunger, homelessness and loneliness by watching those around them. An eight-year-old sees her mother kiss a woman who’s just lost her apartment. From the way the family talks about the woman at home, the child had understood she’d be in trouble if she spoke to her.
 
