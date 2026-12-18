@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[A Minute with You Alone](a-minute-with-you-alone.md) follows five requests for a little time alone through *Twelfth Night*, *Bleak House*, *The Yellow Wallpaper*, *Little Women* and *Persuasion*. A fool takes a job singing someone out of a garden. A woman hears herself falling in love in her wife’s imitation of her voice. Years later she’d like to tell a friend what happened last night before her wife gets to the funny part.
+
 [Ask Me Again After Supper](ask-me-again-after-supper.md) follows the price of saying no through O. Henry’s “An Unfinished Story,” *Pride and Prejudice*, *The Taming of the Shrew*, *Middlemarch* and *North and South*. A man times his invitation to a violin solo. A motel owner needs her sister’s help to get half an hour with her husband. A woman with £1,857 would like a man to come back of his own accord.
 
 [I Was Hoping I’d Be Worse at This](i-was-hoping-id-be-worse-at-this.md) weaves five readings of Charlotte Brontë’s *Jane Eyre* into a single wedding story. The groom’s mother teaches the bride’s father to dance. She’s very good at it. He’s running out of Wednesdays. What did she give him, and what does he get to keep?

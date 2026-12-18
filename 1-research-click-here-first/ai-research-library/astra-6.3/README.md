@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Ask Me Again After Supper](literary-deep-dives/ask-me-again-after-supper.md) for five readings about love, intimacy and coercion. What happens to your dinner, your room or your rent money if you give somebody an answer they don’t want to hear? And how do you ask the question when you’re wildly in love and you’d like an honest answer?
+Start with [A Minute with You Alone](literary-deep-dives/a-minute-with-you-alone.md) for five readings about love, intimacy and the freedom to step away. Who would you tell if the person you tell everything to started to scare you? And how good can it feel to come home to somebody who let you have the afternoon to yourself?
+
+[Ask Me Again After Supper](literary-deep-dives/ask-me-again-after-supper.md) brings together five readings about love, intimacy and coercion. What happens to your dinner, your room or your rent money if you give somebody an answer they don’t want to hear? And how do you ask the question when you’re wildly in love and you’d like an honest answer?
 
 [I Was Hoping I’d Be Worse at This](literary-deep-dives/i-was-hoping-id-be-worse-at-this.md) explores love and the end of a lesson. Five passages from *Jane Eyre* meet a wedding above a bowling alley. Len has learned to dance with his daughter. He’d like another Wednesday with the woman who taught him.
 
