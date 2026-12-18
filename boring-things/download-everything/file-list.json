@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3663,
- "total_bytes": 462694574,
+ "file_count": 3670,
+ "total_bytes": 463455031,
  "files": [
   {
    "path": ".gitignore",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 16662,
+   "bytes": 17513,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -379,7 +379,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
    "title": "Literary Deep Dives",
-   "bytes": 23628,
+   "bytes": 24540,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
@@ -593,6 +593,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-id-be-worse-at-this.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-youd-ask.md",
+   "title": "I Was Hoping You’d Ask",
+   "bytes": 223149,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-youd-ask.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-youd-ask.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-that-part-of-the-show.md",
    "title": "Is That Part of the Show?",
    "bytes": 182041,
@@ -744,6 +753,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-sounds-we-leave-in.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-sounds-we-leave-in.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/they-told-me-you-werent-coming.md",
+   "title": "They Told Me You Weren’t Coming",
+   "bytes": 270630,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/they-told-me-you-werent-coming.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/they-told-me-you-werent-coming.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/try-to-act-natural.md",
@@ -1914,6 +1932,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-a-lone-lorn-creetur.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-a-lone-lorn-creetur.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-be-gentle-with-me.md",
+   "title": "Be gentle with me",
+   "bytes": 47045,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-be-gentle-with-me.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-be-gentle-with-me.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-be-umble-and-youll-get-on.md",
@@ -3761,6 +3788,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-my-hair-will-grow-again.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-not-a-single-chair-of-any-sort.md",
+   "title": "Not a single chair of any sort",
+   "bytes": 53335,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-not-a-single-chair-of-any-sort.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-not-a-single-chair-of-any-sort.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-seven-heads.md",
    "title": "Seven heads of unequal heights",
    "bytes": 16118,
@@ -4760,6 +4796,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-is-there-no-one-to-help-me.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/persuasion-she-had-hardly-anybody-to-love.md",
+   "title": "She had hardly anybody to love",
+   "bytes": 54847,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-she-had-hardly-anybody-to-love.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-she-had-hardly-anybody-to-love.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/persuasion-she-was-only-anne.md",
    "title": "She was only Anne",
    "bytes": 35166,
@@ -5082,6 +5127,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/shirley-go-you-shall-not.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/shirley-go-you-shall-not.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/shirley-had-he-but-seen-me.md",
+   "title": "Had he but seen me",
+   "bytes": 54721,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/shirley-had-he-but-seen-me.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/shirley-had-he-but-seen-me.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/shirley-like-a-brigand-who-demanded-my-purse.md",
@@ -5415,6 +5469,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-the-gift-of-the-magi.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-the-gift-of-the-magi.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-yet-not-all-was-lost.md",
+   "title": "Yet not all was lost",
+   "bytes": 54967,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-yet-not-all-was-lost.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-yet-not-all-was-lost.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-happy-prince-and-other-tales-i-feel-quite-warm-now.md",
