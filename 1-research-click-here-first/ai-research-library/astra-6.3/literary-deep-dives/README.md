@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Put Me Nearer to You](put-me-nearer-to-you.md) explores loss and abandonment in *David Copperfield*, *Peter and Wendy*, *Silas Marner*, *Mary Barton* and *Anne of Green Gables*. A boy imagines himself in his dead brother’s place. A weaver needs his closest friend to answer one question. A mother wakes up and feels for a locket. What would she lose if her worst years turned out to be a dream?
+
 [I Thought the Other Boat Would Stop](i-thought-the-other-boat-would-stop.md) follows people left behind in *Moby-Dick*, *Wuthering Heights*, *The Time Machine*, *Hard Times* and *The Marrow of Tradition*. Count the boats that might pick up a boy, put two chairs on a bare stage, change the light at a dinner party, follow a rescue down a mine and set two watches for a visit between sisters.
 
 [We Took It for a Good Sign](we-took-it-for-a-good-sign.md) opens with an execution in *The Prince and the Pauper*. Why is the man watching the boy so relieved? In *The Iron Heel*, *The Invisible Man*, *The Secret Agent* and *Les Misérables*, a watchman comes to claim his job, a witness does an imitation, a woman wonders if anyone will answer her and a hungry child remembers how to divide a loaf.

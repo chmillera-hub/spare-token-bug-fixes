@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [I Thought the Other Boat Would Stop](literary-deep-dives/i-thought-the-other-boat-would-stop.md), five readings about people left behind. Who can go back for them when the person who knows where they are has barely made it out alive?
+Start with [Put Me Nearer to You](literary-deep-dives/put-me-nearer-to-you.md), five readings on loss and abandonment. Who do you turn to when the person you’d ordinarily tell is the one you’ve lost?
+
+[I Thought the Other Boat Would Stop](literary-deep-dives/i-thought-the-other-boat-would-stop.md) offers five readings about people left behind. Who can go back for them when the person who knows where they are has barely made it out alive?
 
 [We Took It for a Good Sign](literary-deep-dives/we-took-it-for-a-good-sign.md) offers five readings about the moment somebody decides the worst is over. A boy gives no orders, a company wins its case and a child under fire keeps singing. Who is still in danger?
 
