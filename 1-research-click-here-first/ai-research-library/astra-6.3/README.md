@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Can We Talk About Something Else?](literary-deep-dives/can-we-talk-about-something-else.md) for five readings about love, intimacy and the next thing you say after somebody says no. Della would like to spend Saturday evening by herself. She’s also made a discovery about her mother’s earring and there’s only one person left in the world she wants to tell.
+Start with [He Brought His Own Fork](literary-deep-dives/he-brought-his-own-fork.md) for five readings about casual cruelty, hunger, homelessness and the people nobody wants to listen to. A mill worker loses his job on Friday. Someone tells him to come back for supper on Monday. Fourteen years later his showing up is the funniest part of the story.
+
+[Can We Talk About Something Else?](literary-deep-dives/can-we-talk-about-something-else.md) brings together five readings about love, intimacy and the next thing you say after somebody says no. Della would like to spend Saturday evening by herself. She’s also made a discovery about her mother’s earring and there’s only one person left in the world she wants to tell.
 
 [Tell Them How We Met](literary-deep-dives/tell-them-how-we-met.md) brings together five readings about love, intimacy and the people we tell. Eleven minutes before a retirement speech, a woman asks her husband to leave out their favorite story. He knows just how to get her to change her mind. She asks him for the cards.
 
