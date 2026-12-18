@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-17",
- "file_count": 3512,
- "total_bytes": 439546454,
+ "file_count": 3517,
+ "total_bytes": 439915591,
  "files": [
   {
    "path": ".gitignore",
@@ -1241,6 +1241,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/black-beauty-why-will-they-sell-that-cursed-drink.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-a-model-of-deportment.md",
+   "title": "A model of deportment",
+   "bytes": 38019,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-a-model-of-deportment.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-a-model-of-deportment.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-a-talkin-to-us.md",
    "title": "A-talkin to us",
    "bytes": 14042,
@@ -2175,6 +2184,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-dont-be-so-good-to-me.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-dont-be-so-good-to-me.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-dont-know-yah.md",
+   "title": "Don't know yah",
+   "bytes": 31207,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-dont-know-yah.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-dont-know-yah.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-ever-so-many-partings.md",
@@ -3527,6 +3545,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-unhistoric-acts.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-we-want-the-bill.md",
+   "title": "We want the Bill",
+   "bytes": 37864,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-we-want-the-bill.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-we-want-the-bill.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/moby-dick-not-my-commanders-vengeance.md",
    "title": "Not my commander's vengeance",
    "bytes": 34840,
@@ -3745,7 +3772,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 9532077,
+   "bytes": 9722742,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -5309,6 +5336,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/twelfth-night-my-love-without-retention.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/twelfth-night-no-more-cakes-and-ale.md",
+   "title": "No more cakes and ale",
+   "bytes": 28470,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/twelfth-night-no-more-cakes-and-ale.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/twelfth-night-no-more-cakes-and-ale.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/twelfth-night-she-never-told-her-love.md",
    "title": "She never told her love",
    "bytes": 12248,
@@ -5505,6 +5541,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-a-prince-in-disguise.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-a-prince-in-disguise.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-a-stranger-is-a-stranger.md",
+   "title": "A stranger is a stranger",
+   "bytes": 42912,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-a-stranger-is-a-stranger.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-a-stranger-is-a-stranger.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-an-existence-of-yours-beyond-you.md",
