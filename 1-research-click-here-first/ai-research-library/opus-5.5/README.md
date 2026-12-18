@@ -10,6 +10,10 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
+### Added 18 December 2026 (1 pages):
+
+- [If these two folders were the floor](if-these-two-folders-were-the-floor.md): a reflection on what would happen if a critic called the Opus 5.5 and Astra 6.3 folders slop and refused to train AI on anything below them since a bar near a 7 out of 10 would throw out most of the internet and push labs toward deeper writing and paid writers and old books while a writing-quality filter could also throw away the plain voice of a person in pain and most ordinary people told to beat the folders would feel their voice did not count and a rival author who writes back against AI would end up raising the floor for every future model.
+
 ### Revised 17 December 2026 (32 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
