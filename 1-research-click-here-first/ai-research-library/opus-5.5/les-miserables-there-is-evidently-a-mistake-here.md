@@ -21,8 +21,9 @@ The passage sits at the top in full. Every scene and conversation that I invente
 11. [An imagined meeting of the town council](#an-imagined-meeting-of-the-town-council)
 12. [Through the director's side](#through-the-directors-side)
 13. [Two strangers in a church parking lot](#two-strangers-in-a-church-parking-lot)
-14. [Prediction and alternative route](#prediction-and-alternative-route)
-15. [Twenty beds in the dining room](#twenty-beds-in-the-dining-room)
+14. [The flourishing game between the palace and the hospital](#the-flourishing-game-between-the-palace-and-the-hospital)
+15. [Prediction and alternative route](#prediction-and-alternative-route)
+16. [Twenty beds in the dining room](#twenty-beds-in-the-dining-room)
 
 ---
 
@@ -282,6 +283,24 @@ Wilhelmina "Billie" Achterberg-Osei is forty-four, a former line cook who has li
 **Pastor Banda** — Because there's evidently a mistake here. Two people in a house built for six, and one person in a Honda with a frozen water bottle. Somebody switched the keys.
 
 I gave the pastor the bishop's arithmetic and the bishop's framing, a mistake rather than a gift, and I gave his offer careful steps with locks and a meeting first, because trust for sleeping under the same roof grows through evidence, and both Billie and the pastor's household deserve the chance to build that evidence before sharing a house.
+
+### The flourishing game between the palace and the hospital:
+
+A bishop with a household of three lives in a palace while twenty-six sick people crowd a narrow hospital next door which means the passage can be played as a flourishing game where the goal is food and beds and a listener for the sick and the poor of the town and where the opponents are the officials who assigned the buildings and a powerful senator who writes against the bishop behind closed doors and later a town that shuts every door against a released convict.
+
+**The opening score:** Food and shelter score low for the patients because twenty-six sick people share a low narrow building of a single story with little air. Shelter scores far above need for the bishop because three people live in a palace with room for many more. Deep conversation is about to rise because the bishop visits the hospital and counts the beds and then asks the director how many sick people the hospital holds.
+
+**The book's first turn:** The opponent's tool is an assignment of buildings made by the officials who ranked a bishop beside a general because those officials handed the palace to three people and the cramped house to the sick. The bishop's answer is to propose a swap to the hospital director on the spot and the next day the patients move into the palace while the bishop's household moves into the narrow house which means beds and air rise for twenty-six people overnight.
+
+**The book's second turn:** The bishop's housekeeper points out an allowance for carriage costs that the department owes the bishop and the bishop asks for the allowance and the General Council grants three thousand francs a year. The opponent's counter arrives from a senator of the Empire who holds a magnificent office near the town and who writes an angry confidential note to the minister of public worship calling the bishop greedy which means a man with massive power uses a private letter to paint generosity as greed. The bishop's answer is to give the entire carriage allowance to the poor and to make his pastoral visits through the mountains without a carriage which means the money lands as food for hungry households and the senator's charge finds nothing to grip.
+
+**The book's third turn:** Years later a released convict named Jean Valjean walks into town carrying a yellow passport that marks him as a former prisoner and every inn and household turns Valjean away which means the townspeople use ostracization against a hungry man in the cold. The bishop answers by seating Valjean at his own table and serving supper on the household's silver and offering a bed. Valjean steals the silver in the night and gendarmes drag Valjean back the next morning which means armed agents arrive to put Valjean in a cage. The bishop answers by telling the gendarmes the silver was a gift and handing Valjean the candlesticks as well so Valjean walks free with the means to start a new life.
+
+**An invented turn:** In this invented turn the senator writes a second confidential note claiming the bishop shelters thieves and the minister threatens to cut the hospital's allowance which means the opponent turns a rumor into a threat against the patients' food. The bishop's invented answer is to invite the minister's inspector to eat supper in the palace hospital among the patients and to hear the patients tell what the beds mean to them because a person who shares a meal with the sick can judge the bishop by what the inspector sees.
+
+**The senator's invented counter and the answer:** The inspector refuses the invitation on the senator's advice so the report gets written without a visit. The bishop's invented answer is to ask the families fed by the carriage money and the patients in the palace to write to the minister in their own words because a hundred letters from the people who ate and slept well carry more weight than one angry note from a man who never visited.
+
+**The closing score:** In the book the patients keep the palace beds and the poor receive the carriage money and Valjean walks out with the candlesticks which means food and shelter and a listener all rise for the most people the bishop can reach. The open need in the closing score belongs to every other released prisoner carrying a yellow passport because the town's doors stay shut to the next one who walks in hungry.
 
 ### Prediction and alternative route:
 

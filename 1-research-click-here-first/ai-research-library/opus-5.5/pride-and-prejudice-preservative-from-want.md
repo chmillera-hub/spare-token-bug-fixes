@@ -21,8 +21,9 @@ The passage sits at the top in full. In the library's copy of the novel, an illu
 11. [A rehearsal in the Longbourn hallway](#a-rehearsal-in-the-longbourn-hallway)
 12. [Through Mr. Collins's side](#through-mr-collinss-side)
 13. [Two strangers in a laundry room](#two-strangers-in-a-laundry-room)
-14. [Prediction and alternative route](#prediction-and-alternative-route)
-15. [The room at the back of the house](#the-room-at-the-back-of-the-house)
+14. [The flourishing game at Lucas Lodge](#the-flourishing-game-at-lucas-lodge)
+15. [Prediction and alternative route](#prediction-and-alternative-route)
+16. [The room at the back of the house](#the-room-at-the-back-of-the-house)
 
 ---
 
@@ -245,6 +246,24 @@ Hortensia Abara-Lindqvist is sixty-seven, a retired bus driver who lives on the 
 **Hortensia** — Then you'll have a sewing room and a hurt heart, and you can walk down here on Sunday nights and tell me about it. I'm here every week. The dryers are free and so am I.
 
 I gave Hortensia a history that matched Nadia's, eleven warm years in a marriage built on a roof, so her support carried the weight of lived experience instead of a guess. And I had her name the housing danger plainly, garbage bags and a sister's couch and women sleeping in cars, so the word "roof" keeps its true size.
+
+### The flourishing game at Lucas Lodge:
+
+Charlotte is twenty-seven with little money and few paths to a home of her own which means the passage can be played as a flourishing game where the goal is food and shelter for Charlotte for the rest of her life along with deep conversation and where the opponents are the people who keep property and paid work out of reach of women like Charlotte and later a patroness with power over Charlotte's roof.
+
+**The opening score:** Food and shelter score well today because Charlotte lives in her parents' house. The score for the years ahead is low because the passage shows Charlotte's brothers relieved that Charlotte will not remain an unmarried sister for them to support which means Charlotte's future roof depends on the goodwill of others. Deep conversation scores well because Charlotte's closest friend Elizabeth lives a short walk away.
+
+**The book's first turn:** The opponent's tool is a set of inheritance rules and customs kept in force by living landowners and lawyers because those rules pass estates such as Longbourn to the nearest male heir and leave women of small fortune few honourable ways to earn a living. Charlotte's answer is to accept Mr. Collins within days of his first proposal to Elizabeth because Charlotte sees marriage as the "pleasantest preservative from want" which means Charlotte secures food and shelter for life.
+
+**The book's second turn:** Elizabeth's shock threatens the friendship because Elizabeth cannot hide her disbelief when Charlotte shares the news. Charlotte answers by explaining plainly that Charlotte asks for a comfortable home and that Mr. Collins can offer one which means Charlotte keeps the conversation open instead of hiding her reasons. Months later Elizabeth visits the parsonage at Hunsford and finds Charlotte running a neat home and sitting in a back room that Mr. Collins rarely visits which means Charlotte arranges a space for her own mind inside the marriage.
+
+**The book's third turn:** Lady Catherine de Bourgh holds power over Charlotte's roof because Lady Catherine gave Mr. Collins the church living that pays for the parsonage. Near the end of the book Lady Catherine flies into a rage when her nephew Mr. Darcy plans to marry Elizabeth and Charlotte answers by leaving Hunsford with her husband to stay at Lucas Lodge until the storm passes which means Charlotte uses her parents' house as a second shelter that Lady Catherine does not control.
+
+**An invented turn:** In this invented turn Lady Catherine sends word that Mr. Collins will lose the living unless Charlotte stops writing to Elizabeth which means the opponent uses a threat to Charlotte's home to cut Charlotte's deepest friendship. Charlotte's invented answer is to keep writing through her sister Maria while Charlotte and her husband talk plainly with Sir William Lucas about staying at Lucas Lodge if the threat is carried out because a fallback roof takes the force out of a threat to the first roof.
+
+**Lady Catherine's invented counter and Charlotte's answer:** Lady Catherine tells the neighbouring families that the Collinses are ungrateful so that no other patron will offer Mr. Collins a post which means the opponent uses a rumor to close every second door. Elizabeth's invented answer is to ask Mr. Darcy whether a church living in his gift could house the Collinses because a patron outside Lady Catherine's reach can offer a roof that the rumor cannot cancel.
+
+**The closing score:** In the book Charlotte ends with food and a roof and a back sitting room of her own and a friendship with Elizabeth that survives which means Charlotte wins on two needs and keeps a third through her friend. The open need in the closing score is deep conversation inside Charlotte's own house because the book shows Charlotte arranging her days around time apart from her husband.
 
 ### Prediction and alternative route:
 

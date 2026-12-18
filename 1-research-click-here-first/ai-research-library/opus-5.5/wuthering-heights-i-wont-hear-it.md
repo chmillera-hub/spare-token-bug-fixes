@@ -21,8 +21,9 @@ The passage sits at the top in full, ending with Catherine's famous words about 
 11. [A rehearsal by the kitchen fire](#a-rehearsal-by-the-kitchen-fire)
 12. [Through Nelly's side](#through-nellys-side)
 13. [Two strangers on a night train](#two-strangers-on-a-night-train)
-14. [Prediction and alternative route](#prediction-and-alternative-route)
-15. [The heath at the top of the hill](#the-heath-at-the-top-of-the-hill)
+14. [The flourishing game in the kitchen at Wuthering Heights](#the-flourishing-game-in-the-kitchen-at-wuthering-heights)
+15. [Prediction and alternative route](#prediction-and-alternative-route)
+16. [The heath at the top of the hill](#the-heath-at-the-top-of-the-hill)
 
 ---
 
@@ -257,6 +258,24 @@ Ezekiel Marchetti-Fofana is sixty-four, a retired railroad conductor who rides t
 **Ezekiel** — Then you'll find out on a train with tea, instead of in an empty house in ten years.
 
 I gave Ezekiel Nelly's opportunity and the opposite response: a stranger who promises not to laugh, asks who she was looking for, and offers three specific hours of listening. And I let him refuse to give her an answer, because the dream belongs to Beatrix and the listening is what lets her hear her own heart.
+
+### The flourishing game in the kitchen at Wuthering Heights:
+
+Catherine wants someone to hear the truth about her heart on the night she agrees to marry Edgar Linton which means the passage can be played as a flourishing game where the goal is deep conversation for Catherine and Heathcliff along with safe food and shelter for both and where the opponents are a drunken brother with power over the house and a listener who refuses to listen and a silence that lets a half-heard sentence break a bond.
+
+**The opening score:** Food and shelter score well for Catherine because Catherine lives in her brother Hindley's farmhouse. Shelter scores low for safety because earlier that same evening Hindley staggered home drunk and threatened Nelly with a carving-knife. Heathcliff's food and shelter depend on Hindley who has pushed Heathcliff down to the work of a farm labourer which means Hindley controls Heathcliff's roof and future. Deep conversation scores low because Catherine has nobody to tell about Edgar's proposal except Nelly in the kitchen.
+
+**The book's first turn:** Hindley's tool is degradation because Hindley took Heathcliff out of school and put Heathcliff to labour which means Hindley cut Heathcliff's path to a better livelihood. Catherine's answer is to accept Edgar Linton and to say later in the conversation that marrying Edgar could let Catherine aid Heathcliff to rise which means Catherine tries to use a rich husband's money as a second source of help for Heathcliff.
+
+**The book's second turn:** Nelly's tool is refusal because when Catherine begins to tell a dream Nelly cries "I won't hear it" again and again. Catherine answers by laughing and holding Nelly in her chair and telling the dream anyway which means Catherine refuses to let her heart go unheard. Heathcliff lies unseen behind the settle and hears Catherine say that marrying Heathcliff now would degrade her and slips out before Catherine says how deeply she loves Heathcliff which means a half-heard sentence becomes the opponent. Heathcliff's answer is to vanish for three years so deep conversation between Catherine and Heathcliff falls to nothing.
+
+**An invented turn:** In this invented turn Nelly sees Heathcliff rise from behind the settle and tells Catherine at once because one sentence from Nelly could send Catherine after Heathcliff before the hurt sets. Catherine runs to the barn and asks Heathcliff to hear the rest which means Catherine answers a half-heard sentence with the whole truth spoken face to face.
+
+**Hindley's invented counter:** Hindley hears raised voices in the yard and stumbles out drunk shouting that Heathcliff will be thrown out of the house for good which means the opponent uses a threat to Heathcliff's roof and the threat of a drunken man's fists. Catherine and Heathcliff's invented answer is distance first because both step out of Hindley's reach and walk toward the road before saying another word. Catherine then asks Edgar to take Heathcliff on as a paid hand at Thrushcross Grange so Heathcliff gains wages and a bed that Hindley cannot take away.
+
+**Edgar's invented counter and the answer:** Edgar refuses because Edgar fears Heathcliff's place in Catherine's heart which means a rival's jealousy closes the second door. Heathcliff's invented answer is to seek work on a farm in the next valley and to promise Catherine a letter every week because a home beyond both men's reach plus a regular line of words can keep food and shelter and deep conversation alive together.
+
+**The closing score:** In the book Heathcliff disappears and Catherine marries Edgar and later dies young after giving birth which means deep conversation between Catherine and Heathcliff never recovers in her lifetime. The open need in the closing score is a listener who could have held both people through the night of the proposal because Nelly refused the dream and nobody else was there to hear it.
 
 ### Prediction and alternative route:
 

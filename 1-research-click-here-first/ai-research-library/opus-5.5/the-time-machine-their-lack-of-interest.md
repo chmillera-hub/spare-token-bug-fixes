@@ -23,8 +23,9 @@ Two stretches sit at the top: the feast in the great hall, and the opening of th
 13. [A rehearsal in the great hall](#a-rehearsal-in-the-great-hall)
 14. [Through the fair-haired one's side](#through-the-fair-haired-ones-side)
 15. [Two strangers at an all-you-can-eat buffet](#two-strangers-at-an-all-you-can-eat-buffet)
-16. [Prediction and alternative route](#prediction-and-alternative-route)
-17. [A floury thing in a three-sided husk](#a-floury-thing-in-a-three-sided-husk)
+16. [The flourishing game under the white sphinx](#the-flourishing-game-under-the-white-sphinx)
+17. [Prediction and alternative route](#prediction-and-alternative-route)
+18. [A floury thing in a three-sided husk](#a-floury-thing-in-a-three-sided-husk)
 
 ---
 
@@ -299,6 +300,24 @@ Esperanza Lindqvist-Achebe is twenty-nine, a home care aide who just finished a 
 *(He tells her. The buffet closes at nine. They are the last two at the table.)*
 
 I gave Cornelius the Eloi's habit, an eager question and a drift away, and gave Esperanza the courage to name the drift out loud. And I let the turn grow from a better question, "what's the hardest part," which reaches for her heart instead of her job title. Food was abundant at that buffet every night; the conversation needed one person to set down the phone and one person to answer with something true.
+
+### The flourishing game under the white sphinx:
+
+The Time Traveller sits among people who eat fruit together in a great hall and lose interest in every question the Traveller asks which means the passage can be played as a flourishing game where the goal is food and safe shelter and deep conversation for the Eloi and for the Traveller and where the opponents are a fading curiosity and the hungry Morlocks who hunt the Eloi at night.
+
+**The opening score:** Food scores well for the Eloi because fruit grows freely and the Eloi share fruit at long tables in the great hall. Shelter scores fair because the great hall gives the Eloi a place to sleep together even though the hall is dilapidated. Deep conversation scores low because the Eloi examine the Traveller with delight for a few minutes and then drift away and the Traveller soon disregards the Eloi in turn.
+
+**The book's first turn:** The barrier to conversation is a lack of interest that the Traveller cannot explain because the Eloi tire of questions within minutes. The Traveller answers with a resolute attempt to learn the Eloi language and makes small progress which means the Traveller keeps reaching for conversation even while the Eloi drift away. The Traveller's own counter to the Eloi is scorn because the Traveller grows to see the Eloi as little people unworthy of serious attention which means the barrier grows from both sides.
+
+**The book's second turn:** A small woman of the Eloi is seized with cramp while bathing and drifts downstream and none of the other Eloi make the slightest attempt to save her which means neglect becomes a threat to a life. The Traveller answers by wading in and carrying the woman to the bank and rubbing warmth back into her limbs and the woman named Weena then follows the Traveller everywhere which means a rescue opens the first steady companionship of the journey.
+
+**The book's third turn:** The Morlocks' tool is violence because the Morlocks steal the Time Machine and hunt the Eloi in the dark and the Traveller guesses that the Morlocks' food ran short long ago and that the Morlocks now eat the Eloi. The Traveller answers with matches and fire and an iron bar and kills Morlocks in the dark forest which means the Traveller meets violence with violence and a fire spreads through the trees and Weena is lost in the flames and the darkness.
+
+**An invented turn:** In this invented turn the Traveller treats the Morlocks' hunger as the root of the hunting because a creature that eats people out of hunger might stop if a second source of food appeared. The Traveller carries baskets of fruit and grain to the mouth of a Morlock well at dusk and stands back at a safe distance which means the move offers food without putting the Traveller's mind and body within reach. The Morlocks' invented counter is to ignore the fruit and seize a sleeping Eloi that same night which means the opponent keeps the old food source because the new food does not answer what the Morlocks have learned to eat.
+
+**The Traveller's invented answer:** The Traveller leads the Eloi to sleep inside the Palace of Green Porcelain behind heavy doors and teaches the Eloi to take turns keeping a lamp lit at the doors because distance and light protect the Eloi without harming any Morlock. The Traveller also searches the machines of the Underworld for anything that once grew food for the Morlocks because a food supply the Morlocks can keep for themselves is the move that could end the hunt for good.
+
+**The closing score:** In the book the Traveller escapes alone in the Time Machine with two withered flowers that Weena tucked into his pocket which means the Traveller's deep conversation with Weena ends in loss and the Eloi go on sleeping unguarded. The open needs in the closing score are safe nights for the Eloi and food for the Morlocks that does not cost a life because the book leaves both needs unanswered when the Traveller leaves.
 
 ### Prediction and alternative route:
 

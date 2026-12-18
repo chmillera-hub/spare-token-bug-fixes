@@ -20,8 +20,9 @@ The passage sits at the top in full. Every scene and conversation that I invente
 10. [Decent people, in no respect remarkable](#decent-people-in-no-respect-remarkable)
 11. [A rehearsal on the leads](#a-rehearsal-on-the-leads)
 12. [Two strangers on a rooftop](#two-strangers-on-a-rooftop)
-13. [Prediction and alternative route](#prediction-and-alternative-route)
-14. [The trap-door left open](#the-trap-door-left-open)
+13. [The flourishing game on the leads of Thornfield](#the-flourishing-game-on-the-leads-of-thornfield)
+14. [Prediction and alternative route](#prediction-and-alternative-route)
+15. [The trap-door left open](#the-trap-door-left-open)
 
 ---
 
@@ -289,6 +290,24 @@ Felix Oyedepo-Hargreaves is forty, a night-shift parcel sorter who lives on the 
 **Felix** — Somebody who wants to talk about something besides parcels. I've been arguing with philosophy books for three years. Books don't answer back.
 
 I gave Felix a specific offer with its edges drawn in, Tuesday evenings, two chairs, a thermos, an argument or quiet, and his own reason for offering, so Imani can see exactly what's on the table and why. A vague "we should talk sometime" would leave her on the leads looking at the sky-line again.
+
+### The flourishing game on the leads of Thornfield:
+
+Jane has food and a roof and wages at Thornfield and longs for a fuller life with other people which means the passage can be played as a flourishing game where the goal is deep conversation for Jane on top of the food and shelter Jane already has and where the opponents are people with privilege who mock restless women and a house that hides a locked door.
+
+**The opening score:** Food and shelter score well because Jane eats at Thornfield and sleeps in a safe room and earns a salary as a governess. Deep conversation scores low because Jane says the house holds kind people but not the contact with minds like her own that Jane longs for and so Jane walks the third-floor corridor alone.
+
+**The book's first turn:** The opponent's tool in the passage is ridicule and confinement because Jane names the more privileged people who say women ought to keep to making puddings and knitting stockings and who laugh at women who want more. The tool matters for food and shelter because a governess who complains can lose the post and the room that goes with the post. Jane's answer is to climb to the roof and look toward the far hills and to let a tale unfold inside her mind and to say in the narration that anybody may blame Jane who likes which means Jane refuses to shrink the longing even with nobody in the house to hear it.
+
+**The book's second turn:** Distance acts as an environmental barrier because Thornfield sits two miles from the village of Hay and the road brings few new people. Jane answers by offering to walk to Hay to post a letter on a cold January afternoon and on the icy lane a horse slips and throws its rider who turns out to be Mr. Rochester which means a step outside the house opens the conversation Jane longed for. Behind that opening sits another opponent's tool because the household explains a strange laugh on the third floor as the laugh of a servant named Grace Poole and the book later reveals that Mr. Rochester keeps his wife locked behind that door.
+
+**An invented turn:** In this invented turn Jane asks Mrs. Fairfax for one hour of talk by the fire each evening because Mrs. Fairfax is kind and close at hand. A visiting lady from the neighbourhood then warns Mrs. Fairfax that a governess who wants evening talk forgets her place and that the master may not like it which means the opponent presses on the helper's own job to cut Jane's conversation. Mrs. Fairfax pulls back because Mrs. Fairfax depends on the post for her own food and roof.
+
+**Jane's invented answer:** Jane writes letters to Miss Temple who taught Jane at Lowood and who has since married and moved away because a listener outside Thornfield cannot be silenced by a warning inside Thornfield. Jane also walks to the church in Hay on Sundays and tells the people Jane meets plainly that Jane wants deep conversation about books and faith and the far world because a need stated openly lets willing people find Jane.
+
+**A second invented turn:** In this invented turn Jane follows the laugh to the third floor and knocks and asks through the door what the person inside needs. The household's counter is a warning that the governess's position depends on staying away from that corridor which means the opponent uses Jane's job and roof to keep a confined woman unheard. Jane's invented answer is to write down what Jane heard and send the account to Miss Temple because a record held by someone outside the house keeps the confined woman from disappearing even if Jane loses the post.
+
+**The closing score:** Jane ends the passage with food and shelter and wages and a conversation about to begin on an icy lane which means Jane's score is rising. The woman behind the third-floor door scores lowest of anyone in the house because her food and her room and her every chance to talk sit under a lock held by her husband and the book keeps that need hidden for chapters.
 
 ### Prediction and alternative route:
 

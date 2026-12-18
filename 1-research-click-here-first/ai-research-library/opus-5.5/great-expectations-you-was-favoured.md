@@ -24,8 +24,9 @@ The passage is from chapter 53 of Great Expectations. It sits at the top in full
 14. [Testing a nonviolent answer at every turn](#testing-a-nonviolent-answer-at-every-turn)
 15. [An evil genius and a speaker in a late-night voice chat](#an-evil-genius-and-a-speaker-in-a-late-night-voice-chat)
 16. [Through Biddy's side](#through-biddys-side)
-17. [Prediction and alternative route](#prediction-and-alternative-route)
-18. [The sluice-house](#the-sluice-house)
+17. [The flourishing game at the lime kiln](#the-flourishing-game-at-the-lime-kiln)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [The sluice-house](#the-sluice-house)
 
 ---
 
@@ -339,6 +340,24 @@ She noticed Orlick's stares, felt afraid, and told the person she trusted. She w
 An imagined inner voice for Biddy might sound like this: *He stares at me from the forge door. He follows me on the marsh path. He's never said a word to me, and I can feel him watching. I told Pip I was afraid, and Pip got angry as if it were his business. I don't want either of them deciding things about me. I want to walk home without looking over my shoulder.*
 
 The library's rule about trust holds that closeness is earned through evidence over time, and Biddy's wariness of Orlick was a judgment built on what she saw. Her no deserves full respect, and her safety was a real need. And Biddy's wariness also didn't need to become a weapon between the two men, since her safety could have been protected by a quiet word to Orlick from someone he respected rather than by Pip's jealous outrage.
+
+### The flourishing game at the lime kiln:
+
+Orlick ties Pip to a ladder beside a burning lime kiln and lists every loss Orlick blames on Pip which means the scene can be played as a flourishing game where the goal is that both men leave the marsh alive with food and a roof and a listener and where the opponents are Orlick's plan to kill and the losses of work and love and company that built Orlick's rage over years.
+
+**The opening score:** Pip's food and shelter score well in London and score nothing tonight because Pip is tied up in a sluice-house far from help with his life threatened. Orlick's food and shelter score low because Orlick has lost his post as porter at Miss Havisham's and lives alone on the marshes. Deep conversation scores nothing for Orlick because the young woman Orlick liked wanted nothing to do with Orlick and Orlick says plainly that one keeps a secret better than two which means Orlick plans in total isolation.
+
+**The book's first turn:** Years earlier Pip found Orlick working as porter at Miss Havisham's gate and told the lawyer Mr. Jaggers that Orlick was not the right sort of man for a post of trust. Mr. Jaggers answered by going straight round to pay Orlick off while Pip asked for a little delay which means one conversation between two men with money ended another man's wages and roof without anyone speaking to Orlick. Orlick's counter tonight is the lure and the rope because Orlick sends an anonymous letter that draws Pip to the marsh at night and seizes Pip in the dark.
+
+**The book's second turn:** Orlick's next tool is a speech of blame because Orlick tells Pip "You cost me that place" and says Pip was favoured while Orlick was bullied and beat which means Orlick turns a lifetime of losses into a single target. Orlick drinks from a bottle and picks up a stone-hammer. Pip's answer is to shout and struggle with all his strength and Herbert and Startop and Trabb's boy burst in after following the letter Pip dropped which means friends who knew where Pip had gone became the second source of help that saved Pip's life.
+
+**The book's third turn:** Orlick flees into the night and later breaks into the house of Joe's uncle Pumblechook and robs and beats Pumblechook which means a man with no listener and no wages carried the violence to a new target. The answer the book records is the county jail which means armed men put Orlick in a cage where none of Orlick's needs for steady work or a listener get met.
+
+**An invented turn at the porter's gate:** In this invented turn Pip goes to Orlick at the gate instead of to Mr. Jaggers and says plainly that Orlick's temper frightens Pip and asks what Orlick wants from life because a direct question gives Orlick a chance to be heard before anyone takes away Orlick's wages. Orlick's invented counter is a sneer and a threat to settle with Pip someday which means the opponent answers a question with menace. Pip's invented answer is distance first because Pip leaves the gate at once and then writes to Joe and Biddy asking whether anyone in the village knows of steady work for Orlick far from Pip because wages that do not depend on Pip's goodwill could loosen Orlick's grudge.
+
+**An invented turn in the sluice-house:** In this invented turn Pip speaks Orlick's losses aloud while the rope holds him because naming a person's pain can slow the hand that is about to strike. Orlick's invented counter is to drink faster and lift the hammer which means the opponent refuses the conversation. Pip's invented answer is the shout the book gives him because a body in danger of a hammer needs rescue before words and the friends outside are the help that words alone cannot replace.
+
+**The closing score:** In the book Pip ends the night bruised and shaken and alive among friends which means food and shelter and deep conversation all return for Pip. Orlick ends the story in a jail cell which means Orlick's score on wages and a home and a listener stays at nothing and the open need in the closing score is a door that someone could have opened for Orlick long before the kiln.
 
 ### Prediction and alternative route:
 

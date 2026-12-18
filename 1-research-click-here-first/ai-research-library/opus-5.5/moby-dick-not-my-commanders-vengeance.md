@@ -23,8 +23,9 @@ The passage is from chapter 36, The Quarter-Deck. It sits at the top in full. Ev
 13. [Testing a nonviolent answer at every turn](#testing-a-nonviolent-answer-at-every-turn)
 14. [An evil genius and a speaker at a city depot](#an-evil-genius-and-a-speaker-at-a-city-depot)
 15. [Through Starbuck's side](#through-starbucks-side)
-16. [Prediction and alternative route](#prediction-and-alternative-route)
-17. [A Spanish ounce of gold](#a-spanish-ounce-of-gold)
+16. [The flourishing game on the quarter-deck](#the-flourishing-game-on-the-quarter-deck)
+17. [Prediction and alternative route](#prediction-and-alternative-route)
+18. [A Spanish ounce of gold](#a-spanish-ounce-of-gold)
 
 ---
 
@@ -245,6 +246,24 @@ He signed on for a long voyage to earn money for his family, and he knows the se
 An imagined inner voice for him might sound like this: *Mary will be at the window when the ships come in. My boy will be taller by the time I'm home. I came to fill the hold and go home to them. He sobbed like a dying animal, and I felt for him, God help me, I did. And then he turned his sob into a hunt and the men roared, and I stood there with my mouth open and nothing came out but a prayer.*
 
 What Starbuck needed was not more courage. He had plenty. He needed allies and a plan, other men who would speak with him and a nonviolent way to hold the ship to its purpose. His loneliness on the deck is the same loneliness he feels at the cabin door with the musket: one good man, alone, trying to save thirty, with nobody beside him.
+
+### The flourishing game on the quarter-deck:
+
+Captain Ahab calls the crew together and turns a whaling voyage into a hunt for the one whale that took his leg which means the scene can be played as a flourishing game where the goal is that every sailor returns home with wages for food and rent and that the captain's grief finds a listener and where the opponent is a captain who uses money and crowd fever and ritual to bind thirty men to a dangerous chase.
+
+**The opening score:** Food and shelter at sea score fair because the ship carries stores and bunks for the voyage. Wages for the families on shore score well at the start because every sailor signed on for a share of the whale oil. Deep conversation scores nothing for Ahab because Ahab has hidden in his cabin since the voyage began and has spoken to nobody about the night the whale took his leg.
+
+**The book's first turn:** Ahab's first tool is money because Ahab nails a gold coin worth sixteen dollars to the mast for the first man who sights the white whale. Ahab's second tool is his own grief turned outward because when Starbuck asks whether Moby Dick took off Ahab's leg Ahab answers yes with a terrific loud sob like a wounded animal and then calls on the crew to chase the whale around the world. The crew answers with cheers which means grief that could have found a listener becomes a war cry for thirty men.
+
+**The book's second turn:** Starbuck the first mate answers with the plainest move in the scene because Starbuck says "I came here to hunt whales" and asks how many barrels the captain's vengeance would yield which means Starbuck speaks up for the wages and the families on shore. Ahab's counter is crowd pressure because Ahab points to the cheering crew and tells Starbuck that one sapling cannot stand in a hurricane and then takes Starbuck's silence as surrender. Ahab's next counter is a ritual because Ahab has the harpooneers drink from their harpoon sockets while the whole crew swears death to the whale which means turning back would now feel like breaking a sacred oath.
+
+**The book's third turn:** Starbuck later stands at Ahab's cabin door with a loaded musket and puts the musket back in the rack without firing which means Starbuck keeps his own hands nonviolent even when the danger feels mortal. Near the end of the voyage Starbuck stands beside Ahab on a calm day and the two men talk about the wives and sons waiting at home and Ahab seems close to turning the ship for home which means deep conversation reaches Ahab for a few minutes before Ahab turns away and blames an unseen master for driving him on.
+
+**An invented turn:** In this invented turn Starbuck knocks on Ahab's cabin door the morning after the oath with no argument and no weapon and asks Ahab to tell him about the night the whale took the leg because the sob on the quarter-deck sounded like grief that has never had a listener. Ahab's invented counter is withdrawal because Ahab shuts the door and orders the steward to bring meals to the cabin which means the opponent cuts off conversation while keeping command. Starbuck's invented answer is to leave a written note under the door each morning saying Starbuck will listen whenever Ahab wants because a standing offer with no deadline keeps the door to conversation open without forcing it.
+
+**Ahab's invented counter and the answer:** Ahab tells the crew that the first mate is faint-hearted and should be watched which means the opponent turns a rumor against the one man offering to listen. Starbuck's invented answer is to speak openly with the crew at the evening meal about the wives and sons and rented rooms waiting in Nantucket and to ask each sailor what the oil share means at home because a crew that talks about home together can weigh a gold coin against a family's winter with clear eyes.
+
+**The closing score:** In the book the white whale destroys the whaleboats and drags Ahab under and rams the ship and every man aboard drowns except the narrator who floats on a coffin until another ship finds him which means food and shelter and wages and conversation fall to nothing for the crew and their families. The open need in the closing score is the listener Ahab needed through forty years at sea because Ahab's grief went into a hunt instead of into a conversation that might have turned the ship for home.
 
 ### Prediction and alternative route:
 

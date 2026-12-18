@@ -21,8 +21,9 @@ Two stretches of the chapter sit at the top, the first paragraph and then the lo
 11. [A rehearsal at the dinner table](#a-rehearsal-at-the-dinner-table)
 12. [Through Elizabeth's side](#through-elizabeths-side)
 13. [Two strangers in a hospital family room](#two-strangers-in-a-hospital-family-room)
-14. [Prediction and alternative route](#prediction-and-alternative-route)
-15. [The page at which the book falls open](#the-page-at-which-the-book-falls-open)
+14. [The flourishing game at Kellynch Hall](#the-flourishing-game-at-kellynch-hall)
+15. [Prediction and alternative route](#prediction-and-alternative-route)
+16. [The page at which the book falls open](#the-page-at-which-the-book-falls-open)
 
 ---
 
@@ -288,6 +289,22 @@ Desmond Olawale-Fitch is sixty, a retired upholsterer whose wife is in surgery d
 *(Rosalind reads him a poem. Then he asks her why she chose that one, and she tells him, and the answer takes most of the two hours.)*
 
 I gave Desmond a concrete story from his own marriage, so Rosalind could see that a stranger understood her situation from experience rather than from a guess. And I gave him a request instead of advice, "read me one," because a person whose word has no weight at home may need, more than anything, to be asked for something and then listened to while she gives it.
+
+### The flourishing game at Kellynch Hall:
+
+Anne lives in a large house among people who talk past her which means the passage can be played as a flourishing game where the goal is deep conversation for Anne and food and wages for everyone who depends on the household and where the opponents are a family that treats Anne as nobody and a father whose spending runs ahead of his income.
+
+**The opening score:** Food and shelter score well for Anne on the surface because Anne is the daughter of a baronet living at Kellynch Hall. Deep conversation scores low because Anne's father and older sister treat Anne's word as having no weight and Lady Russell is the one person nearby who sees Anne clearly. A hidden weakness sits under the household's food score because Sir Walter has spent far beyond his income and the tradespeople who supplied the house wait for payment that feeds their own families.
+
+**The book's first turn:** The family's tool is dismissal because Sir Walter and Elizabeth treat Anne as nobody and the narration says that to them Anne "was only Anne" whose word had no weight. Anne's answer is to keep turning toward Lady Russell because one listener who values Anne keeps Anne's mind from being erased by the people at her own table. Eight years before the story begins Lady Russell herself used a different tool on Anne because Lady Russell persuaded Anne to break an engagement to a young naval officer with no fortune which means fear of poverty cost Anne the deepest conversation of her life.
+
+**The book's second turn:** Sir Walter's debts become impossible to ignore and Anne answers with a plan because Anne wants the family to treat paying creditors as "an act of indispensable duty to clear away the claims of creditors" through deep cuts in spending. Sir Walter's counter is refusal because Sir Walter cries out at the idea of "every comfort of life knocked off" and chooses to rent out Kellynch Hall and move to cheaper rooms in Bath instead of cutting the comforts. Anne's score drops again because Anne loses her home without being asked what she wants.
+
+**An invented turn:** In this invented turn Anne asks the family's agent for a list of the smallest tradespeople owed money and asks her father to pay those households first because a laundress or a butcher with an unpaid bill may be choosing between rent and supper this week. Elizabeth's invented counter is to tell Sir Walter that Anne is meddling in matters above her and to have Anne sent away to her younger sister's house during the planning which means the opponent uses distance to cut Anne out of the decision.
+
+**Anne's invented answer:** Anne writes the list out in full and sends a copy to Lady Russell because Lady Russell carries standing with Sir Walter that Anne lacks and a second voice outside Elizabeth's reach can keep the smallest creditors in view. Anne also tells her sister's household plainly why Anne arrived because a need spoken aloud in a new house can win new listeners instead of leaving Anne silent in a second place.
+
+**The closing score:** In the book Anne ends the story married to the naval officer she once refused who returns rich and who writes Anne a letter after overhearing Anne speak about how women keep loving when hope is gone which means deep conversation finally scores high. The open need in the closing score belongs to the tradespeople because the book never shows whether the smallest creditors were paid before the family left for Bath.
 
 ### Prediction and alternative route:
 

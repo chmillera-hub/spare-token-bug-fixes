@@ -24,8 +24,9 @@ The passage sits at the top in full. Every scene and conversation that I invente
 14. [A rehearsal at eight o'clock](#a-rehearsal-at-eight-oclock)
 15. [Through Walter Vincy's side](#through-walter-vincys-side)
 16. [Two strangers in an all-night diner](#two-strangers-in-an-all-night-diner)
-17. [Prediction and alternative route](#prediction-and-alternative-route)
-18. [A plain bonnet-cap](#a-plain-bonnet-cap)
+17. [The flourishing game in the Bulstrode house](#the-flourishing-game-in-the-bulstrode-house)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [A plain bonnet-cap](#a-plain-bonnet-cap)
 
 ---
 
@@ -296,6 +297,22 @@ Thaddeus Brennan-Achebe is sixty-eight, a retired hospice nurse who sleeps badly
 **Thaddeus** — Ask the lawyers what's being done to return their money, and push for it. Write to the woman selling her house, if you can find her, and tell her you're sorry and that you're on her side. You don't have to fix everything. You just don't have to pick between the people he hurt and the man you married.
 
 I gave Thaddeus the experience of hospice families because a person who has sat beside the dying has seen how often love and grief and anger share a chair. And I gave Marguerite a second road toward the people her husband harmed, so the page holds Harriet's mercy and the robbed employees' need for repair in the same conversation, without making one cancel the other.
+
+### The flourishing game in the Bulstrode house:
+
+Harriet Bulstrode learns the whole story of her husband's past in one afternoon and has to decide whether to go to him which means the passage can be played as a flourishing game where the goal is food and a roof and deep conversation for both members of a disgraced household and where the opponents are a town that shuts out a disgraced man and the secrets that kept the husband silent for decades.
+
+**The opening score:** Food and shelter score well on paper because the Bulstrodes are wealthy and own a large house in Middlemarch. Food scores nothing for Nicholas Bulstrode in the scene because Nicholas allowed food to be brought and did not touch the food. Deep conversation scores nothing because Nicholas sits alone waiting for his wife's judgment and has never told Harriet the truth about how he built his fortune.
+
+**The book's first turn:** The town's tool is public shaming because the leading men of Middlemarch pressed Nicholas to withdraw at a public meeting and the gossip about the dead man in the Bulstrode house spreads through every parlour. The same tool reaches Harriet through her friends and her brother because the people who bring Harriet the news stay at her side while judging her husband which the passage calls a forsaking that sits at the same board. Harriet's answer is to take off her ornaments and put on a plain black gown and a plain cap which means Harriet chooses to share her husband's disgrace instead of standing apart from it.
+
+**The book's second turn:** Harriet goes to Nicholas and asks her husband by name to "Look up" and rests her hands and eyes gently on him and the two people cry together which means deep conversation rises through presence and touch even though words stay few. Nicholas cannot bring himself to confess in words and Harriet does not press him which means Harriet keeps the door open without demanding a confession as the price of staying.
+
+**An invented turn:** In this invented turn Harriet's oldest friend warns Harriet that standing by Nicholas will cost Harriet every invitation in town and that the friend cannot keep visiting a disgraced house which means the opponent uses ostracization against the helper to pull Harriet away from her husband. Harriet's invented answer is to tell the friend plainly that Harriet will stay and that Harriet would welcome a visit whenever the friend can visit because a clear statement of need leaves the friend free to choose and leaves Harriet with no secret to keep.
+
+**A second invented turn:** In this invented turn Harriet's brother is urged by his own household to cut ties with the Bulstrodes to protect the family name which means the opponent pressures the last nearby relative. Harriet's invented answer is to write to her brother asking for one visit a month and offering to meet anywhere her brother chooses because a meeting place outside Middlemarch lets her brother keep the bond without facing the town's eyes on every visit. Harriet also asks Nicholas to tell her one true thing from his past each week at a pace he can bear because a listener who asks for small steps can help a person carry a story too heavy to say at once.
+
+**The closing score:** In the book the Bulstrodes keep their money and prepare to leave Middlemarch together which means food and shelter remain secure and the marriage holds. The open need in the closing score is the conversation that never happens because the book shows Nicholas unable to tell his wife the full truth even later and Harriet carrying a husband whose deepest story stays locked inside him.
 
 ### Prediction and alternative route:
 

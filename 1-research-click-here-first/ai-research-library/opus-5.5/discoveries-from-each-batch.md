@@ -4,6 +4,16 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Flourishing game sections added to all twenty mega deep dives:
+
+- **One source can fail:** Friar Laurence's plan in Romeo and Juliet rests on one messenger and Sarah's meals in Springtime à la Carte rest on one restaurant deal and Watson's company in A Study in Scarlet rests on one moody housemate which means a second source of food or shelter or a listener keeps turning out to be the move that survives an opponent's answer.
+- **Clever opponents go after the helpers:** the invented counters kept landing on the person giving help such as Mrs. Fairfax's post at Thornfield and the wheelwright work of Dolly Winthrop's husband and the coffee-house keeper's trade because cutting off a helper's livelihood silences the help without touching the person in need.
+- **Pain spoken aloud wins inside the books themselves:** Sarah's tears typed onto a menu bring Walter to her door and Silas's cry of loss at the Rainbow inn brings Dolly to his cottage which means the moves that reopened deep conversation in these stories were feelings expressed in plain view and not feelings hidden.
+- **Powerful people fight with private letters:** the senator in Les Misérables sends a confidential note to a minister and Mr. Jaggers ends Orlick's wages in one talk with Pip that Orlick never hears which means the opponent with the most power often moves behind closed doors where the person harmed cannot answer.
+- **Some opponents block out of fear:** Mr. Woodhouse keeps the guests from the cake because he fears rich food and Uncle Podger keeps the household on its knees because hanging a picture himself seems to matter to him which means a question about the feeling under the block can open a door that an argument would slam.
+- **The opponent is often the loneliest person in the scene:** the elderly rabbit and Orlick and Ahab and Uncle Podger and Nicholas Bulstrode all end their closing scores with no listener which means the need for deep conversation left open in these pages most often belongs to the person who did the blocking.
+- **Violence ends the game for everyone nearby:** Romeo's sword and Macbeth's dagger and the Time Traveller's iron bar each turn a scene where one person was at risk into a scene where many households lose food and shelter and life which means the score never recovers once a move turns violent.
+
 ## Mega deep dives, fourth batch on violent and disturbing passages: a street fight in Verona, a grudge at a lime kiln, a dog broken with a club, a captain's vengeance and a dagger in the dark:
 
 - **Calm is not the goal:** the man in the red sweater in The Call of the Wild is the calmest person in the yard and the one doing the violence, so pro-human conflict resolution aims at nobody's mind and body being harmed, not at everyone being calm.

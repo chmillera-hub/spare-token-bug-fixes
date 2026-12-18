@@ -22,8 +22,9 @@ The episode sits at the top in full, with the small picture captions from the il
 12. [A rehearsal with a real nail](#a-rehearsal-with-a-real-nail)
 13. [Through Aunt Maria's side](#through-aunt-marias-side)
 14. [Two strangers and a flat-pack bookcase](#two-strangers-and-a-flat-pack-bookcase)
-15. [Prediction and alternative route](#prediction-and-alternative-route)
-16. [Throw the lumber over](#throw-the-lumber-over)
+15. [The flourishing game around one nail in the wall](#the-flourishing-game-around-one-nail-in-the-wall)
+16. [Prediction and alternative route](#prediction-and-alternative-route)
+17. [Throw the lumber over](#throw-the-lumber-over)
 
 ---
 
@@ -347,6 +348,24 @@ Priyanka Oduya-Halvorsen is thirty-three, his new housemate, a hospital schedule
 **Gordon** — Then you'll say you dropped it, and we'll pick it up.
 
 I gave Gordon a daughter who read him the Uncle Podger chapter as a mirror, because a funny story can carry a painful truth into a family more gently than an accusation can. And I gave the two housemates the simplest fix in the world, screws laid out on a towel and "I dropped it" said plainly, because the whole chaos of Uncle Podger's evening grows from missing tools and missing apologies.
+
+### The flourishing game around one nail in the wall:
+
+Uncle Podger decides to hang a picture himself and pulls every person in the house into the job which means the passage can be played as a flourishing game where the goal is that everyone in the house gets a quiet supper and rest and a real conversation and where the opponent is the head of the household whose commands and blame fill the whole evening.
+
+**The opening score:** Food and shelter score well for the family because the household lives in a comfortable house with a servant. Shelter carries a hidden weakness for the servant girl because the girl's room and wages depend on the master's goodwill which means every errand Uncle Podger orders carries the weight of the girl's roof. Deep conversation scores low because the evening fills with orders and searching instead of talk.
+
+**The book's first turn:** Uncle Podger's tool is command because Uncle Podger sends the girl out for nails and sends one member of the household to a neighbour to borrow a spirit-level and calls everyone else to hold the chair and hand up tools. The household's answer is obedience so every person in the house drops their own work and supper waits.
+
+**The book's second turn:** Uncle Podger's next tool is blame because Uncle Podger loses the nail and then the hammer and then his handkerchief which turns out to sit in the pocket of the coat Uncle Podger was sitting on and Uncle Podger asks whether anybody in the house knows where anything is. The household answers by searching on hands and knees while Uncle Podger stands on the chair and complains which means the people with the least power do the most work. Aunt Maria then answers with the strongest move in the passage because Aunt Maria says that the next time Uncle Podger hangs a picture Aunt Maria will go and spend a week with her mother which means Aunt Maria arranges a second roof for herself that her husband's temper cannot reach. Uncle Podger's counter is dismissal because Uncle Podger answers that women make a fuss over everything and goes back to hammering which means the opponent waves away the one person who named the cost of the evening.
+
+**An invented turn:** In this invented turn the girl tells Uncle Podger that the supper will burn if the girl climbs the steps one more time which means the girl names her own work and the household's food. Uncle Podger's invented counter is to snap that a servant who argues can find another place which means the opponent threatens the girl's room and wages over a nail.
+
+**Aunt Maria's invented answer:** Aunt Maria tells her husband plainly that nobody's place in the house rests on one nail and sends the girl back to the kitchen while Aunt Maria holds the chair herself because a person with standing in the house can shield the person with the least standing from a threat to the roof over that person's head.
+
+**Uncle Podger's invented counter and the answer:** Uncle Podger goes silent at supper and refuses to speak to anyone which means the opponent withholds conversation as a punishment. Aunt Maria's invented answer is to ask Uncle Podger after supper what the picture means to him and why hanging the picture himself matters so much because a question asked from care can open the feeling under the commands such as a fear of seeming useless in his own house.
+
+**The closing score:** In the book the picture ends up hanging crooked and the household ends the evening exhausted which means food waits and rest waits and conversation turns into shouting for a whole evening. The open need in the closing score is a listener for Uncle Podger because the book shows every person in the house working around his temper and nobody asking what the temper is guarding.
 
 ### Prediction and alternative route:
 

@@ -20,8 +20,9 @@ The passage sits at the top in full. Every scene and conversation that I invente
 10. [A rehearsal at the wedding breakfast](#a-rehearsal-at-the-wedding-breakfast)
 11. [Through Mrs. Weston's side](#through-mrs-westons-side)
 12. [Two strangers at a church-basement potluck](#two-strangers-at-a-church-basement-potluck)
-13. [Prediction and alternative route](#prediction-and-alternative-route)
-14. [The last slice](#the-last-slice)
+13. [The flourishing game around the wedding cake](#the-flourishing-game-around-the-wedding-cake)
+14. [Prediction and alternative route](#prediction-and-alternative-route)
+15. [The last slice](#the-last-slice)
 
 ---
 
@@ -236,6 +237,24 @@ Lucia Marchetti-Oyelaran is fifty-one, the volunteer who organizes the potluck, 
 **Lucia** — Coffee. *(She writes it on the back of her hand with a marker.)* See you next month.
 
 I let Lucia check the casserole with a thermometer before she answered, because Ambrose's worry deserved a real answer and not an eye roll. And I let her ask about his wife's cooking, since a man who warns everyone away from food might be guarding a grief that the food keeps poking.
+
+### The flourishing game around the wedding cake:
+
+Mr. Woodhouse loves his neighbours and fears that rich food will hurt them which means the passage can be played as a flourishing game where the goal is that the wedding guests eat and that Mr. Woodhouse's grief for Miss Taylor finds a listener and where the opponent is a gentle man whose care turns into blocking other people's food.
+
+**The opening score:** Food scores well at Hartfield and Randalls because the wedding brings a feast and a great cake. Shelter scores well for everyone in the scene because Miss Taylor has moved half a mile to a comfortable house with a kind husband. Deep conversation scores low for Mr. Woodhouse because Mr. Woodhouse keeps mourning Miss Taylor's departure and keeps calling her poor Miss Taylor when the people around Mr. Woodhouse see a happy marriage.
+
+**The book's first turn:** Mr. Woodhouse's first tool is persuasion because Mr. Woodhouse tries to talk the household out of having a wedding cake at all on the belief that rich cake is unwholesome. The answer from everyone else is quiet because the cake gets made anyway and Mr. Woodhouse's worry gets no direct argument which means the food arrives without a fight.
+
+**The book's second turn:** Mr. Woodhouse's second tool is an authority because Mr. Woodhouse consults the apothecary Mr. Perry hoping for a verdict against the cake. Mr. Perry gives a careful sentence saying cake might disagree with many people unless eaten moderately which means the authority neither forbids the cake nor dismisses Mr. Woodhouse's fear. Mr. Woodhouse then urges every visitor not to eat the cake and the guests answer by eating every crumb anyway so the cake is all eaten and a rumor spreads that even the Perry household had slices.
+
+**The book's third turn:** Near the end of the book Mr. Woodhouse's fear blocks a marriage because Emma and Mr. Knightley want to marry and Emma cannot bear to set a date while her father is so distressed. The answer arrives from an unexpected direction because thieves rob the poultry-houses around Highbury and Mr. Woodhouse suddenly wants a strong man living at Hartfield which means fear of one danger opened a door that fear of change kept shut.
+
+**An invented turn:** In this invented turn Emma asks her father to talk each evening over his gruel about sixteen years with Miss Taylor because grief spoken aloud to a listener can turn a lament into memories Mr. Woodhouse can enjoy. Mr. Woodhouse's invented counter is to cancel the next dinner party out of fear that roast pork will make the guests ill which means the gentle opponent cuts the supper of neighbours such as Miss Bates and her mother who have little money and count on Hartfield's table.
+
+**Emma's invented answer:** Emma sends the Bates household a hindquarter of pork the next morning with a note from Mr. Perry about cooking the pork plainly because a gift that respects Mr. Woodhouse's worry keeps food flowing to a household that needs it. Emma also asks Mrs. Weston to visit Hartfield on the evening of the cancelled dinner because Mrs. Weston is the friend Mr. Woodhouse misses and a visit from Mrs. Weston answers the loneliness under the fear.
+
+**The closing score:** In the book everyone who wanted cake ate cake and Emma marries Mr. Knightley with her father's consent which means food and shelter and deep conversation score well for the households at the centre of the book. The open need in the closing score is Mr. Woodhouse's fear itself because nobody in the book sits with Mr. Woodhouse long enough to learn what loss taught Mr. Woodhouse to fear change so much.
 
 ### Prediction and alternative route:
 

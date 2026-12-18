@@ -22,8 +22,9 @@ The passage sits at the top in full. Every scene and conversation that I invente
 12. [An imagined evening at the inn](#an-imagined-evening-at-the-inn)
 13. [Through Silas's side](#through-silass-side)
 14. [Two strangers on a cul-de-sac](#two-strangers-on-a-cul-de-sac)
-15. [Prediction and alternative route](#prediction-and-alternative-route)
-16. [Lard-cakes with letters pricked on them](#lard-cakes-with-letters-pricked-on-them)
+15. [The flourishing game in Raveloe](#the-flourishing-game-in-raveloe)
+16. [Prediction and alternative route](#prediction-and-alternative-route)
+17. [Lard-cakes with letters pricked on them](#lard-cakes-with-letters-pricked-on-them)
 
 ---
 
@@ -302,6 +303,24 @@ Winifred "Winnie" Castellano-Hughes is seventy-four, a retired school cook who h
 **Winnie** — I'd love to. And Saturday I'm baking again. If you want to walk over and sit on my porch while the bread rises, I'll make coffee. You can tell me about the clocks, and I'll tell you who lives in every house on this street so they stop being strangers to you too.
 
 I gave Winnie the price of her loaf in the same breath as the loaf, half a loaf she couldn't eat alone, and another half going to another neighbor, so her gift empties nothing from her own kitchen. And I gave Lazarus a reason for his stare that she could discover by stepping close and by no other route, since evidence about a stranger sits in the four feet nobody bothers to cross.
+
+### The flourishing game in Raveloe:
+
+Silas earns enough to eat and keeps a cottage of his own and has nobody to talk with which means the passage can be played as a flourishing game where the goal is deep conversation for a weaver who already has food and shelter and where the opponents are a false accusation in his past and a village that fears strangers.
+
+**The opening score:** Food scores well because Silas weaves linen for the village households and is paid in gold. Shelter scores well because Silas lives in a stone cottage near the village. Deep conversation scores nothing because Silas weaves day and night alone and the villagers look at a pale stranger with a heavy bag the way the passage says country people looked at wandering weavers.
+
+**The book's first turn:** The first opponent's tool struck years before Raveloe because a close friend at Silas's chapel in a northern town framed Silas for theft and the chapel members drew lots and declared Silas guilty which means a false accusation took Silas's church and his engagement and his good name in one day. Silas answered by leaving the town and pouring every waking hour into the loom which kept food and shelter and gave up conversation entirely.
+
+**The book's second turn:** The village's tool in Raveloe is suspicion because the passage shows country people treating a stranger who knows a skilled trade as someone who might be in league with dark powers. Silas answers with a long course of inoffensive conduct and with one act of care because Silas gives the cobbler's wife Sally Oates a preparation of foxglove that eases her breathing. The village's counter turns the care against Silas because mothers and men arrive with silver to buy charms and Silas refuses every one since Silas will not pretend to powers Silas lacks. The hope in Silas's wisdom then changes into dread and people blame Silas for every accident that follows which means one kind act became the seed of a new rumor.
+
+**The book's third turn:** A thief takes Silas's gold years later which means the savings that stood between Silas and hunger vanish in one night. Silas answers by running to the Rainbow inn and saying the loss out loud to a room full of villagers and the villagers see Silas's grief and pity him for the first time. Dolly Winthrop then visits with lard-cakes and sits and talks which means pain spoken aloud opened the door that fifteen silent years kept shut.
+
+**An invented turn:** In this invented turn Silas asks Dolly to sit with him once a week while he weaves and to talk about loss and faith because a weekly visit gives the new conversation a steady place to grow. A villager's counter warns Dolly that the weaver's cottage brings bad luck and hints that the village may stop bringing wheels to Dolly's husband the wheelwright which means the opponent presses on the helper's livelihood to cut Silas off again.
+
+**Silas's invented answer:** Silas offers to walk to the Winthrop house instead so the visits happen in a home the rumor cannot easily touch and Silas offers to weave a cloth for the Winthrop table when his earnings leave cloth to spare because a gift that costs the helper nothing gives the helper's household a reason to welcome the visits. Silas also asks Dolly who else in the village has lost something lately because a second listener who knows grief can keep Silas company on the weeks Dolly cannot visit.
+
+**The closing score:** In the book Silas ends the turn with food and a cottage and the first conversations of his years in Raveloe and soon after a little girl toddles in from the snow to his hearth and the village gathers around the weaver and the girl. The open need in the closing score is the old accusation because nobody from the northern chapel ever clears Silas's name and Silas carries that wound without an answer.
 
 ### Prediction and alternative route:
 

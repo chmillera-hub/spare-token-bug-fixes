@@ -22,8 +22,9 @@ The passage sits at the top in full. Because the book is reporting, the two peop
 12. [What the coffee-house heard](#what-the-coffee-house-heard)
 13. [Through the docker's side](#through-the-dockers-side)
 14. [Two strangers at a bus shelter at three in the morning](#two-strangers-at-a-bus-shelter-at-three-in-the-morning)
-15. [Prediction and alternative route](#prediction-and-alternative-route)
-16. [Grand white dresses](#grand-white-dresses)
+15. [The flourishing game on the Thames Embankment](#the-flourishing-game-on-the-thames-embankment)
+16. [Prediction and alternative route](#prediction-and-alternative-route)
+17. [Grand white dresses](#grand-white-dresses)
 
 ---
 
@@ -269,6 +270,22 @@ Benedikt Saar-Mensah is fifty-seven, a former warehouse loader whose back gave o
 **Marisol** — I know. I'd like to. You told me about the trophy float. Nobody's told me anything good all day.
 
 I gave Marisol limits she named herself, rent next week and no spare cash, so her help costs her time and a phone call rather than money she needs. And I let Benedikt give her something first, the whole parade described in detail, so the exchange runs both ways: he shares the sights he saw "lonesome by himself," and she shares the work of finding him a bed.
+
+### The flourishing game on the Thames Embankment:
+
+A worker of fifty-four and a woman of twenty-eight doze on a bench beside the river at midnight with no beds and empty stomachs which means the passage can be played as a flourishing game where the goal is food and a bed and a listener for both and where the opponents are a laughing crowd and the policemen who rouse sleepers and the employers who pass over older workers.
+
+**The opening score:** Food scores nothing because the two have not eaten and the man tried for work that day without success. Shelter scores nothing because the man has spent a week on the benches of the Embankment and the woman nods and sways on the same bench in the cold. Deep conversation scores low because the woman says later that she enjoyed the coronation sights although "it was lonesome by myself" and nobody in the passing crowd stops to talk.
+
+**The book's first turn:** The crowd's tool is cruelty disguised as fun because boys and young men keep stepping behind the bench to shout and jerk the sleepers awake and the crowd roars with laughter at the frightened faces. The same crowd of perhaps fifty thousand passes by without one person offering the woman sixpence for a bed which means the opponent combines ridicule with neglect. The policemen who usually patrol the Embankment carry a second tool because the book explains elsewhere that a policeman rouses any homeless person who sleeps on a bench and orders the sleeper to move on which means sleep itself is taken away by men carrying truncheons. On coronation night the policemen are busy with the crowds so the poor get a little more sleep than usual.
+
+**The book's second turn:** The narrator answers by talking with the man and learning that the man is a docker whose age is against him because foremen pick younger men when work is slack. The narrator then wakes the woman and takes both to a coffee-house and orders food again and again until both are full and listens to the story each one tells which means food and deep conversation both rise sharply in one hour. The book does not say that the narrator paid for beds and the woman says she would rather die on the streets than enter the workhouse which means the help that officials offer arrives on terms so degrading that a cold bench feels safer.
+
+**An invented turn:** In this invented turn the narrator asks the coffee-house keeper to let the two doze at the table until dawn. The keeper's counter is fear because the keeper says a policeman could report the house for sheltering vagrants and the keeper could lose his trade which means the opponent presses on the helper's livelihood. The narrator's invented answer is to pay for two beds in a lodging-house for a week if the narrator has money to spare because a paid bed is shelter that no policeman can order away.
+
+**A second invented turn:** In this invented turn the lodging-house turns lodgers into the street each morning and the docker loses the week's work search to the morning queue which means an environmental rule blocks the docker's path to wages. The docker's invented answer is to join with two other older men to offer a dock foreman a crew of three who have worked together for years because a team can promise reliability that a single older man cannot.
+
+**The closing score:** In the book both people end the night fed and heard and with no bed that the book records which means food and conversation score well for one night while shelter scores nothing. The open needs in the closing score are a bed for the next night and a job that a fifty-four-year-old man can get and a home where the woman would not have to choose between sleeping outside and the workhouse.
 
 ### Prediction and alternative route:
 

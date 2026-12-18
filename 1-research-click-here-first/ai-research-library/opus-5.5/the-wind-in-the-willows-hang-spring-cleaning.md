@@ -20,8 +20,9 @@ Every scene, letter and conversation that I invented is labeled as invented, so 
 10. [A rehearsal on the riverbank](#a-rehearsal-on-the-riverbank)
 11. [Two strangers by a canal](#two-strangers-by-a-canal)
 12. [Through the elderly rabbit's side](#through-the-elderly-rabbits-side)
-13. [Prediction and alternative route](#prediction-and-alternative-route)
-14. [The brush on the floor](#the-brush-on-the-floor)
+13. [The flourishing game at the gap in the hedge](#the-flourishing-game-at-the-gap-in-the-hedge)
+14. [Prediction and alternative route](#prediction-and-alternative-route)
+15. [The brush on the floor](#the-brush-on-the-floor)
 
 ---
 
@@ -334,6 +335,22 @@ He has stood at the gap since early morning, perhaps, watching the meadow fill w
 An imagined inner voice for him might sound like this: *I've been standing here since dawn and that one didn't even look at me. Onion-sauce. My own grandchildren heard him say it. And now they're shouting at each other instead of helping me up.*
 
 The care the rabbit needs is simple to name: somebody to help him to his feet, check his wrist and his hip, and sit beside him on the grass long enough for the shaking to pass. If his family is busy shouting at each other, any neighbor in the hedgerow could be that somebody. And the grievance under the toll, whatever drove an old rabbit to charge for a gap in a hedge, deserves a real conversation rather than a shove, which is why I gave him the badger and the flowerpot in the invented hearing above.
+
+### The flourishing game at the gap in the hedge:
+
+The Mole spends the morning alone underground and the evening beside a new friend which means the passage can be played as a flourishing game where the goal is enough food and a safe home and deep conversation for every animal on the path and where a toll at a hedge and the river and the Mole's own temper stand in the way.
+
+**The opening score:** The Mole has a safe home underground and the passage shows no shortage of food for the Mole that morning so food and shelter score well at the start. Deep conversation scores close to nothing because the Mole has spent the whole morning alone with brooms and whitewash and has never met the Water Rat.
+
+**The book's first turn:** An elderly rabbit at the gap in the hedge demands "Sixpence for the privilege of passing by the private road!" which means the rabbit uses a toll as a tool to block the Mole's free path toward the meadow and the sun. The Mole answers by knocking the elderly rabbit over and trotting along the hedge jeering "Onion-sauce!" at the other rabbits which means the Mole clears the toll with a shove and a taunt. The shove puts an old animal on the ground and the taunt gives the rabbits mockery in place of conversation so the Mole's path opens while the score for the rabbits drops.
+
+**The book's second turn:** The river acts as an environmental barrier because the Mole has never been in a boat and cannot cross the water to the friendly face in the far bank. The Water Rat answers the barrier by rowing over and inviting the Mole aboard and opening a picnic basket which means food and deep conversation both rise within an hour. The Mole then grabs the oars before learning to row and tips both animals into the river so the Mole's own rush becomes the next obstacle. The Rat answers by hauling the Mole out and diving for the lunch basket and then inviting the Mole to live with the Rat and learn to row and swim which means a mistake leads to forgiveness and a second home instead of a lost friendship.
+
+**An invented turn at the hedge:** In this invented turn the rabbits answer the shove with a new tool because the rabbits spread word along the hedgerow that the Mole knocks down old animals and the field mice stop answering the Mole's greetings which means the rabbits turn one shove into ostracization. The Mole's pro-human nonviolent answer in this invented turn is to walk back to the gap with the Rat and tell the elderly rabbit that the shove was wrong and ask what the sixpence pays for because a toll can hide a need such as a warren that floods every spring or a burrow short of winter food.
+
+**The rabbits' invented counter:** The elderly rabbit refuses to say what the toll pays for and declares the road closed to the Mole for good which means the rabbit keeps the toll as a tool of exclusion and turns down the conversation. The Mole's next invented answer is to stop depending on the rabbits' road because the Rat's boat reaches the meadow by water and a route the rabbits do not control cannot be closed by the rabbits. With the Rat's agreement the Mole leaves a share of the picnic at the gap when the basket holds more than the two friends can eat so the elderly rabbit gets a meal with nothing asked back and a reason to talk another day.
+
+**The closing score:** The Mole ends the day with food from the picnic basket and an armchair by the Rat's fire and the start of a friendship that the rest of the book builds on which means all three needs score well for the Mole. The elderly rabbit ends the book's version of the day on the ground with a jeer in the rabbit's ears so the rabbit's need for conversation remains open and the invented turns show one way the Mole could reopen that need without paying a toll and without another shove.
 
 ### Prediction and alternative route:
 

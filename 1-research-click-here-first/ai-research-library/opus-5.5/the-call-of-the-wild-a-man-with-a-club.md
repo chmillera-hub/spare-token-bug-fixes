@@ -23,8 +23,9 @@ The passage is from the first chapter of The Call of the Wild. It sits at the to
 13. [Testing a nonviolent answer at every turn](#testing-a-nonviolent-answer-at-every-turn)
 14. [An evil genius and a speaker in a break room](#an-evil-genius-and-a-speaker-in-a-break-room)
 15. [Through the red sweater's side](#through-the-red-sweaters-side)
-16. [Prediction and alternative route](#prediction-and-alternative-route)
-17. [A generous meal of raw meat](#a-generous-meal-of-raw-meat)
+16. [The flourishing game in the yard of the red sweater](#the-flourishing-game-in-the-yard-of-the-red-sweater)
+17. [Prediction and alternative route](#prediction-and-alternative-route)
+18. [A generous meal of raw meat](#a-generous-meal-of-raw-meat)
 
 ---
 
@@ -303,6 +304,24 @@ He is a dog-breaker by trade, paid to turn stolen, frightened, furious dogs into
 An imagined inner voice for him might sound like this: *Another big one, raging. They all rage when they're unloaded off the train. You let them out, they charge, you meet them with the club until they understand, then you give them water and meat and they're yours. My father broke horses this way. Nobody ever showed me another way that got them sold by Friday.*
 
 That guess doesn't excuse the beating. It suggests that the method passed down to him, and that the buyers' demand for quickly "broken" dogs kept him in business. A man who learned one way to make a living, and was paid well for it, needs to be shown another way that also puts food on his table, and the buyers need to stop rewarding the club with their money.
+
+### The flourishing game in the yard of the red sweater:
+
+Buck arrives in a crate after two days and nights without food or water and meets a man waiting with a club which means the scene can be played as a flourishing game where the goal is food and water and safe shelter and loving companionship for a stolen dog and enough wages for the men whose debts and jobs pushed the dog into the crate and where the opponents are a theft and a trade in dogs and a man who breaks dogs for pay.
+
+**The opening score:** Food and water score nothing for Buck because Buck has neither eaten nor drunk for two days and nights. Shelter scores nothing because Buck has spent those days locked in a crate in an express car. Companionship scores nothing because the men along the way laugh at Buck and taunt Buck through the slats. Manuel the gardener's helper scores low on food for his household because his wages cannot cover his family and his gambling debts together.
+
+**The book's first turn:** Manuel's tool is theft because Manuel steals Buck from the judge's estate and sells Buck to cover his debts which means a man short of money turns a loved dog into cash. The men on the journey add a second tool because the men withhold water and mock Buck's rage which means suffering becomes entertainment for the people holding the crate. Buck's answer is fury because Buck hurls his body at the bars again and again.
+
+**The book's second turn:** The man in the red sweater's tool is the club because the man lets Buck charge and beats Buck down again and again until Buck cannot rise which means the man breaks Buck's resistance with violence while speaking in a calm voice. Buck's answer is outward submission because the narration says Buck was beaten but not broken which means Buck goes along on the outside while holding on to himself on the inside.
+
+**The book's third turn:** The man's next tool is food from his own hand because the man brings Buck water and then meat after the beating which means the man who caused the pain becomes the one source of relief and food turns into a leash. Buck answers by eating from the hand because a starving animal needs food before anything else. Buck is then sold to two mail couriers which means Buck's food and shelter now depend on men who need a hardworking dog.
+
+**An invented turn at the judge's estate:** In this invented turn Manuel tells the judge about the gambling debts before the night of the theft because a debt spoken aloud to someone with money to spare can find an answer that does not cost anyone a dog. The gambling ring's invented counter is to threaten Manuel's family if the debt goes unpaid by the end of the week which means the opponent uses fear to keep Manuel silent. Manuel's invented answer is to ask the judge for an advance on wages and for help finding a lawyer who can stop the ring's threats without anyone being hurt because a second source of money and a witness with standing can protect a household that a threat is trying to isolate.
+
+**An invented turn at the yard:** In this invented turn a buyer tells the man in the red sweater that the buyer will pay more for dogs trained without beatings because a dog that trusts people pulls better through a long winter. The man's invented counter is that the gold rush buyers want dogs fast and pay for speed which means the opponent points to a market built by people in a hurry for gold. The buyer's invented answer is to offer a steady wage for slower training plus a share of every sale because a man paid fairly for patience has no wage reason to reach for the club.
+
+**The closing score:** In the book Buck ends the passage fed and watered and alive and sold north with no loving companion until John Thornton cuts Buck free from a cruel driver much later which means Buck's food score rises while companionship stays at nothing for a long time. The open needs in the closing score are wages for Manuel's family and a trade in dogs that does not run on the club because the book shows both needs unmet when Buck leaves the yard.
 
 ### Prediction and alternative route:
 

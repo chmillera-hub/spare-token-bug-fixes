@@ -24,8 +24,9 @@ The scene is Act 3, Scene 1 of Romeo and Juliet. The passage sits at the top in 
 14. [An evil genius and a speaker on the corner](#an-evil-genius-and-a-speaker-on-the-corner)
 15. [Through Tybalt's side](#through-tybalts-side)
 16. [Two strangers in an emergency room waiting area](#two-strangers-in-an-emergency-room-waiting-area)
-17. [Prediction and alternative route](#prediction-and-alternative-route)
-18. [Some house](#some-house)
+17. [The flourishing game in the streets of Verona](#the-flourishing-game-in-the-streets-of-verona)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [Some house](#some-house)
 
 ---
 
@@ -416,6 +417,26 @@ Imelda Castellanos-Fairbairn is sixty, a retired school bus driver sitting with 
 **Imelda** — Then you stay anyway, and Marcus wakes up and sees your face. And tomorrow, you eat something, and you sleep somewhere you feel safe, and you find someone you can tell this whole night to, start to finish, as many times as you need. I'm going to be in this waiting room for a while. I'll buy you a sandwich from that machine, it's the least terrible one.
 
 I gave Imelda a lived reason, two nephews lost, so her words carry the weight of experience. And I gave Jonah a specific message to send that turns his friends toward the hospital instead of toward revenge, since a text inviting people to sit beside a wounded friend gives their anger somewhere to go that keeps everybody alive.
+
+### The flourishing game in the streets of Verona:
+
+Romeo walks into the heat married to Juliet in secret and meets a cousin by marriage who wants to fight which means the scene can be played as a flourishing game where the goal is that every young person in the street goes home alive to food and a roof and someone who wants to listen and where the opponents are a cousin hunting for a duel and a friend's pride and a prince who answers street fights with death and a father who answers disobedience with the street.
+
+**The opening score:** Food and shelter score well for every young person in the scene because all of them belong to rich families with large houses. Safety scores low because the Prince of Verona has decreed that the next person to fight in the streets will pay with his life which means a man with massive power holds an execution over every quarrel. Deep conversation scores low for Romeo because Romeo cannot tell anyone in the street about the marriage that changes everything.
+
+**The book's first turn:** Tybalt's tool is provocation because Tybalt greets Romeo with the words "Thou art a villain" in front of witnesses. Romeo's answer is refusal because Romeo says he has a reason to love Tybalt and will not fight which means Romeo offers peace while keeping the reason for peace hidden.
+
+**The book's second turn:** Mercutio becomes the next opponent because Mercutio hears Romeo's refusal as shameful submission and draws on Tybalt to defend Romeo's honour which means an ally's pride restarts the fight Romeo stopped. Romeo's answer is to step between the two swords and Tybalt thrusts under Romeo's arm and wounds Mercutio which means stepping into the middle without a second helper to hold either fighter put the blade where Romeo could not see it.
+
+**The book's third turn:** Mercutio asks Benvolio to "Help me into some house" and dies cursing both families which means the last need Mercutio voices is a roof and a friend beside him. Romeo's answer is violence because Romeo fights Tybalt when Tybalt returns and kills Tybalt in the street and the Prince then banishes Romeo from Verona which means Romeo loses his home and his wife's company in one afternoon.
+
+**The book's fourth turn:** Lord Capulet's tool is a threat against food and shelter because Capulet tells Juliet that if Juliet refuses to marry Paris she shall not live under his roof and can beg and starve and die in the streets. Juliet answers by going to Friar Laurence who builds a plan that rests on one letter carried by one messenger and a sickness quarantine traps the messenger which means a single source of news fails and both young lovers die.
+
+**An invented turn:** In this invented turn Romeo stays inside the house where Mercutio lies wounded instead of chasing Tybalt and sends Benvolio running for Friar Laurence and a surgeon because staying beside the wounded friend answers Mercutio's last wish and keeps Romeo's hands free of Tybalt's blood. Tybalt's invented counter is to return to the door shouting for Romeo which means the opponent keeps the fight alive. Romeo's invented answer is to keep the door barred and speak through the wood telling Tybalt about the marriage to Juliet because the hidden reason for peace spoken aloud gives Tybalt a fact to weigh instead of a riddle to resent.
+
+**Tybalt's invented counter and the answer:** Tybalt calls the marriage a lie and runs to tell Lord Capulet that a Montague claims Juliet which means the opponent carries the conflict to the man with power over Juliet's roof. Juliet's invented answer is to ask the Nurse and Friar Laurence to stand with her when Juliet tells her parents the truth and to ask Romeo's mother for a room at the Montague house if Capulet throws her out because two witnesses and a second roof take the force out of a threat to send Juliet into the street. The Friar also sends two messengers by two roads with every important letter because one blocked road can no longer decide whether two people live or die.
+
+**The closing score:** In the book Mercutio and Tybalt and Paris and Romeo and Juliet all die before the two fathers clasp hands which means food and shelter and deep conversation fall to nothing for five young people. The open need in the closing score belongs to the young people of both houses who were handed an old feud instead of a conversation because the heads of both families learned to talk after the funerals and not before.
 
 ### Prediction and alternative route:
 

@@ -21,8 +21,9 @@ Two consecutive stretches of the story sit at the top, one from the start of the
 11. [The narrator who keeps interrupting](#the-narrator-who-keeps-interrupting)
 12. [Through the waiter's side](#through-the-waiters-side)
 13. [Two strangers at a taqueria counter](#two-strangers-at-a-taqueria-counter)
-14. [Prediction and alternative route](#prediction-and-alternative-route)
-15. [The rayed splotch in the upper right-hand corner](#the-rayed-splotch-in-the-upper-right-hand-corner)
+14. [The flourishing game across a city of four million](#the-flourishing-game-across-a-city-of-four-million)
+15. [Prediction and alternative route](#prediction-and-alternative-route)
+16. [The rayed splotch in the upper right-hand corner](#the-rayed-splotch-in-the-upper-right-hand-corner)
 
 ---
 
@@ -244,6 +245,22 @@ Gus Lindqvist-Arroyo is sixty-two, the taqueria's prep cook, a widower who talks
 **Gus** — Purslane with egg. Taste it or don't. You can leave it on the side of the plate if it's too much today. Either way it's yours.
 
 I wanted Gus to offer the purslane in a way that lets her set the dish aside as Sarah set aside her dandelions, because grief gets to decide what it can swallow. And I wanted his reason for sitting with her to be his own lived experience, said out loud, so she knows exactly why a near-stranger is giving her forty minutes.
+
+### The flourishing game across a city of four million:
+
+Sarah is reaching for enough food and a safe room and deep conversation with Walter which means the main opponent in this story is an environmental barrier because a changed address and a lost letter can hide one woman inside a city of millions as thoroughly as any locked door.
+
+**The opening score:** Food scores well because Schulenberg sends three meals a day to Sarah's room in exchange for the typed menu cards. Shelter scores well because Sarah has a room in a boarding house. Deep conversation scores low because Sarah has received no letter from Walter in two weeks and sits crying over the next day's bill of fare. One weakness sits under the good scores because Sarah's meals rest on one restaurant's deal and a single deal can end with one owner's change of mind.
+
+**The book's first turn:** Sarah moves to a new boarding house on a Thursday and writes to Walter and the letter never reaches Walter which means a lost letter cuts the one line of conversation between the two. Walter answers the barrier by travelling to Sarah's old address and searching the city for a week "with police and otherwise" which means Walter keeps reaching for the conversation even though the search finds nothing because a city of four million holds countless rooms.
+
+**The book's second turn:** Sarah's grief spills onto the work in front of Sarah because Sarah types a line of love to Walter into the menu where the dandelion dish belongs. Walter stops at Schulenberg's for spring greens and reads the menu and recognizes the crooked capital W that Sarah's typewriter makes and Schulenberg tells Walter where Sarah lives. The move that wins the game in the book is pain expressed instead of hidden because a sorrow Sarah let reach the page became the signal that reached the person Sarah longed for.
+
+**An invented turn:** In this invented turn a boarding-house landlady forbids gentlemen callers and warns Sarah that a man on the stairs means Sarah loses the room which means the opponent's tool is a threat to Sarah's shelter aimed at Sarah's conversation. Sarah's invented answer is to meet Walter at a table in Schulenberg's restaurant because a place the landlady does not control lets the two talk without risking the room.
+
+**The landlady's invented counter:** The landlady tells Schulenberg that Sarah entertains men at the restaurant in the hope that Schulenberg ends the menu deal which means the opponent turns a rumor against the helper who supplies Sarah's meals. Sarah's invented answer is to tell Schulenberg plainly that Walter is the man Sarah plans to marry in the spring and to ask Walter to say the same to Schulenberg in person because a plain account from both people leaves the rumor with nothing to stand on. Sarah also picks up copying work from two more offices so the meals no longer rest on one deal because a second source of food is one that a single rumor cannot cancel.
+
+**The closing score:** In the book Sarah ends the evening with Walter in the hall and a wedding agreed for the spring which means deep conversation scores high and the lost letter no longer blocks anything. The open need in the closing score is the plan for food and shelter between the reunion and the wedding because the story ends at the door and never says where Sarah eats once the menu work ends.
 
 ### Prediction and alternative route:
 

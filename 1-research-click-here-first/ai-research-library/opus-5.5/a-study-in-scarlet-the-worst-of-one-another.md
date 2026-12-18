@@ -24,8 +24,9 @@ Two stretches of the chapter sit at the top: Watson's lonely weeks in London and
 14. [A rehearsal in the laboratory](#a-rehearsal-in-the-laboratory)
 15. [Through Stamford's side](#through-stamfords-side)
 16. [Two strangers in a library study room](#two-strangers-in-a-library-study-room)
-17. [Prediction and alternative route](#prediction-and-alternative-route)
-18. [Two broad windows](#two-broad-windows)
+17. [The flourishing game on a soldier's pension](#the-flourishing-game-on-a-soldiers-pension)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [Two broad windows](#two-broad-windows)
 
 ---
 
@@ -330,6 +331,22 @@ Delphine Asante-Kowalski is forty-one, a former army medic who returned home wit
 **Ignatius** — Dropped a pan. I can do that. Want to see the apartment? It has two big windows.
 
 I gave both characters lists as plain and specific as Holmes's and Watson's, a one-eyed cat and a four a.m. alarm and petri dishes on the bottom shelf, so a reader can see what stating needs upfront sounds like in real life. And I let each one ask what helps with the other's hardest habit, since a question about what helps turns a confession into an agreement both people can live inside.
+
+### The flourishing game on a soldier's pension:
+
+A wounded army doctor drifts through London on a small pension with no family to turn to which means the passage can be played as a flourishing game where the goal is an affordable roof and steady food and a companion for deep conversation and where the opponents are the wound and the fever and the officials who set a wounded soldier's pay below the cost of a London room.
+
+**The opening score:** Food scores fair because Watson eats at a private hotel in the Strand. Shelter scores low for the future because Watson spends more than an income of eleven shillings and sixpence a day allows and must leave the city or live more cheaply. Deep conversation scores nothing because Watson has neither kith nor kin in England and spends his days in a comfortless and meaningless existence.
+
+**The book's first turn:** The opponent's tool is a pension set by the officials who pay wounded soldiers because the pension leaves no room for London rent. Watson's answer is to decide to find cheaper lodgings and the city then offers a chance encounter because Watson meets Stamford at a bar and Stamford was once a dresser under Watson at the hospital. Stamford mentions that a man working in the chemical laboratory at the hospital is looking for someone to share a good set of rooms which means a second person with the same problem appears on the same day.
+
+**The book's second turn:** Stamford's warning acts as a small barrier because Stamford calls the man a little queer in his ideas and says Stamford has no idea what the man intends to go in for. Watson answers by asking to meet the man anyway and the meeting happens in the laboratory where Sherlock Holmes greets Watson with a guess about Afghanistan. Holmes and Watson then make the strongest move in the passage because each one lists his own worst habits before signing anything since knowing the worst of one another protects the friendship from surprises. Holmes admits to smoking strong tobacco and to chemicals and to silent spells of gloom and Watson admits to a bull pup and to shaken nerves and to lazy habits which means both men protect their future conversation by telling the truth early. The rooms at Baker Street then cost each man half which means shelter rises for both.
+
+**An invented turn:** In this invented turn the pension office holds back a payment for a month because a clerk loses a form which means the officials' tool shifts from low pay to withheld pay. Watson's invented answer is to tell Holmes before rent day instead of hiding the shortfall because the two men promised to know the worst of one another and Holmes covers the month if Holmes has money to spare.
+
+**A second invented turn:** In this invented turn Holmes falls into one of the silent spells Holmes warned about and goes days without speaking which means the barrier to Watson's deep conversation now sits inside the shared rooms. Watson's invented answer follows the agreement because Watson leaves Holmes alone without taking the silence as an insult and walks to the hospital to talk with Stamford for an afternoon because a second listener keeps Watson's need from resting on one housemate's mood.
+
+**The closing score:** In the book Watson ends the passage with half a set of good rooms and the start of the friendship that fills the rest of the stories which means food and shelter and deep conversation all rise from near nothing. The open need in the closing score belongs to every other wounded soldier on the same pension because the officials who set the rate never raise it and most of those soldiers meet no Stamford at a bar.
 
 ### Prediction and alternative route:
 

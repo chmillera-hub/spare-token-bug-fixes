@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-17",
  "file_count": 3461,
- "total_bytes": 435861875,
+ "total_bytes": 435952954,
  "files": [
   {
    "path": ".gitignore",
@@ -379,7 +379,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 515684,
+   "bytes": 521955,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -676,7 +676,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-study-in-scarlet-the-worst-of-one-another.md",
    "title": "Just as well for two fellows to know the worst of one another",
-   "bytes": 33241,
+   "bytes": 36977,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-study-in-scarlet-the-worst-of-one-another.md",
@@ -1297,7 +1297,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 267629,
+   "bytes": 269963,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -1594,7 +1594,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/emma-the-wedding-cake-was-all-eat-up.md",
    "title": "The wedding-cake, which had been a great distress to him",
-   "bytes": 26908,
+   "bytes": 30629,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/emma-the-wedding-cake-was-all-eat-up.md",
@@ -2062,7 +2062,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-you-was-favoured.md",
    "title": "You was favoured, and he was bullied and beat",
-   "bytes": 36234,
+   "bytes": 40406,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-you-was-favoured.md",
@@ -2413,7 +2413,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-other-and-more-vivid-kinds-of-goodness.md",
    "title": "Other and more vivid kinds of goodness",
-   "bytes": 32648,
+   "bytes": 36690,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-other-and-more-vivid-kinds-of-goodness.md",
@@ -2764,7 +2764,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-there-is-evidently-a-mistake-here.md",
    "title": "There is evidently a mistake here",
-   "bytes": 27953,
+   "bytes": 32432,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-there-is-evidently-a-mistake-here.md",
@@ -2980,7 +2980,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 182760,
+   "bytes": 183253,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -3061,7 +3061,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/macbeth-whiles-i-threat-he-lives.md",
    "title": "Whiles I threat, he lives",
-   "bytes": 28574,
+   "bytes": 33093,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/macbeth-whiles-i-threat-he-lives.md",
@@ -3169,7 +3169,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-look-up-nicholas.md",
    "title": "Look up, Nicholas",
-   "bytes": 32740,
+   "bytes": 36451,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-look-up-nicholas.md",
@@ -3214,7 +3214,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/moby-dick-not-my-commanders-vengeance.md",
    "title": "Not my commander's vengeance",
-   "bytes": 30398,
+   "bytes": 34840,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/moby-dick-not-my-commanders-vengeance.md",
@@ -3403,7 +3403,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 8055004,
+   "bytes": 8057216,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -3493,7 +3493,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/persuasion-she-was-only-anne.md",
    "title": "She was only Anne",
-   "bytes": 31602,
+   "bytes": 35166,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-she-was-only-anne.md",
@@ -3592,7 +3592,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-preservative-from-want.md",
    "title": "Their pleasantest preservative from want",
-   "bytes": 28226,
+   "bytes": 32170,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-preservative-from-want.md",
@@ -3619,7 +3619,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/romeo-and-juliet-a-plague-o-both-your-houses.md",
    "title": "A plague o' both your houses",
-   "bytes": 36239,
+   "bytes": 40783,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/romeo-and-juliet-a-plague-o-both-your-houses.md",
@@ -3772,7 +3772,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-somebody-who-knew-his-father-and-mother.md",
    "title": "Somebody who knew his father and mother",
-   "bytes": 36439,
+   "bytes": 40341,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-somebody-who-knew-his-father-and-mother.md",
@@ -3898,7 +3898,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-call-of-the-wild-a-man-with-a-club.md",
    "title": "You've learned your place, and I know mine",
-   "bytes": 32521,
+   "bytes": 36688,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-call-of-the-wild-a-man-with-a-club.md",
@@ -3979,7 +3979,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-crying-over-her-bill-of-fare.md",
    "title": "Sarah was crying over her bill of fare",
-   "bytes": 31687,
+   "bytes": 35156,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-crying-over-her-bill-of-fare.md",
@@ -4195,7 +4195,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-people-of-the-abyss-go-and-get-a-bed.md",
    "title": "Here's sixpence; go and get a bed",
-   "bytes": 32055,
+   "bytes": 35860,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-people-of-the-abyss-go-and-get-a-bed.md",
@@ -4555,7 +4555,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-time-machine-their-lack-of-interest.md",
    "title": "Their lack of interest",
-   "bytes": 33618,
+   "bytes": 37657,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-time-machine-their-lack-of-interest.md",
@@ -4654,7 +4654,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-hang-spring-cleaning.md",
    "title": "Hang spring-cleaning!",
-   "bytes": 36262,
+   "bytes": 40154,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-wind-in-the-willows-hang-spring-cleaning.md",
@@ -4771,7 +4771,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/three-men-in-a-boat-the-first-turning-to-the-right.md",
    "title": "You keep on taking the first turning to the right",
-   "bytes": 32936,
+   "bytes": 36658,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/three-men-in-a-boat-the-first-turning-to-the-right.md",
@@ -4780,7 +4780,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/three-men-in-a-boat-you-leave-that-to-me.md",
    "title": "Oh, you leave that to me",
-   "bytes": 35233,
+   "bytes": 39085,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/three-men-in-a-boat-you-leave-that-to-me.md",
@@ -5086,7 +5086,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-i-wont-hear-it.md",
    "title": "I won't hear it, I won't hear it!",
-   "bytes": 27302,
+   "bytes": 31349,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-i-wont-hear-it.md",

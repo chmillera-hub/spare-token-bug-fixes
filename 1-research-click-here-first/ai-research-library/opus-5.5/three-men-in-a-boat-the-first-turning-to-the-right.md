@@ -22,8 +22,9 @@ The whole episode sits at the top, start to finish, so every section can reach b
 12. [Through the woman with the baby's side](#through-the-woman-with-the-babys-side)
 13. [Through Harris's side](#through-harriss-side)
 14. [Two strangers at a stranded gate](#two-strangers-at-a-stranded-gate)
-15. [Prediction and alternative route](#prediction-and-alternative-route)
-16. [A very fine maze](#a-very-fine-maze)
+15. [The flourishing game inside the hedge maze](#the-flourishing-game-inside-the-hedge-maze)
+16. [Prediction and alternative route](#prediction-and-alternative-route)
+17. [A very fine maze](#a-very-fine-maze)
 
 ---
 
@@ -317,6 +318,22 @@ Ruth Achterberg-Oyelaran is sixty-eight, a retired school bus driver traveling t
 **Ruth** — Thank you. She'd have laughed at tonight. She'd have followed you to Terminal C and called you a clown and then shared her crackers with you.
 
 I put the clementine count in Ruth's line, eight in the bag and two she'll eat, so the reader can see that her gift leaves her plenty for the night. And I let Theo's admission arrive before any comfort, since the crowd's anger at him rested on a real pretense, and Ruth's kindness lands better because she heard the truth first.
+
+### The flourishing game inside the hedge maze:
+
+Harris leads about twenty people into a maze on a promise of ten minutes and then lunch which means the passage can be played as a flourishing game where the goal is food and rest and a crowd that stays kind to one another and where the opponents are a maze that never notices anyone and a crowd that turns on the man who led the way.
+
+**The opening score:** Food is waiting outside the gate because Harris promised the cousin lunch after ten minutes inside. Rest scores low for one woman with a baby who has been inside the maze since the morning. Deep conversation starts warm because the lost visitors join Harris's procession blessing him for leading the way.
+
+**The book's first turn:** The maze acts as an environmental barrier because the paths loop back on one another and Harris's rule of taking the first turning to the right at every fork carries the crowd in a circle. The woman with the baby proves the loop by pointing to half of a penny bun on the ground that the woman threw down there before meeting Harris. The crowd's tool is blame because the woman calls Harris an impostor and the blessing turns to anger which means the crowd's connection to Harris drops within minutes.
+
+**The book's second turn:** Harris answers the blame by pulling out his map and explaining his theory which means Harris answers a feeling with an argument. The crowd's counter is ridicule because the sight of the map infuriates the people and the people tell Harris to "go and curl his hair with it" which means the crowd pushes Harris out of the group's goodwill. The crowd then calls for the keeper and a young keeper new to the job climbs a ladder outside and shouts directions and then walks in and gets lost too. The escape arrives when an old keeper returns from dinner and leads everyone out which means a second helper with knowledge the first helper lacked opens the way that no argument could.
+
+**An invented turn:** In this invented turn one man in the crowd grows furious about the lost lunch and steps toward Harris saying Harris should be pushed into the hedge which means the opponent's tool shifts from ridicule to a threat of violence. Harris's invented answer is to step back out of reach first and then to say plainly that the loop was Harris's mistake and to offer to buy a shared lunch outside the gate if Harris has money to spare because distance protects Harris's body and a concrete offer answers the anger with food instead of with an argument.
+
+**The angry man's invented counter:** The angry man tells the crowd that the lunch offer is a trick so Harris can reach the exit first and leave everyone behind which means the opponent uses a rumor to keep the crowd turned against Harris. Harris's invented answer is to hand the map to the woman with the baby and ask the woman to choose each turn while Harris walks at the back because giving the decision to the person who has been trapped longest shows the crowd that Harris is not racing for the gate. The woman tears the remaining bun into crumbs to mark each turn already taken so no path gets walked twice and the crowd can see progress with each step.
+
+**The closing score:** In the book everyone gets out with the old keeper's help which means the way to food and rest finally opens for the woman with the baby and for everyone else in the crowd. Deep conversation ends low for Harris because the crowd turned from blessing Harris to mocking Harris and the book shows nobody asking Harris how the afternoon felt so the need that remains open is a listener who stays with the man who made the mistake.
 
 ### Prediction and alternative route:
 

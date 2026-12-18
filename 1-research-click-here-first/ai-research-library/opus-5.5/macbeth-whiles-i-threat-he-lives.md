@@ -24,8 +24,9 @@ The passage is from Act 2, Scene 1. It sits at the top in full. Every scene and 
 14. [Testing a nonviolent answer at every turn](#testing-a-nonviolent-answer-at-every-turn)
 15. [An evil genius and a speaker in a boiler room](#an-evil-genius-and-a-speaker-in-a-boiler-room)
 16. [Through Lady Macbeth's side](#through-lady-macbeths-side)
-17. [Prediction and alternative route](#prediction-and-alternative-route)
-18. [A drink and a bell](#a-drink-and-a-bell)
+17. [The flourishing game in Macbeth's castle at midnight](#the-flourishing-game-in-macbeths-castle-at-midnight)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [A drink and a bell](#a-drink-and-a-bell)
 
 ---
 
@@ -284,6 +285,24 @@ When she read her husband's letter about the witches, she feared his nature was 
 An imagined inner voice for her might sound like this: *He's a great soldier and he'll throw it away by being soft. A crown. A crown for us both. I've called on every dark thing I know to make me cold enough. I went to do it myself and his sleeping face looked like Father's and I couldn't. So I need my husband to be the one. If he doesn't, all this darkness I've called into myself is for nothing.*
 
 That voice suggests Lady Macbeth was frightened of her own gentleness and tried to kill it in herself before pushing her husband to kill. Later in the play, she walks in her sleep, scrubbing at blood that nobody else can see: "Out, damned spot!" The gentleness she tried to destroy came back as a guilt that wouldn't let her rest. What she needed was someone to tell her that the part of her that couldn't kill a man who looked like her father was the best part of her, worth keeping.
+
+### The flourishing game in Macbeth's castle at midnight:
+
+King Duncan sleeps under Macbeth's roof as a trusting guest while Macbeth walks the halls with murder in mind which means the scene can be played as a flourishing game where the goal is that every guest and every servant wakes alive with food and a safe bed and that Macbeth's ambition finds a listener before the ambition finds a dagger and where the opponents are a wife's pressure and a prophecy and Macbeth's own decision to stop talking.
+
+**The opening score:** Food and shelter score well for King Duncan because Duncan has feasted in the castle and sleeps in a guest chamber with two guards at the door. Safety scores low because the host plans to kill the guest. Deep conversation scores low for Macbeth because Macbeth hides his plan from his oldest friend Banquo and from everyone except his wife.
+
+**The book's first turn:** Banquo opens the door to conversation because Banquo tells Macbeth that he dreamt last night of the three Weird Sisters which means Banquo offers to talk about the prophecy openly. Macbeth's counter is a lie because Macbeth answers "I think not of them" and then hints that Banquo could gain honour by cleaving to Macbeth's side when the time arrives which means Macbeth tries to buy a friend's silence with a vague promise. Banquo's answer is a boundary because Banquo says he will listen to counsel so long as he keeps his conscience free and his loyalty to the king clear which means Banquo stays open to talk while refusing any part in treason.
+
+**The book's second turn:** Macbeth's own mind becomes the next voice in the game because Macbeth sees a dagger in the air with blood on the blade and calls the vision a dagger of the mind. Macbeth's counter to his own conscience is denial because Macbeth says "There's no such thing" and decides that words cool the heat of deeds which means Macbeth stops talking on purpose so his resolve will not cool. A bell rings as the signal from Lady Macbeth and Macbeth walks toward the guest chamber which means a choice to end the conversation inside himself ends a life minutes later.
+
+**The book's third turn:** Lady Macbeth's earlier tool was a challenge to her husband's manhood and a plan to drug the guards' drinks which means the opponent stripped Duncan of protection while shaming Macbeth's doubts. After the murder Macbeth kills the drugged guards too and later has Banquo killed and orders the killing of Macduff's whole household which means one murder opens a chain of killings as each new fear demands another death.
+
+**An invented turn:** In this invented turn Banquo hears the hint about honour and chooses to stay awake talking with Macbeth through the night because the passage shows Macbeth himself saying that talk cools the heat of a violent plan. Macbeth's invented counter is a polite dismissal because Macbeth wishes Banquo good rest and walks away which means the opponent ends the conversation the moment the conversation becomes a danger to the plan. Banquo's invented answer is to ask the king's chamberlain for a bed in the room next to Duncan's chamber and to keep a lamp burning because a friend awake beside the door puts distance between a sleeping guest and harm without striking anyone.
+
+**Lady Macbeth's invented counter and the answer:** Lady Macbeth sends Banquo a drugged cup of wine with her compliments which means the opponent tries to remove the second watcher with the same tool that silenced the guards. Banquo's invented answer is to set the cup aside and send his son Fleance to wake the king's sons and to sit with Duncan's guards until dawn because a crowd of wakeful people around one door leaves no quiet moment for a dagger. At dawn Banquo asks Macbeth to walk with him and tells Macbeth plainly that Banquo felt the pull of the prophecy too and is afraid of where the pull leads because a friend who shares his own temptation first can make room for Macbeth to say the thing Macbeth has hidden.
+
+**The closing score:** In the book Duncan and his guards and Banquo and Macduff's household all die and Macbeth dies in battle which means food and shelter and life itself fall to nothing for many households across Scotland. The open need in the closing score is the conversation Macbeth refused because Macbeth chose to stop talking so the deed would stay hot and every death in the play follows from that silence.
 
 ### Prediction and alternative route:
 

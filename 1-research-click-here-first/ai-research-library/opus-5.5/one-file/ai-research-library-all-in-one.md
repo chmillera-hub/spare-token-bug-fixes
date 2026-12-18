@@ -547,10 +547,30 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 17 December 2026 (4 pages, newest change first):
+### Revised 17 December 2026 (24 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [Hang spring-cleaning!](the-wind-in-the-willows-hang-spring-cleaning.md): added a flourishing game section that scores the Mole and the elderly rabbit on food and shelter and deep conversation through the toll at the hedge and the capsized boat and then plays invented turns where the rabbits answer the shove with a rumor and a closed road.
+- [Sarah was crying over her bill of fare](the-four-million-crying-over-her-bill-of-fare.md): added a flourishing game section that follows Sarah's lost letter and the menu line that brought Walter to her door and then plays invented turns where a landlady threatens Sarah's room and Sarah's meals.
+- [You keep on taking the first turning to the right](three-men-in-a-boat-the-first-turning-to-the-right.md): added a flourishing game section that follows the crowd in the maze from blessing to blame to the old keeper's rescue and then plays invented turns where an angry man threatens Harris and Harris hands the map to the woman with the baby.
+- [Other and more vivid kinds of goodness](jane-eyre-other-and-more-vivid-kinds-of-goodness.md): added a flourishing game section that scores Jane's food and shelter and longing for conversation against people who mock restless women and then plays invented turns where a visitor presses on Mrs. Fairfax's job and Jane writes to a listener outside the house.
+- [Somebody who knew his father and mother](silas-marner-somebody-who-knew-his-father-and-mother.md): added a flourishing game section that follows Silas from the false accusation to the foxglove remedy that turned into a rumor to the night he spoke his loss aloud at the Rainbow inn and then plays invented turns where a villager presses on Dolly's household.
+- [She was only Anne](persuasion-she-was-only-anne.md): added a flourishing game section that follows Anne's plan to pay the creditors and her father's refusal and then plays invented turns where Anne speaks up for the smallest tradespeople and Elizabeth sends Anne away.
+- [Their pleasantest preservative from want](pride-and-prejudice-preservative-from-want.md): added a flourishing game section that follows Charlotte from the proposal to the back sitting room to the retreat from Lady Catherine's rage and then plays invented turns where Lady Catherine threatens the Collinses' roof.
+- [The wedding-cake, which had been a great distress to him](emma-the-wedding-cake-was-all-eat-up.md): added a flourishing game section that follows Mr. Woodhouse's three attempts to keep the guests from the cake and then plays invented turns where his fear of rich food threatens the Bates household's supper.
+- [Here's sixpence; go and get a bed](the-people-of-the-abyss-go-and-get-a-bed.md): added a flourishing game section that scores the docker and the woman on the bench against a laughing crowd and the policemen who rouse sleepers and then plays invented turns where a coffee-house keeper fears for his trade and the docker forms a crew.
+- [I won't hear it, I won't hear it!](wuthering-heights-i-wont-hear-it.md): added a flourishing game section that follows Hindley's degradation of Heathcliff and Nelly's refusal to hear the dream and the half-heard sentence that sent Heathcliff away and then plays invented turns where Catherine follows Heathcliff to the barn.
+- [There is evidently a mistake here](les-miserables-there-is-evidently-a-mistake-here.md): added a flourishing game section that follows the swap of palace and hospital and the senator's confidential note against the carriage money and the night with Jean Valjean and then plays invented turns where the senator threatens the hospital's allowance.
+- [Just as well for two fellows to know the worst of one another](a-study-in-scarlet-the-worst-of-one-another.md): added a flourishing game section that scores Watson on a small pension from the hotel to the shared rooms and then plays invented turns where a pension payment goes missing and Holmes falls silent for days.
+- [Oh, you leave that to me](three-men-in-a-boat-you-leave-that-to-me.md): added a flourishing game section that follows Uncle Podger's commands and blame and Aunt Maria's week with her mother and then plays invented turns where Uncle Podger threatens the servant girl's place over a nail.
+- [Their lack of interest](the-time-machine-their-lack-of-interest.md): added a flourishing game section that follows the fading conversation in the great hall and the rescue of Weena and the violence in the forest and then plays invented turns aimed at the Morlocks' hunger.
+- [Look up, Nicholas](middlemarch-look-up-nicholas.md): added a flourishing game section that follows Harriet from the town's shaming to the plain black gown to the tears beside her husband and then plays invented turns where friends and family are pressed to cut the Bulstrodes off.
+- [A plague o' both your houses](romeo-and-juliet-a-plague-o-both-your-houses.md): added a flourishing game section that follows the fight from Tybalt's insult to Capulet's threat to throw Juliet into the street and the single messenger who never arrived and then plays invented turns where Romeo stays with Mercutio and speaks the secret marriage aloud.
+- [You was favoured, and he was bullied and beat](great-expectations-you-was-favoured.md): added a flourishing game section that follows Orlick's lost post at Miss Havisham's gate to the lure and the rope and the rescue and then plays invented turns at the porter's gate and in the sluice-house.
+- [You've learned your place, and I know mine](the-call-of-the-wild-a-man-with-a-club.md): added a flourishing game section that follows Buck from the crate to the club to the meat from the man's hand and then plays invented turns aimed at Manuel's debts and the wages behind the club.
+- [Not my commander's vengeance](moby-dick-not-my-commanders-vengeance.md): added a flourishing game section that follows Ahab's gold coin and sob and ritual against Starbuck's objection and then plays invented turns where Starbuck offers to listen to the grief under the hunt.
+- [Whiles I threat, he lives](macbeth-whiles-i-threat-he-lives.md): added a flourishing game section that follows Banquo's offer to talk and Macbeth's lie and the dagger of the mind and then plays invented turns where Banquo keeps watch beside the king's door.
 - [Eleven buckram men grown out of two](king-henry-iv-part-1-eleven-buckram-men.md): Falstaff in the Boar's Head Tavern turning two attackers into eleven to hide that he ran, in King Henry IV, Part 1 act 2 scene 4, after he and his friends robbed and tied up two travelers on the road. The page looks at the scene through several lenses, including word by word, what each laugh is pointing at, laughter where care is blocked, the disgust lens and the animal pictures in the body insults, the people on the road, food, deep connection, a conversation between a retired fisherman and his granddaughter, Falstaff's side, a modern rewrite and a prediction with an alternative route.
 - [A stranger in a strange land](dracula-a-stranger-in-a-strange-land.md) is a deep dive on the Count's fear that in London he'd be "no one," since "to know not is to care not for," with an imagined continuation where his loneliness is met with conversation instead of locked doors. A later section looks at a village mother screaming "Monster, give me my child!" at the castle gate after the Count stole her child, through several lenses, including word by word, every harm around the cry, where the violence grew from, the cry as the right act, what she needed, Jonathan's side, a modern rewrite and a prediction with an alternative route. That section also holds a conversation between Mr. Sebastian Wrenfield and Odalys Reyes, in which an evil genius dresses the violence in polite words and hollow threats and a speaker names the harm plainly, then stays with the pain, abandonment and isolation underneath and how a person can process them.
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
@@ -2394,6 +2414,16 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Flourishing game sections added to all twenty mega deep dives:
+
+- **One source can fail:** Friar Laurence's plan in Romeo and Juliet rests on one messenger and Sarah's meals in Springtime à la Carte rest on one restaurant deal and Watson's company in A Study in Scarlet rests on one moody housemate which means a second source of food or shelter or a listener keeps turning out to be the move that survives an opponent's answer.
+- **Clever opponents go after the helpers:** the invented counters kept landing on the person giving help such as Mrs. Fairfax's post at Thornfield and the wheelwright work of Dolly Winthrop's husband and the coffee-house keeper's trade because cutting off a helper's livelihood silences the help without touching the person in need.
+- **Pain spoken aloud wins inside the books themselves:** Sarah's tears typed onto a menu bring Walter to her door and Silas's cry of loss at the Rainbow inn brings Dolly to his cottage which means the moves that reopened deep conversation in these stories were feelings expressed in plain view and not feelings hidden.
+- **Powerful people fight with private letters:** the senator in Les Misérables sends a confidential note to a minister and Mr. Jaggers ends Orlick's wages in one talk with Pip that Orlick never hears which means the opponent with the most power often moves behind closed doors where the person harmed cannot answer.
+- **Some opponents block out of fear:** Mr. Woodhouse keeps the guests from the cake because he fears rich food and Uncle Podger keeps the household on its knees because hanging a picture himself seems to matter to him which means a question about the feeling under the block can open a door that an argument would slam.
+- **The opponent is often the loneliest person in the scene:** the elderly rabbit and Orlick and Ahab and Uncle Podger and Nicholas Bulstrode all end their closing scores with no listener which means the need for deep conversation left open in these pages most often belongs to the person who did the blocking.
+- **Violence ends the game for everyone nearby:** Romeo's sword and Macbeth's dagger and the Time Traveller's iron bar each turn a scene where one person was at risk into a scene where many households lose food and shelter and life which means the score never recovers once a move turns violent.
 
 ## Mega deep dives, fourth batch on violent and disturbing passages: a street fight in Verona, a grudge at a lime kiln, a dog broken with a club, a captain's vengeance and a dagger in the dark:
 
@@ -7215,8 +7245,9 @@ Two stretches of the chapter sit at the top: Watson's lonely weeks in London and
 14. [A rehearsal in the laboratory](#a-rehearsal-in-the-laboratory)
 15. [Through Stamford's side](#through-stamfords-side)
 16. [Two strangers in a library study room](#two-strangers-in-a-library-study-room)
-17. [Prediction and alternative route](#prediction-and-alternative-route)
-18. [Two broad windows](#two-broad-windows)
+17. [The flourishing game on a soldier's pension](#the-flourishing-game-on-a-soldiers-pension)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [Two broad windows](#two-broad-windows)
 
 ---
 
@@ -7521,6 +7552,22 @@ Delphine Asante-Kowalski is forty-one, a former army medic who returned home wit
 **Ignatius** — Dropped a pan. I can do that. Want to see the apartment? It has two big windows.
 
 I gave both characters lists as plain and specific as Holmes's and Watson's, a one-eyed cat and a four a.m. alarm and petri dishes on the bottom shelf, so a reader can see what stating needs upfront sounds like in real life. And I let each one ask what helps with the other's hardest habit, since a question about what helps turns a confession into an agreement both people can live inside.
+
+### The flourishing game on a soldier's pension:
+
+A wounded army doctor drifts through London on a small pension with no family to turn to which means the passage can be played as a flourishing game where the goal is an affordable roof and steady food and a companion for deep conversation and where the opponents are the wound and the fever and the officials who set a wounded soldier's pay below the cost of a London room.
+
+**The opening score:** Food scores fair because Watson eats at a private hotel in the Strand. Shelter scores low for the future because Watson spends more than an income of eleven shillings and sixpence a day allows and must leave the city or live more cheaply. Deep conversation scores nothing because Watson has neither kith nor kin in England and spends his days in a comfortless and meaningless existence.
+
+**The book's first turn:** The opponent's tool is a pension set by the officials who pay wounded soldiers because the pension leaves no room for London rent. Watson's answer is to decide to find cheaper lodgings and the city then offers a chance encounter because Watson meets Stamford at a bar and Stamford was once a dresser under Watson at the hospital. Stamford mentions that a man working in the chemical laboratory at the hospital is looking for someone to share a good set of rooms which means a second person with the same problem appears on the same day.
+
+**The book's second turn:** Stamford's warning acts as a small barrier because Stamford calls the man a little queer in his ideas and says Stamford has no idea what the man intends to go in for. Watson answers by asking to meet the man anyway and the meeting happens in the laboratory where Sherlock Holmes greets Watson with a guess about Afghanistan. Holmes and Watson then make the strongest move in the passage because each one lists his own worst habits before signing anything since knowing the worst of one another protects the friendship from surprises. Holmes admits to smoking strong tobacco and to chemicals and to silent spells of gloom and Watson admits to a bull pup and to shaken nerves and to lazy habits which means both men protect their future conversation by telling the truth early. The rooms at Baker Street then cost each man half which means shelter rises for both.
+
+**An invented turn:** In this invented turn the pension office holds back a payment for a month because a clerk loses a form which means the officials' tool shifts from low pay to withheld pay. Watson's invented answer is to tell Holmes before rent day instead of hiding the shortfall because the two men promised to know the worst of one another and Holmes covers the month if Holmes has money to spare.
+
+**A second invented turn:** In this invented turn Holmes falls into one of the silent spells Holmes warned about and goes days without speaking which means the barrier to Watson's deep conversation now sits inside the shared rooms. Watson's invented answer follows the agreement because Watson leaves Holmes alone without taking the silence as an insult and walks to the hospital to talk with Stamford for an afternoon because a second listener keeps Watson's need from resting on one housemate's mood.
+
+**The closing score:** In the book Watson ends the passage with half a set of good rooms and the start of the friendship that fills the rest of the stories which means food and shelter and deep conversation all rise from near nothing. The open need in the closing score belongs to every other wounded soldier on the same pension because the officials who set the rate never raise it and most of those soldiers meet no Stamford at a bar.
 
 ### Prediction and alternative route:
 
@@ -17610,8 +17657,9 @@ The passage sits at the top in full. Every scene and conversation that I invente
 10. [A rehearsal at the wedding breakfast](#a-rehearsal-at-the-wedding-breakfast)
 11. [Through Mrs. Weston's side](#through-mrs-westons-side)
 12. [Two strangers at a church-basement potluck](#two-strangers-at-a-church-basement-potluck)
-13. [Prediction and alternative route](#prediction-and-alternative-route)
-14. [The last slice](#the-last-slice)
+13. [The flourishing game around the wedding cake](#the-flourishing-game-around-the-wedding-cake)
+14. [Prediction and alternative route](#prediction-and-alternative-route)
+15. [The last slice](#the-last-slice)
 
 ---
 
@@ -17826,6 +17874,24 @@ Lucia Marchetti-Oyelaran is fifty-one, the volunteer who organizes the potluck, 
 **Lucia** — Coffee. *(She writes it on the back of her hand with a marker.)* See you next month.
 
 I let Lucia check the casserole with a thermometer before she answered, because Ambrose's worry deserved a real answer and not an eye roll. And I let her ask about his wife's cooking, since a man who warns everyone away from food might be guarding a grief that the food keeps poking.
+
+### The flourishing game around the wedding cake:
+
+Mr. Woodhouse loves his neighbours and fears that rich food will hurt them which means the passage can be played as a flourishing game where the goal is that the wedding guests eat and that Mr. Woodhouse's grief for Miss Taylor finds a listener and where the opponent is a gentle man whose care turns into blocking other people's food.
+
+**The opening score:** Food scores well at Hartfield and Randalls because the wedding brings a feast and a great cake. Shelter scores well for everyone in the scene because Miss Taylor has moved half a mile to a comfortable house with a kind husband. Deep conversation scores low for Mr. Woodhouse because Mr. Woodhouse keeps mourning Miss Taylor's departure and keeps calling her poor Miss Taylor when the people around Mr. Woodhouse see a happy marriage.
+
+**The book's first turn:** Mr. Woodhouse's first tool is persuasion because Mr. Woodhouse tries to talk the household out of having a wedding cake at all on the belief that rich cake is unwholesome. The answer from everyone else is quiet because the cake gets made anyway and Mr. Woodhouse's worry gets no direct argument which means the food arrives without a fight.
+
+**The book's second turn:** Mr. Woodhouse's second tool is an authority because Mr. Woodhouse consults the apothecary Mr. Perry hoping for a verdict against the cake. Mr. Perry gives a careful sentence saying cake might disagree with many people unless eaten moderately which means the authority neither forbids the cake nor dismisses Mr. Woodhouse's fear. Mr. Woodhouse then urges every visitor not to eat the cake and the guests answer by eating every crumb anyway so the cake is all eaten and a rumor spreads that even the Perry household had slices.
+
+**The book's third turn:** Near the end of the book Mr. Woodhouse's fear blocks a marriage because Emma and Mr. Knightley want to marry and Emma cannot bear to set a date while her father is so distressed. The answer arrives from an unexpected direction because thieves rob the poultry-houses around Highbury and Mr. Woodhouse suddenly wants a strong man living at Hartfield which means fear of one danger opened a door that fear of change kept shut.
+
+**An invented turn:** In this invented turn Emma asks her father to talk each evening over his gruel about sixteen years with Miss Taylor because grief spoken aloud to a listener can turn a lament into memories Mr. Woodhouse can enjoy. Mr. Woodhouse's invented counter is to cancel the next dinner party out of fear that roast pork will make the guests ill which means the gentle opponent cuts the supper of neighbours such as Miss Bates and her mother who have little money and count on Hartfield's table.
+
+**Emma's invented answer:** Emma sends the Bates household a hindquarter of pork the next morning with a note from Mr. Perry about cooking the pork plainly because a gift that respects Mr. Woodhouse's worry keeps food flowing to a household that needs it. Emma also asks Mrs. Weston to visit Hartfield on the evening of the cancelled dinner because Mrs. Weston is the friend Mr. Woodhouse misses and a visit from Mrs. Weston answers the loneliness under the fear.
+
+**The closing score:** In the book everyone who wanted cake ate cake and Emma marries Mr. Knightley with her father's consent which means food and shelter and deep conversation score well for the households at the centre of the book. The open need in the closing score is Mr. Woodhouse's fear itself because nobody in the book sits with Mr. Woodhouse long enough to learn what loss taught Mr. Woodhouse to fear change so much.
 
 ### Prediction and alternative route:
 
@@ -23140,8 +23206,9 @@ The passage is from chapter 53 of Great Expectations. It sits at the top in full
 14. [Testing a nonviolent answer at every turn](#testing-a-nonviolent-answer-at-every-turn)
 15. [An evil genius and a speaker in a late-night voice chat](#an-evil-genius-and-a-speaker-in-a-late-night-voice-chat)
 16. [Through Biddy's side](#through-biddys-side)
-17. [Prediction and alternative route](#prediction-and-alternative-route)
-18. [The sluice-house](#the-sluice-house)
+17. [The flourishing game at the lime kiln](#the-flourishing-game-at-the-lime-kiln)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [The sluice-house](#the-sluice-house)
 
 ---
 
@@ -23455,6 +23522,24 @@ She noticed Orlick's stares, felt afraid, and told the person she trusted. She w
 An imagined inner voice for Biddy might sound like this: *He stares at me from the forge door. He follows me on the marsh path. He's never said a word to me, and I can feel him watching. I told Pip I was afraid, and Pip got angry as if it were his business. I don't want either of them deciding things about me. I want to walk home without looking over my shoulder.*
 
 The library's rule about trust holds that closeness is earned through evidence over time, and Biddy's wariness of Orlick was a judgment built on what she saw. Her no deserves full respect, and her safety was a real need. And Biddy's wariness also didn't need to become a weapon between the two men, since her safety could have been protected by a quiet word to Orlick from someone he respected rather than by Pip's jealous outrage.
+
+### The flourishing game at the lime kiln:
+
+Orlick ties Pip to a ladder beside a burning lime kiln and lists every loss Orlick blames on Pip which means the scene can be played as a flourishing game where the goal is that both men leave the marsh alive with food and a roof and a listener and where the opponents are Orlick's plan to kill and the losses of work and love and company that built Orlick's rage over years.
+
+**The opening score:** Pip's food and shelter score well in London and score nothing tonight because Pip is tied up in a sluice-house far from help with his life threatened. Orlick's food and shelter score low because Orlick has lost his post as porter at Miss Havisham's and lives alone on the marshes. Deep conversation scores nothing for Orlick because the young woman Orlick liked wanted nothing to do with Orlick and Orlick says plainly that one keeps a secret better than two which means Orlick plans in total isolation.
+
+**The book's first turn:** Years earlier Pip found Orlick working as porter at Miss Havisham's gate and told the lawyer Mr. Jaggers that Orlick was not the right sort of man for a post of trust. Mr. Jaggers answered by going straight round to pay Orlick off while Pip asked for a little delay which means one conversation between two men with money ended another man's wages and roof without anyone speaking to Orlick. Orlick's counter tonight is the lure and the rope because Orlick sends an anonymous letter that draws Pip to the marsh at night and seizes Pip in the dark.
+
+**The book's second turn:** Orlick's next tool is a speech of blame because Orlick tells Pip "You cost me that place" and says Pip was favoured while Orlick was bullied and beat which means Orlick turns a lifetime of losses into a single target. Orlick drinks from a bottle and picks up a stone-hammer. Pip's answer is to shout and struggle with all his strength and Herbert and Startop and Trabb's boy burst in after following the letter Pip dropped which means friends who knew where Pip had gone became the second source of help that saved Pip's life.
+
+**The book's third turn:** Orlick flees into the night and later breaks into the house of Joe's uncle Pumblechook and robs and beats Pumblechook which means a man with no listener and no wages carried the violence to a new target. The answer the book records is the county jail which means armed men put Orlick in a cage where none of Orlick's needs for steady work or a listener get met.
+
+**An invented turn at the porter's gate:** In this invented turn Pip goes to Orlick at the gate instead of to Mr. Jaggers and says plainly that Orlick's temper frightens Pip and asks what Orlick wants from life because a direct question gives Orlick a chance to be heard before anyone takes away Orlick's wages. Orlick's invented counter is a sneer and a threat to settle with Pip someday which means the opponent answers a question with menace. Pip's invented answer is distance first because Pip leaves the gate at once and then writes to Joe and Biddy asking whether anyone in the village knows of steady work for Orlick far from Pip because wages that do not depend on Pip's goodwill could loosen Orlick's grudge.
+
+**An invented turn in the sluice-house:** In this invented turn Pip speaks Orlick's losses aloud while the rope holds him because naming a person's pain can slow the hand that is about to strike. Orlick's invented counter is to drink faster and lift the hammer which means the opponent refuses the conversation. Pip's invented answer is the shout the book gives him because a body in danger of a hammer needs rescue before words and the friends outside are the help that words alone cannot replace.
+
+**The closing score:** In the book Pip ends the night bruised and shaken and alive among friends which means food and shelter and deep conversation all return for Pip. Orlick ends the story in a jail cell which means Orlick's score on wages and a home and a listener stays at nothing and the open need in the closing score is a door that someone could have opened for Orlick long before the kiln.
 
 ### Prediction and alternative route:
 
@@ -27497,8 +27582,9 @@ The passage sits at the top in full. Every scene and conversation that I invente
 10. [Decent people, in no respect remarkable](#decent-people-in-no-respect-remarkable)
 11. [A rehearsal on the leads](#a-rehearsal-on-the-leads)
 12. [Two strangers on a rooftop](#two-strangers-on-a-rooftop)
-13. [Prediction and alternative route](#prediction-and-alternative-route)
-14. [The trap-door left open](#the-trap-door-left-open)
+13. [The flourishing game on the leads of Thornfield](#the-flourishing-game-on-the-leads-of-thornfield)
+14. [Prediction and alternative route](#prediction-and-alternative-route)
+15. [The trap-door left open](#the-trap-door-left-open)
 
 ---
 
@@ -27766,6 +27852,24 @@ Felix Oyedepo-Hargreaves is forty, a night-shift parcel sorter who lives on the 
 **Felix** — Somebody who wants to talk about something besides parcels. I've been arguing with philosophy books for three years. Books don't answer back.
 
 I gave Felix a specific offer with its edges drawn in, Tuesday evenings, two chairs, a thermos, an argument or quiet, and his own reason for offering, so Imani can see exactly what's on the table and why. A vague "we should talk sometime" would leave her on the leads looking at the sky-line again.
+
+### The flourishing game on the leads of Thornfield:
+
+Jane has food and a roof and wages at Thornfield and longs for a fuller life with other people which means the passage can be played as a flourishing game where the goal is deep conversation for Jane on top of the food and shelter Jane already has and where the opponents are people with privilege who mock restless women and a house that hides a locked door.
+
+**The opening score:** Food and shelter score well because Jane eats at Thornfield and sleeps in a safe room and earns a salary as a governess. Deep conversation scores low because Jane says the house holds kind people but not the contact with minds like her own that Jane longs for and so Jane walks the third-floor corridor alone.
+
+**The book's first turn:** The opponent's tool in the passage is ridicule and confinement because Jane names the more privileged people who say women ought to keep to making puddings and knitting stockings and who laugh at women who want more. The tool matters for food and shelter because a governess who complains can lose the post and the room that goes with the post. Jane's answer is to climb to the roof and look toward the far hills and to let a tale unfold inside her mind and to say in the narration that anybody may blame Jane who likes which means Jane refuses to shrink the longing even with nobody in the house to hear it.
+
+**The book's second turn:** Distance acts as an environmental barrier because Thornfield sits two miles from the village of Hay and the road brings few new people. Jane answers by offering to walk to Hay to post a letter on a cold January afternoon and on the icy lane a horse slips and throws its rider who turns out to be Mr. Rochester which means a step outside the house opens the conversation Jane longed for. Behind that opening sits another opponent's tool because the household explains a strange laugh on the third floor as the laugh of a servant named Grace Poole and the book later reveals that Mr. Rochester keeps his wife locked behind that door.
+
+**An invented turn:** In this invented turn Jane asks Mrs. Fairfax for one hour of talk by the fire each evening because Mrs. Fairfax is kind and close at hand. A visiting lady from the neighbourhood then warns Mrs. Fairfax that a governess who wants evening talk forgets her place and that the master may not like it which means the opponent presses on the helper's own job to cut Jane's conversation. Mrs. Fairfax pulls back because Mrs. Fairfax depends on the post for her own food and roof.
+
+**Jane's invented answer:** Jane writes letters to Miss Temple who taught Jane at Lowood and who has since married and moved away because a listener outside Thornfield cannot be silenced by a warning inside Thornfield. Jane also walks to the church in Hay on Sundays and tells the people Jane meets plainly that Jane wants deep conversation about books and faith and the far world because a need stated openly lets willing people find Jane.
+
+**A second invented turn:** In this invented turn Jane follows the laugh to the third floor and knocks and asks through the door what the person inside needs. The household's counter is a warning that the governess's position depends on staying away from that corridor which means the opponent uses Jane's job and roof to keep a confined woman unheard. Jane's invented answer is to write down what Jane heard and send the account to Miss Temple because a record held by someone outside the house keeps the confined woman from disappearing even if Jane loses the post.
+
+**The closing score:** Jane ends the passage with food and shelter and wages and a conversation about to begin on an icy lane which means Jane's score is rising. The woman behind the third-floor door scores lowest of anyone in the house because her food and her room and her every chance to talk sit under a lock held by her husband and the book keeps that need hidden for chapters.
 
 ### Prediction and alternative route:
 
@@ -32406,8 +32510,9 @@ The passage sits at the top in full. Every scene and conversation that I invente
 11. [An imagined meeting of the town council](#an-imagined-meeting-of-the-town-council)
 12. [Through the director's side](#through-the-directors-side)
 13. [Two strangers in a church parking lot](#two-strangers-in-a-church-parking-lot)
-14. [Prediction and alternative route](#prediction-and-alternative-route)
-15. [Twenty beds in the dining room](#twenty-beds-in-the-dining-room)
+14. [The flourishing game between the palace and the hospital](#the-flourishing-game-between-the-palace-and-the-hospital)
+15. [Prediction and alternative route](#prediction-and-alternative-route)
+16. [Twenty beds in the dining room](#twenty-beds-in-the-dining-room)
 
 ---
 
@@ -32667,6 +32772,24 @@ Wilhelmina "Billie" Achterberg-Osei is forty-four, a former line cook who has li
 **Pastor Banda** — Because there's evidently a mistake here. Two people in a house built for six, and one person in a Honda with a frozen water bottle. Somebody switched the keys.
 
 I gave the pastor the bishop's arithmetic and the bishop's framing, a mistake rather than a gift, and I gave his offer careful steps with locks and a meeting first, because trust for sleeping under the same roof grows through evidence, and both Billie and the pastor's household deserve the chance to build that evidence before sharing a house.
+
+### The flourishing game between the palace and the hospital:
+
+A bishop with a household of three lives in a palace while twenty-six sick people crowd a narrow hospital next door which means the passage can be played as a flourishing game where the goal is food and beds and a listener for the sick and the poor of the town and where the opponents are the officials who assigned the buildings and a powerful senator who writes against the bishop behind closed doors and later a town that shuts every door against a released convict.
+
+**The opening score:** Food and shelter score low for the patients because twenty-six sick people share a low narrow building of a single story with little air. Shelter scores far above need for the bishop because three people live in a palace with room for many more. Deep conversation is about to rise because the bishop visits the hospital and counts the beds and then asks the director how many sick people the hospital holds.
+
+**The book's first turn:** The opponent's tool is an assignment of buildings made by the officials who ranked a bishop beside a general because those officials handed the palace to three people and the cramped house to the sick. The bishop's answer is to propose a swap to the hospital director on the spot and the next day the patients move into the palace while the bishop's household moves into the narrow house which means beds and air rise for twenty-six people overnight.
+
+**The book's second turn:** The bishop's housekeeper points out an allowance for carriage costs that the department owes the bishop and the bishop asks for the allowance and the General Council grants three thousand francs a year. The opponent's counter arrives from a senator of the Empire who holds a magnificent office near the town and who writes an angry confidential note to the minister of public worship calling the bishop greedy which means a man with massive power uses a private letter to paint generosity as greed. The bishop's answer is to give the entire carriage allowance to the poor and to make his pastoral visits through the mountains without a carriage which means the money lands as food for hungry households and the senator's charge finds nothing to grip.
+
+**The book's third turn:** Years later a released convict named Jean Valjean walks into town carrying a yellow passport that marks him as a former prisoner and every inn and household turns Valjean away which means the townspeople use ostracization against a hungry man in the cold. The bishop answers by seating Valjean at his own table and serving supper on the household's silver and offering a bed. Valjean steals the silver in the night and gendarmes drag Valjean back the next morning which means armed agents arrive to put Valjean in a cage. The bishop answers by telling the gendarmes the silver was a gift and handing Valjean the candlesticks as well so Valjean walks free with the means to start a new life.
+
+**An invented turn:** In this invented turn the senator writes a second confidential note claiming the bishop shelters thieves and the minister threatens to cut the hospital's allowance which means the opponent turns a rumor into a threat against the patients' food. The bishop's invented answer is to invite the minister's inspector to eat supper in the palace hospital among the patients and to hear the patients tell what the beds mean to them because a person who shares a meal with the sick can judge the bishop by what the inspector sees.
+
+**The senator's invented counter and the answer:** The inspector refuses the invitation on the senator's advice so the report gets written without a visit. The bishop's invented answer is to ask the families fed by the carriage money and the patients in the palace to write to the minister in their own words because a hundred letters from the people who ate and slept well carry more weight than one angry note from a man who never visited.
+
+**The closing score:** In the book the patients keep the palace beds and the poor receive the carriage money and Valjean walks out with the candlesticks which means food and shelter and a listener all rise for the most people the bishop can reach. The open need in the closing score belongs to every other released prisoner carrying a yellow passport because the town's doors stay shut to the next one who walks in hungry.
 
 ### Prediction and alternative route:
 
@@ -35836,8 +35959,9 @@ The passage is from Act 2, Scene 1. It sits at the top in full. Every scene and 
 14. [Testing a nonviolent answer at every turn](#testing-a-nonviolent-answer-at-every-turn)
 15. [An evil genius and a speaker in a boiler room](#an-evil-genius-and-a-speaker-in-a-boiler-room)
 16. [Through Lady Macbeth's side](#through-lady-macbeths-side)
-17. [Prediction and alternative route](#prediction-and-alternative-route)
-18. [A drink and a bell](#a-drink-and-a-bell)
+17. [The flourishing game in Macbeth's castle at midnight](#the-flourishing-game-in-macbeths-castle-at-midnight)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [A drink and a bell](#a-drink-and-a-bell)
 
 ---
 
@@ -36096,6 +36220,24 @@ When she read her husband's letter about the witches, she feared his nature was 
 An imagined inner voice for her might sound like this: *He's a great soldier and he'll throw it away by being soft. A crown. A crown for us both. I've called on every dark thing I know to make me cold enough. I went to do it myself and his sleeping face looked like Father's and I couldn't. So I need my husband to be the one. If he doesn't, all this darkness I've called into myself is for nothing.*
 
 That voice suggests Lady Macbeth was frightened of her own gentleness and tried to kill it in herself before pushing her husband to kill. Later in the play, she walks in her sleep, scrubbing at blood that nobody else can see: "Out, damned spot!" The gentleness she tried to destroy came back as a guilt that wouldn't let her rest. What she needed was someone to tell her that the part of her that couldn't kill a man who looked like her father was the best part of her, worth keeping.
+
+### The flourishing game in Macbeth's castle at midnight:
+
+King Duncan sleeps under Macbeth's roof as a trusting guest while Macbeth walks the halls with murder in mind which means the scene can be played as a flourishing game where the goal is that every guest and every servant wakes alive with food and a safe bed and that Macbeth's ambition finds a listener before the ambition finds a dagger and where the opponents are a wife's pressure and a prophecy and Macbeth's own decision to stop talking.
+
+**The opening score:** Food and shelter score well for King Duncan because Duncan has feasted in the castle and sleeps in a guest chamber with two guards at the door. Safety scores low because the host plans to kill the guest. Deep conversation scores low for Macbeth because Macbeth hides his plan from his oldest friend Banquo and from everyone except his wife.
+
+**The book's first turn:** Banquo opens the door to conversation because Banquo tells Macbeth that he dreamt last night of the three Weird Sisters which means Banquo offers to talk about the prophecy openly. Macbeth's counter is a lie because Macbeth answers "I think not of them" and then hints that Banquo could gain honour by cleaving to Macbeth's side when the time arrives which means Macbeth tries to buy a friend's silence with a vague promise. Banquo's answer is a boundary because Banquo says he will listen to counsel so long as he keeps his conscience free and his loyalty to the king clear which means Banquo stays open to talk while refusing any part in treason.
+
+**The book's second turn:** Macbeth's own mind becomes the next voice in the game because Macbeth sees a dagger in the air with blood on the blade and calls the vision a dagger of the mind. Macbeth's counter to his own conscience is denial because Macbeth says "There's no such thing" and decides that words cool the heat of deeds which means Macbeth stops talking on purpose so his resolve will not cool. A bell rings as the signal from Lady Macbeth and Macbeth walks toward the guest chamber which means a choice to end the conversation inside himself ends a life minutes later.
+
+**The book's third turn:** Lady Macbeth's earlier tool was a challenge to her husband's manhood and a plan to drug the guards' drinks which means the opponent stripped Duncan of protection while shaming Macbeth's doubts. After the murder Macbeth kills the drugged guards too and later has Banquo killed and orders the killing of Macduff's whole household which means one murder opens a chain of killings as each new fear demands another death.
+
+**An invented turn:** In this invented turn Banquo hears the hint about honour and chooses to stay awake talking with Macbeth through the night because the passage shows Macbeth himself saying that talk cools the heat of a violent plan. Macbeth's invented counter is a polite dismissal because Macbeth wishes Banquo good rest and walks away which means the opponent ends the conversation the moment the conversation becomes a danger to the plan. Banquo's invented answer is to ask the king's chamberlain for a bed in the room next to Duncan's chamber and to keep a lamp burning because a friend awake beside the door puts distance between a sleeping guest and harm without striking anyone.
+
+**Lady Macbeth's invented counter and the answer:** Lady Macbeth sends Banquo a drugged cup of wine with her compliments which means the opponent tries to remove the second watcher with the same tool that silenced the guards. Banquo's invented answer is to set the cup aside and send his son Fleance to wake the king's sons and to sit with Duncan's guards until dawn because a crowd of wakeful people around one door leaves no quiet moment for a dagger. At dawn Banquo asks Macbeth to walk with him and tells Macbeth plainly that Banquo felt the pull of the prophecy too and is afraid of where the pull leads because a friend who shares his own temptation first can make room for Macbeth to say the thing Macbeth has hidden.
+
+**The closing score:** In the book Duncan and his guards and Banquo and Macduff's household all die and Macbeth dies in battle which means food and shelter and life itself fall to nothing for many households across Scotland. The open need in the closing score is the conversation Macbeth refused because Macbeth chose to stop talking so the deed would stay hot and every death in the play follows from that silence.
 
 ### Prediction and alternative route:
 
@@ -37315,8 +37457,9 @@ The passage sits at the top in full. Every scene and conversation that I invente
 14. [A rehearsal at eight o'clock](#a-rehearsal-at-eight-oclock)
 15. [Through Walter Vincy's side](#through-walter-vincys-side)
 16. [Two strangers in an all-night diner](#two-strangers-in-an-all-night-diner)
-17. [Prediction and alternative route](#prediction-and-alternative-route)
-18. [A plain bonnet-cap](#a-plain-bonnet-cap)
+17. [The flourishing game in the Bulstrode house](#the-flourishing-game-in-the-bulstrode-house)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [A plain bonnet-cap](#a-plain-bonnet-cap)
 
 ---
 
@@ -37587,6 +37730,22 @@ Thaddeus Brennan-Achebe is sixty-eight, a retired hospice nurse who sleeps badly
 **Thaddeus** — Ask the lawyers what's being done to return their money, and push for it. Write to the woman selling her house, if you can find her, and tell her you're sorry and that you're on her side. You don't have to fix everything. You just don't have to pick between the people he hurt and the man you married.
 
 I gave Thaddeus the experience of hospice families because a person who has sat beside the dying has seen how often love and grief and anger share a chair. And I gave Marguerite a second road toward the people her husband harmed, so the page holds Harriet's mercy and the robbed employees' need for repair in the same conversation, without making one cancel the other.
+
+### The flourishing game in the Bulstrode house:
+
+Harriet Bulstrode learns the whole story of her husband's past in one afternoon and has to decide whether to go to him which means the passage can be played as a flourishing game where the goal is food and a roof and deep conversation for both members of a disgraced household and where the opponents are a town that shuts out a disgraced man and the secrets that kept the husband silent for decades.
+
+**The opening score:** Food and shelter score well on paper because the Bulstrodes are wealthy and own a large house in Middlemarch. Food scores nothing for Nicholas Bulstrode in the scene because Nicholas allowed food to be brought and did not touch the food. Deep conversation scores nothing because Nicholas sits alone waiting for his wife's judgment and has never told Harriet the truth about how he built his fortune.
+
+**The book's first turn:** The town's tool is public shaming because the leading men of Middlemarch pressed Nicholas to withdraw at a public meeting and the gossip about the dead man in the Bulstrode house spreads through every parlour. The same tool reaches Harriet through her friends and her brother because the people who bring Harriet the news stay at her side while judging her husband which the passage calls a forsaking that sits at the same board. Harriet's answer is to take off her ornaments and put on a plain black gown and a plain cap which means Harriet chooses to share her husband's disgrace instead of standing apart from it.
+
+**The book's second turn:** Harriet goes to Nicholas and asks her husband by name to "Look up" and rests her hands and eyes gently on him and the two people cry together which means deep conversation rises through presence and touch even though words stay few. Nicholas cannot bring himself to confess in words and Harriet does not press him which means Harriet keeps the door open without demanding a confession as the price of staying.
+
+**An invented turn:** In this invented turn Harriet's oldest friend warns Harriet that standing by Nicholas will cost Harriet every invitation in town and that the friend cannot keep visiting a disgraced house which means the opponent uses ostracization against the helper to pull Harriet away from her husband. Harriet's invented answer is to tell the friend plainly that Harriet will stay and that Harriet would welcome a visit whenever the friend can visit because a clear statement of need leaves the friend free to choose and leaves Harriet with no secret to keep.
+
+**A second invented turn:** In this invented turn Harriet's brother is urged by his own household to cut ties with the Bulstrodes to protect the family name which means the opponent pressures the last nearby relative. Harriet's invented answer is to write to her brother asking for one visit a month and offering to meet anywhere her brother chooses because a meeting place outside Middlemarch lets her brother keep the bond without facing the town's eyes on every visit. Harriet also asks Nicholas to tell her one true thing from his past each week at a pace he can bear because a listener who asks for small steps can help a person carry a story too heavy to say at once.
+
+**The closing score:** In the book the Bulstrodes keep their money and prepare to leave Middlemarch together which means food and shelter remain secure and the marriage holds. The open need in the closing score is the conversation that never happens because the book shows Nicholas unable to tell his wife the full truth even later and Harriet carrying a husband whose deepest story stays locked inside him.
 
 ### Prediction and alternative route:
 
@@ -38008,8 +38167,9 @@ The passage is from chapter 36, The Quarter-Deck. It sits at the top in full. Ev
 13. [Testing a nonviolent answer at every turn](#testing-a-nonviolent-answer-at-every-turn)
 14. [An evil genius and a speaker at a city depot](#an-evil-genius-and-a-speaker-at-a-city-depot)
 15. [Through Starbuck's side](#through-starbucks-side)
-16. [Prediction and alternative route](#prediction-and-alternative-route)
-17. [A Spanish ounce of gold](#a-spanish-ounce-of-gold)
+16. [The flourishing game on the quarter-deck](#the-flourishing-game-on-the-quarter-deck)
+17. [Prediction and alternative route](#prediction-and-alternative-route)
+18. [A Spanish ounce of gold](#a-spanish-ounce-of-gold)
 
 ---
 
@@ -38230,6 +38390,24 @@ He signed on for a long voyage to earn money for his family, and he knows the se
 An imagined inner voice for him might sound like this: *Mary will be at the window when the ships come in. My boy will be taller by the time I'm home. I came to fill the hold and go home to them. He sobbed like a dying animal, and I felt for him, God help me, I did. And then he turned his sob into a hunt and the men roared, and I stood there with my mouth open and nothing came out but a prayer.*
 
 What Starbuck needed was not more courage. He had plenty. He needed allies and a plan, other men who would speak with him and a nonviolent way to hold the ship to its purpose. His loneliness on the deck is the same loneliness he feels at the cabin door with the musket: one good man, alone, trying to save thirty, with nobody beside him.
+
+### The flourishing game on the quarter-deck:
+
+Captain Ahab calls the crew together and turns a whaling voyage into a hunt for the one whale that took his leg which means the scene can be played as a flourishing game where the goal is that every sailor returns home with wages for food and rent and that the captain's grief finds a listener and where the opponent is a captain who uses money and crowd fever and ritual to bind thirty men to a dangerous chase.
+
+**The opening score:** Food and shelter at sea score fair because the ship carries stores and bunks for the voyage. Wages for the families on shore score well at the start because every sailor signed on for a share of the whale oil. Deep conversation scores nothing for Ahab because Ahab has hidden in his cabin since the voyage began and has spoken to nobody about the night the whale took his leg.
+
+**The book's first turn:** Ahab's first tool is money because Ahab nails a gold coin worth sixteen dollars to the mast for the first man who sights the white whale. Ahab's second tool is his own grief turned outward because when Starbuck asks whether Moby Dick took off Ahab's leg Ahab answers yes with a terrific loud sob like a wounded animal and then calls on the crew to chase the whale around the world. The crew answers with cheers which means grief that could have found a listener becomes a war cry for thirty men.
+
+**The book's second turn:** Starbuck the first mate answers with the plainest move in the scene because Starbuck says "I came here to hunt whales" and asks how many barrels the captain's vengeance would yield which means Starbuck speaks up for the wages and the families on shore. Ahab's counter is crowd pressure because Ahab points to the cheering crew and tells Starbuck that one sapling cannot stand in a hurricane and then takes Starbuck's silence as surrender. Ahab's next counter is a ritual because Ahab has the harpooneers drink from their harpoon sockets while the whole crew swears death to the whale which means turning back would now feel like breaking a sacred oath.
+
+**The book's third turn:** Starbuck later stands at Ahab's cabin door with a loaded musket and puts the musket back in the rack without firing which means Starbuck keeps his own hands nonviolent even when the danger feels mortal. Near the end of the voyage Starbuck stands beside Ahab on a calm day and the two men talk about the wives and sons waiting at home and Ahab seems close to turning the ship for home which means deep conversation reaches Ahab for a few minutes before Ahab turns away and blames an unseen master for driving him on.
+
+**An invented turn:** In this invented turn Starbuck knocks on Ahab's cabin door the morning after the oath with no argument and no weapon and asks Ahab to tell him about the night the whale took the leg because the sob on the quarter-deck sounded like grief that has never had a listener. Ahab's invented counter is withdrawal because Ahab shuts the door and orders the steward to bring meals to the cabin which means the opponent cuts off conversation while keeping command. Starbuck's invented answer is to leave a written note under the door each morning saying Starbuck will listen whenever Ahab wants because a standing offer with no deadline keeps the door to conversation open without forcing it.
+
+**Ahab's invented counter and the answer:** Ahab tells the crew that the first mate is faint-hearted and should be watched which means the opponent turns a rumor against the one man offering to listen. Starbuck's invented answer is to speak openly with the crew at the evening meal about the wives and sons and rented rooms waiting in Nantucket and to ask each sailor what the oil share means at home because a crew that talks about home together can weigh a gold coin against a family's winter with clear eyes.
+
+**The closing score:** In the book the white whale destroys the whaleboats and drags Ahab under and rams the ship and every man aboard drowns except the narrator who floats on a coffin until another ship finds him which means food and shelter and wages and conversation fall to nothing for the crew and their families. The open need in the closing score is the listener Ahab needed through forty years at sea because Ahab's grief went into a hunt instead of into a conversation that might have turned the ship for home.
 
 ### Prediction and alternative route:
 
@@ -41281,8 +41459,9 @@ Two stretches of the chapter sit at the top, the first paragraph and then the lo
 11. [A rehearsal at the dinner table](#a-rehearsal-at-the-dinner-table)
 12. [Through Elizabeth's side](#through-elizabeths-side)
 13. [Two strangers in a hospital family room](#two-strangers-in-a-hospital-family-room)
-14. [Prediction and alternative route](#prediction-and-alternative-route)
-15. [The page at which the book falls open](#the-page-at-which-the-book-falls-open)
+14. [The flourishing game at Kellynch Hall](#the-flourishing-game-at-kellynch-hall)
+15. [Prediction and alternative route](#prediction-and-alternative-route)
+16. [The page at which the book falls open](#the-page-at-which-the-book-falls-open)
 
 ---
 
@@ -41548,6 +41727,22 @@ Desmond Olawale-Fitch is sixty, a retired upholsterer whose wife is in surgery d
 *(Rosalind reads him a poem. Then he asks her why she chose that one, and she tells him, and the answer takes most of the two hours.)*
 
 I gave Desmond a concrete story from his own marriage, so Rosalind could see that a stranger understood her situation from experience rather than from a guess. And I gave him a request instead of advice, "read me one," because a person whose word has no weight at home may need, more than anything, to be asked for something and then listened to while she gives it.
+
+### The flourishing game at Kellynch Hall:
+
+Anne lives in a large house among people who talk past her which means the passage can be played as a flourishing game where the goal is deep conversation for Anne and food and wages for everyone who depends on the household and where the opponents are a family that treats Anne as nobody and a father whose spending runs ahead of his income.
+
+**The opening score:** Food and shelter score well for Anne on the surface because Anne is the daughter of a baronet living at Kellynch Hall. Deep conversation scores low because Anne's father and older sister treat Anne's word as having no weight and Lady Russell is the one person nearby who sees Anne clearly. A hidden weakness sits under the household's food score because Sir Walter has spent far beyond his income and the tradespeople who supplied the house wait for payment that feeds their own families.
+
+**The book's first turn:** The family's tool is dismissal because Sir Walter and Elizabeth treat Anne as nobody and the narration says that to them Anne "was only Anne" whose word had no weight. Anne's answer is to keep turning toward Lady Russell because one listener who values Anne keeps Anne's mind from being erased by the people at her own table. Eight years before the story begins Lady Russell herself used a different tool on Anne because Lady Russell persuaded Anne to break an engagement to a young naval officer with no fortune which means fear of poverty cost Anne the deepest conversation of her life.
+
+**The book's second turn:** Sir Walter's debts become impossible to ignore and Anne answers with a plan because Anne wants the family to treat paying creditors as "an act of indispensable duty to clear away the claims of creditors" through deep cuts in spending. Sir Walter's counter is refusal because Sir Walter cries out at the idea of "every comfort of life knocked off" and chooses to rent out Kellynch Hall and move to cheaper rooms in Bath instead of cutting the comforts. Anne's score drops again because Anne loses her home without being asked what she wants.
+
+**An invented turn:** In this invented turn Anne asks the family's agent for a list of the smallest tradespeople owed money and asks her father to pay those households first because a laundress or a butcher with an unpaid bill may be choosing between rent and supper this week. Elizabeth's invented counter is to tell Sir Walter that Anne is meddling in matters above her and to have Anne sent away to her younger sister's house during the planning which means the opponent uses distance to cut Anne out of the decision.
+
+**Anne's invented answer:** Anne writes the list out in full and sends a copy to Lady Russell because Lady Russell carries standing with Sir Walter that Anne lacks and a second voice outside Elizabeth's reach can keep the smallest creditors in view. Anne also tells her sister's household plainly why Anne arrived because a need spoken aloud in a new house can win new listeners instead of leaving Anne silent in a second place.
+
+**The closing score:** In the book Anne ends the story married to the naval officer she once refused who returns rich and who writes Anne a letter after overhearing Anne speak about how women keep loving when hope is gone which means deep conversation finally scores high. The open need in the closing score belongs to the tradespeople because the book never shows whether the smallest creditors were paid before the family left for Bath.
 
 ### Prediction and alternative route:
 
@@ -42501,8 +42696,9 @@ The passage sits at the top in full. In the library's copy of the novel, an illu
 11. [A rehearsal in the Longbourn hallway](#a-rehearsal-in-the-longbourn-hallway)
 12. [Through Mr. Collins's side](#through-mr-collinss-side)
 13. [Two strangers in a laundry room](#two-strangers-in-a-laundry-room)
-14. [Prediction and alternative route](#prediction-and-alternative-route)
-15. [The room at the back of the house](#the-room-at-the-back-of-the-house)
+14. [The flourishing game at Lucas Lodge](#the-flourishing-game-at-lucas-lodge)
+15. [Prediction and alternative route](#prediction-and-alternative-route)
+16. [The room at the back of the house](#the-room-at-the-back-of-the-house)
 
 ---
 
@@ -42725,6 +42921,24 @@ Hortensia Abara-Lindqvist is sixty-seven, a retired bus driver who lives on the 
 **Hortensia** — Then you'll have a sewing room and a hurt heart, and you can walk down here on Sunday nights and tell me about it. I'm here every week. The dryers are free and so am I.
 
 I gave Hortensia a history that matched Nadia's, eleven warm years in a marriage built on a roof, so her support carried the weight of lived experience instead of a guess. And I had her name the housing danger plainly, garbage bags and a sister's couch and women sleeping in cars, so the word "roof" keeps its true size.
+
+### The flourishing game at Lucas Lodge:
+
+Charlotte is twenty-seven with little money and few paths to a home of her own which means the passage can be played as a flourishing game where the goal is food and shelter for Charlotte for the rest of her life along with deep conversation and where the opponents are the people who keep property and paid work out of reach of women like Charlotte and later a patroness with power over Charlotte's roof.
+
+**The opening score:** Food and shelter score well today because Charlotte lives in her parents' house. The score for the years ahead is low because the passage shows Charlotte's brothers relieved that Charlotte will not remain an unmarried sister for them to support which means Charlotte's future roof depends on the goodwill of others. Deep conversation scores well because Charlotte's closest friend Elizabeth lives a short walk away.
+
+**The book's first turn:** The opponent's tool is a set of inheritance rules and customs kept in force by living landowners and lawyers because those rules pass estates such as Longbourn to the nearest male heir and leave women of small fortune few honourable ways to earn a living. Charlotte's answer is to accept Mr. Collins within days of his first proposal to Elizabeth because Charlotte sees marriage as the "pleasantest preservative from want" which means Charlotte secures food and shelter for life.
+
+**The book's second turn:** Elizabeth's shock threatens the friendship because Elizabeth cannot hide her disbelief when Charlotte shares the news. Charlotte answers by explaining plainly that Charlotte asks for a comfortable home and that Mr. Collins can offer one which means Charlotte keeps the conversation open instead of hiding her reasons. Months later Elizabeth visits the parsonage at Hunsford and finds Charlotte running a neat home and sitting in a back room that Mr. Collins rarely visits which means Charlotte arranges a space for her own mind inside the marriage.
+
+**The book's third turn:** Lady Catherine de Bourgh holds power over Charlotte's roof because Lady Catherine gave Mr. Collins the church living that pays for the parsonage. Near the end of the book Lady Catherine flies into a rage when her nephew Mr. Darcy plans to marry Elizabeth and Charlotte answers by leaving Hunsford with her husband to stay at Lucas Lodge until the storm passes which means Charlotte uses her parents' house as a second shelter that Lady Catherine does not control.
+
+**An invented turn:** In this invented turn Lady Catherine sends word that Mr. Collins will lose the living unless Charlotte stops writing to Elizabeth which means the opponent uses a threat to Charlotte's home to cut Charlotte's deepest friendship. Charlotte's invented answer is to keep writing through her sister Maria while Charlotte and her husband talk plainly with Sir William Lucas about staying at Lucas Lodge if the threat is carried out because a fallback roof takes the force out of a threat to the first roof.
+
+**Lady Catherine's invented counter and Charlotte's answer:** Lady Catherine tells the neighbouring families that the Collinses are ungrateful so that no other patron will offer Mr. Collins a post which means the opponent uses a rumor to close every second door. Elizabeth's invented answer is to ask Mr. Darcy whether a church living in his gift could house the Collinses because a patron outside Lady Catherine's reach can offer a roof that the rumor cannot cancel.
+
+**The closing score:** In the book Charlotte ends with food and a roof and a back sitting room of her own and a friendship with Elizabeth that survives which means Charlotte wins on two needs and keeps a third through her friend. The open need in the closing score is deep conversation inside Charlotte's own house because the book shows Charlotte arranging her days around time apart from her husband.
 
 ### Prediction and alternative route:
 
@@ -43034,8 +43248,9 @@ The scene is Act 3, Scene 1 of Romeo and Juliet. The passage sits at the top in 
 14. [An evil genius and a speaker on the corner](#an-evil-genius-and-a-speaker-on-the-corner)
 15. [Through Tybalt's side](#through-tybalts-side)
 16. [Two strangers in an emergency room waiting area](#two-strangers-in-an-emergency-room-waiting-area)
-17. [Prediction and alternative route](#prediction-and-alternative-route)
-18. [Some house](#some-house)
+17. [The flourishing game in the streets of Verona](#the-flourishing-game-in-the-streets-of-verona)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [Some house](#some-house)
 
 ---
 
@@ -43426,6 +43641,26 @@ Imelda Castellanos-Fairbairn is sixty, a retired school bus driver sitting with 
 **Imelda** — Then you stay anyway, and Marcus wakes up and sees your face. And tomorrow, you eat something, and you sleep somewhere you feel safe, and you find someone you can tell this whole night to, start to finish, as many times as you need. I'm going to be in this waiting room for a while. I'll buy you a sandwich from that machine, it's the least terrible one.
 
 I gave Imelda a lived reason, two nephews lost, so her words carry the weight of experience. And I gave Jonah a specific message to send that turns his friends toward the hospital instead of toward revenge, since a text inviting people to sit beside a wounded friend gives their anger somewhere to go that keeps everybody alive.
+
+### The flourishing game in the streets of Verona:
+
+Romeo walks into the heat married to Juliet in secret and meets a cousin by marriage who wants to fight which means the scene can be played as a flourishing game where the goal is that every young person in the street goes home alive to food and a roof and someone who wants to listen and where the opponents are a cousin hunting for a duel and a friend's pride and a prince who answers street fights with death and a father who answers disobedience with the street.
+
+**The opening score:** Food and shelter score well for every young person in the scene because all of them belong to rich families with large houses. Safety scores low because the Prince of Verona has decreed that the next person to fight in the streets will pay with his life which means a man with massive power holds an execution over every quarrel. Deep conversation scores low for Romeo because Romeo cannot tell anyone in the street about the marriage that changes everything.
+
+**The book's first turn:** Tybalt's tool is provocation because Tybalt greets Romeo with the words "Thou art a villain" in front of witnesses. Romeo's answer is refusal because Romeo says he has a reason to love Tybalt and will not fight which means Romeo offers peace while keeping the reason for peace hidden.
+
+**The book's second turn:** Mercutio becomes the next opponent because Mercutio hears Romeo's refusal as shameful submission and draws on Tybalt to defend Romeo's honour which means an ally's pride restarts the fight Romeo stopped. Romeo's answer is to step between the two swords and Tybalt thrusts under Romeo's arm and wounds Mercutio which means stepping into the middle without a second helper to hold either fighter put the blade where Romeo could not see it.
+
+**The book's third turn:** Mercutio asks Benvolio to "Help me into some house" and dies cursing both families which means the last need Mercutio voices is a roof and a friend beside him. Romeo's answer is violence because Romeo fights Tybalt when Tybalt returns and kills Tybalt in the street and the Prince then banishes Romeo from Verona which means Romeo loses his home and his wife's company in one afternoon.
+
+**The book's fourth turn:** Lord Capulet's tool is a threat against food and shelter because Capulet tells Juliet that if Juliet refuses to marry Paris she shall not live under his roof and can beg and starve and die in the streets. Juliet answers by going to Friar Laurence who builds a plan that rests on one letter carried by one messenger and a sickness quarantine traps the messenger which means a single source of news fails and both young lovers die.
+
+**An invented turn:** In this invented turn Romeo stays inside the house where Mercutio lies wounded instead of chasing Tybalt and sends Benvolio running for Friar Laurence and a surgeon because staying beside the wounded friend answers Mercutio's last wish and keeps Romeo's hands free of Tybalt's blood. Tybalt's invented counter is to return to the door shouting for Romeo which means the opponent keeps the fight alive. Romeo's invented answer is to keep the door barred and speak through the wood telling Tybalt about the marriage to Juliet because the hidden reason for peace spoken aloud gives Tybalt a fact to weigh instead of a riddle to resent.
+
+**Tybalt's invented counter and the answer:** Tybalt calls the marriage a lie and runs to tell Lord Capulet that a Montague claims Juliet which means the opponent carries the conflict to the man with power over Juliet's roof. Juliet's invented answer is to ask the Nurse and Friar Laurence to stand with her when Juliet tells her parents the truth and to ask Romeo's mother for a room at the Montague house if Capulet throws her out because two witnesses and a second roof take the force out of a threat to send Juliet into the street. The Friar also sends two messengers by two roads with every important letter because one blocked road can no longer decide whether two people live or die.
+
+**The closing score:** In the book Mercutio and Tybalt and Paris and Romeo and Juliet all die before the two fathers clasp hands which means food and shelter and deep conversation fall to nothing for five young people. The open need in the closing score belongs to the young people of both houses who were handed an old feud instead of a conversation because the heads of both families learned to talk after the funerals and not before.
 
 ### Prediction and alternative route:
 
@@ -45194,8 +45429,9 @@ The passage sits at the top in full. Every scene and conversation that I invente
 12. [An imagined evening at the inn](#an-imagined-evening-at-the-inn)
 13. [Through Silas's side](#through-silass-side)
 14. [Two strangers on a cul-de-sac](#two-strangers-on-a-cul-de-sac)
-15. [Prediction and alternative route](#prediction-and-alternative-route)
-16. [Lard-cakes with letters pricked on them](#lard-cakes-with-letters-pricked-on-them)
+15. [The flourishing game in Raveloe](#the-flourishing-game-in-raveloe)
+16. [Prediction and alternative route](#prediction-and-alternative-route)
+17. [Lard-cakes with letters pricked on them](#lard-cakes-with-letters-pricked-on-them)
 
 ---
 
@@ -45474,6 +45710,24 @@ Winifred "Winnie" Castellano-Hughes is seventy-four, a retired school cook who h
 **Winnie** — I'd love to. And Saturday I'm baking again. If you want to walk over and sit on my porch while the bread rises, I'll make coffee. You can tell me about the clocks, and I'll tell you who lives in every house on this street so they stop being strangers to you too.
 
 I gave Winnie the price of her loaf in the same breath as the loaf, half a loaf she couldn't eat alone, and another half going to another neighbor, so her gift empties nothing from her own kitchen. And I gave Lazarus a reason for his stare that she could discover by stepping close and by no other route, since evidence about a stranger sits in the four feet nobody bothers to cross.
+
+### The flourishing game in Raveloe:
+
+Silas earns enough to eat and keeps a cottage of his own and has nobody to talk with which means the passage can be played as a flourishing game where the goal is deep conversation for a weaver who already has food and shelter and where the opponents are a false accusation in his past and a village that fears strangers.
+
+**The opening score:** Food scores well because Silas weaves linen for the village households and is paid in gold. Shelter scores well because Silas lives in a stone cottage near the village. Deep conversation scores nothing because Silas weaves day and night alone and the villagers look at a pale stranger with a heavy bag the way the passage says country people looked at wandering weavers.
+
+**The book's first turn:** The first opponent's tool struck years before Raveloe because a close friend at Silas's chapel in a northern town framed Silas for theft and the chapel members drew lots and declared Silas guilty which means a false accusation took Silas's church and his engagement and his good name in one day. Silas answered by leaving the town and pouring every waking hour into the loom which kept food and shelter and gave up conversation entirely.
+
+**The book's second turn:** The village's tool in Raveloe is suspicion because the passage shows country people treating a stranger who knows a skilled trade as someone who might be in league with dark powers. Silas answers with a long course of inoffensive conduct and with one act of care because Silas gives the cobbler's wife Sally Oates a preparation of foxglove that eases her breathing. The village's counter turns the care against Silas because mothers and men arrive with silver to buy charms and Silas refuses every one since Silas will not pretend to powers Silas lacks. The hope in Silas's wisdom then changes into dread and people blame Silas for every accident that follows which means one kind act became the seed of a new rumor.
+
+**The book's third turn:** A thief takes Silas's gold years later which means the savings that stood between Silas and hunger vanish in one night. Silas answers by running to the Rainbow inn and saying the loss out loud to a room full of villagers and the villagers see Silas's grief and pity him for the first time. Dolly Winthrop then visits with lard-cakes and sits and talks which means pain spoken aloud opened the door that fifteen silent years kept shut.
+
+**An invented turn:** In this invented turn Silas asks Dolly to sit with him once a week while he weaves and to talk about loss and faith because a weekly visit gives the new conversation a steady place to grow. A villager's counter warns Dolly that the weaver's cottage brings bad luck and hints that the village may stop bringing wheels to Dolly's husband the wheelwright which means the opponent presses on the helper's livelihood to cut Silas off again.
+
+**Silas's invented answer:** Silas offers to walk to the Winthrop house instead so the visits happen in a home the rumor cannot easily touch and Silas offers to weave a cloth for the Winthrop table when his earnings leave cloth to spare because a gift that costs the helper nothing gives the helper's household a reason to welcome the visits. Silas also asks Dolly who else in the village has lost something lately because a second listener who knows grief can keep Silas company on the weeks Dolly cannot visit.
+
+**The closing score:** In the book Silas ends the turn with food and a cottage and the first conversations of his years in Raveloe and soon after a little girl toddles in from the snow to his hearth and the village gathers around the weaver and the girl. The open need in the closing score is the old accusation because nobody from the northern chapel ever clears Silas's name and Silas carries that wound without an answer.
 
 ### Prediction and alternative route:
 
@@ -46471,8 +46725,9 @@ The passage is from the first chapter of The Call of the Wild. It sits at the to
 13. [Testing a nonviolent answer at every turn](#testing-a-nonviolent-answer-at-every-turn)
 14. [An evil genius and a speaker in a break room](#an-evil-genius-and-a-speaker-in-a-break-room)
 15. [Through the red sweater's side](#through-the-red-sweaters-side)
-16. [Prediction and alternative route](#prediction-and-alternative-route)
-17. [A generous meal of raw meat](#a-generous-meal-of-raw-meat)
+16. [The flourishing game in the yard of the red sweater](#the-flourishing-game-in-the-yard-of-the-red-sweater)
+17. [Prediction and alternative route](#prediction-and-alternative-route)
+18. [A generous meal of raw meat](#a-generous-meal-of-raw-meat)
 
 ---
 
@@ -46751,6 +47006,24 @@ He is a dog-breaker by trade, paid to turn stolen, frightened, furious dogs into
 An imagined inner voice for him might sound like this: *Another big one, raging. They all rage when they're unloaded off the train. You let them out, they charge, you meet them with the club until they understand, then you give them water and meat and they're yours. My father broke horses this way. Nobody ever showed me another way that got them sold by Friday.*
 
 That guess doesn't excuse the beating. It suggests that the method passed down to him, and that the buyers' demand for quickly "broken" dogs kept him in business. A man who learned one way to make a living, and was paid well for it, needs to be shown another way that also puts food on his table, and the buyers need to stop rewarding the club with their money.
+
+### The flourishing game in the yard of the red sweater:
+
+Buck arrives in a crate after two days and nights without food or water and meets a man waiting with a club which means the scene can be played as a flourishing game where the goal is food and water and safe shelter and loving companionship for a stolen dog and enough wages for the men whose debts and jobs pushed the dog into the crate and where the opponents are a theft and a trade in dogs and a man who breaks dogs for pay.
+
+**The opening score:** Food and water score nothing for Buck because Buck has neither eaten nor drunk for two days and nights. Shelter scores nothing because Buck has spent those days locked in a crate in an express car. Companionship scores nothing because the men along the way laugh at Buck and taunt Buck through the slats. Manuel the gardener's helper scores low on food for his household because his wages cannot cover his family and his gambling debts together.
+
+**The book's first turn:** Manuel's tool is theft because Manuel steals Buck from the judge's estate and sells Buck to cover his debts which means a man short of money turns a loved dog into cash. The men on the journey add a second tool because the men withhold water and mock Buck's rage which means suffering becomes entertainment for the people holding the crate. Buck's answer is fury because Buck hurls his body at the bars again and again.
+
+**The book's second turn:** The man in the red sweater's tool is the club because the man lets Buck charge and beats Buck down again and again until Buck cannot rise which means the man breaks Buck's resistance with violence while speaking in a calm voice. Buck's answer is outward submission because the narration says Buck was beaten but not broken which means Buck goes along on the outside while holding on to himself on the inside.
+
+**The book's third turn:** The man's next tool is food from his own hand because the man brings Buck water and then meat after the beating which means the man who caused the pain becomes the one source of relief and food turns into a leash. Buck answers by eating from the hand because a starving animal needs food before anything else. Buck is then sold to two mail couriers which means Buck's food and shelter now depend on men who need a hardworking dog.
+
+**An invented turn at the judge's estate:** In this invented turn Manuel tells the judge about the gambling debts before the night of the theft because a debt spoken aloud to someone with money to spare can find an answer that does not cost anyone a dog. The gambling ring's invented counter is to threaten Manuel's family if the debt goes unpaid by the end of the week which means the opponent uses fear to keep Manuel silent. Manuel's invented answer is to ask the judge for an advance on wages and for help finding a lawyer who can stop the ring's threats without anyone being hurt because a second source of money and a witness with standing can protect a household that a threat is trying to isolate.
+
+**An invented turn at the yard:** In this invented turn a buyer tells the man in the red sweater that the buyer will pay more for dogs trained without beatings because a dog that trusts people pulls better through a long winter. The man's invented counter is that the gold rush buyers want dogs fast and pay for speed which means the opponent points to a market built by people in a hurry for gold. The buyer's invented answer is to offer a steady wage for slower training plus a share of every sale because a man paid fairly for patience has no wage reason to reach for the club.
+
+**The closing score:** In the book Buck ends the passage fed and watered and alive and sold north with no loving companion until John Thornton cuts Buck free from a cruel driver much later which means Buck's food score rises while companionship stays at nothing for a long time. The open needs in the closing score are wages for Manuel's family and a trade in dogs that does not run on the club because the book shows both needs unmet when Buck leaves the yard.
 
 ### Prediction and alternative route:
 
@@ -47504,8 +47777,9 @@ Two consecutive stretches of the story sit at the top, one from the start of the
 11. [The narrator who keeps interrupting](#the-narrator-who-keeps-interrupting)
 12. [Through the waiter's side](#through-the-waiters-side)
 13. [Two strangers at a taqueria counter](#two-strangers-at-a-taqueria-counter)
-14. [Prediction and alternative route](#prediction-and-alternative-route)
-15. [The rayed splotch in the upper right-hand corner](#the-rayed-splotch-in-the-upper-right-hand-corner)
+14. [The flourishing game across a city of four million](#the-flourishing-game-across-a-city-of-four-million)
+15. [Prediction and alternative route](#prediction-and-alternative-route)
+16. [The rayed splotch in the upper right-hand corner](#the-rayed-splotch-in-the-upper-right-hand-corner)
 
 ---
 
@@ -47727,6 +48001,22 @@ Gus Lindqvist-Arroyo is sixty-two, the taqueria's prep cook, a widower who talks
 **Gus** — Purslane with egg. Taste it or don't. You can leave it on the side of the plate if it's too much today. Either way it's yours.
 
 I wanted Gus to offer the purslane in a way that lets her set the dish aside as Sarah set aside her dandelions, because grief gets to decide what it can swallow. And I wanted his reason for sitting with her to be his own lived experience, said out loud, so she knows exactly why a near-stranger is giving her forty minutes.
+
+### The flourishing game across a city of four million:
+
+Sarah is reaching for enough food and a safe room and deep conversation with Walter which means the main opponent in this story is an environmental barrier because a changed address and a lost letter can hide one woman inside a city of millions as thoroughly as any locked door.
+
+**The opening score:** Food scores well because Schulenberg sends three meals a day to Sarah's room in exchange for the typed menu cards. Shelter scores well because Sarah has a room in a boarding house. Deep conversation scores low because Sarah has received no letter from Walter in two weeks and sits crying over the next day's bill of fare. One weakness sits under the good scores because Sarah's meals rest on one restaurant's deal and a single deal can end with one owner's change of mind.
+
+**The book's first turn:** Sarah moves to a new boarding house on a Thursday and writes to Walter and the letter never reaches Walter which means a lost letter cuts the one line of conversation between the two. Walter answers the barrier by travelling to Sarah's old address and searching the city for a week "with police and otherwise" which means Walter keeps reaching for the conversation even though the search finds nothing because a city of four million holds countless rooms.
+
+**The book's second turn:** Sarah's grief spills onto the work in front of Sarah because Sarah types a line of love to Walter into the menu where the dandelion dish belongs. Walter stops at Schulenberg's for spring greens and reads the menu and recognizes the crooked capital W that Sarah's typewriter makes and Schulenberg tells Walter where Sarah lives. The move that wins the game in the book is pain expressed instead of hidden because a sorrow Sarah let reach the page became the signal that reached the person Sarah longed for.
+
+**An invented turn:** In this invented turn a boarding-house landlady forbids gentlemen callers and warns Sarah that a man on the stairs means Sarah loses the room which means the opponent's tool is a threat to Sarah's shelter aimed at Sarah's conversation. Sarah's invented answer is to meet Walter at a table in Schulenberg's restaurant because a place the landlady does not control lets the two talk without risking the room.
+
+**The landlady's invented counter:** The landlady tells Schulenberg that Sarah entertains men at the restaurant in the hope that Schulenberg ends the menu deal which means the opponent turns a rumor against the helper who supplies Sarah's meals. Sarah's invented answer is to tell Schulenberg plainly that Walter is the man Sarah plans to marry in the spring and to ask Walter to say the same to Schulenberg in person because a plain account from both people leaves the rumor with nothing to stand on. Sarah also picks up copying work from two more offices so the meals no longer rest on one deal because a second source of food is one that a single rumor cannot cancel.
+
+**The closing score:** In the book Sarah ends the evening with Walter in the hall and a wedding agreed for the spring which means deep conversation scores high and the lost letter no longer blocks anything. The open need in the closing score is the plan for food and shelter between the reunion and the wedding because the story ends at the door and never says where Sarah eats once the menu work ends.
 
 ### Prediction and alternative route:
 
@@ -49914,8 +50204,9 @@ The passage sits at the top in full. Because the book is reporting, the two peop
 12. [What the coffee-house heard](#what-the-coffee-house-heard)
 13. [Through the docker's side](#through-the-dockers-side)
 14. [Two strangers at a bus shelter at three in the morning](#two-strangers-at-a-bus-shelter-at-three-in-the-morning)
-15. [Prediction and alternative route](#prediction-and-alternative-route)
-16. [Grand white dresses](#grand-white-dresses)
+15. [The flourishing game on the Thames Embankment](#the-flourishing-game-on-the-thames-embankment)
+16. [Prediction and alternative route](#prediction-and-alternative-route)
+17. [Grand white dresses](#grand-white-dresses)
 
 ---
 
@@ -50161,6 +50452,22 @@ Benedikt Saar-Mensah is fifty-seven, a former warehouse loader whose back gave o
 **Marisol** — I know. I'd like to. You told me about the trophy float. Nobody's told me anything good all day.
 
 I gave Marisol limits she named herself, rent next week and no spare cash, so her help costs her time and a phone call rather than money she needs. And I let Benedikt give her something first, the whole parade described in detail, so the exchange runs both ways: he shares the sights he saw "lonesome by himself," and she shares the work of finding him a bed.
+
+### The flourishing game on the Thames Embankment:
+
+A worker of fifty-four and a woman of twenty-eight doze on a bench beside the river at midnight with no beds and empty stomachs which means the passage can be played as a flourishing game where the goal is food and a bed and a listener for both and where the opponents are a laughing crowd and the policemen who rouse sleepers and the employers who pass over older workers.
+
+**The opening score:** Food scores nothing because the two have not eaten and the man tried for work that day without success. Shelter scores nothing because the man has spent a week on the benches of the Embankment and the woman nods and sways on the same bench in the cold. Deep conversation scores low because the woman says later that she enjoyed the coronation sights although "it was lonesome by myself" and nobody in the passing crowd stops to talk.
+
+**The book's first turn:** The crowd's tool is cruelty disguised as fun because boys and young men keep stepping behind the bench to shout and jerk the sleepers awake and the crowd roars with laughter at the frightened faces. The same crowd of perhaps fifty thousand passes by without one person offering the woman sixpence for a bed which means the opponent combines ridicule with neglect. The policemen who usually patrol the Embankment carry a second tool because the book explains elsewhere that a policeman rouses any homeless person who sleeps on a bench and orders the sleeper to move on which means sleep itself is taken away by men carrying truncheons. On coronation night the policemen are busy with the crowds so the poor get a little more sleep than usual.
+
+**The book's second turn:** The narrator answers by talking with the man and learning that the man is a docker whose age is against him because foremen pick younger men when work is slack. The narrator then wakes the woman and takes both to a coffee-house and orders food again and again until both are full and listens to the story each one tells which means food and deep conversation both rise sharply in one hour. The book does not say that the narrator paid for beds and the woman says she would rather die on the streets than enter the workhouse which means the help that officials offer arrives on terms so degrading that a cold bench feels safer.
+
+**An invented turn:** In this invented turn the narrator asks the coffee-house keeper to let the two doze at the table until dawn. The keeper's counter is fear because the keeper says a policeman could report the house for sheltering vagrants and the keeper could lose his trade which means the opponent presses on the helper's livelihood. The narrator's invented answer is to pay for two beds in a lodging-house for a week if the narrator has money to spare because a paid bed is shelter that no policeman can order away.
+
+**A second invented turn:** In this invented turn the lodging-house turns lodgers into the street each morning and the docker loses the week's work search to the morning queue which means an environmental rule blocks the docker's path to wages. The docker's invented answer is to join with two other older men to offer a dock foreman a crew of three who have worked together for years because a team can promise reliability that a single older man cannot.
+
+**The closing score:** In the book both people end the night fed and heard and with no bed that the book records which means food and conversation score well for one night while shelter scores nothing. The open needs in the closing score are a bed for the next night and a job that a fifty-four-year-old man can get and a home where the woman would not have to choose between sleeping outside and the workhouse.
 
 ### Prediction and alternative route:
 
@@ -53642,8 +53949,9 @@ Two stretches sit at the top: the feast in the great hall, and the opening of th
 13. [A rehearsal in the great hall](#a-rehearsal-in-the-great-hall)
 14. [Through the fair-haired one's side](#through-the-fair-haired-ones-side)
 15. [Two strangers at an all-you-can-eat buffet](#two-strangers-at-an-all-you-can-eat-buffet)
-16. [Prediction and alternative route](#prediction-and-alternative-route)
-17. [A floury thing in a three-sided husk](#a-floury-thing-in-a-three-sided-husk)
+16. [The flourishing game under the white sphinx](#the-flourishing-game-under-the-white-sphinx)
+17. [Prediction and alternative route](#prediction-and-alternative-route)
+18. [A floury thing in a three-sided husk](#a-floury-thing-in-a-three-sided-husk)
 
 ---
 
@@ -53918,6 +54226,24 @@ Esperanza Lindqvist-Achebe is twenty-nine, a home care aide who just finished a 
 *(He tells her. The buffet closes at nine. They are the last two at the table.)*
 
 I gave Cornelius the Eloi's habit, an eager question and a drift away, and gave Esperanza the courage to name the drift out loud. And I let the turn grow from a better question, "what's the hardest part," which reaches for her heart instead of her job title. Food was abundant at that buffet every night; the conversation needed one person to set down the phone and one person to answer with something true.
+
+### The flourishing game under the white sphinx:
+
+The Time Traveller sits among people who eat fruit together in a great hall and lose interest in every question the Traveller asks which means the passage can be played as a flourishing game where the goal is food and safe shelter and deep conversation for the Eloi and for the Traveller and where the opponents are a fading curiosity and the hungry Morlocks who hunt the Eloi at night.
+
+**The opening score:** Food scores well for the Eloi because fruit grows freely and the Eloi share fruit at long tables in the great hall. Shelter scores fair because the great hall gives the Eloi a place to sleep together even though the hall is dilapidated. Deep conversation scores low because the Eloi examine the Traveller with delight for a few minutes and then drift away and the Traveller soon disregards the Eloi in turn.
+
+**The book's first turn:** The barrier to conversation is a lack of interest that the Traveller cannot explain because the Eloi tire of questions within minutes. The Traveller answers with a resolute attempt to learn the Eloi language and makes small progress which means the Traveller keeps reaching for conversation even while the Eloi drift away. The Traveller's own counter to the Eloi is scorn because the Traveller grows to see the Eloi as little people unworthy of serious attention which means the barrier grows from both sides.
+
+**The book's second turn:** A small woman of the Eloi is seized with cramp while bathing and drifts downstream and none of the other Eloi make the slightest attempt to save her which means neglect becomes a threat to a life. The Traveller answers by wading in and carrying the woman to the bank and rubbing warmth back into her limbs and the woman named Weena then follows the Traveller everywhere which means a rescue opens the first steady companionship of the journey.
+
+**The book's third turn:** The Morlocks' tool is violence because the Morlocks steal the Time Machine and hunt the Eloi in the dark and the Traveller guesses that the Morlocks' food ran short long ago and that the Morlocks now eat the Eloi. The Traveller answers with matches and fire and an iron bar and kills Morlocks in the dark forest which means the Traveller meets violence with violence and a fire spreads through the trees and Weena is lost in the flames and the darkness.
+
+**An invented turn:** In this invented turn the Traveller treats the Morlocks' hunger as the root of the hunting because a creature that eats people out of hunger might stop if a second source of food appeared. The Traveller carries baskets of fruit and grain to the mouth of a Morlock well at dusk and stands back at a safe distance which means the move offers food without putting the Traveller's mind and body within reach. The Morlocks' invented counter is to ignore the fruit and seize a sleeping Eloi that same night which means the opponent keeps the old food source because the new food does not answer what the Morlocks have learned to eat.
+
+**The Traveller's invented answer:** The Traveller leads the Eloi to sleep inside the Palace of Green Porcelain behind heavy doors and teaches the Eloi to take turns keeping a lamp lit at the doors because distance and light protect the Eloi without harming any Morlock. The Traveller also searches the machines of the Underworld for anything that once grew food for the Morlocks because a food supply the Morlocks can keep for themselves is the move that could end the hunt for good.
+
+**The closing score:** In the book the Traveller escapes alone in the Time Machine with two withered flowers that Weena tucked into his pocket which means the Traveller's deep conversation with Weena ends in loss and the Eloi go on sleeping unguarded. The open needs in the closing score are safe nights for the Eloi and food for the Morlocks that does not cost a life because the book leaves both needs unanswered when the Traveller leaves.
 
 ### Prediction and alternative route:
 
@@ -54970,8 +55296,9 @@ Every scene, letter and conversation that I invented is labeled as invented, so 
 10. [A rehearsal on the riverbank](#a-rehearsal-on-the-riverbank)
 11. [Two strangers by a canal](#two-strangers-by-a-canal)
 12. [Through the elderly rabbit's side](#through-the-elderly-rabbits-side)
-13. [Prediction and alternative route](#prediction-and-alternative-route)
-14. [The brush on the floor](#the-brush-on-the-floor)
+13. [The flourishing game at the gap in the hedge](#the-flourishing-game-at-the-gap-in-the-hedge)
+14. [Prediction and alternative route](#prediction-and-alternative-route)
+15. [The brush on the floor](#the-brush-on-the-floor)
 
 ---
 
@@ -55284,6 +55611,22 @@ He has stood at the gap since early morning, perhaps, watching the meadow fill w
 An imagined inner voice for him might sound like this: *I've been standing here since dawn and that one didn't even look at me. Onion-sauce. My own grandchildren heard him say it. And now they're shouting at each other instead of helping me up.*
 
 The care the rabbit needs is simple to name: somebody to help him to his feet, check his wrist and his hip, and sit beside him on the grass long enough for the shaking to pass. If his family is busy shouting at each other, any neighbor in the hedgerow could be that somebody. And the grievance under the toll, whatever drove an old rabbit to charge for a gap in a hedge, deserves a real conversation rather than a shove, which is why I gave him the badger and the flowerpot in the invented hearing above.
+
+### The flourishing game at the gap in the hedge:
+
+The Mole spends the morning alone underground and the evening beside a new friend which means the passage can be played as a flourishing game where the goal is enough food and a safe home and deep conversation for every animal on the path and where a toll at a hedge and the river and the Mole's own temper stand in the way.
+
+**The opening score:** The Mole has a safe home underground and the passage shows no shortage of food for the Mole that morning so food and shelter score well at the start. Deep conversation scores close to nothing because the Mole has spent the whole morning alone with brooms and whitewash and has never met the Water Rat.
+
+**The book's first turn:** An elderly rabbit at the gap in the hedge demands "Sixpence for the privilege of passing by the private road!" which means the rabbit uses a toll as a tool to block the Mole's free path toward the meadow and the sun. The Mole answers by knocking the elderly rabbit over and trotting along the hedge jeering "Onion-sauce!" at the other rabbits which means the Mole clears the toll with a shove and a taunt. The shove puts an old animal on the ground and the taunt gives the rabbits mockery in place of conversation so the Mole's path opens while the score for the rabbits drops.
+
+**The book's second turn:** The river acts as an environmental barrier because the Mole has never been in a boat and cannot cross the water to the friendly face in the far bank. The Water Rat answers the barrier by rowing over and inviting the Mole aboard and opening a picnic basket which means food and deep conversation both rise within an hour. The Mole then grabs the oars before learning to row and tips both animals into the river so the Mole's own rush becomes the next obstacle. The Rat answers by hauling the Mole out and diving for the lunch basket and then inviting the Mole to live with the Rat and learn to row and swim which means a mistake leads to forgiveness and a second home instead of a lost friendship.
+
+**An invented turn at the hedge:** In this invented turn the rabbits answer the shove with a new tool because the rabbits spread word along the hedgerow that the Mole knocks down old animals and the field mice stop answering the Mole's greetings which means the rabbits turn one shove into ostracization. The Mole's pro-human nonviolent answer in this invented turn is to walk back to the gap with the Rat and tell the elderly rabbit that the shove was wrong and ask what the sixpence pays for because a toll can hide a need such as a warren that floods every spring or a burrow short of winter food.
+
+**The rabbits' invented counter:** The elderly rabbit refuses to say what the toll pays for and declares the road closed to the Mole for good which means the rabbit keeps the toll as a tool of exclusion and turns down the conversation. The Mole's next invented answer is to stop depending on the rabbits' road because the Rat's boat reaches the meadow by water and a route the rabbits do not control cannot be closed by the rabbits. With the Rat's agreement the Mole leaves a share of the picnic at the gap when the basket holds more than the two friends can eat so the elderly rabbit gets a meal with nothing asked back and a reason to talk another day.
+
+**The closing score:** The Mole ends the day with food from the picnic basket and an armchair by the Rat's fire and the start of a friendship that the rest of the book builds on which means all three needs score well for the Mole. The elderly rabbit ends the book's version of the day on the ground with a jeer in the rabbit's ears so the rabbit's need for conversation remains open and the invented turns show one way the Mole could reopen that need without paying a toll and without another shove.
 
 ### Prediction and alternative route:
 
@@ -56331,8 +56674,9 @@ The whole episode sits at the top, start to finish, so every section can reach b
 12. [Through the woman with the baby's side](#through-the-woman-with-the-babys-side)
 13. [Through Harris's side](#through-harriss-side)
 14. [Two strangers at a stranded gate](#two-strangers-at-a-stranded-gate)
-15. [Prediction and alternative route](#prediction-and-alternative-route)
-16. [A very fine maze](#a-very-fine-maze)
+15. [The flourishing game inside the hedge maze](#the-flourishing-game-inside-the-hedge-maze)
+16. [Prediction and alternative route](#prediction-and-alternative-route)
+17. [A very fine maze](#a-very-fine-maze)
 
 ---
 
@@ -56627,6 +56971,22 @@ Ruth Achterberg-Oyelaran is sixty-eight, a retired school bus driver traveling t
 
 I put the clementine count in Ruth's line, eight in the bag and two she'll eat, so the reader can see that her gift leaves her plenty for the night. And I let Theo's admission arrive before any comfort, since the crowd's anger at him rested on a real pretense, and Ruth's kindness lands better because she heard the truth first.
 
+### The flourishing game inside the hedge maze:
+
+Harris leads about twenty people into a maze on a promise of ten minutes and then lunch which means the passage can be played as a flourishing game where the goal is food and rest and a crowd that stays kind to one another and where the opponents are a maze that never notices anyone and a crowd that turns on the man who led the way.
+
+**The opening score:** Food is waiting outside the gate because Harris promised the cousin lunch after ten minutes inside. Rest scores low for one woman with a baby who has been inside the maze since the morning. Deep conversation starts warm because the lost visitors join Harris's procession blessing him for leading the way.
+
+**The book's first turn:** The maze acts as an environmental barrier because the paths loop back on one another and Harris's rule of taking the first turning to the right at every fork carries the crowd in a circle. The woman with the baby proves the loop by pointing to half of a penny bun on the ground that the woman threw down there before meeting Harris. The crowd's tool is blame because the woman calls Harris an impostor and the blessing turns to anger which means the crowd's connection to Harris drops within minutes.
+
+**The book's second turn:** Harris answers the blame by pulling out his map and explaining his theory which means Harris answers a feeling with an argument. The crowd's counter is ridicule because the sight of the map infuriates the people and the people tell Harris to "go and curl his hair with it" which means the crowd pushes Harris out of the group's goodwill. The crowd then calls for the keeper and a young keeper new to the job climbs a ladder outside and shouts directions and then walks in and gets lost too. The escape arrives when an old keeper returns from dinner and leads everyone out which means a second helper with knowledge the first helper lacked opens the way that no argument could.
+
+**An invented turn:** In this invented turn one man in the crowd grows furious about the lost lunch and steps toward Harris saying Harris should be pushed into the hedge which means the opponent's tool shifts from ridicule to a threat of violence. Harris's invented answer is to step back out of reach first and then to say plainly that the loop was Harris's mistake and to offer to buy a shared lunch outside the gate if Harris has money to spare because distance protects Harris's body and a concrete offer answers the anger with food instead of with an argument.
+
+**The angry man's invented counter:** The angry man tells the crowd that the lunch offer is a trick so Harris can reach the exit first and leave everyone behind which means the opponent uses a rumor to keep the crowd turned against Harris. Harris's invented answer is to hand the map to the woman with the baby and ask the woman to choose each turn while Harris walks at the back because giving the decision to the person who has been trapped longest shows the crowd that Harris is not racing for the gate. The woman tears the remaining bun into crumbs to mark each turn already taken so no path gets walked twice and the crowd can see progress with each step.
+
+**The closing score:** In the book everyone gets out with the old keeper's help which means the way to food and rest finally opens for the woman with the baby and for everyone else in the crowd. Deep conversation ends low for Harris because the crowd turned from blessing Harris to mocking Harris and the book shows nobody asking Harris how the afternoon felt so the need that remains open is a listener who stays with the man who made the mistake.
+
 ### Prediction and alternative route:
 
 **A prediction from inside the passage:** A reader stopping at "You keep on taking the first turning to the right" might predict a quick, smug walk to the center and out again, followed by lunch, since Harris sounds so sure. A reader who caught the earlier line about the map being "only misleading" might predict the opposite, that Harris is about to embarrass himself.
@@ -56674,8 +57034,9 @@ The episode sits at the top in full, with the small picture captions from the il
 12. [A rehearsal with a real nail](#a-rehearsal-with-a-real-nail)
 13. [Through Aunt Maria's side](#through-aunt-marias-side)
 14. [Two strangers and a flat-pack bookcase](#two-strangers-and-a-flat-pack-bookcase)
-15. [Prediction and alternative route](#prediction-and-alternative-route)
-16. [Throw the lumber over](#throw-the-lumber-over)
+15. [The flourishing game around one nail in the wall](#the-flourishing-game-around-one-nail-in-the-wall)
+16. [Prediction and alternative route](#prediction-and-alternative-route)
+17. [Throw the lumber over](#throw-the-lumber-over)
 
 ---
 
@@ -56999,6 +57360,24 @@ Priyanka Oduya-Halvorsen is thirty-three, his new housemate, a hospital schedule
 **Gordon** — Then you'll say you dropped it, and we'll pick it up.
 
 I gave Gordon a daughter who read him the Uncle Podger chapter as a mirror, because a funny story can carry a painful truth into a family more gently than an accusation can. And I gave the two housemates the simplest fix in the world, screws laid out on a towel and "I dropped it" said plainly, because the whole chaos of Uncle Podger's evening grows from missing tools and missing apologies.
+
+### The flourishing game around one nail in the wall:
+
+Uncle Podger decides to hang a picture himself and pulls every person in the house into the job which means the passage can be played as a flourishing game where the goal is that everyone in the house gets a quiet supper and rest and a real conversation and where the opponent is the head of the household whose commands and blame fill the whole evening.
+
+**The opening score:** Food and shelter score well for the family because the household lives in a comfortable house with a servant. Shelter carries a hidden weakness for the servant girl because the girl's room and wages depend on the master's goodwill which means every errand Uncle Podger orders carries the weight of the girl's roof. Deep conversation scores low because the evening fills with orders and searching instead of talk.
+
+**The book's first turn:** Uncle Podger's tool is command because Uncle Podger sends the girl out for nails and sends one member of the household to a neighbour to borrow a spirit-level and calls everyone else to hold the chair and hand up tools. The household's answer is obedience so every person in the house drops their own work and supper waits.
+
+**The book's second turn:** Uncle Podger's next tool is blame because Uncle Podger loses the nail and then the hammer and then his handkerchief which turns out to sit in the pocket of the coat Uncle Podger was sitting on and Uncle Podger asks whether anybody in the house knows where anything is. The household answers by searching on hands and knees while Uncle Podger stands on the chair and complains which means the people with the least power do the most work. Aunt Maria then answers with the strongest move in the passage because Aunt Maria says that the next time Uncle Podger hangs a picture Aunt Maria will go and spend a week with her mother which means Aunt Maria arranges a second roof for herself that her husband's temper cannot reach. Uncle Podger's counter is dismissal because Uncle Podger answers that women make a fuss over everything and goes back to hammering which means the opponent waves away the one person who named the cost of the evening.
+
+**An invented turn:** In this invented turn the girl tells Uncle Podger that the supper will burn if the girl climbs the steps one more time which means the girl names her own work and the household's food. Uncle Podger's invented counter is to snap that a servant who argues can find another place which means the opponent threatens the girl's room and wages over a nail.
+
+**Aunt Maria's invented answer:** Aunt Maria tells her husband plainly that nobody's place in the house rests on one nail and sends the girl back to the kitchen while Aunt Maria holds the chair herself because a person with standing in the house can shield the person with the least standing from a threat to the roof over that person's head.
+
+**Uncle Podger's invented counter and the answer:** Uncle Podger goes silent at supper and refuses to speak to anyone which means the opponent withholds conversation as a punishment. Aunt Maria's invented answer is to ask Uncle Podger after supper what the picture means to him and why hanging the picture himself matters so much because a question asked from care can open the feeling under the commands such as a fear of seeming useless in his own house.
+
+**The closing score:** In the book the picture ends up hanging crooked and the household ends the evening exhausted which means food waits and rest waits and conversation turns into shouting for a whole evening. The open need in the closing score is a listener for Uncle Podger because the book shows every person in the house working around his temper and nobody asking what the temper is guarding.
 
 ### Prediction and alternative route:
 
@@ -60242,8 +60621,9 @@ The passage sits at the top in full, ending with Catherine's famous words about 
 11. [A rehearsal by the kitchen fire](#a-rehearsal-by-the-kitchen-fire)
 12. [Through Nelly's side](#through-nellys-side)
 13. [Two strangers on a night train](#two-strangers-on-a-night-train)
-14. [Prediction and alternative route](#prediction-and-alternative-route)
-15. [The heath at the top of the hill](#the-heath-at-the-top-of-the-hill)
+14. [The flourishing game in the kitchen at Wuthering Heights](#the-flourishing-game-in-the-kitchen-at-wuthering-heights)
+15. [Prediction and alternative route](#prediction-and-alternative-route)
+16. [The heath at the top of the hill](#the-heath-at-the-top-of-the-hill)
 
 ---
 
@@ -60478,6 +60858,24 @@ Ezekiel Marchetti-Fofana is sixty-four, a retired railroad conductor who rides t
 **Ezekiel** — Then you'll find out on a train with tea, instead of in an empty house in ten years.
 
 I gave Ezekiel Nelly's opportunity and the opposite response: a stranger who promises not to laugh, asks who she was looking for, and offers three specific hours of listening. And I let him refuse to give her an answer, because the dream belongs to Beatrix and the listening is what lets her hear her own heart.
+
+### The flourishing game in the kitchen at Wuthering Heights:
+
+Catherine wants someone to hear the truth about her heart on the night she agrees to marry Edgar Linton which means the passage can be played as a flourishing game where the goal is deep conversation for Catherine and Heathcliff along with safe food and shelter for both and where the opponents are a drunken brother with power over the house and a listener who refuses to listen and a silence that lets a half-heard sentence break a bond.
+
+**The opening score:** Food and shelter score well for Catherine because Catherine lives in her brother Hindley's farmhouse. Shelter scores low for safety because earlier that same evening Hindley staggered home drunk and threatened Nelly with a carving-knife. Heathcliff's food and shelter depend on Hindley who has pushed Heathcliff down to the work of a farm labourer which means Hindley controls Heathcliff's roof and future. Deep conversation scores low because Catherine has nobody to tell about Edgar's proposal except Nelly in the kitchen.
+
+**The book's first turn:** Hindley's tool is degradation because Hindley took Heathcliff out of school and put Heathcliff to labour which means Hindley cut Heathcliff's path to a better livelihood. Catherine's answer is to accept Edgar Linton and to say later in the conversation that marrying Edgar could let Catherine aid Heathcliff to rise which means Catherine tries to use a rich husband's money as a second source of help for Heathcliff.
+
+**The book's second turn:** Nelly's tool is refusal because when Catherine begins to tell a dream Nelly cries "I won't hear it" again and again. Catherine answers by laughing and holding Nelly in her chair and telling the dream anyway which means Catherine refuses to let her heart go unheard. Heathcliff lies unseen behind the settle and hears Catherine say that marrying Heathcliff now would degrade her and slips out before Catherine says how deeply she loves Heathcliff which means a half-heard sentence becomes the opponent. Heathcliff's answer is to vanish for three years so deep conversation between Catherine and Heathcliff falls to nothing.
+
+**An invented turn:** In this invented turn Nelly sees Heathcliff rise from behind the settle and tells Catherine at once because one sentence from Nelly could send Catherine after Heathcliff before the hurt sets. Catherine runs to the barn and asks Heathcliff to hear the rest which means Catherine answers a half-heard sentence with the whole truth spoken face to face.
+
+**Hindley's invented counter:** Hindley hears raised voices in the yard and stumbles out drunk shouting that Heathcliff will be thrown out of the house for good which means the opponent uses a threat to Heathcliff's roof and the threat of a drunken man's fists. Catherine and Heathcliff's invented answer is distance first because both step out of Hindley's reach and walk toward the road before saying another word. Catherine then asks Edgar to take Heathcliff on as a paid hand at Thrushcross Grange so Heathcliff gains wages and a bed that Hindley cannot take away.
+
+**Edgar's invented counter and the answer:** Edgar refuses because Edgar fears Heathcliff's place in Catherine's heart which means a rival's jealousy closes the second door. Heathcliff's invented answer is to seek work on a farm in the next valley and to promise Catherine a letter every week because a home beyond both men's reach plus a regular line of words can keep food and shelter and deep conversation alive together.
+
+**The closing score:** In the book Heathcliff disappears and Catherine marries Edgar and later dies young after giving birth which means deep conversation between Catherine and Heathcliff never recovers in her lifetime. The open need in the closing score is a listener who could have held both people through the night of the proposal because Nelly refused the dream and nobody else was there to hear it.
 
 ### Prediction and alternative route:
 
