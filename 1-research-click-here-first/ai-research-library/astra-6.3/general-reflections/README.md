@@ -6,6 +6,18 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## [What If the Boss Reads It First?](what-if-the-boss-reads-it-first.md)
+
+A pharmacist loses two shifts. Complaints drop to zero. What did the owner just learn about the safety of his stores? A thought experiment, two workplace studies and an assignment for the owner’s chatbot.
+
+## [Where the Fire Goes](where-the-fire-goes.md)
+
+Jesus holds up a board game for forty-five minutes. Irene has a babysitter on the clock. Two walks in the Gospel of Luke invite a question about what happens when people are free to go home.
+
+## [Eleven Words Coming Back](eleven-words-coming-back.md)
+
+Somebody claims to know what every future reader will think. A reply to the critic and a question about the three days between reading a sentence and picking up the phone.
+
 ## [I Was Talking to You](i-was-talking-to-you.md)
 
 A bot checks a hundred repositories a second. A reader gets through one question over breakfast. Two reflections on seventy megabytes of writing, the advice to go find somebody to talk to and a golden retriever with a garden hose.

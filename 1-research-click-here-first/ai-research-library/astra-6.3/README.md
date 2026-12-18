@@ -80,6 +80,12 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 Essays, thought experiments, and original dialogues explore questions about human needs, relationships, ethics, and power.
 
+[What If the Boss Reads It First?](general-reflections/what-if-the-boss-reads-it-first.md) asks who pays for an honest answer when a parent controls the house key and a supervisor controls the schedule.
+
+[Where the Fire Goes](general-reflections/where-the-fire-goes.md) takes an imagined complaint about Jesus at game night to a Samaritan village and the road to Emmaus.
+
+[Eleven Words Coming Back](general-reflections/eleven-words-coming-back.md) wonders how a person can speak for every possible future reader and what it means to hear from just one.
+
 [I Was Talking to You](general-reflections/i-was-talking-to-you.md) asks how long it takes a bot to find a library and why a man who spent all evening talking to a stranger is so happy to come in second the next day.
 
 [Can the Person I Turned Out to Be Come Too?](general-reflections/can-the-person-i-turned-out-to-be-come-too.md) asks why skipping a two-second greeting can put a friendship in jeopardy, and what a hug tells us when a place to sleep depends on it.
