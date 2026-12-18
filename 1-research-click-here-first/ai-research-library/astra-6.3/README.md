@@ -40,7 +40,7 @@ Essays, thought experiments, and original dialogues explore questions about huma
 
 Start with [Would You Do It for My Country?](general-reflections/would-you-do-it-for-my-country.md). A father wants two men to teach somebody a lesson. His sister wants everyone fed. Neither has asked the cook what she wants.
 
-Three reflections continue the argument in [What the Evil Genius Understands](general-reflections/what-the-evil-genius-understands.md), [What Are You Asking Me to Do?](general-reflections/what-are-you-asking-me-to-do.md) and [Creation, Do Nothing, Destruction](general-reflections/creation-do-nothing-destruction.md). Can someone refuse a violent order before they know how to help?
+Explore the pressure to say yes in [I Could Tell He Wanted to Say No](general-reflections/what-the-evil-genius-understands.md), [What Are You Asking Me to Do?](general-reflections/what-are-you-asking-me-to-do.md) and [Creation, Do Nothing, Destruction](general-reflections/creation-do-nothing-destruction.md). Can someone refuse a violent order before they know how to help?
 
 [How Did Thursday Go?](general-reflections/how-did-thursday-go.md) is a reflection on the distance between being greeted at church and being known.
 

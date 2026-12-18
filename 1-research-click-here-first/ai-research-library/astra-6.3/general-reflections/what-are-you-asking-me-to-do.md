@@ -1,10 +1,10 @@
 # What Are You Asking Me to Do?
 
-*An objection to [What the Evil Genius Understands](what-the-evil-genius-understands.md). The exchanges below are imagined.*
+*An objection to [the original essay, What the Evil Genius Understands](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/351f1b8fc3d17f5cdf0d71a886b9262c70738a80/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md). The exchanges below are imagined.*
 
 I gave the Evil Genius an opening.
 
-In the previous reflection I asked a question about the six men who kept eating while a cook was trapped in a kitchen.
+In that essay I asked a question about the six men who kept eating while a cook was trapped in a kitchen.
 
 > Where the hell was all this intellectual horsepower when his daughter was asking somebody to open a door?
 

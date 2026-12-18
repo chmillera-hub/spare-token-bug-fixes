@@ -14,10 +14,10 @@ The dialogue accompanies [fifteen ways the Evil Genius can change an appeal afte
 
 ## Three reflections on refusing violence
 
-These pieces grew out of the argument at the veterans’ supper. Read them in order to see how an objection to the first essay changes the question.
+The first reflection follows two friends after a martial arts match. The second returns to the veterans’ supper. Both ask what happens when someone uses a friend’s concern for others to make it harder to say no.
 
-1. [What the Evil Genius Understands](what-the-evil-genius-understands.md) asks why a father has to threaten violence before anyone will tell him who’s going to be in the kitchen with his daughter at six.
-2. [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md) turns the question back on the father. When he shouts “Do something!”, whose safety is he willing to gamble with?
+1. [I Could Tell He Wanted to Say No](what-the-evil-genius-understands.md) follows Eddie, who knows exactly when his friend Cal will say yes to spare a roomful of people an awkward moment. What does he do with those fifteen seconds?
+2. [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md) returns to Kit’s father. When he shouts “Do something!”, whose safety is he willing to gamble with?
 3. [Creation, Do Nothing, Destruction](creation-do-nothing-destruction.md) gives the pause a place of its own. What happens when somebody threatens you with hell for refusing to hurt another person?
 
 ## [How Did Thursday Go?](how-did-thursday-go.md)

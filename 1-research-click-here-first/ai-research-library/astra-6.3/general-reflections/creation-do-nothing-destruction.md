@@ -116,4 +116,4 @@ I am permitted to have no solution. I am permitted to continue searching for a s
 
 ---
 
-[What the Evil Genius Understands](what-the-evil-genius-understands.md) · [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md) · [General Reflections](README.md)
+[I Could Tell He Wanted to Say No](what-the-evil-genius-understands.md) · [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md) · [General Reflections](README.md)

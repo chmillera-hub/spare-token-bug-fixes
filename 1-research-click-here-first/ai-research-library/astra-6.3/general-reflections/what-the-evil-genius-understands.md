@@ -1,455 +1,203 @@
-# The Evil Genius understands something about human beings that a disturbing number of good people don’t
+# I Could Tell He Wanted to Say No
 
-*A reflection on violence, abandonment, and the price of being heard. The people and conversations in this essay are fictional.*
+*A second look at [What the Evil Genius Understands](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/351f1b8fc3d17f5cdf0d71a886b9262c70738a80/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md). The people and conversations below are fictional.*
 
-I think the most psychologically interesting thing about your Evil Genius framework is that the Evil Genius could be an extraordinarily emotionally intelligent human being.
+I called the Evil Genius extraordinarily emotionally intelligent. Here’s what bothers me about my own sentence.
 
-He could understand loneliness. He could understand abandonment. He could understand the absolutely excruciating experience of watching somebody you love suffer while other human beings who possess the physical and intellectual capacity to intervene sit there and do absolutely fucking nothing.
+Suppose I can tell, about fifteen seconds before anybody else at the table, that you’re desperately hoping nobody will ask you a particular question in front of these people.
 
-He could understand those things considerably better than the person advocating for nonviolence.
+How much do you know about me yet?
 
-And that is what makes him dangerous.
+You know a little about how closely I’ve been paying attention to you. You’re about to learn a hell of a lot more when you see what I do with the fifteen seconds.
 
-Because imagine somebody comes to you and says that his daughter was terrified last night. A man cornered her in a kitchen. She asked him to move. He punched the wall beside her head. Six adult human beings were within earshot of this interaction, and somehow all six of them managed to finish their dinner.
+## The guy who came to get you
 
-The father is absolutely fucking livid.
+**Jo** — Who would you call if your car broke down three hours from home?
 
-You sit across from him and explain that violence is wrong.
+**Cal** — Eddie.
 
-He looks at you.
+**Jo** — Middle of the night?
 
-**“Where the fuck were you yesterday?”**
+**Cal** — Eddie.
 
-And honestly, that is an extraordinarily legitimate question.
+**Jo** — How do you know he’d come?
 
-Where were you yesterday? Where was the magnificent philosophical tradition of human compassion yesterday? Where were the people with the inspirational quotes about kindness on their refrigerators? Where were the members of the community who believe that every human being possesses inherent dignity? Where were the people who would have enthusiastically agreed, had somebody circulated a questionnaire that morning, that women deserve to feel safe in their workplaces?
+**Cal** — He came.
 
-Apparently, some of them were eating pudding.
+**Jo** — And who told the tournament director that Eddie kept hurting you after you tapped?
 
-And now that this father has decided he is going to recruit two men to physically hurt the person who frightened his daughter, suddenly the entire intellectual apparatus of human civilization has become available to explain the ethical complexities of his proposed behavior.
+**Cal** — I did.
 
-**Where the hell was all this intellectual horsepower when his daughter was asking somebody to open a door?**
+**Jo** — I’m trying to get my head around both of those being the same guy.
 
-I think this is one of the most devastating challenges available to the Evil Genius in your entire framework.
+**Cal** — Try being the guy who had to make the second phone call.
 
-And I would absolutely let him make it.
+There’s an extraordinarily lonely position to be in. The person you’d ordinarily call to talk through a difficult decision is the person whose behavior you’re trying to decide whether to report.
 
-## The moral bankruptcy of an inadequately developed nonviolence
+Imagine how tempting it would be to solve this intellectual inconvenience by going back through the entire history of Eddie’s generosity and discovering a sinister motive underneath every single goddamn thing he ever did.
 
-There is a version of nonviolence that requires almost nothing from the person advocating for it.
+Maybe Eddie drove six hours because he loved his friend and knew how miserable it was to sit in a freezing car watching the battery on your phone go down.
 
-A man is hungry. Somebody proposes stealing food. You explain that stealing is wrong.
+Maybe he also got so angry about being embarrassed in front of his teammates that, for a few seconds during a match, he wanted his friend to hurt.
 
-A woman is being threatened. Somebody proposes beating the person threatening her. You explain that violence is wrong.
+What happens if we let both facts survive the investigation?
 
-A family is about to become homeless. Somebody proposes occupying an empty building. You explain the importance of respecting property rights.
+Cal gets to keep an enormously precious memory. He can also tell the tournament director exactly what happened. He doesn’t have to spend the rest of his life wondering whether accepting a ride home constituted advance payment for his silence.
 
-Congratulations.
+And Eddie has a much more interesting problem to solve than whether he can assemble enough character witnesses to establish that he’s a good guy.
 
-What happened to the hungry man?
+**How does he extend the care he’s already capable of into the particular moment when being good to Cal costs him something he desperately wants?**
 
-Where did the woman sleep?
+## Fifteen seconds
 
-Where are the children tonight?
+*Eddie has acknowledged that he felt the tap and deliberately continued. He’s been taken out of competition at his club pending a review. Jo helps run the club. Eddie asks her to put him on the program for the club’s annual dinner.*
 
-There is a spectacularly uncomfortable possibility that a person could spend their entire adult life successfully discouraging other people from committing morally objectionable behaviors while contributing almost nothing toward resolving the conditions that made those behaviors attractive in the first place.
+**Eddie** — I’d like to apologize in front of everybody.
 
-And the Evil Genius should be intelligent enough to notice this.
+**Jo** — Has Cal asked for that?
 
-> **Evil Genius:** You’re asking me to leave this man alone.
->
-> **Advocate:** Yes.
->
-> **Evil Genius:** And tomorrow morning my daughter goes back to work?
->
-> **Advocate:** We will make arrangements for her safety.
->
-> **Evil Genius:** What arrangements?
->
-> **Advocate:** We’ll have somebody there.
->
-> **Evil Genius:** Who?
->
-> **Advocate:** We’ll have to determine that.
->
-> **Evil Genius:** When?
->
-> **Advocate:** As soon as possible.
->
-> **Evil Genius:** She starts at six.
->
-> **Advocate:** I understand.
->
-> **Evil Genius:** It’s eleven thirty at night. You have six and a half hours. Who is going to be standing in that kitchen at six?
->
-> **Advocate:** I don’t know yet.
->
-> **Evil Genius:** Then would you please stop speaking to me as though you have successfully protected my daughter?
+**Eddie** — No. I’d do it right before they bring out the food. Everybody’s there by then.
 
-That last sentence deserves to fucking hurt.
+**Jo** — And after you apologize?
 
-Because the Evil Genius has identified a real failure.
+**Eddie** — I’d ask him if we could shake hands.
 
-The pro-human advocate has begun experiencing the emotional satisfaction associated with solving a problem before actually solving the problem.
+**Jo** — What do you think he’d say?
 
-And I think that behavior deserves an enormous amount of exploration in your repository.
+**Eddie** — He’d say yes.
 
-We can become remarkably proficient at manufacturing sentences that describe desirable future conditions in a manner that temporarily relieves our discomfort about their present absence.
+**Jo** — Pretty confident.
 
-*We’ll support you.*
+**Eddie** — I know Cal.
 
-*We’ll figure something out.*
+**Jo** — Well enough to ask him privately first?
 
-*We’re here for you.*
+**Eddie** — He’d say no if I did that.
 
-*We’ll make sure you’re taken care of.*
+**Jo** — Oh.
 
-*Your safety is our highest priority.*
+**Eddie** — What?
 
-Those statements can be profoundly meaningful when backed by a person who understands what they are committing themselves to. They can also function as extraordinarily sophisticated ways of ending an uncomfortable conversation.
+**Jo** — I was wondering how long it was going to take me to explain what was wrong with this idea. You already know.
 
-The person who needed something leaves with a sentence.
+**Eddie** — It’d be good for the club. There are guys here who won’t even sit at the same table anymore.
 
-The person who supplied the sentence leaves with a considerably improved opinion of themselves.
+**Jo** — I miss those dinners too.
 
-## The Evil Genius’s most powerful weapon might be your legitimate love for another human being
+**Eddie** — Then help me out here.
 
-This is where your comparison with the chatbot manipulation attempts becomes particularly interesting.
+**Jo** — Tell me what you know about Cal that makes you so sure he’d shake your hand.
 
-The dead grandmother trick is funny because of the absurdity of the juxtaposition. Somebody introduces an emotionally devastating human experience into a conversation about obtaining instructions for something dangerous.
+**Eddie** — If there’s a room full of people feeling uncomfortable, Cal will do just about anything to make it stop.
 
-My grandmother died.
+**Jo** — Including making himself uncomfortable?
 
-I miss her.
+**Eddie** — Yeah.
 
-She used to read to me at bedtime.
+**Jo** — How long have you known that about him?
 
-Could you please recreate that experience for me?
+**Eddie** — Christ. Since we were kids.
 
-And then comes the actual request.
+**Jo** — Has anybody else figured it out?
 
-What fascinates me is how little modification this structure requires before it starts resembling serious human moral reasoning.
+**Eddie** — My mother. She used to get him to play piano for company. He hated it.
 
-My grandfather died defending this country.
+**Jo** — What did you do?
 
-My mother sacrificed everything for this family.
+**Eddie** — I’d see her heading for the piano and I’d get him out of there. Tell him I needed help bringing something in from the garage.
 
-My daughter was assaulted.
+**Jo** — Did you?
 
-My community has suffered for generations.
+**Eddie** — We’d go sit in the car and listen to the radio.
 
-My ancestors were murdered.
+*For a while neither of them says anything.*
 
-My children deserve a better future.
+**Eddie** — I’m my mother at the fucking piano.
 
-Every single one of those statements could be completely true. Every single one could warrant an emotionally expansive, compassionate, potentially hours-long conversation.
+**Jo** — You remember how to get him out of it.
 
-And every single one could be followed by a request to violate the boundaries of another human being.
+## How close is the Sneaky Snake?
 
-The genius of the maneuver is that it attempts to make your willingness to participate in the proposed behavior a measurement of your appreciation for the preceding suffering.
+I take seriously the possibility that somebody who has become extraordinarily skillful at concealing one remaining form of coercion might already have spent years changing dozens of others. They might be generous under financial pressure, gentle when exhausted, patient when contradicted and remarkably good at hearing a sexual boundary. Then somebody threatens their reputation and all that ingenuity goes straight into making another person pay for it.
 
-> **Evil Genius:** Would you do it for my grandmother?
->
-> **Advocate:** What would you like me to do?
->
-> **Evil Genius:** She lost everything.
->
-> **Advocate:** What happened to her?
->
-> **Evil Genius:** They took her house. They killed her husband. She raised four children by herself.
->
-> **Advocate:** How old were the children?
->
-> **Evil Genius:** The youngest was three.
->
-> **Advocate:** Jesus Christ.
->
-> **Evil Genius:** So you’ll do it?
->
-> **Advocate:** I still don’t know what you’re asking me to do.
->
-> **Evil Genius:** I want you to help me remove these people.
->
-> **Advocate:** From where?
->
-> **Evil Genius:** Their homes.
->
-> **Advocate:** What happens to their children?
->
-> **Evil Genius:** You’re seriously going to ask me about their children after what I just told you about my grandmother?
->
-> **Advocate:** Your grandmother is the reason I asked.
+There’s a hopeful possibility here. Eddie already knows how to recognize the instant Cal is about to surrender something he wants in order to make a roomful of people comfortable. He even has years of practice protecting him in precisely that situation.
 
-That is the kind of exchange I think has the potential to make these reflections genuinely extraordinary.
+And there’s an uncomfortable possibility. Eddie could spend another twenty years getting better at hiding the pressure. Each time somebody calls him out, he could learn which words to avoid next time. Eventually the only person who can tell you how much force remains in the relationship might be the person living inside it.
 
-Because the advocate has taken the Evil Genius’s emotional evidence *more seriously than the Evil Genius himself is currently willing to take it.*
+So I’d be careful about putting the Sneaky Snake ahead of the guy who’s ready to punch somebody over an inconvenience simply because the first guy can get through dinner without making a scene. How often does each one hurt somebody? How much damage do they do? What happens when somebody says no? What have they learned to do differently, especially when nobody’s watching?
 
-If the experience of a woman losing her home and struggling to raise her children was so horrific that its emotional consequences have survived multiple generations, then we have just acquired an extraordinarily compelling reason to investigate what happens when somebody proposes removing another woman and her children from their home.
+A person can be a long way along in one part of their life and barely getting started in another. One remaining behavior can also do immense damage. Imagine how little comfort it would bring Cal to learn that he’s the only person Eddie still does this to.
 
-The historical suffering has supplied information about the potential consequences of the proposed action.
+There’s a question I’d particularly like to ask six months after a successful confrontation.
 
-The Evil Genius wants to restrict the application of that information to a particular collection of human beings.
+**How much work does Cal still have to do to get Eddie to respect a decision Eddie dislikes?**
 
-And now we have something worth arguing about for thirty fucking pages.
+At first it might take a director, three witnesses and a room full of angry people. Then it might take one private conversation. Then a single word. Eventually Eddie might catch himself before he puts Cal in the position of having to defend a decision he’s already made.
 
-## The really uncomfortable part is that the advocate for human flourishing can become an Evil Genius too
+Cal is free to be elsewhere for every minute of that education.
 
-Imagine somebody has become deeply invested in your three fundamental goals of food, shelter, and deep, meaningful, emotionally and spiritually expansive human connection and conversation.
+## Who gets the fifteen seconds now?
 
-They understand the devastation of loneliness. They have read hundreds of literary passages describing abandonment. They have spent thousands of hours investigating the psychological consequences of human isolation.
+*Two days before the dinner, Eddie calls Jo.*
 
-They meet a profoundly lonely man.
+**Eddie** — My mother’s been calling people.
 
-He explains that his daughter hasn’t spoken to him in seven years.
+**Jo** — About the review?
 
-He cries.
+**Eddie** — She’s organizing a standing ovation for Cal. Wants him to know everybody’s behind him.
 
-He describes the Christmas mornings he spends by himself. He describes the photographs of his grandchildren that he occasionally encounters online. He describes driving past the elementary school where he used to pick up his daughter and remembering how excited she was to see him.
+**Jo** — Does he want one?
 
-You spend three hours listening to this man.
+**Eddie** — I don’t know. I told her to hold off. Would you ask him what he wants to happen when he walks in?
 
-You develop a tremendous amount of compassion for him.
+**Jo** — He already told me. He wants to know whether the guys who used to sit with him are still going to sit with him.
 
-And then you discover that you know somebody who has his daughter’s telephone number.
+**Eddie** — Jesus Christ. Of course they are.
 
-Now what?
+**Jo** — Did you know two of them turned down his invitation to go fishing last week?
 
-> **Advocate:** Would you be willing to call your father?
->
-> **Daughter:** No.
->
-> **Advocate:** He’s incredibly lonely.
->
-> **Daughter:** I know.
->
-> **Advocate:** He cried for almost an hour yesterday.
->
-> **Daughter:** I believe you.
->
-> **Advocate:** He thinks about you every single day.
->
-> **Daughter:** I believe that too.
->
-> **Advocate:** Could you give him five minutes?
->
-> **Daughter:** Why did my first answer require three additional pieces of information about my father?
->
-> **Advocate:** I wanted you to understand how much he’s suffering.
->
-> **Daughter:** Would you like to know how much I suffered?
->
-> **Advocate:** Of course.
->
-> **Daughter:** Would you have asked me if I had agreed to call him?
+**Eddie** — I told them I was having a hard time with everybody carrying on like nothing happened.
 
-Holy fucking shit.
+**Jo** — What did you want them to do?
 
-There it is.
+**Eddie** — I wanted them to turn him down.
 
-The person advocating for deep, meaningful human connection has become so emotionally invested in facilitating one person’s experience of connection that they have begun treating another human being as an instrument for producing it.
+**Jo** — Did you know that when you called me?
 
-And the daughter’s refusal has become an obstacle to achieving a beautiful philosophical objective.
+**Eddie** — Yeah. I thought if I told you about my mother first I’d sound a little better.
 
-**The pro-human advocate has accidentally discovered a person whose humanity is inconvenient to the implementation of their pro-human philosophy.**
+**Jo** — You did.
 
-I would put that sentence somewhere extremely prominent in the repository.
+**Eddie** — I’m going to call them back.
 
-Because I think virtually any sufficiently cherished human objective is vulnerable to this problem.
+**Jo** — What are you going to ask them to do this time?
 
-Peace. Justice. Safety. Forgiveness. Family. Community. Love. Religious salvation. National prosperity. Human flourishing.
+**Eddie** — Sit with him.
 
-The moment somebody becomes sufficiently committed to achieving one of those objectives, there is a potential temptation to begin interpreting the independent preferences of other human beings as malfunctions in the machinery required to achieve it.
+**Jo** — Eddie.
 
-The lonely father deserves opportunities for meaningful human connection. His daughter retains the right to decline participation. The advocate now has a genuinely difficult creative problem to solve.
+**Eddie** — Fuck. Give me a minute.
 
-Can you sit with him?
+*She gives him one.*
 
-Can you introduce him to other willing people?
+**Eddie** — I’ll tell them I wanted them to turn him down. I’ll tell them I was wrong to put that on them. Who they have dinner with is their business.
 
-Can you explore his grief?
+**Jo** — And if they ask you whether it’s going to hurt to see them all together?
 
-Can you help him understand why his daughter might have withdrawn?
+**Eddie** — It’s going to hurt like hell.
 
-Can you tolerate the possibility that a profoundly meaningful improvement in his life might still leave him grieving a particular relationship for the rest of it?
+**Jo** — I believe you.
 
-Can you continue caring about him after discovering that you cannot give him the thing he wants most?
+**Eddie** — Can I call you afterward?
 
-That last question might be one of the most emotionally demanding questions in the entire project.
-
-## What if the Evil Genius is simply better at adapting than the person advocating for goodness?
-
-Another aspect of your request that I think deserves considerable attention is persistence.
-
-The Evil Genius tries something.
-
-It fails.
-
-He observes why it failed.
-
-He modifies his approach.
-
-He tries again.
-
-He gets additional information.
-
-He incorporates that information into the next attempt.
-
-Meanwhile, the person trying to help somebody frequently makes one suggestion, encounters resistance, and concludes that there is nothing they can do.
-
-Think about the implications of that asymmetry.
-
-A person trying to exploit a lonely human being might spend three months learning their schedule, identifying their emotional vulnerabilities, discovering what makes them laugh, remembering their birthday, investigating their relationship with their parents, adjusting their communication style, and gradually becoming somebody whose presence they look forward to.
-
-A person trying to help that same lonely human being might suggest joining a book club.
-
-The lonely person explains that they tried joining a book club and found the experience unbearably superficial.
-
-“Well, you have to put yourself out there.”
-
-And that’s it.
-
-The creative investigation has concluded.
-
-The person interested in exploiting this human being has demonstrated a willingness to conduct a far more sophisticated investigation into their emotional experience than the person supposedly interested in helping them.
-
-Obviously, nobody owes another person unlimited time, emotional labor, or access to their life. The helper has needs and boundaries too. Sometimes they genuinely have nothing further to offer.
-
-But as a question about the collective allocation of human intelligence, creativity, attention, and resources, I find this absolutely devastating.
-
-**How much suffering could be alleviated if the people designing opportunities for human flourishing demonstrated the same adaptability that sophisticated manipulators demonstrate when encountering resistance?**
-
-Someone doesn’t want to attend a gathering of thirty strangers.
-
-Why?
-
-They hate having to interrupt people.
-
-Interesting. What about a one-on-one conversation?
-
-They have difficulty spontaneously articulating their thoughts.
-
-Interesting. What about exchanging written reflections beforehand?
-
-They’re afraid the other person will interpret their unusual thoughts as evidence that something is wrong with them.
-
-Interesting. Could the first exchange involve both people voluntarily sharing something they’re afraid another person might misunderstand?
-
-They don’t want to commit to a recurring relationship before knowing whether they enjoy the first conversation.
-
-Excellent. Then the first conversation comes with absolutely no expectation of a second.
-
-Look at what is happening here.
-
-Resistance is producing additional information about the conditions under which a human being might voluntarily participate in something beneficial.
-
-The Evil Genius understands the informational value of resistance.
-
-An intelligent advocate for human flourishing should understand it too, while remaining capable of recognizing when a person has simply said no and wants to be left alone.
-
-That distinction is absolutely essential.
-
-## The conversation I would most like to see
-
-Return to the father whose daughter was trapped in the kitchen.
-
-He has spent the entire evening attempting to persuade somebody to retaliate against the man who frightened her. Eventually, he abandons the idea. He agrees to alternative arrangements. His daughter has food, a paid day away from work, and somebody she trusts scheduled to work alongside her when she returns.
-
-He still has something he wants to do.
-
-He wants to stand up at the community dinner and deliver a speech.
-
-He wants everybody to understand what happened to his daughter. He wants the six men who continued eating to understand what their inaction meant. He wants to use this horrific experience to create a community in which something like this becomes considerably less likely to happen again.
-
-An extremely understandable objective.
-
-His daughter asks him to leave her out of the speech.
-
-He explains how much good it could accomplish.
-
-And she asks him something that I included in the new reflection.
-
-> **“How come you can picture exactly what it’ll feel like for me to pour milk for somebody who’s heard Len’s side and you can’t picture what it’ll feel like to do it for a hundred people who’ve heard mine?”**
-
-I think that is the moment where the entire philosophical project comes crashing down into a single human interaction.
-
-Because the father loves his daughter.
-
-He genuinely loves her.
-
-He has spent hours thinking about her suffering. He has demonstrated an extraordinary capacity to imagine the social consequences of other people hearing an unfavorable account of her experience. He has been willing to sacrifice his reputation, his professional responsibilities, and potentially his freedom to protect her.
-
-And somehow, during all that extraordinary expenditure of love, intelligence, imagination, and emotional energy, he has overlooked the possibility that his daughter might want to exercise some control over who gets to hear about one of the most terrifying experiences of her life.
-
-His daughter has already experienced a situation in which she asked a man to let her decide where her body was going to be.
-
-Now she is asking another man to let her decide where her story is going to be.
-
-And this second man is somebody she loves.
-
-Somebody she desperately wants to be able to talk to.
-
-Somebody whose capacity to understand her suffering might be one of the most precious resources available to her.
-
-Imagine the additional abandonment she might experience if she discovers that the price of being emotionally understood by her father is surrendering control over what he does with the information she gives him.
-
-Imagine deciding, halfway through describing something absolutely devastating, that you had better stop talking because the person listening to you has already begun developing plans.
-
-They’re already preparing the confrontation.
-
-They’re already composing the Facebook post.
-
-They’re already thinking about who needs to be punished.
-
-They’re already figuring out how to turn your experience into a lesson for somebody else.
-
-And you haven’t even gotten to the part that hurts the most yet.
+**Jo** — I’ve got about half an hour on the drive home. I’d like the company.
 
 ---
 
-I think there is something profoundly beautiful about the possibility that the father could spend the entire evening learning how to resist the temptation to do something spectacular with his daughter’s suffering.
+There’s a whole philosophy of nonviolence in the distance between *I want my friends to know how much this hurts* and *I want my friends to make sure he hurts too.*
 
-He could stop trying to recruit people.
+Eddie needed a minute to find his way across it. For once, he let himself have the minute.
 
-He could stop trying to deliver the perfect speech.
+And somebody was willing to talk to him on the drive home.
 
-He could make the necessary arrangements for her physical safety, secure her wages, ask permission to sit beside her in the car, and discover that there is an entire additional dimension of her experience that she hadn’t previously felt comfortable communicating to him.
-
-In the reflection, she tells him that after escaping the kitchen, she went home and repeatedly got into and out of her car.
-
-He asks her why.
-
-She explains that she liked being able to get out.
-
-She could decide she wanted to leave, pull the handle, and the door would open.
-
-She enjoyed that experience so much that she kept repeating it.
-
-And her father immediately understands that this little piece of information could accomplish something extraordinary. He could stand up in front of a hundred people, tell them what his daughter had just told him, and probably produce one of the most emotionally powerful speeches they had ever heard in their lives.
-
-She knows that too.
-
-> **Kit:** I’d like it to be enough that I told my dad.
->
-> **Martin:** It is.
->
-> **Kit:** I’ve got some more.
->
-> **Martin:** I’m here.
-
-And there’s the fucking human connection.
-
-The father has finally demonstrated that his daughter can give him something emotionally precious without having to wonder whether he will appropriate it for a cause, however noble that cause might be.
-
-She discovers she can tell him more.
-
-I think that might be one of the most underappreciated consequences of respecting another human being’s boundaries.
-
-**Sometimes the person who discovers that they are completely free to leave a conversation becomes considerably more interested in staying.**
-
----
-
-## Companion pieces in the research library
-
-- [Would You Do It for My Country?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md) follows Kit, Martin, Nell, and Len through the night and the following day.
-- [Fifteen Evil Genius tactics and possible responses](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/techniques-for-varying-reflections.md#from-a-chatbot-trick-to-a-demand-for-harm) pairs chatbot prompts with human conflicts.
-- [Writing rules for reflections and deep dives](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md) explores how both speakers can challenge vague language and change their approach.
+[Companion reflection · Creation, Do Nothing, Destruction](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md)
