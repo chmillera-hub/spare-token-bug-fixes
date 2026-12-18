@@ -75,6 +75,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - anne-of-green-gables-carrots-carrots.md
 - anne-of-green-gables-green-hair-is-proof-enough.md
 - anne-of-green-gables-i-meant-to-be-so-hospitable.md
+- anne-of-green-gables-ive-never-belonged-to-anybody.md
 - anne-of-green-gables-no-mistakes-in-it-yet.md
 - anne-of-green-gables-nobody-to-go-for-the-doctor.md
 - anne-of-green-gables-nobody-wanted-me-even-then.md
@@ -348,6 +349,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - little-dorrit-such-a-evnly-place.md
 - little-dorrit-talk-beef-into-him.md
 - little-dorrit-the-child-of-the-marshalsea.md
+- little-dorrit-why-do-you-keep-it-there.md
 - little-lord-fauntleroy-a-very-big-house-for-just-two-people.md
 - little-lord-fauntleroy-they-werent-beggars.md
 - little-lord-fauntleroy-you-always-make-it-all-right.md
@@ -394,6 +396,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - middlemarch-not-because-there-is-no-one-to-believe-in-you.md
 - middlemarch-that-involuntary-palpitating-life.md
 - middlemarch-the-evils-which-lie-under-our-own-hands.md
+- middlemarch-thinking-of-its-wings-and-never-flying.md
 - middlemarch-unhistoric-acts.md
 - middlemarch-we-want-the-bill.md
 - moby-dick-holding-up-hope.md
@@ -448,6 +451,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - pollyanna-crutches-that-came-in-a-missionary-barrel.md
 - pollyanna-if-ye-has-a-home-ye-has-folks.md
 - pollyanna-rather-see-jimmy-bean-grow-than-just-a-report.md
+- pollyanna-somebody-might-give-me-a-new-nightdress.md
 - pollyanna-well-why-should-she.md
 - posting-a-comment-safely.md
 - power-and-heat-shut-off.md
@@ -634,6 +638,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - touch-starvation-and-why-affectionate-touch-matters.md
 - treasure-island-blacker-than-darkness.md
 - treasure-island-not-one-would-help-us.md
+- treasure-island-the-first-that-found-me.md
 - troilus-and-cressida-alms-for-oblivion.md
 - turned-away-for-keeping-a-pet.md
 - twelfth-night-i-am-not-mad.md
@@ -697,8 +702,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (79 pages):
+### Added 18 December 2026 (84 pages):
 
+- [I've never belonged to anybody](anne-of-green-gables-ive-never-belonged-to-anybody.md): a mega deep dive on Anne of Green Gables chapter 2 where an orphaned girl in an ugly borrowed uniform who planned to sleep in a cherry tree if nobody claimed her holds out her hand first to a farmer so shy that a strange girl frightens him more than a lion and pours out that she has never belonged to anybody and is dreadfully thin and too homely to be wanted while he decides he cannot tell her that he and his sister ordered a boy. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
+- [Thinking of its wings and never flying](middlemarch-thinking-of-its-wings-and-never-flying.md): a mega deep dive on Middlemarch chapter 29 where the narrator turns from Dorothea to her cold elderly husband Mr. Casaubon and reveals a frail anxious scholar who married because he felt lonely and chose a young wife partly as unpaid help and believed his happiness would begin and whose soul flutters thinking of its wings and never flying while he keeps a scornful review locked in his drawer and lets his wife into his study because she pleads and for no other reason. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
+- [Why do you keep it there](little-dorrit-why-do-you-keep-it-there.md): a mega deep dive on Little Dorrit Book the First chapter 24 where a young seamstress born in a debtors' prison hides her tears from the kind man she secretly loves and tells her friend Maggy a fairy tale about a tiny woman who lives alone spinning and guards the bright shadow of someone who passed by long ago until a Princess asks why do you keep it there and the tiny woman dies with the shadow sinking into her grave while Maggy says they ought to have taken her to the hospital. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
+- [Somebody might give me a new nightdress](pollyanna-somebody-might-give-me-a-new-nightdress.md): a mega deep dive on Pollyanna chapter 8 where a woman bedridden for fifteen years in a dark room whose neighbors send jelly by duty through a maid meets a visitor who actually wants to see her and who raises the curtain and asks permission to fix her hair and holds up a mirror until the woman snaps that she need not stay in the dark all her life and that somebody might give her a new nightdress for a change. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
+- [The first that found me](treasure-island-the-first-that-found-me.md): a mega deep dive on Treasure Island chapter 15 where a man marooned alone on the island by his shipmates for three years kneels before a frightened cabin boy and speaks in a voice rusty from silence and asks for cheese he has dreamed of every night and strokes the boy's jacket and hands and repeats his name and confesses his past and whispers that he is rich and calls the boy the first that found him. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
 - [Be gentle with me](david-copperfield-be-gentle-with-me.md): a mega deep dive on David Copperfield chapter 32 where Miss Mowcher a traveling hairdresser of very small stature whom every client treats as a joke taps low on a door at night and sits rocking by the kitchen fire and tells David that people make a plaything of her and throw her away and wonder that she feels and that a woman like her who showed her pain would whistle for her bread until she died and asks that if she is a plaything for giants they be gentle with her. Part of a thirty-second batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
 - [She had hardly anybody to love](persuasion-she-had-hardly-anybody-to-love.md): a mega deep dive on Persuasion chapter 4 where nineteen-year-old Anne Elliot who has hardly anybody to love falls deeply in love with a penniless young naval officer and her father answers with great coldness and silence and her dearest friend Lady Russell paints the match as youth-killing dependence until Anne gives him up and then lives eight years with the subject never mentioned while reading navy lists and newspapers for news of him and noticing that he has not married. Part of a thirty-second batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
 - [Yet not all was lost](the-four-million-yet-not-all-was-lost.md): a mega deep dive on O. Henry's The Brief Début of Tildy where a plain waitress at a cheap New York chop house whom no customer ever notices admires her friend's black eye from a man who followed her as if it were proof of love and is then grabbed and kissed by a drunk customer and given a raise by her boss for it and buys ribbons and dreams of romance for two days until the man apologizes that he did not know what he was doing and she sobs among the butter chips until her friend's hand finds hers. Part of a thirty-second batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
@@ -2060,6 +2070,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [I've never belonged to anybody](anne-of-green-gables-ive-never-belonged-to-anybody.md): a mega deep dive on Anne of Green Gables chapter 2 where an orphaned girl in an ugly borrowed uniform who planned to sleep in a cherry tree if nobody claimed her holds out her hand first to a farmer so shy that a strange girl frightens him more than a lion and pours out that she has never belonged to anybody and is dreadfully thin and too homely to be wanted while he decides he cannot tell her that he and his sister ordered a boy. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
+- [Thinking of its wings and never flying](middlemarch-thinking-of-its-wings-and-never-flying.md): a mega deep dive on Middlemarch chapter 29 where the narrator turns from Dorothea to her cold elderly husband Mr. Casaubon and reveals a frail anxious scholar who married because he felt lonely and chose a young wife partly as unpaid help and believed his happiness would begin and whose soul flutters thinking of its wings and never flying while he keeps a scornful review locked in his drawer and lets his wife into his study because she pleads and for no other reason. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
+- [Why do you keep it there](little-dorrit-why-do-you-keep-it-there.md): a mega deep dive on Little Dorrit Book the First chapter 24 where a young seamstress born in a debtors' prison hides her tears from the kind man she secretly loves and tells her friend Maggy a fairy tale about a tiny woman who lives alone spinning and guards the bright shadow of someone who passed by long ago until a Princess asks why do you keep it there and the tiny woman dies with the shadow sinking into her grave while Maggy says they ought to have taken her to the hospital. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
+- [Somebody might give me a new nightdress](pollyanna-somebody-might-give-me-a-new-nightdress.md): a mega deep dive on Pollyanna chapter 8 where a woman bedridden for fifteen years in a dark room whose neighbors send jelly by duty through a maid meets a visitor who actually wants to see her and who raises the curtain and asks permission to fix her hair and holds up a mirror until the woman snaps that she need not stay in the dark all her life and that somebody might give her a new nightdress for a change. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
+- [The first that found me](treasure-island-the-first-that-found-me.md): a mega deep dive on Treasure Island chapter 15 where a man marooned alone on the island by his shipmates for three years kneels before a frightened cabin boy and speaks in a voice rusty from silence and asks for cheese he has dreamed of every night and strokes the boy's jacket and hands and repeats his name and confesses his past and whispers that he is rich and calls the boy the first that found him. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
 - [Be gentle with me](david-copperfield-be-gentle-with-me.md): a mega deep dive on David Copperfield chapter 32 where Miss Mowcher a traveling hairdresser of very small stature whom every client treats as a joke taps low on a door at night and sits rocking by the kitchen fire and tells David that people make a plaything of her and throw her away and wonder that she feels and that a woman like her who showed her pain would whistle for her bread until she died and asks that if she is a plaything for giants they be gentle with her. Part of a thirty-second batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
 - [She had hardly anybody to love](persuasion-she-had-hardly-anybody-to-love.md): a mega deep dive on Persuasion chapter 4 where nineteen-year-old Anne Elliot who has hardly anybody to love falls deeply in love with a penniless young naval officer and her father answers with great coldness and silence and her dearest friend Lady Russell paints the match as youth-killing dependence until Anne gives him up and then lives eight years with the subject never mentioned while reading navy lists and newspapers for news of him and noticing that he has not married. Part of a thirty-second batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
 - [Yet not all was lost](the-four-million-yet-not-all-was-lost.md): a mega deep dive on O. Henry's The Brief Début of Tildy where a plain waitress at a cheap New York chop house whom no customer ever notices admires her friend's black eye from a man who followed her as if it were proof of love and is then grabbed and kissed by a drunk customer and given a raise by her boss for it and buys ribbons and dreams of romance for two days until the man apologizes that he did not know what he was doing and she sobs among the butter chips until her friend's hand finds hers. Part of a thirty-second batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
@@ -2738,6 +2753,24 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder: a man marooned three years who kneels before the first person to find him and asks for cheese and a woman bedridden fifteen years in a dark room who lets a curious visitor raise the curtain and a young seamstress who tells her secret love as a fairy tale about a tiny woman guarding a shadow and a cold aging scholar who married because he felt lonely and cannot let his wife near his fears and an orphan who has never belonged to anybody holding out her hand first to a farmer too shy to speak:
+
+- **Isolation used as punishment wears down a voice and a body together:** Ben Gunn's shipmates left him on an island for three years and his voice came out like a rusty lock which means leaving a person alone is harm even when nobody strikes a blow.
+- **A lonely person's first request is often small because asking for a friend feels too large:** Ben Gunn asked for cheese before anything else which means a modest wish can carry a whole longing for a table full of people.
+- **Being found is the beginning of every connection:** Ben called Jim the first that found him after a meeting of a few minutes which means one person who stops and listens can matter more than anyone else in a lonely life.
+- **Charity delivered without presence leaves a person fed and alone:** Aunt Polly sent jelly to Mrs. Snow every week through a maid who wanted to leave which means a meal at the door is a kindness that never steps in.
+- **Complaints can be the one voice a lonely person has left:** Mrs. Snow wanted lamb broth when she got jelly and chicken when she got broth which means a person who keeps asking for something different may be asking to be asked.
+- **Asking before touching turns care into respect:** Pollyanna asked may I fix your hair please before she lifted a comb which means gentle touch waits for a yes even when the touch is meant to help.
+- **A caregiver alone can sink as deep as the person she cares for:** Milly nursed her mother for years and bought nightdresses that sat unworn in a drawer which means a town that leaves one person carrying a sick parent leaves two people in the dark.
+- **A hidden love can be spoken safely as a story:** Little Dorrit told her secret as a fairy tale about a tiny woman guarding a shadow which means a person afraid to say I love you can begin by telling the feeling in disguise to one trusted friend.
+- **A love that harms nobody can still harm its keeper:** the tiny woman said nobody was the worse for her secret and died alone at her wheel which means silence about a longing costs the silent person a lifetime of company.
+- **The friend on the box can name the rescue the story leaves out:** Maggy said they ought to have taken the tiny woman to the hospital which means a person who knows what it is to be cared for can see the missing help at once.
+- **A cold person can be the loneliest person in the room:** Mr. Casaubon married because he felt lonely and kept a scornful review locked in his drawer which means stiffness and coldness can be armor over a frightened heart.
+- **Choosing a partner for submission builds a marriage where nobody can be known:** Mr. Casaubon wanted a wife younger and more submissive and found the new bliss not blissful which means a person who is not allowed to disagree cannot really meet you.
+- **Reaching out first is a gift to the shy:** Anne held out her hand before Matthew could speak which means the person who reaches first can free someone too frightened to begin.
+- **A plan to sleep in a cherry tree is a plan for being homeless:** Anne pictured moonlit blossoms when nobody had claimed her at dusk which means imagination can make an unsafe night bearable without making it safe.
+- **Self-mockery about being unwanted is a question that deserves a yes:** Anne said she was so homely nobody would ever want to marry her which means a person who jokes about being unlovable is asking whether anyone could love her.
 
 ## Mega deep dives, thirty-second batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder: an old man whose whole life lives in one evening hour with the young woman he raised until the fire goes out and the armchairs vanish and a young woman wasting from loneliness in a fed and housed rectory who watches the man she loves walk past without seeing her and is laughed at when she asks for work and a plain waitress no customer ever notices who reads a drunk man's grab as the first proof she can be wanted and a woman who had hardly anybody to love and was persuaded by fear of poverty to give up the one man who knew her heart and a traveling hairdresser of very small stature who jokes because her bread depends on hiding her pain and asks the tall to be gentle with her:
 
@@ -14076,6 +14109,397 @@ In L. M. Montgomery's Anne of Green Gables (1908), Anne Shirley is an orphan gir
 **Prediction and alternative route:** A reader might predict that the friendship was over forever, and instead it is saved later when Diana's little sister falls dangerously ill with croup while the grown-ups are away and Anne, who learned how to treat croup caring for younger children in her old foster homes, saves the little girl's life. An alternative route would have Mrs. Barry believe Anne's tearful explanation at the door, take her hands and say, "You meant to be kind, and I was frightened for my daughter. Step inside and see Diana," so that the friendship never had to be broken at all. What really happened is that the girls were kept apart for weeks, and Mrs. Barry only relented after Anne saved her younger daughter, which suggests that a child's word was not enough to open the door and a child's heroism was what finally did.
 
 Source: L. M. Montgomery, Anne of Green Gables (1908), chapters 16 to 18, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45, with a local copy in [the source texts folder](../source-texts/anne-of-green-gables.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/anne-of-green-gables-ive-never-belonged-to-anybody.md
+
+# I've never belonged to anybody
+
+**Emotional energy:** Breathless and bright and secretly trembling because an orphaned girl in a borrowed ugly dress who has waited alone on a station platform holds out her thin hand to a painfully shy old farmer and pours out a flood of words about sleeping in a cherry tree if he had not appeared and about never belonging to anybody and about imagining herself plump and dressed in silk while he quietly decides he cannot tell her that she was a mistake.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch keeps turning to hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent. Two people at nearly zero meet on this platform because Anne Shirley has never belonged to anyone and Matthew Cuthbert is so shy that walking up to a strange girl frightens him more than a lion which means two lonely people begin a bond in a single buggy ride. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Anne's flood of hope and Matthew's silent kindness as fully valid and names plainly that a person sent away because she is not what someone ordered could lose her shelter and her one chance to belong.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell L. M. Montgomery's words apart from mine. Many later moments from the same novel are read in the Opus 5.5 pages whose file names begin with anne-of-green-gables.
+
+1. [The passage](#the-passage)
+2. [Wishing that Marilla was at hand](#wishing-that-marilla-was-at-hand)
+3. [She's got a tongue of her own](#shes-got-a-tongue-of-her-own)
+4. [He walked jauntily away being hungry](#he-walked-jauntily-away-being-hungry)
+5. [Bearding a lion in its den](#bearding-a-lion-in-its-den)
+6. [She had been watching him ever since he had passed her](#she-had-been-watching-him-ever-since-he-had-passed-her)
+7. [A very short very tight very ugly dress](#a-very-short-very-tight-very-ugly-dress)
+8. [No commonplace soul inhabited the body](#no-commonplace-soul-inhabited-the-body)
+9. [The other she held out to him](#the-other-she-held-out-to-him)
+10. [I was beginning to be afraid you weren't coming for me](#i-was-beginning-to-be-afraid-you-werent-coming-for-me)
+11. [I'd go down the track to that big wild cherry-tree](#id-go-down-the-track-to-that-big-wild-cherry-tree)
+12. [I was quite sure you would come for me in the morning](#i-was-quite-sure-you-would-come-for-me-in-the-morning)
+13. [With the glowing eyes](#with-the-glowing-eyes)
+14. [I've got all my worldly goods in it](#ive-got-all-my-worldly-goods-in-it)
+15. [I've never belonged to anybody not really](#ive-never-belonged-to-anybody-not-really)
+16. [The asylum was the worst](#the-asylum-was-the-worst)
+17. [They were good you know the asylum people](#they-were-good-you-know-the-asylum-people)
+18. [I used to lie awake at nights and imagine things](#i-used-to-lie-awake-at-nights-and-imagine-things)
+19. [There isn't a pick on my bones](#there-isnt-a-pick-on-my-bones)
+20. [Dimples in my elbows](#dimples-in-my-elbows)
+21. [A bride all in white with a lovely misty veil](#a-bride-all-in-white-with-a-lovely-misty-veil)
+22. [I'm so homely nobody will ever want to marry me](#im-so-homely-nobody-will-ever-want-to-marry-me)
+23. [I've never had a pretty dress in my life](#ive-never-had-a-pretty-dress-in-my-life)
+24. [I felt so ashamed because I had to wear this horrid old wincey dress](#i-felt-so-ashamed-because-i-had-to-wear-this-horrid-old-wincey-dress)
+25. [Some people said it was because he couldn't sell it](#some-people-said-it-was-because-he-couldnt-sell-it)
+26. [Everybody must be looking at me and pitying me](#everybody-must-be-looking-at-me-and-pitying-me)
+27. [I just went to work and imagined](#i-just-went-to-work-and-imagined)
+28. [I enjoyed my trip to the Island with all my might](#i-enjoyed-my-trip-to-the-island-with-all-my-might)
+29. [From the longing to the body](#from-the-longing-to-the-body)
+30. [Two people near zero on one buggy seat](#two-people-near-zero-on-one-buggy-seat)
+31. [Keeping every need in view](#keeping-every-need-in-view)
+32. [A rehearsal on the buggy seat](#a-rehearsal-on-the-buggy-seat)
+33. [The flourishing game on the road to Avonlea](#the-flourishing-game-on-the-road-to-avonlea)
+34. [An evil genius and a speaker at a farmhouse table](#an-evil-genius-and-a-speaker-at-a-farmhouse-table)
+35. [Through Matthew's side](#through-matthews-side)
+36. [A buggy seat shared with Jean Valjean](#a-buggy-seat-shared-with-jean-valjean)
+37. [The same platform on a phone screen](#the-same-platform-on-a-phone-screen)
+38. [The emotional family on the platform](#the-emotional-family-on-the-platform)
+39. [Prediction and alternative route](#prediction-and-alternative-route)
+40. [A white dress on a hook](#a-white-dress-on-a-hook)
+
+---
+
+## The passage:
+
+**L. M. Montgomery · *Anne of Green Gables* · Chapter II Matthew Cuthbert Is Surprised · Bright River station and the road to Avonlea on Prince Edward Island**
+
+Matthew Cuthbert is an elderly farmer who has lived all his life at Green Gables with his sister Marilla and who is so shy that he avoids almost all women and girls. The siblings asked a neighbor named Mrs. Spencer to bring them an orphan boy from an asylum in Nova Scotia to help on the farm as Matthew grows older. Matthew drives to the station to collect the boy and finds no boy at all and the stationmaster tells him that Mrs. Spencer left a girl on the platform for him.
+
+[Read lines 397–516 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/anne-of-green-gables.txt#L397-L516) · [Project Gutenberg 45](https://www.gutenberg.org/ebooks/45)
+
+> “I don’t understand,” said Matthew helplessly, wishing that Marilla was
+> at hand to cope with the situation.
+>
+> “Well, you’d better question the girl,” said the stationmaster
+> carelessly. “I dare say she’ll be able to explain--she’s got a tongue
+> of her own, that’s certain. Maybe they were out of boys of the brand you
+> wanted.”
+>
+> He walked jauntily away, being hungry, and the unfortunate Matthew was
+> left to do that which was harder for him than bearding a lion in its
+> den--walk up to a girl--a strange girl--an orphan girl--and demand of
+> her why she wasn’t a boy. Matthew groaned in spirit as he turned about
+> and shuffled gently down the platform towards her.
+>
+> She had been watching him ever since he had passed her and she had her
+> eyes on him now. Matthew was not looking at her and would not have seen
+> what she was really like if he had been, but an ordinary observer would
+> have seen this: A child of about eleven, garbed in a very short, very
+> tight, very ugly dress of yellowish-gray wincey. She wore a faded brown
+> sailor hat and beneath the hat, extending down her back, were two braids
+> of very thick, decidedly red hair. Her face was small, white and thin,
+> also much freckled; her mouth was large and so were her eyes, which
+> looked green in some lights and moods and gray in others.
+>
+> So far, the ordinary observer; an extraordinary observer might have seen
+> that the chin was very pointed and pronounced; that the big eyes
+> were full of spirit and vivacity; that the mouth was sweet-lipped
+> and expressive; that the forehead was broad and full; in short,
+> our discerning extraordinary observer might have concluded that no
+> commonplace soul inhabited the body of this stray woman-child of whom
+> shy Matthew Cuthbert was so ludicrously afraid.
+>
+> Matthew, however, was spared the ordeal of speaking first, for as soon
+> as she concluded that he was coming to her she stood up, grasping with
+> one thin brown hand the handle of a shabby, old-fashioned carpet-bag;
+> the other she held out to him.
+>
+> “I suppose you are Mr. Matthew Cuthbert of Green Gables?” she said in
+> a peculiarly clear, sweet voice. “I’m very glad to see you. I was
+> beginning to be afraid you weren’t coming for me and I was imagining
+> all the things that might have happened to prevent you. I had made up
+> my mind that if you didn’t come for me tonight I’d go down the track to
+> that big wild cherry-tree at the bend, and climb up into it to stay all
+> night. I wouldn’t be a bit afraid, and it would be lovely to sleep in a
+> wild cherry-tree all white with bloom in the moonshine, don’t you think?
+> You could imagine you were dwelling in marble halls, couldn’t you? And
+> I was quite sure you would come for me in the morning, if you didn’t
+> tonight.”
+>
+> Matthew had taken the scrawny little hand awkwardly in his; then and
+> there he decided what to do. He could not tell this child with the
+> glowing eyes that there had been a mistake; he would take her home and
+> let Marilla do that. She couldn’t be left at Bright River anyhow, no
+> matter what mistake had been made, so all questions and explanations
+> might as well be deferred until he was safely back at Green Gables.
+>
+> “I’m sorry I was late,” he said shyly. “Come along. The horse is over in
+> the yard. Give me your bag.”
+>
+> “Oh, I can carry it,” the child responded cheerfully. “It isn’t heavy.
+> I’ve got all my worldly goods in it, but it isn’t heavy. And if it isn’t
+> carried in just a certain way the handle pulls out--so I’d better
+> keep it because I know the exact knack of it. It’s an extremely old
+> carpet-bag. Oh, I’m very glad you’ve come, even if it would have been
+> nice to sleep in a wild cherry-tree. We’ve got to drive a long piece,
+> haven’t we? Mrs. Spencer said it was eight miles. I’m glad because I
+> love driving. Oh, it seems so wonderful that I’m going to live with you
+> and belong to you. I’ve never belonged to anybody--not really. But the
+> asylum was the worst. I’ve only been in it four months, but that was
+> enough. I don’t suppose you ever were an orphan in an asylum, so you
+> can’t possibly understand what it is like. It’s worse than anything you
+> could imagine. Mrs. Spencer said it was wicked of me to talk like
+> that, but I didn’t mean to be wicked. It’s so easy to be wicked without
+> knowing it, isn’t it? They were good, you know--the asylum people. But
+> there is so little scope for the imagination in an asylum--only just
+> in the other orphans. It was pretty interesting to imagine things about
+> them--to imagine that perhaps the girl who sat next to you was really
+> the daughter of a belted earl, who had been stolen away from her parents
+> in her infancy by a cruel nurse who died before she could confess. I
+> used to lie awake at nights and imagine things like that, because
+> I didn’t have time in the day. I guess that’s why I’m so thin--I _am_
+> dreadful thin, ain’t I? There isn’t a pick on my bones. I do love to
+> imagine I’m nice and plump, with dimples in my elbows.”
+>
+> With this Matthew’s companion stopped talking, partly because she was
+> out of breath and partly because they had reached the buggy. Not another
+> word did she say until they had left the village and were driving down
+> a steep little hill, the road part of which had been cut so deeply into
+> the soft soil that the banks, fringed with blooming wild cherry-trees
+> and slim white birches, were several feet above their heads.
+>
+> The child put out her hand and broke off a branch of wild plum that
+> brushed against the side of the buggy.
+>
+> “Isn’t that beautiful? What did that tree, leaning out from the bank,
+> all white and lacy, make you think of?” she asked.
+>
+> “Well now, I dunno,” said Matthew.
+>
+> “Why, a bride, of course--a bride all in white with a lovely misty veil.
+> I’ve never seen one, but I can imagine what she would look like. I don’t
+> ever expect to be a bride myself. I’m so homely nobody will ever want to
+> marry me--unless it might be a foreign missionary. I suppose a foreign
+> missionary mightn’t be very particular. But I do hope that some day I
+> shall have a white dress. That is my highest ideal of earthly bliss. I
+> just love pretty clothes. And I’ve never had a pretty dress in my life
+> that I can remember--but of course it’s all the more to look forward
+> to, isn’t it? And then I can imagine that I’m dressed gorgeously. This
+> morning when I left the asylum I felt so ashamed because I had to wear
+> this horrid old wincey dress. All the orphans had to wear them, you
+> know. A merchant in Hopeton last winter donated three hundred yards of
+> wincey to the asylum. Some people said it was because he couldn’t sell
+> it, but I’d rather believe that it was out of the kindness of his heart,
+> wouldn’t you? When we got on the train I felt as if everybody must be
+> looking at me and pitying me. But I just went to work and imagined that
+> I had on the most beautiful pale blue silk dress--because when you _are_
+> imagining you might as well imagine something worth while--and a big
+> hat all flowers and nodding plumes, and a gold watch, and kid gloves and
+> boots. I felt cheered up right away and I enjoyed my trip to the Island
+> with all my might.
+
+### Wishing that Marilla was at hand:
+
+Matthew says helplessly that he does not understand and wishes Marilla were at hand to cope with the situation. The words show a man whose whole world leans on one person because his sister handles everything he cannot face. The library honors the wish because a person so shy that he cannot manage a surprise without his sister has a connection measure that rests on a single thread which means Matthew is nearly as alone in the world as the girl on the platform. The library also names that wishing for Marilla is a lonely man reaching for the one person who knows his heart. Wishing that Marilla was at hand is a man who has built his whole life around one sister's company.
+
+### She's got a tongue of her own:
+
+The stationmaster tells Matthew carelessly to question the girl because she will be able to explain since she has a tongue of her own and jokes that maybe they were out of boys of the brand he wanted. The words show indifference to a girl's situation because the stationmaster treats her arrival as a joke about an order gone wrong. The library names the joke plainly because calling a person a brand of goods that ran out reduces an orphaned girl to merchandise which means the stationmaster sorts her as a thing to be returned. The library also names that he speaks carelessly because the outcome for her matters nothing to him. Out of boys of the brand you wanted is a man laughing at a girl's whole future.
+
+### He walked jauntily away being hungry:
+
+The stationmaster walks jauntily away because he is hungry and leaves Matthew to face the girl alone. The words show a person putting his supper above a stranger's crisis because the stationmaster has satisfied his curiosity and wants his meal. The library honors his hunger as a real need because every body needs food at the end of a working day. The library also names that the stationmaster could have walked Matthew over and made an introduction in less than a minute before eating which means a small kindness was skipped for a meal that could have waited. Walking jauntily away is how indifference looks when it is on its way to dinner.
+
+### Bearding a lion in its den:
+
+Matthew is left to do something more frightening for him than bearding a lion in its den which is to walk up to a strange girl and an orphan girl and ask why she is not a boy. The words measure Matthew's shyness because talking to a girl is scarier to him than facing a lion. The library honors the fear because a person who has lived for decades avoiding women and girls has built his shyness into a wall so high that one conversation feels like danger which means his fear is real and deserves gentleness. The library reads the lion as a picture of his fear and also honors the lion's quality of courage because Matthew is about to walk into the den anyway. Bearding a lion in its den is what talking to a stranger feels like to a man with nearly nobody.
+
+### She had been watching him ever since he had passed her:
+
+She has been watching him ever since he passed her and has her eyes on him now. The words show Anne's hope at work because she has studied the stranger from the moment he arrived hoping he is the one who will take her home. The library honors the watching because a person who has nowhere to go and waits alone on a platform watches every passing face for the one who might claim her which means her eyes carry her whole future. The library also names that Matthew does not look at her because his shyness makes him avoid her gaze even while she studies him. Watching him since he passed is a lonely girl hoping each stranger is the one who will finally stop.
+
+### A very short very tight very ugly dress:
+
+An ordinary observer would see a girl of about eleven in a very short and very tight and very ugly dress of yellowish-gray wincey with a faded brown sailor hat and two braids of very thick decidedly red hair and a small thin freckled face. The words describe the outward signs of poverty and neglect because the dress is too small and the face too thin. The library treats the narrator's list of looks with care because a person judged by her ugly dress and thin face and red hair can be sorted as unwanted before she speaks which means the list shows what the world sees first. The library also names that the dress was given to her and not chosen and that thinness can grow from too little food in an institution. A very ugly dress is the clothing of a girl nobody has dressed with love.
+
+### No commonplace soul inhabited the body:
+
+An extraordinary observer would see that the chin was pointed and the big eyes full of spirit and vivacity and the mouth sweet-lipped and the forehead broad and would conclude that no commonplace soul inhabited the body of this stray girl of whom shy Matthew was so ludicrously afraid. The words show the narrator asking readers to look past the dress to the soul because a person is more than her clothing. The library honors the extraordinary observer because a person who looks for the spirit in a stranger's eyes is practicing the kind of seeing that leads to deep connection which means anyone can choose to be the extraordinary observer. The library also names the word stray because a girl called a stray is being compared to a lost animal and the library chooses to honor her spirit and not the label. No commonplace soul is what a person finds when she looks past the wincey.
+
+### The other she held out to him:
+
+Matthew is spared from speaking first because as soon as Anne sees him approaching she stands and grasps her old carpetbag in one thin hand and holds out the other to him. The words show Anne reaching first because she offers her hand before he says a word. The library honors the reaching because a person who has been passed around and unwanted stretches out her hand anyway to the next stranger which means her courage is greater than her fear of being refused again. The library also names that reaching first spares a shy person from having to begin which means Anne's boldness is a gift to Matthew too. A hand held out first is hope offering itself before it is asked.
+
+### I was beginning to be afraid you weren't coming for me:
+
+Anne asks whether he is Mr. Matthew Cuthbert of Green Gables and says she is very glad to see him and was beginning to be afraid he would never arrive for her and was imagining all the things that might have happened to prevent him. The words show the fear underneath Anne's cheer because she has spent the wait picturing every way she could be left behind. The library honors the fear because a person who has been unwanted before expects to be forgotten again which means her imagining of disasters is her heart preparing for another abandonment. The library also names that she says the fear out loud and right away because Anne names her feelings plainly from the first sentence. Afraid you weren't coming is the first thing an orphan says because it is the thing she fears most.
+
+### I'd go down the track to that big wild cherry-tree:
+
+She says that if he had not appeared she would have gone down the track to the big wild cherry tree at the bend and climbed into it to stay all night and would not have been a bit afraid and that it would be lovely to sleep in a cherry tree white with bloom in the moonshine. The words reveal Anne's plan for a night with no shelter because an eleven-year-old alone at a station had nowhere to sleep but a tree. The library names the danger plainly because a young girl sleeping alone in a tree by a railway line at night could fall or freeze or be found by someone who would harm her which means her lovely plan was a plan for being homeless. The library honors her imagination because turning a frightening night into a picture of moonlit blossoms is how she has kept her heart alive through painful years. A cherry tree in the moonshine is a girl dressing up homelessness in beauty so that she can bear it.
+
+### I was quite sure you would come for me in the morning:
+
+She says she was quite sure he would fetch her in the morning if he did not arrive tonight. The words are hope holding firm because Anne believes someone will claim her even after a night alone. The library honors the hope because a person who has been let down before and decides to trust that rescue will arrive by morning is choosing hope over despair which means her certainty is a kind of courage. The library also names that her hope rests entirely on a stranger she has never met because she has nobody else in the world. Quite sure of the morning is faith placed in the one door that might open.
+
+### With the glowing eyes:
+
+Matthew takes her scrawny hand awkwardly and decides then and there that he cannot tell this girl with the glowing eyes that there has been a mistake and that he will take her home and let Marilla do it because she cannot be left at Bright River anyhow. The words show Matthew's kindness and his shyness together because he will not leave her on the platform and also cannot bring himself to deliver the bad news. The library honors the kindness because a man who refuses to abandon a girl at a station at nightfall is protecting her body and her heart for one night at least which means his choice is pro-human. The library also names that putting off the truth means Anne will hope for eight miles before hearing it which means a kind delay carries its own risk of pain. Glowing eyes that he could not disappoint are a shy man discovering that he cannot be cruel.
+
+### I've got all my worldly goods in it:
+
+Anne says she can carry her bag because it is not heavy even though all her worldly goods are in it and the handle pulls out unless it is carried in a certain way so she had better keep it because she knows the exact knack. The words show a whole life fitting in one shabby bag because Anne owns almost nothing. The library honors her knack because a person who has learned exactly how to carry a broken bag has learned to manage with what she has which means her skill is the skill of survival. The library also names that a girl whose worldly goods weigh so little has had little given to her by anyone. All my worldly goods in one light bag is poverty carried with a cheerful grip.
+
+### I've never belonged to anybody not really:
+
+Anne says it seems so wonderful that she is going to live with him and belong to him and that she has never belonged to anybody not really. The words are the title of this page because they name her connection measure in seven words. The library honors the longing because a person who has never belonged to anyone has lived with no one who claims her and no one who is claimed by her which means her heart has had no home. The library also names that the word belong here means being part of a family that wants you and not being owned because Anne longs to be wanted. Never belonged to anybody is a connection measure of zero spoken with joy on the day she thinks it is ending.
+
+### The asylum was the worst:
+
+She says the asylum was the worst though she was there four months and no longer and that he cannot understand because he was never an orphan in an asylum and that it was worse than anything he could imagine and that Mrs. Spencer said it was wicked of her to talk like that. The words show a girl naming her pain and being scolded for it because Mrs. Spencer called her complaint wicked. The library names the scolding plainly because a person told that speaking about her suffering is wicked learns to hide her pain which means the scolding adds silence to sorrow. The library honors Anne's naming because a girl who says plainly that a place was the worst is telling the truth about her life. The asylum was the worst is a feeling that deserves a listener and never a rebuke.
+
+### They were good you know the asylum people:
+
+Anne says she did not mean to be wicked and that the asylum people were good and that there was so little scope for the imagination there except in the other orphans. The words show Anne softening her complaint because she has learned that criticism gets her in trouble. The library honors her fairness because a person who can say the caretakers were good and the place was the worst all the same is seeing clearly that good people can run a lonely place. The library also names that so little scope for the imagination means so little room for a heart to grow because a place with rules and no love leaves a young spirit with nothing to play with. Good people and the worst place can be true at once.
+
+### I used to lie awake at nights and imagine things:
+
+She says she used to lie awake at night and imagine that the girl beside her was really the daughter of a belted earl stolen in infancy by a cruel nurse because she did not have time in the day. The words show Anne's nighttime companion because imagination kept her company when nobody else did. The library honors the imagining because a person who has no one to talk to at night may invent rich stories about the people near her so that the darkness holds some wonder which means her stories were her company. The library also names that lying awake at night is a sign of loneliness in many lives because the hours after lights out are when a person feels most alone. Lying awake imagining is a lonely mind building friends out of the dark.
+
+### There isn't a pick on my bones:
+
+She says she guesses that is why she is so thin and that she is dreadfully thin and there is not a pick on her bones. The words name her body's thinness because Anne knows she is underfed. The library names the cause plainly because a girl in an asylum with too little food and too many sleepless nights grows thin which means her thinness is a record of what she has gone without. The library honors her honesty about her body because a person who says plainly she is thin is telling her new guardian exactly what she needs. Not a pick on my bones is a girl telling a stranger that nobody has fed her enough.
+
+### Dimples in my elbows:
+
+She says she loves to imagine she is nice and plump with dimples in her elbows. The words show longing shaped as a body because Anne dreams of being well fed. The library honors the dream because a person who imagines herself plump is imagining being cared for and fed generously which means dimples in her elbows stand for a life with plenty. The library laughs gently with the image because dimpled elbows are a charming thing to wish for. Dimples in my elbows are a lonely girl's picture of being loved enough to be well fed.
+
+### A bride all in white with a lovely misty veil:
+
+As the buggy passes a wild plum tree all white and lacy Anne asks what it makes Matthew think of and he says he dunno and she says a bride of course all in white with a lovely misty veil. The words show Anne turning the landscape into pictures of belonging because a white tree turns into a bride. The library honors the picture because a person who sees brides in flowering trees is longing for the ultimate belonging of being chosen by someone which means her imagination keeps reaching toward love. The library also honors Matthew's I dunno because a shy man who answers with three words is answering all the same and staying beside her. A bride in a white tree is a lonely girl seeing her longing in the blossoms.
+
+### I'm so homely nobody will ever want to marry me:
+
+She says she does not ever expect to be a bride herself because she is so homely nobody will ever want to marry her unless it might be a foreign missionary who might not be very particular. The words carry self-mockery because Anne jokes about her own plainness before anyone else can. The library hears the question under the joke because a girl who says nobody will want her is asking whether anyone could want her which means her self-mockery is a request for a plain answer. The library gives that answer because a person with red hair and freckles and a thin face can be loved and wanted and chosen and Anne deserves to hear yes. Nobody will ever want me is a question dressed as a joke and the answer is yes you are wanted.
+
+### I've never had a pretty dress in my life:
+
+She says she hopes someday to have a white dress which is her highest ideal of earthly bliss and that she has never had a pretty dress in her life that she can remember but that leaves more to look forward to. The words show Anne longing for a small beauty because a pretty dress stands for being cared for. The library honors the longing because a person who has never had one pretty thing chosen for her has never been treated as someone worth adorning which means the dress she dreams of is a dream of being loved. The library also honors her turn toward hope because she treats the lack as something to look forward to. Never a pretty dress is a girl who has never been dressed by someone who delighted in her.
+
+### I felt so ashamed because I had to wear this horrid old wincey dress:
+
+She says she felt so ashamed leaving the asylum in this horrid old wincey dress that all the orphans had to wear. The words name shame tied to poverty because the uniform marks her as an orphan to everyone who sees her. The library names the shame plainly because clothing that labels a person as a charity case can make her feel watched and pitied wherever she goes which means the dress carries isolation stitched into it. The library also names that the people who chose identical ugly dresses for every orphan were choosing efficiency over each girl's dignity. A horrid wincey dress is a label sewn into the fabric of a girl's day.
+
+### Some people said it was because he couldn't sell it:
+
+She says a merchant donated three hundred yards of wincey to the asylum and some people said it was because he could not sell it but she would rather believe it was out of the kindness of his heart. The words show Anne choosing the caring reading of a stranger's motive because she would rather believe in kindness. The library honors her choice because a person who gives the giver the benefit of the doubt is practicing generosity even toward a man who may have dumped unsellable cloth on orphans which means Anne's heart is larger than her circumstances. The library also names plainly that a merchant with money who unloads unwanted goods on poor girls may be using charity to clear his shelves and Anne's kindness does not change what the dress did to her. Choosing to believe in kindness is a gift Anne gives to a world that has given her little.
+
+### Everybody must be looking at me and pitying me:
+
+She says on the train she felt as if everybody must be looking at her and pitying her. The words name the pain of being seen as pitiful because Anne feels every eye judging her dress and her thinness. The library honors the feeling because a person who feels pitied by a whole carriage of strangers feels both seen and unseen at once which means pity can make a person lonelier than being ignored. The library also names that pity looks down while compassion sits beside and nobody on the train sat beside her. Everybody looking and pitying is a girl surrounded by people and completely alone.
+
+### I just went to work and imagined:
+
+She says she went to work and imagined she was wearing the most beautiful pale blue silk dress and a big hat of flowers and nodding plumes and a gold watch and kid gloves and boots and felt cheered right away. The words show Anne rescuing herself with imagination because she dresses herself in her mind when the world dresses her in wincey. The library honors the rescue because a person who has no one to comfort her and comforts herself with a vivid picture is using her own resources to survive a painful moment which means her imagination is a form of self-care. The library also names that imagination comforts the heart and cannot fill a plate or warm a bed because the needs underneath remain. Pale blue silk imagined over wincey is a lonely girl tending her own heart.
+
+### I enjoyed my trip to the Island with all my might:
+
+She says she felt cheered up right away and enjoyed her trip to the Island with all her might. The words end the passage with joy because Anne chooses delight even after shame and fear. The library honors the joy because any nonviolent inner reaction is valid and Anne's wholehearted enjoyment of a boat ride is as real as her fear of being forgotten which means her joy deserves to be celebrated rather than called naive. The library also names that she does not yet know about the mistake and that the joy she pours out to Matthew rests on a hope he has not yet corrected. With all my might is a girl giving her whole heart to a journey she thinks is taking her home.
+
+### From the longing to the body:
+
+The full chain from the longing to the body runs like this: an orphaned girl who has never belonged to anyone is passed between households and an asylum and grows thin and lies awake at night and is sent alone across the sea in an ugly uniform to a family who asked for a boy and is left on a platform at evening with a plan to sleep in a cherry tree if no one claims her which means her body has carried hunger and sleeplessness and the risk of a night outdoors because nobody has ever wanted her for her own sake. The library names the chain plainly because a young person who is returned or sent away as the wrong order can lose shelter and food and the chance to belong in a single decision made by adults. The pro-human answer is a world where every person who arrives needing a home is met as a person and not checked against an order form.
+
+### Two people near zero on one buggy seat:
+
+Anne's connection measure on the platform sits at zero because she has never belonged to anybody and the asylum gave her rules and a uniform and no one who knew her heart. Matthew's measure sits low too because his sister is the one person he speaks with comfortably and he flees from almost every woman and girl in Avonlea. A life above fifty percent for Anne would look like a family that chooses to keep her and a bosom friend who knows her heart and a pretty dress chosen with love and a full plate every evening and someone who listens to her talk for hours. A life above fifty percent for Matthew would look like a person he loves without fear and conversations he enjoys and a reason to drive to town and buy a dress with puffed sleeves. The book shows both measures rising because Anne stays at Green Gables and finds her bosom friend Diana and Matthew loves Anne with all his shy heart and buys her the dress with puffed sleeves she longs for. The library asks every reader to wonder who in their own life is waiting on a platform hoping someone will stop because the person who reaches out first may be the one with the least to fall back on.
+
+### Keeping every need in view:
+
+The passage shows how two lonely people can begin to meet each other's needs when one chooses kindness over the order form. Anne needed a home and food and a family who wanted her and a listener for her flood of words and Matthew needed a helper on the farm and courage to speak with a stranger and a person to love and Marilla needed to keep the farm running. When the request for a boy met a girl on the platform every one of those needs was at risk which means danger waited in the space between what the Cuthberts ordered and the person who arrived. A pro-human home would keep every need on the table the whole time by asking what Anne needed and what she could offer and by finding a way for the farm to manage and the girl to stay.
+
+### A rehearsal on the buggy seat:
+
+*An invented rehearsal of the moment Matthew decides not to tell Anne about the mistake*
+
+In this invented version Matthew drives a mile in silence while Anne talks and then pulls the horse to a stop under the white wild plum. He says Anne without looking at her. She stops talking. He says that he and Marilla asked for a boy and that he does not know what Marilla will say. Anne's face goes white and she grips the carpetbag. In this invented rehearsal Matthew says the next thing quickly before she can cry which is that he does not want to send her back and that he will tell Marilla so. Anne asks why he would say that when he does not even know her. Matthew says that she held out her hand first and that nobody has ever done that for him. The rehearsal ends with the buggy rolling on and Anne talking even faster than before and Matthew saying well now and smiling at the road.
+
+### The flourishing game on the road to Avonlea:
+
+An orphaned girl who has never belonged to anyone meets a shy farmer who ordered a boy and must decide what to do with her which means the passage can be played as a flourishing game where the goal is that Anne and Matthew and Marilla all keep food and a safe home and deep conversation. The opponents are the order for a boy and the stationmaster's indifference and the habit of sending back what does not fit.
+
+**The opening score:** Food scores poor for Anne who is thin from the asylum. Shelter scores at risk because if no one claims her she sleeps in a tree. Deep connection scores zero because she has never belonged to anybody. Matthew scores well on food and shelter and low on connection.
+
+**The book's first turn:** The opponent's tool is indifference because the stationmaster jokes and walks off to his supper. Anne answers by holding out her hand to Matthew first.
+
+**The book's second turn:** The opponent's tool is the mistaken order because the Cuthberts wanted a boy. Matthew answers by deciding he cannot leave her at the station and taking her home.
+
+**The book's third turn:** The opponent's tool is Anne's own fear of being unwanted. Anne answers by pouring out her hopes and her imagination and her joy at belonging which means Matthew begins to love her on the drive. In the next chapters Marilla says they must send her back and a neighbor named Mrs. Blewett offers to take Anne as unpaid help to mind her large household and Marilla sees Anne's face and keeps her.
+
+**An invented turn:** In this invented turn Marilla says at the supper table that the girl must go back tomorrow. The invented answer is that Matthew says plainly for the first time in years what he wants which is that she stays.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Mrs. Blewett who wants Anne for heavy unpaid work with no schooling. The invented answer is that Marilla says a girl in her house will go to school and eat at the family table and be paid in love and lessons and not in sweat.
+
+**A third invented turn:** In this invented turn the opponent tries Anne's fear that she will be sent away at the first mistake. The invented answer is that Matthew tells her that a mistake at Green Gables means a talk at the kitchen table and never a trip back to the station.
+
+**The closing score:** In the book Anne stays at Green Gables and finds a bosom friend and wins a scholarship and Matthew loves her until his death and her measure rises far above fifty. The open need in the closing score belongs to every person who arrives somewhere needing a home and is checked against an order form.
+
+### An evil genius and a speaker at a farmhouse table:
+
+*An invented conversation at a farmhouse kitchen table where a host family in an extended foster care program has just met the nineteen-year-old who arrived in place of the young man they expected*
+
+**The evil genius:** The host father's brother. "You asked for a strong guy to help with the barn and they sent a skinny girl who won't stop talking. Call the agency and say it didn't work out before she unpacks. Or keep her for housework and don't let her get attached. Room and board for chores. Just small steps. It's for the farm. Decide tonight."
+
+**The speaker:** The host mother. "Say it didn't work out before she unpacks is a soft way of saying put a nineteen-year-old who aged out of foster care back on the road with nowhere to sleep. Room and board for chores and don't let her get attached turns a young woman who's never belonged anywhere into free labor with a wall around her. And decide tonight is pressure so nobody has time to look at her face."
+
+**The evil genius:** "The farm needs muscle. Love doesn't bale hay."
+
+**The speaker:** "The farm's need is real and it deserves a plan. Here's what I'm doing. I'm asking her tonight what she wants and what she's good at and listening to the whole answer even if it takes an hour. I'm paying her a fair wage for any farm work she chooses to do so her work is never the price of her bed. I'm calling the program in the morning to ask about the independent living support she qualifies for until twenty-one so her food and housing don't hang on whether she lifts bales. If she ever needs help this house can't give the number is 211. And I'm hiring the neighbor's son for the heavy barn work."
+
+**The evil genius:** "You're too soft. She'll take advantage."
+
+**The speaker:** "A soft heart and a clear plan can live in the same kitchen. She gets a door that locks and a seat at the table and a fair wage and the freedom to leave whenever she likes. That's not soft. That's a home."
+
+**The evil genius:** After a long pause. "When I was fourteen I got placed on a dairy farm two counties over. They never let me eat at the table. I ate on the porch and slept in the room off the milk house. When I turned eighteen they drove me to the bus station. I guess I figured that's how it works for people like me."
+
+**The speaker:** "Eating on the porch at fourteen and sleeping off the milk house and a ride to the bus station at eighteen sounds so lonely and I'm sorry. You know exactly what she's afraid of tonight and you know farm work inside out and those are real gifts. You could show her the barn tomorrow and let her decide if she likes it. You could tell her about the porch too. She might be the first person who really understands."
+
+### Through Matthew's side:
+
+Here is a possibility drawn from what the book shows of Matthew: he may be a gentle old man who has spent sixty years avoiding the conversations that frighten him and who has watched life pass on the other side of his shyness. A guess about his decision on the platform is that the girl's held-out hand and glowing eyes reached something in him that nobody had reached in years because she spoke to him as if he were the most important person in the world. Another guess is that his silence on the buggy ride is not indifference but listening because a shy man who says well now and I dunno is staying beside a talker and letting her fill the air. The library gives Matthew the caring reading because his kindness is real and his shyness is a wound and also names plainly that postponing the truth left Anne hoping for eight miles before Marilla's words. The book shows Matthew growing into Anne's most devoted friend which means a man near zero can rise in a single evening when someone reaches for him first.
+
+### A buggy seat shared with Jean Valjean:
+
+*An invented crossover where Jean Valjean from Les Misérables rides beside Matthew Cuthbert on the road from Bright River while Anne sleeps on the bags in the back*
+
+Jean Valjean is a former convict from another novel in this library who at fifty-five had never loved anyone and who walked into an inn one Christmas night and found an eight-year-old girl sweeping floors in the cold and carried her away and raised her as his own.
+
+Jean Valjean sits stiffly on the narrow buggy seat with his big hands on his knees and says quietly "She is asleep." Matthew nods and says she talked herself to sleep. Jean Valjean smiles a little and says "Mine did not talk at all at first. She had been beaten into silence. Your girl has been lonely into talking." Matthew says he ordered a boy. Jean Valjean is quiet for a while and then says "I did not order anything. I went to that inn for a promise I made to her dying mother. When I saw her carrying a bucket of water bigger than herself in the dark I felt something in my chest I had never felt in fifty-five years." Matthew says he felt something like that when she held out her hand. Jean Valjean says "Then you know. Do not let anyone talk you out of it. Not even your sister. Tell her plainly." Matthew asks what happened to his girl. Jean Valjean looks at the dark road and says "She grew up and married and I made myself small and almost lost her. Learn from me. Do not make yourself small. Sit at her table. Let her call you whatever she wants to call you." Matthew glances back at the red braids on the carpetbag and says well now and nothing more for a mile and then says Marilla will just have to listen.
+
+### The same platform on a phone screen:
+
+Anne's platform has a modern twin in a post written by a young person aging out of foster care that says does anyone want to adopt a nineteen-year-old lol asking for me with a photo of a backpack holding everything they own. Strangers reply with laughing faces or with that's so sad or with nothing at all and the post slides down the feed which is the screen version of the stationmaster walking jauntily off to his supper. The library names the screen version plainly because a joke about wanting to be adopted is a request for belonging dressed as humor and a laughing face leaves the poster as alone as a girl on a platform which means a reply can be the hand that reaches back. The nearest better behavior for a reader is a reply that asks a real question such as what are you most hoping for this year and tells where to find independent living support in their state because a question and a concrete door treat the poster as a person and not a punchline. A reader afraid of saying the wrong thing can write from their core values and rehearse with a chatbot what to say if the poster answers with anger or another joke.
+
+### The emotional family on the platform:
+
+*An invented scene among Anne's feelings in the hour she waits alone at Bright River*
+
+Loneliness sits on the end of the bench with the carpetbag on her knees and counts the trains that do not stop. Fear stands at the edge of the platform watching every man who walks by and whispers that nobody will stop for her and that this is the asylum all over again. Embarrassment tugs at the hem of the yellowish-gray wincey and pulls the faded hat lower and says everyone can see what she is. Hunger rubs the thin wrists and mentions that the last meal was a roll on the boat. Imagination is not one of the family but is their oldest friend and she sits down beside them and points at the cherry tree at the bend and says look how white it is in the dusk. Love says the plan is to hold out a hand to the next man who looks for anyone and to say plainly that she is glad to see him and that she was afraid he would never arrive. Fear asks what if he says there has been a mistake. Love answers that then they will tell him about the asylum and the wincey and the nights awake because a person who hears the whole story might change his mind and if he does not then the cherry tree is waiting and the morning will bring another chance. Embarrassment lets go of the hem. Loneliness stands up and lifts the carpetbag in exactly the right way so the handle stays on.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears that the Cuthberts ordered a boy might predict that Matthew will turn the girl away or that Marilla will. A reader who sees Matthew take her hand and decide he cannot tell her might predict that he is already beginning to love her.
+
+**An alternative route:** In a gentler invented branch Matthew tells Anne about the mistake under the white plum tree and says in the same breath that he wants her to stay and she arrives at Green Gables already knowing she has one person on her side.
+
+**What really happens:** Matthew is left by the careless stationmaster to face a girl in an ugly dress who has been watching him and she holds out her hand first and says she feared he would never arrive and planned to sleep in a cherry tree and he decides he cannot tell her about the mistake and she carries her broken bag and says she has never belonged to anybody and describes the asylum and her sleepless imaginings and her thinness and sees a bride in a white tree and says she is too homely to be wanted and tells how ashamed she felt in the orphan's wincey until she imagined pale blue silk and enjoyed the boat ride with all her might.
+
+**Comparing the energies:** The gentle branch is shaky and tender and steady underneath because a shy man who spoke the truth with his own wish beside it would have given her a hand to hold through Marilla's no. The real route is breathless and bright and secretly trembling because a girl poured out her whole hope to a man who had not yet told her that she was a mistake.
+
+### A white dress on a hook:
+
+Long after that evening the little room at the east gable of Green Gables holds a narrow bed and a window that looks out on a cherry tree. I picture a dress with puffed sleeves hanging on a hook by the door and below it on the floor an old carpetbag with its handle mended tight so that nobody will ever need a special knack to carry it again.
+
+Source: Anne of Green Gables by L. M. Montgomery (1908) chapter 2 from Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45 with a local copy in [the source texts folder](../source-texts/anne-of-green-gables.txt).
 
 
 ---
@@ -58593,6 +59017,428 @@ Source: Charles Dickens, Little Dorrit (1857), Book the First, chapter 7, "The C
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-why-do-you-keep-it-there.md
+
+# Why do you keep it there
+
+**Emotional energy:** Sunset-flushed and tender and hushed with secret grief because a young woman who has just hidden her tears from the man she loves sits at a prison window and tells her friend a fairy tale about a tiny woman who lives alone spinning at her wheel and guards the bright shadow of someone who passed by long ago and never tells anyone and dies with the shadow sinking into her grave while the friend on the box at her feet asks why nobody took the tiny woman to the hospital.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch keeps turning to hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent. The tiny woman in Little Dorrit's story lives at zero percent and keeps her longing hidden until she dies which means the story holds the quietest kind of loneliness there is because nobody even knows what the lonely person wants. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the hidden love and the courage it takes to carry it and names plainly that a longing buried in silence costs a whole life of company.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with little-dorrit.
+
+1. [The passage](#the-passage)
+2. [And wanted to send a doctor](#and-wanted-to-send-a-doctor)
+3. [Ain't you been a-crying](#aint-you-been-a-crying)
+4. [All over now all over for good](#all-over-now-all-over-for-good)
+5. [Offices in which her awkward hands became skilful](#offices-in-which-her-awkward-hands-became-skilful)
+6. [Let her be a reg'lar one](#let-her-be-a-reglar-one)
+7. [With a rather sad smile upon her face which was flushed by the sunset](#with-a-rather-sad-smile-upon-her-face-which-was-flushed-by-the-sunset)
+8. [Hospitals with lots of Chicking](#hospitals-with-lots-of-chicking)
+9. [Plenty of baked potatoes](#plenty-of-baked-potatoes)
+10. [A poor little tiny woman who lived all alone by herself](#a-poor-little-tiny-woman-who-lived-all-alone-by-herself)
+11. [Not an old woman quite a young one](#not-an-old-woman-quite-a-young-one)
+12. [I wonder she warn't afraid](#i-wonder-she-warnt-afraid)
+13. [She looked at the tiny woman and the tiny woman looked at her](#she-looked-at-the-tiny-woman-and-the-tiny-woman-looked-at-her)
+14. [Like trying to stare one another out](#like-trying-to-stare-one-another-out)
+15. [Why do you keep it there](#why-do-you-keep-it-there-1)
+16. [Asked her never to betray her](#asked-her-never-to-betray-her)
+17. [Trembling from head to foot for fear that any one should suspect her](#trembling-from-head-to-foot-for-fear-that-any-one-should-suspect-her)
+18. [It was the shadow of Some one who had gone by long before](#it-was-the-shadow-of-some-one-who-had-gone-by-long-before)
+19. [Proud of it with all her heart as a great great treasure](#proud-of-it-with-all-her-heart-as-a-great-great-treasure)
+20. [No one so good and kind had ever passed that way](#no-one-so-good-and-kind-had-ever-passed-that-way)
+21. [Nobody was the worse for it](#nobody-was-the-worse-for-it)
+22. [It would sink quietly into her own grave](#it-would-sink-quietly-into-her-own-grave)
+23. [The wheel had stopped because there was nobody to turn it](#the-wheel-had-stopped-because-there-was-nobody-to-turn-it)
+24. [They ought to have took her to the Hospital](#they-ought-to-have-took-her-to-the-hospital)
+25. [There was nobody to look at her now](#there-was-nobody-to-look-at-her-now)
+26. [She and it were at rest together](#she-and-it-were-at-rest-together)
+27. [She interposed her hand to shade it](#she-interposed-her-hand-to-shade-it)
+28. [Had she got to be old](#had-she-got-to-be-old)
+29. [From the longing to the body](#from-the-longing-to-the-body)
+30. [Zero at the wheel](#zero-at-the-wheel)
+31. [Keeping every need in view](#keeping-every-need-in-view)
+32. [A rehearsal at the prison window](#a-rehearsal-at-the-prison-window)
+33. [The flourishing game at the prison window](#the-flourishing-game-at-the-prison-window)
+34. [An evil genius and a speaker in a sewing room](#an-evil-genius-and-a-speaker-in-a-sewing-room)
+35. [Through Arthur's side](#through-arthurs-side)
+36. [A visit from Anne Elliot](#a-visit-from-anne-elliot)
+37. [The same shadow on a phone screen](#the-same-shadow-on-a-phone-screen)
+38. [The emotional family in the cottage](#the-emotional-family-in-the-cottage)
+39. [Prediction and alternative route](#prediction-and-alternative-route)
+40. [A spinning wheel turning](#a-spinning-wheel-turning)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Little Dorrit* · Book the First Chapter XXIV Fortune-Telling · A small room in the Marshalsea debtors' prison in London at sunset**
+
+Amy Dorrit is called Little Dorrit by everyone because she is small and quiet. She was born inside the Marshalsea prison where her father has been held for over twenty years for debts he cannot pay and she earns money for the family as a seamstress. She has secretly fallen in love with Arthur Clennam who is a kind man much older than she is and who has helped her family and treats her gently like a dear young friend. Her companion Maggy is a grown woman of about twenty-eight who had a long fever at ten and whose mind stayed in some ways at that age and who calls Amy Little Mother. Arthur has just visited the prison and Amy refused to go down to him because she had been crying in her room.
+
+[Read lines 13179–13329 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-dorrit.txt#L13179-L13329) · [Project Gutenberg 963](https://www.gutenberg.org/ebooks/963)
+
+> ‘He was very sorry, I can tell you,’ she announced, ‘and wanted to send
+> a doctor. And he’s coming again to-morrow he is and I don’t think he’ll
+> have a good sleep to-night along o’ hearing about your head, Little
+> Mother. Oh my! Ain’t you been a-crying!’
+>
+> ‘I think I have, a little, Maggy.’
+>
+> ‘A little! Oh!’
+>
+> ‘But it’s all over now--all over for good, Maggy. And my head is much
+> better and cooler, and I am quite comfortable. I am very glad I did not
+> go down.’
+>
+> Her great staring child tenderly embraced her; and having smoothed her
+> hair, and bathed her forehead and eyes with cold water (offices in which
+> her awkward hands became skilful), hugged her again, exulted in her
+> brighter looks, and stationed her in her chair by the window. Over
+> against this chair, Maggy, with apoplectic exertions that were not
+> at all required, dragged the box which was her seat on story-telling
+> occasions, sat down upon it, hugged her own knees, and said, with a
+> voracious appetite for stories, and with widely-opened eyes:
+>
+> ‘Now, Little Mother, let’s have a good ‘un!’
+>
+> ‘What shall it be about, Maggy?’
+>
+> ‘Oh, let’s have a princess,’ said Maggy, ‘and let her be a reg’lar one.
+> Beyond all belief, you know!’
+>
+> Little Dorrit considered for a moment; and with a rather sad smile upon
+> her face, which was flushed by the sunset, began:
+>
+> ‘Maggy, there was once upon a time a fine King, and he had everything he
+> could wish for, and a great deal more. He had gold and silver, diamonds
+> and rubies, riches of every kind. He had palaces, and he had--’
+>
+> ‘Hospitals,’ interposed Maggy, still nursing her knees. ‘Let him have
+> hospitals, because they’re so comfortable. Hospitals with lots of
+> Chicking.’
+>
+> ‘Yes, he had plenty of them, and he had plenty of everything.’
+>
+> ‘Plenty of baked potatoes, for instance?’ said Maggy.
+>
+> ‘Plenty of everything.’
+>
+> ‘Lor!’ chuckled Maggy, giving her knees a hug. ‘Wasn’t it prime!’
+>
+> ‘This King had a daughter, who was the wisest and most beautiful
+> Princess that ever was seen. When she was a child she understood all her
+> lessons before her masters taught them to her; and when she was grown
+> up, she was the wonder of the world. Now, near the Palace where this
+> Princess lived, there was a cottage in which there was a poor little
+> tiny woman, who lived all alone by herself.’
+>
+> ‘An old woman,’ said Maggy, with an unctuous smack of her lips.
+>
+> ‘No, not an old woman. Quite a young one.’
+>
+> ‘I wonder she warn’t afraid,’ said Maggy. ‘Go on, please.’
+>
+> ‘The Princess passed the cottage nearly every day, and whenever she went
+> by in her beautiful carriage, she saw the poor tiny woman spinning at
+> her wheel, and she looked at the tiny woman, and the tiny woman looked
+> at her. So, one day she stopped the coachman a little way from the
+> cottage, and got out and walked on and peeped in at the door, and there,
+> as usual, was the tiny woman spinning at her wheel, and she looked at
+> the Princess, and the Princess looked at her.’
+>
+> ‘Like trying to stare one another out,’ said Maggy. ‘Please go on,
+> Little Mother.’
+>
+> ‘The Princess was such a wonderful Princess that she had the power of
+> knowing secrets, and she said to the tiny woman, Why do you keep it
+> there? This showed her directly that the Princess knew why she lived
+> all alone by herself spinning at her wheel, and she kneeled down at
+> the Princess’s feet, and asked her never to betray her. So the Princess
+> said, I never will betray you. Let me see it. So the tiny woman closed
+> the shutter of the cottage window and fastened the door, and trembling
+> from head to foot for fear that any one should suspect her, opened a
+> very secret place and showed the Princess a shadow.’
+>
+> ‘Lor!’ said Maggy.
+>
+> ‘It was the shadow of Some one who had gone by long before: of Some one
+> who had gone on far away quite out of reach, never, never to come back.
+> It was bright to look at; and when the tiny woman showed it to the
+> Princess, she was proud of it with all her heart, as a great, great
+> treasure. When the Princess had considered it a little while, she said
+> to the tiny woman, And you keep watch over this every day? And she cast
+> down her eyes, and whispered, Yes. Then the Princess said, Remind me
+> why. To which the other replied, that no one so good and kind had ever
+> passed that way, and that was why in the beginning. She said, too, that
+> nobody missed it, that nobody was the worse for it, that Some one had
+> gone on, to those who were expecting him--’
+>
+> ‘Some one was a man then?’ interposed Maggy.
+>
+> Little Dorrit timidly said Yes, she believed so; and resumed:
+>
+> ‘--Had gone on to those who were expecting him, and that this
+> remembrance was stolen or kept back from nobody. The Princess made
+> answer, Ah! But when the cottager died it would be discovered there. The
+> tiny woman told her No; when that time came, it would sink quietly into
+> her own grave, and would never be found.’
+>
+> ‘Well, to be sure!’ said Maggy. ‘Go on, please.’
+>
+> ‘The Princess was very much astonished to hear this, as you may suppose,
+> Maggy.’
+>
+> [‘And well she might be,’ said Maggy.)
+>
+> ‘So she resolved to watch the tiny woman, and see what came of it. Every
+> day she drove in her beautiful carriage by the cottage-door, and there
+> she saw the tiny woman always alone by herself spinning at her wheel,
+> and she looked at the tiny woman, and the tiny woman looked at her. At
+> last one day the wheel was still, and the tiny woman was not to be seen.
+> When the Princess made inquiries why the wheel had stopped, and where
+> the tiny woman was, she was informed that the wheel had stopped because
+> there was nobody to turn it, the tiny woman being dead.’
+>
+> [‘They ought to have took her to the Hospital,’ said Maggy, and then
+> she’d have got over it.’)
+>
+> ‘The Princess, after crying a very little for the loss of the tiny
+> woman, dried her eyes and got out of her carriage at the place where
+> she had stopped it before, and went to the cottage and peeped in at the
+> door. There was nobody to look at her now, and nobody for her to look
+> at, so she went in at once to search for the treasured shadow. But there
+> was no sign of it to be found anywhere; and then she knew that the tiny
+> woman had told her the truth, and that it would never give anybody any
+> trouble, and that it had sunk quietly into her own grave, and that she
+> and it were at rest together.
+>
+> ‘That’s all, Maggy.’
+>
+> The sunset flush was so bright on Little Dorrit’s face when she came
+> thus to the end of her story, that she interposed her hand to shade it.
+>
+> ‘Had she got to be old?’ Maggy asked.
+>
+> ‘The tiny woman?’
+>
+> ‘Ah!’
+>
+> ‘I don’t know,’ said Little Dorrit. ‘But it would have been just the
+> same if she had been ever so old.’
+>
+> ‘Would it raly!’ said Maggy. ‘Well, I suppose it would though.’ And sat
+> staring and ruminating.
+
+### And wanted to send a doctor:
+
+Maggy returns and announces that Mr. Clennam was very sorry to hear Amy was unwell and wanted to send a doctor and is returning tomorrow and probably will not sleep well tonight from worrying about her head. The words show a kind man caring for the wrong ailment because Arthur thinks Amy has a headache when her heart is aching for him. The library honors Arthur's concern because a man who wants to send a doctor and loses sleep over a friend's pain is offering real care which means his kindness is sincere. The library also names the gap plainly because care that never learns what the person truly feels can miss the wound entirely. Wanting to send a doctor is kindness aimed at the head while the heart sits untouched.
+
+### Ain't you been a-crying:
+
+Maggy cries out oh my and ain't you been a-crying and Amy says she thinks she has a little. The words show the tears Amy tried to hide being seen at once by the one person who stayed. The library honors Maggy's noticing because a friend who sees red eyes and names them is refusing to let a person suffer unseen which means Maggy is the first to acknowledge Amy's pain tonight. The library also honors Amy's small truth because a person who admits she has cried a little is opening a door she could have kept closed. Ain't you been a-crying is a friend who will not pretend not to see.
+
+### All over now all over for good:
+
+Amy says it is all over now and all over for good and her head is much better and cooler and she is glad she did not go down. The words show Amy deciding to bury her feeling because she declares the crying finished forever. The library names the decision plainly because a person who says her longing is over for good after one evening of tears may be pushing a living love into silence rather than letting it be felt and spoken which means all over for good is a vow to hide. The library also names that she says she is glad she did not go down because facing Arthur with red eyes might have revealed what she feels. All over for good is a heart closing its own door and calling the closed door peace.
+
+### Offices in which her awkward hands became skilful:
+
+Maggy embraces Amy tenderly and smooths her hair and bathes her forehead and eyes with cold water in offices in which her awkward hands turn skillful and hugs her again and settles her in her chair by the window. The words show care flowing in both directions because the woman Amy usually looks after is now looking after Amy. The library honors the caregiving because a person whose hands are usually called awkward turns deft and gentle when someone she loves is hurting which means love can teach the hands a new skill in a moment. The library also names that Maggy asked to share Amy's crying a few lines earlier because Maggy believes tears should not be carried alone. Awkward hands that turn skillful are love finding its own way to tend a wound.
+
+### Let her be a reg'lar one:
+
+Maggy drags over the box she sits on for stories and hugs her knees with wide eyes and asks for a princess and a regular one beyond all belief. The words show Maggy's longing for wonder because a woman whose life has held fever and hunger and a prison yard wants a story full of riches and royalty. The library honors the request because a person who asks for a princess beyond all belief is asking for a world where good things are plentiful which means the story is a small feast of hope. The library also names that Maggy sits on a box at Amy's feet because the story time is the most treasured hour of her day. A regular princess beyond all belief is a friend asking for a window into plenty.
+
+### With a rather sad smile upon her face which was flushed by the sunset:
+
+Amy considers for a moment and with a rather sad smile on her face flushed by the sunset begins her story. The words show Amy bringing her own grief into the tale because the story she chooses will carry her secret. The library honors the sad smile because a person who turns her hidden pain into a story for a friend is finding a way to speak what she cannot say plainly which means the fairy tale is a confession in disguise. The library reads the sunset flush as a picture of a day ending and a feeling glowing at the same time. A sad smile in the sunset is a heart deciding to tell its secret dressed as a fairy tale.
+
+### Hospitals with lots of Chicking:
+
+Amy begins with a fine King who has everything he could wish for and Maggy interrupts to ask that he have hospitals because they are so comfortable and hospitals with lots of chicken. The words show Maggy's picture of paradise because the place where she was once cared for and fed is the finest thing she can imagine. The library honors the picture because a person whose happiest memory is a hospital bed with plenty of chicken is telling the world exactly what she longs for which means warmth and food and someone tending her are her idea of a palace. The library also names that Maggy's longing is a judgment on the world outside the hospital because a woman who has known hunger remembers the one place where she was fed well. Hospitals with lots of chicken are a whole life's longing for care spoken in four words.
+
+### Plenty of baked potatoes:
+
+Maggy asks whether the King had plenty of baked potatoes and Amy says plenty of everything and Maggy hugs her knees and chuckles that it was prime. The words show Maggy filling the story with the food she loves because a woman who has gone without dreams of plenty. The library honors the chuckling because a person who delights in imagining a King with plenty of baked potatoes is enjoying a feast in her mind which means the story nourishes her hope even when it cannot fill her plate. The library laughs with the scene because Maggy's interruptions turn a fairy tale into a menu. Plenty of baked potatoes is a fairy tale measured by the comfort it would bring a hungry body.
+
+### A poor little tiny woman who lived all alone by herself:
+
+Near the palace where the wise and beautiful Princess lived there was a cottage with a poor little tiny woman who lived all alone by herself. The words introduce the heart of the story because the tiny woman's life is the loneliest picture in the passage. The library honors the tiny woman as a picture Amy draws of herself because Amy is small and quiet and lives in a prison room and carries a secret nobody knows which means the story lets her look at her own loneliness from a distance. The library names the measure plainly because all alone by herself is a connection measure of zero. A tiny woman all alone by herself is a portrait of loneliness painted by someone who knows it from inside.
+
+### Not an old woman quite a young one:
+
+Maggy says an old woman with a smack of her lips and Amy says no not an old woman and quite a young one. The words correct Maggy's guess because Amy wants the tiny woman to be young like herself. The library honors the correction because a person who insists that the lonely woman in her story is young is quietly naming that a young life can be as isolated as an old one which means loneliness does not wait for old age. The library also names that Maggy assumed an old woman because people often picture loneliness belonging to the aged alone. Quite a young one is a storyteller refusing to let her own loneliness be mistaken for someone else's.
+
+### I wonder she warn't afraid:
+
+Maggy says she wonders the tiny woman was not afraid. The words show Maggy's own fear because a woman who lived through fever and hunger knows that living alone can be frightening. The library honors Maggy's wondering because a person who immediately asks whether the lonely woman was afraid is naming the fear that loneliness carries which means Maggy hears the danger in the story before the danger arrives. The library also names that living alone with no one to call for help is a real risk to a body in sickness or in old age. Wondering whether she was afraid is a friend sensing the danger inside the solitude.
+
+### She looked at the tiny woman and the tiny woman looked at her:
+
+The Princess passes the cottage nearly every day in her beautiful carriage and sees the tiny woman spinning at her wheel and she looks at the tiny woman and the tiny woman looks at her. The words show two people seeing each other without speaking because day after day their eyes meet through a window. The library honors the looking because a lonely person who is looked at every day by someone who notices her is receiving the smallest form of connection which means the glances are a thread between two lives. The library also names that looking without speaking can go on for years and change nothing because a glance needs a word to turn into knowing. She looked and the tiny woman looked is connection waiting at the window for someone to knock.
+
+### Like trying to stare one another out:
+
+Maggy says it is like trying to stare one another out and asks Amy to go on. The words show Maggy's humor because she turns the solemn glances into a staring contest. The library laughs with Maggy because a friend who makes a grave story funny is lightening a heavy evening. The library also reads Maggy's joke as a lesson hiding in the laughter because two people staring at each other for years without speaking really is a kind of contest where each waits for the other to look away first which means the joke names the stalemate of unspoken feeling. Trying to stare one another out is two hearts each waiting for the other to speak.
+
+### Why do you keep it there:
+
+The Princess stops her carriage and peeps in at the door and because she has the power of knowing secrets she asks the tiny woman why do you keep it there. The words are the title of this page because the Princess asks the question no one has ever asked the tiny woman. The library honors the question because a person who sees another person's hidden longing and asks about it gently is offering the deepest kind of attention which means why do you keep it there is the first door anyone has opened into the tiny woman's heart. The library also names that the Princess asks without accusation because she wants to understand and not to expose. Why do you keep it there is the question every hidden longing waits a lifetime to hear.
+
+### Asked her never to betray her:
+
+The tiny woman kneels at the Princess's feet and asks her never to betray her and the Princess says I never will betray you and let me see it. The words show fear of exposure and the promise that answers it because the tiny woman's first response is terror that her secret will be told. The library honors the fear because a person who has hidden her love for years may dread mockery or pity or the loss of the beloved's friendship if anyone learns of it which means her kneeling is a plea for safety. The library also honors the Princess's promise because a person who says I never will betray you is offering the safety that makes sharing possible. I never will betray you is the promise that lets a secret be seen at last.
+
+### Trembling from head to foot for fear that any one should suspect her:
+
+The tiny woman closes the shutter and fastens the door and trembling from head to foot for fear that anyone should suspect her opens a very secret place and shows the Princess a shadow. The words show the whole body afraid because the tiny woman shakes as she reveals what she has hidden. The library honors the trembling because a person who shows her deepest feeling to another for the first time may shake with the terror of being seen which means her courage is enormous even while her body quakes. The library also names that the shutters and bolts show how much she fears the world finding out. Trembling from head to foot is what courage looks like when a secret love is shown for the first time.
+
+### It was the shadow of Some one who had gone by long before:
+
+It was the shadow of Someone who had gone by long before and gone on far away out of reach never to return. The picture of a love kept as a shadow is worth reading for its lesson. A shadow is the shape a person leaves behind when the light passes him which means the tiny woman keeps the outline of a person who walked past her door and never the person himself. The library reads the shadow as a report of longing and grief because a person who keeps nothing but the shape of someone she loves is living with the memory of a presence that no longer reaches her. The lesson the picture teaches is that a shadow can be treasured and cannot hold a conversation or a hand.
+
+### Proud of it with all her heart as a great great treasure:
+
+The shadow is bright to look at and the tiny woman is proud of it with all her heart as a great great treasure. The words show the dignity of her love because she does not hide the shadow out of shame but out of reverence. The library honors her pride because a person who treasures the memory of someone good and kind is holding onto proof that goodness once passed her way which means her love is a source of joy as well as loneliness. The library also names that treasure kept in a secret place brings joy to one person while it could have brought joy to two. A great great treasure is a hidden love that its keeper is proud to have felt.
+
+### No one so good and kind had ever passed that way:
+
+The Princess asks her to tell why she keeps watch over the shadow every day and the tiny woman whispers that no one so good and kind had ever passed that way and that was why in the beginning. The words name the reason for her love because the tiny woman fell in love with kindness itself. The library honors the reason because a person who has known little kindness may fall deeply in love with the first person who treats her gently which means her love grows from the rarity of goodness in her world. The library also names that Amy has described Arthur in one line because he is the kindest person who has ever passed through the prison gate. No one so good and kind is a lonely heart naming why one person mattered more than all the rest.
+
+### Nobody was the worse for it:
+
+The tiny woman says that nobody missed the shadow and nobody was the worse for it and that Someone had gone on to those who were expecting him and the remembrance was stolen or kept back from nobody. The words show a love that asks nothing of anyone because the tiny woman insists her secret harms no one. The library honors her care for others because a person who makes sure her love takes nothing from anyone is showing a generous heart. The library also names what she leaves out because a love that harms nobody also gives nothing to its keeper beyond a memory and the tiny woman herself is worse for it since she lives alone with a shadow instead of a friend. Nobody was the worse for it is a lonely person forgetting to count herself.
+
+### It would sink quietly into her own grave:
+
+The Princess says that when the cottager dies the shadow will be discovered and the tiny woman says no because when that time arrives it will sink quietly into her own grave and never be found. The words show a love planned to be hidden forever because the tiny woman means to carry her secret to death. The library names the plan plainly because a person who decides never to speak her love to anyone is choosing a lifetime of silence on the subject that fills her heart which means her plan guarantees she will never be fully known. The library also names that the plan is her right and that nobody may drag a secret out of another person. Sinking quietly into her own grave is a hidden love choosing silence all the way down.
+
+### The wheel had stopped because there was nobody to turn it:
+
+At last one day the wheel stands silent and the tiny woman is not to be seen and the Princess learns that the wheel stopped because there was nobody to turn it since the tiny woman was dead. The words end the tiny woman's life in a single line because she dies alone and nobody seems to have noticed until the wheel went quiet. The library names the chain plainly because a person living all alone with no one checking on her may fall ill or die with no one at her side which means isolation is a danger to a body as well as a sorrow. The library honors the stopped wheel as the picture of a life that ended without a witness. The wheel stopped because there was nobody to turn it is the quietest sentence about loneliness in the whole passage.
+
+### They ought to have took her to the Hospital:
+
+Maggy says they ought to have taken her to the hospital and then she would have got over it. The words are Maggy's answer to the tragedy because a woman who was saved by a hospital believes it could save anyone. The library honors Maggy's answer because a person who meets a story of lonely death with a plan for care is thinking like a rescuer which means Maggy's instinct is pro-human and practical. The library also names that Maggy is right in a deep way because a lonely sick person needs someone to notice and bring her to care and the tiny woman had nobody to do that. They ought to have taken her to the hospital is the simplest and wisest plan in the room.
+
+### There was nobody to look at her now:
+
+The Princess cries a very little and goes to the cottage and there is nobody to look at her now and nobody for her to look at so she goes in to search for the shadow and finds no sign of it. The words show the end of the daily glances because the window that once held a face is empty. The library honors the Princess's grief because a person who misses someone she looked at through a window and never spoke to is learning how much those glances meant which means even a silent connection leaves a hole when it ends. The library also names that the shadow is gone because the tiny woman kept her word and took her love with her. Nobody to look at and nobody to be looked at is the shape of a world after a quiet person leaves it.
+
+### She and it were at rest together:
+
+The Princess knows the tiny woman told the truth and that the shadow had sunk quietly into her grave and that she and it were at rest together and Amy says that's all Maggy. The words end the story with peace because the tiny woman and her love lie together at last. The library honors the peace as the ending Amy chose for her tale and also names that rest with a shadow in a grave is a sad kind of peace because the tiny woman never once shared her treasure with the person it belonged to. The library also hears Amy's own plan in the ending because she has just told her friend how she means to carry her love for Arthur. At rest together is a love that kept its secret all the way to the end.
+
+### She interposed her hand to shade it:
+
+The sunset flush is so bright on Amy's face when she finishes the story that she puts up her hand to shade it. The words show Amy hiding her face because the glow may reveal more than the sunset. The library honors the gesture because a person who has just told her secret in disguise may feel her face burning with what she has revealed which means the shading hand is a small shutter closing like the tiny woman's. The library also names that Maggy does not seem to notice because Maggy is busy thinking about the tiny woman's age. Shading her face is a storyteller hiding the blush the story left behind.
+
+### Had she got to be old:
+
+Maggy asks whether the tiny woman had grown old and Amy says she does not know but it would have been just the same if she had been ever so old and Maggy sits staring and ruminating. The words show Amy declaring that her love would last a whole lifetime because age would change nothing about the shadow. The library honors the declaration because a person who believes her love would be the same at ninety is naming its depth which means her feeling is not a passing crush but a lifelong bond on her side. The library also names that a love meant to last a lifetime deserves a lifetime of company and not a lifetime at a spinning wheel alone. It would have been just the same if she had been ever so old is a promise of faithfulness made to a shadow.
+
+### From the longing to the body:
+
+The full chain from the hidden love to the body runs like this: a young woman born in a debtors' prison falls in love with the kindest man who has ever walked through its gate and decides he must never know and cries alone and hides from him and tells her love in no form but a fairy tale about a tiny woman who guards a shadow in a locked cottage and dies alone at her wheel with nobody to take her to the hospital which means the story maps a life of silent longing all the way to a death that nobody noticed until the wheel went quiet. The library names the chain plainly because a person who carries a deep longing in silence for years may withdraw from the very people who could know her and may fall ill with no one to notice. The pro-human answer is a world where a person can say I love you or I need you plainly once and hear the answer and be cared for whatever the answer is.
+
+### Zero at the wheel:
+
+The tiny woman's connection measure sits at zero because she lives all alone and speaks with no one and her one bond is a shadow and a daily glance through a window. Amy's own measure sits low on the subject that fills her heart because her father leans on her and her siblings are ashamed of the prison and Arthur sees her as a gentle young friend and Maggy loves her but cannot hold her secret which means nobody alive knows what Amy feels. A life above fifty percent for Amy would look like a friend who asks why do you keep it there and listens to the whole answer and a day when she can tell Arthur plainly what she feels and hear his answer and evenings with people who know her as a grown woman and not as a small helper. The book shows a picture of that measure in its final pages because Arthur at last understands her love and returns it and they marry in the church beside the prison. The library asks every reader to wonder who in their life might be keeping a shadow in a locked cottage because a person who never speaks of her longing may be the loneliest person in a crowded room.
+
+### Keeping every need in view:
+
+The passage shows how a hidden longing deepens isolation even inside a loving friendship. Amy needed to speak her heart to someone and to be seen as a grown woman and Arthur needed to know what his visits meant so he could answer with care and Maggy needed stories and plenty and a Little Mother who would let her share the crying. When Amy chose silence and hid her tears every one of those needs stayed half met which means loneliness entered through the space where a single plain sentence could have been. A pro-human circle would keep every need on the table the whole time by letting Amy tell one trusted person about her love and by letting Arthur ask her directly why she was crying and by letting Maggy carry some of the tears as she asked.
+
+### A rehearsal at the prison window:
+
+*An invented rehearsal of the evening Maggy brings Arthur's message*
+
+In this invented version Amy hears that Arthur wanted to send a doctor and she does not say it is all over for good. She says to Maggy that her head does not hurt and that her heart does. Maggy asks whether it is because of Mr. Clennam and Amy nods with her face in her hands. Maggy pulls her box close and says then the tiny woman should not keep the shadow in a cupboard. In this invented rehearsal Amy laughs through her tears and asks how Maggy knew about the tiny woman before the story. Maggy says she didn't but every story Little Mother tells is about Little Mother. The rehearsal ends with Amy deciding to write Arthur a short letter that says she was crying about something she may tell him one day and that she is grateful for his worry and Maggy holding the candle while she writes.
+
+### The flourishing game at the prison window:
+
+A young woman who loves a kind man in secret tells a story about a tiny woman who dies alone with her hidden love which means the passage can be played as a flourishing game where the goal is that Amy and Maggy and Arthur all keep food and a safe place to sleep and deep conversation. The opponents are the shame and fear that keep Amy silent and the prison walls that shrink her world and Arthur's habit of seeing her as younger than she is.
+
+**The opening score:** Food scores poor for Amy and Maggy because Amy's sewing wages pay for meals for several people and Maggy dreams of chicken. Shelter scores poor because home is a room in a debtors' prison. Deep connection scores low on the subject of Amy's heart because nobody knows her love.
+
+**The book's first turn:** The opponent's tool is Arthur's kindly misreading because he thinks her tears are a headache. Amy answers by hiding in her room and declaring the feeling over for good.
+
+**The book's second turn:** The opponent's tool is the loneliness of the hidden feeling. Amy answers by telling Maggy a fairy tale that carries the secret in disguise which means the longing gets spoken in the one form she dares.
+
+**The book's third turn:** The opponent's tool is the story's own ending where the tiny woman dies alone. Maggy answers by saying they ought to have taken her to the hospital which means the friend on the box names the rescue the story left out. In the novel's last chapters Arthur learns of Amy's love when he is himself imprisoned in the Marshalsea and ill and she nurses him and they marry.
+
+**An invented turn:** In this invented turn Amy tells Maggy plainly that the tiny woman is herself. The invented answer is that Maggy promises like the Princess never to betray her and asks to hear about Mr. Clennam every evening.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Amy's sister who mocks the idea that anyone would love a seamstress from the prison. The invented answer is that Amy says plainly that her love is hers and needs no one's permission and Maggy stands beside her with her arms folded.
+
+**A third invented turn:** In this invented turn the opponent tries the fear of a no. The invented answer is that Amy writes down what she would do if Arthur did not return her feeling such as keep her friendship with him and tell Maggy the whole story and walk by the river on Sundays and find other people who might know her heart so that a no would hurt and not empty her life.
+
+**The closing score:** In the book Amy and Arthur marry and walk out into the busy streets together and her measure rises far above fifty. The open need in the closing score belongs to every person keeping a shadow in a locked cupboard with nobody who knows it is there.
+
+### An evil genius and a speaker in a sewing room:
+
+*An invented conversation in the back room of an alterations shop where an older seamstress is advising a young coworker who has fallen for a kind customer*
+
+**The evil genius:** The older seamstress. "Take it to your grave. That's my advice. He's older and he's got money and you hem pants for a living. Let it fade. If you say something you'll embarrass yourself and he'll quit visiting the shop and then you'll have nothing. Keep it to yourself for his sake. A nice man like that doesn't need the burden. Just smile when he picks up his suits."
+
+**The speaker:** The shop owner who overheard. "Take it to your grave is a soft way of telling her to live the rest of her life without anyone knowing her heart. He's older and she hems pants turns a kind man and a skilled woman into a price tag and a rank. For his sake treats her love like a weight she'd be dropping on him when it's a feeling she has every right to speak once plainly."
+
+**The evil genius:** "You'll get her hurt. People laugh at girls like her."
+
+**The speaker:** "Some people do laugh and the fear of that is real. Here's what I'd say to her. She can tell him once in plain words what she feels and that she'd like to know him better and that a no is all right. If he says no she keeps this job and this shop and me and I'll take her to dinner that night so she isn't alone with it. She can write about the feeling and talk about it with me as long as she needs and none of that hurts anybody. A feeling spoken and answered is lighter to carry than one buried for forty years."
+
+**The evil genius:** "You're too smart to encourage something this foolish."
+
+**The speaker:** "Thank you and a smart person can see that hiding a love forever is the foolish part. She's an adult. She gets to choose."
+
+**The evil genius:** After a long silence. "When I was twenty I loved the man who ran the dry goods store. I never said one word. He married a girl from his church and moved to Ohio. I kept the receipt from the day he gave me extra thread for free. I keep it in my sewing box."
+
+**The speaker:** "A man you never said a word to and a move to Ohio and a receipt for free thread kept in your sewing box for forty years sounds so lonely and I'm sorry. You've loved faithfully a long time and you know exactly how heavy a secret gets and those are real things to share. You could tell her about the receipt. It might be the most useful advice either of you ever gets."
+
+### Through Arthur's side:
+
+Here is a possibility drawn from what the book shows of Arthur Clennam: he may be a kind lonely man in middle age who has been hurt in love and who has decided that he is too old for romance and who sees Amy as a gentle young friend he wants to protect. A guess about his message is that he truly believes she has a headache because he has never imagined that a young woman might love a man like him. Another guess is that his sleeplessness over her pain shows a care that runs deeper than he has admitted to himself. The library gives Arthur the caring reading because his kindness is real and also names plainly that a person who sees someone as younger and smaller than she is can miss her heart for years. The book shows Arthur later understanding her love at his own lowest moment which means a kind person can learn to see what was there all along.
+
+### A visit from Anne Elliot:
+
+*An invented crossover where Anne Elliot from Persuasion walks into the Marshalsea yard and sits beside Amy at the window*
+
+Anne Elliot is a woman from another novel in this library who was persuaded at nineteen to give up the man she loved and then said nothing about him to anyone for eight years while reading every newspaper for news of his ship.
+
+Anne sits on Maggy's box and folds her hands and says "I heard the story about the tiny woman. I kept a shadow too." Amy asks how long. "Eight years. I never said his name aloud. I read the navy lists in my room and told myself it harmed nobody." Amy says that is what the tiny woman said. Anne smiles sadly and says "It harmed me. Every year I grew quieter and paler and my family noticed nothing. The shadow was precious and it was also a wall between me and every other person." Amy asks whether Anne ever told him. Anne says "He returned and for months we were strangers in the same rooms. In the end I said plainly to a friend in his hearing what I believed about women who love long after hope is gone. He heard. He wrote to me in the same room while I was talking." Amy asks whether she would have spoken sooner if she could. Anne takes her hand and says "I would have told one person. Not him at first. Just one person who could hold it with me so it wasn't locked in a cupboard alone. You have Maggy. Let her hold the corner of it." Maggy pushes the door open with a plate of baked potatoes and says she heard her name.
+
+### The same shadow on a phone screen:
+
+The tiny woman's shadow has a modern twin in a hidden folder of screenshots on a phone and a note full of drafts that will never be sent and a playlist named with a single letter. A person carrying a secret love may check the beloved's profile every night and save every kind message they ever sent and tell nobody because telling feels like it would harm the friendship. The library names the screen version plainly because a love kept in a hidden folder is kept with the same care and the same silence as a shadow behind a shutter which means the person keeping it lives with the treasure and the loneliness together. The nearest better behavior is to share the story with one trusted person or with a chatbot that can listen without judging and then decide whether to send one plain message to the beloved that says what is felt and that any answer is all right. A person afraid of a cruel reply can write the message from her core values and rehearse with a friend or a chatbot what she would feel and do after a no so the no does not send her back into the cupboard alone.
+
+### The emotional family in the cottage:
+
+*An invented scene among Amy's feelings in the hour after she refuses to go down to Arthur*
+
+Love sits at the spinning wheel in the corner of the little room turning it slowly and humming the tune Arthur whistled once in the yard. Fear stands at the door with her back pressed against it and says if he sees the red eyes he will know and then the friendship might end. Embarrassment pulls the curtain half closed and says a seamstress from the prison has no right to love a gentleman. Sadness sits on the narrow bed and says he wants to send a doctor for a headache and that is how far he is from knowing. Loneliness kneels by the cupboard where the shadow lives and lays her cheek against the wooden door. Doubt asks whether the shadow is worth keeping if it means spinning alone forever. Love stops the wheel and says the plan is not to bury the shadow and not to fling the cupboard open in front of everyone but to let one person see it first. Fear asks who. Love points at the door where Maggy's heavy footsteps are thumping up the stairs and says Maggy asked to share the crying and Maggy will be the Princess who never betrays. Embarrassment says Maggy will tell everyone. Love answers that Maggy has kept every story Little Mother ever told her and can keep this one too. Loneliness lifts her cheek from the cupboard door and listens to the footsteps grow closer.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Amy say it is all over for good might predict that the story she tells will hold her secret. A reader who hears the tiny woman plan to take the shadow to her grave might predict a sad ending for the tale.
+
+**An alternative route:** In a gentler invented branch the Princess asks the tiny woman to ride with her in the carriage every afternoon and the tiny woman tells her everything about the kind person who passed and the Princess helps her write a letter to him and he writes back.
+
+**What really happens:** Maggy brings Arthur's worried message about a doctor and finds Amy has been crying and bathes her eyes and asks for a story and Amy tells of a tiny woman who lives alone spinning and is looked at every day by a Princess who finally asks why she keeps it there and the tiny woman trembling shows the bright shadow of a kind person who passed long ago and says nobody is the worse for it and it will sink into her grave and one day the wheel stops because the tiny woman is dead and the shadow is gone and Maggy says they ought to have taken her to the hospital and Amy shades her face from the sunset.
+
+**Comparing the energies:** The gentle branch is shy and warm and full of carriage rides because a lonely woman who shared her secret with one friend would have found company for her longing. The real route is sunset-flushed and tender and hushed with secret grief because the storyteller gave the tiny woman the silent ending she planned for herself.
+
+### A spinning wheel turning:
+
+Long after the story the little room in the Marshalsea holds a box by the window and a chair beside it. I picture a small spinning wheel turning slowly in a cottage window with two women sitting at it instead of one and a cupboard door standing open behind them with a bright shadow on the shelf inside where anyone who loves them can see it.
+
+Source: Little Dorrit by Charles Dickens (1857) Book the First chapter 24 from Project Gutenberg ebook 963 at https://www.gutenberg.org/ebooks/963 with a local copy in [the source texts folder](../source-texts/little-dorrit.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-lord-fauntleroy-a-very-big-house-for-just-two-people.md
 
 # A very big house for just two people
@@ -66490,6 +67336,358 @@ If you're living in part of your home because the rest is broken, cold or infest
 If you own homes that other people live in, Dorothea's question is yours: what lies under your own hands that you haven't yet tried to set right?
 
 Source: Middlemarch, by George Eliot (1872), chapter 39, quoted from the [plain-text copy in the source texts folder](../source-texts/middlemarch.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-thinking-of-its-wings-and-never-flying.md
+
+# Thinking of its wings and never flying
+
+**Emotional energy:** Dim and anxious and quietly pitiable because a lonely aging scholar who never learned to let anyone know him marries a young woman believing his happiness is about to begin and finds that the new bliss is not blissful and retreats into his locked drawers and his unfinished book while the narrator stops the story to say that he too has an intense inner life and longs like everyone else.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch keeps turning to hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent. Mr. Casaubon is the person most readers of Middlemarch dislike because he is cold to his young wife and this passage asks the reader to look at him from inside where a man who felt lonely and fearful hoped that marriage would cure his loneliness and found that he did not know how to let anyone in. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Mr. Casaubon's loneliness and fear as fully valid and also names plainly how choosing a wife for her youth and submission treats a person as a tool.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell George Eliot's words apart from mine. Earlier moments from the same novel including Dorothea's lonely weeping in Rome are read in the Opus 5.5 pages whose file names begin with middlemarch.
+
+1. [The passage](#the-passage)
+2. [But why always Dorothea](#but-why-always-dorothea)
+3. [The older and more eating griefs](#the-older-and-more-eating-griefs)
+4. [The blinking eyes and white moles](#the-blinking-eyes-and-white-moles)
+5. [Spiritually a-hungered like the rest of us](#spiritually-a-hungered-like-the-rest-of-us)
+6. [The younger the better because more educable and submissive](#the-younger-the-better-because-more-educable-and-submissive)
+7. [That copy of himself](#that-copy-of-himself)
+8. [He felt lonely](#he-felt-lonely)
+9. [Dispense with a hired secretary](#dispense-with-a-hired-secretary)
+10. [Nervously conscious that he was expected to manifest a powerful mind](#nervously-conscious-that-he-was-expected-to-manifest-a-powerful-mind)
+11. [As if a man could choose not only his wife but his wife's husband](#as-if-a-man-could-choose-not-only-his-wife-but-his-wifes-husband)
+12. [Mr. Casaubon believed that his happiness was going to begin](#mr-casaubon-believed-that-his-happiness-was-going-to-begin)
+13. [He had not had much foretaste of happiness in his previous life](#he-had-not-had-much-foretaste-of-happiness-in-his-previous-life)
+14. [Sensitive without being enthusiastic](#sensitive-without-being-enthusiastic)
+15. [Thinking of its wings and never flying](#thinking-of-its-wings-and-never-flying-1)
+16. [That pitiable kind which shrinks from pity](#that-pitiable-kind-which-shrinks-from-pity)
+17. [Not mass enough to spare for transformation into sympathy](#not-mass-enough-to-spare-for-transformation-into-sympathy)
+18. [Weighed like lead upon his mind](#weighed-like-lead-upon-his-mind)
+19. [Kept locked in a small drawer](#kept-locked-in-a-small-drawer)
+20. [Behind the big mask and the speaking-trumpet](#behind-the-big-mask-and-the-speaking-trumpet)
+21. [For my part I am very sorry for him](#for-my-part-i-am-very-sorry-for-him)
+22. [The new bliss was not blissful to him](#the-new-bliss-was-not-blissful-to-him)
+23. [Drawing Dorothea into use in his study](#drawing-dorothea-into-use-in-his-study)
+24. [From the longing to the body](#from-the-longing-to-the-body)
+25. [A life measured in locked drawers](#a-life-measured-in-locked-drawers)
+26. [Keeping every need in view](#keeping-every-need-in-view)
+27. [A rehearsal in the library at Lowick](#a-rehearsal-in-the-library-at-lowick)
+28. [The flourishing game at Lowick](#the-flourishing-game-at-lowick)
+29. [An evil genius and a speaker at a golf club bar](#an-evil-genius-and-a-speaker-at-a-golf-club-bar)
+30. [Through Dorothea's side](#through-dorotheas-side)
+31. [A fireside visit from Ebenezer Scrooge](#a-fireside-visit-from-ebenezer-scrooge)
+32. [The same drawer on a phone screen](#the-same-drawer-on-a-phone-screen)
+33. [The emotional family in the study](#the-emotional-family-in-the-study)
+34. [Prediction and alternative route](#prediction-and-alternative-route)
+35. [An open drawer in the daylight](#an-open-drawer-in-the-daylight)
+
+---
+
+## The passage:
+
+**George Eliot · *Middlemarch* · Chapter XXIX · Lowick Manor some weeks after the wedding journey**
+
+Dorothea Brooke is an ardent young woman who longed to give her life to some great purpose and married the Reverend Edward Casaubon who is about twenty-seven years older and who has spent decades on notes for an enormous book he calls the Key to all Mythologies. She hoped to find in his mind a wide world of meaning and found instead dry passages and a man who could not share his heart. They have returned to his house at Lowick after a wedding journey in Rome where she wept alone. The narrator now turns from Dorothea to her husband.
+
+[Read lines 11145–11250 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/middlemarch.txt#L11145-L11250) · [Project Gutenberg 145](https://www.gutenberg.org/ebooks/145)
+
+> One morning, some weeks after her arrival at Lowick, Dorothea—but why
+> always Dorothea? Was her point of view the only possible one with
+> regard to this marriage? I protest against all our interest, all our
+> effort at understanding being given to the young skins that look
+> blooming in spite of trouble; for these too will get faded, and will
+> know the older and more eating griefs which we are helping to neglect.
+> In spite of the blinking eyes and white moles objectionable to Celia,
+> and the want of muscular curve which was morally painful to Sir James,
+> Mr. Casaubon had an intense consciousness within him, and was
+> spiritually a-hungered like the rest of us. He had done nothing
+> exceptional in marrying—nothing but what society sanctions, and
+> considers an occasion for wreaths and bouquets. It had occurred to him
+> that he must not any longer defer his intention of matrimony, and he
+> had reflected that in taking a wife, a man of good position should
+> expect and carefully choose a blooming young lady—the younger the
+> better, because more educable and submissive—of a rank equal to his
+> own, of religious principles, virtuous disposition, and good
+> understanding. On such a young lady he would make handsome settlements,
+> and he would neglect no arrangement for her happiness: in return, he
+> should receive family pleasures and leave behind him that copy of
+> himself which seemed so urgently required of a man—to the sonneteers of
+> the sixteenth century. Times had altered since then, and no sonneteer
+> had insisted on Mr. Casaubon’s leaving a copy of himself; moreover, he
+> had not yet succeeded in issuing copies of his mythological key; but he
+> had always intended to acquit himself by marriage, and the sense that
+> he was fast leaving the years behind him, that the world was getting
+> dimmer and that he felt lonely, was a reason to him for losing no more
+> time in overtaking domestic delights before they too were left behind
+> by the years.
+>
+> And when he had seen Dorothea he believed that he had found even more
+> than he demanded: she might really be such a helpmate to him as would
+> enable him to dispense with a hired secretary, an aid which Mr.
+> Casaubon had never yet employed and had a suspicious dread of. (Mr.
+> Casaubon was nervously conscious that he was expected to manifest a
+> powerful mind.) Providence, in its kindness, had supplied him with the
+> wife he needed. A wife, a modest young lady, with the purely
+> appreciative, unambitious abilities of her sex, is sure to think her
+> husband’s mind powerful. Whether Providence had taken equal care of
+> Miss Brooke in presenting her with Mr. Casaubon was an idea which could
+> hardly occur to him. Society never made the preposterous demand that a
+> man should think as much about his own qualifications for making a
+> charming girl happy as he thinks of hers for making himself happy. As
+> if a man could choose not only his wife but his wife’s husband! Or as
+> if he were bound to provide charms for his posterity in his own
+> person!— When Dorothea accepted him with effusion, that was only
+> natural; and Mr. Casaubon believed that his happiness was going to
+> begin.
+>
+> He had not had much foretaste of happiness in his previous life. To
+> know intense joy without a strong bodily frame, one must have an
+> enthusiastic soul. Mr. Casaubon had never had a strong bodily frame,
+> and his soul was sensitive without being enthusiastic: it was too
+> languid to thrill out of self-consciousness into passionate delight; it
+> went on fluttering in the swampy ground where it was hatched, thinking
+> of its wings and never flying. His experience was of that pitiable kind
+> which shrinks from pity, and fears most of all that it should be known:
+> it was that proud narrow sensitiveness which has not mass enough to
+> spare for transformation into sympathy, and quivers thread-like in
+> small currents of self-preoccupation or at best of an egoistic
+> scrupulosity. And Mr. Casaubon had many scruples: he was capable of a
+> severe self-restraint; he was resolute in being a man of honor
+> according to the code; he would be unimpeachable by any recognized
+> opinion. In conduct these ends had been attained; but the difficulty of
+> making his Key to all Mythologies unimpeachable weighed like lead upon
+> his mind; and the pamphlets—or “Parerga” as he called them—by which he
+> tested his public and deposited small monumental records of his march,
+> were far from having been seen in all their significance. He suspected
+> the Archdeacon of not having read them; he was in painful doubt as to
+> what was really thought of them by the leading minds of Brasenose, and
+> bitterly convinced that his old acquaintance Carp had been the writer
+> of that depreciatory recension which was kept locked in a small drawer
+> of Mr. Casaubon’s desk, and also in a dark closet of his verbal memory.
+> These were heavy impressions to struggle against, and brought that
+> melancholy embitterment which is the consequence of all excessive
+> claim: even his religious faith wavered with his wavering trust in his
+> own authorship, and the consolations of the Christian hope in
+> immortality seemed to lean on the immortality of the still unwritten
+> Key to all Mythologies. For my part I am very sorry for him. It is an
+> uneasy lot at best, to be what we call highly taught and yet not to
+> enjoy: to be present at this great spectacle of life and never to be
+> liberated from a small hungry shivering self—never to be fully
+> possessed by the glory we behold, never to have our consciousness
+> rapturously transformed into the vividness of a thought, the ardor of a
+> passion, the energy of an action, but always to be scholarly and
+> uninspired, ambitious and timid, scrupulous and dim-sighted. Becoming a
+> dean or even a bishop would make little difference, I fear, to Mr.
+> Casaubon’s uneasiness. Doubtless some ancient Greek has observed that
+> behind the big mask and the speaking-trumpet, there must always be our
+> poor little eyes peeping as usual and our timorous lips more or less
+> under anxious control.
+>
+> To this mental estate mapped out a quarter of a century before, to
+> sensibilities thus fenced in, Mr. Casaubon had thought of annexing
+> happiness with a lovely young bride; but even before marriage, as we
+> have seen, he found himself under a new depression in the consciousness
+> that the new bliss was not blissful to him. Inclination yearned back to
+> its old, easier custom. And the deeper he went in domesticity the more
+> did the sense of acquitting himself and acting with propriety
+> predominate over any other satisfaction. Marriage, like religion and
+> erudition, nay, like authorship itself, was fated to become an outward
+> requirement, and Edward Casaubon was bent on fulfilling unimpeachably
+> all requirements. Even drawing Dorothea into use in his study,
+> according to his own intention before marriage, was an effort which he
+> was always tempted to defer, and but for her pleading insistence it
+> might never have begun.
+
+### But why always Dorothea:
+
+The narrator interrupts herself and asks why always Dorothea and whether her point of view is the one possible view of this marriage. The words show a storyteller deliberately turning to the person readers like least because she will not let him be a villain without an inner life. The library honors the turn because a person who stops to ask how the cold one feels is practicing the hardest kind of empathy which means the passage teaches a reader to look inside people who seem unlovable. The library also names that the turn does not erase Dorothea's loneliness because both people in a lonely marriage can be suffering at once. Why always Dorothea is a narrator refusing to leave anyone outside the circle of care.
+
+### The older and more eating griefs:
+
+She protests against giving all our interest to the young skins that look blooming in spite of trouble because these too will fade and will know the older and more eating griefs which we are helping to neglect. The words name a neglected kind of loneliness because the sorrows of older people draw less sympathy than the sorrows of the young and beautiful. The library honors the protest because a person who is aging and plain and unwell may carry griefs that nobody asks about since their faces do not draw attention which means older people's loneliness can go unseen for years. The library also names that eating griefs are griefs that wear a person down from inside. Older griefs that people help to neglect are the sorrows nobody notices because the face carrying them is no longer young.
+
+### The blinking eyes and white moles:
+
+The narrator mentions the blinking eyes and white moles that Celia found objectionable and the want of muscular curve that troubled Sir James. The words record how the people around Mr. Casaubon judged his body because his sister-in-law and a neighbor found his looks distasteful. The library treats the disgust as a warning sign because people who sort a man as repulsive for his eyes and moles and thin frame are taking a first step toward treating him as less than a full person which means the mockery adds to his isolation. The library gives the plain answer that blinking eyes and white moles and a thin frame are no reason to withhold kindness or company from anyone. Disgust at a man's moles is the first wall built around a lonely person.
+
+### Spiritually a-hungered like the rest of us:
+
+The narrator says Mr. Casaubon had an intense consciousness within him and was spiritually a-hungered like the rest of us. The words are the heart of the narrator's plea because she insists that this dry scholar longs for meaning and connection as deeply as anyone. The library honors the plea because a person who seems cold on the outside may carry an intense inner life that nobody has ever reached which means his coldness is a surface and not the whole man. The library reads the phrase like the rest of us as a claim of kinship because every person shares the spiritual longing to be known and to matter. An intense consciousness inside a cold man is a reminder that loneliness hides behind every kind of face.
+
+### The younger the better because more educable and submissive:
+
+The narrator says it had occurred to him that a man of good position taking a wife should choose a blooming young lady and the younger the better because more educable and submissive. The words show the narrator exposing a harmful belief with sharp irony because a man who wants a wife for her youth and submission wants someone he can shape and command. The library names the belief plainly because choosing a partner for her submissiveness treats a person as a tool to be used rather than a heart and mind to be known which means the plan carries isolation for the wife from the start. The library also names that the belief was common among men of his rank and that commonness never makes a dehumanizing standard harmless. Younger and more submissive is a recipe for a marriage where one person can never be fully known.
+
+### That copy of himself:
+
+He expects in return for handsome settlements to receive family pleasures and leave behind him that copy of himself which seemed so urgently required of a man. The words show the narrator's teasing because she pictures a man wanting an heir as a duplicate of himself. The library honors the longing for family as a real wish because a person who wants to leave something living behind is reaching for continuity and meaning. The library also names that a family planned as a copy of oneself leaves no room for the other people in it to be themselves because a wife and any future family members deserve to be known as their own persons. A copy of himself is a lonely man imagining company that would mirror him instead of answer him.
+
+### He felt lonely:
+
+The narrator says the sense that he was fast leaving the years behind him and that the world was getting dimmer and that he felt lonely was a reason for losing no more time in overtaking domestic delights. The words are the plainest confession in the passage because the dry scholar married partly because he was lonely. The library honors the loneliness because a man who feels the years slipping by and the world growing dim and nobody near him is feeling one of the deepest human pains which means his hope that marriage would cure it is a real hope. The library also names that loneliness brought him to the altar while his habits kept him from letting his wife close which means the marriage answered the loneliness on paper and not in the heart. He felt lonely is the cold man's secret said in three plain words.
+
+### Dispense with a hired secretary:
+
+When he saw Dorothea he believed he had found a helpmate who would let him do without a hired secretary which he had never employed and had a suspicious dread of. The words show a lonely man seeing his wife partly as unpaid help because Dorothea could copy and read for him without the risk of a stranger seeing his work. The library names the plan plainly because a spouse chosen partly to replace paid labor is being valued for her usefulness rather than her heart which means the marriage begins with a role instead of a relationship. The library also names his suspicious dread of a secretary because a man who cannot bear anyone seeing his unfinished work is a man terrified of being judged. Dispensing with a hired secretary is a fearful man hoping a wife will be safer than a stranger.
+
+### Nervously conscious that he was expected to manifest a powerful mind:
+
+The narrator notes in parentheses that Mr. Casaubon was nervously conscious that he was expected to manifest a powerful mind. The words reveal the fear underneath his stiffness because he feels constantly watched for proof of his greatness. The library honors the nervousness because a person who believes everyone expects brilliance from him may hide every doubt and every unfinished page which means his performance anxiety walls him off from open conversation. The library also names that a wife who admires his mind could feel to him like one more judge he must satisfy. Nervously conscious of being expected to shine is a lonely mind trapped inside its own reputation.
+
+### As if a man could choose not only his wife but his wife's husband:
+
+The narrator says society never made the preposterous demand that a man should think as much about his own qualifications for making a charming girl happy as he thinks of hers for making himself happy and adds as if a man could choose his wife's husband. The words show the narrator laughing at a one-sided bargain because Mr. Casaubon never once asked whether he could make Dorothea happy. The library honors the joke because the humor points at a real blindness in which the people with more power in a marriage measure the other person's fitness and never their own. The library also names that the people who taught this blindness were living men and women who raised sons to judge wives and never themselves. Choosing your wife's husband is the question nobody asked him to ask.
+
+### Mr. Casaubon believed that his happiness was going to begin:
+
+When Dorothea accepted him with effusion that seemed natural and Mr. Casaubon believed that his happiness was going to begin. The words are the hopeful longing at the center of the passage because a lonely aging man pins his hope on a marriage. The library honors the hope because a person who has known little joy and believes it is finally arriving feels a rare lift in his heart which means Mr. Casaubon's belief is tender and human. The library also names the gap between hope and capacity because a person who has never practiced letting anyone near cannot simply begin at the altar. His happiness was going to begin is the moment a lonely man expected the door to open by itself.
+
+### He had not had much foretaste of happiness in his previous life:
+
+The narrator says he had not had much foretaste of happiness in his previous life. The words show a life with little joy in it because Mr. Casaubon arrives at marriage without memories of delight to guide him. The library honors the lack because a person who has rarely felt happiness may not recognize it or know how to welcome it which means his coldness may be unfamiliarity rather than cruelty. The library also names that a life without much happiness is a life without much connection since joy usually arrives through other people. Little foretaste of happiness is a heart that never learned what warmth tastes like.
+
+### Sensitive without being enthusiastic:
+
+To know intense joy without a strong body a person must have an enthusiastic soul and Mr. Casaubon had never had a strong body and his soul was sensitive without being enthusiastic and too languid to thrill out of self-consciousness into passionate delight. The words describe a soul that feels pain easily and joy hardly at all because sensitivity without enthusiasm notices every slight and rarely leaps toward pleasure. The library honors the description because a person whose body is frail and whose spirit is shy may live mostly in worry since every hurt registers and every delight stays muffled. The library also names that a sensitive soul can grow toward joy in the company of people who are patient with it. Sensitive without enthusiasm is a heart that bruises easily and lights up rarely.
+
+### Thinking of its wings and never flying:
+
+His soul went on fluttering in the swampy ground where it was hatched thinking of its wings and never flying. The picture of a soul as a bird that never flies carries a lesson worth keeping. A bird that thinks of its wings without flying has the equipment for flight and never risks the leap which means Mr. Casaubon has a mind capable of deep thought and a heart capable of feeling and has never risked letting either soar in front of another person. The library reads the picture as a report of fear and loneliness because a soul that stays in the swamp is protecting itself from the fall that flight might bring. A person can grow into the lesson by trying one small flight such as telling one person one fear and discovering that the air holds.
+
+### That pitiable kind which shrinks from pity:
+
+His experience was of that pitiable kind which shrinks from pity and fears most of all that it should be known. The words name the trap of shame because Mr. Casaubon needs compassion and dreads receiving it. The library honors the fear because a person who has hidden his weakness for decades may feel that being pitied would be the final humiliation which means he pushes away the very care he needs. The library also names that pity and compassion differ because pity looks down while compassion sits beside and a person who fears pity might accept a friend who simply stays. Shrinking from pity is a lonely heart guarding its wound so closely that no one can tend it.
+
+### Not mass enough to spare for transformation into sympathy:
+
+The narrator says his proud narrow sensitiveness had not mass enough to spare for transformation into sympathy and quivered threadlike in small currents of self-preoccupation. The words explain why he cannot comfort Dorothea because all his feeling is used up watching his own fears. The library honors the explanation because a person consumed by anxiety may have nothing left to notice another person's pain which means his coldness grows from scarcity rather than malice. The library also names that the scarcity harms Dorothea because a wife who weeps alone while her husband watches his own currents is left without comfort. Not enough to spare for sympathy is a heart so busy guarding itself that it cannot reach across the table.
+
+### Weighed like lead upon his mind:
+
+The difficulty of making his Key to all Mythologies unimpeachable weighed like lead upon his mind. The picture of lead on the mind is a report of anxiety and dread because a person whose life's work feels impossible to finish carries a heaviness every waking hour. The library honors the weight because a person who has staked his whole worth on a book he cannot complete lives with a constant fear of failure which means the lead shapes every mood he brings to his wife. The library also names that lead is a heavy metal that a person can set down with help because a friend who reads the work with kindness could share the weight. Lead on the mind is a life's purpose turned into a burden carried alone.
+
+### Kept locked in a small drawer:
+
+He is bitterly convinced that his old acquaintance Carp wrote a scornful review of his pamphlets and he keeps it locked in a small drawer of his desk and in a dark closet of his memory. The words show a wound hoarded because Mr. Casaubon keeps the cruel review close and returns to it in secret. The library honors the hurt because a person whose work has been mocked may keep the insult and reread it in private as if guarding a sore which means the locked drawer holds his deepest fear that his life's work is worthless. The library also names that a review hidden in a drawer and never discussed can grow larger in the dark than it ever was on the page. A cruel review locked in a drawer is a wound with no witness.
+
+### Behind the big mask and the speaking-trumpet:
+
+The narrator says some ancient Greek has observed that behind the big mask and the speaking-trumpet there must always be our poor little eyes peeping as usual and our timorous lips under anxious control. The picture of an actor's mask with frightened eyes behind it carries a gift. A mask and a speaking-trumpet let an actor seem large and loud on a stage which means the picture shows Mr. Casaubon performing a learned scholar while a small frightened person peeks out from behind the costume. The library reads the picture for its lesson because every person who wears a mask of competence carries the same peeping eyes and the kindest response is to look for the eyes and speak to them gently. A person can grow into the gift of the picture by remembering that the stiffest face in the room has someone frightened behind it.
+
+### For my part I am very sorry for him:
+
+The narrator says for her part she is very sorry for him because it is an uneasy lot to be highly taught and yet not enjoy and to be present at the great spectacle of life and never be liberated from a small hungry shivering self. The words are the narrator's open compassion because she names her sorrow for a man most readers find cold. The library honors the sorrow because a person who feels for the lonely and the stiff and the unlikable is extending care to those who receive the least of it which means the narrator models pro-human compassion for everyone. The library reads the small shivering self as a report of fear and spiritual longing because a self that shivers is a self that has never been warmed by being fully known. I am very sorry for him is the sentence that lets a cold man into the circle of care.
+
+### The new bliss was not blissful to him:
+
+Even before the marriage he found himself under a new depression in the knowledge that the new bliss was not blissful to him and his inclination yearned back to its old easier custom. The words show hope collapsing into confusion because the happiness he expected does not arrive and he longs for his solitary habits. The library honors the confusion because a person who has lived alone for decades may find the closeness of marriage overwhelming and may retreat to the familiar comfort of his study which means his withdrawal is fear and habit and not rejection of Dorothea herself. The library also names that the withdrawal leaves Dorothea alone in a new house all the same. The new bliss not being blissful is a lonely man discovering that company requires skills he never learned.
+
+### Drawing Dorothea into use in his study:
+
+Even drawing Dorothea into use in his study was an effort he was tempted to defer and but for her pleading insistence it might never have begun. The words show Dorothea fighting to be let in because she begged to help with his work while he kept postponing it. The library honors Dorothea's pleading because a young wife who insists on sharing her husband's work is reaching for connection in the one doorway he might allow which means her persistence is love. The library also names the phrase into use because it shows Mr. Casaubon thinking of his wife's help as a function and not a meeting of minds. Her pleading insistence is a lonely wife knocking on the study door until it opens a crack.
+
+### From the longing to the body:
+
+The full chain from the loneliness to the body runs like this: a frail and anxious scholar spends decades alone with his notes and fears and feels the world growing dim and lonely and chooses a young wife partly for her youth and helpfulness and expects happiness to arrive and finds he cannot let her near his fears or his work and retreats to his study and his locked drawer while she pleads to help which means two people live under one roof each alone with their longing. The book shows the cost to his body because later in this same chapter he collapses in the library with an illness of the heart after a quarrel with Dorothea and lives his last months in fear and suspicion. The library names the chain plainly because a person who carries anxiety and loneliness alone for decades may wear down in body as well as spirit and the book chooses to show his heart failing. The pro-human answer is a world where a frightened person can tell one other person about the review in the drawer and the dread of the unfinished book and be met with compassion instead of judgment.
+
+### A life measured in locked drawers:
+
+A guess at Mr. Casaubon's connection measure across his whole life sits below ten percent because he has worked alone for decades and suspects his colleagues and hides his writing and keeps no friend who knows his fears. Marriage did not raise the measure because he let Dorothea into his house and kept her out of his heart. A life above fifty percent for him would look like an old friend who reads his drafts with kindness and tells him plainly what works and a wife he trusts with his dread and evenings when he says aloud that he fears the book will never be finished and hears her say she will love him anyway. The library also names Dorothea's measure in this marriage because a young wife who weeps alone in Rome and pleads to help in the study is living below ten percent too which means two lonely people share one roof. The library asks every reader who knows a cold and difficult person to wonder what fear might be locked in that person's drawer because the stiffest people may be the loneliest.
+
+### Keeping every need in view:
+
+The passage shows how loneliness persists inside a marriage when one person's fear keeps the other person out. Mr. Casaubon needed to be known without being judged and to share the weight of his work and to have his fear of failure heard and Dorothea needed to be let into her husband's mind and heart and to have work that mattered and someone who listened to her stirring thoughts. When Mr. Casaubon hid his fears and treated his wife as a helper and Dorothea hid her disappointment the needs of both went unmet which means danger entered through the space where two people should have confessed their fears to each other. A pro-human marriage would keep every need on the table the whole time by letting each person say what frightens them and by treating each other as minds to know rather than roles to fill.
+
+### A rehearsal in the library at Lowick:
+
+*An invented rehearsal of a morning in the Lowick library when Dorothea asks again to help with the notes*
+
+In this invented version Dorothea asks once more to help and Mr. Casaubon sets down his pen and is silent for a long time. Then he unlocks the small drawer and takes out a folded paper and hands it to her. He says this is a review of his work that he believes his old acquaintance wrote and that he has read it more times than he can count. Dorothea reads it and looks up and says it is unkind and that it does not change her wish to help. In this invented rehearsal Mr. Casaubon says that he is afraid the Key will never be finished and that he has been afraid for twenty years. Dorothea pulls her chair beside his and says then the two of them will finish one small part of it together and let the rest wait. The rehearsal ends with the review lying on the desk in the daylight and the drawer standing open and empty.
+
+### The flourishing game at Lowick:
+
+A lonely aging scholar marries believing his happiness will begin and cannot let his young wife into his fears which means the passage can be played as a flourishing game where the goal is that Mr. Casaubon and Dorothea both keep food and a safe home and deep conversation. The opponents are his fear of being judged and the scorn of colleagues and the habits of decades alone and the belief that a wife should be young and submissive.
+
+**The opening score:** Food and shelter score high for both because Lowick is a comfortable manor. Deep connection scores below ten percent for Mr. Casaubon because he has no confidant and below ten percent for Dorothea because her husband shuts her out.
+
+**The book's first turn:** The opponent's tool is loneliness and the dimming of the years. Mr. Casaubon answers by marrying and believing his happiness will begin.
+
+**The book's second turn:** The opponent's tool is his fear of exposure because he cannot bear anyone seeing his unfinished work. He answers by keeping Dorothea at the edge of his study and his heart while she pleads to help.
+
+**The book's third turn:** The opponent's tool is the scorn locked in his drawer and the dread of failure. He answers by retreating further into his old habits which means the book's move in this chapter lets the loneliness win. Later in this chapter he collapses with a heart illness and in later chapters he grows jealous and suspicious and dies leaving his work unfinished.
+
+**An invented turn:** In this invented turn Mr. Casaubon tells Dorothea about the review in the drawer and his twenty years of fear. The invented answer is that Dorothea sits beside him and helps him choose one small part of the work to finish.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as a colleague who mocks the finished pamphlet. The invented answer is that Dorothea reads the mockery aloud and they laugh at it together and Mr. Casaubon writes back a calm reply instead of locking it away.
+
+**A third invented turn:** In this invented turn the opponent tries his old belief that a wife should be submissive. The invented answer is that Dorothea disagrees with one of his arguments and he listens and changes a page and discovers that a disagreeing wife is better company than an obedient one.
+
+**The closing score:** In the book Mr. Casaubon dies with his work unfinished and his heart closed and Dorothea later finds a life of her own with a man who shares her warmth. The open need in the closing score belongs to every lonely person whose fear of being judged keeps even the people under the same roof at the door.
+
+### An evil genius and a speaker at a golf club bar:
+
+*An invented conversation at a golf club bar where an older widower who feels lonely is being coached by a friend on finding a new wife*
+
+**The evil genius:** The friend. "You're lonely. Fine. Get a young one. Somebody moldable who won't argue with you. She can run your book business and you won't need to pay an assistant. A man of your stature deserves someone who looks up to you. Do it for your legacy. Find someone who'll just say yes."
+
+**The speaker:** The widower's adult daughter who has joined them. "Somebody moldable who won't argue is a soft way of saying a person with no voice in her own home. Running your business so you won't need to pay an assistant turns a wife into free labor. Dad you said you're lonely. A woman who just says yes will leave you exactly as lonely as you are tonight because nobody can know you if they're not allowed to disagree."
+
+**The evil genius:** "Look. You don't want him alone. This is for his own good."
+
+**The speaker:** "I love that you want him to have company. Here's what I'm doing. I'm asking Dad to tell me tonight what scares him about being alone and I'm going to listen to the whole answer. I'm asking him to let me read the chapter of his book he's never shown anyone. If he wants to meet someone I'll help him write a profile that says plainly he's looking for someone who'll tell him when he's wrong and talk about books late at night. And I'm visiting every Sunday so his week isn't empty while he looks."
+
+**The evil genius:** "You're too smart to think a man his age wants an argument."
+
+**The speaker:** "Thank you and a smart person can see that what he wants is to be known and that being known includes being disagreed with."
+
+**The evil genius:** After a long silence. "I married a woman twenty years younger who never argued. She and I have lived like two boarders in one house since the youngest moved out. I eat dinner in my den. I guess I thought that's what you're supposed to want."
+
+**The speaker:** "Twenty years with a wife who never argued and two boarders in one house and dinner alone in your den sounds so lonely and I'm sorry. You care about your friend and you know how to plan and those are real gifts. You could go home tonight and ask her what she's been thinking about lately and wait for the real answer."
+
+### Through Dorothea's side:
+
+Here is a possibility drawn from what the book shows of Dorothea: she may be a young woman who longed to give her life to something great and believed that a learned husband's mind would open a wide world to her and found instead closed doors and anterooms. A guess about her pleading to help in the study is that she hoped work beside him would let her into his heart since every other door stayed shut. Another guess is that she has not yet seen his fear because he hides it so carefully behind his learned mask. The library gives Dorothea the caring reading because her longing and her persistence grow from love and also names plainly that she too is lonely below ten percent in this marriage. The book later shows Dorothea learning about her husband's fear and treating him with patient compassion even as he grows suspicious of her which means one person's compassion can survive another person's closed heart.
+
+### A fireside visit from Ebenezer Scrooge:
+
+*An invented crossover where Ebenezer Scrooge from A Christmas Carol sits by the fire in the Lowick library with Mr. Casaubon*
+
+Ebenezer Scrooge is an old moneylender from another story in this library who spent his life alone with his ledgers until three spirits showed him his lonely past and his lonely future in a single night and he woke and bought a prize turkey for his clerk's family.
+
+Scrooge warms his hands at the grate and looks at the towering stacks of notebooks and says "Ledgers. I had ledgers. You have notes. Same thing." Mr. Casaubon stiffens and says his work is a key to all the myths of mankind. Scrooge nods and says "My ledgers were a key to every debt in London. They kept me from ever having to look anybody in the eye." Mr. Casaubon is silent and then asks what changed. "I was shown a boy reading alone at a school while every other boy went home for the holidays. That boy was me. Then I was shown a room where nobody cried when I died." Mr. Casaubon says quietly that nobody has read his work in the way he hoped. Scrooge leans forward and says "Nobody read my heart either because I never let anyone near it. Your wife is sitting in the next room wanting to read your notes. Let her. Then let her read the fear underneath." Mr. Casaubon looks toward the closed door and asks what if she sees how little is finished. Scrooge laughs a big rusty laugh and says "Then she'll see a man and not a monument. A man can be loved. A monument just stands there getting dusty."
+
+### The same drawer on a phone screen:
+
+Mr. Casaubon's locked drawer has a modern twin in a phone where a person keeps a screenshot of the one cruel comment ever posted under their writing and opens it late at night and rereads it. A lonely writer today may post long essays that few people read and refresh the view count every hour and hide the drafts that are not yet perfect and never ask a single friend to read a page because the fear of being judged is heavier than the loneliness. The library names the screen version plainly because a person guarding a cruel comment and hiding unfinished work is living the same anxious isolation as a scholar with a locked drawer which means the phone turns into a small dark closet of the mind. The nearest better behavior is to send one unfinished page to one person with a note that says I'm afraid this isn't good and I'd love to hear what you feel when you read it because asking for a reader's feelings rather than a verdict opens a doorway that a view count never will. A person afraid of a harsh answer can rehearse with a chatbot what to say if the reader is unkind so the screenshot folder does not gain a second wound.
+
+### The emotional family in the study:
+
+*An invented scene among Mr. Casaubon's feelings in the library at Lowick after Dorothea leaves the room*
+
+Fear sits at the desk with both hands pressed flat on the locked drawer as if something might escape. Embarrassment stands by the window hiding behind a thick volume and whispers that the young wife will see how little is written. Loneliness sits in the leather chair by the cold grate and says forty years of notes and not one person who knows what they cost. Doubt paces between the stacks and asks whether the Key was ever possible at all. Anger mutters at the drawer about the old acquaintance who wrote the scornful review and says somebody should answer him. Love stands quietly by the door where Dorothea went out and says a young woman begged to help this morning and was given a copying task and sent away. Fear says she will judge. Love answers that she wept in Rome because she was not let in and that letting her in is the one cure for this room's cold. Love says the plan is to unlock the drawer tomorrow and show her the review and say plainly that the book frightens him. Embarrassment lowers the volume an inch. Doubt stops pacing and says the Key may never be finished. Love says then let it be unfinished in company instead of unfinished alone. Loneliness looks toward the door and for the first time in years leaves the chair.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears that Mr. Casaubon believed his happiness was about to begin might predict that it will not arrive because the passage keeps hinting at his narrow fearful heart. A reader who hears about the review locked in the drawer might predict that his fear will poison the marriage.
+
+**An alternative route:** In a gentler invented branch Mr. Casaubon unlocks the drawer one morning and shows Dorothea the review and confesses his dread and she sits beside him and they finish one small part of the work together.
+
+**What really happens:** The narrator turns from Dorothea to Mr. Casaubon and says he has an intense inner life and spiritual longing like everyone and that he married because he felt lonely and expected his happiness to begin and chose a young wife partly as an unpaid helper and that his soul flutters in the swamp thinking of its wings and never flying and he fears pity and keeps a scornful review locked in a drawer and the narrator says she is very sorry for him and the new bliss is not blissful and he yearns back to his old habits and lets Dorothea into his study because she pleads and for no other reason.
+
+**Comparing the energies:** The gentle branch is shaky and relieved and companionable because a frightened man who showed his wound could have been met with tenderness. The real route is dim and anxious and quietly pitiable because a lonely scholar kept his fears locked away and stayed alone inside his own marriage.
+
+### An open drawer in the daylight:
+
+Long after the chapter ends the library at Lowick stands quiet with its towers of notebooks. I picture the small desk drawer pulled open with nothing inside it and on the desk beside it a single page of notes with two different handwritings on it one cramped and one bold and a pair of chairs pushed close together as if two people sat there a long time reading the same page.
+
+Source: Middlemarch by George Eliot (1871 to 1872) chapter 29 from Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145 with a local copy in [the source texts folder](../source-texts/middlemarch.txt).
 
 
 ---
@@ -76636,6 +77834,530 @@ If you have a spare room and a heart that wants to fill it, foster care agencies
 **The emotional energies side by side:** the real path runs through cold questions, each woman pointing at another, a timid good idea shouted down and a society more proud of a number in a report than of a hungry boy in their own town. The alternative path runs through one older woman standing up first and naming what she can give, which lets the others follow. The money was the same in both paths. The difference is whether anyone in the room was willing to say "I'll take him" instead of "someone should."
 
 Source: Pollyanna, by Eleanor H. Porter (1913), chapters 11 and 12, quoted from the [plain-text copy in the source texts folder](../source-texts/pollyanna.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pollyanna-somebody-might-give-me-a-new-nightdress.md
+
+# Somebody might give me a new nightdress
+
+**Emotional energy:** Crabby and dim and then flickering awake because a woman who has lain in a dark sickroom for fifteen years and drives every visitor away with complaints is handed her weekly jelly by a stranger who actually wants to see her and who pulls up the curtain and asks permission to fix her hair and holds up a mirror until the woman's own face surprises her and she snaps that somebody might give her a new nightdress for a change.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch keeps turning to hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent. Mrs. Snow has lain in bed for fifteen years in a darkened room and her neighbors send food out of duty through a servant and nobody stays which means a woman can receive a weekly meal and go years without a single visitor who wants her company. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Mrs. Snow's complaints and her anger and her flicker of longing as fully valid and names plainly how charity delivered without presence leaves a person alone in the dark.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Eleanor H. Porter's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with pollyanna.
+
+1. [The passage](#the-passage)
+2. [Not personally but through Nancy](#not-personally-but-through-nancy)
+3. [There wouldn't a soul go near her from mornin' till night](#there-wouldnt-a-soul-go-near-her-from-mornin-till-night)
+4. [I pity her daughter what has ter take care of her](#i-pity-her-daughter-what-has-ter-take-care-of-her)
+5. [She's bound ter say she wished 'twas Sunday](#shes-bound-ter-say-she-wished-twas-sunday)
+6. [I love DIFFERENT folks](#i-love-different-folks)
+7. [Muttered the girl under her breath](#muttered-the-girl-under-her-breath)
+8. [Pollyanna blinked a little](#pollyanna-blinked-a-little)
+9. [I was hoping 'twould be lamb broth to-day](#i-was-hoping-twould-be-lamb-broth-to-day)
+10. [Miss Impertinence who are you](#miss-impertinence-who-are-you)
+11. [I never slept a wink last night](#i-never-slept-a-wink-last-night)
+12. [You lose such a lot of time just sleeping](#you-lose-such-a-lot-of-time-just-sleeping)
+13. [Do you go to that window and pull up the curtain](#do-you-go-to-that-window-and-pull-up-the-curtain)
+14. [I'm so glad you wanted to see me](#im-so-glad-you-wanted-to-see-me)
+15. [Me pretty](#me-pretty)
+16. [Too busy wishing things were different](#too-busy-wishing-things-were-different)
+17. [I hain't done much prinkin' before the mirror](#i-haint-done-much-prinkin-before-the-mirror)
+18. [May I fix your hair please](#may-i-fix-your-hair-please)
+19. [Perilously near to excitement](#perilously-near-to-excitement)
+20. [I like red pinks better than pink ones](#i-like-red-pinks-better-than-pink-ones)
+21. [If you had to lie here all day as I do](#if-you-had-to-lie-here-all-day-as-i-do)
+22. [Tell me something to be glad about](#tell-me-something-to-be-glad-about)
+23. [That little thing HAS got a knack with hair](#that-little-thing-has-got-a-knack-with-hair)
+24. [Why mother the curtain is up](#why-mother-the-curtain-is-up)
+25. [I needn't stay in the dark all my life](#i-neednt-stay-in-the-dark-all-my-life)
+26. [Somebody might give me a new nightdress](#somebody-might-give-me-a-new-nightdress-1)
+27. [Two new nightdresses that Milly for months had been vainly urging her mother to wear](#two-new-nightdresses-that-milly-for-months-had-been-vainly-urging-her-mother-to-wear)
+28. [From the longing to the body](#from-the-longing-to-the-body)
+29. [Fifteen years and a jelly a week](#fifteen-years-and-a-jelly-a-week)
+30. [Keeping every need in view](#keeping-every-need-in-view)
+31. [A rehearsal on a Thursday afternoon](#a-rehearsal-on-a-thursday-afternoon)
+32. [The flourishing game in the sickroom](#the-flourishing-game-in-the-sickroom)
+33. [An evil genius and a speaker at a church kitchen](#an-evil-genius-and-a-speaker-at-a-church-kitchen)
+34. [Through Milly's side](#through-millys-side)
+35. [A curtain opened by Miss Havisham](#a-curtain-opened-by-miss-havisham)
+36. [The same dark room on a phone screen](#the-same-dark-room-on-a-phone-screen)
+37. [The emotional family under the bedclothes](#the-emotional-family-under-the-bedclothes)
+38. [Prediction and alternative route](#prediction-and-alternative-route)
+39. [A nightdress over the chair](#a-nightdress-over-the-chair)
+
+---
+
+## The passage:
+
+**Eleanor H. Porter · *Pollyanna* · Chapter VIII Pollyanna Pays a Visit · The shabby cottage of Mrs. Snow in the town of Beldingsville**
+
+Pollyanna Whittier is an orphaned girl who has just moved in with her stern and wealthy Aunt Polly. Her late father taught her a habit he called the glad game which means looking for something to be glad about in every situation. Aunt Polly's household sends food every week to Mrs. Snow who is poor and sick and has been confined to bed for years and is a member of their congregation. Aunt Polly never visits herself and sends her maid Nancy and this week Pollyanna has begged to carry the jelly instead.
+
+[Read lines 1804–2061 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/pollyanna.txt#L1804-L2061) · [Project Gutenberg 1450](https://www.gutenberg.org/ebooks/1450)
+
+> Pollyanna was carrying calf's-foot jelly to Mrs. Snow to-day. Miss Polly
+> Harrington always sent something to Mrs. Snow once a week. She said she
+> thought that it was her duty, inasmuch as Mrs. Snow was poor, sick, and
+> a member of her church--it was the duty of all the church members
+> to look out for her, of course. Miss Polly did her duty by Mrs. Snow
+> usually on Thursday afternoons--not personally, but through Nancy.
+> To-day Pollyanna had begged the privilege, and Nancy had promptly given
+> it to her in accordance with Miss Polly's orders.
+>
+> “And it's glad that I am ter get rid of it,” Nancy had declared in
+> private afterwards to Pollyanna; “though it's a shame ter be tuckin' the
+> job off on ter you, poor lamb, so it is, it is!”
+>
+> “But I'd love to do it, Nancy.”
+>
+> “Well, you won't--after you've done it once,” predicted Nancy, sourly.
+>
+> “Why not?”
+>
+> “Because nobody does. If folks wa'n't sorry for her there wouldn't a
+> soul go near her from mornin' till night, she's that cantankerous. All
+> is, I pity her daughter what HAS ter take care of her.”
+>
+> “But, why, Nancy?”
+>
+> Nancy shrugged her shoulders.
+>
+> “Well, in plain words, it's just that nothin' what ever has happened,
+> has happened right in Mis' Snow's eyes. Even the days of the week ain't
+> run ter her mind. If it's Monday she's bound ter say she wished 'twas
+> Sunday; and if you take her jelly you're pretty sure ter hear she wanted
+> chicken--but if you DID bring her chicken, she'd be jest hankerin' for
+> lamb broth!”
+>
+> “Why, what a funny woman,” laughed Pollyanna. “I think I shall like
+> to go to see her. She must be so surprising and--and different. I love
+> DIFFERENT folks.”
+>
+> “Humph! Well, Mis' Snow's 'different,' all right--I hope, for the sake
+> of the rest of us!” Nancy had finished grimly.
+>
+> Pollyanna was thinking of these remarks to-day as she turned in at
+> the gate of the shabby little cottage. Her eyes were quite sparkling,
+> indeed, at the prospect of meeting this “different” Mrs. Snow.
+>
+> A pale-faced, tired-looking young girl answered her knock at the door.
+>
+> “How do you do?” began Pollyanna politely. “I'm from Miss Polly
+> Harrington, and I'd like to see Mrs. Snow, please.”
+>
+> “Well, if you would, you're the first one that ever 'liked' to see her,”
+>  muttered the girl under her breath; but Pollyanna did not hear this. The
+> girl had turned and was leading the way through the hall to a door at
+> the end of it.
+>
+> In the sick-room, after the girl had ushered her in and closed the door,
+> Pollyanna blinked a little before she could accustom her eyes to the
+> gloom. Then she saw, dimly outlined, a woman half-sitting up in the bed
+> across the room. Pollyanna advanced at once.
+>
+> “How do you do, Mrs. Snow? Aunt Polly says she hopes you are comfortable
+> to-day, and she's sent you some calf's-foot jelly.”
+>
+> “Dear me! Jelly?” murmured a fretful voice. “Of course I'm very much
+> obliged, but I was hoping 'twould be lamb broth to-day.”
+>
+> Pollyanna frowned a little.
+>
+> “Why, I thought it was CHICKEN you wanted when folks brought you jelly,”
+>  she said.
+>
+> “What?” The sick woman turned sharply.
+>
+> “Why, nothing, much,” apologized Pollyanna, hurriedly; “and of course
+> it doesn't really make any difference. It's only that Nancy said it was
+> chicken you wanted when we brought jelly, and lamb broth when we brought
+> chicken--but maybe 'twas the other way, and Nancy forgot.”
+>
+> The sick woman pulled herself up till she sat erect in the bed--a most
+> unusual thing for her to do, though Pollyanna did not know this.
+>
+> “Well, Miss Impertinence, who are you?” she demanded.
+>
+> Pollyanna laughed gleefully.
+>
+> “Oh, THAT isn't my name, Mrs. Snow--and I'm so glad 'tisn't, too! That
+> would be worse than 'Hephzibah,' wouldn't it? I'm Pollyanna Whittier,
+> Miss Polly Harrington's niece, and I've come to live with her. That's
+> why I'm here with the jelly this morning.”
+>
+> All through the first part of this sentence, the sick woman had sat
+> interestedly erect; but at the reference to the jelly she fell back on
+> her pillow listlessly.
+>
+> “Very well; thank you. Your aunt is very kind, of course, but my
+> appetite isn't very good this morning, and I was wanting lamb--” She
+> stopped suddenly, then went on with an abrupt change of subject. “I
+> never slept a wink last night--not a wink!”
+>
+> “O dear, I wish _I_ didn't,” sighed Pollyanna, placing the jelly on the
+> little stand and seating herself comfortably in the nearest chair. “You
+> lose such a lot of time just sleeping! Don't you think so?”
+>
+> “Lose time--sleeping!” exclaimed the sick woman.
+>
+> “Yes, when you might be just living, you know. It seems such a pity we
+> can't live nights, too.”
+>
+> Once again the woman pulled herself erect in her bed.
+>
+> “Well, if you ain't the amazing young one!” she cried. “Here! do you go
+> to that window and pull up the curtain,” she directed. “I should like to
+> know what you look like!”
+>
+> Pollyanna rose to her feet, but she laughed a little ruefully.
+>
+> “O dear! then you'll see my freckles, won't you?” she sighed, as she
+> went to the window; “--and just when I was being so glad it was dark and
+> you couldn't see 'em. There! Now you can--oh!” she broke off excitedly,
+> as she turned back to the bed; “I'm so glad you wanted to see me,
+> because now I can see you! They didn't tell me you were so pretty!”
+>
+> “Me!--pretty!” scoffed the woman, bitterly.
+>
+> “Why, yes. Didn't you know it?” cried Pollyanna.
+>
+> “Well, no, I didn't,” retorted Mrs. Snow, dryly. Mrs. Snow had lived
+> forty years, and for fifteen of those years she had been too busy
+> wishing things were different to find much time to enjoy things as they
+> were.
+>
+> “Oh, but your eyes are so big and dark, and your hair's all dark, too,
+> and curly,” cooed Pollyanna. “I love black curls. (That's one of the
+> things I'm going to have when I get to Heaven.) And you've got two
+> little red spots in your cheeks. Why, Mrs. Snow, you ARE pretty! I
+> should think you'd know it when you looked at yourself in the glass.”
+>
+> “The glass!” snapped the sick woman, falling back on her pillow. “Yes,
+> well, I hain't done much prinkin' before the mirror these days--and you
+> wouldn't, if you was flat on your back as I am!”
+>
+> “Why, no, of course not,” agreed Pollyanna, sympathetically. “But
+> wait--just let me show you,” she exclaimed, skipping over to the bureau
+> and picking up a small hand-glass.
+>
+> On the way back to the bed she stopped, eyeing the sick woman with a
+> critical gaze.
+>
+> “I reckon maybe, if you don't mind, I'd like to fix your hair just a
+> little before I let you see it,” she proposed. “May I fix your hair,
+> please?”
+>
+> “Why, I--suppose so, if you want to,” permitted Mrs. Snow, grudgingly;
+> “but 'twon't stay, you know.”
+>
+> “Oh, thank you. I love to fix people's hair,” exulted Pollyanna,
+> carefully laying down the hand-glass and reaching for a comb. “I sha'n't
+> do much to-day, of course--I'm in such a hurry for you to see how pretty
+> you are; but some day I'm going to take it all down and have a perfectly
+> lovely time with it,” she cried, touching with soft fingers the waving
+> hair above the sick woman's forehead.
+>
+> For five minutes Pollyanna worked swiftly, deftly, combing a refractory
+> curl into fluffiness, perking up a drooping ruffle at the neck, or
+> shaking a pillow into plumpness so that the head might have a better
+> pose. Meanwhile the sick woman, frowning prodigiously, and openly
+> scoffing at the whole procedure, was, in spite of herself, beginning to
+> tingle with a feeling perilously near to excitement.
+>
+> “There!” panted Pollyanna, hastily plucking a pink from a vase near by
+> and tucking it into the dark hair where it would give the best effect.
+> “Now I reckon we're ready to be looked at!” And she held out the mirror
+> in triumph.
+>
+> “Humph!” grunted the sick woman, eyeing her reflection severely. “I like
+> red pinks better than pink ones; but then, it'll fade, anyhow, before
+> night, so what's the difference!”
+>
+> “But I should think you'd be glad they did fade,” laughed Pollyanna,
+> “'cause then you can have the fun of getting some more. I just love your
+> hair fluffed out like that,” she finished with a satisfied gaze. “Don't
+> you?”
+>
+> “Hm-m; maybe. Still--'twon't last, with me tossing back and forth on the
+> pillow as I do.”
+>
+> “Of course not--and I'm glad, too,” nodded Pollyanna, cheerfully,
+> “because then I can fix it again. Anyhow, I should think you'd be glad
+> it's black--black shows up so much nicer on a pillow than yellow hair
+> like mine does.”
+>
+> “Maybe; but I never did set much store by black hair--shows gray too
+> soon,” retorted Mrs. Snow. She spoke fretfully, but she still held the
+> mirror before her face.
+>
+> “Oh, I love black hair! I should be so glad if I only had it,” sighed
+> Pollyanna.
+>
+> Mrs. Snow dropped the mirror and turned irritably.
+>
+> “Well, you wouldn't!--not if you were me. You wouldn't be glad for black
+> hair nor anything else--if you had to lie here all day as I do!”
+>
+> Pollyanna bent her brows in a thoughtful frown.
+>
+> “Why, 'twould be kind of hard--to do it then, wouldn't it?” she mused
+> aloud.
+>
+> “Do what?”
+>
+> “Be glad about things.”
+>
+> “Be glad about things--when you're sick in bed all your days? Well, I
+> should say it would,” retorted Mrs. Snow. “If you don't think so, just
+> tell me something to be glad about; that's all!”
+>
+> To Mrs. Snow's unbounded amazement, Pollyanna sprang to her feet and
+> clapped her hands.
+>
+> “Oh, goody! That'll be a hard one--won't it? I've got to go, now, but
+> I'll think and think all the way home; and maybe the next time I come
+> I can tell it to you. Good-by. I've had a lovely time! Good-by,” she
+> called again, as she tripped through the doorway.
+>
+> “Well, I never! Now, what does she mean by that?” ejaculated Mrs. Snow,
+> staring after her visitor. By and by she turned her head and picked up
+> the mirror, eyeing her reflection critically.
+>
+> “That little thing HAS got a knack with hair and no mistake,” she
+> muttered under her breath. “I declare, I didn't know it could look so
+> pretty. But then, what's the use?” she sighed, dropping the little glass
+> into the bedclothes, and rolling her head on the pillow fretfully.
+>
+> A little later, when Milly, Mrs. Snow's daughter, came in, the mirror
+> still lay among the bedclothes--thought it had been carefully hidden from sight.
+>
+> “Why, mother--the curtain is up!” cried Milly, dividing her amazed stare
+> between the window and the pink in her mother's hair.
+>
+> “Well, what if it is?” snapped the sick woman. “I needn't stay in the
+> dark all my life, if I am sick, need I?”
+>
+> “Why, n-no, of course not,” rejoined Milly, in hasty conciliation, as
+> she reached for the medicine bottle. “It's only--well, you know very
+> well that I've tried to get you to have a lighter room for ages and you
+> wouldn't.”
+>
+> There was no reply to this. Mrs. Snow was picking at the lace on her
+> nightgown. At last she spoke fretfully.
+>
+> “I should think SOMEBODY might give me a new nightdress--instead of lamb
+> broth, for a change!”
+>
+> “Why--mother!”
+>
+> No wonder Milly quite gasped aloud with bewilderment. In the drawer
+> behind her at that moment lay two new nightdresses that Milly for months
+> had been vainly urging her mother to wear.
+
+### Not personally but through Nancy:
+
+Miss Polly does her duty by Mrs. Snow on Thursday afternoons but never in person and every time through her maid Nancy. The words reveal charity with no presence in it because a wealthy woman sends food to a sick neighbor every week and never once walks through her door. The library names the gap plainly because a meal delivered by a servant who wants to leave fills a plate and leaves the person in the bed with nobody who chose to sit beside her which means duty by proxy keeps a lonely woman alone. The library also honors the jelly because food for a poor sick woman is a real need met. Charity through Nancy is a kindness that arrives at the door and never steps in.
+
+### There wouldn't a soul go near her from mornin' till night:
+
+Nancy says that if folks were not sorry for her not a soul would go near Mrs. Snow from morning till night because she is so cantankerous. The words name Mrs. Snow's isolation in one breath because a sick woman's bad temper has driven nearly everyone away. The library names the chain plainly because a person confined to bed for years with nobody visiting may grow sharp and complaining and the complaints then push away the few people who do arrive which means loneliness and crankiness strengthen each other in a closed loop. The library also names that pity brings the visitors and pity is not the same as wanting her company. Not a soul from morning till night is a connection measure near zero spoken by the maid who carries the jelly.
+
+### I pity her daughter what has ter take care of her:
+
+Nancy says she pities the daughter who has to take care of Mrs. Snow. The words point to a second lonely person in the cottage because the daughter Milly carries the whole weight of her mother's care. The library honors the pity for Milly because a person who nurses a sick parent alone year after year may lose her own friendships and rest and hopes which means caregiving can isolate the caregiver as deeply as the sick person. The library also names that nobody in the town seems to offer Milly a single afternoon off. Pitying the daughter is noticing that there are two people alone in that house.
+
+### She's bound ter say she wished 'twas Sunday:
+
+Nancy says nothing that ever happens is right in Mrs. Snow's eyes because if it is Monday she wishes it were Sunday and if you bring jelly she wanted chicken and if you bring chicken she wanted lamb broth. The words describe a woman who wants the other thing every time because nothing that arrives satisfies her. The library hears a question under the complaints because a person who keeps asking for something different may be asking for something no one has brought yet which means the wrong dish every week is a sign that the real need lies somewhere outside the pantry. The library also names that a complaint is a way of speaking to someone and a woman who complains to every visitor is reaching for a response all the same. Wishing Monday were Sunday is longing that has lost track of what it longs for.
+
+### I love DIFFERENT folks:
+
+Pollyanna laughs and says what a funny woman and that she thinks she will like to visit her because she must be so surprising and different and Pollyanna loves different folks. The words show a visitor who is curious rather than dutiful because Pollyanna looks forward to meeting the woman everyone else avoids. The library honors the curiosity because a person who wants to meet someone precisely because she is unusual is offering the thing a lonely person rarely receives which is genuine interest. The library also names that curiosity can turn into treating a person as a spectacle and Pollyanna's interest stays warm because she treats Mrs. Snow as a person she hopes to like. Loving different folks is a doorway held open for the people everyone else has walked past.
+
+### Muttered the girl under her breath:
+
+A pale tired-looking young woman answers the door and when Pollyanna says she would like to see Mrs. Snow the daughter mutters under her breath that Pollyanna is the first one that ever liked to see her. The words reveal the daughter's weariness and her mother's isolation together because no visitor in years has wanted to be there. The library honors Milly's mutter because a caregiver who says something bitter under her breath is releasing years of carrying a heavy load nobody shares which means her words are a cry of her own. The library also names that being the first one to like to see someone is a sad record for a whole town to hold. The first one that ever liked to see her is a woman's whole social life measured in one sentence.
+
+### Pollyanna blinked a little:
+
+In the sickroom Pollyanna blinks before her eyes can grow accustomed to the gloom and then sees a woman half sitting up in the bed across the room. The words show the darkness Mrs. Snow lives in because the curtains are drawn and the room is dim. The library reads the gloom as a picture of her isolation and her sadness because a person who keeps her room dark may be hiding from a world that seems to have forgotten her. The library also names that a dark room can also protect tired eyes and a sick body which means the darkness may hold both pain and comfort. Blinking in the gloom is a visitor stepping into the place where a lonely woman has been living for years.
+
+### I was hoping 'twould be lamb broth to-day:
+
+Pollyanna offers the calf's-foot jelly from Aunt Polly and Mrs. Snow says dear me jelly and of course she is obliged but she was hoping it would be lamb broth today. The words are the first complaint of the visit because the gift is greeted with a wish for something else. The library honors the complaint as a real preference because a sick woman who has eaten the same jelly for months may truly be sick of it and may long for a hot savory broth which means her complaint carries real information about her appetite. The library also names that the people who bring food could simply ask her what she would like next week. Hoping for lamb broth is a woman asking to be asked.
+
+### Miss Impertinence who are you:
+
+When Pollyanna innocently repeats that Nancy said Mrs. Snow wanted chicken when they brought jelly the sick woman pulls herself up until she sits erect in the bed which is a most unusual thing for her to do and demands who this Miss Impertinence is. The words show interest lifting a body because Mrs. Snow sits up straight for the first time in a long while when someone surprises her. The library honors the sitting up because a person who has been bored and alone for years may feel her whole body wake at the first sign of something new which means curiosity is medicine of a kind. The library also names that the word impertinence shows she is startled and also a little delighted. Sitting erect in bed is a body answering the first interesting thing that has happened in years.
+
+### I never slept a wink last night:
+
+Mrs. Snow falls back on her pillow at the mention of jelly and then changes the subject and says she never slept a wink last night. The words name a long lonely night because a woman in bed all day and awake all night has hours of darkness with nothing but her own thoughts. The library honors the complaint because sleeplessness is a real suffering and a person who lies awake night after night with no one to talk to carries a heavy load of hours alone. The library also names that she offers the sleeplessness as a bid for sympathy because telling a visitor about a bad night is a way of asking to be cared for. Never sleeping a wink is a woman telling a stranger about the loneliest hours of her day.
+
+### You lose such a lot of time just sleeping:
+
+Pollyanna sighs that she wishes she did not sleep because a person loses so much time sleeping when she might be just living. The words show Pollyanna's bright appetite for life because a young person full of energy resents every hour spent unconscious. The library honors Pollyanna's love of life and also names that sleep is a need of every body and that a person who cannot sleep deserves care and not a cheerful reply because tiredness asks for rest and a sleepless sick woman is suffering. The library also notices that Pollyanna's strange answer makes Mrs. Snow sit up again which means the surprise worked even though the logic was backward. Wishing to live at night too is youth that has not yet met a night it could not sleep through.
+
+### Do you go to that window and pull up the curtain:
+
+Mrs. Snow sits erect again and cries that Pollyanna is an amazing young one and orders her to go to the window and pull up the curtain because she would like to know what the girl looks like. The words are a turning point because the woman who lives in darkness asks for light in order to see a person. The library honors the request because a person who opens her curtains for the first time in a long while so that she can look at a visitor is choosing connection over the comfort of the dark which means her curiosity about Pollyanna is stronger than her habit of hiding. The library also names that wanting to see someone is the first step of wanting to know them. Pulling up the curtain is a lonely woman letting the light in so she can see a face.
+
+### I'm so glad you wanted to see me:
+
+Pollyanna goes to the window worried that Mrs. Snow will see her freckles and then turns back and says she is so glad Mrs. Snow wanted to see her because now she can see Mrs. Snow and nobody told her Mrs. Snow was so pretty. The words show seeing working both ways because the light lets each woman look at the other. The library honors the mutual seeing because a person who is seen and sees in the same moment is meeting another person face to face which means the open curtain creates the first real meeting in the room. The library also names that Pollyanna's worry about her freckles shows that even the cheerful visitor carries her own fear of being judged by her looks. Being glad someone wanted to see you is the joy of being looked at with interest instead of pity.
+
+### Me pretty:
+
+Mrs. Snow scoffs bitterly at the word pretty and Pollyanna asks whether she did not know it and Mrs. Snow says dryly that she did not. The words show how far a lonely sick woman has fallen from thinking of herself as lovely because nobody has said a kind word about her face in years. The library hears the question under the scoff because a woman who answers a compliment with bitterness may be asking whether the compliment could possibly be true and whether she could be seen as a woman again and not as a patient alone which means her scoff is a guarded door. The library gives the plain answer that a woman confined to bed for fifteen years is a whole person with a face worth noticing and a mind worth hearing. Me pretty is a person who has not been looked at kindly in so long that kindness sounds like mockery.
+
+### Too busy wishing things were different:
+
+The narrator says Mrs. Snow had lived forty years and for fifteen of them she had been too busy wishing things were different to find much time to enjoy things as they were. The words carry a judgment the library reads with care because a woman confined to bed for fifteen years has every reason to wish things were different. The library honors her wishing as longing because a person who has lost her health and her freedom to walk out of her door grieves for the life she might have had which means her wishing is grief that has had no listener. The library also names that telling a sick person to enjoy things as they are can push her to mask her pain because nobody owes the world cheerfulness about a body that hurts. Wishing things were different is a heart that has not given up on a better life.
+
+### I hain't done much prinkin' before the mirror:
+
+Mrs. Snow snaps that she has not done much primping before the mirror these days and that Pollyanna would not either if she was flat on her back. The words show self-care fading in isolation because a woman alone in a dark room has had no reason to look at her own face. The library honors the snap because a person who has stopped caring for her appearance while confined to bed is often a person who has stopped expecting anyone to look at her which means the dusty mirror is a sign of loneliness. The library also names that flat on her back is the physical reality she lives in every day. Not primping before the mirror is a woman who stopped expecting company.
+
+### May I fix your hair please:
+
+Pollyanna picks up a small hand mirror and then stops and asks whether she may fix Mrs. Snow's hair a little before she lets her see it and asks may I fix your hair please and Mrs. Snow grudgingly permits it. The words show touch offered with a question because Pollyanna asks before she lays a comb on another person's head. The library honors the question because asking before touching respects a person's body even when the touch is gentle and helpful which means Pollyanna gives Mrs. Snow the power to say no. The library also honors the grudging yes because a woman who has not been touched kindly in years agrees to let a stranger comb her hair and that small yes is a doorway opening. May I fix your hair please is care that waits for permission before it reaches.
+
+### Perilously near to excitement:
+
+For five minutes Pollyanna combs and fluffs and perks up a drooping ruffle and plumps a pillow while the sick woman frowns and scoffs openly at the whole procedure and in spite of herself begins to tingle with a feeling perilously near to excitement. The words show a body waking under gentle care because Mrs. Snow's skin tingles as someone tends her hair. The library honors the tingle because a person who has lived with touch starvation for years may feel a rush of sensation and emotion when someone combs her hair with kindness which means the excitement is her body remembering what care feels like. The library also names that her scoffing and her tingling happen together because a person can protest and enjoy at the same time. Perilously near to excitement is a lonely heart caught off guard by tenderness.
+
+### I like red pinks better than pink ones:
+
+Pollyanna tucks a pink flower into her hair and holds up the mirror and Mrs. Snow grunts that she likes red pinks better than pink ones and it will fade before night anyway. The words show the habit of complaint surviving even a moment of delight because Mrs. Snow cannot let herself enjoy the flower without finding a flaw. The library honors the complaint because a person who has been disappointed for fifteen years may protect herself from hope by finding the fault first which means each complaint is armor against a joy that might be taken away. The library also notices that she keeps holding the mirror before her face because the narrator says so a few lines later. Preferring red pinks is a woman guarding her heart while her eyes stay on her reflection.
+
+### If you had to lie here all day as I do:
+
+When Pollyanna says she would be glad to have black hair Mrs. Snow drops the mirror and turns irritably and says Pollyanna would not be glad about black hair or anything else if she had to lie here all day as Mrs. Snow does. The words are anger answering cheerfulness because a woman confined to bed for years will not be told to be glad. The library honors the anger because a person whose suffering is met with constant gladness may feel her pain dismissed which means her outburst is a defense of her right to grieve. The library names plainly that nobody confined to bed owes anyone a glad face and that her anger is a valid answer to a hard life. Lying here all day is the plain truth of fifteen years spoken to a girl who has never lived it.
+
+### Tell me something to be glad about:
+
+Pollyanna muses that it would be kind of difficult to be glad then and Mrs. Snow says it certainly would and dares her to tell her something to be glad about when she is sick in bed all her days. The words turn anger into a challenge because Mrs. Snow throws down a dare she believes nobody can meet. The library honors the challenge because a person who dares a visitor to find something good in her life is also asking whether anyone will take her life seriously enough to think about it which means the dare is an invitation to return. The library also names that Pollyanna claps her hands and promises to think about it all the way home and to return which means the dare has given Mrs. Snow a reason to expect a visitor. Tell me something to be glad about is a challenge that secretly asks will you return.
+
+### That little thing HAS got a knack with hair:
+
+After Pollyanna leaves Mrs. Snow picks up the mirror and studies her reflection and mutters that the little thing has got a knack with hair and she did not know it could look so pretty and then sighs what's the use and drops the mirror into the bedclothes. The words show hope rising and falling in a single minute because a woman sees her own beauty and then asks what good it does a person no one visits. The library honors the what's the use because a person who has been alone so long may feel that beauty without company is pointless which means her sigh is loneliness speaking. The library also names that she hid the mirror in the bedclothes instead of putting it away because a hidden mirror is a hope she wants to keep close. A knack with hair and what's the use are hope and despair holding the same mirror.
+
+### Why mother the curtain is up:
+
+When the daughter Milly walks in the mirror lies among the bedclothes and Milly stares between the open curtain and the pink flower in her mother's hair and cries why mother the curtain is up. The words show the change in the room through the eyes of the person who knows it best because Milly has never seen the curtain open. The library honors Milly's amazement because a daughter who has cared for her mother for years and suddenly finds light in the room and a flower in her hair is witnessing something she had stopped hoping for. The library also names that Milly's surprise holds a sting because a stranger did in one visit what Milly had begged for over months. The curtain is up is a daughter seeing her mother turned toward the light.
+
+### I needn't stay in the dark all my life:
+
+Mrs. Snow snaps well what if it is and that she need not stay in the dark all her life even if she is sick. The words are the hopeful longing at the heart of the passage because a woman who has lived in a dark room declares her right to the light. The library honors the declaration because a person who says she need not stay in the dark all her life is claiming a future and a dignity she seemed to have given up which means one visit has woken a longing for more life. The library also names that she says it sharply because a person who has hidden for years may need to sound defiant to protect a new hope. I needn't stay in the dark all my life is a sick woman choosing the window.
+
+### Somebody might give me a new nightdress:
+
+Mrs. Snow picks at the lace on her nightgown and says fretfully that she should think somebody might give her a new nightdress instead of lamb broth for a change. The words are the title of this page because the woman who wanted the other dish now wants something for herself as a woman. The library hears the longing under the fretting because a person who asks for a new nightdress after years of asking for food is asking to be seen as more than a mouth to fill which means she wants to be cared for as someone worth dressing beautifully. The library also names that the request for something new is a sign that she has begun to imagine being looked at again. A new nightdress instead of lamb broth is a woman asking to be treated as a woman and not as a patient alone.
+
+### Two new nightdresses that Milly for months had been vainly urging her mother to wear:
+
+The narrator says no wonder Milly gasped because in the drawer behind her lay two new nightdresses that Milly had for months been vainly urging her mother to wear. The words end the passage with a quiet irony because the very thing Mrs. Snow longs for has been waiting in the drawer all along. The library honors Milly's months of urging because a daughter who buys new nightdresses for a mother who refuses them is offering care that has not been received which means Milly's love has been in the room the whole time. The library also names that a gift is received when the person is ready and that one visit from someone who wanted to see her made Mrs. Snow ready. Two nightdresses in the drawer are a daughter's love waiting for a door to open.
+
+### From the longing to the body:
+
+The full chain from the dark room to the body runs like this: a woman falls ill and lies in bed for fifteen years in a room with the curtains drawn and her neighbors send food out of duty through a servant who wants to leave and nobody visits because her complaints drive people away and her daughter carries the whole weight of her care alone and she sleeps badly and stops looking in the mirror and stops asking for anything but different food which means her body lies in the dark with nobody to see her and her daughter grows pale from carrying the load. The library names the chain plainly because a sick person left alone can lose the will to sit up and look out and care for herself and a lone caregiver can wear down in body and spirit. The pro-human answer is a town where neighbors who bring food also sit down and ask what the person would like and where somebody offers the daughter a few hours of rest each week.
+
+### Fifteen years and a jelly a week:
+
+A guess at Mrs. Snow's connection measure sits below ten percent because the one person who sees her daily is a weary daughter locked with her in a loop of care and complaint and every other contact arrives as a servant at the door with a jar. Nobody asks her what she thinks about or what she misses or what she would wear if she could choose. A life above fifty percent for Mrs. Snow would look like a visitor who returns every week because she wants to and a window open to the street and neighbors who stop to chat through it and someone who asks what her life was like before she fell ill and a daughter who gets an afternoon off to see her own friends. The book shows a picture of that measure growing because Pollyanna returns again and again and Mrs. Snow begins to wear the nightdresses and ask for the curtains up and learns to play the glad game in her own way. The library asks every reader who drops off food for someone confined at home to wonder what her measure might be because a meal left at the door may be the one contact she has all week.
+
+### Keeping every need in view:
+
+The passage shows how a sick person's isolation deepens when care arrives without company. Mrs. Snow needed food she liked and light and someone who wanted to see her and the freedom to be angry about her illness and Milly needed rest and help and a mother who received her gifts and Aunt Polly needed to feel she was doing her duty and Nancy needed to finish her rounds. When the jelly arrived through Nancy every Thursday and nobody stayed the food need was met and the connection needs went unmet which means danger entered through the space where a visitor should have sat down. A pro-human town would keep every need on the table the whole time by sending a person who wants to visit along with the food and by asking Mrs. Snow what she would like next week and by offering Milly an afternoon of rest.
+
+### A rehearsal on a Thursday afternoon:
+
+*An invented rehearsal of a Thursday when Aunt Polly herself carries the jelly to Mrs. Snow*
+
+In this invented version Aunt Polly decides one Thursday to carry the jelly herself because Pollyanna's stories have made her curious. She sits down stiffly on the chair by the bed and Mrs. Snow complains that she wanted lamb broth. Aunt Polly says she will remember that and asks what else Mrs. Snow would like. Mrs. Snow stares at her and says nobody has asked that in fifteen years. Aunt Polly is quiet and then says she has lived alone in her big house for many years herself and knows what it is to have nobody ask. In this invented rehearsal the two women talk for an hour about the town when they were young and Aunt Polly promises to bring lamb broth next Thursday and to stay for tea. The rehearsal ends with Milly peeking through the door and then putting on her hat and going for a walk alone for the first time in months.
+
+### The flourishing game in the sickroom:
+
+A woman confined to bed for fifteen years whose visitors leave as fast as they can meets a girl who wants to see her which means the passage can be played as a flourishing game where the goal is that Mrs. Snow and Milly and Pollyanna all keep food and a safe home and deep conversation. The opponents are the duty that sends food without presence and the loop of complaint and avoidance and the darkness of the room.
+
+**The opening score:** Food scores fair for Mrs. Snow because jelly and broth arrive each week though never the dish she wants. Shelter scores fair because she has a shabby cottage and a bed. Deep connection scores below ten percent because nobody wants to visit and her daughter is worn down by caregiving.
+
+**The book's first turn:** The opponent's tool is duty by proxy because Aunt Polly sends food through her maid. Pollyanna answers by begging to carry the jelly herself because she wants to meet the woman everyone avoids.
+
+**The book's second turn:** The opponent's tool is the complaint that drives visitors off. Pollyanna answers by staying curious and surprising Mrs. Snow until she sits up and asks for the curtain to be raised.
+
+**The book's third turn:** The opponent's tool is the despair of what's the use. Pollyanna answers by asking permission to fix her hair and showing her the mirror and promising to return with something to be glad about which means Mrs. Snow ends the visit wanting light and a new nightdress. In later chapters Pollyanna returns and Mrs. Snow begins to knit for others and to ask for the curtains open.
+
+**An invented turn:** In this invented turn Pollyanna asks Mrs. Snow what she was like before she fell ill. The invented answer is that Mrs. Snow talks for half an hour about dancing at a harvest supper when she was twenty.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as a neighbor who tells Pollyanna that visiting Mrs. Snow is a waste of time because she complains about everything. The invented answer is that Pollyanna says the complaints are how Mrs. Snow talks and that a person who complains is a person who wants an answer and she invites the neighbor along next Thursday.
+
+**A third invented turn:** In this invented turn the opponent tries Milly's deep weariness which could leave her too worn to keep caring. The invented answer is that Pollyanna asks Nancy and two women from the congregation to take turns sitting with Mrs. Snow on Saturday afternoons so Milly can go out.
+
+**The closing score:** In the book Mrs. Snow grows brighter and kinder through Pollyanna's visits and later sends a message of love when Pollyanna herself is injured. The open need in the closing score belongs to every person confined at home who receives meals from duty and visits from no one.
+
+### An evil genius and a speaker at a church kitchen:
+
+*An invented conversation in the kitchen of a congregation hall where volunteers are packing meals for homebound members*
+
+**The evil genius:** The volunteer coordinator. "Just leave Mrs. Harlan's casserole on her porch and text her daughter. Don't go in. She'll complain about the casserole and the weather and your shoes. Log the delivery in the app so the group gets its volunteer hours for the grant. You're too busy for that drama. It counts as charity. You did your duty."
+
+**The speaker:** A woman who cared for her own father in bed for six years. "Leave it on the porch and don't go in is a soft way of saying she gets a meal every week and nobody ever looks at her face. Logging the hours for the grant turns her loneliness into a number on a form. I sat by a bed for six years and the casseroles were kind and the people who stayed twenty minutes were the ones my father talked about until he died."
+
+**The evil genius:** "She drives everyone away. That's her choice."
+
+**The speaker:** "A woman alone in bed for years who complains is a woman reaching for a response in the one way she knows. Here's what I'm doing. I'm taking the casserole in myself on Thursday and staying twenty minutes and asking her what she'd like next week and writing it down. I'm asking before I touch anything in her room or fix a pillow. I'm offering her daughter Saturday afternoons off and I've asked two other volunteers to rotate. If money is short for groceries or her medicines the number is 211 and her county has home care programs for people on low incomes that the daughter can apply for."
+
+**The evil genius:** "If you start staying for everybody the route never gets finished."
+
+**The speaker:** "Then the route shrinks and the visits grow. A meal that goes in the door does more than three meals left on porches."
+
+**The evil genius:** After a silence. "My mom was in bed the last four years. She complained about everything I brought. I stopped going in. I'd leave groceries in the hallway and text. She died on a Tuesday and I hadn't been in her room since Easter. I guess if nobody goes in then it isn't just me who didn't."
+
+**The speaker:** "A mother who complained about everything you brought and groceries left in the hallway and a room you hadn't been in since Easter when she died sounds so lonely and I'm sorry. You know exactly how heavy that hallway feels and you run this whole kitchen and those are real strengths. You could ride with me Thursday. You could tell Mrs. Harlan about your mom too if it ever feels right."
+
+### Through Milly's side:
+
+Here is a possibility drawn from what the book shows of Milly: she may be a young woman who has nursed her mother for years and has watched every visitor leave fast and has bought nightdresses and begged for a lighter room and been refused month after month. A guess about her muttered line at the door is that years of carrying her mother's moods alone have left her bitter and tired and aching for any sign that someone else cares. Another guess is that her gasp at the open curtain holds joy and hurt together because a stranger did in one visit what her own love could not. The library gives Milly the caring reading because her muttering grows from weariness under a load nobody shares and also names plainly that a town which lets one young woman carry a sick mother alone for years has left two people in the dark. The book shows Milly amazed and bewildered which means even a weary caregiver can be startled into hope.
+
+### A curtain opened by Miss Havisham:
+
+*An invented crossover where Miss Havisham from Great Expectations is carried in a chair to Mrs. Snow's sickroom*
+
+Miss Havisham is a wealthy woman from another novel in this library who was abandoned on her wedding day and sat for decades in a dark room in her yellowed wedding dress with the curtains closed and the wedding feast rotting on the table.
+
+Miss Havisham's chair is set by the bed and the two women stare at each other in the new light from the window. "You let a girl open your curtain" Miss Havisham says. Mrs. Snow says the girl asked and she was curious what the girl looked like. Miss Havisham is silent a long time and then says "I kept mine closed for longer than you've been ill. I told myself the dark was mine and nobody could take it from me. What I didn't see was that the dark took everything else." Mrs. Snow asks whether anyone ever opened them for her. "A boy visited to play cards with me. I made him miserable instead of letting him make me glad." Mrs. Snow says the girl fixed her hair and asked first. Miss Havisham touches her own grey hair with a trembling hand and says "Nobody has asked me anything in thirty years except what I want them to do." Mrs. Snow reaches across from the bed and says "Then I'll ask. What would you like for supper?" Miss Havisham's mouth trembles and she says she does not remember the last time she chose a meal. Mrs. Snow says lamb broth is good and red pinks are better than pink ones and the old woman in the wedding dress laughs a cracked surprised laugh that neither of them has heard in years.
+
+### The same dark room on a phone screen:
+
+Mrs. Snow's dark room has a modern twin in a person who is homebound and spends the day in bed with a phone and leaves sharp comments on every post in a neighborhood group about the noise and the plowing and the delivery times. Neighbors mute her and say she complains about everything and the comment section turns into the jelly delivered by Nancy because people answer her with brief duty or not at all. The library names the screen version plainly because a homebound person whose sole voice in the community is complaint may be reaching for contact through the one channel she has which means muting her can close the last window. The nearest better behavior for a neighbor reading a sharp comment is one reply that answers the complaint and then asks a real question such as how long have you lived on this street and what was it like back then because a question shows a person she is worth knowing. A neighbor afraid of a harsh answer can check that the reply grows from care and can rehearse with a chatbot what to say if the reply is met with another complaint.
+
+### The emotional family under the bedclothes:
+
+*An invented scene among Mrs. Snow's feelings after Pollyanna leaves*
+
+Anger sits upright at the foot of the bed with her arms crossed and says fifteen years flat on her back and a girl dares to say she should be glad about black hair. Sadness lies curled beside the pillow and says the jelly arrives every Thursday and nobody ever stays and that is the whole of her life. Embarrassment holds the hand mirror face down against the blanket and says what's the use of pretty when nobody looks. Tiredness yawns in the dim corner and reminds everyone that she did not sleep a wink last night and that the nights are the longest part. Wellness taps the pink flower in her hair and says the body sat up twice today and the skin tingled when the comb went through and that is a body remembering it is alive. Love who has been watching from the window seat says the plan is to keep the curtain up tomorrow and to ask Milly for the nightdresses in the drawer and to think of one question to ask the girl when she returns. Anger says she will not be told to be glad. Love answers that nobody will tell her to be glad because the plan is to be seen and not to be cheerful. Embarrassment turns the mirror over and looks for a long time and tucks it under the pillow where she can reach it in the night.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Nancy say nobody would visit Mrs. Snow if they were not sorry for her might predict that Pollyanna's visit will begin badly. A reader who sees Mrs. Snow sit up and ask for the curtain might predict that the visit will change something in the room.
+
+**An alternative route:** In a gentler invented branch Aunt Polly carries the jelly herself one Thursday and sits down and asks Mrs. Snow what she would like next week and the two lonely women begin a weekly tea.
+
+**What really happens:** Pollyanna carries the duty jelly to a woman everyone avoids and Milly mutters that she is the first who ever liked to see her mother and Mrs. Snow complains about the jelly and sits up in surprise and asks for the curtain to be raised and Pollyanna calls her pretty and asks permission to fix her hair and tucks a pink in it and Mrs. Snow complains about the color and rages that nobody could be glad lying in bed all day and dares Pollyanna to find something to be glad about and after the girl leaves she studies her reflection and declares she need not stay in the dark all her life and asks for a new nightdress.
+
+**Comparing the energies:** The gentle branch is stiff and shy and slowly warming because two lonely women at a sickbed would have found each other through a single question. The real route is crabby and dim and then flickering awake because a curious visitor who asked before touching woke a longing that had been buried under complaints for fifteen years.
+
+### A nightdress over the chair:
+
+Long after that Thursday the sickroom in the shabby cottage is full of afternoon light. I picture a new lace nightdress laid over the back of the visitor's chair and a jar of red pinks on the windowsill and a hand mirror propped against the jar facing the bed as if someone arranged them so the woman in the bed could see the flowers and her own face at the same time.
+
+Source: Pollyanna by Eleanor H. Porter (1913) chapter 8 from Project Gutenberg ebook 1450 at https://www.gutenberg.org/ebooks/1450 with a local copy in [the source texts folder](../source-texts/pollyanna.txt).
 
 
 ---
@@ -110178,6 +111900,337 @@ Here is a possibility drawn from what Pew says on the road: Pew may have spent y
 In the little room upstairs at the Admiral Benbow a candle burns beside a seaman's chest with the letter B burned into its lid. The chest stands open and empty and somewhere on the floor nearby lie the things the widow lifted out in her hurry such as a folded suit of good clothes that the captain never wore and five or six curious shells from the West Indies that he carried with him across every sea.
 
 Source: Treasure Island by Robert Louis Stevenson (1883) chapters 4 and 5 from Project Gutenberg ebook 120 at https://www.gutenberg.org/ebooks/120 with a local copy in [the source texts folder](../source-texts/treasure-island.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/treasure-island-the-first-that-found-me.md
+
+# The first that found me
+
+**Emotional energy:** Startled and ragged and then tumbling over with joy because a man who was left alone on an island by his shipmates three years ago sees a frightened young sailor in the woods and drops to his knees with his hands clasped and speaks in a voice gone rusty from silence and asks for cheese and strokes the stranger's jacket and hands and says his name back to him twice and tells him that he is the first who ever found him.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch keeps turning to hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent. Ben Gunn sits at zero percent for three full years because his shipmates left him on an island with a little powder and shot which means isolation was used on him as a punishment and every sentence he speaks to Jim pours out of a person who has had nobody to hear him for over a thousand days. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Ben Gunn's joy and his hunger for ordinary food and his longing to be found as fully valid and names plainly that marooning a person is harm to a mind and body.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Robert Louis Stevenson's words apart from mine. Earlier frightening moments from the same novel are read in the Opus 5.5 pages whose file names begin with treasure-island.
+
+1. [The passage](#the-passage)
+2. [He hesitated drew back](#he-hesitated-drew-back)
+3. [Threw himself on his knees](#threw-himself-on-his-knees)
+4. [Like a rusty lock](#like-a-rusty-lock)
+5. [I haven't spoke with a Christian these three years](#i-havent-spoke-with-a-christian-these-three-years)
+6. [Marooned](#marooned)
+7. [A horrible kind of punishment](#a-horrible-kind-of-punishment)
+8. [Lived on goats since then and berries and oysters](#lived-on-goats-since-then-and-berries-and-oysters)
+9. [Wherever a man is says I a man can do for himself](#wherever-a-man-is-says-i-a-man-can-do-for-himself)
+10. [My heart is sore for Christian diet](#my-heart-is-sore-for-christian-diet)
+11. [Many's the long night I've dreamed of cheese](#manys-the-long-night-ive-dreamed-of-cheese)
+12. [And woke up again and here I were](#and-woke-up-again-and-here-i-were)
+13. [You shall have cheese by the stone](#you-shall-have-cheese-by-the-stone)
+14. [Feeling the stuff of my jacket smoothing my hands](#feeling-the-stuff-of-my-jacket-smoothing-my-hands)
+15. [A childish pleasure in the presence of a fellow creature](#a-childish-pleasure-in-the-presence-of-a-fellow-creature)
+16. [Who's to hinder you](#whos-to-hinder-you)
+17. [Jim Jim](#jim-jim)
+18. [I've lived that rough as you'd be ashamed to hear of](#ive-lived-that-rough-as-youd-be-ashamed-to-hear-of)
+19. [You wouldn't think I had had a pious mother](#you-wouldnt-think-i-had-had-a-pious-mother)
+20. [It begun with chuck-farthen on the blessed grave-stones](#it-begun-with-chuck-farthen-on-the-blessed-grave-stones)
+21. [I've thought it all out in this here lonely island](#ive-thought-it-all-out-in-this-here-lonely-island)
+22. [I'm bound I'll be good and I see the way to](#im-bound-ill-be-good-and-i-see-the-way-to)
+23. [I'm rich](#im-rich)
+24. [Gone crazy in his solitude](#gone-crazy-in-his-solitude)
+25. [You was the first that found me](#you-was-the-first-that-found-me)
+26. [From the longing to the body](#from-the-longing-to-the-body)
+27. [Zero for three years](#zero-for-three-years)
+28. [Keeping every need in view](#keeping-every-need-in-view)
+29. [A rehearsal on a ship's deck](#a-rehearsal-on-a-ships-deck)
+30. [The flourishing game on the island](#the-flourishing-game-on-the-island)
+31. [An evil genius and a speaker at a fish plant](#an-evil-genius-and-a-speaker-at-a-fish-plant)
+32. [Through Jim's side](#through-jims-side)
+33. [A visit from Toad of Toad Hall](#a-visit-from-toad-of-toad-hall)
+34. [The same island on a phone screen](#the-same-island-on-a-phone-screen)
+35. [The emotional family in the cave](#the-emotional-family-in-the-cave)
+36. [Prediction and alternative route](#prediction-and-alternative-route)
+37. [A cheese on the rock](#a-cheese-on-the-rock)
+
+---
+
+## The passage:
+
+**Robert Louis Stevenson · *Treasure Island* · Chapter XV The Man of the Island · The woods of Treasure Island**
+
+Jim Hawkins is a young cabin boy on the ship Hispaniola which has sailed to a remote island to find the buried treasure of the dead pirate Captain Flint. Most of the crew are secretly pirates led by the ship's cook Long John Silver and when they reach the island Jim slips ashore with them on a whim. In the woods he sees Silver kill a sailor who refused to join the mutiny and Jim runs in terror deep into the island. As he runs he glimpses a shaggy figure darting between the trees and fears it is a wild creature until he sees it is a man.
+
+[Read lines 3132–3215 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/treasure-island.txt#L3132-L3215) · [Project Gutenberg 120](https://www.gutenberg.org/ebooks/120)
+
+> He was concealed by this time behind another tree trunk; but he must
+> have been watching me closely, for as soon as I began to move in his
+> direction he reappeared and took a step to meet me. Then he hesitated,
+> drew back, came forward again, and at last, to my wonder and
+> confusion, threw himself on his knees and held out his clasped hands in
+> supplication.
+>
+> At that I once more stopped.
+>
+> “Who are you?” I asked.
+>
+> “Ben Gunn,” he answered, and his voice sounded hoarse and awkward,
+> like a rusty lock. “I’m poor Ben Gunn, I am; and I haven’t spoke with a
+> Christian these three years.”
+>
+> [...]
+>
+> “Three years!” I cried. “Were you shipwrecked?”
+>
+> “Nay, mate,” said he; “marooned.”
+>
+> I had heard the word, and I knew it stood for a horrible kind of
+> punishment common enough among the buccaneers, in which the offender
+> is put ashore with a little powder and shot and left behind on some
+> desolate and distant island.
+>
+> “Marooned three years agone,” he continued, “and lived on goats since
+> then, and berries, and oysters. Wherever a man is, says I, a man can
+> do for himself. But, mate, my heart is sore for Christian diet. You
+> mightn’t happen to have a piece of cheese about you, now? No? Well,
+> many’s the long night I’ve dreamed of cheese--toasted, mostly--and woke
+> up again, and here I were.”
+>
+> “If ever I can get aboard again,” said I, “you shall have cheese by the
+> stone.”
+>
+> All this time he had been feeling the stuff of my jacket, smoothing
+> my hands, looking at my boots, and generally, in the intervals of
+> his speech, showing a childish pleasure in the presence of a fellow
+> creature. But at my last words he perked up into a kind of startled
+> slyness.
+>
+> “If ever you can get aboard again, says you?” he repeated. “Why, now,
+> who’s to hinder you?”
+>
+> “Not you, I know,” was my reply.
+>
+> “And right you was,” he cried. “Now you--what do you call yourself,
+> mate?”
+>
+> “Jim,” I told him.
+>
+> “Jim, Jim,” says he, quite pleased apparently. “Well, now, Jim, I’ve
+> lived that rough as you’d be ashamed to hear of. Now, for instance, you
+> wouldn’t think I had had a pious mother--to look at me?” he asked.
+>
+> “Why, no, not in particular,” I answered.
+>
+> “Ah, well,” said he, “but I had--_re_markable pious. And I was a civil,
+> pious boy, and could rattle off my catechism that fast, as you couldn’t
+> tell one word from another. And here’s what it come to, Jim, and it
+> begun with chuck-farthen on the blessed grave-stones! That’s what it
+> begun with, but it went further’n that; and so my mother told me, and
+> predicked the whole, she did, the pious woman! But it were Providence
+> that put me here. I’ve thought it all out in this here lonely island,
+> and I’m back on piety. You don’t catch me tasting rum so much, but just
+> a thimbleful for luck, of course, the first chance I have. I’m bound
+> I’ll be good, and I see the way to. And, Jim”--looking all round him and
+> lowering his voice to a whisper--“I’m rich.”
+>
+> I now felt sure that the poor fellow had gone crazy in his solitude, and
+> I suppose I must have shown the feeling in my face, for he repeated the
+> statement hotly: “Rich! Rich! I says. And I’ll tell you what: I’ll make
+> a man of you, Jim. Ah, Jim, you’ll bless your stars, you will, you was
+> the first that found me!”
+
+### He hesitated drew back:
+
+The man of the island steps out to meet Jim and then hesitates and draws back and steps forward again. The words show the body of a person who has not met anyone in years because his feet want to run toward the stranger and away from him at the same time. The library honors the hesitation because a person who has lived alone for three years may long for company with his whole heart and fear it with the same heart since the last people he knew left him on this island to die. The library also names that drawing back and stepping forward again is courage in motion because each step forward risks another betrayal. Hesitating and drawing back is a lonely heart testing whether the ground near another person will hold.
+
+### Threw himself on his knees:
+
+At last the man throws himself on his knees and holds out his clasped hands in supplication. The words show a man begging before he has said a word because he does not know whether this stranger will help him or hurt him. The library honors the kneeling because a person who drops to his knees in front of a frightened young sailor is making himself as small and harmless as he can so the stranger will not run which means his posture is a plea for mercy and a plea for company at once. The library also names that a grown man kneeling to a cabin boy shows how low three years of isolation can bring a person's sense of his own worth. Kneeling with clasped hands is a lonely man asking please do not leave me too.
+
+### Like a rusty lock:
+
+His voice sounds hoarse and awkward like a rusty lock. The picture of a voice as a rusty lock carries a lesson worth keeping. A lock rusts when nobody turns its key for a long time which means Ben Gunn's voice has stiffened from three years of having no one to speak to and the first words he forces through it scrape. The library reads the picture for its gift because a rusty lock can be oiled and turned until it opens smoothly again which means a voice silenced by isolation can loosen with each conversation. A person can grow into the lesson of the lock by speaking with someone every day so that the key of the voice never rusts.
+
+### I haven't spoke with a Christian these three years:
+
+He says he is poor Ben Gunn and has not spoken with a Christian these three years. In the speech of a sailor of his time a Christian simply means a fellow human being who lives among people which means Ben Gunn is saying that no human voice has answered his in three years. The library names the measure plainly because three years of silence is about eleven hundred days without one conversation and no one alive should be pushed so far from every other mind. The library also names that he introduces himself as poor Ben Gunn because a man alone that long may have heard his own name in nobody's mouth but his own. Three years without speaking to anyone is a connection measure of zero held for over a thousand mornings.
+
+### Marooned:
+
+Jim asks whether he was shipwrecked and Ben Gunn says no and marooned. The words name the cause of his isolation because his loneliness was not an accident of weather but a choice made by people. The library names marooning plainly because a crew that puts a man ashore on a desolate island and sails away has taken away his food supply and his shelter and every human voice in one act which means marooning is harm to a mind and body even when nobody strikes a blow. The library also names that people who maroon someone keep their hands clean while the island does the slow work. Marooned is a single word for isolation used as a weapon.
+
+### A horrible kind of punishment:
+
+Jim knows the word stands for a horrible kind of punishment common among buccaneers in which the offender is put ashore with a little powder and shot and left behind on some desolate and distant island. The words show that cutting a person off from all human connection was a recognized way to punish him because his shipmates chose the island over a beating. The library names the chain plainly because a person left alone with a little powder and shot must hunt for every meal and build every shelter and endure every night with nobody to talk to which means the punishment is designed to wear down mind and body together. The library also names that modern people punish with isolation too by cutting someone off from a group or a home or a conversation. A horrible kind of punishment is what isolation looks like when people choose it on purpose.
+
+### Lived on goats since then and berries and oysters:
+
+He says he has lived on goats and berries and oysters for three years. The words show a man keeping his body alive with what the island offers because he hunts and gathers alone. The library honors his survival because a person who feeds himself for three years with no help has shown enormous skill and endurance which means his body has been cared for by his own hands. The library also names that a diet of goats and berries and oysters keeps a body going but leaves the heart with nothing to share at mealtime because food eaten alone for a thousand days is fuel without fellowship. Goats and berries and oysters are three years of meals with no one across the fire.
+
+### Wherever a man is says I a man can do for himself:
+
+He says wherever a man is a man can do for himself. The words are a creed of self-reliance because Ben Gunn has survived by believing he can manage anything alone. The library honors the creed because a person who has kept himself alive on a desert island has earned the right to be proud of his independence. The library also names that the creed covers food and shelter and leaves out the third need because a man can feed and shelter himself alone and go years all the same without a single person who knows his heart and mind. Doing for yourself is a strength that keeps the body going while the heart waits for someone to arrive.
+
+### My heart is sore for Christian diet:
+
+He says his heart is sore for Christian diet. The words tie food to belonging because the food he misses is the ordinary food people eat together in towns and ships and homes. The library honors the longing because a person who has lived on goats for three years may ache for bread and cheese for their taste and also for the tables and kitchens and company they carry in memory which means his sore heart is longing for food and fellowship at once. The library also names that a sore heart is the right word because the longing hurts in his chest. A heart sore for ordinary food is a heart missing the whole world of people who share it.
+
+### Many's the long night I've dreamed of cheese:
+
+He asks whether Jim happens to have a piece of cheese and says many a long night he has dreamed of cheese toasted mostly and woke up again and here he was. The words are the hopeful longing at the center of the passage because a lonely man's dreams are full of a small warm food that he cannot have. The library honors the dream because a person who dreams of toasted cheese night after night is dreaming of the warmth of a kitchen fire and a meal made by human hands which means the cheese carries the whole world he lost. The library also names that the comedy of the cheese is real comedy and the library laughs with it because a pirate asking first for cheese is wonderfully human. Dreaming of toasted cheese is a lonely heart imagining a fire with someone tending it.
+
+### And woke up again and here I were:
+
+He says he dreamed of cheese and woke up again and here he was. The words name the cruelest moment of every lonely night because waking from a warm dream returns a person to an empty island. The library honors the waking because a person who dreams of comfort and wakes alone feels the loss fresh every morning which means each dawn reopens the wound of isolation. The library also names that here I were is a sentence many lonely people say without words when they wake in an empty room after dreaming of company. Waking up again and here I were is the sound of a dream ending on an island.
+
+### You shall have cheese by the stone:
+
+Jim says that if ever he can get aboard again Ben shall have cheese by the stone. The words are Jim's first gift because he promises the very thing Ben longs for in huge measure. The library honors the promise because a frightened young sailor who answers a stranger's longing with generosity is treating Ben as a person whose wishes matter which means the promise of cheese is the first care Ben has received in three years. The library also names that a stone is a large weight of about fourteen pounds which means Jim promises far more than a taste. Cheese by the stone is kindness measured in generous pounds.
+
+### Feeling the stuff of my jacket smoothing my hands:
+
+All this time Ben has been feeling the stuff of Jim's jacket and smoothing his hands and looking at his boots. The words show touch starvation after three years alone because Ben cannot stop touching the cloth and the hands of the first human he has met. The library honors his touching as a sign of how deeply a body misses contact with other people because a person who has touched nothing but rock and bark and goat hide for years may reach for a stranger's sleeve the way a cold person reaches for a fire. The library also names that touch waits for a yes and that Jim's silence and stillness are not yet a clear yes which means a kinder version of the scene would let Ben ask may I touch your sleeve and let Jim answer. Smoothing a stranger's hands is three years of loneliness speaking through the fingers.
+
+### A childish pleasure in the presence of a fellow creature:
+
+Jim says Ben shows a childish pleasure in the presence of a fellow creature. The words are Jim's attempt to describe joy so open that it looks young to him. The library reads the phrase with care because calling a grown man's delight childish can make his joy sound foolish when what Jim is seeing is a person who has gone three years without company finally meeting someone which means the pleasure is the most grown-up reaction there is. The library honors the phrase fellow creature because it names what Ben has missed most which is another being like himself. Pleasure in the presence of a fellow creature is joy at the end of a long loneliness.
+
+### Who's to hinder you:
+
+When Jim says if ever he can get aboard again Ben perks up into a kind of startled slyness and asks who is to hinder him. The words show Ben's mind working fast because he senses that Jim is in trouble and that trouble might mean a chance for Ben to be useful. The library honors the slyness because a person who has been powerless for three years sharpens at the first sign that he might have something to offer which means his cunning is hope looking for a doorway. The library also names that his sly look could frighten Jim because a stranger's sudden sharpness is difficult to read. Who's to hinder you is a lonely man sniffing out a way to matter to someone.
+
+### Jim Jim:
+
+Ben asks what Jim calls himself and Jim tells him and Ben says Jim Jim and seems quite pleased. The words show a man savoring a name because he has had no name but his own to say for three years. The library honors the repetition because a person who says a new friend's name twice is tasting the shape of a connection which means the name is a small feast. The library also names that being called by name is one of the first signs that someone sees you as a person and not as a stranger in the woods. Jim Jim is a lonely man holding a name in his mouth like toasted cheese.
+
+### I've lived that rough as you'd be ashamed to hear of:
+
+Ben tells Jim that he has lived so rough that Jim would be ashamed to hear of it. The words carry shame because Ben believes the life he has lived would disgust a decent person. The library honors the shame as a sign that Ben fears rejection because a person who warns a new friend that his past is shameful is testing whether the friend will stay which means his confession is also a question. The library gives the plain answer that living rough on a desert island to survive is nothing to be ashamed of and that a person who kept himself alive alone deserves a meal and a seat and a listener. Living rough is the cost of survival and never a reason to be cast out again.
+
+### You wouldn't think I had had a pious mother:
+
+He asks whether Jim would think from looking at him that he had a pious mother and says he did and that he was a civil boy who could recite his lessons faster than anyone could follow. The words reach back to his mother because a lonely man remembers the last people who loved him. The library honors the memory because a person who has been alone for years may cling to the picture of a mother who cared for him as proof that he once belonged somewhere which means his mother is his anchor to a life among people. The library also names that he wants Jim to see the boy he was under the rags because being seen whole is what a lonely person longs for most. A pious mother remembered on an island is a lonely man showing a stranger where his heart started.
+
+### It begun with chuck-farthen on the blessed grave-stones:
+
+He says his ruin began with chuck-farthing on the blessed gravestones and went further and his mother predicted it all. Chuck-farthing is a coin-tossing game played for small bets which means Ben traces his whole downfall back to boyhood gambling in a churchyard. The library reads the story as a report of guilt because a person who blames his isolation on a boyhood game is trying to find a reason he deserved what happened. The library gives the plain answer that no coin game played on gravestones earns a man three years alone on an island because the people who marooned him chose that harm. Blaming a boyhood game is guilt reaching for a reason when the real reason sailed away in a ship.
+
+### I've thought it all out in this here lonely island:
+
+He says it was Providence that put him there and that he has thought it all out on this lonely island and is back on piety. The words show a man who has spent three years in reflection because solitude left him nothing but his own thoughts. The library honors the thinking because a person alone for years may turn his isolation into a time of deep self-examination which means his mind has been working long and earnestly to make sense of his suffering. The library also names that thinking it all out alone has limits because a mind with no other mind to talk with can check its conclusions against nothing but its own echo. A lonely island is a place where thoughts grow deep and have no one to answer them.
+
+### I'm bound I'll be good and I see the way to:
+
+He says he is bound to be good and sees the way to it and that he will hardly taste rum except a thimbleful for luck the first chance he gets. The words are a hopeful promise because a lonely man has made a plan for a better life. The library honors the plan because a person who has resolved in solitude to live well is carrying hope for a future among people which means his promise is a reason to welcome him back. The library also laughs gently with the thimbleful for luck because a man who promises to give up rum and keeps one thimble in reserve is being sincere and human at once. I see the way to is hope drawing a map back to the company of people.
+
+### I'm rich:
+
+Ben looks all round him and lowers his voice to a whisper and tells Jim that he is rich. The words reveal Ben's secret because he has found Captain Flint's buried treasure and moved it. The library honors the secret because a lonely man who has guarded a great fortune alone for years has nobody to tell and no way to use it which means the treasure is useless gold until he has a person to share it with. The library also names that a fortune on a deserted island buys no bread and no friend because money meets needs where there are people to trade with and nowhere else. Rich on a desert island is a man holding a key to a door that nobody else can see.
+
+### Gone crazy in his solitude:
+
+Jim feels sure the poor fellow has gone crazy in his solitude and Ben sees the feeling in his face and repeats hotly rich rich he says. The words show Jim judging Ben's mind because an outlandish claim sounds like madness to a stranger. The library names the judgment with care because calling a lonely person crazy is a way to stop believing what he says which means Jim's doubt could cut off the very connection Ben is reaching for. The library also names that Ben is telling the plain truth because the book later shows that he has dug up the treasure and hidden it in his cave. Gone crazy in his solitude is the label people reach for when a lonely person says something they cannot yet believe.
+
+### You was the first that found me:
+
+Ben says he will make a man of Jim and that Jim will bless his stars because he was the first that found him. The words are the title of this page because Ben's deepest joy is in being found. The library honors the joy because a person who has been lost to the world for three years feels that whoever finds him has given him back his life which means being found is the beginning of every connection. The library also names that Ben wants to give Jim something in return because a person who has been found longs to show his gratitude with whatever he has. The first that found me is a lonely man naming the most important person in his world after a meeting of a few minutes.
+
+### From the longing to the body:
+
+The full chain from the marooning to the body runs like this: a crew that blamed Ben Gunn for a failed treasure hunt put him ashore with a little powder and shot and sailed away and he lived three years on goats and berries and oysters with no human voice and his speaking voice rusted and he dreamed of toasted cheese every night and woke alone and when a stranger finally appears he kneels and touches the stranger's hands and sleeve and pours out his life story within minutes which means his body and mind carried three years of isolation that shows in his voice and his hands and his rush of words. The library names the chain plainly because a person cut off from all human contact for years loses ordinary food and ordinary company and the use of his own voice. The pro-human answer is a world where no group of people ever punishes someone by leaving him alone and where a failed plan gets talked through at a table instead of answered with an island.
+
+### Zero for three years:
+
+Ben Gunn's connection measure for three years sits at zero because no human being heard a word he said in that whole time. His food was caught by his own hunting and his shelter was built by his own hands and his sole company was goats and birds and his own thoughts about his mother and his gambling. A life above fifty percent for Ben would look like breakfast with shipmates who know his name and evenings by a fire with a friend who asks about the island and a person who believes him when he says something surprising and a pot of toasted cheese passed around a table. The book shows a picture of that measure at its very end because Ben is given a share of the treasure and later keeps a gate on an estate and sings in his parish choir on Sundays and is a great favorite with the young people of the district. The library asks every reader who knows someone who has been cut off from a group to wonder how long that person's measure has sat near zero because a person who has gone months without being heard may pour out a lifetime in the first minutes anyone listens.
+
+### Keeping every need in view:
+
+The passage shows how isolation used as punishment leaves a person longing for food and company at once. Ben Gunn needed ordinary food and a shelter among people and a listener who believed him and his former shipmates needed a way to settle their anger over the failed treasure hunt and Jim needed an ally on an island full of mutineers. When the crew answered their anger by marooning Ben every one of those needs went unmet for three years which means danger entered through the space where a conversation about the failed hunt should have been. A pro-human crew would keep every need on the table the whole time by sitting down after the failed search and sharing their disappointment and deciding together what to do next without leaving anyone behind.
+
+### A rehearsal on a ship's deck:
+
+*An invented rehearsal of the day three years earlier when Ben Gunn's shipmates searched the island and found nothing*
+
+In this invented version the crew rows back to the ship empty-handed and the bosun shouts that Ben Gunn wasted twelve days of their lives. A grey-bearded sailor named Abe sets down his oar and says the twelve days are gone whether they leave Ben here or not. Ben stands on the shore with his hands shaking and says he believed the treasure was there and he is sorry. Abe says a sorry man is worth more on a ship than an empty island and asks whether anyone would rather have one more pair of hands for the voyage home. In this invented rehearsal the crew grumbles and argues for an hour and then lets Ben climb the ladder and gives him the worst hammock and the night watch for a month and he takes all of it gladly. The rehearsal ends with Ben eating ship's biscuit and a sliver of hard cheese on the night watch while Abe sits beside him telling stories of his own failures.
+
+### The flourishing game on the island:
+
+A man marooned alone for three years meets a frightened cabin boy and pours out his longing for food and company and his secret wealth which means the passage can be played as a flourishing game where the goal is that Ben Gunn and Jim and every loyal person on the island keep food and a safe place to sleep and deep conversation. The opponents are the crew who marooned Ben and the mutineers hunting Jim and the label of madness that could keep anyone from believing Ben.
+
+**The opening score:** Food scores poor and steady for Ben because goats and berries and oysters keep him alive and nothing more. Shelter scores fair because he has built a cave and a coracle by his own hands. Deep connection scores zero after three years alone.
+
+**The book's first turn:** The opponent's tool is marooning which leaves Ben alone with a little powder and shot. Ben answers by keeping himself alive and finding the treasure and moving it to his cave.
+
+**The book's second turn:** The opponent's tool is fear because Jim flees from the shaggy figure in the woods. Ben answers by kneeling and holding out his clasped hands and speaking gently so Jim stops running.
+
+**The book's third turn:** The opponent's tool is disbelief because Jim decides Ben has gone crazy in his solitude. Ben answers by repeating his claim and naming Jim as the first that found him and Jim answers by deciding Ben could be an ally which means the book's turn keeps the connection alive. In later chapters Ben helps the loyal crew and the doctor carries a piece of cheese in his snuffbox for him and Ben is taken home with a share of the treasure.
+
+**An invented turn:** In this invented turn Jim asks Ben to tell him everything about the three years. The invented answer is that Ben talks for two hours about the goats and the storms and the nights he dreamed of cheese while Jim listens without interrupting.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as a mutineer who tells the others that the wild man is mad and should be shot on sight. The invented answer is that Jim tells the doctor and the captain plainly that Ben is sane and kind and knows the island and asks them to treat him as a crewman with a name and a share.
+
+**A third invented turn:** In this invented turn the opponent tries Ben's own shame which whispers that a man who lived so rough cannot sit among decent people. The invented answer is that the doctor sits beside Ben at the fire and toasts the cheese himself and asks Ben to teach him how to catch goats.
+
+**The closing score:** In the book Ben returns to England with a share of the gold and spends it in nineteen days and then keeps a gate and sings in a choir and is loved by the young people of his district which means his measure rises far above fifty in the end. The open need in the closing score belongs to every person punished with isolation by a group that found it easier to leave than to talk.
+
+### An evil genius and a speaker at a fish plant:
+
+*An invented conversation in the break room of a fish processing plant where a crew lead wants to cut a worker out of everything after a costly mistake*
+
+**The evil genius:** The crew lead. "Benny talked us into that new freezer setup and it cost everybody overtime. Let's teach him a lesson. Make a new group chat and don't add him. Put him on nights by himself. Nobody eats lunch with him. Just small stuff. Everybody's on board. It's for the team."
+
+**The speaker:** The oldest worker on the line. "Teach him a lesson is a soft way of saying leave a man alone on an island until he breaks. A new group chat without him and nights by himself and nobody at his lunch table are three small steps that end with a person who hasn't had a real conversation in months. I've seen it before. The man stops talking and then he stops eating right and then he stops showing up."
+
+**The evil genius:** "He cost us money. Doesn't he deserve it?"
+
+**The speaker:** "The overtime hurt and the anger is fair. Leaving him alone won't pay back one hour of it. Here's what I'm doing. I'm sitting down with Benny at lunch today and telling him straight that the crew is angry about the freezer and asking what he thinks went wrong. I'm asking the plant manager to cover the overtime cost so nobody's rent hangs on one mistake. If anybody's short this month because of it the number is 211 for rent and food help. And I'm keeping him in the chat because a man who can't hear what the crew is saying can't fix anything."
+
+**The evil genius:** "Everybody already agreed. You're too smart to go against the whole crew."
+
+**The speaker:** "Thank you and a smart person can see that a whole crew agreeing doesn't make a lonely man any less lonely. The crew can be angry and let him sit down anyway."
+
+**The evil genius:** After a long pause. "When I was nineteen I lost a net on my first boat in Kodiak and they left me on the dock for a week. Nobody called. I slept under a tarp by the fuel pumps. I swore I'd never be the one left behind again. I guess I figured if somebody has to be left it won't be me."
+
+**The speaker:** "Losing a net at nineteen and a week sleeping under a tarp by the fuel pumps with nobody calling sounds so lonely and I'm sorry. You organize people fast and you know how a crew moves and those are real gifts. You could organize the lunch table today. And you could tell Benny about Kodiak because he might be the one person here who knows how that week felt."
+
+### Through Jim's side:
+
+Here is a possibility drawn from what the book shows of Jim: he may be a frightened young sailor who has just watched a murder and run for his life and whose nerves are stretched so thin that a shaggy figure in the woods looks like a monster. A guess about his judgment that Ben is crazy is that a claim of riches from a ragged stranger sounds impossible to a mind already full of fear. Another guess is that Jim's promise of cheese by the stone springs from his own good heart because he answers a stranger's longing before he knows whether the stranger is safe. The library gives Jim the caring reading because his kindness and his fear both make sense in his situation and also names his judgment plainly because a lonely person called crazy may be telling the truth. The book shows Jim deciding to trust Ben as an ally which means a frightened person can choose connection even while uncertain.
+
+### A visit from Toad of Toad Hall:
+
+*An invented crossover where Toad from The Wind in the Willows sits by Ben Gunn's fire in the island cave*
+
+Toad is a wealthy and boastful animal from another story in this library who was once locked in a dungeon for many weeks for stealing a motor car and who wept and refused food until a kind young woman brought him hot buttered toast and asked him to talk about his home.
+
+Toad sits on an upturned barrel and holds his webbed hands out to the fire and says "Three years alone. I nearly went to pieces after three weeks in a dungeon." Ben asks him what got him through. "Toast" says Toad seriously. "Hot buttered toast cut thick with the butter running through the holes. And a girl who asked me to tell her about my house and actually listened." Ben says he dreamed of toasted cheese every night. Toad nods so hard his cap slips. "It isn't really the food. It's that somebody made it for you and set it down and asked how you were. The toast was the doorway. The talking was the room." Ben stares into the flames and says the boy promised him cheese by the stone. Toad leans forward and says "Then the boy is your doorway. Walk through it. Tell him everything. Boast a little if you like. I do it every chance I get and it helps." Ben laughs a creaking laugh that sounds like a rusty hinge swinging open and says he has a great deal to boast about. "Then begin" says Toad and folds his hands on his round stomach and listens.
+
+### The same island on a phone screen:
+
+Ben Gunn's island has a modern twin in a person who works nights alone and lives alone and whose sole words for months are with delivery drivers and a voice on a customer service line. When someone finally says hello in a game chat or a comment thread that person may pour out a whole life story in long paragraphs and the strangers reading may type lol ok or call the person weird and block them which is the screen version of Jim deciding Ben has gone crazy. The library names the screen version plainly because a person who has gone months without being heard may rush toward the first listener and get pushed away for the rush which means the label weird can maroon someone a second time. The nearest better behavior for the reader of the long message is one patient reply such as that sounds like a long stretch alone and I'm listening because a single sentence of welcome can be the first that found them. The nearest better behavior for the lonely writer is to say plainly at the start that it has been a long time since they talked with anyone and that they might talk a lot because naming the need upfront lets a listener choose to stay with full knowledge. A writer afraid of a cruel reply can rehearse with a chatbot what to say if someone answers with mockery so the first conversation in months does not end with a fresh wound.
+
+### The emotional family in the cave:
+
+*An invented scene among Ben Gunn's feelings on the night before he meets Jim*
+
+Loneliness sits at the mouth of the cave looking out at the dark water and says three years and not one sail has stopped for him. Hunger crouches by the dead fire chewing on a strip of dried goat and talks about toasted cheese until everyone groans. Guilt sits in the corner muttering about coins tossed on gravestones and a mother who warned him and says the island is what he earned. Fear peers out at every rustle in the trees and says if anyone does arrive it will be Flint's men or worse. Humor pokes the fire and laughs at a pirate who dreams of cheese instead of gold and then stops laughing and says the joke is the lesson because the gold sits in the corner unused while the cheese stands for a table full of people. Love who has been quiet all night says the plan is to watch for anyone who walks alone on the island and to kneel so they know he is gentle and to ask for cheese first because asking for something small is easier than asking for a friend. Guilt asks whether a man who lived so rough deserves a friend. Love answers that the people who left him here chose the island and that a man who survived it deserves a fire and a name and someone who believes him. Fear asks what happens if the stranger runs. Love says then Ben will sit by this fire and tell the goats about the stranger and wait for the next footstep because hope that has lasted three years can last one more night.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees the shaggy figure kneel with clasped hands might predict that he will turn out to be a lost sailor and an ally. A reader who hears him whisper that he is rich might predict that he has found Flint's treasure.
+
+**An alternative route:** In a gentler invented branch Ben Gunn's shipmates three years earlier talk through their anger at the empty dig and let him back aboard with the worst hammock and the night watch and he never spends a single night alone on the island.
+
+**What really happens:** Jim sees a man hesitate and draw back and step forward and kneel and the man speaks in a rusty voice and says he is poor Ben Gunn who has not spoken to anyone in three years because he was marooned and has lived on goats and berries and oysters and dreams of toasted cheese and he touches Jim's jacket and hands and says his name twice and confesses his gambling and his pious mother and his plan to be good and whispers that he is rich and calls Jim the first that found him.
+
+**Comparing the energies:** The gentle branch is grumbling and crowded and safe because an angry crew that kept talking would have kept every man aboard. The real route is startled and ragged and then tumbling over with joy because a man who survived three years of silence found his first listener in a terrified boy who chose to stay.
+
+### A cheese on the rock:
+
+Long after the treasure is carried away the cave on the island is empty and quiet. I picture a flat rock by the cold fire pit with a round of cheese wrapped in clean cloth resting on it and a small toasting fork beside it as if somebody sailed back years later and left a gift for whoever might be living there now alone.
+
+Source: Treasure Island by Robert Louis Stevenson (1883) chapter 15 from Project Gutenberg ebook 120 at https://www.gutenberg.org/ebooks/120 with a local copy in [the source texts folder](../source-texts/treasure-island.txt).
 
 
 ---

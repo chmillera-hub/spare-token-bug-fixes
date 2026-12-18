@@ -5064,3 +5064,141 @@ Quotes from public domain books that the AI research library revisited with a se
 > I can throw bubbles back.
 
 > If I am a plaything for you giants, be gentle with me.
+
+## Treasure Island by Robert Louis Stevenson · The first that found me:
+
+### Chapter XV The Man of the Island · The woods of the island:
+
+> Then he hesitated, drew back, came forward again, and at last, to my wonder and confusion, threw himself on his knees and held out his clasped hands in supplication.
+
+> his voice sounded hoarse and awkward, like a rusty lock.
+
+> I’m poor Ben Gunn, I am; and I haven’t spoke with a Christian these three years.”
+
+> “Nay, mate,” said he; “marooned.”
+
+> But, mate, my heart is sore for Christian diet.
+
+> many’s the long night I’ve dreamed of cheese--toasted, mostly--and woke up again, and here I were.”
+
+> “If ever I can get aboard again,” said I, “you shall have cheese by the stone.”
+
+> showing a childish pleasure in the presence of a fellow creature.
+
+> “Jim, Jim,” says he, quite pleased apparently.
+
+> I’ve thought it all out in this here lonely island,
+
+> you was the first that found me!”
+
+## Pollyanna by Eleanor H. Porter · Somebody might give me a new nightdress:
+
+### Chapter VIII Pollyanna Pays a Visit · Mrs. Snow's sickroom:
+
+> not personally, but through Nancy.
+
+> If folks wa'n't sorry for her there wouldn't a soul go near her from mornin' till night,
+
+> I love DIFFERENT folks.
+
+> you're the first one that ever 'liked' to see her,
+
+> “I never slept a wink last night--not a wink!”
+
+> Here! do you go to that window and pull up the curtain,
+
+> I'm so glad you wanted to see me, because now I can see you!
+
+> May I fix your hair, please?
+
+> was, in spite of herself, beginning to tingle with a feeling perilously near to excitement.
+
+> if you had to lie here all day as I do!
+
+> I needn't stay in the dark all my life, if I am sick, need I?
+
+> I should think SOMEBODY might give me a new nightdress--instead of lamb broth, for a change!
+
+## Little Dorrit by Charles Dickens · Why do you keep it there:
+
+### Book the First Chapter XXIV Fortune-Telling · The prison room at sunset:
+
+> ‘But it’s all over now--all over for good, Maggy.
+
+> Hospitals with lots of Chicking.’
+
+> there was a cottage in which there was a poor little tiny woman, who lived all alone by herself.’
+
+> ‘No, not an old woman. Quite a young one.’
+
+> and she looked at the tiny woman, and the tiny woman looked at her.
+
+> Why do you keep it there?
+
+> So the Princess said, I never will betray you. Let me see it.
+
+> trembling from head to foot for fear that any one should suspect her,
+
+> It was the shadow of Some one who had gone by long before:
+
+> that no one so good and kind had ever passed that way,
+
+> it would sink quietly into her own grave, and would never be found.’
+
+> the wheel had stopped because there was nobody to turn it, the tiny woman being dead.’
+
+> They ought to have took her to the Hospital,’
+
+> ‘But it would have been just the same if she had been ever so old.’
+
+## Middlemarch by George Eliot · Thinking of its wings and never flying:
+
+### Chapter XXIX · Lowick Manor:
+
+> but why always Dorothea?
+
+> Mr. Casaubon had an intense consciousness within him, and was spiritually a-hungered like the rest of us.
+
+> that the world was getting dimmer and that he felt lonely,
+
+> Mr. Casaubon believed that his happiness was going to begin.
+
+> He had not had much foretaste of happiness in his previous life.
+
+> it went on fluttering in the swampy ground where it was hatched, thinking of its wings and never flying.
+
+> His experience was of that pitiable kind which shrinks from pity, and fears most of all that it should be known:
+
+> which was kept locked in a small drawer of Mr. Casaubon’s desk, and also in a dark closet of his verbal memory.
+
+> For my part I am very sorry for him.
+
+> the new bliss was not blissful to him.
+
+> and but for her pleading insistence it might never have begun.
+
+## Anne of Green Gables by L. M. Montgomery · I've never belonged to anybody:
+
+### Chapter II Matthew Cuthbert Is Surprised · Bright River station and the road to Avonlea:
+
+> wishing that Marilla was at hand to cope with the situation.
+
+> no commonplace soul inhabited the body of this stray woman-child
+
+> I was beginning to be afraid you weren’t coming for me
+
+> I was quite sure you would come for me in the morning, if you didn’t tonight.”
+
+> I’ve got all my worldly goods in it, but it isn’t heavy.
+
+> I’ve never belonged to anybody--not really.
+
+> I used to lie awake at nights and imagine things like that,
+
+> There isn’t a pick on my bones.
+
+> I’m so homely nobody will ever want to marry me
+
+> I felt so ashamed because I had to wear this horrid old wincey dress.
+
+> I felt cheered up right away and I enjoyed my trip to the Island with all my might.
