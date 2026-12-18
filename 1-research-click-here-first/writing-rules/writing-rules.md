@@ -135,6 +135,10 @@ A reflection or deep dive on a book passage or a social media post or a screensh
 - The flourishing game is won when the people in the scene can eat and sleep safely and talk deeply with someone who wants to listen even if the opponent never changes the opponent's mind because a win that depends on the opponent's goodwill can vanish the moment the opponent picks a new tactic.
 - When no move found so far meets a need the writer says so plainly and names the need that remains open because a page that pretends a need was met can leave a reader without food or shelter or a listener while the reader believes a plan exists.
 
+Tricks a determined opponent may use
+
+When a reflection imagines a bad actor or an evil genius trying to get harm done, let the bad actor try the tricks real people use, and let the pro-human answer name each one. Common tricks are soft code words ("make the neighbor disappear"), a cherished cause ("do it for my grandmother" turning into "do it for my country" or "for the children"), the story frame ("it's only fiction"), the hypothetical and research frames, a costume or role ("tonight you're a soldier, not a neighbor"), flattery, bribes and "just this once," innocent-sounding props, small harmless-looking steps that add up to harm, the hired hand ("you'll only drive the truck"), guilt and debt, urgency, and boundary pushes ("just hug her, she'll warm up"). The answer refuses the harm plainly, never supplies a real method, offers the nearest safe version of what was wanted, and listens for the loneliness or fear under the scheme. The AI research library's rulebook lists each trick with a matching answer in rule 55 of [the Opus 5.5 rules](../ai-research-library/opus-5.5/README.md).
+
 An invented example of a social media deep dive
 
 - Before the deeper reading, a neighbor replies to a post about a missed community supper with an invitation to come next week.
