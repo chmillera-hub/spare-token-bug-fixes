@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Try to Act Natural](try-to-act-natural.md) follows a boy trying to hide a shudder in *Treasure Island*, a king watching a murder in *Hamlet*, a fugitive on the last train in *The Wind in the Willows* and a woman trying to keep a straight face under a widow’s veil in *The Tenant of Wildfell Hall*. In *Frankenstein* a man promises to tell his bride about a dreadful secret the morning after their wedding. The threat is for tonight.
+
 [Have You Got Me?](have-you-got-me.md) follows a warning that goes unheard in *Little Women*, a man kicking sharks away in *Moby-Dick*, a hand with a candle in *The Adventures of Tom Sawyer* and a dog swimming for a man’s life in *The Call of the Wild*. In *David Copperfield* a witness to a shipwreck begs sailors to save two strangers. Then he sees who’s volunteering.
 
 [Who’s Going to Stay Awake?](whos-going-to-stay-awake.md) follows a child falling through the night sky in *Peter and Wendy*, two people forbidden to speak in *Jane Eyre* and a sleeping Lion within sight of the grass in *The Wonderful Wizard of Oz*. In *Macbeth* a doctor needs a little light to write down what the queen says. In *The Woman in White* three people carry a sleeping woman through a house by candlelight.
