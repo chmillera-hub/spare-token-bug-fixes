@@ -3546,3 +3546,83 @@ Quotes from public domain books that the AI research library revisited with a se
 > At present, I ask only to hear, once to hear your voice.”
 
 > Seldom, very seldom, does complete truth belong to any human disclosure
+
+## Pride and Prejudice by Jane Austen · In vain have I struggled:
+
+### Chapter XXXIV:
+
+> “In vain have I struggled. It will not do. My feelings will not be repressed.
+
+> This he considered sufficient encouragement
+
+> if I could _feel_ gratitude, I would now thank you.
+
+> you chose to tell me that you liked me against your will, against your reason, and even against your character?
+
+> had you behaved in a more gentlemanlike manner.”
+
+> the last man in the world whom I could ever be prevailed on to marry.”
+
+## North and South by Elizabeth Gaskell · You owe me no gratitude:
+
+### Chapter XXIV · Mistakes Cleared Up:
+
+> “You had nothing to be grateful for,” said she
+
+> “It was only a natural instinct; any woman would have done just the same.
+
+> I simply say, that you owe me no gratitude
+
+> I choose to believe that I owe my very life to you
+
+> “I am a man. I claim the right of expressing my feelings.”
+
+> not a poor desperate man in all that crowd
+
+## Jane Eyre by Charlotte Brontë · I am an independent woman now:
+
+### Chapter XXXVII:
+
+> “And this her voice,” I added. “She is all here: her heart, too.
+
+> “No, sir! I am an independent woman now.”
+
+> I can build a house of my own close up to your door
+
+> I am my own mistress.”
+
+> I will be your neighbour, your nurse, your housekeeper.
+
+> one is in danger of loving you too well for all this
+
+## Middlemarch by George Eliot · I will learn what everything costs:
+
+### Chapter LXXXIII:
+
+> “I wanted to see you,” said Dorothea, having no other words at command.
+
+> “If it were a new hardship it would be a new reason for me to cling to you,”
+
+> It was never known which lips were the first to move towards the other lips
+
+> laid his hand on hers, which turned itself upward to be clasped.
+
+> “I don’t mind about poverty—I hate my wealth.”
+
+> and I will learn what everything costs.”
+
+## Bleak House by Charles Dickens · I owed him nothing and he was my debtor:
+
+### Chapter XLIV · The Letter and the Answer:
+
+> “Can you fully trust me, and thoroughly rely on what I profess, Esther?”
+
+> But if you are not quite certain, never send.
+
+> It was not a love letter, though it expressed so much love
+
+> I was always to remember that I owed him nothing and that he was my debtor
+
+> To devote my life to his happiness was to thank him poorly
+
+> but I held up my finger at it, and it stopped.

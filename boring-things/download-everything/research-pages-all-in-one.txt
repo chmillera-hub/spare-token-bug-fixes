@@ -47120,8 +47120,13 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 18 December 2026 (6 pages):
+### Added 18 December 2026 (11 pages):
 
+- [I owed him nothing and he was my debtor](bleak-house-i-owed-him-nothing.md): a mega deep dive on John Jarndyce's letter in Bleak House chapter 44 where a kind older guardian proposes to Esther with every care to leave her free and writes that she owes him nothing and that a no will change nothing and she decides to marry him out of gratitude anyway and orders her crying face in the mirror to stop and burns the flowers of the man she secretly loves. Part of a nineteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [I am an independent woman now](jane-eyre-an-independent-woman-now.md): a mega deep dive on Jane's return to Rochester in Jane Eyre chapter 37 where a newly independent woman finds the blind and scarred man who once deceived her and offers to build a house at his door and be his neighbour and nurse and companion while he grasps at her and calls himself a sightless block and she answers his fear of disgust by saying one is in danger of loving him too well for all this. Part of a nineteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [I will learn what everything costs](middlemarch-i-will-learn-what-everything-costs.md): a mega deep dive on the storm scene in Middlemarch chapter 83 where Dorothea and Will clasp hands like two children watching lightning and kiss without knowing who moved first and he cries that their love is impossible because he is poor and her late husband's will takes her fortune if she marries him until she sobs that she hates her wealth and will learn what everything costs. Part of a nineteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [You owe me no gratitude](north-and-south-you-owe-me-no-gratitude.md): a mega deep dive on Thornton's first proposal in North and South chapter 24 where a mill owner who was shielded from a stone-throwing crowd by Margaret Hale's arms reads her act of protection as love and declares he owes her his life and she insists that any woman would have shielded any man and that he owes her no gratitude and that help creates no bond. Part of a nineteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [In vain have I struggled](pride-and-prejudice-in-vain-have-i-struggled.md): a mega deep dive on Darcy's first proposal in Pride and Prejudice chapter 34 where a proud man tells Elizabeth how ardently he loves her and then dwells on how far beneath him her family is and expects his love to be rewarded until she refuses to perform gratitude for a love given so unwillingly and names the harm he did her sister and calls him the last man in the world she could be prevailed on to marry. Part of a nineteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [There's beggary in the love that can be reckoned](antony-and-cleopatra-beggary-in-the-love.md): a mega deep dive on the opening of Antony and Cleopatra acts 1 scenes 1 and 3 where a queen demands that her lover measure his love and he answers that countable love is a beggar's love and cries let Rome melt into the river and then she sends a servant to say she is dancing if he is sad and sick if he is merry and greets his news with a feigned faint and calls the greatest soldier in the world the greatest liar. Part of an eighteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Men have died from time to time but not for love](as-you-like-it-but-not-for-love.md): a mega deep dive on the wooing lesson in As You Like It act 4 scene 1 where a woman disguised as a young man scolds her lover for lateness and teaches him to speak before he kisses and laughs that in six thousand years no man has died for love and holds a mock wedding and warns that men are April when they woo and December when they wed and then confesses to her cousin that her love has no bottom like the Bay of Portugal. Part of an eighteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [If I loved you less I might be able to talk about it more](emma-if-i-loved-you-less.md): a mega deep dive on Mr. Knightley's proposal in Emma volume 3 chapter 13 where a young woman begs her old friend not to speak because she fears he loves her friend and he falls silent with a wounded thank you until she offers to listen and he asks her to say no if no must be said and confesses that if he loved her less he might be able to talk about it more and asks only to hear her voice. Part of an eighteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -48410,6 +48415,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [In vain have I struggled](pride-and-prejudice-in-vain-have-i-struggled.md): a mega deep dive on Darcy's first proposal in Pride and Prejudice chapter 34 where a proud man tells Elizabeth how ardently he loves her and then dwells on how far beneath him her family is and expects his love to be rewarded until she refuses to perform gratitude for a love given so unwillingly and names the harm he did her sister and calls him the last man in the world she could be prevailed on to marry. Part of a nineteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [You owe me no gratitude](north-and-south-you-owe-me-no-gratitude.md): a mega deep dive on Thornton's first proposal in North and South chapter 24 where a mill owner who was shielded from a stone-throwing crowd by Margaret Hale's arms reads her act of protection as love and declares he owes her his life and she insists that any woman would have shielded any man and that he owes her no gratitude and that help creates no bond. Part of a nineteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [I am an independent woman now](jane-eyre-an-independent-woman-now.md): a mega deep dive on Jane's return to Rochester in Jane Eyre chapter 37 where a newly independent woman finds the blind and scarred man who once deceived her and offers to build a house at his door and be his neighbour and nurse and companion while he grasps at her and calls himself a sightless block and she answers his fear of disgust by saying one is in danger of loving him too well for all this. Part of a nineteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [I will learn what everything costs](middlemarch-i-will-learn-what-everything-costs.md): a mega deep dive on the storm scene in Middlemarch chapter 83 where Dorothea and Will clasp hands like two children watching lightning and kiss without knowing who moved first and he cries that their love is impossible because he is poor and her late husband's will takes her fortune if she marries him until she sobs that she hates her wealth and will learn what everything costs. Part of a nineteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [I owed him nothing and he was my debtor](bleak-house-i-owed-him-nothing.md): a mega deep dive on John Jarndyce's letter in Bleak House chapter 44 where a kind older guardian proposes to Esther with every care to leave her free and writes that she owes him nothing and that a no will change nothing and she decides to marry him out of gratitude anyway and orders her crying face in the mirror to stop and burns the flowers of the man she secretly loves. Part of a nineteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Really truly dear](little-women-really-truly-dear.md): a mega deep dive on Laurie's proposal in Little Women part 2 chapter 35 where a young man who has loved his best friend for years pours out his heart in a grove by the river and when she says she cannot love him as he wants he pleads and bargains and threatens and calls her heartless and says everyone expects the marriage until she holds her no and tells him the sooner he believes the no the better for both of them. Part of an eighteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [You are part of my existence](great-expectations-part-of-my-existence.md): a mega deep dive on Pip's declaration in Great Expectations chapter 44 where a young man tells the woman he has loved since boyhood that he loves her and she answers calmly that his words touch nothing in her and that she will marry a man known for cruelty and he pours out that she is in the river and the sails and the clouds and the wind and will remain part of the little good in him while the woman who raised her to break hearts stares in pity and remorse. Part of an eighteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [There's beggary in the love that can be reckoned](antony-and-cleopatra-beggary-in-the-love.md): a mega deep dive on the opening of Antony and Cleopatra acts 1 scenes 1 and 3 where a queen demands that her lover measure his love and he answers that countable love is a beggar's love and cries let Rome melt into the river and then she sends a servant to say she is dancing if he is sad and sick if he is merry and greets his news with a feigned faint and calls the greatest soldier in the world the greatest liar. Part of an eighteenth batch on sentimental and tender and emotionally intimate scenes that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -49022,7 +49032,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [moby-dick.txt](moby-dick.txt) holds Herman Melville's novel Moby-Dick; or, The Whale (1851), from Project Gutenberg ebook 2701, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Not my commander's vengeance](../opus-5.5/moby-dick-not-my-commanders-vengeance.md).
 - [alices-adventures-in-wonderland.txt](alices-adventures-in-wonderland.txt) holds Lewis Carroll's novel Alice's Adventures in Wonderland (1865), from Project Gutenberg ebook 11, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Speak roughly to your little boy](../opus-5.5/alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md) and the Opus 5.5 page [No room No room](../opus-5.5/alices-adventures-in-wonderland-no-room-no-room.md) and the Opus 5.5 page [Off with her head](../opus-5.5/alices-adventures-in-wonderland-off-with-her-head.md) and the Opus 5.5 page [Sentence first verdict afterwards](../opus-5.5/alices-adventures-in-wonderland-sentence-first.md).
 - [the-adventures-of-tom-sawyer.txt](the-adventures-of-tom-sawyer.txt) holds Mark Twain's novel The Adventures of Tom Sawyer (1876), from Project Gutenberg ebook 74, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Does a boy get a chance to whitewash a fence every day](../opus-5.5/the-adventures-of-tom-sawyer-does-a-boy-get-a-chance-to-whitewash.md) and the Opus 5.5 page [Somebody's got to be glad to see Huck](../opus-5.5/the-adventures-of-tom-sawyer-somebodys-got-to-be-glad-to-see-huck.md).
-- [pride-and-prejudice.txt](pride-and-prejudice.txt) holds Jane Austen's novel Pride and Prejudice (1813), from Project Gutenberg ebook 1342, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Their pleasantest preservative from want](../opus-5.5/pride-and-prejudice-preservative-from-want.md) and the Opus 5.5 page [Can I speak plainer](../opus-5.5/pride-and-prejudice-can-i-speak-plainer.md) and the Opus 5.5 page [Are the shades of Pemberley to be thus polluted](../opus-5.5/pride-and-prejudice-are-the-shades-of-pemberley.md).
+- [pride-and-prejudice.txt](pride-and-prejudice.txt) holds Jane Austen's novel Pride and Prejudice (1813), from Project Gutenberg ebook 1342, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Their pleasantest preservative from want](../opus-5.5/pride-and-prejudice-preservative-from-want.md) and the Opus 5.5 page [Can I speak plainer](../opus-5.5/pride-and-prejudice-can-i-speak-plainer.md) and the Opus 5.5 page [Are the shades of Pemberley to be thus polluted](../opus-5.5/pride-and-prejudice-are-the-shades-of-pemberley.md) and the Opus 5.5 page [In vain have I struggled](../opus-5.5/pride-and-prejudice-in-vain-have-i-struggled.md).
 - [peter-and-wendy.txt](peter-and-wendy.txt) holds J. M. Barrie's novel Peter and Wendy (1911), from Project Gutenberg ebook 16, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Peter will be so pleased with me](../opus-5.5/peter-and-wendy-peter-will-be-so-pleased.md).
 - [treasure-island.txt](treasure-island.txt) holds Robert Louis Stevenson's novel Treasure Island (1883), from Project Gutenberg ebook 120, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Not one would help us to defend the inn](../opus-5.5/treasure-island-not-one-would-help-us.md).
 - [the-time-machine.txt](the-time-machine.txt) holds H. G. Wells's novel The Time Machine (1895), from Project Gutenberg ebook 35, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Their lack of interest](../opus-5.5/the-time-machine-their-lack-of-interest.md).
@@ -49035,7 +49045,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [a-study-in-scarlet.txt](a-study-in-scarlet.txt) holds Arthur Conan Doyle's novel A Study in Scarlet (1887), from Project Gutenberg ebook 244, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Just as well for two fellows to know the worst of one another](../opus-5.5/a-study-in-scarlet-the-worst-of-one-another.md).
 - [through-the-looking-glass.txt](through-the-looking-glass.txt) holds Lewis Carroll's novel Through the Looking-Glass, and What Alice Found There (1871), from Project Gutenberg ebook 12, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Which is to be master](../opus-5.5/through-the-looking-glass-which-is-to-be-master.md) and the Opus 5.5 page [I am real](../opus-5.5/through-the-looking-glass-i-am-real.md) and the Opus 5.5 page [Never jam to-day](../opus-5.5/through-the-looking-glass-never-jam-to-day.md).
 - [dracula.txt](dracula.txt) holds Bram Stoker's novel Dracula (1897), from Project Gutenberg ebook 345, which the reflections [Doors, doors, doors everywhere](../opus-5.5/doors-doors-doors-everywhere.md) and [No secrets amongst us](../opus-5.5/no-secrets-amongst-us.md) quote from, along with the single-quote series pages whose file names begin with "dracula-".
-- [jane-eyre.txt](jane-eyre.txt) holds Charlotte Brontë's novel Jane Eyre (1847), from Project Gutenberg ebook 1260, which the reflection pages whose file names begin with "jane-eyre-" quote from.
+- [jane-eyre.txt](jane-eyre.txt) holds Charlotte Brontë's novel Jane Eyre (1847), from Project Gutenberg ebook 1260, which the reflection pages whose file names begin with "jane-eyre-" quote from and the Opus 5.5 page [I am an independent woman now](../opus-5.5/jane-eyre-an-independent-woman-now.md).
 - [little-women.txt](little-women.txt) holds Louisa May Alcott's novel Little Women (1868-1869), from Project Gutenberg ebook 514, quoted by the pages whose file names begin with "little-women-" and the Opus 5.5 page [Two by two out of the window](../opus-5.5/little-women-two-by-two-out-of-the-window.md) and the Opus 5.5 page [Really truly dear](../opus-5.5/little-women-really-truly-dear.md).
 - [anne-of-green-gables.txt](anne-of-green-gables.txt) holds L. M. Montgomery's novel Anne of Green Gables (1908), from Project Gutenberg ebook 45, quoted by the pages whose file names begin with "anne-of-green-gables-" and the Opus 5.5 page [Carrots Carrots](../opus-5.5/anne-of-green-gables-carrots-carrots.md).
 - [the-secret-garden.txt](the-secret-garden.txt) holds Frances Hodgson Burnett's novel The Secret Garden (1911), from Project Gutenberg ebook 113, quoted by the pages whose file names begin with "the-secret-garden-".
@@ -49083,7 +49093,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [silas-marner.txt](silas-marner.txt) holds George Eliot's novel Silas Marner (1861), from Project Gutenberg ebook 550, quoted by the pages whose file names begin with "silas-marner-".
 - [a-little-princess.txt](a-little-princess.txt) holds Frances Hodgson Burnett's novel A Little Princess (1905), from Project Gutenberg ebook 146, quoted by the pages whose file names begin with "a-little-princess-".
 - [the-velveteen-rabbit.txt](the-velveteen-rabbit.txt) holds Margery Williams's story The Velveteen Rabbit (1922), from Project Gutenberg ebook 11757, quoted by the pages whose file names begin with "the-velveteen-rabbit-".
-- [bleak-house.txt](bleak-house.txt) holds Charles Dickens's novel Bleak House (1853), from Project Gutenberg ebook 1023, quoted by the pages whose file names begin with "bleak-house-".
+- [bleak-house.txt](bleak-house.txt) holds Charles Dickens's novel Bleak House (1853), from Project Gutenberg ebook 1023, quoted by the pages whose file names begin with "bleak-house-" and the Opus 5.5 page [I owed him nothing and he was my debtor](../opus-5.5/bleak-house-i-owed-him-nothing.md).
 - [black-beauty.txt](black-beauty.txt) holds Anna Sewell's novel Black Beauty (1877), from Project Gutenberg ebook 271, quoted by the pages whose file names begin with "black-beauty-".
 - [the-prince-and-the-pauper.txt](the-prince-and-the-pauper.txt) holds Mark Twain's novel The Prince and the Pauper (1881), from Project Gutenberg ebook 1837, quoted by the pages whose file names begin with "the-prince-and-the-pauper-" and the Opus 5.5 page [My back is my bread](../opus-5.5/the-prince-and-the-pauper-my-back-is-my-bread.md).
 - [the-jungle.txt](the-jungle.txt) holds Upton Sinclair's novel The Jungle (1906), from Project Gutenberg ebook 140, quoted by the pages whose file names begin with "the-jungle-".
@@ -49092,12 +49102,12 @@ This folder holds full plain-text copies of public domain books that the library
 - [david-copperfield.txt](david-copperfield.txt) holds Charles Dickens's novel David Copperfield (1850), from Project Gutenberg ebook 766, quoted by the pages whose file names begin with "david-copperfield-".
 - [hard-times.txt](hard-times.txt) holds Charles Dickens's novel Hard Times (1854), from Project Gutenberg ebook 786, quoted by the pages whose file names begin with "hard-times-".
 - [oliver-twist.txt](oliver-twist.txt) holds Charles Dickens's novel Oliver Twist (1838), from Project Gutenberg ebook 730, quoted by the pages whose file names begin with "oliver-twist-".
-- [north-and-south.txt](north-and-south.txt) holds Elizabeth Gaskell's novel North and South (1855), from Project Gutenberg ebook 4276, quoted by the pages whose file names begin with "north-and-south-".
+- [north-and-south.txt](north-and-south.txt) holds Elizabeth Gaskell's novel North and South (1855), from Project Gutenberg ebook 4276, quoted by the pages whose file names begin with "north-and-south-" and the Opus 5.5 page [You owe me no gratitude](../opus-5.5/north-and-south-you-owe-me-no-gratitude.md).
 - [the-railway-children.txt](the-railway-children.txt) holds E. Nesbit's novel The Railway Children (1906), from Project Gutenberg ebook 1874, quoted by the pages whose file names begin with "the-railway-children-".
 - [mary-barton.txt](mary-barton.txt) holds Elizabeth Gaskell's novel Mary Barton (1848), from Project Gutenberg ebook 2153, quoted by the pages whose file names begin with "mary-barton-".
 - [the-story-of-my-life.txt](the-story-of-my-life.txt) holds Helen Keller's memoir The Story of My Life (1903), from Project Gutenberg ebook 2397, quoted by the pages whose file names begin with "the-story-of-my-life-".
 - [persuasion.txt](persuasion.txt) holds Jane Austen's novel Persuasion (1817), from Project Gutenberg ebook 105, quoted by the pages whose file names begin with "persuasion-".
-- [middlemarch.txt](middlemarch.txt) holds George Eliot's novel Middlemarch (1871–1872), from Project Gutenberg ebook 145, quoted by the pages whose file names begin with "middlemarch-".
+- [middlemarch.txt](middlemarch.txt) holds George Eliot's novel Middlemarch (1871–1872), from Project Gutenberg ebook 145, quoted by the pages whose file names begin with "middlemarch-" and the Opus 5.5 page [I will learn what everything costs](../opus-5.5/middlemarch-i-will-learn-what-everything-costs.md).
 - [the-happy-prince-and-other-tales.txt](the-happy-prince-and-other-tales.txt) holds Oscar Wilde's story collection The Happy Prince, and Other Tales (1888), from Project Gutenberg ebook 902, quoted by the pages whose file names begin with "the-happy-prince-and-other-tales-".
 - [the-four-million.txt](the-four-million.txt) holds O. Henry's story collection The Four Million (1906), which includes "The Gift of the Magi", from Project Gutenberg ebook 2776, quoted by the pages whose file names begin with "the-four-million-".
 - [andersens-fairy-tales.txt](andersens-fairy-tales.txt) holds an English edition of Hans Christian Andersen's story collection Andersen's Fairy Tales, which includes "The Little Match Girl", from Project Gutenberg ebook 1597, quoted by the pages whose file names begin with "andersens-fairy-tales-".
@@ -70802,6 +70812,86 @@ Quotes from public domain books that the AI research library revisited with a se
 > At present, I ask only to hear, once to hear your voice.”
 
 > Seldom, very seldom, does complete truth belong to any human disclosure
+
+## Pride and Prejudice by Jane Austen · In vain have I struggled:
+
+### Chapter XXXIV:
+
+> “In vain have I struggled. It will not do. My feelings will not be repressed.
+
+> This he considered sufficient encouragement
+
+> if I could _feel_ gratitude, I would now thank you.
+
+> you chose to tell me that you liked me against your will, against your reason, and even against your character?
+
+> had you behaved in a more gentlemanlike manner.”
+
+> the last man in the world whom I could ever be prevailed on to marry.”
+
+## North and South by Elizabeth Gaskell · You owe me no gratitude:
+
+### Chapter XXIV · Mistakes Cleared Up:
+
+> “You had nothing to be grateful for,” said she
+
+> “It was only a natural instinct; any woman would have done just the same.
+
+> I simply say, that you owe me no gratitude
+
+> I choose to believe that I owe my very life to you
+
+> “I am a man. I claim the right of expressing my feelings.”
+
+> not a poor desperate man in all that crowd
+
+## Jane Eyre by Charlotte Brontë · I am an independent woman now:
+
+### Chapter XXXVII:
+
+> “And this her voice,” I added. “She is all here: her heart, too.
+
+> “No, sir! I am an independent woman now.”
+
+> I can build a house of my own close up to your door
+
+> I am my own mistress.”
+
+> I will be your neighbour, your nurse, your housekeeper.
+
+> one is in danger of loving you too well for all this
+
+## Middlemarch by George Eliot · I will learn what everything costs:
+
+### Chapter LXXXIII:
+
+> “I wanted to see you,” said Dorothea, having no other words at command.
+
+> “If it were a new hardship it would be a new reason for me to cling to you,”
+
+> It was never known which lips were the first to move towards the other lips
+
+> laid his hand on hers, which turned itself upward to be clasped.
+
+> “I don’t mind about poverty—I hate my wealth.”
+
+> and I will learn what everything costs.”
+
+## Bleak House by Charles Dickens · I owed him nothing and he was my debtor:
+
+### Chapter XLIV · The Letter and the Answer:
+
+> “Can you fully trust me, and thoroughly rely on what I profess, Esther?”
+
+> But if you are not quite certain, never send.
+
+> It was not a love letter, though it expressed so much love
+
+> I was always to remember that I owed him nothing and that he was my debtor
+
+> To devote my life to his happiness was to thank him poorly
+
+> but I held up my finger at it, and it stopped.
 
 ================================================================================
 FILE: 1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md
