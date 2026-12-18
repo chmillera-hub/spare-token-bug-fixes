@@ -3226,3 +3226,83 @@ Quotes from public domain books that the AI research library revisited with a se
 > “No, no!” said the Queen. “Sentence first—verdict afterwards.”
 
 > Nobody moved.
+
+## Adventures of Huckleberry Finn by Mark Twain · Sarah Mary Williams George Elexander Peters:
+
+### Chapter XI:
+
+> “What did you say your name was, honey?”
+
+> “Oh, yes’m, I did. Sarah Mary Williams. Sarah’s my first name. Some calls me Sarah, some calls me Mary.”
+
+> how the rats was as free as if they owned the place
+
+> “Please to don’t poke fun at a poor girl like me, mum.
+
+> I ain’t going to hurt you, and I ain’t going to tell on you, nuther.
+
+> and next time you tramp take shoes and socks with you.
+
+## The Adventures of Tom Sawyer by Mark Twain · Does a boy get a chance to whitewash a fence every day:
+
+### Chapter II:
+
+> not half enough to buy so much as half an hour of pure freedom.
+
+> “What do you call work?”
+
+> Does a boy get a chance to whitewash a fence every day?”
+
+> “I’ll give you _all_ of it!”
+
+> Johnny Miller bought in for a dead rat and a string to swing it with
+
+> Tom said to himself that it was not such a hollow world, after all.
+
+## The Wonderful Wizard of Oz by L. Frank Baum · A very good man but a very bad Wizard:
+
+### Chapter XV · The Discovery of Oz the Terrible:
+
+> “But don’t strike me—please don’t—and I’ll do anything you want me to.”
+
+> “Not a bit of it, my dear; I’m just a common man.”
+
+> “Exactly so!” declared the little man, rubbing his hands together as if it pleased him. “I am a humbug.”
+
+> Think of me, and the terrible trouble I’m in at being found out.”
+
+> I put green spectacles on all the people, so that everything they saw was green.”
+
+> “Oh, no, my dear; I’m really a very good man, but I’m a very bad Wizard, I must admit.”
+
+## Peter and Wendy by J. M. Barrie · Peter will be so pleased with me:
+
+### Chapters V and VI · The Island Come True and The Little House:
+
+> “I remember,” said Slightly instantly, “there are birds called Wendies.”
+
+> Tink’s reply rang out: “Peter wants you to shoot the Wendy.”
+
+> “You are too late,” he cried proudly, “I have shot the Wendy. Peter will be so pleased with me.”
+
+> “This is no bird,” he said in a scared voice. “I think this must be a lady.”
+
+> “I must,” he answered, shaking; “I am so afraid of Peter.”
+
+> “I cannot strike,” he said with awe, “there is something stays my hand.”
+
+## Three Men in a Boat by Jerome K. Jerome · What is it tell me the worst:
+
+### Chapter IV:
+
+> a two hundred horse-power scent about them that might have been warranted to carry three miles
+
+> with my cheeses, the people falling back respectfully on either side.
+
+> “What is it? Tell me the worst.”
+
+> I thought he had, and added that he seemed greatly attached to them.
+
+> who, when asked if she could stand the smell, replied, “What smell?”
+
+> He said it was a plot to deprive him of his living by waking up the corpses.
