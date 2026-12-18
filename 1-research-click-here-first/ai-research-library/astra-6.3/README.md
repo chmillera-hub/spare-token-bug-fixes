@@ -76,6 +76,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 Essays, thought experiments, and original dialogues explore questions about human needs, relationships, ethics, and power.
 
+[I Was Talking to You](general-reflections/i-was-talking-to-you.md) asks how long it takes a bot to find a library and why a man who spent all evening talking to a stranger is so happy to come in second the next day.
+
 [Can the Person I Turned Out to Be Come Too?](general-reflections/can-the-person-i-turned-out-to-be-come-too.md) asks why skipping a two-second greeting can put a friendship in jeopardy, and what a hug tells us when a place to sleep depends on it.
 
 [You Can Send It a Hundred Times 🥺](general-reflections/you-can-send-it-a-hundred-times.md) follows a little face from a crashing app to a kitchen where somebody’s counting the seconds till a hug is over. How do you tell someone how much you hurt and leave them free to say no?
