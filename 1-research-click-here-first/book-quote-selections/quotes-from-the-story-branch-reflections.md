@@ -4791,3 +4791,136 @@ Quotes from public domain books that the AI research library revisited with a se
 > “Let's hold hands,”
 
 > And it was very cold.
+## Persuasion by Jane Austen · Is there no one to help me:
+
+### Chapter 12 · The Cobb at Lyme:
+
+> she smiled and said, “I am determined I will:”
+
+> she was too precipitate by half a second
+
+> There was no wound, no blood, no visible bruise;
+
+> in an agony of silence.
+
+> “Is there no one to help me?”
+
+> “Go to him, go to him,” cried Anne,
+
+> I can support her myself.
+
+> “A surgeon!” said Anne.
+
+> Both seemed to look to her for directions.
+
+> What, in heaven’s name, is to be done next?”
+
+> carry her gently to the inn.
+
+> by “putting the children away in the maid’s room, or swinging a cot somewhere,”
+
+## Anne of Green Gables by L. M. Montgomery · Nobody to go for the doctor:
+
+### Chapter 18 Anne to the Rescue · Green Gables and Orchard Slope on a January night:
+
+> there’s nobody to go for the doctor.
+
+> and oh, Anne, I’m so scared!”
+
+> Matthew, without a word, reached out for cap and coat,
+
+> “I know exactly what to do for croup.
+
+> The two little girls hastened out hand in hand
+
+> Anne went to work with skill and promptness.
+
+> the long, anxious night
+
+> ‘This is the last lingering hope and I fear, tis a vain one.’
+
+> there are some things that cannot be expressed in words.”
+
+> I tell you she saved that baby’s life,
+
+> “You just go right to bed and have a good sleep. I’ll do all the chores.”
+
+## The Story of My Life by Helen Keller · I felt absolutely alone:
+
+### Chapter 5 · A wild cherry tree:
+
+> every other creature finds food and shelter.
+
+> I promised to keep still while she went to the house to fetch it.
+
+> Suddenly a change passed over the tree.
+
+> a nameless fear clutched at my heart.
+
+> I felt absolutely alone,
+
+> I longed for my teacher's return;
+
+> A wild impulse to jump seized me, but terror held me fast.
+
+> my teacher seized my hand and helped me down.
+
+> trembling with joy to feel the earth under my feet once more.
+
+> and under softest touch hides treacherous claws.
+
+> for one minute stood irresolute;
+
+> my tree of paradise
+
+## Sense and Sensibility by Jane Austen · Concealing her terror:
+
+### Chapter 43 · Cleveland at night:
+
+> But the day did not close so auspiciously as it began.
+
+> “Is mama coming?”
+
+> “Not yet,” cried the other, concealing her terror,
+
+> It was lower and quicker than ever!
+
+> It was no time for hesitation.
+
+> he offered himself as the messenger who should fetch Mrs. Dashwood.
+
+> It was a night of almost equal suffering to both.
+
+> His medicines had failed;
+
+> which reached the ear, but could not enter the heart of Miss Dashwood.
+
+> Hope had already entered;
+
+> gave her confidence, comfort, and tears of joy.
+
+> All within Elinor’s breast was satisfaction, silent and strong.
+
+## The Wonderful Wizard of Oz by L. Frank Baum · Run for the cellar:
+
+### Chapter 1 The Cyclone · A one-room farmhouse on the Kansas prairie:
+
+> There were four walls, a floor and a roof, which made one room;
+
+> Uncle Henry never laughed.
+
+> It was Toto that made Dorothy laugh,
+
+> “Quick, Dorothy!” she screamed. “Run for the cellar!”
+
+> Then a strange thing happened.
+
+> as easily as you could carry a feather.
+
+> she felt as if she were being rocked gently, like a baby in a cradle.
+
+> but she felt quite lonely,
+
+> resolved to wait calmly and see what the future would bring.
+
+> and Toto followed and lay down beside her.

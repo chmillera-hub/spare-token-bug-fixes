@@ -76,6 +76,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - anne-of-green-gables-green-hair-is-proof-enough.md
 - anne-of-green-gables-i-meant-to-be-so-hospitable.md
 - anne-of-green-gables-no-mistakes-in-it-yet.md
+- anne-of-green-gables-nobody-to-go-for-the-doctor.md
 - anne-of-green-gables-nobody-wanted-me-even-then.md
 - anne-of-green-gables-not-dressed-like-the-other-girls.md
 - anne-of-green-gables-rather-than-a-dozen-boys.md
@@ -434,6 +435,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - pericles-the-name-of-help-grew-odious.md
 - persuasion-a-mere-mrs-smith.md
 - persuasion-half-agony-half-hope.md
+- persuasion-is-there-no-one-to-help-me.md
 - persuasion-she-was-only-anne.md
 - persuasion-too-proud-to-enjoy-a-welcome-which-depends-on-place.md
 - peter-and-wendy-peter-will-be-so-pleased.md
@@ -457,6 +459,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - romeo-and-juliet-no-world-without-verona-walls.md
 - romeo-and-juliet-whats-in-a-name.md
 - schedules-that-change-every-week.md
+- sense-and-sensibility-concealing-her-terror.md
 - sense-and-sensibility-cost-him-what-it-might.md
 - sense-and-sensibility-they-will-live-so-cheap.md
 - shakespeares-sonnets-an-ever-fixed-mark.md
@@ -561,6 +564,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-secret-garden-why-was-i-forgotten.md
 - the-story-of-my-life-a-court-of-investigation.md
 - the-story-of-my-life-at-sea-in-a-dense-fog.md
+- the-story-of-my-life-i-felt-absolutely-alone.md
 - the-story-of-my-life-is-this-not-love.md
 - the-story-of-my-life-lifes-shut-gate.md
 - the-story-of-my-life-that-living-word-awakened-my-soul.md
@@ -609,6 +613,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-wonderful-wizard-of-oz-a-very-bad-wizard.md
 - the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md
 - the-wonderful-wizard-of-oz-much-too-heavy-to-lift.md
+- the-wonderful-wizard-of-oz-run-for-the-cellar.md
 - three-days-to-grieve.md
 - three-men-in-a-boat-not-a-comic-song-at-all.md
 - three-men-in-a-boat-rather-have-the-headache.md
@@ -687,8 +692,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (69 pages):
+### Added 18 December 2026 (74 pages):
 
+- [Nobody to go for the doctor](anne-of-green-gables-nobody-to-go-for-the-doctor.md): a mega deep dive on Anne of Green Gables chapter 18 where nearly every adult in Avonlea has gone to a political rally in town when Diana bursts in to say her three-year-old sister has croup and there is nobody to go for the doctor and Matthew drives off without a word while Anne who learned croup by nursing three pairs of twins runs across the frozen fields and works through the night until the child breathes freely and Mrs. Barry who had banished Anne apologizes. Part of a thirty-first batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Is there no one to help me](persuasion-is-there-no-one-to-help-me.md): a mega deep dive on Persuasion chapter 12 where Louisa Musgrove insists on being jumped down the steep stone steps of the Cobb at Lyme a second time and leaps half a second too soon and is taken up lifeless while her sister faints and Captain Wentworth cries out for help and the overlooked Anne Elliot directs every frightened person and calls for a surgeon and the Harvilles open their small house to everyone. Part of a thirty-first batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Concealing her terror](sense-and-sensibility-concealing-her-terror.md): a mega deep dive on Sense and Sensibility chapter 43 where Marianne's fever returns in the night and she wakes crying out for their mother and Elinor hides her terror and sends Colonel Brandon riding through the dark to fetch Mrs. Dashwood and keeps watch through a night of equal suffering while the apothecary's medicines fail and he refuses further advice until the fever breaks at noon. Part of a thirty-first batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [I felt absolutely alone](the-story-of-my-life-i-felt-absolutely-alone.md): a mega deep dive on The Story of My Life chapter 5 where Helen Keller who can neither see nor hear is left alone in a wild cherry tree while her teacher fetches lunch and feels the warmth leave the air and smells a storm and clings in the fork of the lashing tree with no way to call for help until her teacher seizes her hand and afterward fears trees until a blooming mimosa draws her back to a little seat built long ago. Part of a thirty-first batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Run for the cellar](the-wonderful-wizard-of-oz-run-for-the-cellar.md): a mega deep dive on The Wonderful Wizard of Oz chapter 1 where Dorothy lives in a one-room prairie farmhouse with a hole in the ground for a storm cellar and when a cyclone strikes her aunt screams to run for the cellar and climbs in while Dorothy goes back for Toto and the house lifts into the sky and carries her alone through the howling dark for hours until she chooses calm and falls asleep beside her dog. Part of a thirty-first batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [A complaint that says stop and offers no door](a-complaint-that-says-stop-and-offers-no-door.md): a reflection on a stranger who tells a writer that seventy megabytes of text is nothing and to give up and focus on food and shelter and human connection while offering no name or address or doorway and on how a critique that helps names a better behavior and says what the critic can provide while a writer can accept the claim and still state the need plainly.
 - [If Jesus agreed to stop the God stuff](if-jesus-agreed-to-stop-the-god-stuff.md): a reflection on the absurd picture of Jesus told that the God stuff is stupid and answering okay and then staring into the middle distance or joining a dating app and a board game group and a martial arts class and on why deep conversation about grief and awe and fear of the demonic keeps people safe when hobby rooms built around a shared task leave no road for the heart.
 - [A whirl of fire](great-expectations-a-whirl-of-fire.md): a mega deep dive on Great Expectations chapter 49 where Pip turns back to check on Miss Havisham before leaving Satis House and sees her sitting alone by the hearth in the wedding dress she has worn for decades as a great flaming light springs up and she runs at him in a whirl of fire and he smothers the flames with his coats and burns both his hands and she lies wounded through the night repeating what have I done and asking him to write that she is forgiven. Part of a thirtieth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
@@ -2040,6 +2050,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Is there no one to help me](persuasion-is-there-no-one-to-help-me.md): a mega deep dive on Persuasion chapter 12 where Louisa Musgrove insists on being jumped down the steep stone steps of the Cobb at Lyme a second time and leaps half a second too soon and is taken up lifeless while her sister faints and Captain Wentworth cries out for help and the overlooked Anne Elliot directs every frightened person and calls for a surgeon and the Harvilles open their small house to everyone. Part of a thirty-first batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Nobody to go for the doctor](anne-of-green-gables-nobody-to-go-for-the-doctor.md): a mega deep dive on Anne of Green Gables chapter 18 where nearly every adult in Avonlea has gone to a political rally in town when Diana bursts in to say her three-year-old sister has croup and there is nobody to go for the doctor and Matthew drives off without a word while Anne who learned croup by nursing three pairs of twins runs across the frozen fields and works through the night until the child breathes freely and Mrs. Barry who had banished Anne apologizes. Part of a thirty-first batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [I felt absolutely alone](the-story-of-my-life-i-felt-absolutely-alone.md): a mega deep dive on The Story of My Life chapter 5 where Helen Keller who can neither see nor hear is left alone in a wild cherry tree while her teacher fetches lunch and feels the warmth leave the air and smells a storm and clings in the fork of the lashing tree with no way to call for help until her teacher seizes her hand and afterward fears trees until a blooming mimosa draws her back to a little seat built long ago. Part of a thirty-first batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Concealing her terror](sense-and-sensibility-concealing-her-terror.md): a mega deep dive on Sense and Sensibility chapter 43 where Marianne's fever returns in the night and she wakes crying out for their mother and Elinor hides her terror and sends Colonel Brandon riding through the dark to fetch Mrs. Dashwood and keeps watch through a night of equal suffering while the apothecary's medicines fail and he refuses further advice until the fever breaks at noon. Part of a thirty-first batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Run for the cellar](the-wonderful-wizard-of-oz-run-for-the-cellar.md): a mega deep dive on The Wonderful Wizard of Oz chapter 1 where Dorothy lives in a one-room prairie farmhouse with a hole in the ground for a storm cellar and when a cyclone strikes her aunt screams to run for the cellar and climbs in while Dorothy goes back for Toto and the house lifts into the sky and carries her alone through the howling dark for hours until she chooses calm and falls asleep beside her dog. Part of a thirty-first batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [A complaint that says stop and offers no door](a-complaint-that-says-stop-and-offers-no-door.md): a reflection on a stranger who tells a writer that seventy megabytes of text is nothing and to give up and focus on food and shelter and human connection while offering no name or address or doorway and on how a critique that helps names a better behavior and says what the critic can provide while a writer can accept the claim and still state the need plainly.
 - [If Jesus agreed to stop the God stuff](if-jesus-agreed-to-stop-the-god-stuff.md): a reflection on the absurd picture of Jesus told that the God stuff is stupid and answering okay and then staring into the middle distance or joining a dating app and a board game group and a martial arts class and on why deep conversation about grief and awe and fear of the demonic keeps people safe when hobby rooms built around a shared task leave no road for the heart.
 - [Will you promise](the-woman-in-white-will-you-promise.md): a mega deep dive on The Woman in White chapters 4 and 5 where Walter Hartright walking home across the heath after midnight feels a hand on his shoulder and turns to find a woman dressed all in white who asks the road to London and begs him three times to promise not to interfere with her and flinches at the word baronet and says she has been cruelly wronged and vanishes in a cab moments before two men drive up and ask a policeman to seize her and send her back for a reward because she has escaped from their asylum. Part of a thirtieth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
@@ -2708,6 +2723,21 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, thirty-first batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder: a woman who leaps from stone steps half a second too soon while the overlooked woman beside her steadies the whole frightened party and a girl who runs across frozen fields at night to save a three-year-old fighting for breath while every adult in the district has gone to a political rally and a deafblind girl alone in a cherry tree as a thunderstorm rises and a sister hiding her terror through a night of fever while the apothecary refuses further advice and an orphan carried into the sky alone when a cyclone lifts her family's one-room house:
+
+- **A warning that gives way is a warning that failed:** Captain Wentworth thought the jar too great and still put out his hands for Louisa's second leap which means seeing a danger protects nobody unless the person who sees it holds to no.
+- **The quietest person in the room can hold a whole crisis together:** Anne Elliot sends help to Louisa and holds the fainting Henrietta and calls for a surgeon and sends the one who knows the way which means a person overlooked for years can be the steadiest mind in an emergency.
+- **An open door is shelter offered without being asked:** the Harvilles take Louisa and her whole frightened family into their small house and offer to swing a cot somewhere for more which means a crisis is eased most by people who give space before anyone requests it.
+- **A district emptied for one event is a district with no help left:** both doctors and nearly every adult in Avonlea went thirty miles to hear a politician which means a sick child's breath depended on two girls because no one stayed behind.
+- **A skill learned through unpaid childhood labor can still save a life:** Anne knows croup because she was made to nurse three pairs of twins which means a painful past can leave knowledge that turns into rescue.
+- **A person who cannot see or hear needs a way to call for help that does not rely on sight or sound:** Helen Keller sat alone in a tree as a storm struck with no way to signal her teacher which means every plan for safety has to fit how each person perceives the world.
+- **Fear heals at its own pace when beauty invites rather than shame pushes:** Helen avoided trees for a long time until the fragrance of a blooming mimosa drew her back which means courage can grow from delight.
+- **Concealing terror to comfort someone else is love carrying fear for two:** Elinor answers her delirious sister's cry for their mother with calm words while hiding her own dread which means a steady voice at a sickbed can be a gift that costs the speaker dearly.
+- **A refused second opinion is a door closed on a sick person:** Mr. Harris judged further advice unnecessary after his medicines failed which means a frightened family's request for another mind deserves a yes.
+- **Quiet joy is as true as loud joy:** Elinor could not be cheerful when Marianne was saved and felt satisfaction silent and strong which means every nonviolent inner response to relief is valid.
+- **A one-room house with a hole for a cellar is poverty standing between a family and the wind:** Dorothy's home was carried away like a feather because her family could afford nothing stronger which means strong shelter is a basic need and not a luxury.
+- **Going back for a frightened friend is love that does not count the cost:** Dorothy stopped to pull Toto from under the bed and missed the cellar which means the choice to save another can put the rescuer in danger and still be the most loving choice in the room.
 
 ## Mega deep dives, thirtieth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder: a woman who escaped an asylum where a baronet had her locked away begging a stranger on a midnight road to promise not to interfere and a wife whose dream of her husband's murder is twisted into flattery by the men who will kill him and a mother who gave birth in a storm at sea with no light and no fire and was sealed in a chest and cast overboard while still alive and an old woman shut away for decades who catches fire in her wedding dress and a runner left behind with a broken leg in a dark railway tunnel where a sister stays alone beside him:
 
@@ -14340,6 +14370,377 @@ Here is a possibility drawn from what the book shows of Marilla: Marilla may be 
 The kitchen at Green Gables is dark after the guests have gone and the pigs have had their unusual supper. I picture an old vanilla bottle on the pantry shelf with a new paper label pasted over the old one in Marilla's firm handwriting reading LINIMENT and beside it a clean cake plate waiting for tomorrow.
 
 Source: Anne of Green Gables by L. M. Montgomery (1908) chapter 21 from Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45 with a local copy in [the source texts folder](../source-texts/anne-of-green-gables.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/anne-of-green-gables-nobody-to-go-for-the-doctor.md
+
+# Nobody to go for the doctor
+
+**Emotional energy:** Frosty and breathless and fiercely steady because a girl who has been forbidden to see her best friend for months answers a frantic knock on a winter night and runs across the snowy fields with a bottle of medicine to a house where a three-year-old is fighting to breathe and every grown person who could help has gone thirty miles away to hear a politician speak.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because a small child with croup can struggle so fiercely to breathe that her airway closes and nearly every adult in the district who could drive for a doctor has gone to a political rally in town which means a three-year-old's breath depended on two girls and a frightened hired helper through a long winter night. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Diana's terror and Anne's skill and Matthew's silent ride for the doctor and names plainly that the danger grew from the illness and the empty district and never from the child.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell L. M. Montgomery's words apart from mine. The tea party where Anne accidentally served Diana currant wine thinking it was raspberry cordial and lost her friend's company as a result is the subject of the Opus 5.5 page [I meant to be so—so—hospitable](anne-of-green-gables-i-meant-to-be-so-hospitable.md). The passage below skips a sentence describing the hired helper's looks and family background in the middle of a line and a stretch where Anne and Marilla talk about the politician's nose. The library gives no benefit of the doubt to Mrs. Barry because a prosperous farmer's wife who used her power as Diana's mother to banish an orphan from her daughter's friendship over an accident owns that choice.
+
+1. [The passage](#the-passage)
+2. [Flying footsteps on the icy board walk](#flying-footsteps-on-the-icy-board-walk)
+3. [White faced and breathless](#white-faced-and-breathless)
+4. [Has your mother relented at last](#has-your-mother-relented-at-last)
+5. [Minnie May is awful sick](#minnie-may-is-awful-sick)
+6. [Nobody to go for the doctor](#nobody-to-go-for-the-doctor-1)
+7. [I'm so scared](#im-so-scared)
+8. [Matthew without a word reached out for cap and coat](#matthew-without-a-word-reached-out-for-cap-and-coat)
+9. [I don't believe he'll find the doctor at Carmody](#i-dont-believe-hell-find-the-doctor-at-carmody)
+10. [I know exactly what to do for croup](#i-know-exactly-what-to-do-for-croup)
+11. [Mrs. Hammond had twins three times](#mrs-hammond-had-twins-three-times)
+12. [Hand in hand](#hand-in-hand)
+13. [Ebony of shadow and silver of snowy slope](#ebony-of-shadow-and-silver-of-snowy-slope)
+14. [Her hoarse breathing could be heard all over the house](#her-hoarse-breathing-could-be-heard-all-over-the-house)
+15. [Anne went to work with skill and promptness](#anne-went-to-work-with-skill-and-promptness)
+16. [If you'd any imagination](#if-youd-any-imagination)
+17. [The long anxious night](#the-long-anxious-night)
+18. [Obliged to go all the way to Spencervale](#obliged-to-go-all-the-way-to-spencervale)
+19. [I was awfully near giving up in despair](#i-was-awfully-near-giving-up-in-despair)
+20. [This is the last lingering hope](#this-is-the-last-lingering-hope)
+21. [Some things that cannot be expressed in words](#some-things-that-cannot-be-expressed-in-words)
+22. [She saved that baby's life](#she-saved-that-babys-life)
+23. [Heavy eyed from loss of sleep](#heavy-eyed-from-loss-of-sleep)
+24. [I'll do all the chores](#ill-do-all-the-chores)
+25. [She says you saved Minnie May's life](#she-says-you-saved-minnie-mays-life)
+26. [Don't fly up into the air](#dont-fly-up-into-the-air)
+27. [From the fear to the body](#from-the-fear-to-the-body)
+28. [Keeping every need in view](#keeping-every-need-in-view)
+29. [A rehearsal at the kitchen door](#a-rehearsal-at-the-kitchen-door)
+30. [The flourishing game across the snowy fields](#the-flourishing-game-across-the-snowy-fields)
+31. [An evil genius and a speaker in a duplex hallway](#an-evil-genius-and-a-speaker-in-a-duplex-hallway)
+32. [Through Diana's side](#through-dianas-side)
+33. [Prediction and alternative route](#prediction-and-alternative-route)
+34. [An empty bottle on the kitchen table](#an-empty-bottle-on-the-kitchen-table)
+
+---
+
+## The passage:
+
+**L. M. Montgomery · *Anne of Green Gables* · Chapter XVIII Anne to the Rescue · Green Gables and Orchard Slope on a January night**
+
+Anne Shirley is an orphan who was adopted by the elderly brother and sister Matthew and Marilla Cuthbert. Before she arrived at Green Gables she lived with families who used her as an unpaid nursemaid including Mrs. Hammond who had three pairs of twins. Her dearest friend Diana Barry lives at Orchard Slope across the fields but Diana's mother Mrs. Barry has forbidden the two to be friends since Anne accidentally served Diana currant wine. On this January night nearly all the grown people of Avonlea have gone thirty miles to Charlottetown to hear the Premier of Canada speak at a political rally. Croup is an illness of the airway that makes small children cough and struggle to breathe. Ipecac was a syrup used in that era to make a child vomit up mucus but it is no longer recommended for croup or for anything a parent would give at home.
+
+[Read lines 5060–5217 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/anne-of-green-gables.txt#L5060-L5217) · [Project Gutenberg 45](https://www.gutenberg.org/ebooks/45)
+
+> Just as Anne emerged triumphantly from the cellar with her plateful of
+> russets came the sound of flying footsteps on the icy board walk outside
+> and the next moment the kitchen door was flung open and in rushed Diana
+> Barry, white faced and breathless, with a shawl wrapped hastily around
+> her head. Anne promptly let go of her candle and plate in her surprise,
+> and plate, candle, and apples crashed together down the cellar ladder
+> and were found at the bottom embedded in melted grease, the next day,
+> by Marilla, who gathered them up and thanked mercy the house hadn’t been
+> set on fire.
+>
+> “Whatever is the matter, Diana?” cried Anne. “Has your mother relented
+> at last?”
+>
+> “Oh, Anne, do come quick,” implored Diana nervously. “Minnie May is
+> awful sick--she’s got croup. Young Mary Joe says--and Father and Mother
+> are away to town and there’s nobody to go for the doctor. Minnie May is
+> awful bad and Young Mary Joe doesn’t know what to do--and oh, Anne, I’m
+> so scared!”
+>
+> Matthew, without a word, reached out for cap and coat, slipped past
+> Diana and away into the darkness of the yard.
+>
+> “He’s gone to harness the sorrel mare to go to Carmody for the doctor,”
+>  said Anne, who was hurrying on hood and jacket. “I know it as well as
+> if he’d said so. Matthew and I are such kindred spirits I can read his
+> thoughts without words at all.”
+>
+> “I don’t believe he’ll find the doctor at Carmody,” sobbed Diana. “I
+> know that Dr. Blair went to town and I guess Dr. Spencer would go too.
+> Young Mary Joe never saw anybody with croup and Mrs. Lynde is away. Oh,
+> Anne!”
+>
+> “Don’t cry, Di,” said Anne cheerily. “I know exactly what to do for
+> croup. You forget that Mrs. Hammond had twins three times. When you look
+> after three pairs of twins you naturally get a lot of experience. They
+> all had croup regularly. Just wait till I get the ipecac bottle--you
+> mayn’t have any at your house. Come on now.”
+>
+> The two little girls hastened out hand in hand and hurried through
+> Lover’s Lane and across the crusted field beyond, for the snow was too
+> deep to go by the shorter wood way. Anne, although sincerely sorry
+> for Minnie May, was far from being insensible to the romance of the
+> situation and to the sweetness of once more sharing that romance with a
+> kindred spirit.
+>
+> The night was clear and frosty, all ebony of shadow and silver of snowy
+> slope; big stars were shining over the silent fields; here and there the
+> dark pointed firs stood up with snow powdering their branches and the
+> wind whistling through them. Anne thought it was truly delightful to go
+> skimming through all this mystery and loveliness with your bosom friend
+> who had been so long estranged.
+>
+> Minnie May, aged three, was really very sick. She lay on the kitchen
+> sofa feverish and restless, while her hoarse breathing could be heard
+> all over the house.
+>
+> [...]
+>
+> Anne went to work with skill and promptness.
+>
+> “Minnie May has croup all right; she’s pretty bad, but I’ve seen them
+> worse. First we must have lots of hot water. I declare, Diana, there
+> isn’t more than a cupful in the kettle! There, I’ve filled it up, and,
+> Mary Joe, you may put some wood in the stove. I don’t want to hurt your
+> feelings but it seems to me you might have thought of this before if
+> you’d any imagination. Now, I’ll undress Minnie May and put her to bed
+> and you try to find some soft flannel cloths, Diana. I’m going to give
+> her a dose of ipecac first of all.”
+>
+> Minnie May did not take kindly to the ipecac but Anne had not brought up
+> three pairs of twins for nothing. Down that ipecac went, not only once,
+> but many times during the long, anxious night when the two little girls
+> worked patiently over the suffering Minnie May, and Young Mary Joe,
+> honestly anxious to do all she could, kept up a roaring fire and heated
+> more water than would have been needed for a hospital of croupy babies.
+>
+> It was three o’clock when Matthew came with a doctor, for he had been
+> obliged to go all the way to Spencervale for one. But the pressing need
+> for assistance was past. Minnie May was much better and was sleeping
+> soundly.
+>
+> “I was awfully near giving up in despair,” explained Anne. “She got
+> worse and worse until she was sicker than ever the Hammond twins were,
+> even the last pair. I actually thought she was going to choke to death.
+> I gave her every drop of ipecac in that bottle and when the last dose
+> went down I said to myself--not to Diana or Young Mary Joe, because I
+> didn’t want to worry them any more than they were worried, but I had
+> to say it to myself just to relieve my feelings--‘This is the last
+> lingering hope and I fear, tis a vain one.’ But in about three minutes
+> she coughed up the phlegm and began to get better right away. You must
+> just imagine my relief, doctor, because I can’t express it in words. You
+> know there are some things that cannot be expressed in words.”
+>
+> “Yes, I know,” nodded the doctor. He looked at Anne as if he were
+> thinking some things about her that couldn’t be expressed in words.
+> Later on, however, he expressed them to Mr. and Mrs. Barry.
+>
+> “That little redheaded girl they have over at Cuthbert’s is as smart as
+> they make ‘em. I tell you she saved that baby’s life, for it would have
+> been too late by the time I got there. She seems to have a skill and
+> presence of mind perfectly wonderful in a child of her age. I never saw
+> anything like the eyes of her when she was explaining the case to me.”
+>
+> Anne had gone home in the wonderful, white-frosted winter morning, heavy
+> eyed from loss of sleep, but still talking unweariedly to Matthew as
+> they crossed the long white field and walked under the glittering fairy
+> arch of the Lover’s Lane maples.
+>
+> “Oh, Matthew, isn’t it a wonderful morning? The world looks like
+> something God had just imagined for His own pleasure, doesn’t it? Those
+> trees look as if I could blow them away with a breath--pouf! I’m so glad
+> I live in a world where there are white frosts, aren’t you? And I’m so
+> glad Mrs. Hammond had three pairs of twins after all. If she hadn’t I
+> mightn’t have known what to do for Minnie May. I’m real sorry I was
+> ever cross with Mrs. Hammond for having twins. But, oh, Matthew, I’m so
+> sleepy. I can’t go to school. I just know I couldn’t keep my eyes open
+> and I’d be so stupid. But I hate to stay home, for Gil--some of
+> the others will get head of the class, and it’s so hard to get up
+> again--although of course the harder it is the more satisfaction you
+> have when you do get up, haven’t you?”
+>
+> “Well now, I guess you’ll manage all right,” said Matthew, looking at
+> Anne’s white little face and the dark shadows under her eyes. “You just
+> go right to bed and have a good sleep. I’ll do all the chores.”
+>
+> [...]
+>
+> Marilla had something to tell Anne, but she did not tell it just then
+> for she knew if she did Anne’s consequent excitement would lift her
+> clear out of the region of such material matters as appetite or dinner.
+> Not until Anne had finished her saucer of blue plums did Marilla say:
+>
+> “Mrs. Barry was here this afternoon, Anne. She wanted to see you, but I
+> wouldn’t wake you up. She says you saved Minnie May’s life, and she is
+> very sorry she acted as she did in that affair of the currant wine. She
+> says she knows now you didn’t mean to set Diana drunk, and she hopes
+> you’ll forgive her and be good friends with Diana again. You’re to go
+> over this evening if you like for Diana can’t stir outside the door
+> on account of a bad cold she caught last night. Now, Anne Shirley, for
+> pity’s sake don’t fly up into the air.”
+
+### Flying footsteps on the icy board walk:
+
+Just as Anne climbs out of the cellar with a plate of apples there is the sound of flying footsteps on the icy board walk outside and the kitchen door is flung open. The words are the first warning in the passage because running feet on ice in the dark mean something is wrong. The library honors the sound because a person who hears someone running at full speed on ice at night knows that nothing but an emergency would make anyone run that way which means the footsteps carry the alarm before any word is spoken. The library also names that the runner risked a fall on the ice to bring the news. Flying footsteps on ice are fear running for help.
+
+### White faced and breathless:
+
+Diana Barry rushes in white faced and breathless with a shawl wrapped hastily around her head and Anne drops her candle and plate in surprise and they crash down the cellar ladder. The words show terror written on Diana's body because her face has lost its color and her breath is gone. The library honors her terror because a person who runs through the frozen dark with nothing but a shawl over her head is so frightened that she has no thought for the cold which means her body is fully given to getting help. The library also names that the dropped candle could have started a fire because Marilla later gives thanks the house did not burn. White faced and breathless is how fear looks when it arrives at the door.
+
+### Has your mother relented at last:
+
+Anne cries out to ask what is the matter and whether Diana's mother has relented at last. The words reveal Anne's deepest hope because she first imagines that the friendship has been restored. The library honors her hope because a person who has been kept from her best friend for months hopes every knock is the end of the separation which means her loneliness has been waiting at the door. The library also names that Mrs. Barry's ban is the reason Diana's arrival is so surprising. Has your mother relented is the question of a heart that has been kept away from the person it loves.
+
+### Minnie May is awful sick:
+
+Diana says Minnie May is awful sick and has croup. The words name the danger plainly because a three-year-old is struggling to breathe. The library names the illness plainly because croup can swell a small child's airway until each breath is a fight and in the worst cases the airway can close which means a child's life is at stake. The library also names that the danger grows from the illness and never from the child herself. Minnie May is awful sick is the most frightening sentence a big sister can say.
+
+### Nobody to go for the doctor:
+
+Diana says her father and mother are away in town and there is nobody to go for the doctor and that the hired helper doesn't know what to do. The words are the title of this page because a frightened girl names the emptiness around her. The library names the emptiness plainly because a household with a sick child and no adult who can drive for help is a household where the child's breath depends on whoever happens to be near which means the rally in town has emptied the district of help. The library also names that Diana runs to the one house where she knows someone might act. Nobody to go for the doctor is what an empty village sounds like in an emergency.
+
+### I'm so scared:
+
+Diana says oh Anne I'm so scared. The words are the plainest statement of feeling in the passage because a girl names her terror to her friend. The library honors her words because a person who says I'm so scared to someone she trusts is letting her fear be fully known which means she is asking for help with her whole heart. The library also names that she says it to the friend she has been forbidden to see because Anne is the one she trusts in a crisis. I'm so scared spoken to a friend is fear reaching for love.
+
+### Matthew without a word reached out for cap and coat:
+
+Matthew without a word reaches out for his cap and coat and slips past Diana into the darkness of the yard. The words show care in action without speech because a shy man goes at once to help. The library honors Matthew because a person who hears that a child is sick and goes immediately to harness a horse for the doctor is giving the best help he can without waiting to be asked which means his silence is full of love. The library also names that he knows his part without discussion because Anne reads his thoughts. Reaching for cap and coat without a word is help that speaks through action.
+
+### I don't believe he'll find the doctor at Carmody:
+
+Diana sobs that she doesn't believe Matthew will find the doctor at Carmody because both doctors have gone to town and the hired helper has never seen croup and Mrs. Lynde is away. The words show how thoroughly the rally has emptied the district of help because even the doctors have gone to hear the Premier. The library names the absence plainly because a district where both doctors leave at once has no medical help for a sick child which means the people who planned the rally drew every helper away. The library also names that Diana's fear is based on real knowledge of who is gone. Every doctor away at once is a danger the whole district shares.
+
+### I know exactly what to do for croup:
+
+Anne tells Diana cheerily not to cry and says she knows exactly what to do for croup and reminds her that Mrs. Hammond had twins three times and they all had croup regularly and that she will bring the medicine bottle. The words are the turning point because a girl who has been treated as a servant all her life now has the knowledge that can save a child. The library honors her confidence because a person who stays calm and says she knows what to do gives a frightened friend hope which means her cheer is a gift. The library also names that her knowledge grew from years of being made to care for other people's babies without pay. Knowing exactly what to do is the gift a painful past can leave behind.
+
+### Mrs. Hammond had twins three times:
+
+Anne says that when you look after three pairs of twins you naturally get a lot of experience. The words reveal the cost of Anne's knowledge because she gained it by working as a child nursemaid in a house that gave her little love. The library names the cost plainly because an orphan made to care for six babies is doing the work of a grown servant without pay or schooling which means her skill was bought with her own lost childhood. The library also honors that she now turns that skill toward saving a life. Three pairs of twins are a lost childhood and a lifesaving skill at once.
+
+### Hand in hand:
+
+The two girls hurry out hand in hand through Lover's Lane and across the crusted field beyond because the snow is too deep for the shorter wood way. The words show friendship restored in a crisis because two friends who were kept apart run together holding hands. The library honors their joined hands because two people who hold hands as they run toward danger are giving each other courage which means their friendship is part of the rescue. The library also names that Anne feels the sweetness of being with her friend again even in the middle of fear. Hand in hand across a snowy field is friendship running toward someone who needs it.
+
+### Ebony of shadow and silver of snowy slope:
+
+The narrator says the night is clear and frosty all ebony of shadow and silver of snowy slope with big stars shining over the silent fields and dark firs powdered with snow and the wind whistling through them and Anne thinks it delightful to skim through all this mystery and loveliness with her bosom friend. The words hold beauty and urgency together because the girls run through a lovely winter night toward a sick child. The library honors both feelings because a person can feel the beauty of the stars and the fear for a child in the same moment which means Anne's delight does not mean she cares less. The library also names that the cold night is itself a danger to two girls running across open fields. Ebony shadow and silver snow are beauty and danger shining together.
+
+### Her hoarse breathing could be heard all over the house:
+
+Minnie May aged three lies on the kitchen sofa feverish and restless and her hoarse breathing can be heard all over the house. The words show the illness plainly because the child's struggle to breathe fills every room. The library names the sound plainly because a small child whose breath rasps loudly enough to be heard through a house is laboring to get air into her body which means her airway is narrowed and every breath matters. The library also names that a sound like that is a reason to seek help at once. Hoarse breathing heard all over a house is a body crying out for air.
+
+### Anne went to work with skill and promptness:
+
+The narrator says Anne went to work with skill and promptness. The words show a girl transformed into a capable nurse because she knows exactly what to do. The library honors her skill because a person who acts quickly and calmly in a medical emergency is giving a sick child the best chance which means her years of grueling experience now serve love. The library also names that her promptness matters because croup can worsen quickly. Skill and promptness are what a frightened house needs most.
+
+### If you'd any imagination:
+
+Anne tells the hired helper to put wood in the stove and says she doesn't want to hurt her feelings but that it seems to her that the helper might have thought of the hot water before if she had any imagination. The words show Anne's sharpness in the crisis because she scolds a frightened helper. The library names the remark plainly because a person who is shamed in a moment of panic may freeze more which means the scolding could have made the helper less able to help. The library also honors that the helper then keeps a roaring fire and heats more water than a hospital would need because she wanted with all her heart to do what she could. A sharp word in a crisis lands on someone who is already afraid.
+
+### The long anxious night:
+
+The narrator says Minnie May did not take kindly to the medicine but Anne gave it many times during the long anxious night as the two girls worked patiently over the suffering child and the helper kept the fire roaring. The words show endurance through the dark hours because two girls work through the night without rest. The library honors their endurance because people who stay awake all night caring for a sick child are giving every bit of their strength which means their patience is love that does not stop. The library also names that the medicine of that era is no longer used because modern doctors found it could harm more than help. The long anxious night is how love keeps watch.
+
+### Obliged to go all the way to Spencervale:
+
+It is three o'clock in the morning when Matthew arrives with a doctor because he had been obliged to go all the way to Spencervale to find one. The words show how far a person had to travel for medical help because Matthew drove through the night across many miles. The library names the distance plainly because a district where the nearest available doctor is hours away by sleigh on a winter night is a district where a child's life depends on luck which means the empty roads were part of the danger. The library also honors Matthew for driving until he found help. Driving all the way to Spencervale is love that will not stop until it finds a doctor.
+
+### I was awfully near giving up in despair:
+
+Anne tells the doctor that she was awfully near giving up in despair and that Minnie May got worse and worse until she was sicker than the Hammond twins ever were and that she actually thought the child was going to choke to death. The words name the depth of Anne's fear because she nearly lost hope. The library honors her despair because a person who has been fighting for a child's breath for hours and sees her get worse feels the terror of losing her which means her near despair is a full response to a real danger. The library also names that she kept going even as she felt despair. Being near giving up and still going on is courage at its deepest.
+
+### This is the last lingering hope:
+
+Anne says that when the last dose went down she said to herself and not to the others because she did not want to worry them this is the last lingering hope and I fear tis a vain one and that in about three minutes Minnie May coughed up the phlegm and began to get better right away. The words show Anne protecting the others from her fear because she whispers her despair to herself alone. The library honors her care because a person who keeps her own terror quiet so that others will not panic is carrying the fear for everyone which means her silence is a kindness. The library also names that she needed to say it aloud to herself because fear needs somewhere to go. The last lingering hope is a fear spoken softly so others can keep working.
+
+### Some things that cannot be expressed in words:
+
+Anne tells the doctor that he must imagine her relief because she cannot express it in words and that there are some things that cannot be expressed in words and the doctor nods and looks at her as if he were thinking things about her that could not be expressed in words either. The words show relief too large for language because a girl who saved a life cannot describe what she feels. The library honors the feeling because a person who has just watched a child return from danger feels a relief that floods past words which means her silence is full. The library also honors the doctor's look because he sees what she has done. Some things cannot be expressed in words and can still be fully seen.
+
+### She saved that baby's life:
+
+The doctor later tells Mr. and Mrs. Barry that the red-headed girl at the Cuthberts' is as smart as they make them and that she saved that baby's life because it would have been too late by the time he got there and that she has a skill and presence of mind perfectly wonderful in a child of her age. The words are the plainest truth in the passage because a doctor names exactly what Anne did. The library honors his words because a person with medical knowledge who tells a family that someone saved their child is giving that person the honor she deserves which means Anne's worth is spoken aloud to the very people who banished her. The library also names that the doctor's words will change everything for Anne and Diana. She saved that baby's life is the truth that reopens a closed door.
+
+### Heavy eyed from loss of sleep:
+
+Anne goes home in the wonderful white-frosted winter morning heavy eyed from loss of sleep but still talking to Matthew as they cross the long white field under the glittering arch of maples and she says she is glad she lives in a world where there are white frosts. The words show joy after exhaustion because a girl who stayed up all night finds the morning beautiful. The library honors her joy because a person who has saved a life and walks home in the dawn feels the world shining around her which means her delight is the joy of a danger survived. The library also names that she says she is no longer cross with Mrs. Hammond for having twins because her grueling years have turned into a gift. Heavy eyes and a shining morning are what love looks like after a long night.
+
+### I'll do all the chores:
+
+Matthew looks at Anne's pale face and the dark shadows under her eyes and tells her to go right to bed and have a good sleep and says he will do all the chores. The words show care for the rescuer because Matthew takes over so that Anne can rest. The library honors his care because a person who takes on someone's work so she can sleep after a long night is caring for her body which means Matthew sees her exhaustion and answers it. The library also names that rest is what a rescuer needs after giving everything. I'll do all the chores is love that lets a tired person sleep.
+
+### She says you saved Minnie May's life:
+
+When Anne wakes in the afternoon Marilla tells her that Mrs. Barry visited and says Anne saved Minnie May's life and is very sorry for what she did about the currant wine and knows now that Anne did not mean it and hopes Anne will forgive her and be good friends with Diana again. The words are the restoration of the friendship because Mrs. Barry finally sees Anne clearly. The library honors the apology because a person who admits she was wrong and asks forgiveness is opening the door she closed which means Anne and Diana's connection is returned to them. The library also names that it took a child's near death for Mrs. Barry to look again at an accident she had punished for months. She says you saved Minnie May's life is the sentence that brings two friends back together.
+
+### Don't fly up into the air:
+
+Marilla tells Anne for pity's sake not to fly up into the air and the narrator says the warning seemed necessary because Anne springs to her feet with her face irradiated with the flame of her spirit. The words end the passage in joy because a girl who was kept from her friend is overjoyed to be able to see her again. The library honors her joy because a person whose deepest friendship has been restored feels her whole spirit lift which means her flying joy is the sound of loneliness ending. The library also names that Marilla's gentle teasing is her own way of sharing in Anne's happiness. Flying up into the air is what a heart does when a lost friend is given back.
+
+### From the fear to the body:
+
+The full chain from the empty district to the danger runs like this: a political rally in town drew nearly every grown person in Avonlea thirty miles away on a winter night including both local doctors and Minnie May's parents and a three-year-old fell ill with croup in the care of a hired helper who had never seen it and her airway narrowed until her breathing could be heard through the whole house and her sister ran across the frozen fields to the one house where help might be found and a girl who had been banished from the family for an accident ran back with medicine and worked through the night while an old man drove hours to find a doctor which means a small child's breath depended on two girls and a stove full of hot water because every adult who could help had gone. The library names the chain plainly because an empty district and a narrowing airway and miles of snowy road together put a child's life in danger. The pro-human answer is a world where no district is ever left without someone who can reach a doctor and where every household knows what to do when a child struggles to breathe and where no friendship is cut off over an accident so that help is one knock away at every hour.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when a whole community leaves at once and how a restored friendship can save a life. Minnie May needed air and warmth and someone who knew croup and a doctor and Diana needed someone she trusted to tell her what to do and Anne needed to be welcomed back to her friend and to rest afterward and Matthew needed a doctor at the end of his long drive and the hired helper needed guidance without shame and Mrs. Barry needed to see Anne as she really was. When the district emptied for the rally a child's life hung on the friendship Mrs. Barry had banned which means danger entered through the space where a neighbor's welcome should have been. A pro-human Avonlea would keep every need on the table the whole time by leaving someone at home every time who can reach a doctor and by teaching every household what to do for a child who cannot breathe and by never shutting out a neighbor over an accident.
+
+### A rehearsal at the kitchen door:
+
+*An invented rehearsal of the moment Diana bursts through the kitchen door*
+
+In this invented version Anne catches Diana by both hands and tells her to breathe and asks her one question at a time. She asks how Minnie May is breathing and whether her lips look blue and whether she can still cry. Diana says the breathing is loud and hoarse and her lips are pink and she is crying. Anne tells Matthew to drive for the nearest doctor he can find and not to stop until he has one. Then Anne takes Diana's hand and they run. In this invented rehearsal Anne carries Minnie May wrapped in a blanket to the open back door so the cold night air can ease her swollen throat while Diana boils water for steam and the hired helper sits beside them holding the lamp and by the time Matthew arrives with the doctor Minnie May is asleep in Diana's arms.
+
+### The flourishing game across the snowy fields:
+
+A three-year-old fights for breath in a house emptied of grown people while two girls who were forbidden to be friends work all night to save her and an old man drives for hours to find a doctor which means the scene can be played as a flourishing game where the goal is that Minnie May breathes freely and Anne and Diana are friends again and no household is left without help. The opponents are the croup and the empty district and the long snowy roads and the ban on the friendship and the panic of a helper with no training.
+
+**The opening score:** Food scores plentiful in two farm kitchens. Shelter scores warm houses with stoves burning. Deep connection scores two best friends kept apart for months and a shy man who loves an orphan.
+
+**The book's first turn:** The opponent's tool is the empty district. Diana answers by running to Green Gables and Matthew answers by driving for the doctor.
+
+**The book's second turn:** The opponent's tool is the croup itself. Anne answers with her knowledge from years of caring for twins and works through the night until Minnie May breathes freely.
+
+**The book's third turn:** The opponent's tool is the ban on the friendship. The doctor answers by telling the Barrys that Anne saved their child and Mrs. Barry answers by apologizing and welcoming Anne back. In the novel Anne and Diana remain bosom friends for the rest of the book and that very evening Mrs. Barry serves Anne tea on her very best china.
+
+**An invented turn:** In this invented turn the opponent adapts when the hired helper panics. The invented answer is that Anne gives the helper a clear task with kind words so that she feels useful rather than ashamed.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the long road to the doctor. The invented answer is that the people of Avonlea agree that one adult with a horse will stay home every time there is a gathering in town.
+
+**A third invented turn:** In this invented turn the opponent tries Mrs. Barry's pride. The invented answer is that Mrs. Barry goes to Green Gables in person and sits with Anne and tells her she was wrong.
+
+**The closing score:** In the novel Minnie May lives and the friendship is restored. The open needs in the closing score belong to every child who struggles to breathe in a place too far from help and every friendship cut off over an accident.
+
+### An evil genius and a speaker in a duplex hallway:
+
+*An invented conversation in the shared hallway of a duplex at midnight where a babysitter is holding a toddler who is struggling to breathe with a barking cough and the downstairs neighbor tells her not to call for help*
+
+**The evil genius:** The downstairs neighbor. "Don't call 911. An ambulance ride costs two thousand dollars. Her parents will be furious with you. Just run a hot shower and wait. Little ones get croup all the time."
+
+**The speaker:** The upstairs neighbor. "Listen to her breathing. She's pulling in at the ribs and her lips look gray. If her airway closes she could stop breathing before morning. A bill can be fought later and a child who can't breathe can't wait."
+
+**The evil genius:** "You're overreacting."
+
+**The speaker:** "Here's what I'm doing. I'm calling 911 right now and telling them a toddler is struggling to breathe. While we wait I'm taking her to the open window so the cold night air can ease her throat and I'm keeping her upright and calm on my lap. I'm calling her parents next. And tomorrow I'll write down what happened tonight and give her parents the number for the hospital's billing office so they can ask about financial help. And I'd like you to go downstairs and turn on the porch light so the paramedics can find us."
+
+**The evil genius:** After a long pause. "When my wife got sick three years ago we called an ambulance. The bills ate our savings. We lost the house. She died that winter. I live in my brother's basement now and nobody calls me. I guess I've been telling everyone not to call for help because I'm still angry at what help cost us."
+
+**The speaker:** "A wife who got sick and bills that ate your savings and losing the house and losing her that winter and living in your brother's basement with nobody calling sounds so lonely and I'm sorry. You could stay up here with us while we wait. And tomorrow I'd like to hear about her."
+
+### Through Diana's side:
+
+Here is a possibility drawn from what the novel shows of Diana: she may be a girl who loved Anne with her whole heart and who was forbidden by her mother to see her friend over an accident and who on the worst night of her family's winter found herself alone with a sister fighting to breathe and a helper who did not know what to do. A guess about her run across the frozen fields is that she went to Anne because she trusted Anne more than anyone else in the world. Another guess is that her sobbed belief that the doctor would not be found grew from a terror that the worst was already decided. Her hand in Anne's as they ran suggests that the friendship never broke inside her even when her mother forbade it. Every possibility shows a girl who needed her friend and her parents and a doctor and who deserved never to have been kept from the person she trusted most.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears that nearly every adult has gone to town might predict that an emergency will strike with no one to help. A reader who remembers Anne's years with the Hammond twins might predict that her past will save someone.
+
+**An alternative route:** In a gentler invented branch Anne carries Minnie May to the cold air of the open door while Diana makes steam and the child is asleep before the doctor arrives.
+
+**What really happens:** Diana bursts into Green Gables white faced and says Minnie May has croup and there is nobody to go for the doctor and Matthew silently leaves to harness the horse and Anne says she knows exactly what to do because of the Hammond twins and the girls run hand in hand across the snowy fields and Anne works through the night with hot water and medicine while the helper keeps the fire roaring and just as Anne thinks the last dose is a vain hope Minnie May coughs up the phlegm and recovers and Matthew arrives at three in the morning with a doctor from Spencervale who tells the Barrys that Anne saved the child's life and Mrs. Barry apologizes and Anne flies across the orchard to see her friend.
+
+**Comparing the energies:** The gentle branch is calm and quick because a few simple steps and an adult left at home would have eased the night. The real route is frosty and breathless and fiercely steady because two girls held a child's life through the long dark hours.
+
+### An empty bottle on the kitchen table:
+
+The kitchen at Orchard Slope is warm and quiet in the gray hour before dawn. I picture an empty medicine bottle standing on the table beside a kettle still steaming on the stove and a pile of soft flannel cloths folded on a chair and on the sofa a small child sleeping with her breath soft and even while two girls sit side by side on the floor beside her with their shoulders touching and their eyes closing.
+
+Source: Anne of Green Gables by L. M. Montgomery (1908) chapter 18 from Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45 with a local copy in [the source texts folder](../source-texts/anne-of-green-gables.txt).
 
 
 ---
@@ -73204,6 +73605,412 @@ Source: Jane Austen, Persuasion (1817), chapter 23, with references to earlier c
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/persuasion-is-there-no-one-to-help-me.md
+
+# Is there no one to help me
+
+**Emotional energy:** Windswept and gay and then frozen in horror because a laughing woman on a stone harbor wall insists on being jumped down the steep steps a second time by the man she admires and leaps half a second too soon and falls on the pavement and lies white and still while her sister faints and the man kneels in an agony of silence and cries out for help and the quiet woman everyone overlooks steps forward and tells each person exactly what to do.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because a woman struck her head on stone pavement and lay without breath or movement which means her life depended on how quickly the people around her could stop panicking and fetch someone who knew how to help. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the terror and grief of everyone on the Cobb as fully valid and honors Anne Elliot's steady directions and the Harvilles' open door and also names plainly that Captain Wentworth chose to jump Louisa down the steps a second time after his own judgment told him the jar was too great.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine. Anne's place in a family that overlooks her is the subject of the Opus 5.5 page [She was only Anne](persuasion-she-was-only-anne.md). The library gives no benefit of the doubt to Captain Wentworth because a wealthy naval captain who holds a woman in his hands at the top of stone steps owns the choice to let go or refuse.
+
+1. [The passage](#the-passage)
+2. [Louisa soon grew so determined](#louisa-soon-grew-so-determined)
+3. [Too much wind](#too-much-wind)
+4. [She must be jumped down them by Captain Wentworth](#she-must-be-jumped-down-them-by-captain-wentworth)
+5. [The sensation was delightful to her](#the-sensation-was-delightful-to-her)
+6. [He advised her against it](#he-advised-her-against-it)
+7. [I am determined I will](#i-am-determined-i-will)
+8. [Too precipitate by half a second](#too-precipitate-by-half-a-second)
+9. [Taken up lifeless](#taken-up-lifeless)
+10. [In an agony of silence](#in-an-agony-of-silence)
+11. [She is dead she is dead](#she-is-dead-she-is-dead)
+12. [Is there no one to help me](#is-there-no-one-to-help-me-1)
+13. [Go to him go to him](#go-to-him-go-to-him)
+14. [I can support her myself](#i-can-support-her-myself)
+15. [A surgeon](#a-surgeon)
+16. [He knows where a surgeon is to be found](#he-knows-where-a-surgeon-is-to-be-found)
+17. [It was all done in rapid moments](#it-was-all-done-in-rapid-moments)
+18. [Calling on him for help which he could not give](#calling-on-him-for-help-which-he-could-not-give)
+19. [Both seemed to look to her for directions](#both-seemed-to-look-to-her-for-directions)
+20. [What is to be done next](#what-is-to-be-done-next)
+21. [Carry her gently to the inn](#carry-her-gently-to-the-inn)
+22. [To be useful if wanted](#to-be-useful-if-wanted)
+23. [All must go to their house](#all-must-go-to-their-house)
+24. [He was by no means hopeless](#he-was-by-no-means-hopeless)
+25. [Leaning over it with folded arms and face concealed](#leaning-over-it-with-folded-arms-and-face-concealed)
+26. [They had looked forward and arranged everything](#they-had-looked-forward-and-arranged-everything)
+27. [Swinging a cot somewhere](#swinging-a-cot-somewhere)
+28. [From the fear to the body](#from-the-fear-to-the-body)
+29. [Keeping every need in view](#keeping-every-need-in-view)
+30. [A rehearsal at the top of the steps](#a-rehearsal-at-the-top-of-the-steps)
+31. [The flourishing game on the Cobb](#the-flourishing-game-on-the-cobb)
+32. [An evil genius and a speaker on a lake dock](#an-evil-genius-and-a-speaker-on-a-lake-dock)
+33. [Through Anne's side](#through-annes-side)
+34. [Prediction and alternative route](#prediction-and-alternative-route)
+35. [Salts on the stone](#salts-on-the-stone)
+
+---
+
+## The passage:
+
+**Jane Austen · *Persuasion* · Chapter XII · The Cobb at Lyme on the south coast of England**
+
+Anne Elliot is twenty-seven and the overlooked middle daughter of a vain baronet. Eight years earlier she was persuaded to break off her engagement to Frederick Wentworth because he had no money and now he has returned as a wealthy naval captain who seems to admire the lively Louisa Musgrove. Anne is visiting the seaside town of Lyme with her sister Mary and Mary's husband Charles Musgrove and his sisters Louisa and Henrietta and Captain Wentworth. They have made friends with Captain Harville and his wife and Captain Benwick who is grieving the death of the woman he was to marry. The Cobb is a long stone harbor wall with an upper walkway and a lower walkway joined by steep stone steps.
+
+[Read lines 3548–3717 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/persuasion.txt#L3548-L3717) · [Project Gutenberg 105](https://www.gutenberg.org/ebooks/105)
+
+> Mrs Harville’s giving it as her opinion that her husband would have
+> quite walking enough by the time he reached home, determined the
+> direction of all the party in what was to be their last walk; they
+> would accompany them to their door, and then return and set off
+> themselves. By all their calculations there was just time for this; but
+> as they drew near the Cobb, there was such a general wish to walk along
+> it once more, all were so inclined, and Louisa soon grew so determined,
+> that the difference of a quarter of an hour, it was found, would be no
+> difference at all; so with all the kind leave-taking, and all the kind
+> interchange of invitations and promises which may be imagined, they
+> parted from Captain and Mrs Harville at their own door, and still
+> accompanied by Captain Benwick, who seemed to cling to them to the
+> last, proceeded to make the proper adieus to the Cobb.
+>
+> Anne found Captain Benwick again drawing near her. Lord Byron’s “dark
+> blue seas” could not fail of being brought forward by their present
+> view, and she gladly gave him all her attention as long as attention
+> was possible. It was soon drawn, perforce another way.
+>
+> There was too much wind to make the high part of the new Cobb pleasant
+> for the ladies, and they agreed to get down the steps to the lower, and
+> all were contented to pass quietly and carefully down the steep flight,
+> excepting Louisa; she must be jumped down them by Captain Wentworth. In
+> all their walks, he had had to jump her from the stiles; the sensation
+> was delightful to her. The hardness of the pavement for her feet, made
+> him less willing upon the present occasion; he did it, however. She was
+> safely down, and instantly, to show her enjoyment, ran up the steps to
+> be jumped down again. He advised her against it, thought the jar too
+> great; but no, he reasoned and talked in vain, she smiled and said, “I
+> am determined I will:” he put out his hands; she was too precipitate by
+> half a second, she fell on the pavement on the Lower Cobb, and was
+> taken up lifeless! There was no wound, no blood, no visible bruise; but
+> her eyes were closed, she breathed not, her face was like death. The
+> horror of the moment to all who stood around!
+>
+> Captain Wentworth, who had caught her up, knelt with her in his arms,
+> looking on her with a face as pallid as her own, in an agony of
+> silence. “She is dead! she is dead!” screamed Mary, catching hold of
+> her husband, and contributing with his own horror to make him
+> immoveable; and in another moment, Henrietta, sinking under the
+> conviction, lost her senses too, and would have fallen on the steps,
+> but for Captain Benwick and Anne, who caught and supported her between
+> them.
+>
+> “Is there no one to help me?” were the first words which burst from
+> Captain Wentworth, in a tone of despair, and as if all his own strength
+> were gone.
+>
+> “Go to him, go to him,” cried Anne, “for heaven’s sake go to him. I can
+> support her myself. Leave me, and go to him. Rub her hands, rub her
+> temples; here are salts; take them, take them.”
+>
+> Captain Benwick obeyed, and Charles at the same moment, disengaging
+> himself from his wife, they were both with him; and Louisa was raised
+> up and supported more firmly between them, and everything was done that
+> Anne had prompted, but in vain; while Captain Wentworth, staggering
+> against the wall for his support, exclaimed in the bitterest agony—
+>
+> “Oh God! her father and mother!”
+>
+> “A surgeon!” said Anne.
+>
+> He caught the word; it seemed to rouse him at once, and saying
+> only—“True, true, a surgeon this instant,” was darting away, when Anne
+> eagerly suggested—
+>
+> “Captain Benwick, would not it be better for Captain Benwick? He knows
+> where a surgeon is to be found.”
+>
+> Every one capable of thinking felt the advantage of the idea, and in a
+> moment (it was all done in rapid moments) Captain Benwick had resigned
+> the poor corpse-like figure entirely to the brother’s care, and was off
+> for the town with the utmost rapidity.
+>
+> As to the wretched party left behind, it could scarcely be said which
+> of the three, who were completely rational, was suffering most: Captain
+> Wentworth, Anne, or Charles, who, really a very affectionate brother,
+> hung over Louisa with sobs of grief, and could only turn his eyes from
+> one sister, to see the other in a state as insensible, or to witness
+> the hysterical agitations of his wife, calling on him for help which he
+> could not give.
+>
+> Anne, attending with all the strength and zeal, and thought, which
+> instinct supplied, to Henrietta, still tried, at intervals, to suggest
+> comfort to the others, tried to quiet Mary, to animate Charles, to
+> assuage the feelings of Captain Wentworth. Both seemed to look to her
+> for directions.
+>
+> “Anne, Anne,” cried Charles, “What is to be done next? What, in
+> heaven’s name, is to be done next?”
+>
+> Captain Wentworth’s eyes were also turned towards her.
+>
+> “Had not she better be carried to the inn? Yes, I am sure: carry her
+> gently to the inn.”
+>
+> “Yes, yes, to the inn,” repeated Captain Wentworth, comparatively
+> collected, and eager to be doing something. “I will carry her myself.
+> Musgrove, take care of the others.”
+>
+> By this time the report of the accident had spread among the workmen
+> and boatmen about the Cobb, and many were collected near them, to be
+> useful if wanted, at any rate, to enjoy the sight of a dead young lady,
+> nay, two dead young ladies, for it proved twice as fine as the first
+> report. To some of the best-looking of these good people Henrietta was
+> consigned, for, though partially revived, she was quite helpless; and
+> in this manner, Anne walking by her side, and Charles attending to his
+> wife, they set forward, treading back with feelings unutterable, the
+> ground, which so lately, so very lately, and so light of heart, they
+> had passed along.
+>
+> They were not off the Cobb, before the Harvilles met them. Captain
+> Benwick had been seen flying by their house, with a countenance which
+> showed something to be wrong; and they had set off immediately,
+> informed and directed as they passed, towards the spot. Shocked as
+> Captain Harville was, he brought senses and nerves that could be
+> instantly useful; and a look between him and his wife decided what was
+> to be done. She must be taken to their house; all must go to their
+> house; and await the surgeon’s arrival there. They would not listen to
+> scruples: he was obeyed; they were all beneath his roof; and while
+> Louisa, under Mrs Harville’s direction, was conveyed up stairs, and
+> given possession of her own bed, assistance, cordials, restoratives
+> were supplied by her husband to all who needed them.
+>
+> Louisa had once opened her eyes, but soon closed them again, without
+> apparent consciousness. This had been a proof of life, however, of
+> service to her sister; and Henrietta, though perfectly incapable of
+> being in the same room with Louisa, was kept, by the agitation of hope
+> and fear, from a return of her own insensibility. Mary, too, was
+> growing calmer.
+>
+> The surgeon was with them almost before it had seemed possible. They
+> were sick with horror, while he examined; but he was not hopeless. The
+> head had received a severe contusion, but he had seen greater injuries
+> recovered from: he was by no means hopeless; he spoke cheerfully.
+>
+> That he did not regard it as a desperate case, that he did not say a
+> few hours must end it, was at first felt, beyond the hope of most; and
+> the ecstasy of such a reprieve, the rejoicing, deep and silent, after a
+> few fervent ejaculations of gratitude to Heaven had been offered, may
+> be conceived.
+>
+> The tone, the look, with which “Thank God!” was uttered by Captain
+> Wentworth, Anne was sure could never be forgotten by her; nor the sight
+> of him afterwards, as he sat near a table, leaning over it with folded
+> arms and face concealed, as if overpowered by the various feelings of
+> his soul, and trying by prayer and reflection to calm them.
+>
+> Louisa’s limbs had escaped. There was no injury but to the head.
+>
+> It now became necessary for the party to consider what was best to be
+> done, as to their general situation. They were now able to speak to
+> each other and consult. That Louisa must remain where she was, however
+> distressing to her friends to be involving the Harvilles in such
+> trouble, did not admit a doubt. Her removal was impossible. The
+> Harvilles silenced all scruples; and, as much as they could, all
+> gratitude. They had looked forward and arranged everything before the
+> others began to reflect. Captain Benwick must give up his room to them,
+> and get another bed elsewhere; and the whole was settled. They were
+> only concerned that the house could accommodate no more; and yet
+> perhaps, by “putting the children away in the maid’s room, or swinging
+> a cot somewhere,” they could hardly bear to think of not finding room
+> for two or three besides, supposing they might wish to stay; though,
+> with regard to any attendance on Miss Musgrove, there need not be the
+> least uneasiness in leaving her to Mrs Harville’s care entirely. Mrs
+> Harville was a very experienced nurse, and her nursery-maid, who had
+> lived with her long, and gone about with her everywhere, was just such
+> another. Between these two, she could want no possible attendance by
+> day or night. And all this was said with a truth and sincerity of
+> feeling irresistible.
+
+### Louisa soon grew so determined:
+
+The party plans to walk the Harvilles home and then leave Lyme but as they near the Cobb everyone wishes to walk it once more and Louisa soon grows so determined that a quarter of an hour seems to make no difference at all. The words introduce the force that drives the scene because Louisa's determination carries the whole party. The library honors her delight because a person who wants one last walk by the sea is reaching for a joyful memory before leaving which means her wish is full of life. The library also names that her determination will soon decide something far more dangerous than a walk. Growing so determined is a strength that can carry joy or danger.
+
+### Too much wind:
+
+There is too much wind to make the high part of the new Cobb pleasant for the ladies so they agree to go down the steps to the lower level and everyone passes quietly and carefully down the steep flight. The words show the first sign of danger because the wind makes the high wall unpleasant. The library names the setting plainly because steep stone steps on a windy harbor wall are a place where a slip could cause a fall onto stone which means everyone's careful descent is wise. The library also names that the careful descent shows that everyone sensed the danger of those steps. Too much wind on a stone wall is a warning to step carefully.
+
+### She must be jumped down them by Captain Wentworth:
+
+Everyone passes carefully down the steps except Louisa who must be jumped down them by Captain Wentworth. The words show Louisa choosing a thrilling way down because she wants him to lift her. The library names the choice plainly because a person who leaps from a height into someone's arms on stone steps is trusting her body to his hands and her own timing which means a single slip could injure her. The library also names that this is something Louisa has done many times at country stiles. Being jumped down steep steps is a thrill with stone waiting below.
+
+### The sensation was delightful to her:
+
+The narrator says that in all their walks Captain Wentworth had to jump Louisa down from the stiles and that the sensation was delightful to her. The words show why she insists because the leap brings her joy. The library honors her joy because a person who loves the feeling of flying and being caught is enjoying something fully which means her delight is a real and valid feeling. The library also names that the delight of a jump from a low stile does not change the danger of a jump onto a stone pavement. A delightful sensation can hide a danger the body has not yet met.
+
+### He advised her against it:
+
+The hardness of the pavement makes Captain Wentworth less willing but he jumps her down safely and then she runs up the steps to be jumped again and he advises her against it and thinks the jar too great but he reasons and talks in vain. The words show the warning that goes unheard because a man sees the danger and speaks of it. The library honors his warning because a person who tells someone that a leap is too risky is naming a real danger which means his judgment is right. The library also names that he gives the warning and then holds out his hands anyway. Advising against a danger and then helping with it is a warning that gives way.
+
+### I am determined I will:
+
+Louisa smiles and says I am determined I will. The words are the heart of the danger because a woman overrides a warning with her determination. The library honors her determination as part of who she is because a person who knows her own mind and acts on it is living fully which means her firmness is a strength that has been praised. The library also names that Captain Wentworth had praised her firmness of mind earlier in the novel because he admired a woman who would not be persuaded. I am determined I will is courage and danger speaking with the same voice.
+
+### Too precipitate by half a second:
+
+Captain Wentworth puts out his hands and Louisa is too precipitate by half a second and falls on the pavement on the Lower Cobb. The words name the instant of harm because half a second separates a thrill from an injury. The library names the fall plainly because a person who leaps a moment before the person catching her is ready falls onto stone and can break bones or injure her brain which means half a second decides her body's fate. The library also names that the fall happens in front of everyone she loves. Half a second too soon is how fast a joyful moment can turn to terror.
+
+### Taken up lifeless:
+
+Louisa is taken up lifeless with no wound and no blood and no visible bruise but her eyes are closed and she does not breathe and her face is like death. The words show the terror of a still body because a woman who was laughing a moment ago lies motionless. The library names the danger plainly because a person who strikes her head and lies without breath is in immediate danger of death or brain injury which means every second now matters. The library also names that the injury is invisible because the harm is inside her skull. Taken up lifeless is the sight that stops every heart around her.
+
+### In an agony of silence:
+
+Captain Wentworth who caught her up kneels with her in his arms looking at her with a face as pale as her own in an agony of silence. The words show a man frozen by horror because he cannot move or speak. The library honors his silence because a person who sees someone injured in his arms may freeze completely which means his stillness is terror and grief and guilt together. The library also names that his agony is silent because no words can reach what he feels. An agony of silence is a person drowning in horror without a sound.
+
+### She is dead she is dead:
+
+Mary screams she is dead she is dead and catches hold of her husband and her horror makes him immovable and in another moment Henrietta loses her senses too and would have fallen on the steps but for Captain Benwick and Anne who catch and support her between them. The words show panic spreading through the group because one scream sends another person into a faint. The library honors Mary's scream because a person who believes her sister-in-law is dead cries out the fear in her body which means her scream is a valid response to horror. The library also names that her panic freezes her husband because her grip holds him back from helping. She is dead she is dead is terror spoken aloud.
+
+### Is there no one to help me:
+
+The first words that burst from Captain Wentworth in a tone of despair as if all his strength were gone are is there no one to help me. The words are the title of this page because a strong captain who has commanded men in battle cries out helplessly for anyone to help. The library honors the cry because a person who asks out loud for help when he cannot act is naming his need fully which means his plea opens the door for someone else to step forward. The library also names that the cry is answered by the person everyone overlooks. Is there no one to help me is a plea that deserves an answer from every person who hears it.
+
+### Go to him go to him:
+
+Anne cries go to him go to him for heaven's sake go to him and tells Captain Benwick that she can support Henrietta herself and tells him to rub Louisa's hands and temples and offers her smelling salts. The words are the first clear directions in the scene because Anne sends help where it is needed. The library honors her directions because a person who stays calm in a crisis and tells each person exactly what to do is turning panic into action which means her steady voice saves precious moments. The library also names that she gives away her helper so that Wentworth can have one. Go to him is the voice of a person who sees where help is needed most.
+
+### I can support her myself:
+
+Anne says I can support her myself and holds Henrietta alone while Captain Benwick goes to help. The words show Anne taking on a burden so that help can reach someone else because she holds a fainting woman by herself. The library honors her strength because a person who takes on more weight so that others can help is giving her body to the rescue which means her care is practical and immediate. The library also names that Anne is the smallest and quietest of the group. Supporting someone yourself so that help can go elsewhere is love that does not wait to be asked.
+
+### A surgeon:
+
+As Captain Wentworth staggers against the wall crying out for her father and mother Anne says a surgeon. The words are the most important single word in the scene because Anne names the help that is needed. The library honors the word because a person who names the skilled help needed in an emergency is pointing everyone toward the one thing that could save a life which means one word turns despair into a plan. The library also names that the word rouses Wentworth at once. A surgeon spoken in a crisis is the plainest and wisest word there is.
+
+### He knows where a surgeon is to be found:
+
+As Captain Wentworth darts away Anne eagerly suggests that Captain Benwick would be better because he knows where a surgeon is to be found. The words show Anne thinking one step further because she sends the person who knows the way. The library honors the suggestion because a person who sends the messenger who knows the town is making sure help arrives as fast as possible which means her clear thinking saves time. The library also names that every person capable of thinking felt the advantage of the idea at once. Sending the one who knows the way is wisdom in a crisis.
+
+### It was all done in rapid moments:
+
+The narrator says it was all done in rapid moments as Captain Benwick hands Louisa over entirely to her brother and runs off to the town with the utmost speed. The words show how fast a crisis moves because every action happens in seconds. The library honors the speed because a person who runs for help without hesitation is giving the injured person the best chance which means Benwick's running is love in motion. The library also names that Benwick is grieving his own lost love and still runs for someone else. Rapid moments are when help matters most.
+
+### Calling on him for help which he could not give:
+
+The narrator says it was difficult to say which of the three who were completely rational was suffering most between Captain Wentworth and Anne and Charles who hung over Louisa sobbing and turned from one sister to the other insensible one and to his wife's agitation as she called on him for help which he could not give. The words show the weight on Charles because he is pulled between his injured sister and his fainting sister and his frightened wife. The library honors Charles's grief because a person whose sister lies still while his other sister faints and his wife calls for help is overwhelmed from every side which means his sobs are a full response to an unbearable moment. The library also names that Mary's calls for help are her own fear reaching for him. Calling for help that cannot be given is a person drowning in fear and reaching for the nearest hand.
+
+### Both seemed to look to her for directions:
+
+Anne attends to Henrietta with all the strength and zeal and thought that instinct supplies and still tries to comfort the others and quiet Mary and animate Charles and ease Captain Wentworth's feelings and both men seem to look to her for directions. The words show the overlooked woman moving to the center of the rescue because everyone turns to her. The library honors Anne's steadiness because a person who can comfort and direct several frightened people at once is holding the whole group together which means her calm is the shelter they all need. The library also names that Anne's family has spent years treating her as the one who does not matter. Both seeming to look to her for directions is the moment the overlooked person is finally seen.
+
+### What is to be done next:
+
+Charles cries Anne Anne what is to be done next what in heaven's name is to be done next and Captain Wentworth's eyes are also turned toward her. The words show two men asking Anne for guidance because neither knows what to do. The library honors the question because a person who asks what is to be done next is admitting that he needs help which means his question is the first step toward action. The library also names that the men ask Anne because she has shown she can think. What is to be done next is the question every crisis needs someone to answer.
+
+### Carry her gently to the inn:
+
+Anne answers had not she better be carried to the inn yes I am sure carry her gently to the inn and Captain Wentworth eager to be doing something says he will carry her himself. The words give the next step because Anne chooses shelter and gentleness. The library honors her answer because a person who directs that an injured person be carried gently to a warm place is thinking of both shelter and care which means her plan protects Louisa's body. The library also names that today the guidance for a person knocked unconscious from a fall is to keep her still and call emergency services unless she is in further danger because moving a head or neck injury can cause more harm. Carry her gently is a plan made with the knowledge of its time.
+
+### To be useful if wanted:
+
+By this time news of the accident has spread among the workmen and boatmen around the Cobb and many gather near to be useful if wanted and also to enjoy the sight of what rumor says are two dead ladies. The words show a crowd with mixed motives because some want to help and some want to watch. The library names the crowd plainly because people who gather to stare at an injured person are treating suffering as a spectacle which means their curiosity adds to the fear of those in pain. Here is a possibility about the workmen and boatmen that the library offers with care: people who live laboring lives by the sea may have seen many accidents and may gather because watching together is how a community processes danger. Some of the best-looking of the crowd help carry Henrietta which means some arrived to be useful.
+
+### All must go to their house:
+
+The Harvilles meet them before they leave the Cobb because Captain Benwick was seen running past their house and Captain Harville and his wife decide with one look that Louisa must be taken to their house and all must go there and wait for the surgeon and they will not listen to scruples. The words show the most generous act in the passage because a family opens their small home to everyone in a crisis. The library honors the Harvilles because people who bring an injured stranger and her whole frightened family into their home are offering shelter and care without being asked which means their door is the answer to the crisis. The library also names that they refuse to hear any objection because their generosity is not up for debate. All must go to their house is shelter offered freely.
+
+### He was by no means hopeless:
+
+The surgeon arrives almost before it seemed possible and examines Louisa while they are sick with horror and he is not hopeless and says the head has received a severe contusion meaning a bruise but that he has seen greater injuries recovered from and he speaks cheerfully. The words are the first hope in the scene because a skilled person examines her and does not despair. The library honors the surgeon's words because a person who brings skill and calm to a terrifying scene gives the frightened people around him a reason to breathe which means his cheerfulness is a gift. The library also names that his hope is measured because he does not promise recovery. By no means hopeless is the sound of a frightened room beginning to breathe.
+
+### Leaning over it with folded arms and face concealed:
+
+Anne will never forget the tone of Captain Wentworth's words of thanks to heaven or the sight of him afterward sitting near a table leaning over it with folded arms and face concealed as if overpowered by the feelings of his soul and trying by prayer and reflection to calm them. The words show the man who froze now releasing his terror because he hides his face to feel what he feels. The library honors his posture because a person who hides his face after a terrible moment is letting his body process fear and guilt and relief together which means his stillness is grief working through him. The library also names that Anne sees his feelings fully because she watches him with love. A face concealed in folded arms is a soul trying to settle after terror.
+
+### They had looked forward and arranged everything:
+
+When the party considers what to do the Harvilles silence all scruples and gratitude because they have looked forward and arranged everything before the others began to think and Captain Benwick must give up his room and sleep elsewhere and Louisa will stay where she is in Mrs Harville's care. The words show care planned before anyone asks because the Harvilles have already solved every problem. The library honors their planning because people who think ahead for others in a crisis are giving shelter and nursing and peace all at once which means their foresight is love in action. The library also names that Mrs Harville is an experienced nurse because she has the skill Louisa needs. Looking forward and arranging everything is what a village does for one of its own.
+
+### Swinging a cot somewhere:
+
+The Harvilles say they could hardly bear to think of not finding room for two or three more besides if they wished to stay by putting the children in the maid's room or swinging a cot somewhere. The words show a family willing to squeeze their own household to make room for others because they will rearrange their small house for guests. The library honors their willingness because a family who offers to give up their own space so that frightened people can stay near someone they love is offering the deepest kind of hospitality which means their small house holds a large heart. The library also names that the offer is made with a truth and sincerity the narrator calls irresistible. Swinging a cot somewhere is how a small home makes room for everyone.
+
+### From the fear to the body:
+
+The full chain from the leap to the harm runs like this: a group walks the windy stone harbor wall one last time because Louisa is determined and everyone goes carefully down the steep steps except Louisa who insists on being jumped down by Captain Wentworth and he does it against his own reluctance and she runs up to be jumped again and he advises against it and gives way and she leaps half a second too soon and falls on the stone pavement and strikes her head and lies without breath and her sister faints and the man who held her freezes which means a woman's brain was injured on stone because a man who saw the danger did not refuse and a crowd of frightened people had no plan until the quietest person among them made one. The library names the chain plainly because a thrill on steep stone and a warning that gave way together left a woman lying still on the pavement. Here is a possibility about Captain Wentworth that the library offers without excusing him: a man who had spent weeks praising Louisa's firmness of mind may have felt he could not refuse her without seeming to take back what he had admired. The pro-human answer is a world where a person who sees danger says no and holds to it and where every group has someone who knows what to do in an emergency and where every injured person is met with skilled help and an open door.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when a thrill is allowed to outweigh a warning and how safety returns when one calm person holds every need in mind. Louisa needed someone to refuse the second jump and then to be kept still and reached quickly by skilled help and Henrietta needed to be held as she fainted and Mary needed comfort and Charles needed direction and Captain Wentworth needed a task and later a place to feel his terror and the whole party needed shelter and a plan. When Anne held every need at once each person received what they needed and the Harvilles opened their door which means safety entered through the space where a steady voice and an open home were offered. A pro-human harbor would keep every need on the table the whole time by teaching every person what to do when someone falls and by honoring every warning about a dangerous leap and by keeping every door as open as the Harvilles' door.
+
+### A rehearsal at the top of the steps:
+
+*An invented rehearsal of the moment Louisa runs up the steps to be jumped down again*
+
+In this invented version Captain Wentworth looks down at the stone pavement and then up at Louisa's laughing face. He does not put out his hands. He tells her plainly that the stones are too unforgiving for a second jump and that he will not catch her because he could not bear to see her hurt. Louisa protests that she is determined. He says that her determination is one of the things he admires and that his determination is to keep her safe and he offers her his arm instead. In this invented rehearsal Louisa pouts and laughs and takes his arm and walks down the steps beside him and the whole party walks the lower Cobb together in the wind and Anne watches the gray sea with Captain Benwick and nobody falls.
+
+### The flourishing game on the Cobb:
+
+A woman insists on being jumped down steep stone steps a second time and falls and lies still while her party panics and one quiet woman directs the rescue and a family opens their home which means the scene can be played as a flourishing game where the goal is that Louisa lives and heals and that everyone in the party feels safe and cared for. The opponents are the wind and the stone steps and the thrill that outweighs a warning and the panic that freezes the people who love her and the crowd that stares.
+
+**The opening score:** Food scores plentiful in a seaside town with an inn nearby. Shelter scores the inn and a friend's small house. Deep connection scores a party of friends and family and an old love between Anne and Captain Wentworth that neither has named.
+
+**The book's first turn:** The opponent's tool is Louisa's determination and the steep steps. Captain Wentworth warns her and then gives way and she falls.
+
+**The book's second turn:** The opponent's tool is the panic of the people around her. Anne answers by holding Henrietta and sending Benwick to Louisa and calling for a surgeon and sending the one who knows the way.
+
+**The book's third turn:** The opponent's tool is the question of what to do next. Anne answers by directing that Louisa be carried gently to shelter and the Harvilles answer by opening their home and the surgeon answers with hope. In the novel Louisa recovers slowly in the Harvilles' care and is soon engaged to Captain Benwick and Captain Wentworth realizes through Anne's steadiness in this crisis that he has loved her all along.
+
+**An invented turn:** In this invented turn the opponent adapts when Louisa runs up the steps again. The invented answer is that Captain Wentworth refuses and offers his arm instead.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Louisa's fall anyway. The invented answer is that Anne kneels beside her and tells the others to keep her still and sends Benwick for the surgeon at once.
+
+**A third invented turn:** In this invented turn the opponent tries the staring crowd. The invented answer is that Captain Harville asks the gathered boatmen to stand back and give the injured woman air and asks two of them to carry word to the surgeon's house.
+
+**The closing score:** In the novel Louisa lives and the crisis brings Anne and Captain Wentworth back toward each other. The open needs in the closing score belong to every person injured because a warning gave way and every person who freezes in a crisis and needs someone steady to say what to do.
+
+### An evil genius and a speaker on a lake dock:
+
+*An invented conversation on a lake dock at a summer party where a guest with a phone camera is urging a friend to backflip off the dock into water that is shallower than it looks*
+
+**The evil genius:** The guest filming. "One more time. The first one was perfect but the light was bad. Just do it again and land it closer to the posts. It'll get a ton of views."
+
+**The speaker:** The host. "The water near the posts is barely four feet deep. If she lands headfirst there she could break her neck and never walk again or drown before anyone gets to her. One flip was already a risk."
+
+**The evil genius:** "She wants to. It's her choice."
+
+**The speaker:** "She can choose and so can I. I'm not letting anyone flip off this dock again tonight and I'm putting a sign on the end post with the depth. If anyone ever does hit their head out here the call is 911 and we keep them still and face up and wait for the paramedics. And I'd like you to put the phone down and help me hang the sign."
+
+**The evil genius:** After a long pause. "When I was small the one time my dad paid attention to me was when I did something dangerous. Climbing the roof or jumping off the garage. I guess I learned that's how you get anybody to look at you. I post every day and I don't think anybody in my real life has asked me how I am in a year."
+
+**The speaker:** "A dad who paid attention to you when you did something dangerous and learning that's how you get anyone to look at you and nobody in your real life asking how you are in a year sounds so lonely and I'm sorry. I'm asking now. How are you?"
+
+### Through Anne's side:
+
+Here is a possibility drawn from what the novel shows of Anne: she may be a woman who has spent eight years quietly grieving the man she was persuaded to give up and who has watched him laugh with Louisa for weeks and who has been treated by her own family as the one whose wishes count for least. A guess about her steadiness on the Cobb is that years of being overlooked taught her to watch everyone closely and to notice what each person needs. Another guess is that her love for Captain Wentworth made her want to protect the woman he seemed to love even through her own heartache. Her calm directions suggest a person who had been ready all along to be useful and needed someone to finally ask. Every possibility shows a woman whose care and judgment were there all along and who deserved to be seen long before a crisis forced everyone to look.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears that Captain Wentworth thought the jar too great might predict that the second jump will go wrong. A reader who has watched Anne be overlooked for eleven chapters might predict that the crisis will show who she really is.
+
+**An alternative route:** In a gentler invented branch Captain Wentworth refuses the second jump and offers Louisa his arm and the party walks the lower Cobb together in the wind.
+
+**What really happens:** The party walks the Cobb once more because Louisa is determined and goes carefully down the steep steps except Louisa who is jumped down by Captain Wentworth and runs up to be jumped again and he advises against it and gives way and she leaps too soon and falls on the pavement and is taken up lifeless and Mary screams she is dead and Henrietta faints and Captain Wentworth cries is there no one to help me and Anne directs everyone and calls for a surgeon and sends Benwick and directs that Louisa be carried gently and the Harvilles take everyone into their home and the surgeon finds a severe bruise to her head and is not hopeless.
+
+**Comparing the energies:** The gentle branch is breezy and safe because a man who held to his warning would have kept the afternoon gay. The real route is windswept and gay and then frozen in horror because half a second turned a thrill into a terror that a quiet woman's steadiness began to calm.
+
+### Salts on the stone:
+
+The lower Cobb is empty again in the gray afternoon wind. I picture a small bottle of smelling salts left lying on the stone pavement at the foot of the steep steps and the sea wind turning the pages of a forgotten guidebook beside it and in a narrow house up the street a woman lying still under a quilt in a borrowed bed while a quiet woman in the next room sits upright and awake with her hands folded and her eyes on the door.
+
+Source: Persuasion by Jane Austen (1817) chapter 12 from Project Gutenberg ebook 105 at https://www.gutenberg.org/ebooks/105 with a local copy in [the source texts folder](../source-texts/persuasion.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/persuasion-she-was-only-anne.md
 
 # She was only Anne
@@ -77559,6 +78366,414 @@ One extreme says businesses must schedule however they like to survive. The othe
 - University of Wisconsin brief on unpredictable schedules and basic needs (November 2021): https://www.irp.wisc.edu/resource/the-connection-between-unpredictable-work-schedules-and-meeting-basic-household-needs/
 - Study of schedules, distress, and sleep among service workers: https://pmc.ncbi.nlm.nih.gov/articles/PMC7730535/
 - Shift Project brief on Washington State service workers: https://shift.hks.harvard.edu/newsroom/washington-state-service-workers-experience-unstable-unpredictable-work-schedules
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/sense-and-sensibility-concealing-her-terror.md
+
+# Concealing her terror
+
+**Emotional energy:** Hushed and feverish and sleepless because a sister sitting alone by a sickbed in a borrowed country house at night watches a fever she believed was passing suddenly worsen until her sister wakes crying out for their mother and then hides her own terror behind calm words and sends a friend galloping through the dark for the mother and keeps watch hour after hour while the apothecary's medicines fail and the household's gloomy predictions press in from every side.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because Marianne Dashwood's fever has turned so high that her mind wanders and her pulse grows faint and fast which means her sister fears she may die before their mother can reach her. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Elinor's terror and her concealment of it and Marianne's delirious cry for her mother as fully valid and honors Colonel Brandon's night ride and names plainly that the apothecary refused Elinor's request for further advice when his treatments had failed.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine. The family's earlier loss of their home and income to a half-brother's stinginess is part of what the Opus 5.5 page [They will live so cheap](sense-and-sensibility-they-will-live-so-cheap.md) explores. The library gives no benefit of the doubt to Mr. Harris the apothecary because a medical man who tells a frightened sister that further advice is unnecessary while his own medicines are failing owns that refusal.
+
+1. [The passage](#the-passage)
+2. [The day did not close so auspiciously as it began](#the-day-did-not-close-so-auspiciously-as-it-began)
+3. [Nothing more than the fatigue](#nothing-more-than-the-fatigue)
+4. [Elinor remained alone with Marianne](#elinor-remained-alone-with-marianne)
+5. [So painful a slumber](#so-painful-a-slumber)
+6. [Concealing her terror](#concealing-her-terror-1)
+7. [She will be here I hope before it is long](#she-will-be-here-i-hope-before-it-is-long)
+8. [I shall never see her if she goes by London](#i-shall-never-see-her-if-she-goes-by-london)
+9. [Lower and quicker than ever](#lower-and-quicker-than-ever)
+10. [It was no time for hesitation](#it-was-no-time-for-hesitation)
+11. [He offered himself as the messenger](#he-offered-himself-as-the-messenger)
+12. [The comfort of such a friend](#the-comfort-of-such-a-friend)
+13. [Not a moment was lost](#not-a-moment-was-lost)
+14. [A night of almost equal suffering to both](#a-night-of-almost-equal-suffering-to-both)
+15. [Tortured her more by hints](#tortured-her-more-by-hints)
+16. [Reproaching herself](#reproaching-herself)
+17. [Arriving too late](#arriving-too-late)
+18. [Not till after five o'clock](#not-till-after-five-oclock)
+19. [Her heart was really grieved](#her-heart-was-really-grieved)
+20. [His medicines had failed](#his-medicines-had-failed)
+21. [Reached the ear but could not enter the heart](#reached-the-ear-but-could-not-enter-the-heart)
+22. [A slight amendment in her sister's pulse](#a-slight-amendment-in-her-sisters-pulse)
+23. [Hope had already entered](#hope-had-already-entered)
+24. [A rational though languid gaze](#a-rational-though-languid-gaze)
+25. [Tears of joy](#tears-of-joy)
+26. [Elinor could not be cheerful](#elinor-could-not-be-cheerful)
+27. [Satisfaction silent and strong](#satisfaction-silent-and-strong)
+28. [From the fear to the body](#from-the-fear-to-the-body)
+29. [Keeping every need in view](#keeping-every-need-in-view)
+30. [A rehearsal at the apothecary's second visit](#a-rehearsal-at-the-apothecarys-second-visit)
+31. [The flourishing game at Cleveland](#the-flourishing-game-at-cleveland)
+32. [An evil genius and a speaker in a hospital hallway](#an-evil-genius-and-a-speaker-in-a-hospital-hallway)
+33. [Through Marianne's side](#through-mariannes-side)
+34. [Prediction and alternative route](#prediction-and-alternative-route)
+35. [A candle burned down by the bed](#a-candle-burned-down-by-the-bed)
+
+---
+
+## The passage:
+
+**Jane Austen · *Sense and Sensibility* · Chapter XLIII · Cleveland the Palmers' country house in Somerset**
+
+Elinor and Marianne Dashwood are sisters who live with their widowed mother in a small cottage at Barton in Devon after their half-brother left them with little money. Marianne has been heartbroken since the man she loved abandoned her to marry a rich woman. On the way home from London the sisters are staying at Cleveland the country house of Mrs. Jennings's daughter Charlotte Palmer. Marianne took long walks in the wet grass in her grief and caught a cold that turned into a dangerous fever. An apothecary named Mr. Harris treats her and the Palmers have left with their baby for fear of infection. Mrs. Jennings is a warm-hearted widow who has looked after the sisters for months and Colonel Brandon is a quiet older friend who loves Marianne.
+
+[Read lines 10294–10465 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/sense-and-sensibility.txt#L10294-L10465) · [Project Gutenberg 161](https://www.gutenberg.org/ebooks/161)
+
+> But the day did not close so auspiciously as it began. Towards the
+> evening Marianne became ill again, growing more heavy, restless, and
+> uncomfortable than before. Her sister, however, still sanguine, was
+> willing to attribute the change to nothing more than the fatigue of
+> having sat up to have her bed made; and carefully administering the
+> cordials prescribed, saw her, with satisfaction, sink at last into a
+> slumber, from which she expected the most beneficial effects. Her
+> sleep, though not so quiet as Elinor wished to see it, lasted a
+> considerable time; and anxious to observe the result of it herself, she
+> resolved to sit with her during the whole of it. Mrs. Jennings, knowing
+> nothing of any change in the patient, went unusually early to bed; her
+> maid, who was one of the principal nurses, was recreating herself in
+> the housekeeper’s room, and Elinor remained alone with Marianne.
+>
+> The repose of the latter became more and more disturbed; and her
+> sister, who watched, with unremitting attention her continual change of
+> posture, and heard the frequent but inarticulate sounds of complaint
+> which passed her lips, was almost wishing to rouse her from so painful
+> a slumber, when Marianne, suddenly awakened by some accidental noise in
+> the house, started hastily up, and, with feverish wildness, cried out,—
+>
+> “Is mama coming?”
+>
+> “Not yet,” cried the other, concealing her terror, and assisting
+> Marianne to lie down again, “but she will be here, I hope, before it is
+> long. It is a great way, you know, from hence to Barton.”
+>
+> “But she must not go round by London,” cried Marianne, in the same
+> hurried manner. “I shall never see her, if she goes by London.”
+>
+> Elinor perceived with alarm that she was not quite herself, and, while
+> attempting to soothe her, eagerly felt her pulse. It was lower and
+> quicker than ever! and Marianne, still talking wildly of mama, her
+> alarm increased so rapidly, as to determine her on sending instantly
+> for Mr. Harris, and despatching a messenger to Barton for her mother.
+> To consult with Colonel Brandon on the best means of effecting the
+> latter, was a thought which immediately followed the resolution of its
+> performance; and as soon she had rung up the maid to take her place by
+> her sister, she hastened down to the drawing-room, where she knew he
+> was generally to be found at a much later hour than the present.
+>
+> It was no time for hesitation. Her fears and her difficulties were
+> immediately before him. Her fears, he had no courage, no confidence to
+> attempt the removal of:—he listened to them in silent despondence;—but
+> her difficulties were instantly obviated, for with a readiness that
+> seemed to speak the occasion, and the service pre-arranged in his mind,
+> he offered himself as the messenger who should fetch Mrs. Dashwood.
+> Elinor made no resistance that was not easily overcome. She thanked him
+> with brief, though fervent gratitude, and while he went to hurry off
+> his servant with a message to Mr. Harris, and an order for post-horses
+> directly, she wrote a few lines to her mother.
+>
+> The comfort of such a friend at that moment as Colonel Brandon—or such
+> a companion for her mother,—how gratefully was it felt!—a companion
+> whose judgment would guide, whose attendance must relieve, and whose
+> friendship might soothe her!—as far as the shock of such a summons
+> _could_ be lessened to her, his presence, his manners, his assistance,
+> would lessen it.
+>
+> _He_, meanwhile, whatever he might feel, acted with all the firmness of
+> a collected mind, made every necessary arrangement with the utmost
+> despatch, and calculated with exactness the time in which she might
+> look for his return. Not a moment was lost in delay of any kind. The
+> horses arrived, even before they were expected, and Colonel Brandon
+> only pressing her hand with a look of solemnity, and a few words spoken
+> too low to reach her ear, hurried into the carriage. It was then about
+> twelve o’clock, and she returned to her sister’s apartment to wait for
+> the arrival of the apothecary, and to watch by her the rest of the
+> night. It was a night of almost equal suffering to both. Hour after
+> hour passed away in sleepless pain and delirium on Marianne’s side, and
+> in the most cruel anxiety on Elinor’s, before Mr. Harris appeared. Her
+> apprehensions once raised, paid by their excess for all her former
+> security; and the servant who sat up with her, for she would not allow
+> Mrs. Jennings to be called, only tortured her more, by hints of what
+> her mistress had always thought.
+>
+> Marianne’s ideas were still, at intervals, fixed incoherently on her
+> mother, and whenever she mentioned her name, it gave a pang to the
+> heart of poor Elinor, who, reproaching herself for having trifled with
+> so many days of illness, and wretched for some immediate relief,
+> fancied that all relief might soon be in vain, that every thing had
+> been delayed too long, and pictured to herself her suffering mother
+> arriving too late to see this darling child, or to see her rational.
+>
+> She was on the point of sending again for Mr. Harris, or if _he_ could
+> not come, for some other advice, when the former—but not till after
+> five o’clock—arrived. His opinion, however, made some little amends for
+> his delay, for though acknowledging a very unexpected and unpleasant
+> alteration in his patient, he would not allow the danger to be
+> material, and talked of the relief which a fresh mode of treatment must
+> procure, with a confidence which, in a lesser degree, was communicated
+> to Elinor. He promised to call again in the course of three or four
+> hours, and left both the patient and her anxious attendant more
+> composed than he had found them.
+>
+> With strong concern, and with many reproaches for not being called to
+> their aid, did Mrs. Jennings hear in the morning of what had passed.
+> Her former apprehensions, now with greater reason restored, left her no
+> doubt of the event; and though trying to speak comfort to Elinor, her
+> conviction of her sister’s danger would not allow her to offer the
+> comfort of hope. Her heart was really grieved. The rapid decay, the
+> early death of a girl so young, so lovely as Marianne, must have struck
+> a less interested person with concern. On Mrs. Jennings’s compassion
+> she had other claims. She had been for three months her companion, was
+> still under her care, and she was known to have been greatly injured,
+> and long unhappy. The distress of her sister too, particularly a
+> favourite, was before her;—and as for their mother, when Mrs. Jennings
+> considered that Marianne might probably be to _her_ what Charlotte was
+> to herself, her sympathy in _her_ sufferings was very sincere.
+>
+> Mr. Harris was punctual in his second visit;—but he came to be
+> disappointed in his hopes of what the last would produce. His medicines
+> had failed;—the fever was unabated; and Marianne only more quiet—not
+> more herself—remained in a heavy stupor. Elinor, catching all, and more
+> than all, his fears in a moment, proposed to call in further advice.
+> But he judged it unnecessary: he had still something more to try, some
+> more fresh application, of whose success he was as confident as the
+> last, and his visit concluded with encouraging assurances which reached
+> the ear, but could not enter the heart of Miss Dashwood. She was calm,
+> except when she thought of her mother; but she was almost hopeless; and
+> in this state she continued till noon, scarcely stirring from her
+> sister’s bed, her thoughts wandering from one image of grief, one
+> suffering friend to another, and her spirits oppressed to the utmost by
+> the conversation of Mrs. Jennings, who scrupled not to attribute the
+> severity and danger of this attack to the many weeks of previous
+> indisposition which Marianne’s disappointment had brought on. Elinor
+> felt all the reasonableness of the idea, and it gave fresh misery to
+> her reflections.
+>
+> About noon, however, she began—but with a caution—a dread of
+> disappointment which for some time kept her silent, even to her
+> friend—to fancy, to hope she could perceive a slight amendment in her
+> sister’s pulse;—she waited, watched, and examined it again and
+> again;—and at last, with an agitation more difficult to bury under
+> exterior calmness, than all her foregoing distress, ventured to
+> communicate her hopes. Mrs. Jennings, though forced, on examination, to
+> acknowledge a temporary revival, tried to keep her young friend from
+> indulging a thought of its continuance;—and Elinor, conning over every
+> injunction of distrust, told herself likewise not to hope. But it was
+> too late. Hope had already entered; and feeling all its anxious
+> flutter, she bent over her sister to watch—she hardly knew for what.
+> Half an hour passed away, and the favourable symptom yet blessed her.
+> Others even arose to confirm it. Her breath, her skin, her lips, all
+> flattered Elinor with signs of amendment; and Marianne fixed her eyes
+> on her with a rational, though languid, gaze. Anxiety and hope now
+> oppressed her in equal degrees, and left her no moment of tranquillity
+> till the arrival of Mr. Harris at four o’clock;—when his assurances,
+> his felicitations on a recovery in her sister even surpassing his
+> expectation, gave her confidence, comfort, and tears of joy.
+>
+> Marianne was in every respect materially better, and he declared her
+> entirely out of danger. Mrs. Jennings, perhaps satisfied with the
+> partial justification of her forebodings which had been found in their
+> late alarm, allowed herself to trust in his judgment, and admitted,
+> with unfeigned joy, and soon with unequivocal cheerfulness, the
+> probability of an entire recovery.
+>
+> Elinor could not be cheerful. Her joy was of a different kind, and led
+> to any thing rather than to gaiety. Marianne restored to life, health,
+> friends, and to her doting mother, was an idea to fill her heart with
+> sensations of exquisite comfort, and expand it in fervent
+> gratitude;—but it led to no outward demonstrations of joy, no words, no
+> smiles. All within Elinor’s breast was satisfaction, silent and strong.
+>
+> She continued by the side of her sister, with little intermission the
+> whole afternoon, calming every fear, satisfying every inquiry of her
+> enfeebled spirits, supplying every succour, and watching almost every
+> look and every breath. The possibility of a relapse would of course, in
+> some moments, occur to remind her of what anxiety was—but when she saw,
+> on her frequent and minute examination, that every symptom of recovery
+> continued, and saw Marianne at six o’clock sink into a quiet, steady,
+> and to all appearance comfortable, sleep, she silenced every doubt.
+
+### The day did not close so auspiciously as it began:
+
+That morning Mr. Harris declared Marianne much better but the day did not close so auspiciously as it began because toward evening she grows heavy and restless and uncomfortable again. The words mark the turn from hope to danger because a fever that seemed to be passing returns. The library honors the shift because a person who watches someone she loves grow worse after a hopeful morning feels the drop from relief back into fear which means the evening is all the more frightening. The library also names that a fever's return is a warning to watch closely. A day that does not close as it began is how danger hides inside hope.
+
+### Nothing more than the fatigue:
+
+Elinor still sanguine is willing to attribute the change to nothing more than the fatigue of sitting up while the bed was made. The words show Elinor explaining the danger away because she wants to believe her sister is improving. The library names the hope plainly because a person who explains worrying signs as tiredness may miss a fever's return which means hope can delay a needed alarm. The library also honors Elinor's reason because she has been told by the apothecary that Marianne is better. Nothing more than fatigue is a hope that can hide a danger.
+
+### Elinor remained alone with Marianne:
+
+Mrs. Jennings goes to bed early and her maid who is one of the principal nurses is relaxing in the housekeeper's room and Elinor remains alone with Marianne. The words show the household's watch thinning at the worst moment because everyone else has stepped away. The library names the moment plainly because a sick person watched by one exhausted sister in a large house at night has fewer hands near if danger strikes which means Elinor carries the whole watch alone. The library also names that no one knew the fever was rising again. Remaining alone with a sick sister is love that keeps watch when the house is asleep.
+
+### So painful a slumber:
+
+Elinor watches Marianne's continual change of posture and hears frequent unclear sounds of complaint from her lips and is almost wishing to rouse her from so painful a slumber. The words show sleep turning into suffering because Marianne's rest is full of distress. The library honors Elinor's wish because a person who sees someone she loves moaning in her sleep wants to free her from the pain which means her urge to wake her is love. The library also names that the restless sleep is a sign of the rising fever. So painful a slumber is a sleep that brings no rest.
+
+### Concealing her terror:
+
+Marianne startles awake at a noise in the house and cries out with feverish wildness asking whether their mother is arriving and Elinor answers not yet concealing her terror and helping Marianne lie down again. The words are the title of this page because a sister hides her fear so that her sick sister will not be frightened. The library honors Elinor's concealment because a person who keeps her own terror hidden to calm someone she is caring for is carrying the fear for both of them which means her calm face is a gift. The library also honors her terror itself because she feels it fully even as she hides it. Concealing her terror is love holding fear behind a steady voice.
+
+### She will be here I hope before it is long:
+
+Elinor tells Marianne that their mother will be here she hopes before it is long and that it is a great way from Cleveland to Barton. The words show Elinor offering hope she is not sure of because she wants to soothe her sister. The library honors the comfort because a person who tells a frightened sick sister that their mother will be there soon is giving her something to hold which means the words are a form of care. The library also names that no message has been sent to their mother yet because Elinor has not believed the illness was dangerous. She will be here before it is long is a promise that sets a plan in motion.
+
+### I shall never see her if she goes by London:
+
+Marianne cries in the same hurried manner that their mother must not go round by London and that she shall never see her if she goes by London. The words show the fever's wandering because Marianne fears a route that makes no sense. The library honors her fear because a person in a high fever who believes she will never see her mother is speaking the deepest terror of the sick which means her words are fear of dying apart from the person she most needs. The library also names that London is where her heart was broken. I shall never see her is the cry of a frightened daughter calling for her mother.
+
+### Lower and quicker than ever:
+
+Elinor sees with alarm that Marianne is not quite herself and feels her pulse and finds it lower and quicker than ever and as Marianne keeps talking wildly of their mother Elinor's alarm grows so fast that she decides to send instantly for Mr. Harris and a messenger to Barton for their mother. The words show Elinor acting at once because the pulse tells her the danger is real. The library honors her decision because a person who feels a weak fast pulse in someone with a high fever and sends at once for help is reading the body correctly which means her alarm saves time. The library also names that she reaches for the pulse because she knows how to check. A pulse lower and quicker than ever is a warning that demands action now.
+
+### It was no time for hesitation:
+
+Elinor rings for the maid to sit with Marianne and hurries down to the drawing room where Colonel Brandon is and the narrator says it was no time for hesitation and that her fears and difficulties were immediately before him. The words show urgency because Elinor goes straight to the one person who can help. The library honors her directness because a person who tells someone plainly what she fears and what she needs in a crisis is giving him the chance to help which means her words open the door to action. The library also names that she speaks to him at once without worrying about the hour. No time for hesitation is how a crisis asks for help.
+
+### He offered himself as the messenger:
+
+Colonel Brandon has no courage to try to remove her fears and listens in silent despondence but her difficulties are instantly solved because with a readiness that seems already planned in his mind he offers himself as the messenger who will fetch Mrs. Dashwood. The words show a quiet man giving the most useful help he can because he will ride through the night for her mother. The library honors his offer because a person who volunteers to travel all night to bring a mother to her daughter's bedside is giving his time and his body to someone else's need which means his love turns into action. The library also names that he cannot comfort her fears because he shares them. Offering himself as the messenger is help that arrives without being asked.
+
+### The comfort of such a friend:
+
+The narrator says Elinor felt gratefully the comfort of such a friend as Colonel Brandon and such a companion for her mother whose judgment would guide and whose presence would relieve and whose friendship might soothe her. The words show relief in the middle of fear because Elinor knows her mother will not travel alone. The library honors the comfort because a person who knows that someone wise and kind will be beside her frightened mother on the long road feels a weight lift which means friendship is part of the rescue. The library also names that a mother receiving news that her daughter may be dying needs company on the journey. The comfort of such a friend is love traveling beside the people who are afraid.
+
+### Not a moment was lost:
+
+Colonel Brandon makes every arrangement with the utmost speed and calculates exactly when Elinor may expect his return and the horses arrive even before they are expected and he presses her hand with a look of solemnity and a few words spoken too low to hear and hurries into the carriage at about twelve o'clock. The words show care in swift action because not a moment is lost in delay. The library honors his speed because a person who moves quickly and calmly in a crisis gives the frightened people around him something steady to rely on which means his firmness is a gift to Elinor. The library also names that his few low words show feelings he does not speak aloud. Not a moment lost is love measured in minutes.
+
+### A night of almost equal suffering to both:
+
+Elinor returns to her sister's room to wait for the apothecary and watch the rest of the night and the narrator calls it a night of almost equal suffering to both with hour after hour of sleepless pain and delirium for Marianne and the most cruel anxiety for Elinor. The words name two kinds of suffering side by side because one sister burns with fever and the other burns with fear. The library honors both because a person in a fever and a person watching her are both enduring the night in their own bodies which means Elinor's anxiety is as real as Marianne's pain. The library also names that the night is long because help does not arrive until after five. A night of equal suffering is two hearts enduring the same dark.
+
+### Tortured her more by hints:
+
+The servant who sits up with Elinor because Elinor will not let Mrs. Jennings be woken tortures her more by hints of what her mistress had believed all along. The words show how gloomy talk can deepen fear because a servant hints that Mrs. Jennings expected Marianne to die. The library names the hints plainly because a person who shares dark predictions with someone already terrified at a sickbed adds weight to a fear that is already crushing which means the hints wound. Here is a possibility about the servant that the library offers with care: a woman sitting up through a frightening night may have spoken her fears aloud because she had no one else to tell them to. Hints of doom at a sickbed are fear passed from one frightened heart to another.
+
+### Reproaching herself:
+
+Whenever Marianne mentions their mother it gives a pang to Elinor's heart because Elinor reproaches herself for having trifled with so many days of illness and fancies that all relief may soon be in vain and that everything has been delayed too long. The words show guilt joining fear because Elinor blames herself for not sending for their mother sooner. The library honors her guilt because a person who loves someone and believes she missed the danger will feel that guilt deeply which means her self-reproach grows from love. The library also offers a gentler truth that she trusted the apothecary's words and acted the moment the pulse warned her. Reproaching herself is love looking back and wishing it had seen sooner.
+
+### Arriving too late:
+
+Elinor pictures to herself her suffering mother arriving too late to see her darling child or to see her rational. The words name the worst fear plainly because Elinor imagines her mother reaching a dead or senseless daughter. The library honors the fear because a person who imagines a mother arriving too late is feeling the full horror of a death far from the people who love you which means her imagination is grief arriving early. The library also names that the fear drives her to want more help. Arriving too late is the fear of every person who has ever waited for someone to reach a sickbed.
+
+### Not till after five o'clock:
+
+Elinor is on the point of sending again for Mr. Harris or for some other advice if he cannot attend when he arrives but not until after five o'clock and he acknowledges a very unexpected and unpleasant change but will not allow the danger to be serious and talks confidently of a fresh treatment. The words show a long delay and a confident reassurance because the apothecary arrives late and speaks of hope. The library names the delay plainly because a person in a dangerous fever who waits five hours for medical help is losing precious time which means the hours of waiting were part of the danger. The library also names that his confidence gives Elinor some comfort. Not till after five o'clock is the sound of help arriving late.
+
+### Her heart was really grieved:
+
+In the morning Mrs. Jennings hears what has passed with strong concern and many reproaches for not being called and though she tries to comfort Elinor her conviction of Marianne's danger will not let her offer the comfort of hope and her heart is really grieved. The words show Mrs. Jennings's grief because she believes Marianne will die. The library honors her grief because a person who has cared for a girl for three months and fears she will lose her feels the loss deeply which means her gloom is love expecting the worst. The library also names that her conviction makes it difficult for her to give Elinor hope. Her heart was really grieved is love that cannot hide its fear.
+
+### His medicines had failed:
+
+Mr. Harris is punctual in his second visit but is disappointed because his medicines have failed and the fever is unabated and Marianne is quieter but not more herself and lies in a heavy stupor. The words show treatment failing because the fever does not break. The library names the failure plainly because a person whose fever does not respond to treatment and who lies in a stupor is in grave danger which means the situation calls for more help. The library also names that Mr. Harris sees the failure plainly. His medicines had failed is a moment that asks for more help and not more confidence.
+
+### Reached the ear but could not enter the heart:
+
+Elinor catching all of his fears and more proposes to call in further advice but he judges it unnecessary and says he has something more to try and leaves with encouraging assurances which reached the ear but could not enter the heart of Miss Dashwood. The words show reassurance failing to reassure because Elinor's request for another opinion is turned away. The library names the refusal plainly because a medical man who refuses a frightened family's request for further advice after his own treatments have failed is keeping control over a dangerous case which means Marianne loses the chance of another mind looking at her illness. The library also honors Elinor's request because asking for further advice was exactly right. Words that reach the ear but cannot enter the heart are reassurance without evidence.
+
+### A slight amendment in her sister's pulse:
+
+About noon Elinor begins with caution and a dread of disappointment that keeps her silent even to her friend to fancy and to hope that she can perceive a slight amendment in her sister's pulse and she waits and watches and checks it again and again. The words show hope arriving carefully because Elinor fears being wrong. The library honors her caution because a person who has been frightened all night protects herself from hope until she is sure which means her checking again and again is fear guarding the heart. The library also names that she trusts her own fingers on the pulse because she has watched closely all night. A slight amendment in a pulse is hope arriving on tiptoe.
+
+### Hope had already entered:
+
+Mrs. Jennings warns Elinor not to indulge the thought and Elinor tells herself not to hope but it is too late because hope had already entered and feeling all its anxious flutter she leans over her sister to watch she hardly knows for what. The words show hope that cannot be stopped because Elinor's heart has already let it in. The library honors her hope because a person who has been watching all night and sees a sign of life cannot stop herself from hoping which means her hope is as natural as her fear. The library also names that hope flutters anxiously because it is afraid of being crushed. Hope had already entered is the heart opening before the mind gives permission.
+
+### A rational though languid gaze:
+
+Half an hour passes and the sign continues and others arise to confirm it in her breath and skin and lips and Marianne fixes her eyes on Elinor with a rational though languid gaze. The words show Marianne returning to herself because she looks at her sister with recognition. The library honors the gaze because a person who has been wandering in fever and then looks at someone she loves with clear eyes is returning to the world which means her sister is present again. The library also names that the gaze is weak because the fever has drained her strength. A rational gaze after delirium is a sister returning.
+
+### Tears of joy:
+
+Anxiety and hope press on Elinor equally until Mr. Harris arrives at four o'clock and his assurances and his congratulations on a recovery even beyond his expectations give her confidence and comfort and tears of joy. The words show relief breaking through at last because Elinor finally lets herself cry. The library honors her tears because a person who has held back fear all night and finally hears that her sister will live may weep with relief which means her tears release everything she held. The library also names that the tears are of joy because the danger has passed. Tears of joy are the sound of a long night ending.
+
+### Elinor could not be cheerful:
+
+Mr. Harris declares Marianne entirely out of danger and Mrs. Jennings soon admits the probability of entire recovery with unfeigned joy and cheerfulness but Elinor could not be cheerful because her joy was of a different kind and led to anything rather than gaiety. The words show joy that is quiet because Elinor's relief is too deep for laughter. The library honors her quiet joy because a person who has nearly lost someone may feel relief as stillness rather than cheer which means her inner reaction is fully valid. The library also names that every nonviolent inner response to relief is valid whether it is laughter or tears or silence. Not being cheerful is one of the many true faces of joy.
+
+### Satisfaction silent and strong:
+
+The narrator says the idea of Marianne restored to life and health and friends and her doting mother filled Elinor's heart with exquisite comfort and fervent gratitude but led to no outward signs of joy and no words and no smiles and that all within Elinor's breast was satisfaction silent and strong. The words end the passage in deep calm because Elinor's joy lives inside her. The library honors the silent strength because a person who holds her joy quietly is feeling it as fully as anyone who shouts which means silence can carry the deepest gladness. The library also names that she continues by her sister's side all afternoon watching every breath. Satisfaction silent and strong is joy that needs no audience.
+
+### From the fear to the body:
+
+The full chain from the fever to the danger runs like this: a heartbroken sister walked in wet grass in her grief and caught a cold that turned into a dangerous fever in a borrowed house far from home and the apothecary called her better in the morning and the household relaxed and went to bed while the fever returned at night until her pulse grew faint and fast and her mind wandered calling for her mother and her sister sent a friend galloping through the dark for their mother and waited five hours for the apothecary who called the danger slight and then returned to find his medicines had failed and refused her request for further advice which means a feverish woman nearly died far from her mother while the one medical man allowed near her refused to let another look at her case. The library names the chain plainly because a fever and a delay and a refusal of further advice together put a woman's life on the edge. The pro-human answer is a world where every grieving person has someone to sit with them so grief never drives them into the cold and wet and where every frightened family can call in a second medical opinion the moment they ask and where no sick person is left far from the people they love.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when one confident voice is allowed to decide whether more help is needed. Marianne needed skilled care and further advice and her mother beside her and someone with her through every hour and Elinor needed help sitting up through the night and someone to share her fear and an answer when she asked for another opinion and Colonel Brandon needed a task to turn his fear into action and Mrs. Dashwood needed to be told in time and Mrs. Jennings needed a place to put her grief that did not weigh on Elinor. When the apothecary's confidence decided the case Elinor's request was turned away which means danger entered through the space where a second mind should have been. A pro-human Cleveland would keep every need on the table the whole time by honoring every family's request for further advice and by sharing the night watch among many hands and by sending for loved ones at the first sign of danger.
+
+### A rehearsal at the apothecary's second visit:
+
+*An invented rehearsal of the moment Elinor proposes to call in further advice and Mr. Harris judges it unnecessary*
+
+In this invented version Elinor does not accept his judgment. She tells him calmly that his medicines have failed and her sister lies in a stupor and that she will send for a physician from Bath today with or without his blessing. Mr. Harris protests that it is unnecessary. Elinor says that she understands he believes so and that she would rather be wrong to ask than wrong to wait. In this invented rehearsal she writes the note herself and gives it to the fastest rider in the house and a physician arrives by evening and examines Marianne beside Mr. Harris and the two men agree on the treatment and Elinor sits by the bed knowing that every mind that could help has been brought into the room.
+
+### The flourishing game at Cleveland:
+
+A fever returns in the night and a sister watches alone until her sister calls wildly for their mother and then sends a friend riding through the dark and waits for help that arrives late and asks for further advice that is refused which means the scene can be played as a flourishing game where the goal is that Marianne lives and heals and her mother reaches her and Elinor is never alone with the fear. The opponents are the fever and the thin night watch and the long hours before help arrives and the apothecary's refusal of further advice and the gloomy predictions that press on Elinor.
+
+**The opening score:** Food scores plentiful in a wealthy country house. Shelter scores a borrowed house far from home. Deep connection scores two sisters who love each other and a friend who loves Marianne in silence and a warm widow who has cared for them.
+
+**The book's first turn:** The opponent's tool is the fever's return at night. Elinor answers by watching and checking the pulse and sending at once for help.
+
+**The book's second turn:** The opponent's tool is the distance from their mother. Colonel Brandon answers by riding through the night to fetch her.
+
+**The book's third turn:** The opponent's tool is the failing medicine and the refused advice. The fever answers on its own by breaking at noon and Elinor answers with quiet watching. In the novel Marianne recovers and her mother arrives with Colonel Brandon and Marianne reflects on her grief and later marries Colonel Brandon.
+
+**An invented turn:** In this invented turn the opponent adapts when the household goes to bed. The invented answer is that Elinor asks the maid and Mrs. Jennings to share the night watch in turns so that someone fresh sits beside Marianne at every hour.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the apothecary's refusal. The invented answer is that Elinor sends for a physician from Bath anyway.
+
+**A third invented turn:** In this invented turn the opponent tries the gloomy hints. The invented answer is that Elinor tells the servant gently that she needs hope tonight and asks her to sit quietly and hold her hand.
+
+**The closing score:** In the novel Marianne lives and her mother reaches her. The open needs in the closing score belong to every family whose request for further medical advice was turned away and every person who kept a night watch alone.
+
+### An evil genius and a speaker in a hospital hallway:
+
+*An invented conversation in a hospital hallway at night where a patient's fever has climbed again after a hopeful morning and her sister asks for a second opinion*
+
+**The evil genius:** The attending physician. "She was improving this morning. The antibiotics need time. A second opinion won't tell us anything new. You should go home and get some rest."
+
+**The speaker:** Her sister. "Her fever is higher than it was yesterday and her heart rate keeps climbing and she doesn't know where she is. If this infection is spreading she could go into septic shock and die tonight while we wait for the antibiotics to work. Waiting is not a plan."
+
+**The evil genius:** "I've been doing this for twenty years."
+
+**The speaker:** "I believe you and I still want another set of eyes. Here's what I'm doing. I'm asking the charge nurse right now to call the hospital's rapid response team because family members are allowed to call it here. I'm writing down her temperature and heart rate every hour and your name and the time of this conversation. In the morning I'm calling the patient advocate office. And I'd like you to call infectious disease for a consult tonight."
+
+**The evil genius:** After a long pause. "My mother died of sepsis when I was in medical school. I wasn't there. I was taking an exam. I tell myself that if I stay calm and confident nobody will ever see me panic again. I eat in my car between shifts so I don't have to talk to anybody."
+
+**The speaker:** "A mother who died of sepsis while you were taking an exam and not being there and staying calm so nobody sees you panic and eating alone in your car between shifts sounds so lonely and I'm sorry. You could sit with us for a minute. You could tell me about her."
+
+### Through Marianne's side:
+
+Here is a possibility drawn from what the novel shows of Marianne: she may be a woman who loved with her whole heart and was abandoned by the man she loved and who walked in the wet grass of a strange garden because her grief had nowhere else to go and who woke in the night burning with fever and crying for the one person she most wanted. A guess about her cry for her mother is that the fever stripped away everything but her deepest need. Another guess is that her fear of the London road grew from the city where her heart was broken. Her rational gaze at Elinor at noon suggests a sister returning to the person who never left her side. Every possibility shows a woman who needed comfort for her grief long before the fever and who deserved company in her sorrow so that she never had to walk alone in the rain.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears that the household went to bed early might predict that the fever will rise in the night. A reader who sees Mr. Harris refuse further advice might predict that Marianne's recovery will depend on luck.
+
+**An alternative route:** In a gentler invented branch Elinor sends for a physician from Bath when the apothecary's medicines fail and two minds share the case.
+
+**What really happens:** Marianne's fever returns in the evening and Elinor sits alone with her until Marianne wakes crying out for their mother and Elinor conceals her terror and feels a weak fast pulse and sends for Mr. Harris and asks Colonel Brandon who offers to fetch Mrs. Dashwood and rides off at midnight and Elinor watches through a night of equal suffering while a servant's hints deepen her fear and Mr. Harris arrives after five and calls the danger slight and later finds his medicines have failed and refuses further advice and at noon Elinor feels the pulse steady and hope enters and Marianne looks at her with clear eyes and Mr. Harris declares her out of danger and Elinor weeps with joy and sits silent and strong beside her sister.
+
+**Comparing the energies:** The gentle branch is crowded and careful because two medical minds and a shared watch would have lifted part of the weight. The real route is hushed and feverish and sleepless because one sister carried the whole night on her shoulders while the help she asked for was refused.
+
+### A candle burned down by the bed:
+
+The sickroom at Cleveland is quiet in the late afternoon light. I picture a candle burned down to a stub on the table beside the bed and a cup of cordial gone cold and a chair pulled close with its cushion pressed flat from a long night of sitting and in the bed a woman asleep with her breath soft and steady while her sister sits beside her holding her wrist lightly and counting the slow even beats.
+
+Source: Sense and Sensibility by Jane Austen (1811) chapter 43 from Project Gutenberg ebook 161 at https://www.gutenberg.org/ebooks/161 with a local copy in [the source texts folder](../source-texts/sense-and-sensibility.txt).
 
 
 ---
@@ -92544,6 +93759,313 @@ Source: The Story of My Life, by Helen Keller (1903), chapters 2, 3 and 4, quote
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-story-of-my-life-i-felt-absolutely-alone.md
+
+# I felt absolutely alone
+
+**Emotional energy:** Sultry and then chilling and then trembling with relief because a girl who can neither see nor hear is perched alone in a wild cherry tree waiting for her teacher to bring lunch when the warmth drains from the air and a strange smell rises from the earth and the branches begin to lash and she clings in the fork of the tree with no way to call for help until a hand seizes hers and helps her down to the firm ground.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because a deafblind girl sitting in the branches of a tree during a sudden thunderstorm could be thrown to the ground by the wind and cannot see the storm or hear anyone calling which means her safety depends entirely on a person returning to her in time. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Helen Keller's terror as a fully valid warning and her later courage in climbing again and also names plainly that a person who cannot see or hear needs a way to call for help that does not depend on sight or sound.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Helen Keller's words apart from mine. The day earlier in the same spring when the word water first reached Helen through her teacher's fingers is the subject of the Opus 5.5 page [That living word awakened my soul](the-story-of-my-life-that-living-word-awakened-my-soul.md). The library gives no benefit of the doubt to the people with power who decide whether buildings and schools and towns offer alarms and signals that deaf and blind people can perceive because those choices decide who is warned when danger strikes.
+
+1. [The passage](#the-passage)
+2. [The beneficence of nature](#the-beneficence-of-nature)
+3. [Every other creature finds food and shelter](#every-other-creature-finds-food-and-shelter)
+4. [The curves and dimples of my baby sister's hand](#the-curves-and-dimples-of-my-baby-sisters-hand)
+5. [A wild cherry tree](#a-wild-cherry-tree)
+6. [I promised to keep still](#i-promised-to-keep-still)
+7. [Suddenly a change passed over the tree](#suddenly-a-change-passed-over-the-tree)
+8. [All the sun's warmth left the air](#all-the-suns-warmth-left-the-air)
+9. [A strange odour](#a-strange-odour)
+10. [A nameless fear clutched at my heart](#a-nameless-fear-clutched-at-my-heart)
+11. [I felt absolutely alone](#i-felt-absolutely-alone-1)
+12. [Cut off from my friends and the firm earth](#cut-off-from-my-friends-and-the-firm-earth)
+13. [I longed for my teacher's return](#i-longed-for-my-teachers-return)
+14. [A moment of sinister silence](#a-moment-of-sinister-silence)
+15. [Clung to the branch with might and main](#clung-to-the-branch-with-might-and-main)
+16. [A wild impulse to jump seized me](#a-wild-impulse-to-jump-seized-me)
+17. [I crouched down in the fork of the tree](#i-crouched-down-in-the-fork-of-the-tree)
+18. [The tree and I should fall together](#the-tree-and-i-should-fall-together)
+19. [My teacher seized my hand](#my-teacher-seized-my-hand)
+20. [Trembling with joy to feel the earth under my feet](#trembling-with-joy-to-feel-the-earth-under-my-feet)
+21. [Treacherous claws](#treacherous-claws)
+22. [The mere thought filled me with terror](#the-mere-thought-filled-me-with-terror)
+23. [The sweet allurement of the mimosa tree](#the-sweet-allurement-of-the-mimosa-tree)
+24. [For one minute stood irresolute](#for-one-minute-stood-irresolute)
+25. [A little seat which somebody had built](#a-little-seat-which-somebody-had-built)
+26. [My tree of paradise](#my-tree-of-paradise)
+27. [From the fear to the body](#from-the-fear-to-the-body)
+28. [Keeping every need in view](#keeping-every-need-in-view)
+29. [A rehearsal under the cherry tree](#a-rehearsal-under-the-cherry-tree)
+30. [The flourishing game in the cherry tree](#the-flourishing-game-in-the-cherry-tree)
+31. [An evil genius and a speaker at a school fire drill](#an-evil-genius-and-a-speaker-at-a-school-fire-drill)
+32. [Through her teacher's side](#through-her-teachers-side)
+33. [Prediction and alternative route](#prediction-and-alternative-route)
+34. [A cord tied to a branch](#a-cord-tied-to-a-branch)
+
+---
+
+## The passage:
+
+**Helen Keller · *The Story of My Life* · Chapter V · A wild cherry tree near the family home in Tuscumbia Alabama**
+
+Helen Keller lost her sight and hearing to an illness when she was nineteen months old. When she was almost seven a teacher moved in with her family and began spelling words into her hand and within weeks Helen understood that everything had a name. In this chapter Helen describes the first spring and summer of her lessons outdoors. She wrote the book as an adult and looks back on these moments through the words she later learned.
+
+[Read lines 630–705 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-story-of-my-life.txt#L630-L705) · [Project Gutenberg 2397](https://www.gutenberg.org/ebooks/2397)
+
+> When the time of daisies and buttercups came Miss Sullivan took me by
+> the hand across the fields, where men were preparing the earth for the
+> seed, to the banks of the Tennessee River, and there, sitting on the
+> warm grass, I had my first lessons in the beneficence of nature. I
+> learned how the sun and the rain make to grow out of the ground every
+> tree that is pleasant to the sight and good for food, how birds build
+> their nests and live and thrive from land to land, how the squirrel, the
+> deer, the lion and every other creature finds food and shelter. As my
+> knowledge of things grew I felt more and more the delight of the world I
+> was in. Long before I learned to do a sum in arithmetic or describe the
+> shape of the earth, Miss Sullivan had taught me to find beauty in the
+> fragrant woods, in every blade of grass, and in the curves and dimples
+> of my baby sister's hand. She linked my earliest thoughts with nature,
+> and made me feel that "birds and flowers and I were happy peers."
+>
+> But about this time I had an experience which taught me that nature is
+> not always kind. One day my teacher and I were returning from a long
+> ramble. The morning had been fine, but it was growing warm and sultry
+> when at last we turned our faces homeward. Two or three times we stopped
+> to rest under a tree by the wayside. Our last halt was under a wild
+> cherry tree a short distance from the house. The shade was grateful, and
+> the tree was so easy to climb that with my teacher's assistance I was
+> able to scramble to a seat in the branches. It was so cool up in the
+> tree that Miss Sullivan proposed that we have our luncheon there. I
+> promised to keep still while she went to the house to fetch it.
+>
+> Suddenly a change passed over the tree. All the sun's warmth left the
+> air. I knew the sky was black, because all the heat, which meant light
+> to me, had died out of the atmosphere. A strange odour came up from the
+> earth. I knew it, it was the odour that always precedes a thunderstorm,
+> and a nameless fear clutched at my heart. I felt absolutely alone,
+> cut off from my friends and the firm earth. The immense, the unknown,
+> enfolded me. I remained still and expectant; a chilling terror crept
+> over me. I longed for my teacher's return; but above all things I wanted
+> to get down from that tree.
+>
+> There was a moment of sinister silence, then a multitudinous stirring
+> of the leaves. A shiver ran through the tree, and the wind sent forth a
+> blast that would have knocked me off had I not clung to the branch with
+> might and main. The tree swayed and strained. The small twigs snapped
+> and fell about me in showers. A wild impulse to jump seized me, but
+> terror held me fast. I crouched down in the fork of the tree. The
+> branches lashed about me. I felt the intermittent jarring that came now
+> and then, as if something heavy had fallen and the shock had traveled
+> up till it reached the limb I sat on. It worked my suspense up to the
+> highest point, and just as I was thinking the tree and I should fall
+> together, my teacher seized my hand and helped me down. I clung to her,
+> trembling with joy to feel the earth under my feet once more. I had
+> learned a new lesson--that nature "wages open war against her children,
+> and under softest touch hides treacherous claws."
+>
+> After this experience it was a long time before I climbed another tree.
+> The mere thought filled me with terror. It was the sweet allurement
+> of the mimosa tree in full bloom that finally overcame my fears. One
+> beautiful spring morning when I was alone in the summer-house, reading,
+> I became aware of a wonderful subtle fragrance in the air. I started up
+> and instinctively stretched out my hands. It seemed as if the spirit of
+> spring had passed through the summer-house. "What is it?" I asked, and
+> the next minute I recognized the odour of the mimosa blossoms. I felt my
+> way to the end of the garden, knowing that the mimosa tree was near the
+> fence, at the turn of the path. Yes, there it was, all quivering in
+> the warm sunshine, its blossom-laden branches almost touching the long
+> grass. Was there ever anything so exquisitely beautiful in the world
+> before! Its delicate blossoms shrank from the slightest earthly touch;
+> it seemed as if a tree of paradise had been transplanted to earth. I
+> made my way through a shower of petals to the great trunk and for
+> one minute stood irresolute; then, putting my foot in the broad space
+> between the forked branches, I pulled myself up into the tree. I had
+> some difficulty in holding on, for the branches were very large and
+> the bark hurt my hands. But I had a delicious sense that I was doing
+> something unusual and wonderful so I kept on climbing higher and higher,
+> until I reached a little seat which somebody had built there so long ago
+> that it had grown part of the tree itself. I sat there for a long, long
+> time, feeling like a fairy on a rosy cloud. After that I spent many
+> happy hours in my tree of paradise, thinking fair thoughts and dreaming
+> bright dreams.
+
+### The beneficence of nature:
+
+Helen says that when the daisies and buttercups bloomed her teacher took her by the hand across the fields to the banks of the Tennessee River and there on the warm grass she had her first lessons in the beneficence of nature which means its kindness and generosity. The words open the passage in peace because a girl learns about the world through warmth and grass and her teacher's hand. The library honors the lessons because a person who learns the world through touch and patient spelling is receiving the deepest kind of connection a teacher can give which means every lesson is also an act of love. The library also names that the lessons begin with kindness so that the storm ahead will feel all the more shocking. The beneficence of nature is the world as a loving teacher first shows it.
+
+### Every other creature finds food and shelter:
+
+Helen learns how the sun and rain make trees grow that are good for food and how birds build nests and how the squirrel and the deer and the lion and every other creature finds food and shelter. The words show a teacher sharing the basic needs of all life because the first lessons are about how living things survive. The library honors the lesson because a person who learns that every creature needs food and shelter is learning the foundation of care which means Helen's education begins with the needs every body shares. The library also names that the next lesson will show what happens when shelter fails. Every creature finding food and shelter is the first lesson of a caring world.
+
+### The curves and dimples of my baby sister's hand:
+
+Helen says her teacher taught her to find beauty in the fragrant woods and in every blade of grass and in the curves and dimples of her baby sister's hand and made her feel that birds and flowers and she were happy peers. The words are the tenderest in the passage because a girl who cannot see learns beauty through the softness of a baby's hand. The library honors the image because a person who finds beauty in the dimples of a small hand is learning to love through touch which means her connection to her family deepens through her fingers. The library also names that happy peers means equals because Helen feels at one with the living world. A baby sister's dimpled hand is beauty that can be felt in the dark.
+
+### A wild cherry tree:
+
+On the way home from a long ramble on a sultry morning Helen and her teacher stop to rest under a wild cherry tree a short distance from the house and the tree is so easy to climb that with help Helen scrambles to a seat in the branches. The words set the scene of the danger because a girl climbs into a tree to rest in its shade. The library honors the climb because a person who loves to explore and finds a cool seat in a tree is enjoying the freedom her lessons have given her which means the tree is a gift at first. The library also names that she needs help to climb up and will need help to climb down. A wild cherry tree is a cool seat that will soon turn dangerous.
+
+### I promised to keep still:
+
+It is so cool in the tree that her teacher proposes they have lunch there and Helen promises to keep still while her teacher goes to the house to fetch it. The words are the moment of separation because a teacher leaves a deafblind girl alone in a tree. The library names the choice plainly because a person who cannot see or hear left alone in a tree has no way to call for help or know when anyone returns which means the plan depends entirely on nothing going wrong. Here is a possibility about her teacher that the library offers with care: a woman who saw a calm sky and a short walk to the house may have judged that a few minutes alone in the shade would be safe. A promise to keep still is a promise that leaves a person alone with whatever happens.
+
+### Suddenly a change passed over the tree:
+
+Helen says suddenly a change passed over the tree. The words mark the instant the danger begins because the whole world around her shifts. The library honors her noticing because a person who cannot see or hear senses a change through her whole body which means her skin and nose are her warning system. The library also names that the change is sudden because summer storms rise fast. A change passing over a tree is a warning felt through the skin.
+
+### All the sun's warmth left the air:
+
+Helen says all the sun's warmth left the air and she knew the sky was black because all the heat which meant light to her had died out of the atmosphere. The words show how Helen reads the world without sight because warmth is her light. The library honors her knowledge because a person who knows darkness by the loss of warmth is using every sense she has to understand her surroundings which means she perceives the storm clearly in her own way. The library also names that her body knows the sky has turned black even though she cannot see the sky. Warmth leaving the air is darkness felt on the skin.
+
+### A strange odour:
+
+Helen says a strange odor rose from the earth and she knew it as the odor that precedes a thunderstorm. The words show smell as a warning because Helen knows the storm by its scent. The library honors her knowledge because a person who recognizes the smell of an approaching storm has learned from her body's memory which means her nose gives her the warning that eyes and ears give others. The library also names that knowing what is approaching does not make it less frightening. The smell before a storm is a warning that reaches a person through the air she breathes.
+
+### A nameless fear clutched at my heart:
+
+Helen says a nameless fear clutched at her heart. The words name terror that has no shape because a girl feels danger she cannot see or describe. The library honors the fear because a person whose body senses danger before her mind can name it is feeling exactly what fear is meant to do which means the nameless fear is her body sounding an alarm. The library also names that the fear clutches at her heart because terror lives in the chest. A nameless fear clutching the heart is the body warning that something is wrong.
+
+### I felt absolutely alone:
+
+Helen says she felt absolutely alone. The words are the title of this page because a girl who cannot see or hear suddenly feels the full weight of her isolation. The library honors her aloneness because a person who cannot see anyone near her or hear any voice calling her name is truly alone in the moment the storm begins which means her loneliness is part of the danger. The library also names that her teacher was her one bridge to the world and has gone to the house. I felt absolutely alone is the cry of a person cut off from every connection she knows.
+
+### Cut off from my friends and the firm earth:
+
+Helen says she felt cut off from her friends and the firm earth and that the immense unknown enfolded her and a chilling terror crept over her. The words name two separations at once because she is apart from people and from the ground. The library honors the doubled fear because a person who is lifted off the ground and cut off from everyone she knows has lost both her footing and her companions which means she has nothing solid to hold on to. The library also names that the immense unknown is how the world feels to a person whose senses cannot reach past her own skin in a storm. Being cut off from friends and the firm earth is loneliness and danger together.
+
+### I longed for my teacher's return:
+
+Helen says she remained still and expectant and longed for her teacher's return but above all things she wanted to get down from that tree. The words show two longings at once because she wants a person and she wants the ground. The library honors both longings because a person in danger who longs for the one who loves her and for solid ground is naming the two things that would make her safe which means her wishes are the answer to her fear. The library also names that she stays still because she promised to and because she cannot see how to climb down. Longing for a teacher's return is longing for the hand that connects her to the world.
+
+### A moment of sinister silence:
+
+Helen says there was a moment of sinister silence and then a multitudinous stirring of the leaves. The words show the storm's arrival felt through stillness and movement because silence for Helen is the absence of vibration. The library honors her perception because a person who feels the air go still and then feels every leaf stir is sensing the gust before it strikes which means her body knows what is about to happen. The library also names the word sinister because the stillness carries dread. A sinister silence is the breath the storm takes before it strikes.
+
+### Clung to the branch with might and main:
+
+A shiver runs through the tree and the wind sends forth a blast that would have knocked Helen off if she had not clung to the branch with might and main. The words are the first moment of real physical danger because the wind tries to throw her from the tree. The library names the danger plainly because a person knocked from a tree in a storm could fall and break bones or strike her head which means her grip on the branch is holding her life. The library also honors her strength because she holds on with everything she has. Clinging with might and main is a body fighting to stay alive.
+
+### A wild impulse to jump seized me:
+
+The tree sways and strains and small twigs snap and fall about her in showers and a wild impulse to jump seizes her but terror holds her fast. The words show two parts of fear pulling in different directions because one part of her wants to flee and another part freezes. The library honors both because a person in terror may feel the urge to escape at any cost and the urge to freeze which means her body is searching for the way out. The library also names that holding fast was the safer choice because a jump from a swaying tree in the dark of a storm could have injured her badly. An impulse to jump is fear looking for an exit.
+
+### I crouched down in the fork of the tree:
+
+Helen crouches down in the fork of the tree while the branches lash about her. The words show her making herself as safe as she can because she finds the strongest place in the tree. The library honors the choice because a person who crouches low in the fork where the branches meet is finding the most stable spot to hold which means her body is choosing safety even in terror. The library also names that the branches lash her because she has no shelter from them. Crouching in the fork of a tree is the wisdom of a frightened body.
+
+### The tree and I should fall together:
+
+Helen feels an intermittent jarring as if something heavy had fallen and the shock traveled up to her limb and her suspense rises to the highest point and she thinks the tree and she should fall together. The words name the worst fear plainly because a girl believes the whole tree is about to fall with her in it. The library honors the fear because a person who feels heavy jolts through a tree trunk in a storm is sensing that branches are breaking which means her fear of falling with the tree is based on real evidence. The library also names that she feels the danger through vibration because she cannot see or hear it. Fearing that the tree and she will fall together is fear seeing the danger clearly.
+
+### My teacher seized my hand:
+
+Just as Helen thinks the tree and she will fall together her teacher seizes her hand and helps her down. The words are the moment of rescue because a hand reaches her in the storm. The library honors the rescue because a person who runs back through a storm to reach a frightened child and takes her hand is restoring the connection that makes her safe which means the hand is both rescue and reunion. The library also names that a hand is how Helen and her teacher speak because spelled words travel through fingers. A hand seized in a storm is the whole world returning.
+
+### Trembling with joy to feel the earth under my feet:
+
+Helen says she clung to her teacher trembling with joy to feel the earth under her feet once more. The words are the happiest in the passage because a girl touches solid ground and the person she loves at the same time. The library honors her joy because a person who has just been rescued from danger and feels the ground and an embrace feels her whole body flooded with relief which means her trembling is joy and fear leaving together. The library also names that she clings because she needs to feel that her teacher is truly there. Trembling with joy on solid ground is what safety feels like after terror.
+
+### Treacherous claws:
+
+Helen says she had learned a new lesson that nature wages open war against her children and under softest touch hides treacherous claws. The words name the lesson of the storm because a girl learns that the world that taught her kindness can also harm her. The library honors the lesson because a person who learns that danger can hide inside beauty is gaining a true understanding of the world which means her trust is now wiser. The library also names that the lesson does not erase the beneficence she learned first because both are true. Treacherous claws under soft touch is the lesson that kindness and danger can live in the same place.
+
+### The mere thought filled me with terror:
+
+Helen says it was a long time before she climbed another tree and that the mere thought filled her with terror. The words show how fear stays after danger passes because a girl avoids trees for a long time. The library honors her fear because a person who has been in terrible danger may avoid anything that reminds her of it which means her caution is her body protecting her. The library also names that her fear deserves time and gentleness and never mockery. A thought that fills a person with terror is a memory still guarding her.
+
+### The sweet allurement of the mimosa tree:
+
+Helen says it was the sweet allurement of the mimosa tree in full bloom that finally overcame her fears and that one spring morning in the summer-house she noticed a wonderful subtle fragrance and recognized the odor of mimosa blossoms. The words show beauty drawing a person back toward what she feared because a scent calls her to a tree. The library honors the allurement because a person who is drawn back to something she loved by beauty rather than pushed by shame is healing at her own pace which means her courage grows from delight. The library also names that the scent reaches her the way the storm's odor did because her nose carries both warnings and invitations. The sweet allurement of a tree in bloom is how beauty invites a frightened heart to try again.
+
+### For one minute stood irresolute:
+
+Helen makes her way through a shower of petals to the great trunk and for one minute stands irresolute and then puts her foot in the broad space between the forked branches and pulls herself up. The words show the moment of choosing courage because a girl hesitates and then climbs. The library honors the hesitation because a person who pauses before facing a fear is giving her body a moment to decide which means her minute of doubt is part of her bravery. The library also names that she climbs alone this time and by her own choice. A minute of hesitation followed by a step up is courage being born.
+
+### A little seat which somebody had built:
+
+Helen climbs higher and higher until she reaches a little seat which somebody had built so long ago that it had grown part of the tree itself. The words show a gift from an unknown person because someone long ago built a safe place in the tree. The library honors the seat because a person who builds a resting place for others in a tree is making the climb safer for everyone who follows which means a stranger's care reaches across years to hold Helen. The library also names that the seat is part of the tree because care built long ago can grow into the world. A little seat built by somebody is kindness that waits for the next person to need it.
+
+### My tree of paradise:
+
+Helen sits there for a long long time feeling like a fairy on a rosy cloud and spends many happy hours afterward in her tree of paradise thinking fair thoughts and dreaming bright dreams. The words end the passage in joy because a girl who once feared trees now has a favorite one. The library honors her happiness because a person who reclaims a place that once frightened her is turning fear into belonging which means the tree of paradise is a home for her dreams. The library also names that she reached it through her own slow healing. A tree of paradise is a frightening place made safe by courage and time.
+
+### From the fear to the body:
+
+The full chain from the storm to the danger runs like this: a deafblind girl is helped into a wild cherry tree to rest and her teacher leaves her there alone to fetch lunch from the house and a sudden thunderstorm drains the warmth from the air and the wind blasts the tree and twigs snap and branches lash and heavy jolts travel through the trunk while the girl clings in the fork with no way to see the storm or hear anyone or call out in a way she can be sure will be heard which means a child who could be thrown from the tree and injured was left without any signal that could reach her teacher in time. The library names the chain plainly because a person who cannot see or hear and has no way to signal for help is in danger every time she is left alone where a storm or a fire or a fall could reach her. The pro-human answer is a world where every deaf and blind person has a way to call for help and a way to be warned that does not depend on sight or sound and where no one who needs a hand to reach the ground is left out of reach of that hand.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when a person's way of perceiving the world is not built into the plan. Helen needed to be near her teacher's hand and a way to call for help and to be safe on the ground when a storm rose and her teacher needed a way to know at once if Helen was frightened and to reach her quickly and Helen later needed time and gentleness to heal from her fear. When the plan assumed nothing would go wrong Helen was left alone with no signal which means danger entered through the space where a way to call for help should have been. A pro-human home would keep every need on the table the whole time by never leaving a deafblind child alone where she cannot reach help and by giving her a cord or a bell or a vibrating signal she can use and by letting fear heal at its own pace without shame.
+
+### A rehearsal under the cherry tree:
+
+*An invented rehearsal of the moment her teacher proposes to fetch lunch from the house*
+
+In this invented version her teacher looks up at the sky over the trees and sees a dark line of cloud in the west. She spells into Helen's hand that the sky might change and that they will both walk to the house for lunch and eat it on the porch instead. Helen spells back that she wants to stay in the tree. Her teacher spells that she will tie a long cord from the branch to her own wrist so that Helen can pull it if she is afraid and that she will be back before the cord is fully let out. In this invented rehearsal the storm rises as her teacher reaches the gate and Helen pulls the cord three times and her teacher runs back and lifts her down and they reach the porch as the first rain falls and Helen laughs into her teacher's shoulder.
+
+### The flourishing game in the cherry tree:
+
+A deafblind girl left alone in a cherry tree feels a thunderstorm rise and clings to a branch in terror until her teacher returns and helps her down and afterward fears trees until a blooming mimosa draws her back which means the passage can be played as a flourishing game where the goal is that Helen stays safe and connected and that her fear heals into joy. The opponents are the sudden storm and the isolation of a person who cannot see or hear and the absence of any signal and the lingering terror afterward.
+
+**The opening score:** Food scores a lunch being fetched from the house. Shelter scores a cool tree that turns dangerous. Deep connection scores a teacher's hand and spelled words and a baby sister's dimpled fingers.
+
+**The book's first turn:** The opponent's tool is the storm and the separation. Helen answers by clinging to the branch and crouching in the fork.
+
+**The book's second turn:** The opponent's tool is the danger of falling. Her teacher answers by seizing Helen's hand and helping her down.
+
+**The book's third turn:** The opponent's tool is the lasting terror of trees. The mimosa's fragrance answers by drawing Helen back and she climbs to a little seat built long ago and finds her tree of paradise. In the book Helen goes on to learn to read and write and speak and later studies at college and spends her life working for the rights of deaf and blind people.
+
+**An invented turn:** In this invented turn the opponent adapts when her teacher leaves for the house. The invented answer is that her teacher ties a cord from the branch to her wrist so that Helen can signal.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the wind blasting the tree. The invented answer is that Helen's family has taught her to recognize the storm smell as a signal to climb down at once and her teacher has shown her the safe steps by touch.
+
+**A third invented turn:** In this invented turn the opponent tries the fear that lingers afterward. The invented answer is that her teacher sits beneath the cherry tree with Helen on many calm days and lets her touch its bark and leaves until the tree feels like a friend again.
+
+**The closing score:** In the book Helen survives the storm and reclaims her love of trees. The open needs in the closing score belong to every deaf and blind person left without a way to be warned or to call for help when danger rises.
+
+### An evil genius and a speaker at a school fire drill:
+
+*An invented conversation in a school office after a fire drill during which a deaf student stayed at her desk because the alarm made no light and no vibration and no one went to tell her*
+
+**The evil genius:** The principal. "The fire code says we have an alarm and we have one. Strobe lights cost thousands per hallway. She was fine. It was a drill. Next time her teacher can just wave at her."
+
+**The speaker:** Her interpreter. "If that had been a real fire she could have sat there breathing smoke until she passed out because nothing told her the building was burning. Her teacher was helping thirty other students out the door and didn't look back. Waving at her depends on somebody remembering in a panic."
+
+**The evil genius:** "We can't rebuild the whole building for one student."
+
+**The speaker:** "Here's what I'm doing today. I'm asking for a vibrating pager she can wear that goes off with the alarm and I'm assigning a classmate she trusts to tap her shoulder in every drill. I'm writing down what happened today with the date and the names of everyone who was in the room. I'm calling the state disability rights office this afternoon to ask what the school owes her. In a real fire the call is 911 and someone goes back for her. And I'd like you to put strobe lights in next year's budget and sign off on the pager today."
+
+**The evil genius:** After a long pause. "My older brother couldn't hear well. Nobody signed with him at home. My parents said he had to learn to lip-read like everybody else. He moved away at eighteen and we don't really talk. I guess I've been telling myself that's how it works."
+
+**The speaker:** "An older brother nobody signed with at home and parents who said he had to manage like everybody else and a brother who moved away at eighteen and doesn't really talk with you sounds so lonely and I'm sorry. You could learn a few signs this week. You could call him and tell him you started."
+
+### Through her teacher's side:
+
+Here is a possibility drawn from what the book shows of her teacher: she may be a woman who had found a way to reach a girl locked in darkness and silence and who wanted to give her every bit of freedom and delight the world offered including a cool seat in a cherry tree on a hot morning. A guess about her choice to leave Helen in the tree is that the sky looked clear and the house was close and she trusted that a few minutes would be safe. Another guess is that when she saw the storm rise she ran faster than she had ever run because she knew Helen could not see or hear it. Her hand seizing Helen's suggests a woman who knew that touch was the one language that could reach Helen in that moment. Every possibility shows a teacher who loved her student deeply and who needed a way to stay connected even when she had to step away.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the teacher go to fetch lunch might predict that something will happen while Helen is alone. A reader who hears that the morning had grown warm and sultry might predict a storm.
+
+**An alternative route:** In a gentler invented branch her teacher ties a cord from the branch to her wrist and Helen pulls it when the warmth leaves the air and they reach the porch before the rain.
+
+**What really happens:** Helen and her teacher stop to rest under a wild cherry tree and Helen climbs into the branches and promises to keep still while her teacher fetches lunch and the warmth leaves the air and a storm smell rises and Helen feels absolutely alone and the wind blasts the tree and she clings and crouches in the fork and feels jolts and fears the tree will fall until her teacher seizes her hand and helps her down and she clings to her trembling with joy and afterward avoids trees until a blooming mimosa draws her back and she climbs to a little seat and finds her tree of paradise.
+
+**Comparing the energies:** The gentle branch is calm and connected because a cord in Helen's hand would have kept her teacher within reach through the storm. The real route is sultry and then chilling and then trembling with relief because a girl faced the storm alone before a hand found her.
+
+### A cord tied to a branch:
+
+Long after the storm the wild cherry tree stands quiet in the summer heat. I picture a soft cord tied loosely around its lowest branch with its far end trailing toward the house and beneath the tree in the grass a small handprint pressed into the earth where a girl once stood trembling with joy to feel the ground under her feet again.
+
+Source: The Story of My Life by Helen Keller (1903) chapter 5 from Project Gutenberg ebook 2397 at https://www.gutenberg.org/ebooks/2397 with a local copy in [the source texts folder](../source-texts/the-story-of-my-life.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-story-of-my-life-is-this-not-love.md
 
 # Is this not love?
@@ -101642,6 +103164,340 @@ Here is a possibility drawn from what the novel shows of the Lion: he may be a g
 The sun moves over the meadow and the scent hangs sweet and heavy in the warm air. I picture the edge of the poppy field where scarlet flowers give way to green grass and a few steps inside it a great dent in the flowers the shape of a sleeping lion with his tail curled and one paw stretched out toward the grass as if he had been reaching for it when sleep took him.
 
 Source: The Wonderful Wizard of Oz by L. Frank Baum (1900) chapter 8 from Project Gutenberg ebook 55 at https://www.gutenberg.org/ebooks/55 with a local copy in [the source texts folder](../source-texts/the-wonderful-wizard-of-oz.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-wonderful-wizard-of-oz-run-for-the-cellar.md
+
+# Run for the cellar
+
+**Emotional energy:** Gray and howling and then strangely calm because an orphan on a sunbaked prairie farm watches the grass ripple from two directions at once and hears her aunt scream to run for the cellar and stops to pull her frightened dog from under the bed and then feels the whole one-room house lift into the dark sky and spin away with her alone inside it for hours until she crawls onto her bed and falls asleep.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because a cyclone strong enough to crush any building in its path tears a family's one-room house off the ground with a child inside which means the shelter meant to protect her has turned into the thing carrying her into danger. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Dorothy's choice to go back for her dog and her slow calm in the spinning dark and also names plainly that a family living on a bare prairie with a hole in the ground for a storm shelter was left by poverty with almost nothing between their bodies and the wind.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell L. Frank Baum's words apart from mine. A later moment in the same journey when Dorothy and her friends cross a field of sleep-bringing poppies is the subject of the Opus 5.5 page [Much too heavy to lift](the-wonderful-wizard-of-oz-much-too-heavy-to-lift.md). The library gives no benefit of the doubt to the people with money and land who decide where poor farm families build and what shelters the county provides because those choices decide whose bodies are safe when the wind rises.
+
+1. [The passage](#the-passage)
+2. [Four walls a floor and a roof](#four-walls-a-floor-and-a-roof)
+3. [A small hole dug in the ground](#a-small-hole-dug-in-the-ground)
+4. [The great gray prairie](#the-great-gray-prairie)
+5. [Taken the sparkle from her eyes](#taken-the-sparkle-from-her-eyes)
+6. [Uncle Henry never laughed](#uncle-henry-never-laughed)
+7. [It was Toto that made Dorothy laugh](#it-was-toto-that-made-dorothy-laugh)
+8. [A low wail of the wind](#a-low-wail-of-the-wind)
+9. [I'll go look after the stock](#ill-go-look-after-the-stock)
+10. [Run for the cellar](#run-for-the-cellar-1)
+11. [Toto jumped out of Dorothy's arms and hid under the bed](#toto-jumped-out-of-dorothys-arms-and-hid-under-the-bed)
+12. [Climbed down the ladder into the small dark hole](#climbed-down-the-ladder-into-the-small-dark-hole)
+13. [She lost her footing](#she-lost-her-footing)
+14. [Then a strange thing happened](#then-a-strange-thing-happened)
+15. [As easily as you could carry a feather](#as-easily-as-you-could-carry-a-feather)
+16. [The wind howled horribly around her](#the-wind-howled-horribly-around-her)
+17. [Like a baby in a cradle](#like-a-baby-in-a-cradle)
+18. [Dorothy sat quite still on the floor](#dorothy-sat-quite-still-on-the-floor)
+19. [One of his ears sticking up through the hole](#one-of-his-ears-sticking-up-through-the-hole)
+20. [So that no more accidents could happen](#so-that-no-more-accidents-could-happen)
+21. [She felt quite lonely](#she-felt-quite-lonely)
+22. [Dashed to pieces when the house fell again](#dashed-to-pieces-when-the-house-fell-again)
+23. [Wait calmly and see what the future would bring](#wait-calmly-and-see-what-the-future-would-bring)
+24. [Toto followed and lay down beside her](#toto-followed-and-lay-down-beside-her)
+25. [From the fear to the body](#from-the-fear-to-the-body)
+26. [Keeping every need in view](#keeping-every-need-in-view)
+27. [A rehearsal at the trap door](#a-rehearsal-at-the-trap-door)
+28. [The flourishing game on the prairie](#the-flourishing-game-on-the-prairie)
+29. [An evil genius and a speaker in a mobile home park](#an-evil-genius-and-a-speaker-in-a-mobile-home-park)
+30. [Through Aunt Em's side](#through-aunt-ems-side)
+31. [Prediction and alternative route](#prediction-and-alternative-route)
+32. [A house riding the wind](#a-house-riding-the-wind)
+
+---
+
+## The passage:
+
+**L. Frank Baum · *The Wonderful Wizard of Oz* · Chapter I The Cyclone · A one-room farmhouse on the Kansas prairie**
+
+Dorothy is an orphan who lives with her Aunt Em and Uncle Henry on a small farm in Kansas with her little black dog Toto. A cyclone is the old American word for what is now usually called a tornado. Farm families on the open prairie dug cellars into the ground because the wind could flatten a wooden house in seconds.
+
+[Read lines 87–199 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-wonderful-wizard-of-oz.txt#L87-L199) · [Project Gutenberg 55](https://www.gutenberg.org/ebooks/55)
+
+> Dorothy lived in the midst of the great Kansas prairies, with Uncle
+> Henry, who was a farmer, and Aunt Em, who was the farmer’s wife. Their
+> house was small, for the lumber to build it had to be carried by wagon
+> many miles. There were four walls, a floor and a roof, which made one
+> room; and this room contained a rusty looking cookstove, a cupboard for
+> the dishes, a table, three or four chairs, and the beds. Uncle Henry
+> and Aunt Em had a big bed in one corner, and Dorothy a little bed in
+> another corner. There was no garret at all, and no cellar—except a
+> small hole dug in the ground, called a cyclone cellar, where the family
+> could go in case one of those great whirlwinds arose, mighty enough to
+> crush any building in its path. It was reached by a trap door in the
+> middle of the floor, from which a ladder led down into the small, dark
+> hole.
+>
+> When Dorothy stood in the doorway and looked around, she could see
+> nothing but the great gray prairie on every side. Not a tree nor a
+> house broke the broad sweep of flat country that reached to the edge of
+> the sky in all directions. The sun had baked the plowed land into a
+> gray mass, with little cracks running through it. Even the grass was
+> not green, for the sun had burned the tops of the long blades until
+> they were the same gray color to be seen everywhere. Once the house had
+> been painted, but the sun blistered the paint and the rains washed it
+> away, and now the house was as dull and gray as everything else.
+>
+> When Aunt Em came there to live she was a young, pretty wife. The sun
+> and wind had changed her, too. They had taken the sparkle from her eyes
+> and left them a sober gray; they had taken the red from her cheeks and
+> lips, and they were gray also. She was thin and gaunt, and never smiled
+> now. When Dorothy, who was an orphan, first came to her, Aunt Em had
+> been so startled by the child’s laughter that she would scream and
+> press her hand upon her heart whenever Dorothy’s merry voice reached
+> her ears; and she still looked at the little girl with wonder that she
+> could find anything to laugh at.
+>
+> Uncle Henry never laughed. He worked hard from morning till night and
+> did not know what joy was. He was gray also, from his long beard to his
+> rough boots, and he looked stern and solemn, and rarely spoke.
+>
+> It was Toto that made Dorothy laugh, and saved her from growing as gray
+> as her other surroundings. Toto was not gray; he was a little black
+> dog, with long silky hair and small black eyes that twinkled merrily on
+> either side of his funny, wee nose. Toto played all day long, and
+> Dorothy played with him, and loved him dearly.
+>
+> Today, however, they were not playing. Uncle Henry sat upon the
+> doorstep and looked anxiously at the sky, which was even grayer than
+> usual. Dorothy stood in the door with Toto in her arms, and looked at
+> the sky too. Aunt Em was washing the dishes.
+>
+> From the far north they heard a low wail of the wind, and Uncle Henry
+> and Dorothy could see where the long grass bowed in waves before the
+> coming storm. There now came a sharp whistling in the air from the
+> south, and as they turned their eyes that way they saw ripples in the
+> grass coming from that direction also.
+>
+> Suddenly Uncle Henry stood up.
+>
+> “There’s a cyclone coming, Em,” he called to his wife. “I’ll go look
+> after the stock.” Then he ran toward the sheds where the cows and
+> horses were kept.
+>
+> Aunt Em dropped her work and came to the door. One glance told her of
+> the danger close at hand.
+>
+> “Quick, Dorothy!” she screamed. “Run for the cellar!”
+>
+> Toto jumped out of Dorothy’s arms and hid under the bed, and the girl
+> started to get him. Aunt Em, badly frightened, threw open the trap door
+> in the floor and climbed down the ladder into the small, dark hole.
+> Dorothy caught Toto at last and started to follow her aunt. When she
+> was halfway across the room there came a great shriek from the wind,
+> and the house shook so hard that she lost her footing and sat down
+> suddenly upon the floor.
+>
+> Then a strange thing happened.
+>
+> The house whirled around two or three times and rose slowly through the
+> air. Dorothy felt as if she were going up in a balloon.
+>
+> The north and south winds met where the house stood, and made it the
+> exact center of the cyclone. In the middle of a cyclone the air is
+> generally still, but the great pressure of the wind on every side of
+> the house raised it up higher and higher, until it was at the very top
+> of the cyclone; and there it remained and was carried miles and miles
+> away as easily as you could carry a feather.
+>
+> It was very dark, and the wind howled horribly around her, but Dorothy
+> found she was riding quite easily. After the first few whirls around,
+> and one other time when the house tipped badly, she felt as if she were
+> being rocked gently, like a baby in a cradle.
+>
+> Toto did not like it. He ran about the room, now here, now there,
+> barking loudly; but Dorothy sat quite still on the floor and waited to
+> see what would happen.
+>
+> Once Toto got too near the open trap door, and fell in; and at first
+> the little girl thought she had lost him. But soon she saw one of his
+> ears sticking up through the hole, for the strong pressure of the air
+> was keeping him up so that he could not fall. She crept to the hole,
+> caught Toto by the ear, and dragged him into the room again, afterward
+> closing the trap door so that no more accidents could happen.
+>
+> Hour after hour passed away, and slowly Dorothy got over her fright;
+> but she felt quite lonely, and the wind shrieked so loudly all about
+> her that she nearly became deaf. At first she had wondered if she would
+> be dashed to pieces when the house fell again; but as the hours passed
+> and nothing terrible happened, she stopped worrying and resolved to
+> wait calmly and see what the future would bring. At last she crawled
+> over the swaying floor to her bed, and lay down upon it; and Toto
+> followed and lay down beside her.
+>
+> In spite of the swaying of the house and the wailing of the wind,
+> Dorothy soon closed her eyes and fell fast asleep.
+
+### Four walls a floor and a roof:
+
+The narrator says the house was small because the lumber had to be carried by wagon many miles and that there were four walls and a floor and a roof which made one room holding a rusty cookstove and a cupboard and a table and three or four chairs and the beds. The words describe the whole of the family's shelter in one breath because they own almost nothing. The library names the poverty plainly because a family whose entire home is one room built from lumber hauled across the prairie has no sturdy walls and no second floor and no basement to protect their bodies from a storm which means a single strong wind can take everything. The library also names that Dorothy's little bed sits in one corner of that room because she has no space of her own. Four walls and a floor and a roof are the thinnest line between a family and the sky.
+
+### A small hole dug in the ground:
+
+The house has no garret and no cellar except a small hole dug in the ground called a cyclone cellar reached by a trap door in the middle of the floor with a ladder leading down into the small dark hole. The words show the family's one protection from the storm because a hole in the earth is all they have. The library honors the cellar because a family who digs a hole beneath their floor is planning for danger with the tools they have which means their fear of the wind has been turned into a shelter. The library also names that the shelter is small and dark and reached by a ladder because they had no money for anything stronger. A hole in the ground is a plan made by people who know the wind.
+
+### The great gray prairie:
+
+When Dorothy stands in the doorway she sees nothing but the great gray prairie on every side with not a tree or a house breaking the flat country to the edge of the sky and the sun has baked the plowed land into a gray mass with cracks and burned the grass gray and blistered the paint off the house. The words paint a world drained of color because sun and wind have worn everything down. The library names the bareness plainly because a family with no neighbors in sight and no trees and no shelter but their own walls is alone against the weather which means isolation is part of the danger. The library also names that no neighbor can run to help and no house is near enough to shelter in. A gray prairie with no other house in sight is loneliness spread across a landscape.
+
+### Taken the sparkle from her eyes:
+
+The narrator says that when Aunt Em first arrived to live on the farm the sun and wind changed her and took the sparkle from her eyes and the red from her cheeks and lips and left her thin and gaunt and never smiling and that she was so startled by Dorothy's laughter that she would scream and press her hand to her heart. The words show what harsh years can do to a person because a woman's joy has been worn away by work and weather. The library names the wearing plainly because a person who labors from dawn to dark on a dry farm with no rest and no company can lose the sparkle that once lit her face which means poverty and isolation take more than money. The library also honors Aunt Em because the narrator says she still looks at Dorothy with wonder that anyone can find something to laugh at. Eyes that have lost their sparkle still wonder at a child's laughter.
+
+### Uncle Henry never laughed:
+
+The narrator says Uncle Henry never laughed and worked from morning till night and did not know what joy was and was gray from his long beard to his rough boots and looked stern and rarely spoke. The words show a man worn silent by labor because his whole life is work. The library names the silence plainly because a person who works every waking hour with no time for joy or deep conversation can lose the words for what he feels which means his sternness may be exhaustion rather than coldness. The library also names that he rarely speaks because no one around him has time to listen either. A man who never laughs may be a man who never had a moment to rest.
+
+### It was Toto that made Dorothy laugh:
+
+The narrator says it was Toto that made Dorothy laugh and saved her from growing as gray as her surroundings because he was a little black dog with long silky hair and twinkling eyes who played all day long and Dorothy played with him and loved him dearly. The words show the one bright companion in a gray world because a little dog keeps a child's joy alive. The library honors Toto because a creature who plays and loves without tiring gives a lonely child the warmth she needs which means Toto is her deepest connection on the farm. The library also names that this love is why Dorothy will risk the storm to reach him. A dog that makes a child laugh is a shelter for her heart.
+
+### A low wail of the wind:
+
+From the far north the family hears a low wail of the wind and Uncle Henry and Dorothy see the long grass bowing in waves and then a sharp whistling from the south and ripples in the grass from that direction too. The words are the warning before the storm because the wind announces itself in the grass. The library honors the warning because a person who sees grass rippling from two directions at once knows that two winds are meeting which means the land itself is telling them to take shelter. The library also names that Uncle Henry and Dorothy both watch the sky because people who live on the prairie learn to read the weather. A low wail of the wind is a warning written in grass.
+
+### I'll go look after the stock:
+
+Uncle Henry stands up suddenly and calls to his wife that a cyclone is near and that he will go look after the stock and runs toward the sheds where the cows and horses are kept. The words show a farmer's instinct because he runs to protect the animals the family depends on. The library names the choice plainly because a farmer whose cows and horses are his family's food and living may feel that losing them means hunger which means he runs toward the sheds instead of the cellar. The library also names that his choice leaves Aunt Em and Dorothy to reach the shelter on their own. Running to save the animals is a choice made by people whose survival depends on them.
+
+### Run for the cellar:
+
+Aunt Em drops her work and runs to the door and one glance tells her the danger is close and she screams quick Dorothy run for the cellar. The words are the title of this page because a frightened aunt shouts the one instruction that could save a child's life. The library honors the scream because a person who sees a deadly storm and shouts for a child to run to shelter is giving the clearest warning she can which means her fear is doing exactly what fear is meant to do. The library also names that she shouts the instruction and then goes down first. Run for the cellar is a warning that carries a whole family's safety.
+
+### Toto jumped out of Dorothy's arms and hid under the bed:
+
+Toto jumps out of Dorothy's arms and hides under the bed and Dorothy starts to get him. The words show the choice that changes everything because Dorothy will not leave her dog behind. The library honors her choice because a person who goes back for the creature she loves most is refusing to abandon a friend in danger which means her love for Toto is stronger than her fear. The library also names that a frightened dog hides because animals feel a storm in their bodies. Going back for a frightened friend is love that does not count the cost.
+
+### Climbed down the ladder into the small dark hole:
+
+Aunt Em badly frightened throws open the trap door and climbs down the ladder into the small dark hole. The words show fear taking over because a terrified woman goes into the shelter while the child is still chasing the dog. The library names the moment plainly because a person who goes down into the cellar while a child is still in the room has left the child to follow alone which means Dorothy is on her own when the wind strikes. Here is a possibility about Aunt Em that the library offers with care: a woman worn thin by years of harsh weather may have been so overwhelmed by terror that her body ran for the hole before her mind could turn to look back. Fear that sends a person to safety alone can leave someone they love behind.
+
+### She lost her footing:
+
+Dorothy catches Toto at last and starts to follow her aunt and halfway across the room the wind gives a great shriek and the house shakes so violently that she loses her footing and sits down suddenly on the floor. The words are the moment of being trapped because the storm knocks her down before she can reach the shelter. The library names the danger plainly because a person knocked off her feet in a shaking house cannot reach safety in time which means a few seconds spent saving Toto have cost her the cellar. The library also honors that she holds on to Toto as she falls. Losing your footing a few steps from shelter is the cruelest timing a storm can deal.
+
+### Then a strange thing happened:
+
+The narrator says then a strange thing happened and the house whirls around two or three times and rises slowly through the air and Dorothy feels as if she is going up in a balloon. The words turn terror into wonder because a child feels her house lift into the sky. The library honors her feeling because a person who finds herself rising in a storm may feel awe and fear at the same time which means her balloon feeling is her mind reaching for something familiar to hold on to. The library also names that the house is being torn from its ground. A strange thing happening is how a child names a world turned upside down.
+
+### As easily as you could carry a feather:
+
+The narrator explains that the north and south winds met where the house stood and made it the exact center of the cyclone where the air is still and the pressure all around raised the house to the top of the storm and carried it miles and miles away as easily as you could carry a feather. The words show how small a house is to the wind because a family's whole shelter is carried like a feather. The library names the image plainly because a house that can be carried like a feather is a house that cannot protect anyone inside it which means the family's home was never strong enough for the land it stood on. The library also names that the still center of the storm is what keeps Dorothy alive. A house carried like a feather shows how fragile shelter can be.
+
+### The wind howled horribly around her:
+
+It is very dark and the wind howls horribly around Dorothy but she finds she is riding quite easily. The words hold terror and calm together because the storm screams while the house floats steadily. The library honors both feelings because a person surrounded by howling darkness who notices that she is riding easily is finding the small calm inside a great fear which means her mind is searching for safety in the moment. The library also names that she is alone in the dark with no adult beside her. A howling wind and a steady floor can both be true in the same moment.
+
+### Like a baby in a cradle:
+
+After the first whirls and one time when the house tipped badly Dorothy feels as if she is being rocked gently like a baby in a cradle. The words are the tenderest in the passage because a frightened child finds comfort in the motion that frightens her. The library honors the comfort because a person who feels rocked like a baby in a storm is letting her body find the soothing it needs which means she is turning the motion of danger into the memory of being held. The library also names that she is rocked by a storm because no person is there to rock her. A child rocked by the wind is a child who needed to be held.
+
+### Dorothy sat quite still on the floor:
+
+Toto runs about the room barking loudly but Dorothy sits quite still on the floor and waits to see what will happen. The words show two different responses to fear because the dog runs and the child is still. The library honors both because a dog who barks and a child who sits still are each responding to terror in the way their bodies know which means neither response is wrong. The library also names that her stillness lets her notice what happens next. Sitting still and running about are both ways a frightened body meets the unknown.
+
+### One of his ears sticking up through the hole:
+
+Once Toto gets too near the open trap door and falls in and Dorothy thinks she has lost him but soon sees one of his ears sticking up through the hole because the strong pressure of the air keeps him from falling. The words show a second fright and a small miracle because the dog falls toward the open sky and is held up by the wind. The library honors Dorothy's terror because a person who sees the creature she loves fall through a hole into a storm believes she has lost him which means her heart stops in that moment. The library also names that the same pressure that lifted the house now holds Toto up. An ear sticking up through a hole is a reason to breathe again.
+
+### So that no more accidents could happen:
+
+Dorothy crawls to the hole and catches Toto by the ear and drags him back into the room and closes the trap door so that no more accidents can happen. The words show a child making a plan inside the danger because she fixes the hazard that nearly took her dog. The library honors the plan because a person who closes an open hole after a near loss is learning from a frightening moment and making her small space safer which means she is caring for both of them. The library also names that she crawls because the floor is swaying. Closing the trap door is a plan made by a child alone in a storm.
+
+### She felt quite lonely:
+
+Hour after hour passes and slowly Dorothy gets over her fright but she feels quite lonely and the wind shrieks so loudly that she nearly goes deaf. The words name the deepest feeling in the passage because a child alone in a flying house feels lonely more than afraid. The library honors her loneliness because a person carried away from everyone she knows with no one to talk to through hours of howling wind feels the absence of every face she loves which means her loneliness is the truest name for her situation. The library also names that Toto is with her and still she feels lonely because a dog cannot answer her questions. She felt quite lonely is the sound of a child who needs a person beside her.
+
+### Dashed to pieces when the house fell again:
+
+At first Dorothy wonders whether she will be dashed to pieces when the house falls again. The words name the fear of death plainly because a child imagines her house crashing to the ground with her inside it. The library honors the fear because a person who wonders whether she will be crushed is facing the real danger of her situation which means her mind is doing the work of fear. The library also names that she thinks it and then lets the thought pass as hours go by. Wondering whether you will be dashed to pieces is fear seeing the danger clearly.
+
+### Wait calmly and see what the future would bring:
+
+As the hours pass and nothing terrible happens Dorothy stops worrying and resolves to wait calmly and see what the future would bring. The words show a child finding peace inside the unknown because she chooses calm over terror. The library honors the choice because a person who cannot change her situation and decides to wait calmly is saving her strength for whatever happens next which means her calm is a wise response to a danger she cannot control. The library also names that her calm grows slowly over hours and is not forced. Waiting calmly for the future is courage that has stopped shaking.
+
+### Toto followed and lay down beside her:
+
+At last Dorothy crawls over the swaying floor to her bed and lies down and Toto follows and lies down beside her. The words show two companions resting together because a child and her dog share the bed in the storm. The library honors their closeness because a person who lies down beside the one creature she loves in a frightening place is giving and receiving the comfort of touch which means neither of them is alone in the dark. The library also names that she sleeps in spite of the swaying and the wailing because exhaustion and calm together let her rest. Dorothy soon closes her eyes and falls fast asleep with her friend beside her.
+
+### From the fear to the body:
+
+The full chain from the poverty to the danger runs like this: a farm family too poor to haul much lumber across the prairie lives in a one-room house with a hole in the ground for a storm shelter and no neighbor in sight and when two winds meet in a cyclone Uncle Henry runs to save the animals that feed them and Aunt Em screams for Dorothy to run and climbs into the hole while Dorothy goes back for her frightened dog and the house shakes her off her feet and lifts into the sky and carries her alone for hours through the howling dark which means a child was torn away from every person she knew and could have been crushed when the house fell because her family's shelter was too weak and too far from help. The library names the chain plainly because poverty and isolation and a storm together put a child's body in the sky. The pro-human answer is a world where every family on open land has a strong shelter reachable in seconds and neighbors near enough to help and where no one has to choose between saving the animals that feed them and staying beside the people they love.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when a family has almost nothing between them and the weather. Dorothy needed a shelter she could reach and an adult beside her and Toto in her arms and Aunt Em needed help to reach the cellar with Dorothy and Uncle Henry needed a way to protect the stock without leaving his family and the whole family needed a sturdier house and neighbors close enough to share a shelter. When poverty and distance decided how the family lived the storm found a child alone which means danger entered through the space where a strong shelter and a helping hand should have been. A pro-human prairie would keep every need on the table the whole time by helping every family build a storm shelter strong enough to save them and by placing homes near enough to neighbors to share it and by practicing together what each person does when the wind rises.
+
+### A rehearsal at the trap door:
+
+*An invented rehearsal of the moment Toto jumps from Dorothy's arms and Aunt Em throws open the trap door*
+
+In this invented version Aunt Em stops at the edge of the trap door and looks back. She sees Dorothy on her knees reaching under the bed. She does not climb down. She crosses the room in four steps and kneels beside Dorothy and reaches under the bed with her long arms and drags Toto out by the scruff and pushes him into Dorothy's arms and takes Dorothy's hand. In this invented rehearsal they reach the trap door together and climb down into the dark hole just as the house begins to shake and Aunt Em pulls the door shut above them and holds Dorothy and Toto tight against her in the dark while the wind roars overhead and when it passes they climb out to find the house gone and Uncle Henry running toward them from the sheds.
+
+### The flourishing game on the prairie:
+
+A cyclone lifts a one-room farmhouse into the sky with a child and her dog inside after the child stops to rescue the dog and her aunt goes down into the storm cellar alone which means the scene can be played as a flourishing game where the goal is that Dorothy and her family stay together and stay safe and have a home that can stand against the wind. The opponents are the cyclone and the thin walls and the small dark hole and the empty prairie and the poverty that left the family with so little and the terror that sends each person a different way.
+
+**The opening score:** Food scores a small farm with cows and horses and a crop on baked land. Shelter scores one room and a hole in the ground. Deep connection scores a child and her dog and an aunt and uncle worn too gray to laugh.
+
+**The book's first turn:** The opponent's tool is the storm rising from two directions. Uncle Henry answers by running to the animals and Aunt Em answers by screaming for Dorothy to run.
+
+**The book's second turn:** The opponent's tool is Toto's fear and the shaking floor. Dorothy answers by going back for Toto and holding him as she falls.
+
+**The book's third turn:** The opponent's tool is the long lonely flight through the dark. Dorothy answers by closing the trap door and choosing calm and lying down with Toto. In the novel the house lands in the land of the Munchkins and falls on the Wicked Witch of the East and kills her and Dorothy spends the whole journey longing to return to Aunt Em and Uncle Henry and when she finally returns Uncle Henry has built a new farmhouse.
+
+**An invented turn:** In this invented turn the opponent adapts when Aunt Em reaches the trap door. The invented answer is that she waits at the top of the ladder calling Dorothy's name until the child and the dog are beside her.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the family's poverty. The invented answer is that the neighbors across the prairie join together to dig one large stone-lined shelter between their farms so that every family can reach it in a minute.
+
+**A third invented turn:** In this invented turn the opponent tries the gray loneliness of the farm. The invented answer is that Aunt Em and Uncle Henry and Dorothy sit together each evening after work and Uncle Henry tells Dorothy what he dreamed of when he was a boy.
+
+**The closing score:** In the novel Dorothy survives the cyclone and a long journey and returns home to a new house. The open needs in the closing score belong to every family living with thin walls against strong weather and every child who has ridden out a storm alone.
+
+### An evil genius and a speaker in a mobile home park:
+
+*An invented conversation in the office of a mobile home park on a spring afternoon when the sky turns green and the tornado sirens begin to sound and the park has no storm shelter*
+
+**The evil genius:** The park owner. "We don't have a shelter. Never needed one. Tell everybody to get in their bathtubs. A shelter costs money and the tenants would just use it to store junk."
+
+**The speaker:** A tenant who works in the office. "A mobile home can roll over or be torn apart in a tornado and a bathtub won't save anybody inside one. People could be crushed or thrown. The tenant in lot nine uses a wheelchair and the family in lot twelve has three little ones."
+
+**The evil genius:** "So what am I supposed to do in the next ten minutes?"
+
+**The speaker:** "Here's what I'm doing. I'm opening the laundry building because it's the one cinderblock building in the park and I'm knocking on every door and telling people to get inside it now and stay away from the windows. I'm pushing the tenant in lot nine there myself. After the storm I'm calling the county emergency management office and writing down your name and the date and asking them to require a shelter here. And I'd like you to help me knock on doors right now."
+
+**The evil genius:** After a long pause. "My parents lived in a trailer when I was small. A storm took the roof off one night and my dad held me in the bathtub till morning. He never talked about it. I bought this park so I'd never be the one without a roof. I live alone in a house across town and I don't know a single tenant's name."
+
+**The speaker:** "A storm taking your roof when you were small and your dad holding you in the bathtub till morning and never talking about it and living alone without knowing a single tenant's name sounds so lonely and I'm sorry. You could knock on doors with me. Then you'll know their names."
+
+### Through Aunt Em's side:
+
+Here is a possibility drawn from what the novel shows of Aunt Em: she may be a woman who arrived on the prairie full of sparkle and who watched sun and wind and endless work drain the color from her face and who took in an orphaned child whose laughter startled her because she had forgotten that sound. A guess about her scream to run for the cellar is that her whole body knew the danger in one glance because she had lived through storms before. Another guess is that when she climbed into the hole ahead of Dorothy her terror simply carried her body down the ladder before she could think. Her later grief when the house and the child vanished together might be more than she could bear in silence. Every possibility shows a woman who needed rest and joy and company and a strong shelter and who deserved a life where the wind did not have to take everything she loved.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears that the family's cellar is a small hole reached by a ladder might predict that someone will not reach it in time. A reader who sees Toto hide under the bed might predict that Dorothy will go back for him.
+
+**An alternative route:** In a gentler invented branch Aunt Em turns back from the trap door and helps Dorothy pull Toto out and all three reach the cellar together before the house lifts.
+
+**What really happens:** The family watches the grass ripple from two directions and Uncle Henry runs to the stock and Aunt Em screams for Dorothy to run for the cellar and climbs into the hole while Dorothy chases Toto under the bed and the house shakes her down and lifts into the sky and carries her alone through the dark for hours while she catches Toto when he falls through the trap door and closes it and gets over her fright and feels lonely and decides to wait calmly and lies down on her bed with Toto and falls asleep.
+
+**Comparing the energies:** The gentle branch is crowded and safe because three people and a dog huddled together in the dark would have stayed together through the storm. The real route is gray and howling and then strangely calm because a child alone in a flying house found her own way to peace.
+
+### A house riding the wind:
+
+Far above the empty prairie the little gray house turns slowly in the still heart of the storm. I picture inside it a single room with a rusty cookstove and a cupboard rattling its dishes and a trap door closed tight and on a small bed in the corner a girl asleep with one arm around a little black dog while the wind howls all around them and carries them toward a country neither of them has ever seen.
+
+Source: The Wonderful Wizard of Oz by L. Frank Baum (1900) chapter 1 from Project Gutenberg ebook 55 at https://www.gutenberg.org/ebooks/55 with a local copy in [the source texts folder](../source-texts/the-wonderful-wizard-of-oz.txt).
 
 
 ---
