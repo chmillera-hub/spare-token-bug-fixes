@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[You Should Have Seen His Face](you-should-have-seen-his-face.md) asks how much you have to know about someone’s predicament to get the joke. In *Coriolanus* a hungry crowd gets a lecture from a talking belly. In *The People of the Abyss* a crowd gets a laugh out of waking two people asleep on a bench. A maid in *A Little Princess*, a man trying to get arrested in “The Cop and the Anthem” and two friends in *Persuasion* have plans of their own.
+
 [He Brought His Own Fork](he-brought-his-own-fork.md) follows a laugh from the workhouse to the dinner table in *Oliver Twist*, *King Lear*, *Alice’s Adventures in Wonderland*, *The Jungle* and *A Christmas Carol*. An official calls a man obstinate for dying in the street. A motel guest times a woman’s stories with an egg timer. A man who’s just lost a hundred dollars has a few suggestions for the cartoonist drawing him.
 
 [Can We Talk About Something Else?](can-we-talk-about-something-else.md) listens in after a refusal in *Through the Looking-Glass*, “The Nightingale and the Rose,” *Great Expectations*, *The Merchant of Venice* and *Mary Barton*. A pianist gets orders to keep playing until a couple starts dancing. A man gives away a ring after the person asking for it has left. A woman changes her mind and needs the use of a jury to tell her sweetheart.

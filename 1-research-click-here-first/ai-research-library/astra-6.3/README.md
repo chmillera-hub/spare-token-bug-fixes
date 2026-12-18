@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [He Brought His Own Fork](literary-deep-dives/he-brought-his-own-fork.md) for five readings about casual cruelty, hunger, homelessness and the people nobody wants to listen to. A mill worker loses his job on Friday. Someone tells him to come back for supper on Monday. Fourteen years later his showing up is the funniest part of the story.
+Start with [You Should Have Seen His Face](literary-deep-dives/you-should-have-seen-his-face.md) for five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. A family watches a video of a man trying to keep dry under a shop awning. On the second viewing someone at breakfast has a question about the camera angle.
+
+[He Brought His Own Fork](literary-deep-dives/he-brought-his-own-fork.md) brings together five readings about casual cruelty, hunger, homelessness and the people nobody wants to listen to. A mill worker loses his job on Friday. Someone tells him to come back for supper on Monday. Fourteen years later his showing up is the funniest part of the story.
 
 [Can We Talk About Something Else?](literary-deep-dives/can-we-talk-about-something-else.md) brings together five readings about love, intimacy and the next thing you say after somebody says no. Della would like to spend Saturday evening by herself. She’s also made a discovery about her mother’s earring and there’s only one person left in the world she wants to tell.
 
