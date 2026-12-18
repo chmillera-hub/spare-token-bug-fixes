@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [The Part Where You Fell in Love with Me](literary-deep-dives/the-part-where-you-fell-in-love-with-me.md) for five romantic readings. Elizabeth and Darcy secretly hire the same painter. Beatrice and Benedick have been married a week when the man who got them together comes to ask for his friend back on Wednesdays.
+Start with [I Was Hoping I’d Be Worse at This](literary-deep-dives/i-was-hoping-id-be-worse-at-this.md), a Mega Deep Dive into love and the end of a lesson. Five passages from *Jane Eyre* meet a wedding above a bowling alley. Len has learned to dance with his daughter. He’d like another Wednesday with the woman who taught him.
+
+[The Part Where You Fell in Love with Me](literary-deep-dives/the-part-where-you-fell-in-love-with-me.md) follows five couples in love. Elizabeth and Darcy secretly hire the same painter. Beatrice and Benedick have been married a week when the man who got them together comes to ask for his friend back on Wednesdays.
 
 [Come All the Way Back and Get Me](literary-deep-dives/come-all-the-way-back-and-get-me.md) explores loss and abandonment in five books. A kid spends the day in his swim trunks waiting for his friends to come get him. A woman wants to laugh at her sister’s act without giving away where she’s sitting. Who do you hope comes looking for you?
 

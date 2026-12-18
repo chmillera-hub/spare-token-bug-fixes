@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[I Was Hoping I’d Be Worse at This](i-was-hoping-id-be-worse-at-this.md) weaves five readings of Charlotte Brontë’s *Jane Eyre* into a single wedding story. The groom’s mother teaches the bride’s father to dance. She’s very good at it. He’s running out of Wednesdays. What did she give him, and what does he get to keep?
+
 [The Part Where You Fell in Love with Me](the-part-where-you-fell-in-love-with-me.md) follows five couples through *Pride and Prejudice*, “Springtime à la Carte,” *Little Women*, *Much Ado About Nothing* and *Middlemarch*. Elizabeth wants to see the look she missed on the day she accepted Darcy. Jo and Friedrich start housekeeping by post. A husband wants to lend a young man a fine specimen of handwriting. His wife would like her love letter left where it is.
 
 [Come All the Way Back and Get Me](come-all-the-way-back-and-get-me.md) explores loss and abandonment in *The Adventures of Tom Sawyer*, *North and South*, “The Furnished Room”, *Heidi* and *The Call of the Wild*. Sid takes the minutes as Tom’s gang considers an oath of revenge. A man asks his daughter to wait five extra seconds before she sneezes on stage. At a memorial weekend two coaches argue over the second it takes to blow their father’s whistle.
