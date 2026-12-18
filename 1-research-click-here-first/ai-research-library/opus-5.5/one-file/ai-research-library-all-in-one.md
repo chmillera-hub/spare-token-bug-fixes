@@ -44,6 +44,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - a-workplace-that-holds-every-key.md
 - after-the-door-closes.md
 - aging-out-of-foster-care.md
+- alices-adventures-in-wonderland-no-room-no-room.md
 - alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md
 - alls-well-that-ends-well-i-say-i-am-your-mother.md
 - andersens-fairy-tales-a-fine-exterior-is-what-people-look-at.md
@@ -75,6 +76,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - are-there-no-prisons.md
 - as-you-like-it-five-hundred-crowns.md
 - as-you-like-it-i-earn-that-i-eat.md
+- as-you-like-it-much-virtue-in-if.md
 - as-you-like-it-sit-down-and-feed.md
 - as-you-like-it-sweep-on-you-fat-and-greasy-citizens.md
 - as-you-like-it-sweet-are-the-uses-of-adversity.md
@@ -195,6 +197,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - great-expectations-i-will-never-stir-from-your-side.md
 - great-expectations-into-a-better-shape.md
 - great-expectations-my-walworth-sentiments.md
+- great-expectations-naterally-wicious.md
 - great-expectations-poor-miserable-fellow-creatur.md
 - great-expectations-room-for-him-at-the-forge.md
 - great-expectations-what-have-i-done.md
@@ -516,9 +519,11 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-wish-list-typed-into-a-server-farm.md
 - the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md
 - three-days-to-grieve.md
+- three-men-in-a-boat-not-a-comic-song-at-all.md
 - three-men-in-a-boat-the-first-turning-to-the-right.md
 - three-men-in-a-boat-then-we-all-got-mad.md
 - three-men-in-a-boat-you-leave-that-to-me.md
+- through-the-looking-glass-i-am-real.md
 - through-the-looking-glass-which-is-to-be-master.md
 - timon-of-athens-mouth-friends.md
 - timon-of-athens-we-are-fellows-still.md
@@ -606,8 +611,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (54 pages):
+### Added 17 December 2026 (59 pages):
 
+- [No room No room](alices-adventures-in-wonderland-no-room-no-room.md): a mega deep dive on A Mad Tea-Party in Alice's Adventures in Wonderland chapter 7 where three creatures at a table laid for dozens shout that there is no room and offer wine that does not exist and live in a six o'clock frozen by the Queen's death sentence and pinch the Dormouse until Alice walks away. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [I am real](through-the-looking-glass-i-am-real.md): a mega deep dive on Tweedledum and Tweedledee in Through the Looking-Glass chapter 4 where a poem about a Walrus luring young oysters to be eaten is followed by two brothers who tell Alice she is a thing in the Red King's dream and her tears are not real and who arm themselves with coal-scuttles for a battle over a broken rattle. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Much virtue in If](as-you-like-it-much-virtue-in-if.md): a mega deep dive on As You Like It act 5 scene 4 where Touchstone climbs the seven degrees of the lie over a courtier's beard and teaches that the word if can end any quarrel and a usurper marching to kill his brother is turned back by a conversation with an old religious man. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [It was not a comic song at all](three-men-in-a-boat-not-a-comic-song-at-all.md): a mega deep dive on Three Men in a Boat chapter 8 where two students trick a cultured party into laughing at a German professor's tragic ballad and the guests copy each other's laughter until he swears and shakes his fists and they creep away avoiding each other. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Naterally wicious](great-expectations-naterally-wicious.md): a mega deep dive on the Christmas dinner in Great Expectations chapter 4 where the adults goad Pip with demands for gratitude and call him naturally vicious and describe a butcher cutting his throat while Joe spoons him gravy and a guest drinks tar-water and soldiers appear with handcuffs. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Speak roughly to your little boy](alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md): a mega deep dive on Pig and Pepper in Alice's Adventures in Wonderland chapter 6 where a footman lectures on the uselessness of knocking and a cook pelts a duchess and her baby with saucepans and the duchess sings a lullaby about beating the baby until Alice carries him outside and he turns into a pig. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Which is to be master](through-the-looking-glass-which-is-to-be-master.md): a mega deep dive on Humpty Dumpty in Through the Looking-Glass chapter 6 where a lonely egg on a narrow wall insults Alice and hints that she could have stopped growing at seven and declares that words mean whatever he chooses because the question is which is to be master and falls moments after sending her away. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [How not to do it](little-dorrit-how-not-to-do-it.md): a mega deep dive on the Circumlocution Office in Little Dorrit book 1 chapter 10 where a government office perfects the art of not doing anything and Arthur Clennam repeats I want to know through a chain of idle clerks while an old prisoner for debt waits behind the Marshalsea wall. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -1941,6 +1951,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [No room No room](alices-adventures-in-wonderland-no-room-no-room.md): a mega deep dive on A Mad Tea-Party in Alice's Adventures in Wonderland chapter 7 where three creatures at a table laid for dozens shout that there is no room and offer wine that does not exist and live in a six o'clock frozen by the Queen's death sentence and pinch the Dormouse until Alice walks away. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [I am real](through-the-looking-glass-i-am-real.md): a mega deep dive on Tweedledum and Tweedledee in Through the Looking-Glass chapter 4 where a poem about a Walrus luring young oysters to be eaten is followed by two brothers who tell Alice she is a thing in the Red King's dream and her tears are not real and who arm themselves with coal-scuttles for a battle over a broken rattle. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Much virtue in If](as-you-like-it-much-virtue-in-if.md): a mega deep dive on As You Like It act 5 scene 4 where Touchstone climbs the seven degrees of the lie over a courtier's beard and teaches that the word if can end any quarrel and a usurper marching to kill his brother is turned back by a conversation with an old religious man. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [It was not a comic song at all](three-men-in-a-boat-not-a-comic-song-at-all.md): a mega deep dive on Three Men in a Boat chapter 8 where two students trick a cultured party into laughing at a German professor's tragic ballad and the guests copy each other's laughter until he swears and shakes his fists and they creep away avoiding each other. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Naterally wicious](great-expectations-naterally-wicious.md): a mega deep dive on the Christmas dinner in Great Expectations chapter 4 where the adults goad Pip with demands for gratitude and call him naturally vicious and describe a butcher cutting his throat while Joe spoons him gravy and a guest drinks tar-water and soldiers appear with handcuffs. Part of an eleventh batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Speak roughly to your little boy](alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md): a mega deep dive on Pig and Pepper in Alice's Adventures in Wonderland chapter 6 where a footman lectures on the uselessness of knocking and a cook pelts a duchess and her baby with saucepans and the duchess sings a lullaby about beating the baby until Alice carries him outside and he turns into a pig. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Which is to be master](through-the-looking-glass-which-is-to-be-master.md): a mega deep dive on Humpty Dumpty in Through the Looking-Glass chapter 6 where a lonely egg on a narrow wall insults Alice and hints that she could have stopped growing at seven and declares that words mean whatever he chooses because the question is which is to be master and falls moments after sending her away. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [How not to do it](little-dorrit-how-not-to-do-it.md): a mega deep dive on the Circumlocution Office in Little Dorrit book 1 chapter 10 where a government office perfects the art of not doing anything and Arthur Clennam repeats I want to know through a chain of idle clerks while an old prisoner for debt waits behind the Marshalsea wall. Part of a tenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -2505,6 +2520,22 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, eleventh batch on comedic and absurd and unhinged passages played as flourishing games: a table with room for dozens that has room for nobody and two brothers who deny a girl is real and a fool who ends quarrels with the word if and a party that laughs at a song of grief and a Christmas dinner that goads a small boy:
+
+- **Refusing a seat at a half-empty table is refusal out of habit and not out of need:** the Hatter and the March Hare cry No room at a table laid for dozens which means a group that turns away newcomers when there is plenty of space is guarding a habit and not a resource.
+- **Using up every clean cup without washing any leaves a group with nowhere to go:** the tea party moves round the table as the cups get dirty and refuses to ask what happens when the clean ones run out which means a household or a community that never renews what it uses is heading for the end of the table.
+- **A frozen hour can be the shape of a terror nobody helped a person leave:** the Hatter has lived at six o'clock since the Queen sentenced him to death which means a person stuck in one frightening moment needs someone to sit with him in the moment and help him find the next hour.
+- **A predator can use the promise of a pleasant talk as bait:** the Walrus invites the young Oysters for a walk and a chat and eats every one which means the deepest need for conversation can be turned into a lure and the eldest Oyster's silent wink was not enough to save the young ones.
+- **Telling someone her tears are not real denies her grief and her existence at once:** Tweedledum asks Alice whether she supposes those are real tears which means a person told her crying is fake learns to mask her pain in front of the people who should comfort her.
+- **An umbrella big enough for three that covers two is shelter hoarded in front of someone who needs it:** the brothers keep dry while Alice stands in the approaching rain which means a shelter shared costs almost nothing and a shelter hoarded leaves someone soaked.
+- **The word if can end a quarrel that seven justices could not:** Touchstone teaches that if you said so then I said so lets two angry people step back from certainty about each other's guilt which means the power to make peace often lies in the mouths of the two people quarrelling.
+- **A ladder of insults has a rung where each person can stop:** Touchstone and the courtier climbed six rungs over a beard and both stopped one short of the lie direct which means naming each rung of a quarrel helps a person notice how close the quarrel has drawn to violence.
+- **A conversation turned an army around:** Duke Frederick marched to kill his brother and after some questions from an old religious man gave up his crown which means the library's whole method of deep conversation has a model inside a comedy.
+- **A crowd that copies laughter can mock grief without knowing it:** the guests laughed every time the two students laughed and turned a tragic ballad into a joke which means a person who laughs to hide ignorance can join a cruelty he never chose.
+- **Shame that scatters a crowd leaves the wounded person alone:** the guests crept away whispering for their hats and nobody stayed to ask the Professor about the song which means the shame of having hurt someone can drive people away from the one conversation that would repair the hurt.
+- **Gravy can be a language of love when words are not allowed:** Joe answers every goad at the Christmas table with another spoonful of gravy which means a person with no power to stop cruelty can keep feeding the person who is being hurt.
+- **A threat dressed as a lesson remains a threat to a small mind:** Pumblechook describes a butcher cutting Pip's throat as a lesson in gratitude which means a graphic picture of a boy's death frightens him into silence and teaches him nothing about thanks.
 
 ## Mega deep dives, tenth batch on comedic and absurd and unhinged passages played as flourishing games: a baby called Pig in a kitchen full of flying saucepans and an egg who owns the meaning of words and an office devoted to not doing anything and three friends at war with a pineapple tin and a suitor who hears every no as a yes:
 
@@ -8389,6 +8420,493 @@ Some people say support should end at 18 because adults should take care of them
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/alices-adventures-in-wonderland-no-room-no-room.md
+
+# No room No room
+
+**Emotional energy:** Sticky and crowded and gleefully unhinged because three creatures squeezed into one corner of an enormous tea table shout No room No room at a tired girl and offer her wine that does not exist and tell her that her hair wants cutting and ask her a riddle nobody can answer and dip a broken watch in tea and explain that the Queen sentenced the Hatter to death for murdering the time so now it is six o'clock forever and they keep moving round the table to clean cups as the dirty ones pile up and pinch the sleeping Dormouse and pour hot tea on his nose and at last try to stuff him into the teapot while the girl walks away and nobody calls after her.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs at the Mad Tea-Party and also names the turned-away guest and the pinched Dormouse plainly. Each section follows what Alice and the Hatter and the March Hare and the Dormouse needed and how a table with room for dozens turned into a table with room for nobody new.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Lewis Carroll's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [No room No room](#no-room-no-room)
+3. [Have some wine](#have-some-wine)
+4. [Your hair wants cutting](#your-hair-wants-cutting)
+5. [Then you should say what you mean](#then-you-should-say-what-you-mean)
+6. [It was the best butter](#it-was-the-best-butter)
+7. [Riddles that have no answers](#riddles-that-have-no-answers)
+8. [He's murdering the time Off with his head](#hes-murdering-the-time-off-with-his-head)
+9. [It's six o'clock now](#its-six-oclock-now)
+10. [They lived on treacle](#they-lived-on-treacle)
+11. [I've had nothing yet](#ive-had-nothing-yet)
+12. [Let's all move one place on](#lets-all-move-one-place-on)
+13. [Then you shouldn't talk](#then-you-shouldnt-talk)
+14. [Trying to put the Dormouse into the teapot](#trying-to-put-the-dormouse-into-the-teapot)
+15. [A rehearsal at the tea table](#a-rehearsal-at-the-tea-table)
+16. [The flourishing game at the Mad Tea-Party](#the-flourishing-game-at-the-mad-tea-party)
+17. [An evil genius and a speaker at a community meal](#an-evil-genius-and-a-speaker-at-a-community-meal)
+18. [Through the Hatter's side](#through-the-hatters-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [An empty armchair](#an-empty-armchair)
+
+---
+
+## The passage:
+
+**Lewis Carroll · *Alice's Adventures in Wonderland* · Chapter VII · A Mad Tea-Party**
+
+Alice has fallen down a rabbit hole into Wonderland where she keeps changing size and where every creature argues with her. She has just left the Duchess's pepper-filled kitchen where a baby turned into a pig and the Cheshire Cat told her that a Hatter lived in one direction and a March Hare in the other and that both were mad. Alice has nibbled a piece of mushroom to make herself about two feet high and walked up to the March Hare's house where a table is set out under a tree.
+
+[Read lines 1561–1882 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/alices-adventures-in-wonderland.txt#L1561-L1882) · [Project Gutenberg 11](https://www.gutenberg.org/ebooks/11)
+
+> There was a table set out under a tree in front of the house, and the
+> March Hare and the Hatter were having tea at it: a Dormouse was sitting
+> between them, fast asleep, and the other two were using it as a
+> cushion, resting their elbows on it, and talking over its head. “Very
+> uncomfortable for the Dormouse,” thought Alice; “only, as it’s asleep,
+> I suppose it doesn’t mind.”
+>
+> The table was a large one, but the three were all crowded together at
+> one corner of it: “No room! No room!” they cried out when they saw
+> Alice coming. “There’s _plenty_ of room!” said Alice indignantly, and
+> she sat down in a large arm-chair at one end of the table.
+>
+> “Have some wine,” the March Hare said in an encouraging tone.
+>
+> Alice looked all round the table, but there was nothing on it but tea.
+> “I don’t see any wine,” she remarked.
+>
+> “There isn’t any,” said the March Hare.
+>
+> “Then it wasn’t very civil of you to offer it,” said Alice angrily.
+>
+> “It wasn’t very civil of you to sit down without being invited,” said
+> the March Hare.
+>
+> “I didn’t know it was _your_ table,” said Alice; “it’s laid for a great
+> many more than three.”
+>
+> “Your hair wants cutting,” said the Hatter. He had been looking at
+> Alice for some time with great curiosity, and this was his first
+> speech.
+>
+> “You should learn not to make personal remarks,” Alice said with some
+> severity; “it’s very rude.”
+>
+> The Hatter opened his eyes very wide on hearing this; but all he _said_
+> was, “Why is a raven like a writing-desk?”
+>
+> “Come, we shall have some fun now!” thought Alice. “I’m glad they’ve
+> begun asking riddles.—I believe I can guess that,” she added aloud.
+>
+> “Do you mean that you think you can find out the answer to it?” said
+> the March Hare.
+>
+> “Exactly so,” said Alice.
+>
+> “Then you should say what you mean,” the March Hare went on.
+>
+> “I do,” Alice hastily replied; “at least—at least I mean what I
+> say—that’s the same thing, you know.”
+>
+> “Not the same thing a bit!” said the Hatter. “You might just as well
+> say that ‘I see what I eat’ is the same thing as ‘I eat what I see’!”
+>
+> “You might just as well say,” added the March Hare, “that ‘I like what
+> I get’ is the same thing as ‘I get what I like’!”
+>
+> “You might just as well say,” added the Dormouse, who seemed to be
+> talking in his sleep, “that ‘I breathe when I sleep’ is the same thing
+> as ‘I sleep when I breathe’!”
+>
+> “It _is_ the same thing with you,” said the Hatter, and here the
+> conversation dropped, and the party sat silent for a minute, while
+> Alice thought over all she could remember about ravens and
+> writing-desks, which wasn’t much.
+>
+> The Hatter was the first to break the silence. “What day of the month
+> is it?” he said, turning to Alice: he had taken his watch out of his
+> pocket, and was looking at it uneasily, shaking it every now and then,
+> and holding it to his ear.
+>
+> Alice considered a little, and then said “The fourth.”
+>
+> “Two days wrong!” sighed the Hatter. “I told you butter wouldn’t suit
+> the works!” he added looking angrily at the March Hare.
+>
+> “It was the _best_ butter,” the March Hare meekly replied.
+>
+> “Yes, but some crumbs must have got in as well,” the Hatter grumbled:
+> “you shouldn’t have put it in with the bread-knife.”
+>
+> The March Hare took the watch and looked at it gloomily: then he dipped
+> it into his cup of tea, and looked at it again: but he could think of
+> nothing better to say than his first remark, “It was the _best_ butter,
+> you know.”
+>
+> Alice had been looking over his shoulder with some curiosity. “What a
+> funny watch!” she remarked. “It tells the day of the month, and doesn’t
+> tell what o’clock it is!”
+>
+> “Why should it?” muttered the Hatter. “Does _your_ watch tell you what
+> year it is?”
+>
+> “Of course not,” Alice replied very readily: “but that’s because it
+> stays the same year for such a long time together.”
+>
+> “Which is just the case with _mine_,” said the Hatter.
+>
+> Alice felt dreadfully puzzled, The Hatter’s remark seemed to have no
+> sort of meaning in it, and yet it was certainly English. “I don’t quite
+> understand you,” she said, as politely as she could.
+>
+> “The Dormouse is asleep again,” said the Hatter, and he poured a little
+> hot tea upon its nose.
+>
+> The Dormouse shook its head impatiently, and said, without opening its
+> eyes, “Of course, of course; just what I was going to remark myself.”
+>
+> “Have you guessed the riddle yet?” the Hatter said, turning to Alice
+> again.
+>
+> “No, I give it up,” Alice replied: “what’s the answer?”
+>
+> “I haven’t the slightest idea,” said the Hatter.
+>
+> “Nor I,” said the March Hare.
+>
+> Alice sighed wearily. “I think you might do something better with the
+> time,” she said, “than waste it in asking riddles that have no
+> answers.”
+>
+> “If you knew Time as well as I do,” said the Hatter, “you wouldn’t talk
+> about wasting _it_. It’s _him_.”
+>
+> “I don’t know what you mean,” said Alice.
+>
+> “Of course you don’t!” the Hatter said, tossing his head
+> contemptuously. “I dare say you never even spoke to Time!”
+>
+> “Perhaps not,” Alice cautiously replied: “but I know I have to beat
+> time when I learn music.”
+>
+> “Ah! that accounts for it,” said the Hatter. “He won’t stand beating.
+> Now, if you only kept on good terms with him, he’d do almost anything
+> you liked with the clock. For instance, suppose it were nine o’clock in
+> the morning, just time to begin lessons: you’d only have to whisper a
+> hint to Time, and round goes the clock in a twinkling! Half-past one,
+> time for dinner!”
+>
+> (“I only wish it was,” the March Hare said to itself in a whisper.)
+>
+> “That would be grand, certainly,” said Alice thoughtfully: “but then—I
+> shouldn’t be hungry for it, you know.”
+>
+> “Not at first, perhaps,” said the Hatter: “but you could keep it to
+> half-past one as long as you liked.”
+>
+> “Is that the way _you_ manage?” Alice asked.
+>
+> The Hatter shook his head mournfully. “Not I!” he replied. “We
+> quarrelled last March—just before _he_ went mad, you know—” (pointing
+> with his tea spoon at the March Hare,) “—it was at the great concert
+> given by the Queen of Hearts, and I had to sing
+>
+> ‘Twinkle, twinkle, little bat!
+> How I wonder what you’re at!’
+>
+>
+> You know the song, perhaps?”
+>
+> “I’ve heard something like it,” said Alice.
+>
+> “It goes on, you know,” the Hatter continued, “in this way:—
+>
+> ‘Up above the world you fly,
+> Like a tea-tray in the sky.
+>                     Twinkle, twinkle—’”
+>
+>
+> Here the Dormouse shook itself, and began singing in its sleep
+> “_Twinkle, twinkle, twinkle, twinkle_—” and went on so long that they
+> had to pinch it to make it stop.
+>
+> “Well, I’d hardly finished the first verse,” said the Hatter, “when the
+> Queen jumped up and bawled out, ‘He’s murdering the time! Off with his
+> head!’”
+>
+> “How dreadfully savage!” exclaimed Alice.
+>
+> “And ever since that,” the Hatter went on in a mournful tone, “he won’t
+> do a thing I ask! It’s always six o’clock now.”
+>
+> A bright idea came into Alice’s head. “Is that the reason so many
+> tea-things are put out here?” she asked.
+>
+> “Yes, that’s it,” said the Hatter with a sigh: “it’s always tea-time,
+> and we’ve no time to wash the things between whiles.”
+>
+> “Then you keep moving round, I suppose?” said Alice.
+>
+> “Exactly so,” said the Hatter: “as the things get used up.”
+>
+> “But what happens when you come to the beginning again?” Alice ventured
+> to ask.
+>
+> “Suppose we change the subject,” the March Hare interrupted, yawning.
+> “I’m getting tired of this. I vote the young lady tells us a story.”
+>
+> “I’m afraid I don’t know one,” said Alice, rather alarmed at the
+> proposal.
+>
+> “Then the Dormouse shall!” they both cried. “Wake up, Dormouse!” And
+> they pinched it on both sides at once.
+>
+> The Dormouse slowly opened his eyes. “I wasn’t asleep,” he said in a
+> hoarse, feeble voice: “I heard every word you fellows were saying.”
+>
+> “Tell us a story!” said the March Hare.
+>
+> “Yes, please do!” pleaded Alice.
+>
+> “And be quick about it,” added the Hatter, “or you’ll be asleep again
+> before it’s done.”
+>
+> “Once upon a time there were three little sisters,” the Dormouse began
+> in a great hurry; “and their names were Elsie, Lacie, and Tillie; and
+> they lived at the bottom of a well—”
+>
+> “What did they live on?” said Alice, who always took a great interest
+> in questions of eating and drinking.
+>
+> “They lived on treacle,” said the Dormouse, after thinking a minute or
+> two.
+>
+> “They couldn’t have done that, you know,” Alice gently remarked;
+> “they’d have been ill.”
+>
+> “So they were,” said the Dormouse; “_very_ ill.”
+>
+> Alice tried to fancy to herself what such an extraordinary way of
+> living would be like, but it puzzled her too much, so she went on: “But
+> why did they live at the bottom of a well?”
+>
+> “Take some more tea,” the March Hare said to Alice, very earnestly.
+>
+> “I’ve had nothing yet,” Alice replied in an offended tone, “so I can’t
+> take more.”
+>
+> “You mean you can’t take _less_,” said the Hatter: “it’s very easy to
+> take _more_ than nothing.”
+>
+> “Nobody asked _your_ opinion,” said Alice.
+>
+> “Who’s making personal remarks now?” the Hatter asked triumphantly.
+>
+> Alice did not quite know what to say to this: so she helped herself to
+> some tea and bread-and-butter, and then turned to the Dormouse, and
+> repeated her question. “Why did they live at the bottom of a well?”
+>
+> The Dormouse again took a minute or two to think about it, and then
+> said, “It was a treacle-well.”
+>
+> “There’s no such thing!” Alice was beginning very angrily, but the
+> Hatter and the March Hare went “Sh! sh!” and the Dormouse sulkily
+> remarked, “If you can’t be civil, you’d better finish the story for
+> yourself.”
+>
+> “No, please go on!” Alice said very humbly; “I won’t interrupt again. I
+> dare say there may be _one_.”
+>
+> “One, indeed!” said the Dormouse indignantly. However, he consented to
+> go on. “And so these three little sisters—they were learning to draw,
+> you know—”
+>
+> “What did they draw?” said Alice, quite forgetting her promise.
+>
+> “Treacle,” said the Dormouse, without considering at all this time.
+>
+> “I want a clean cup,” interrupted the Hatter: “let’s all move one place
+> on.”
+>
+> He moved on as he spoke, and the Dormouse followed him: the March Hare
+> moved into the Dormouse’s place, and Alice rather unwillingly took the
+> place of the March Hare. The Hatter was the only one who got any
+> advantage from the change: and Alice was a good deal worse off than
+> before, as the March Hare had just upset the milk-jug into his plate.
+>
+> Alice did not wish to offend the Dormouse again, so she began very
+> cautiously: “But I don’t understand. Where did they draw the treacle
+> from?”
+>
+> “You can draw water out of a water-well,” said the Hatter; “so I should
+> think you could draw treacle out of a treacle-well—eh, stupid?”
+>
+> “But they were _in_ the well,” Alice said to the Dormouse, not choosing
+> to notice this last remark.
+>
+> “Of course they were,” said the Dormouse; “—well in.”
+>
+> This answer so confused poor Alice, that she let the Dormouse go on for
+> some time without interrupting it.
+>
+> “They were learning to draw,” the Dormouse went on, yawning and rubbing
+> its eyes, for it was getting very sleepy; “and they drew all manner of
+> things—everything that begins with an M—”
+>
+> “Why with an M?” said Alice.
+>
+> “Why not?” said the March Hare.
+>
+> Alice was silent.
+>
+> The Dormouse had closed its eyes by this time, and was going off into a
+> doze; but, on being pinched by the Hatter, it woke up again with a
+> little shriek, and went on: “—that begins with an M, such as
+> mouse-traps, and the moon, and memory, and muchness—you know you say
+> things are “much of a muchness”—did you ever see such a thing as a
+> drawing of a muchness?”
+>
+> “Really, now you ask me,” said Alice, very much confused, “I don’t
+> think—”
+>
+> “Then you shouldn’t talk,” said the Hatter.
+>
+> This piece of rudeness was more than Alice could bear: she got up in
+> great disgust, and walked off; the Dormouse fell asleep instantly, and
+> neither of the others took the least notice of her going, though she
+> looked back once or twice, half hoping that they would call after her:
+> the last time she saw them, they were trying to put the Dormouse into
+> the teapot.
+>
+> “At any rate I’ll never go _there_ again!” said Alice as she picked her
+> way through the wood. “It’s the stupidest tea-party I ever was at in
+
+### No room No room:
+
+The March Hare and the Hatter are having tea at a large table with a Dormouse asleep between them and the two of them are using the Dormouse as a cushion and resting their elbows on him and talking over his head. The three are crowded together at one corner of the table and when they see Alice they cry out No room No room and Alice says indignantly that there is plenty of room and sits down in a large armchair at one end. The shout is the shout of a group refusing a newcomer at a table with dozens of empty places which means the hosts turn away a guest for no reason except that the guest is new. The library names the refusal plainly because a tired person turned away from a table laid for many is being denied food and a seat out of habit and not out of scarcity. Alice's answer is a nonviolent move of plain truth because she names the empty chairs and sits in one without pushing anybody out of theirs.
+
+### Have some wine:
+
+The March Hare says have some wine in an encouraging tone and Alice looks all round the table and sees nothing but tea and says she does not see any wine and the March Hare says there isn't any. Alice says it was not very civil of him to offer it and the March Hare answers that it was not very civil of her to sit down without being invited and Alice says she did not know it was his table because it is laid for a great many more than three. The exchange is the comedy of empty hospitality because a host offers a guest something that does not exist and then scolds the guest for accepting a seat that does. The library notes the pattern because an offer of help that leads nowhere can feel like a trap to a person who is hungry and tired. Alice's answer about the table being laid for many shows the girl reading the evidence of welcome that the hosts' words deny which means the place settings speak more kindly than the people.
+
+### Your hair wants cutting:
+
+The Hatter has been looking at Alice for some time with great curiosity and his first speech is that her hair wants cutting and Alice tells him with some severity that he should learn not to make personal remarks because it is very rude. The Hatter's remark is the first insult aimed at Alice's body because a host's first words to a guest are a comment on her appearance. The library honours Alice's answer because a girl who names rudeness plainly to an adult's face is defending her own dignity without striking back. The Hatter opens his eyes very wide on hearing her answer and then asks a riddle instead of apologising which means the creature avoids the moment of being corrected by changing the subject. The comedy of the scene runs on these swerves because every time a feeling is named someone at the table jumps to a new topic.
+
+### Then you should say what you mean:
+
+The Hatter asks why a raven is like a writing-desk and Alice says she believes she can guess and the March Hare asks whether she means she can find out the answer and tells her she should say what she means. Alice says that she does and that she means what she says and that this is the same thing and the Hatter says it is not the same thing a bit because you might as well say that I see what I eat is the same as I eat what I see. The March Hare adds that you might as well say I like what I get is the same as I get what I like and the Dormouse adds in his sleep that I breathe when I sleep is the same as I sleep when I breathe. The game of reversed sentences is the funniest exchange in the chapter and also a lesson about words because swapping two parts of a sentence can turn a plain truth into its opposite. The library takes the lesson seriously because I like what I get describes a person who accepts what life hands out while I get what I like describes a person who takes whatever he wants.
+
+### It was the best butter:
+
+The Hatter takes out his watch and asks the day of the month and when Alice says the fourth he sighs that the watch is two days wrong and says angrily to the March Hare that he told him butter wouldn't suit the works. The March Hare meekly replies that it was the best butter and the Hatter grumbles that crumbs must have got in as well because the March Hare put it in with the bread-knife and the March Hare dips the watch in his tea and can think of nothing better to say than that it was the best butter. The comedy shows a well-meant repair that ruins a tool because a creature who used the finest butter to fix a watch broke the watch anyway. The library notes the March Hare's meek repetition because a person who keeps saying it was the best butter is defending his good intentions when the result has failed and the defence keeps him from seeing what went wrong. The watch tells the day of the month and not the hour which means the one instrument at the table that measures time has been broken by kindness and crumbs.
+
+### Riddles that have no answers:
+
+The Hatter asks whether Alice has guessed the riddle and she gives up and asks the answer and the Hatter says he has not the slightest idea and the March Hare says nor has he. Alice sighs wearily and says that they might do something better with the time than waste it in asking riddles that have no answers. The library honours Alice's answer because a person stuck at a table where everyone asks unanswerable questions is right to ask for a better use of the hours. The riddle with no answer is a picture of a conversation that keeps everyone busy and moves nobody toward any need being met. A reader can feel Alice's weariness because the girl has spent the whole scene trying to join a conversation that was never built to let her in.
+
+### He's murdering the time Off with his head:
+
+The Hatter explains that he quarrelled with Time last March at the great concert given by the Queen of Hearts where he had to sing Twinkle twinkle little bat and that he had hardly finished the first verse when the Queen jumped up and bawled out that he was murdering the time and ordered off with his head. Alice exclaims how dreadfully savage which means the girl names a death sentence for bad singing as the cruelty it is. The library names the sentence plainly because a ruler ordered a man's head cut off for singing a song badly at her concert. The pun on murdering the time turns a performer's poor rhythm into a capital crime which means the Queen uses a figure of speech as the excuse for a killing. The Hatter is alive at the tea table which means the sentence was not carried out and the punishment he lives with instead is a time that will not move.
+
+### It's six o'clock now:
+
+The Hatter says mournfully that ever since the quarrel Time will not do a thing he asks and that it is six o'clock now forever and Alice guesses that this is why so many tea-things are set out. The Hatter says that it is tea-time forever and they have no time to wash the things between whiles so they keep moving round the table as the things get used up and when Alice asks what happens when they reach the beginning again the March Hare yawns and changes the subject. The stuck clock is a picture of a person frozen in the moment of a threat because a man sentenced to death at a concert now lives in a single hour that never ends. The library reads the endless tea-time as the shape of trauma because a mind that cannot move past the moment of terror may keep repeating the same afternoon over and over. The moving round the table is also a picture of using up resources without renewal because the three creatures dirty every cup and plate and move to the next clean one and never wash anything and the question of what happens when the clean cups run out is the one question they refuse to answer.
+
+### They lived on treacle:
+
+The Dormouse begins a story about three little sisters named Elsie and Lacie and Tillie who lived at the bottom of a well and Alice asks what they lived on because she takes a great interest in questions of eating and drinking. The Dormouse thinks for a minute and says they lived on treacle and Alice gently says they couldn't have done that because they would have been ill and the Dormouse says so they were very ill. The story is a joke about three sisters stuck at the bottom of a well with nothing but syrup to eat and the library names the joke as a picture of food deprivation because people with one kind of food and no way out become ill. Alice's interest in what the sisters ate is the most practical question in the chapter because the girl wants to know whether the people in the story were fed. The Dormouse's answer so they were very ill shows how a story can mention a harm and move on without anyone in the story or at the table trying to help.
+
+### I've had nothing yet:
+
+The March Hare tells Alice very earnestly to take some more tea and Alice replies in an offended tone that she has had nothing yet so she cannot take more. The Hatter says that she means she cannot take less because it is very easy to take more than nothing and when Alice says that nobody asked his opinion the Hatter asks triumphantly who is making personal remarks now. The exchange shows a guest who has been seated at a laden table and offered nothing at all because the hosts talk about more tea to a girl whose cup has been empty since she sat down. The library names the hunger plainly because a person seated at a full table with an empty plate is being denied food in front of food. Alice helps herself to tea and bread-and-butter which means the girl answers the empty hospitality by serving herself.
+
+### Let's all move one place on:
+
+The Hatter says he wants a clean cup and that they should all move one place on and he moves and the Dormouse follows him and the March Hare takes the Dormouse's place and Alice rather unwillingly takes the March Hare's place. The Hatter is the one who gets any advantage from the change and Alice is a good deal worse off than before because the March Hare has just upset the milk-jug into his plate. The rule of moving one place on looks fair because everyone moves and the library names the pattern underneath because the person who makes the rule gets the clean cup and the newest arrival gets the spilled milk. The comedy of the moving seats is a picture of any system where the people at the front set the rules and the people at the back inherit the mess. Alice moves unwillingly and says nothing which means the girl accepts a worse seat to keep the peace at a table that has given her little reason to stay.
+
+### Then you shouldn't talk:
+
+The Dormouse tells about the sisters drawing everything that begins with M such as mouse-traps and the moon and memory and muchness and asks Alice whether she ever saw a drawing of a muchness and Alice begins to say she doesn't think and the Hatter says then you shouldn't talk. The insult is more than Alice can bear and she gets up in great disgust and walks off and the Dormouse falls asleep instantly and neither of the others takes the least notice of her going. Alice looks back once or twice half hoping that they would call after her which means the girl who was told there was no room wanted to be invited back even as she left. The library names the rudeness plainly because a person told not to talk at a table has been told that her voice is unwelcome. Alice's half hope that they will call after her is the deepest feeling in the chapter because a person who leaves an unkind table can carry a longing to belong to the very group that pushed her away.
+
+### Trying to put the Dormouse into the teapot:
+
+Throughout the party the Hatter and the March Hare use the Dormouse as a cushion and pour hot tea on his nose and pinch him on both sides to wake him and pinch him to make him stop singing and pinch him again so that he wakes with a little shriek. The last time Alice sees the party the Hatter and the March Hare are trying to put the Dormouse into the teapot. The library names the treatment plainly because the smallest creature at the table is leaned on and burned with hot tea and pinched and finally stuffed into a pot. The comedy works because the Dormouse sleeps through most of it and the library notes the lesson inside the comedy because a small sleepy member of a group can be treated as furniture by the louder members around him. The Dormouse is also the one who tells the story that gives the party its one warmth of imagination which means the creature the others pinch is the one who gives them a tale.
+
+### A rehearsal at the tea table:
+
+*An invented rehearsal of the moment the three cry No room No room*
+
+In this invented version the Dormouse wakes up at the sound of Alice's footsteps and says sleepily that there is plenty of room and that the girl looks tired. The Hatter frowns and the March Hare yawns but the Dormouse slides a clean cup down the table toward the empty armchair and pours the tea himself. Alice sits down and thanks him and asks his name and the Dormouse tells her and then tells her a long story about three sisters who climbed out of a treacle-well by drawing a ladder. The Hatter listens despite himself and at the end of the story says quietly that he would like to wash the cups but that he has forgotten how time works. Alice offers to help him wash the cups and the two of them carry the dishes to the pump while the March Hare watches the clean cups pile up and says it is the first time the table has looked new since March.
+
+### The flourishing game at the Mad Tea-Party:
+
+A tired girl finds a table laid for dozens and three creatures who shout that there is no room which means the scene can be played as a flourishing game where the goal is that Alice gets a seat and a cup and bread-and-butter and a kind word and that the Dormouse gets rest without being pinched and that the Hatter is freed from his frozen hour and that the table gets washed so that everyone can keep eating and where the opponents are a group habit of refusing newcomers and an endless tea-time that uses up every clean cup and a Queen whose death sentence froze the Hatter's clock and the rude remarks that push Alice away.
+
+**The opening score:** Food scores high on the table and near nothing for Alice because she is offered nothing. Shelter scores low because the party sits outdoors under a tree with no time to wash anything. Deep conversation scores near nothing because every question becomes a riddle with no answer and every feeling becomes a joke.
+
+**The book's first turn:** The hosts' tool is a shout of No room and an offer of wine that does not exist. Alice's answer is to name the empty chairs and sit down. The Hatter's counter is a remark that her hair wants cutting.
+
+**The book's second turn:** The hosts' next tool is riddles with no answers and a story about time stuck at six o'clock. Alice's answer is to ask for a better use of the time and to ask what happens when the clean cups run out. The March Hare's counter is to change the subject.
+
+**The book's third turn:** The hosts move everyone one place on and Alice ends up with spilled milk. The Hatter tells her she shouldn't talk. Alice's answer is to walk away and the hosts' answer is to try to put the Dormouse into the teapot.
+
+**An invented turn:** In this invented turn Alice answers the Hatter's remark about her hair by asking him how long he has been sitting at this table. The Hatter's invented counter is another riddle because a creature who does not want to answer a painful question offers a puzzle in its place.
+
+**The Hatter's invented counter and the answer:** The invented answer is that Alice sets the riddle aside and says gently that she heard about the Queen's concert and that a death sentence for singing would frighten anyone. The Hatter puts down his cup and is silent for a long time and then tells her about the night of the concert and the Queen's voice.
+
+**A third invented turn:** In this invented turn the March Hare grows bored and pinches the Dormouse to wake him for a story which means the opponent becomes the habit of treating the smallest creature as a toy. The invented answer is that Alice asks the March Hare to let the Dormouse sleep and offers to tell a story herself about a girl who fell down a rabbit hole.
+
+**The closing score:** In the book Alice walks away in disgust and finds a door in a tree that leads her at last into the beautiful garden she has been trying to reach since the start of her adventures. The Hatter and the March Hare stay at their table at six o'clock forever and the Dormouse ends the chapter half inside a teapot. The open needs in the closing score belong to the Hatter whose frozen hour nobody helps him leave and to the Dormouse whose rest nobody protects.
+
+### An evil genius and a speaker at a community meal:
+
+*An invented conversation at a present-day community meal in a church hall where three regular volunteers sit together at one end of a long table*
+
+**The evil genius:** "Tell the new lady the table's full. Regulars sit here."
+
+**The speaker:** "The table's full is a soft way of saying turn away a tired woman from a table with twenty empty chairs. She is hungry and she walked here in the cold."
+
+**The evil genius:** "It's for the regulars. They've been coming here for years and they like their space."
+
+**The speaker:** "I care about the regulars too and I know how much this table means to them. No regular is fed or warmed by a hungry woman eating standing up in the hallway."
+
+**The evil genius:** "Just tell her to try the soup kitchen on Monday. It's only one meal."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. One meal missed today ends with her going to bed hungry tonight. I am pulling out the chair beside me and filling a plate for her and I will sit with her and ask her name."
+
+**The evil genius:** "When I first came here nobody made room for me either. I ate in the hallway for a month."
+
+**The speaker:** "That sounds lonely and I am sorry nobody made room. You know exactly what that hallway feels like and that memory is a gift that could make you the person who welcomes every newcomer. Sit with us and tell her about the hallway and about how you found your seat."
+
+### Through the Hatter's side:
+
+Here is a possibility drawn from what the book shows of the Hatter: the Hatter may have stood in front of the Queen at the great concert and heard her order his head cut off and may never have recovered from that moment because the clock has been stuck at six ever since. A guess about his rudeness to Alice is that a creature living in the same frightened hour over and over may answer every newcomer with remarks and riddles because real conversation would mean looking at the hour he cannot leave. His quarrel with Time suggests a man who feels that the world itself turned against him on one terrible night and who has kept the tea table set ever since as if waiting for the night to end. None of these possibilities makes the rudeness to Alice or the pinching of the Dormouse anything other than harm and every possibility shows a creature whose need for safety and deep conversation was shattered by a ruler's death sentence and never repaired.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the shout of No room might predict that the hosts will drive Alice away. A reader who hears about the Queen's death sentence might predict that the Hatter will be arrested before the chapter ends.
+
+**An alternative route:** In a gentler invented branch the March Hare offers Alice real tea and bread-and-butter as soon as she sits and the Hatter asks her where she has been and listens to the story of the pig baby. The three of them help the Dormouse into a soft chair and finish the afternoon with a song that keeps perfect time.
+
+**What really happens:** The hosts shout No room and insult Alice and ask riddles with no answers and move her to the seat with the spilled milk and tell her she should not talk. Alice walks away and nobody calls after her and she finds a door in a tree that takes her into the garden where the Queen of Hearts orders heads cut off at every turn.
+
+**Comparing the energies:** The gentle branch is warm and unhurried because a table with room for dozens simply makes room for one more. The real route is loud and sour and very funny because three creatures stuck in one hour keep the whole world out and lose the one guest who might have helped them wash the cups.
+
+### An empty armchair:
+
+The long table under the tree is littered with dirty cups and plates all the way down one side and the clock is stuck at six. I picture the large armchair at the end of the table standing empty with a few crumbs of bread-and-butter on its cushion where a tired girl sat for a little while before she was told not to talk.
+
+Source: Alice's Adventures in Wonderland by Lewis Carroll (1865) chapter 7 from Project Gutenberg ebook 11 at https://www.gutenberg.org/ebooks/11 with a local copy in [the source texts folder](../source-texts/alices-adventures-in-wonderland.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md
 
 # Speak roughly to your little boy
@@ -11672,6 +12190,306 @@ In Shakespeare's As You Like It (about 1599), several people flee a cruel duke's
 **Prediction and alternative route:** A reader might predict that Corin would be shamed into silence by the clever jester, and instead he speaks the play's plainest, warmest creed and keeps his dignity whole. An alternative route would have Touchstone stop after "the very uncleanly flux of a cat," laugh at himself, take Corin's tarred hand and say, "You win. My perfume's a cat's leftovers and your tar healed a lamb. Show me how you doctor a sheep," so the jester could learn the shepherd's work instead of mocking it. What really happened is that Touchstone kept joking, Rosalind arrived and the scene moved on, and Corin went back to his flock, while the court and the country slowly mixed in the forest and most of the runaways, at the play's end, found their way home.
 
 Source: William Shakespeare, As You Like It (about 1599), Act 2, Scene 4, and Act 3, Scene 2, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](../source-texts/as-you-like-it.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/as-you-like-it-much-virtue-in-if.md
+
+# Much virtue in If
+
+**Emotional energy:** Bright and silly and quietly wise because a court jester in a forest wedding crowd brags that he has had four quarrels and nearly fought one and explains that the near fight began because he disliked the cut of a courtier's beard and climbed seven rungs of insult from the retort courteous to the lie direct until the two men measured swords and parted and then he declares that every quarrel can be avoided with the word if and a messenger arrives with news that a usurping duke who marched an army into the forest to kill his brother met an old religious man and after some questions gave up his crown and his war and went to live a quiet life.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens and this passage hands the library one of its favourite tools because a fool's joke about the word if turns out to be a working method for ending quarrels. Each section follows what Touchstone and the courtier and Duke Frederick and the exiles needed and how a ladder of insults and an army set on murder were both stopped by conversation.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [I have had four quarrels and like to have fought one](#i-have-had-four-quarrels-and-like-to-have-fought-one)
+3. [The quarrel was upon the seventh cause](#the-quarrel-was-upon-the-seventh-cause)
+4. [I did dislike the cut of a certain courtier's beard](#i-did-dislike-the-cut-of-a-certain-courtiers-beard)
+5. [The retort courteous and the quip modest](#the-retort-courteous-and-the-quip-modest)
+6. [The reply churlish and the reproof valiant](#the-reply-churlish-and-the-reproof-valiant)
+7. [The countercheck quarrelsome and the lie direct](#the-countercheck-quarrelsome-and-the-lie-direct)
+8. [We measured swords and parted](#we-measured-swords-and-parted)
+9. [We quarrel in print by the book](#we-quarrel-in-print-by-the-book)
+10. [Much virtue in If](#much-virtue-in-if-1)
+11. [He uses his folly like a stalking-horse](#he-uses-his-folly-like-a-stalking-horse)
+12. [To take his brother here and put him to the sword](#to-take-his-brother-here-and-put-him-to-the-sword)
+13. [After some question with him was converted](#after-some-question-with-him-was-converted)
+14. [Shall share the good of our returned fortune](#shall-share-the-good-of-our-returned-fortune)
+15. [There is much matter to be heard and learned](#there-is-much-matter-to-be-heard-and-learned)
+16. [A rehearsal at the barber's chair](#a-rehearsal-at-the-barbers-chair)
+17. [The flourishing game in the Forest of Arden](#the-flourishing-game-in-the-forest-of-arden)
+18. [An evil genius and a speaker in a parking lot](#an-evil-genius-and-a-speaker-in-a-parking-lot)
+19. [Through Touchstone's side](#through-touchstones-side)
+20. [Prediction and alternative route](#prediction-and-alternative-route)
+21. [A crown on a forest path](#a-crown-on-a-forest-path)
+
+---
+
+## The passage:
+
+**William Shakespeare · *As You Like It* · Act V Scene IV · Another part of the Forest of Arden**
+
+Duke Frederick seized the dukedom from his elder brother Duke Senior and banished him and Duke Senior now lives in the Forest of Arden with a band of loyal lords who hunt deer and sing under the trees. Duke Frederick later banished his niece Rosalind who is Duke Senior's daughter and Rosalind fled into the forest disguised as a young man with her cousin Celia and the court jester Touchstone. In the forest Rosalind has arranged a day of weddings for four couples including Touchstone and a goatherd named Audrey and the couples have gathered before Duke Senior while Rosalind goes to change into her own clothes. Jaques is a melancholy lord who loves to talk with fools and Jaques de Boys is the brother of Orlando who is the young man Rosalind loves.
+
+[Read lines 4192–4396 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/as-you-like-it.txt#L4192-L4396) · [Project Gutenberg 1523](https://www.gutenberg.org/ebooks/1523)
+
+> Enter Touchstone and Audrey.
+>
+> JAQUES.
+> There is sure another flood toward, and these couples are coming to the
+> ark. Here comes a pair of very strange beasts, which in all tongues are
+> called fools.
+>
+> TOUCHSTONE.
+> Salutation and greeting to you all.
+>
+> JAQUES.
+> Good my lord, bid him welcome. This is the motley-minded gentleman that
+> I have so often met in the forest. He hath been a courtier, he swears.
+>
+> TOUCHSTONE.
+> If any man doubt that, let him put me to my purgation. I have trod a
+> measure; I have flattered a lady; I have been politic with my friend,
+> smooth with mine enemy; I have undone three tailors; I have had four
+> quarrels, and like to have fought one.
+>
+> JAQUES.
+> And how was that ta’en up?
+>
+> TOUCHSTONE.
+> Faith, we met, and found the quarrel was upon the seventh cause.
+>
+> JAQUES.
+> How seventh cause?—Good my lord, like this fellow?
+>
+> DUKE SENIOR.
+> I like him very well.
+
+*Touchstone introduces Audrey with a string of jokes about marriage and then Jaques asks again about the quarrel:*
+
+> JAQUES.
+> But, for the seventh cause. How did you find the quarrel on the seventh
+> cause?
+>
+> TOUCHSTONE.
+> Upon a lie seven times removed—bear your body more seeming, Audrey—as
+> thus, sir. I did dislike the cut of a certain courtier’s beard. He sent
+> me word if I said his beard was not cut well, he was in the mind it
+> was. This is called the “retort courteous”. If I sent him word again it
+> was not well cut, he would send me word he cut it to please himself.
+> This is called the “quip modest”. If again it was not well cut, he
+> disabled my judgement. This is called the “reply churlish”. If again it
+> was not well cut, he would answer I spake not true. This is called the
+> “reproof valiant”. If again it was not well cut, he would say I lie.
+> This is called the “countercheck quarrelsome”, and so, to the “lie
+> circumstantial”, and the “lie direct”.
+>
+> JAQUES.
+> And how oft did you say his beard was not well cut?
+>
+> TOUCHSTONE.
+> I durst go no further than the lie circumstantial, nor he durst not
+> give me the lie direct; and so we measured swords and parted.
+>
+> JAQUES.
+> Can you nominate in order now the degrees of the lie?
+>
+> TOUCHSTONE.
+> O sir, we quarrel in print, by the book, as you have books for good
+> manners. I will name you the degrees: the first, the retort courteous;
+> the second, the quip modest; the third, the reply churlish; the fourth,
+> the reproof valiant; the fifth, the countercheck quarrelsome; the
+> sixth, the lie with circumstance; the seventh, the lie direct. All
+> these you may avoid but the lie direct and you may avoid that too with
+> an “if”. I knew when seven justices could not take up a quarrel, but
+> when the parties were met themselves, one of them thought but of an
+> “if”, as, “if you said so, then I said so;” and they shook hands, and
+> swore brothers. Your “if” is the only peacemaker; much virtue in “if.”
+>
+> JAQUES.
+> Is not this a rare fellow, my lord? He’s as good at anything, and yet a
+> fool.
+>
+> DUKE SENIOR.
+> He uses his folly like a stalking-horse, and under the presentation of
+> that he shoots his wit.
+
+*The god of marriage Hymen joins the four couples and Rosalind is restored to her father and then a messenger arrives:*
+
+> Enter Jaques de Boys.
+>
+> JAQUES DE BOYS.
+> Let me have audience for a word or two.
+> I am the second son of old Sir Rowland,
+> That bring these tidings to this fair assembly.
+> Duke Frederick, hearing how that every day
+> Men of great worth resorted to this forest,
+> Addressed a mighty power, which were on foot
+> In his own conduct, purposely to take
+> His brother here and put him to the sword;
+> And to the skirts of this wild wood he came,
+> Where, meeting with an old religious man,
+> After some question with him, was converted
+> Both from his enterprise and from the world,
+> His crown bequeathing to his banished brother,
+> And all their lands restored to them again
+> That were with him exiled. This to be true
+> I do engage my life.
+>
+> DUKE SENIOR.
+> Welcome, young man.
+> Thou offer’st fairly to thy brother’s wedding:
+> To one his lands withheld, and to the other
+> A land itself at large, a potent dukedom.
+> First, in this forest let us do those ends
+> That here were well begun and well begot;
+> And after, every of this happy number
+> That have endured shrewd days and nights with us
+> Shall share the good of our returned fortune,
+> According to the measure of their states.
+> Meantime, forget this new-fall’n dignity,
+> And fall into our rustic revelry.
+> Play, music! And you brides and bridegrooms all,
+> With measure heaped in joy to th’ measures fall.
+>
+> JAQUES.
+> Sir, by your patience. If I heard you rightly,
+> The Duke hath put on a religious life
+> And thrown into neglect the pompous court.
+>
+> JAQUES DE BOYS.
+> He hath.
+>
+> JAQUES.
+> To him will I. Out of these convertites
+> There is much matter to be heard and learned.
+
+### I have had four quarrels and like to have fought one:
+
+Touchstone greets the company and when Jaques says that Touchstone swears he has been a courtier Touchstone offers proof by saying that he has danced and flattered a lady and been politic with his friend and smooth with his enemy and ruined three tailors and had four quarrels and nearly fought one. The list is a joke about the manners of a court because the proofs of being a courtier are flattery and debts and quarrels. The library notices the last item because a man who has had four quarrels and fought none is a man who has found a way out of every fight. Jaques asks how the quarrel that nearly became a fight was taken up and Touchstone says that they met and found the quarrel was upon the seventh cause which means the jester promises a story about how a fight was stopped. A reader can picture the forest clearing full of couples and lords leaning in to hear a fool explain how he avoided a duel.
+
+### The quarrel was upon the seventh cause:
+
+Jaques asks the Duke whether he likes this fellow and the Duke says that he likes him very well which means the exiled ruler enjoys the jester's company. Jaques presses Touchstone to explain how he found the quarrel on the seventh cause and Touchstone says that it was upon a lie seven times removed. The phrase seventh cause sounds like a rule from a fencing manual because courtiers of the time studied books that ranked insults and said which insults required a sword. The library reads the joke as a satire on rules that turn words into reasons for killing because a book that counts seven steps from mild disagreement to a duel treats a man's life as the price of a sentence. Touchstone's promise to explain the seven steps turns the deadly rulebook into a comedy routine which means the jester takes the frightening machinery of the duel apart in front of everyone.
+
+### I did dislike the cut of a certain courtier's beard:
+
+Touchstone explains that he disliked the cut of a certain courtier's beard and that the whole quarrel began from that dislike. The cause of the quarrel is a beard which means two grown men moved toward a sword fight because one did not like the way the other trimmed his whiskers. The library names the lesson plainly because many deadly quarrels begin with a remark as small as a comment on a beard and grow because neither side will let the remark go. The joke works because the smallness of the cause is the whole point and the library honours the joke because laughter at a beard quarrel makes it easier to see the smallness of the next quarrel a reader meets. A reader can picture the courtier stroking his offended beard because Touchstone sets the whole scene in one line.
+
+### The retort courteous and the quip modest:
+
+Touchstone says that the courtier sent word that if Touchstone said his beard was not cut well he was of the opinion that it was and that this is called the retort courteous. When Touchstone sent word again that it was not cut well the courtier sent word that he cut it to please himself and this is called the quip modest. The first two rungs of the ladder are polite because the courtier answers criticism with a calm statement of his own view and then with a reminder that his beard is his own business. The library reads the quip modest as a fine boundary because a man who says he cut his beard to please himself is naming his right to his own body without insult. The ladder shows that both men could have stopped at either rung because a courteous retort and a modest quip each leave room for the matter to end.
+
+### The reply churlish and the reproof valiant:
+
+Touchstone says that when he sent word again that the beard was not well cut the courtier disabled his judgement and this is called the reply churlish and when he sent word again the courtier answered that Touchstone spoke not true and this is called the reproof valiant. The third and fourth rungs turn from the beard to the person because the courtier stops defending his beard and starts attacking Touchstone's judgement and then his truthfulness. The library names the turn plainly because a quarrel grows dangerous when the subject shifts from the thing in dispute to the worth of the person disputing it. Touchstone keeps sending word that the beard is not well cut which means the jester admits that he kept pushing a criticism that nobody asked for. The comedy lies in the repetition because each round of the same small complaint earns a slightly sharper answer until a beard has become a matter of honour.
+
+### The countercheck quarrelsome and the lie direct:
+
+Touchstone says that if he had sent word again the courtier would have said that he lied and this is called the countercheck quarrelsome and so on to the lie circumstantial and the lie direct. The last rungs of the ladder are the words that the duelling books said a gentleman could not let pass because calling a man a liar to his face was treated as a reason for a sword. The library names the ladder plainly as a set of rules that turn words into permission for killing because a man who says you lie directly has climbed the rung where the books say blood must follow. Touchstone lists the rungs in perfect order which means the jester has studied the rulebook well enough to know exactly where the danger begins. The ladder is the funniest list in the play and also one of the most useful because a reader who can name each rung can notice which rung a real quarrel has reached.
+
+### We measured swords and parted:
+
+Jaques asks how often Touchstone said the beard was not well cut and Touchstone says that he durst go no further than the lie circumstantial and the courtier durst not give him the lie direct and so they measured swords and parted. The phrase measured swords means the two men held their blades side by side to check the length as duellists do before a fight and then walked away without fighting. The library honours the parting as a nonviolent ending because two men who reached the edge of a duel each chose to stop one rung short of the words that would have forced a fight. Touchstone's word durst means dared which means both men were afraid and the fear kept them from the final insult. The library reads the fear as a gift in this scene because a man who is afraid to say the lie direct leaves the other man a way to walk away with his honour and his life.
+
+### We quarrel in print by the book:
+
+Jaques asks Touchstone to name the degrees of the lie in order and Touchstone says that they quarrel in print by the book as there are books for good manners and lists the seven degrees from the retort courteous to the lie direct. The phrase quarrel in print by the book mocks the duelling manuals that taught gentlemen when they were required to fight which means the jester treats a rulebook for killing as just another etiquette guide. The library names the manuals plainly because printed rules that tell a man when an insult demands his blood turn a moment of anger into a duty to kill. Touchstone's mockery is a nonviolent attack on the rulebook because laughter at the rules loosens their grip on the men who follow them. A reader can picture the courtiers in the clearing who have read the same books shifting uncomfortably as the fool recites their sacred list as a joke.
+
+### Much virtue in If:
+
+Touchstone says that all the degrees may be avoided except the lie direct and that the lie direct may be avoided too with an if and tells of a quarrel that seven justices could not settle until the two parties met and one of them thought of an if such as if you said so then I said so and they shook hands and swore brothers. Touchstone ends by calling the word if the peacemaker and saying there is much virtue in if. The word if works as a peacemaker because a man who says if you said so then I said so stops claiming that the other man lied and instead imagines a world where both men spoke for a reason. The library honours the speech as one of the clearest teachings on nonviolent conflict resolution in the whole collection because the word if lets two people step back from certainty about each other's guilt and gives each of them a way to stop without surrender. Seven justices could not end the quarrel and one small word could which means the power to make peace lay in the mouths of the two men who were quarrelling and not in the courts above them.
+
+### He uses his folly like a stalking-horse:
+
+Jaques asks whether this is not a rare fellow who is good at anything and yet a fool and the Duke answers that Touchstone uses his folly like a stalking-horse and under the presentation of that he shoots his wit. A stalking-horse is a horse or a screen that a hunter hides behind to creep close to game which means the Duke sees that the jester hides wisdom behind jokes so that the wisdom can reach people who would refuse it in plain form. The library reads the image as a lesson about how truth reaches proud listeners because courtiers who would never accept a lecture on the folly of duels will laugh at a fool's list of the degrees of the lie. The Duke's answer is also a compliment because an exiled ruler recognizes that the court jester has taught the forest something worth knowing. The stalking-horse also explains this whole batch of comic pages because a joke can carry a reader close enough to a painful truth that the truth lands before the reader can raise a shield.
+
+### To take his brother here and put him to the sword:
+
+After the weddings begin Jaques de Boys arrives and tells the company that Duke Frederick heard that men of great worth were going to the forest every day and gathered a mighty army under his own command purposely to take his brother and put him to the sword. The report names the plan plainly because a usurper who already stole his brother's dukedom marched an army into the forest to kill him. The library names the threat plainly because an armed force led by a ruler to kill his own brother is a plan for murder and for the deaths of everyone who stood in the way. The army reached the edge of the wild wood which means the killing drew within a few miles of the weddings in the clearing. A reader can feel the chill of the news landing in the middle of a wedding song because the messenger's first lines describe swords at the edge of the trees.
+
+### After some question with him was converted:
+
+Jaques de Boys says that at the skirts of the wood Duke Frederick met an old religious man and after some question with him was converted both from his enterprise and from the world and bequeathed his crown to his banished brother and restored the lands of everyone exiled with him. The conversion is the largest nonviolent victory in the play because an army set on murder turned around after a conversation between a ruler and an old man in the woods. The phrase after some question with him means that the old man asked questions and the ruler answered which means the change arrived through dialogue and not through defeat in battle. The library honours the scene as proof inside the play that deep conversation can turn a person from violence because a man who arrived to kill left to live a religious life. The library also notes that the play gives the conversation no words on stage which means a reader is left to imagine what questions could turn a murderer back from the edge of the wood.
+
+### Shall share the good of our returned fortune:
+
+Duke Senior welcomes the messenger and says that after the weddings every one of the happy number who have endured shrewd days and nights with him in the forest shall share the good of their returned fortune according to the measure of their states. The promise shares the restored wealth with the people who shared the hardship which means the exiled lords who slept under trees and hunted for their food will share the dukedom's food and shelter. The library honours the promise because a ruler who remembers the people who suffered beside him and shares the recovered goods with them is meeting their needs and not his own alone. The phrase according to the measure of their states means the sharing follows rank which means the library notes that the forest's rough equality will give way to the old order once they return to court. The Duke tells the company to forget the new-fallen dignity for now and fall into rustic revelry which means the restored ruler chooses a dance in the forest before a throne in the city.
+
+### There is much matter to be heard and learned:
+
+Jaques asks whether he heard rightly that Duke Frederick has put on a religious life and thrown the pompous court into neglect and when the messenger says yes Jaques says that he will go to him because out of these convertites there is much matter to be heard and learned. Jaques chooses to leave the weddings and seek out the man who was converted from murder because he wants to hear what changed him. The library honours Jaques's choice as the deepest act of curiosity in the play because a man who wants to learn how a person turned from violence is seeking the knowledge the library most wants to collect. Jaques blesses each couple in turn and tells Touchstone that his voyage is victualled for two months which means the melancholy lord jokes that the fool's marriage has supplies for a short trip. The phrase much matter to be heard and learned is the phrase the library would put over its own door because every page in the collection tries to hear and learn from people who changed.
+
+### A rehearsal at the barber's chair:
+
+*An invented rehearsal of the moment Touchstone first criticizes the courtier's beard*
+
+In this invented version Touchstone sends word that the courtier's beard is not well cut and the courtier sends back the quip modest that he cut it to please himself. Touchstone reads the reply and laughs and sends one more message saying that if the courtier cut it to please himself then Touchstone cut his own opinion to please himself and that the two of them are even. The courtier laughs too and invites Touchstone to dinner and over the meal tells him that the beard was trimmed by his late father's barber and that he keeps the old style to remember his father. Touchstone is quiet for a moment and then says that he will never mock that beard again and that he would like to hear more about the father. The two men talk until the candles burn low and no sword ever leaves its scabbard.
+
+### The flourishing game in the Forest of Arden:
+
+A jester explains how a beard quarrel climbed seven rungs toward a duel and stopped and a messenger reports that a usurper marching to kill his brother was turned back by a conversation which means the scene can be played as a flourishing game where the goal is that Touchstone and the courtier both live and part as friends and that Duke Senior and his exiled lords return to food and shelter and that Duke Frederick turns from murder and is heard and where the opponents are duelling books that make insults into duties and a habit of pushing criticism past the point of usefulness and a usurper's army and the fear that keeps men from naming their real feelings.
+
+**The opening score:** Food and shelter score low for the exiles because they live in the forest by hunting. Safety scores low because a beard quarrel nearly became a duel and an army marches toward the forest. Deep conversation scores high in the clearing because the fool and the lords and the couples are talking and laughing together.
+
+**The book's first turn:** Touchstone's tool is a repeated criticism of a beard. The courtier's answers climb from courtesy to accusation. Both men stop one rung short of the lie direct and measure swords and part.
+
+**The book's second turn:** Touchstone's next move is to turn the duelling book into a comedy routine in front of the court. His teaching is that every quarrel can be avoided with the word if. The Duke's answer is to recognize the wisdom hidden in the folly.
+
+**The book's third turn:** Duke Frederick's tool is an army aimed at his brother. An old religious man's answer is a conversation full of questions. Duke Frederick's answer is to give up his crown and his war and restore every exile's land.
+
+**An invented turn:** In this invented turn the courtier hears Touchstone's joke about the seven degrees of the lie and takes the joke as a fresh insult and sends word that he will meet Touchstone at dawn with swords. The courtier's invented counter is the duelling book itself because a proud man can reach for the old rules when he feels mocked in public.
+
+**The courtier's invented counter and the answer:** The invented answer is that Touchstone sends back a single line that says if the joke offended him then Touchstone is sorry for the offence and would rather share a meal than a duel. The courtier reads the if and laughs despite himself and the two meet at dawn with bread and cheese instead of swords.
+
+**A third invented turn:** In this invented turn Duke Frederick's captains refuse to turn back and say that they will kill Duke Senior without their master which means the opponent becomes the army's own momentum. The invented answer is that the old religious man walks into the captains' camp and asks each of them what he will eat when the fighting is done and whose land he will farm and the captains find that the restored dukedom promises them more bread than a war would.
+
+**The closing score:** In the play Duke Frederick turns away from murder and gives the crown back and Duke Senior returns to rule with his lords sharing the restored fortune and four couples marry in the forest. Jaques goes off to learn from the convert and Touchstone marries Audrey and the play ends with a dance. The open needs in the closing score belong to the courtiers who keep their duelling books and to every quarrel in the court that the fool will not be there to stop.
+
+### An evil genius and a speaker in a parking lot:
+
+*An invented conversation in a present-day bar parking lot where a man has just been called a liar by another man over a spilled drink*
+
+**The evil genius:** "He called you a liar in front of everybody. You can't let that stand. Be a man and step outside with him."
+
+**The speaker:** "Step outside with him is a soft way of saying punch a stranger in a parking lot over a spilled drink. A man can stand his ground with words and keep his hands at his sides."
+
+**The evil genius:** "Your family name is on the line. Your father would never back down from that."
+
+**The speaker:** "I know you love your father and his name. No father's name was ever fed or housed or made kinder by a broken jaw in a parking lot."
+
+**The evil genius:** "It's now or never. If you wait he'll think you're scared."
+
+**The speaker:** "Urgency is a trick for skipping the part where a person thinks. Here is the oldest trick for ending a quarrel. If he said you lied because he thought you bumped his arm on purpose then you can say you didn't mean it and both of you can be right. I will walk over with you right now and say exactly that and then I am driving you home and if you are hungry I will buy you both breakfast at the diner on the corner."
+
+**The evil genius:** "Nobody ever stood up for me when I was a kid. I had to fight every time."
+
+**The speaker:** "That sounds lonely and I am sorry nobody stood beside you. You know how to stand up for a friend and that loyalty is a gift that could help him walk away tonight instead of into a fight. Ride with us and I will listen to every story you want to tell about those fights."
+
+### Through Touchstone's side:
+
+Here is a possibility drawn from what the play shows of Touchstone: Touchstone may have spent his life at court as a jester whose job was to say what others could not and may have learned that a joke is the safest container for a dangerous truth. A guess about his beard quarrel is that a man paid to mock others may have pushed his criticism too far out of habit and then found himself on the edge of a duel he had no wish to fight. His careful knowledge of the seven degrees of the lie suggests a man who studied the rules of violence closely enough to see exactly where to stop. None of these possibilities makes the repeated mocking of a man's beard kind and every possibility shows a fool whose need for safety at a dangerous court led him to discover the small word that ends quarrels.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Touchstone describe four quarrels might predict that one of them ended in blood. A reader who hears that Duke Frederick's army reached the edge of the wood might predict a battle at the weddings.
+
+**An alternative route:** In a gentler invented branch Touchstone never sends his second message about the beard and the courtier never knows that anyone disliked it. Duke Frederick never gathers his army because he hears the news of the exiles' happy life in the forest and sends a letter asking whether he may visit and talk.
+
+**What really happens:** Touchstone and the courtier climb six rungs of insult and part without fighting and Touchstone teaches the court that the word if can end any quarrel. Duke Frederick marches to kill his brother and meets an old religious man and after a conversation gives up his crown and his war.
+
+**Comparing the energies:** The gentle branch is quiet and safe because nobody ever takes the first step toward a quarrel. The real route is funny and hopeful because two quarrels reach the edge of violence and both stop because of words.
+
+### A crown on a forest path:
+
+The clearing in the Forest of Arden fills with music as four couples dance and Jaques walks away down a narrow path toward the edge of the wood. I picture a gold crown left lying on a stone where the forest meets the road beside the cold ashes of an army's campfire and an old man and a former duke sitting together on a log in the distance.
+
+Source: As You Like It by William Shakespeare (around 1599) act 5 scene 4 from Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523 with a local copy in [the source texts folder](../source-texts/as-you-like-it.txt).
 
 
 ---
@@ -25363,6 +26181,372 @@ If you work behind a desk or a phone line, you can ask yourself before each no: 
 *Afterward:* Wemmick's employer, Mr. Jaggers, ran an office where any tenderness looked like weakness, and in Agnieszka's story the people running workplaces that give no paid caregiving leave and treat crying at a desk as unprofessional push caregivers to hide their whole home lives behind a stone face. Hiding a sick parent for eleven hours a day can leave a caregiver exhausted and alone among people she sees daily. Pip's visit to the Castle, Rashid's master key, his nightly "How's Tata?" and a framed photo of a stubborn old goat in a fedora show how a crack in the drawbridge can let in company without flooding the moat.
 
 Source: Great Expectations, by Charles Dickens (1861), chapters 24, 25, 36, 37 and 55, quoted from the [plain-text copy in the source texts folder](../source-texts/great-expectations.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-naterally-wicious.md
+
+# Naterally wicious
+
+**Emotional energy:** Squeezed and sticky and darkly hilarious because a small boy who robbed the pantry at dawn to feed a starving convict sits wedged at the corner of a Christmas table with the table in his chest and a guest's elbow in his eye while the grown-ups take turns telling him to be grateful and calling him naturally vicious and comparing him to the roast pig and describing exactly how a butcher would have cut his throat if he had been born a piglet and his sister lists all the times she wished him in his grave while the gentle blacksmith keeps spooning gravy onto his plate and then a guest drinks the brandy the boy watered with tar and dances out the door choking and the sister goes to fetch the pork pie the boy gave away and he runs for his life straight into a party of soldiers holding out handcuffs.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with Pip at the dreadful dinner and also names the shaming and the threats aimed at a small boy's mind. Each section follows what Pip and Joe and Mrs. Joe and the guests needed and how a Christmas feast turned into a trial of a hungry boy who had just fed a hungrier man.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Squeezed in at an acute angle of the tablecloth](#squeezed-in-at-an-acute-angle-of-the-tablecloth)
+3. [These moral goads](#these-moral-goads)
+4. [Be grateful](#be-grateful)
+5. [Naterally wicious](#naterally-wicious-1)
+6. [Joe gave me some more gravy](#joe-gave-me-some-more-gravy)
+7. [Look at Pork](#look-at-pork)
+8. [What is detestable in a pig is more detestable in a boy](#what-is-detestable-in-a-pig-is-more-detestable-in-a-boy)
+9. [He would have shed your blood and had your life](#he-would-have-shed-your-blood-and-had-your-life)
+10. [All the times she had wished me in my grave](#all-the-times-she-had-wished-me-in-my-grave)
+11. [Tar](#tar)
+12. [Clean plates cold](#clean-plates-cold)
+13. [A pair of handcuffs](#a-pair-of-handcuffs)
+14. [A rehearsal at the Christmas table](#a-rehearsal-at-the-christmas-table)
+15. [The flourishing game at the forge kitchen](#the-flourishing-game-at-the-forge-kitchen)
+16. [An evil genius and a speaker at a holiday dinner](#an-evil-genius-and-a-speaker-at-a-holiday-dinner)
+17. [Through Mrs. Joe's side](#through-mrs-joes-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [A table leg in a small boy's hands](#a-table-leg-in-a-small-boys-hands)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Great Expectations* · Chapter IV · Christmas dinner at the forge**
+
+Pip is a small orphan boy raised by his much older sister Mrs. Joe Gargery and her husband Joe the gentle village blacksmith in the marsh country of Kent and his sister boasts that she brought him up by hand. On Christmas Eve in the churchyard beside his parents' graves an escaped convict seized Pip and terrified him into promising to bring a file and food. At dawn on Christmas morning Pip stole bread and cheese and mincemeat and a meat bone and brandy and a round pork pie from the pantry and refilled the brandy bottle from a jug in the kitchen cupboard and carried everything to the starving convict on the misty marshes. Now the Christmas guests have arrived and they are Mr. Wopsle the church clerk and Mr. and Mrs. Hubble the wheelwright and his wife and Uncle Pumblechook who is Joe's uncle and a well-to-do corn-chandler from the nearest town.
+
+[Read lines 1023–1228 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/great-expectations.txt#L1023-L1228) · [Project Gutenberg 1400](https://www.gutenberg.org/ebooks/1400)
+
+> Among this good company I should have felt myself, even if I hadn’t
+> robbed the pantry, in a false position. Not because I was squeezed in
+> at an acute angle of the tablecloth, with the table in my chest, and
+> the Pumblechookian elbow in my eye, nor because I was not allowed to
+> speak (I didn’t want to speak), nor because I was regaled with the
+> scaly tips of the drumsticks of the fowls, and with those obscure
+> corners of pork of which the pig, when living, had had the least reason
+> to be vain. No; I should not have minded that, if they would only have
+> left me alone. But they wouldn’t leave me alone. They seemed to think
+> the opportunity lost, if they failed to point the conversation at me,
+> every now and then, and stick the point into me. I might have been an
+> unfortunate little bull in a Spanish arena, I got so smartingly touched
+> up by these moral goads.
+>
+> It began the moment we sat down to dinner. Mr. Wopsle said grace with
+> theatrical declamation,—as it now appears to me, something like a
+> religious cross of the Ghost in Hamlet with Richard the Third,—and
+> ended with the very proper aspiration that we might be truly grateful.
+> Upon which my sister fixed me with her eye, and said, in a low
+> reproachful voice, “Do you hear that? Be grateful.”
+>
+> “Especially,” said Mr. Pumblechook, “be grateful, boy, to them which
+> brought you up by hand.”
+>
+> Mrs. Hubble shook her head, and contemplating me with a mournful
+> presentiment that I should come to no good, asked, “Why is it that the
+> young are never grateful?” This moral mystery seemed too much for the
+> company until Mr. Hubble tersely solved it by saying, “Naterally
+> wicious.” Everybody then murmured “True!” and looked at me in a
+> particularly unpleasant and personal manner.
+>
+> Joe’s station and influence were something feebler (if possible) when
+> there was company than when there was none. But he always aided and
+> comforted me when he could, in some way of his own, and he always did
+> so at dinner-time by giving me gravy, if there were any. There being
+> plenty of gravy to-day, Joe spooned into my plate, at this point, about
+> half a pint.
+>
+> A little later on in the dinner, Mr. Wopsle reviewed the sermon with
+> some severity, and intimated—in the usual hypothetical case of the
+> Church being “thrown open”—what kind of sermon _he_ would have given
+> them. After favouring them with some heads of that discourse, he
+> remarked that he considered the subject of the day’s homily, ill
+> chosen; which was the less excusable, he added, when there were so many
+> subjects “going about.”
+>
+> “True again,” said Uncle Pumblechook. “You’ve hit it, sir! Plenty of
+> subjects going about, for them that know how to put salt upon their
+> tails. That’s what’s wanted. A man needn’t go far to find a subject, if
+> he’s ready with his salt-box.” Mr. Pumblechook added, after a short
+> interval of reflection, “Look at Pork alone. There’s a subject! If you
+> want a subject, look at Pork!”
+>
+> “True, sir. Many a moral for the young,” returned Mr. Wopsle,—and I
+> knew he was going to lug me in, before he said it; “might be deduced
+> from that text.”
+>
+> (“You listen to this,” said my sister to me, in a severe parenthesis.)
+>
+> Joe gave me some more gravy.
+>
+> “Swine,” pursued Mr. Wopsle, in his deepest voice, and pointing his
+> fork at my blushes, as if he were mentioning my Christian name,—“swine
+> were the companions of the prodigal. The gluttony of Swine is put
+> before us, as an example to the young.” (I thought this pretty well in
+> him who had been praising up the pork for being so plump and juicy.)
+> “What is detestable in a pig is more detestable in a boy.”
+>
+> “Or girl,” suggested Mr. Hubble.
+>
+> “Of course, or girl, Mr. Hubble,” assented Mr. Wopsle, rather
+> irritably, “but there is no girl present.”
+>
+> “Besides,” said Mr. Pumblechook, turning sharp on me, “think what
+> you’ve got to be grateful for. If you’d been born a Squeaker—”
+>
+> “He _was_, if ever a child was,” said my sister, most emphatically.
+>
+> Joe gave me some more gravy.
+>
+> “Well, but I mean a four-footed Squeaker,” said Mr. Pumblechook. “If
+> you had been born such, would you have been here now? Not you—”
+>
+> “Unless in that form,” said Mr. Wopsle, nodding towards the dish.
+>
+> “But I don’t mean in that form, sir,” returned Mr. Pumblechook, who had
+> an objection to being interrupted; “I mean, enjoying himself with his
+> elders and betters, and improving himself with their conversation, and
+> rolling in the lap of luxury. Would he have been doing that? No, he
+> wouldn’t. And what would have been your destination?” turning on me
+> again. “You would have been disposed of for so many shillings according
+> to the market price of the article, and Dunstable the butcher would
+> have come up to you as you lay in your straw, and he would have whipped
+> you under his left arm, and with his right he would have tucked up his
+> frock to get a penknife from out of his waistcoat-pocket, and he would
+> have shed your blood and had your life. No bringing up by hand then.
+> Not a bit of it!”
+>
+> Joe offered me more gravy, which I was afraid to take.
+>
+> “He was a world of trouble to you, ma’am,” said Mrs. Hubble,
+> commiserating my sister.
+>
+> “Trouble?” echoed my sister; “trouble?” and then entered on a fearful
+> catalogue of all the illnesses I had been guilty of, and all the acts
+> of sleeplessness I had committed, and all the high places I had tumbled
+> from, and all the low places I had tumbled into, and all the injuries I
+> had done myself, and all the times she had wished me in my grave, and I
+> had contumaciously refused to go there.
+>
+> I think the Romans must have aggravated one another very much, with
+> their noses. Perhaps, they became the restless people they were, in
+> consequence. Anyhow, Mr. Wopsle’s Roman nose so aggravated me, during
+> the recital of my misdemeanours, that I should have liked to pull it
+> until he howled. But, all I had endured up to this time was nothing in
+> comparison with the awful feelings that took possession of me when the
+> pause was broken which ensued upon my sister’s recital, and in which
+> pause everybody had looked at me (as I felt painfully conscious) with
+> indignation and abhorrence.
+>
+> “Yet,” said Mr. Pumblechook, leading the company gently back to the
+> theme from which they had strayed, “Pork—regarded as biled—is rich,
+> too; ain’t it?”
+>
+> “Have a little brandy, uncle,” said my sister.
+>
+> O Heavens, it had come at last! He would find it was weak, he would say
+> it was weak, and I was lost! I held tight to the leg of the table under
+> the cloth, with both hands, and awaited my fate.
+>
+> My sister went for the stone bottle, came back with the stone bottle,
+> and poured his brandy out: no one else taking any. The wretched man
+> trifled with his glass,—took it up, looked at it through the light, put
+> it down,—prolonged my misery. All this time Mrs. Joe and Joe were
+> briskly clearing the table for the pie and pudding.
+>
+> I couldn’t keep my eyes off him. Always holding tight by the leg of the
+> table with my hands and feet, I saw the miserable creature finger his
+> glass playfully, take it up, smile, throw his head back, and drink the
+> brandy off. Instantly afterwards, the company were seized with
+> unspeakable consternation, owing to his springing to his feet, turning
+> round several times in an appalling spasmodic whooping-cough dance, and
+> rushing out at the door; he then became visible through the window,
+> violently plunging and expectorating, making the most hideous faces,
+> and apparently out of his mind.
+>
+> I held on tight, while Mrs. Joe and Joe ran to him. I didn’t know how I
+> had done it, but I had no doubt I had murdered him somehow. In my
+> dreadful situation, it was a relief when he was brought back, and
+> surveying the company all round as if _they_ had disagreed with him,
+> sank down into his chair with the one significant gasp, “Tar!”
+>
+> I had filled up the bottle from the tar-water jug. I knew he would be
+> worse by and by. I moved the table, like a Medium of the present day,
+> by the vigor of my unseen hold upon it.
+>
+> “Tar!” cried my sister, in amazement. “Why, how ever could Tar come
+> there?”
+>
+> But, Uncle Pumblechook, who was omnipotent in that kitchen, wouldn’t
+> hear the word, wouldn’t hear of the subject, imperiously waved it all
+> away with his hand, and asked for hot gin and water. My sister, who had
+> begun to be alarmingly meditative, had to employ herself actively in
+> getting the gin, the hot water, the sugar, and the lemon-peel, and
+> mixing them. For the time being at least, I was saved. I still held on
+> to the leg of the table, but clutched it now with the fervor of
+> gratitude.
+>
+> By degrees, I became calm enough to release my grasp and partake of
+> pudding. Mr. Pumblechook partook of pudding. All partook of pudding.
+> The course terminated, and Mr. Pumblechook had begun to beam under the
+> genial influence of gin and water. I began to think I should get over
+> the day, when my sister said to Joe, “Clean plates,—cold.”
+>
+> I clutched the leg of the table again immediately, and pressed it to my
+> bosom as if it had been the companion of my youth and friend of my
+> soul. I foresaw what was coming, and I felt that this time I really was
+> gone.
+>
+> “You must taste,” said my sister, addressing the guests with her best
+> grace—“you must taste, to finish with, such a delightful and delicious
+> present of Uncle Pumblechook’s!”
+>
+> Must they! Let them not hope to taste it!
+>
+> “You must know,” said my sister, rising, “it’s a pie; a savory pork
+> pie.”
+>
+> The company murmured their compliments. Uncle Pumblechook, sensible of
+> having deserved well of his fellow-creatures, said,—quite vivaciously,
+> all things considered,—“Well, Mrs. Joe, we’ll do our best endeavours;
+> let us have a cut at this same pie.”
+>
+> My sister went out to get it. I heard her steps proceed to the pantry.
+> I saw Mr. Pumblechook balance his knife. I saw reawakening appetite in
+> the Roman nostrils of Mr. Wopsle. I heard Mr. Hubble remark that “a bit
+> of savory pork pie would lay atop of anything you could mention, and do
+> no harm,” and I heard Joe say, “You shall have some, Pip.” I have never
+> been absolutely certain whether I uttered a shrill yell of terror,
+> merely in spirit, or in the bodily hearing of the company. I felt that
+> I could bear no more, and that I must run away. I released the leg of
+> the table, and ran for my life.
+>
+> But I ran no farther than the house door, for there I ran head-foremost
+> into a party of soldiers with their muskets, one of whom held out a
+> pair of handcuffs to me, saying, “Here you are, look sharp, come on!”
+
+### Squeezed in at an acute angle of the tablecloth:
+
+Pip says that among this good company he would have felt himself in a false position even if he had not robbed the pantry and explains that he is squeezed in at an acute angle of the tablecloth with the table in his chest and the Pumblechookian elbow in his eye. Pip is not allowed to speak and is served the scaly tips of the drumsticks and the obscure corners of pork that the pig had least reason to be proud of which means the youngest person at the feast gets the worst food and no voice. The library names the seating plainly because a small boy pressed against the table edge with an adult's elbow in his face is being physically crowded at his own family's meal. Pip says he would not have minded any of that if they would just leave him alone and the library hears the wish as the plainest need in the passage because a boy asks for nothing but to be left in peace. The comedy of the elbow and the drumstick tips lands because a reader can feel the cramped corner and the bony scraps from the boy's height at the table.
+
+### These moral goads:
+
+Pip says that the guests seem to think the opportunity lost if they fail to point the conversation at him every now and then and stick the point into him and that he might have been an unfortunate little bull in a Spanish arena he got so smartingly touched up by these moral goads. The image of the bull in the arena turns the dinner into a bullfight because every adult at the table takes turns jabbing at the small creature in the middle. The library names the goading plainly because a boy who is pricked again and again with lectures and insults during a meal is being worn down for the entertainment of the people around him. The word moral in moral goads is the sharpest joke because the adults believe their jabs are teaching virtue while the boy feels them as wounds. A reader can feel each jab land because Dickens lets the grown Pip remember the dinner as a fight he could not leave.
+
+### Be grateful:
+
+Mr. Wopsle says grace with theatrical declamation and ends with the hope that they may be truly grateful and Pip's sister fixes him with her eye and says in a low reproachful voice do you hear that be grateful. Mr. Pumblechook adds especially be grateful boy to them which brought you up by hand which means the first words aimed at Pip at the feast are a demand for gratitude. The library names the demand plainly because a boy ordered to be grateful at every meal learns that the food on his plate carries a debt that can be called in at any moment. The phrase brought up by hand carries a double meaning because Mrs. Joe raised Pip herself and also raised her hand to him often which means the gratitude demanded is gratitude for a home that includes blows. A boy who has just given away the family's pork pie to a starving man hears a sermon on gratitude which means the one generous act in the house that day is hidden under the table while the adults praise their own generosity.
+
+### Naterally wicious:
+
+Mrs. Hubble shakes her head at Pip with "a mournful presentiment that I should come to no good" and asks why it is that the young are never grateful and Mr. Hubble solves the moral mystery by saying naterally wicious and everybody murmurs true and looks at Pip in a particularly unpleasant and personal manner. The phrase naterally wicious means naturally vicious which means a grown man declares in front of everyone that a small boy is wicked by nature. The library names the label plainly because a person told that his nature is vicious is being told that no kindness he shows can ever change who he is. The murmur of true from every adult at the table turns one man's verdict into a family judgement which means a boy hears the whole room agree that he is bad. The comedy of the misspelling lands because Dickens lets a reader hear the wheelwright's accent and the library honours the comedy while naming the label because a joke about a label can help a reader notice the same label in a real kitchen.
+
+### Joe gave me some more gravy:
+
+Pip says that Joe's station and influence are feebler than ever when there is company but that Joe aids and comforts him whenever he can in some way of his own and does so at dinner by giving him gravy. When the moral goads begin Joe spoons about half a pint of gravy into Pip's plate and every time another jab lands Pip reports that Joe gave him some more gravy. The gravy is the warmest act in the whole dinner because a gentle man with no power to stop the lectures gives the boy the one comfort he can reach which is food. The library honours the gravy as a nonviolent move of love because Joe answers each insult with a spoonful of something warm instead of with silence or with argument. The repeated line Joe gave me some more gravy is the funniest refrain in the chapter and also the tenderest because a reader can count the insults by counting the spoonfuls.
+
+### Look at Pork:
+
+Mr. Wopsle criticizes the day's sermon and says that there are so many subjects going about and Uncle Pumblechook agrees and says that a man need not go far to find a subject and says look at Pork alone there's a subject and if you want a subject look at Pork. Mr. Wopsle answers that many a moral for the young might be deduced from that text and Pip knows that Mr. Wopsle is going to lug him in before he says it and his sister tells him in a severe parenthesis to listen. The comedy of a grown man proposing pork as a sermon topic at a Christmas table is the funniest moment in the dinner and also the setup for the cruelest because the talk of pork is about to turn into talk of Pip. The library names the pattern plainly because adults who search for a moral at the table and find it every time in the smallest person present have made the boy the subject of every lesson. A reader can feel Pip bracing for the blow because the grown narrator says he knew Mr. Wopsle would drag him in before a single word was said.
+
+### What is detestable in a pig is more detestable in a boy:
+
+Mr. Wopsle points his fork at Pip's blushes as if mentioning his Christian name and says in his deepest voice that swine were the companions of the prodigal and that the gluttony of swine is put before them as an example to the young and that what is detestable in a pig is more detestable in a boy. Mr. Hubble suggests or girl and Mr. Wopsle irritably agrees but says there is no girl present which means the comparison is aimed at the one boy at the table. Pip notes that Mr. Wopsle has been praising the pork for being so plump and juicy which means the man lecturing about gluttony is the one enjoying the pig on his plate. The library names the comparison plainly as a dehumanizing label because a grown man points his fork at a small boy and compares him to a greedy pig in front of the family. The library honours Pip's private observation because a boy who notices the hypocrisy of the man lecturing him is keeping his own judgement alive under the goads.
+
+### He would have shed your blood and had your life:
+
+Mr. Pumblechook turns sharp on Pip and tells him to think what he has to be grateful for and says that if he had been born a four-footed squeaker he would not be enjoying himself with his elders and betters. Mr. Pumblechook says that he would have been sold for so many shillings and that Dunstable the butcher would have walked up to him as he lay in his straw and whipped him under his left arm and taken out a penknife and shed his blood and had his life. The speech is the most unhinged moment in the chapter because a grown man at a Christmas table describes in step by step detail how a butcher would cut the throat of the small boy in front of him. The library names the speech plainly as a graphic threat aimed at a boy's mind because a boy told exactly how his own throat would have been cut is being frightened into gratitude with a picture of his death. Joe offers Pip more gravy and Pip is afraid to take it which means the speech has frightened the boy so badly that he cannot accept the one comfort at the table.
+
+### All the times she had wished me in my grave:
+
+Mrs. Hubble commiserates with Mrs. Joe about what a world of trouble Pip has been and Pip's sister echoes trouble and begins a fearful catalogue of all the illnesses Pip has been guilty of and all his sleeplessness and all the high places he tumbled from and all the low places he tumbled into and all the injuries he did himself and all the times she wished him in his grave and he refused to go there. The catalogue turns a small boy's illnesses and falls into crimes because a sister lists the ordinary troubles of growing up as charges against him. The library names the line about the grave plainly because a woman who tells her guests that she has often wished her small brother dead is speaking a wish for his death in front of him. The word contumaciously which means stubbornly is the darkest joke in the chapter because Pip's survival is described as a boy stubbornly refusing to die for his sister's convenience. Pip says he would have liked to pull Mr. Wopsle's Roman nose until he howled which means the boy feels the rage of being humiliated and keeps the rage inside his imagination where it harms nobody.
+
+### Tar:
+
+Mrs. Joe offers Uncle Pumblechook a little brandy and Pip knows that Pumblechook will find it weak and that he is lost and holds the leg of the table under the cloth with both hands and feet and watches the man look at his glass and smile and throw his head back and drink. Pumblechook springs to his feet and turns round several times in an appalling spasmodic whooping-cough dance and rushes out the door and plunges and spits and makes hideous faces through the window and Pip has no doubt that he has murdered him somehow. Pumblechook is brought back and sinks into his chair with one gasp of tar and Pip realises that he refilled the brandy bottle from the tar-water jug. The scene is the funniest moment in the chapter and the library notes the danger inside the comedy because a grown man who swallowed a glass of tar-water by accident could have been made seriously ill. The library also names Pip's terror plainly because a small boy who believes he has killed a guest clings to a table leg with both hands and feet as if the table were the one solid thing in the world.
+
+### Clean plates cold:
+
+The table settles down to pudding and Pip begins to hope he will survive the day when his sister says clean plates cold to Joe and Pip clutches the table leg again because he knows what is about to happen. Mrs. Joe announces that the guests must taste a delightful and delicious present of Uncle Pumblechook's which is a savory pork pie and goes out to the pantry to fetch it while Mr. Pumblechook balances his knife and Joe says that Pip shall have some. Pip cannot bear any more and releases the table leg and runs for his life which means the boy who held on through the lectures and the tar finally flees the house rather than face the empty pie dish. The library names the flight plainly as a nonviolent move of distance because a frightened boy who cannot face what is about to happen chooses to run rather than lie or fight. Joe's promise that Pip shall have some pie is the saddest kindness in the chapter because the gentle man offers the boy a share of the very pie the boy gave to a starving stranger that morning.
+
+### A pair of handcuffs:
+
+Pip runs no farther than the house door because there he runs head first into a party of soldiers with their muskets and one of them holds out a pair of handcuffs to him and says "look sharp, come on!" The handcuffs are the cliffhanger of the chapter because a boy who stole food for a convict believes the soldiers have arrived to arrest him. The library names the terror plainly because a small boy who has spent the dinner being called vicious and compared to a pig and threatened with a butcher's knife now sees armed men holding chains toward him. The comedy of the moment lies in the reader's suspicion that the soldiers want something else and the library notes the comedy while naming the fear because a boy's terror is real whether or not the handcuffs are meant for him. A reader can feel the cold air from the open door and the weight of the muskets because Dickens ends the chapter at the exact moment the boy's worst fear seems to arrive.
+
+### A rehearsal at the Christmas table:
+
+*An invented rehearsal of the moment Mr. Hubble says naterally wicious*
+
+In this invented version Joe sets down the gravy spoon after Mr. Hubble speaks and says quietly that Pip is a good boy and that the young are grateful when they are treated kindly. The table falls silent and Mrs. Joe glares at her husband but Joe keeps looking at the guests and says that Pip helped him at the forge all week and never once complained. Mrs. Hubble says that she meant no harm and Mr. Wopsle clears his throat and changes the subject to the weather. Pip looks up at Joe with wide eyes and Joe winks and crosses his two forefingers under the table which is their secret sign. After dinner Pip finds Joe alone in the forge and tells him about the convict and the file and the pie and Joe listens without a word and then says that they will go out to the marshes together tomorrow with more bread.
+
+### The flourishing game at the forge kitchen:
+
+A small boy who fed a starving convict sits through a Christmas dinner where every adult jabs at him with lectures and threats which means the scene can be played as a flourishing game where the goal is that Pip eats his fill and is spoken to kindly and is safe from shame and fear and that the convict on the marshes is fed and that Mrs. Joe's exhaustion is heard and that every guest leaves the table well fed and gentler and where the opponents are a habit of demanding gratitude from the youngest person at the table and labels that call a boy vicious by nature and a graphic threat dressed as a lesson and a sister whose rage at her own exhausting life lands on her small brother.
+
+**The opening score:** Food scores high on the table and low on Pip's plate because he gets the scaly drumstick tips and the worst corners of pork. Shelter scores high because the forge kitchen is warm and the parlour is open for Christmas. Deep conversation scores near nothing for Pip because he is not allowed to speak and every word aimed at him is a goad.
+
+**The book's first turn:** The guests' tool is a demand for gratitude and the label naterally wicious. Joe's answer is gravy. Pip's answer is silence and a private judgement of the hypocrisy around him.
+
+**The book's second turn:** Mr. Pumblechook's tool is a graphic description of a butcher killing Pip as a piglet. Mrs. Joe's tool is a catalogue of Pip's troubles ending with the times she wished him dead. Pip's answer is rage kept inside his imagination and a grip on the table leg.
+
+**The book's third turn:** The tar-water in the brandy nearly exposes Pip and the pork pie is about to expose him for certain. Pip's answer is to run for his life. The soldiers at the door answer with handcuffs held out toward him.
+
+**An invented turn:** In this invented turn Pip whispers to Joe under the table that he took the pie for a hungry man on the marshes. Mrs. Joe's invented counter is the threat of the Tickler which is the cane she keeps for beating Pip because a sister who discovers a theft reaches for the tool she uses every time.
+
+**Mrs. Joe's invented counter and the answer:** The invented answer is distance first because Joe stands and puts himself between his wife and Pip and says that the boy will go out to the forge with him while everyone cools down. In the forge Joe sits Pip on the anvil and asks him to tell the whole story from the beginning and promises that nobody will strike him for feeding a hungry man.
+
+**A third invented turn:** In this invented turn Mr. Pumblechook follows them to the forge and announces that a boy who steals must be handed over to the soldiers which means the opponent becomes the threat of the law. The invented answer is that Joe tells Pumblechook that the pie was Joe's to give and that he gives it freely to any man starving on the marshes and asks Pumblechook to go back inside and finish his pudding.
+
+**The closing score:** In the book the soldiers turn out to want the blacksmith to mend a pair of handcuffs and Pip and Joe follow them onto the marshes to hunt for two escaped convicts. When Pip's convict is caught he tells the sergeant that he stole the food from the blacksmith's house himself which protects Pip and Joe answers that the convict is welcome to the pie and that they would not have him starved to death whatever he has done. The open needs in the closing score belong to Pip whose fear and shame at the table nobody ever asks about and to Mrs. Joe whose exhausted rage the book treats as a joke until an attacker strikes her down later in the novel.
+
+### An evil genius and a speaker at a holiday dinner:
+
+*An invented conversation at a present-day holiday dinner where the adults keep lecturing a twelve-year-old boy about gratitude*
+
+**The evil genius:** "A little teasing never hurt anyone. Kids today are naturally ungrateful. Shame is how they learn."
+
+**The speaker:** "A little teasing is a soft way of saying an hour of adults telling a boy he is bad by nature in front of his whole family. Shame teaches him that the dinner table is the most dangerous place in the house."
+
+**The evil genius:** "It's for his own good. Somebody has to raise him right."
+
+**The speaker:** "I want him raised well too and I know you care about how he turns out. No boy grows kinder or more grateful from being compared to a pig at Christmas dinner."
+
+**The evil genius:** "After everything his mother has sacrificed for him he owes her a little respect."
+
+**The speaker:** "Guilt and debt are tricks for keeping a boy quiet. He owes nobody a silent hour of insults. I am going to sit next to him and pass him the gravy and ask him what he did today and after dinner I will take him for a walk around the block so he can breathe."
+
+**The evil genius:** "When I was his age nobody ever said a kind word to me at the table. I turned out fine."
+
+**The speaker:** "That sounds lonely and I am sorry nobody said a kind word to you. You remember exactly how those dinners felt and that memory is a gift that could make you the person at this table who says the first kind word to him. Walk with us after dinner and tell me about the table you grew up at."
+
+### Through Mrs. Joe's side:
+
+Here is a possibility drawn from what the book shows of Mrs. Joe: Mrs. Joe may have lost both her parents and five small brothers and been left as a young woman to raise a baby brother alone and may have married Joe partly so that she and the baby would have a roof. A guess about her catalogue of Pip's troubles is that a woman who calls herself a slave with her apron never off may feel that every illness and fall of the boy she raised by hand was one more weight on a back already carrying too much. Her eagerness to show off Uncle Pumblechook's pie to the guests suggests a woman who longs for one day of the year when her house looks prosperous and her work is praised. None of these possibilities makes the wish for her brother's death or the beatings with the Tickler anything other than harm and every possibility shows a woman whose own need for rest and help and deep connection went unmet so long that her exhaustion turned into rage at the smallest person in her care.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches Pip cling to the table leg during the brandy might predict that Pumblechook will discover the theft and denounce him. A reader who sees the soldiers with handcuffs might predict that Pip will be arrested for helping the convict.
+
+**An alternative route:** In a gentler invented branch Pip confesses at the start of dinner that he gave the pork pie and the brandy to a starving man on the marshes. Joe says the boy did right and Mrs. Joe is too stunned to speak and Mr. Wopsle for once can find no moral and the guests eat their pudding in a thoughtful silence.
+
+**What really happens:** Pip survives the tar-water and runs from the pork pie into a party of soldiers who want Joe to mend their handcuffs. Pip and Joe join the hunt on the marshes and the convict takes the blame for the stolen food and Joe forgives him the pie and says they would not have him starved to death.
+
+**Comparing the energies:** The gentle branch is brave and short because one confession at the start of the meal turns the dinner into a lesson about mercy. The real route is frantic and hilarious and painful because a boy endures an hour of goads and a near poisoning and a fear of arrest before the gentle blacksmith gets to say the kindest sentence in the chapter out on the marshes.
+
+### A table leg in a small boy's hands:
+
+The forge kitchen is empty after the soldiers lead the company out to the marshes and the Christmas plates sit cold on the table. I picture the leg of the kitchen table with two small handprints rubbed into the dust beneath the cloth where a frightened boy held on with all his strength.
+
+Source: Great Expectations by Charles Dickens (1861) chapter 4 from Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400 with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
 
 
 ---
@@ -65698,6 +66882,295 @@ On one side, people argue that grieving people should return to work quickly and
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/three-men-in-a-boat-not-a-comic-song-at-all.md
+
+# It was not a comic song at all
+
+**Emotional energy:** Prim and giggly and then horribly awkward because a room full of polished guests at a high-class party is told by two bored students that a solemn German professor is about to sing the funniest song ever written and the guests who cannot understand a word of German laugh louder and louder every time the students laugh while the professor's face turns from surprise to fury to a look of agony and at the end he leaps up and swears at them and shakes his fists because the song was a tragic ballad about a young woman who gave her life to save her lover's soul and the two students have already slipped out of the house and the guests creep down the stairs one by one whispering for their hats.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs at the cultured guests and also names the grief they mocked and the prank that set them up. Each section follows what Herr Slossenn Boschen and the guests and the two students needed and how a crowd that copies each other's laughter turned a man's most tragic song into a joke.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jerome K. Jerome's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [A fashionable and highly cultured party](#a-fashionable-and-highly-cultured-party)
+3. [It made one or two of us weep](#it-made-one-or-two-of-us-weep)
+4. [The funniest song that had ever been written](#the-funniest-song-that-had-ever-been-written)
+5. [Oh it will amuse you You will laugh](#oh-it-will-amuse-you-you-will-laugh)
+6. [When they tittered I tittered](#when-they-tittered-i-tittered)
+7. [As if laughter were the very last thing he had expected](#as-if-laughter-were-the-very-last-thing-he-had-expected)
+8. [That sent us into convulsions](#that-sent-us-into-convulsions)
+9. [A wailing note of agony](#a-wailing-note-of-agony)
+10. [So that the common people could understand it](#so-that-the-common-people-could-understand-it)
+11. [He had never been so insulted in all his life](#he-had-never-been-so-insulted-in-all-his-life)
+12. [It was not a comic song at all](#it-was-not-a-comic-song-at-all-1)
+13. [Avoiding each other as much as possible](#avoiding-each-other-as-much-as-possible)
+14. [A rehearsal by the piano](#a-rehearsal-by-the-piano)
+15. [The flourishing game at the high-class party](#the-flourishing-game-at-the-high-class-party)
+16. [An evil genius and a speaker at an open-mic night](#an-evil-genius-and-a-speaker-at-an-open-mic-night)
+17. [Through Herr Slossenn Boschen's side](#through-herr-slossenn-boschens-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [Hats in the hall](#hats-in-the-hall)
+
+---
+
+## The passage:
+
+**Jerome K. Jerome · *Three Men in a Boat* · Chapter VIII · A story told on the river near Sunbury**
+
+The narrator and his friends George and Harris and the fox-terrier Montmorency are rowing up the Thames on a holiday and the narrator has been complaining about Harris's habit of singing comic songs at parties when Harris can remember neither the words nor the tune. The talk of comic songs reminds the narrator of a party he once attended in London where a German professor named Herr Slossenn Boschen sang a song that the guests had been told was comic.
+
+[Read lines 2787–2915 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/three-men-in-a-boat.txt#L2787-L2915) · [Project Gutenberg 308](https://www.gutenberg.org/ebooks/308)
+
+> Speaking of comic songs and parties, reminds me of a rather curious
+> incident at which I once assisted; which, as it throws much light upon
+> the inner mental working of human nature in general, ought, I think, to
+> be recorded in these pages.
+>
+> We were a fashionable and highly cultured party. We had on our best
+> clothes, and we talked pretty, and were very happy—all except two young
+> fellows, students, just returned from Germany, commonplace young men,
+> who seemed restless and uncomfortable, as if they found the proceedings
+> slow. The truth was, we were too clever for them. Our brilliant but
+> polished conversation, and our high-class tastes, were beyond them.
+> They were out of place, among us. They never ought to have been there
+> at all. Everybody agreed upon that, later on.
+>
+> We played _morceaux_ from the old German masters. We discussed
+> philosophy and ethics. We flirted with graceful dignity. We were even
+> humorous—in a high-class way.
+>
+> Somebody recited a French poem after supper, and we said it was
+> beautiful; and then a lady sang a sentimental ballad in Spanish, and it
+> made one or two of us weep—it was so pathetic.
+>
+> And then those two young men got up, and asked us if we had ever heard
+> Herr Slossenn Boschen (who had just arrived, and was then down in the
+> supper-room) sing his great German comic song.
+>
+> None of us had heard it, that we could remember.
+>
+> The young men said it was the funniest song that had ever been written,
+> and that, if we liked, they would get Herr Slossenn Boschen, whom they
+> knew very well, to sing it. They said it was so funny that, when Herr
+> Slossenn Boschen had sung it once before the German Emperor, he (the
+> German Emperor) had had to be carried off to bed.
+>
+> They said nobody could sing it like Herr Slossenn Boschen; he was so
+> intensely serious all through it that you might fancy he was reciting
+> a tragedy, and that, of course, made it all the funnier. They said he
+> never once suggested by his tone or manner that he was singing anything
+> funny—that would spoil it. It was his air of seriousness, almost of
+> pathos, that made it so irresistibly amusing.
+>
+> We said we yearned to hear it, that we wanted a good laugh; and they
+> went downstairs, and fetched Herr Slossenn Boschen.
+>
+> He appeared to be quite pleased to sing it, for he came up at once, and
+> sat down to the piano without another word.
+>
+> “Oh, it will amuse you. You will laugh,” whispered the two young men,
+> as they passed through the room, and took up an unobtrusive position
+> behind the Professor’s back.
+>
+> Herr Slossenn Boschen accompanied himself. The prelude did not suggest
+> a comic song exactly. It was a weird, soulful air. It quite made one’s
+> flesh creep; but we murmured to one another that it was the German
+> method, and prepared to enjoy it.
+>
+> I don’t understand German myself. I learned it at school, but forgot
+> every word of it two years after I had left, and have felt much
+> better ever since. Still, I did not want the people there to guess my
+> ignorance; so I hit upon what I thought to be rather a good idea. I
+> kept my eye on the two young students, and followed them. When they
+> tittered, I tittered; when they roared, I roared; and I also threw in
+> a little snigger all by myself now and then, as if I had seen a bit
+> of humour that had escaped the others. I considered this particularly
+> artful on my part.
+>
+> I noticed, as the song progressed, that a good many other people seemed
+> to have their eye fixed on the two young men, as well as myself. These
+> other people also tittered when the young men tittered, and roared when
+> the young men roared; and, as the two young men tittered and roared and
+> exploded with laughter pretty continuously all through the song, it
+> went exceedingly well.
+>
+> And yet that German Professor did not seem happy. At first, when we
+> began to laugh, the expression of his face was one of intense surprise,
+> as if laughter were the very last thing he had expected to be greeted
+> with. We thought this very funny: we said his earnest manner was half
+> the humour. The slightest hint on his part that he knew how funny he
+> was would have completely ruined it all. As we continued to laugh,
+> his surprise gave way to an air of annoyance and indignation, and he
+> scowled fiercely round upon us all (except upon the two young men who,
+> being behind him, he could not see). That sent us into convulsions. We
+> told each other that it would be the death of us, this thing. The words
+> alone, we said, were enough to send us into fits, but added to his mock
+> seriousness—oh, it was too much!
+>
+> In the last verse, he surpassed himself. He glowered round upon us with
+> a look of such concentrated ferocity that, but for our being forewarned
+> as to the German method of comic singing, we should have been nervous;
+> and he threw such a wailing note of agony into the weird music that, if
+> we had not known it was a funny song, we might have wept.
+>
+> He finished amid a perfect shriek of laughter. We said it was the
+> funniest thing we had ever heard in all our lives. We said how strange
+> it was that, in the face of things like these, there should be a
+> popular notion that the Germans hadn’t any sense of humour. And we
+> asked the Professor why he didn’t translate the song into English, so
+> that the common people could understand it, and hear what a real comic
+> song was like.
+>
+> Then Herr Slossenn Boschen got up, and went on awful. He swore at us in
+> German (which I should judge to be a singularly effective language for
+> that purpose), and he danced, and shook his fists, and called us all
+> the English he knew. He said he had never been so insulted in all his
+> life.
+>
+> It appeared that the song was not a comic song at all. It was about
+> a young girl who lived in the Hartz Mountains, and who had given up
+> her life to save her lover’s soul; and he died, and met her spirit in
+> the air; and then, in the last verse, he jilted her spirit, and went
+> on with another spirit—I’m not quite sure of the details, but it was
+> something very sad, I know. Herr Boschen said he had sung it once
+> before the German Emperor, and he (the German Emperor) had sobbed like
+> a little child. He (Herr Boschen) said it was generally acknowledged to
+> be one of the most tragic and pathetic songs in the German language.
+>
+> It was a trying situation for us—very trying. There seemed to be no
+> answer. We looked around for the two young men who had done this thing,
+> but they had left the house in an unostentatious manner immediately
+> after the end of the song.
+>
+> That was the end of that party. I never saw a party break up so
+> quietly, and with so little fuss. We never said good-night even to
+> one another. We came downstairs one at a time, walking softly, and
+> keeping the shady side. We asked the servant for our hats and coats in
+> whispers, and opened the door for ourselves, and slipped out, and got
+> round the corner quickly, avoiding each other as much as possible.
+>
+> I have never taken much interest in German songs since then.
+
+### A fashionable and highly cultured party:
+
+The narrator describes the party as fashionable and highly cultured and says that everyone wore their best clothes and talked prettily and was very happy except two students just returned from Germany who seemed restless and uncomfortable. The narrator says with heavy irony that the students were out of place because the company was too clever for them and that they never ought to have been there at all and that everybody agreed upon that later on. The joke shows a crowd that treats two bored young men as outsiders from the start because the guests decide who belongs by how cultured each person seems. The library names the exclusion plainly because a group that agrees a pair of guests should never have been invited is closing its circle against them. The phrase everybody agreed upon that later on is the sting in the opening because the guests unite against the students after the prank has humiliated everyone and the blame needs somewhere to land.
+
+### It made one or two of us weep:
+
+The guests play pieces by the old German masters and discuss philosophy and ethics and flirt with graceful dignity and someone recites a French poem that everyone calls beautiful and a lady sings a sentimental ballad in Spanish that makes one or two of the guests weep because it is so pathetic. The narrator's list shows a crowd that praises art in languages it may not fully understand because the guests weep at a Spanish song and admire a French poem with the same easy feeling. The library notes the pattern because people who react to art by watching each other's reactions are ready to laugh or cry on cue. The tears for the Spanish ballad are real tears and the library honours them because any nonviolent response to a song is valid even when the listener cannot translate a single word. The ease of the weeping also sets up the cruelty that follows because the same guests who cried at one foreign song will laugh at another for the same reason that they were told how to feel.
+
+### The funniest song that had ever been written:
+
+The two students ask the guests whether they have ever heard Herr Slossenn Boschen sing his great German comic song and say it is the funniest song ever written and that when he sang it before the German Emperor the Emperor had to be carried off to bed. The students explain that the song is so funny because Herr Slossenn Boschen sings it with intense seriousness as if reciting a tragedy and never suggests by tone or manner that he is singing anything funny. The setup is a carefully built prank because the students prepare the guests to read every sign of sorrow in the singer as a sign of comedy. The library names the prank plainly because two young men plan to make a roomful of people laugh at a man's sincere performance without the man knowing why they are laughing. The detail about the Emperor being carried off to bed is the cleverest lie in the setup because the truth turns out to be that the Emperor sobbed which means the students twisted the real story by a single detail to make tears sound like laughter.
+
+### Oh it will amuse you You will laugh:
+
+The guests say they yearn to hear the song and want a good laugh and the students fetch Herr Slossenn Boschen from the supper room and he appears pleased to sing and sits down at the piano without another word. The two students whisper as they pass through the room that it will amuse them and that they will laugh and then take up an unobtrusive position behind the Professor's back. The position behind the Professor is the key to the prank because the students can laugh openly where the guests can see them and the singer cannot. The library names the hiding place plainly because people who mock someone from behind his back while the crowd faces him are using the crowd as their weapon. The Professor's pleasure at being asked to sing shows a man who believes he has been invited to share something precious which means the prank begins by exploiting his generosity.
+
+### When they tittered I tittered:
+
+The narrator admits that he does not understand German because he learned it at school and forgot every word two years later and that he did not want anyone to guess his ignorance so he kept his eye on the two students and laughed when they laughed. The narrator says that when they tittered he tittered and when they roared he roared and that he threw in a little snigger of his own now and then as if he had caught a joke the others missed and that he thought this particularly artful. The narrator notices that many other guests are also watching the students and laughing when they laugh which means the whole room is copying two pranksters instead of listening to the singer. The library names the pattern plainly as crowd conformity because people who laugh to hide their ignorance can turn a single prank into a roomful of mockery. The confession is the most truthful moment in the story because the narrator admits that his own fear of looking foolish made him join the cruelty.
+
+### As if laughter were the very last thing he had expected:
+
+At first when the guests begin to laugh the Professor's face shows intense surprise as if laughter were the very last thing he had expected and the guests think his surprise is very funny and say his earnest manner is half the humour. The surprise is the plainest signal in the room that something has gone wrong because a singer who expected tears and hears laughter shows his shock on his face. The library names the misreading plainly because a crowd primed to read every sign as comedy turns a man's genuine surprise into another joke. The guests say that the slightest hint that he knew how funny he was would ruin it which means the prank has trained them to treat any expression on his face as proof of the joke. A reader can picture the Professor's eyes widening over the keys while a room of smiling strangers laughs at a song about death.
+
+### That sent us into convulsions:
+
+As the laughter continues the Professor's surprise gives way to annoyance and indignation and he scowls fiercely round at everyone except the two students who are behind him where he cannot see them. The scowl sends the guests into convulsions and they tell each other that the song will be the death of them and that the words alone would send them into fits but added to his mock seriousness it is too much. The library names the escalation plainly because a crowd that laughs harder each time its target shows pain is turning his distress into its entertainment. The students stand safely out of the singer's sight which means the man who could have explained the laughter cannot see its source and can scowl at no one but the innocent guests. The phrase the death of us is a joke the guests make about laughing and the library notes the irony because the song they are laughing at is about a death.
+
+### A wailing note of agony:
+
+In the last verse the Professor surpasses himself and glowers at the guests with a look of concentrated ferocity and throws such a wailing note of agony into the music that if they had not known it was a funny song they might have wept. The narrator's admission shows that the guests felt the grief in the music and laughed anyway because they had been told the grief was a joke. The library names the moment plainly because a man pouring agony into a song while a room laughs at him is a man whose deepest expression is being mocked to his face. The look of ferocity is the Professor's body reporting his anger and humiliation and the library honours the anger as valid because a person mocked during a song of grief has every reason to feel rage. The narrator says they might have wept which means the tears they shed for the Spanish ballad were available to them all along and the prank stole the right response from the room.
+
+### So that the common people could understand it:
+
+The song ends amid a perfect shriek of laughter and the guests say it was the funniest thing they ever heard and that it is strange that people think the Germans have no sense of humour and they ask the Professor why he does not translate the song into English so that the common people could understand it. The request adds condescension to mockery because the guests ask the singer to share his tragedy with ordinary English people so that they too can laugh at it. The library names the phrase common people plainly because the cultured guests reveal that they see themselves above ordinary listeners even while they laugh at a song they cannot understand. The joke about Germans and humour shows how a crowd can turn a mistake into a judgement about a whole nation which means one prank feeds a stereotype. A reader can feel the heat rising in the Professor's face because the guests' praise lands as one more insult on top of the laughter.
+
+### He had never been so insulted in all his life:
+
+Herr Slossenn Boschen gets up and swears at the guests in German and dances and shakes his fists and calls them all the English he knows and says he has never been so insulted in all his life. The outburst is fully expressive because a man who has just been laughed at through his most tragic song lets his anger out in words and gestures. The library names the shaking fists as a show of fury that strikes no one because the Professor curses and stamps and keeps his hands to himself. The library honours the outburst as a valid reaction because a person who has been publicly humiliated through his art has every reason to name the insult as loudly as he needs to. The narrator jokes that German is a singularly effective language for swearing which means the story keeps its comedy even at the moment of the Professor's pain.
+
+### It was not a comic song at all:
+
+It turns out that the song was not a comic song at all but a ballad about a young girl in the Hartz Mountains who gave up her life to save her lover's soul and then met his spirit in the air and in the last verse his spirit jilted her for another spirit. Herr Boschen says that he once sang it before the German Emperor and that the Emperor sobbed openly and that the song is generally acknowledged to be one of the most tragic and pathetic songs in the German language. The revelation turns every laugh in the room into an insult to grief because the guests laughed through a story of a young woman's sacrifice and betrayal. The library names the harm plainly because mockery aimed at a song of grief wounds the singer and the people the song honours even when nobody in the room meant to be cruel. The narrator says it was a trying situation and that there seemed to be no answer which means the guests stand in the wreck of their laughter without a single plain word to offer the man they wounded.
+
+### Avoiding each other as much as possible:
+
+The guests look round for the two students who did this thing and find that they left the house in an unostentatious manner immediately after the song ended. The narrator says that he never saw a party break up so quietly and that nobody said goodnight to anyone and that they crept downstairs one at a time and asked the servant for their hats and coats in whispers and slipped out and got round the corner quickly avoiding each other as much as possible. The ending shows a crowd scattering in shame because guests who laughed together at a grieving man cannot bear to look at each other once they learn the truth. The library names the missing step plainly because nobody in the room stays to apologise to the Professor or to ask him about the girl in the Hartz Mountains which means the shame drives everyone away from the one conversation that could heal the moment. The narrator says that he has never taken much interest in German songs since then which means the lesson he carries is avoidance and not repair.
+
+### A rehearsal by the piano:
+
+*An invented rehearsal of the moment the Professor first looks surprised*
+
+In this invented version the narrator sees the surprise on the Professor's face and stops laughing and stands up and walks to the piano and waits until the verse ends. The narrator says quietly that he does not understand German and asks the Professor what the song is about. The Professor tells him in halting English about the girl in the Hartz Mountains and her sacrifice and the narrator turns to the room and repeats the story aloud while the two students edge toward the door. The guests fall silent and a lady who wept at the Spanish ballad asks the Professor to begin again from the first verse. The Professor sings the whole song again and the room listens without a sound and at the end one or two of the guests are weeping.
+
+### The flourishing game at the high-class party:
+
+Two bored students trick a cultured crowd into laughing at a tragic song while the singer's anger and grief grow which means the scene can be played as a flourishing game where the goal is that the Professor is heard and his song honoured and that the guests learn what they laughed at and make amends and that the two students find a way to be included that does not need a victim and where the opponents are a prank built on a lie and a crowd's habit of copying laughter and the guests' fear of looking ignorant and their sense of being above the common people.
+
+**The opening score:** Food and shelter score high for everyone because the party is held in a fine house with a supper room. Deep connection scores low for the two students because the guests treat them as outsiders. Deep connection scores high for the Professor at first because he believes he has been invited to share something precious.
+
+**The book's first turn:** The students' tool is a lie about the song and a hiding place behind the singer's back. The guests' answer is to laugh whenever the students laugh. The Professor's answer is surprise and then annoyance and then a wailing note of agony.
+
+**The book's second turn:** The guests' next move is to read every sign of the Professor's pain as part of the joke and to ask him to translate it for the common people. The Professor's answer is to swear and shake his fists and name the insult. The students' counter is to slip out of the house unseen.
+
+**The book's third turn:** The guests learn the truth and find no answer. Their next move is to creep away in silence and avoid each other. The narrator's answer is to stop taking interest in German songs.
+
+**An invented turn:** In this invented turn one guest stays behind after the others creep away and tells the Professor that she laughed because she was told to and asks him to tell her the story of the girl in the Hartz Mountains. The Professor's invented counter is anger because a man who has just been mocked may lash out at the first person who speaks to him.
+
+**The Professor's invented counter and the answer:** The invented answer is distance first because the guest says she will wait in the hall until he is ready to talk and sits on the bottom stair. After a while the Professor sits beside her and tells her the story and she listens without interrupting until the end.
+
+**A third invented turn:** In this invented turn the two students return the next day to boast about the prank to their friends which means the opponent turns the humiliation into a trophy. The invented answer is that the guest who stayed tells the students the story of the girl in the Hartz Mountains and asks them whether they would like the Professor to sing it to them so that they can hear what they laughed at.
+
+**The closing score:** In the book the guests creep away in shame and the students escape and the Professor is left alone with his insult and the narrator never takes much interest in German songs again. The guests' food and shelter are untouched and their connection to each other is broken because they avoid each other on the way out. The open needs in the closing score belong to Herr Slossenn Boschen whose song was mocked and whose grief nobody stayed to hear.
+
+### An evil genius and a speaker at an open-mic night:
+
+*An invented conversation at a present-day open-mic night in a coffee house where a man has just stepped up to sing a lament in his own language*
+
+**The evil genius:** "Tell everybody it's a comedy song. It's just harmless fun. Laugh when we laugh and watch the room go."
+
+**The speaker:** "Harmless fun is a soft way of saying get a whole room to laugh at a man while he sings about something that hurts him. The laughter will land on him and he will not know why."
+
+**The evil genius:** "Just giggle a little when we do. That's all. Nobody gets hurt by a giggle."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. One giggle becomes a whole room laughing at a man's grief and the man walks off the stage humiliated. My answer is a warm and steady no."
+
+**The evil genius:** "Come on. You're too cool to sit there like a stiff. Everybody else will laugh."
+
+**The speaker:** "Thank you for the compliment. A person who is paying attention can see where the harm hides in a joke. When he finishes I am going to ask him what the song means and if I have money to spare I will buy him a coffee and listen to the whole story."
+
+**The evil genius:** "Nobody ever laughed with me until I started pulling pranks. Before that I was invisible at every party."
+
+**The speaker:** "That sounds lonely and I hear it. You know how to read a room and how to get people laughing together and that gift could make you the person who brings a shy newcomer into the circle instead of making someone the target. Sit with us after his song and tell me about the parties where you felt invisible."
+
+### Through Herr Slossenn Boschen's side:
+
+Here is a possibility drawn from what the book shows of Herr Slossenn Boschen: the Professor may have travelled to London far from his own language and may have felt honoured to be asked to sing the song that once moved an emperor to tears. A guess about his surprise at the laughter is that a man who believes he is sharing his country's most tragic ballad may first wonder whether he misheard the room and then slowly realise that strangers are laughing at something he holds sacred. His curses and shaking fists suggest a man whose grief and pride were wounded so deeply that he had no gentler words left in a foreign tongue. Every possibility shows a man whose need for deep connection through his art was answered by a roomful of strangers laughing on cue and whose anger strikes no one.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the students' description of the song might predict that the song will be very funny. A reader who sees the Professor's surprised face might predict that someone will stop laughing and ask what is wrong.
+
+**An alternative route:** In a gentler invented branch the Professor stops after the first verse and asks the room in English why they are laughing and the guests point to the two students who are caught laughing behind his back. The students confess the prank and the Professor laughs at last and says that the joke is on the guests and then sings the song again with a short explanation of the story first.
+
+**What really happens:** The guests laugh through the whole tragic song and praise the Professor's comic genius until he swears and shakes his fists and reveals the truth. The students escape and the guests creep away one by one avoiding each other and nobody stays to make amends.
+
+**Comparing the energies:** The gentle branch is warm and almost sweet because a single question from the singer cuts through the prank before the grief is mocked. The real route is hilarious and mortifying because a roomful of cultured people discovers too late that they laughed at a song about a death and none of them can find a plain word to say.
+
+### Hats in the hall:
+
+The drawing-room is empty and the piano lid stands open with the sheet music of a German ballad on the stand. I picture a row of hooks in the hall with a single hat left hanging where one guest was too ashamed to ask the servant for it.
+
+Source: Three Men in a Boat (To Say Nothing of the Dog) by Jerome K. Jerome (1889) chapter 8 from Project Gutenberg ebook 308 at https://www.gutenberg.org/ebooks/308 with a local copy in [the source texts folder](../source-texts/three-men-in-a-boat.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/three-men-in-a-boat-the-first-turning-to-the-right.md
 
 # You keep on taking the first turning to the right
@@ -66861,6 +68334,530 @@ A homely home. Enough to eat. One or two friends worth the name, someone to love
 Somewhere in a house on a quiet street, a picture hangs crooked on a wall that looks as if it was combed with a rake, and the one thing in the room that is perfectly straight is Mr. Goggles's borrowed spirit-level, waiting by the door to be carried home tomorrow with Pa's kind regards.
 
 Source: Jerome K. Jerome, Three Men in a Boat (To Say Nothing of the Dog) (1889), chapter 3, Project Gutenberg ebook 308 at https://www.gutenberg.org/ebooks/308, with a local copy in [the source texts folder](../source-texts/three-men-in-a-boat.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/through-the-looking-glass-i-am-real.md
+
+# I am real
+
+**Emotional energy:** Giggly and shivery and gloriously unhinged because a lost girl asks two round little brothers the way out of a dark wood and gets instead a poem about a Walrus and a Carpenter who invite young oysters for a pleasant walk and then eat every one and then the brothers tell her she is nothing but a thing in the Red King's dream and that her tears are not real tears and they keep their umbrella to themselves as the rain threatens and then one of them sees a broken rattle and screams with fury and the two of them strap on bolsters and coal-scuttles and saucepans for a battle they plan to fight until six and then have dinner until a monstrous crow blots out the sky and they run.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with the brothers and also names the oysters' betrayal and the dismissed tears and the battle over a rattle plainly. Each section follows what Alice and Tweedledum and Tweedledee needed and how a poem about a cheerful predator and a pair of quarrelling brothers turned a request for directions into a lesson about being treated as unreal.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Lewis Carroll's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Which road leads out of the wood](#which-road-leads-out-of-the-wood)
+3. [A pleasant walk a pleasant talk](#a-pleasant-walk-a-pleasant-talk)
+4. [The eldest Oyster winked his eye](#the-eldest-oyster-winked-his-eye)
+5. [To talk of many things](#to-talk-of-many-things)
+6. [But not on us](#but-not-on-us)
+7. [I weep for you the Walrus said](#i-weep-for-you-the-walrus-said)
+8. [Both very unpleasant characters](#both-very-unpleasant-characters)
+9. [A sort of thing in his dream](#a-sort-of-thing-in-his-dream)
+10. [I am real and began to cry](#i-am-real-and-began-to-cry)
+11. [It may rain outside if it chooses](#it-may-rain-outside-if-it-chooses)
+12. [My nice new rattle](#my-nice-new-rattle)
+13. [To keep his head from being cut off](#to-keep-his-head-from-being-cut-off)
+14. [Let's fight till six and then have dinner](#lets-fight-till-six-and-then-have-dinner)
+15. [It's the crow](#its-the-crow)
+16. [A rehearsal under the umbrella](#a-rehearsal-under-the-umbrella)
+17. [The flourishing game in the dark wood](#the-flourishing-game-in-the-dark-wood)
+18. [An evil genius and a speaker in a driveway](#an-evil-genius-and-a-speaker-in-a-driveway)
+19. [Through Tweedledum's side](#through-tweedledums-side)
+20. [Prediction and alternative route](#prediction-and-alternative-route)
+21. [A rattle under the tree](#a-rattle-under-the-tree)
+
+---
+
+## The passage:
+
+**Lewis Carroll · *Through the Looking-Glass* · Chapter IV · Tweedledum and Tweedledee**
+
+Alice has climbed through the mirror over her mantelpiece into a Looking-Glass land laid out like a giant chessboard and is walking through a wood where things lose their names. She has met two round little brothers standing under a tree with their arms round each other's necks and the words DUM and DEE embroidered on their collars and she knows the nursery rhyme in which Tweedledum and Tweedledee agree to have a battle over a spoiled rattle until a monstrous crow frightens them both away. The wood is growing dark and Alice has asked the brothers the way out.
+
+[Read lines 1284–1637 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/through-the-looking-glass.txt#L1284-L1637) · [Project Gutenberg 12](https://www.gutenberg.org/ebooks/12)
+
+> “What shall I repeat to her?” said Tweedledee, looking round at
+> Tweedledum with great solemn eyes, and not noticing Alice’s question.
+>
+> “‘_The Walrus and the Carpenter_’ is the longest,” Tweedledum replied,
+> giving his brother an affectionate hug.
+>
+> Tweedledee began instantly:
+>
+> “The sun was shining—”
+>
+>
+> Here Alice ventured to interrupt him. “If it’s _very_ long,” she said,
+> as politely as she could, “would you please tell me first which road—”
+>
+> Tweedledee smiled gently, and began again:
+>
+> “The sun was shining on the sea,
+>     Shining with all his might:
+> He did his very best to make
+>     The billows smooth and bright—
+> And this was odd, because it was
+>     The middle of the night.
+>
+> The moon was shining sulkily,
+>     Because she thought the sun
+> Had got no business to be there
+>     After the day was done—
+> ‘It’s very rude of him,’ she said,
+>     ‘To come and spoil the fun!’
+>
+> The sea was wet as wet could be,
+>     The sands were dry as dry.
+> You could not see a cloud, because
+>     No cloud was in the sky:
+> No birds were flying over head—
+>     There were no birds to fly.
+>
+> The Walrus and the Carpenter
+>     Were walking close at hand;
+> They wept like anything to see
+>     Such quantities of sand:
+> ‘If this were only cleared away,’
+>     They said, ‘it _would_ be grand!’
+>
+> ‘If seven maids with seven mops
+>     Swept it for half a year,
+> Do you suppose,’ the Walrus said,
+>     ‘That they could get it clear?’
+> ‘I doubt it,’ said the Carpenter,
+>     And shed a bitter tear.
+>
+> ‘O Oysters, come and walk with us!’
+>     The Walrus did beseech.
+> ‘A pleasant walk, a pleasant talk,
+>     Along the briny beach:
+> We cannot do with more than four,
+>     To give a hand to each.’
+>
+> The eldest Oyster looked at him.
+>     But never a word he said:
+> The eldest Oyster winked his eye,
+>     And shook his heavy head—
+> Meaning to say he did not choose
+>     To leave the oyster-bed.
+>
+> But four young oysters hurried up,
+>     All eager for the treat:
+> Their coats were brushed, their faces washed,
+>     Their shoes were clean and neat—
+> And this was odd, because, you know,
+>     They hadn’t any feet.
+>
+> Four other Oysters followed them,
+>     And yet another four;
+> And thick and fast they came at last,
+>     And more, and more, and more—
+> All hopping through the frothy waves,
+>     And scrambling to the shore.
+>
+> The Walrus and the Carpenter
+>     Walked on a mile or so,
+> And then they rested on a rock
+>     Conveniently low:
+> And all the little Oysters stood
+>     And waited in a row.
+>
+> ‘The time has come,’ the Walrus said,
+>     ‘To talk of many things:
+> Of shoes—and ships—and sealing-wax—
+>     Of cabbages—and kings—
+> And why the sea is boiling hot—
+>     And whether pigs have wings.’
+>
+> ‘But wait a bit,’ the Oysters cried,
+>     ‘Before we have our chat;
+> For some of us are out of breath,
+>     And all of us are fat!’
+> ‘No hurry!’ said the Carpenter.
+>     They thanked him much for that.
+>
+> ‘A loaf of bread,’ the Walrus said,
+>     ‘Is what we chiefly need:
+> Pepper and vinegar besides
+>     Are very good indeed—
+> Now if you’re ready Oysters dear,
+>     We can begin to feed.’
+>
+> ‘But not on us!’ the Oysters cried,
+>     Turning a little blue,
+> ‘After such kindness, that would be
+>     A dismal thing to do!’
+> ‘The night is fine,’ the Walrus said
+>     ‘Do you admire the view?
+>
+> ‘It was so kind of you to come!
+>     And you are very nice!’
+> The Carpenter said nothing but
+>     ‘Cut us another slice:
+> I wish you were not quite so deaf—
+>     I’ve had to ask you twice!’
+>
+> ‘It seems a shame,’ the Walrus said,
+>     ‘To play them such a trick,
+> After we’ve brought them out so far,
+>     And made them trot so quick!’
+> The Carpenter said nothing but
+>     ‘The butter’s spread too thick!’
+>
+> ‘I weep for you,’ the Walrus said.
+>     ‘I deeply sympathize.’
+> With sobs and tears he sorted out
+>     Those of the largest size.
+> Holding his pocket handkerchief
+>     Before his streaming eyes.
+>
+> ‘O Oysters,’ said the Carpenter.
+>     ‘You’ve had a pleasant run!
+> Shall we be trotting home again?’
+>     But answer came there none—
+> And that was scarcely odd, because
+>     They’d eaten every one.”
+>
+>
+> “I like the Walrus best,” said Alice: “because you see he was a
+> _little_ sorry for the poor oysters.”
+>
+> “He ate more than the Carpenter, though,” said Tweedledee. “You see he
+> held his handkerchief in front, so that the Carpenter couldn’t count
+> how many he took: contrariwise.”
+>
+> “That was mean!” Alice said indignantly. “Then I like the Carpenter
+> best—if he didn’t eat so many as the Walrus.”
+>
+> “But he ate as many as he could get,” said Tweedledum.
+>
+> This was a puzzler. After a pause, Alice began, “Well! They were _both_
+> very unpleasant characters—” Here she checked herself in some alarm, at
+> hearing something that sounded to her like the puffing of a large
+> steam-engine in the wood near them, though she feared it was more
+> likely to be a wild beast. “Are there any lions or tigers about here?”
+> she asked timidly.
+>
+> “It’s only the Red King snoring,” said Tweedledee.
+>
+> “Come and look at him!” the brothers cried, and they each took one of
+> Alice’s hands, and led her up to where the King was sleeping.
+>
+> “Isn’t he a _lovely_ sight?” said Tweedledum.
+>
+> Alice couldn’t say honestly that he was. He had a tall red night-cap
+> on, with a tassel, and he was lying crumpled up into a sort of untidy
+> heap, and snoring loud—“fit to snore his head off!” as Tweedledum
+> remarked.
+>
+> “I’m afraid he’ll catch cold with lying on the damp grass,” said Alice,
+> who was a very thoughtful little girl.
+>
+> “He’s dreaming now,” said Tweedledee: “and what do you think he’s
+> dreaming about?”
+>
+> Alice said “Nobody can guess that.”
+>
+> “Why, about _you_!” Tweedledee exclaimed, clapping his hands
+> triumphantly. “And if he left off dreaming about you, where do you
+> suppose you’d be?”
+>
+> “Where I am now, of course,” said Alice.
+>
+> “Not you!” Tweedledee retorted contemptuously. “You’d be nowhere. Why,
+> you’re only a sort of thing in his dream!”
+>
+> “If that there King was to wake,” added Tweedledum, “you’d go
+> out—bang!—just like a candle!”
+>
+> “I shouldn’t!” Alice exclaimed indignantly. “Besides, if _I’m_ only a
+> sort of thing in his dream, what are _you_, I should like to know?”
+>
+> “Ditto” said Tweedledum.
+>
+> “Ditto, ditto” cried Tweedledee.
+>
+> He shouted this so loud that Alice couldn’t help saying, “Hush! You’ll
+> be waking him, I’m afraid, if you make so much noise.”
+>
+> “Well, it no use _your_ talking about waking him,” said Tweedledum,
+> “when you’re only one of the things in his dream. You know very well
+> you’re not real.”
+>
+> “I _am_ real!” said Alice and began to cry.
+>
+> “You won’t make yourself a bit realler by crying,” Tweedledee remarked:
+> “there’s nothing to cry about.”
+>
+> “If I wasn’t real,” Alice said—half-laughing through her tears, it all
+> seemed so ridiculous—“I shouldn’t be able to cry.”
+>
+> “I hope you don’t suppose those are real tears?” Tweedledum interrupted
+> in a tone of great contempt.
+>
+> “I know they’re talking nonsense,” Alice thought to herself: “and it’s
+> foolish to cry about it.” So she brushed away her tears, and went on as
+> cheerfully as she could. “At any rate I’d better be getting out of the
+> wood, for really it’s coming on very dark. Do you think it’s going to
+> rain?”
+>
+> Tweedledum spread a large umbrella over himself and his brother, and
+> looked up into it. “No, I don’t think it is,” he said: “at least—not
+> under _here_. Nohow.”
+>
+> “But it may rain _outside_?”
+>
+> “It may—if it chooses,” said Tweedledee: “we’ve no objection.
+> Contrariwise.”
+>
+> “Selfish things!” thought Alice, and she was just going to say
+> “Good-night” and leave them, when Tweedledum sprang out from under the
+> umbrella and seized her by the wrist.
+>
+> “Do you see _that_?” he said, in a voice choking with passion, and his
+> eyes grew large and yellow all in a moment, as he pointed with a
+> trembling finger at a small white thing lying under the tree.
+>
+> “It’s only a rattle,” Alice said, after a careful examination of the
+> little white thing. “Not a rattle-_snake_, you know,” she added
+> hastily, thinking that he was frightened: “only an old rattle—quite old
+> and broken.”
+>
+> “I knew it was!” cried Tweedledum, beginning to stamp about wildly and
+> tear his hair. “It’s spoilt, of course!” Here he looked at Tweedledee,
+> who immediately sat down on the ground, and tried to hide himself under
+> the umbrella.
+>
+> Alice laid her hand upon his arm, and said in a soothing tone, “You
+> needn’t be so angry about an old rattle.”
+>
+> “But it isn’t old!” Tweedledum cried, in a greater fury than ever.
+> “It’s new, I tell you—I bought it yesterday—my nice new RATTLE!” and
+> his voice rose to a perfect scream.
+>
+> All this time Tweedledee was trying his best to fold up the umbrella,
+> with himself in it: which was such an extraordinary thing to do, that
+> it quite took off Alice’s attention from the angry brother. But he
+> couldn’t quite succeed, and it ended in his rolling over, bundled up in
+> the umbrella, with only his head out: and there he lay, opening and
+> shutting his mouth and his large eyes—“looking more like a fish than
+> anything else,” Alice thought.
+>
+> “Of course you agree to have a battle?” Tweedledum said in a calmer
+> tone.
+>
+> “I suppose so,” the other sulkily replied, as he crawled out of the
+> umbrella: “only _she_ must help us to dress up, you know.”
+>
+> So the two brothers went off hand-in-hand into the wood, and returned
+> in a minute with their arms full of things—such as bolsters, blankets,
+> hearth-rugs, table-cloths, dish-covers and coal-scuttles. “I hope
+> you’re a good hand at pinning and tying strings?” Tweedledum remarked.
+> “Every one of these things has got to go on, somehow or other.”
+>
+> Alice said afterwards she had never seen such a fuss made about
+> anything in all her life—the way those two bustled about—and the
+> quantity of things they put on—and the trouble they gave her in tying
+> strings and fastening buttons—“Really they’ll be more like bundles of
+> old clothes than anything else, by the time they’re ready!” she said to
+> herself, as she arranged a bolster round the neck of Tweedledee, “to
+> keep his head from being cut off,” as he said.
+>
+> “You know,” he added very gravely, “it’s one of the most serious things
+> that can possibly happen to one in a battle—to get one’s head cut off.”
+>
+> Alice laughed aloud: but she managed to turn it into a cough, for fear
+> of hurting his feelings.
+>
+> “Do I look very pale?” said Tweedledum, coming up to have his helmet
+> tied on. (He _called_ it a helmet, though it certainly looked much more
+> like a saucepan.)
+>
+> “Well—yes—a _little_,” Alice replied gently.
+>
+> “I’m very brave generally,” he went on in a low voice: “only to-day I
+> happen to have a headache.”
+>
+> “And _I’ve_ got a toothache!” said Tweedledee, who had overheard the
+> remark. “I’m far worse off than you!”
+>
+> “Then you’d better not fight to-day,” said Alice, thinking it a good
+> opportunity to make peace.
+>
+> “We _must_ have a bit of a fight, but I don’t care about going on
+> long,” said Tweedledum. “What’s the time now?”
+>
+> Tweedledee looked at his watch, and said “Half-past four.”
+>
+> “Let’s fight till six, and then have dinner,” said Tweedledum.
+>
+> “Very well,” the other said, rather sadly: “and _she_ can watch us—only
+> you’d better not come _very_ close,” he added: “I generally hit
+> everything I can see—when I get really excited.”
+>
+> “And _I_ hit everything within reach,” cried Tweedledum, “whether I can
+> see it or not!”
+>
+> Alice laughed. “You must hit the _trees_ pretty often, I should think,”
+> she said.
+>
+> Tweedledum looked round him with a satisfied smile. “I don’t suppose,”
+> he said, “there’ll be a tree left standing, for ever so far round, by
+> the time we’ve finished!”
+>
+> “And all about a rattle!” said Alice, still hoping to make them a
+> _little_ ashamed of fighting for such a trifle.
+>
+> “I shouldn’t have minded it so much,” said Tweedledum, “if it hadn’t
+> been a new one.”
+>
+> “I wish the monstrous crow would come!” thought Alice.
+>
+> “There’s only one sword, you know,” Tweedledum said to his brother:
+> “but you can have the umbrella—it’s quite as sharp. Only we must begin
+> quick. It’s getting as dark as it can.”
+>
+> “And darker,” said Tweedledee.
+>
+> It was getting dark so suddenly that Alice thought there must be a
+> thunderstorm coming on. “What a thick black cloud that is!” she said.
+> “And how fast it comes! Why, I do believe it’s got wings!”
+>
+> “It’s the crow!” Tweedledum cried out in a shrill voice of alarm: and
+> the two brothers took to their heels and were out of sight in a moment.
+>
+> Alice ran a little way into the wood, and stopped under a large tree.
+> “It can never get at me _here_,” she thought: “it’s far too large to
+> squeeze itself in among the trees. But I wish it wouldn’t flap its
+> wings so—it makes quite a hurricane in the wood—here’s somebody’s shawl
+
+### Which road leads out of the wood:
+
+Alice asks the brothers to tell her which road leads out of the wood and Tweedledee looks round at Tweedledum and asks what he should repeat to her without noticing her question at all. Tweedledum suggests The Walrus and the Carpenter because it is the longest and Alice politely asks them to tell her the road first if the poem is very long and Tweedledee smiles gently and begins again. The comedy shows a lost person asking for directions and receiving a performance instead because the brothers care more about reciting than about helping. The library names the pattern plainly because a person who needs a way home and gets a long poem is being kept in the dark wood by someone else's wish to be heard. Alice's polite second request shows the girl trying a second time without anger which means she gives the brothers every chance to answer what she actually asked.
+
+### A pleasant walk a pleasant talk:
+
+The poem tells of the Walrus and the Carpenter walking on a beach in the middle of the night and weeping at the amount of sand and then inviting the Oysters to walk with them for a pleasant walk and a pleasant talk along the briny beach. The invitation sounds like friendship because the Walrus offers company and conversation and a hand to each young oyster. The library reads the invitation as a lure because the Walrus and the Carpenter use the language of deep connection to draw creatures out of their home and away from safety. The young oysters brush their coats and wash their faces and clean their shoes for the treat which means the creatures who will be eaten dress up for what they believe is a kindness. The library names the lure plainly because a predator who promises a pleasant talk to bring someone away from their bed is using the deepest need as bait.
+
+### The eldest Oyster winked his eye:
+
+The eldest Oyster looks at the Walrus and never says a word and winks his eye and shakes his heavy head meaning that he does not choose to leave the oyster-bed. The eldest Oyster is the one creature in the poem who sees the danger because an old oyster who has watched the tide for years knows what a Walrus wants. The wink is a silent warning that nobody heeds because four young oysters hurry up all eager for the treat and four more follow and more and more scramble to the shore. The library honours the eldest Oyster's refusal as a nonviolent choice of safety because a creature who stays in his bed when a stranger offers a walk keeps his life. The library also notes the gap in the warning because a wink and a shake of the head did not reach the young ones and a plain word might have saved them.
+
+### To talk of many things:
+
+The Walrus and the Carpenter walk a mile and rest on a rock while the little Oysters wait in a row and the Walrus announces "the time has come" to talk of many things of shoes and ships and sealing-wax of cabbages and kings and why the sea is boiling hot and whether pigs have wings. The speech is the most famous promise of conversation in the book and the conversation never happens because the next verse turns from talk to bread and vinegar. The Oysters ask the Walrus to wait because some of them are out of breath and the Carpenter says no hurry and they thank him much for that which means the creatures thank their eater for a moment's rest. The library reads the speech as a picture of a promise of deep conversation used to hold an audience in place because the Oysters stand in a row waiting to talk while the hosts prepare to eat. A reader can feel the cold rock and the tired Oysters in a line because the poem slows down for one breath before the feast.
+
+### But not on us:
+
+The Walrus says that a loaf of bread is what they chiefly need with pepper and vinegar besides and that if the Oysters are ready they can begin to feed and the Oysters cry out but not on us turning a little blue and say that after such kindness that would be a dismal thing to do. The Walrus answers that the night is fine and asks whether they admire the view and says it was so kind of them to join him and that they are very nice while the Carpenter asks for another slice and complains that the butter is spread too thick. The cry but not on us is the plainest refusal in the poem because creatures who were invited as guests discover that they are the meal. The library names the betrayal plainly because hosts who lure guests with promises of friendship and then eat them have turned hospitality into predation. The Walrus answers the Oysters' cry with small talk about the view which means a predator can meet a plea for life with pleasant chatter as if the plea had not been spoken.
+
+### I weep for you the Walrus said:
+
+The Walrus says that it seems a shame to play them such a trick after bringing them out so far and making them trot so quick and says that he weeps for the Oysters and deeply sympathizes and with sobs and tears sorts out the largest ones while holding his handkerchief before his streaming eyes. The Carpenter asks the Oysters whether they will be trotting home again and "answer came there none" because they have eaten every one. The Walrus's tears are the darkest joke in the poem because a creature who weeps for his victims chooses the biggest ones to eat while he weeps. The library names the tears plainly as sympathy that changes nothing because a person who feels sorry for the people he harms while continuing to harm them has made his sorrow into decoration. The Carpenter's question about trotting home lands on silence which means the poem ends with the invitation to walk answered by empty sand.
+
+### Both very unpleasant characters:
+
+Alice says she likes the Walrus best because he was a little sorry for the poor oysters and Tweedledee answers that he ate more than the Carpenter because he held his handkerchief in front so the Carpenter couldn't count how many he took. Alice says that was mean and that she likes the Carpenter best if he didn't eat so many and Tweedledum answers that he ate as many as he could get. Alice pauses and begins to say that they were both very unpleasant characters which means the girl reaches the plain judgement after testing each easier answer. The exchange shows how people look for a gentler villain because a reader wants to like the one who feels sorry and then learns that the sorry one used his sorrow to hide his greed. The library honours Alice's conclusion because a person who sees that weeping and not weeping led to the same eaten oysters has learned to judge actions by what happened to the oysters.
+
+### A sort of thing in his dream:
+
+The brothers lead Alice to the Red King sleeping on the damp grass in a tall red night-cap and snoring fit to snore his head off and Alice worries that he will catch cold. Tweedledee asks what the King is dreaming about and says that he is dreaming about Alice and that if he stopped dreaming about her she would be nowhere because she is a mere sort of thing in his dream. Tweedledum adds that if the King woke she would go out bang just like a candle and Alice says indignantly that she would not and asks what the brothers would be and they answer ditto and ditto ditto. The library names the move plainly because telling a person that she is not real and exists in someone else's dream alone is a way of erasing her right to be taken seriously. Alice's worry that the sleeping King will catch cold shows the girl caring for the very figure the brothers use to deny her existence which means her kindness reaches even the man she is told owns her reality.
+
+### I am real and began to cry:
+
+Tweedledum tells Alice that it is no use her talking about waking the King when she is merely one of the things in his dream and that she knows very well she is not real and Alice says that she is real and begins to cry. Tweedledee says that she won't make herself a bit realler by crying and that there is nothing to cry about and Alice says half laughing through her tears that if she were not real she would not be able to cry. Tweedledum interrupts in a tone of great contempt to ask whether she supposes those are real tears which means the brothers deny both her existence and the reality of her grief. The library's rules hold that any nonviolent inner reaction is valid and the brothers' contempt for Alice's tears is the opposite of that rule because they tell a frightened girl that her crying is fake. Alice brushes away her tears and goes on as cheerfully as she can which means the girl masks her distress because the people in front of her have made her tears unwelcome.
+
+### It may rain outside if it chooses:
+
+Alice says she had better be getting out of the wood because it is growing very dark and asks whether it is going to rain and Tweedledum spreads a large umbrella over himself and his brother and says he does not think it will at least not under here. Alice asks whether it may rain outside and Tweedledee says it may if it chooses and that they have no objection. The umbrella is a picture of shelter kept for the people who already have it because two brothers stand dry while a lost girl stands outside in the approaching rain. The library names the selfishness plainly because a large umbrella with room for three that covers two is shelter hoarded in front of someone who needs it. Alice thinks selfish things and is about to say goodnight and leave which means the girl names the harm in her own mind and prepares to walk alone into the dark rather than beg for a place under the umbrella.
+
+### My nice new rattle:
+
+Tweedledum springs out from under the umbrella and seizes Alice by the wrist and points with a trembling finger at a small white thing under the tree and his eyes grow large and yellow and his voice chokes with passion. Alice examines the thing and says it is just an old broken rattle and Tweedledum begins to stamp about wildly and tear his hair and screams that it is not old but new because he bought it yesterday and calls it his nice new rattle. The grab at Alice's wrist is the first touch in the scene and the touch is a seizure because a furious brother grabs a girl's arm to show her his grievance. The library names the rage plainly because a broken toy turns a grown creature into a screaming and hair-tearing fury aimed at his own brother. Alice lays a hand on his arm and says in a soothing tone that he need not be so angry about an old rattle which means the girl answers a grab with a gentle touch and a calm voice.
+
+### To keep his head from being cut off:
+
+Tweedledum asks calmly whether Tweedledee agrees to have a battle and Tweedledee says sulkily that he supposes so if Alice will help them dress and the two go into the wood and return with bolsters and blankets and hearth-rugs and table-cloths and dish-covers and coal-scuttles. Alice ties and pins and buttons them into the strange armour and arranges a bolster round Tweedledee's neck to keep his head from being cut off as he says gravely that getting one's head cut off is one of the most serious things that can happen in a battle. Tweedledum asks whether he looks pale and says he is very brave generally but has a headache today and Tweedledee says he has a toothache and is far worse off and Alice suggests they had better not fight today. The comedy of the armour made of household things shows how preparing for violence can become more important than the quarrel itself because the brothers spend more effort on bolsters and saucepans than on the rattle. The library honours Alice's suggestion because a person who hears two fighters admit they feel unwell and offers them a reason not to fight is making peace with the materials at hand.
+
+### Let's fight till six and then have dinner:
+
+Tweedledum says that they must have a bit of a fight but he does not care about going on long and asks the time and when Tweedledee says half past four Tweedledum says let's fight till six and then have dinner. Tweedledee warns Alice not to stand very close because he generally hits everything he can see when he gets excited and Tweedledum says he hits everything within reach whether he can see it or not and boasts that there won't be a tree left standing for ever so far round. Alice says and all about a rattle hoping to make them a little ashamed and Tweedledum answers that he would not have minded so much if it had not been a new one. The plan to fight until dinner is the funniest line in the chapter because two brothers schedule a battle like an appointment and plan to eat together the moment it ends. The library names the boasts plainly because fighters who promise to hit everything in reach are promising harm to anyone who stands nearby including the girl who just dressed them.
+
+### It's the crow:
+
+The wood grows dark so suddenly that Alice thinks a thunderstorm is approaching and sees a thick black cloud with wings and Tweedledum cries out in a shrill voice that it is the crow and the two brothers take to their heels and are out of sight in a moment. Alice runs a little way into the wood and stops under a large tree where the crow is too large to reach her and wishes it would not flap its wings so because it makes a hurricane in the wood. The crow ends the battle the way the nursery rhyme promised because a shared fear sends both brothers running in the same direction and they forget their quarrel. The library notes the lesson inside the joke because a common danger can end a fight that no argument could stop and a reader can wonder what a common hope might do. Alice finds her own shelter under a large tree which means the girl who was kept out from under the umbrella finds a roof of branches by herself.
+
+### A rehearsal under the umbrella:
+
+*An invented rehearsal of the moment Tweedledum opens the umbrella*
+
+In this invented version Tweedledee looks at Alice standing in the darkening wood and nudges his brother and says that the umbrella is large enough for three. Tweedledum grumbles and then shifts to one side and Alice steps under the umbrella between them and the three of them stand close together as the first drops fall. Alice asks them to tell her the way out of the wood and Tweedledee says contrariwise that the way out is the path past the Red King's tree and Tweedledum says nohow that the path past the old oak is better. Alice laughs and says that she will try both and the brothers laugh too and Tweedledum forgets to look at the rattle lying under the tree. When the rain stops the three walk together to the edge of the wood and the brothers wave goodbye with their arms round each other's necks.
+
+### The flourishing game in the dark wood:
+
+A lost girl asks two brothers the way out of a dark wood and meets a poem about eaten oysters and a denial of her reality and a battle over a rattle which means the scene can be played as a flourishing game where the goal is that Alice finds the road out of the wood and stays dry and is treated as real and that the brothers keep their friendship and their heads and that the oysters of the poem stay safe in their bed and where the opponents are a cheerful predator who lures guests with promises of talk and two brothers who deny a girl's existence and her tears and an umbrella kept for two and a rage over a broken toy.
+
+**The opening score:** Food scores unknown for Alice because she has been walking all day. Shelter scores low because the wood is growing dark and rain is threatening. Deep conversation scores low because the brothers answer her question with a poem and then tell her she is not real.
+
+**The book's first turn:** The brothers' tool is a long poem instead of directions. The poem's Walrus uses promises of a pleasant talk to lure the young Oysters and eats them all. Alice's answer is to judge both the Walrus and the Carpenter as unpleasant after weighing them fairly.
+
+**The book's second turn:** The brothers' next tool is to tell Alice she is a thing in the King's dream and that her tears are not real. Alice's answer is to insist that she is real and then to hide her tears. The brothers' counter is to keep the umbrella to themselves.
+
+**The book's third turn:** Tweedledum's tool is rage over the rattle and a grab at Alice's wrist. Alice's answer is a soothing touch and a suggestion that they need not fight. The brothers' counter is armour and a scheduled battle and the crow ends everything by frightening them away.
+
+**An invented turn:** In this invented turn Alice answers the claim that she is a thing in the King's dream by asking the brothers how they would feel if someone told them their own tears were not real. The brothers' invented counter is to say ditto and contrariwise and to repeat that she is nowhere which means the opponents adapt by turning every question into a joke.
+
+**The brothers' invented counter and the answer:** The invented answer is that Alice stops arguing about whether she is real and simply describes her cat Dinah and her house and the fire in her drawing-room until the brothers begin to listen. Tweedledee asks whether Dinah likes oysters and Alice says that Dinah likes everyone and the brothers decide that a girl with such a detailed cat must be real.
+
+**A third invented turn:** In this invented turn Tweedledum finds the rattle and begins to rage which means the opponent becomes a fury over a broken toy. The invented answer is that Alice picks up the rattle and turns it over and shows Tweedledum that the crack can be mended with a strip of the table-cloth and the two brothers spend the half hour before six wrapping the rattle together instead of fighting.
+
+**The closing score:** In the book the crow frightens the brothers away and Alice shelters under a tree and catches a flying shawl that belongs to the White Queen and the chapter after this one begins with the Queen who lives backwards. The brothers' quarrel ends without a blow because fear ended it and the oysters of the poem stay eaten. The open needs in the closing score belong to the young Oysters who trusted a promise of friendly talk and to Alice who was told she was not real and walked on alone.
+
+### An evil genius and a speaker in a driveway:
+
+*An invented conversation in a present-day driveway where two brothers are about to fight over a scratched car*
+
+**The evil genius:** "You can't let him get away with scratching your new car. It's a matter of honour. Settle it like men."
+
+**The speaker:** "Settle it like men is a soft way of saying punch your brother in the face over a scratch on a door. Honour does not repaint a car and a broken nose does not mend a scratch."
+
+**The evil genius:** "Tonight you're not brothers. You're two guys with a score to settle."
+
+**The speaker:** "A new name for tonight does not change whose fists land on whose face. They will be brothers tomorrow morning whatever happens in this driveway tonight."
+
+**The evil genius:** "There's no time to talk it over. Do it now before he backs down."
+
+**The speaker:** "Urgency is a trick for skipping the part where people think. I know a man two streets over who buffs out scratches for almost nothing and if I have money to spare this week I will cover half the cost. I am making dinner right now for both of them and they can argue about the car over plates of food at my table."
+
+**The evil genius:** "The only time anyone in this family pays attention to me is when there's a fight to watch."
+
+**The speaker:** "That sounds lonely and I am glad you said it. You notice every grievance in this family before anyone else does and that sharp eye could help them find the problem before it becomes a fight. Sit down with us and eat and I will listen to everything you want to say about being noticed."
+
+### Through Tweedledum's side:
+
+Here is a possibility drawn from what the book shows of Tweedledum: Tweedledum may have spent his whole life standing beside a brother who looks and talks exactly like him and may have felt that the one thing that belonged to him alone was the nice new rattle he bought yesterday. A guess about his fury over the broken rattle is that a creature who shares everything with a twin may feel the loss of his one private possession as a loss of himself. His claim that Alice is a thing in the King's dream suggests a creature who wonders whether he himself is real and who passes the fear on to a stranger instead of holding it alone. None of these possibilities makes the grab at Alice's wrist or the dismissal of her tears anything other than harm and every possibility shows a creature whose need to be seen as his own person went unmet so long that a broken toy felt worth a battle.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who knows the nursery rhyme might predict that the crow will swoop down and end the battle. A reader who hears Tweedledum boast that no tree will be left standing might predict that the brothers will hurt Alice in their excitement.
+
+**An alternative route:** In a gentler invented branch Tweedledee answers Alice's first question with the road out of the wood and then offers to recite the poem on the way. The three walk together through the wood while Tweedledee recites and at the end of the poem Alice says that the eldest Oyster was the wisest and the brothers agree.
+
+**What really happens:** The brothers recite the poem and tell Alice she is not real and keep the umbrella and fly into a rage over the rattle and arm themselves with household things. The crow swoops down and the brothers run and Alice shelters under a tree and catches the White Queen's shawl.
+
+**Comparing the energies:** The gentle branch is easy and companionable because two brothers answer a lost girl's question before they perform. The real route is wild and funny and a little cruel because a girl who asked for a road home is told she does not exist and is left in the dark while two brothers prepare to fight over a toy.
+
+### A rattle under the tree:
+
+The wood is quiet after the crow's wings stop beating and the brothers' bolsters and coal-scuttles lie scattered where they dropped them. I picture the small white rattle lying under the tree where Tweedledum first saw it with a thin crack along one side and a few raindrops gathered in the crack.
+
+Source: Through the Looking-Glass by Lewis Carroll (1871) chapter 4 from Project Gutenberg ebook 12 at https://www.gutenberg.org/ebooks/12 with a local copy in [the source texts folder](../source-texts/through-the-looking-glass.txt).
 
 
 ---

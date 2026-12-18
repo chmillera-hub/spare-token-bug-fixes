@@ -2924,3 +2924,71 @@ Quotes from public domain books that the AI research library revisited with a se
 > Can I speak plainer? Do not consider me now as an elegant female intending to plague you, but as a rational creature speaking the truth from her heart.
 
 > “An unhappy alternative is before you, Elizabeth. From this day you must be a stranger to one of your parents. Your mother will never see you again if you do _not_ marry Mr. Collins, and I will never see you again if you _do_.”
+
+## Alice's Adventures in Wonderland by Lewis Carroll · No room No room:
+
+### Chapter VII · A Mad Tea-Party:
+
+> “No room! No room!” they cried out
+
+> “There’s _plenty_ of room!” said Alice indignantly
+
+> ‘He’s murdering the time! Off with his head!’
+
+> “I’ve had nothing yet,” Alice replied in an offended tone, “so I can’t take more.”
+
+> “Then you shouldn’t talk,” said the Hatter.
+
+## Through the Looking-Glass by Lewis Carroll · I am real:
+
+### Chapter IV · Tweedledum and Tweedledee:
+
+> ‘The time has come,’ the Walrus said, ‘To talk of many things: Of shoes—and ships—and sealing-wax— Of cabbages—and kings— And why the sea is boiling hot— And whether pigs have wings.’
+
+> ‘But not on us!’ the Oysters cried, Turning a little blue, ‘After such kindness, that would be A dismal thing to do!’
+
+> “I _am_ real!” said Alice and began to cry.
+
+> “I hope you don’t suppose those are real tears?”
+
+> “Let’s fight till six, and then have dinner,” said Tweedledum.
+
+## As You Like It by William Shakespeare · Much virtue in If:
+
+### Act V Scene IV:
+
+> I have had four quarrels, and like to have fought one.
+
+> I durst go no further than the lie circumstantial, nor he durst not give me the lie direct; and so we measured swords and parted.
+
+> Your “if” is the only peacemaker; much virtue in “if.”
+
+> Where, meeting with an old religious man, After some question with him, was converted Both from his enterprise and from the world,
+
+> Out of these convertites There is much matter to be heard and learned.
+
+## Three Men in a Boat by Jerome K. Jerome · It was not a comic song at all:
+
+### Chapter VIII:
+
+> When they tittered, I tittered; when they roared, I roared;
+
+> as if laughter were the very last thing he had expected to be greeted with.
+
+> It appeared that the song was not a comic song at all.
+
+> avoiding each other as much as possible.
+
+## Great Expectations by Charles Dickens · Naterally wicious:
+
+### Chapter IV:
+
+> “Do you hear that? Be grateful.”
+
+> “Naterally wicious.”
+
+> Joe gave me some more gravy.
+
+> “What is detestable in a pig is more detestable in a boy.”
+
+> and all the times she had wished me in my grave, and I had contumaciously refused to go there.

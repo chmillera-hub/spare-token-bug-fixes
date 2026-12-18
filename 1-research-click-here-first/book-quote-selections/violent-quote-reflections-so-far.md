@@ -2140,3 +2140,43 @@ Pride and Prejudice by Jane Austen · chapters 19 and 20. The full page is [prid
 > Your portion is unhappily so small, that it will in all likelihood undo the effects of your loveliness and amiable qualifications.
 
 The page belongs to a comedic batch and reads a suitor who treats every refusal as a hidden yes and warns a young woman that her small fortune may leave her unmarried while her family's house passes to him. The page names the threat of poverty and the boundary push plainly and imagines a mother who finally says aloud that she is afraid of losing her home.
+
+## 79. No room No room:
+
+Alice's Adventures in Wonderland by Lewis Carroll · chapter 7. The full page is [alices-adventures-in-wonderland-no-room-no-room.md](../ai-research-library/opus-5.5/alices-adventures-in-wonderland-no-room-no-room.md).
+
+> ‘He’s murdering the time! Off with his head!’
+
+The page belongs to a comedic batch and reads a tea party where three creatures turn away a tired girl from a table laid for dozens and live in an hour frozen by the Queen's death sentence and pinch the sleeping Dormouse and try to stuff him into the teapot. The page names the death sentence and the pinching plainly and imagines the Dormouse sliding a clean cup down the table toward the empty armchair.
+
+## 80. I am real:
+
+Through the Looking-Glass by Lewis Carroll · chapter 4. The full page is [through-the-looking-glass-i-am-real.md](../ai-research-library/opus-5.5/through-the-looking-glass-i-am-real.md).
+
+> ‘But not on us!’ the Oysters cried, Turning a little blue, ‘After such kindness, that would be A dismal thing to do!’
+
+The page belongs to a comedic batch and reads a poem about young oysters lured to a pleasant talk and eaten and two brothers who tell a lost girl she is not real and seize her wrist over a broken rattle. The page names the betrayal and the dismissed tears plainly and imagines the brothers making room under the umbrella.
+
+## 81. Much virtue in If:
+
+As You Like It by William Shakespeare · act 5 scene 4. The full page is [as-you-like-it-much-virtue-in-if.md](../ai-research-library/opus-5.5/as-you-like-it-much-virtue-in-if.md).
+
+> Your “if” is the only peacemaker; much virtue in “if.”
+
+The page belongs to a comedic batch and reads a jester's ladder of insults that stopped one rung short of a duel and a usurper's army marching to kill his brother until a conversation turned it back. The page names the duel and the planned murder plainly and honours the word if as one of the library's clearest tools for ending quarrels.
+
+## 82. It was not a comic song at all:
+
+Three Men in a Boat by Jerome K. Jerome · chapter 8. The full page is [three-men-in-a-boat-not-a-comic-song-at-all.md](../ai-research-library/opus-5.5/three-men-in-a-boat-not-a-comic-song-at-all.md).
+
+> It appeared that the song was not a comic song at all.
+
+The page belongs to a comedic batch and reads a crowd tricked into laughing at a professor's tragic ballad until he swears and shakes his fists in humiliation. The page names the mockery of grief plainly and imagines one guest stopping the laughter to ask the singer what the song means.
+
+## 83. Naterally wicious:
+
+Great Expectations by Charles Dickens · chapter 4. The full page is [great-expectations-naterally-wicious.md](../ai-research-library/opus-5.5/great-expectations-naterally-wicious.md).
+
+> “What is detestable in a pig is more detestable in a boy.”
+
+The page belongs to a comedic batch and reads a Christmas dinner where adults call a small boy naturally vicious and describe a butcher cutting his throat and his sister lists the times she wished him in his grave. The page names the threats and the shaming plainly and honours Joe's gravy as the language of love at the table.
