@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3601,
- "total_bytes": 456536412,
+ "file_count": 3608,
+ "total_bytes": 457358378,
  "files": [
   {
    "path": ".gitignore",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 9903,
+   "bytes": 10692,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -271,7 +271,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
    "title": "Literary Deep Dives",
-   "bytes": 18579,
+   "bytes": 19485,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
@@ -411,6 +411,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-many-people-did-i-just-break-up-with.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-many-people-did-i-just-break-up-with.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-didnt-know-we-liked-her.md",
+   "title": "I Didn’t Know We Liked Her",
+   "bytes": 174904,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-didnt-know-we-liked-her.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-didnt-know-we-liked-her.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-thought-the-other-boat-would-stop.md",
@@ -638,9 +647,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/whose-hour-is-it.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md",
+   "title": "You Should Have Seen His Face",
+   "bytes": 168028,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 580683,
+   "bytes": 585073,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -1756,7 +1774,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 352137,
+   "bytes": 356185,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -2447,6 +2465,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/getting-food-fast-when-money-runs-out.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-a-dog-in-disgrace.md",
+   "title": "A dog in disgrace",
+   "bytes": 38451,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-a-dog-in-disgrace.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-a-dog-in-disgrace.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-better-a-measured-my-stomach.md",
    "title": "They had better a measured my stomach",
    "bytes": 13690,
@@ -2908,7 +2935,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 280836,
+   "bytes": 285226,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -3158,6 +3185,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-eleven-buckram-men.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-fewer-words-than-a-parrot.md",
+   "title": "Fewer words than a parrot",
+   "bytes": 38221,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-fewer-words-than-a-parrot.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-fewer-words-than-a-parrot.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-food-for-powder.md",
    "title": "Food for powder",
    "bytes": 10669,
@@ -3273,6 +3309,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-viii-naked-to-mine-enemies.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-viii-naked-to-mine-enemies.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-henry-viii-traduced-by-ignorant-tongues.md",
+   "title": "Traduced by ignorant tongues",
+   "bytes": 39238,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-viii-traduced-by-ignorant-tongues.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-viii-traduced-by-ignorant-tongues.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-john-grief-fills-the-room-up.md",
@@ -3718,7 +3763,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 206230,
+   "bytes": 207349,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -4166,6 +4211,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/oliver-twist-a-peal-of-joy.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/oliver-twist-cheap-with-nothing-at-all.md",
+   "title": "Cheap with nothing at all",
+   "bytes": 51439,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/oliver-twist-cheap-with-nothing-at-all.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/oliver-twist-cheap-with-nothing-at-all.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/oliver-twist-do-not-make-me-steal.md",
    "title": "Do not make me steal",
    "bytes": 27028,
@@ -4231,7 +4285,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 11840794,
+   "bytes": 12093745,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -5469,6 +5523,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-swallow-who-stayed-too-long.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-swallow-who-stayed-too-long.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-taming-of-the-shrew-pastime-passing-excellent.md",
+   "title": "Pastime passing excellent",
+   "bytes": 39819,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-taming-of-the-shrew-pastime-passing-excellent.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-taming-of-the-shrew-pastime-passing-excellent.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-taming-of-the-shrew-starved-for-meat.md",
@@ -7714,7 +7777,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 194975,
+   "bytes": 198248,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",

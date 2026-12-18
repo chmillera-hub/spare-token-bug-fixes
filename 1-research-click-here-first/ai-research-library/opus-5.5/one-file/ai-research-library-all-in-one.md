@@ -206,6 +206,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - freezing-to-death-outside.md
 - frequent-flyer-and-the-canary-in-the-coal-mine.md
 - getting-food-fast-when-money-runs-out.md
+- great-expectations-a-dog-in-disgrace.md
 - great-expectations-better-a-measured-my-stomach.md
 - great-expectations-dont-be-so-good-to-me.md
 - great-expectations-dont-know-yah.md
@@ -284,6 +285,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - keep-it-in-your-pants-and-the-enforced-distance-at-work.md
 - king-henry-iv-part-1-banish-plump-jack.md
 - king-henry-iv-part-1-eleven-buckram-men.md
+- king-henry-iv-part-1-fewer-words-than-a-parrot.md
 - king-henry-iv-part-1-food-for-powder.md
 - king-henry-iv-part-1-robbd-me-of-my-youth.md
 - king-henry-iv-part-1-what-is-honour-a-word.md
@@ -297,6 +299,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - king-henry-vi-part-2-poor-mens-causes.md
 - king-henry-vi-part-3-poor-harmless-lambs.md
 - king-henry-viii-naked-to-mine-enemies.md
+- king-henry-viii-traduced-by-ignorant-tongues.md
 - king-john-grief-fills-the-room-up.md
 - king-john-have-you-the-heart.md
 - king-lear-each-man-have-enough.md
@@ -395,6 +398,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - nowhere-to-use-the-bathroom.md
 - oliver-twist-a-long-grace-over-the-short-commons.md
 - oliver-twist-a-peal-of-joy.md
+- oliver-twist-cheap-with-nothing-at-all.md
 - oliver-twist-do-not-make-me-steal.md
 - oliver-twist-give-the-paupers-exactly-what-they-dont-want.md
 - oliver-twist-none-relieved-him.md
@@ -539,6 +543,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-story-of-my-life-lifes-shut-gate.md
 - the-story-of-my-life-that-living-word-awakened-my-soul.md
 - the-swallow-who-stayed-too-long.md
+- the-taming-of-the-shrew-pastime-passing-excellent.md
 - the-taming-of-the-shrew-starved-for-meat.md
 - the-tempest-do-you-love-me-master.md
 - the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md
@@ -654,8 +659,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (36 pages):
+### Added 18 December 2026 (41 pages):
 
+- [A dog in disgrace](great-expectations-a-dog-in-disgrace.md): a mega deep dive on Great Expectations chapter 8 where a hungry child is fed crumbs and watered milk while Mr. Pumblechook eats bacon and hot rolls and quizzes him and then Estella mocks his coarse hands and thick boots and hands him bread and meat on the stones of the yard as if he were a dog in disgrace and laughs at his tears and locks the gate behind him. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Fewer words than a parrot](king-henry-iv-part-1-fewer-words-than-a-parrot.md): a mega deep dive on King Henry IV Part 1 Act 2 Scene 4 where Prince Hal sets his friend to call a bound serving-boy from one room while he calls him from another and asks about his years of bondage without letting him finish and promises him a thousand pounds for a gift of sugar and laughs that the boy has fewer words than a parrot. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Traduced by ignorant tongues](king-henry-viii-traduced-by-ignorant-tongues.md): a mega deep dive on King Henry VIII Act 1 Scene 2 where Queen Katherine kneels to report that a crushing tax has thrown weavers and spinners out of work and left them desperate with hunger and Cardinal Wolsey claims to know only a single part of it and calls his critics ignorant tongues and ravenous fishes and then after the king cancels the tax quietly orders his secretary to spread word that the pardon was his own doing. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Cheap with nothing at all](oliver-twist-cheap-with-nothing-at-all.md): a mega deep dive on Oliver Twist chapter 3 where the workhouse board haggles down the price of a starving nine-year-old with a chimney-sweep who beats his donkey and has bruised boys to death and a gentleman laughs that the child would be cheap with nothing at all since he has never been overfed until a half-blind magistrate sees the child's terror and refuses to sign. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Pastime passing excellent](the-taming-of-the-shrew-pastime-passing-excellent.md): a mega deep dive on The Taming of the Shrew Induction where a lord who tenderly orders his hounds fed well finds a poor tinker asleep on the cold ground outside an alehouse and calls him a swine and has him carried home and dressed as a lord and told by everyone that his name and trades and village are a lunatic's dream for the pastime of the household. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [You had better turn him out](bleak-house-you-had-better-turn-him-out.md): a mega deep dive on Bleak House chapter 31 where a feverish homeless boy passed between officials is brought into a warm house and a charming guest at the piano says they had better turn him out with a few coins and admits he has not the least idea what the boy will do then and jokes that the boy would be more poetic as a prisoner while the servants carry him to a warm loft calling him Old Chap. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [The person I most like to feed](hard-times-the-person-i-most-like-to-feed.md): a mega deep dive on Hard Times book 2 chapter 1 where a fallen lady eats muffin in a bank above a mill town frying in the heat while the porter who left his own mother in the workhouse with half a pound of tea a year calls the workers a bad lot and mocks them for wanting recreation and families and says he has only one to feed and that is the person he most likes to feed. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [He doesn't feel it himself](little-dorrit-he-doesnt-feel-it-himself.md): a mega deep dive on Little Dorrit book 1 chapter 31 where an old man who chose the workhouse to leave more bread for his grandchildren is mocked as a pauper in the street and served tea on a newspaper on a prison windowsill while his host narrates his failing teeth and legs and memory to the guests and hands him a shilling called tobacco and says the poor old fellow does not feel it himself. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
@@ -1974,6 +1984,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Traduced by ignorant tongues](king-henry-viii-traduced-by-ignorant-tongues.md): a mega deep dive on King Henry VIII Act 1 Scene 2 where Queen Katherine kneels to report that a crushing tax has thrown weavers and spinners out of work and left them desperate with hunger and Cardinal Wolsey claims to know only a single part of it and calls his critics ignorant tongues and ravenous fishes and then after the king cancels the tax quietly orders his secretary to spread word that the pardon was his own doing. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [A dog in disgrace](great-expectations-a-dog-in-disgrace.md): a mega deep dive on Great Expectations chapter 8 where a hungry child is fed crumbs and watered milk while Mr. Pumblechook eats bacon and hot rolls and quizzes him and then Estella mocks his coarse hands and thick boots and hands him bread and meat on the stones of the yard as if he were a dog in disgrace and laughs at his tears and locks the gate behind him. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Cheap with nothing at all](oliver-twist-cheap-with-nothing-at-all.md): a mega deep dive on Oliver Twist chapter 3 where the workhouse board haggles down the price of a starving nine-year-old with a chimney-sweep who beats his donkey and has bruised boys to death and a gentleman laughs that the child would be cheap with nothing at all since he has never been overfed until a half-blind magistrate sees the child's terror and refuses to sign. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Pastime passing excellent](the-taming-of-the-shrew-pastime-passing-excellent.md): a mega deep dive on The Taming of the Shrew Induction where a lord who tenderly orders his hounds fed well finds a poor tinker asleep on the cold ground outside an alehouse and calls him a swine and has him carried home and dressed as a lord and told by everyone that his name and trades and village are a lunatic's dream for the pastime of the household. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Fewer words than a parrot](king-henry-iv-part-1-fewer-words-than-a-parrot.md): a mega deep dive on King Henry IV Part 1 Act 2 Scene 4 where Prince Hal sets his friend to call a bound serving-boy from one room while he calls him from another and asks about his years of bondage without letting him finish and promises him a thousand pounds for a gift of sugar and laughs that the boy has fewer words than a parrot. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [I don't want to know about it](our-mutual-friend-i-dont-want-to-know-about-it.md): a mega deep dive on Our Mutual Friend book 1 chapter 11 where a quiet guest tells a ring of rich men on a hearthrug that half a dozen people have just died of starvation in the streets and Mr. Podsnap answers that he does not believe it and then that it was their own fault and then that the subject is repugnant to his feelings and sweeps it from the face of the earth with his arm. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [You had better turn him out](bleak-house-you-had-better-turn-him-out.md): a mega deep dive on Bleak House chapter 31 where a feverish homeless boy passed between officials is brought into a warm house and a charming guest at the piano says they had better turn him out with a few coins and admits he has not the least idea what the boy will do then and jokes that the boy would be more poetic as a prisoner while the servants carry him to a warm loft calling him Old Chap. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [They will live so cheap](sense-and-sensibility-they-will-live-so-cheap.md): a mega deep dive on Sense and Sensibility chapter 2 where a wealthy couple talk a dying father's promise to his widow and daughters down from three thousand pounds to occasional gifts of fish and game while joking that the widow will live forever and that four women will live so cheap and coveting their breakfast china. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
@@ -2609,6 +2624,24 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder: a cardinal who calls hungry weavers ignorant tongues and ravenous fishes and then steals credit for their pardon and a pompous man who feeds a child crumbs while eating bacon and a girl who hands the child bread like a dog in disgrace and a workhouse board that laughs while selling a starving orphan to a sweep who has killed boys and a lord who feeds his hounds well and turns a sleeping tinker into a prank and a prince who traps a bound serving-boy between two calls and calls him a parrot:
+
+- **Hunger reported in polite language is still hunger:** Norfolk tells the king that dismissed weavers are compelled by hunger and lack of other means which means a courtly report can carry the full weight of empty tables if someone is willing to say it.
+- **Claiming to know only a single part is choosing not to own the whole:** Wolsey says he knows but a single part of the tax he designed which means a powerful person can spread responsibility so thin that the hungry have no one to answer them.
+- **Calling the hungry ravenous turns their need into an insult:** Wolsey compares his critics to ravenous fishes which means the very hunger a policy causes can be used to mock the people it hurts.
+- **Stealing credit for mercy hides who caused the harm:** Wolsey tells his secretary to spread word that the pardon was his doing which means the person who designed a harm can rewrite its ending as his own kindness.
+- **A child should eat first and be questioned never:** Pumblechook fires sums at a hungry boy over bacon and hot rolls which means food can be turned into a test that a hungry child is set up to fail.
+- **Food given without a glance is a meal served with a locked door:** Estella sets Pip's bread on the stones like a dog's which means a meal can feed the body while denying the person's dignity.
+- **Shame about coarse hands is shame about the people who love you:** Estella's mockery of Pip's hands and boots makes him wish Joe were different which means casual mockery can cut a child off from his deepest love.
+- **Thinness from hunger should never be a qualification:** Gamfield values Oliver as a nice small pattern for chimneys because of the workhouse diet which means harm done to a child's body can be turned into a selling point for more harm.
+- **A laugh at a child's hunger is the coldest sound:** the gentleman in the white waistcoat laughs that the boy has never been overfed and every face smiles which means casual cruelty spreads most easily when it is shared.
+- **A child's face is the most important document in the room:** the magistrate sees Oliver's terror only because his inkstand is lost which means one moment of looking can break a whole chain of indifference.
+- **Twenty pounds for a dog and nothing for a person is the arithmetic of indifference:** the lord would not lose his hound for twenty pounds and orders the dogs supped well while calling the sleeping tinker a swine which means care can stop at the edge of a person's property.
+- **Telling a man his life is a dream attacks the last thing he owns:** the lord's household insists that Sly's name and trades and village are lunacy which means a prank can aim at a poor person's very identity.
+- **A false promise of money uses hope as its tool:** Hal promises Francis a thousand pounds for a pennyworth of sugar which means mockery can play on a poor person's real hunger for security.
+- **Mocking silence you forced on someone is casual cruelty in its purest form:** Hal never lets Francis finish a sentence and then laughs that he has fewer words than a parrot which means the narrowness of a worker's speech is often imposed by the people who mock it.
+- **Every worker is someone's child:** Hal marvels that Francis is the son of a woman which means a reminder of a worker's humanity can arrive as a joke when it should arrive as a correction.
 
 ## Mega deep dives, twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder: a rich man who sweeps the starving dead from the face of the earth with his arm and a charming guest who recommends turning a feverish homeless boy out into the rain and a wealthy couple who talk a dying father's promise down to fish and game and a porter who left his mother in the workhouse and mocks workers for wanting families and a proud prisoner who serves an old pauper tea on a windowsill and says he does not feel it:
 
@@ -31604,6 +31637,326 @@ One camp says food help exists everywhere, so nobody truly goes hungry and nothi
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-a-dog-in-disgrace.md
+
+# A dog in disgrace
+
+**Emotional energy:** Crumb-dry and stinging and small because a hungry child who slept in a low attic is given more crumb than butter and milk drowned in warm water while a pompous man across the table chews bacon and hot rolls and fires sums at him and then in a ruined mansion a proud girl mocks his coarse hands and thick boots and sets his bread and meat down on the stones of the yard without looking at him as insolently as if he were a dog in disgrace and laughs when he cries and locks the gate behind him.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to casual indifference and casual mockery in the face of hunger and homelessness and deep isolation because a shrug or a joke or a wave of the hand can withdraw food or a roof or human company as surely as a locked door. The stakes are bodily and not abstract because a small child given crumbs while an adult feasts in front of him and then handed food like a dog in a stone yard is learning in his body that he is not worth feeding properly which means casual contempt around a meal can shape how a person treats his own hunger for the rest of his life. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Pip's sharp sense of injustice and his tears and also names plainly that Mr. Pumblechook and Estella each made food into a way of shaming a hungry child.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. The passage below joins four stretches of the chapter and marks each gap because the skipped parts include two moments where the boy hurts himself in his distress and a frightening vision of a death and lines where Miss Havisham sets the girl to break the boy's heart which this library does not repeat. Pip and Estella meet again as adults in the Opus 5.5 page [What real love is](great-expectations-what-real-love-is.md).
+
+1. [The passage](#the-passage)
+2. [On an empty stomach](#on-an-empty-stomach)
+3. [As much crumb as possible in combination with as little butter](#as-much-crumb-as-possible-in-combination-with-as-little-butter)
+4. [It would have been more candid to have left the milk out altogether](#it-would-have-been-more-candid-to-have-left-the-milk-out-altogether)
+5. [Seven times nine boy](#seven-times-nine-boy)
+6. [Eating bacon and hot roll](#eating-bacon-and-hot-roll)
+7. [A gorging and gormandizing manner](#a-gorging-and-gormandizing-manner)
+8. [And what coarse hands he has And what thick boots](#and-what-coarse-hands-he-has-and-what-thick-boots)
+9. [A stupid clumsy labouring-boy](#a-stupid-clumsy-labouring-boy)
+10. [Let him have something to eat](#let-him-have-something-to-eat)
+11. [My coarse hands and my common boots](#my-coarse-hands-and-my-common-boots)
+12. [A dog in disgrace](#a-dog-in-disgrace-1)
+13. [A quick delight in having been the cause of them](#a-quick-delight-in-having-been-the-cause-of-them)
+14. [Nothing so finely perceived and so finely felt as injustice](#nothing-so-finely-perceived-and-so-finely-felt-as-injustice)
+15. [No right to bring me up by jerks](#no-right-to-bring-me-up-by-jerks)
+16. [The beer was warming and tingling](#the-beer-was-warming-and-tingling)
+17. [Why don't you cry](#why-dont-you-cry)
+18. [Pushed me out and locked the gate upon me](#pushed-me-out-and-locked-the-gate-upon-me)
+19. [In a low-lived bad way](#in-a-low-lived-bad-way)
+20. [From the shrug to the body](#from-the-shrug-to-the-body)
+21. [Keeping every need in view](#keeping-every-need-in-view)
+22. [A rehearsal in the brewery yard](#a-rehearsal-in-the-brewery-yard)
+23. [The flourishing game at Satis House](#the-flourishing-game-at-satis-house)
+24. [An evil genius and a speaker behind a coffee shop](#an-evil-genius-and-a-speaker-behind-a-coffee-shop)
+25. [Through Joe's side](#through-joes-side)
+26. [Prediction and alternative route](#prediction-and-alternative-route)
+27. [A mug on the stones](#a-mug-on-the-stones)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Great Expectations* · Chapter VIII · Mr. Pumblechook's and Satis House**
+
+Pip is an orphan of about seven who is being raised by hand by his harsh older sister and her gentle husband Joe the village blacksmith which means his sister feeds him sparingly and punishes him often. Mr. Pumblechook is Joe's uncle and a pompous seed merchant in the nearby market town who loves to lecture Pip. The rich and reclusive Miss Havisham has asked for a boy to visit her house to play and Mr. Pumblechook has arranged for Pip to go and has kept him overnight in a cramped attic. Miss Havisham was abandoned on her wedding day long ago and lives in her decaying house of Satis House in her old wedding dress. Estella is the girl she adopted and she is about Pip's age and has been taught to look down on ordinary people. Miss Havisham has made the two children play a card game called beggar my neighbour.
+
+[Read lines 2222–2709 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/great-expectations.txt#L2222-L2709) · [Project Gutenberg 1400](https://www.gutenberg.org/ebooks/1400)
+
+> Mr. Pumblechook and I breakfasted at eight o’clock in the parlour
+> behind the shop, while the shopman took his mug of tea and hunch of
+> bread and butter on a sack of peas in the front premises. I considered
+> Mr. Pumblechook wretched company. Besides being possessed by my
+> sister’s idea that a mortifying and penitential character ought to be
+> imparted to my diet,—besides giving me as much crumb as possible in
+> combination with as little butter, and putting such a quantity of warm
+> water into my milk that it would have been more candid to have left the
+> milk out altogether,—his conversation consisted of nothing but
+> arithmetic. On my politely bidding him Good-morning, he said,
+> pompously, “Seven times nine, boy?” And how should _I_ be able to
+> answer, dodged in that way, in a strange place, on an empty stomach! I
+> was hungry, but before I had swallowed a morsel, he began a running sum
+> that lasted all through the breakfast. “Seven?” “And four?” “And
+> eight?” “And six?” “And two?” “And ten?” And so on. And after each
+> figure was disposed of, it was as much as I could do to get a bite or a
+> sup, before the next came; while he sat at his ease guessing nothing,
+> and eating bacon and hot roll, in (if I may be allowed the expression)
+> a gorging and gormandizing manner.
+>
+> [...]
+>
+> “He calls the knaves Jacks, this boy!” said Estella with disdain,
+> before our first game was out. “And what coarse hands he has! And what
+> thick boots!”
+>
+> I had never thought of being ashamed of my hands before; but I began to
+> consider them a very indifferent pair. Her contempt for me was so
+> strong, that it became infectious, and I caught it.
+>
+> She won the game, and I dealt. I misdealt, as was only natural, when I
+> knew she was lying in wait for me to do wrong; and she denounced me for
+> a stupid, clumsy labouring-boy.
+>
+> [...]
+>
+> “Estella, take him down. Let him have something to eat, and let him
+> roam and look about him while he eats. Go, Pip.”
+>
+> I followed the candle down, as I had followed the candle up, and she
+> stood it in the place where we had found it. Until she opened the side
+> entrance, I had fancied, without thinking about it, that it must
+> necessarily be night-time. The rush of the daylight quite confounded
+> me, and made me feel as if I had been in the candlelight of the strange
+> room many hours.
+>
+> “You are to wait here, you boy,” said Estella; and disappeared and
+> closed the door.
+>
+> I took the opportunity of being alone in the courtyard to look at my
+> coarse hands and my common boots. My opinion of those accessories was
+> not favourable. They had never troubled me before, but they troubled me
+> now, as vulgar appendages. I determined to ask Joe why he had ever
+> taught me to call those picture-cards Jacks, which ought to be called
+> knaves. I wished Joe had been rather more genteelly brought up, and
+> then I should have been so too.
+>
+> She came back, with some bread and meat and a little mug of beer. She
+> put the mug down on the stones of the yard, and gave me the bread and
+> meat without looking at me, as insolently as if I were a dog in
+> disgrace. I was so humiliated, hurt, spurned, offended, angry, sorry,—I
+> cannot hit upon the right name for the smart—God knows what its name
+> was,—that tears started to my eyes. The moment they sprang there, the
+> girl looked at me with a quick delight in having been the cause of
+> them. This gave me power to keep them back and to look at her: so, she
+> gave a contemptuous toss—but with a sense, I thought, of having made
+> too sure that I was so wounded—and left me.
+>
+> But when she was gone, I looked about me for a place to hide my face
+> in, and got behind one of the gates in the brewery-lane, and leaned my
+> sleeve against the wall there, and leaned my forehead on it and cried.
+> [...]
+>
+> My sister’s bringing up had made me sensitive. In the little world in
+> which children have their existence whosoever brings them up, there is
+> nothing so finely perceived and so finely felt as injustice. It may be
+> only small injustice that the child can be exposed to; but the child is
+> small, and its world is small, and its rocking-horse stands as many
+> hands high, according to scale, as a big-boned Irish hunter. Within
+> myself, I had sustained, from my babyhood, a perpetual conflict with
+> injustice. I had known, from the time when I could speak, that my
+> sister, in her capricious and violent coercion, was unjust to me. I had
+> cherished a profound conviction that her bringing me up by hand gave
+> her no right to bring me up by jerks. Through all my punishments,
+> disgraces, fasts, and vigils, and other penitential performances, I had
+> nursed this assurance; and to my communing so much with it, in a
+> solitary and unprotected way, I in great part refer the fact that I was
+> morally timid and very sensitive.
+>
+> [...] I smoothed my
+> face with my sleeve, and came from behind the gate. The bread and meat
+> were acceptable, and the beer was warming and tingling, and I was soon
+> in spirits to look about me.
+>
+> [...]
+>
+> as soon as I did, but that I saw Estella approaching with the keys, to
+> let me out. She would have some fair reason for looking down upon me, I
+> thought, if she saw me frightened; and she would have no fair reason.
+>
+> She gave me a triumphant glance in passing me, as if she rejoiced that
+> my hands were so coarse and my boots were so thick, and she opened the
+> gate, and stood holding it. I was passing out without looking at her,
+> when she touched me with a taunting hand.
+>
+> “Why don’t you cry?”
+>
+> “Because I don’t want to.”
+>
+> “You do,” said she. “You have been crying till you are half blind, and
+> you are near crying again now.”
+>
+> She laughed contemptuously, pushed me out, and locked the gate upon me.
+> I went straight to Mr. Pumblechook’s, and was immensely relieved to
+> find him not at home. So, leaving word with the shopman on what day I
+> was wanted at Miss Havisham’s again, I set off on the four-mile walk to
+> our forge; pondering, as I went along, on all I had seen, and deeply
+> revolving that I was a common labouring-boy; that my hands were coarse;
+> that my boots were thick; that I had fallen into a despicable habit of
+> calling knaves Jacks; that I was much more ignorant than I had
+> considered myself last night, and generally that I was in a low-lived
+> bad way.
+
+### On an empty stomach:
+
+Pip says that Mr. Pumblechook greeted his polite good morning by asking pompously what seven times nine was and asks how he should be able to answer dodged in that way in a strange place on an empty stomach. The phrase names the condition of the whole morning because a small child is asked to perform before he has eaten. The library names the cruelty plainly because a person who demands answers from a hungry child before letting him eat is making food conditional on performance which means hunger turns into a tool of pressure. The library also honors Pip's protest because a child who knows that nobody can think well on an empty stomach in a strange place understands something about bodies that the adult has forgotten. A child should eat first and be questioned never.
+
+### As much crumb as possible in combination with as little butter:
+
+Pip says that Mr. Pumblechook shared his sister's idea that a mortifying and penitential character ought to be given to his diet and gave him as much crumb as possible in combination with as little butter. The phrase is the most exact picture of withheld food in the chapter because a grown man measures out bread so that a child gets the dry part and almost none of the fat. The library names the harm plainly because a growing child who is fed as a punishment rather than for nourishment may stay thin and tired and may learn to feel ashamed of being hungry which means the stinginess shapes both his body and his mind. The library also names the word penitential because it treats a child's very need to eat as something he should do penance for. No child owes anyone penance for being hungry.
+
+### It would have been more candid to have left the milk out altogether:
+
+Pip says that Mr. Pumblechook put such a quantity of warm water into his milk that it would have been more candid to have left the milk out altogether. The joke is the sharpest line in the breakfast because a child sees that the adult is pretending to feed him while giving him almost nothing. The library names the pretense plainly because a person who waters down a child's milk while calling it milk is performing generosity while practicing withholding which means the child receives both hunger and a lie. The library also honors Pip's wit because a child who can name a pretense with such precision is keeping his clear sight even while being shortchanged. Watered milk is a promise of care with the care taken out.
+
+### Seven times nine boy:
+
+Mr. Pumblechook asks seven times nine boy and then begins a running sum that lasts through the whole breakfast asking seven and four and eight and six and two and ten so that Pip can barely get a bite or a sip between numbers. The questioning is the most casual cruelty at the table because a man uses arithmetic to keep a hungry child from eating. The library names the tactic plainly because a person who fires questions at someone trying to eat is controlling when and whether the other person gets food which means the meal turns into a test that the child is set up to fail. The library also names that Pumblechook guesses nothing himself because the adult never has to perform while the child must answer every sum. Learning should never be used as a fence around a meal.
+
+### Eating bacon and hot roll:
+
+Pip says that while he struggled to answer Mr. Pumblechook sat at his ease guessing nothing and eating bacon and hot roll. The contrast is the clearest image of indifference in the breakfast because an adult eats a rich hot meal in front of a child he is feeding crumbs. The library names the contrast plainly because a person who feasts while a hungry child watches is showing that he sees no connection between his plenty and the child's need which means the child learns that food flows toward the powerful and away from him. The library also notes that the shopman eats his tea and bread on a sack of peas in the front of the shop because the house has a ladder of who eats what and where and the child is near the bottom. A full plate beside an empty one is a lesson that no child should have to learn.
+
+### A gorging and gormandizing manner:
+
+Pip says Mr. Pumblechook ate in what he calls a gorging and gormandizing manner. The phrase is the child's own judgment on the adult's appetite because a small boy names the greed he watched across the table. The library honors Pip's naming because a child who sees an adult's greed clearly and calls it what it is has kept his judgment even while being made to feel small. The library also names that the adult who gorges is the same adult who calls the child's diet a matter of penance which shows how casual indifference often arrives paired with self-indulgence. The person who eats too much while another eats too little has two duties he is ignoring.
+
+### And what coarse hands he has And what thick boots:
+
+At Satis House while the children play cards Estella says with disdain that he calls the knaves Jacks and what coarse hands he has and what thick boots and Pip says he had never thought of being ashamed of his hands before but began to consider them a very indifferent pair and that her contempt was so strong it became infectious and he caught it. The mockery is the first wound of the visit because a girl teaches a boy to be ashamed of the hands and boots that mark him as the child of a working family. The library names the harm plainly because a child taught to be ashamed of the signs of his family's labor may begin to look down on the people who love him most which means the mockery attacks his connection to Joe and the forge. The library also names the word infectious because contempt spreads from one person to another until the target feels it about himself. Coarse hands are the hands that make horseshoes and feed families.
+
+### A stupid clumsy labouring-boy:
+
+Pip misdeals because he knows Estella is waiting for him to do wrong and she denounces him as a stupid clumsy labouring-boy. The insult is the most direct mockery of class in the chapter because a girl uses the word labouring as a curse. The library names the insult plainly because a person who treats the children of working families as stupid by nature is denying their dignity and their minds which means the child hears that his whole background makes him worthless. The library also names that Pip misdealt because he was nervous under her watch which shows how mockery can create the very mistakes it then mocks. A child who is watched for errors will make them.
+
+### Let him have something to eat:
+
+When the game is over Miss Havisham tells Estella to take Pip down and let him have something to eat and let him roam and look about while he eats and Estella leads him down and tells him to wait here you boy and closes the door. The instruction is the moment where food could have been kindness because an adult tells a child to feed a guest. The library names what happens to the instruction plainly because a person who is told to feed someone and does it with contempt has obeyed the letter of the order while breaking its spirit which means the boy will receive food and shame together. The library also notes the phrase you boy because a guest who is not called by his name has already been made smaller before the meal arrives. A meal handed down with contempt is half a meal.
+
+### My coarse hands and my common boots:
+
+Alone in the courtyard Pip looks at his coarse hands and his common boots and says they had never troubled him before but troubled him now as vulgar appendages and he wishes Joe had been more genteelly brought up so that he would have been too. The moment is the saddest effect of Estella's mockery because a child begins to wish his loving guardian were someone else. The library names the harm plainly because a child who learns to be ashamed of the person who protects him may pull away from that protection which means casual mockery can cut a child off from his deepest source of love. The library also honors Joe as a gentle man whose hands and boots and words carry real goodness. Shame planted in a child about the people who love him is a seed of isolation.
+
+### A dog in disgrace:
+
+Estella returns with some bread and meat and a little mug of beer and puts the mug down on the stones of the yard and gives Pip the bread and meat without looking at him as insolently as if he were a dog in disgrace. The image is the title of this page because a girl feeds a hungry boy the way some people feed an animal they despise. The library names the gesture plainly because a person who sets food on the ground for another person and refuses to look at him is telling him that he is less than human which means the meal feeds his body while denying his dignity. The library also names that every person deserves to be handed food face to face and by name because eating is one of the oldest ways human beings show that they belong to each other. Food given without a glance is a meal served with a locked door.
+
+### A quick delight in having been the cause of them:
+
+Pip says he was so humiliated and hurt and spurned and offended and angry and sorry that he cannot name the smart and that tears started to his eyes and that the moment they sprang there the girl looked at him with a quick delight in having been the cause of them. The moment is the cruelest in the chapter because a child takes pleasure in another child's tears. The library names the pleasure plainly because a person who enjoys causing another's pain has learned that cruelty brings a reward which means the mockery is no longer careless but sought. The library also names who taught that pleasure because Miss Havisham raised Estella to wound which means the delight in her face was trained into her. Pip's tears are the fully expressive response of a hurt child and they are valid in every way.
+
+### Nothing so finely perceived and so finely felt as injustice:
+
+Pip says that in the little world where children live there is nothing so finely perceived and so finely felt as injustice and that though the injustice a child meets may be small the child is small too and its world is small. The reflection is the wisest passage in the chapter because the grown Pip explains why a slight that seems minor to an adult can wound a child deeply. The library honors the reflection because a person who remembers how sharply children feel unfairness is giving adults a reason to treat children's hurts seriously which means no mockery of a child is ever too small to matter. The library also names that a child given crumbs and food on the stones has met two injustices in one morning. A child's world is the size of the child and every wound in it is full size.
+
+### No right to bring me up by jerks:
+
+Pip says he knew from the time he could speak that his sister in her capricious and violent coercion was unjust to him and that he had a profound conviction that her bringing him up by hand gave her no right to bring him up by jerks. The phrase is the most memorable line in the passage because a child refuses to accept that being raised gives an adult the right to hurt him. The library honors the conviction because a child who knows inside himself that care does not license cruelty is holding on to his own worth against the people who mistreat him which means his sense of justice is a shelter he carries. The library also names the fasts and vigils and punishments he lists because they describe a childhood where food and rest were taken away as discipline. A child's knowledge that he deserves better is a light no one should put out.
+
+### The beer was warming and tingling:
+
+After crying behind a gate Pip says the bread and meat were acceptable and the beer was warming and tingling and he was soon in spirits to look about him. The moment is the most quietly hopeful in the chapter because a hungry child's body responds to food even after his heart has been hurt. The library names what the moment shows plainly because food meets a real bodily need that remains even when it is given with contempt which means the boy eats and is warmed and still carries the shame of how it was given. The library also names that the beer given to a child was common in his time and place and that a pro-human household today would give a child milk or water or juice. The warmth of food is real and so is the coldness with which it was served.
+
+### Why don't you cry:
+
+As Estella lets him out she gives him a triumphant glance as if she rejoiced that his hands were coarse and his boots thick and touches him with a taunting hand and asks why don't you cry and when he says because he does not want to she says he does and that he has been crying till he is half blind and is near crying again. The taunt is the final mockery of the visit because a girl tries to make a boy cry a second time. The library names the taunt plainly because a person who pokes at another's grief to bring it back is treating his feelings as entertainment which means his tears are being harvested for her satisfaction. The library honors Pip's answer because a child who refuses to cry on command is protecting the last private part of himself. Every child has the right to cry or not cry in his own time.
+
+### Pushed me out and locked the gate upon me:
+
+Pip says she laughed contemptuously and pushed him out and locked the gate upon him. The ending is the most physical withdrawal in the chapter because a child is literally shoved out of a house and locked out. The library names the act plainly because a person who pushes a guest out and locks the gate is withdrawing shelter and company in one gesture which means the boy walks away alone with no one to tell. The library also names that he goes back to Mr. Pumblechook's and is relieved to find him not at home because a child who is glad that the adult responsible for him is absent has learned that adults bring more pain than comfort. A locked gate behind a crying child is a door to isolation.
+
+### In a low-lived bad way:
+
+Pip sets off on the four-mile walk home to the forge thinking about all he has seen and deeply revolving that he was a common labouring-boy and that his hands were coarse and his boots thick and that he called knaves Jacks and was much more ignorant than he had thought and was generally in a low-lived bad way. The closing thought is the clearest proof of what casual mockery does because a child walks home repeating his tormentor's insults to himself. The library names the harm plainly because a child who carries another's contempt inside him may keep repeating it for years which means the mockery outlives the visit. The library also names that he walks four miles alone at seven years old because nobody thought to take him home. The pro-human answer is a grown person walking beside him telling him that coarse hands are good hands.
+
+### From the shrug to the body:
+
+The full chain from the breakfast table to the harm runs like this: a hungry child is given crumbs and watered milk while an adult eats bacon and hot rolls and quizzes him between bites and then he is mocked for the marks of his family's work and handed bread and meat on the stones of a yard like a dog and laughed at for crying and pushed out and locked out and left to walk four miles home alone and so he learns that his hunger is shameful and his family is shameful and he begins to pull away from the people who love him which in the novel leads him to grow up ashamed of Joe and to abandon the forge for years. The library names the chain plainly because the shame planted at this breakfast and this gate cost Pip the company of the people who loved him most. The library also names that a hungry child fed with contempt may grow into an adult who cannot accept food or care without feeling small.
+
+Here is a possibility about Mr. Pumblechook that the library offers without excusing him: he may be a man who enjoys feeling important and who treats a poor child as an audience for his authority because no one else in his life listens to him. A guess is that he truly believes stinting a child's food is good for the child's character. Neither guess excuses feeding a hungry child crumbs while he eats bacon. The pro-human answer to Pumblechook is to set a full plate in front of the child before anything else is said.
+
+### Keeping every need in view:
+
+The scene shows how casual indifference creeps in when adults treat a child's hunger and dignity as less important than their own pride and plans. Pip needed a full breakfast and kindness in a strange place and someone to walk him home and to be told that his hands and boots and family were good and Estella needed to be raised with tenderness instead of trained to wound and Miss Havisham needed healing from her own abandonment and Mr. Pumblechook needed to feel important and Joe needed his boy back safe and unashamed. When Pumblechook's pride and Miss Havisham's revenge were allowed to set the terms Pip's hunger became a test and his dignity became a target which means indifference entered through the space where a small child's needs should have been counted. A pro-human household would keep every need on the table the whole time by feeding the child first and fully and by teaching Estella to share bread face to face and by sending a grown person to walk Pip home and by telling Joe exactly how the day went.
+
+### A rehearsal in the brewery yard:
+
+*An invented rehearsal of the moment Estella returns with the bread and meat*
+
+In this invented version Estella walks out into the yard carrying the bread and meat and the mug and sees the boy standing alone looking at his hands. She stops. She remembers that nobody ever brings her food without a servant's bow and that she has never eaten with another child. She sets the mug down on an upturned cask instead of the stones and holds out the bread and meat and looks at him and says it is beef from the kitchen and that the cook makes it well. In this invented rehearsal Pip thanks her and asks whether she has eaten and Estella says not yet and he breaks the bread in two and holds out half and after a long pause she sits down on the cask beside him and the two children eat together in the empty brewery yard without saying much at all.
+
+### The flourishing game at Satis House:
+
+A hungry child is fed crumbs and watered milk while a pompous man eats bacon and quizzes him and then is mocked for his coarse hands and thick boots and handed bread and meat on the stones like a dog and laughed at for crying and pushed out and locked out which means the scene can be played as a flourishing game where the goal is that Pip is fed fully and treated with dignity and kept close to Joe and that Estella learns to share food face to face and that Miss Havisham stops using children as instruments. The opponents are a sister's idea that a child's food should be penance and a pompous man's love of authority and a grieving woman's revenge and a girl's training in contempt and a class system that teaches children to be ashamed of labor.
+
+**The opening score:** Food scores low for Pip at breakfast and in the yard and full for Pumblechook. Shelter scores cramped for Pip in the attic. Deep connection scores near zero for Pip all day.
+
+**The book's first turn:** The opponent's tool is Pumblechook's arithmetic over bacon. Pip answers by eating what he can and naming the injustice to himself.
+
+**The book's second turn:** Estella mocks his hands and boots and calls him a labouring-boy. Pip answers Miss Havisham truthfully that the girl is insulting and that he would like to go home.
+
+**The book's third turn:** Estella feeds him like a dog in disgrace and enjoys his tears and taunts him and locks him out. In the novel Pip grows ashamed of Joe and the forge and longs to be a gentleman worthy of Estella and later receives a fortune and neglects Joe for years until his fortune collapses and Joe nurses him through a long illness without a word of blame and Pip finally understands what real love looks like.
+
+**An invented turn:** In this invented turn the opponent adapts when Pumblechook gives him crumbs again on the next visit. The invented answer is that Pip tells Joe about the breakfasts and Joe walks into Pumblechook's shop the next week and asks quietly that the boy be given a proper breakfast or else be sent to the forge to eat first.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as shame when Pip begins to hide his hands from Joe. The invented answer is that Joe takes Pip's hands in his own big blackened ones and tells him that those are hands that will one day make a gate strong enough to keep a whole village safe.
+
+**A third invented turn:** In this invented turn the opponent tries Estella's training when she laughs again at the gate. The invented answer is that Pip says calmly that he does not like being laughed at and that he would share his bread with her if she were hungry and walks home without looking back while Estella stands at the gate frowning at a feeling she has no name for.
+
+**The closing score:** In the novel Pip returns to Joe's love after years away and Estella suffers in a cruel marriage and softens and the two meet again in the ruined garden as adults. The open needs in the closing score belong to every hungry child fed with contempt and every child taught to be ashamed of the hands and boots of the people who love him.
+
+### An evil genius and a speaker behind a coffee shop:
+
+*An invented conversation in the small apartment behind a coffee shop where the owner is hosting his partner's seven-year-old foster nephew overnight before taking him to an interview at a wealthy family's house for a tutoring program*
+
+**The evil genius:** He sets down a plate of dry toast and a glass of milk mixed half with water in front of the boy and a plate of bacon and eggs and fresh croissants in front of himself. "Good morning. Seven times nine? Quick now. Seven plus four? Plus eight? Plus six?" He keeps firing numbers while he eats. The boy barely manages a bite between questions.
+
+**The speaker:** The coffee shop's morning barista who has stepped in with a delivery. "He's not going to be able to think on an empty stomach. Let him eat first. Kids need real food in the morning or they get dizzy and can't focus. I'll make him a plate of eggs from the shop and some whole milk and you can ask him math on the drive if he wants to."
+
+**The evil genius:** "He needs to learn discipline. My mother never gave us anything easy. And at that family's house yesterday their kid laughed at his sneakers and handed him a sandwich on a paper towel on the patio. He has to toughen up."
+
+**The speaker:** "Handing a kid a sandwich on a patio like he's a stray and laughing at his shoes isn't toughening anybody up. It teaches him that he's worth less than everybody else and kids carry that for years. Here's what I'm doing. I'm bringing him eggs now. I'm calling his caseworker this afternoon to tell her how the visit went yesterday so she can decide whether that program is safe for him. And if you want I'll drive him to the interview myself and stay in the room."
+
+**The evil genius:** After a long pause. "In my house you had to answer a question right before you got butter. My mom said it made us sharp. I used to hide crackers in my pillowcase. I guess I thought that was just how you raise a kid."
+
+**The speaker:** "A kid hiding crackers in his pillowcase because he had to earn butter with right answers sounds so lonely and I'm sorry. You didn't deserve that and neither does he. Sit with him while he eats his eggs and ask him what his favorite thing about his uncle's place is."
+
+### Through Joe's side:
+
+Here is a possibility drawn from what the novel shows of Joe Gargery: he may be a gentle and slow-spoken blacksmith who married Pip's harsh sister partly so that the orphaned boy would have a home and who protects Pip from her temper as best he can by sharing his gravy and slipping him extra bread. A guess about how Joe would feel hearing of the crumbs and the stones is that he would grieve quietly and wish he could have been there to give the boy a proper meal. Another guess is that Joe would never think to be ashamed of his own coarse hands because he knows what they are for. His later patience with Pip during years of neglect suggests a love that asks nothing in return. Every possibility shows a deeply kind man whose humble hands and boots and words are exactly what Estella mocked and exactly what made him the truest friend Pip ever had.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches Pumblechook eat bacon while feeding Pip crumbs might predict that the day will bring more humiliation. A reader who hears Estella call Pip a labouring-boy might predict that he will grow ashamed of his home.
+
+**An alternative route:** In a gentler invented branch Estella sets the mug on a cask and holds out the bread face to face and Pip shares half with her and the two children eat together in the empty yard.
+
+**What really happens:** Pumblechook feeds Pip crumbs and watered milk while eating bacon and quizzing him and Estella mocks his hands and boots and calls him a stupid labouring-boy and gives him bread and meat on the stones like a dog in disgrace and enjoys his tears and taunts him to cry again and pushes him out and locks the gate and Pip walks four miles home alone repeating her insults to himself.
+
+**Comparing the energies:** The gentle branch is warm and companionable because two children sharing bread might have grown into friends who respected each other's hands. The real route is crumb-dry and stinging and small because two people with power over a hungry child turned every mouthful into a lesson in shame.
+
+### A mug on the stones:
+
+The brewery yard is empty after the gate is locked and the light falls cold across the paving. I picture a small tin mug left on the stones with a ring of beer drying at its bottom and a few crumbs scattered beside it and the bare walls of the yard rising all around and far down the road a small boy in thick boots walking alone toward a forge where a big man with blackened hands is banking the fire and keeping a slice of bread and butter warm for him on the hob.
+
+Source: Great Expectations by Charles Dickens (1860-1861) chapter 8 from Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400 with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-better-a-measured-my-stomach.md
 
 # They had better a measured my stomach
@@ -43873,6 +44226,418 @@ Source: William Shakespeare, King Henry IV, Part 1 (about 1597), Act 2, Scenes 2
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-fewer-words-than-a-parrot.md
+
+# Fewer words than a parrot
+
+**Emotional energy:** Smoky and giggling and quietly lonely because in a crowded tavern the heir to the throne who has spent the evening learning the drawers' slang sets his friend to call a bound serving-boy from one room while he calls him from another so that the boy spins between them saying anon anon and then the prince promises him a thousand pounds for a pennyworth of sugar he gave as a gift and laughs that the boy has fewer words than a parrot and yet is the son of a woman.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to casual indifference and casual mockery in the face of hunger and homelessness and deep isolation because a shrug or a joke or a wave of the hand can withdraw food or a roof or human company as surely as a locked door. The stakes are bodily and not abstract because a drawer bound by an indenture to serve for years in a tavern depended on his master for his bed and his bread and could be beaten or turned out for slowness which means a prince's game that leaves him frozen between two calls could cost him his place and his food. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Francis's small gift of sugar and his tireless work and his half-spoken longing to be free and also names plainly that Prince Hal made a bound worker into a toy for his own amusement and then mocked his narrow speech as if a human being were a bird.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. The rest of this tavern scene when Falstaff arrives is the subject of the Opus 5.5 page [Eleven buckram men grown out of two](king-henry-iv-part-1-eleven-buckram-men.md).
+
+1. [The passage](#the-passage)
+2. [Lend me thy hand to laugh a little](#lend-me-thy-hand-to-laugh-a-little)
+3. [The very base-string of humility](#the-very-base-string-of-humility)
+4. [Sworn brother to a leash of drawers](#sworn-brother-to-a-leash-of-drawers)
+5. [A good boy](#a-good-boy)
+6. [I can drink with any tinker in his own language](#i-can-drink-with-any-tinker-in-his-own-language)
+7. [This pennyworth of sugar](#this-pennyworth-of-sugar)
+8. [Eight shillings and sixpence](#eight-shillings-and-sixpence)
+9. [My puny drawer](#my-puny-drawer)
+10. [How long hast thou to serve Francis](#how-long-hast-thou-to-serve-francis)
+11. [A long lease for the clinking of pewter](#a-long-lease-for-the-clinking-of-pewter)
+12. [Show it a fair pair of heels and run from it](#show-it-a-fair-pair-of-heels-and-run-from-it)
+13. [How old art thou Francis](#how-old-art-thou-francis)
+14. [O Lord I would it had been two](#o-lord-i-would-it-had-been-two)
+15. [I will give thee for it a thousand pound](#i-will-give-thee-for-it-a-thousand-pound)
+16. [Your white canvas doublet will sully](#your-white-canvas-doublet-will-sully)
+17. [The Drawer stands amazed not knowing which way to go](#the-drawer-stands-amazed-not-knowing-which-way-to-go)
+18. [Fewer words than a parrot](#fewer-words-than-a-parrot-1)
+19. [Yet the son of a woman](#yet-the-son-of-a-woman)
+20. [His eloquence the parcel of a reckoning](#his-eloquence-the-parcel-of-a-reckoning)
+21. [A trifle a trifle](#a-trifle-a-trifle)
+22. [From the shrug to the body](#from-the-shrug-to-the-body)
+23. [Keeping every need in view](#keeping-every-need-in-view)
+24. [A rehearsal in the Boar's Head](#a-rehearsal-in-the-boars-head)
+25. [The flourishing game in the Boar's Head](#the-flourishing-game-in-the-boars-head)
+26. [An evil genius and a speaker in a steakhouse](#an-evil-genius-and-a-speaker-in-a-steakhouse)
+27. [Through Francis's side](#through-franciss-side)
+28. [Prediction and alternative route](#prediction-and-alternative-route)
+29. [A pennyworth of sugar on the table](#a-pennyworth-of-sugar-on-the-table)
+
+---
+
+## The passage:
+
+**William Shakespeare · *King Henry IV Part 1* · Act II Scene IV · The Boar's Head Tavern in Eastcheap**
+
+Prince Henry whom his friends call Hal is the eldest son of King Henry the Fourth and the heir to the English throne and he spends his days in the taverns of Eastcheap with the fat knight Sir John Falstaff and other companions while his father despairs of him. Ned Poins is Hal's close friend among the tavern crowd. Francis is a drawer in the Boar's Head Tavern which means he draws wine and ale for customers and runs between the rooms and he is bound by an indenture which was a contract that tied an apprentice to his master for years in exchange for food and a bed and training. The vintner is the owner of the tavern and Francis's master. Hal has spent the evening drinking with the drawers in the cellar and learning their slang.
+
+[Read lines 1497–1700 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-iv-part-1.txt#L1497-L1700) · [Project Gutenberg 1516](https://www.gutenberg.org/ebooks/1516)
+
+> SCENE IV. Eastcheap. A Room in the Boar’s Head Tavern.
+>
+> Enter Prince Henry.
+>
+> PRINCE.
+> Ned, prithee, come out of that fat room, and lend me thy hand to laugh
+> a little.
+>
+> Enter Poins.
+>
+> POINS.
+> Where hast been, Hal?
+>
+> PRINCE.
+> With three or four loggerheads amongst three or fourscore hogsheads. I
+> have sounded the very base-string of humility. Sirrah, I am sworn
+> brother to a leash of drawers, and can call them all by their Christian
+> names, as Tom, Dick, and Francis. They take it already upon their
+> salvation, that though I be but Prince of Wales, yet I am the king of
+> courtesy, and tell me flatly I am no proud Jack, like Falstaff, but a
+> Corinthian, a lad of mettle, a good boy,—by the Lord, so they call
+> me—and when I am King of England, I shall command all the good lads in
+> Eastcheap. They call drinking deep, “dyeing scarlet,” and when you
+> breathe in your watering, they cry “Hem!” and bid you “Play it off!” To
+> conclude, I am so good a proficient in one quarter of an hour, that I
+> can drink with any tinker in his own language during my life. I tell
+> thee, Ned, thou hast lost much honour that thou wert not with me in
+> this action; but, sweet Ned—to sweeten which name of Ned, I give thee
+> this pennyworth of sugar, clapped even now into my hand by an
+> underskinker, one that never spake other English in his life than
+> “Eight shillings and sixpence,” and “You are welcome,” with this shrill
+> addition, “Anon, anon, sir! Score a pint of bastard in the Half-moon,”
+> or so. But, Ned, to drive away the time till Falstaff come, I prithee,
+> do thou stand in some by-room, while I question my puny drawer to what
+> end he gave me the sugar, and do thou never leave calling “Francis,”
+> that his tale to me may be nothing but “Anon.” Step aside, and I’ll
+> show thee a precedent.
+>
+> [_Exit Poins._]
+>
+> POINS.
+> [_Within_] Francis!
+>
+> PRINCE.
+> Thou art perfect.
+>
+> POINS.
+> [_Within_] Francis!
+>
+> Enter Francis.
+>
+> FRANCIS.
+> Anon, anon, sir.—Look down into the Pomegarnet, Ralph.
+>
+> PRINCE.
+> Come hither, Francis.
+>
+> FRANCIS.
+> My lord?
+>
+> PRINCE.
+> How long hast thou to serve, Francis?
+>
+> FRANCIS.
+> Forsooth, five years, and as much as to—
+>
+> POINS.
+> [_within._] Francis!
+>
+> FRANCIS.
+> Anon, anon, sir.
+>
+> PRINCE.
+> Five year! By’r Lady, a long lease for the clinking of pewter! But,
+> Francis, darest thou be so valiant as to play the coward with thy
+> indenture, and show it a fair pair of heels, and run from it?
+>
+> FRANCIS.
+> O Lord, sir, I’ll be sworn upon all the books in England, I could find
+> in my heart—
+>
+> POINS.
+> [_within._] Francis!
+>
+> FRANCIS.
+> Anon, sir.
+>
+> PRINCE.
+> How old art thou, Francis?
+>
+> FRANCIS.
+> Let me see, about Michaelmas next I shall be—
+>
+> POINS.
+> [_within._] Francis!
+>
+> FRANCIS.
+> Anon, sir.—Pray, stay a little, my lord.
+>
+> PRINCE.
+> Nay, but hark you, Francis, for the sugar thou gavest me, ’twas a
+> pennyworth, was’t not?
+>
+> FRANCIS.
+> O Lord, I would it had been two!
+>
+> PRINCE.
+> I will give thee for it a thousand pound. Ask me when thou wilt, and
+> thou shalt have it.
+>
+> POINS.
+> [_within._] Francis!
+>
+> FRANCIS.
+> Anon, anon.
+>
+> PRINCE.
+> Anon, Francis? No, Francis, but tomorrow, Francis; or, Francis, a
+> Thursday; or indeed, Francis, when thou wilt. But, Francis,—
+>
+> FRANCIS.
+> My lord?
+>
+> PRINCE.
+> Wilt thou rob this leathern-jerkin, crystal-button, not-pated,
+> agate-ring, puke-stocking, caddis-garter, smooth-tongue, Spanish-pouch—
+>
+> FRANCIS.
+> O Lord, sir, who do you mean?
+>
+> PRINCE.
+> Why, then, your brown bastard is your only drink, for look you,
+> Francis, your white canvas doublet will sully. In Barbary, sir, it
+> cannot come to so much.
+>
+> FRANCIS.
+> What, sir?
+>
+> POINS.
+> [_within._] Francis!
+>
+> PRINCE.
+> Away, you rogue! Dost thou not hear them call?
+>
+> [_Here they both call him; the Drawer stands amazed, not knowing which
+> way to go._]
+>
+> Enter Vintner.
+>
+> VINTNER.
+> What, stand’st thou still, and hear’st such a calling? Look to the
+> guests within.
+>
+> [_Exit Francis._]
+>
+> My lord, old Sir John with half-a-dozen more are at the door. Shall I
+> let them in?
+>
+> PRINCE.
+> Let them alone awhile, and then open the door.
+>
+> [_Exit Vintner._]
+>
+> Poins!
+>
+> Enter Poins.
+>
+> POINS.
+> Anon, anon, sir.
+>
+> PRINCE.
+> Sirrah, Falstaff and the rest of the thieves are at the door; shall we
+> be merry?
+>
+> POINS.
+> As merry as crickets, my lad. But hark ye, what cunning match have you
+> made with this jest of the drawer? Come, what’s the issue?
+>
+> PRINCE.
+> I am now of all humours that have showed themselves humours since the
+> old days of goodman Adam to the pupil age of this present twelve
+> o’clock at midnight.
+>
+> Enter Francis.
+>
+> What’s o’clock, Francis?
+>
+> FRANCIS.
+> Anon, anon, sir.
+>
+> [_Exit Francis._]
+>
+> PRINCE.
+> That ever this fellow should have fewer words than a parrot, and yet
+> the son of a woman! His industry is upstairs and downstairs; his
+> eloquence the parcel of a reckoning. I am not yet of Percy’s mind, the
+> Hotspur of the north, he that kills me some six or seven dozen of Scots
+> at a breakfast, washes his hands, and says to his wife, “Fie upon this
+> quiet life! I want work.” “O my sweet Harry,” says she, “how many hast
+> thou killed today?” “Give my roan horse a drench,” says he; and
+> answers, “Some fourteen,” an hour after; “a trifle, a trifle.” I
+> prithee, call in Falstaff. I’ll play Percy, and that damned brawn shall
+> play Dame Mortimer his wife. _Rivo!_ says the drunkard. Call in Ribs,
+> call in Tallow.
+
+### Lend me thy hand to laugh a little:
+
+Hal calls Poins out of a stuffy room and asks him to lend a hand to laugh a little. The opening sets the purpose of the scene because the heir to the throne is looking for something to laugh at while he waits for Falstaff. The library names the purpose plainly because a powerful person who sets out to find amusement among people who work for a living may treat those workers as the source of his fun which means the laughter he seeks will cost someone else something. The library also names that Hal is bored and restless because a person with every comfort and no purpose may reach for other people's lives to fill the time. A laugh borrowed from a worker's struggle is a laugh with a hidden price.
+
+### The very base-string of humility:
+
+Hal says he has been with three or four loggerheads among three or fourscore hogsheads which means blockheads among barrels and that he has sounded the very base-string of humility. The boast is the first sign of Hal's attitude because a prince describes drinking with cellar workers as a visit to the lowest note of the human scale. The library names the boast plainly because a person who treats time spent with working people as a descent is seeing them as beneath him even while enjoying their company which means his friendliness is a kind of slumming. The library also names the word loggerheads because a prince who calls his drinking companions blockheads has mocked them behind their backs within minutes of leaving them. Humility that brags about itself is not humility.
+
+### Sworn brother to a leash of drawers:
+
+Hal says he is sworn brother to a leash of drawers and can call them all by their Christian names as Tom and Dick and Francis. The phrase is the most revealing in Hal's boast because a prince calls his new friends a leash which is the word for three hounds tied together. The library names the word plainly because a person who describes human workers with a word for leashed dogs is placing them below himself even while calling them brothers which means the brotherhood is a game. The library also honors the drawers for opening their company to a stranger because working people who welcome a prince into their cellar are offering real hospitality. Calling someone a brother and a hound in the same breath tells everyone which word is meant.
+
+### A good boy:
+
+Hal says the drawers already swear on their salvation that though he is only Prince of Wales he is the king of courtesy and no proud fellow like Falstaff but a lad of mettle and a good boy and that when he is king he will command all the good lads in Eastcheap. The report shows what the drawers gave Hal because working people offered a prince their trust and affection. The library honors the drawers' warmth because people who call a prince a good boy are treating him as one of their own which means they have offered him the deep connection of belonging. The library also names how Hal uses their warmth because a person who repeats another's affection only to boast about it is turning love into a trophy. The drawers believed in him and he is about to make one of them a joke.
+
+### I can drink with any tinker in his own language:
+
+Hal says he has learned the drawers' slang so well in a quarter of an hour that he can drink with any tinker in his own language for the rest of his life. The boast shows how Hal treats the speech of working people because a prince collects their words the way a traveler collects souvenirs. The library names the habit plainly because a person who learns the language of poorer people mainly to perform it is using their culture as entertainment rather than as a way to understand their lives which means the words travel up while the wages do not. The library also names that learning someone's language can be a doorway to knowing their heart if it is done with care. Speaking a tinker's language is different from sharing a tinker's bread.
+
+### This pennyworth of sugar:
+
+Hal tells Poins that to sweeten the name of Ned he gives him this pennyworth of sugar that was clapped into his hand by an under-skinker. The detail is the most tender moment in the scene because a poor serving-boy gave a prince a small gift of sugar. The library honors the gift plainly because a bound worker who earns little and owns almost nothing and still presses a pennyworth of sugar into a stranger's hand is giving generously from very little which means the sugar is a sign of real affection. The library also names what Hal does with the gift because a person who passes on a gift as a joke and then mocks the giver has failed to receive it. A penny of sugar from a drawer may be worth more than a pound from a prince.
+
+### Eight shillings and sixpence:
+
+Hal says the under-skinker never spoke any other English in his life than eight shillings and sixpence and you are welcome with the shrill addition anon anon sir and score a pint of bastard in the Half-moon. The mockery is the first open sneer at Francis because a prince claims that a worker's whole vocabulary is prices and polite phrases. The library names the sneer plainly because a person who judges a worker's mind by the few words his job requires him to repeat all day is mistaking a person's labor for his whole self which means the boy's inner life is erased. The library also names that Francis's narrow words are the words his master demands because a drawer who must answer every call with anon and every bill with a price has no time for anything else. Narrow speech is often the sound of a narrow life imposed by others.
+
+### My puny drawer:
+
+Hal asks Poins to stand in a nearby room and keep calling Francis while Hal questions his puny drawer about why he gave the sugar so that the boy's tale to him may be nothing but anon. The plan is the heart of the casual mockery because a prince arranges to trap a working boy between two calls for his own amusement. The library names the trap plainly because a person who deliberately sets up a worker to fail at his job by pulling him in two directions is risking that worker's place and pay for a laugh which means the joke could cost the boy his master's favor. The library also names the word puny because a prince who calls a working boy puny is mocking his size and perhaps his hunger. A worker's confusion is not a show.
+
+### How long hast thou to serve Francis:
+
+Hal calls Francis over and asks him how long he has to serve and Francis begins to answer five years and as much as to before Poins calls and Francis answers anon anon sir. The question is the most important in the scene because a prince asks a bound boy about the length of his bondage. The library names the question plainly because five years of service under an indenture means five years of working for food and a bed with little or no pay and no freedom to leave which means Francis is telling the prince about the shape of his life. The library also names that Poins's call cuts off Francis's answer because the game ensures the boy can never finish a sentence about himself. A question asked only to be interrupted is not a question but a trap.
+
+### A long lease for the clinking of pewter:
+
+Hal says five years by our lady is a long lease for the clinking of pewter. The remark is the closest Hal gets to seeing Francis's situation because a prince notices that five years is a long time to spend carrying cups. The library names the remark plainly because a person who sees the length of another's bondage and turns it into a clever phrase has noticed the hardship and chosen to joke rather than help which means the insight turns into entertainment. The library also names that Hal is the heir to a kingdom and could buy out Francis's indenture with a word. Five years of clinking pewter is a life being spent for someone else's profit.
+
+### Show it a fair pair of heels and run from it:
+
+Hal asks Francis whether he dares to be so valiant as to play the coward with his indenture and show it a fair pair of heels and run from it and Francis begins to swear that he could find in his heart before Poins calls again. The question is the most cruel temptation in the scene because a prince dangles the idea of escape before a bound boy without offering any way to make it safe. The library names the temptation plainly because an apprentice who ran from his indenture could be hunted down and returned by force and punished which means Hal is teasing Francis with a freedom that could cost him his body's safety and his bread. The library also honors Francis's half-spoken answer because a boy who begins to say that he could find it in his heart to run is revealing a deep longing to be free. A longing to escape should be met with a real door and not a joke.
+
+### How old art thou Francis:
+
+Hal asks Francis how old he is and Francis begins to answer let me see about Michaelmas next I shall be before Poins calls again and Francis begs the prince to wait a little. The interruption is the most poignant moment in the game because a boy is not even allowed to finish telling his own age. The library names the interruption plainly because a person who asks someone about himself and arranges for him never to finish answering is denying him the simple dignity of being heard which means Francis's identity is chopped into fragments by the game. The library also names that his plea to stay a little shows a boy torn between pleasing the prince and obeying the call. A person who cannot finish telling his own age has been made invisible in the middle of a conversation.
+
+### O Lord I would it had been two:
+
+Hal asks whether the sugar Francis gave him was a pennyworth and Francis answers that he wishes it had been two. The answer is the most generous line in the scene because a poor boy wishes he had given the prince even more. The library honors the answer plainly because a worker who wishes his gift had been larger is showing a heart that wants to give which means his affection for Hal is real and unguarded. The library also names how that open heart will be treated because the prince is about to make a mockery of the gift. A boy who wishes he could give twice as much deserves to be thanked twice as warmly.
+
+### I will give thee for it a thousand pound:
+
+Hal tells Francis that he will give him a thousand pound for the sugar and that Francis may ask for it whenever he likes and shall have it and when Francis answers anon to Poins's call Hal says anon Francis no but tomorrow or Thursday or whenever he wants. The promise is the most mocking moment in the scene because a prince makes a grand promise of money to a poor boy that he has no intention of keeping. The library names the promise plainly because a person who dangles a fortune before someone who owns almost nothing is toying with that person's hopes which means the joke plays on a real hunger for security. The library also names that a thousand pounds would have bought Francis's freedom and a home for life. A false promise of money to a poor person is mockery that uses hope as its tool.
+
+### Your white canvas doublet will sully:
+
+Hal rattles off a string of descriptions of a rich customer's leather jerkin and crystal buttons and agate ring and asks whether Francis will rob him and when Francis asks who he means Hal says then brown bastard is his only drink and that his white canvas doublet will sully and that in Barbary it cannot amount to so much. The speech is a deliberate stream of nonsense because a prince confuses a working boy with riddles he cannot follow. The library names the nonsense plainly because a person who talks over another's head to make him look foolish is using his education as a weapon against someone who never had the chance to learn which means the confusion is manufactured. The library also names the image of the white canvas doublet getting dirty because it hints at the boy's poor clothes that show every stain from his work. Talking in riddles to someone who has no time to solve them is a way of saying he does not count.
+
+### The Drawer stands amazed not knowing which way to go:
+
+The stage direction says that both Hal and Poins call Francis at once and the drawer stands amazed not knowing which way to go and the vintner enters and scolds him for standing still while guests are calling. The moment is the cruelest result of the game because a working boy freezes between two calls and is blamed by his master for failing at his job. The library names the result plainly because a worker who is scolded for confusion that a prince caused may be punished with a beating or a lost meal or a mark against him which means the joke's cost falls entirely on the boy. The library also names that Hal says nothing to the vintner to explain because the person who caused the trouble lets the worker take the blame. A boy frozen between two masters is a picture of every worker pulled apart by people with more power.
+
+### Fewer words than a parrot:
+
+After Francis runs off Hal says that ever this fellow should have fewer words than a parrot. The line is the title of this page because a prince compares a human being to a bird that only repeats what it hears. The library names the comparison plainly because a person who calls another human a parrot is denying that he has thoughts and feelings of his own which means the boy who gave sugar and longed for freedom is reduced to a squawking animal. The library also names that Francis's few words were the result of the game Hal designed because a boy never allowed to finish a sentence will seem to have few words. Mocking a person for silence that you forced on him is casual cruelty in its purest form.
+
+### Yet the son of a woman:
+
+Hal adds and yet the son of a woman. The phrase is the most revealing in Hal's speech because the prince seems surprised that someone with so few words could be fully human. The library names the phrase plainly because a person who marvels that a worker was born of a mother like everyone else has been treating that worker as something less than human which means the reminder of his humanity arrives as a joke rather than a correction. The library also honors the truth hidden in the phrase because Francis is indeed the son of a woman who may have hoped for a better life for him when she bound him to the tavern. Every worker is someone's child.
+
+### His eloquence the parcel of a reckoning:
+
+Hal says that Francis's industry is upstairs and downstairs and his eloquence the parcel of a reckoning which means his whole speech is the items on a bill. The line sums up how Hal sees the boy because a prince reduces a person's life to running up and down stairs and reciting prices. The library names the reduction plainly because a person who describes a worker only by the tasks he performs has forgotten that the worker has a heart and a history and dreams which means the boy's humanity has been erased by his job. The library also names that the stairs and the bills were set for Francis by his master and his customers and not chosen by him. A life spent on stairs and reckonings is a life someone else is profiting from.
+
+### A trifle a trifle:
+
+Hal goes on to mock Hotspur the fierce lord of the north who he says kills six or seven dozen Scots at a breakfast and washes his hands and says to his wife fie upon this quiet life I want work and when she asks how many he has killed today answers some fourteen an hour later and a trifle a trifle. The joke shows another side of casual indifference because the prince mocks a warrior who treats killing as an everyday task. The library names the joke plainly because a person who describes slaughter in terms of breakfast and a trifle is naming the same indifference to human life that runs through the whole scene which means the mockery of Francis and the joke about Hotspur's killing share a root. The library also names that Hal himself will later kill Hotspur in battle. Calling deaths a trifle is the end point of treating people as less than people.
+
+### From the shrug to the body:
+
+The full chain from the prince's game to the harm runs like this: a bound serving-boy who gave a prince a gift of sugar is called from two rooms at once and frozen in confusion and scolded by his master for standing still while customers call and so he may be punished with a blow or a lost meal or a mark against his indenture and he has learned again that his questions about his own bondage will never be heard and that a promise of a thousand pounds was a joke and that the prince he trusted thinks he has fewer words than a parrot. The library names the chain plainly because a prince's evening amusement was paid for by a boy who had almost nothing. The library also names that Hal had the power to buy out the boy's indenture and give him a real future and chose instead to give him a riddle.
+
+Here is a possibility about Hal that the library offers without excusing him: he may be a prince who feels trapped by his father's expectations and his future crown and who finds in the tavern a place to play at freedom while unconsciously reminding himself that he still stands above everyone there. A guess is that mocking Francis lets him feel both close to the common people and safely above them. Neither guess excuses making a bound worker into a joke and a prince with his power owns every trick he plays. The pro-human answer to Hal is to keep his promise of a thousand pounds by buying out Francis's indenture and asking him what he wants to do with his life.
+
+### Keeping every need in view:
+
+The scene shows how casual mockery spreads when a powerful person's boredom is treated as the need that decides how a worker is treated. Francis needed to finish his work without being trapped and to be heard when he spoke about his bondage and his age and to have his gift received with thanks and to have a real path to freedom and the vintner needed his customers served and Poins needed his friendship with Hal and Hal needed something meaningful to do while waiting for his crown. When Hal's boredom was allowed to decide the evening Francis's work became a game and his longing for freedom became a joke which means indifference entered through the space where a bound worker's needs should have been counted. A pro-human tavern would keep every need on the table the whole time by letting Francis answer one call at a time and by having the prince thank him for the sugar and ask him about his life and by opening a real way out of his indenture.
+
+### A rehearsal in the Boar's Head:
+
+*An invented rehearsal of the moment Francis says he wishes the sugar had been two pennyworth*
+
+In this invented version Hal looks at the boy and sees how thin he is and how his white canvas doublet is stained with wine. He waves to Poins to stop calling. He asks Francis to sit down for a moment and Francis looks nervously toward the vintner and Hal tells the vintner that he will pay for the boy's time. Hal asks Francis how old he is and Francis says he will be fifteen at Michaelmas. In this invented rehearsal Hal asks what Francis would do if he were free and Francis says he would like to learn to bind books because he loves the smell of new paper and Hal laughs warmly and tells him that a thousand pounds is too much but that he will pay what is owed on the indenture and find him a bookbinder's shop to learn in and the next morning he does.
+
+### The flourishing game in the Boar's Head:
+
+A prince bored in a tavern sets his friend to call a bound serving-boy from one room while he calls him from another and asks about his years of bondage and his age without letting him finish and promises him a thousand pounds for a gift of sugar and riddles him into confusion so that his master scolds him and then laughs that the boy has fewer words than a parrot which means the scene can be played as a flourishing game where the goal is that Francis is freed from his indenture with a trade and a future and that his gift is honored and that Hal learns to use his power for the people who trusted him. The opponents are an indenture that binds a boy for years and a master who scolds before he asks and a prince's boredom and a habit of treating working people as entertainment and a court culture that sees killing as a trifle.
+
+**The opening score:** Food and shelter score basic for Francis under his indenture and full for Hal. Deep connection scores warm between Hal and the drawers in the cellar and then broken by the game.
+
+**The book's first turn:** The opponent's tool is the trap of two calls. Francis answers anon to both and tries to stay polite.
+
+**The book's second turn:** Hal asks about the indenture and the boy's age and promises a thousand pounds. Francis begins to reveal his longing to run and his wish to have given more.
+
+**The book's third turn:** Hal riddles Francis into confusion and the vintner scolds him and Hal calls him a parrot. In the play Hal goes on to clown with Falstaff and later is crowned king and publicly rejects Falstaff and his tavern friends and the play never tells what happened to Francis.
+
+**An invented turn:** In this invented turn the opponent adapts when the vintner threatens to dock Francis's supper for standing still. The invented answer is that Poins who has been calling from the next room steps out and tells the vintner that the boy was following the prince's orders and that the fault is theirs.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the indenture when Francis asks the vintner how he might be released early. The invented answer is that Mistress Quickly the hostess of the tavern who has a soft heart tells Francis she will speak to the vintner about letting him work off the last two years at half time while he learns another trade.
+
+**A third invented turn:** In this invented turn the opponent tries Hal's habit of mockery when he calls Francis a parrot in front of Falstaff. The invented answer is that Falstaff for once says something kind and tells Hal that the boy gave him sugar too and that a parrot never gave anyone anything.
+
+**The closing score:** In the play Francis disappears from the story after this night and nobody keeps the promise of a thousand pounds. The open needs in the closing score belong to every bound worker made into a joke by the people they serve and every person whose few words were forced on them by the work they were given.
+
+### An evil genius and a speaker in a steakhouse:
+
+*An invented conversation in a busy steakhouse where a server is working under a training-repayment contract that requires him to stay two years or pay back five thousand dollars and the son of a wealthy developer is dining with a friend*
+
+**The evil genius:** To his friend. "Watch this. You call him from the bar and I'll call him from here at the same time. All he ever says is be right there sir and that'll be forty-two fifty." Then to the server as he arrives. "How long have you got left on that contract? You ever think about just ditching it? How old are you anyway?" Each time the server starts to answer the friend calls from the bar. "Hey thanks for the free refill earlier. I'll give you a thousand bucks for it. Just ask me anytime."
+
+**The speaker:** The server stops and stays at the table. "I'm going to answer one table at a time. I have eighteen months left and I'm twenty-two. If I break the contract I owe five thousand dollars I don't have and that means I can't make rent and my landlord files to evict me. If you two keep calling me from both sides my manager writes me up for being slow and three write-ups means I'm fired and still owe the money. Please stop."
+
+**The evil genius:** "Relax. It's a joke. You barely talk anyway. You're like a parrot."
+
+**The speaker:** "I talk a lot when I'm not working. Here's what I'm doing. I'm asking my manager to take this table so I can do my job. If you meant the thousand dollars you can leave it as a tip on the card tonight and if you didn't please don't say it to the next server."
+
+**The evil genius:** After a long pause. "My dad talks to me through his assistant. Every person who talks to me is paid to be nice. You were actually nice when you brought the refill and I didn't know what to do with that."
+
+**The speaker:** "A dad who only talks to you through his assistant sounds really lonely and I'm sorry. The refill was just kindness. You can be kind back. My shift ends at eleven. If you want to talk about something real I'll be at the coffee place on the corner."
+
+### Through Francis's side:
+
+Here is a possibility drawn from what the play shows of Francis: he may be a boy of about fifteen bound by his family to a tavern master for years in exchange for his food and bed and a trade and who has spent his days running between rooms and repeating the same few phrases. A guess about his gift of sugar is that he was thrilled that a prince drank with him and the other drawers in the cellar and wanted to give him something from the little he had. Another guess about his half-finished answer about running from his indenture is that he dreams of freedom every day and was surprised that anyone asked. His plea for the prince to wait a little suggests a boy who badly wanted to finish talking to someone who seemed interested in him. Every possibility shows a warm and hardworking and hopeful boy whose gift was mocked and whose longing for freedom was turned into a joke by the most powerful person who ever spoke to him.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Hal call the drawers a leash might predict that he will make one of them a joke. A reader who hears Francis begin to say he could find it in his heart to run might predict that his longing will be left unanswered.
+
+**An alternative route:** In a gentler invented branch Hal waves off the second call and asks Francis to sit and hears that he wants to bind books and pays what is owed on his indenture and finds him a bookbinder's shop.
+
+**What really happens:** Hal sets Poins to call Francis from another room while he asks about the boy's indenture and age without letting him finish and promises a thousand pounds for a pennyworth of sugar and riddles him into confusion until the vintner scolds him and then Hal laughs that the boy has fewer words than a parrot and yet is the son of a woman.
+
+**Comparing the energies:** The gentle branch is warm and freeing because a prince who listened to a bound boy might have given him a life. The real route is smoky and giggling and quietly lonely because a bored heir turned a worker's gift and longing into an evening's laugh.
+
+### A pennyworth of sugar on the table:
+
+The tavern roars as Falstaff and his friends burst in shouting for sack. I picture a small twist of brown paper holding a pennyworth of sugar lying forgotten on a wine-stained table among the cups and a white canvas doublet hurrying past with a tray held high and a boy's lips moving silently as he counts the reckoning for the Half-moon room and somewhere in the noise a prince's laugh rising above everything.
+
+Source: King Henry IV Part 1 by William Shakespeare (written about 1597) Act 2 Scene 4 from Project Gutenberg ebook 1516 at https://www.gutenberg.org/ebooks/1516 with a local copy in [the source texts folder](../source-texts/king-henry-iv-part-1.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-food-for-powder.md
 
 # Food for powder
@@ -46695,6 +47460,375 @@ Cardinal Wolsey, in Henry VIII, was the Ozymandias of his court: the most powerf
 Wolsey's regret, served the king, neglected God, has been read for centuries as a lesson about worldly ambition. The library hears something more specific: a man who built every bond on power found, when power vanished, that there were no other bonds left. Cromwell, the servant he wept with, stayed. That's the root the frost couldn't kill: the few people who loved him for himself.
 
 Source: William Shakespeare, King Henry VIII (about 1613), Act 3, Scene 2, with a reference to Act 4, Scene 2, Project Gutenberg ebook 1541 at https://www.gutenberg.org/ebooks/1541, with a local copy in [the source texts folder](../source-texts/king-henry-viii.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-henry-viii-traduced-by-ignorant-tongues.md
+
+# Traduced by ignorant tongues
+
+**Emotional energy:** Velvet-cushioned and smooth and quietly hungry because in a council-chamber where the most powerful minister in England sits at the king's feet a queen kneels to report that weavers and spinners have been thrown out of work by a crushing tax and are desperate with hunger and the minister answers that he knows only a single part of state business and that his critics are ignorant tongues and ravenous fishes and then when the king cancels the tax he quietly tells his secretary to spread the word that the pardon was his own doing.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to casual indifference and casual mockery in the face of hunger and homelessness and deep isolation because a shrug or a joke or a wave of the hand can withdraw food or a roof or human company as surely as a locked door. The stakes are bodily and not abstract because the spinners and carders and fullers and weavers in this scene had lost their wages and were going without bread which means a powerful man's polished excuse in a warm chamber decided whether families far away could eat. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Queen Katherine's courage in speaking for the hungry and the king's quick reversal and also names plainly that Cardinal Wolsey dismissed the suffering his tax caused and then turned its cancellation into a story about his own goodness.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. The library gives no benefit of the doubt to Wolsey because a person who holds the power to tax a whole kingdom owns every refusal and every excuse he makes.
+
+1. [The passage](#the-passage)
+2. [I am a suitor](#i-am-a-suitor)
+3. [Your subjects are in great grievance](#your-subjects-are-in-great-grievance)
+4. [Language unmannerly](#language-unmannerly)
+5. [Not able to maintain the many to them longing](#not-able-to-maintain-the-many-to-them-longing)
+6. [Compelled by hunger and lack of other means](#compelled-by-hunger-and-lack-of-other-means)
+7. [And danger serves among them](#and-danger-serves-among-them)
+8. [I know but of a single part](#i-know-but-of-a-single-part)
+9. [The back is sacrifice to the load](#the-back-is-sacrifice-to-the-load)
+10. [The sixth part of his substance](#the-sixth-part-of-his-substance)
+11. [Tongues spit their duties out](#tongues-spit-their-duties-out)
+12. [This is against our pleasure](#this-is-against-our-pleasure)
+13. [Traduced by ignorant tongues](#traduced-by-ignorant-tongues-1)
+14. [The fate of place](#the-fate-of-place)
+15. [As ravenous fishes](#as-ravenous-fishes)
+16. [We should take root here where we sit](#we-should-take-root-here-where-we-sit)
+17. [We must not rend our subjects from our laws](#we-must-not-rend-our-subjects-from-our-laws)
+18. [A trembling contribution](#a-trembling-contribution)
+19. [The air will drink the sap](#the-air-will-drink-the-sap)
+20. [The grieved commons hardly conceive of me](#the-grieved-commons-hardly-conceive-of-me)
+21. [Through our intercession this revokement and pardon comes](#through-our-intercession-this-revokement-and-pardon-comes)
+22. [From the shrug to the body](#from-the-shrug-to-the-body)
+23. [Keeping every need in view](#keeping-every-need-in-view)
+24. [A rehearsal in the council-chamber](#a-rehearsal-in-the-council-chamber)
+25. [The flourishing game in the council-chamber](#the-flourishing-game-in-the-council-chamber)
+26. [An evil genius and a speaker in a governor's office](#an-evil-genius-and-a-speaker-in-a-governors-office)
+27. [Through Queen Katherine's side](#through-queen-katherines-side)
+28. [Prediction and alternative route](#prediction-and-alternative-route)
+29. [A secretary's quill](#a-secretarys-quill)
+
+---
+
+## The passage:
+
+**William Shakespeare · *King Henry VIII* · Act I Scene II · The council-chamber**
+
+King Henry the Eighth rules England and his chief minister is Cardinal Wolsey a man who rose from humble birth to be the most powerful person in the kingdom after the king himself. Wolsey has sent commissioners into every county to collect a sixth of each person's goods to pay for the king's wars in France. The king enters leaning on Wolsey's shoulder and Wolsey takes his seat at the king's feet. The king has just been told of a supposed plot by the Duke of Buckingham who is Wolsey's enemy. Queen Katherine is the king's wife and she arrives to make a petition on behalf of the ordinary people. The Duke of Norfolk supports her report.
+
+[Read lines 550–710 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-viii.txt#L550-L710) · [Project Gutenberg 1541](https://www.gutenberg.org/ebooks/1541)
+
+> KING.
+> My life itself, and the best heart of it,
+> Thanks you for this great care. I stood i’ th’ level
+> Of a full-charged confederacy, and give thanks
+> To you that choked it. Let be called before us
+> That gentleman of Buckingham’s; in person
+> I’ll hear his confessions justify,
+> And point by point the treasons of his master
+> He shall again relate.
+>
+> A noise within crying “Room for the Queen!” Enter  Queen Katherine,
+> ushered by the Duke of Norfolk and the Duke of Suffolk. She kneels. The
+> King riseth from his state, takes her up and kisses her.
+>
+> QUEEN KATHERINE.
+> Nay, we must longer kneel; I am a suitor.
+>
+> KING.
+> Arise, and take place by us.
+>
+> [_He placeth her by him._]
+>
+> Half your suit
+> Never name to us; you have half our power;
+> The other moiety ere you ask is given.
+> Repeat your will and take it.
+>
+> QUEEN KATHERINE.
+> Thank your Majesty.
+> That you would love yourself, and in that love
+> Not unconsidered leave your honour nor
+> The dignity of your office, is the point
+> Of my petition.
+>
+> KING.
+> Lady mine, proceed.
+>
+> QUEEN KATHERINE.
+> I am solicited, not by a few,
+> And those of true condition, that your subjects
+> Are in great grievance. There have been commissions
+> Sent down among ’em which hath flawed the heart
+> Of all their loyalties; wherein, although,
+> My good Lord Cardinal, they vent reproaches
+> Most bitterly on you as putter-on
+> Of these exactions, yet the King our master,
+> Whose honour heaven shield from soil, even he escapes not
+> Language unmannerly, yea, such which breaks
+> The sides of loyalty, and almost appears
+> In loud rebellion.
+>
+> NORFOLK.
+> Not “almost appears,”
+> It doth appear; for, upon these taxations,
+> The clothiers all, not able to maintain
+> The many to them longing, have put off
+> The spinsters, carders, fullers, weavers, who,
+> Unfit for other life, compelled by hunger
+> And lack of other means, in desperate manner
+> Daring the event to th’ teeth, are all in uproar,
+> And danger serves among them.
+>
+> KING.
+> Taxation?
+> Wherein? And what taxation? My Lord Cardinal,
+> You that are blamed for it alike with us,
+> Know you of this taxation?
+>
+> WOLSEY.
+> Please you, sir,
+> I know but of a single part in aught
+> Pertains to th’ state, and front but in that file
+> Where others tell steps with me.
+>
+> QUEEN KATHERINE.
+> No, my lord?
+> You know no more than others? But you frame
+> Things that are known alike, which are not wholesome
+> To those which would not know them, and yet must
+> Perforce be their acquaintance. These exactions
+> Whereof my sovereign would have note, they are
+> Most pestilent to the hearing, and to bear ’em,
+> The back is sacrifice to the load. They say
+> They are devised by you, or else you suffer
+> Too hard an exclamation.
+>
+> KING.
+> Still exaction!
+> The nature of it? In what kind, let’s know,
+> Is this exaction?
+>
+> QUEEN KATHERINE.
+> I am much too venturous
+> In tempting of your patience, but am boldened
+> Under your promised pardon. The subjects’ grief
+> Comes through commissions, which compels from each
+> The sixth part of his substance, to be levied
+> Without delay; and the pretence for this
+> Is named your wars in France. This makes bold mouths.
+> Tongues spit their duties out, and cold hearts freeze
+> Allegiance in them. Their curses now
+> Live where their prayers did; and it’s come to pass
+> This tractable obedience is a slave
+> To each incensed will. I would your Highness
+> Would give it quick consideration, for
+> There is no primer business.
+>
+> KING.
+> By my life,
+> This is against our pleasure.
+>
+> WOLSEY.
+> And for me,
+> I have no further gone in this than by
+> A single voice, and that not passed me but
+> By learned approbation of the judges. If I am
+> Traduced by ignorant tongues, which neither know
+> My faculties nor person, yet will be
+> The chronicles of my doing, let me say
+> ’Tis but the fate of place, and the rough brake
+> That virtue must go through. We must not stint
+> Our necessary actions in the fear
+> To cope malicious censurers, which ever,
+> As ravenous fishes, do a vessel follow
+> That is new-trimmed, but benefit no further
+> Than vainly longing. What we oft do best,
+> By sick interpreters, once weak ones, is
+> Not ours or not allowed; what worst, as oft,
+> Hitting a grosser quality, is cried up
+> For our best act. If we shall stand still
+> In fear our motion will be mocked or carped at,
+> We should take root here where we sit,
+> Or sit state-statues only.
+>
+> KING.
+> Things done well,
+> And with a care, exempt themselves from fear;
+> Things done without example, in their issue
+> Are to be feared. Have you a precedent
+> Of this commission? I believe, not any.
+> We must not rend our subjects from our laws
+> And stick them in our will. Sixth part of each?
+> A trembling contribution! Why, we take
+> From every tree lop, bark, and part o’ t’ timber,
+> And though we leave it with a root, thus hacked,
+> The air will drink the sap. To every county
+> Where this is questioned send our letters with
+> Free pardon to each man that has denied
+> The force of this commission. Pray, look to’t;
+> I put it to your care.
+>
+> WOLSEY.
+> [_Aside to his Secretary_.] A word with you.
+> Let there be letters writ to every shire
+> Of the King’s grace and pardon. The grieved commons
+> Hardly conceive of me. Let it be noised
+> That through our intercession this revokement
+> And pardon comes. I shall anon advise you
+> Further in the proceeding.
+>
+> [_Exit Secretary._]
+
+### I am a suitor:
+
+Queen Katherine enters and kneels and when the king raises her she says that she must kneel longer because she is a suitor. The opening is the bravest gesture in the scene because a queen lowers herself to plead for people she will never meet. The library honors the gesture because a person with power who kneels to ask on behalf of the powerless is using her place to carry their need into the room where decisions are made which means the hungry weavers have a voice in the council-chamber for the first time. The library also names how rare such a voice is because the people who suffer from a tax are almost never present when the tax is discussed. A suitor for the hungry is the most important visitor a ruler can receive.
+
+### Your subjects are in great grievance:
+
+Queen Katherine says she is solicited by many people of true condition who say that the king's subjects are in great grievance because commissions sent among them have flawed the heart of all their loyalties and that the people blame the Cardinal bitterly as the one who put on these exactions. The report is the first clear naming of harm in the scene because a queen tells the king that his own people are suffering under his government. The library names the word grievance plainly because a grievance from people who have lost their wages is not a matter of hurt feelings but of empty tables and cold hearths which means the queen is reporting bodily harm in the polite language of the court. The library also notes that she names Wolsey directly as the one the people blame because a person who carries the truth into the room should say plainly who is responsible.
+
+### Language unmannerly:
+
+Queen Katherine says that even the king does not escape language unmannerly which breaks the sides of loyalty and almost appears in loud rebellion. The phrase shows how the court hears the voices of the suffering because angry words from hungry people are described first as bad manners. The library names the frame plainly because a person who treats the cries of the desperate as unmannerly is placing politeness above survival which means the people in power may hear the tone and miss the hunger. The library also honors the queen's candor in repeating the angry words because a person who brings the people's fury into the chamber is refusing to filter their suffering into something comfortable. Rough words from people who cannot feed their families are a report and not an insult.
+
+### Not able to maintain the many to them longing:
+
+Norfolk adds that it does not almost appear but does appear because upon these taxations the clothiers are not able to maintain the many who depend on them and have put off their workers. The report traces the first link in the chain of harm because a tax on the cloth-makers led them to dismiss the people who spun and carded and wove for them. The library names the chain plainly because a business owner who loses a sixth of his goods may cut wages first and the workers who lose those wages lose their bread and their rent which means the tax reached the poorest people in the kingdom through the businesses that employed them. The library also notes the phrase the many to them longing because it means the many who belonged to them and depended on them. A tax on the top lands hardest at the bottom.
+
+### Compelled by hunger and lack of other means:
+
+Norfolk says that the spinners and carders and fullers and weavers who are unfit for other life are compelled by hunger and lack of other means in desperate manner daring the event to the teeth and are all in uproar. The line is the clearest statement of bodily harm in the scene because a duke tells the king that dismissed workers are hungry and have no other way to live. The library names the hunger plainly because a person who has worked one trade all her life and is thrown out of it may have no skill that another employer wants which means her family goes without food until someone gives her work or bread. The library also names their uproar as the cry of people with nothing left to lose because people driven by hunger to protest are asking to be fed. Hunger that has nowhere to go turns into noise in the streets.
+
+### And danger serves among them:
+
+Norfolk ends his report by saying that danger serves among them. The short phrase is the most ominous in the passage because it warns that the hungry workers may be pushed toward violence or may face violence from armed men sent to quiet them. The library names the danger plainly because people in uproar over hunger may be met by soldiers who strike and arrest and cage them which means the tax could end in bloodshed on top of hunger. The library holds that no one in the crowd deserves harm for crying out about hunger and that the remedy is bread and wages and not force. A ruler warned that danger serves among his hungry subjects has been given the chance to prevent it.
+
+### I know but of a single part:
+
+When the king asks Wolsey whether he knows of this taxation Wolsey answers that he knows but of a single part of anything that pertains to the state and that he stands only in the line where others keep step with him. The answer is the first great dodge of the scene because the man who sent the commissions claims to know only a small piece of the business. The library names the dodge plainly and gives Wolsey no benefit of the doubt because a chief minister who designs a tax and then claims partial knowledge when its harm is reported is spreading responsibility so thin that nobody holds it which means the hungry are left with no one to answer them. The library also names the image of others keeping step with him because a person who says he only walked in a line with others is hiding behind a crowd he leads. Claiming to know only a single part is choosing not to own the whole.
+
+### The back is sacrifice to the load:
+
+Queen Katherine answers Wolsey that he knows no more than others but that he frames things that are known alike and says these exactions are most pestilent to the hearing and that to bear them the back is sacrifice to the load and that people say the Cardinal devised them or else he suffers too loud an outcry. The image is the most bodily in the scene because a queen describes the tax as a weight that breaks the backs of the people carrying it. The library honors the image because a person who describes a policy by the strain it puts on human bodies is keeping the harm visible in a room that prefers abstractions which means the load she names is food and rent taken from people already worn down by labor. The library also honors her refusal to accept Wolsey's dodge because a person who answers an evasion directly protects the truth from being buried. A tax measured by broken backs is a tax measured truthfully.
+
+### The sixth part of his substance:
+
+When the king asks the nature of the exaction Queen Katherine says the commissions compel from each person the sixth part of his substance to be levied without delay with the pretence of the king's wars in France and that this makes bold mouths and cold hearts. The line names the size of the taking plainly because a sixth of everything a household owns is taken at once without time to prepare. The library names what a sixth means for a poor family because a family that loses a sixth of its tools or stores or savings in one blow may have no reserve left for a bitter winter which means the tax pushed many households from scraping by to going without. The library also names the word pretence because a queen who calls the war a pretence is suggesting that the money serves ambition more than need. Taking a sixth from people who have little is taking their margin of survival.
+
+### Tongues spit their duties out:
+
+Queen Katherine says that tongues spit their duties out and cold hearts freeze allegiance in them and that their curses now live where their prayers did. The lines are the most vivid picture of a people's love turning to rage because a queen describes subjects who once prayed for their king now cursing him. The library names the change plainly because people who are pushed into hunger by their rulers may lose all trust in those rulers which means the tax has damaged the bond between the people and the crown as well as their bodies. The library also honors the queen's urgency because a person who says there is no business more pressing than this is putting the hungry first on the agenda. Curses where prayers used to be are the sound of a broken trust.
+
+### This is against our pleasure:
+
+The king answers by my life this is against our pleasure. The line is the first sign of hope in the scene because the king declares that he did not want this harm. The library honors the king's quick response because a ruler who hears of his people's suffering and immediately rejects it is taking the first step toward relief. The library also names the danger in the phrase because a ruler who did not know what his minister was doing in his name was not watching which means the people suffered while the king leaned on Wolsey's shoulder. A king who says this is against my pleasure must also ask why nobody told him sooner.
+
+### Traduced by ignorant tongues:
+
+Wolsey answers that he has gone no further than by a single voice approved by learned judges and that if he is traduced by ignorant tongues which know neither his faculties nor his person yet will be the chronicles of his doing then it is but the fate of place. The phrase is the title of this page because a powerful man calls the hungry people who criticize him ignorant. The library names the mockery plainly because a person who dismisses the cries of the starving as the gossip of the ignorant is placing his own reputation above their survival which means he hears their hunger as slander against himself. The library also names his appeal to learned judges because a person who hides behind the approval of other powerful men is avoiding the question of whether the tax was right. People who are hungry know exactly what has happened to their bread.
+
+### The fate of place:
+
+Wolsey says that being criticized is but the fate of place and the rough thicket that virtue must go through. The phrase is the most self-flattering in the scene because a man who caused hunger describes the complaints as the suffering of a virtuous person. The library names the move plainly because a person who recasts criticism of his harm as proof of his virtue has turned the victims' anger into a badge for himself which means he can feel noble while others go without food. The library also names that the rough thicket he walks through is made of words while the people he taxed are walking through real hunger. A powerful man complaining of the burdens of his place while his policy empties poor tables is a portrait of casual indifference in its most refined form.
+
+### As ravenous fishes:
+
+Wolsey says that leaders must not stop necessary actions for fear of malicious critics who like ravenous fishes follow a newly trimmed ship but gain nothing but vain longing. The image is the most contemptuous in the scene because a man compares hungry people to ravenous fish chasing a ship. The library names the image plainly because a person who calls the hungry ravenous has turned their real need for food into a sneer about their greed which means the very hunger his tax caused turns into his insult against them. The library also notes the cruelty of choosing an image of hunger to mock people who are literally hungry. Calling the starving ravenous is the casual mockery this batch is about.
+
+### We should take root here where we sit:
+
+Wolsey ends by saying that what leaders do best is often misread by weak interpreters and what they do worst is often praised and that if they stood still for fear of being mocked they should take root where they sit or sit like statues of state. The argument is a clever defense of doing whatever he pleases because a man claims that listening to complaints would freeze all government. The library names the trick plainly because a person who says that any attention to criticism would make leaders into statues is setting up a false choice between ignoring the hungry and doing nothing at all which means listening is painted as paralysis. The library also names the real alternative because a leader who listens to people harmed by a policy and changes it is acting and not standing still. A ruler who takes root is better than a ruler who tramples.
+
+### We must not rend our subjects from our laws:
+
+The king answers that things done well and with care exempt themselves from fear and that things done without example are to be feared and asks whether there is any precedent for this commission and says he believes not any and that we must not rend our subjects from our laws and stick them in our will. The speech is the strongest moment in the scene because a king rejects his minister's defense and names the tax as an abuse of power. The library honors the king's reasoning because a ruler who sees that taking from people without law or precedent tears them away from the protection they are owed is defending ordinary people against arbitrary taking which means the king hears the queen and acts. The library also names the phrase stick them in our will because it describes people being held at the mercy of a ruler's wishes rather than under fair rules. A government that changes rules at will leaves the poor with no ground to stand on.
+
+### A trembling contribution:
+
+The king says a sixth part of each person's substance is a trembling contribution. The phrase is the most compassionate thing the king says because he names the fear that the tax causes in the people forced to pay it. The library honors the phrase because a ruler who imagines the trembling of the people he taxes has finally pictured their bodies and their households which means the tax turns real to him at last. The library also names that the people trembled long before the king noticed because hunger and fear spread through the counties while the court was busy with plots. A contribution given in fear is a taking and not a gift.
+
+### The air will drink the sap:
+
+The king says that taking a sixth is like taking from every tree its branches and bark and part of its timber and that though a root remains the hacked tree will lose its sap to the air. The image is the most beautiful in the scene because a king compares his people to trees stripped so badly that they will die even though they still stand. The library honors the image because it names how a tax that leaves a person alive can still drain the life from her which means a household stripped of its savings and tools may slowly fail even without a single dramatic blow. The library also names that the image applies to the weavers' families who may stand for a while and then sicken from hunger and cold. A tree with a root left is not a tree that will live.
+
+### The grieved commons hardly conceive of me:
+
+After the king orders letters of free pardon sent to every county where people denied the commission Wolsey takes his secretary aside and tells him to write letters to every shire of the king's grace and pardon and says that the grieved commons hardly conceive of him which means they think badly of him. The aside is the most revealing moment in the scene because a man who caused hunger worries first about how the hungry see him. The library names the worry plainly because a person whose first thought after a harm is reversed is his own image has shown that the people's suffering mattered to him only as a threat to his reputation which means even the pardon turns into a tool for his vanity. A minister who cared about the grieved commons would ask how they were eating and not how they were speaking of him.
+
+### Through our intercession this revokement and pardon comes:
+
+Wolsey tells his secretary to let it be noised abroad that the revocation and pardon arrived through his intercession. The order is the final act of casual indifference in the scene because a man who designed the harm takes public credit for undoing it. The library names the theft plainly because a person who claims the rescue of people he endangered has erased the queen's courage and the king's decision and the people's suffering in one stroke which means the story the hungry will hear is a lie. The library also names who did the work because Queen Katherine knelt and Norfolk reported and the king acted while Wolsey resisted. Stealing credit for mercy is a way of ensuring that nobody learns who caused the hunger.
+
+### From the shrug to the body:
+
+The full chain from Wolsey's excuse to the harm runs like this: a minister orders that a sixth of every person's goods be taken at once and the clothiers who lose a sixth of their stock dismiss the spinners and carders and fullers and weavers who work for them and those workers who know no other trade lose their wages and go without bread and fall behind on rent and gather in desperate crowds where armed men may be sent against them while the minister calls their cries the chatter of ignorant tongues and ravenous fishes. The library names the chain plainly because a polished speech in a warm chamber decided how many families in distant counties went hungry that season. The library also names that even after the tax was lifted the dismissed workers needed their jobs and their lost wages back and no letter of pardon gave them bread.
+
+Here is a possibility about Wolsey that the library offers without excusing him: he may be a man who climbed from humble birth to the highest office and who fears above all being dragged back down and so treats every criticism as an attack on his long-fought-for place. A guess is that he truly does not picture the weavers' tables at all because his mind is fixed on the king's favor and his rivals at court. Neither guess excuses the tax or the mockery or the stolen credit and a man with his power owns every one of them. The pro-human answer to Wolsey is to keep bringing the hungry into the room as Queen Katherine did and to insist that any pardon be followed by work and wages for the people who lost them.
+
+### Keeping every need in view:
+
+The scene shows how casual indifference spreads when one powerful person's ambition and image are treated as the needs that decide policy. The spinners and weavers needed their wages and their bread and their homes and the clothiers needed to keep their businesses alive and the king needed money for his wars and the trust of his people and Queen Katherine needed to be heard and Wolsey needed the king's favor and the people's good opinion. When Wolsey's ambition was allowed to design the tax and his pride was allowed to answer the complaints the workers' hunger became an insult to him and the cancellation became a story about him which means indifference entered through the space where the hungry should have been counted. A pro-human council would keep every need on the table the whole time by asking the weavers and clothiers before any tax was laid and by funding wars only from those who could spare it and by sending bread and restoring wages to the dismissed workers along with the letters of pardon.
+
+### A rehearsal in the council-chamber:
+
+*An invented rehearsal of the moment the king asks Wolsey whether he knows of this taxation*
+
+In this invented version Wolsey rises from his seat at the king's feet and is silent for a long moment. He says that the commission was his design and that he did not think about the weavers when he wrote it. The queen looks at him in surprise. Wolsey says that he grew up in a town where his father's shop fed many families and that he should have remembered what happens to those families when a shop loses a sixth of its stock. In this invented rehearsal Wolsey asks the king's leave to send money from his own great household to the dismissed workers in every county and the king grants it and Queen Katherine asks to help choose the towns where the need is worst and the letters that go out say plainly that the tax was a mistake and that the queen spoke for the people.
+
+### The flourishing game in the council-chamber:
+
+A queen kneels to report that a tax has thrown weavers and spinners out of work and left them desperate with hunger and the minister who designed the tax says he knows only a single part of it and calls his critics ignorant tongues and ravenous fishes and then when the king cancels the tax he tells his secretary to spread the story that the pardon was his doing which means the scene can be played as a flourishing game where the goal is that the dismissed workers get their wages and bread back and that the people's trust in their rulers is restored and that the truth of who caused the hunger and who spoke for the hungry is told. The opponents are a minister's ambition and a war paid for by the poor and a court that hears hunger as bad manners and a habit of hiding responsibility behind learned judges and a public story controlled by the person who caused the harm.
+
+**The opening score:** Food and shelter score low and falling for the dismissed workers and full for everyone in the council-chamber. Deep conversation scores near zero between the court and the people and warm between the queen and the people who petitioned her.
+
+**The book's first turn:** The opponent's tool is ignorance of the harm. Queen Katherine and Norfolk answer by reporting the hunger plainly.
+
+**The book's second turn:** Wolsey dodges with a single part and then mocks his critics as ignorant tongues and ravenous fishes. The king answers by rejecting the tax as without precedent and sending pardons.
+
+**The book's third turn:** Wolsey tells his secretary to spread word that the pardon arrived through his intercession. In the play Wolsey goes on scheming and Buckingham is executed on testimony from his own surveyor and later Wolsey falls from power when a letter revealing his hoarded wealth reaches the king and Queen Katherine is set aside by the king and dies at Kimbolton still caring for her servants.
+
+**An invented turn:** In this invented turn the opponent adapts when the letters reach the counties claiming that Wolsey won the pardon. The invented answer is that Norfolk sends his own riders with a second letter saying that the queen pleaded for the people and that the king cancelled the tax.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the lost wages when the clothiers do not rehire their workers. The invented answer is that Queen Katherine asks the king to grant each clothier relief on the condition that every dismissed spinner and weaver is taken back by the next quarter day.
+
+**A third invented turn:** In this invented turn the opponent tries armed force when a sheriff wants to arrest the leaders of the uproar. The invented answer is that the king's free pardon covers every person who denied the commission and Norfolk rides to the town himself to read it aloud and ask what the people need.
+
+**The closing score:** In the play the tax is cancelled and the people are pardoned and Wolsey's credit-stealing goes unanswered on stage while his downfall arrives acts later through his own greed. The open needs in the closing score belong to every worker who lost wages to a policy designed far away and every person whose cry of hunger was dismissed by the powerful as ignorance or greed.
+
+### An evil genius and a speaker in a governor's office:
+
+*An invented conversation in a governor's office after the governor's spouse reports that a new sixteen percent emergency fee on small clothing manufacturers has led them to lay off hundreds of sewing machine operators and cutters*
+
+**The evil genius:** The governor's chief of staff who designed the fee. "I only handled one piece of that. The legal team signed off. If people are attacking me online that's the price of the job. They don't know what I do. They're like piranhas following a boat. If we stopped every time someone complained we'd never get anything done."
+
+**The speaker:** The governor's spouse. "Three hundred people who've sewn clothes their whole lives lost their jobs in a month. Most of them don't have another skill employers want right now. Without wages they fall behind on rent and their landlords file for eviction and deputies put their families on the street. Some of them are already skipping meals so their kids can eat. Calling them piranhas because they're hungry isn't fair to them."
+
+**The evil genius:** The governor cancels the fee. Later the chief of staff turns to his assistant. "Write a press release. Say the reversal happened after I pushed for relief. People don't think much of me right now."
+
+**The speaker:** "No. The workers called and protested and I brought their stories in here. That's what changed this. Here's what I'm doing. I'm asking the governor today to set up a fund to cover the lost wages for every worker laid off since the fee started and to tie any relief for the manufacturers to rehiring those workers within sixty days. And I'm going to the union hall tomorrow to tell them what happened and who did it."
+
+**The evil genius:** After a long pause. "I grew up as the butcher's kid in a town where the rich kids laughed at me. I've spent thirty years making sure nobody can look down on me again. I don't have one friend who isn't afraid of me."
+
+**The speaker:** "Thirty years of making sure nobody can look down on you and not one friend who isn't afraid of you sounds so lonely and I'm sorry. Those sewing machine operators are people a lot like the families who bought meat from your dad. Join me at the union hall tomorrow and just listen."
+
+### Through Queen Katherine's side:
+
+Here is a possibility drawn from what the play shows of Queen Katherine: she may be a foreign-born queen who married into the English court and has spent years listening to the people around her and who keeps a door open to ordinary petitioners even when the court finds that improper. A guess about her kneeling is that she knows her husband responds to humility and uses it deliberately to get relief for people who cannot reach him. Another guess about her sharp answer to Wolsey is that she has watched him gather power for years and does not trust his claims of partial knowledge. Her later dignity when the king tries to set her aside suggests a person whose courage does not depend on her position. Every possibility shows a brave and caring woman who used her place to carry the hunger of the poor into the most powerful room in England and who deserved far more credit than the letters to the shires ever gave her.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees Wolsey seated at the king's feet might predict that he will defend himself smoothly. A reader who hears the queen name the hunger might predict that the king will cancel the tax.
+
+**An alternative route:** In a gentler invented branch Wolsey admits the tax was his design and sends money from his own household to the dismissed workers while the letters to the shires credit the queen.
+
+**What really happens:** Queen Katherine and Norfolk report that the tax has left weavers and spinners hungry and desperate and Wolsey claims to know only a single part and calls his critics ignorant tongues and ravenous fishes and the king cancels the tax and sends pardons and Wolsey quietly orders his secretary to spread word that the pardon arrived through his own intercession.
+
+**Comparing the energies:** The gentle branch is humbling and nourishing because a minister who owned his harm would have fed the people he hurt. The real route is velvet-cushioned and smooth and quietly hungry because a man protected his image by mocking the hungry and then stealing the credit for their relief.
+
+### A secretary's quill:
+
+The council-chamber is busy again as the surveyor is called in and the lords turn to the next matter. I picture a secretary in a side room dipping a quill into ink and writing the same letter again and again for every shire in England with the Cardinal's name placed carefully in each one and far away in a cold cottage a weaver sitting beside a silent loom with her children asleep under one blanket and a single loaf on the table that has to last until Sunday.
+
+Source: King Henry VIII by William Shakespeare (written about 1613) Act 1 Scene 2 from Project Gutenberg ebook 1541 at https://www.gutenberg.org/ebooks/1541 with a local copy in [the source texts folder](../source-texts/king-henry-viii.txt).
 
 
 ---
@@ -62925,6 +64059,531 @@ Here is a possibility drawn from what the book shows of Fagin: Fagin may have gr
 The condemned cell stands empty at sunrise and a mattress lies rumpled on the stone bench. I picture the candle the jailers thrust into the iron candlestick burned down to a stub and a few drops of wax hardened on the wall beside the place where an old man begged for light.
 
 Source: Oliver Twist by Charles Dickens (1838) chapter 52 from Project Gutenberg ebook 730 at https://www.gutenberg.org/ebooks/730 with a local copy in [the source texts folder](../source-texts/oliver-twist.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/oliver-twist-cheap-with-nothing-at-all.md
+
+# Cheap with nothing at all
+
+**Emotional energy:** Snuff-dusted and chuckling and cold to the bone because around a long board table a group of well-fed gentlemen haggle down the price of a starving nine-year-old orphan to a chimney-sweep who beats his donkey and has already bruised boys to death and one of them laughs that the child would be cheap with nothing at all since he has not been overfed since he was born and every face at the table smiles until a half-blind magistrate looks up from his search for an inkstand and sees the child's terrified face.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to casual indifference and casual mockery in the face of hunger and homelessness and deep isolation because a shrug or a joke or a wave of the hand can withdraw food or a roof or human company as surely as a locked door. The stakes are bodily and not abstract because the child in this chapter is being sold into a trade where small boys were sent up narrow chimneys and burned or suffocated which means a joke about his thinness at a board table could end with his body trapped in a flue. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Oliver's terror as a fully valid warning and the second magistrate's sudden care and also names plainly that the workhouse board laughed while bargaining a hungry child's life down to three pounds ten.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. The passage below leaves out a few words of Oliver's plea and marks the gap because the words beg for harm to himself in a way this library does not repeat. Oliver's request for more gruel in the chapter before is the subject of the Opus 5.5 page [A long grace over the short commons](oliver-twist-a-long-grace-over-the-short-commons.md).
+
+1. [The passage](#the-passage)
+2. [Arrears of rent](#arrears-of-rent)
+3. [Alternately cudgelling his brains and his donkey](#alternately-cudgelling-his-brains-and-his-donkey)
+4. [Exactly the sort of master Oliver Twist wanted](#exactly-the-sort-of-master-oliver-twist-wanted)
+5. [Just the very thing for register stoves](#just-the-very-thing-for-register-stoves)
+6. [Young boys have been smothered in chimneys before now](#young-boys-have-been-smothered-in-chimneys-before-now)
+7. [There's nothink like a good hot blaze](#theres-nothink-like-a-good-hot-blaze)
+8. [Very much amused by this explanation](#very-much-amused-by-this-explanation)
+9. [Saving of expenditure](#saving-of-expenditure)
+10. [Having bruised three or four boys to death already](#having-bruised-three-or-four-boys-to-death-already)
+11. [You've got rid of him for good and all](#youve-got-rid-of-him-for-good-and-all)
+12. [He'd be cheap with nothing at all](#hed-be-cheap-with-nothing-at-all)
+13. [He hasn't been overfed since he was born](#he-hasnt-been-overfed-since-he-was-born)
+14. [Observing a smile on all of them](#observing-a-smile-on-all-of-them)
+15. [A naughty orphan which nobody can't love](#a-naughty-orphan-which-nobody-cant-love)
+16. [Don't cry into your gruel](#dont-cry-into-your-gruel)
+17. [A sly pinch](#a-sly-pinch)
+18. [Half blind and half childish](#half-blind-and-half-childish)
+19. [You look pale and alarmed](#you-look-pale-and-alarmed)
+20. [Take the boy back to the workhouse and treat him kindly](#take-the-boy-back-to-the-workhouse-and-treat-him-kindly)
+21. [Again to let](#again-to-let)
+22. [From the shrug to the body](#from-the-shrug-to-the-body)
+23. [Keeping every need in view](#keeping-every-need-in-view)
+24. [A rehearsal at the board table](#a-rehearsal-at-the-board-table)
+25. [The flourishing game in the workhouse](#the-flourishing-game-in-the-workhouse)
+26. [An evil genius and a speaker in a county conference room](#an-evil-genius-and-a-speaker-in-a-county-conference-room)
+27. [Through the second magistrate's side](#through-the-second-magistrates-side)
+28. [Prediction and alternative route](#prediction-and-alternative-route)
+29. [An inkstand under a magistrate's nose](#an-inkstand-under-a-magistrates-nose)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Oliver Twist* · Chapter III · The workhouse board and the magistrates' office**
+
+Oliver Twist was born in a workhouse in an English country town and his mother died just after his birth. He was raised in a branch workhouse where children were half starved and at nine he was brought back to the main workhouse where the boys were given three meals of thin gruel a day. In the chapter before this one Oliver was chosen by the hungry boys to walk up and ask for more and the board of gentlemen who govern the workhouse were so outraged that they shut him in a dark room and posted a notice offering five pounds to anyone who would take him off their hands as an apprentice. Mr. Limbkins is the chairman of the board and a gentleman in a white waistcoat has predicted that Oliver will be hanged. Mr. Bumble is the pompous parish beadle who keeps order with a cane. In that time master chimney-sweeps used small boys called climbing boys to scramble up inside narrow chimneys and many of those boys were burned or suffocated or crippled.
+
+[Read lines 727–1044 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/oliver-twist.txt#L727-L1044) · [Project Gutenberg 730](https://www.gutenberg.org/ebooks/730)
+
+> It chanced one morning, while Oliver’s affairs were in this auspicious
+> and comfortable state, that Mr. Gamfield, chimney-sweep, went his way
+> down the High Street, deeply cogitating in his mind his ways and means
+> of paying certain arrears of rent, for which his landlord had become
+> rather pressing. Mr. Gamfield’s most sanguine estimate of his finances
+> could not raise them within full five pounds of the desired amount;
+> and, in a species of arithmetical desperation, he was alternately
+> cudgelling his brains and his donkey, when passing the workhouse, his
+> eyes encountered the bill on the gate.
+>
+> “Wo—o!” said Mr. Gamfield to the donkey.
+>
+> The donkey was in a state of profound abstraction: wondering, probably,
+> whether he was destined to be regaled with a cabbage-stalk or two when
+> he had disposed of the two sacks of soot with which the little cart was
+> laden; so, without noticing the word of command, he jogged onward.
+>
+> Mr. Gamfield growled a fierce imprecation on the donkey generally, but
+> more particularly on his eyes; and, running after him, bestowed a blow
+> on his head, which would inevitably have beaten in any skull but a
+> donkey’s. Then, catching hold of the bridle, he gave his jaw a sharp
+> wrench, by way of gentle reminder that he was not his own master; and
+> by these means turned him round. He then gave him another blow on the
+> head, just to stun him till he came back again. Having completed these
+> arrangements, he walked up to the gate, to read the bill.
+>
+> The gentleman with the white waistcoat was standing at the gate with
+> his hands behind him, after having delivered himself of some profound
+> sentiments in the board-room. Having witnessed the little dispute
+> between Mr. Gamfield and the donkey, he smiled joyously when that
+> person came up to read the bill, for he saw at once that Mr. Gamfield
+> was exactly the sort of master Oliver Twist wanted. Mr. Gamfield
+> smiled, too, as he perused the document; for five pounds was just the
+> sum he had been wishing for; and, as to the boy with which it was
+> encumbered, Mr. Gamfield, knowing what the dietary of the workhouse
+> was, well knew he would be a nice small pattern, just the very thing
+> for register stoves. So, he spelt the bill through again, from
+> beginning to end; and then, touching his fur cap in token of humility,
+> accosted the gentleman in the white waistcoat.
+>
+> “This here boy, sir, wot the parish wants to ’prentis,” said Mr.
+> Gamfield.
+>
+> “Ay, my man,” said the gentleman in the white waistcoat, with a
+> condescending smile. “What of him?”
+>
+> “If the parish vould like him to learn a right pleasant trade, in a
+> good ’spectable chimbley-sweepin’ bisness,” said Mr. Gamfield, “I wants
+> a ’prentis, and I am ready to take him.”
+>
+> “Walk in,” said the gentleman in the white waistcoat. Mr. Gamfield
+> having lingered behind, to give the donkey another blow on the head,
+> and another wrench of the jaw, as a caution not to run away in his
+> absence, followed the gentleman with the white waistcoat into the room
+> where Oliver had first seen him.
+>
+> “It’s a nasty trade,” said Mr. Limbkins, when Gamfield had again stated
+> his wish.
+>
+> “Young boys have been smothered in chimneys before now,” said another
+> gentleman.
+>
+> “That’s acause they damped the straw afore they lit it in the chimbley
+> to make ’em come down again,” said Gamfield; “that’s all smoke, and no
+> blaze; vereas smoke ain’t o’ no use at all in making a boy come down,
+> for it only sinds him to sleep, and that’s wot he likes. Boys is wery
+> obstinit, and wery lazy, Gen’l’men, and there’s nothink like a good hot
+> blaze to make ’em come down vith a run. It’s humane too, gen’l’men,
+> acause, even if they’ve stuck in the chimbley, roasting their feet
+> makes ’em struggle to hextricate theirselves.”
+>
+> The gentleman in the white waistcoat appeared very much amused by this
+> explanation; but his mirth was speedily checked by a look from Mr.
+> Limbkins. The board then proceeded to converse among themselves for a
+> few minutes, but in so low a tone, that the words “saving of
+> expenditure,” “looked well in the accounts,” “have a printed report
+> published,” were alone audible. These only chanced to be heard, indeed,
+> on account of their being very frequently repeated with great emphasis.
+>
+> At length the whispering ceased; and the members of the board, having
+> resumed their seats and their solemnity, Mr. Limbkins said:
+>
+> “We have considered your proposition, and we don’t approve of it.”
+>
+> “Not at all,” said the gentleman in the white waistcoat.
+>
+> “Decidedly not,” added the other members.
+>
+> As Mr. Gamfield did happen to labour under the slight imputation of
+> having bruised three or four boys to death already, it occurred to him
+> that the board had, perhaps, in some unaccountable freak, taken it into
+> their heads that this extraneous circumstance ought to influence their
+> proceedings. It was very unlike their general mode of doing business,
+> if they had; but still, as he had no particular wish to revive the
+> rumour, he twisted his cap in his hands, and walked slowly from the
+> table.
+>
+> “So you won’t let me have him, gen’l’men?” said Mr. Gamfield, pausing
+> near the door.
+>
+> “No,” replied Mr. Limbkins; “at least, as it’s a nasty business, we
+> think you ought to take something less than the premium we offered.”
+>
+> Mr. Gamfield’s countenance brightened, as, with a quick step, he
+> returned to the table, and said,
+>
+> “What’ll you give, gen’l’men? Come! Don’t be too hard on a poor man.
+> What’ll you give?”
+>
+> “I should say, three pound ten was plenty,” said Mr. Limbkins.
+>
+> “Ten shillings too much,” said the gentleman in the white waistcoat.
+>
+> “Come!” said Gamfield; “say four pound, gen’l’men. Say four pound, and
+> you’ve got rid of him for good and all. There!”
+>
+> “Three pound ten,” repeated Mr. Limbkins, firmly.
+>
+> “Come! I’ll split the diff’erence, gen’l’men,” urged Gamfield. “Three
+> pound fifteen.”
+>
+> “Not a farthing more,” was the firm reply of Mr. Limbkins.
+>
+> “You’re desperate hard upon me, gen’l’men,” said Gamfield, wavering.
+>
+> “Pooh! pooh! nonsense!” said the gentleman in the white waistcoat.
+> “He’d be cheap with nothing at all, as a premium. Take him, you silly
+> fellow! He’s just the boy for you. He wants the stick, now and then:
+> it’ll do him good; and his board needn’t come very expensive, for he
+> hasn’t been overfed since he was born. Ha! ha! ha!”
+>
+> Mr. Gamfield gave an arch look at the faces round the table, and,
+> observing a smile on all of them, gradually broke into a smile himself.
+> The bargain was made. Mr. Bumble, was at once instructed that Oliver
+> Twist and his indentures were to be conveyed before the magistrate, for
+> signature and approval, that very afternoon.
+>
+> In pursuance of this determination, little Oliver, to his excessive
+> astonishment, was released from bondage, and ordered to put himself
+> into a clean shirt. He had hardly achieved this very unusual gymnastic
+> performance, when Mr. Bumble brought him, with his own hands, a basin
+> of gruel, and the holiday allowance of two ounces and a quarter of
+> bread. At this tremendous sight, Oliver began to cry very piteously:
+> thinking, not unnaturally, that the board must have determined to kill
+> him for some useful purpose, or they never would have begun to fatten
+> him up in that way.
+>
+> “Don’t make your eyes red, Oliver, but eat your food and be thankful,”
+> said Mr. Bumble, in a tone of impressive pomposity. “You’re a going to
+> be made a ’prentice of, Oliver.”
+>
+> “A prentice, sir!” said the child, trembling.
+>
+> “Yes, Oliver,” said Mr. Bumble. “The kind and blessed gentleman which
+> is so many parents to you, Oliver, when you have none of your own: are
+> a going to “prentice” you: and to set you up in life, and make a man of
+> you: although the expense to the parish is three pound ten!—three pound
+> ten, Oliver!—seventy shillins—one hundred and forty sixpences!—and all
+> for a naughty orphan which nobody can’t love.”
+>
+> As Mr. Bumble paused to take breath, after delivering this address in
+> an awful voice, the tears rolled down the poor child’s face, and he
+> sobbed bitterly.
+>
+> “Come,” said Mr. Bumble, somewhat less pompously, for it was gratifying
+> to his feelings to observe the effect his eloquence had produced;
+> “Come, Oliver! Wipe your eyes with the cuffs of your jacket, and don’t
+> cry into your gruel; that’s a very foolish action, Oliver.” It
+> certainly was, for there was quite enough water in it already.
+>
+> On their way to the magistrate, Mr. Bumble instructed Oliver that all
+> he would have to do, would be to look very happy, and say, when the
+> gentleman asked him if he wanted to be apprenticed, that he should like
+> it very much indeed; both of which injunctions Oliver promised to obey:
+> the rather as Mr. Bumble threw in a gentle hint, that if he failed in
+> either particular, there was no telling what would be done to him. When
+> they arrived at the office, he was shut up in a little room by himself,
+> and admonished by Mr. Bumble to stay there, until he came back to fetch
+> him.
+>
+> There the boy remained, with a palpitating heart, for half an hour. At
+> the expiration of which time Mr. Bumble thrust in his head, unadorned
+> with the cocked hat, and said aloud:
+>
+> “Now, Oliver, my dear, come to the gentleman.” As Mr. Bumble said this,
+> he put on a grim and threatening look, and added, in a low voice, “Mind
+> what I told you, you young rascal!”
+>
+> Oliver stared innocently in Mr. Bumble’s face at this somewhat
+> contradictory style of address; but that gentleman prevented his
+> offering any remark thereupon, by leading him at once into an adjoining
+> room: the door of which was open. It was a large room, with a great
+> window. Behind a desk, sat two old gentleman with powdered heads: one
+> of whom was reading the newspaper; while the other was perusing, with
+> the aid of a pair of tortoise-shell spectacles, a small piece of
+> parchment which lay before him. Mr. Limbkins was standing in front of
+> the desk on one side; and Mr. Gamfield, with a partially washed face,
+> on the other; while two or three bluff-looking men, in top-boots, were
+> lounging about.
+>
+> The old gentleman with the spectacles gradually dozed off, over the
+> little bit of parchment; and there was a short pause, after Oliver had
+> been stationed by Mr. Bumble in front of the desk.
+>
+> “This is the boy, your worship,” said Mr. Bumble.
+>
+> The old gentleman who was reading the newspaper raised his head for a
+> moment, and pulled the other old gentleman by the sleeve; whereupon,
+> the last-mentioned old gentleman woke up.
+>
+> “Oh, is this the boy?” said the old gentleman.
+>
+> “This is him, sir,” replied Mr. Bumble. “Bow to the magistrate, my
+> dear.”
+>
+> Oliver roused himself, and made his best obeisance. He had been
+> wondering, with his eyes fixed on the magistrates’ powder, whether all
+> boards were born with that white stuff on their heads, and were boards
+> from thenceforth on that account.
+>
+> “Well,” said the old gentleman, “I suppose he’s fond of
+> chimney-sweeping?”
+>
+> “He doats on it, your worship,” replied Bumble; giving Oliver a sly
+> pinch, to intimate that he had better not say he didn’t.
+>
+> “And he _will_ be a sweep, will he?” inquired the old gentleman.
+>
+> “If we was to bind him to any other trade tomorrow, he’d run away
+> simultaneous, your worship,” replied Bumble.
+>
+> “And this man that’s to be his master—you, sir—you’ll treat him well,
+> and feed him, and do all that sort of thing, will you?” said the old
+> gentleman.
+>
+> “When I says I will, I means I will,” replied Mr. Gamfield doggedly.
+>
+> “You’re a rough speaker, my friend, but you look an honest,
+> open-hearted man,” said the old gentleman: turning his spectacles in
+> the direction of the candidate for Oliver’s premium, whose villainous
+> countenance was a regular stamped receipt for cruelty. But the
+> magistrate was half blind and half childish, so he couldn’t reasonably
+> be expected to discern what other people did.
+>
+> “I hope I am, sir,” said Mr. Gamfield, with an ugly leer.
+>
+> “I have no doubt you are, my friend,” replied the old gentleman: fixing
+> his spectacles more firmly on his nose, and looking about him for the
+> inkstand.
+>
+> It was the critical moment of Oliver’s fate. If the inkstand had been
+> where the old gentleman thought it was, he would have dipped his pen
+> into it, and signed the indentures, and Oliver would have been
+> straightway hurried off. But, as it chanced to be immediately under his
+> nose, it followed, as a matter of course, that he looked all over his
+> desk for it, without finding it; and happening in the course of his
+> search to look straight before him, his gaze encountered the pale and
+> terrified face of Oliver Twist: who, despite all the admonitory looks
+> and pinches of Bumble, was regarding the repulsive countenance of his
+> future master, with a mingled expression of horror and fear, too
+> palpable to be mistaken, even by a half-blind magistrate.
+>
+> The old gentleman stopped, laid down his pen, and looked from Oliver to
+> Mr. Limbkins; who attempted to take snuff with a cheerful and
+> unconcerned aspect.
+>
+> “My boy!” said the old gentleman, “you look pale and alarmed. What is
+> the matter?”
+>
+> “Stand a little away from him, Beadle,” said the other magistrate:
+> laying aside the paper, and leaning forward with an expression of
+> interest. “Now, boy, tell us what’s the matter: don’t be afraid.”
+>
+> Oliver fell on his knees, and clasping his hands together, prayed that
+> they would order him back to the dark room [...] rather than send him away with
+> that dreadful man.
+>
+> “Well!” said Mr. Bumble, raising his hands and eyes with most
+> impressive solemnity. “Well! of all the artful and designing orphans
+> that ever I see, Oliver, you are one of the most bare-facedest.”
+>
+> “Hold your tongue, Beadle,” said the second old gentleman, when Mr.
+> Bumble had given vent to this compound adjective.
+>
+> “I beg your worship’s pardon,” said Mr. Bumble, incredulous of having
+> heard aright. “Did your worship speak to me?”
+>
+> “Yes. Hold your tongue.”
+>
+> Mr. Bumble was stupefied with astonishment. A beadle ordered to hold
+> his tongue! A moral revolution!
+>
+> The old gentleman in the tortoise-shell spectacles looked at his
+> companion, he nodded significantly.
+>
+> “We refuse to sanction these indentures,” said the old gentleman:
+> tossing aside the piece of parchment as he spoke.
+>
+> “I hope,” stammered Mr. Limbkins: “I hope the magistrates will not form
+> the opinion that the authorities have been guilty of any improper
+> conduct, on the unsupported testimony of a child.”
+>
+> “The magistrates are not called upon to pronounce any opinion on the
+> matter,” said the second old gentleman sharply. “Take the boy back to
+> the workhouse, and treat him kindly. He seems to want it.”
+>
+> That same evening, the gentleman in the white waistcoat most positively
+> and decidedly affirmed, not only that Oliver would be hung, but that he
+> would be drawn and quartered into the bargain. Mr. Bumble shook his
+> head with gloomy mystery, and said he wished he might come to good;
+> whereunto Mr. Gamfield replied, that he wished he might come to him;
+> which, although he agreed with the beadle in most matters, would seem
+> to be a wish of a totally opposite description.
+>
+> The next morning, the public were once informed that Oliver Twist was
+> again to let, and that five pounds would be paid to anybody who would
+> take possession of him.
+
+### Arrears of rent:
+
+Dickens says Mr. Gamfield the chimney-sweep was walking down the High Street thinking about how to pay certain arrears of rent for which his landlord was growing pressing and that he was five pounds short. The opening shows that the man who will bargain for Oliver is himself under pressure because a poor tradesman behind on his rent sees the workhouse notice as a way to stay housed. The library names the chain plainly because a landlord pressing for rent can push a struggling man to grab at any money including money offered for a child which means the hunger and housing fears of one poor person are being turned against an even poorer child. The library also names that Gamfield's need does not excuse what he does to boys or animals. A system that lets a man solve his rent by taking a child into danger has failed both of them.
+
+### Alternately cudgelling his brains and his donkey:
+
+Dickens says that in a kind of arithmetical desperation Gamfield was alternately cudgelling his brains and his donkey and that when the donkey did not stop he ran after it and struck it on the head and wrenched its jaw and struck it again. The joke is the first sign of the danger Oliver faces because the narrator shows the man's violence toward a helpless animal before he ever meets the child. The library names the violence plainly because a person who beats a creature that cannot defend itself shows exactly how he will treat a small boy in his power which means the board is watching a warning through the window. The library also names that the narrator's jokes do not make the blows less real to the donkey. A man who beats his donkey on the way to buy a child has told everyone what kind of master he will be.
+
+### Exactly the sort of master Oliver Twist wanted:
+
+Dickens says the gentleman in the white waistcoat watched Gamfield beat the donkey and smiled joyously because he saw at once that Gamfield was exactly the sort of master Oliver Twist wanted. The irony is the most chilling sentence in the opening because a member of the board watches a man strike an animal and decides he is perfect for a child. The library names the reasoning plainly because a person who chooses a violent master for a child he dislikes is choosing harm for the child while calling it a placement which means the board's power over the orphan is being used to punish him for asking for food. The library also gives the board no benefit of the doubt because people who hold the lives of orphans in their hands own every placement they approve. A child who asked for more gruel is being handed to a man who beats animals.
+
+### Just the very thing for register stoves:
+
+Dickens says Gamfield knew what the workhouse diet was and knew that the boy would be a nice small pattern and just the very thing for register stoves. The phrase is the most horrifying in the chapter because a man values a starving child for being thin enough to fit inside a narrow chimney. The library names the reasoning plainly because a person who sees a child's hunger as a useful feature for dangerous work has turned the harm done by the workhouse into a selling point which means Oliver's starvation makes him more valuable to the man who would endanger him. The library also names the full danger of a register stove because a small flue meant a small boy could be wedged in the dark and the heat and the soot with no way to turn around. Thinness from hunger should never be a qualification for anything.
+
+### Young boys have been smothered in chimneys before now:
+
+When the chairman says it is a nasty trade another gentleman says that young boys have been smothered in chimneys before now. The remark is the moment when the board says out loud that the trade kills children. The library names the knowledge plainly because a group of men who know that boys die in chimneys and still go on to bargain over the price have chosen money over a child's life which means nobody at the table can claim ignorance afterward. The library also notes that the remark is made casually as one fact among others and that nobody stands up to end the discussion. Knowing a danger and naming it calmly before going ahead is indifference with its eyes open.
+
+### There's nothink like a good hot blaze:
+
+Gamfield explains that boys died because sweeps damped the straw to make smoke and that smoke only sends a boy to sleep while there is nothing like a good hot blaze to make them scramble down fast and that it is humane because even if they are stuck in the chimney roasting their feet makes them struggle to get free. The explanation is the most brutal speech in the chapter because a man describes setting fires under children to force them out of chimneys and calls it humane. The library names every part of the method plainly because lighting fire beneath a boy trapped in a narrow chimney burns his feet and legs and may kill him which means Gamfield is describing torture of children as a routine tool of his trade. The library also names the word humane because a man who calls burning a child humane has emptied the word of all meaning. No method of forcing a child out of a chimney with fire is anything but violence.
+
+### Very much amused by this explanation:
+
+Dickens says the gentleman in the white waistcoat appeared very much amused by this explanation but that his mirth was checked by a look from the chairman. The detail is the most damning in the scene because a member of the board laughs at a description of burning children. The library names the laughter plainly because a person who is amused by an account of children's feet being roasted has lost the ability to feel another's pain which means the very people responsible for the orphans find their suffering entertaining. The library also names that the chairman's look checks the laughter for appearance's sake and not out of concern for the child. A laugh at a child's danger is the sound of casual cruelty in a warm room.
+
+### Saving of expenditure:
+
+Dickens says the board conversed among themselves in so low a tone that only the words saving of expenditure and looked well in the accounts and have a printed report published could be heard because they were repeated so often with great emphasis. The whispered phrases are the clearest view into the board's priorities because they show that money and appearance drive the decision. The library names the priorities plainly because a group of men deciding a child's fate by what saves money and looks good in a report have placed their budget and their reputation above the child's survival which means Oliver is being weighed as an expense. The library also names that a printed report praising savings would hide the boy whose life paid for them. Savings counted in children's danger are not savings but losses hidden in a ledger.
+
+### Having bruised three or four boys to death already:
+
+When the board first says it does not approve Gamfield assumes they have heard that he has bruised three or four boys to death already and notes that it would be very unlike their general way of doing business if that had influenced them. The irony is the most devastating line in the chapter because the narrator reveals that the man bargaining for Oliver has already killed several children. The library names the deaths plainly because three or four boys beaten until they died are three or four children who were placed in a sweep's power by people like this board which means the system has done this before and will do it again. The library also names the narrator's bitter joke that such deaths would be unlike the board's usual concerns because it tells the reader that the board routinely ignores what happens to children after they leave. A man who has killed children should never be allowed near another.
+
+### You've got rid of him for good and all:
+
+The board says that since it is a nasty business Gamfield should take less than the premium and they haggle and Gamfield says to make it four pounds and you've got rid of him for good and all. The phrase is the most revealing in the bargaining because a man selling his services reminds the board that the real prize is being rid of the child. The library names the phrase plainly because people who pay to have a child taken away forever are treating the child as a burden to be disposed of which means the bargain is not about the boy's training but about his removal from their care. The library also names that both sides understand this without embarrassment. Getting rid of a hungry child is not a service but an abandonment.
+
+### He'd be cheap with nothing at all:
+
+When Gamfield wavers and complains that they are treating him harshly the gentleman in the white waistcoat says pooh pooh nonsense and that the boy would be cheap with nothing at all as a premium and tells Gamfield to take him because he is just the boy for him and wants the stick now and then and it will do him good. The speech is the title of this page because a gentleman says a child's life is worth less than nothing. The library names the words plainly because a person who calls a child cheap with nothing at all is saying that the child has no value to anyone which means the boy is being sold as rubbish. The library also names the phrase wants the stick now and then because a man recommending beatings for a child he is handing to a killer is adding his blessing to the violence. No child is ever cheap.
+
+### He hasn't been overfed since he was born:
+
+The gentleman in the white waistcoat adds that the boy's board need not be very expensive because he has not been overfed since he was born and laughs ha ha ha. The joke is the most casual mockery of hunger in this batch because a well-fed man laughs that a starving orphan will cost little to feed because he has always been starved. The library names the joke plainly because a person who laughs about a child's lifelong hunger as a convenient saving is mocking the very harm that he and his board have caused which means the child's empty stomach has turned into the punchline. The library also names the full chain behind the laugh because a child kept on thin gruel since birth may be stunted and weak and sick more often and his thinness is what makes him fit a chimney. Laughter at a hungry child is the coldest sound in the chapter.
+
+### Observing a smile on all of them:
+
+Dickens says Gamfield gave an arch look at the faces round the table and observing a smile on all of them gradually broke into a smile himself and the bargain was made. The sentence is the most chilling group portrait in the batch because a whole table of gentlemen smile together as a child is sold. The library names the smile plainly because a group that shares a laugh over a cruel decision spreads the responsibility so that no single person feels the weight which means casual indifference turns into a shared pleasure. The library also names that not one person at the table speaks for the child. A room full of smiles over a child's danger is a room where no one is watching the child.
+
+### A naughty orphan which nobody can't love:
+
+Mr. Bumble brings Oliver a basin of gruel and the holiday allowance of bread and Oliver cries thinking the board must have decided to kill him for some useful purpose since they have begun to fatten him and Bumble tells him he is going to be apprenticed at an expense of three pounds ten all for a naughty orphan which nobody can't love. The phrase is the cruelest thing said to Oliver's face because a man tells a child that nobody can love him. The library names the harm plainly because a child told that he is unlovable may believe it and carry that belief into every relationship of his life which means Bumble's words threaten Oliver's capacity for connection itself. The library also honors Oliver's fear at receiving extra food because a child who reads a larger meal as a sign of approaching danger has learned from experience that kindness from these people is rare and suspicious. Every child is lovable and every child deserves to hear it.
+
+### Don't cry into your gruel:
+
+When Oliver sobs Bumble tells him to wipe his eyes with the cuffs of his jacket and not to cry into his gruel because that is a very foolish action and the narrator adds that it certainly was for there was quite enough water in it already. The joke is the narrator's sharpest jab at the workhouse diet because tears falling into gruel would barely change something already so thin. The library names the jab plainly because a meal so watery that tears would not matter is a meal that cannot nourish a growing child which means the narrator is telling the reader exactly how hungry Oliver is. The library also honors Oliver's tears as fully valid because a child about to be handed to a dangerous stranger has every reason to cry. Telling a frightened child not to cry is asking him to hide his warning.
+
+### A sly pinch:
+
+On the way to the magistrate Bumble instructs Oliver to look very happy and to say he would like to be apprenticed and hints that there is no telling what will be done to him if he fails and when the magistrate asks whether Oliver is fond of chimney-sweeping Bumble says he dotes on it while giving him a sly pinch. The pinch is the most physical form of coercion in the chapter because a grown man hurts a child secretly to silence his true answer. The library names the pinch plainly because a person who causes a child pain to control what he says in front of a judge is using violence to erase the child's voice which means the hearing is designed to fake his consent. The library also names the threat that there is no telling what will be done to him because a child warned of unknown punishment will be too afraid to speak. A child forced to smile at his own danger has been silenced twice.
+
+### Half blind and half childish:
+
+Dickens says the old magistrate told Gamfield he looked a trustworthy open-hearted man though his villainous face was a stamped receipt for cruelty because the magistrate was half blind and half childish and could not be expected to see what other people did. The irony is the narrator's attack on the people meant to protect children because the official who must approve the placement cannot see the danger in front of him. The library names the failure plainly and gives the magistrate no excuse because a person given the duty to protect a child must look closely before signing away that child's safety which means half-blindness in that office is a failure of the people who keep him there. The library also names that the magistrate's question will you treat him well and feed him is answered with a leer. A signature given without looking is a door opened onto danger.
+
+### You look pale and alarmed:
+
+The magistrate cannot find his inkstand because it is right under his nose and while searching he happens to look straight ahead and sees Oliver's pale and terrified face staring at Gamfield with horror and fear and he lays down his pen and says my boy you look pale and alarmed what is the matter. The moment is the turning point of the chapter because an old man finally looks at the child. The library honors the moment plainly because a person who stops what he is doing to ask a frightened child what is wrong has broken the chain of indifference which means the simple act of looking may save a life. The library also names the accident that made it possible because a misplaced inkstand gave the magistrate the chance to see what no one else at the board had bothered to see. A child's face is the most important document in any room where his fate is decided.
+
+### Take the boy back to the workhouse and treat him kindly:
+
+The second magistrate tells Bumble to stand away from the boy and asks Oliver not to be afraid and Oliver falls to his knees and begs to be sent back to the dark room rather than away with that dreadful man and when Bumble calls him artful the second magistrate tells him to hold his tongue and the magistrates refuse to sign and tell Bumble to take the boy back to the workhouse and treat him kindly because he seems to want it. The ending is the most hopeful moment in the chapter because two officials believe a terrified child over a room full of adults. The library honors the second magistrate's instruction to stand away from the boy because separating a frightened child from the person who controls him is the first step to hearing his truth which means the magistrate knew how to listen. The library also names Limbkins's protest about the unsupported testimony of a child because a powerful man who dismisses a child's fear as unsupported is protecting himself and not the child. A child's terror is evidence and the magistrates treated it as evidence.
+
+### Again to let:
+
+That evening the gentleman in the white waistcoat declares that Oliver will not only be hanged but drawn and quartered and the next morning the public are informed that Oliver Twist is again to let and that five pounds will be paid to anyone who will take possession of him. The ending is the bitterest joke in the chapter because a child is advertised again like a room for rent. The library names the advertisement plainly because a child offered to anyone who will take possession of him is being treated as property to be disposed of which means the magistrates' rescue saved him from one man but not from the system that will offer him to the next. The library also names the white waistcoat's wish for Oliver's hanging and quartering because a grown man wishing violent death on a nine-year-old for asking for food shows how deep the board's contempt runs. A child is never to let.
+
+### From the shrug to the body:
+
+The full chain from the board's laughter to the harm runs like this: a workhouse board feeds children thin gruel until they are small and weak and then punishes one for asking for more by advertising him and then laughs while selling him to a sweep who beats his donkey and has killed boys and plans to send the starving child up narrow chimneys with fire lit beneath him and if the magistrate had found his inkstand the child would have been taken away to a trade where his feet could be burned and his lungs choked with soot and his body trapped in the dark. The library names the chain plainly because the board's casual jokes about a child's hunger and cheapness were the last steps before handing him to possible death. The library also names that an accident and one magistrate's attention were all that stood between the child and that fate.
+
+Here is a possibility about the gentleman in the white waistcoat that the library offers without excusing him: he may be a man who has sat on the board for years and has learned to see the children in the workhouse only as costs and future criminals because seeing them as children would make his decisions unbearable. A guess is that his laughter is a way of keeping their suffering at a distance. Neither guess excuses laughing at a starving child or blessing his beating or wishing him hanged and a man with power over orphans owns every one of those words. The pro-human answer to the board is to take the children's care out of their hands and to place every child with people who will feed him fully and look at his face.
+
+### Keeping every need in view:
+
+The scene shows how casual indifference spreads when an institution's savings and reputation are treated as the needs that decide a child's fate. Oliver needed full meals and a safe home and adults who would listen to his fear and someone to tell him he was lovable and Gamfield needed rent money and a way to earn a living without hurting anyone and the donkey needed to be spared the blows and the board needed to balance its accounts and the magistrates needed to see clearly before signing. When the board's need for savings and a good report was allowed to decide Oliver's placement his hunger became a selling point and his life became a sum to haggle over which means indifference entered through the space where a child's survival should have been counted. A pro-human town would keep every need on the table the whole time by feeding every workhouse child fully and by banning children from chimneys and by helping struggling tradesmen with their rent so that none of them reached for a child to pay it and by requiring every official to look at a child's face and ask him what he wants before any paper is signed.
+
+### A rehearsal at the board table:
+
+*An invented rehearsal of the moment the gentleman in the white waistcoat laughs that the boy has not been overfed since he was born*
+
+In this invented version the laugh dies away and nobody smiles. The chairman Mr. Limbkins sets down his pen and says quietly that he once had a younger brother who was thin like that. The other gentlemen look at him. Limbkins says that the boy asked for more because he was hungry and that a hungry child is not a criminal. He tells Gamfield that the board will not sell the boy to any man who has hurt children and asks him to leave. In this invented rehearsal Limbkins then turns to the board and moves that every child in the workhouse be given a second bowl of gruel and a slice of bread with every meal and the motion passes by one vote and that evening Oliver eats until he is full for the first time in his life.
+
+### The flourishing game in the workhouse:
+
+A workhouse board that starves its children haggles over the price of a nine-year-old orphan with a sweep who beats his donkey and has killed boys and laughs that the child would be cheap with nothing at all because he has never been overfed and every face at the table smiles until a half-blind magistrate sees the child's terror and refuses to sign which means the scene can be played as a flourishing game where the goal is that Oliver is fed fully and placed with people who love him and that no child is ever sent up a chimney again and that the struggling sweep finds a way to pay his rent without endangering anyone. The opponents are a board that values savings over children and a trade that used children's small bodies for dangerous work and a landlord's pressure on a poor man and a beadle's violence and a magistracy that signs without looking.
+
+**The opening score:** Food scores near zero for Oliver and full for the board. Shelter scores as a dark solitary room for Oliver. Deep connection scores at zero because no adult in the chapter has spoken kindly to him until the magistrate.
+
+**The book's first turn:** The opponent's tool is the board's preference for savings. The board answers by bargaining Oliver's premium down while laughing about his hunger.
+
+**The book's second turn:** Bumble frightens Oliver into silence and pinches him to fake his consent. Oliver's terrified face answers for him.
+
+**The book's third turn:** The magistrate cannot find his inkstand and sees the child and the second magistrate listens and the magistrates refuse to sign. In the novel Oliver is apprenticed instead to an undertaker where he is mistreated and then runs away to London where he falls in with a gang of child thieves and is later rescued by a kind gentleman named Mr. Brownlow who discovers his true family and adopts him.
+
+**An invented turn:** In this invented turn the opponent adapts when the board advertises Oliver again the next morning. The invented answer is that the second magistrate writes to the board that he will personally review any future placement of the boy and asks to meet Oliver once a month.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Bumble's cane when Oliver is punished for embarrassing the board. The invented answer is that the magistrate's clerk visits the workhouse unannounced and finds bruises on Oliver's arms and the magistrate orders that no child in the house be struck again on pain of the beadle losing his post.
+
+**A third invented turn:** In this invented turn the opponent tries Gamfield's rent when the landlord threatens to evict him. The invented answer is that the parish relieving officer offers Gamfield a loan for his arrears on the condition that he hire grown workers and use brushes instead of boys and Gamfield grumbles and agrees.
+
+**The closing score:** In the novel Oliver survives the undertaker's and the streets of London and finds a home with Mr. Brownlow and learns that his mother was a gentle woman who loved him while Mr. Bumble ends his days as a pauper in the same workhouse he once ruled. The open needs in the closing score belong to every hungry child whose thinness was treated as a convenience and every child whose fate was decided by people who laughed instead of looking.
+
+### An evil genius and a speaker in a county conference room:
+
+*An invented conversation in a county conference room where a contracts officer is approving a residential placement for a nine-year-old foster child with a private group-home company that has a record of injuries to children*
+
+**The evil genius:** "Their rate's fifteen percent lower than anybody else's. Saves us a fortune. Sure there were a couple of incidents with kids getting hurt but that's the business. And this kid's cheap. He barely eats. Look at him. He hasn't had a full meal since he was born." He laughs and the others at the table smile.
+
+**The speaker:** The child's caseworker. "I'm not signing. That company had two children hospitalized last year with injuries from restraints. A child placed there could end up with broken bones or worse. And laughing that he barely eats is laughing at the hunger he's been living with. That hunger is why he's small and why he gets sick so often."
+
+**The evil genius:** "You're getting emotional. Our numbers have to look good in the annual report."
+
+**The speaker:** "Our numbers are children. Here's what I'm doing. I'm requesting an emergency hearing with the family court judge tomorrow and I'm bringing the child so the judge can see his face and hear what he wants. I'm calling the two foster families on our waiting list today to ask about a placement. And I'm writing up the injury reports for the oversight board this afternoon."
+
+**The evil genius:** After a long pause. "I've done this job twenty-two years. If I let myself look at every kid's face I'd never sleep. My own father never looked at me either. He'd look at my report card and nothing else."
+
+**The speaker:** "A kid whose father only ever looked at his report card sounds so lonely and I'm sorry. You don't have to look at every face at once. Look at this one. He's sitting in the hallway right now with a juice box. Walk over and say hi to him with me."
+
+### Through the second magistrate's side:
+
+Here is a possibility drawn from what the novel shows of the second magistrate: he may be an old official who has signed hundreds of apprenticeship papers without much thought and who on this particular day happened to lay down his newspaper and lean forward when his colleague stopped searching for the inkstand. A guess about his sharp order that the beadle stand away from the boy is that he has seen frightened witnesses before and knows that a child will not speak truthfully with his tormentor at his side. Another guess about his instruction to treat the boy kindly is that he saw in Oliver's face something that reminded him of a child he once knew. His refusal to let Limbkins dismiss the testimony of a child suggests a person who in that moment chose to believe the weakest person in the room. Every possibility shows an ordinary official who did an extraordinary thing simply by looking and listening and whose small act of attention saved a child from a deadly trade.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches Gamfield beat his donkey might predict that the board will hand Oliver to him anyway. A reader who sees the half-blind magistrate might predict that the paper will be signed without anyone looking at the boy.
+
+**An alternative route:** In a gentler invented branch the chairman stops the laughter and refuses to sell the boy to a man who has hurt children and moves that every child in the workhouse be given more food.
+
+**What really happens:** The board haggles over Oliver's premium with a sweep who has killed boys and laughs that the child would be cheap with nothing at all since he has never been overfed and every face smiles and Bumble pinches Oliver to fake his consent until the magistrate's lost inkstand lets him see the child's terror and the magistrates refuse to sign and the board advertises Oliver again the next morning.
+
+**Comparing the energies:** The gentle branch is warm and filling because a board that saw a hungry child as a child would have fed him instead of selling him. The real route is snuff-dusted and chuckling and cold to the bone because a table of comfortable men laughed a starving child toward a chimney and only an accident and a moment of attention turned him back.
+
+### An inkstand under a magistrate's nose:
+
+The magistrates' office is quiet after Bumble leads the boy away and the clerks shuffle their papers. I picture a heavy desk with a crumpled parchment tossed aside on it and a brass inkstand sitting exactly under the spot where an old man's nose had hovered close to the page and a pen laid down beside it with its nib still dry and through the great window a small boy in a clean shirt walking back toward the workhouse beside a beadle and turning his head once to look up at the sky.
+
+Source: Oliver Twist by Charles Dickens (1838) chapter 3 from Project Gutenberg ebook 730 at https://www.gutenberg.org/ebooks/730 with a local copy in [the source texts folder](../source-texts/oliver-twist.txt).
 
 
 ---
@@ -82999,6 +84658,457 @@ What might each of them have needed? The Swallow's wellness needed a plan where 
 ## Source:
 
 - Oscar Wilde, "The Happy Prince," in The Happy Prince and Other Tales (1888), Project Gutenberg: https://www.gutenberg.org/ebooks/902
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-taming-of-the-shrew-pastime-passing-excellent.md
+
+# Pastime passing excellent
+
+**Emotional energy:** Horn-blowing and well-fed and sneering because a poor tinker who has been thrown out of an alehouse for breaking glasses he cannot pay for falls asleep on the cold ground and a lord riding home from the hunt fusses tenderly over his tired hounds and orders them supped well and then looks down at the sleeping man and calls him a monstrous beast lying like a swine and decides to carry him home and dress him as a lord and tell him he has been mad for years so that the whole household can enjoy the pastime of watching a beggar forget himself.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to casual indifference and casual mockery in the face of hunger and homelessness and deep isolation because a shrug or a joke or a wave of the hand can withdraw food or a roof or human company as surely as a locked door. The stakes are bodily and not abstract because a poor man asleep on cold ground outside an alehouse with a constable on the way may face the stocks or a jail cell or a freezing night and a man who is told by everyone around him that his own name and family and memories are false may lose his grip on who he is which means a rich man's prank can reach both body and mind. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Christopher Sly's stubborn hold on his own name and his plain request for ale and beef and also names plainly that the lord treated a homeless man as a toy for his household's laughter while lavishing care on his dogs.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. The passage below skips the lord's instructions to a page and marks the gap because those lines direct a boy to perform the affection of a wife which this library does not repeat. The play that Sly will be shown is the subject of the Opus 5.5 page [Starved for meat](the-taming-of-the-shrew-starved-for-meat.md).
+
+1. [The passage](#the-passage)
+2. [A pair of stocks you rogue](#a-pair-of-stocks-you-rogue)
+3. [You will not pay for the glasses you have burst](#you-will-not-pay-for-the-glasses-you-have-burst)
+4. [Go to thy cold bed and warm thee](#go-to-thy-cold-bed-and-warm-thee)
+5. [Lies down on the ground and falls asleep](#lies-down-on-the-ground-and-falls-asleep)
+6. [Tender well my hounds](#tender-well-my-hounds)
+7. [I would not lose the dog for twenty pound](#i-would-not-lose-the-dog-for-twenty-pound)
+8. [Sup them well and look unto them all](#sup-them-well-and-look-unto-them-all)
+9. [One dead or drunk](#one-dead-or-drunk)
+10. [This were a bed but cold to sleep so soundly](#this-were-a-bed-but-cold-to-sleep-so-soundly)
+11. [O monstrous beast how like a swine he lies](#o-monstrous-beast-how-like-a-swine-he-lies)
+12. [I will practise on this drunken man](#i-will-practise-on-this-drunken-man)
+13. [Would not the beggar then forget himself](#would-not-the-beggar-then-forget-himself)
+14. [Persuade him that he hath been lunatic](#persuade-him-that-he-hath-been-lunatic)
+15. [Pastime passing excellent](#pastime-passing-excellent-1)
+16. [Let them want nothing that my house affords](#let-them-want-nothing-that-my-house-affords)
+17. [A pot of small ale](#a-pot-of-small-ale)
+18. [Give me conserves of beef](#give-me-conserves-of-beef)
+19. [Am not I Christopher Sly](#am-not-i-christopher-sly)
+20. [Your kindred shuns your house](#your-kindred-shuns-your-house)
+21. [These abject lowly dreams](#these-abject-lowly-dreams)
+22. [From the shrug to the body](#from-the-shrug-to-the-body)
+23. [Keeping every need in view](#keeping-every-need-in-view)
+24. [A rehearsal before the alehouse](#a-rehearsal-before-the-alehouse)
+25. [The flourishing game on the heath](#the-flourishing-game-on-the-heath)
+26. [An evil genius and a speaker in a hunting lodge parking lot](#an-evil-genius-and-a-speaker-in-a-hunting-lodge-parking-lot)
+27. [Through Christopher Sly's side](#through-christopher-slys-side)
+28. [Prediction and alternative route](#prediction-and-alternative-route)
+29. [A silver basin of rose-water](#a-silver-basin-of-rose-water)
+
+---
+
+## The passage:
+
+**William Shakespeare · *The Taming of the Shrew* · Induction Scenes I and II · Before an alehouse on a heath and a bedchamber in the lord's house**
+
+The Taming of the Shrew opens with a frame story before the main play begins. Christopher Sly is a poor tinker who mends pots and pans for a living and who has drunk ale at an alehouse on a heath and broken glasses he cannot pay for. The hostess of the alehouse threatens him with the stocks which were wooden frames where offenders were locked by the ankles in public and goes to fetch the third-borough who was a local constable. Sly falls asleep on the ground outside. A wealthy lord returning from a day of hunting arrives with his huntsmen and hounds. A company of traveling players soon arrives offering to perform at the lord's house.
+
+[Read lines 88–367 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-taming-of-the-shrew.txt#L88-L367) · [Project Gutenberg 1508](https://www.gutenberg.org/ebooks/1508)
+
+> SCENE I. Before an alehouse on a heath.
+>
+> Enter Hostess and Sly
+>
+> SLY.
+> I’ll pheeze you, in faith.
+>
+> HOSTESS.
+> A pair of stocks, you rogue!
+>
+> SLY.
+> Y’are a baggage; the Slys are no rogues; look in the chronicles: we
+> came in with Richard Conqueror. Therefore, _paucas pallabris_; let the
+> world slide. Sessa!
+>
+> HOSTESS.
+> You will not pay for the glasses you have burst?
+>
+> SLY.
+> No, not a denier. Go by, Saint Jeronimy, go to thy cold bed and warm
+> thee.
+>
+> HOSTESS.
+> I know my remedy; I must go fetch the third-borough.
+>
+> [_Exit_]
+>
+> SLY.
+> Third, or fourth, or fifth borough, I’ll answer him by law. I’ll not
+> budge an inch, boy: let him come, and kindly.
+>
+> [_Lies down on the ground, and falls asleep._]
+>
+>
+> Horns winded. Enter a Lord from hunting, with Huntsmen and Servants.
+>
+> LORD.
+> Huntsman, I charge thee, tender well my hounds;
+> Brach Merriman, the poor cur is emboss’d,
+> And couple Clowder with the deep-mouth’d brach.
+> Saw’st thou not, boy, how Silver made it good
+> At the hedge-corner, in the coldest fault?
+> I would not lose the dog for twenty pound.
+>
+> FIRST HUNTSMAN.
+> Why, Bellman is as good as he, my lord;
+> He cried upon it at the merest loss,
+> And twice today pick’d out the dullest scent;
+> Trust me, I take him for the better dog.
+>
+> LORD.
+> Thou art a fool: if Echo were as fleet,
+> I would esteem him worth a dozen such.
+> But sup them well, and look unto them all;
+> Tomorrow I intend to hunt again.
+>
+> FIRST HUNTSMAN.
+> I will, my lord.
+>
+> LORD.
+> [_Sees Sly_.] What’s here? One dead, or drunk?
+> See, doth he breathe?
+>
+> SECOND HUNTSMAN.
+> He breathes, my lord. Were he not warm’d with ale,
+> This were a bed but cold to sleep so soundly.
+>
+> LORD.
+> O monstrous beast! how like a swine he lies!
+> Grim death, how foul and loathsome is thine image!
+> Sirs, I will practise on this drunken man.
+> What think you, if he were convey’d to bed,
+> Wrapp’d in sweet clothes, rings put upon his fingers,
+> A most delicious banquet by his bed,
+> And brave attendants near him when he wakes,
+> Would not the beggar then forget himself?
+>
+> FIRST HUNTSMAN.
+> Believe me, lord, I think he cannot choose.
+>
+> SECOND HUNTSMAN.
+> It would seem strange unto him when he wak’d.
+>
+> LORD.
+> Even as a flattering dream or worthless fancy.
+> Then take him up, and manage well the jest.
+> Carry him gently to my fairest chamber,
+> And hang it round with all my wanton pictures;
+> Balm his foul head in warm distilled waters,
+> And burn sweet wood to make the lodging sweet.
+> Procure me music ready when he wakes,
+> To make a dulcet and a heavenly sound;
+> And if he chance to speak, be ready straight,
+> And with a low submissive reverence
+> Say ‘What is it your honour will command?’
+> Let one attend him with a silver basin
+> Full of rose-water and bestrew’d with flowers;
+> Another bear the ewer, the third a diaper,
+> And say ‘Will’t please your lordship cool your hands?’
+> Someone be ready with a costly suit,
+> And ask him what apparel he will wear;
+> Another tell him of his hounds and horse,
+> And that his lady mourns at his disease.
+> Persuade him that he hath been lunatic;
+> And, when he says he is—say that he dreams,
+> For he is nothing but a mighty lord.
+> This do, and do it kindly, gentle sirs;
+> It will be pastime passing excellent,
+> If it be husbanded with modesty.
+>
+> FIRST HUNTSMAN.
+> My lord, I warrant you we will play our part,
+> As he shall think by our true diligence,
+> He is no less than what we say he is.
+>
+> LORD.
+> Take him up gently, and to bed with him,
+> And each one to his office when he wakes.
+>
+> [Sly _is borne out. A trumpet sounds._]
+>
+> Sirrah, go see what trumpet ’tis that sounds.
+>
+> [_Exit_ Servant.]
+>
+> Belike some noble gentleman that means,
+> Travelling some journey, to repose him here.
+>
+>
+> Re-enter Servant.
+>
+> How now! who is it?
+>
+> SERVANT.
+> An it please your honour, players
+> That offer service to your lordship.
+>
+> LORD.
+> Bid them come near.
+>
+>
+> Enter Players.
+>
+> Now, fellows, you are welcome.
+>
+> PLAYERS.
+> We thank your honour.
+>
+> LORD.
+> Do you intend to stay with me tonight?
+>
+> PLAYER.
+> So please your lordship to accept our duty.
+>
+> LORD.
+> With all my heart. This fellow I remember
+> Since once he play’d a farmer’s eldest son;
+> ’Twas where you woo’d the gentlewoman so well.
+> I have forgot your name; but, sure, that part
+> Was aptly fitted and naturally perform’d.
+>
+> PLAYER.
+> I think ’twas Soto that your honour means.
+>
+> LORD.
+> ’Tis very true; thou didst it excellent.
+> Well, you are come to me in happy time,
+> The rather for I have some sport in hand
+> Wherein your cunning can assist me much.
+> There is a lord will hear you play tonight;
+> But I am doubtful of your modesties,
+> Lest, over-eying of his odd behaviour,—
+> For yet his honour never heard a play,—
+> You break into some merry passion
+> And so offend him; for I tell you, sirs,
+> If you should smile, he grows impatient.
+>
+> PLAYER.
+> Fear not, my lord; we can contain ourselves,
+> Were he the veriest antick in the world.
+>
+> LORD.
+> Go, sirrah, take them to the buttery,
+> And give them friendly welcome everyone:
+> Let them want nothing that my house affords.
+>
+> [_Exit one with the Players._]
+>
+>
+> [...]
+>
+> SCENE II. A bedchamber in the Lord’s house.
+>
+> Sly is discovered in a rich nightgown, with Attendants: some with
+> apparel, basin, ewer, and other appurtenances; and Lord, dressed like a
+> servant.
+>
+> SLY.
+> For God’s sake! a pot of small ale.
+>
+> FIRST SERVANT.
+> Will’t please your lordship drink a cup of sack?
+>
+> SECOND SERVANT.
+> Will’t please your honour taste of these conserves?
+>
+> THIRD SERVANT.
+> What raiment will your honour wear today?
+>
+> SLY.
+> I am Christophero Sly; call not me honour nor lordship. I ne’er drank
+> sack in my life; and if you give me any conserves, give me conserves of
+> beef. Ne’er ask me what raiment I’ll wear, for I have no more doublets
+> than backs, no more stockings than legs, nor no more shoes than feet:
+> nay, sometime more feet than shoes, or such shoes as my toes look
+> through the over-leather.
+>
+> LORD.
+> Heaven cease this idle humour in your honour!
+> O, that a mighty man of such descent,
+> Of such possessions, and so high esteem,
+> Should be infused with so foul a spirit!
+>
+> SLY.
+> What! would you make me mad? Am not I Christopher Sly, old Sly’s son of
+> Burton-heath; by birth a pedlar, by education a cardmaker, by
+> transmutation a bear-herd, and now by present profession a tinker? Ask
+> Marian Hacket, the fat ale-wife of Wincot, if she know me not: if she
+> say I am not fourteen pence on the score for sheer ale, score me up for
+> the lyingest knave in Christendom. What! I am not bestraught. Here’s—
+>
+> THIRD SERVANT.
+> O! this it is that makes your lady mourn.
+>
+> SECOND SERVANT.
+> O! this is it that makes your servants droop.
+>
+> LORD.
+> Hence comes it that your kindred shuns your house,
+> As beaten hence by your strange lunacy.
+> O noble lord, bethink thee of thy birth,
+> Call home thy ancient thoughts from banishment,
+> And banish hence these abject lowly dreams.
+
+### A pair of stocks you rogue:
+
+The hostess cries a pair of stocks you rogue at Sly. The line opens the scene with a threat of public punishment because a woman who runs a small alehouse threatens a poor drinker with being locked in the stocks. The library names the stocks plainly because a person locked by the ankles in a wooden frame in public could be pelted and mocked and left in the cold for hours which means the threat is a threat of bodily harm and humiliation. The library also honors the hostess's side because a small business owner whose glasses are broken by an unpaying customer may lose money she needs for her own rent and food. Two poor people are in conflict and neither has anyone to help them settle it.
+
+### You will not pay for the glasses you have burst:
+
+The hostess asks whether Sly will not pay for the glasses he has burst and Sly answers not a denier which was a tiny coin. The exchange names the money at the heart of the opening because a poor man cannot or will not pay a small debt and a poor woman cannot afford to lose it. The library names both needs plainly because a tinker with no coins and a hostess with broken glasses are both scraping by which means the quarrel is a fight between two people at the bottom over very little. The library also names that Sly's refusal may be bluster covering the fact that he has nothing. A debt of a few glasses can send a poor man to the stocks.
+
+### Go to thy cold bed and warm thee:
+
+Sly tells the hostess to go by and to go to her cold bed and warm herself. The line is a scrap of an old saying that Sly throws at her as a joke but it carries a picture of the cold that poor people knew well. The library names the image plainly because a cold bed is the common lot of people who cannot afford enough fuel or blankets which means even Sly's insult reveals the hardship he and the hostess share. The library also notes the irony that Sly himself is about to sleep on the cold ground. The cold he mocks is the cold he is about to lie down in.
+
+### Lies down on the ground and falls asleep:
+
+When the hostess goes for the constable Sly says he will not budge an inch and lies down on the ground and falls asleep. The stage direction is the most vulnerable moment in the opening because a drunk and poor man sleeps outdoors on bare earth while the law is on its way. The library names the danger plainly because a person asleep on cold ground may lose body heat through the night and may be robbed or beaten or arrested while unconscious which means Sly is at the mercy of whoever passes by. The library also names that he lies down there because he has nowhere better to go. A person asleep on the ground outside a tavern is a person who needs a bed and someone to watch over him.
+
+### Tender well my hounds:
+
+The lord enters from hunting and tells his huntsman to tender well his hounds and frets that his dog Merriman is exhausted and that another hound should be paired with a deep-voiced one and praises the dog Silver for picking up the scent at a hedge corner. The speech is the first clear picture of the lord's tenderness because a rich man's first words are full of loving attention to his dogs. The library honors care for animals as good because a person who notices when a dog is tired and makes sure it is rested is showing real attention to another living being. The library also names what the speech prepares because the same man is about to see a tired and sleeping human being and respond with contempt. The tenderness in this lord's mouth reaches only as far as his kennel.
+
+### I would not lose the dog for twenty pound:
+
+The lord says he would not lose the dog Silver for twenty pound. The line puts a price on the lord's love because a man values one hunting dog at a sum that could have fed a poor family for a year. The library names the comparison plainly because a person who would pay twenty pounds to keep a dog while a man sleeps hungry and cold at his feet has set the value of the dog far above the value of the man which means the wealth to rescue Sly is right there and unused. The library also names that the hostess's glasses might have cost a few pence and Sly faces the stocks for them. Twenty pounds for a dog and nothing for a person is the arithmetic of indifference.
+
+### Sup them well and look unto them all:
+
+The lord tells his huntsman to sup the hounds well and look after all of them because he intends to hunt again tomorrow. The order is the most generous thing the lord says because he makes sure his animals are fed and cared for. The library names the contrast plainly because a man who orders his dogs fed well and does not think to ask whether the sleeping man has eaten has drawn the line of his care around his own property which means Sly's hunger is invisible to him. The library also names that Sly will later ask for beef and small ale and be offered sweetmeats and sack instead. The hounds are fed what they need and the man is fed what amuses the household.
+
+### One dead or drunk:
+
+The lord sees Sly and asks what is here and whether he is dead or drunk and asks whether he breathes. The question is the first time the lord notices Sly and it shows how little separates a sleeping poor man from a corpse in the lord's eyes. The library names the question plainly because a person who cannot tell at first whether a man on the ground is alive is looking at someone whose life has been allowed to sink near its edge which means the sight of a person lying in the cold ought to bring alarm and help. The library also honors the lord for asking whether he breathes because checking for breath is the first act of care for any person found on the ground. A question about life should lead to a blanket and not a joke.
+
+### This were a bed but cold to sleep so soundly:
+
+The second huntsman says that Sly breathes and that if he were not warmed with ale this would be a cold bed to sleep in so soundly. The observation is the only acknowledgment of Sly's danger in the scene because a servant notices that the ground is cold and that only the ale keeps the sleeping man from feeling it. The library names the danger plainly because a person warmed by drink on cold ground may lose heat without feeling it and may fall ill or worse before morning which means the huntsman has named a real risk to Sly's body. The library also honors the huntsman's attention because a working person who notices another person's cold is closer to care than his master. A cold bed is a medical emergency for a person who cannot feel the cold.
+
+### O monstrous beast how like a swine he lies:
+
+The lord says o monstrous beast how like a swine he lies and grim death how foul and loathsome is thine image. The words are the most contemptuous in the scene because a rich man calls a sleeping poor human being a monstrous beast and a swine. The library names the insult plainly because a person who calls another person a beast has stopped seeing him as human which means anything done to him afterward can feel like a game rather than a harm. The library also names the contrast with the hounds because the same man who lovingly names each dog by name calls the human being a pig. Calling a person a beast is the first step in treating him like one.
+
+### I will practise on this drunken man:
+
+The lord tells his men that he will practise on this drunken man and asks what they think would happen if the man were carried to bed and wrapped in sweet clothes with rings on his fingers and a delicious banquet by his bed and attendants near him when he wakes. The plan is the heart of the casual mockery in this batch because a rich man decides to use a poor man's body and mind as material for a joke. The library names the word practise plainly because to practise on someone meant to play a trick on him which means the lord is planning to deceive a vulnerable man for entertainment. The library also names that the lord offers the banquet and the bed only as props and not as care. A delicious banquet set by a hungry man's bed as part of a prank is food used to mock hunger.
+
+### Would not the beggar then forget himself:
+
+The lord asks whether the beggar would not then forget himself and the first huntsman says he cannot choose but forget and the second says it would seem strange to him when he wakes. The question reveals what the lord wants because the joke depends on a poor man losing his sense of who he is. The library names the goal plainly because a person who sets out to make someone forget his own identity is attacking the deepest part of that person's being which means the prank aims at Sly's mind as well as his dignity. The library also names the word beggar because the lord sees Sly only through his poverty. Making a poor man forget himself for laughter is a theft of the one thing he still owns.
+
+### Persuade him that he hath been lunatic:
+
+The lord instructs his servants to dress Sly and bathe him and burn sweet wood and play music and offer him rose-water and costly clothes and to tell him of his hounds and horses and that his lady mourns his illness and to persuade him that he has been lunatic and when he says he is a tinker to say that he dreams for he is nothing but a mighty lord. The instructions are the most dangerous part of the plan because a group of people is told to convince a man that his true memories are madness. The library names the harm plainly because a person surrounded by people who insist that his real life is a delusion may begin to doubt his own mind which means the prank uses isolation and confusion as its tools. The library also names that the servants are ordered to deny Sly's identity to his face while showing him comforts he has never had. Telling a man his life is a dream is one of the cruelest jokes a household can play.
+
+### Pastime passing excellent:
+
+The lord says that this will be pastime passing excellent if it is managed with restraint. The phrase is the title of this page because a rich man calls the deception of a poor man the best entertainment of the evening. The library names the phrase plainly because a person who treats another person's confusion as his pastime has made a human being into a toy which means Sly's feelings will matter only as far as they make the household laugh. The library also names the lord's warning to manage the jest with restraint because he fears that open laughter will spoil the fun and not because he fears hurting Sly. Pastime made of a poor man's mind is casual cruelty dressed in sweet clothes.
+
+### Let them want nothing that my house affords:
+
+When the players arrive the lord welcomes them and asks whether they will stay the night and tells a servant to take them to the buttery and give them friendly welcome and let them want nothing that his house affords. The order is the most generous hospitality in the scene because a lord makes sure traveling performers are fed and housed for the night. The library names the contrast plainly because the same household that will give the players everything they need is about to give Sly fine things only as part of a joke which means the lord's hospitality is real for those who entertain him and false for the man who is meant to be the entertainment. The library also honors the players' welcome because performers who travel the roads often went hungry. Want nothing is what every hungry person should hear.
+
+### A pot of small ale:
+
+When Sly wakes in a rich nightgown surrounded by attendants his first words beg for a pot of small ale. The request is the most candid line in the second scene because a poor man wakes up and asks for the cheapest drink there is. The library names the request plainly because small ale was the weak everyday drink of working people which means Sly asks for something ordinary and nourishing while the servants offer him luxuries he has never known. The library also names that the servants answer with sack and conserves instead of what he asked for because the joke depends on refusing his real need. A man who asks for small ale and is offered sack has been denied his request with a smile.
+
+### Give me conserves of beef:
+
+Sly says he is Christophero Sly and that they should not call him honour nor lordship and that he never drank sack in his life and that if they give him conserves they should give him conserves of beef and that he has no more doublets than backs nor stockings than legs nor shoes than feet and sometimes more feet than shoes with toes poking through the leather. The speech is the most vivid picture of Sly's poverty in the passage because a poor man describes owning exactly one set of clothes and shoes with holes. The library names the picture plainly because a person with one doublet and broken shoes walks in cold and wet weather with no change of clothes which means his body is exposed to illness every day. The library also honors his request for beef because a hungry man asking for meat instead of sweets knows exactly what his body needs. A man who names his holes and asks for beef is telling the truth about his hunger.
+
+### Am not I Christopher Sly:
+
+When the lord disguised as a servant laments that a mighty man should have so foul a spirit Sly asks whether they would make him mad and asks am not I Christopher Sly old Sly's son of Burton-heath by birth a pedlar by education a cardmaker by transformation a bear-herd and now by profession a tinker and tells them to ask Marian Hacket the fat ale-wife of Wincot whether she knows him and whether he does not owe her fourteen pence for ale. The speech is the bravest moment in the passage because a poor man holds on to his name and his history and his debts while a whole household insists they are false. The library honors the speech because a person who names his father and his village and his trades and a neighbor who can vouch for him is clinging to the web of connection that makes him who he is which means his memories are his last shelter. The library also names the cruelty of the household's refusal to believe him because a person surrounded by people denying his identity is being made completely alone. Christopher Sly is real and his fourteen pence debt is proof of it.
+
+### Your kindred shuns your house:
+
+When Sly insists on his identity the servants say this is what makes his lady mourn and his servants droop and the lord says that this is why his kindred shuns his house as if beaten away by his strange lunacy. The lines are the most isolating in the passage because a poor man is told that his family avoids him because of his madness. The library names the cruelty plainly because a person told that his relatives shun him is being handed the deepest fear of isolation as a joke which means the prank now aims at his need for connection. The library also names that this lie mirrors a truth for many poor people whose families are scattered by poverty and debt. A joke about being shunned by family lands on a real wound.
+
+### These abject lowly dreams:
+
+The lord tells Sly to remember his noble birth and to call home his ancient thoughts from banishment and to banish these abject lowly dreams. The phrase names how the household sees Sly's real life because his true memories of trades and debts and neighbors are called abject and lowly dreams. The library names the contempt plainly because a person who calls another's real poverty a shameful dream is erasing the life that person has actually lived which means Sly's labor and his village and his friends are dismissed as fantasies. The library also names that the prank teaches the household that poor people's lives are not worth remembering. A tinker's life is not a dream but a life.
+
+### From the shrug to the body:
+
+The full chain from the lord's joke to the harm runs like this: a poor man who cannot pay for a few glasses is threatened with the stocks and falls asleep on cold ground and a rich man who loves his dogs calls him a swine and carries him off as a plaything and surrounds him with people who deny his name and tell him his family shuns him and his life is a dream so that if the prank succeeds the man may doubt his own mind and if it ends he may be tipped back onto the cold ground with no meal and no bed and the constable still looking for him. The library names the chain plainly because a joke that borrows a poor man for an evening and then discards him leaves him colder and more confused than before. The library also names that the lord had the wealth to pay the hostess and feed Sly and give him a real bed and chose instead to use those things as props.
+
+Here is a possibility about the lord that the library offers without excusing him: he may be a man who has always had everything and who is bored after a day of hunting and sees in the sleeping tinker a novelty to fill the evening. A guess is that he has never imagined that a poor man's sense of himself could be as precious to him as a lord's. Neither guess excuses calling a sleeping man a swine or ordering his household to deny his identity and a man with his wealth owns every choice in this scene. The pro-human answer to the lord is to give the tinker a real meal and a real bed with no deception and to pay the hostess for her glasses.
+
+### Keeping every need in view:
+
+The scene shows how casual mockery spreads when a rich man's need for entertainment is treated as the need that decides everything. Sly needed food and a warm bed and help with his small debt and to be treated as the man he is and the hostess needed payment for her glasses so that she could keep her alehouse running and the hounds needed rest and food and the players needed a place to stay and the lord needed something meaningful to do with his evening. When the lord's boredom was allowed to decide what happened to Sly the tinker's hunger and cold became props and his identity became a game which means indifference entered through the space where a poor man's needs should have been counted. A pro-human household would keep every need on the table the whole time by paying the hostess and feeding Sly beef and small ale and giving him a bed and letting him watch the players as a guest who knows exactly who he is.
+
+### A rehearsal before the alehouse:
+
+*An invented rehearsal of the moment the lord sees Sly asleep on the ground*
+
+In this invented version the lord dismounts and kneels beside the sleeping man and puts a hand on his chest to feel his breathing. He looks up at the alehouse and sees the hostess at the door wringing her hands. He asks her what happened and she tells him about the broken glasses and the constable. The lord pays her for the glasses and an extra shilling for her trouble and tells her to send the constable home. In this invented rehearsal the lord's men carry Sly gently to the servants' hall where a fire is burning and when he wakes the cook brings him a bowl of beef stew and a pot of small ale and the lord sits down across from him and asks him his name and Sly says Christopher Sly old Sly's son of Burton-heath and the lord says he is glad to know him and invites him to stay and watch the players perform.
+
+### The flourishing game on the heath:
+
+A poor tinker who cannot pay for some broken glasses falls asleep on the cold ground outside an alehouse and a rich lord who tenderly orders his hounds fed calls the sleeping man a swine and carries him home to be dressed as a lord and told by everyone that his real life is a dream and that his family shuns him which means the scene can be played as a flourishing game where the goal is that Sly is fed and housed and keeps his name and his debt is settled and the hostess is paid and the lord learns to see a poor man as a person. The opponents are a small debt that can send a man to the stocks and the cold ground and a rich man's boredom and a household trained to obey any jest and a habit of valuing dogs above poor people.
+
+**The opening score:** Food scores near zero for Sly and full for the hounds and the players. Shelter scores as cold ground for Sly. Deep connection scores at zero because nobody in the scene speaks to Sly as himself.
+
+**The book's first turn:** The opponent's tool is the debt and the threat of the stocks. Sly answers with bluster and sleep.
+
+**The book's second turn:** The lord calls Sly a swine and plans the prank. Nobody in the hunting party objects.
+
+**The book's third turn:** Sly wakes and asks for small ale and beef and names himself and his village and his neighbor and the household insists he is mad. In the play Sly is eventually persuaded that he is a lord and settles in to watch the players perform the story of Katherina and Petruchio and the frame story is never finished so the audience never learns what happens to Sly when the joke ends.
+
+**An invented turn:** In this invented turn the opponent adapts when the servants keep insisting that Sly is a lord. The invented answer is that one of the huntsmen who noticed the cold ground slips into the room and whispers to Sly that he is indeed Christopher Sly and that he will make sure Sly gets home safe in the morning.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the constable who arrives at the lord's gate looking for the tinker who broke the glasses. The invented answer is that the huntsman pays the hostess from his own wages and the constable leaves.
+
+**A third invented turn:** In this invented turn the opponent tries the end of the joke when the lord tires of the prank and orders Sly carried back to the heath. The invented answer is that the players who were fed so well in the buttery offer Sly a place in their wagon as a mender of their pots and pans and he travels with them for a season eating at their fire every night.
+
+**The closing score:** In the play Sly's story is never resolved and he is left watching the performance in a borrowed nightgown. The open needs in the closing score belong to every poor person asleep outdoors who is treated as entertainment rather than as a person in danger and every person whose identity has been mocked or denied by people with more power.
+
+### An evil genius and a speaker in a hunting lodge parking lot:
+
+*An invented conversation in a parking lot outside a roadside bar where a wealthy man returning from a hunting trip with his guide finds a homeless man asleep on the cold asphalt after being kicked out for breaking two glasses he could not pay for*
+
+**The evil genius:** First he crouches by his truck and checks his dogs' paws and tells the guide to give them the good food tonight. Then he looks at the man on the ground. "Look at this pig. Is he even breathing? Okay here's what we do. We carry him to the lodge and put him in the master suite and dress him in a robe and when he wakes up we all tell him he's a CEO who had amnesia for fifteen years. I'll film it. It'll get a million views."
+
+**The speaker:** The hunting guide. "No. He's lying on frozen asphalt and he's been drinking so he can't feel how cold he is. People die that way. If we trick him into thinking his whole life is fake he could wake up terrified and confused and when the joke's over he's back outside. And posting his face online could follow him into every shelter and job he tries for."
+
+**The evil genius:** "It's harmless. He gets a night in a nice bed out of it."
+
+**The speaker:** "A bed with a lie attached isn't a gift. Here's what I'm doing. I'm paying the bartender for the two glasses so they call off the police. We're putting him in the heated bunkhouse tonight under his own name with a real meal when he wakes up. And in the morning I'm calling 211 to find him a shelter bed or a warming center and if they say there's nothing I'm driving him to the hospital and asking for the name of anyone who tells him he can't stay."
+
+**The evil genius:** After a long pause. "My dogs are the only ones who are actually happy when I get home. Everybody else wants something from me. I just wanted somebody to laugh with tonight."
+
+**The speaker:** "Dogs being the only ones glad to see you sounds so lonely and I'm sorry. You could still have company tonight. Sit with him at breakfast and ask him what his life has been like. He might make you laugh for real."
+
+### Through Christopher Sly's side:
+
+Here is a possibility drawn from what the play shows of Christopher Sly: he may be a poor working man who has moved from trade to trade as a pedlar and cardmaker and bear-keeper and tinker just to stay alive and who knows every alehouse and ale-wife in his district because those are the only warm rooms open to him. A guess about his bluster with the hostess is that he has nothing to pay her and hides his shame behind loud words. Another guess about his request for small ale and beef is that he is far more hungry than drunk. His insistence on his father's name and his village and his fourteen pence debt suggests a man who holds his identity tightly because it is all he owns. Every possibility shows a real and stubborn and hungry man whose name and history deserve respect and whose story Shakespeare never finished because the people who wrote and watched it cared more about the joke than about him.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the lord fuss over his hounds might predict that he will treat a poor man with less care than a dog. A reader who hears the lord call the prank pastime might predict that Sly's confusion will be played for laughs.
+
+**An alternative route:** In a gentler invented branch the lord kneels beside the sleeping man and pays the hostess and has Sly carried to the warm servants' hall and fed beef stew and small ale and invites him by his own name to watch the players.
+
+**What really happens:** The lord orders his hounds fed well and calls the sleeping tinker a monstrous beast and a swine and has him carried home and dressed as a lord and told by everyone that his name and trades and village are a lunatic's dream and that his family shuns him while Sly asks again and again for small ale and beef.
+
+**Comparing the energies:** The gentle branch is warm and welcoming because a lord who saw a person on the ground would have fed him under his own name. The real route is horn-blowing and well-fed and sneering because a rich man made a hungry man's mind into the evening's entertainment.
+
+### A silver basin of rose-water:
+
+The bedchamber is bright with candles and the servants stand in a row with their offerings. I picture a silver basin of rose-water with petals floating in it held out toward a pair of rough hands blackened from mending pots and a costly suit laid across a chair beside a pair of broken shoes with a toe hole in the leather and out on the dark heath the hostess sweeping broken glass into a pan by the alehouse door and in the kennels behind the great house a row of tired hounds asleep on fresh straw with full bellies.
+
+Source: The Taming of the Shrew by William Shakespeare (written about 1591) Induction Scenes 1 and 2 from Project Gutenberg ebook 1508 at https://www.gutenberg.org/ebooks/1508 with a local copy in [the source texts folder](../source-texts/the-taming-of-the-shrew.txt).
 
 
 ---

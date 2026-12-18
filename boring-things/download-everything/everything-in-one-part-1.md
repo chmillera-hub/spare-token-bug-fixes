@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 3
 
-This part joins 1197 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-18 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1199 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-18 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -51,6 +51,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/give-me-your-hands.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-brought-his-own-fork.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-many-people-did-i-just-break-up-with.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-didnt-know-we-liked-her.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-thought-the-other-boat-would-stop.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-going-to-tell-you.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-id-be-worse-at-this.md
@@ -76,6 +77,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/where-are-the-oars.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-gets-to-read-this.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/whose-hour-is-it.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md
 - 1-research-click-here-first/ai-research-library/opus-5.5/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.5/index.md
 - 1-research-click-here-first/ai-research-library/techniques-for-varying-reflections.md
@@ -2712,7 +2714,11 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [He Brought His Own Fork](literary-deep-dives/he-brought-his-own-fork.md) for five readings about casual cruelty, hunger, homelessness and the people nobody wants to listen to. A mill worker loses his job on Friday. Someone tells him to come back for supper on Monday. Fourteen years later his showing up is the funniest part of the story.
+Start with [I Didn’t Know We Liked Her](literary-deep-dives/i-didnt-know-we-liked-her.md) for five readings on how people learn to laugh at hunger, homelessness and loneliness by watching those around them. An eight-year-old sees her mother kiss a woman who’s just lost her apartment. From the way the family talks about the woman at home, the child had understood she’d be in trouble if she spoke to her.
+
+[You Should Have Seen His Face](literary-deep-dives/you-should-have-seen-his-face.md) brings together five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. A family watches a video of a man trying to keep dry under a shop awning. On the second viewing someone at breakfast has a question about the camera angle.
+
+[He Brought His Own Fork](literary-deep-dives/he-brought-his-own-fork.md) brings together five readings about casual cruelty, hunger, homelessness and the people nobody wants to listen to. A mill worker loses his job on Friday. Someone tells him to come back for supper on Monday. Fourteen years later his showing up is the funniest part of the story.
 
 [Can We Talk About Something Else?](literary-deep-dives/can-we-talk-about-something-else.md) brings together five readings about love, intimacy and the next thing you say after somebody says no. Della would like to spend Saturday evening by herself. She’s also made a discovery about her mother’s earring and there’s only one person left in the world she wants to tell.
 
@@ -7527,6 +7533,10 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 This collection is for close readings of public-domain works from Project Gutenberg and similar libraries. Follow the source links to read each passage in context.
 
 ## Collections of five extended readings
+
+[I Didn’t Know We Liked Her](i-didnt-know-we-liked-her.md) follows a joke from one person to the next in *Mary Barton*, *How the Other Half Lives*, *Timon of Athens*, *The Prince and the Pauper* and *Les Misérables*. A hungry father asks for a picture to take home to his boy. A crowd calls for people to make way for the child they’re keeping out. A boy with a gift for imitations gets a commission from the old man he’s been making fun of.
+
+[You Should Have Seen His Face](you-should-have-seen-his-face.md) asks how much you have to know about someone’s predicament to get the joke. In *Coriolanus* a hungry crowd gets a lecture from a talking belly. In *The People of the Abyss* a crowd gets a laugh out of waking two people asleep on a bench. A maid in *A Little Princess*, a man trying to get arrested in “The Cop and the Anthem” and two friends in *Persuasion* have plans of their own.
 
 [He Brought His Own Fork](he-brought-his-own-fork.md) follows a laugh from the workhouse to the dinner table in *Oliver Twist*, *King Lear*, *Alice’s Adventures in Wonderland*, *The Jungle* and *A Christmas Carol*. An official calls a man obstinate for dying in the street. A motel guest times a woman’s stories with an egg timer. A man who’s just lost a hundred dollars has a few suggestions for the cartoonist drawing him.
 
@@ -36824,6 +36834,2478 @@ This morning when I went to pick up June’s mother she came up to the driver’
 “No,” she said. “I’d like to hear a little about how you’re doing.”
 
 [Back to the five readings](#how-many-people-did-i-just-break-up-with) · [All Literary Deep Dives](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-didnt-know-we-liked-her.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-didnt-know-we-liked-her.md
+
+# I Didn’t Know We Liked Her
+
+*Five Mega Deep Dives into casual indifference and mockery in the face of starvation, homelessness and existential isolation*
+
+The first time my daughter saw me kiss Rita on the cheek she came right out and said it.
+
+“I didn’t know we liked her.”
+
+She was eight. She said it with considerable relief.
+
+Rita had just got the last of her things out of her apartment. We had the long pieces of the bed tied to the top of my car and we were standing there in the alley hoping to God the mattress would go into the back of my brother’s truck. There were a good many things I’d have been glad to hear from anybody just then. I’d have given quite a bit to hear the sound of my brother’s truck.
+
+Rita looked at me.
+
+“I’m very interested in what you’ve been telling her,” she said.
+
+“About what?”
+
+“About me, sweetheart. Apparently it takes a kiss to clear it up.”
+
+* * *
+
+I made up the three of us in the alley. I’ve got a little time to think what I’m going to say to Rita. In the meantime I’d like you to meet some people who are about to find out what an excellent education they’ve been giving the people around them.
+
+1. [For a boy who loves pictures](#for-a-boy-who-loves-pictures) · Elizabeth Gaskell, *Mary Barton*. A mill owner gets a laugh out of a drawing of five hungry men. One of the men would like to take the picture home to a little boy.
+2. [Where something is going on](#where-something-is-going-on) · Jacob Riis, *How the Other Half Lives*. Two women have tried living in the country. A reporter with some very funny things to say about the advantages of getting evicted hears what made them come back.
+3. [The other Lucius](#the-other-lucius) · William Shakespeare, *Timon of Athens*. A man sent to ask a friend for money gets instructions on exactly how to deliver the bad news. A second man with the same name has a joke for him to take home too.
+4. [A bad place to ask directions](#a-bad-place-to-ask-directions) · Mark Twain, *The Prince and the Pauper*. A crowd shouts for somebody to let a boy through. Guess who’s in his way.
+5. [The shortest walk in Paris](#the-shortest-walk-in-paris) · Victor Hugo, *Les Misérables*. The children follow an old man down the street and laugh. It takes a long time to find out what he thought of the way he looked to them.
+
+[Back to the alley](#the-long-way-round) · [All Literary Deep Dives](README.md) · [Previous collection · You Should Have Seen His Face](you-should-have-seen-his-face.md)
+
+Each reading opens with three consecutive paragraphs or speeches from the linked text. The readings give away endings and include hunger, eviction, violence, bereavement and the death of a parent. Riis is reporting on real people. I’ve marked where the invented stories begin.
+
+---
+
+## For a boy who loves pictures
+
+**Elizabeth Gaskell · *Mary Barton* (1848) · Chapter XVI, “Meeting Between Masters and Workmen”**
+
+Five striking Manchester weavers have just had a thoroughly unsuccessful morning at a hotel. One of the weavers noticed a mill owner drawing something. It went round the table and when it came back to the artist he took indifferent aim at the fire with it. The weaver hangs about for a chance to go back upstairs.
+
+> He watched the masters as they left the hotel (laughing, some of them
+> were, at passing jokes), and when all had gone, he re-entered. He
+> went to the waiter, who recognised him.
+>
+> "There's a bit on a picture up yonder, as one o' the gentlemen threw
+> away; I've a little lad at home as dearly loves a picture; by your
+> leave I'll go up for it."
+>
+> The waiter, good-natured and sympathetic, accompanied him up-stairs;
+> saw the paper picked up and untwisted, and then being convinced, by
+> a hasty glance at its contents, that it was only what the man had
+> called it, "a bit of a picture," he allowed him to bear away his
+> prize.
+
+[Read the three paragraphs in context](../../source-texts/mary-barton.txt#L8228-L8240) · [Project Gutenberg #2153](https://www.gutenberg.org/ebooks/2153)
+
+### Does the boy get it?
+
+I went back through the chapter looking for a fairly short interval in the afternoon in which a father might have had time to go home.
+
+The mill owners start collecting at the hotel [about eleven in the morning](../../source-texts/mary-barton.txt#L8042-L8055). There’s weather to get through, a week’s worth of it, apparently every separate shower, before they can get down to business. There’s some coming and going between rooms. We lose track of the time until [towards seven that evening](../../source-texts/mary-barton.txt#L8242-L8255), when people start arriving at the Weavers’ Arms.
+
+Allow for quite a long walk. Allow for a long time standing around outside the hotel waiting for the last of those gentlemen to go. There’s a good bit of the day left over.
+
+So it’s possible.
+
+It’s also possible that what we’ve just heard is an exceptionally good line to use on a waiter if you want to find out what was so damn funny up there. Try saying you want to have a look at a letter one of the gentlemen threw away. See how far up the stairs you get with that.
+
+And you can have a very real little boy at home, quite mad about pictures, and make excellent use of the fact in talking to a waiter. Parents have been known to get their children’s assistance in a matter without going to the trouble of consulting them.
+
+Gaskell gives us the two of them up there bending over the paper. One man has taken in all he needs to know at a glance. It’s perfectly all right for the other man to take this home to a child.
+
+I wonder how long the other man looked.
+
+The picture, it turns out, is of him.
+
+### A very good likeness
+
+Harry Carson, who has a silver pencil, can get [five men down on paper](../../source-texts/mary-barton.txt#L8213-L8224) standing in a group by a door. He gets them individually. We’ll have very good testimony to the accuracy of his work. He gets how hungry they are. Then he puts a bit of Shakespeare under them and lets his neighbor have a look.
+
+Here’s my candidate for the most consequential art critic in Manchester.
+
+The neighbor recognizes them instantly. It’s “by him” the picture goes round to the others.
+
+Harry has shown his work to one person. That person makes him a success with a room.
+
+There’s a very considerable difference, if you’re sitting three seats down, between Harry Carson trying to catch your eye with a bit of foolery while you’re supposed to be hearing a case, and the man next to you passing you something on which several gentlemen have already had a highly enjoyable minute coming to an agreement. On a morning when you’ve had to go all the way back to last Wednesday’s rain to find anything you can agree on, here at last is something easy.
+
+Yes, by George, that’s him all right.
+
+The men who see it smile and nod. Gaskell is quite particular about this. The laughter as they leave is at passing jokes. She even gives us that funny little hitch in the sentence to get the count right, “some of them.” We have no transcript of the jokes. There’s no good warrant for putting twenty men outside the door roaring at a man who has to get past them to go home.
+
+What *can* you learn from a series of smiles and nods?
+
+Suppose you’ve been wavering about the wages. You could be the gentleman who’s been heard to wonder [how the interests of the two parties could possibly be separated](../../source-texts/mary-barton.txt#L8090-L8104). Suppose the look on your face amounts to a compliment to Harry on a remarkably successful nose. You’ll be voting against Harry in a few minutes. How much of this lovely abundance of private information about you can the man standing by the door read off your face?
+
+Can Harry?
+
+There’s a young man who rather likes the prospect of [an exciting personal danger](../../source-texts/mary-barton.txt#L7680-L7692) in the conduct of his business. He has a good reason now to think he can do this in front of you any time.
+
+The men at the door get quite a course of instruction in reading faces. When they come back in after the first vote, the losers are still going on about it. The weavers can pick out individuals, [put names to the looks](../../source-texts/mary-barton.txt#L8157-L8168). A majority of **one** has agreed to offer an extra shilling a week over the previous offer. The weavers have authority to settle. They confer, [decline the compromise](../../source-texts/mary-barton.txt#L8170-L8183), come back to hear Harry move to withdraw the offer, end dealings with their union and require men who want employment to sign away their union membership and much of their power to help one another. Somebody’s up on his feet seconding it as soon as Harry sits down. [This time Harry wins](../../source-texts/mary-barton.txt#L8185-L8207).
+
+What did the drawing do to the vote?
+
+We can’t count so much as one vote for it. Harry was already [leading the opposition](../../source-texts/mary-barton.txt#L7736-L7744). The younger men were solidly behind him. There’s a foreign order they’re afraid of losing to cheaper competition, under circumstances [they’ve taken some pains to keep to themselves](../../source-texts/mary-barton.txt#L7621-L7645). And some of the gentlemen have just come from hearing about an atrocious assault on a man willing to work at the lower rate. They’re prepared to take a loss themselves for the pleasure of [making the strikers suffer for it](../../source-texts/mary-barton.txt#L8062-L8075).
+
+For an effect of the drawing we can be dead sure of, try this. Tomorrow morning a weaver who’s been in that room can tell another weaver exactly what it looks like when you give gentlemen an opportunity to see for themselves how badly you need the money.
+
+He can show him.
+
+### How to draw a shirt
+
+Leave the shirt out.
+
+Put a pin in the waistcoat just where the man has to pin it to keep anybody from seeing he hasn’t got a shirt.
+
+What a little masterpiece. You have to see the pin and understand its office. You have to know what there ought to be under there. You have to appreciate the effort the man has gone to in order to appear in public. And in a few strokes you can undo all that work for him in front of everybody.
+
+In fact we get the last degree of finish on this piece of drawing from [the man himself](../../source-texts/mary-barton.txt#L8329-L8339). He supplies the explanation. For all we can tell a gentleman at the hotel might have seen a comical arrangement of a waistcoat and gone on to the next figure. Here at the Weavers’ Arms, under the gaslight, among friends, out it all comes.
+
+He’s had a very good start at enjoying the exhibition. He knows John Slater by his big nose. He gets as far as an exclamation of delight at the likeness, and there he is himself.
+
+See how fast we can change seats.
+
+Slater owns up to his nose. [He’d be game for the joke](../../source-texts/mary-barton.txt#L8341-L8353) under happier circumstances. I believe him. I also wish to enter a small objection on behalf of a well-fed John Slater, home from an excellent dinner with his family, who might on occasion wish a man would leave his bloody nose alone.
+
+What Slater goes on to say about sound ought to change the way we look at the hours between the hotel and the pub.
+
+He’s afraid of going home. He hears them crying for food. The thought of how far he might have to go to get out of earshot, whether even death would put him out of earshot, has been occupying his mind. He’s close enough to tears for the other men to see them in his eyes.
+
+I had him down for a nice long afternoon to take a picture home to his little boy.
+
+I don’t even know if Slater’s the father who went back to the hotel. There are five possible homes for that picture, and I’ve had a little introduction to one of them.
+
+Somebody in that house would probably love to see him coming. Somebody inside may have been waiting since morning to find out how the meeting went. The person who could tell them, the one person they want in the world when they open that door, has got to get up the courage to go anywhere near it. Every hour the children want him home worse might be making it harder to go.
+
+What would it take to give that family an afternoon in which they could get all the way through looking at a picture together? Where would you have to start in the morning?
+
+### Another piece of silver
+
+There’s one man here I’d be tempted to send over to Slater’s house. He’s remarkably good at getting people to think about somebody they’ve never met who might be waiting at home for news.
+
+He’s just back from the hospital.
+
+John Barton missed the meeting at the hotel altogether. His name was down to go. In the picture of the men whose cause he takes up with such fury [there’s no John Barton](../../source-texts/mary-barton.txt#L8132-L8145). He’s been out on an errand for a man in prison who’s been thinking night and day about the face of a worker he attacked. Did that poor fellow have people somewhere who’d be expecting to hear from him? Could John get the family some money? There’s [a silver watch that belonged to the prisoner’s mother](../../source-texts/mary-barton.txt#L8400-L8419) he can sell.
+
+Silver enough in the morning’s business to equip one man to do a portrait from life and another to stand by a hospital bed jingling money in an effort to get a man’s attention.
+
+It’s terribly difficult to get the information. At the question about his wife the injured man cries out to her. It’s Mary, her name’s Mary, there’s a baby, and the nurse thinks John’s making him worse. He thinks so too. He stays on, reluctant to go away without [an address for the money](../../source-texts/mary-barton.txt#L8421-L8433).
+
+Here’s the bit I’d have been willing to give up quite a lot of the rest of the evening to prolong.
+
+[Several voices ask at once](../../source-texts/mary-barton.txt#L8435-L8447) if he ever did find out where she lived.
+
+For an instant all that talent for collective action is available for the purpose of locating a woman somewhere beyond Burnley whose husband went to Manchester to do the very thing these men have been combining to prevent him doing. If they can get the money to her she might eat. She might find out where he is. He might get to hear from her. The nurse has been asked to find out. What can the rest of us do?
+
+There’s the start of another evening in that room.
+
+On the evening we get, John makes good on one part of what he’s learned. He’ll have no more to do with attacking men taking work at the lower wage. A man calls him a coward. John makes a splendid defense of people who have nobody to help them and a terrible choice to make. Then comes [an offer to demonstrate his courage](../../source-texts/mary-barton.txt#L8449-L8468). Give him a master to go after. See if there’s anything he’ll stick at.
+
+One man proposes a beating. Another improves on the suggestion.
+
+There’s an artist in this room too who can get a tremendous amount done with a look. Several artists. Watch them [working on one another’s faces](../../source-texts/mary-barton.txt#L8470-L8477), each able to see in his neighbor’s eyes how frightened he is by what’s going on in his own head. By the time they’ve sworn to it they’re afraid of each other.
+
+Out comes the letter.
+
+### According to his drawing
+
+I’d remembered the picture getting torn up. Quite right. Harry tears the back of the letter in two at the hotel. I’d forgotten that once you’ve been up to the fireplace and salvaged the halves and carefully untwisted them, you can tear it up again.
+
+They [use the very same letter to draw lots](../../source-texts/mary-barton.txt#L8479-L8497) for who’s to commit the murder.
+
+“and he had sworn to act according to his drawing!”
+
+Imagine being good enough at English to get that sentence at the end of this particular chapter.
+
+In the morning the great feat with a pencil was to get the differences between five men so exactly right you could tell any one of them at a glance. In the evening the achievement with the paper is to get the pieces folded up so exactly alike that nobody can tell which is which. Out goes the light. For the drawing to work this time you have to be unable to see.
+
+And now look at the amount of space each man wants between himself and his fellows when the light comes back on. As far away as he can get. Every man has his own private exhibition. Everybody works hard to give away absolutely nothing by the expression on his face.
+
+An hour ago you could put your head in with the others and help pick out who was who. You could say almost anything. Even that you were afraid to go home.
+
+Who’s going to put his head in close to yours now and say, Let’s have a look what you’ve got there, John?
+
+There’s an awful temptation in following the fortunes of this sheet of paper to let it take some of the blame. Look how beautifully the thing works out. A man draws five men, a man draws a slip, the first man dies according to the second man’s drawing. It has all the horrible neatness of a joke.
+
+Come back to the waiter. Without his good offices we might have had quite a different evening. Is there a particle of blame due to him for the murder? Any reason to wish him a little less good-natured the next time a father wants to take something home to a child?
+
+Harry owns the drawing and his use of the terrible power to decide who can earn a living. He has other things to answer for too, including [his threats to Mary Barton](../../source-texts/mary-barton.txt#L7746-L7754). He’s entitled to live long enough to answer for every one of them. The men who work each other up to killing him have something to answer for even if they draw blanks. And the man who actually kills him, [Mary’s father John](../../source-texts/mary-barton.txt#L16603-L16626), had the whole distance from the pub to the place where he killed him in which to disappoint his friends.
+
+Somewhere on that walk there might even have been the immense relief of discovering he’d disappointed one of them less than he feared.
+
+### A little book you work with your thumb
+
+Here’s an invention of my own. All the people are new. We’ve come to a seaside amusement pier in our own time, to see a movie that lasts about two seconds.
+
+You’ll want the corner of the pad well down under the ball of your thumb. Bend it back a little. Let go slowly.
+
+A pelican comes up to the window of a fish stand, opens its beak and gets a fish. Beautifully done. The fish hangs in the air a moment with an expression of mild professional interest in where it’s going. Down it goes. The pelican goes round the back of the stand and comes up to the window.
+
+Do it again.
+
+A pelican comes up to the window of a fish stand, opens its beak and gets a fish. Round the back and up to the window.
+
+Very good. Now you know everything there is to know about Lou.
+
+Lou collects tickets at the end of the pier. It’s the way she puts her chin out over the counter when she’s standing there looking up at the menu. You’d think there was a great long bill attached to it. Also the feet. The turn she makes on one heel to get back out of the narrow space between the rail and the stand. Somebody’s got that down to the last inch.
+
+That somebody does six-minute portraits, twenty dollars a head, under a striped umbrella three doors down. It’s Wednesday. It’s been raining for four days. He’s had time on his hands.
+
+His brother runs the stand, which has one window on the pier and another on the street. His brother laughs so hard he gets the hiccups. He takes the pad in to show the kitchen. Somebody back there is clever enough to discover what happens when you run the movie backwards.
+
+You can get a whole fish back out of Lou.
+
+By the end of the afternoon a young fellow called Gene, on his first day at the window, has had a chance to see it both ways. When Lou comes up he leans out to see her feet.
+
+“Sorry,” he says. “One per person.”
+
+“I know.”
+
+“We get in trouble.”
+
+“I know. I’m here to get my one.”
+
+He’s quite young. He’s got about as far as he can on his own. He turns around to get help and the men at the back of the kitchen fall all over each other.
+
+Lou goes away. It’s an excellent view of the turn.
+
+### Stop on the last page
+
+Lou comes back eleven minutes later with the woman who takes the portraits off the artist’s hands and sprays them so they won’t smudge.
+
+“Give him the book, Kit.”
+
+They caught up with the movie on its way back to the artist’s umbrella. Kit hands Gene the pad through the window.
+
+“Go to the very end. Keep going. See that bit of blue down there?”
+
+It’s the top of a ticket sticking out of the pelican’s breast pocket. The artist can make you believe a pelican has a breast pocket. There’s a number on it. The beginnings of one, anyway. Gene can make out a nine.
+
+Lou puts her ticket beside the drawing. Blue. Number 916. Good for a hot meal any time today.
+
+“Now I want you to go round the back and find the other half of that in the box and if you find it I’ll buy you a fish dinner.”
+
+Gene knows there’s a box. He hasn’t actually had the opportunity of putting anything in it yet. He came on a quarter of an hour ago.
+
+Kit leans in.
+
+“He can’t find it, Lou. You tear them yourself when you hand them in. You’ve got both halves.”
+
+“I know I’ve got both halves. I was trying to get him to look at the ticket.”
+
+“I’m looking at the ticket,” says Gene.
+
+He gets her the dinner. His boss comes in while he’s doing it and asks him what the hell he thinks he’s doing.
+
+There’s an answer ready. Lou has a blue ticket. The boss knows she has a blue ticket. He issued it at ten this morning when the rides closed for weather, along with nine others for people sent home early. He issues meal tickets for the whole pier and the company pays him once a month for the halves he turns in. Gene can see no way for anybody to get into trouble on this one.
+
+The difficulty is that the owner of the pier has called since ten. He’ll pay only for people who worked a full shift. There’s a line about it in the agreement. The boss has spent the better part of the afternoon trying to get somebody over there to tell the ten people. He’s put Lou off twice, once while he called the office and once while he went over there himself. He’s still got the grease on his cuffs from leaning on the rail outside the office waiting for somebody to unlock the door.
+
+So how come you let me tell her she’d already eaten, Gene wants to know.
+
+The boss thinks about this. He’s been having a pretty good time at the back of the kitchen.
+
+“Easier on me,” he says.
+
+There are nine other people to tell.
+
+### Hold the pages up to the light
+
+Six dinners would wipe out what he’s made today. He’s willing to lose today. Nine he won’t do. How many people have been back already?
+
+Two. Gene’s turned away two since Lou left the first time. He can describe one of them. The other got as far as the rail and went away when he heard what Gene told the first one.
+
+Kit has a suggestion. How about if the boss takes all the tickets and they get the dinners from him at cost? She’s got forty dollars from the last dry day. What does he need?
+
+He figures. He can feed ten for that on what’s in the kitchen if they’ll have beans and rice with the fish and let him keep the shrimp for tomorrow. Including the one he’s already done for Lou. He’ll put in half. The cook, who shuts down in twenty minutes, has a suggestion too. Get him a little help with the packing and a way to get home if he misses his bus.
+
+Gene has a car. Lou can pack. The cook gets to work. Kit’s going after the people.
+
+About now, somebody ought to ask Kit what the forty dollars was for.
+
+“Room,” she says.
+
+Lou and Kit live in the same little house up the hill. Rent on Friday. They’ve both been short of work all week and Lou was going to ask Kit if she could put in a little more this time. She’s got as far as finding a way to open the subject and that’s taken most of the day.
+
+In the event what she says is “Oh, Jesus.”
+
+“I’m getting it back,” says Kit.
+
+“How?”
+
+“I’m going to charge admission to see the bird.”
+
+It takes Lou a minute to get this.
+
+“Kit. Don’t show anybody else that thing.”
+
+“All right.”
+
+“Even if they pay you twenty dollars.”
+
+“I said all right.”
+
+Kit gives the pad back to the artist and tells him why. He’s sorry about Gene. He does think anybody who knew Lou would have known perfectly well how often she ate. He also thinks it’s some of the best work he’s ever done and intends to keep it. As far as Lou knows he’s got it to this day.
+
+### The same ten people tomorrow
+
+Kit finds seven. With Lou that’s eight. Two dinners go into the refrigerator with the names of the missing people on them. One of those people has already gone out of town to stay with her sister. They find this out the next morning. Her sister drove fifty miles to get her because she was down to some little packets of mustard in a drawer at the house.
+
+The owner of the pier offers to cover the twenty Kit put in, in cash, if she’ll come over and get it. He wants those ticket halves and a signed account of who issued them. There’s a suggestion at the office that the man at the fish stand is issuing a good many tickets he shouldn’t. The owner’s nephew could do that job. He’s already got a place over on the beach.
+
+Kit goes over with the man from the fish stand. They leave the tickets where they are. She comes home without the twenty.
+
+“I thought you were mad at him,” says Lou.
+
+“I’m furious. I want to eat tomorrow.”
+
+They call the woman who owns the house. She can wait till Monday for the missing sixty dollars, at which point she has an appointment with a man about a hole in the roof and she’d be very pleased if they had it. She’s got two messages from people about rooms for the summer and would like to know if they’re still planning to stay through August.
+
+At two in the afternoon on Thursday, with the rain still coming down, the owner of the pier gets a call from the woman who organizes the Saturday bus trips. She’s had a rather confusing conversation with the fish man about the meal tickets included in the price of the trip. He wants paying in advance now. He’s afraid he’ll have trouble getting his money out of the pier. Does she have to pay twice?
+
+It costs the fish man the bus business. The nephew’s place gets it. It does, however, get him an appointment with the owner at which he collects for the entire last month, a week early, and gets agreement on a price for feeding people on days the pier shuts early. The owner will pay half if the workers pay half. The fish man insists on cash for both halves up front. Out of last month’s money he pays Kit back. He reckons he’s got about six weeks to find himself another location.
+
+On Friday the sun comes out. Lou and Kit work all weekend. They make the rent by Monday with eleven dollars left between them. The man goes up on the roof and comes down with bad news. The next time there’s a week of rain they’ll have to find money for dinners too.
+
+What happened to the movie?
+
+Rewind to Thursday. Gene does a very small thing when somebody comes up to the window, sees the new price of a meal on a rain day and makes the turn to go away.
+
+He gets out from behind the counter and tries it.
+
+You have to turn that way. There’s a bolt sticking out of the rail.
+
+He gets as far as the street before he catches up with the man. There’s a dinner left in the refrigerator from yesterday, and he’s been trying to remember where he’s seen that jacket.
+
+“Were you here on Wednesday?”
+
+### A question about August
+
+There’s a conversation at the house on Monday night that starts when Kit brings two plates out on the steps. She has fried the last four eggs in the world and managed to keep three of the yolks intact.
+
+“Did you hear me tell her we’d stay through August?”
+
+“Yes.”
+
+“Is that all right?”
+
+“Yes.”
+
+“Where are you going after?”
+
+“I thought you wanted the room to yourself.”
+
+“I do. I’m sick of hearing you get up in the night and go downstairs to see what time it is on the stove. I want to know where you’re going after.”
+
+There’s a job Lou used to go back to in the fall. Her mother worked there for thirty years and for the last six they worked together. She went back the first year after her mother died. She remembers how kind everybody was that first morning and the astonishing thing that happened when a woman came up the stairs whistling through her teeth exactly the way her mother used to. Her entire body got ready to tell her something.
+
+“What was it?” says Kit.
+
+“Something about you. Something you said in the car.”
+
+They try to remember which car. By the time they’ve got the car straight, Kit’s gone in for bread to wipe the plates with.
+
+“I used to tell her quite a bit about you,” Lou says when she comes out. “She was worried about you.”
+
+“What for?”
+
+“That whole business with your father.”
+
+Kit sits still.
+
+“You told your mother about my dad?”
+
+“Yes.”
+
+“God, Lou. Who else?”
+
+“Nobody.”
+
+“Did she have anything useful to say?”
+
+“She thought you ought to go see him.”
+
+“Everybody thought I ought to go see him.”
+
+“She thought if you went you’d find out whether you still loved him and you could quit wondering about it.”
+
+A little later Kit says, “I did go see him.”
+
+Lou stands up to switch on the porch light. Kit asks her to leave it off. They stay out on the steps till the woman next door comes in from work and they have to get up to let her by. She has a key to the other half of the house. There’s a light over there that comes on automatically and in the brief blaze of it they have a good look at one another.
+
+“I’ve been wanting to tell you about that for two years,” says Kit.
+
+“Can we stay out here a little longer?”
+
+“Yes.”
+
+### A slip of paper in a shaking hand
+
+Back in Manchester, in Gaskell’s novel, there’s been quite a bit more trouble with paper. A scrap found by Mary’s aunt and [flattened out by Mary](../../source-texts/mary-barton.txt#L10822-L10857) belongs to a different sheet altogether. Jem Wilson, the man she loves, once sent her a valentine. She used the blank space to copy out some poetry for her father. Now she can [fit a torn corner back into place](../../source-texts/mary-barton.txt#L11000-L11038) and work out who killed Harry Carson.
+
+A love letter. A present from a daughter to a father. The worst news she’s ever had in her life.
+
+There’s one last piece of paper I want to get a good look at. Harry’s father has it. He’s already [held John Barton in his arms as he died](../../source-texts/mary-barton.txt#L17002-L17030). He’s asked Jem and an old man called Job Legh to come and see him. He’s got some questions. He’s shaking so hard [he can hardly get his glasses adjusted](../../source-texts/mary-barton.txt#L17452-L17464) to consult his slip of paper.
+
+Upstairs at a hotel his son could look up once, perhaps twice, and get five men down. His father’s going to need help to get a tolerable likeness of one man.
+
+Job can help. He knew John when he was a loving man who could feel kindly toward just about anybody. Here’s [what he thinks hurt his friend so bitterly](../../source-texts/mary-barton.txt#L17554-L17585). A man in better clothes with more money in his pocket could go through life quite indifferent to whether John was happy or sorry, whether he lived or died, even to the eternal destination of his soul.
+
+It takes some doing to get this said. In the pause while Job’s looking for words, Mr. Carson supplies a whole political philosophy for John, complete with its defects. Job has to clear all that away before he can get back to his friend.
+
+They’re still arguing about how much the masters can do for the men when [Mr. Carson thanks them for coming](../../source-texts/mary-barton.txt#L17673-L17711). Job has learned enough about the view from where Mr. Carson stands to change the way he means to judge him. Mr. Carson comes forward suddenly and shakes their hands.
+
+Gaskell credits him with [improvements in the way people are employed](../../source-texts/mary-barton.txt#L17730-L17754). She leaves me hungry for particulars. I want to take him up to one of those five houses and give him till seven to see what he can do.
+
+And I’m still interested in that boy.
+
+Allow me one last small invention. His father’s been in. He’s gone out to the meeting. The boy had the picture for a little while and his father let him have a pencil too. He’s been busy ever since.
+
+When his father comes in late that night, there’s a picture waiting for him on the table. Five men at a door. Quite easy to tell which one he is. He’s the one with the little boy beside him.
+
+There’s a long line coming down from the big hand to the small one.
+
+It took the boy several goes to get the height right. He had to stand up twice and try it with his arm in the air.
+
+---
+
+## Where something is going on
+
+**Jacob A. Riis · *How the Other Half Lives* (1890) · Chapter XIV, “The Common Herd”**
+
+New York. A reporter is trying to work out why people who have so little money make such poor use of it. He’s been [going through a charity’s report](../../source-texts/how-the-other-half-lives.txt#L4515-L4525). The woman just ahead of us in the book has seven children and can earn thirty-nine cents in a day finishing trousers.
+
+> And yet she was better off in point of pay than this Sixth Street
+> mother, who "had just brought home four pairs of pants to finish, at
+> seven cents a pair. She was required to put the canvas in the bottom,
+> basting and sewing three times around; to put the linings in the
+> waist-bands; to tack three pockets, three corners to each; to put on
+> two stays and eight buttons, and make six button-holes; to put the
+> buckle on the back strap and sew on the ticket, all for seven cents."
+> Better off than the "church-going mother of six children," and with a
+> husband sick to death, who to support the family made shirts, averaging
+> an income of one dollar and twenty cents a week, while her oldest girl,
+> aged thirteen, was "employed down-town cutting out Hamburg edgings
+> at one dollar and a half a week--two and a half cents per hour for
+> ten hours of steady labor--making the total income of the family two
+> dollars and seventy cents per week." Than the Harlem woman, who was
+> "making a brave effort to support a sick husband and two children by
+> taking in washing at thirty-five cents for the lot of fourteen large
+> pieces, finding coal, soap, starch, and bluing herself, rather than
+> depend on charity in any form." Specimen wages of the tenements these,
+> seemingly inconsistent with the charge of improvidence.
+>
+> But the connection on second thought is not obscure. There is nothing
+> in the prospect of a sharp, unceasing battle for the bare necessaries
+> of life, to encourage looking ahead, everything to discourage the
+> effort. Improvidence and wastefulness are natural results. The
+> instalment plan secures to the tenant who lives from hand to mouth his
+> few comforts; the evil day of reckoning is put off till a to-morrow
+> that may never come. When it does come, with failure to pay and the
+> loss of hard-earned dollars, it simply adds another hardship to a life
+> measured from the cradle by such incidents. The children soon catch
+> the spirit of this sort of thing. I remember once calling at the home
+> of a poor washer-woman, living in an East Side tenement, and finding
+> the door locked. Some children in the hallway stopped their play and
+> eyed me attentively while I knocked. The biggest girl volunteered the
+> information that Mrs. Smith was out; but while I was thinking of how
+> I was to get a message to her, the child put a question of her own:
+> "Are you the spring man or the clock man?" When I assured her that I
+> was neither one nor the other, but had brought work for her mother,
+> Mrs. Smith, who had been hiding from the instalment collector, speedily
+> appeared.
+>
+> Perhaps of all the disheartening experiences of those who have devoted
+> lives of unselfish thought and effort, and their number is not so
+> small as often supposed, to the lifting of this great load, the
+> indifference of those they would help is the most puzzling. They will
+> not be helped. Dragged by main force out of their misery, they slip
+> back again on the first opportunity, seemingly content only in the
+> old rut. The explanation was supplied by two women of my acquaintance
+> in an Elizabeth Street tenement, whom the city missionaries had taken
+> from their wretched hovel and provided with work and a decent home
+> somewhere in New Jersey. In three weeks they were back, saying that
+> they preferred their dark rear room to the stumps out in the country.
+> But to me the oldest, the mother, who had struggled along with her
+> daughter making cloaks at half a dollar apiece, twelve long years since
+> the daughter's husband was killed in a street accident and the city
+> took the children, made the bitter confession: "We do get so kind o'
+> downhearted living this way, that we have to be where something is
+> going on, or we just can't stand it." And there was sadder pathos to
+> me in her words than in the whole long story of their struggle with
+> poverty; for unconsciously she voiced the sufferings of thousands,
+> misjudged by a happier world, deemed vicious because they are human and
+> unfortunate.
+
+[Read the three paragraphs in context](../../source-texts/how-the-other-half-lives.txt#L4527-L4587) · [Project Gutenberg #45502](https://www.gutenberg.org/ebooks/45502)
+
+### Congratulations on the loss of your apartment
+
+Give that woman about four seconds to get through to him.
+
+One.
+
+Two.
+
+Three.
+
+Four.
+
+This is Jacob Riis, in the very next paragraph, on eviction.
+
+[“To my mind, to be put out of a tenement would be the height of good luck.”](../../source-texts/how-the-other-half-lives.txt#L4589-L4595)
+
+Oh, hell, Jacob. She just told you.
+
+If I had the two pages loose in my hands I’d swear I’d dropped one. Has he heard the woman? Listen to him on the subject of how little the people who have an easier time of it understand her. It breaks his heart. He thinks he’s heard something in her voice that could settle a question for thousands of people who’ve been given a bad name. What a thing to manage to do in an encounter with a stranger. He’s going to put what she said in a book.
+
+He puts what she said in a book.
+
+Then he makes a little joke that depends for its success on the whole room forgetting what she said.
+
+There’s a very good defense of the joke. If I’d spent a piece of the summer going up and down stairs in buildings where the [pumps squeak and no water comes out](../../source-texts/how-the-other-half-lives.txt#L4274-L4280), I might have said considerably worse things about them. I think the person I’d most want in the audience would be the man taking the rent.
+
+See if you can tell, from the way I’ve told my joke, what kind of room I think you’re going to sleep in tonight.
+
+Is there a room?
+
+It’s a hell of a gamble on my part, to be so lighthearted about your good fortune without knowing that much. And Riis has just gone one better. He’s given us a pair of women for whom there really was a room. Two rooms for all I know. Work, too. People willing to go to considerable trouble to make the arrangements.
+
+They lasted three weeks.
+
+### Somewhere in New Jersey
+
+I take a certain wicked pleasure in [the address he gives us](../../source-texts/how-the-other-half-lives.txt#L4573-L4578).
+
+He’s just told me how many corners there are on each of three pockets on a pair of pants. As long as we’re in New York, I can find out how often the woman sewing them has to go round the bottom of a leg. I can get an accounting of the bluing in Harlem. With this extraordinary geographical and industrial intelligence at our disposal we turn to the problem of what went wrong with the women who were given a home.
+
+Where was it?
+
+Somewhere in New Jersey.
+
+What was there to do?
+
+Well, there were the stumps.
+
+That’s what survives of the whole landscape in their account as he gives it to us. I hope they got a good deal of mileage out of those stumps on the way home. Make up any conversation you like about the superior society you’d meet in an old growth forest.
+
+The first thing that caught my ear when I read this was how funny the women are allowed to be together and how sad the mother has to get by herself before he’ll listen to her.
+
+That’s an impression the writing gives me. For all I know the women were furious about the stumps, the daughter stood right next to her mother the entire time, and none of the three cracked a smile. Listen to the change in the way the information reaches us. *They* say. *But to me.* The mother. The confession. The sentence in her own words. By then it’s down to two people and something so private you could almost feel you ought to leave them alone.
+
+Why would a person need a confidant to say she wanted to live somewhere with a bit of life in it?
+
+Try saying it at the meeting where they’re going to decide whether to give you a second chance after what you did with the first one.
+
+“Was the accommodation suitable?”
+
+“Yes.”
+
+“And the work?”
+
+“Yes.”
+
+“Did anybody mistreat you?”
+
+“No.”
+
+“Was it a question of being able to get enough to eat?”
+
+“No.”
+
+“Then what on earth was the matter?”
+
+“We got bored.”
+
+I’ve made up the meeting. Even sitting here, with the power to make everybody at it as nice as I please, I can feel myself getting ready to lie. Tell them the roof leaked. Tell them a man kept coming round. Put an end to this awful suspense in which an entire table full of adults is waiting to find out how badly to think of me.
+
+There’s an uglier trick I could pull. I could take a woman who says she gets so downhearted she can hardly stand it, change that to “We got bored” and see how much support I could get for sending her right back out among the stumps.
+
+That took me about as long as it took Jacob to make his joke.
+
+### A question for the other cloakmaker
+
+[The city took the children.](../../source-texts/how-the-other-half-lives.txt#L4578-L4583)
+
+This goes by in the part of a sentence where he’s telling us how long the women have worked together. The daughter’s husband died in a street accident. Twelve years. Half a dollar a cloak. I’d give a fair amount to have that sentence unpacked by the daughter.
+
+Does she know where the children are?
+
+The page won’t tell us. I can make a story out of how important it might be to her to have an address in the city, one they might know, one somebody somewhere in an office might still have written down. In a few minutes I could have you furious with the missionaries for taking her away from that address. I’d have quite a job getting you back if the daughter turned out to have absolutely adored New Jersey and come home out of concern for her mother.
+
+Even the lovely word *we* in the mother’s account has its limits. Two tickets back to New York would tell us which way the women went. I’d still like to have heard from each of them about which way she’d wanted to go.
+
+It matters especially in a book whose author takes some pretty big liberties with the people he meets. Earlier in this chapter [he’s working out who’s likely to grow flowers on the basis of ethnic origin](../../source-texts/how-the-other-half-lives.txt#L4298-L4314). A few pages of this and you want to go and warn everybody that a man’s coming with a notebook, for God’s sake get that geranium in off the windowsill or he’ll have a theory about your grandparents.
+
+I laugh at him there. Give me a woman whose husband was killed and see how quickly I’m at the window with a theory of my own.
+
+There’s even a chance that one of the loneliest places either of them ever lived was a room with the other one in it. You can love a person so much you’ll give up a house for her and be in fairly urgent need of hearing somebody else start a sentence.
+
+### “Are you the spring man or the clock man?”
+
+Who’s had the best education in this chapter?
+
+My money’s on [the biggest girl in the hall](../../source-texts/how-the-other-half-lives.txt#L4555-L4565).
+
+She’s playing. There’s a knock. She can get from playing to lying to a grown man about the whereabouts of her mother at a speed that suggests considerable natural ability or plenty of practice. Then it occurs to her to check his credentials. Here I think she might be getting better at this than the person who taught her, if anybody did.
+
+She offers him two jobs.
+
+He has a third.
+
+I’m trying to imagine how you get to be that good at asking a stranger a question without giving away the thing you’ve already taken the trouble to conceal. She doesn’t say *Who are you and what do you want with my mother?* The man hasn’t even got to know Mrs. Smith’s her mother. She could be an exceptionally well-informed little neighbor. And it’s a nice chatty question. If you’ve been out half the morning collecting on clocks you might be quite pleased to find somebody who takes an interest in your work.
+
+Riis has come to give Mrs. Smith work. The door opens very quickly.
+
+He reckons the children are picking up a bad habit about money. You could tell another story about the morning’s instruction. Think what the adults in that hall have been able to teach the children about the use of a door.
+
+[Go back to the very first thing he looks for](../../source-texts/how-the-other-half-lives.txt#L4171-L4182) in trying to tell a better class of apartment building from a worse one. A lock. Can people keep the world from coming in on them at all hours? He’s magnificent about how badly you might want that privilege. He practically makes a hymn to privacy out of the few seconds it takes to get into a building.
+
+Here he is, well inside one, and the children are operating a second lock.
+
+I can’t find out whether Mrs. Smith got enough work to pay what she owed. I do know there’s quite a lot a clock man could do to change the meaning of a knock for a child who’s listening. Suppose he always comes on a Thursday, lets her know it’s all right for her to keep playing, leaves a slip for her mother and goes. Suppose instead he calls down the whole length of the stairwell to his partner that it’s the damnedest thing how often the poor lady’s out considering what it cost to furnish the place.
+
+In my second version a child of six could probably get a laugh out of the other children tomorrow simply by calling “Mrs. Smith!” in a certain voice.
+
+He’s had one lesson. He knows where to put the weight on *Smith*. He can’t possibly know how the payments work. He knows who it’s all right to do this to.
+
+### A very small number of evictions
+
+[Five thousand warrants in a year in one court, probably fewer than fifty evictions in the district](../../source-texts/how-the-other-half-lives.txt#L4595-L4608), according to Riis. He has a second joke. An elected judge with an eye on the number of votes in a building can be counted on to take a pretty keen interest in the tenant’s case. Whose case? The judge’s own.
+
+I laughed. That one I’m keeping.
+
+If I worked in that court I’d be very interested in hearing from some of the people who went home with time to come up with the money and came up with it. I’m wondering how many of the successes in the judge’s account you could also find in a grocer’s books.
+
+Riis has done us the favor of following one rent payment [all the way to a little boy’s mouth](../../source-texts/how-the-other-half-lives.txt#L3794-L3814), in another chapter. Eight people, one wage. A woman fetches breakfast for the family in a basket. A child goes to pick up their dinner. The woman herself has to be at the shop and eats bread there. The reporter asks her about this in front of her sick husband, in the course of which he becomes uncomfortably aware of what it’s costing her to answer his questions. At supper they’re all together. Bread and sausage and as much as they want, isn’t that right? She has her hand in the boy’s hair. He nods. The week the rent comes due they cut back on the food.
+
+There’s no mention of a warrant in their case. They can be this successful without ever coming to the attention of a judge.
+
+Or take a man who’s managed to settle things privately with his landlord. [An inspector asks a man why on earth he pays twenty-five dollars a month for three small rooms.](../../source-texts/how-the-other-half-lives.txt#L851-L862) He’s already asked the landlord to come down on the price. Asking again could put him and everything he owns in the street. He pays. Riis introduces the incident as amusing, gets a little performance out of the way he prints the man’s speech and then offers what seems to me a remarkably good idea about how somebody might get to be that kind of landlord. He calls him [“an apt pupil”](../../source-texts/how-the-other-half-lives.txt#L864-L867).
+
+You could learn an awful lot about how to make people pay you by being scared shitless yourself on the first of the month for a few years.
+
+There’s another pupil in the neighborhood. Listen to me two paragraphs up. *Managed to settle things privately.* Where did I learn to make it sound like a considerable achievement on the part of both men to have got through this transaction without attracting any attention from the neighbors?
+
+I wonder what the going rate is for keeping quiet in three small rooms.
+
+### The Wednesday night house league
+
+Here’s an invention for ten frames. Our own time, a little bowling alley, the last night of the season. Put the score sheets on a long table by the front windows where the buses pull up.
+
+**First**
+
+Lo comes in with a request for an announcement over the microphone. She would like to rent a room in the neighborhood. She can go to six hundred including utilities. She can move in Saturday. No cats.
+
+“Afraid you’ll have to leave him outside,” says Eddie.
+
+“She’s allergic,” says his son Kit.
+
+“Christ, I know. I was trying to be funny.”
+
+“It’s a cat,” says Kit.
+
+“I know what a cat is.”
+
+“Who’s him?”
+
+“The cat.”
+
+“She hasn’t got a cat.”
+
+There are times when Eddie wonders how on earth he’s going to leave this business to the boy.
+
+**Second**
+
+Eddie’s quite fond of Lo. For years now on Wednesday nights she’s sat at the table by the window and taken an interest in the league. She can tell by the way a man turns round after the ball’s left his hand whether he’s going to blame the ball or the management. On the night of his divorce Eddie himself bowled four games in a sort of waking dream and remembers very little about it except how nice it was at intervals to go up to the front and have Lo tell him how he was doing.
+
+He knows about the sale of the house where she’s rented the upstairs for sixteen years. She’s got till Saturday. He’s put in a fair amount of time on the phone on her behalf and come up with something downright spectacular. A little brick house out by the lake, sharing with one other woman. Separate bathroom, a porch, a washing machine. Five hundred. The woman’s his aunt. She’ll guarantee Lo the room for a year. She’s gone out there twice already and the second time they had a very good lunch.
+
+It’s been quite a blow to hear that Lo’s still looking.
+
+“Tell ’em about the view,” he says, handing Kit the microphone.
+
+“What view?”
+
+“She’s got to be able to see lane six from the bedroom.”
+
+That one comes through beautifully.
+
+**Third**
+
+Kit puts on the voice of the lady who draws the winning numbers on the television.
+
+“Can you help this woman? She’s about to be made homeless. She’s turned down a lovely home on the lake and she’s holding out for a view of lane six.”
+
+He’s got a rather nice way of coming down a whole octave on the six.
+
+There’s a roar from the team on six. A man on three calls out an offer of a little place in Paris. Could he send over some pictures?
+
+Lo thinks about the little house on the lake, how clean the bathroom was, how she’s going to live there, how she’ll never again be in this room for what’s just happened, how much she’s going to miss it.
+
+Then she hears the rest of the announcement.
+
+There is no rest of the announcement.
+
+**Fourth**
+
+“Give me that thing.”
+
+Kit hands it to her.
+
+“Six hundred dollars a month with the gas and lights. Saturday. No cats. I’ve got excellent references and I’m willing to trade a photograph of the Eiffel Tower for one of Eddie here picking up a spare.”
+
+Now she’s got them with her. A lady she knows a little comes up to the table to say she’s got a place and can Lo do stairs?
+
+“Yes.”
+
+The rent’s seven fifty.
+
+“Six is as far as I can go.”
+
+“Even with the view?”
+
+Lo waits for the lady to finish laughing. She prefers to do these things privately. There’s a certain amount she gets every month, she’s done the figures all the way out to next spring, and she knows how much meat she can take out of her diet before she starts looking at what else could go.
+
+“Even with the view.”
+
+**Fifth**
+
+At the shoe counter Kit’s doing it again for three girls who’ve come in late. He’s down to a single word, *six*, and the girls are trying to get down there with him.
+
+Eddie tells him to knock it off.
+
+“You said it.”
+
+“Yeah. How about it, Lo, you want us to knock it off?”
+
+“I want you to get back on there and tell them I’m taking the room.”
+
+“Are you?”
+
+“I told your aunt yesterday. She wants to know if you’re bringing your truck.”
+
+Eddie, who for most of the past day has been feeling particularly sorry for his aunt, looks at his phone. There’s a message from her about the truck. It’s been there since breakfast.
+
+“Tell them I’m looking for a room around here any time one comes up. I’ve got to give her a month’s notice.”
+
+Kit goes to get the microphone.
+
+“Your father. They know what you sound like on that thing.”
+
+**Sixth**
+
+Eddie asks if she’d mind if he left out the bit about it being his aunt. There’s a family on five who’ve been after her for a while about taking in their son.
+
+“Fine by me. Make it clear you were lying about me turning it down.”
+
+“I thought you had.”
+
+“Okay, you were wrong.”
+
+“Right.”
+
+“Say you were wrong.”
+
+He does. It’s quite a good announcement. He has them stop bowling to hear it, which costs him something because the next lot have paid for the full hour and he’s going to have to stay open late.
+
+The man with the place in Paris comes by to ask why she wants to move back so badly. He loves the lake. There’s fishing right off the dock. Does she have family here?
+
+“No.”
+
+“A job?”
+
+“Retired.”
+
+“What’s the attraction?”
+
+Lo reaches over and pushes the front door open a crack. For about twenty seconds it does an uncanny imitation of a long goods train putting on the brakes.
+
+“Where else can you get that?”
+
+**Seventh**
+
+She’s put herself to a certain amount of trouble to avoid inviting a gentleman who has a very pleasant wife to come and sit by her once a week and talk about absolutely anything for as long as he can possibly stand it.
+
+She’d take the wife in a heartbeat too.
+
+It’s hard to explain to a person who comes here to bowl how much of an evening you can make out of being the one to whom the bowlers return. You can go quite a long time between visits. There’s the bus and the business of the bus having to make a very tight turn and sometimes having to get a car moved and once having to get a car moved that had a whole family in it eating a chicken. It’s sitting there with a really good piece of news about a bus and having it begin to get old on you that’s going to be the worst of it out at the lake.
+
+She tells Kit about the chicken.
+
+“I know,” he says. “I was on the bus.”
+
+“What?”
+
+“I’ve told you that about forty times.”
+
+**Eighth**
+
+“Can I come out there and take you in on Wednesdays?”
+
+“Have you got a license?”
+
+“September.”
+
+It’s May.
+
+“Does your dad still get his bread out at Miller’s?”
+
+“Every morning.”
+
+“Could I ride back with him?”
+
+“He’s there at five.”
+
+“Jesus, Kit. In the morning?”
+
+He gets out the bus schedule. There’s a perfectly good bus in at four in the afternoon. The trouble is getting home again. They go down the list of bowlers to see who lives out that way. Of the two who do, one’s a man Lo won’t get into a car with again and the other is the lady with the seven hundred and fifty dollar room.
+
+“Want me to ask her?”
+
+“I’ll do it.”
+
+The lady’ll take her for ten dollars a trip. It’s a distance out of her way and she’s got a big car.
+
+Lo’s mentally back at the butcher’s.
+
+“Every other week,” she says. “Can we do every other week?”
+
+“Sure. See you in September.”
+
+The last night of the season. It’s right there on the sheet in front of them.
+
+
+**Ninth**
+
+“What do you do in the summer?” Kit asks her.
+
+“Come down here.”
+
+“Nobody’s here in the summer.”
+
+“You’re here.”
+
+He looks over at the table by the window.
+
+For the first time, in all the years he’s worked here in the school holidays, it occurs to Kit that the lady who comes in to read her paper in the air conditioning and give him a hard time about his girlfriends might be making a special trip downtown to see him.
+
+“I’ll miss you too,” he says.
+
+He gets busy for a while with a small pair of shoes that have somehow got knotted together.
+
+Then he asks his father a question Lo wishes she’d thought to ask about eight frames ago.
+
+“Dad, couldn’t you do something on towel night?”
+
+Once a week, after closing up, Eddie takes the truck out to the gym he also owns a piece of and collects the dirty towels. He’d have to go an extra twenty miles to get her home and get back to the gym. He’ll do it once a month. She can keep her ten dollars. He’d appreciate a little help folding.
+
+**Tenth**
+
+There’s a convention in bowling according to which under certain circumstances you get to play on a little past the end of the game.
+
+It’s July. On the refrigerator in the little house on the lake there’s a photograph of two grown men in matching shirts, on their knees in front of a ball return, looking up into it as though expecting the birth of Christ.
+
+Eddie took it for her. There’s been another one of those nights at the alley and he thought she’d like to see it. He’s right, she loves it. She’s had to chase him for the second ride and has yet to collect. On her one trip in she went to look at a room that’s been empty for ages and as soon as she saw the bathroom she understood why.
+
+She and the aunt get on all right. They share the expense of a big Sunday dinner and have enough left to make sandwiches well into the week. The aunt’s out on the dock most afternoons with a man she met quite recently and is still a bit shy of bringing into the house.
+
+Lo has begun to take the four o’clock bus in on Wednesdays and the last bus out again at six. Forty minutes at the table. Eight fares a month come in a little under what one ride in the big car would have cost. She leaves half her dinner ready to heat up and takes the other half with her. She and Kit have had a very serious conversation about the comparative pleasures of going away to college and coming into possession of a bowling alley. It lasted three weeks.
+
+One evening, on her way out, she finds he’s fixed the front door.
+
+He comes running out after her.
+
+“Wait. Listen to this.”
+
+He’s recorded the squeak on his phone.
+
+They stand together in a little patch of shade and play it for the people waiting for the bus.
+
+### A private front door and a brass band
+
+Back to the book. There’s a surprise waiting a long way toward the end of it for the women who didn’t enjoy the stumps.
+
+Riis has found some housing he’s absolutely crazy about. [It’s in Brooklyn. A. T. White’s buildings.](../../source-texts/how-the-other-half-lives.txt#L7525-L7537) He’s been talking money with the builder, and he’s got plans for us to look at, and he goes through the place with us pretty much as he went through the buildings in Manhattan. [He’s particularly pleased with the front doors.](../../source-texts/how-the-other-half-lives.txt#L7553-L7566) You could live here with hundreds of other families and have to see very few of them. Windows on the street or the yard. Racks on the roof for the washing.
+
+And there’s a [brass band giving weekly concerts in the park](../../source-texts/how-the-other-half-lives.txt#L7566-L7570).
+
+Somebody had to think about that. The cost. Who’d play. Where to put the musicians. How often you’d have them back. Somebody’s had to give the question of what’s going to be going on around here on a summer evening the kind of serious attention a builder might give to getting the laundry dry.
+
+I’d love to credit the mother on Elizabeth Street with having taught him to appreciate this particular feature of the property. I can’t even tell you which place he visited first. And his assurance that the tenants here are [a village of contented people](../../source-texts/how-the-other-half-lives.txt#L7571-L7576) leaves me with a tremendous desire to meet the woman who lives immediately above the trombones.
+
+Still, there it is in the book if you ever need to go back to that meeting and have another try at explaining what went wrong in New Jersey.
+
+Take a copy with you. Put a finger in at the place where the two women come back to the city and another where the band plays. Let the people who have to decide about giving you another place see how a little life in the neighborhood looks to a man when he’s telling you what a fine home you could make there.
+
+Then show them how it looks to the very same man when you ask for it yourself.
+
+---
+
+## The other Lucius
+
+**William Shakespeare · *Timon of Athens* (c. 1606) · Act III, Scene IV · A hall in Timon’s house**
+
+There are two men called Lucius in this play. It’s possible to get all the way through it without noticing. One man has a particularly good opportunity to tell them apart. He’s had to ask both of them for something.
+
+His name is Servilius. His employer, Timon, once famous throughout Athens for his hospitality, has run out of money. The men waiting in the hall have come here early in the morning on behalf of people to whom Timon owes quite substantial sums. Servilius comes down to see if he can get them to go away for a little while.
+
+> SERVILIUS.  
+> If I might beseech you, gentlemen, to repair some other hour, I should  
+> derive much from’t. For take’t of my soul, my lord leans wondrously to  
+> discontent. His comfortable temper has forsook him, he’s much out of  
+> health and keeps his chamber.  
+>
+> LUCIUS.  
+> Many do keep their chambers are not sick.  
+> And if it be so far beyond his health,  
+> Methinks he should the sooner pay his debts  
+> And make a clear way to the gods.  
+>
+> SERVILIUS.  
+> Good gods!  
+
+[Read the three speeches in the hall](../../source-texts/timon-of-athens.txt#L2226-L2239) · [Project Gutenberg #1536](https://www.gutenberg.org/ebooks/1536)
+
+### A slight difficulty with the cast list
+
+Give the first line of that joke to anybody who’s ever been sent to get money out of somebody. There are plenty of people who spend the morning in their bedrooms in excellent health. Give him a second to look around at his colleagues. Any of you gentlemen ever come up against a case of this?
+
+There’s a laugh there at the expense of rich men who leave it to the help to deal with the unpleasantness downstairs. I expect Servilius could tell you a few stories himself.
+
+Then the little extra effort. Even supposing the man’s dying, it’ll be a considerable convenience to him to have settled his bills on the way out.
+
+“Good gods!”
+
+A whole sermon on the subject of human ingratitude couldn’t have done what those two words do for me. A man standing in the hall of a house he knows pretty well has just heard a sound he didn’t know could be made in it.
+
+First time through, I thought I knew the voice.
+
+Turn back two scenes and there’s Lucius, expressing such delicacy of feeling on the subject of his friend Timon’s financial embarrassment that he has a [special request to make of Servilius](../../source-texts/timon-of-athens.txt#L1932-L1955). When you get home, please tell him exactly what I said. Use my very words.
+
+Servilius agrees to do it.
+
+And here he is again. Imagine having to decide which of the two messages you’re to take upstairs.
+
+Then I went looking for something else in the [list of characters](../../source-texts/timon-of-athens.txt#L46-L73).
+
+“LUCIUS, friend of Timon”
+
+Ten lines further down the page.
+
+“LUCIUS, servant of Timon’s creditors”
+
+Oh, hell. There are two of them.
+
+One would be bad enough. One would mean the same man could find it in him to be deeply distressed about an old friend’s troubles in one company and very amusing about them in another. We could follow him home. Find out a little about him. Give the actor a chance to show us how he gets from one performance to the other.
+
+With two of them the question changes. How does a man get a reputation for being fair game among people who might never have met?
+
+### The first person to hear about it
+
+Flaminius has a box under his cloak.
+
+It’s empty. He’s been sent out to borrow fifty talents. His employer has [named the man he’s to go to](../../source-texts/timon-of-athens.txt#L1666-L1688), a lord called Lucullus. The two gentlemen were out hunting together today. Imagine what a pleasant day it must have been for Timon if he could easily have asked the man then and the idea he needed the money hadn’t occurred to him.
+
+He’s just learned that [selling all his land won’t do it](../../source-texts/timon-of-athens.txt#L1590-L1618). Some of it’s gone already. The steward who’s tried again and again to tell him this is in tears. And Timon, who at a dinner party once said the astonishingly beautiful thing that [he’d often wished he were poorer so he could get closer to his friends](../../source-texts/timon-of-athens.txt#L884-L904), has had his wish.
+
+He’s in excellent spirits. Tell them I’m proud the occasion’s come.
+
+It’s an interesting choice of luggage for Flaminius. If there were the least doubt in your mind about how this errand was going to go you might have taken a letter and waited to see if you’d need anything to carry the money home in.
+
+What’s wonderful is that [Lucullus is expecting the box too](../../source-texts/timon-of-athens.txt#L1756-L1795).
+
+Last night he dreamed of a silver washbasin and pitcher. Now, the minute he gets downstairs, what does he see? An excellent young man whom he’s particularly fond of, with something of a very promising size concealed under his clothes.
+
+Bring me some wine. How’s the great man?
+
+Very well.
+
+And what have we here?
+
+The speed with which Lucullus recovers his faculties on learning what’s in the box is one of the joys of the English theater. Before [the wine can get here](../../source-texts/timon-of-athens.txt#L1797-L1808) he’s already established how hard he’s tried to put a stop to Timon’s extravagance. Often, over dinner at Timon’s, he’s spoken quite seriously to him about it. Then gone back for supper expressly to see if he couldn’t get him to spend less.
+
+Listen to that little note of disappointment in “take no warning by my coming.”
+
+It might help to picture him arriving for supper. The last gentleman in Athens who’s willing to risk a second helping in the cause of economy.
+
+There’s a perfectly respectable reason for turning Flaminius down. We’ll get to it as soon as we can get the other servant out of the room.
+
+Here’s the wine.
+
+Lucullus has noticed how intelligent Flaminius is. [He drinks to him.](../../source-texts/timon-of-athens.txt#L1805-L1828) He’s noticed how well the young man understands which side his bread’s buttered on. How quick he is. How sensible. You there with the wine, get out.
+
+Come closer.
+
+Money’s a little tight just now. Lending to a friend on the strength of the friendship alone, without any security, would be a mistake.
+
+Good. We’re done. Let him take that answer home. If Timon decides he’d like to ask for a smaller sum, or an introduction to somebody with a little more to spare, he can do it today. At least he knows where he stands.
+
+Wait a minute.
+
+Three coins come out.
+
+Flaminius can have them if he’ll go home and say he didn’t see Lucullus.
+
+I’ve spent some time thinking about the stretch of pavement between the two houses. How far would you have to get with those coins in your pocket before the most obvious difficulty with this arrangement occurred to you?
+
+Surely the man at home is going to tell you to go back.
+
+Tomorrow morning you’re going to be standing in this very room with the same empty box waiting to find out whether there’s any more money in failing to find the master of the house. You’ve got yourself a nice little job for life. Provided you don’t mind the look on the face of the man who sends you out each day.
+
+Flaminius [throws the money back](../../source-texts/timon-of-athens.txt#L1830-L1840).
+
+The excellent young man is a fool. Just the fellow to work for Timon.
+
+How long did he get to be intelligent?
+
+About as long as it takes you to drink to somebody.
+
+### Shorter than the walk home
+
+We never see Flaminius get back with the box. He has a few things to say while he’s alone about [how recently the man who just tried to buy him had his dinner at Timon’s](../../source-texts/timon-of-athens.txt#L1842-L1857). He’s furious that the dinner’s still doing Lucullus good. Can’t something be done about that?
+
+Then we go out into a public place and [the news has beaten us there](../../source-texts/timon-of-athens.txt#L1859-L1885).
+
+Three strangers are discussing Timon’s affairs with the first Lucius. They’ve never met Timon. They do know that one of his men has been to Lucullus and has come away empty-handed.
+
+Listen closely to the report. The messenger pressed the matter. He went into considerable detail about how badly the money was needed. He was turned down all the same.
+
+Where did they get that?
+
+Flaminius said what he’d come for in one sentence. The business of how urgently the money was needed occupied three words, “great and instant”. His next utterance was in acknowledgment of a toast. His next was to consign the money to the person who worshipped it.
+
+You can check [the whole interview](../../source-texts/timon-of-athens.txt#L1774-L1838) in less than a minute.
+
+I’d be prepared to let a good actor convince me the plea was in the way he held the box. What I can’t get over is that the three coins that went flying back at Lucullus have gone entirely out of the story. Somewhere between the two scenes we’ve lost the extraordinary spectacle of a prosperous man trying to get a servant to help him hide. In its place we’ve got a very good picture of a servant begging.
+
+Lord Lucius is ashamed of his fellow lord. He’d never have behaved that way. Of course he’s had only [little things from Timon](../../source-texts/timon-of-athens.txt#L1887-L1895). Money. Silver. Jewels. That sort of thing. Still, if Timon had made the happy mistake of sending his man to him instead—
+
+And here he is.
+
+### Some small kindnesses
+
+There are entrances you’d pay the price of a seat for. Servilius has actually [broken a sweat](../../source-texts/timon-of-athens.txt#L1895-L1915) looking for this man. And the man is so delighted to see him that he manages to say hello and goodbye in a single breath.
+
+My master’s sent—
+
+What’s he sent? He’s always sending. How am I ever going to thank him? What’s he sent now?
+
+His present need, sir.
+
+Servilius has a wonderful ear. You can hear him salvage a little present for Lucius out of the wreckage of that sentence. He has to do it again when Lucius makes a joke about [how much the man could conceivably want](../../source-texts/timon-of-athens.txt#L1913-L1930). The figure Lucius comes up with in this text is fifty-five hundred talents. We heard Timon ask for fifty.
+
+In the meantime he could get along on less.
+
+That’s twice this man has had to get his employer’s need back into the conversation, once over the pleasure of getting a present, once over the pleasure of making a joke.
+
+And now for [the worst piece of luck](../../source-texts/timon-of-athens.txt#L1932-L1955). Just yesterday Lucius made a purchase. He’s left himself short. Beast that he is. He was actually about to ask Timon for money himself. These gentlemen can bear him out.
+
+Can they?
+
+They were standing right there when he said he’d have been delighted to lend it.
+
+Servilius is asked to convey how painful all this has been for Lucius. What a blow it is to find himself powerless to be kind. One of the great afflictions of his life. Will you do me the kindness of repeating my exact words?
+
+More precisely, “will you befriend me”.
+
+Yes, sir.
+
+There’s a promise of a good turn in it for Servilius. And once Servilius has gone we get two more lines of the interview.
+
+“True, as you said, Timon is shrunk indeed,  
+And he that’s once denied will hardly speed.”
+
+A man who’s been turned down once will have a hell of a time getting anybody to help him.
+
+What a quick promotion. In the space of a breath the fellow who’s just turned him down has become an authority on what happens to people like that.
+
+### The proper order in which to ask
+
+One man remains to be tried in person. Sempronius wants to know [why the hell Timon came to him first](../../source-texts/timon-of-athens.txt#L1998-L2013). There’s Lucius. There’s Lucullus. There’s a fellow called Ventidius, rich as can be since his father died. Timon [got that one out of prison](../../source-texts/timon-of-athens.txt#L291-L315). What’s the matter with asking him?
+
+We did, says the servant. All three have turned him down.
+
+Why the hell did he come to me last?
+
+It’s such a perfect little machine you could wind it up and leave the theater for ten minutes and know precisely what it would be doing when you came back.
+
+Except that Sempronius [has a reason for feeling hurt](../../source-texts/timon-of-athens.txt#L2015-L2035) which I’d be sorry to miss. So far as he can recall, when Timon first started giving things away, he, Sempronius, was the first person who got anything. There’s a piece of information he’s carried around with him possibly for years. On the strength of it he claims a certain distinction among his fellows.
+
+Imagine the ribbing if he turned out to be the one who lent the money after they’d all turned Timon down.
+
+“So it may prove an argument of laughter  
+To th’ rest, and I ’mongst lords be thought a fool.”
+
+Who laughed?
+
+Nobody yet.
+
+Of all the forms of government in Athens this one seems to run at the least expense. A man sitting comfortably at home can get the sound of the others laughing so clearly in his ears that it settles the question of whether somebody in another part of town gets to stay in his house.
+
+Or, more precisely, whether he gets to come out of it. That’s [what the servant thinks about](../../source-texts/timon-of-athens.txt#L2039-L2055) when Sempronius has gone. Has anybody used the locks on the doors at home in years? They’ll be needing them now.
+
+Wait a minute. Weren’t those three messengers sent out at the same time?
+
+[Go back and watch them leave.](../../source-texts/timon-of-athens.txt#L1673-L1688)
+
+In order to come first with Sempronius all that young man had to do was walk a little faster. And in order to get sent straight back to Lucius and Lucullus, all he had to do was come first.
+
+### A house to put his head in
+
+It’s nearly nine. Here’s the other Lucius in the hall, [passing the time of day with his colleagues](../../source-texts/timon-of-athens.txt#L2057-L2116). Timon used to be up with the sun. Getting up a bit later now. The days are getting shorter for him, says Lucius. Getting well on toward winter in his purse. Deep winter. You can reach in a long way and come up with very little.
+
+He’s a wit. He also has a good eye for injustice. One of the men here is trying to collect on jewelry Timon bought to give to the man who sent [one of the other fellows here to collect](../../source-texts/timon-of-athens.txt#L2118-L2141). The recipient’s wearing the stuff. Even Lucius is struck by how much Timon’s going to have to pay for the jewels at this rate.
+
+The man whose master’s wearing them is sick at heart over this assignment. His name is Hortensius. Remember him.
+
+The employers have a case. We’ve seen [one get out the papers](../../source-texts/timon-of-athens.txt#L1223-L1264) and go through what Timon’s missed payments have done to his own credit. Time someone gave him his money back. He gives his man a little instruction in what facial expression to wear to work.
+
+“A visage of demand.”
+
+He even demonstrates what to watch out for. See this thing I’m doing with my hat in my right hand? That’s a gentleman getting rid of you. You’re to stay right there.
+
+And we’ve seen [how promptly his man gets put off till tomorrow](../../source-texts/timon-of-athens.txt#L1321-L1369). Apparently there’s been a whole month of tomorrows.
+
+So I’m prepared to believe the men in the hall have used up quite a bit of shoe leather getting here. I’m prepared to believe the fellow who says he’s ashamed of his errand. I’m unprepared for the ease with which they become the sort of company in which it’s possible to say just about anything about a man whose luck has turned.
+
+Here’s Flavius the steward, trying to get by them with his face covered. They want a word. [He gives them several.](../../source-texts/timon-of-athens.txt#L2173-L2211) Where were you with your bills when your masters were eating their heads off at my master’s expense? There’s nothing left. Let me through.
+
+That answer, says Lucius, won’t serve.
+
+Good for it, says Flavius. Look at the sort of people you serve.
+
+He gets out.
+
+What was that the dismissed gentleman was muttering?
+
+[“No matter what, he’s poor, and that’s revenge enough.”](../../source-texts/timon-of-athens.txt#L2213-L2221)
+
+That’s the second of two men who work for a creditor called Varro. So far his contribution to the morning’s business has been [“By your leave, sir.”](../../source-texts/timon-of-athens.txt#L2173-L2186) Let a man who hasn’t a house to put his head in say what he likes about great buildings.
+
+It’s almost an act of clemency. We can afford to let the insult go. Consider what the man’s going home to.
+
+In comes Servilius to ask for a little time on account of the state Timon’s in. Now you know what the company’s like when Lucius does his bit about clearing up the bills before you go to meet your maker.
+
+Flaminius cries out for help. Timon comes through the door. [Lucius gives the signal](../../source-texts/timon-of-athens.txt#L2241-L2272) to get the bills in.
+
+Hortensius gets his in third.
+
+When the man they’ve crowded round is [offering to pay in drops of blood](../../source-texts/timon-of-athens.txt#L2274-L2310) and has finally torn himself away, there’s time for one more crack about the prospects of getting anything out of a madman.
+
+Hortensius.
+
+As far as I can tell from the page he hasn’t said a word to anybody from the time he spoke of how the errand went against his heart till that “And mine, my lord.” All that time he’s been standing there with an excellent opportunity to study how it’s done.
+
+### The box marked lessons
+
+*An invented letter. A woman making copies of some old family recordings has asked her uncle how to tell two people apart.*
+
+Dear Annie,
+
+If we’re singing it’s easy. I’m the one who has to get up on a chair to hit the high notes. He can do it sitting down. Listen for the scrape of the chair and you’ll know who’s coming in.
+
+If we’re talking, see if one of us says “I seen.” He lived to be eighty-six and never saw anything in his life.
+
+That’s as far as I got with this last night. I got to wondering why you’d want to be able to tell us apart when we were talking. I went down to the car this morning and listened to the whole thing. That’s the last piece of equipment in the family you can play one of those tapes on. The woman next door came across and tapped on my window to see if I was all right.
+
+If it’s the voice that says “How much?” when your mother comes in to tell us who’s on the phone, that’s me.
+
+She says your Uncle Wesley’s on the phone. How much? The other person you can hear doing a pretty good imitation of a truck trying to start on a cold morning is your grandfather laughing.
+
+Did you get the one where he plays the comb? That’s a clean handkerchief stretched over a pocket comb and you hum through it. I’ve seen him bring down the house with that thing in the middle of a perfectly serious piece of music. We’d try to keep him out of the good numbers. Sooner or later you’d see the corner of that white handkerchief.
+
+It was his joke originally. About Wes. The phone’d go and somebody would say it was Wes and Dad would say how much. After a while you could get the laugh by just getting your wallet out. A good many contributors to the upkeep of Wes in that house. He used to borrow my car on Friday and bring it back on Sunday with just enough gas to get it up the driveway provided he took a good run at it.
+
+I was twenty-eight that winter. I had the shop with Dad and I was living over it. Your mother would come in after supper two nights a week to do the books and we’d make a tape for the boys out at the lake who were trying to learn to sing together. That’s why you keep getting the same sixteen bars three times. Once with his part, once with mine, once with both together. Then you turned it over and got the guitar all by itself to see what you could remember.
+
+I must’ve left the machine running while your mother went to get the phone.
+
+I got a chance that night to hear how long it takes a roomful of people to quit laughing once you realize your sister’s walked in the room with the receiver in her hand and the cord stretched to its limit.
+
+You’ll hear me get up.
+
+Wes?
+
+Forty-two dollars.
+
+What?
+
+You asked me how much.
+
+I got the idea right away this was going to be a very bad night. I could’ve bitten through the cord. He’d been living in a place out by the fairgrounds where you paid by the week and the woman who owned it had sold up. He’d known about it for over a month. He’d had an arrangement to go in with one of the men he worked with on a place down by the river. Fellow’s wife had come back. You had to be happy for him, he said.
+
+Well, where’s your stuff?
+
+Here with me.
+
+Where’s here?
+
+For a long time all I could get out of him was how little room he took up, him and all his belongings. He’d got it down to where he could sit on everything he owned and still have enough room beside him for a friend.
+
+I said, Wes, I can’t lend you forty-two dollars. I’m still paying Dad for my half of a building in which it costs me more to keep the pipes warm than I’m making this month.
+
+He said he’d heard all about the pipes. Your mother had told him.
+
+You tried her?
+
+Yes.
+
+You try Dad?
+
+Yes.
+
+What did he say?
+
+He said you’d had a bad month and to leave you alone.
+
+I seem to remember feeling quite put out with the two of them for having decided I was broke without consulting me. Anyway, I got him to tell me where he was. There used to be a place where you could go inside the bus station and have a hot turkey sandwich any time of day or night. He was on the phone outside the men’s room. He could tell me to the penny what it cost to get a room at the little place across the street till Friday when he’d have his check.
+
+I said I’d get back to him and he said fine, he’d be at this number.
+
+Well, that was a mistake. Forty minutes later I’d talked to four people who couldn’t put him up and a man who answered the phone at the bus station who said there was nobody in there answering to that description.
+
+What description did you give him? your mother said.
+
+I said a good-looking fellow about forty with a suit of clothes wrapped round a guitar.
+
+She put her coat on. I took the pickup and she followed me in the car. We found him sitting up the very far end of the counter where the man would’ve had to turn his head a good thirty degrees. He had his back to us. Worried me to see how he was going after the crumbs on the plate with the tip of his finger. He was a man who’d leave the point of a piece of pie on the plate in case somebody else wanted to know what kind it was.
+
+Your mother went to sit down and he put his hand out on the stool.
+
+I’m expecting somebody, he said.
+
+We moved down one. She got three hot sandwiches and a couple of glasses of milk and we sat there with that stool between us and him. The gravy in that place had a great deal of pepper in it. All three of us got to blowing our noses at about the same time and I had a terrible fear I was going to laugh.
+
+Who’re you expecting? I said.
+
+You, he said.
+
+She’d been about to sit down in the place he’d been keeping for me. When I walked in with her he’d had to make up his mind pretty quick whether he wanted to talk to both of us at once.
+
+Your mother took her plate down the other end. I moved my sandwich over and sat on the stool.
+
+That’s the first I knew he’d been giving her money. She’d been having quite a time with your dad out of work and every Friday Wes cashed his check and took her over something for the weekend. She said later it was the only money she had coming in that she could count on getting on the day she was supposed to get it.
+
+Why didn’t you tell Dad?
+
+He knows.
+
+Well, why didn’t you tell me?
+
+He thought it would’ve been interesting to see what I did if I didn’t know.
+
+I’d love to tell you he said that to me. That’s something I came up with sitting in the car this morning. What he actually said was he hadn’t thought of telling me. He wanted to know about the spare bed upstairs.
+
+Have you got anybody in it?
+
+No.
+
+Would you let me sleep there?
+
+I’d had him there before. You might ask your mother how long it took us to get the piano back from the people he sold it to that time. I told him I wasn’t going to have him living up there again and he said he was sorry he’d asked. We finished our sandwiches. After a while he said he’d be glad of the ride over to the other place if I could see my way clear to lending him the money for one night.
+
+How much?
+
+That was an awful moment. I meant it.
+
+He told me.
+
+I had that much and enough for breakfast. I gave it to him and drove him over while your mother took the guitar back to the shop in the car. He didn’t know how cold the rooms would be. It was so close you’d think he could’ve walked. I think we were both trying to get in the last couple of minutes of a conversation that hadn’t gone especially well and that neither one of us was ready to give up on.
+
+I told him I’d call in the morning. He said he’d be at work and I said, Well, you know I get up at five.
+
+Please don’t call me at five, he said.
+
+You free for lunch?
+
+No.
+
+You want me to quit asking?
+
+He said could I bring the guitar when I came in the morning and could I get there at a quarter to seven. We’d have time for coffee if I didn’t mind making it in his room. There was a pot in there.
+
+I went home to get the guitar.
+
+Your mother had put it in the back room at the shop and she was in there herself with a pencil trying to figure out how many Fridays he’d been coming over to her house. I told her to put it away. She told me to go to hell. We got that straightened out in the morning too.
+
+She came over with a bill for the hours she’d spent doing our books since Christmas. We’d been letting her use the car and buying the gas and calling it square. She figured after the use of the car we still owed her a little better than sixty dollars. I spent the first ten minutes looking for a mistake and Dad spent the same ten minutes looking for his glasses and by that time she had his checkbook out on the counter with a pen on it.
+
+He said that was going to finish his chances of getting a new sign up before spring.
+
+She said if he’d pay her every week she’d come over Saturdays and stand out on the road and holler.
+
+Of course he wrote it.
+
+I’d already been over to have coffee with Wes. He’d been down to see the woman in the office and between them they had the rest of the week taken care of. A few hours moving some furniture for the woman who ran the place in exchange for a couple of nights, the balance out of a little advance he could get at work. He said to me, You’re awfully quiet, boy.
+
+I told him I was thinking how many of those four people I called the night before had said how much when they heard his name. Two of them. Both in the exact same tone of voice.
+
+I said I was sorry I’d done that to him and he said so was he. I said I’d like to call them back.
+
+To tell them what?
+
+Well, I was going to tell them about the money you’ve been giving our sister.
+
+He said what the two of them did with their money was their business and what he’d like me to tell those people was where he was staying. He’d lived out by the fairgrounds eleven years. He said you could float out of a place like that like a piece of lint and the way he was fixed just now the only people on earth who knew where he lived were the two of us and the woman who had the key.
+
+I called all four.
+
+One of them wanted to know which way his windows faced. I said towards the bus station and he said he could see the whole front of the place from where he was. He was the man in the tower at the feed mill. Between the two of them they got up quite a little business waving things out the window at one another. A white shirt meant come on over after work. A dark one meant he was going to bed early. One Friday afternoon Wes hung a pair of red long johns out of there and that fellow came running across the road so fast he left his lunch bucket swinging on the hook of the crane.
+
+I asked Wes what in the world red long johns meant.
+
+He said it meant he’d got a place with a room for his boy when he came home from the service.
+
+Now I’ve gone off and written you about everybody but the man you asked me about. You’ll be thinking your grandfather was a hard old customer. He could be. He was also the one who went over there on the bus four nights running with the makings of supper in a covered dish because I’d told him about the crumbs.
+
+He never asked me how much.
+
+Love,  
+Ted
+
+P.S. I was wrong about the comb. You use a piece of paper. He kept it folded up in his handkerchief.
+
+### The best half
+
+Back in Athens, three strangers have been standing in the street for the length of a letter.
+
+There’s one last bit of business in the scene with the first Lucius. The thing that made me put these particular people in a position to overhear one another.
+
+[The First Stranger is indignant.](../../source-texts/timon-of-athens.txt#L1959-L1977) The list of little presents Lucius admitted to was short by a considerable sum. Timon’s money’s been keeping the man afloat. It’s paid his employees. Every time he takes a drink his lips touch Timon’s silver.
+
+Now listen very carefully to [what this stranger says he’d have done](../../source-texts/timon-of-athens.txt#L1982-L1996) if only Timon had sent somebody to him.
+
+He’d have given the best half of everything he owns.
+
+They go out.
+
+I believed him. It took me till they were off the stage to realize I’d heard that speech before, from the man whose conduct has just so disgusted him.
+
+There’s a good distance between the First Stranger and the first Lucius yet. One’s just watched something happen that the other’s done. He’s had the advantage of seeing exactly what it looks like. What an opportunity for a man considering how to conduct himself toward somebody in trouble.
+
+The last time we heard a speech like that, [Servilius came in](../../source-texts/timon-of-athens.txt#L1887-L1899).
+
+He can’t be far down the street.
+
+---
+
+## A bad place to ask directions
+
+**Mark Twain · *The Prince and the Pauper* (1881) · Chapter XI, “At Guildhall”**
+
+Edward Tudor and Tom Canty have exchanged clothes for a few minutes. It’s taking rather longer to exchange them back. Inside London’s Guildhall, Tom has an excellent view of the entertainment. Outside, Edward is the entertainment.
+
+> And while Tom, in his high seat, was gazing upon this ‘wild’ dancing,
+> lost in admiration of the dazzling commingling of kaleidoscopic colours
+> which the whirling turmoil of gaudy figures below him presented, the
+> ragged but real little Prince of Wales was proclaiming his rights and
+> his wrongs, denouncing the impostor, and clamouring for admission at
+> the gates of Guildhall! The crowd enjoyed this episode prodigiously,
+> and pressed forward and craned their necks to see the small rioter.
+> Presently they began to taunt him and mock at him, purposely to goad him
+> into a higher and still more entertaining fury.  Tears of mortification
+> sprang to his eyes, but he stood his ground and defied the mob right
+> royally.  Other taunts followed, added mockings stung him, and he
+> exclaimed--
+>
+> “I tell ye again, you pack of unmannerly curs, I am the Prince of Wales!
+> And all forlorn and friendless as I be, with none to give me word of
+> grace or help me in my need, yet will not I be driven from my ground,
+> but will maintain it!”
+>
+> “Though thou be prince or no prince, ’tis all one, thou be’st a gallant
+> lad, and not friendless neither!  Here stand I by thy side to prove
+> it; and mind I tell thee thou might’st have a worser friend than Miles
+> Hendon and yet not tire thy legs with seeking. Rest thy small jaw, my
+> child; I talk the language of these base kennel-rats like to a very
+> native.”
+
+[Read the three paragraphs in context](../../source-texts/the-prince-and-the-pauper.txt#L2364-L2387) · [Project Gutenberg #1837](https://www.gutenberg.org/ebooks/1837)
+
+### Two perfectly good directions
+
+There’s a street cry in this book that works beautifully the second time we hear it.
+
+The first time it goes like this.
+
+[“Way for his Royal Highness!  Way for the Prince of Wales!”](../../source-texts/the-prince-and-the-pauper.txt#L912-L920)
+
+A large number of people close in on the Prince of Wales. They take him a considerable distance down a road he has no desire to travel. They keep after him for hours.
+
+The second time it goes like this.
+
+[“Way for the King’s messenger!”](../../source-texts/the-prince-and-the-pauper.txt#L2412-L2417)
+
+Everybody gets out of the way.
+
+It helps to have horses.
+
+Still, you could give a boy a very fine education in English by walking him along that road. By the end of the day he’d know how to say a thing so that his fellow citizens would do it, how to say the same thing so they’d do the exact opposite, and how to tell when the people promising to clear a path for him were going to run him out of town.
+
+He might have some difficulty finding his way home.
+
+### How much of the joke do you need to hear?
+
+Go to the palace gates a little earlier in the day. People have come in from the country. Londoners have joined them. Anybody who thinks Tom Canty has a ridiculous ambition in life ought to look at [what everybody else is doing there](../../source-texts/the-prince-and-the-pauper.txt#L663-L682). They’re standing out in the weather in hopes of getting a look at a member of the royal family.
+
+Tom gets a really good look. He gets his face right up against the bars. A soldier sends him spinning into the crowd with a word of instruction on his manners. They laugh. The prince gives the soldier a dressing-down and orders the gates opened. Hats come off. The crowd cheers the prince for coming to the defense of the boy they were laughing at [about three seconds ago](../../source-texts/the-prince-and-the-pauper.txt#L684-L707).
+
+So far a total of one person has had to think up anything to say on his own.
+
+It’s a pretty wonderful thing Edward does next. He takes a good look at Tom in return. Tired. Hungry. Somebody’s been rough with him. He gets him indoors, orders a meal and dismisses the audience. There are people hanging about who might take a critical interest in the way a hungry boy eats his first palace dinner. Edward supplies [some privacy along with the food](../../source-texts/the-prince-and-the-pauper.txt#L709-L726). He stays to talk.
+
+The visit goes beautifully until the boys exchange clothes and Edward notices a bruise on Tom’s hand. Tom starts to say something in mitigation of the soldier’s conduct. [Edward cuts him off.](../../source-texts/the-prince-and-the-pauper.txt#L875-L888) He’s going out to settle this.
+
+When the gate opens again the soldier gets a chance to settle something too.
+
+[“Take that, thou beggar’s spawn, for what thou got’st me from his Highness!”](../../source-texts/the-prince-and-the-pauper.txt#L890-L905)
+
+He hits the boy he believes he’s just been reprimanded for hurting. All that cheering has left Tom in a pretty poor position to come back out through the gate.
+
+If you’d been standing there with your hat in your hand, pleased with the little prince and possibly quite pleased with yourself for having given him such a rousing cheer, how soon would it have occurred to you to wonder who was going to walk the other boy home?
+
+There follows an extraordinarily economical piece of instruction in how to get up a public amusement.
+
+Edward, getting up out of the mud, threatens to have the soldier hanged. The soldier [presents arms](../../source-texts/the-prince-and-the-pauper.txt#L906-L920).
+
+He’s already shown everybody exactly how to do this in earnest. He did it when Tom went in. He has the equipment, the uniform, the years of practice. He can put on the whole magnificence of his office for the benefit of an angry child with mud on his clothes. “I salute your gracious Highness.”
+
+Anybody can do the next bit. You don’t even need a stick.
+
+“Way for the Prince of Wales!”
+
+Somewhere a good piece down the road there must be a place where a person could have joined the fun without having seen the soldier, the bruise, the gate or even the palace. You could have come out of a shop, heard what they were calling out, seen the little figure at the middle of it all and been fully qualified to take part.
+
+Try joining quite late. How would you know when to stop?
+
+### The useful life of an angry boy
+
+Twain gives us the answer in the opening sentence of Chapter IV, with an estimate of the time involved. [“After hours of persistent pursuit and persecution”](../../source-texts/the-prince-and-the-pauper.txt#L925-L939) the crowd leaves him alone. They’ve been able to get a pretty good performance out of him for as long as he can talk. He gets too tired to speak. At that point he’s “no longer of use.”
+
+You know the boy who’ll always give you a rise if you call him by a certain name. You can get three good minutes out of him at dinner. Your cousin knows it too. Your cousin has a friend coming over who’s never seen him do it.
+
+There goes the afternoon.
+
+The nuisance of reading Twain is that he can get you to laugh at the boy too. Edward in a state of high indignation is quite funny. It’s going to take a fairly substantial expansion of the Tower of London to accommodate everybody who’s offended him by suppertime. Twain can rely on a reader to want to see what happens when His Royal Highness attempts to give orders to the next person he meets.
+
+Then comes a break in the entertainment long enough to give you some idea what you’re asking for. Edward has washed the blood off his feet in a brook. He’s come upon a building he recognizes, with scaffolding and workmen all about it. It’s a home for poor and forsaken children. For the first time he’s worked out [two separate grounds for admission](../../source-texts/the-prince-and-the-pauper.txt#L936-L948). His father gave them the place. And he’s as poor and forsaken as anybody in it.
+
+He approaches some boys at play and asks them to carry a message. [He wants to speak to their master.](../../source-texts/the-prince-and-the-pauper.txt#L950-L971)
+
+Has anybody ever answered the telephone at your place of work when the person calling needed to speak to you particularly badly? Have you ever found out considerably later what the person answering the telephone took it upon himself to tell the caller?
+
+It’s possible to run a home for forsaken children, employ a master, put a great sum of money into repairs, keep a small army of tradesmen busy and have the whole question of a child’s getting through to anybody inside settled by a boy taking a break from leapfrog.
+
+One boy asks if he’s the prince’s messenger. Edward goes for the sword he’s no longer wearing. Another boy spots the empty gesture and calls everybody’s attention to it. Maybe he’s the prince himself. Edward confirms this excellent piece of guesswork and reminds the boys who feeds them.
+
+Now the first boy has a truly ingenious idea. He’ll make fun of himself too. [“Ho, swine, slaves, pensioners of his grace’s princely father”](../../source-texts/the-prince-and-the-pauper.txt#L973-L993) gets everybody in on the joke about having to live on somebody else’s bounty. Down they all go on their knees. For a moment the boy who might have had to hang his head at a reminder of where his dinner comes from is directing a very successful comedy about the subject.
+
+Edward kicks the nearest boy and promises to build him a gallows.
+
+[“Ah, but this was not a joke--this was going beyond fun.”](../../source-texts/the-prince-and-the-pauper.txt#L993-L1007)
+
+There are some very good reasons for the boy who got kicked to want Edward a considerable distance away from him. He could reasonably expect an adult to come out and see to it. Two boys now have a use for that master.
+
+They call the dogs.
+
+### What the city has taught him
+
+By the time Edward gets back into the thickly built part of London his hands are bleeding too. He has a street address in mind. He knows the name of the court where Tom lives. He’s worked out what the family might be able to do for him. And in a city packed with people, he’s trying to find it by [repeating the name to himself](../../source-texts/the-prince-and-the-pauper.txt#L1009-L1031).
+
+“He had ceased to ask questions of anyone, since they brought him only insult instead of information.”
+
+That’s the sentence that got me.
+
+It’s possible that the next twenty people he passed would have known the way and been delighted to tell him.
+
+Think how you’d describe your encounter with that boy if you’d been the seventeenth. He was walking along muttering. Looked a sight. Didn’t say anything to me.
+
+What a very extensive piece of work the people farther up the road have done on your behalf.
+
+
+### Photographs from the River Run
+
+*An invented Sunday in an American town. The pictures were taken for the weekly paper. The photographer, Hal, and a woman who keeps turning up in the pictures, Della, went through them together afterward. They agreed the paper could have the captions.*
+
+#### 0036 · Before the start
+
+**Hal** — That white thing strung across the street is supposed to be the river. The Scouts did it. They spent two Saturdays cutting little fish out of foil and sticking them all over it and from this distance it looks like a great long strip of gum somebody’s stepped in. You have to get right up under it to appreciate the work.
+
+Two races today. The short one goes once round the lake. The long one goes round twice. They come up Lake Street on the way out and down the other side on the way back. There’s a little island of spectators in between. My ladder’s in there. You can see the shadow.
+
+**Della** — You can see me having breakfast.
+
+**Hal** — Where?
+
+**Della** — Under the R. See that lady with the knitting bag? She gave me a mint.
+
+#### 0109 · Start of the long race
+
+**Hal** — There’s a man in a wedding dress who’s going to be in the lead for about the next hundred yards. I’ve known that man since the day he put his foot through the ceiling of the public library. He’s a very good electrician in spite of it.
+
+**Della** — You get fixing to tell a story about a person, Hal, and I can see you winding the years back to the worst day of their life.
+
+**Hal** — He tells that story himself.
+
+**Della** — I bet he does.
+
+#### 0211 · Looking west from the ladder
+
+**Della** — That’s a pretty good picture to show you the trouble. There’s the school with the red roof. That’s where we spent Saturday night after the fire. On the other side of the runners there’s a little bit of green you can see over the top of that delivery truck. Green awning. That’s the union hall. That’s where we had to go Sunday morning if we needed a place for Sunday night.
+
+Now if you were to put me down in front of the school and turn me loose I could get to that hall in the time it takes you to tell me about the electrician. We used to go there for the fish on Fridays. Till they started trying to get away with cutting up the same piece of fish into three and saying you could have three pieces.
+
+The ladies with the bright vests said you had to go down to the lights to cross. Well, that’s all right. Down at the lights the police said the crossing was up at the school.
+
+**Hal** — The change came over the radio when they found out how many people were still in the school. I’ve got the lady taking the message right here. She’s writing it on her arm.
+
+**Della** — They ought to have sent her down there to show them her arm.
+
+#### 0268 · First appearance of the bell
+
+**Hal** — People ring these as you come by. You get to recognize which one’s your family by the way they do it.
+
+**Della** — That’s the fellow said it first. Red jacket. He’s seen me come by a couple of times with my suitcase. He rings his bell and goes, “One more lap, sweetheart!”
+
+I said something. I know what I said. You want to put that in your paper you go right ahead.
+
+**Hal** — I think we’d have to run it past my mother.
+
+**Della** — She still own it?
+
+**Hal** — She still reads it.
+
+#### 0280 to 0286 · Seven pictures in a second
+
+**Hal** — Here he’s turned toward the other people along the fence. Here the two girls turn and there’s the taller one starting to cup her hands. Here a little kid sitting on his dad’s shoulders has both arms up in the air.
+
+**Della** — That’s how fast I got to be somebody.
+
+**Hal** — They were all calling it by the time you got to me. Even the kid.
+
+**Della** — The little one didn’t get the *sweetheart* till the next trip.
+
+#### 0349 · Woman lifting suitcase
+
+**Della** — One wheel was hanging by a thread. I’d gone back to the school. A man said go round the block and come in along the river and take the footbridge. I wanted to ask him was he sure they’d finished putting the boards back on that bridge. He’d already gone back in.
+
+**Hal** — They take a beautiful picture, those little bridges.
+
+**Della** — They do. Especially when you can see all that water through them.
+
+#### 0401 · My pick for the front page
+
+**Hal** — The leader of the long race coming through for the second time, having to lean way over on the bend. Look straight between his legs and there’s Della going the other way with that same lean on her, carrying the suitcase up off the ground. It’s the sort of thing makes you think you’re pretty good at your job till you remember you took eleven hundred pictures.
+
+I called out to her, “Can you give me that once more?”
+
+**Della** — And I put the suitcase down.
+
+#### 0402 · Same view, runner gone
+
+**Hal** — That woman who’s put her foot up on the rail to do up her shoe is my sister Jo. She’d finished the short one. She’s asking Della something.
+
+**Della** — She asked me how long I was going to be standing there letting her brother tell me what to do. I said I’d give it till the end of the month if I could stand there with the weight off my arms.
+
+**Hal** — I was coming down the ladder by then. A fellow in a vest lifted the tape for me and stopped the runners a second to let me cross. See, I had one of those orange passes for the press.
+
+**Della** — She had an egg sandwich in her pocket. I’ve thought about this quite a bit. That woman went all the way around that lake with an egg sandwich in her pocket.
+
+**Hal** — She worries they’ll run out of bananas.
+
+**Della** — She gave me half and then she went and got us a couple of bananas. She came back and talked awhile about the last time she was down on the river for a race and there was a deer swam right across in front of everybody. I knew what she was doing. I’ve done it myself when you’re sitting with somebody and you can tell if you ask them one more question they’re going to have to cry in front of you.
+
+All the same, I had to know who won.
+
+**Hal** — The deer.
+
+**Della** — Well, she tells it better than you do.
+
+#### 0430 · Taken by Jo, who got hold of the camera
+
+**Hal** — That’s me at the school with my coat over my head trying to make a telephone call where I can hear. There’s a number right on the school door for people who need a ride over. They’d put the sign up on the inside of the glass, face in.
+
+They’d had two vans going round by the freight yards all morning. Last one left about six minutes before I made that call. The man at the hall said they’d sent the drivers home. They had to have the rooms sorted out by ten to tell the hotels which ones to hold. I got as far as telling him he had people still over there at the school and he said he’d had quite a few people assure him they could get there on their own.
+
+**Della** — I was one. I could see the building.
+
+**Hal** — Jo went down to the garage to get the bad wheel off the suitcase. Della and I switched phones. I took hers to call our dad about getting his car in from the back. Della took mine to talk to the man.
+
+**Della** — He said he’d already done me. I said where am I going, then? He said I was staying with my daughter.
+
+My daughter and I spent a good part of the night on the telephone trying to think how we could manage to get two more people into the little place she’s got. I said there was no sense even trying. I don’t know which end of that conversation they heard in the gym.
+
+**Hal** — I thought you lived alone.
+
+**Della** — I did.
+
+#### 0431 · A very good photograph of Jo’s thumb
+
+**Della** — Jo came back with that wheel in her pocket just as I was getting the news. I was learning that I was going to have a room and that my friend Bernice who lived across the landing was already in a car going thirty miles north to a place called the Country Cousin. I’d been trying to get hold of her all morning. Her phone was still plugged into the wall up on the third floor.
+
+I asked the man could he get a message to her.
+
+He said, “Is she family?”
+
+I said, “Look, if you want to know who’d go identify me, it’d be her.”
+
+That’s a terrible thing to say about a person you want to have dinner with.
+
+**Hal** — Did he get the message to her?
+
+**Della** — He said he’d see. I told him to give her my number and say the fish was getting smaller.
+
+#### 0572 · The winners on the platform
+
+**Hal** — Took this through the windshield getting out of town. Jo driving. Della in back. We came round by the freight yards to get to the hall. Seven miles. The man with the clipboard had put Della down for three nights at the motor court by the bowling alley. There was a hot lunch in the hall and you could take a sack along for your supper. They’d run out of the sacks so the man was going out to get some. Same man I’d been ready to reach through the telephone and pull out by his ears.
+
+**Della** — I asked about Wednesday.
+
+**Hal** — He said to come back Tuesday afternoon.
+
+**Della** — He said to come back Tuesday afternoon and see.
+
+#### 0644 · Loading up the rails
+
+**Hal** — It takes about an hour to pick all that stuff up. There’s a fellow comes along behind with a magnet on a stick to get the pins. I was back there because I wanted the names of the people who’d been told to send everybody the wrong way. I’d just about gotten them when a man I’ve known all my life came up to ask if I’d gotten any good ones of that woman with the suitcase.
+
+I said I had.
+
+**Della** — You showed him.
+
+**Hal** — I showed him the one through the runner’s legs.
+
+**Della** — Did you tell him about the school?
+
+**Hal** — After we’d looked at the picture.
+
+#### 0791 · The Country Cousin, Tuesday
+
+**Hal** — That’s about the size of the whole place. They had rooms to spare. The motor court at home had a fishing tournament coming in Wednesday. Jo and I came up here to see about moving Della’s things and found out it cost nine dollars less a night up here. We thought we’d got it all worked out.
+
+**Della** — You get me up there and how am I going to get to work Thursday morning at six? You ever try to get a cab to come out to the Country Cousin? Bernice tried on Monday. She’s still listening for the horn.
+
+**Hal** — I put down the camera and we all went in and sat on the beds.
+
+**Della** — He means he ran out of pictures.
+
+### What happened while Hal was out of film
+
+**Hal** — It’s a digital camera.
+
+**Della** — He never lets me get away with anything.
+
+
+**Bernice** — They took the beds nearest the door so I was able to have the whole other one to myself.
+
+**Della** — Look who’s here.
+
+**Bernice** — I’d been trying all day Monday to get a ride into town to tell them they could have this room back if they’d just put me up somewhere on the bus line. I had a place I could go the first of the month. The people in it had to get out of it first. I found it in Hal’s paper.
+
+**Hal** — Thank you.
+
+**Bernice** — You have to get up early on a Thursday to get any good out of that paper.
+
+**Della** — There was a message for her at the desk when she got in Sunday. She called me that night. Tell him what you said.
+
+**Bernice** — I told her to quit telling people I was going to come live with her. I’d just spent fourteen years getting my son out of the house. I wanted to have some gentlemen callers.
+
+**Hal** — You left that out when you were telling me about Sunday.
+
+**Della** — I thought she meant it.
+
+**Bernice** — I did mean it. What I didn’t know till Tuesday was what she thought I meant by it.
+
+**Della** — If you’d seen us in that building I don’t think you’d have had any more idea than I did which one of us was going over to see the other one the most. I used to lie in bed sometimes and try to count. Especially after her son left. You worry you’re making a nuisance of yourself.
+
+**Bernice** — I was going over there in the morning right after she got up. I’d lost that much sleep over what was going to become of my boy. She had to be at work at six and I could count on a good twenty minutes of company. She never asked. She’d show me what the cat across the alley was up to. He’d sit up in that high bathroom window in the dark waiting for them to pull the cord and then he’d try to catch it.
+
+**Della** — I’d get up a little earlier sometimes.
+
+**Bernice** — See, I didn’t know that either.
+
+**Hal** — We sat there till we had to turn the lamp on. There was a lady at the desk who wanted to know if we were ever going home.
+
+**Bernice** — That got a laugh.
+
+#### 0792 · The lamp, by request
+
+**Bernice** — Here. Let them have a look at what seventeen rooms full of people are trying to read by.
+
+**Hal** — This one we ran. We also ran the number for the union hall with the time in heavy type. They’d extended the rooms through the end of the month. That took care of eleven nights. Getting out to the Country Cousin and back to work for eight mornings was going to cost Della the best part of a paycheck.
+
+**Della** — You left out the part where you were going to do it yourself.
+
+**Hal** — I got her there Wednesday night and brought her back Thursday morning. Then I fell asleep in the middle of an interview with a man about a new way of growing tomatoes.
+
+**Della** — The fellow at the hall had got supper coming up from town every evening, and a ride back into town for anybody who worked nights. I asked who brought the clean sheets. It’s the same laundry does the place where I work. That truck pulls in at a quarter to six.
+
+**Hal** — The driver was willing. His boss said he’d lose his job if he took passengers.
+
+**Della** — His boss also had a contract to do the shirts for the River Run. I know because the next morning when I got in the van to go to work he had one on. He was doing a head count for the race committee. He said we could keep the van for as long as we could fill it.
+
+**Hal** — That was Friday. Thursday we had quite a good argument with the race people over whose expense the van was. The hall could get a driver and a van for fifty dollars a trip. The race people said it was a lot of money to spend getting one woman to work in the morning. Jo said that sounded about right for a group that had paid a man four hundred dollars to tell a lot of people with watches what time it was.
+
+**Bernice** — You could hear her getting ready to say it all the way from out here.
+
+**Della** — They went halves for the week. Seven mornings. We got back out on the supper run every night. On Saturday there were just two of us and the man wanted to call it off for Sunday. I said he could take a few people back the other way for a change. Half the families up there hadn’t seen anybody from home all week. Sunday they had to fold down the front seat to get a stroller in coming back. Three of us had jobs that started early and two more went in to look for apartments. Bernice went in to see a man about a bed.
+
+**Bernice** — For my new place.
+
+**Della** — Oh, she gets to explain things.
+
+#### 0793 · Two empty beds
+
+**Hal** — This one’s an accident. I was putting the camera back in its case. You can see the edge of a hand in the corner.
+
+**Della** — That’s my hand. Keep that one for me, would you?
+
+**Hal** — Sure. I can get you a print.
+
+**Della** — Two. She’s going to want one.
+
+**Bernice** — Ask me.
+
+**Della** — You want one?
+
+**Bernice** — Very much.
+
+**Hal** — Do you know yet where you’re going on the first, Della?
+
+**Della** — I’ve got a room for a month over the garage where your sister got my wheel off. I paid for it Friday. It’s handy to everything. You can lie in bed and smell what they’re having for breakfast at the diner.
+
+**Bernice** — Seven minutes.
+
+**Hal** — From work?
+
+**Bernice** — From my front door. I walked it.
+
+### The last few yards
+
+Back at Guildhall, Miles Hendon has been listening to Edward. Take a look at [which part of the boy’s speech he bothers to contradict](../../source-texts/the-prince-and-the-pauper.txt#L2377-L2387).
+
+“Friendless.”
+
+He could spend a long evening arguing the point about the succession to the English throne. He can settle the question of whether the boy has a friend in about the time it takes to step up alongside him.
+
+The crowd knows just what to do with a second volunteer. [“’Tis another prince in disguise!”](../../source-texts/the-prince-and-the-pauper.txt#L2389-L2417) Miles has a sword and uses it. In a matter of seconds he’s about to be killed. It takes that second cry of *Way* and a charge of horsemen to get them clear.
+
+A very few pages later, outside an inn on London Bridge, a man claiming to be Edward’s father comes forward to take him. Miles does something a little harder than stepping up. He leaves a gap in a sentence where the boy can tell him if he actually wants to go with him. Hendon closes with [“so thou prefer to bide with me.”](../../source-texts/the-prince-and-the-pauper.txt#L2530-L2556)
+
+“I do, I do.”
+
+Up three flights of stairs there’s a bed. Food’s on the way. The boy is asleep [before it gets there](../../source-texts/the-prince-and-the-pauper.txt#L2572-L2584). When they finally get him fed, the extraordinary young man who’s been unable to get directions out of anybody in London has [a question of his own for Miles](../../source-texts/the-prince-and-the-pauper.txt#L2690-L2706).
+
+“I would know thee--tell me thy story.”
+
+That’s quite a return on a couple of hours of friendship. The man who told him to rest his jaw gets to talk about his own life. He’s spent [seven years in a foreign dungeon](../../source-texts/the-prince-and-the-pauper.txt#L2750-L2759) and has just got back to England. “My meagre tale,” he calls it.
+
+One more thing about that address Edward did manage to find on his own, the place with the boys playing leapfrog. Even on the bad night, walking the streets, Edward has an idea about [what ought to happen to those boys](../../source-texts/the-prince-and-the-pauper.txt#L1019-L1025) when he gets his hands on the government. Keep the food. Keep the shelter. Add an education. He thinks it might do something for their hearts.
+
+By the end of the book he’s found somebody to put [at the head of the governors of Christ’s Hospital](../../source-texts/the-prince-and-the-pauper.txt#L7764-L7789).
+
+Tom Canty.
+
+And buried in the notes at the back of the book there’s a description of a later custom of the place, a curiosity called [“Suppings in Public”](../../source-texts/the-prince-and-the-pauper.txt#L8110-L8127). The boys sit down to supper. Visitors walk between the tables to watch them eat. For admission to this spectacle you need a ticket issued by the treasurer or the governors.
+
+There’s a particular governor whose feelings about this arrangement I wish we could consult.
+
+The first meal he ever had at the expense of the Crown, the Prince of Wales himself saw to it that everybody who might have enjoyed watching him eat was sent out of the room.
+
+---
+
+## The shortest walk in Paris
+
+**Victor Hugo · *Les Misérables* (1862) · Volume V, Book Eighth, Chapter IV, “Attraction and Extinction” · Translated by Isabel F. Hapgood**
+
+For a while he’d been getting all the way to the corner of the street where his daughter lives. He’d put his head round the corner, have a look down the street and go home again.
+
+> Soon he no longer came as far as the Rue Saint-Louis. He got as far as
+> the Rue Pavée, shook his head and turned back; then he went no further
+> than the Rue des Trois-Pavillons; then he did not overstep the
+> Blancs-Manteaux. One would have said that he was a pendulum which was
+> no longer wound up, and whose oscillations were growing shorter before
+> ceasing altogether.
+>
+> Every day he emerged from his house at the same hour, he undertook the
+> same trip, but he no longer completed it, and, perhaps without himself
+> being aware of the fact, he constantly shortened it. His whole
+> countenance expressed this single idea: What is the use?—His eye was
+> dim; no more radiance. His tears were also exhausted; they no longer
+> collected in the corner of his eye-lid; that thoughtful eye was dry.
+> The old man’s head was still craned forward; his chin moved at times;
+> the folds in his gaunt neck were painful to behold. Sometimes, when the
+> weather was bad, he had an umbrella under his arm, but he never opened
+> it.
+>
+> The good women of the quarter said: “He is an innocent.” The children
+> followed him and laughed.
+
+[Read the whole walk](../../source-texts/les-miserables.txt#L70812-L70880) · [Project Gutenberg #135](https://www.gutenberg.org/ebooks/135)
+
+### Something you can do with an umbrella
+
+Here’s a part I think I could have got at the age of nine.
+
+The trick would be to keep the head out in front as far as it’ll go and have considerable difficulty getting the rest of yourself up to it. You’d need a good long stretch of pavement and a friend to go along beside you to turn the handle of the imaginary machine that gets you down the street. You could get a laugh out of him having to work harder and harder to produce less and less progress. For the big finish you’d want a little water.
+
+I can see somebody’s older brother being willing to go up to a second-floor window with a saucepan.
+
+I think you could bring the house down under that window just by shifting the umbrella to the other arm.
+
+One of the ugly pleasures of being able to do an imitation of somebody in your neighbourhood is how glad you are to see him coming. There he is! Get a load of the way he does the thing with his mouth. I’ve been doing it wrong. One day he goes by the house without his hat and my God, the expedition we’ll mount to get everybody who knows the act out to see this.
+
+I’d like to take you an unreasonable distance into the future of this joke. There’s been a great deal of business with [a couple of old newspapers](../../source-texts/les-miserables.txt#L71900-L71924), a piece of torn cloth and a man with his heart set on making somebody pay him for a very good piece of information. The information has proved excellent in a way that would have disappointed the gentleman dreadfully. There’s been [an urgent call for a carriage](../../source-texts/les-miserables.txt#L72164-L72189). The old man’s got his daughter back. He’s dying. He’s got very little breath left and there are some things she’s waited practically her whole life to hear. She’s just learned her mother’s name.
+
+Of the very few things he can find time to tell her before he dies, [one is that he went out once without his hat](../../source-texts/les-miserables.txt#L72721-L72743).
+
+Oh, hell.
+
+He knew what he looked like to us.
+
+### How far is it to Cosette’s?
+
+I think I could make a pretty good case for the defence. He’s away in a world of his own. He walks past the place every day and never sees us. He can’t possibly have any idea what we get up to behind him.
+
+You can get [a very good witness for that defence](../../source-texts/les-miserables.txt#L70824-L70850). Victor Hugo says in so many words that at one point on this route the old man sees and hears nothing. Look how interested the author is in what happens to a single tear on its way down that cheek. He knows how far it gets and what Jean Valjean tastes when it gets there. If the man had so much as caught sight of a child doubling up behind a barrel I imagine Hugo could have told us the colour of the kid’s trousers.
+
+We never do find out if he heard them.
+
+What he says at the end of his life is that he must have produced a queer effect on the people who saw him go by. He’s going to considerable trouble to let his daughter know that for all this time when he seemed quite willing to do without her he’d been getting as close to her as he could. Close enough to look down her street. He’s thought about how ridiculous he must have looked doing it.
+
+Would that have cost him a trip or two?
+
+I don’t know. There’s a quite terrible reason for the walks getting shorter that has plenty of evidence in its favour. [One day he can manage three steps](../../source-texts/les-miserables.txt#L70985-L70998). He sits down on a stone post, rests a little and goes back upstairs. The next day he stays in the apartment. The day after that he stays in bed.
+
+Imagine going a second time to a place where you’ve looked foolish trying to get somebody to like you.
+
+Try putting the audience back at their windows for every foot of the way.
+
+### The room upstairs
+
+If you’d gone ahead of him on one of those evenings, knocked at the door and told Cosette you knew somebody who’d dearly love to see her, I wonder if you could have scared up a room for the two of them. The ground floor would do. Somewhere out of the weather where two people might sit down for a minute.
+
+It would have been possible at one point to get a very beautiful room upstairs for the gentleman to live in. [Cosette’s done it up for him herself.](../../source-texts/les-miserables.txt#L70364-L70385) She’s had the greatest fun getting ready to have him. She’s ordered a particularly nice dinner. She’s newly married and she’s got this idea that it ought to be possible to be the happiest woman in Paris and have her dad over to see it.
+
+He won’t go upstairs.
+
+He calls her Madame. He wants her to call him Monsieur Jean. She gets a look at the room he’s picked for their visits and remarks on the beards on the walls. If you want to know what she’s feeling about having her plans come to nothing, she’ll do you a little turn as a landlady ruined by a defaulting lodger. She’ll do [an angry cat](../../source-texts/les-miserables.txt#L70361-L70379). She’s got most of the materials for a good act herself.
+
+Her best line, to my mind, comes as she’s running down the particulars of the conspiracy against her. Neither of these two men will take her side against the other.
+
+[“I am all alone.”](../../source-texts/les-miserables.txt#L70364-L70368)
+
+I’d forgotten whose mouth those words come out of.
+
+Here’s what’s been arranged in her absence. The man she loves as a father has told the man she loves as a husband that he’s been a convict. He’s begged Marius to [keep it from her](../../source-texts/les-miserables.txt#L69649-L69675). What she saw one day when a chain gang passed them has left him very much afraid of what she might feel if she knew. Marius has agreed. There’s the further question of whether Jean Valjean ought ever to see her again.
+
+Marius thinks [it would be better if he didn’t](../../source-texts/les-miserables.txt#L69704-L69718).
+
+There’s a moment that’s worth getting up out of your chair for. Go to a door. See how far you have to open it to have room enough to pass through. Keep hold of the knob.
+
+That’s how far toward living the rest of his life without seeing his child Jean Valjean gets on the first attempt.
+
+He closes the door, turns around and gets out one of the most magnificent collections of completely unserviceable reasons I’ve ever heard for letting a man come over to the house. She used to have [a blue plush hat](../../source-texts/les-miserables.txt#L69724-L69750). He used to live in a little yard out back where he could hear her playing the piano. Surely you remember the hat yourself. Nine years and some months. He’s worked it out almost to the day. Where the hell’s he going to go tonight?
+
+I’d give him the run of the house on the strength of that hat.
+
+Marius gives him every evening. He even undertakes to say [Cosette will be waiting for him](../../source-texts/les-miserables.txt#L69753-L69760).
+
+All this time they’ve been discussing the matter on terms that make the suggestion of getting Cosette in there to see how much of her own evening she’d like to dispose of sound like some positively indecent modern innovation. And yet the young woman herself seems to have been able to work out a perfectly satisfactory answer with the help of Nicolette and a good dinner.
+
+### The missing evening
+
+There’s a lovely bit of comedy in the way Jean Valjean learns to make an hour go further.
+
+Talk about Marius.
+
+Get well into the merits of Marius and it’s possible for a visitor to outstay [two announcements of dinner](../../source-texts/les-miserables.txt#L70633-L70649). Cosette can always think of something to add, and by the time she’s done he’s rested up enough to make another start. He gets to go home very late indeed some nights on the strength of that young man’s accomplishments.
+
+What I want to know is how good a time *he’s* having talking about Marius.
+
+It’s possible he’s having a wonderful time. There are things he knows to the credit of the young man’s courage that he’s extremely well placed to speak to. It’s possible he could bear to hear about practically anybody if Cosette would go on speaking. I wonder a little how often he gets to the end of something about the convent or the children she used to know and feels the evening getting away from him. Quick. What else is admirable about the son of a bitch?
+
+One evening the young couple go back to the garden where they fell in love. Hugo gives them flowers growing right out of the masonry. The wind’s tuning up in the trees for the wedding of the world. It’s an extraordinarily fine day in April to remember being in love in a garden. [They stay out.](../../source-texts/les-miserables.txt#L70562-L70583)
+
+He sits downstairs and waits an hour. Then he goes home.
+
+The next day she can talk of nothing else. She’s had the pleasure of living a whole day over again in her past. She [hasn’t noticed they missed an evening](../../source-texts/les-miserables.txt#L70585-L70590).
+
+I believe I could get through the hour of waiting in fairly good shape. There’s a pleasure in sitting in the dark picturing how glad somebody’s going to be when she opens the door and finds you’ve waited up.
+
+It’s the following evening I’d want a little help with.
+
+What time did you get home?
+
+Did you have any idea I was here?
+
+Did you come down to see if I might be here?
+
+I wonder how many of the apparently idle questions we ask about somebody’s lovely afternoon are an attempt to find the spot in the story where they thought of us.
+
+Hugo gives him quite a different question. He wants to know how they got there.
+
+### How to get somebody to stay away without saying a word
+
+[On foot, she says. Back in a hired carriage.](../../source-texts/les-miserables.txt#L70590-L70611) He’s been worrying about their economies. Why on earth don’t they have a carriage of their own? He’s left her enough money. A little further on she repeats a question her husband’s asked her about [how much of their income she could bear to do without](../../source-texts/les-miserables.txt#L70697-L70718). It’s the part that came from Jean Valjean. It begins to come home to the old man that Marius might have a pretty ugly idea about where the money came from.
+
+In fact Marius is [trying to find somebody to give it back to](../../source-texts/les-miserables.txt#L70916-L70924).
+
+Something quite ingenious happens in this house, easily missed in the excitement of the investigation of a fortune. One day when Jean Valjean comes there’s [no fire in the grate](../../source-texts/les-miserables.txt#L70655-L70678).
+
+Perfectly reasonable. It’s April.
+
+Cosette comes in and observes that it’s bloody freezing in here. Has he asked them to leave the fire out?
+
+Yes, he says. It’s May.
+
+He’s gained a month in the time it takes a young woman to come in and shut the door.
+
+There’s a fire the next day. The armchairs, generally drawn up nice and close to the hearth, [have made it all the way across the room](../../source-texts/les-miserables.txt#L70680-L70689). He hauls them back. The visit goes on even longer than usual.
+
+Next time he comes [there isn’t a chair in the room](../../source-texts/les-miserables.txt#L70720-L70747).
+
+You can get quite a way into the mechanics of making a person unwelcome by asking how much labour it costs him to undo what you’ve done.
+
+It’s April. I can get through an hour with my coat on.
+
+I can carry a chair across a room.
+
+I can go look for Basque, ask him in whose room the armchairs are now to be found, ask him to have the goodness to go and fetch them down, and explain, in case the question comes up, why I think the family would be glad for me to stay.
+
+There. I think we’ve got him.
+
+There’s no scene in which we get to watch Marius issue instructions about the furnishings. Whoever moved them, Hugo is [extraordinarily clear about what Marius is undertaking to do](../../source-texts/les-miserables.txt#L70900-L70914). A little at a time he’ll get Jean Valjean out of the house and as far out of his wife’s thoughts as he can. He has reasons he considers very good indeed. He fears what further questions about the man might bring to light and [what the answers could do to Cosette](../../source-texts/les-miserables.txt#L70042-L70079). He’s given a promise that makes it hard to tell her what’s frightening him. He’d like to do the whole thing gently.
+
+He gets the most extraordinary assistance from the fellow he’s getting rid of.
+
+Who told Basque to take the chairs away? I did. Why? I’ve only got a minute today. You can sit down for a minute, surely? Well, he’d have needed them upstairs in the drawing-room. Whatever for? You’re expecting people tonight.
+
+[“We expect no one.”](../../source-texts/les-miserables.txt#L70750-L70762)
+
+You can practically hear the wheels spinning on the bare floor.
+
+Cosette shrugs. How odd he is! And he goes home.
+
+If this were the little family comedy in which the gentleman does these things out of some private eccentricity I’d have the time of my life watching him furnish an entire evening party for which he’s about to have to think up names and addresses. What a marvellous part for a comic actor with a good stammer and a very dignified coat.
+
+How did the whole house get so ready to enjoy that version of the story?
+
+[They’ve had quite a bit of help.](../../source-texts/les-miserables.txt#L70447-L70464) Toussaint has been telling everybody he’s always been like that. Grandfather knows an entire class of people like him. The old gentleman can give you the name of a marquis who bought himself a palace to have the pleasure of living in the attic. Jean Valjean himself offered up [his own peculiarities](../../source-texts/les-miserables.txt#L70238-L70256) as an explanation the first night. If you happened to be passing the door you might even have heard him.
+
+Out on the street they’ve arrived at another verdict that ought to do just as well for the purpose of getting through a whole summer without having to wonder what’s going on with that man.
+
+It’ll take the children about thirty seconds to learn to do the walk.
+
+### A small error in the delivery of a message
+
+He misses an evening. She feels a twinge. Marius kisses her. She misses the second absence altogether until morning, when she sends Nicolette to find out whether Monsieur Jean is ill and why he didn’t come last night.
+
+[Read the message he sends back.](../../source-texts/les-miserables.txt#L70780-L70807) He’s quite well. He’s busy. He’ll come soon. He might go on a little journey. She knows he takes these trips. No need to worry. No need to think of him.
+
+There’s a little something he said before he dictated the bulletin that I think was the only part of the message worth taking back. When Nicolette repeats her mistress’s question about last night, he very gently corrects her.
+
+[“It is two days since I have been there,”](../../source-texts/les-miserables.txt#L70801-L70804) he says.
+
+Nicolette forgets to mention it.
+
+He’s known all evening the first night that he isn’t going. He’s had all the time it takes to walk there and all the time he’d have been with her, including any extra time he might have got out of talking about Marius, and all the time it takes to walk home. And then he’s done it all again.
+
+It’s the nearest he gets to sending her word of how long the evenings are at his place.
+
+What an astonishing amount of work it’s possible for a group of people to get done without any agreement among them to do it. The grandfather’s had a story to tell. A servant’s condensed a message. A father’s covered up an insult to himself to spare his daughter the knowledge of it. One person in this whole enterprise is actively interested in getting the man out of the house. And if you wanted to put a stop to it, you might have quite a job finding anybody in the house who’d admit there was anything going on.
+
+Hugo, you’d think, would be delighted to have an ally in the inquiry.
+
+He’s going to give us [a little talk on trees](../../source-texts/les-miserables.txt#L70963-L70980).
+
+### What the hell did the tree do?
+
+The young and the old grow apart. It’s a natural process. Look at the branches going off in different directions. Think how much delight there is in the world for young people to go towards. Music and parties and love. Would we have them spend the whole of their youth sitting at home to soften the approach of death for an old man?
+
+There’s a protest worth making here on behalf of every daughter who’s had a perfectly lovely hour out with somebody ruined by the thought of the reception she’ll get when she goes home.
+
+Thank God Cosette got the afternoon in the garden. I hope she gets another hundred. From the importance her father attaches to that carriage I’d say he’s prepared to get her there a damn sight faster.
+
+But did a branch come in here and take the chairs?
+
+And look at the place these two kids have [actually gone on one of their excursions](../../source-texts/les-miserables.txt#L70948-L70964). They’ve been to Vernon. Marius has taken her to visit his father’s grave.
+
+You can get these young people away from the vivid lights and the music. You can get them out of Paris altogether to go and spend a little time in the company of a father. It seems to depend quite a bit on whose father we’re talking about.
+
+When Cosette finally gets into a carriage and hears Marius give the driver her own father’s address, [listen to what comes out of her mouth](../../source-texts/les-miserables.txt#L72185-L72199). How happy she is. She hadn’t dared speak to him of that.
+
+I’d like to set the whole business of the trees aside for the length of time it takes to ask a woman a question in a place where her husband can’t hear the answer.
+
+What did you think would happen if you asked him to take you there?
+
+### A difference of opinion downstairs
+
+Meanwhile somebody feeding a sick man has caught him in the act of [offering an empty water jug as evidence he’s eaten his potatoes](../../source-texts/les-miserables.txt#L70996-L71034).
+
+The woman who looks after the building is particularly hurt about those potatoes. She has a very high opinion of them. She takes the problem of her lodger to her husband. He’s got it all worked out. If the old man’s rich he can have a doctor. If he’s poor he can go without. Without a doctor he’ll die.
+
+[And with a doctor?](../../source-texts/les-miserables.txt#L71045-L71061)
+
+He’ll die.
+
+You can hear that little beauty going round the neighbourhood. Matter of fact, I can hear myself telling it at the expense of the doctor.
+
+She goes outside with an old knife and gets to work on the grass coming up through the pavement. When the doctor passes the end of the street [she gets him upstairs](../../source-texts/les-miserables.txt#L71063-L71103).
+
+Well, he’s very ill. He seems to have lost somebody dear to him.
+
+What did he tell you?
+
+That he’s in good health.
+
+It’s a wonderful cross-examination. She’s the first person to come along in some time who seems to be alive to the possibility that it might matter a great deal to find out which of two wildly different reports on the same man to believe. She gets the doctor’s commitment to come back. He wants somebody else to come too.
+
+I think I know a person who could tell her how far up the street she’d need to go to find out who.
+
+### A benefit performance
+
+*An invention. I’ve let one of the laughing children grow up to earn a living on the stage. What follows is from an imaginary evening in the theatre given to help pay the rent on the rooms above a bakery. A bill at the entrance promises, at the particular request of the baker’s wife, the last performance anywhere of the five children’s walk in The Gentleman in the Rain.*
+
+When I was ten my mother used to say, “Do the gentleman.”
+
+Like that, with the thumb over the shoulder.
+
+We lived opposite him. I used to do the gentleman in the rain with a rolled-up stocking in the crook of my arm. There was good money in it on a wet day when the people in the shop had to wait to get home with their bread. One gentleman gave me the heel of his loaf and told me to see if I could get half as much butter out of my mother as I’d got out of the performance.
+
+There were five of us doing him eventually. We’d come down the street in order of size and each go as far as he’d gone on a different day of the week. When it got to the little one she had so little way to go she just put her foot out of the door and took it in again. I’m sorry to tell you I’ve had occasion some nights to think that the best piece of business I ever arranged for the stage was done by a girl of four.
+
+I can give you his voice.
+
+No, I won’t need the stocking, thank you.
+
+He spoke very quietly and very precisely. You might say he was accustomed to living in a house with a baby asleep. The morning I first heard him I was in the lodge across the way doing the girl who’d just come in. Her name was Nicolette.
+
+She’d had a little trouble with some gentlemen outside who wanted to know who she was calling on. A very pretty girl. When she’d had enough of them she’d picked out the handsomest and asked if his mother knew he was old enough to be out of doors in long trousers.
+
+I followed her in. I wanted a second look at the way she did her eyes.
+
+Well, by and by she came downstairs again and I did her for the portress. The girl herself took it in very good part. She asked if I could do the gentleman upstairs and I told her certainly and she said she’d see what I could do with a whole conversation. She did herself, which wasn’t very good, and I did him.
+
+She asked me why I hadn’t come last night.
+
+I had my answer ready. I was going to say I’d gone out for a walk and met myself coming home.
+
+Before I could do it the gentleman spoke from the stairs. He’d followed her down a little way. He wanted to make sure the young lady wouldn’t give Madame any cause for alarm.
+
+I’m afraid it gave us all a fright.
+
+She said, “You can depend on me, sir. It’s only that she missed you yesterday.”
+
+And he said a thing for the second time that morning, as the girl informed me afterwards. I’ll give it to you as nearly as I can.
+
+*It is two days since I have been there.*
+
+I put the little weight on the *two* a bit too heavily. At one time I could get it exactly.
+
+Nicolette gave me a copper to do the lot at the house where she worked. I was to bring round some little rolls they bought from us. We generally sent a boy. My mother counted the rolls twice when I volunteered to go.
+
+Well. The cook was delighted. The manservant said I ought to be in the theatre. They had me do the whole walk, which by then I could do on the spot if you’d give me a little room behind to stick out my backside. He laughed till he had to hold on to the table.
+
+I wanted to know whether the lady of the house wouldn’t care to see it.
+
+“Oh, no,” he said. “She’s very fond of him.”
+
+I asked him why the devil he thought I did it.
+
+* * *
+
+There was some talk at home that evening. My mother said the people at that house were extremely particular about their rolls and she’d send the boy in future. I’d earned myself a sore ear by repeating my question to her with the same degree of emphasis I’d given it in the kitchen.
+
+It was quite a time after that, when the gentleman across the way was down to a matter of a few yards, that my little sister made the mistake of doing him for the portress.
+
+“Do you know he has nobody in the world to come and see him?”
+
+I said that was very easy to explain. He was away on a journey.
+
+That cost me the other ear. The old lady had had to give that very answer to the girl who came to the house and it had been very much against her better judgment. The first time he’d made her say it she’d had to stand with her back against the door because if anybody’d opened it they’d have seen him on the stairs.
+
+I told her where to find the girl.
+
+She said she knew where to find her. What was she to say to her? The man paid his rent and had as good a right to be away as anybody.
+
+I said, “Did you ever think to tell her what he said about the two days?”
+
+Well, she sent me over to get the girl. By the time I came back they had the doctor in.
+
+I propose to leave out the doctor. We’ve had a contribution of ten francs from a gentleman in the second row and I’ve a pretty good idea what it’s for.
+
+* * *
+
+The gentleman upstairs was very much opposed to having anybody sent for. The portress told him nobody would be sent for. She’d like some advice on what she might have for her own supper, as she’d had a good deal of work to do lately and was getting very tired of eating what he’d left of his.
+
+He said he would think about it.
+
+“And the girl who comes about the journey is downstairs. She’s brought a friend who does imitations. Would you like a little entertainment?”
+
+He wouldn’t.
+
+I ought to tell you I had my foot on the bottom stair when he said that. I’d been thinking all the way across the street how well I could do the doctor. For some reason I was desperately anxious to give him pleasure.
+
+The girl said, very loud from downstairs, “Monsieur, I told Madame everything you said to tell her. I’m afraid I left something out.”
+
+She told him what it was.
+
+He called her in and had the door shut. We were some time getting any more news. My sister brought us over a pie my mother had made too wet to sell and the three of us had most of it gone before the girl came out. She took the rest upstairs. I got the dish back that evening with a request to know whether the next time my mother had an accident of that sort she’d send the result across hot and put it on his bill.
+
+Our first regular customer for my mother’s cooking. I wish she’d lived to see the crowd of you here tonight on account of it.
+
+As for Madame, the girl could tell her anything she remembered of the occasion on which she’d been sent across the first time. There was a very strict understanding she was to let him get back from his journey in his own good time.
+
+“Does she have to wait until he’s home to write him a letter?” I asked.
+
+Nicolette walked all the way down to the corner and then she came back.
+
+“Do you happen to have any idea,” she said, “what I’m going to tell them I was doing all this time?”
+
+I supplied her with an account of the troubles we’d been having with the flour and the necessity of going to another baker’s for their morning rolls, together with six samples. My father made me pay him for the samples. I believe they came to twice what I’d earned at the house.
+
+* * *
+
+When the girl came to fetch the rolls next morning she said they’d been carefully instructed at the house to give the gentleman every opportunity to enjoy his retirement. The master had seen to it that the minute she opened her mouth about the old man the mistress had plenty to occupy her. And whatever put it into my head that ladies who wanted letters carried about Paris had to depend on little boys?
+
+I said when they put one in the post they’d have a little trouble with the gentleman being away and everything.
+
+She said Madame was going to call on him.
+
+I said that was the very thing he didn’t want.
+
+“I told her that. She said, ‘Very well. What does he want?’ And I could no more tell her than you could.”
+
+That’s where my sister comes in again. Four years old. She’d been cutting small pieces out of the samples we had left and taking them across the street to give the old lady a little variety in her meals.
+
+She knew exactly what the gentleman wanted. He’d told her when she went up to get the pie dish.
+
+“Does he know we do him?” I asked her.
+
+“Yes,” she said.
+
+“Has he seen us?”
+
+“Yes.”
+
+“What does he want?”
+
+“He wants you to do his daughter.”
+
+Ladies and gentlemen, that was my first engagement to play a part I had to go out and learn.
+
+* * *
+
+I went round with the rolls. I got Nicolette to point her out to me on the stairs. She was going out. Her hat was giving her some trouble. A bit of the lining was coming down over one eye and she had to lift the hat a little, poke at the lining with the end of a finger and put the pin back in from the other side.
+
+My first performance I gave in the course of a visit to collect for the pie. I did the hat for him with a sieve. He watched me very closely. When I’d finished he said, “I know. The blue one.”
+
+Then he told me she’d grown out of the blue one years ago. He asked if she’d spoken to me.
+
+Well. I’d got about half a dozen words out of her. She’d wanted to know if I could find her someone to carry a note.
+
+“Where to?” he said.
+
+“Here,” I said. “I’ve got it in my pocket.”
+
+You should have seen how carefully he opened that letter. There was hardly anything in it. She’d been told you could get a letter to him at this address. She’d heard what he’d said to Nicolette. She’d been doing a reckoning of her own. There was the afternoon she’d been out in the garden with her husband and forgotten the time.
+
+*Three evenings, Papa.*
+
+He had me read him the letter after he’d read it himself. I had the good sense to ask if he’d prefer me to do it in my own voice.
+
+We wrote a good many answers to that letter. There was a period of three days in which he had me over to the house four or five times a day and every time I had to carry away the last answer and see it put in the fire at the bakehouse. Then my mother found out what I’d been neglecting to do in the way of deliveries and he had to get by with the services of the girl of four. I used to come in to find them both asleep and the latest letter on the floor.
+
+On Saturday we sent one. His daughter could write him whenever she pleased. Letters would reach him at home.
+
+“He ought to know better than to tell her that,” Nicolette said.
+
+And she was right. The next letter came with a man who wanted an answer and was prepared to wait for it. A very handsome young man. He said the lady had been greatly disturbed to discover her father had been ill and he’d come to see for himself how the old gentleman was doing. I got a good look at him from the shop and got over there with a basket in time to hear him ask the portress when the gentleman had got back from his journey.
+
+Now that woman could remember who was in the house at any hour of the day or night going back fifteen years. For the life of her she couldn’t remember when he’d got back.
+
+The young man went upstairs. The gentleman asked him if he’d take a seat. And as soon as he sat down the old gentleman made the mistake of asking him a question to which he’d once got a very poor answer.
+
+“Sir, do you think I ought to see her?”
+
+What would you have had the young man say? Whatever you choose, make it last an hour. My sister and I spent it in the lodge arguing over which of us would get to do him for our mother. By the time we got up there the old gentleman had torn the second letter in half. He asked me to take it away.
+
+I handed it back to him. I said I could do the young man for him if he liked.
+
+“Do him,” he said.
+
+So I did him outside, and on the stairs, and asking the portress the question about the journey. Then I went behind the door and did him coming out again and looking for his gloves and doing up his coat in front of the glass downstairs. There was a little pause.
+
+“Is that all?”
+
+“It’s all I saw.”
+
+“Well,” he said, “I can do the rest.”
+
+* * *
+
+I’m going to ask you to take my word for it that if that man had gone on the stage I’d have had to stick to selling bread.
+
+It was an exquisite performance of a very young man trying to find a kind way of saying a very unkind thing. The great labour of it. The long time it took him to be sure he’d finished saying it. The number of times he stopped to let the other fellow agree with him and the speed with which the other fellow did. He played both parts.
+
+When he did himself he had his head out in front exactly the way I used to do it.
+
+I laughed. He said it was a very good likeness, wasn’t it?
+
+After a little he said, “I wish you’d been here.”
+
+He put the two pieces of the letter side by side on the table. We agreed that the lady who wrote it could hardly have had the benefit of the performance we’d just given. Would it be possible to send her some account of it?
+
+It turned out she’d had a fair idea how it would go. Her husband had told her he’d prefer to have the house to themselves. She’d suggested calling on her father where he lived. He’d been quite sure her father would like his privacy. They’d spent a very unpleasant evening at home on the strength of their two different opinions of what the gentleman wanted. Now here was the question in the second half of her note.
+
+*May I come on Tuesday?*
+
+He had my sister hold down the two halves of the letter while he wrote on the back of one of them. He did it so quickly she had all the pleasure of taking it over to the lady herself, with the boy who did the rounds.
+
+The second and last time I did the hat for him was on a wet Tuesday. He’d asked me to remind him which way the pin went in before the lady arrived and I was in the middle of it when we heard her voice below. The lady was at the front door of the shop getting the pin to go in right. He got up to have a look out of the window at her. I went across to take her umbrella while she got her hat straight.
+
+For the rest of the afternoon my sister and I had the considerable satisfaction of seeing my father do the deliveries.
+
+You’d like to know what the gentleman and his daughter said to each other. I’ll have to give you the same answer I gave the gentleman when he asked me to do the rest of the young man’s visit.
+
+I can do them arriving and I can do them going away.
+
+* * *
+
+What I can give you, before we take up the collection, is a fair idea of the way they used to do *us*.
+
+That lady could do my sister going in and out of a door all afternoon on one foot. Once he got his strength back a little he could do her too. My mother got to see it the day she took their dinner up herself. She charged for two dinners and two fresh rolls every Tuesday for the rest of the summer. Whenever the lady sent word she couldn’t come, my mother put on a clean apron and ate the other dinner with him, at his expense.
+
+As for the rent on the rooms above the bakery, we’ve got as far as the end of next month if the people standing at the back paid to get in. The baker’s wife has asked me to make a little announcement.
+
+She says I’m to quit telling people she wants me to give up doing the gentleman because it was a cruel thing to do. She says she’d be the last person in the world to give an opinion on that.
+
+She wants me to quit doing her.
+
+She says after thirty years of seeing her great lump of a brother go in and out of doors on one foot she’d like a turn at doing me.
+
+I must ask your indulgence. It takes her some time to get here from the back.
+
+Oh, dear God. Do I really walk like that?
+
+### Who’s allowed to finish the sentence?
+
+That’s as far as I’ll let the children take over. In Hugo the afternoon I gave this family comes much too late. When Marius finally goes over to the old man’s rooms he’s learned that the money was honestly earned and [whose back it was that carried him out of the fighting](../../source-texts/les-miserables.txt#L72331-L72362). He’s wild with remorse. Jean Valjean explains [why he kept the good news about himself such a profound secret](../../source-texts/les-miserables.txt#L72365-L72372). He knew Marius would have made him stay.
+
+How far back would you have to go to find somebody in this business who’d be willing to let him stay for the pleasure of his company, with no evidence whatever of his having done anything heroic?
+
+All the way back to the young woman who wanted him upstairs for dinner.
+
+There’s a place in the account of the visits where we can almost see the conversation I’d most like to hear. Cosette’s asked if he’s angry with her for being happy. He says her happiness has been the whole object of his life. God can dismiss him now. There’s a question of a kind you might spend the rest of your life on with somebody you love. What will you do with yourself when the thing that gave your days a purpose has come off better than you ever dared hope?
+
+[Listen to what she hears in his answer.](../../source-texts/les-miserables.txt#L70382-L70403) He’s slipped back into the old familiar way of addressing her. She throws her arms round his neck.
+
+I’m all for that interruption. I’d like them to have the use of a room long enough to get back to the question. For all the extravagant things that happen in this book, my idea of a happy ending for those two is so modest it’s embarrassing. A bit of a fire. A chair apiece. Time after supper for the kind of deep, meaningful, emotionally and spiritually expansive human connection and conversation in which a daughter might be able to tell her father how much of the pleasure of being happy lay in the prospect of getting to tell him about it.
+
+And every time I go back outside with those kids it gets harder to tell how much they’d have to learn to be able to give the old man a very good account of what his days might be worth to somebody else. They know his hours. They can tell when he’s missed a day. They’re ready to drop whatever they’re doing when he comes down the steps.
+
+Think how little they’d have to change, on the day he only made it as far as the post, to be the first people in Paris to go and sit with him.
+
+---
+
+### The long way round
+
+I’d told my daughter a good many things about Rita.
+
+I’d told her you could get from the meat counter to the milk in a little under forty minutes if Rita had caught sight of you over the top of the frozen food.
+
+I’d told her that on the night the clocks went back it was a comfort to think that somewhere a person who’d been on the phone with Rita would be getting an hour of his life back.
+
+I’d told her that if the man from the gas company had stayed long enough to let Rita finish telling him about her bill he’d have had to read the meter again on the way out.
+
+That last one was my brother’s. I’d had some success with it at a pretty low point in my life when I couldn’t seem to think of a funny thing to say on my own.
+
+What I’d done for my daughter was show her how to get to the milk through the stockroom.
+
+* * *
+
+It started the year Rita’s husband got sick. At first the news you got between the meat and the milk was about him. After he died she went back to work for a dry cleaner at the other end of town and for a while you could get some very interesting particulars of how much they charged to get various things out of a wedding dress. Then they let her go. A couple of people had trouble getting their own clothes back. She maintained to the end that if you could go to a dinner party in another woman’s good black dress and never know the difference till a week later when you went looking for a belt, how the hell was a girl who came in at three in the afternoon supposed to know?
+
+She’d lost a hearing that spring and they were putting her out. Her nephew was coming off the road in a week and he’d have the use of the downstairs flat at his place by the first of the month. We were taking the furniture over there to put it in his garage. She was going to spend the week with a cousin who lived quite a distance up the lake.
+
+It had been a remarkably busy morning on the telephone for all concerned. At a quarter to ten the cousin’s husband had asked if anybody could think of a good reason why a woman who talked as much as Rita couldn’t have mentioned that she had a dog.
+
+At ten Rita had gone back upstairs and sat on the edge of the tub with the dog between her knees till my daughter went up to see what was keeping her.
+
+It was when they came down together that I kissed her.
+
+* * *
+
+“I’m sorry,” I said.
+
+“You going to tell me what you said about me?”
+
+“Do you want to know?”
+
+“Yes,” said Rita.
+
+“No,” said my daughter.
+
+I unlocked the car and had my daughter get in with the dog and my phone. The two of us stood there in the alley and I went right through the list, up to and including the business with the meter.
+
+Rita lit a cigarette. She’d been telling me for a long time she’d quit. She looked at me over the lighter the way she used to look at me in high school when I’d say I’d done all the reading.
+
+“I liked the clock one,” she said.
+
+“Thank you.”
+
+“You’re welcome. You know the week we had the big snow your kid came to the store with a note for me?”
+
+No, I didn’t.
+
+“I saw her with that little boy from the red house. Standing right by the eggs. He had his arm around her. I could see she was crying. I went over and he held the note out at arm’s length, like he was feeding a horse. Then the two of them took off out the back.”
+
+“What did it say?”
+
+“It said she’d like me to come to her school and tell them about the day we saw the tornado. They were doing something on the weather. There was a phone number on there for the teacher.”
+
+“Did you go?”
+
+“Sure, I went. You got a very nice little girl. She got up in front of everybody and introduced me and told them I saved your life.”
+
+Some shingles came off the gym and we spent most of an afternoon under the piano in the music room. I’m the one who thought of getting under there.
+
+“Did you set her straight?”
+
+“Hell no. Do you know what she told me when I went to get my coat? She said if I could go out the other way her mother wouldn’t see me.”
+
+I went over to the car. I had to tap on the glass a few times to get her to open the door.
+
+“Sweetheart, did you think I’d be mad if I found out you asked Rita to come to school?”
+
+She nodded.
+
+“Because of what I said about her talking so much?”
+
+“No, Mom. You said if we started with her again we’d have to feed her all winter.”
+
+* * *
+
+I’d forgotten that one.
+
+We’d had her to supper three nights running the week before Christmas. On the fourth night I was standing in front of the stove looking in the pot trying to work out how far I could get a pound of hamburger to go when I saw Rita coming up the walk. I said it to my brother. I remember exactly where he was standing because he got the lid on the pot just in time to keep her from seeing how much there was in it.
+
+That evening she’d dropped off a dress of mine she’d taken up at the waist. I’d lost some weight since my husband left. She went home.
+
+“Did you hear me say that too?” I asked her.
+
+“No,” she said. “I heard him say there wasn’t enough for the three of you.”
+
+“Was there enough at your place?”
+
+“Some nights.”
+
+“What did you do the other nights?”
+
+She dropped the cigarette into an empty can on the step.
+
+“You’re going to be awfully sorry you asked me that if he doesn’t get here soon with the truck.”
+
+* * *
+
+He got there. We put the mattress in. He got the stove and the refrigerator out of the apartment for the man who owned the building, for which he’d agreed to knock fifty dollars off what Rita owed him. We stood right there while the man wrote it down.
+
+My brother offered to keep the dog. Rita said the last time the dog stayed there he’d had a very expensive piece of a sofa. My brother suggested a place up by the highway where they took dogs by the night. Rita got out her purse and showed him the six dollars in it.
+
+My little girl had an idea. Could the dog have her bed for a week if she went up to the lake with Rita?
+
+“We’d have to ask,” I said.
+
+“I already did,” she said.
+
+I’d given her the phone to play a game. She’d called the last number on it instead. She’d talked to the cousin who said she could make up a bed in the little room off the porch. And she’d talked to the cousin’s husband, who seemed a good deal more put out about being asked if they had enough to eat up there than about the prospect of another mouth to feed.
+
+We had a few more things to settle before I’d let her go up there. One of them was whether Rita wanted her along.
+
+“Look,” said Rita. “Somebody’s got to teach her to swim. I’ve given up on you.”
+
+There were four nights before her nephew came home and three more before she could move in. The visit lasted two. The cousin got a call to go in for an operation she’d been waiting on since January. My brother drove up for the two of them and we gave Rita my room and put me in with my daughter. I’d have been glad of a little warning about the way she sleeps with her knees drawn up and occasionally straightens out all of a sudden.
+
+The five nights cost us a little extra at the store plus the price of a pillow from the sofa. My brother had the presence of mind to have two of the guys he drove with pick a night apiece to bring over supper. He did one himself. One night we went over to the red house. I made the last one. After she moved, my brother kept his night and made enough to take her some. At the end of the month the man from the gas company was back in the picture. She owed them for the old place. We’d pretty well run through the money we’d had between us and there was going to be rent on the new one in July.
+
+He was at her new place a good long time. My brother came over while the two of them were standing out front.
+
+“Don’t do it,” I said to him.
+
+“I wasn’t going to.”
+
+We had a pretty good view of the man trying to get a word in. Finally he took Rita’s pencil and turned the bill over and wrote down a name and a number. He waited there while she called. The woman at the other end let her divide what she owed over the next six bills. At the end of the first of those months I asked my brother whether she’d been able to pay it.
+
+“Christ, I hope so,” he said. “I bought the dress.”
+
+He’d brought Rita’s best black dress home on a hanger with a twenty-dollar price tag from her yard sale pinned to it. I saw it hanging up in his garage for the better part of a year. He said somebody would come looking for a belt sooner or later.
+
+* * *
+
+I ought to tell you how it went with my daughter. The night she got back from the lake I took her to the store. By the frozen food she had hold of my sleeve.
+
+“Do we have to go the long way?”
+
+“No. Look, I was worried there wouldn’t be enough supper that night. You know how I get when I’m worried. I try to make your uncle laugh.”
+
+“I know.”
+
+“I didn’t think you’d think I meant it.”
+
+“You went through the back of the store, Mom.”
+
+It took some doing to get her to believe Rita could come over whenever the two of them wanted to see each other. I had to let them put it on the calendar. In ink. The first thing my daughter wrote on there was *Rita comes over without Mom*. We had a few words about that.
+
+I did finally get to hear about those nights before Christmas. We took the dog out together after supper the last night and I asked her again. She told me about going to bed in the middle of the afternoon because that way she could count on waking up at ten or eleven when it would be perfectly reasonable to have a piece of toast and go to bed.
+
+“I’d have fed you,” I said.
+
+“I know.”
+
+“Were you afraid I’d say something?”
+
+“No. I was afraid I’d get to like it over there.”
+
+I was a little slow getting that one.
+
+“It was getting to where I’d get up in the morning and wonder what you were making for supper,” she said. “I’d have my coffee wondering if you’d let me get a word in about the game the night before. You were so goddamn sure they were going to win it all that year.”
+
+“They had the pitching.”
+
+“There you go.”
+
+We went another block.
+
+“You get to count on walking in a house about five and hearing a woman holler from the stove and a kid come running down the hall to tell you something she’s been saving up and the dog going absolutely out of his mind. Then you go home one night and think, Jesus Christ, I could live to be ninety.”
+
+She was forty-six.
+
+* * *
+
+We went the long way round. I told her what it had been like that first winter trying to think of something to do with my life once my daughter was in bed by eight. Some nights I’d be mad at her for going off to sleep in the middle of a chapter. A couple of times I shook her awake to tell her it was time to go to bed.
+
+I asked if I could walk over to the new place some evening after she got settled.
+
+“Sure,” she said. “Call ahead. I’ve got some people coming to see me.”
+
+“What people?”
+
+She told me six or seven kids from school had signed up to interview her for a book they were putting together. There was another woman who’d seen the tornado from the other end of town. And the man who used to take the tickets at the drive-in had a photograph of a piece of somebody’s garage door right through the middle of the screen.
+
+I wanted to know why nobody’d asked me to be in the book.
+
+“Oh, you’re in it,” she said.
+
+And that’s how I found out that under the piano, in the dark, when the whole school went quiet for a few seconds and the windows started to go, I’d reached over to the girl I’d known since kindergarten, taken a very good grip on the front of her blouse and said something I have absolutely no memory of ever having said.
+
+“Rita, for God’s sake, keep talking.”
+
+[Back to the five readings](#i-didnt-know-we-liked-her) · [Literary Deep Dives](README.md) · [General Reflections](../general-reflections/)
 
 
 ---
@@ -69240,6 +71722,2429 @@ Make sure the person who came home with you has money she can spend independentl
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md
+
+# You Should Have Seen His Face
+
+*Five Mega Deep Dives into casual indifference and mockery in the face of starvation, homelessness and existential isolation*
+
+The girl who sold us the awning said we were going to have a lot of fun with it.
+
+She was right. For the first couple of days anybody who came into the shop got to run it out over the sidewalk and bring it back in again. There was a little windmill up on the roof that would bring it in by itself if the wind got up. My son and a friend of his spent most of a Saturday trying to get it to go with a hair dryer on the end of a broom.
+
+In September I went away for a wedding. Sunday morning over breakfast my sister handed me her phone.
+
+It was a movie of the front of the shop taken from the Chinese restaurant across the street. It was raining hard enough for the cars to be throwing water right up onto the sidewalk. There was a man with two big suitcases sitting on the dry strip underneath the awning.
+
+You could hear the kids in the restaurant counting down.
+
+At three he was taking his shoes off. At two he set them down very neatly side by side. At one he was bent over one of the cases, having some difficulty with the zip.
+
+And up she went.
+
+The man did a beautiful little sidestep with the luggage. Left case back six inches, right case back six inches, hop, and there he was between them again. He got two and a half of those in before he ran out of sidewalk and came up against the glass.
+
+I laughed so hard I got coffee up my nose.
+
+“You should have seen his face,” my sister said.
+
+I took the phone back and ran it again.
+
+“Where did you see his face?”
+
+* * *
+
+I’ve invented the shop and everybody in this story. We’ll come back to breakfast. In the meantime I’d like to try something with five writers who know how to get a laugh.
+
+While you’re laughing, see how much you can find out about the person you’re laughing at. See whether you know enough to do them a good turn. Then see how much of what you know about them you needed in order to get the joke.
+
+1. [He had not dined](#he-had-not-dined) · William Shakespeare, *Coriolanus*. A Roman politician who’s got a very funny story to tell a crowd of starving people has grave doubts about asking a general to do anything on an empty stomach.
+2. [The pair smiled knowingly](#the-pair-smiled-knowingly) · Jack London, *The People of the Abyss*. You can get a fresh laugh out of the same two exhausted people every few minutes provided you have a good supply of passersby.
+3. [A chair for the petticoats](#a-chair-for-the-petticoats) · Frances Hodgson Burnett, *A Little Princess*. At a birthday party in a girls’ school there are enough chairs for the doll’s underwear. The girl who carried the box has been taking a quick look round from the corner.
+4. [Three Sunday papers](#three-sunday-papers) · O. Henry, “The Cop and the Anthem.” A policeman sees a man land on his ear and laughs. A music critic receives a letter from a reader who had to leave before the end of a performance. He’d like to know what he heard.
+5. [The only evening](#the-only-evening) · Jane Austen, *Persuasion*. A father has a pretty good joke about how much longer his daughter’s friend has to live. Two women have finally found a night when they’re both free.
+
+[Back to breakfast](#the-view-from-the-shop) · [All Literary Deep Dives](README.md) · [Previous collection · He Brought His Own Fork](he-brought-his-own-fork.md)
+
+Each reading begins with three consecutive paragraphs or speeches from the linked text. There are spoilers throughout, including accounts of hunger, abuse, bereavement and people left outside in the cold. The new scenes are inventions. Jack London’s is an eyewitness account, and it’s worth keeping track of what he could see from his seat.
+
+---
+
+## He had not dined
+
+**William Shakespeare · *Coriolanus* (c. 1608) · Act I, Scene I · A street in Rome**
+
+A man with a very good story has just made the mistake of offering to show his accounts.
+
+There’s a shortage of food in Rome. Some of the hungry citizens have taken to the streets carrying clubs. An old friend of theirs among the ruling families, Menenius Agrippa, stops to tell them about the time the working parts of the human body went on strike against the belly. All day long they ran errands for it. What did it ever do for them?
+
+Menenius has got as far as the belly’s defense of its conduct. He does both voices, his own and the belly’s. The First Citizen has had some difficulty finding out when the latter proposes to speak.
+
+> MENENIUS.  
+> “Though all at once cannot  
+> See what I do deliver out to each,  
+> Yet I can make my audit up, that all  
+> From me do back receive the flour of all,  
+> And leave me but the bran.” What say you to’t?  
+>
+> FIRST CITIZEN.  
+> It was an answer. How apply you this?  
+>
+> MENENIUS.  
+> The senators of Rome are this good belly,  
+> And you the mutinous members. For examine  
+> Their counsels and their cares, digest things rightly  
+> Touching the weal o’ th’ common, you shall find  
+> No public benefit which you receive  
+> But it proceeds or comes from them to you  
+> And no way from yourselves. What do you think,  
+> You, the great toe of this assembly?  
+
+[The three speeches in the play](../../source-texts/coriolanus.txt#L307-L325) · [Project Gutenberg #1535](https://www.gutenberg.org/ebooks/1535)
+
+### It was an answer
+
+Four words. You can spend a delightful afternoon saying them.
+
+How did the interview go?
+
+I got an answer.
+
+What did you think of it?
+
+It was an answer.
+
+And how neatly the First Citizen steps aside to let the gentleman do the dirty work himself. Go ahead, sir. Tell us which of the two parties in this dispute you take to be living on bran.
+
+Especially as the particular claim these men have come here to make is that the people in charge are sitting on [storehouses crammed with grain](../../source-texts/coriolanus.txt#L212-L218). In the first minute of the play the First Citizen made a very nice point about when he’d be glad of their leftovers. He’d like the surplus [“while it were wholesome”](../../source-texts/coriolanus.txt#L123-L131). Somewhere in Rome a man can afford to let his dinner go bad. Somewhere else in Rome a man would give a good deal to see that dinner coming down the street a day or two earlier.
+
+Here comes an explanation of how well the system works, and with all the beautiful words in the language at his disposal the gentleman has given the part of the hero to [the storehouse](../../source-texts/coriolanus.txt#L287-L302).
+
+It was an answer.
+
+Give the First Citizen his due. He’s had an extraordinary morning. He began by putting a motion to a vote. [Let’s kill Caius Martius](../../source-texts/coriolanus.txt#L93-L121) and we can have grain at our own price. The motion carried. And pretty nearly everything he’s said since has helped save the man’s life by taking such a long time to say it.
+
+One fellow among the prospective murderers has a good word for Martius, a Roman soldier of considerable distinction. He’s done the country some service. The First Citizen can see that. He’s also got a theory about whom the soldier was trying to impress. [His mother.](../../source-texts/coriolanus.txt#L133-L153)
+
+Give him [an hour with the family](../../source-texts/coriolanus.txt#L653-L681) and see how little of that opinion he has to take back.
+
+The other fellow persists. At least you can’t say Martius is greedy for money.
+
+[“If I must not, I need not be barren of accusations. He hath faults, with surplus, to tire in repetition.”](../../source-texts/coriolanus.txt#L155-L163)
+
+With surplus! In a city desperately short of food he’s found one commodity of which he personally holds enough to see the whole district through the winter.
+
+These two have done something together in remarkably short order. A man who’s ready to have somebody killed can still be called upon by a neighbor to get the charges right. One has already had to come off the list. For all we know this is the entire margin of safety Caius Martius enjoys at the moment. Another shout’s gone up across the city and the First Citizen wants to know what the hell they’re standing around here talking for.
+
+Enter Menenius.
+
+Both men like him. [Even the First Citizen wishes there were more like him.](../../source-texts/coriolanus.txt#L168-L177)
+
+He asks if they mean to ruin themselves.
+
+[Too late, says our man.](../../source-texts/coriolanus.txt#L189-L194)
+
+### A very small part with a great deal of business
+
+In announcing his intention to tell the story Menenius worries a little about [how stale it might be](../../source-texts/coriolanus.txt#L220-L229). The First Citizen says he’ll hear it. He reserves the right to point out at the end of the story that he’s still hungry.
+
+In they go.
+
+The belly answered—
+
+Well, sir, what did it say?
+
+First the belly smiled.
+
+How?
+
+Menenius can do it for you. There’s [a little hole in the verse](../../source-texts/coriolanus.txt#L241-L254) after “even thus” where a good actor can earn a year’s salary. Down around the middle of a fairly prosperous man a smile has begun to form. Is he going to need both hands? Can he get it to go all the way round?
+
+And now he’s off telling you how the belly felt about being accused. We’re still waiting to hear what it said.
+
+At which point the First Citizen, exasperated beyond endurance, takes over a good part of the writing of this play. Who are we talking about here? [The eye on watch. The arm on military duty. The leg for a horse. The tongue blowing the trumpet.](../../source-texts/coriolanus.txt#L256-L277) By the time he’s got to the end of his list the old man’s fallen into the position of an excited child at a bedside.
+
+“What then? What then?”
+
+He’s found somebody who can tell this story as well as he can.
+
+Suppose they exchanged parts right there. Suppose out of the goodness of his heart Menenius offered to do the soldier and the horse and the fellow with the trumpet and the First Citizen got to make his belly smile.
+
+What would he use?
+
+He’s told us already. The thinness of the people on his side of the argument will serve as [an inventory of the wealth on the other](../../source-texts/coriolanus.txt#L124-L131). Take a look at him. Add up what’s missing.
+
+For a few minutes we’ve had two very funny men at work on the same material with every prospect of a good house. Then one of them puts the other in the part of the great toe and, since the man’s been rash enough to [ask why](../../source-texts/coriolanus.txt#L327-L337), goes into his qualifications. Lowest. Basest. Poorest. Out in front.
+
+How much of a laugh would you give that?
+
+I’d give it a pretty big one, I think. He’s got him. All that splendid military hardware on parade and he’s found the fellow a place right out there ahead of the horse.
+
+It takes a second to realize that the new part comes with a considerable reduction in salary. According to Menenius, of all the public good these people enjoy, exactly how much have they had a hand in producing?
+
+“And no way from yourselves.”
+
+It’s a funny thing to tell a leg.
+
+### What the cashier could put down in ink
+
+A few items in these accounts we can check.
+
+When the soldier in question finally gets here, he greets the deputation with a pleasant inquiry about [a skin disease](../../source-texts/coriolanus.txt#L339-L353).
+
+“We have ever your good word.”
+
+The First Citizen’s last line in the scene. A marvelous thing to say to the man you were on your way to murder. Probably quite as well to leave a little uncertainty as to which of you ought to be more afraid of the other.
+
+Martius would welcome a chance to make a pile of bodies in the street. Menenius heads him off with an assurance that [these particular people are cowards](../../source-texts/coriolanus.txt#L375-L396) and almost persuaded. I suppose I’d accept the character reference under the circumstances. Then they turn to business. What happened with the people on the other side of town?
+
+They’ve gone home. Martius does a very good imitation of them being hungry. There’s quite a collection of the [stupid things people say on an empty stomach](../../source-texts/coriolanus.txt#L398-L409). Dogs have to eat. Food was made to go in people’s mouths. The gods might have had somebody besides the rich in mind when they sent the grain.
+
+One small thing he mentions on the way to describing how ridiculously high they threw their caps.
+
+A petition has been granted.
+
+What for?
+
+[Five tribunes. People of their own choosing to stand up for them.](../../source-texts/coriolanus.txt#L411-L424)
+
+Martius knows exactly how much of a public benefit these people have just procured for themselves. It’ll eat into the power of the people who used to have it all. They’ll think of bigger things to ask for. Given his choice he’d have let them take the roof off every house in Rome first.
+
+A messenger brings the welcome news that there’s a war on.
+
+Welcome to Martius, anyway. Rome has [a “musty superfluity”](../../source-texts/coriolanus.txt#L429-L442) it can get rid of. Remember the First Citizen on how long you could afford to keep a surplus before it began to smell? Try having Martius point at the men in the street when he says it.
+
+At the end of the scene a senator tells the citizens to go home. Martius has a better idea. [The enemy has plenty of grain. Take these rats along to eat it.](../../source-texts/coriolanus.txt#L502-L512)
+
+When we catch up with the Roman army inside the enemy city some soldiers are already picking out things to take home. A man who’s got hold of something he thought was silver has just [discovered it isn’t](../../source-texts/coriolanus.txt#L1007-L1029). There’s still fighting going on. Martius, appalled at the value these men set on their time, is already on his way to do a second shift at it. He’s bleeding quite freely and feels [much better for it](../../source-texts/coriolanus.txt#L1033-L1050).
+
+When it’s over he turns down [first pick of a tenth of the spoils](../../source-texts/coriolanus.txt#L1359-L1374). He’ll take the ordinary share due a soldier.
+
+Score one for the Second Citizen.
+
+The grateful army gives him the name of the city he’s helped take. From now on Caius Martius is [Coriolanus](../../source-texts/coriolanus.txt#L1389-L1408). There’s a very moving little sequel to the naming ceremony. He remembers a poor man here in Corioles who once had him to stay. The man called to him for help in the fighting. He was being taken prisoner. Coriolanus saw his great enemy Aufidius just then and the chance at a fight outweighed the call for help. Could the man be let go?
+
+Certainly. Delighted. [What’s his name?](../../source-texts/coriolanus.txt#L1429-L1463)
+
+Gone clean out of his head.
+
+He’s tired. Could somebody give him some wine?
+
+And the scene’s over. We go off to see about the blood drying on his face. All the good will in the world has been expressed toward his former host. The general’s given an order for the man’s release. There’s a perfectly excellent explanation for the lapse of memory that might cost the man his freedom.
+
+If you were keeping the books, would you enter him as free?
+
+### Threepence
+
+By the time we learn what became of the grain we’re in the middle of a very nasty fight over an election. It comes out incidentally that [there’s been a free distribution from the storehouse](../../source-texts/coriolanus.txt#L2872-L2886).
+
+Yes, the grain came out.
+
+For all the time we’ve spent with these people it’s possible to read straight past the news. How much came out? Did it go round? Did the people we met in the street get any? How long did it last?
+
+Somewhere in the wings are two people who might be induced to undertake an inquiry for us. Both have already had experience with public business. They have excellent reason to take an interest in how much a free day in Rome costs.
+
+They turn up in [one of Menenius’s best jokes](../../source-texts/coriolanus.txt#L1638-L1652). He’s giving two of the new tribunes hell about the way they do their jobs. They can spend an entire perfectly good morning hearing a case between a woman who sells oranges and a man who sells taps for barrels. Over threepence. Then they have to adjourn it till the next day. He does the tribunes in the throes of an attack of colic calling for a chamber pot. By the time they’ve finished hearing the case nobody has the least idea what it was about and both parties have been called knaves.
+
+You can get so carried away with the chamber pot you miss the first laugh.
+
+Threepence. Imagine giving somebody a whole morning to talk about threepence.
+
+There’s probably a sum of money I could name that would make you quite willing to sit and listen to a stranger for an hour. And a sum you could lose this morning and have almost no chance of recalling you’d lost it by the time you put your head on your pillow tonight. Imagine getting into a dispute over the first sum and finding that the person who’ll decide whether you get it back knows it by the second description.
+
+That’s all we get of the orange seller and her adversary. They may have had no existence outside the old man’s head. Well, he made his belly talk.
+
+Let’s give them their second day.
+
+### The belly presents its accounts
+
+*An invented street entertainment on the afternoon between the two hearings, in three short turns with an interval for dinner. The dispute, the people who bring it, the terms of the distribution and everything that happens at the stall are my inventions. We’ll borrow the First Citizen for the part of the Belly. He’s available.*
+
+*First turn. A barrel up on two trestles. A man standing behind it, his head and arms visible, a long shirt stretched over the barrel and tucked into an enormous pair of trousers. Underneath, his own legs. The orange seller has gone to some trouble to find him a pair of very small shoes.*
+
+**THE BELLY**  
+I have a return to make of all the grain that went out of the west door of the storehouse yesterday. Shall I give it in full?
+
+**THE ORANGE SELLER**  
+Please.
+
+**THE BELLY**  
+It all went out.
+
+*Applause. The man who sells the taps comes forward with one in his hand. He’s been allowed a small space in this performance to advertise his goods.*
+
+**THE SELLER OF TAPS**  
+If I might have the attention of any gentlemen in the wine trade.
+
+*He fits the tap to the barrel and gives it a turn. A thin stream of wheat begins to pour out of the belly into a dish.*
+
+**THE ORANGE SELLER**  
+That’s very pretty. Now fill my bag.
+
+*She holds a bag under the tap. He turns it. Nothing.*
+
+**THE BELLY**  
+I think you’ll find you’ve had yours.
+
+**THE ORANGE SELLER**  
+Who had it?
+
+**THE BELLY**  
+He did.
+
+**THE SELLER OF TAPS**  
+Oh, did I?
+
+*He disappears under the trestles and there’s a little private conference between him and the trousers.*
+
+**THE BELLY**  
+There’s been a slight change in the entertainment. Will the lady take it from the beginning?
+
+**THE ORANGE SELLER**  
+I gave him threepence.
+
+**THE SELLER OF TAPS**  
+Agreed.
+
+**THE ORANGE SELLER**  
+To bring me my share of the corn.
+
+**THE SELLER OF TAPS**  
+To stand in line.
+
+**THE ORANGE SELLER**  
+I know what I said to him. I said, “Will you get mine while you’re getting yours?”
+
+**THE SELLER OF TAPS**  
+And I said, “I got mine yesterday.”
+
+**THE ORANGE SELLER**  
+And I said, “It’s threepence to me if you’ll go.”
+
+**THE SELLER OF TAPS**  
+And I went.
+
+**THE BELLY**  
+Where’s the corn?
+
+**THE SELLER OF TAPS**  
+You told me I’d had mine yesterday.
+
+*The Belly leans down to have another word with the management.*
+
+**THE BELLY**  
+How did I know?
+
+**THE SELLER OF TAPS**  
+You remembered me.
+
+*Under the trestles again.*
+
+**THE BELLY**  
+Out of eight hundred men?
+
+**THE SELLER OF TAPS**  
+I went round the side and put a tap in your barrel for you. We had a drink.
+
+**THE BELLY**  
+I remember you.
+
+**THE SELLER OF TAPS**  
+Thank you.
+
+**THE ORANGE SELLER**  
+Did you tell him it was for me?
+
+**THE SELLER OF TAPS**  
+I did.
+
+**THE ORANGE SELLER**  
+Did he know who I was?
+
+**THE SELLER OF TAPS**  
+He said if I went round the corner I could get half of what he’d given out yesterday at a very reasonable price from a man with twelve different mothers.
+
+**THE ORANGE SELLER**  
+There you are. He can remember a man’s got twelve mothers and he can’t remember I’ve stood here twenty years.
+
+*This gets a laugh even from the man who actually served at the west door yesterday. The players have been hoping he’d come over. He’s spent the last quarter of an hour at the back of the crowd with a hand over the lower half of his face.*
+
+**THE BELLY**  
+Did you give her back the threepence?
+
+**THE SELLER OF TAPS**  
+Did you give me back the day?
+
+*Second turn. The distribution is repeated. There’s just enough grain in the dish to put back in the barrel and make the trick work once more. This time the orange seller goes for her own.*
+
+**THE BELLY**  
+Next!
+
+*She makes a circuit of the barrel. A small boy comes up to the orange stall and helps himself.*
+
+**THE BELLY**  
+Next!
+
+*Another circuit. A respectable woman with a basket comes up and inquires the price of the oranges. The boy tells her. She gets a remarkably good bargain. He has a gift for business.*
+
+**THE BELLY**  
+Next!
+
+*The woman comes back and buys the stall.*
+
+**THE BELLY**  
+Next!
+
+*The orange seller comes up to the tap, gets her wheat and goes home. The respectable woman runs after her to say the room over the stall goes with it. Will she please get her things out by nightfall?*
+
+*The boy offers to carry them for threepence.*
+
+### The interval
+
+That last bit’s so good they do it twice. The boy’s the orange seller’s youngest. He spends his mornings rolling up and down the street with a hoop and a piece of iron. She usually has to go a little way to find him. In the version of this story she tells in later years the entire scheme was his idea.
+
+It’s a lot warmer inside the shirt than the First Citizen expected. He gets out of it and goes over to sit against the wall beside the man from the west door.
+
+“Did you really have a man there selling it?”
+
+“Two. I sent a fellow round to buy some to see what they wanted for it.”
+
+“What did they want?”
+
+“Less than I paid last week, I’ll tell you that.”
+
+The two of them sit for a bit in appreciation of the many little ways the Senate has found to bring down the price of food.
+
+The orange seller comes over. She has a proposition to make. There’s a woman she knows who’d be very glad to make a round of the stalls and collect the names of everybody who needs somebody to go for them. The man says it’s very good of her. What’s to prevent that woman writing down the names of all her dead relations?
+
+“You’re welcome to ask her. She’s my sister. There’s only me and I’m still here.”
+
+“You put my name against her getting a whole street’s worth and tell me where to come to look for you when they turn me off.”
+
+“Come and look for me here.”
+
+“Do you know how many of you I had at my door yesterday?”
+
+“No.”
+
+“Neither do I. I’m the man who counts the sacks.”
+
+He’s brought his dinner in a cloth. He unwraps it. There’s bread curled up nicely at the edges where it’s been in the pan with something considerably better. He offers it round and the First Citizen takes a piece. The woman says she’ll wait. Then she asks if she can have the end.
+
+“Which end?”
+
+“The wet one.”
+
+He gives her the wet end.
+
+“Where’s the other one?” he asks.
+
+She nods at the man who sells the taps. He’s standing behind her stall minding it for her while she eats.
+
+It’s the most irritating thing. Every time she abandons the place for five minutes he goes over there and stands behind it. She’d have left him here yesterday and gone for her own wheat if he could tell the cheap ones from the ones she can get twice as much for. If he sees her lift a board down at night he comes and holds the other end of it. He’ll let her borrow anything in his shop. He took her boy home with him for a week when she had the fever. And for two days now all she’s wanted from him is a sum of money she knows to the penny he has in his purse.
+
+“Sell any?” she calls over.
+
+“Three.”
+
+“What did you get?”
+
+“An offer of marriage.”
+
+“Take it. We can use the money.”
+
+When she gets over there he’s laid the proceeds in a little row along the edge of the board. He goes to leave and she puts her hand down on the coins.
+
+“Have you got a minute?”
+
+“If it’s the threepence, no.”
+
+“Well, part of it is.”
+
+“Then I’ve got part of a minute.”
+
+“What did he say to you when you went back?”
+
+“Who told you I went back?”
+
+“He’s over there with a mouth full of bread and he’s trying to tell me something.”
+
+The second time he went he took the little boy with him. He thought if somebody could point to him and say that’s her boy, they could put the bag in his hands and call it a delivery. He’d carry it home for him. It took a while to find the boy. By the time they got there all the grain was gone.
+
+“Why the devil didn’t you tell me?”
+
+“He asked me to say nothing about it.”
+
+“Why?”
+
+“He knew if I said I went twice you’d want to pay me twice.”
+
+She takes her hand off the coins. In some discomfort he adds that the boy had been very definite on this point.
+
+“Could you listen to something for a minute without trying to help me? Could you do that?”
+
+He turns over an empty basket and sits on it.
+
+“Ever since I came home from being sick I’ve had enough here to make this place look pretty from the front. Have you been round the back?”
+
+“Yes.”
+
+“I’ve got to the bottom of the last box. In the morning when the fruit comes in I’ve promised the man money for the last lot before he gives me any more. Even with what you got for these I’m threepence short. Now if you’d brought the wheat I’d have been able to let him have what I put by to eat on. As it was, that’s gone.”
+
+“You had to eat.”
+
+“Well, there’s quite a bit of feeling against it up our way.”
+
+“How much have you got upstairs for tonight?”
+
+“Please. I want you to listen.”
+
+He gets a good grip on the basket and holds on.
+
+“I knew you’d gone twice. I saw you cross the street with the boy. Before you got there this morning I stood up in front of those two gentlemen and told them you took my money and did nothing for it. I had to make them give it back.”
+
+He lets go of the basket.
+
+“Was there anybody in there I knew?”
+
+She tells him who was there. He asks her if she’d mind going through it all again. This time she tells him where each of them was sitting.
+
+“Which of them did you want me to tell?” she asks.
+
+“All of them. How many people do you suppose there are in Rome who want a tap put in a barrel today? And how many do you suppose will take a chance on a man who runs away with the money?”
+
+There’s a little interval during which each of them has a good look at the other’s place of business.
+
+“Could we do it out here?” she asks.
+
+“We?”
+
+“Me. Could you bear to stand here with me while I do it?”
+
+### Third turn
+
+*On the other side of the barrel a small company has assembled to see the conclusion of the entertainment. The Belly returns in his shirt. There’s been some urgent consultation as to how the play is to end.*
+
+**THE BELLY**  
+We have a new witness.
+
+*The little boy comes forward. He’s brought his hoop. He bowls it once round the barrel and catches it. An appreciative murmur. He’s good.*
+
+**THE ORANGE SELLER**  
+You’ll remember I said this man here did nothing for his money.
+
+**THE BOY**  
+He went twice. I was with him.
+
+*He gets ready to go round again.*
+
+**THE ORANGE SELLER**  
+There’s something else.
+
+*This is going to be the hard part. There’s a woman who went to the hearing this morning at the back of the crowd and there’s a man over by the wall who was sitting right up front. Somebody gets the woman to come nearer.*
+
+**THE ORANGE SELLER**  
+I knew he went twice when I said it.
+
+*The boy looks at his mother. He takes the hoop off his arm and gives it to her to hold.*
+
+**THE BOY**  
+He went twice.
+
+*His voice is quite different the second time. The audience lets him have as long as he needs.*
+
+**THE BELLY**  
+Does this conclude the evidence?
+
+**THE BOY**  
+I was going to do it backwards.
+
+*He does.*
+
+The hat brings in fourteen pence. Four adults get three apiece and the boy gets two. He’s furious. He’s the only one of the five who can do it backwards.
+
+The woman trades the last of the oranges for supper and goes upstairs with the threepence knotted in her skirt. She gets her fruit in the morning. There’s another performance of the last turn for the benefit of the tribunes at which the boy declines to appear. His mother does his part. The man who sells the taps keeps his threepence.
+
+At the next distribution the two of them go halves in the cost of a day’s work by the respectable woman with the basket. She’s sold fruit all her life and she has ten minutes of instruction in the sale of taps, the greater part of which is devoted to a list of people who must on no account be given credit. He gets a bag for himself and the orange seller gets hers. Halfway home they meet the man from the west door.
+
+He’s been sent to tell the people at the end of the line to go home.
+
+“How many?” she asks.
+
+He’s had the same idea. He’s counting on his way back.
+
+She stops.
+
+“If you tell them it’s forty they’ll say you served eight hundred.”
+
+“It’s fifty-three.”
+
+“Set yours down here by me,” she says to her neighbor. “I want you to go back with him.”
+
+“Why?”
+
+“See if you know any of them. I’ll tell you where those two gentlemen sit.”
+
+### A public benefit
+
+Far as the entertainment’s concerned, that’s the end of it. The storehouse is Shakespeare’s again.
+
+A little further on in the real play the man who’d send every hungry citizen in Rome to eat at the enemy’s expense has to stand for election as consul. And listen to what the voters are doing with their time.
+
+They’ve been called a many-headed multitude. A citizen with a gift for speculation has a fancy that if you [put all their brains in one skull](../../source-texts/coriolanus.txt#L2301-L2331) and gave them their liberty they’d fly off in all directions. Another wants to know which way his would go.
+
+His? It’ll have a job getting out of the block of wood it’s stuck in. South probably. It’ll lose three quarters of itself in a fog. The other quarter will come back out of a sense of duty to help him get a wife.
+
+Now there’s a man who knows just how much of his friend’s mind needs to be present for the successful conduct of a courtship.
+
+A few minutes later they’re having a [serious difference of opinion](../../source-texts/coriolanus.txt#L2580-L2609) about whether the candidate made fun of them when he asked for their votes. One thinks that’s just how he talks. Another does an impression of him, hat and all.
+
+These men are exquisitely equipped to tell the difference between being asked to play the straight man in a joke about getting a wife and finding out after you’ve handed over your vote that the fellow you voted for has a wonderful routine about what a pleasure it is to [beg from the poor](../../source-texts/coriolanus.txt#L2404-L2431).
+
+Even so, they disagree. Well, how much can a man’s manner tell you about what he’ll do with the power you give him?
+
+Here the tribunes are able to supply an item of real information. He opposed the free distribution. [Everybody knew that, says Coriolanus.](../../source-texts/coriolanus.txt#L2872-L2886)
+
+“Not to them all.”
+
+Then, over the distressed objections of his friends, [he explains why](../../source-texts/coriolanus.txt#L3014-L3055). What service had these people done to earn the grain? He’s seen them fight. He knows which side of a city gate to look for them on. And what will they think when they get it?
+
+They’ll think they got it by asking. There were more of them. They scared the Senate into it.
+
+You can almost hear the locks coming off the doors.
+
+The First Citizen’s poor inventory has been right there on the bodies of his neighbors for anybody to read. Here’s an even better way of finding out who’s got what in Rome. Watch a man who can turn down a tenth of a captured city without a pang at the loss calculate what it’ll cost him if the people get the idea that they can make the Senate feed them again.
+
+He wants their [power to say yes or no taken away](../../source-texts/coriolanus.txt#L3060-L3082).
+
+The tribunes have plans of their own for what the people will say. They’re [rehearsing the crowd’s response](../../source-texts/coriolanus.txt#L3817-L3854) to whatever penalty they settle on. By the end of the act Rome’s [thrown Coriolanus out](../../source-texts/coriolanus.txt#L4023-L4066). By the last act he’s come back at the head of an enemy force. He might burn the place down. An old comrade in arms has appealed to him to spare his friends. It would be a shame, apparently, to miss a good fire for the sake of [a grain or two among so much musty chaff](../../source-texts/coriolanus.txt#L5398-L5411).
+
+Can Menenius talk him round?
+
+### A second opinion on the circulation of the blood
+
+[“He was not taken well; he had not dined.”](../../source-texts/coriolanus.txt#L5445-L5461)
+
+Well, for God’s sake.
+
+All this time he’s known.
+
+Go back to [the one thing he kept asking of the First Citizen](../../source-texts/coriolanus.txt#L279-L290) while he was getting round to telling him how the body works. Just a little of a commodity in which the man is lamentably deficient. Patience.
+
+“You are long about it,” says the First Citizen.
+
+He knows how hard it is to give anybody a civil answer on an empty stomach. He knows where the difficulty lies, too. In those beautiful rivers of blood he showed us running from the storehouse to the farthest reaches of the body. Get a good dinner into a man and a little wine into those pipes and see how much easier it is for him to entertain a proposal.
+
+When he gets as far as the guard he even [asks if the general’s eaten](../../source-texts/coriolanus.txt#L5553-L5560).
+
+We never get an answer. [The interview goes terribly.](../../source-texts/coriolanus.txt#L5600-L5644) It’ll take the women of the family to [get the army turned around](../../source-texts/coriolanus.txt#L6056-L6074).
+
+Just think what an agreeable place that question would have had in the first scene. Some men have come to speak to the people responsible for seeing they have enough to eat. They’re furious. They’ve got clubs. One of the cleverest men in Rome, a man with some experience of approaching a dangerous person in a state of considerable excitement, has a few minutes to think how best to begin.
+
+When did you fellows last have dinner?
+
+Think of the things he could have found out if he’d stayed to hear them answer.
+
+---
+
+## The pair smiled knowingly
+
+**Jack London · *The People of the Abyss* (1903) · Chapter XII, “Coronation Day”**
+
+In the [summer of 1902](../../source-texts/the-people-of-the-abyss.txt#L77-L91) an American writer goes to see London on foot. They’ve crowned a king. It’s nearly midnight. Jack London is [sitting on a bench on the Thames Embankment](../../source-texts/the-people-of-the-abyss.txt#L3208-L3219) beside two people who are falling asleep. The people who’ve been out celebrating are on their way home.
+
+> Every little while boys and young men stopped long enough to go behind
+> the bench and give vent to sudden and fiendish shouts. This always
+> jerked the man and woman abruptly from their sleep; and at sight of the
+> startled woe upon their faces the crowd would roar with laughter as it
+> flooded past.
+>
+> This was the most striking thing, the general heartlessness exhibited
+> on every hand. It is a commonplace, the homeless on the benches, the
+> poor miserable folk who may be teased and are harmless. Fifty thousand
+> people must have passed the bench while I sat upon it, and not one, on
+> such a jubilee occasion as the crowning of the King, felt his
+> heart-strings touched sufficiently to come up and say to the woman:
+> “Here’s sixpence; go and get a bed.” But the women, especially the
+> young women, made witty remarks upon the woman nodding, and invariably
+> set their companions laughing.
+>
+> To use a Briticism, it was “cruel”; the corresponding Americanism was
+> more appropriate—it was “fierce.” I confess I began to grow incensed at
+> this happy crowd streaming by, and to extract a sort of satisfaction
+> from the London statistics which demonstrate that one in every four
+> adults is destined to die on public charity, either in the workhouse,
+> the infirmary, or the asylum.
+
+[Read the three paragraphs in context](../../source-texts/the-people-of-the-abyss.txt#L3208-L3256) · [Project Gutenberg #1688](https://www.gutenberg.org/ebooks/1688)
+
+### How to get a fresh audience every thirty seconds
+
+An exceedingly difficult thing to do in comedy is to get the same laugh out of the same people with the same joke all evening.
+
+On the Embankment they’ve worked out a beautiful arrangement. Keep the two people who make the joke work. Change everybody else.
+
+London’s estimate of the number who went by sounds to me like the exasperated arithmetic of somebody who’s been sitting there a long time. He doesn’t say he’s counted them. We couldn’t tell you how many people saw the trick twice. We can tell you who saw it all the way through from the beginning, because he’s the one sitting down to write the book.
+
+The other two people on the bench keep missing the beginning.
+
+I wish I could find out the first thing the woman sees when her eyes open. Is it the face of the person who’s done it? Probably a bit difficult, given where he’s standing. There’s a good chance she comes to in the presence of a whole row of open mouths, people doubled over with pleasure at something which, in the first couple of seconds, she’s in a particularly bad position to identify.
+
+By the time she’s got it, the people who found her so delightful will be on their way down the river.
+
+Somebody with a bit of a conscience who pulled this stunt once might go half a block and think, *Well, that was pretty rotten of me. I’ll leave her alone now.* He could keep his word for the rest of his life. On that bench the interval of mercy he’s obtained for her lasts just as long as it takes for somebody else to see the possibilities.
+
+I want to know how long it takes her to get back to sleep.
+
+London gives us something we can watch in place of a clock. [Watch the paragraph immediately before the first shout.](../../source-texts/the-people-of-the-abyss.txt#L3208-L3219) Her arms are folded tight. She pitches forward almost far enough to fall off. She goes to the left till she gets a little help from the man’s shoulder. To the right there’s nothing to come up against. She keeps going till the pain of being stretched that far wakes her. She sits straight up.
+
+Then down she goes again.
+
+It’s an awful piece of luck to be that tired in front of people looking for a little fun. They can see how quickly she’ll be ready to do it again.
+
+### Two seats with a good view
+
+Jack London has got himself a very good seat for the late entertainment. Where did he sit for the early show?
+
+Try getting him to describe the uniforms [at Trafalgar Square](../../source-texts/the-people-of-the-abyss.txt#L2995-L3011). Give him a little room. He’ll need it for the immense horses, the steel on the men on the horses, the steel on the horses themselves, the splendid sweep the whole lot of them make around the square. Pages later he’s working himself into a fine state about the idiocy of the whole business when here come the cream ponies, the golden coach, the bands. [He wants to shout too.](../../source-texts/the-people-of-the-abyss.txt#L3140-L3154)
+
+How exactly does a man in the crowd come to find himself wanting to do the very thing he’s come all this way to be disgusted by?
+
+It happens awfully fast, by his account.
+
+It’s one of the few advantages we have in trying to understand the people going past the bench. Our chief witness has had some recent experience of what a good crowd can get out of him. He’s stopped himself from cheering. Later on, seated by a woman being kept awake for laughs, he gets a little private pleasure out of contemplating how many of the bastards are going to die poor.
+
+Where do you suppose that leaves the woman if she happens to wake up and find him enjoying the thought?
+
+It’s worth being careful with a book like this. The estimate of fifty thousand passersby belongs to London. So does the use he makes of a figure about public charity. His claim to know what every single passerby felt about the woman seems to me considerably larger than the evidence of his eyes could support. A person can be deeply moved, think *somebody ought to do something*, walk twenty paces down the pavement and thereby accomplish everything for that woman that the least interested person in the crowd has accomplished.
+
+The thing London’s in a very good position to report is whether anybody stopped and offered her the price of a bed.
+
+In a minute I’m going to want an account of everybody who *stayed*.
+
+### A good night to steal a bridge
+
+There’s an old fellow on [a different bench in Green Park](../../source-texts/the-people-of-the-abyss.txt#L3178-L3191) who has an excellent answer to the American’s question about how he liked the procession. What an opportunity for a nap, with the police all away.
+
+He’d picked out a corner with about fifty other people, he says. When he got the chance to lie down he found himself going over the years he’d worked and how he’d come to have nowhere to lay his head. Along came the music and the guns and the cheering. There went the nap.
+
+His excited account of whom he’d like to hold responsible reaches pretty far up into the Royal Household. Even he’s a little vague on the reasons for his particular selection. I’m prepared to give him considerable latitude in naming the person he’s furious with under those circumstances. I have the greatest difficulty figuring out which of my immediate neighbors is responsible for a noise that’s keeping me awake, let alone which officer of the Crown.
+
+On a more ordinary night, in another chapter, London tries sitting on some [stone steps with his eyes open](../../source-texts/the-people-of-the-abyss.txt#L2517-L2529). A policeman looks at him and goes on. Ten minutes later, same steps, same man, head on his knees this time, beginning to doze. The same policeman orders him out of there.
+
+One of London’s companions on the streets tells him about getting driven out from under a bridge in absolutely filthy weather. He’d gone back. Back came the policeman. What was he doing there?
+
+“Think I want ter pinch [steal] the bleedin’ bridge?”
+
+[Here’s how he tells it.](../../source-texts/the-people-of-the-abyss.txt#L2557-L2562)
+
+God, that’s funny.
+
+To make that joke you have to look at your own circumstances from a little distance, go over the equipment you’ve brought along to steal a bridge, give some thought to the arrangements you’ll have to make to get it home. Somewhere in there you get to enjoy the excellent opinion the police have of your abilities.
+
+You could put that man on a stage.
+
+He’s out in the rain when he delivers the line.
+
+London has quite a theory about the intention behind all this walking up and down. He thinks the powers in charge want to keep people from sleeping. Then [he runs into a difficulty with his theory](../../source-texts/the-people-of-the-abyss.txt#L2564-L2584). In the early morning along comes someone with a key, opens the park, lets everyone in and there they go to sleep. He himself gets into Green Park at a quarter past four, in the rain. By [one that afternoon](../../source-texts/the-people-of-the-abyss.txt#L2586-L2599) he can see the well-dressed Sunday visitors getting a good look at all the people sleeping away the best part of the day.
+
+Suppose the people turning the keys have a dozen different intentions. A quiet entrance to a building here. A clear view of the pavement there. A handsome patch of grass for the people coming on Sunday. We could spend the whole night getting to the bottom of the matter with each of them and emerge in the morning with a dozen quite different accounts, sincerely given, of what they were protecting.
+
+Who had the job of getting that man eight consecutive hours of sleep?
+
+On Coronation night you can tell what a difference it makes to have so many of the police otherwise engaged. When London comes this way again at three in the morning, he finds [the benches packed with sleepers](../../source-texts/the-people-of-the-abyss.txt#L3365-L3371).
+
+For a few hours, a remarkably large number of people in the city have permission to do absolutely nothing. Along the Embankment some enterprising members of the public have volunteered to take over the work of waking them up.
+
+### London does it too
+
+[“I awoke the girl, or woman, rather”](../../source-texts/the-people-of-the-abyss.txt#L3253-L3256).
+
+To see about supper.
+
+Now we have a little trouble on our hands. I want the woman to have that supper so badly that Jack London could scarcely have got her to the coffee-house fast enough to suit me. It hadn’t even occurred to me, until I went back to look at the way he corrects himself about her age, that he had to wake her up to do it.
+
+She’s twenty-eight. The man beside her is fifty-four. He’s a docker, a man who loads and unloads ships. He tells London that when work is scarce the younger, stronger men get it. He’s spent a week on the benches. He thinks [next week looks a little better](../../source-texts/the-people-of-the-abyss.txt#L3244-L3256).
+
+I’ve a terrible temptation to promote the man to some position of importance in her life on the strength of the fact that her head has been coming to rest on his shoulder at intervals. For all I know they’d been complete strangers at ten o’clock. She’ll tell London how lonely it’s been going round by herself.
+
+He wakes her. They go to eat. There’s something I think he gets beautifully right a little later, and anybody wondering what to do about the difference between his interruption and the others might want to have a look.
+
+He has to [order their food over again](../../source-texts/the-people-of-the-abyss.txt#L3321-L3329). Then again.
+
+An appetite like that could be acutely embarrassing in the company of somebody who’s bought you a plate of food and settled back to enjoy his good deed. London stays interested in whether they’re hungry right through the third order.
+
+There’s a much better reason for letting the three of them go on ahead to the coffee-house while we hang back. It gives the two people who’ve just been looked at by half the damn city a chance to get a good look at Jack London.
+
+### Best dressed
+
+On the way they pass a building all lit up. [What a lot of work](../../source-texts/the-people-of-the-abyss.txt#L3258-L3273) it must have taken to put up those lights, says the docker. There’s something to be said for coronations. They give men work.
+
+“But your belly is empty,” says London.
+
+Yes. He’d tried for some of that work. His age is against him.
+
+And what do *you* do for a living?
+
+What a splendid recovery. He gives London about half a second to get his answer in before making an offer on the evidence of the clothes. A seafaring man.
+
+The woman decides the stranger is Italian. The docker vigorously defends his view that the man’s an American. She has more pressing business. Have a look at [what’s coming down the Strand](../../source-texts/the-people-of-the-abyss.txt#L3275-L3289).
+
+By the time they’re sitting down she’s talking about the dresses. What a day she’s had. Lonesome on her own, yes. And the beautiful, beautiful white dresses.
+
+Go back to the procession. When the coach comes by, for all his wonderful command of language, [how does London describe the woman beside the King](../../source-texts/the-people-of-the-abyss.txt#L3140-L3147)?
+
+The woman in white.
+
+I’m glad these two got to see the same show. I’m a little sorry about a turn the conversation takes just as they’re getting to the subject on which I think I’d most enjoy hearing her. At some point somebody has to ask her name. He has to [get her to spell it](../../source-texts/the-people-of-the-abyss.txt#L3291-L3303).
+
+H-a-y-t-h-o-r-n-e.
+
+Now Miss Haythorne of London, Irish, born here, has only been [twelve miles out of the city](../../source-texts/the-people-of-the-abyss.txt#L3305-L3319) in her life. Three weeks picking fruit in Essex. You wouldn’t believe what a lovely brown she went. She’d been happy at home till her father was killed in an accident. Her last job was in a coffee-house, seven in the morning to eleven at night. She’d been ill. Since she got out of hospital she’s had no luck finding work. Two nights on the street.
+
+In the middle of all this she [reaches across and feels the material of his coat and shirt](../../source-texts/the-people-of-the-abyss.txt#L3321-L3329).
+
+This business of having a woman go over the quality of his clothes at close range has got him blushing. What a success those clothes have been up till now. He’s gone to a great deal of trouble [picking them out](../../source-texts/the-people-of-the-abyss.txt#L318-L340). A jacket with one button left. Old shoes he’s had to pound with his fists to get his feet into. Warm new things underneath. There’s a beautiful little account of him [sewing a gold coin into the armpit](../../source-texts/the-people-of-the-abyss.txt#L350-L372) of the shirt he starts out in, for emergencies.
+
+We’ll leave open the question of which shirt he’s wearing tonight. That coin is one of the few pieces of information in the book that I’m sorry to possess in advance of Miss Haythorne. I’m waiting for her hand to go up his sleeve.
+
+She tells him the Americans wear good clothes.
+
+He looks at his clothes. He looks at the clothes of the two people eating with him. He’s beginning to feel quite well dressed.
+
+Look at the distance that hand has to travel to get him to make the comparison. The length of a coffee-house table. He’s spent a good part of the evening sitting nearer to her than that.
+
+### An expert opinion on the tea
+
+He asks what they expect to do in the end. Reminds them [they’re getting older every day](../../source-texts/the-people-of-the-abyss.txt#L3331-L3338). For Christ’s sake, Jack, let the woman tell you about the dresses.
+
+The docker expects to go to the workhouse. Miss Haythorne would sooner die on the streets. There’s a silence.
+
+Then he asks how a person who’s been out all night manages to get something to eat in the morning.
+
+Get a penny. Go in for a mug of tea.
+
+[“But I don’t see how that is to feed you,” I objected.](../../source-texts/the-people-of-the-abyss.txt#L3340-L3357)
+
+“The pair smiled knowingly.”
+
+There it is. The second audience of the evening to take some pleasure in somebody else’s difficulty. This audience consists of two people and they’ve let the fellow sit down with them and have an excellent chance of being in on it himself.
+
+You drink slowly. Make the tea last. Keep an eye on what people leave on their plates when they get up to go. Miss Haythorne comes in to let him know how much food that can be. The point requiring his attention, the man concludes, is how to come by the penny.
+
+I could happily spend a good hour over the word *pair*. It’s possible they met for the first time at that bench. They’ve had time for a disagreement over the nationality of a stranger and a very considerable supper. Now one of them has had the experience of explaining something to a third person in the delightfully distracting company of somebody who knows the end of your sentence and is having trouble waiting for you to get there.
+
+Let that last a minute.
+
+It’s a dangerous pleasure, reading this bit. If I keep them at the table long enough I can almost persuade myself the three of them are going to be friends. I know [where London can go to get out of the clothes](../../source-texts/the-people-of-the-abyss.txt#L503-L520). I know that on an earlier occasion he’s had a bath, a shave and [fifteen hours between clean sheets](../../source-texts/the-people-of-the-abyss.txt#L2933-L2951). I have no news of a bed for either of his companions. I have no account of a plan to meet again.
+
+Our last piece of information about the two of them is that on the way out, [each takes a couple of crusts](../../source-texts/the-people-of-the-abyss.txt#L3359-L3363) for later.
+
+### Residents on the river side
+
+Here’s a different river and a different celebration. I’ve made up the town, the people and the following conversations. The bit I’ve borrowed is the extraordinary advantage a sleeping person can get out of being able to keep the same audience for a while.
+
+This town has a phone number you can call if the noise from the festival is keeping you awake. It’s printed on several thousand paper napkins with a picture of a sturgeon on them. At the far end of the line from the fish sits a woman named Dot with a headset and a kitchen timer.
+
+When the phone rings she’s to take down the address and send somebody round to see what can be done. She sets the timer for twenty minutes. When it rings she calls back to make sure the person can sleep.
+
+It’s taken her the better part of the evening to get anybody on the committee to see the difficulty with the last part of this arrangement.
+
+“See, if at the end of the twenty minutes I’ve got to wake him up again to find out if he’s asleep, I could just as soon send the band round.”
+
+“All right,” says her brother. “Ask if they want a call.”
+
+Her brother is the one who had the napkins printed. The phone number is his home number with the last two digits reversed. Every time he orders a new batch he has his wife check them.
+
+About half past eleven Dot gets a call about a noise she can hardly hear the caller over.
+
+“Hang on,” the man says. “I’m going to let you hear what they’re doing.”
+
+There’s a short interval of relative peace. Then a few bars of what sounds like an absolutely enormous goose being lowered into a bath against its wishes. Several people cheer.
+
+“Boat horn,” the man says. “That’s the short one.”
+
+“Can I get your address?”
+
+“You know where the fellow’s got his hand up in the air with the big wrench in it?”
+
+She does. She’s been married twice within sight of that statue.
+
+“Which building?”
+
+“I’m trying to sleep on the bench behind him.”
+
+Dot takes her finger off the timer.
+
+“Are you there?”
+
+“Yes. Do you want a call back?”
+
+“I’ll be up,” he says.
+
+She dispatches her brother. He comes back in a couple of minutes and says the man’s gone.
+
+Dot phones him.
+
+“Did you go someplace?”
+
+“Yes. Your man told me I couldn’t sleep there.”
+
+“Oh, for the love of God. Did he say why?”
+
+“He said there was a complaint.”
+
+Dot looks at her brother. He’s making a good deal of the business of getting his jacket off over his watch.
+
+“Can we have you back?” she asks.
+
+“I’m getting pretty comfortable where I am.”
+
+“Good.”
+
+“Little uncomfortable for the man who was here first.”
+
+“Where are you?”
+
+“Second bench along.”
+
+She gets his name. It’s Leon. She asks him to wave. She’s got a window on that side. There’s a whole stand of people in plastic hats between her and the benches. Two hands go up.
+
+“Is the fellow next to you trying to sleep too?”
+
+“No. He’d like to know where to get one of those horns.”
+
+### The house account
+
+Twenty minutes later a young man in a plastic hat brings a sandwich and a cup of hot chocolate out to the second bench with the compliments of the festival committee. He waits, smiling, for Leon to take them. There’s another young man with a phone pointed at them.
+
+“Have they told you what to say?” Leon asks.
+
+“Just that we’re sorry we inconvenienced you.”
+
+“Fine. Please tell them I’d like the other half of the sandwich and the name of the fellow who told you to get a picture of me.”
+
+“Mr. Fellows.”
+
+“That his name? The man with the mustache?”
+
+“Yes.”
+
+“Would he let me get a picture of him in bed eating half a sandwich?”
+
+The boy taking the picture puts the phone down. He’s laughing so hard you can see his shoulders going up and down from the window.
+
+There’s a call from the river.
+
+“Dot, you can quit sending people. You want to hear what it sounds like over here?”
+
+The boat horn goes off again.
+
+
+“Who’s doing it?”
+
+“People going by. Somebody found out if you lean over the rail and give the man on the boat a little money he’ll let you go aboard and pull the cord yourself.”
+
+“How much money?”
+
+“I’m not asking. The last time I got up to do anything about it I lost my seat.”
+
+Here’s something the couple of newlyweds in the hotel across the water would be very surprised to learn. All evening, while they’ve been out dancing, people have been taking good care of their sleep. There’s a whole stretch of river on that side where the festival boats have agreed to be quiet from ten till eight. The honeymoon suite is empty. The quiet is there waiting for them when they get in.
+
+Dot gets the man in charge of the boats on the phone and asks if they can have the same arrangement on this side for the rest of the night. He’s got his orders from the committee. If she can get Mr. Fellows to say the word over the radio he’ll stop the rides on the cord.
+
+“You’re going to have the whole fleet against you,” says her brother. “They’re doing a collection for the families of the men we lost on the lake.”
+
+“Oh, Sam. Have you let them do that right under the statue?”
+
+“It’s a good place. Everybody stops to have a look. I’ve had no complaints from the houses.”
+
+She gives him the name of a resident who’s phoned twice.
+
+“Do you know how many nights’ sleep I’ve lost getting this thing together? You see anybody coming round to me with a sandwich?”
+
+She folds a napkin up small and tucks it under the leg of the table. She’s been meaning to do something about the wobble for hours.
+
+“I was with you the night they came to tell us about Dad,” she says. “I think you’ve had a wonderful idea with the cord. Where did we go after they left?”
+
+“Down to the kitchen.”
+
+“Because Mum was asleep on the couch.”
+
+A long time afterwards she’ll wonder how close she came to saying the next thing, which was going to be something about what their father would have wanted. It’s the first time either of them has got as far as mentioning him to the other in the course of one of these celebrations. She waits.
+
+“I’d forgotten that,” he says. “She was going to get up in the middle of the night to put the bread in.”
+
+He gets on the radio. The man on the boat is to put the cord away. They’ll do the collection again tomorrow afternoon. Tell people what time. When he gets off the radio he says, “He’ll do it if I come down. He wants me to be the one to tell the wives.”
+
+He goes.
+
+For eleven minutes there’s a lovely quiet on the river. Then the goose goes off again, rather fainter, twice in quick succession.
+
+One of the young men has a recording. He’s discovered he can get a laugh out of people waiting in line for the last bus by coming up behind Leon with it. He makes a little production of getting everybody quiet first. When Leon sits up he shows him the phone and tells him he’d better give Dot a call. They’re taking care of people who need their rest tonight.
+
+He knows her name.
+
+That’s where I’d expect Dot to want to go down to the river and have a word with this little son of a bitch. I know I do. All the way over there I’m working out what I could say in front of his friends that he’d have a little trouble living down.
+
+It occurs to me that the only person I’ve given a second thought to in the last hundred yards is the one who’s most enjoying the evening.
+
+### The twenty minutes
+
+Dot has the bus dispatcher on the line. He’s waiting to fill the last bus. She asks if he’ll let the people at the head of the line get on. They’ve been standing there since eleven. One woman has already folded up her walker in anticipation.
+
+He will if somebody goes on ahead and gets the driver out of the beer tent.
+
+“He’s having a brat,” he adds hastily.
+
+The young man with the phone goes aboard with the rest. Two of his friends want to stay on for another performance. Dot’s brother, on his way back from the boat, tells them to leave Leon alone. Would he mind telling them why? They’re taxpayers. He says he’ll be glad to discuss the uses of their money with them all night if they like, over at the information booth. One of them follows him over. To his very great surprise the boy wants to know how much they’ve raised for the families.
+
+The other stays where he is, bored now, waiting for his friend. So does the bus. There’s a mile of brake lights between it and the turn onto the highway.
+
+“How much do you want for the quiet side?” Leon asks Dot when she gets down to the bench.
+
+She tells him what the rooms go for. He makes the noise with his mouth. He’s got it exactly, right down to the little catch before the second blast. The man beside him is so pleased he makes him do it twice.
+
+“Listen,” says Dot. “We’ve got rooms over there for the band. One of them went home with his mother. Let me find out about his room before I do any more for you.”
+
+“What band?”
+
+She tells him.
+
+“Which one went home with his mother?”
+
+“The fellow with the big red beard.”
+
+“He’s sixty if he’s a day.”
+
+“Well, it’ll be a long drive for her, then.”
+
+The room’s been let again. The desk clerk says there’s a charge to the festival account till noon tomorrow on a twin room the hotel put aside for the two men bringing the sound equipment in from out of town. They’ve just called to say they’re both staying with the rest of their crew at the campground. Does she want to give that one back too?
+
+Dot gets the clerk to put Leon’s name on it. She gets him to tell Leon himself what he’ll need to show when he gets there. Leon has it. The hotel shuttle will pick him up at the footbridge. There are two beds. He offers the other to his neighbor, who says he’s got a place of his own and he’s been waiting the best part of an hour for his wife to come out of the ladies’ room.
+
+“Oh, hell,” he says, getting up. “She’s wearing a green hat, isn’t she?”
+
+He takes off in the direction of the bus.
+
+Leon gets the rest of the sandwich and a paper sack with his breakfast in it. By noon tomorrow he’ll be back to making arrangements for the night with a lot less chance of finding a paid-up vacancy. She gives him the office number to try in the morning. He points out that it’s printed on his dinner.
+
+Before he goes he asks her to write another number on there too.
+
+“Which one?”
+
+“The one you call to get the man with the boat. I had a question for him.”
+
+She asks him what about.
+
+“Sam told me your dad’s name when we were talking about the collection. I was on the lake the year your dad went in.”
+
+### In the morning
+
+I’m going to have to take the last line back.
+
+I wanted so badly to give Dot and Leon something to talk about tomorrow that I’ve made him a witness to an event in the history of her family. What a piece of luck for a man who needs a room again tomorrow. How many people with a story like that tucked away in their pockets have I been walking past?
+
+Give him his own question. Let him want to know where to get a horn, too.
+
+The hotel calls to say he’s upstairs. Dot puts the timer back in her bag.
+
+At a quarter to twelve next day, on a wonderfully busy morning, her brother takes a call on the complaints line.
+
+“Could you ask your sister if she’d mind coming to the window? I’m on the other side of the river. I told her I could get it to carry this far if I could get hold of a funnel.”
+
+* * *
+
+There’s a little bit of Miss Haythorne’s account I keep going back to. [“An’ the sights I ’ave seen this d’y, an’ I enjoyed it, though it was lonesome by myself.”](../../source-texts/the-people-of-the-abyss.txt#L3285-L3289)
+
+I’d have guessed wrong about the enjoyment. If London had got her to the door of a lodging house and put sixpence in her hand and wished her good night, I’d have been so relieved for her I’d have gone right on guessing wrong.
+
+She’s seen something so beautiful she has to say the word twice. There are people coming along that pavement who’ve seen it too, people with whom she could get straight to the question of which of the dresses was the loveliest. They’re going by in their thousands. They’re looking right at her.
+
+It’s a terrible place to be short of somebody to tell.
+
+---
+
+## A chair for the petticoats
+
+**Frances Hodgson Burnett · *A Little Princess* (1905) · Chapter 7, “The Diamond Mines Again”**
+
+Sara Crewe turns eleven at Miss Minchin’s London boarding school. Her father has sent her a doll from Paris. Becky, the scullery maid, has carried the third box in the birthday procession. Miss Amelia comes to fetch the children for their feast.
+
+> Refreshments were not likely to be disdained at any hour, and many
+> pairs of eyes gleamed.  Miss Amelia arranged the procession into
+> decorum, and then, with Sara at her side heading it, she led it away,
+> leaving the Last Doll sitting upon a chair with the glories of her
+> wardrobe scattered about her; dresses and coats hung upon chair backs,
+> piles of lace-frilled petticoats lying upon their seats.
+>
+> Becky, who was not expected to partake of refreshments, had the
+> indiscretion to linger a moment to look at these beauties--it really
+> was an indiscretion.
+>
+> "Go back to your work, Becky," Miss Amelia had said; but she had
+> stopped to pick up reverently first a muff and then a coat, and while
+> she stood looking at them adoringly, she heard Miss Minchin upon the
+> threshold, and, being smitten with terror at the thought of being
+> accused of taking liberties, she rashly darted under the table, which
+> hid her by its tablecloth.
+
+[Read the three paragraphs in context](../../source-texts/a-little-princess.txt#L2257-L2273) · [Project Gutenberg #146](https://www.gutenberg.org/ebooks/146)
+
+### The seating arrangements
+
+The doll gets a chair.
+
+Her underclothes get several.
+
+Becky gets under the table.
+
+In a moment a piece of financial news will so unsteady the headmistress that she will [catch at the back of a chair](../../source-texts/a-little-princess.txt#L2307-L2321). On learning of the death of the richest father in the school she will [drop into her chair again](../../source-texts/a-little-princess.txt#L2335-L2365). It will hold her up through a very trying interview. Miss Minchin had counted on a great many more birthdays.
+
+There is a chair in this book for practically every emergency of the human condition. You can even get one for being made in Paris and having a change of linen.
+
+It takes some doing to get Becky into one.
+
+She’s had her eye on a particular soft low one for weeks. To give herself a sporting chance of sitting in it, she has worked out in which order to do the bedrooms of an afternoon. She saves Sara’s rooms for last. There’s a fire there. She can look at the pictures, the things from India, the books, the sofa, the doll Emily [in a chair of her own](../../source-texts/a-little-princess.txt#L1417-L1439).
+
+Yes, that’s a different doll.
+
+One afternoon the relief to her legs is so exquisite she falls asleep. Sara comes dancing in, fresh from a lesson in how to be a butterfly. Here is the first considerable redistribution of furniture in the novel. Sara takes the edge of the table and sits there swinging her legs while she tries to think how to keep Becky asleep without letting a grown person catch her at it. [Becky snores a little.](../../source-texts/a-little-princess.txt#L1467-L1490)
+
+Anybody who has ever tried to keep an exhausted child asleep while a member of the household goes looking for the lid of a saucepan will appreciate the special villainy of the piece of coal that chooses this moment to fall out of the fire.
+
+The first thing Becky does on waking is try to straighten her cap. She thinks she’ll be [“turned out of doors without wages.”](../../source-texts/a-little-princess.txt#L1492-L1505)
+
+The distance from the seat of that chair to the pavement outside is about the time it takes a girl to get her cap straight.
+
+We know who owns the chair. We know who brought the coal up. How did one little girl come by the power to let the other sleep? And how did two little girls come by the job of keeping it a secret from the people in charge of putting children to bed?
+
+### The girl who saw a princess
+
+For the next few minutes the book has to work awfully hard to get Becky to ask a question.
+
+It takes a promise of secrecy, a hand on her cheek, an inspection of the passage, a thick slice of cake, talk and laughter. Sara makes a grand philosophical observation about the accident of their births. Becky knows about accidents. People fall off ladders and go to the hospital. Sara has the good sense to abandon philosophy and go see if [anybody’s coming](../../source-texts/a-little-princess.txt#L1524-L1573).
+
+Then, almost in a whisper, Becky asks about the pink dress.
+
+[“Is that there your best?”](../../source-texts/a-little-princess.txt#L1575-L1596)
+
+Oh, what a good question. Think of the prospect opening up if the answer is *no*.
+
+It’s one of the dancing frocks. And now Becky has something to tell Sara. Once she stood in the street outside Covent Garden with the crowd watching the grand people go in to the opera. There was one woman in particular. Pink dress, pink cloak, pink flowers, the whole lovely business. People said she was the princess. Seeing Sara perched on the table brought the sight of her back.
+
+Sara has often wondered how it would feel to be a princess. Now she says, “I believe I will begin pretending I am one.”
+
+Once Becky’s gone, Sara takes up her perch on the table again, [puts her feet on a chair](../../source-texts/a-little-princess.txt#L1632-L1640) and thinks with satisfaction about how much she’s just done for Becky.
+
+There’s a good deal of traffic in stories between these two. You might come away from the book with the impression it all went downhill from the girl with the library to the girl with the brush. Yet here, at the very start of their acquaintance, the girl who saw a princess gives the other girl the picture of herself she will use to get through the worst years of her life.
+
+And where had Becky been able to see a princess?
+
+Outside.
+
+She’d gone to see the audience.
+
+Remember that when the Last Doll comes out of her box at the party. Nearly as big as little Lottie, with ermine lining her cloak, she’s dressed for the theater. In her hand is [a little blue-and-gold opera glass](../../source-texts/a-little-princess.txt#L2197-L2211). They’ve thought of everything. Even the possibility that from her seat inside the theater the doll might have trouble seeing the stage.
+
+There’s a girl by the door who could tell you exactly what a woman dressed for the opera looks like from the street. At present she’s under orders to stand [“Not too near the young ladies.”](../../source-texts/a-little-princess.txt#L2109-L2128)
+
+### Two curtsies
+
+What did Becky do to get herself laughed at on the way in?
+
+She grinned at Lottie.
+
+Look at [the progress of the third box](../../source-texts/a-little-princess.txt#L2041-L2078). Lottie is fairly wriggling out of her skin with anticipation. Becky, bringing up the rear in her clean apron and new cap, catches the joy of it. For a second there are two children at a birthday party and one of them happens to be carrying something. Then a voice says her name so severely that she nearly drops the box. She bobs a terrified little curtsy of apology. Lavinia and Jessie titter.
+
+“It is not your place to look at the young ladies.”
+
+There are two distinct pleasures available to you in the space of those few lines. One is catching sight of a small girl winding herself up like a clockwork toy at the prospect of a present for somebody else. The other is watching a frightened girl try to get her knees bent fast enough to satisfy a woman who could put her out of the house.
+
+One of these pleasures gets stopped immediately.
+
+A few minutes later Lottie actually jumps up and down. Sara makes [the second curtsy](../../source-texts/a-little-princess.txt#L2167-L2181). It’s a very nice one. Miss Minchin tells her how pretty it was, just what a princess does when the populace applauds. Lavinia makes a sound extremely like a snort. Miss Minchin hears it perfectly and gives her a scorching little lesson in manners.
+
+Apparently the acoustics in this schoolroom improve with the income of the girl being laughed at.
+
+There’s a temptation to give the whole performance to Miss Minchin. What a superb part for a woman with an eyeglass. Asked to let Becky stay because she’s a little girl too, she has to pause in the middle of [“Scullery maids--er--are not little girls.”](../../source-texts/a-little-princess.txt#L2080-L2107) For the duration of that *er* there’s a dangerous possibility that she might have to bring another child in to tea.
+
+But it’s Miss Amelia, her much put-upon sister, who takes the party off to eat. She can arrange a procession of excited children into decorum at short notice. Counting Becky in would require her to go against an understanding so complete the author can dispense with the name of every person holding it.
+
+“Becky, who was not expected to partake of refreshments.”
+
+Who didn’t expect her to eat?
+
+Try to find the person to ask for a plate.
+
+### A very small theft of time
+
+Becky wants a moment alone with the clothes. She’s had a look from the corner. Now she picks up the muff, then the coat, and stands looking at them adoringly.
+
+There’s a limit to what you can learn about a muff by having it held up at the other end of a room. Anyone who ever waited for a crowd of older cousins to go away so they could get their hands on a marvelous thing will know how much of the party has just begun for Becky.
+
+She’s made a present for this birthday herself. It cost her some of the very hours in which she might have been asleep. On a square of used red flannel she spelled out [“Menny hapy returns” in black pins](../../source-texts/a-little-princess.txt#L1986-L1998). A present ought to have a card. Becky found one in the rubbish and attached it. This is how Miss Amelia Minchin, entirely without her own knowledge, came within an inch of getting credit for the pincushion.
+
+[Read their exchange over the flannel.](../../source-texts/a-little-princess.txt#L2000-L2032) Becky has already tried pretending it’s satin stuck with diamond pins. Sara says she loves her. Becky, who knows precisely how much the materials cost, feels obliged to remind her the flannel wasn’t new.
+
+How easily a person can slip through the gap between two descriptions of the same afternoon. Ask who gave Sara presents and Becky’s one of the people who made the party. Ask who came to the party and she’s there on a special dispensation. Ask who stayed a moment too long and suddenly we’ve got her full attention, her whereabouts, the order in which she touched things, and a firm opinion on the wisdom of her conduct.
+
+Under the table she hears that Captain Crewe is dead and his fortune believed lost. She’s found out because she can’t keep quiet enough while crying. Miss Minchin accuses her of listening.
+
+Becky [tries to explain the difference between listening and hearing](../../source-texts/a-little-princess.txt#L2539-L2557).
+
+She has a history in this department.
+
+Once, in the schoolroom, she put pieces of coal on the fire one at a time with her fingers to avoid making a sound. Sara was telling a story about mermaids. It took Sara about two minutes to work out what was happening. She raised her voice and spoke more clearly. Becky swept the hearth once, twice, three times. On the third pass the singing under the sea got so beautiful that she sat back on her heels and let the brush drop.
+
+[“That girl has been listening,” said Lavinia.](../../source-texts/a-little-princess.txt#L1315-L1350)
+
+Guilty that time. Spectacularly guilty. When Sara eventually offers to tell the rest, Becky can supply [the stars in the hair of the little white Mer-babies](../../source-texts/a-little-princess.txt#L1598-L1624).
+
+Think how rarely a storyteller gets a listener like that. Somebody willing to sweep a clean hearth twice more to find out what happened. Sara tells her what a pleasure it is. They arrange a serial to be delivered in the intervals of doing the bedrooms.
+
+And now, having heard the worst thing she’s ever heard in her life, entirely against her will, Becky offers Sara what amounts to the rest of her day. If she gets through her pots and kettles awfully fast, could she please take care of Sara now that Sara will have no maid?
+
+[Miss Minchin threatens her with dismissal.](../../source-texts/a-little-princess.txt#L2559-L2590)
+
+Downstairs among the pots and kettles Becky finally gets to sit down.
+
+### An entertainment in the interval
+
+Burnett once lets us watch Sara invent a story in which Becky is the ill-used heroine. At that point [Sara has yet to manage a conversation with her](../../source-texts/a-little-princess.txt#L1409-L1415). The heroine keeps running past on the stairs.
+
+Here’s a new story, invented for this essay, with the authorship the other way round. Imagine an evening much later, when both girls are safe in the house next door and there’s time to get a story wrong and go back. Becky’s telling it. Sara’s going to have some difficulty keeping out of it.
+
+### Up you get
+
+There was once a theater where you could get a hot pie between the acts and see a ship go down every evening except Sunday.
+
+A girl called Nell lived there with her mother, who made the pies. They had a room up behind the big painted sky. When the wind blew hard enough to belly the sky out a little way, Nell could look down through the crack and see the tops of the actors’ heads. She knew who was going bald years before the news got round in the town.
+
+She had a great wish to see the ship go down.
+
+“But surely,” said Sara, “through the crack in the sky—”
+
+“You try looking down on a shipwreck. All you see is six men walking sideways with a stick apiece.”
+
+“Oh.”
+
+“She wanted to see what they did to make it so sad. Her mother came home once with her eyes red from seeing it, and she knew every one of those men. One owed her for nine pies.”
+
+Now the theater belonged to a gentleman called Mr. Wednesday, who had come into it on the death of an uncle, to the great disappointment of the uncle, who had hoped to outlive him. He paid Nell’s mother so much a week and allowed them the room and such pies as remained unsold. When business was good they were hungry. When business was bad he came upstairs to speak to them about the room.
+
+There were forty little tables in the theater and two chairs to a table. Nell ran the pies out before the curtain went up and again in the interval. Her mother could manage the baking if Nell did the dishes and the carrying and got up early to fetch the meat. During the play Nell sat on a stool in the kitchen to eat her supper. At least, she was forever letting herself down toward it when somebody cried, “Up you get, Nell, there’s a gentleman wants a fork.”
+
+One night a lady came in late who’d been out all day granting wishes. She had a very low opinion of the public by then. She’d had to make three separate trips to one cottage over the length of a nose. She asked for a bit of supper in the kitchen where it was quiet.
+
+Six times Nell tried to sit down to a little dish of potatoes. Six times the lady heard “Up you get.”
+
+“Upon my word,” said the lady on the seventh occasion, “I wish every chair out there would do as your stool does in here. They might let a body finish a potato.”
+
+It was a careless way for a person in her profession to speak.
+
+Out in the theater eighty gentlemen and ladies were gently assisted to their feet.
+
+The captain of the ship, who’d just made a little speech about his mother, was so moved by this reception that he made it again.
+
+Presently Nell sat down. So did the audience.
+
+A gentleman called for mustard.
+
+Up they all came.
+
+By the time the ship went down most people were quite glad to see the last of it. The captain went home to write an account of his triumph to his mother, who was alive and well and kept a fish shop.
+
+“Does it hurt anybody?” Sara asked.
+
+“No. It’s like when a person helps you up by both elbows and you can’t think how to tell them you were happy where you were.”
+
+“Who finds out?”
+
+“The gentleman with the mustard. He goes to the kitchen himself the third time. He’s a clever one. He says, ‘You stay where you are, my dear. I’ll take it in.’ And he does. He takes the whole pot.”
+
+For the rest of that evening Nell sat still and ate, and the gentleman went about explaining the matter to the other customers. Several came to the door and spoke very kindly to her and told her to have another potato. For the first time in her life she had enough butter to need a piece of bread to wipe her plate.
+
+“And the next evening,” said Sara, “she goes out in front and sees the ship go down.”
+
+“The next evening he has the sink lowered.”
+
+“Who?”
+
+“Mr. Wednesday. So she can sit on the stool and wash up.”
+
+Sara took her feet off the fender.
+
+“He’s got to pay a carpenter to do that.”
+
+“His brother’s a carpenter. And think of all those people wanting their money back if he doesn’t.”
+
+“Well, who carries the pies?”
+
+“Her mother. And you can’t leave a hot oven with two dozen pies in it to carry another dozen all over the theater looking for the gentleman who said he was the one with the whiskers.”
+
+“Are there a great many with whiskers?”
+
+“It’s a sea piece, miss. Nearly all of them.”
+
+That evening the second lot of pies burned black along one side. Mr. Wednesday took the cost of the meat out of the week’s pay. He stood a boy at the kitchen door to see that Nell stayed seated once the curtain went up. Whenever she stirred he put his head round and said, “Comfortable, dear?”
+
+The first time he did it the men shifting the scenery laughed so hard they brought the moon up in the afternoon.
+
+The second night she wanted to get up to go to the privy.
+
+Here Becky stopped.
+
+“Well?” said Sara after a bit.
+
+“Well, she did.”
+
+“Good.”
+
+“And he gave her mother notice to be out of the room by Saturday. He meant to see how the chairs did with another girl on the stool.”
+
+Neither of them spoke for a while. A carriage went past the window with one wheel squeaking. They could hear it all the way round the square.
+
+“You can have my fairy if you want her,” said Sara at last. “She could come back.”
+
+“She will. She’s left her umbrella. Only I want to know something first.”
+
+### The price of an umbrella
+
+“When they found you,” said Becky, “how long was it before you thought of me?”
+
+Sara opened her mouth.
+
+“If you say the very first minute I shan’t believe the rest of the story.”
+
+“I was going to say I don’t know.”
+
+“Oh.”
+
+“Did you think I’d forgotten you?”
+
+“I tried to think how long it’d take me to forget you.”
+
+“And how long would it?”
+
+“I got as far as having a room all to myself with a lock on the door. Then I was so busy putting things in it I went quite a long time without thinking of you at all.”
+
+“What did you put in it?”
+
+“A blue jug. And a basin with a crack in it.”
+
+“You could have a whole basin.”
+
+“I know where that one pours out best. And a thing for getting your boots off. One of those wooden things you put your heel in. And then I thought how you’d say I ought to have a whole basin. So there you were again.”
+
+Sara leaned down to feel the warmth of her stocking feet with her palms.
+
+“I remember wanting to hear Papa told about it,” she said. “I was thinking how glad he’d be to know I was found. There was a minute when I was waiting for somebody to send him a telegram.”
+
+Becky had never sent a telegram. She wanted to know how much you could put in one.
+
+“Oh, anything. You pay for the words.”
+
+“How many would you have wanted?”
+
+Sara counted on the fingers of one hand. She began again and used two. She folded them up.
+
+“I think I should have spent a great deal of money.”
+
+“Would you tell me?”
+
+“Some other time. Will you finish about Nell?”
+
+“I can’t get them down those stairs,” Becky said. “I’ve got them with all their things packed up, and it’s Saturday, and every time I think where they can go I see them coming back asking him to take them in.”
+
+“Has the fairy got money?”
+
+“Only enough to take a cab home if it rains.”
+
+“Let her get wet,” said Sara.
+
+### The lady walks
+
+The lady came for her umbrella on Friday. Nell’s mother was down on her knees in the room behind the sky, trying to coax a pair of sheets and a winter skirt into a bag that had held them quite comfortably when she came there.
+
+“Tell her you’re sorry,” prompted Sara.
+
+“She does. She says she was so taken up with the idea of making everybody feel what it was like for Nell she never stopped to think what it’d be like for Nell.”
+
+“Can she undo it?”
+
+“Easily. Nell makes her do it straight off. She’s had about enough of people knowing every time she gets up.”
+
+The cab fare came to two shillings. The lady put them in Nell’s mother’s hand. They went down to the fish shop, where the captain’s mother let rooms to sailors’ families. One happened to be empty. Two shillings would keep it till Monday morning. They carried the bag over that night, with the sheets sticking out of the top like a great white lettuce.
+
+“And what’ll they do on Monday?”
+
+“That’s just what the captain’s mother says. So they all have a bit of fish and talk it over. And she finds out about the nine pies.”
+
+“Was it the captain?”
+
+“It was.”
+
+The captain paid up under circumstances painful to his dignity. At twopence apiece that was a shilling and sixpence, which went for food. His mother wanted to know how a man who made such speeches about her in public could bring himself to behave this way to another woman’s mother in private.
+
+Nell’s mother had a question for him too. How many of the company would pay in advance for a hot dinner every day next week? She knew what they spent on pies and beer and just how hungry they were again by the time the ship went down.
+
+The captain came back in an hour with orders for seventeen dinners on Monday and a pocketful of coppers. Nobody trusted him with a week’s dinner money.
+
+They could use the range at the fish shop after the morning frying. The landlady would take her share for coals and the use of the pots. Nell’s mother had her pencil out. Seventeen dinners at fourpence. She set aside the money for the meat and onions and potatoes, the coals, the room for another night. Then she rubbed out the little sum she had left for herself.
+
+“Why?” asked Sara.
+
+“Somebody’s got to carry seventeen dinners to the theater and bring back the dishes.”
+
+“They could come and fetch them.”
+
+“They get half an hour. By the time the last man gets back he’ll have to eat his dinner in a storm at sea.”
+
+“Could they come and eat at the shop?”
+
+“Where?”
+
+Sara looked around the room as if she might be able to spare some of the furniture.
+
+“Where do the sailors’ families eat?”
+
+“Upstairs. In their own rooms.”
+
+“Then have them to dinner in yours.”
+
+“Seventeen?”
+
+“One at a time if you must. Oh, Becky, I’m getting hungry and so cross with the whole lot of them. What do you want to do?”
+
+“I want to take a big dinner to the theater in a barrow. They’ve got their own plates. And there’s a man with a barrow going there every day.”
+
+“Is there?”
+
+“There is now.”
+
+It was the man who delivered the beer. He wanted a dinner himself for the extra stop, and another for the lad who helped him lift the pot on and off. Two more dinners in the same pot cost less than hiring a barrow. When Nell’s mother did her sums again there was a little left over, even after she put by the price of a supper and breakfast for herself and Nell. On Tuesday there were twenty orders. By Friday she could pay for the room a week ahead.
+
+In the second week the play closed.
+
+“Oh, *Becky*.”
+
+“Well, it had been going a very long time.”
+
+Four of the men went out of town. The rest were laid off while the theater got ready for a piece about a wicked miller. For three days there were six dinners wanted. They ate the extra potatoes themselves. On Thursday Nell’s mother went round with the beer man to see where else he stopped.
+
+“And that’ll do about the dinners,” said Becky. “I’m tired of making her living. She can have the custom of two good-sized shops and the men that drive the brewery horses. And the room for as long as she wants it.”
+
+“You can do that,” said Sara. “It’s your story.”
+
+“Only I wanted her to do it without my having to keep saying she did.”
+
+### What the sea does
+
+“Did you forget the ship?” Sara asked.
+
+“No. She sees it the Saturday the play closes. The last night. The captain gives her his mother’s place. She’s seen it so many times she can tell you which wave has a darn in it.”
+
+“And is it sad?”
+
+“It’s awful. You see, there’s a little boat.”
+
+Becky shifted round so that she could use the fender for the ship and the heel of her hand for the boat.
+
+“They get away in it, all but the captain. And the ship goes down and he goes with it, and you think it’s over. Then the little boat comes back. It goes all round about where the ship was, very small, looking for him.”
+
+She brought her hand round once, very slowly.
+
+“Can they see him?” asked Sara.
+
+“No.”
+
+She brought it round again.
+
+“And that’s what her mother cried at.”
+
+Sara was quite still. After a while she said, “Could you do the boat once more?”
+
+Becky did.
+
+### The other side of the wall
+
+Back in Burnett’s novel, here’s a curious thing that happens to Becky when Sara’s fortune is restored.
+
+Ermengarde, who loves Sara dearly, has the immense satisfaction of telling the whole school that the diamonds belonged to Sara all the time, even when she was living in the attic [“with no one but Melchisedec for a friend”](../../source-texts/a-little-princess.txt#L7519-L7544).
+
+Melchisedec is a rat.
+
+In the excitement of getting the story out, Ermengarde has managed to leave out even herself. And somewhere among the people who’ve heard this thrilling account of the loneliness of Sara Crewe is the girl who slept on the other side of the wall.
+
+Go back to [the account of the first night](../../source-texts/a-little-princess.txt#L2977-L3000). Sara knows the rats are there. She can hear them. What comforts her is the knowledge that through that little thickness of wall there’s another young human creature. In the morning Becky has an urgent bit of business with Sara. She needs her to understand that if she passes her without saying please or thank you or begging her pardon, she means all those things. Somebody will come down on them if she takes the time to say them.
+
+At the birthday party the headmistress could stop proceedings to make this girl say thank you in public. Now she has to get all her courtesies for the foreseeable future into one whisper.
+
+There are weeks when Sara can hardly talk for grief. Becky comes before daylight and does up her buttons. She has the lovely discretion to go away again.
+
+What would it have cost to let them talk when they were ready? A few more shillings a week might have brought another pair of hands into that kitchen. The servants have [an exceedingly clear idea of Becky’s value](../../source-texts/a-little-princess.txt#L6286-L6295) to her employer. Where could Miss Minchin find anyone else so helpless she’d do that much work for so little? Even a conversation about the prospect of turning Sara out and the fact that she’s being deprived of dinner has to compete with Lavinia’s grievance that Ermengarde [never invites her to share things](../../source-texts/a-little-princess.txt#L6303-L6329).
+
+We know something of what the girls do with a little time and a little money of their own. In the good days Sara takes up the study of shop windows on behalf of a pocket tied round Becky’s waist. It’s a serious inquiry into how much satisfaction you can pack into a small space. Becky contributes a valuable observation on the speed with which sponge cake disappears from a stomach. They make advances in [meat pies, beef sandwiches, rolls and Bologna sausage](../../source-texts/a-little-princess.txt#L1887-L1909). The coal box gets easier to carry.
+
+Burnett goes on to say that [their laughter was as filling as the pies](../../source-texts/a-little-princess.txt#L1911-L1932). She’s just spent the better part of a page getting that child something substantial to eat. I trust the comparison in her hands. In Miss Minchin’s it would be a frightful economy.
+
+On the night of the great news Becky slips away from the excitement and climbs the stairs. She expects to lose in one evening the fire, the supper, the lamp and the girl who sat in the light of it telling her stories. She’s glad for Sara. By the last flight she can hardly see the stairs.
+
+[Somebody has lit the lamp.](../../source-texts/a-little-princess.txt#L7546-L7571) There’s supper, and Ram Dass, and a letter on the tray. Sara has remembered her. There’s a place for her next door as Sara’s attendant. We last catch sight of her, round in the face already, [still carrying things](../../source-texts/a-little-princess.txt#L7715-L7724).
+
+One chapter farther into this happy ending, the children of the Large Family discover what a delight it is, sitting by a warm fire, [to hear how cold it could be in an attic](../../source-texts/a-little-princess.txt#L7580-L7602). Burnett knows her customers. Some of us have been coming back for that very pleasure for years.
+
+When Sara finishes telling them about the banquet, she puts a hand on Mr. Carrisford’s knee and asks him to tell his part.
+
+There’s a seat in that circle I keep wanting to see filled. I know what happens to the story without her. An excellent friend gets the whole credit for being there in the dark. He did the best he could. He was very small and had a family to feed.
+
+But somebody did up those buttons.
+
+---
+
+## Three Sunday papers
+
+**O. Henry · *The Four Million* (1906) · “The Cop and the Anthem”**
+
+A New Yorker called Soapy has eaten a steak, flapjacks, doughnuts and pie in a restaurant. He hasn’t a penny. He’s hoping to spend the winter on Blackwell’s Island and needs a small favor from the waiter to get the matter before a judge.
+
+> “Now, get busy and call a cop,” said Soapy. “And don’t keep a gentleman
+> waiting.”
+>
+> “No cop for youse,” said the waiter, with a voice like butter cakes and
+> an eye like the cherry in a Manhattan cocktail. “Hey, Con!”
+>
+> Neatly upon his left ear on the callous pavement two waiters pitched
+> Soapy. He arose, joint by joint, as a carpenter’s rule opens, and beat
+> the dust from his clothes. Arrest seemed but a rosy dream. The Island
+> seemed very far away. A policeman who stood before a drug store two
+> doors away laughed and walked down the street.
+
+[Read the three paragraphs in context](../../source-texts/the-four-million.txt#L2155-L2165) · [Project Gutenberg #2776](https://www.gutenberg.org/ebooks/2776)
+
+### The best seat in the house
+
+Two doors away is about right.
+
+Any closer and you might have to catch him. Any farther off, in a busy street, people are liable to get between you and the show. Here you can see a man go down on his ear and open up again in sections. It’s over in a few seconds. You can be on your way while he’s getting the dust off.
+
+I laughed at the carpenter’s rule. I think I’d have laughed even if I’d had a pretty good idea which door I was standing in. What startled me a little was how promptly O. Henry got somebody over there to keep me company.
+
+Now look what this other fellow got to see. Two men pitched somebody out on the pavement. Did he see what went on inside? Did he hear the tone of voice in which a man who’d just eaten a considerable fraction of the contents of a restaurant demanded to be supplied with a policeman? Did he get the waiter’s eye with a cherry in it? Any of the bits that made it funny *to me*?
+
+For all I know he saw a man land on his head and that was plenty.
+
+Very few people on the street tonight are going to get the advantage we’ve had of being in on the joke with Soapy. Listen to that little addition after he’s asked the waiter to call the police. He’s got his order in. There’s absolutely no need to say another word. He’d be grateful, he adds, if they’d see to it a gentleman’s kept waiting as little as possible.
+
+Where does he get the nerve? A little earlier he’s had some fun with an officer investigating [a broken shop window](../../source-texts/the-four-million.txt#L2129-L2145). Couldn’t the gentleman entertain the possibility that he, Soapy, might have had something to do with it? He’s standing there smiling, hands in his pockets, practically bursting with the pleasure of being the right answer to somebody’s question.
+
+He broke the window himself. The officer, who knows a thing or two about the habits of people who break windows, takes off after a man running to catch a car.
+
+That poor devil disappears from American literature with a policeman at his heels and a club out. He had somewhere to be. We’ll have to manage as best we can without finding out whether he got there.
+
+A little farther on we lose the two waiters too. Did they turn over the check to the proprietor, or are Con and the other fellow going home tonight a piece of pie and a steak poorer than they came to work? Did either of them have an objection to picking up a man and throwing him out of a building? God knows I have an objection to having your dinner stolen from you and I’d be interested to hear what sort of terms they work under.
+
+The comedy has to move right along. There’s a lovely indication of the speed at which it’s traveling in [the very next sentence](../../source-texts/the-four-million.txt#L2161-L2174).
+
+Five blocks.
+
+That’s how far Soapy has to walk before he gets his courage up again.
+
+Try walking it with him once. He’s had the best meal he’s likely to have for some time. His stomach’s full. His left ear hurts, I imagine. Perhaps he keeps putting up a hand to see whether there’s blood on it. He’s got to find another audience and think of something to do in front of them and risk finding out what that audience thinks would be funny to do to him.
+
+We make excellent time over those five blocks in print.
+
+### News of the weather
+
+The previous night in Madison Square, Soapy had [three Sunday newspapers](../../source-texts/the-four-million.txt#L2074-L2083). He put some paper under his coat, some round his ankles and some over his lap. He was cold anyway.
+
+It’s one of the few times in the story we’re told what he did with his hands when nobody was looking.
+
+Think of the work that goes into getting three editions of the Sunday news to a man in a park. The night editor of one of those papers, if you woke him up and told him he’d been in bed with a man in Madison Square all night and the fellow had a complaint about the coverage, might be forgiven for wanting a minute to get his bearings.
+
+We have the use of three whole newspapers here. Let’s see if any of the departments had anything of interest to this reader before he put them on.
+
+The weather man’s going to have a rather thin time of it. At the beginning of the story, [the annual notice of the approach of winter](../../source-texts/the-four-million.txt#L2051-L2065) is delivered personally to Soapy in the form of a dead leaf. Jack Frost has sent in his card. It seems a handsome attention from the proprietor of the largest establishment in which Soapy has ever had the pleasure of putting up. The service includes a footman to see to the distribution of cards at the street corners.
+
+There’s a second system for forecasting the weather. Geese honk. Women in need of fur coats get affectionate with their husbands. Soapy moves uneasily on his bench.
+
+You can tell how near we are to winter by watching him.
+
+If we put him in a little box on the front page every morning next to the expected high and low temperatures, what’s the longest run we could get out of that joke? Suppose a man looked every day while his coffee came, just to see how the old boy was making out. All the way through November, perhaps. The artist would have a good time with the positions a man can get into trying to get his feet and knees and chin close enough to one another to do each other some good. On a very cold morning the whole of him except his hat might fit behind the sporting section.
+
+Now suppose one morning he wasn’t there.
+
+Would our reader know where to inquire?
+
+I’ve invented the little drawing. O. Henry supplies a weather report just before the close of business that I’d give quite a bit to see on the same page with the first one. The young man on the bench has an idea where he might get work. Once, he tells himself, [a dealer in furs offered him a job driving](../../source-texts/the-four-million.txt#L2289-L2299).
+
+Practically everybody in the first sentence can get warm out of that business if we can get this man to work in the morning.
+
+### Travel and society
+
+The travel editor has an excellent prospect in Soapy. Regular winter visitor, knows the accommodation, can give you an intelligent account of the advantages of his particular resort over the others in its price range. A man of settled tastes. He wants [three months of assured board and bed and congenial company](../../source-texts/the-four-million.txt#L2067-L2077).
+
+That last amenity sounds awfully good to me.
+
+I can think of a dozen ways to tell this story in which the man in the park wants to be warm and fed, and once he’s got his soup down and taken his place in a line of sleeping men nobody in the story gives him another thought until morning. O. Henry gives him a taste in people. He has some idea of the sort of company he’d be happy to spend a winter in. I wonder if there’s somebody in particular he’s hoping will be back this year.
+
+It’s a substantial surrender of his freedom to be making for three months indoors. Before we decide how much he values his freedom, he’s got some information for us about [the other places he can stay](../../source-texts/the-four-million.txt#L2081-L2099).
+
+There are all sorts of arrangements for the support of people in his position. He knows the price of a bed. A bath. He knows the price of a loaf. An inquiry into his private affairs. He considers the police considerably less inquisitive.
+
+There’s a splendid opportunity here for somebody who knows the rules of a particular lodging house to come forward with a perfectly reasonable explanation of the bath. Several people to a room. A lot of bedding to be washed. Very well. Tell me about the loaf.
+
+What would you have to know about a man before you were willing to let him eat a piece of bread?
+
+We have only his opinion of these places. I wouldn’t put him in charge of writing the whole directory on the strength of it. He also thinks getting arrested will be easy. By the end of the evening he’s so thoroughly discouraged he’s beginning to suspect he’s [under a spell](../../source-texts/the-four-million.txt#L2203-L2213).
+
+There’s one small piece of evidence against a very sweeping reading of his views on charity. He’s wearing [a perfectly respectable black tie](../../source-texts/the-four-million.txt#L2107-L2118) a missionary gave him on Thanksgiving Day. It’s quite a prominent item in his estimate of his chances of being admitted to a really good restaurant. A little later he arranges it with some care before approaching a woman in the street.
+
+What did the lady ask him when she gave it to him? For all we know she stood in front of him, considered the relation of one color to another and said the black would go better with that coat.
+
+He’s prepared to go out into the world with her judgment of how he might look his best tucked under his chin.
+
+### The gentleman above the table
+
+If you can get as far as a chair in the good restaurant you’re practically home. From the bottom button of his vest up, Soapy has every confidence in his appearance. [The tablecloth will take care of the rest.](../../source-texts/the-four-million.txt#L2107-L2127)
+
+There’s a particular joy in watching him order his dinner in his head. Duck, a bottle of Chablis, Camembert, coffee, a cigar. He makes a little concession to the management on the cigar. A dollar ought to do. He’s allowing for the amount of revenge a restaurateur might reasonably want to take on a man in proportion to the size of the bill.
+
+It’s quite a piece of work, choosing an amount of harm to come to you. There’s a lower limit, under which they might be willing to let you go, and an upper limit beyond which they might have some ideas of their own before placing you in the hands of the authorities.
+
+The head waiter’s eyes get down to the trousers and shoes before the cloth does. Out he goes. The narrator offers his congratulations, in effect, to the duck.
+
+Our man can pass for a gentleman if he can get as far as the table. In front of a theater a little later he can pass for [a Yale man](../../source-texts/the-four-million.txt#L2215-L2229) by yelling and dancing in the street. The officer has been told to leave the students alone. He even takes the trouble to explain to a citizen how little harm this young man is doing.
+
+My compliments to the wardrobe department. Same shoes.
+
+There’s a moment in the middle of these performances when he’s got an idea that depends on somebody else being frightened. A young woman is looking at shaving mugs and inkstands in a window. [A policeman stands a couple of yards away.](../../source-texts/the-four-million.txt#L2167-L2189) If Soapy makes enough of a nuisance of himself she’ll appeal to the officer. When she moves away from him, he follows her.
+
+She takes his arm. [She’d have spoken to him sooner herself](../../source-texts/the-four-million.txt#L2192-L2206) if the policeman hadn’t been there. Is he buying?
+
+The joke depends on his having got the woman as wrong as the cop outside the theater gets him. He thinks he can tell by looking at her what she wants out of a policeman. He’s so sure of it he’s willing to spoil her evening. If she’d been frightened, as he hoped she would be, she’d have had to do something about him. Five blocks ago we let the man walk in peace till he got his courage back. How far was she going to have to walk?
+
+What she’d want to eat, where she’ll be staying tonight, what sort of company might make it worth her while to go on keeping an eye out for the police, we’ll have to leave to a paper with more reporters.
+
+### The music critic goes round to the front
+
+On an unusually quiet corner the most successful performance of the evening takes place in an old church where a man appears to be [practicing for Sunday](../../source-texts/the-four-million.txt#L2263-L2281). We never get inside. For that matter the narrator’s guessing about the rehearsal. There’s a little light through violet glass. There’s music.
+
+The organist, the narrator supposes, “loitered over the keys.”
+
+I’m going to give that verb a very good seat at the trial in the morning.
+
+
+Inside the church a fellow can take as long as he pleases over a difficult passage. Outside, another fellow taking exactly as long over the very same passage is going to have some explaining to do.
+
+The anthem has caught Soapy at the fence. He knows it. The list of things that went with that music in the days when he used to hear it includes mothers, roses, ambitions, friends, immaculate thoughts and [immaculate collars](../../source-texts/the-four-million.txt#L2276-L2287).
+
+I can think of a good many stories in which we’d have been done at *thoughts*. The extra half inch of clean linen sticking up above the neck of a coat gets me. He’s got the tie.
+
+He’s appalled at what’s become of him. He’s young enough to do something about it. And then comes the marvelous development that makes me think he’s got a chance. [He remembers the fur importer.](../../source-texts/the-four-million.txt#L2289-L2302)
+
+His first plan for tomorrow morning involves going to see a man who once indicated that he’d be pleased to see him.
+
+I hope the fellow remembers making the offer. I hope if he’s leaving town on the early train somebody will have the sense to tell Soapy when he’ll be back. I hope the horse is easy to get along with. In the space of about six lines I’ve developed an intense interest in the winter prospects of the fur trade in New York.
+
+A hand comes down on his arm.
+
+[What are you doing here?](../../source-texts/the-four-million.txt#L2301-L2311)
+
+Nothing.
+
+Come along, then.
+
+In the morning, three months on the Island.
+
+We never learn the charge. We have the narrator’s guess that the organist was loitering and Soapy’s own account of what he was doing out there. Nothing. The trial goes by so fast there’s barely time to get our verb in out of the cold.
+
+There’s a delightful argument to be made for the exact justice of the sentence. Give the man precisely what he asked for. Then try to find out when anybody asked him what he wanted. The waiter knows. The man who lost an umbrella to him in the street [has had it explained to him twice](../../source-texts/the-four-million.txt#L2231-L2255). Any reader of the paper could tell you. By the time somebody in a position to supply it has taken an interest in him, the information is out of date.
+
+I resent the ending just enough to have drawn up a short list of improvements.
+
+Give him time to get round to the front of the church and tell the officer he’s waiting to thank the organist. Give the officer a taste for music. Let the man finish practicing and come out and recognize an old school friend standing at the fence. Let it be the Wednesday evening on which a rich man drives up and hands out fifty envelopes with a five-dollar bill in each.
+
+The previous night, curled up under the news beside the fountain, he’d put in no more than the usual number of hours doing nothing. I haven’t arranged to have anybody come along and recognize him *then*.
+
+### Letters to the editor
+
+O. Henry’s story ends with the sentence in court. Everything that follows about the newspapers, the church and Soapy’s winter is my invention. I’m leaving him the three months. He’s had quite enough people change his plans for one evening.
+
+*Sir,*
+
+*You say in the notice of the music at the little church with the violet window that the congregation was small and the attendance would be improved by the announcement beforehand of the selections to be played.*
+
+*I have been asked by a gentleman who was present at the rehearsal to inquire the name of the piece you describe as familiar to everybody.*
+
+*Respectfully,*
+
+*A Reader*
+
+The music critic is a woman of forty named Effie May who’s spent half her life writing under the name of a dead uncle. She has a ticket to nearly everything in New York and a room so small that in order to practice the cello she has to open the closet and put the end of the bow in among her dresses.
+
+This is the second time in a month she’s had occasion to regret the expression *familiar to everybody*. The first time it was her editor who wanted to know what the hell the thing was called.
+
+She goes round to the church to ask. The organist plays her a few bars of three pieces and she picks the second one. He writes down the title. He’s sorry to hear that a gentleman who was present had to go to so much trouble to get it. Why didn’t he speak to him afterwards?
+
+She puts this question in her reply. In the fullness of time she receives another letter, this one signed by the gentleman himself. He’s gone to considerable pains to see that all the words are spelled correctly. Where he’s been obliged to cross one out he’s done it with a ruler.
+
+*Madam,*
+
+*I was called away.*
+
+*I thank you for the information, which is erroneous. The piece you name I have known from a boy. I should be glad if you could find out whether the player would be willing to try again.*
+
+*I remain, yours truly,*
+
+*Soapy*
+
+The organist laughs till he gets a stitch in his side. He sits down to write to Soapy. How far had they got when he was called away? Could he indicate the movement of the tune by putting a series of dots at different heights across the page?
+
+What comes back is a sheet of paper with half a dozen small holes in it and a note asking him to hold it up to the light. The gentleman found this easier to do with a pin.
+
+He plays the dots. He tries them backward on the chance he’s got the wrong side of the paper. His wife comes in and says if he’s going to play the same six notes all evening would he for pity’s sake go over to the church and do it.
+
+He plays them once more as she’s going out. She sings the next six from the passage.
+
+“There,” he says. “You know it. What is it?”
+
+“I haven’t the least idea.”
+
+For the next month there’s an astonishing amount of deep, meaningful, emotionally and spiritually expansive human connection and conversation between three people, two of whom had been getting along for some years on inquiries about the whereabouts of the lamp scissors. The organist’s wife, Esther, remembers standing behind her father to sing, with her face up against the back of his coat. He sang bass. She could feel the noise he made in the end of her nose.
+
+Soapy writes that he used to sing the top part and was taken to a doctor when he couldn’t do it anymore. The doctor laughed. For a long time afterward he’d thought something quite wonderful was about to happen to his voice.
+
+*Were you disappointed?* Esther writes.
+
+*I had expected to be asked to come back.*
+
+She leaves that letter on the table for a couple of days. On Saturday she writes that she’d gone on standing behind the space her father used to take up for nearly a year after he died, until somebody put a stove there.
+
+Effie, who had almost forgotten the matter, comes by one afternoon to borrow a clean copy of a program. She’s shown the paper with the pinholes in it. Somewhere between the first note and the sixth she sees the whole of the Sunday feature laid out, with a picture of a man in rags against a church window and a second picture of the very same man washed and brushed and at work. Her editor offers to pay for a fortnight’s lodging and meals when the man gets out if she can get him to pose for the two pictures.
+
+He’s willing to advance the money for a suit.
+
+### Inquiries at the business office
+
+Soapy’s reply comes back by the next post.
+
+*I have a suit.*
+
+Effie tries again. Could she come and talk to him about what the music meant to him? They’d have considerably more freedom to tell the story his way if he’d talk to her. The paper has a man who can draw anything from a description.
+
+*I am obliged to you. I have no wish to appear in your paper in any condition.*
+
+The editor reads this twice and says, “Wonderful. Print that.”
+
+I think Effie could get the whole thing past him if she were willing to tell a small lie. She could say she’d lost the letters. She’s going to have some difficulty losing one he’s holding in his hand.
+
+“What did you pay for the privilege of printing the last thing I wrote for you?” she asks.
+
+He names the figure.
+
+“Well, I charge considerably more for a thing I’ve expressly declined to write. Have you asked the gentleman what he charges?”
+
+He throws the letter across the desk. She takes it. By the time she gets to the door he’s asking if he can have the drawing of the church.
+
+The story runs on Sunday. A man in rags stands at an iron fence. There’s a dark space in the picture where a second figure might have gone. The editor has filled it with a box headed *What Became of Him?* He invites readers who know of a person in similar circumstances to write in. The copy is all about the church and the work it does among the unfortunate. The organist is furious. It’s the first he’s heard of the work.
+
+There’s no name in the paper. Esther recognizes the fence. So does the man at the drugstore. On Monday he tells a reporter the one about the ear.
+
+Soapy has his suit. There’s no money for a room. And when Effie goes back to ask if anybody at the office feels like doing something for the fellow they’ve made such excellent use of, the business manager takes the trouble to explain to her what he’d pay a man who delivered half a piano.
+
+“Which half did you play on Sunday?” she asks.
+
+It’s a very satisfactory exit. She thinks so herself all the way down the stairs. For the first block or two she’s rehearsing it for Esther. Then she finds she’s walking more and more slowly.
+
+I can get her a good laugh in any room I send her into. What she needs is a room she can send a man into.
+
+
+### Rooms to let
+
+The classified advertisements take up the better part of two pages.
+
+Effie spends a morning going round to the addresses in the cheapest column. At the first there’s a card in the window. The price on the card is double the price in the paper. At the second the landlady says the little room went three weeks ago and she’s been down to the office twice to get them to take it out. At the third the room’s available if the gentleman doesn’t mind having somebody in it at night.
+
+“Who’s in it at night?”
+
+“The gentleman who works days.”
+
+At the fourth a woman asks what the gentleman does. For the first time it occurs to Effie to ask what it would cost to have the use of a room without supplying a gentleman.
+
+“For storage?”
+
+“For a week. I’ll pay you now. Give me a receipt he can give you when he comes.”
+
+“I’ll have to see him.”
+
+“What happens if you don’t like the looks of him?”
+
+“You’ll have your money back.”
+
+“He’ll have my receipt.”
+
+It’s a devil of a job getting Effie’s money to go anywhere she can’t go with it.
+
+She sends Soapy a full account of the loss of the fortnight, including the part she played in getting his picture in the paper. She has enough put away to pay for a week at the fourth place and a couple of days’ meals. Would he prefer to have the money?
+
+Yes, he would.
+
+In his letter he makes an inquiry concerning the room at the third address. Would the landlady for the money advertised undertake to rouse a man at five in the afternoon? He has the address of a place that does its loading at night. A fellow with whom he takes his meals on the Island has worked there off and on for years. He’s going back the week before Soapy and can put in a word for him.
+
+He’d be obliged if she’d say no more about him at the house. He’ll take care of it when he gets there.
+
+Effie can’t tell him whether she’ll do the waking. She can put the money for the room and the meals in an envelope for him, which she does, and she can call on the editor of the afternoon paper across the street. She sells him a very funny account of her attempts to rent a room for a gentleman who might or might not exist. The account begins with the card in the window and ends with the price of storage. The pay covers her own rent. The man who takes the advertisements for the morning paper would be exceedingly glad to get a look at her.
+
+On the evening of his first day back in town Soapy takes Esther and her husband to supper. It costs him three cups of coffee. The sandwiches are in Esther’s bag. They’ve been there since noon, when he was expected. They’re a little flat.
+
+“Have you found a place?” she asks.
+
+He has. He shows them the key.
+
+“And work?”
+
+For tonight.
+
+“And how did you get on with the gentleman who sells furs?”
+
+He turns to the organist.
+
+“How did she know about him?”
+
+The organist hasn’t the least idea. Esther knows a great many things.
+
+I could make that bit about the importer go into one of his letters to Esther. I’d only have to turn back a couple of pages. Once written, it could live at her house forever among the music. It made me so happy to see the key I was quite prepared to let her know everything I knew about him. Has he told her a word of what went on in his head the night he stood outside that church?
+
+Permit me to take the question back.
+
+“What would you do,” he asks Esther, “if you’d once been offered a very nice situation by a gentleman who might have forgotten all about it?”
+
+“I’d go and ask him.”
+
+“Would you? And suppose you’d just told somebody else you’d be there at six tonight to help him get a great quantity of very heavy things up a very narrow flight of stairs?”
+
+“What time is it?”
+
+“Twenty past five.”
+
+“Well, where does the gentleman live?”
+
+They get as far as looking out of the window to judge the weather when he says, rather abruptly, “You see, I should be very sorry indeed to have anything turn up that would keep me from seeing this friend of mine tonight.”
+
+There it is. Congenial company. We’d got it into the story on the first page and damn near lost it in the effort to get him his old job back.
+
+He leaves in time to meet his friend. The next morning he has a bed until five. The landlady bangs on a pipe to get him up. In his pocket he has the pay for one night, less the price of breakfast. He can keep the room a week if he keeps the hours. On the third night there’s no work. On the fourth he works through till morning and comes in to find the other gentleman ill and staying in bed all day. They’ve both paid for it. There’s an armchair downstairs, says the landlady. Soapy sits in it with his hat on his knees and for a long time the two men have a very poor opinion of each other.
+
+Effie’s article gets a great many replies. One of them, forwarded to her lodgings, encloses a clipping of the advertisement that offered the room to a man who worked nights. In the margin, in a hand she knows, somebody’s written a question.
+
+*Which one of us would you say was entitled to be ill on Sunday?*
+
+She goes over. The man who’s ill is eating an orange. Soapy’s gone out. She asks him if there’s anything he wants and he says he wishes to God somebody would persuade the woman downstairs to give the other fellow his money back so he can get a little peace.
+
+He tells her where she’ll find him.
+
+She has to walk the length of the square twice. When she sees him, he’s standing up. She’s never seen him before, of course. It’s the tie she goes by, on the advice of the sick man.
+
+“Are you the gentleman who’s been writing to me about the room?”
+
+“Have you come to see if it’s funny?”
+
+She’d been thinking, on the way over, that it was one of the funniest letters she’d ever received.
+
+“Yes,” she says. “I’m afraid I have.”
+
+He sits down again. After a moment he moves his hat to the other side of him.
+
+She takes the place he’s made for her.
+
+---
+
+## The only evening
+
+**Jane Austen · *Persuasion* · Chapter XVII**
+
+Sir Walter Elliot is going out tonight. He’d like his daughter Anne to go with him. Anne’s going to see a friend.
+
+See how far down the page you get before you find out something about the friend that Sir Walter, for all his lively curiosity, has neglected to ask.
+
+> “Westgate Buildings!” said he, “and who is Miss Anne Elliot to be
+> visiting in Westgate Buildings? A Mrs Smith. A widow Mrs Smith; and who
+> was her husband? One of five thousand Mr Smiths whose names are to be
+> met with everywhere. And what is her attraction? That she is old and
+> sickly. Upon my word, Miss Anne Elliot, you have the most extraordinary
+> taste! Everything that revolts other people, low company, paltry rooms,
+> foul air, disgusting associations are inviting to you. But surely you
+> may put off this old lady till to-morrow: she is not so near her end, I
+> presume, but that she may hope to see another day. What is her age?
+> Forty?”
+>
+> “No, sir, she is not one-and-thirty; but I do not think I can put off
+> my engagement, because it is the only evening for some time which will
+> at once suit her and myself. She goes into the warm bath to-morrow, and
+> for the rest of the week, you know, we are engaged.”
+>
+> “But what does Lady Russell think of this acquaintance?” asked
+> Elizabeth.
+
+[Read the invitation and the family discussion](../../source-texts/persuasion.txt#L5075-L5136) · [Project Gutenberg #105](https://www.gutenberg.org/ebooks/105)
+
+### The old lady has plans
+
+Tomorrow’s no good for Mrs Smith.
+
+God, I love the little jolt of finding that out.
+
+By the time we get to the bottom of that first paragraph it’s possible to have a very detailed picture of Mrs Smith’s room. You can just about smell it. There she sits in the middle of the smell. There she’ll be tomorrow, of course, unless the poor old thing has died in the night.
+
+She’s got somewhere to be tomorrow.
+
+Now look at Anne’s description of the rest of the week. *We* are engaged. Her father and sister have already got a great deal of Anne’s time and they have a pretty reliable claim on a great deal more. In the little gap left between those engagements and an appointment Mrs Smith has to keep for her health, two women who’ve only just found each other again after twelve years apart have managed to find an evening to themselves.
+
+Sir Walter proposes to give it to a woman with a cold.
+
+[Lady Dalrymple’s cold](../../source-texts/persuasion.txt#L5075-L5085) has kept her home. She’d like people to come over. From Anne’s account it’s largely a matter of the woman’s having run short of entertainment and recollecting some relations who’ve made a prodigious nuisance of themselves getting her to acknowledge them. I hope her cold clears up. I hope she gets eleven of the funniest men and women in Bath to come over and keep her company. I hope one of them can do Sir Walter.
+
+Watch what happens to the question of whose discomfort is serious enough to rearrange everybody’s evening.
+
+One woman’s nose is stopped up. The Elliots will go out and [round up extra people](../../source-texts/persuasion.txt#L5132-L5138) for her.
+
+The other woman is in a position to profit from the evening provided she can offer her friends some assurance she’ll be dead by morning.
+
+Sir Walter’s made the joke a little too well. He’s told us what it would take.
+
+### A word in favour of Elizabeth
+
+Go back to the autumn. The Elliots have [let their country house](../../source-texts/persuasion.txt#L971-L984) and they’re going to Bath. There’s the question of what to do with Anne. Her younger sister Mary wants her to come and sit with her in the country for as long as Mary feels poorly.
+
+[“I cannot possibly do without Anne,”](../../source-texts/persuasion.txt#L1022-L1024) says Mary.
+
+Elizabeth, the eldest, has a very good reason for agreeing.
+
+[“Then I am sure Anne had better stay, for nobody will want her in Bath.”](../../source-texts/persuasion.txt#L1022-L1024)
+
+I’d like to enter a plea for Elizabeth on the grounds that there’s a perfectly ordinary household sentence in there. My brother wants the car on Thursday. Then I’m sure he’d better have it because nobody here will want it Thursday. If I heard a sister of mine say that about me in the course of getting six people and their luggage out of a house, I might be content to put a fairly generous construction on it. Everybody who’s likely to need me for the move has been taken care of. Go to Mary with an easy conscience.
+
+Austen has taken the precaution of letting us look up the value of the word *nobody* in this particular household.
+
+[“her word had no weight, her convenience was always to give way—she was only Anne.”](../../source-texts/persuasion.txt#L137-L143)
+
+Here’s a question you might ask of a sentence that’s lived in your head for fifteen years while the person who got it off in a second and a half can’t remember ever having said it.
+
+How often did you get to find out it wasn’t so?
+
+If they get to Bath and write her letters full of things they wish she’d been there to see, if Elizabeth saves a bit of news to have the pleasure of telling Anne herself, if the first important decision they have to make about the new house brings the whole proceeding to a halt because somebody wants Anne’s opinion, Thursday’s remark might eventually strike even Anne as funny. Imagine saying nobody wants that woman in Bath. We’re going broke on postage.
+
+[Lady Russell has already considered](../../source-texts/persuasion.txt#L1000-L1012) what part Anne will get to play in choosing the house. She thinks Anne won’t be allowed the slightest consequence in it. And here we are considerably further along in the book with an engagement Anne has made on her own account. For the first several visits her family [never even hears about her friend](../../source-texts/persuasion.txt#L4947-L4953). Anne knows how much interest to expect at home.
+
+What does it take to get her father interested?
+
+A collision in the calendar.
+
+He’s prepared to inquire very closely into her affairs the first time she’s got something in her life good enough to take her away from him on a night he wants her.
+
+### What Mary gets right
+
+There’s a sentence after the exchange between the sisters that I’d hate to give up for the pleasure of telling Mary to go to hell.
+
+[“To be claimed as a good, though in an improper style, is at least better than being rejected as no good at all”](../../source-texts/persuasion.txt#L1026-L1030) is how the narrator begins to account for Anne’s willing acceptance.
+
+Mary can get some pretty definite information across to another human being. By God I wish you were here. I’ve considered what a day in this house is like without you and I’m prepared to raise an almighty fuss at the prospect of spending the autumn that way.
+
+I can think of circumstances in which it would be almost indecent how much pleasure I’d get out of that fuss.
+
+Suppose you come back from a week away. Seven days of being careful where you spent your money since the cost of the room came as quite a surprise. At some point on the way home you realize that everybody whose company you particularly enjoyed on the trip was at work when you met them. The woman at the desk. The two guys who ran the boat. You get in about eight and the little red light on the phone is blinking.
+
+Your sister’s left you four messages. Something’s gone wrong again at the house.
+
+Can I have a minute to be glad anybody had occasion to dial the number?
+
+We’ll go into what she wants and whether I have to do it. For a minute there the house I walked into was an entirely different place to come home to.
+
+Anne likes the country. She’ll get to stay in the part of it she loves at her favourite time of year. And she has the satisfaction of finding that a fair amount of what ails Mary [gets better with company](../../source-texts/persuasion.txt#L1448-L1459). It’s possible to smile over the extravagance of Mary’s forecast that she won’t have one day’s health all autumn and miss how very accurately she’s identified something that helps.
+
+I wonder how much more disagreeable a person I’d be if the one sure way I had of getting anybody to come over was to be ill.
+
+### The best compliment of the evening
+
+At Uppercross the Musgroves have more company than anybody else for miles around. There are young people within walking distance who’ll come over on a minute’s notice. You can get up a dance on an ordinary evening. All you need is somebody to play.
+
+[Anne plays better than either daughter of the house](../../source-texts/persuasion.txt#L1461-L1473). Their parents can listen to the girls with a kind of doting satisfaction that brings Anne a great deal of pleasure to look at. With one short exception she’s been missing that experience on her own behalf since she was fourteen, when her mother died.
+
+Austen is very exact about where Anne feels alone in the world. In music.
+
+There’s such a difference between that and being able to tell somebody at breakfast that you’re lonely. The Musgroves could do something about an empty day before the toast got cold. They’ve got cousins. What on earth would you ask them to do about this?
+
+I’d like you to have heard that.
+
+What, dear?
+
+Well, now we’re in trouble. She’d have to play it again. And even if she did, would they know which bit she meant? Suppose there’s a little run of notes she’s been practising for weeks to make it sound as though it had just occurred to her to play them. If somebody leans forward an inch in his chair the first time he hears it, she’ll have had her evening.
+
+It’s easy to get quite sentimental about that inch. Let’s see what happens when she actually gets a compliment.
+
+[“Well done, Miss Anne! very well done indeed! Lord bless me! how those little fingers of yours fly about!”](../../source-texts/persuasion.txt#L1485-L1491)
+
+I believe every word of it. They’ve been watching those fingers keep half the young people in the neighbourhood happy for hours. They’ve had ample opportunity to see what an extraordinary thing it is that she can keep going.
+
+Now a man comes into the house who’s [very fond of music](../../source-texts/persuasion.txt#L5874-L5879). There was a time when he and Anne could [hardly get themselves to stop talking to each other](../../source-texts/persuasion.txt#L2018-L2027). On the evening I’m interested in he gets up to dance. She sits down to play. Somewhere in the course of the evening he evidently asks his partner a question.
+
+We never hear him ask it. Anne works it out from the answer.
+
+[“Oh, no; never; she has quite given up dancing. She had rather play. She is never tired of playing.”](../../source-texts/persuasion.txt#L2323-L2332)
+
+How would you like to find out from the far side of a room that a man you were once engaged to has asked about you and somebody’s been able to give him a complete answer without consulting you?
+
+You could take that answer apart in a fit of righteous indignation. There’s the presumption of *never*. There’s the convenience to a person who likes to dance of knowing there’s somebody else in the world who never tires of playing. There’s the extremely little effort it would cost to find out.
+
+I have a difficulty. I went back to check.
+
+[Anne does prefer playing.](../../source-texts/persuasion.txt#L1481-L1487) Particularly [on this wretched evening](../../source-texts/persuasion.txt#L2307-L2310) she’s glad to have somewhere to go where she might get away with crying a little in public. If you marched over there in the interests of getting her out on the floor and made the announcement that everybody ought to give Miss Elliot a chance, I think she might kill you.
+
+The person answering for Anne stands an excellent chance of being right about what Anne would choose. There’s a loss here even if she’s right every single time.
+
+What was the last thing Captain Wentworth asked you?
+
+I don’t know. He asked somebody about me once.
+
+I’d like to see how much of a courtship, a friendship, a reconciliation, even a good quarrel, could survive having the questions on which the answer was fairly certain taken out of the mouths of the two people concerned and settled to everybody’s satisfaction by a third party.
+
+How did you like the concert? *Oh, she adored it.* Is that your favourite? *Yes, always has been.* Do you remember that terrible business with the boat? *Does she ever! Tells the story every Christmas.*
+
+Good. We’ve saved those two an evening.
+
+### The one face in the room
+
+There’s one piece of music, if you’ll allow me, that does get a wonderfully attentive hearing that night. The whole performance takes about a second.
+
+Mrs Musgrove is talking about her dead son Richard. He once served under Captain Wentworth. His mother thinks how happy they’d have been if only he’d stayed with the captain.
+
+[Something happens at the corner of Wentworth’s mouth.](../../source-texts/persuasion.txt#L2156-L2172)
+
+Anne gets it. Oh, Lord, she thinks, he probably went to considerable trouble to get the boy off his ship.
+
+Austen lets us know how very well Anne has to know that face in order to catch what happened before it’s gone. The other people in the room could look straight at him and miss it. For a second there I get the most tremendous pleasure out of the survival of this ridiculous, highly particular piece of knowledge in a woman who thinks they’ve become worse than strangers.
+
+And who do Anne and I get to enjoy it at the expense of?
+
+Earlier [Mrs Musgrove has whispered to Anne](../../source-texts/persuasion.txt#L2041-L2049) that had poor Richard lived he might have turned out just like the splendid young man before them. Anne’s had to swallow a smile of her own. If the boy was anything like the account we get of him I can see how hard it might be to keep a straight face. The captain, to his considerable credit, goes over and sits down by his mother. He speaks very quietly to her about her son.
+
+I wish I could hear that conversation.
+
+We have some quite intimate particulars of what it was like to be within a few inches of the woman who had it. We get [the size of her body, the size of her sighs](../../source-texts/persuasion.txt#L2174-L2189), the extent to which she blocks the view of the prettier woman beside her and a very entertaining defence of the right of a large woman to feel as much grief as anybody else provided she understands that certain combinations of shape and sentiment will simply have to be laughed at.
+
+What did he tell her about Dick?
+
+For the whole of this private talk, which apparently does Wentworth great honour, we’re left outside it with quite a lot of time on our hands to look at her.
+
+I’m willing to believe there’s a fine joke here on a reader so wild to have the lovers on the same sofa that the presence of a whole other human being between them feels like an outrage. I’d also like to hear from the woman who came to this book in part for the pleasure of finding out what it might be like to have somebody notice when you’d quietly been crying in a crowded room, and has just found out how much depends on what you weigh.
+
+She could make an extraordinarily good case against the book out of things the book has taught her to notice.
+
+### Two letters
+
+As for Dick himself, the family had the [“good fortune to lose him before he reached his twentieth year”](../../source-texts/persuasion.txt#L1592-L1599).
+
+I find it hard to get over the confidence of that estimate.
+
+We’re told he was stupid, unmanageable, unfeeling and forever writing home for money. I’d be interested to hear what it was like to be a smaller boy on the same ship. There might have been people who could sleep easier the day they got rid of him. There’s no account of any such boy here. It’s worth leaving a little space for whoever had to deal with Dick on the days his mother wasn’t thinking of him at all.
+
+Of the letters he wrote home [two asked for no money](../../source-texts/persuasion.txt#L1607-L1623). He wrote them both during the six months he spent under Wentworth. In both he had something good to say about the captain. It made very little impression on his parents at the time. They hardly troubled to take in the name of the man or his ship.
+
+If you’ve ever had a relative whose name lighting up on your phone meant you were about to lose forty dollars, think how very far you could get through a letter from him with just one question on your mind.
+
+How much this time?
+
+Think of getting to the bottom of the second page, turning it over, looking in the envelope for the rest and discovering, with a peculiar mixture of relief and irritation at having to go all the way back to the beginning, that you’ve finished a letter from your son and you have no idea what he said.
+
+I made up the second page. Austen gives us something much better. [His mother can lay her hands on the letters.](../../source-texts/persuasion.txt#L1625-L1633)
+
+Two years after the news of his death she remembers a name, goes looking, finds them, reads them again and grieves for him worse than she did the first time. The narrator points out how much she’s forgotten about his faults. I wonder how much she’s just learned about the experience of getting a letter from her boy when she can be absolutely certain he won’t ask her for anything ever again.
+
+Did he have enough to eat? What did he do with the money? Did anybody in his life ever find it an unqualified pleasure to hear from him? The book has a remarkably firm opinion on the last of those questions as far as his family goes. The others I can’t answer.
+
+Mrs Musgrove’s got her own question ready. [Where did you first meet him?](../../source-texts/persuasion.txt#L2114-L2128)
+
+Her son Charles knows. Gibraltar. Dick had been left there ill.
+
+That boy’s been dead two years. It would be possible to supply his mother with the requested information in one word and leave her wanting every single thing she wanted when she asked.
+
+Picture the difference if it’s the captain who says Gibraltar, looks off across the room for a moment and starts to tell her what he remembers about the day.
+
+I think I know why he went over to the sofa.
+
+### What the old lady has to say
+
+At fourteen, when Anne went away to school grieving for her mother, a girl of seventeen had taken considerable pains to be good to her. Why was the older girl at school that extra year? [She had no settled home to go to.](../../source-texts/persuasion.txt#L4919-L4930)
+
+I should have had a hell of a time thinking up an attraction for Sir Walter to add to his list that would do as much for me as that one.
+
+In Bath she’s Mrs Smith. A widow, short of money, in pain, dependent on the help of the one servant in the house to get from [a dark bedroom into a noisy parlour](../../source-texts/persuasion.txt#L4977-L4989). When the women meet again they get through a difficult ten minutes and then have [a wonderful time remembering people](../../source-texts/persuasion.txt#L4955-L4968). A little later they get into an argument I wish went on for a hundred pages.
+
+It begins with [a sales technique](../../source-texts/persuasion.txt#L5014-L5039). Nurse Rooke has taught Mrs Smith to make things with her hands and knows how to move the merchandise. Want to sell a man a pincushion? Try him the day the pain lets up. He’s feeling pretty good about life and about the woman who got him through the night. The proceeds allow Mrs Smith to do something for a couple of very poor families. Nurse Rooke also comes by when she’s got half an hour free and tells her things Mrs Smith is absolutely dying to hear.
+
+Anne gets going on what it must be like to see into people’s lives the way a nurse can. [The devotion you’d see. The sacrifices. The heroism.](../../source-texts/persuasion.txt#L5041-L5050)
+
+Mrs Smith has heard a good many of these stories and she’s afraid [the news from the sickroom is pretty shitty](../../source-texts/persuasion.txt#L5052-L5065).
+
+People get impatient. They think about themselves. You find out how few friends you have. You find out how late in the day it can get before somebody starts to think seriously about what they’re doing. And before she quite gets through that last thought there’s a tremor in her voice.
+
+Which of those two women do you believe?
+
+I can get behind Anne quite a long way. Some of the things I’d count as evidence for her side of the argument were done by a seventeen-year-old girl a long way from whatever home she had, who happened to see a miserable kid turn up at school. The girl herself is sitting right there. She’s got the floor at the moment and she’s telling Anne how bloody little friendship there is in the world.
+
+How much would you pay to be there when it occurs to one of them to bring this up?
+
+They’ve moved on by the end of the paragraph. Mrs Smith [intends to sell a very rich woman everything expensive she’s got](../../source-texts/persuasion.txt#L5067-L5073). I’m glad they’ve got another evening coming. I’m curious which bit of that conversation they’ll pick up again and whether Mrs Smith would be happy to know how readily Anne thinks she can account for the tremor.
+
+Here, if you’ve wondered what I have in mind by deep, meaningful, emotionally and spiritually expansive human connection and conversation, I’d be pretty happy with an evening of that. You turn up with some thoughts about the best that human beings are capable of. Your friend, who’s partly responsible for your having such a high opinion of them, has some very bad news for you. It sounds as though one of you might be about to tell the other something you couldn’t have got round to telling her in the whole twelve years you spent apart.
+
+Sir Walter could have wiped the evening out with a joke.
+
+### Her public
+
+Here’s a family I’ve invented. I’ve given the woman with the appointment a brother who can do something about it.
+
+Gwen lives in one half of a house. Her brother Eddie lives in the other with his wife and their two boys. The two kitchens have a connecting door. They buy groceries together and most nights everybody eats on Eddie’s side. He owns the house. Gwen pays him about half what it would cost her to rent the upper flat across the street. In exchange for the break on rent Gwen spends several afternoons a week at home with the younger boy, who gets out of school two hours before his parents get off work.
+
+On Wednesday nights Gwen and a woman named Lois go to the movies. Every other week they pick a movie neither of them has heard of. It’s a fairly expensive way to find out how many people have made a film about going back to the house they grew up in.
+
+They’ve been at it for three months when Eddie opens the kitchen door one Wednesday afternoon and says, “Gwen, I’ve got some bad news for your public.”
+
+Her public is Lois. That one’s been getting a laugh for a while. Lois came to get her early once and Gwen was in the middle of telling a story. Twenty minutes later a boy popped his head round the door and said, in an excellent imitation of his father, “Christ, is she doing an encore?”
+
+Eddie’s picked up a regular Wednesday night job. His wife’s in class Wednesdays. They’ll need Gwen to keep the boys till nine.
+
+“I can’t do Wednesdays.”
+
+“Can the two of you go another night?”
+
+“No, we went through all that when we started.”
+
+“What does she do the rest of the week?”
+
+“She works.”
+
+“So do I,” he says, which seems to Gwen at the time like a pretty good answer.
+
+That night she eats with the boys. They watch a movie in the living room. Lois goes to the theatre and afterwards calls to tell her it’s another goddamn house.
+
+Next week Gwen asks if Eddie’s worked anything out.
+
+“I thought we did.”
+
+You need to hear how honestly surprised he is. Ask him when his sister last made a sacrifice on his behalf and you might get quite an interesting account of something she did when they were kids. Last Wednesday his sister stayed home. Lots of people stay home on Wednesday.
+
+Gwen gets as far as asking if he could turn down the extra hours twice a month when he asks if she’d sooner pay the going rent. She asks what that would be. He tells her. She takes her plate back to her side with her. There’s some more chicken in the pan on the stove and she’d quite like some. She waits till everybody’s watching television to go and get it.
+
+I can tell you to the penny how much her rent’s gone up so far. Zero. She had to think about it to go back for a second piece of chicken.
+
+### What did he mean by the rent?
+
+Gwen calls Lois and says she might have to move.
+
+Lois asks whether Eddie’s given her a date.
+
+“No.”
+
+“Did he say how much he wants you to pay for staying there on the deal you had before the Wednesday thing?”
+
+“He told me what he could get for it.”
+
+“That must have been fun to hear. Do you want me over there when you ask him?”
+
+“I don’t want you anywhere near him.”
+
+“OK.”
+
+Lois has a pretty good idea what it’s like to be the subject of a running joke at a table of people you’d like to eat with. She calls Gwen from the theatre lobby the next week. Could Gwen talk for a minute?
+
+“Is it a house?”
+
+“It’s a boat this time. I want to ask you something. Do you ever tell him anything I tell you?”
+
+God. Of all the things she thought Lois might be worrying about.
+
+“I told him about the guy in the bank,” Gwen says. “And you know the one about the ladies’ room at the fair? That might’ve been the day you came early. I don’t tell him about your dad if that’s what you mean.”
+
+“Would you lay off telling him any of them? I’d like to be able to go in there.”
+
+There’s a cost of publicly making fun of how much pleasure one person gets out of another’s company that I think we miss. The other person gets to wonder how much of what goes on between them has already played the big room.
+
+Saturday when Eddie takes the boys out, Gwen asks her sister-in-law to take a walk round the block. The two women come back with a list on the back of an envelope. The hours Gwen had agreed to when she moved in. What she’d like to go on doing. How much Eddie’s wife pays a neighbour when Gwen’s away. Every date for the rest of the term when somebody’s got to be there till nine.
+
+Eddie takes one look at the total at the bottom and says if he has to pay that there’s hardly any point taking the job.
+
+There’s quite a long pause while three people who know each other very well get used to the discovery that the money in this new job was mostly going to come from Gwen.
+
+### Back in the cheap seats
+
+Eddie has another idea. The older boy’s good with his brother. He could stay with him. If he needs somebody Gwen will be right next door.
+
+This takes a second.
+
+“Eddie, where’s the movie theatre?”
+
+It’s his wife who asks. She has to do it twice. The second time he laughs. So does Gwen. For months she’ll be able to get a smile out of the two of them by asking him the whereabouts of prominent buildings in town.
+
+I’d like to let him off there. He’s such a good sport about being the butt of a joke. The following Wednesday he drops the kids off at his sister’s and gets halfway down the steps before she has her shoes on.
+
+She calls him back. He says he’s due there in twenty minutes. He’s already told them he’s coming. The boys are standing right there with their plates in their hands.
+
+This is the part of the story where I’d feel a damn sight easier about advising Gwen to go ahead and catch her movie if I could offer her a place to live.
+
+She lets the boys in.
+
+After dinner she gets out her pay stubs. What would it cost her to get a room somewhere with the extra shifts she could take if she had her afternoons back? There’s a woman at work who’s looking for somebody to split expenses with. By Friday night Gwen’s had a look at the apartment, found out which bus she’d have to catch and discovered the woman’s got a son coming home in June who’ll need the room. She could afford to live there. She’d have to use most of what she has in the bank to move twice.
+
+She tells Eddie and his wife Saturday she can give them two weeks to find somebody else for Wednesdays. Before she pays next month’s rent she wants to know what her half of the house is going to cost her for the coming year. She wants the hours she owes them written down alongside the money.
+
+Would she actually have gone to live with that woman?
+
+“I’d have taken my good towels,” she tells Lois later. “I’d have left all the heavy crap at Eddie’s till June.”
+
+Eddie gives up the job when his wife gets offered a longer shift on Saturdays. The boys go with him to the grocery store. His wife loses half her weekend and after a month of trying to get her schoolwork done on Sundays she gives up two Saturdays a month. There’s less money coming in than they’d hoped. They’re going to have another discussion about the rent in a year.
+
+Gwen gets her Wednesdays in writing. The first time Eddie forgets and books himself for an evening out he takes the boys along to watch him bowl. The younger one rather likes it. They go back. When his father gets called in to cover for somebody at his regular job one week, the boys get four hours with the neighbour. Their parents pay her what she asks. On the grocery list on the fridge there are three new entries in Gwen’s handwriting. She’s keeping some food on her side of the door. She eats with the family most nights.
+
+Her first Wednesday back at the movies Lois’s got other plans. Gwen’s so put out by this she has to hang up and call her back.
+
+“I believe I’ve got a nerve,” she says.
+
+“You sure have. How’s next week?”
+
+### The good room
+
+The following Wednesday it’s a house again.
+
+There’s a scene where a woman goes back and stands against the marks her mother made on the kitchen wall to keep track of how tall the kids were getting. Everybody in the audience knows what’s coming. She puts her hand flat on her head and turns around and there’s her own name from the year she left home. Gwen, who thinks she could probably have written this picture herself one afternoon with the boys running in and out of the kitchen, is astonished to find how much she’d give to be able to go stand in that spot.
+
+“My dad painted over ours,” Lois says on the walk to the car. “He wanted to sell the house. I made him do them all over again in the new place.”
+
+“How’d he know where to put them?”
+
+“He guessed. I was thirty when I found out. We had a whole wall full of bullshit.”
+
+Gwen asks if she was mad.
+
+“I was at the time. What I keep wondering now is how long he must’ve spent on it. There were six of us.”
+
+They sit in the car trying to work out how you’d go about it. How far apart should you put the twins? Would you have the girl draw ahead of the boys a little while there? At what point would it occur to you to go and find a different pen?
+
+“Did you ever tell him you knew?”
+
+“No. He died thinking he got away with it. I hope.”
+
+Gwen lets her know about the time she caught her own mother taking a little money out of Eddie’s birthday card because she’d put more in it than she’d given Gwen. They get into a long discussion of whether either of them ever really wanted to be treated equally. There’s a stretch of five years Gwen would happily have given Eddie everything in their mother’s wallet to have been the one she asked to drive her places.
+
+That’s as much of the conversation as I care to repeat here.
+
+There’s a line I keep coming back to in Austen. My eye used to go right over it on the way to the news of the glamorous evening Lady Dalrymple had managed to put together at such very short notice.
+
+[“Anne kept her appointment”](../../source-texts/persuasion.txt#L5132-L5140).
+
+I’ve gone to some trouble to make you curious about what those two women talked about that evening in Bath. I am myself. I find I’m quite content to have the door shut in my face.
+
+I know who got in.
+
+---
+
+### The view from the shop
+
+“From inside,” my sister said. “Who do you think ran it up?”
+
+She’d driven down that morning for the breakfast. She had on the same green dress she’d worn to my wedding. There were little bits of rice in the pleats the first time she sent it to the cleaners and she’d complained when it came back that they’d taken them out. I don’t suppose there’s anybody in the world whose company I enjoy as much as hers.
+
+“How’d the kids know you were going to do it?”
+
+“I called them. They were right there in the window.”
+
+I asked her what was so funny about his face.
+
+“He was looking up at the sky like, where’s all this goddamn rain coming from? And then he saw me.”
+
+“Did he say anything?”
+
+“Through the glass, you mean?”
+
+I said yes.
+
+“He said my name.”
+
+I had another look at the movie.
+
+“That isn’t Len.”
+
+“Sure it’s Len. Who’d you think it was?”
+
+* * *
+
+Len used to take our mother swimming. They met the summer they closed the south side pool to fix the roof. Both of them had driven all the way over there in their bathing suits the day the sign went up and he’d followed her car out to the lake. She told me it was the first time since our father died that she’d had an occasion to look in the rearview mirror and fix her hair.
+
+He had a house on the street that runs along the side of the cemetery. After he sold it I’d see him around town once in a while pulling one of those cases. When I asked him how he liked his new place he said the food was excellent. I remember thinking he’d gone to live with his married daughter.
+
+There’s quite a lot I’d like to be able to say I did immediately on finding out who was in the movie. What I did immediately was get the phone down off the table so my mother wouldn’t see it.
+
+She was in the buffet line having a little trouble with a pair of tongs. It cost me a considerable effort to sit there and let her find out for herself how to get a sausage out of that pan.
+
+“How long did you leave him out there?”
+
+My sister took her phone back.
+
+“He can come into the shop and get dry like anybody else. He can spend the whole day in there if he wants to. He has. You can ask the girls how many times they’ve had to stay late because they can’t get him out of there.”
+
+“I’ll ask them. Did you let him in?”
+
+“We were closed.”
+
+“Did you let him in?”
+
+“He knows perfectly well I can’t be in there alone with him.”
+
+This was true. Six weeks earlier a man had followed one of the girls through to the back where she was counting up. She’d had to go out through the alley with the cash drawer in her hands. I’d made the rule myself. My sister had gone back in to get her dress for the wedding breakfast. We did alterations at the shop and sold clothes on consignment.
+
+We were about halfway through quite a spirited discussion of whether she could have got in trouble with the insurance company when my mother came back with her plate. She wanted to know which one of us had lost the use of her legs.
+
+“Couldn’t somebody have come over there and held the lid for me?”
+
+* * *
+
+We found Len Sunday afternoon at the restaurant across the street from the shop. He was sitting at the round table in the back with my son and the two other kids who’d been there the day before. They’d gone in to eat. Len had asked to join them. The woman who brought us over to the table said she was very glad we’d come.
+
+There were five little pots of mustard in a row in front of Len and he was dipping the end of a chopstick into each one and tasting it.
+
+“He wants us to put it on the Internet,” my son said.
+
+“Who does?”
+
+“He does.”
+
+Len pushed a pot of mustard in my direction. “They say that’s all the same stuff. Try it.”
+
+I asked if he’d seen the movie.
+
+“About nine times,” he said. “You know what I’m doing there at the end?”
+
+He had my son show us. My sister was occupied with getting her purse on the back of a chair.
+
+“Watch my feet,” he said.
+
+The awning went up. Len and his cases did that funny little business up against the front of the shop. Then he stood stock still in his socks and the movie stopped.
+
+“I’m waiting for her to put it back down.”
+
+He wanted the boys to put it up on the Internet with the name of the shop and my sister’s first name and a little thing at the end saying how long he waited. They’d been trying to work out how to put the writing in. He was having his dinner and they were getting on with it.
+
+“How long?” I asked.
+
+“Go ahead and show her.”
+
+My boy brought up a black screen with white letters.
+
+*It takes eighteen seconds to put the awning out.*
+
+*I gave her ten minutes.*
+
+My sister sat down.
+
+“Len,” she said, “I was out the back and in my car by then.”
+
+“Well,” he said, “that’ll save on the lettering.”
+
+* * *
+
+I wish I could give you some idea how funny that was at the time. There were six of us at the table and I believe my sister was the first to go.
+
+Len asked her if she’d ever seen anybody hang up a wet suit in a car to dry.
+
+She hadn’t.
+
+“Come on out here a minute.”
+
+They went round the corner to the lot where he’d been sleeping in his car and he showed her. He’d been on his way to our shop to pick up a pair of trousers he’d left to have taken in. One suitcase was full of things he was hoping we’d put on the rack and sell for him. The other had the clothes he was going to keep. Once he got close enough to see the hours on the door he’d decided to sit it out and change into dry socks.
+
+In the car you had to run a line from one coat hook to the other and hang things in front of your face.
+
+My sister took the cases in. She’d have everything washed or cleaned and pressed by Tuesday. She put the awning back out. It was a beautiful afternoon.
+
+“I’m sorry,” she said. “I knew you’d been in there till six fifteen last week when Connie had to go get her kid. I was mad at you.”
+
+“Connie said I could wait in there till my ride came.”
+
+“She missed the bus.”
+
+“Did she?”
+
+He looked so unhappy about that bus I almost went to fetch Connie. I did speak to her Monday morning. She said she’d had a hell of a time getting him to stay in the shop at all after he saw what time it was. Did I happen to know what happened to the woman who’d been supposed to come get him?
+
+I asked Len where he wanted to stay that night. He told me he’d tried the place down by the ballpark and the price they’d given him over the phone was a good deal lower than the price you got if you went in there and tried to pay by the night. We drove over. I put a week on the shop card. My sister and I each took half of it out of what we paid ourselves on Friday. I was careful to do this in the presence of the two women who worked for us, who’d had an interesting experience the last time the shop got stuck with an unexpected expense.
+
+I told him he could put whatever he liked on the Internet.
+
+“I know,” he said.
+
+* * *
+
+He put it up.
+
+My sister lost a customer she’d had twenty years. A couple of people came in to tell her what they’d have done to her in his place. After the second one we had to have two of us out front all day and do the sewing after hours. My sister and I took the late shift together. Len got quite a bit of advice about what he could have done to stay dry.
+
+I got a call from a woman who’d seen the movie and recognized the two cases. She’d been trying to get hold of Len for a week. Her car had quit on her. Could I give her his number?
+
+I took hers. He called her from the room while I was there. She’d been driving him out twice a week to have supper with the boys he used to work with. They moved the supper to the restaurant across the street for a while. I got to meet some of them. They had some strong opinions on the mustard.
+
+The hardest thing for him was the offer of a room in a house clear out on the edge of town. He’d have his own entrance and the use of a kitchen. There was a bus. The woman who owned the house wanted to take a picture of him in the room and put it up with the movie.
+
+“Do you think she’d be satisfied if I took one of her in it?” he asked me.
+
+She wanted him. She had a little trouble understanding his objection to having his picture on the Internet under the circumstances.
+
+“I wanted people to see what she did,” he said. “You want people to see what you did. How come I have to be in both of them?”
+
+He went to look at the room twice. Finally he offered to pay her something for it if she’d let him have it without the picture. She wanted more than he could manage. He went back to the place by the ballpark and got the weekly price for another week with the money we’d got for three suits and an overcoat. By the time we were down to a couple of shirts my mother had found him a room over a garage. He could meet the rent out of his pension if he gave up the car.
+
+He sold it. Come winter we’d find out how good the bus was.
+
+On moving day my sister asked if there was anything he’d like from the restaurant. He wanted the pork with the little pancakes. She went and got him some and enough for the rest of us. Just before she went home she asked him if he’d mind telling her why he’d had to put her name in there.
+
+He said he’d wanted to see what she’d look like when she found out he’d done it.
+
+“Did you?”
+
+“No. Your sister told me about it.”
+
+I’d done a pretty good imitation of her for him in the office of the place down by the ballpark while we waited for the fellow to come back with the towels.
+
+* * *
+
+In November my mother asked me to drive her over to Len’s. It was the first snow of the year and she was afraid to take the car out. On the way she told me a little more about the day they went swimming in the lake.
+
+There’d been a hell of a wind. Len had hardly got in up to his knees when a wave knocked him flat. She’d been about to go in after him when he got up and came staggering out, both hands cupped in front of him.
+
+He’d come up with a fish.
+
+“A live one?”
+
+“Sure. About as long as my hand. We stood there and looked at it. He let me hold it a minute and we put it back in.”
+
+I pulled up at the foot of his stairs. There was a light on in the window and somebody had shovelled a path all the way out to the street.
+
+“You should have seen his face,” my mother said.
+
+I asked her what he looked like.
+
+She sat with a hand on the door for a little while trying to think how to do it for me.
+
+“Come on up,” she said at last. “Ask him what he caught the first time we went swimming.”
+
+[Back to the five readings](#you-should-have-seen-his-face) · [Literary Deep Dives](README.md) · [General Reflections](../general-reflections/)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/README.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md
@@ -69262,8 +74167,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (36 pages):
+### Added 18 December 2026 (41 pages):
 
+- [A dog in disgrace](great-expectations-a-dog-in-disgrace.md): a mega deep dive on Great Expectations chapter 8 where a hungry child is fed crumbs and watered milk while Mr. Pumblechook eats bacon and hot rolls and quizzes him and then Estella mocks his coarse hands and thick boots and hands him bread and meat on the stones of the yard as if he were a dog in disgrace and laughs at his tears and locks the gate behind him. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Fewer words than a parrot](king-henry-iv-part-1-fewer-words-than-a-parrot.md): a mega deep dive on King Henry IV Part 1 Act 2 Scene 4 where Prince Hal sets his friend to call a bound serving-boy from one room while he calls him from another and asks about his years of bondage without letting him finish and promises him a thousand pounds for a gift of sugar and laughs that the boy has fewer words than a parrot. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Traduced by ignorant tongues](king-henry-viii-traduced-by-ignorant-tongues.md): a mega deep dive on King Henry VIII Act 1 Scene 2 where Queen Katherine kneels to report that a crushing tax has thrown weavers and spinners out of work and left them desperate with hunger and Cardinal Wolsey claims to know only a single part of it and calls his critics ignorant tongues and ravenous fishes and then after the king cancels the tax quietly orders his secretary to spread word that the pardon was his own doing. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Cheap with nothing at all](oliver-twist-cheap-with-nothing-at-all.md): a mega deep dive on Oliver Twist chapter 3 where the workhouse board haggles down the price of a starving nine-year-old with a chimney-sweep who beats his donkey and has bruised boys to death and a gentleman laughs that the child would be cheap with nothing at all since he has never been overfed until a half-blind magistrate sees the child's terror and refuses to sign. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Pastime passing excellent](the-taming-of-the-shrew-pastime-passing-excellent.md): a mega deep dive on The Taming of the Shrew Induction where a lord who tenderly orders his hounds fed well finds a poor tinker asleep on the cold ground outside an alehouse and calls him a swine and has him carried home and dressed as a lord and told by everyone that his name and trades and village are a lunatic's dream for the pastime of the household. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [You had better turn him out](bleak-house-you-had-better-turn-him-out.md): a mega deep dive on Bleak House chapter 31 where a feverish homeless boy passed between officials is brought into a warm house and a charming guest at the piano says they had better turn him out with a few coins and admits he has not the least idea what the boy will do then and jokes that the boy would be more poetic as a prisoner while the servants carry him to a warm loft calling him Old Chap. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [The person I most like to feed](hard-times-the-person-i-most-like-to-feed.md): a mega deep dive on Hard Times book 2 chapter 1 where a fallen lady eats muffin in a bank above a mill town frying in the heat while the porter who left his own mother in the workhouse with half a pound of tea a year calls the workers a bad lot and mocks them for wanting recreation and families and says he has only one to feed and that is the person he most likes to feed. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [He doesn't feel it himself](little-dorrit-he-doesnt-feel-it-himself.md): a mega deep dive on Little Dorrit book 1 chapter 31 where an old man who chose the workhouse to leave more bread for his grandchildren is mocked as a pauper in the street and served tea on a newspaper on a prison windowsill while his host narrates his failing teeth and legs and memory to the guests and hands him a shilling called tobacco and says the poor old fellow does not feel it himself. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
@@ -70584,6 +75494,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Traduced by ignorant tongues](king-henry-viii-traduced-by-ignorant-tongues.md): a mega deep dive on King Henry VIII Act 1 Scene 2 where Queen Katherine kneels to report that a crushing tax has thrown weavers and spinners out of work and left them desperate with hunger and Cardinal Wolsey claims to know only a single part of it and calls his critics ignorant tongues and ravenous fishes and then after the king cancels the tax quietly orders his secretary to spread word that the pardon was his own doing. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [A dog in disgrace](great-expectations-a-dog-in-disgrace.md): a mega deep dive on Great Expectations chapter 8 where a hungry child is fed crumbs and watered milk while Mr. Pumblechook eats bacon and hot rolls and quizzes him and then Estella mocks his coarse hands and thick boots and hands him bread and meat on the stones of the yard as if he were a dog in disgrace and laughs at his tears and locks the gate behind him. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Cheap with nothing at all](oliver-twist-cheap-with-nothing-at-all.md): a mega deep dive on Oliver Twist chapter 3 where the workhouse board haggles down the price of a starving nine-year-old with a chimney-sweep who beats his donkey and has bruised boys to death and a gentleman laughs that the child would be cheap with nothing at all since he has never been overfed until a half-blind magistrate sees the child's terror and refuses to sign. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Pastime passing excellent](the-taming-of-the-shrew-pastime-passing-excellent.md): a mega deep dive on The Taming of the Shrew Induction where a lord who tenderly orders his hounds fed well finds a poor tinker asleep on the cold ground outside an alehouse and calls him a swine and has him carried home and dressed as a lord and told by everyone that his name and trades and village are a lunatic's dream for the pastime of the household. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Fewer words than a parrot](king-henry-iv-part-1-fewer-words-than-a-parrot.md): a mega deep dive on King Henry IV Part 1 Act 2 Scene 4 where Prince Hal sets his friend to call a bound serving-boy from one room while he calls him from another and asks about his years of bondage without letting him finish and promises him a thousand pounds for a gift of sugar and laughs that the boy has fewer words than a parrot. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [I don't want to know about it](our-mutual-friend-i-dont-want-to-know-about-it.md): a mega deep dive on Our Mutual Friend book 1 chapter 11 where a quiet guest tells a ring of rich men on a hearthrug that half a dozen people have just died of starvation in the streets and Mr. Podsnap answers that he does not believe it and then that it was their own fault and then that the subject is repugnant to his feelings and sweeps it from the face of the earth with his arm. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [You had better turn him out](bleak-house-you-had-better-turn-him-out.md): a mega deep dive on Bleak House chapter 31 where a feverish homeless boy passed between officials is brought into a warm house and a charming guest at the piano says they had better turn him out with a few coins and admits he has not the least idea what the boy will do then and jokes that the boy would be more poetic as a prisoner while the servants carry him to a warm loft calling him Old Chap. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [They will live so cheap](sense-and-sensibility-they-will-live-so-cheap.md): a mega deep dive on Sense and Sensibility chapter 2 where a wealthy couple talk a dying father's promise to his widow and daughters down from three thousand pounds to occasional gifts of fish and game while joking that the widow will live forever and that four women will live so cheap and coveting their breakfast china. Part of a twenty-fourth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
@@ -81044,6 +85959,104 @@ Quotes from public domain books that the AI research library revisited with a se
 > ‘We don’t call this a shilling, Nandy, you know,’ he said, putting one in his hand. ‘We call it tobacco.’
 
 > consolation of knowing that he doesn’t feel it himself.
+
+## King Henry VIII by William Shakespeare · Traduced by ignorant tongues:
+
+### Act I Scene II · The council-chamber:
+
+> Nay, we must longer kneel; I am a suitor.
+
+> The spinsters, carders, fullers, weavers, who, Unfit for other life, compelled by hunger And lack of other means, in desperate manner Daring the event to th’ teeth, are all in uproar,
+
+> I know but of a single part in aught Pertains to th’ state,
+
+> The back is sacrifice to the load.
+
+> Traduced by ignorant tongues, which neither know My faculties nor person,
+
+> We must not rend our subjects from our laws And stick them in our will.
+
+> Sixth part of each? A trembling contribution!
+
+> The grieved commons Hardly conceive of me.
+
+## Great Expectations by Charles Dickens · A dog in disgrace:
+
+### Chapter VIII:
+
+> And how should _I_ be able to answer, dodged in that way, in a strange place, on an empty stomach!
+
+> while he sat at his ease guessing nothing, and eating bacon and hot roll,
+
+> “And what coarse hands he has! And what thick boots!”
+
+> and gave me the bread and meat without looking at me, as insolently as if I were a dog in disgrace.
+
+> In the little world in which children have their existence whosoever brings them up, there is nothing so finely perceived and so finely felt as injustice.
+
+> her bringing me up by hand gave her no right to bring me up by jerks.
+
+> She laughed contemptuously, pushed me out, and locked the gate upon me.
+
+## Oliver Twist by Charles Dickens · Cheap with nothing at all:
+
+### Chapter III:
+
+> “Young boys have been smothered in chimneys before now,” said another gentleman.
+
+> The gentleman in the white waistcoat appeared very much amused by this explanation;
+
+> “He’d be cheap with nothing at all, as a premium.
+
+> his board needn’t come very expensive, for he hasn’t been overfed since he was born. Ha! ha! ha!”
+
+> observing a smile on all of them, gradually broke into a smile himself.
+
+> and all for a naughty orphan which nobody can’t love.”
+
+> “My boy!” said the old gentleman, “you look pale and alarmed. What is the matter?”
+
+> “Take the boy back to the workhouse, and treat him kindly. He seems to want it.”
+
+## The Taming of the Shrew by William Shakespeare · Pastime passing excellent:
+
+### Induction Scenes I and II:
+
+> I would not lose the dog for twenty pound.
+
+> But sup them well, and look unto them all;
+
+> O monstrous beast! how like a swine he lies!
+
+> Sirs, I will practise on this drunken man.
+
+> It will be pastime passing excellent,
+
+> Let them want nothing that my house affords.
+
+> For God’s sake! a pot of small ale.
+
+> Am not I Christopher Sly, old Sly’s son of Burton-heath;
+
+## King Henry IV Part 1 by William Shakespeare · Fewer words than a parrot:
+
+### Act II Scene IV · The Boar's Head Tavern:
+
+> Sirrah, I am sworn brother to a leash of drawers,
+
+> How long hast thou to serve, Francis?
+
+> Five year! By’r Lady, a long lease for the clinking of pewter!
+
+> O Lord, I would it had been two!
+
+> I will give thee for it a thousand pound.
+
+> the Drawer stands amazed, not knowing which way to go.
+
+> That ever this fellow should have fewer words than a parrot, and yet the son of a woman!
+
+> His industry is upstairs and downstairs; his eloquence the parcel of a reckoning.
 
 
 ---

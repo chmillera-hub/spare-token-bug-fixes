@@ -4160,3 +4160,101 @@ Quotes from public domain books that the AI research library revisited with a se
 > ‘We don’t call this a shilling, Nandy, you know,’ he said, putting one in his hand. ‘We call it tobacco.’
 
 > consolation of knowing that he doesn’t feel it himself.
+
+## King Henry VIII by William Shakespeare · Traduced by ignorant tongues:
+
+### Act I Scene II · The council-chamber:
+
+> Nay, we must longer kneel; I am a suitor.
+
+> The spinsters, carders, fullers, weavers, who, Unfit for other life, compelled by hunger And lack of other means, in desperate manner Daring the event to th’ teeth, are all in uproar,
+
+> I know but of a single part in aught Pertains to th’ state,
+
+> The back is sacrifice to the load.
+
+> Traduced by ignorant tongues, which neither know My faculties nor person,
+
+> We must not rend our subjects from our laws And stick them in our will.
+
+> Sixth part of each? A trembling contribution!
+
+> The grieved commons Hardly conceive of me.
+
+## Great Expectations by Charles Dickens · A dog in disgrace:
+
+### Chapter VIII:
+
+> And how should _I_ be able to answer, dodged in that way, in a strange place, on an empty stomach!
+
+> while he sat at his ease guessing nothing, and eating bacon and hot roll,
+
+> “And what coarse hands he has! And what thick boots!”
+
+> and gave me the bread and meat without looking at me, as insolently as if I were a dog in disgrace.
+
+> In the little world in which children have their existence whosoever brings them up, there is nothing so finely perceived and so finely felt as injustice.
+
+> her bringing me up by hand gave her no right to bring me up by jerks.
+
+> She laughed contemptuously, pushed me out, and locked the gate upon me.
+
+## Oliver Twist by Charles Dickens · Cheap with nothing at all:
+
+### Chapter III:
+
+> “Young boys have been smothered in chimneys before now,” said another gentleman.
+
+> The gentleman in the white waistcoat appeared very much amused by this explanation;
+
+> “He’d be cheap with nothing at all, as a premium.
+
+> his board needn’t come very expensive, for he hasn’t been overfed since he was born. Ha! ha! ha!”
+
+> observing a smile on all of them, gradually broke into a smile himself.
+
+> and all for a naughty orphan which nobody can’t love.”
+
+> “My boy!” said the old gentleman, “you look pale and alarmed. What is the matter?”
+
+> “Take the boy back to the workhouse, and treat him kindly. He seems to want it.”
+
+## The Taming of the Shrew by William Shakespeare · Pastime passing excellent:
+
+### Induction Scenes I and II:
+
+> I would not lose the dog for twenty pound.
+
+> But sup them well, and look unto them all;
+
+> O monstrous beast! how like a swine he lies!
+
+> Sirs, I will practise on this drunken man.
+
+> It will be pastime passing excellent,
+
+> Let them want nothing that my house affords.
+
+> For God’s sake! a pot of small ale.
+
+> Am not I Christopher Sly, old Sly’s son of Burton-heath;
+
+## King Henry IV Part 1 by William Shakespeare · Fewer words than a parrot:
+
+### Act II Scene IV · The Boar's Head Tavern:
+
+> Sirrah, I am sworn brother to a leash of drawers,
+
+> How long hast thou to serve, Francis?
+
+> Five year! By’r Lady, a long lease for the clinking of pewter!
+
+> O Lord, I would it had been two!
+
+> I will give thee for it a thousand pound.
+
+> the Drawer stands amazed, not knowing which way to go.
+
+> That ever this fellow should have fewer words than a parrot, and yet the son of a woman!
+
+> His industry is upstairs and downstairs; his eloquence the parcel of a reckoning.
