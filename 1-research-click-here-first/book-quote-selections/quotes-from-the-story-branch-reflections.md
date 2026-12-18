@@ -3064,3 +3064,85 @@ Quotes from public domain books that the AI research library revisited with a se
 > That would hang us every mother’s son.
 
 > I will roar you as gently as any sucking dove; I will roar you an ’twere any nightingale.
+
+## Twelfth Night by William Shakespeare · No more cakes and ale:
+
+### Act II Scene III:
+
+> My masters, are you mad?
+
+> My lady bade me tell you that, though she harbours you as her kinsman she’s nothing allied to your disorders.
+
+> Dost thou think, because thou art virtuous, there shall be no more cakes and ale?
+
+> Go, sir, rub your chain with crumbs.
+
+> O, if I thought that, I’d beat him like a dog.
+
+> it is his grounds of faith that all that look on him love him.
+
+## Bleak House by Charles Dickens · A model of deportment:
+
+### Chapter XIV · Deportment:
+
+> he had everything but any touch of nature;
+
+> and had worked her to death, or had, at the best, suffered her to work herself to death,
+
+> worked for his father twelve hours a day
+
+> I see nothing to succeed us but a race of weavers.
+
+> he has—no deportment.
+
+> You will find the cold mutton on the table.
+
+## Middlemarch by George Eliot · We want the Bill:
+
+### Chapter LI:
+
+> Mr. Brooke himself observed that his ideas stood rather in his way when he was speaking.
+
+> than if he had been sent in a box from London.
+
+> The Baltic, now.
+
+> “Blast your ideas! we want the Bill,”
+
+> then came a hail of eggs, chiefly aimed at the image, but occasionally hitting the original, as if by chance.
+
+> but they didn’t give me time.
+
+## Great Expectations by Charles Dickens · Don't know yah:
+
+### Chapter XXX:
+
+> “Hold me! I’m so frightened!”
+
+> “Don’t know yah!”
+
+> as from an exceedingly dejected fowl who had known me when I was a blacksmith,
+
+> he was a boy whom no man could hurt;
+
+> I sent a penitential codfish and barrel of oysters to Joe (as reparation for not having gone myself),
+
+> I sometimes sent him to Hyde Park corner to see what o’clock it was.
+
+## Wuthering Heights by Emily Brontë · A stranger is a stranger:
+
+### Chapter II:
+
+> you deserve perpetual isolation from your species for your churlish inhospitality.
+
+> Unluckily, it was a heap of dead rabbits.
+
+> “Were you asked?” she repeated.
+
+> They wouldn’t let me go to the end of the garden wall.
+
+> A stranger is a stranger, be he rich or poor:
+
+> “A man’s life is of more consequence than one evening’s neglect of the horses: somebody must go,”
+
+> Are we going to murder folk on our very door-stones?

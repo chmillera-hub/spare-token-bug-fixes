@@ -232,13 +232,13 @@ A hungry boy from the slums sits at a golden table surrounded by hundreds of ser
 
 *An invented conversation at a present-day charity gala in a hotel ballroom where a scholarship student from a homeless shelter is quietly wrapping dinner rolls in a napkin and putting them in his jacket pocket*
 
-**The evil genius:** "Look at the scholarship kid stuffing rolls in his jacket. Let me film it for the foundation's page. It's an adorable moment."
+**The evil genius:** "Look at the scholarship student stuffing rolls in his jacket. Let me film it for the foundation's page. It's an adorable moment."
 
 **The speaker:** "Adorable moment is a soft way of saying he would be filmed doing something he plainly thinks is private. Every person who sees that clip would know he is hungry before he has chosen to tell anyone."
 
 **The evil genius:** "It's for the cause. Donors love authentic content. That clip could raise thousands for the shelter."
 
-**The speaker:** "I care about the shelter too and the money matters. Money raised by showing a teenager's hunger without asking him would feed the shelter and shame the boy in the same moment."
+**The speaker:** "I care about the shelter too and the money matters. Money raised by showing a student's hunger without asking him would feed the shelter and shame the boy in the same moment."
 
 **The evil genius:** "Just a five-second clip. I'll blur his face later."
 

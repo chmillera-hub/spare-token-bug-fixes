@@ -320,7 +320,7 @@ A lonely girl meets a frightened queen whose rules keep jam in the future and pu
 
 **The evil genius:** "Nobody pays me on time either. I've been covering for this company for years and nobody notices."
 
-**The speaker:** "That sounds lonely and exhausting and I believe you. You know exactly how payroll works and that knowledge is a gift that could help her get paid this week and help you get paid too. Come to the labour office with us and I will listen to everything you want to say about those years."
+**The speaker:** "That sounds lonely and exhausting and I believe you. You know exactly how payroll works and that knowledge is a gift that could help her get paid this week and help you get paid too. Walk to the labour office with us and I will listen to everything you want to say about those years."
 
 ### Through the White Queen's side:
 

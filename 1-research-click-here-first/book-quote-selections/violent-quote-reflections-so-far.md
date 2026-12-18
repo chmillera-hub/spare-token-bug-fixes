@@ -2220,3 +2220,43 @@ A Midsummer Night's Dream by William Shakespeare · act 1 scene 2. The full page
 > I will roar you as gently as any sucking dove; I will roar you an ’twere any nightingale.
 
 The page belongs to a comedic batch and reads six workmen casting a play for a duke who holds the power of death and agreeing at once that a frightened duchess would hang every mother's son of them. The page names the gallows plainly and honours Bottom for answering the fear with a gentle roar and Snug for saying plainly that he is slow of study.
+
+## 89. No more cakes and ale:
+
+Twelfth Night by William Shakespeare · act 2 scene 3. The full page is [twelfth-night-no-more-cakes-and-ale.md](../ai-research-library/opus-5.5/twelfth-night-no-more-cakes-and-ale.md).
+
+> Dost thou think, because thou art virtuous, there shall be no more cakes and ale?
+
+The page belongs to a comedic batch and reads a midnight revel where a steward warns a drunken uncle that he may lose his room in his niece's house and the revellers answer with mocking songs and a wish to beat the steward like a dog for his religion. The page names the eviction threat and the wished beating plainly and reads the forged love letter Maria plans as a weapon aimed at a lonely man's hope of being loved.
+
+## 90. A model of deportment:
+
+Bleak House by Charles Dickens · chapter 14. The full page is [bleak-house-a-model-of-deportment.md](../ai-research-library/opus-5.5/bleak-house-a-model-of-deportment.md).
+
+> “My dear boy,” returned his father, “you must be very quick. You will find the cold mutton on the table.”
+
+The page belongs to a comedic batch and reads a corseted old dandy who warms his back at the fire while his son teaches every class and an old lady whispers that he worked his wife to death to keep himself in fine clothes. The page names the death and the twelve-hour days plainly and sets aside the old lady's wish to see him transported because neither exile nor teeth would feed the son or rest his body.
+
+## 91. We want the Bill:
+
+Middlemarch by George Eliot · chapter 51. The full page is [middlemarch-we-want-the-bill.md](../ai-research-library/opus-5.5/middlemarch-we-want-the-bill.md).
+
+> “Blast your ideas! we want the Bill,” said a loud rough voice from the crowd below.
+
+The page belongs to a comedic batch and reads a rich candidate who forgets his speech and drifts to the Baltic while a hired ventriloquist mocks him and a hail of eggs drives him off a balcony. The page names the eggs plainly as an assault and as wasted food in front of hungry weavers and honours the rough voice that named what the crowd needed.
+
+## 92. Don't know yah:
+
+Great Expectations by Charles Dickens · chapter 30. The full page is [great-expectations-dont-know-yah.md](../ai-research-library/opus-5.5/great-expectations-dont-know-yah.md).
+
+> But unless I had taken the life of Trabb’s boy on that occasion, I really do not even now see what I could have done save endure.
+
+The page belongs to a comedic batch and reads a shop boy who mocks Pip's new airs with mock terror and a strutting don't know yah while Pip jokes about taking the boy's life and writes a letter that could cost the boy his job. The page names the fantasy and the threat to the boy's wages plainly and honours the mockery as a mirror that told a proud young man the truth for free.
+
+## 93. A stranger is a stranger:
+
+Wuthering Heights by Emily Brontë · chapter 2. The full page is [wuthering-heights-a-stranger-is-a-stranger.md](../ai-research-library/opus-5.5/wuthering-heights-a-stranger-is-a-stranger.md).
+
+> “No, no! A stranger is a stranger, be he rich or poor: it will not suit me to permit any one the range of the place while I am off guard!”
+
+The page belongs to a comedic batch and reads a gentleman refused a bed in a blizzard and pinned by dogs while his hosts laugh until the housekeeper asks whether they mean to murder folk on their door-stones. The page names the refused shelter and the dog attack plainly and hears the captive young widow's plea that a man's life matters more than the horses.

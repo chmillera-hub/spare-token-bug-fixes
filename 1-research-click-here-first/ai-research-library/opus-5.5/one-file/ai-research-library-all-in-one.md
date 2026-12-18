@@ -91,6 +91,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - black-beauty-the-weary-cabman-waiting-on-his-box.md
 - black-beauty-they-are-not-fit-to-be-seen.md
 - black-beauty-why-will-they-sell-that-cursed-drink.md
+- bleak-house-a-model-of-deportment.md
 - bleak-house-a-talkin-to-us.md
 - bleak-house-always-writing-for-ma.md
 - bleak-house-he-wos-wery-good-to-me.md
@@ -194,6 +195,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - getting-food-fast-when-money-runs-out.md
 - great-expectations-better-a-measured-my-stomach.md
 - great-expectations-dont-be-so-good-to-me.md
+- great-expectations-dont-know-yah.md
 - great-expectations-ever-so-many-partings.md
 - great-expectations-faces-of-sheep.md
 - great-expectations-glad-you-enjoy-it.md
@@ -342,6 +344,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - middlemarch-that-involuntary-palpitating-life.md
 - middlemarch-the-evils-which-lie-under-our-own-hands.md
 - middlemarch-unhistoric-acts.md
+- middlemarch-we-want-the-bill.md
 - moby-dick-not-my-commanders-vengeance.md
 - more-generations-under-one-roof.md
 - much-ado-about-nothing-call-me-a-fool.md
@@ -539,6 +542,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - twelfth-night-i-am-not-mad.md
 - twelfth-night-make-me-a-willow-cabin-at-your-gate.md
 - twelfth-night-my-love-without-retention.md
+- twelfth-night-no-more-cakes-and-ale.md
 - twelfth-night-she-never-told-her-love.md
 - twelfth-night-yellow-in-my-legs.md
 - twenty-dollars-against-a-fifteen-hundred-dollar-rent.md
@@ -561,6 +565,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - workplace-wellness-programs-and-who-carries-the-burden.md
 - writing-feelings-down.md
 - wuthering-heights-a-prince-in-disguise.md
+- wuthering-heights-a-stranger-is-a-stranger.md
 - wuthering-heights-an-existence-of-yours-beyond-you.md
 - wuthering-heights-he-stayed-to-hear-no-further.md
 - wuthering-heights-i-didnt-know-you-took-my-part.md
@@ -616,8 +621,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (64 pages):
+### Added 17 December 2026 (69 pages):
 
+- [No more cakes and ale](twelfth-night-no-more-cakes-and-ale.md): a mega deep dive on the midnight revel in Twelfth Night act 2 scene 3 where a drunken uncle sings farewell songs at the steward who warns him he may lose his room in his niece's house and asks whether virtue means no more cakes and ale and then the revellers wish a beating on the steward for his religion and plot a forged love letter aimed at his hope of being loved. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [A model of deportment](bleak-house-a-model-of-deportment.md): a mega deep dive on Mr. Turveydrop's dancing academy in Bleak House chapter 14 where a padded and corseted old dandy warms his back at the fire while his threadbare son teaches every step without resting and an indignant old lady whispers that the father worked his wife to death and the son gulps cold mutton standing up while the father dines at a French restaurant. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [We want the Bill](middlemarch-we-want-the-bill.md): a mega deep dive on Mr. Brooke's balcony speech in Middlemarch chapter 51 where a rich rambling landlord forgets his speech after a second sherry and drifts to the Baltic while a hired ventriloquist echoes every word and a rag effigy of him rises over the crowd and a working man shouts that the crowd wants the Bill and a hail of eggs drives him off the balcony. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Don't know yah](great-expectations-dont-know-yah.md): a mega deep dive on Trabb's boy in Great Expectations chapter 30 where a tailor's errand boy mocks Pip's new airs with mock terror and a strutting don't know yah and a rooster's crow across the bridge and Pip answers with a joke about taking the boy's life and a letter to get him dismissed and a codfish sent to Joe in place of a visit. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [A stranger is a stranger](wuthering-heights-a-stranger-is-a-stranger.md): a mega deep dive on Lockwood's snowbound visit in Wuthering Heights chapter 2 where a fussy gentleman mistakes dead rabbits for pet cats and is asked whether he was invited to tea and is refused a bed in a blizzard because a stranger is a stranger be he rich or poor and then has dogs set on him until the housekeeper drenches him with icy water and drags him inside. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Off with her head](alices-adventures-in-wonderland-off-with-her-head.md): a mega deep dive on The Queen's Croquet-Ground in Alice's Adventures in Wonderland chapter 8 where three playing-card gardeners paint white roses red to escape beheading and the Queen shouts off with her head at everyone who displeases her and a croquet game played with live flamingos and hedgehogs leaves every player but the King and the Queen and Alice under sentence of execution. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Never jam to-day](through-the-looking-glass-never-jam-to-day.md): a mega deep dive on the White Queen in Through the Looking-Glass chapter 5 where a frazzled queen offers Alice twopence a week and jam every other day under a rule that keeps jam forever in the future or the past and explains that the King's Messenger is punished in prison before his trial and his crime and tells a lonely crying girl to consider anything except crying. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [It's your Uncle Scrooge](a-christmas-carol-its-your-uncle-scrooge.md): a mega deep dive on Fred's Christmas party in A Christmas Carol stave 3 where an invisible Scrooge hears his nephew pity him and promise to invite him every year and plays the party games unheard and begs like a boy to stay and then hears himself guessed in a game of Yes and No as a disagreeable savage animal that walks the streets of London before the whole room drinks his health. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -1961,6 +1971,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [No more cakes and ale](twelfth-night-no-more-cakes-and-ale.md): a mega deep dive on the midnight revel in Twelfth Night act 2 scene 3 where a drunken uncle sings farewell songs at the steward who warns him he may lose his room in his niece's house and asks whether virtue means no more cakes and ale and then the revellers wish a beating on the steward for his religion and plot a forged love letter aimed at his hope of being loved. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [A model of deportment](bleak-house-a-model-of-deportment.md): a mega deep dive on Mr. Turveydrop's dancing academy in Bleak House chapter 14 where a padded and corseted old dandy warms his back at the fire while his threadbare son teaches every step without resting and an indignant old lady whispers that the father worked his wife to death and the son gulps cold mutton standing up while the father dines at a French restaurant. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [We want the Bill](middlemarch-we-want-the-bill.md): a mega deep dive on Mr. Brooke's balcony speech in Middlemarch chapter 51 where a rich rambling landlord forgets his speech after a second sherry and drifts to the Baltic while a hired ventriloquist echoes every word and a rag effigy of him rises over the crowd and a working man shouts that the crowd wants the Bill and a hail of eggs drives him off the balcony. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Don't know yah](great-expectations-dont-know-yah.md): a mega deep dive on Trabb's boy in Great Expectations chapter 30 where a tailor's errand boy mocks Pip's new airs with mock terror and a strutting don't know yah and a rooster's crow across the bridge and Pip answers with a joke about taking the boy's life and a letter to get him dismissed and a codfish sent to Joe in place of a visit. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [A stranger is a stranger](wuthering-heights-a-stranger-is-a-stranger.md): a mega deep dive on Lockwood's snowbound visit in Wuthering Heights chapter 2 where a fussy gentleman mistakes dead rabbits for pet cats and is asked whether he was invited to tea and is refused a bed in a blizzard because a stranger is a stranger be he rich or poor and then has dogs set on him until the housekeeper drenches him with icy water and drags him inside. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Off with her head](alices-adventures-in-wonderland-off-with-her-head.md): a mega deep dive on The Queen's Croquet-Ground in Alice's Adventures in Wonderland chapter 8 where three playing-card gardeners paint white roses red to escape beheading and the Queen shouts off with her head at everyone who displeases her and a croquet game played with live flamingos and hedgehogs leaves every player but the King and the Queen and Alice under sentence of execution. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Never jam to-day](through-the-looking-glass-never-jam-to-day.md): a mega deep dive on the White Queen in Through the Looking-Glass chapter 5 where a frazzled queen offers Alice twopence a week and jam every other day under a rule that keeps jam forever in the future or the past and explains that the King's Messenger is punished in prison before his trial and his crime and tells a lonely crying girl to consider anything except crying. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [It's your Uncle Scrooge](a-christmas-carol-its-your-uncle-scrooge.md): a mega deep dive on Fred's Christmas party in A Christmas Carol stave 3 where an invisible Scrooge hears his nephew pity him and promise to invite him every year and plays the party games unheard and begs like a boy to stay and then hears himself guessed in a game of Yes and No as a disagreeable savage animal that walks the streets of London before the whole room drinks his health. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -2535,6 +2550,24 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, thirteenth batch on comedic and absurd and unhinged passages played as flourishing games: a midnight revel that answers an eviction warning with a forged love letter and a dandy who lives on his son's labour and a candidate pelted with eggs while the crowd shouts for the vote and a shop boy whose mockery tells a proud young man the truth and a farmhouse that refuses a bed in a blizzard:
+
+- **A polite warning can carry an eviction inside it:** Malvolio tells Sir Toby that his niece harbours him as a kinsman and will bid him farewell unless he mends his ways which means a person who lives on someone else's generosity hears every complaint as a threat to his bed and may answer with songs and spite instead of listening.
+- **Defending pleasure can turn into licence for cruelty:** Sir Toby's cakes and ale is a fair plea for joy in a grieving house and the same revellers then plot to break a steward's mind which means the right to laugh never includes the right to wound.
+- **The cruelest prank aims at the hope of being loved:** Maria chooses Malvolio's belief that all who look on him love him as the place to strike which means a joke built on a lonely person's longing for love is a weapon however much the audience laughs.
+- **A family can run on one person's love while another person collects the profits:** Mr. Turveydrop's name hangs on the door while his son teaches every class and his late wife worked herself to death which means love that never asks for fairness can lead a gentle person to the same grave as the person before them.
+- **A meal tells the truth about a household:** the son gulps cold mutton standing up while his father dines at the French house which means food follows vanity instead of need wherever one person's image matters more than another person's body.
+- **A death-bed vow can become a chain:** the dying dancing-mistress told her son that his father had a claim upon him that could never be extinguished which means a debt that can never be paid turns love into endless labour and the kind answer honours the love while sharing the cost.
+- **Words without deeds cannot buy trust:** the weavers of Middlemarch felt no more attached to Mr. Brooke than if he had been sent in a box from London which means a candidate who never sat in his tenants' kitchens finds that no speech can stand in for the visits he never made.
+- **The person who names the need cuts through the rambling:** a rough voice shouts that the crowd wants the Bill and not ideas which means a working person who says plainly what he needs is doing the most useful thing in a room full of powerful people talking around it.
+- **Eggs thrown at a rich man are an assault and wasted food at the same time:** the hired rowdies pelt Mr. Brooke while hungry weavers watch which means humiliation bought by a rival does nothing to feed the crowd and turns a just protest into a farce.
+- **Mockery can be a mirror held up for free:** Trabb's boy drawls don't know yah to show Pip how he has been refusing to know his own town which means the laughter of a poor person can carry a truth that saves a proud person years of loneliness if the proud person can bear to hear it.
+- **Answering a joke with a threat to someone's wages turns money into a weapon:** Pip writes to the tailor to have the boy dismissed which means a powerful person who punishes laughter by endangering a poor person's job is using the same stupendous power of money that once made the boy collapse in the tailor's shop.
+- **Food sent in place of a visit feeds a body and leaves a heart empty:** Pip sends Joe a penitential codfish instead of walking to the forge which means the gift a lonely friend wants most is an hour in his kitchen.
+- **A warm house can be the coldest place on the moor:** Wuthering Heights has an immense fire and a plentiful table and refuses a stranger a chair in a blizzard which means shelter and food without welcome can leave a person as cold as the storm outside.
+- **A captive person may confess her captivity in a single shrug:** Catherine says they would not let her walk to the end of the garden wall and the visitor misses it which means a call for help can hide in an offhand sentence and the listener who catches it may be the one person who can answer.
+- **The one person who acts with care may be the one with the least power:** Zillah the housekeeper names the dog attack as near murder and drags the bleeding guest inside which means a worker who risks her place to protect a stranger's body is doing what the master of the house refused to do.
 
 ## Mega deep dives, twelfth batch on comedic and absurd and unhinged passages played as flourishing games: a queen who sentences a whole croquet game to death and a wage of jam that never arrives and a nephew who keeps knocking on a cold man's door and a palace with no one to scratch a crying boy's nose and six workmen who shrink a lion's roar to stay alive:
 
@@ -14995,6 +15028,402 @@ Source: Black Beauty by Anna Sewell (1877) chapters 25 and 26 from Project Guten
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-a-model-of-deportment.md
+
+# A model of deportment
+
+**Emotional energy:** Powdered and preening and secretly exhausted because a fat old dandy in a wig and false teeth and a padded coat stands with his back to the fire of a shabby dancing school waving his gloves while his threadbare son plays the fiddle and the piano and dances every step with every pupil without resting once and an indignant old lady in the corner whispers that the old man worked his wife to death to keep himself in fine clothes and that she could bite him and then the old man strolls off to dine at a fashionable French restaurant while his son gulps cold mutton standing up and hurries across London to teach another class.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs at Mr. Turveydrop's corsets and bows and also names the death of a woman who worked herself out of her own life to feed a man's vanity and the son who works twelve hours a day for the same man and eats standing up. Each section follows what Prince and his dead mother and Caddy and the old lady and Mr. Turveydrop himself needed and how a family can run on one person's love while another person collects the profits.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [A false complexion and false teeth](#a-false-complexion-and-false-teeth)
+3. [Everything but any touch of nature](#everything-but-any-touch-of-nature)
+4. [Go on Prince go on](#go-on-prince-go-on)
+5. [Never rested for an instant](#never-rested-for-an-instant)
+6. [His name on the door-plate](#his-name-on-the-door-plate)
+7. [I'd deport him](#id-deport-him)
+8. [Worked her to death](#worked-her-to-death)
+9. [An inextinguishable claim upon him](#an-inextinguishable-claim-upon-him)
+10. [Twelve hours a day](#twelve-hours-a-day)
+11. [A race of weavers](#a-race-of-weavers)
+12. [He has no deportment](#he-has-no-deportment)
+13. [You will find the cold mutton on the table](#you-will-find-the-cold-mutton-on-the-table)
+14. [Bless you](#bless-you)
+15. [A rehearsal at the dancing school](#a-rehearsal-at-the-dancing-school)
+16. [The flourishing game in Newman Street](#the-flourishing-game-in-newman-street)
+17. [An evil genius and a speaker at a food truck](#an-evil-genius-and-a-speaker-at-a-food-truck)
+18. [Through Prince Turveydrop's side](#through-prince-turveydrops-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A plate of cold mutton](#a-plate-of-cold-mutton)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Bleak House* · Chapter XIV · Deportment**
+
+Esther Summerson is a young woman who tells much of the story and who lives with her kind guardian Mr. Jarndyce. Her friend Caddy Jellyby is the eldest daughter of Mrs. Jellyby who spends every waking hour on a charity scheme overseas while her own house falls apart and who uses Caddy as an unpaid secretary writing letters all day. Caddy says she is no more than pen and ink to her mother. Caddy secretly took dancing lessons at Mr. Turveydrop's academy in Newman Street to improve herself and has become secretly engaged to the dancing master Prince Turveydrop who is the son of old Mr. Turveydrop. Caddy has told Esther that old Mr. Turveydrop is celebrated for his deportment which means his elegant manners and bearing and that he does not teach anything in particular. Esther has gone with Caddy and Caddy's neglected little brother Peepy to watch a lesson in the bare room over a mews that smells of stables.
+
+[Read lines 8586–8821 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/bleak-house.txt#L8586-L8821) · [Project Gutenberg 1023](https://www.gutenberg.org/ebooks/1023)
+
+> With that apology I withdrew to a seat between Peepy (who, being well
+> used to it, had already climbed into a corner place) and an old lady
+> of a censorious countenance whose two nieces were in the class and
+> who was very indignant with Peepy’s boots. Prince Turveydrop then
+> tinkled the strings of his kit with his fingers, and the young ladies
+> stood up to dance. Just then there appeared from a side-door old Mr.
+> Turveydrop, in the full lustre of his deportment.
+>
+> He was a fat old gentleman with a false complexion, false teeth,
+> false whiskers, and a wig. He had a fur collar, and he had a padded
+> breast to his coat, which only wanted a star or a broad blue ribbon
+> to be complete. He was pinched in, and swelled out, and got up, and
+> strapped down, as much as he could possibly bear. He had such a
+> neckcloth on (puffing his very eyes out of their natural shape), and
+> his chin and even his ears so sunk into it, that it seemed as though
+> he must inevitably double up if it were cast loose. He had under his
+> arm a hat of great size and weight, shelving downward from the crown
+> to the brim, and in his hand a pair of white gloves with which he
+> flapped it as he stood poised on one leg in a high-shouldered,
+> round-elbowed state of elegance not to be surpassed. He had a cane,
+> he had an eye-glass, he had a snuff-box, he had rings, he had
+> wristbands, he had everything but any touch of nature; he was not
+> like youth, he was not like age, he was not like anything in the
+> world but a model of deportment.
+>
+> “Father! A visitor. Miss Jellyby’s friend, Miss Summerson.”
+>
+> “Distinguished,” said Mr. Turveydrop, “by Miss Summerson’s presence.”
+> As he bowed to me in that tight state, I almost believe I saw creases
+> come into the whites of his eyes.
+>
+> “My father,” said the son, aside, to me with quite an affecting
+> belief in him, “is a celebrated character. My father is greatly
+> admired.”
+>
+> “Go on, Prince! Go on!” said Mr. Turveydrop, standing with his back
+> to the fire and waving his gloves condescendingly. “Go on, my son!”
+>
+> At this command, or by this gracious permission, the lesson went on.
+> Prince Turveydrop sometimes played the kit, dancing; sometimes played
+> the piano, standing; sometimes hummed the tune with what little
+> breath he could spare, while he set a pupil right; always
+> conscientiously moved with the least proficient through every step
+> and every part of the figure; and never rested for an instant. His
+> distinguished father did nothing whatever but stand before the fire,
+> a model of deportment.
+>
+> “And he never does anything else,” said the old lady of the
+> censorious countenance. “Yet would you believe that it’s HIS name on
+> the door-plate?”
+>
+> “His son’s name is the same, you know,” said I.
+>
+> “He wouldn’t let his son have any name if he could take it from him,”
+> returned the old lady. “Look at the son’s dress!” It certainly was
+> plain—threadbare—almost shabby. “Yet the father must be garnished
+> and tricked out,” said the old lady, “because of his deportment. I’d
+> deport him! Transport him would be better!”
+>
+> I felt curious to know more concerning this person. I asked, “Does he
+> give lessons in deportment now?”
+>
+> “Now!” returned the old lady shortly. “Never did.”
+>
+> After a moment’s consideration, I suggested that perhaps fencing had
+> been his accomplishment.
+>
+> “I don’t believe he can fence at all, ma’am,” said the old lady.
+>
+> I looked surprised and inquisitive. The old lady, becoming more and
+> more incensed against the master of deportment as she dwelt upon the
+> subject, gave me some particulars of his career, with strong
+> assurances that they were mildly stated.
+>
+> He had married a meek little dancing-mistress, with a tolerable
+> connexion (having never in his life before done anything but deport
+> himself), and had worked her to death, or had, at the best, suffered
+> her to work herself to death, to maintain him in those expenses which
+> were indispensable to his position. At once to exhibit his deportment
+> to the best models and to keep the best models constantly before
+> himself, he had found it necessary to frequent all public places of
+> fashionable and lounging resort, to be seen at Brighton and elsewhere
+> at fashionable times, and to lead an idle life in the very best
+> clothes. To enable him to do this, the affectionate little
+> dancing-mistress had toiled and laboured and would have toiled and
+> laboured to that hour if her strength had lasted so long. For the
+> mainspring of the story was that in spite of the man’s absorbing
+> selfishness, his wife (overpowered by his deportment) had, to the
+> last, believed in him and had, on her death-bed, in the most moving
+> terms, confided him to their son as one who had an inextinguishable
+> claim upon him and whom he could never regard with too much pride and
+> deference. The son, inheriting his mother’s belief, and having the
+> deportment always before him, had lived and grown in the same faith,
+> and now, at thirty years of age, worked for his father twelve hours a
+> day and looked up to him with veneration on the old imaginary
+> pinnacle.
+>
+> “The airs the fellow gives himself!” said my informant, shaking her
+> head at old Mr. Turveydrop with speechless indignation as he drew on
+> his tight gloves, of course unconscious of the homage she was
+> rendering. “He fully believes he is one of the aristocracy! And he is
+> so condescending to the son he so egregiously deludes that you might
+> suppose him the most virtuous of parents. Oh!” said the old lady,
+> apostrophizing him with infinite vehemence. “I could bite you!”
+>
+> I could not help being amused, though I heard the old lady out with
+> feelings of real concern. It was difficult to doubt her with the
+> father and son before me. What I might have thought of them without
+> the old lady’s account, or what I might have thought of the old
+> lady’s account without them, I cannot say. There was a fitness of
+> things in the whole that carried conviction with it.
+>
+> My eyes were yet wandering, from young Mr. Turveydrop working so
+> hard, to old Mr. Turveydrop deporting himself so beautifully, when
+> the latter came ambling up to me and entered into conversation.
+>
+> He asked me, first of all, whether I conferred a charm and a
+> distinction on London by residing in it? I did not think it necessary
+> to reply that I was perfectly aware I should not do that, in any
+> case, but merely told him where I did reside.
+>
+> “A lady so graceful and accomplished,” he said, kissing his
+> right glove and afterwards extending it towards the pupils,
+> “will look leniently on the deficiencies here. We do our best to
+> polish—polish—polish!”
+>
+> He sat down beside me, taking some pains to sit on the form, I
+> thought, in imitation of the print of his illustrious model on the
+> sofa. And really he did look very like it.
+>
+> “To polish—polish—polish!” he repeated, taking a pinch of snuff and
+> gently fluttering his fingers. “But we are not, if I may say so to
+> one formed to be graceful both by Nature and Art—” with the
+> high-shouldered bow, which it seemed impossible for him to make
+> without lifting up his eyebrows and shutting his eyes “—we are not
+> what we used to be in point of deportment.”
+>
+> “Are we not, sir?” said I.
+>
+> “We have degenerated,” he returned, shaking his head, which he could
+> do to a very limited extent in his cravat. “A levelling age is not
+> favourable to deportment. It develops vulgarity. Perhaps I speak with
+> some little partiality. It may not be for me to say that I have been
+> called, for some years now, Gentleman Turveydrop, or that his Royal
+> Highness the Prince Regent did me the honour to inquire, on my
+> removing my hat as he drove out of the Pavilion at Brighton (that
+> fine building), ‘Who is he? Who the devil is he? Why don’t I know
+> him? Why hasn’t he thirty thousand a year?’ But these are little
+> matters of anecdote—the general property, ma’am—still repeated
+> occasionally among the upper classes.”
+>
+> “Indeed?” said I.
+>
+> He replied with the high-shouldered bow. “Where what is left among us
+> of deportment,” he added, “still lingers. England—alas, my
+> country!—has degenerated very much, and is degenerating every day.
+> She has not many gentlemen left. We are few. I see nothing to succeed
+> us but a race of weavers.”
+>
+> “One might hope that the race of gentlemen would be perpetuated
+> here,” said I.
+>
+> “You are very good.” He smiled with a high-shouldered bow again. “You
+> flatter me. But, no—no! I have never been able to imbue my poor boy
+> with that part of his art. Heaven forbid that I should disparage my
+> dear child, but he has—no deportment.”
+>
+> “He appears to be an excellent master,” I observed.
+>
+> “Understand me, my dear madam, he IS an excellent master. All that
+> can be acquired, he has acquired. All that can be imparted, he can
+> impart. But there ARE things—” He took another pinch of snuff and
+> made the bow again, as if to add, “This kind of thing, for instance.”
+>
+> I glanced towards the centre of the room, where Miss Jellyby’s lover,
+> now engaged with single pupils, was undergoing greater drudgery than
+> ever.
+>
+> “My amiable child,” murmured Mr. Turveydrop, adjusting his cravat.
+>
+> “Your son is indefatigable,” said I.
+>
+> I rose and joined Miss Jellyby, who was by this time putting on her
+> bonnet. The time allotted to a lesson having fully elapsed, there was
+> a general putting on of bonnets. When Miss Jellyby and the
+> unfortunate Prince found an opportunity to become betrothed I don’t
+> know, but they certainly found none on this occasion to exchange a
+> dozen words.
+>
+> “My dear,” said Mr. Turveydrop benignly to his son, “do you know the
+> hour?”
+>
+> “No, father.” The son had no watch. The father had a handsome gold
+> one, which he pulled out with an air that was an example to mankind.
+>
+> “My son,” said he, “it’s two o’clock. Recollect your school at
+> Kensington at three.”
+>
+> “That’s time enough for me, father,” said Prince. “I can take a
+> morsel of dinner standing and be off.”
+>
+> “My dear boy,” returned his father, “you must be very quick. You will
+> find the cold mutton on the table.”
+>
+> “Thank you, father. Are YOU off now, father?”
+>
+> “Yes, my dear. I suppose,” said Mr. Turveydrop, shutting his eyes and
+> lifting up his shoulders with modest consciousness, “that I must show
+> myself, as usual, about town.”
+>
+> “You had better dine out comfortably somewhere,” said his son.
+>
+> “My dear child, I intend to. I shall take my little meal, I think, at
+> the French house, in the Opera Colonnade.”
+>
+> “That’s right. Good-bye, father!” said Prince, shaking hands.
+>
+> “Good-bye, my son. Bless you!”
+>
+> Mr. Turveydrop said this in quite a pious manner, and it seemed to do
+> his son good, who, in parting from him, was so pleased with him, so
+> dutiful to him, and so proud of him that I almost felt as if it were
+> an unkindness to the younger man not to be able to believe implicitly
+> in the elder. The few moments that were occupied by Prince in taking
+> leave of us (and particularly of one of us, as I saw, being in the
+> secret), enhanced my favourable impression of his almost childish
+> character. I felt a liking for him and a compassion for him as he put
+> his little kit in his pocket—and with it his desire to stay a little
+> while with Caddy—and went away good-humouredly to his cold mutton
+> and his school at Kensington, that made me scarcely less irate with
+> his father than the censorious old lady.
+
+### A false complexion and false teeth:
+
+Old Mr. Turveydrop appears from a side door in the full lustre of his deportment and Esther describes a fat old gentleman with a false complexion and false teeth and false whiskers and a wig and a fur collar and a padded breast to his coat. He is pinched in and swelled out and got up and strapped down as much as he can possibly bear and his neckcloth is so tight that it puffs his eyes out of their natural shape. The description is the funniest portrait in the chapter because Dickens piles up every false part of the man until there seems to be no real man left inside. The library notes the strain inside the comedy because a person squeezed into clothes so tight that his eyes bulge is a person who suffers every hour to keep up an appearance. A reader can picture the old man poised on one leg in the doorway flapping his white gloves against a huge hat because Dickens freezes him like a statue of himself.
+
+### Everything but any touch of nature:
+
+Esther says that he had a cane and an eye-glass and a snuff-box and rings and wristbands and everything but any touch of nature and that he was not like youth and not like age and not like anything in the world but a model of deportment. The phrase everything but any touch of nature is the sharpest line in the portrait because a man who owns every accessory of a gentleman owns nothing of an ordinary human being. The library reads the line as a picture of a person who has replaced himself with his image because a man who becomes a model of manners may have no unmasked face left to show anyone. The phrase not like anything in the world means the old man has stepped outside every ordinary category of life which means he has made himself lonely by making himself perfect. When he bows to Esther in his tight clothes she almost believes she sees creases form in the whites of his eyes which means the strain of his costume reaches even his eyeballs.
+
+### Go on Prince go on:
+
+Prince tells Esther aside with an affecting belief that his father is a celebrated character and greatly admired and Mr. Turveydrop stands with his back to the fire and waves his gloves condescendingly and says go on Prince go on my son. Esther says that at this command or by this gracious permission the lesson went on. The words go on are the whole of the old man's contribution to the lesson because a father who stands by the fire and gives permission to his working son is playing the master while the son does the work. The library honours Prince's affecting belief because a son who speaks of his father with admiration is a son who loves his father and wants a stranger to see the father he sees. The phrase gracious permission names the comedy plainly because the old man treats his son's labour as something the father grants rather than something the son gives.
+
+### Never rested for an instant:
+
+Prince sometimes plays the kit which is a little pocket fiddle while dancing and sometimes plays the piano standing and sometimes hums the tune with what little breath he can spare while correcting a pupil and moves with the least skilled pupil through every step of the dance and never rests for an instant. His distinguished father does nothing whatever but stand before the fire as a model of deportment. The contrast is the heart of the chapter because one man plays and dances and teaches at once while another man warms his back. The library names the labour plainly because a person who never rests for an instant through a whole lesson is spending his body to keep a household fed. The detail that Prince moves with the least skilled pupil shows a teacher who gives his care to the person who needs it most which means the son carries his mother's patience into every lesson.
+
+### His name on the door-plate:
+
+The old lady with the disapproving face says that the old man never does anything else and asks whether Esther would believe that it is his name on the door-plate and when Esther says the son's name is the same the old lady says that the old man would not let his son have any name at all if he could take it from him. She points to the son's clothes and they are plain and threadbare and almost shabby while the father must be decked out because of his deportment. The door-plate is the clearest picture of stolen credit in the chapter because the son does all the teaching and the father's name hangs on the door. The library names the pattern plainly because a family business where one person works and another person owns the name and the profits is a family where the working person's labour feeds a pride that is not his own. The shabby coat beside the padded coat shows where the money goes which means the son's poverty is the cost of the father's elegance.
+
+### I'd deport him:
+
+The old lady says she would deport the old man and that transporting him would be better and later she shakes her head at him with speechless indignation and says to herself that she could bite him. The joke on deport is the best pun in the chapter because the old lady turns the father's favourite word into a threat of exile. The library names the threat plainly because transportation in Dickens's time meant shipping a convicted person in chains across the world to a penal colony which means the old lady's joke wishes a cage and a forced voyage on a vain old man. The library also hears the pain underneath the anger because a woman who has watched a young man worked to the bone may feel a helpless fury that wants to bite the man responsible. The library honours the old lady's indignation as a true reading of the harm and sets aside the wish for exile and teeth because neither one would feed the son or rest his body.
+
+### Worked her to death:
+
+The old lady tells Esther that Mr. Turveydrop married a meek little dancing-mistress with a good connection and that he worked her to death or at the best suffered her to work herself to death to keep him in the expenses he thought necessary to his position. He visited every fashionable place and was seen at Brighton and led an idle life in the very best clothes while the affectionate little dancing-mistress toiled and laboured until her strength gave out. The story is the darkest thread in the chapter because a woman's life was spent keeping a man in fine clothes which means the comedy of the padded coat sits on top of a grave. The library names the harm plainly because a person who works until her body fails so that another person can be idle has lost her life to someone else's vanity. Dickens hedges the charge with the words or at the best suffered her to work herself to death which means the old man may not have ordered her labour but let it happen and took the fruits.
+
+### An inextinguishable claim upon him:
+
+The old lady says that the dancing-mistress was overpowered by her husband's deportment and believed in him to the last and on her death-bed confided him to their son as one who had an inextinguishable claim upon him and whom the son could never regard with too much pride and deference. The death-bed charge is the most painful line in the chapter because a dying woman hands her son the same burden that killed her. The library reads the charge with tenderness for the mother because a woman who loved her husband to the end may have wanted her son to keep loving him so that the old man would not be alone. The library also names the cost plainly because a claim that can never be extinguished is a debt that can never be paid which means the son has inherited a lifetime of labour with no end. The phrase overpowered by his deportment shows a woman who was dazzled by an image which means the manners of a gentleman worked on her the way a spell works.
+
+### Twelve hours a day:
+
+The old lady says the son inherited his mother's belief and lived and grew in the same faith and now at thirty years of age works for his father twelve hours a day and looks up to him with veneration on the old imaginary pinnacle. Twelve hours a day is the plainest number in the chapter because a man of thirty spends half of every day working to keep his father idle. The library names the toll plainly because a body worked twelve hours a day without rest wears down the way his mother's body wore down. The phrase imaginary pinnacle names the illusion because the son worships his father on a height that exists in the son's mind and nowhere else. The library honours the son's faith as love and names the danger in the faith because a love that never questions can lead a gentle person to the same grave as his mother.
+
+### A race of weavers:
+
+Mr. Turveydrop sits beside Esther and tells her that the age has degenerated and that a levelling age is not favourable to deportment and develops vulgarity and that England has not many gentlemen left and that he sees nothing to succeed them but a race of weavers. He tells Esther that the Prince Regent once asked who he was and why he had not thirty thousand a year. The phrase race of weavers is the funniest snobbery in the chapter because the old man sneers at the working people who make the very cloth he wears. The library names the contempt plainly because a man who sees workers as a lower race has turned the people who feed and clothe him into a category he can look down on. The anecdote of the Prince Regent shows a man who lives on one moment of royal notice decades ago which means the old man's sense of his own worth depends on a stranger's passing question.
+
+### He has no deportment:
+
+Mr. Turveydrop says that he has never been able to give his poor boy that part of his art and that heaven forbid he should disparage his dear boy but the son has no deportment. Esther says the son appears to be an excellent master and the father agrees that all that can be acquired the son has acquired and all that can be imparted he can impart but that there are things and makes the bow again. The speech is the cruelest compliment in the chapter because a father who lives on his son's labour belittles the son to a stranger as a man who lacks the one gift that matters. The library names the harm plainly because a son who hears his father tell visitors that he lacks something essential learns that his work will never earn his father's full respect. Esther glances at Prince who is undergoing greater drudgery than ever with single pupils which means the son works on while his father explains to a guest why the son is not good enough.
+
+### You will find the cold mutton on the table:
+
+The father asks his son whether he knows the hour and the son has no watch while the father pulls out a handsome gold one and tells his son that it is two o'clock and he has a school at Kensington at three. Prince says he can take a morsel of dinner standing and be off and the father tells him to be very quick and that he will find the cold mutton on the table. The father says he must show himself about town as usual and will take his little meal at the French house in the Opera Colonnade. The contrast of meals is the sharpest food picture in the chapter because the son who earns the money eats cold leftovers standing up while the father who earns nothing dines at a fashionable restaurant. The library names the inequality plainly because a household where the worker gulps cold food on his feet and the idle man dines in comfort is a household where food follows vanity instead of need.
+
+### Bless you:
+
+Prince tells his father that he had better dine comfortably somewhere and shakes his hand and says good-bye and the father says good-bye my son bless you in a pious manner. Esther says the blessing seemed to do the son good and that he was so pleased with his father and so dutiful and so proud that she almost felt it was an unkindness not to believe in the elder as the younger did. Prince puts his little fiddle in his pocket along with his desire to stay a little while with Caddy and goes away good-humouredly to his cold mutton and his school at Kensington. The blessing is the most bittersweet beat of the chapter because a cheap word from a father fills a son with joy that a fair wage never could. The library honours Prince's happiness as real and names the loss plainly because a young man who pockets his wish to stay with the woman he loves to rush to another class has given up a moment of deep connection to keep feeding his father's display.
+
+### A rehearsal at the dancing school:
+
+*An invented rehearsal of the moment Prince tells his father he can take a morsel of dinner standing*
+
+In this invented version Caddy steps forward before Prince can leave and says that Prince has not sat down all day and that she would like him to eat his dinner sitting down with her for ten minutes. Mr. Turveydrop opens his mouth to speak of the school at Kensington and Caddy says that she will walk with Prince to Kensington herself and carry his fiddle so he can eat on the way and then she asks old Mr. Turveydrop whether he would like to join them for the cold mutton instead of the French house. The old man stands motionless in his tight collar and then says that he has not eaten with his son since his wife died. The three of them sit down at the table in the bare room smelling of stables and the old man loosens his neckcloth a single inch and asks Prince how the lesson went.
+
+### The flourishing game in Newman Street:
+
+A son works twelve hours a day to keep his idle father in fine clothes and fashionable dinners after his mother worked herself to death for the same purpose which means the scene can be played as a flourishing game where the goal is that Prince eats sitting down and rests his body and has time with Caddy and that Mr. Turveydrop has food and shelter and finds a connection deeper than admiration and that the cost of the household is shared fairly and where the opponents are a death-bed vow that turns love into endless debt and a father's vanity that takes the profits and a habit of belittling the son and a son's own faith that keeps him from asking for anything.
+
+**The opening score:** Food scores high for the father and low for the son who eats cold scraps on his feet. Shelter scores middling for both because the academy is a shabby room over a stable. Deep conversation scores near nothing because the father talks to visitors about deportment and the son has no time to exchange a dozen words with Caddy.
+
+**The book's first turn:** The father's tool is the image of deportment that keeps the son admiring and working. The old lady's answer is fury and a whispered wish to deport him. The father's counter is unawareness because he takes her indignation for homage.
+
+**The book's second turn:** The father belittles his son to Esther as a man with no deportment. Esther's answer is to call the son an excellent master. The father's counter is to agree and then bow as if the bow proves what the son lacks.
+
+**The book's third turn:** The father sends the son off to cold mutton and another school while he goes to dine at the French house. The son's answer is to shake his father's hand and accept a blessing with joy. Esther's answer is to feel almost as angry with the father as the old lady is.
+
+**An invented turn:** In this invented turn Caddy asks Prince to keep one evening a week free to walk with her and Prince agrees. The opponent adapts because Mr. Turveydrop tells his son that a dutiful son would never leave his father alone in the evening which means the father uses the mother's death-bed vow as a chain.
+
+**The father's invented counter and the answer:** The invented answer is that Prince tells his father that his mother asked him to honour his father and that he honours him by inviting him to walk with them too. The old man refuses at first because walking in a park with a dancing master and his sweetheart is not deportment and Caddy says that deportment is a lonely art and that the park has a bench where an old gentleman can be admired by every passer-by.
+
+**A third invented turn:** In this invented turn the father complains that his son's earnings will shrink if Prince takes an evening off which means the opponent becomes the father's fear of losing his comforts. The invented answer is that Caddy offers to help teach the beginners' class in her own time so the school keeps its income and asks the old man to teach the pupils how to bow since that is the one thing he knows better than anyone.
+
+**The closing score:** In the book Prince and Caddy marry and old Mr. Turveydrop gives them his blessing on the condition that they live with him and care for him and they agree and work themselves ragged keeping him in comfort. Caddy becomes a dancing teacher herself and by the end of the book she works long days because Prince has become lame and can do very little. Their small daughter is deaf and Caddy learns signs and other ways of talking with her in the scraps of leisure she can find which means a mother builds deep conversation with her daughter in the gaps of an exhausting life. Old Mr. Turveydrop grows apoplectic and goes on exhibiting his deportment about town and enjoying himself in the old manner. The open needs in the closing score belong to Prince and Caddy whose love for a vain old man keeps them labouring while he dines at the French house.
+
+### An evil genius and a speaker at a food truck:
+
+*An invented conversation beside a present-day food truck where a son works fourteen-hour days while his father posts photos of expensive dinners online*
+
+**The evil genius:** "Your dad is family. Support your dad. That's all anybody's asking."
+
+**The speaker:** "Support your dad is a soft way of saying he works fourteen hours and eats leftovers in the truck while his money pays for his father's steak dinners. His back hurts and he has not seen his girlfriend in two weeks."
+
+**The evil genius:** "His mother made him promise to take care of his father before she died. You want him to break a promise to his dead mother?"
+
+**The speaker:** "I honour his love for his mother and his love for his father. Her promise asked him to care for his father and caring for a father does not mean working himself into the same exhaustion that wore her down."
+
+**The evil genius:** "After everything his father did for him growing up he owes the man a little comfort."
+
+**The speaker:** "A debt that grows every month and can never be paid is a chain and not a gift. I am going to sit with him on Sunday and help him write down what the truck earns and what he needs for his own rent and meals and rest and if he has money to spare after that he can choose what to share with his father. I am also going to ask his father whether he would like to work a shift taking orders because people love talking to him."
+
+**The evil genius:** "My own son moved across the country and never calls. At least this guy's father has someone."
+
+**The speaker:** "That sounds painful and lonely and I am sorry your son is far away. You understand how much a father can miss his son and that understanding is a gift that could help this father and son talk. Help me find the words to invite this father to the truck and tell me about your son while we do."
+
+### Through Prince Turveydrop's side:
+
+Here is a possibility drawn from what the book shows of Prince: Prince may have grown up watching his mother work every hour of the day while she spoke of his father as a great man and may have learned that love looks like endless work for someone who is admired. A guess about his joy at his father's blessing is that a son who has rarely been praised by his father may treasure every kind word so deeply that he cannot see how little the words cost. His wish to stay a little while with Caddy which he puts in his pocket with his fiddle suggests a young man who has a real longing for connection and who has learned to fold that longing away whenever his father's needs call. Every possibility shows a gentle and hardworking man whose need for rest and food at a table and deep conversation with the woman he loves went unmet because his mother's love and his father's vanity left him no hour of his own.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches Prince eat cold mutton standing might predict that his marriage to Caddy will free him from his father. A reader who hears the old lady's fury might predict that someone will tell Prince the truth about his father.
+
+**An alternative route:** In a gentler invented branch the old lady speaks to Prince after the lesson and tells him kindly what she has seen and Prince sits down on a bench for the first time that day and weeps for his mother. He goes home and asks his father to share the cost of the house and the father grumbles and then takes a small post teaching manners to a school for young gentlemen.
+
+**What really happens:** Prince and Caddy marry and agree to live with old Mr. Turveydrop and care for him and they work tirelessly to keep him in comfort while he deports himself about town. The old man remains a model of deportment to the end of the book and the young couple bear the cost.
+
+**Comparing the energies:** The gentle branch is relieved and tearful because a son allowed to grieve can begin to ask for fairness. The real route is comic and heavy because a whole family keeps dancing for a man who never learns that his elegance is built on their tired bodies.
+
+### A plate of cold mutton:
+
+The bare room over the mews is empty after the pupils have put on their bonnets and the old man has bowed his visitors out. I picture a plate on the table with a few slices of cold mutton and a fork laid beside it untouched because a son ate with his fingers on his way out the door.
+
+Source: Bleak House by Charles Dickens (1853) chapter 14 from Project Gutenberg ebook 1023 at https://www.gutenberg.org/ebooks/1023 with a local copy in [the source texts folder](../source-texts/bleak-house.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-a-talkin-to-us.md
 
 # A-talkin to us
@@ -26344,6 +26773,251 @@ If you've hurt someone and feel you deserve punishment, you can tell someone pla
 *Afterward:* Pip learned in London to see a blacksmith's love as an embarrassment, and in Celestine's story the unspoken rules of a law firm full of judges' and surgeons' children taught a working-class daughter to erase her own father to protect her place. Workplaces where people hide where they grew up can leave many of them lonely behind the same polished silence, as the senior partner's coal-miner father showed. Joe's "Which it air, old chap," Gus's "I ain't going nowhere," the crossword read aloud and the vanilla milkshake smuggled into the ICU show a love that waited outside the door for years and walked in the moment it was needed.
 
 Source: Charles Dickens, Great Expectations (1860-1861), chapter 57, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-dont-know-yah.md
+
+# Don't know yah
+
+**Emotional energy:** Strutting and stung and gleefully merciless because a young man who has suddenly become a gentleman walks down the high street of his old town in fine clothes expecting admiring stares and a tailor's errand boy collapses in mock terror at the sight of him and staggers round him begging for mercy and then reappears with his blue bag draped like a greatcoat and a crowd of friends and struts past drawling don't know yah don't know yah 'pon my soul don't know yah and then chases him across the bridge crowing like a dejected rooster until the gentleman flees into the countryside and writes a letter to get the boy dismissed and sends his old friend Joe a codfish instead of a visit.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with Trabb's boy's brilliant mockery and also names Pip's fantasy of taking the boy's life and the letter Pip writes to threaten the boy's job and the friend Pip abandons in the forge. Each section follows what Pip and Trabb's boy and Joe and the idle servant called the Avenger needed and how a joke on a high street held up a mirror that a proud young man refused to look into.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Recognised and stared after](#recognised-and-stared-after)
+3. [That unlimited miscreant](#that-unlimited-miscreant)
+4. [Hold me I'm so frightened](#hold-me-im-so-frightened)
+5. [Cheerful briskness in his gait](#cheerful-briskness-in-his-gait)
+6. [Hailed with the greatest joy](#hailed-with-the-greatest-joy)
+7. [Don't know yah](#dont-know-yah-1)
+8. [A dejected fowl who had known me](#a-dejected-fowl-who-had-known-me)
+9. [Ejected into the open country](#ejected-into-the-open-country)
+10. [His heart's best blood](#his-hearts-best-blood)
+11. [A boy whom no man could hurt](#a-boy-whom-no-man-could-hurt)
+12. [Loathing in every respectable mind](#loathing-in-every-respectable-mind)
+13. [A penitential codfish](#a-penitential-codfish)
+14. [To see what o'clock it was](#to-see-what-oclock-it-was)
+15. [A rehearsal on the high street](#a-rehearsal-on-the-high-street)
+16. [The flourishing game on the high street](#the-flourishing-game-on-the-high-street)
+17. [An evil genius and a speaker in a hometown grocery](#an-evil-genius-and-a-speaker-in-a-hometown-grocery)
+18. [Through Trabb's boy's side](#through-trabbs-boys-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A blue bag on a bridge](#a-blue-bag-on-a-bridge)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Great Expectations* · Chapter XXX · The high street**
+
+Pip is a young man who grew up as an orphan in the home of his harsh older sister and her gentle husband Joe Gargery the village blacksmith and who was apprenticed to Joe until a mysterious benefactor gave him great expectations which means a fortune and an education as a gentleman in London. When Pip first got his fortune he went to Mr. Trabb the tailor for new clothes and Mr. Trabb fawned over him and threatened to knock his own shop boy's head off for making noise with a broom and Pip saw the boy collapse when his master bowed Pip out of the shop. Pip has now returned to the town to visit Miss Havisham and has stayed at the Blue Boar inn instead of visiting Joe at the forge. That morning Pip told his guardian Mr. Jaggers that Orlick the porter at Miss Havisham's gate was not fit for his post and Mr. Jaggers went to dismiss Orlick. Pip is walking through the town to meet the London coach and is avoiding Mr. Pumblechook who boasts that he made Pip's fortune.
+
+[Read lines 10293–10374 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/great-expectations.txt#L10293-L10374) · [Project Gutenberg 1400](https://www.gutenberg.org/ebooks/1400)
+
+> It was interesting to be in the quiet old town once more, and it was
+> not disagreeable to be here and there suddenly recognised and stared
+> after. One or two of the tradespeople even darted out of their shops
+> and went a little way down the street before me, that they might turn,
+> as if they had forgotten something, and pass me face to face,—on which
+> occasions I don’t know whether they or I made the worse pretence; they
+> of not doing it, or I of not seeing it. Still my position was a
+> distinguished one, and I was not at all dissatisfied with it, until
+> Fate threw me in the way of that unlimited miscreant, Trabb’s boy.
+>
+> Casting my eyes along the street at a certain point of my progress, I
+> beheld Trabb’s boy approaching, lashing himself with an empty blue bag.
+> Deeming that a serene and unconscious contemplation of him would best
+> beseem me, and would be most likely to quell his evil mind, I advanced
+> with that expression of countenance, and was rather congratulating
+> myself on my success, when suddenly the knees of Trabb’s boy smote
+> together, his hair uprose, his cap fell off, he trembled violently in
+> every limb, staggered out into the road, and crying to the populace,
+> “Hold me! I’m so frightened!” feigned to be in a paroxysm of terror and
+> contrition, occasioned by the dignity of my appearance. As I passed
+> him, his teeth loudly chattered in his head, and with every mark of
+> extreme humiliation, he prostrated himself in the dust.
+>
+> This was a hard thing to bear, but this was nothing. I had not advanced
+> another two hundred yards when, to my inexpressible terror, amazement,
+> and indignation, I again beheld Trabb’s boy approaching. He was coming
+> round a narrow corner. His blue bag was slung over his shoulder, honest
+> industry beamed in his eyes, a determination to proceed to Trabb’s with
+> cheerful briskness was indicated in his gait. With a shock he became
+> aware of me, and was severely visited as before; but this time his
+> motion was rotatory, and he staggered round and round me with knees
+> more afflicted, and with uplifted hands as if beseeching for mercy. His
+> sufferings were hailed with the greatest joy by a knot of spectators,
+> and I felt utterly confounded.
+>
+> I had not got as much further down the street as the post-office, when
+> I again beheld Trabb’s boy shooting round by a back way. This time, he
+> was entirely changed. He wore the blue bag in the manner of my
+> great-coat, and was strutting along the pavement towards me on the
+> opposite side of the street, attended by a company of delighted young
+> friends to whom he from time to time exclaimed, with a wave of his
+> hand, “Don’t know yah!” Words cannot state the amount of aggravation
+> and injury wreaked upon me by Trabb’s boy, when passing abreast of me,
+> he pulled up his shirt-collar, twined his side-hair, stuck an arm
+> akimbo, and smirked extravagantly by, wriggling his elbows and body,
+> and drawling to his attendants, “Don’t know yah, don’t know yah, ’pon
+> my soul don’t know yah!” The disgrace attendant on his immediately
+> afterwards taking to crowing and pursuing me across the bridge with
+> crows, as from an exceedingly dejected fowl who had known me when I was
+> a blacksmith, culminated the disgrace with which I left the town, and
+> was, so to speak, ejected by it into the open country.
+>
+> But unless I had taken the life of Trabb’s boy on that occasion, I
+> really do not even now see what I could have done save endure. To have
+> struggled with him in the street, or to have exacted any lower
+> recompense from him than his heart’s best blood, would have been futile
+> and degrading. Moreover, he was a boy whom no man could hurt; an
+> invulnerable and dodging serpent who, when chased into a corner, flew
+> out again between his captor’s legs, scornfully yelping. I wrote,
+> however, to Mr. Trabb by next day’s post, to say that Mr. Pip must
+> decline to deal further with one who could so far forget what he owed
+> to the best interests of society, as to employ a boy who excited
+> Loathing in every respectable mind.
+>
+> The coach, with Mr. Jaggers inside, came up in due time, and I took my
+> box-seat again, and arrived in London safe,—but not sound, for my heart
+> was gone. As soon as I arrived, I sent a penitential codfish and barrel
+> of oysters to Joe (as reparation for not having gone myself), and then
+> went on to Barnard’s Inn.
+>
+> I found Herbert dining on cold meat, and delighted to welcome me back.
+> Having despatched The Avenger to the coffee-house for an addition to
+> the dinner, I felt that I must open my breast that very evening to my
+> friend and chum. As confidence was out of the question with The Avenger
+> in the hall, which could merely be regarded in the light of an
+> antechamber to the keyhole, I sent him to the Play. A better proof of
+> the severity of my bondage to that taskmaster could scarcely be
+> afforded, than the degrading shifts to which I was constantly driven to
+> find him employment. So mean is extremity, that I sometimes sent him to
+> Hyde Park corner to see what o’clock it was.
+
+### Recognised and stared after:
+
+Pip says it was interesting to be in the quiet old town again and not disagreeable to be recognised and stared after and that one or two tradespeople darted out of their shops and went a little way down the street so they could turn as if they had forgotten something and pass him face to face. Pip says he does not know whether they or he made the worse pretence because they pretended not to be staring and he pretended not to see them. The opening is the gentlest comedy in the passage because a whole town and a young man play a game of pretending not to look at each other. The library reads the pretence as a picture of a lost connection because people who once knew Pip as the blacksmith's boy now dart around him instead of greeting him. Pip says his position was a distinguished one and he was not at all dissatisfied with it which means the young man enjoys the stares even while the stares keep everyone at a distance.
+
+### That unlimited miscreant:
+
+Pip says that Fate threw him in the way of that unlimited miscreant Trabb's boy who was approaching while lashing himself with an empty blue bag. The phrase unlimited miscreant is the funniest insult in the chapter because a grown young man in fine clothes describes a tailor's errand boy as a criminal without limits. The library notices the size of the insult because a person who calls a shop boy an unlimited miscreant has already decided to treat a laugh as a crime. Pip decides that a serene and unconscious expression would best suit him and would most likely quell the boy's evil mind which means the gentleman plans to defeat a joke with a lofty face. The library honours the boy's energy because a young worker swinging his empty bag on his way to an errand is carrying the cheerful freedom that Pip has traded for his fine coat.
+
+### Hold me I'm so frightened:
+
+As Pip passes with his serene expression the knees of Trabb's boy smite together and his hair rises and his cap falls off and he trembles violently in every limb and staggers into the road crying to the people around to hold him because he is so frightened. The boy pretends to be in a fit of terror and repentance caused by the dignity of Pip's appearance and his teeth chatter loudly and he throws himself face down in the dust with every mark of extreme humiliation. The performance is the most brilliant comedy in the chapter because a shop boy turns Pip's grand manner into a terrifying monster that exists in Pip's pride and nowhere else. The library reads the performance as a mirror because a boy who acts terrified of Pip's dignity is showing Pip exactly how foolish the dignity looks to the town that knew him when he was a blacksmith's boy. The prostration in the dust is the sharpest part of the mirror because a person who bows down in mockery shows that bowing down is what the fine clothes are demanding.
+
+### Cheerful briskness in his gait:
+
+Pip has gone two hundred yards further when he sees Trabb's boy again appearing round a narrow corner with his blue bag over his shoulder and his face full of busy innocence and a cheerful briskness in his walk. The moment the boy sees Pip he is struck again and this time staggers round and round Pip with his knees knocking and his hands lifted as if begging for mercy. The return is the funniest escalation in the chapter because the boy has run round the back streets to meet Pip a second time and changes the act so the joke grows instead of repeating. The library honours the boy's inventiveness because a young worker who stages a second scene with a new twist is showing the skill of a comic actor and the persistence of a person who will not be made small. The library also notes that the boy is supposed to be running an errand for his master which means the boy risks his own job to hold up the mirror.
+
+### Hailed with the greatest joy:
+
+Pip says that the boy's sufferings were hailed with the greatest joy by a knot of spectators and that Pip felt utterly confounded. The spectators are the hinge of the scene because the town's laughter shows that the boy speaks for many people who have watched Pip turn his back on the forge. The library reads the laughter as a verdict because a crowd that roars at a boy mimicking a gentleman is telling the gentleman what it thinks of his new airs without saying a word to his face. The library also names the risk in the laughter because a crowd that laughs together at one person can turn a mirror into a pile-on. Pip's word confounded shows a young man who does not know how to answer laughter because his new life has taught him to expect deference and given him no tools for being laughed at.
+
+### Don't know yah:
+
+At the post-office Pip sees Trabb's boy a third time and the boy is entirely changed because he wears the blue bag in the manner of Pip's greatcoat and struts along the pavement with a company of delighted young friends to whom he waves his hand and exclaims don't know yah. As he passes Pip he pulls up his shirt-collar and twines his side-hair and sticks an arm on his hip and smirks extravagantly and wriggles his elbows and drawls to his friends don't know yah don't know yah 'pon my soul don't know yah. The words don't know yah are the deepest cut in the chapter because the boy imitates a gentleman pretending not to recognise the people he grew up among. The library names the truth inside the imitation plainly because Pip has been doing exactly what the boy acts out by staying at the inn instead of visiting Joe and by darting away from Pumblechook and by refusing to know his own past. The library honours the boy's line as a gift of truth because a person who shows another person his own coldness in a single drawled phrase has given him a chance to change.
+
+### A dejected fowl who had known me:
+
+The boy then takes to crowing and chases Pip across the bridge with crows as if from an exceedingly dejected fowl who had known Pip when he was a blacksmith. The crowing rooster is the most unhinged image in the chapter because a boy turns into a heartbroken farmyard bird mourning the blacksmith's apprentice Pip used to be. The library reads the dejected fowl as a picture of everyone Pip has left behind because a creature who knew him in the forge days cries out after him as he hurries away. The library notices that the animal in the joke is the boy's own chosen costume and not a label forced on anyone which means the boy plays a rooster to show feeling and not to make anyone into livestock. Pip says the crowing culminated the disgrace with which he left the town which means a single rooster's cry finishes the work of three mocking performances.
+
+### Ejected into the open country:
+
+Pip says that he was so to speak ejected by the town into the open country. The word ejected is the funniest overstatement in the chapter because a young man who chose to leave on foot claims that the town threw him out. The library reads the word as a confession of feeling because a person who feels ejected by laughter is a person who feels he no longer belongs where he grew up. The library names the loss plainly because Pip did lose his place in the town when he chose fine clothes and the inn over the forge and Joe's kitchen which means the laughter named a separation Pip had already chosen. A reader can picture Pip striding past the last houses into the fields with his ears burning because Dickens turns a walk to the coach into an exile.
+
+### His heart's best blood:
+
+Pip says that unless he had taken the life of Trabb's boy on that occasion he does not see even now what he could have done except endure and that to struggle with him in the street or to exact any lower recompense from him than his heart's best blood would have been futile and degrading. The line is the darkest joke in the chapter because a gentleman jokes that killing a shop boy was the one satisfying answer to being laughed at. The library names the fantasy plainly because a person who imagines taking a boy's life over a joke is letting wounded pride reach for the most extreme violence there is. The library never treats the fantasy as funny in itself because a boy's life is worth more than any gentleman's dignity and the joke works because Dickens shows how absurdly out of proportion Pip's wounded pride has grown. Pip's admission that he could do nothing but endure is the healthier truth inside the paragraph because enduring a laugh and learning from the laugh are the nonviolent answers that were open to him all along.
+
+### A boy whom no man could hurt:
+
+Pip says that Trabb's boy was a boy whom no man could hurt and an invulnerable and dodging serpent who when chased into a corner flew out again between his captor's legs scornfully yelping. The description is a backhanded tribute because Pip admits that the boy is too quick and too fearless to be caught or shamed. The library notes the danger hidden in the tribute because a boy who is called a serpent and a miscreant is being described as a creature to be hunted rather than a person to be understood. The library also notices that Pip says no man could hurt him which means Pip has thought about hurting him and found it impossible. The library honours the boy's quickness as a survival skill because a poor shop boy who has been threatened with having his head knocked off by his own master may have learned early to dodge every grown hand.
+
+### Loathing in every respectable mind:
+
+Pip says he wrote to Mr. Trabb by the next day's post to say that Mr. Pip must decline to deal further with one who could so far forget what he owed to the best interests of society as to employ a boy who excited loathing in every respectable mind. The letter is the cruelest act in the chapter because a rich young man threatens to take his custom away from a tailor unless the tailor deals with the boy who laughed at him. The library names the harm plainly because a shop boy whose master loses a rich customer over him may lose his place and his wages and the food and the bed that go with them. The pompous phrasing about the best interests of society is the funniest part of the letter because Pip dresses his wounded pride in the language of public duty. The library names the pattern plainly because a powerful person who answers mockery by threatening a poor person's livelihood is using money as a weapon which means the stupendous power of money Pip saw in the tailor's shop is now in Pip's hands.
+
+### A penitential codfish:
+
+Pip takes the coach to London with Mr. Jaggers and arrives safe but not sound because his heart is gone to Estella and as soon as he arrives he sends a penitential codfish and a barrel of oysters to Joe as reparation for not having gone to see him. The codfish is the most quietly devastating joke in the chapter because a young man who passed through Joe's town without visiting him sends fish in his place. The library names the substitution plainly because food sent instead of a visit feeds a body and leaves the heart that wanted the visit as empty as before. The word penitential shows that Pip knows he did wrong which means his guilt is real and his answer to his guilt costs him a few shillings instead of an hour in Joe's kitchen. The library honours the codfish as a small act of care and names what was missing because Joe wanted Pip at the forge far more than he wanted oysters.
+
+### To see what o'clock it was:
+
+Pip finds his friend Herbert dining on cold meat and sends his idle servant boy whom he calls the Avenger to the coffee-house for more dinner and then to the theatre so that he can talk privately and Pip says he was sometimes driven to send the Avenger to Hyde Park corner to see what o'clock it was. The errand is the most absurd picture of wasted labour in the chapter because a gentleman who hired a servant to look grand must invent pointless walks to keep the boy busy. The library names the waste plainly because a young servant sent across London to read a clock is spending his legs on his master's vanity. The library also notices the mirror between the two boys because Pip has just had Trabb's boy threatened for mocking a gentleman and now keeps a boy of his own at his beck and call. Pip calls himself in bondage to that taskmaster which means the gentleman feels enslaved by the very servant whose time he controls.
+
+### A rehearsal on the high street:
+
+*An invented rehearsal of the moment Trabb's boy drawls don't know yah*
+
+In this invented version Pip stops in the middle of the pavement as the boy struts past and laughs out loud and says that the boy has caught him exactly. The boy stops too and the friends behind him fall quiet and Pip says that the boy is right and that he has been pretending not to know the town and that he is ashamed of it. Pip asks the boy his name and the boy says that nobody ever asks and that his name is Sam. Pip asks Sam whether he would walk with him to the forge because he has decided to visit Joe before the coach leaves and Sam says that Joe the blacksmith once mended his master's shop door for nothing. The two of them walk to the forge together with Sam carrying the blue bag and Joe looks up from the anvil and wipes his hands and says what larks.
+
+### The flourishing game on the high street:
+
+A young man with a new fortune walks past the town that raised him without stopping and a poor shop boy mocks him into flight and the young man answers by threatening the boy's job which means the scene can be played as a flourishing game where the goal is that Trabb's boy keeps his place and his wages and his bed and that Joe receives the visit he longs for and that Pip finds the courage to know his own past and that the Avenger has real work and real company and where the opponents are Pip's pride and the power of his money and a crowd's laughter that can turn into a pile-on and a fantasy of violence over a joke.
+
+**The opening score:** Food and shelter score high for Pip and middling for Trabb's boy who depends on his master's goodwill for his place. Joe has food and a home and an empty seat in his kitchen. Deep conversation scores near nothing because Pip has visited the town without speaking to anyone who loves him.
+
+**The book's first turn:** Pip's tool is a serene and lofty face designed to quell the boy. The boy's answer is a fit of mock terror and a fall into the dust. The crowd's answer is joyful laughter.
+
+**The book's second turn:** The boy returns twice more with a staggering dance and then with the don't know yah strut and the rooster's crow across the bridge. Pip's answer is to flee into the open country. Pip's private answer is a fantasy of taking the boy's life which he sets aside as futile.
+
+**The book's third turn:** Pip writes a letter to the tailor threatening to withdraw his custom over the boy. Pip sends Joe a codfish and oysters instead of a visit. Pip sends his own idle servant to read a distant clock.
+
+**An invented turn:** In this invented turn Mr. Trabb receives the letter and calls his shop boy into the back room to dismiss him. The opponent is a tailor afraid of losing a rich customer which means the boy's bed and meals hang on one gentleman's pride.
+
+**Mr. Trabb's invented counter and the answer:** The invented answer is that Joe hears of the dismissal from the village and walks to the tailor's shop in his Sunday coat and tells Mr. Trabb that the boy did the town a kindness by reminding Pip of the forge where he grew up and that the forge has work for a quick pair of hands if the tailor turns him out. Mr. Trabb keeps the boy because he does not want the whole town to hear that he dismissed him to please a proud young man.
+
+**A third invented turn:** In this invented turn Pip learns that Joe defended the boy and feels the sting of shame and writes a second letter to Joe saying that the boy deserved to be let go which means the opponent becomes Pip's pride refusing to bend. The invented answer is that Joe writes back in his large careful hand that he is sorry Pip feels so and that the forge door is open whenever Pip wishes to talk about it and that he has a codfish to thank him for and would rather thank him in person.
+
+**The closing score:** In the book Pip learns that his fortune was given by Magwitch the convict he helped as a small boy and not from Miss Havisham and he loses the fortune when Magwitch is captured and dies. Pip falls dangerously ill in London and Joe travels from the forge and nurses him back to health and pays his debts. Before that Orlick lures Pip to a limekiln on the marshes and ties him up and means to kill him and Trabb's boy who saw Pip walking that way guides Pip's friends to the spot which means the mocking boy helps save the life Pip once joked about taking. Pip gives the boy two guineas and tells him he is sorry he ever had an ill opinion of him and Pip says the apology made no impression on the boy at all. The open needs in the closing score belong to Trabb's boy whose job hung on a gentleman's letter and to every person whose old friends pass through town without stopping.
+
+### An evil genius and a speaker in a hometown grocery:
+
+*An invented conversation in a present-day hometown grocery store where a man who became wealthy after moving away has just been mocked on social media by a cashier at the store doing an impression of his new accent*
+
+**The evil genius:** "That cashier's video has ten thousand views. Just let his manager know how unprofessional it is. A quick word. Nothing dramatic."
+
+**The speaker:** "A quick word with his manager is a soft way of saying you would use your money and your status to get a cashier fired. He may need this job to help pay his family's rent and to buy his own lunch."
+
+**The evil genius:** "Somebody has to stand up for respect in this town. Think of all the people who worked their way up and get mocked for it."
+
+**The speaker:** "I care about respect too and you did work your way up. Respect grows when a person laughs at himself a little and visits the people he grew up with. A boy losing his paycheck teaches the town nothing except that your money can punish anyone who laughs."
+
+**The evil genius:** "Fine. Just leave a one-star review of the store. Just one. That's not targeting the cashier."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. A one-star review over a cashier's joke ends with his manager asking which cashier caused it. I am going to go back to the register and tell him the impression was funny and ask him whether my old high school coach still lives on Maple Street because I have not visited him in eight years."
+
+**The evil genius:** "When I moved away nobody here called me. Now they only laugh at me. It feels like the whole town decided I'm the bad guy."
+
+**The speaker:** "That sounds lonely and painful and I believe you feel shut out. You built a whole life from nothing and you have the drive and the warmth to rebuild your ties here too. Walk with me to your coach's house and tell me about the years you were gone because those years matter."
+
+### Through Trabb's boy's side:
+
+Here is a possibility drawn from what the book shows of Trabb's boy: the boy may be a poor apprentice who sweeps and runs errands for a tailor who threatened to knock his head off in front of a customer and who watched that same tailor bow and scrape to Pip the moment Pip had money. A guess about his performance is that a boy who has been made to feel small by the power of money may have found that mockery is the one tool he owns that money cannot take away. His invention of three different performances and a rooster suggests a mind full of wit and timing and a deep sense of fairness that wants the town to see what money has done to a blacksmith's boy. Every possibility shows a young worker whose need for respect and secure wages and a voice went unmet in a town where a gentleman's letter could cost him his place.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches Trabb's boy mock Pip might predict that Pip will laugh and recognise himself. A reader who hears Pip's letter to the tailor might predict that the boy will lose his place.
+
+**An alternative route:** In a gentler invented branch Pip laughs at the third performance and claps and goes straight to the forge to sit with Joe for an hour before catching the coach. He writes no letter to the tailor and sends Joe oysters as a thank-you for the hour instead of a substitute for it.
+
+**What really happens:** Pip flees the town in humiliation and fantasises about killing the boy and writes to the tailor to threaten his custom and sends Joe a codfish instead of a visit. Years later after losing his fortune Pip is nursed back to health by the friend he avoided.
+
+**Comparing the energies:** The gentle branch is warm and quick because a young man who can laugh at himself keeps every friend he has. The real route is hilarious and aching because a proud young man must lose everything before he can hear what a shop boy told him for free on the high street.
+
+### A blue bag on a bridge:
+
+The bridge outside the town is empty after Pip has hurried into the fields and the boy has stopped crowing. I picture a tailor's blue bag lying on the stone parapet of the bridge folded once like a gentleman's greatcoat and a single rooster feather caught in the hinge of a forge door a mile away.
+
+Source: Great Expectations by Charles Dickens (1860–61) chapter 30 from Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400 with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
 
 
 ---
@@ -46790,6 +47464,364 @@ Source: George Eliot, Middlemarch (1871–1872), the Finale, Project Gutenberg e
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-we-want-the-bill.md
+
+# We want the Bill
+
+**Emotional energy:** Sherry-flushed and wobbling and pelted into farce because a rich rambling landowner steps onto a hotel balcony to win the votes of a market-town crowd and forgets his prepared opening after a second glass of sherry and wanders off to the Baltic in the middle of a sentence while a painted rag effigy of himself rises over the heads of the crowd and a hidden ventriloquist repeats every word he says in a Punch-and-Judy voice until a rough voice from the street shouts that the crowd wants the Bill and not his ideas and a hail of eggs drives the candidate off the balcony dripping and bewildered.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with George Eliot at Mr. Brooke's runaway sentences and also names the neglect of his own tenants that made the crowd distrust him and the hunger of weavers whose machines were taking their work and the eggs that turned a heckle into an assault. Each section follows what Mr. Brooke and the crowd and Will Ladislaw and the rough voice in the street needed and how a speech meant to win trust became a lesson in why words without deeds cannot feed anyone.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell George Eliot's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [His ideas stood rather in his way](#his-ideas-stood-rather-in-his-way)
+3. [One's own neighbors you know](#ones-own-neighbors-you-know)
+4. [Sent in a box from London](#sent-in-a-box-from-london)
+5. [Another glass of sherry](#another-glass-of-sherry)
+6. [The demon just waking up in his stomach](#the-demon-just-waking-up-in-his-stomach)
+7. [Never so happy you know](#never-so-happy-you-know)
+8. [It won't do breaking machines](#it-wont-do-breaking-machines)
+9. [The Baltic now](#the-baltic-now)
+10. [The effigy of himself](#the-effigy-of-himself)
+11. [Blast your ideas we want the Bill](#blast-your-ideas-we-want-the-bill)
+12. [Five thousand pounds seven shillings and fourpence](#five-thousand-pounds-seven-shillings-and-fourpence)
+13. [A hail of eggs](#a-hail-of-eggs)
+14. [They didn't give me time](#they-didnt-give-me-time)
+15. [A rehearsal on the balcony](#a-rehearsal-on-the-balcony)
+16. [The flourishing game in the market-place](#the-flourishing-game-in-the-market-place)
+17. [An evil genius and a speaker at a town hall meeting](#an-evil-genius-and-a-speaker-at-a-town-hall-meeting)
+18. [Through the rough voice's side](#through-the-rough-voices-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A broken egg on a balcony rail](#a-broken-egg-on-a-balcony-rail)
+
+---
+
+## The passage:
+
+**George Eliot · *Middlemarch* · Chapter LI · The White Hart balcony**
+
+Middlemarch is a market town in the English Midlands around 1832 when Parliament was arguing over the Reform Bill which would give the vote to many more men and change which towns sent members to Parliament. Mr. Arthur Brooke of Tipton Grange is a wealthy landowner and magistrate who has dabbled in every subject and finishes few of his sentences. He bought a local newspaper called the Pioneer and hired a young man named Will Ladislaw to edit it and has decided to stand for Parliament as a candidate who supports the Bill. A rival newspaper called the Trumpet has mocked Mr. Brooke as a reformer who lets his own tenants live in ruin and earlier in the story one tenant named Dagley lived with his family in a tumble-down farmhouse and Mr. Brooke's gamekeeper caught one of Dagley's boys holding a young hare he had just killed. Mr. Brooke has since made some repairs as a landlord. Now Will has spent days coaching him for his first public speech.
+
+[Read lines 20019–20211 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/middlemarch.txt#L20019-L20211) · [Project Gutenberg 145](https://www.gutenberg.org/ebooks/145)
+
+> any train of thought, would let it drop, run away in search of it, and
+> not easily come back again. To collect documents is one mode of serving
+> your country, and to remember the contents of a document is another.
+> No! the only way in which Mr. Brooke could be coerced into thinking of
+> the right arguments at the right time was to be well plied with them
+> till they took up all the room in his brain. But here there was the
+> difficulty of finding room, so many things having been taken in
+> beforehand. Mr. Brooke himself observed that his ideas stood rather in
+> his way when he was speaking.
+>
+> However, Ladislaw’s coaching was forthwith to be put to the test, for
+> before the day of nomination Mr. Brooke was to explain himself to the
+> worthy electors of Middlemarch from the balcony of the White Hart,
+> which looked out advantageously at an angle of the market-place,
+> commanding a large area in front and two converging streets. It was a
+> fine May morning, and everything seemed hopeful: there was some
+> prospect of an understanding between Bagster’s committee and Brooke’s,
+> to which Mr. Bulstrode, Mr. Standish as a Liberal lawyer, and such
+> manufacturers as Mr. Plymdale and Mr. Vincy, gave a solidity which
+> almost counterbalanced Mr. Hawley and his associates who sat for
+> Pinkerton at the Green Dragon. Mr. Brooke, conscious of having weakened
+> the blasts of the “Trumpet” against him, by his reforms as a landlord
+> in the last half year, and hearing himself cheered a little as he drove
+> into the town, felt his heart tolerably light under his buff-colored
+> waistcoat. But with regard to critical occasions, it often happens that
+> all moments seem comfortably remote until the last.
+>
+> “This looks well, eh?” said Mr. Brooke as the crowd gathered. “I shall
+> have a good audience, at any rate. I like this, now—this kind of public
+> made up of one’s own neighbors, you know.”
+>
+> The weavers and tanners of Middlemarch, unlike Mr. Mawmsey, had never
+> thought of Mr. Brooke as a neighbor, and were not more attached to him
+> than if he had been sent in a box from London. But they listened
+> without much disturbance to the speakers who introduced the candidate,
+> one of them—a political personage from Brassing, who came to tell
+> Middlemarch its duty—spoke so fully, that it was alarming to think what
+> the candidate could find to say after him. Meanwhile the crowd became
+> denser, and as the political personage neared the end of his speech,
+> Mr. Brooke felt a remarkable change in his sensations while he still
+> handled his eye-glass, trifled with documents before him, and exchanged
+> remarks with his committee, as a man to whom the moment of summons was
+> indifferent.
+>
+> “I’ll take another glass of sherry, Ladislaw,” he said, with an easy
+> air, to Will, who was close behind him, and presently handed him the
+> supposed fortifier. It was ill-chosen; for Mr. Brooke was an abstemious
+> man, and to drink a second glass of sherry quickly at no great interval
+> from the first was a surprise to his system which tended to scatter his
+> energies instead of collecting them. Pray pity him: so many English
+> gentlemen make themselves miserable by speechifying on entirely private
+> grounds! whereas Mr. Brooke wished to serve his country by standing for
+> Parliament—which, indeed, may also be done on private grounds, but
+> being once undertaken does absolutely demand some speechifying.
+>
+> It was not about the beginning of his speech that Mr. Brooke was at all
+> anxious; this, he felt sure, would be all right; he should have it
+> quite pat, cut out as neatly as a set of couplets from Pope. Embarking
+> would be easy, but the vision of open sea that might come after was
+> alarming. “And questions, now,” hinted the demon just waking up in his
+> stomach, “somebody may put questions about the schedules.—Ladislaw,” he
+> continued, aloud, “just hand me the memorandum of the schedules.”
+>
+> When Mr. Brooke presented himself on the balcony, the cheers were quite
+> loud enough to counterbalance the yells, groans, brayings, and other
+> expressions of adverse theory, which were so moderate that Mr. Standish
+> (decidedly an old bird) observed in the ear next to him, “This looks
+> dangerous, by God! Hawley has got some deeper plan than this.” Still,
+> the cheers were exhilarating, and no candidate could look more amiable
+> than Mr. Brooke, with the memorandum in his breast-pocket, his left
+> hand on the rail of the balcony, and his right trifling with his
+> eye-glass. The striking points in his appearance were his buff
+> waistcoat, short-clipped blond hair, and neutral physiognomy. He began
+> with some confidence.
+>
+> “Gentlemen—Electors of Middlemarch!”
+>
+> This was so much the right thing that a little pause after it seemed
+> natural.
+>
+> “I’m uncommonly glad to be here—I was never so proud and happy in my
+> life—never so happy, you know.”
+>
+> This was a bold figure of speech, but not exactly the right thing; for,
+> unhappily, the pat opening had slipped away—even couplets from Pope may
+> be but “fallings from us, vanishings,” when fear clutches us, and a
+> glass of sherry is hurrying like smoke among our ideas. Ladislaw, who
+> stood at the window behind the speaker, thought, “it’s all up now. The
+> only chance is that, since the best thing won’t always do, floundering
+> may answer for once.” Mr. Brooke, meanwhile, having lost other clews,
+> fell back on himself and his qualifications—always an appropriate
+> graceful subject for a candidate.
+>
+> “I am a close neighbor of yours, my good friends—you’ve known me on the
+> bench a good while—I’ve always gone a good deal into public
+> questions—machinery, now, and machine-breaking—you’re many of you
+> concerned with machinery, and I’ve been going into that lately. It
+> won’t do, you know, breaking machines: everything must go on—trade,
+> manufactures, commerce, interchange of staples—that kind of thing—since
+> Adam Smith, that must go on. We must look all over the
+> globe:—‘Observation with extensive view,’ must look everywhere, ‘from
+> China to Peru,’ as somebody says—Johnson, I think, ‘The Rambler,’ you
+> know. That is what I have done up to a certain point—not as far as
+> Peru; but I’ve not always stayed at home—I saw it wouldn’t do. I’ve
+> been in the Levant, where some of your Middlemarch goods go—and then,
+> again, in the Baltic. The Baltic, now.”
+>
+> Plying among his recollections in this way, Mr. Brooke might have got
+> along, easily to himself, and would have come back from the remotest
+> seas without trouble; but a diabolical procedure had been set up by the
+> enemy. At one and the same moment there had risen above the shoulders
+> of the crowd, nearly opposite Mr. Brooke, and within ten yards of him,
+> the effigy of himself: buff-colored waistcoat, eye-glass, and neutral
+> physiognomy, painted on rag; and there had arisen, apparently in the
+> air, like the note of the cuckoo, a parrot-like, Punch-voiced echo of
+> his words. Everybody looked up at the open windows in the houses at the
+> opposite angles of the converging streets; but they were either blank,
+> or filled by laughing listeners. The most innocent echo has an impish
+> mockery in it when it follows a gravely persistent speaker, and this
+> echo was not at all innocent; if it did not follow with the precision
+> of a natural echo, it had a wicked choice of the words it overtook. By
+> the time it said, “The Baltic, now,” the laugh which had been running
+> through the audience became a general shout, and but for the sobering
+> effects of party and that great public cause which the entanglement of
+> things had identified with “Brooke of Tipton,” the laugh might have
+> caught his committee. Mr. Bulstrode asked, reprehensively, what the new
+> police was doing; but a voice could not well be collared, and an attack
+> on the effigy of the candidate would have been too equivocal, since
+> Hawley probably meant it to be pelted.
+>
+> Mr. Brooke himself was not in a position to be quickly conscious of
+> anything except a general slipping away of ideas within himself: he had
+> even a little singing in the ears, and he was the only person who had
+> not yet taken distinct account of the echo or discerned the image of
+> himself. Few things hold the perceptions more thoroughly captive than
+> anxiety about what we have got to say. Mr. Brooke heard the laughter;
+> but he had expected some Tory efforts at disturbance, and he was at
+> this moment additionally excited by the tickling, stinging sense that
+> his lost exordium was coming back to fetch him from the Baltic.
+>
+> “That reminds me,” he went on, thrusting a hand into his side-pocket,
+> with an easy air, “if I wanted a precedent, you know—but we never want
+> a precedent for the right thing—but there is Chatham, now; I can’t say
+> I should have supported Chatham, or Pitt, the younger Pitt—he was not a
+> man of ideas, and we want ideas, you know.”
+>
+> “Blast your ideas! we want the Bill,” said a loud rough voice from the
+> crowd below.
+>
+> Immediately the invisible Punch, who had hitherto followed Mr. Brooke,
+> repeated, “Blast your ideas! we want the Bill.” The laugh was louder
+> than ever, and for the first time Mr. Brooke being himself silent,
+> heard distinctly the mocking echo. But it seemed to ridicule his
+> interrupter, and in that light was encouraging; so he replied with
+> amenity—
+>
+> “There is something in what you say, my good friend, and what do we
+> meet for but to speak our minds—freedom of opinion, freedom of the
+> press, liberty—that kind of thing? The Bill, now—you shall have the
+> Bill”—here Mr. Brooke paused a moment to fix on his eye-glass and take
+> the paper from his breast-pocket, with a sense of being practical and
+> coming to particulars. The invisible Punch followed:—
+>
+> “You shall have the Bill, Mr. Brooke, per electioneering contest, and a
+> seat outside Parliament as delivered, five thousand pounds, seven
+> shillings, and fourpence.”
+>
+> Mr. Brooke, amid the roars of laughter, turned red, let his eye-glass
+> fall, and looking about him confusedly, saw the image of himself, which
+> had come nearer. The next moment he saw it dolorously bespattered with
+> eggs. His spirit rose a little, and his voice too.
+>
+> “Buffoonery, tricks, ridicule the test of truth—all that is very
+> well”—here an unpleasant egg broke on Mr. Brooke’s shoulder, as the
+> echo said, “All that is very well;” then came a hail of eggs, chiefly
+> aimed at the image, but occasionally hitting the original, as if by
+> chance. There was a stream of new men pushing among the crowd;
+> whistles, yells, bellowings, and fifes made all the greater hubbub
+> because there was shouting and struggling to put them down. No voice
+> would have had wing enough to rise above the uproar, and Mr. Brooke,
+> disagreeably anointed, stood his ground no longer. The frustration
+> would have been less exasperating if it had been less gamesome and
+> boyish: a serious assault of which the newspaper reporter “can aver
+> that it endangered the learned gentleman’s ribs,” or can respectfully
+> bear witness to “the soles of that gentleman’s boots having been
+> visible above the railing,” has perhaps more consolations attached to
+> it.
+>
+> Mr. Brooke re-entered the committee-room, saying, as carelessly as he
+> could, “This is a little too bad, you know. I should have got the ear
+> of the people by-and-by—but they didn’t give me time. I should have
+> gone into the Bill by-and-by, you know,” he added, glancing at
+> Ladislaw. “However, things will come all right at the nomination.”
+
+### His ideas stood rather in his way:
+
+Will has written speeches and notes for Mr. Brooke and has begun to see that Mr. Brooke's mind will drop any train of thought it is asked to carry and run off in search of it and not easily find its way back. Eliot says that the one way to make Mr. Brooke think of the right arguments at the right time was to fill his brain with them until they took up all the room and that the difficulty lay in finding room because so many things had been taken in beforehand. Mr. Brooke himself observes that his ideas stood rather in his way when he was speaking. The line is the gentlest joke in the chapter because a man admits that his own mind is too crowded to let him speak. The library reads the joke as a picture of a mind that collects without connecting because a person who gathers every idea and acts on none of them can know a great deal and help nobody.
+
+### One's own neighbors you know:
+
+It is a fine May morning and Mr. Brooke has heard himself cheered a little as he drove into town and feels his heart light under his buff-coloured waistcoat. As the crowd gathers he says to Will that this looks well and that he likes this kind of public made up of one's own neighbors. The word neighbors is the hopeful word Mr. Brooke clings to because a rich landowner wants to believe that the people in the square see him as one of their own. The library honours the hope because a person who wants to be a neighbour to the people he governs is reaching for the right kind of connection. The library also names the gap plainly because a neighbour who lets the house of a family on his land fall to ruin has not yet earned the word.
+
+### Sent in a box from London:
+
+Eliot says that the weavers and tanners of Middlemarch had never thought of Mr. Brooke as a neighbour and were no more attached to him than if he had been sent in a box from London. The image of a candidate delivered in a box is the funniest picture of distance in the chapter because a man who lives a few miles away seems to the crowd as foreign as a parcel. The library names the reason plainly because weavers and tanners work long hours with their hands for low pay and a wealthy man who visits their town at election time to ask for their votes has given them no reason to feel close to him. The phrase also shows that the crowd's coldness is earned by distance and not by malice which means the gap between rich and poor in the town is a gap of missing conversation. A reader can picture the crowd in work-stained aprons looking up at the balcony with folded arms because Eliot makes their indifference as solid as a wooden crate.
+
+### Another glass of sherry:
+
+As the speaker from Brassing ends his long speech Mr. Brooke feels a remarkable change in his sensations and asks Will for another glass of sherry and Will hands him the supposed fortifier. Eliot says the choice was poor because Mr. Brooke was a temperate man and a second glass so soon after the first scattered his energies instead of collecting them. The sherry is the comic engine of the disaster because a nervous man reaches for courage in a glass and finds confusion instead. The library notes the pattern because a frightened person who drinks to steady himself before speaking may lose the very words he was afraid of forgetting. Eliot asks the reader to pity him because so many English gentlemen make themselves miserable by speechifying which means the narrator holds out compassion even for a rich man about to make a fool of himself.
+
+### The demon just waking up in his stomach:
+
+Mr. Brooke is not anxious about the beginning of his speech because he has it as neat as a set of couplets from the poet Pope but the vision of the open sea that might follow is alarming and a demon just waking up in his stomach hints that somebody may ask questions about the schedules. The demon in the stomach is the most vivid picture of stage fright in the chapter because Eliot turns a knot of fear into a little creature whispering warnings. The library honours the image because fear that lives in the belly before a person speaks in public is a real feeling that most people know. Mr. Brooke answers the demon by asking Will for the memorandum of the schedules which means the frightened man reaches for a piece of paper to hold onto. The library reads the paper in his pocket as a comfort object because a person facing a crowd may need something solid in his hand to feel safe.
+
+### Never so happy you know:
+
+Mr. Brooke steps onto the balcony to loud cheers mixed with yells and groans and brayings and begins with gentlemen electors of Middlemarch and then says he is uncommonly glad to be here and was never so proud and happy in his life and never so happy you know. Eliot says that this was not exactly the right thing because the neat opening had slipped away as fear clutched him and the sherry hurried like smoke among his ideas. Will standing at the window behind him thinks that it is all up now and that the one hope is that floundering may answer for once. The phrase never so happy you know is the saddest joke in the speech because a man in the grip of panic tells a crowd he has never been happier. The library notes the mask because a person who announces great joy at the moment of greatest fear is covering one feeling with another and a crowd can often sense the gap.
+
+### It won't do breaking machines:
+
+Mr. Brooke falls back on himself and says he is a close neighbour and that they have known him on the bench a good while and that he has gone into public questions such as machinery and machine-breaking and that it will not do breaking machines because everything must go on such as trade and manufactures and commerce. The line about machine-breaking touches the deepest wound in the crowd because weavers in that era were losing their work to power looms and some had broken machines in despair as their wages fell and their families went hungry. The library names the harm plainly because a rich man who tells weavers that it will not do to break machines without saying how their families will eat is defending the machines and forgetting the people. The library also names machine-breaking as damage that never fed a family for long and that brought armed soldiers and prison and the gallows on the men who did it. Mr. Brooke's words everything must go on show a man who sees trade as a river that must keep flowing which means the weavers drowning in that river are invisible to him.
+
+### The Baltic now:
+
+Mr. Brooke says that they must look all over the globe from China to Peru as somebody says and that he has travelled beyond home and has been in the Levant where some Middlemarch goods go and in the Baltic and then he says the Baltic now. The phrase the Baltic now is the most famous joke in the chapter because a candidate who has lost his thread drifts across the map and lands on a sea with nothing to say about it. The library reads the drift as a picture of a man who talks about faraway places because he does not know what to say about the place in front of him. Eliot says that he might have got along easily to himself and returned from the remotest seas without trouble which means the speech would have been harmless rambling without the trick waiting in the crowd. A reader can almost hear the long pause after the Baltic now and the crowd beginning to laugh because Eliot builds the silence into the punctuation.
+
+### The effigy of himself:
+
+At the same moment a rag effigy of Mr. Brooke painted with his buff waistcoat and eye-glass and neutral face rises above the shoulders of the crowd about ten yards away and a parrot-like Punch-voiced echo repeats his words from somewhere in the air. Everyone looks up at the open windows of the houses but they are blank or filled with laughing listeners and by the time the echo says the Baltic now the laughter has become a general shout. Eliot says the echo was not at all innocent because it had a wicked choice of the words it overtook. The effigy and the echo are the most unhinged trick in the chapter because a man is mocked by a puppet of his own body and a voice that steals his words. The library names the trick plainly because a political rival hired a performer to humiliate a man in public which means the laughter was planned and paid for by people with their own power to win.
+
+### Blast your ideas we want the Bill:
+
+Mr. Brooke rambles on about precedents and the statesmen Chatham and Pitt and says that we want ideas you know and a loud rough voice from the crowd shouts blast your ideas we want the Bill. The invisible Punch repeats the shout and the laughter is louder than ever and Mr. Brooke hears the echo for the first time but thinks it mocks his interrupter and answers with amenity that there is something in what the man says and that they meet to speak their minds and that the man shall have the Bill. The rough voice is the truest voice in the chapter because a working man cuts through a rich man's rambling to name the one thing the crowd gathered for. The library honours the shout because a person who says plainly what he needs is doing exactly what a person must do when the powerful talk around his needs. The Bill the man wants is a change in who may vote which means the crowd is asking for a share of power over the laws that decide their wages and their food.
+
+### Five thousand pounds seven shillings and fourpence:
+
+As Mr. Brooke fixes his eye-glass and takes out his paper the invisible Punch says that Mr. Brooke shall have the bill for an electioneering contest and a seat outside Parliament as delivered for five thousand pounds seven shillings and fourpence. The pun on bill is the sharpest joke in the chapter because the echo turns the Reform Bill into an invoice for the money Mr. Brooke is spending to buy an election he will lose. The library names the sum plainly because five thousand pounds in that era could have rebuilt every tumble-down farmhouse on Mr. Brooke's land many times over. The joke also exposes the money flowing through the election on every side because candidates paid for dinners and drinks and agents to win votes which means the contest for reform was soaked in the same money it promised to reform. Mr. Brooke turns red and drops his eye-glass and sees the image of himself which has moved nearer which means the joke finally reaches the man it was aimed at.
+
+### A hail of eggs:
+
+The next moment Mr. Brooke sees the effigy spattered with eggs and his voice rises as he says buffoonery and tricks and ridicule the test of truth and all that is very well and an egg breaks on his shoulder while the echo repeats all that is very well. A hail of eggs follows aimed mostly at the image but sometimes hitting the man as if by chance and new men push through the crowd with whistles and yells and fifes until no voice can rise above the uproar and Mr. Brooke disagreeably anointed leaves the balcony. The library names the eggs plainly as an assault because objects thrown at a man's body to humiliate him are violence even when they are soft and the crowd laughs. The library also notes that eggs are food and that a crowd of hungry weavers watched food thrown at a rich man by paid rowdies which means the humiliation wasted the very thing the poor of the town were short of. Eliot says the frustration would have been less exasperating if it had been less gamesome and boyish which means the eggs left the candidate no dignity to hold onto because a joke cannot be answered the way a serious charge can.
+
+### They didn't give me time:
+
+Mr. Brooke re-enters the committee room and says as carelessly as he can that this is a little too bad and that he should have got the ear of the people by and by but they did not give him time and that he should have gone into the Bill by and by and that things will be all right at the nomination. The committee looks grim and the speaker from Brassing writes busily as if brewing new plans. The line they didn't give me time is the most human line in the chapter because a humiliated man tells himself that the failure was a matter of time and not of trust. The library honours the comfort he reaches for and also names the truth plainly because a landlord who had years to visit his tenants and repair their homes had plenty of time to earn the ear of the people before he needed their votes. The phrase by and by is Mr. Brooke's whole philosophy which means the man who forever meant to go into things later found that later never arrived.
+
+### A rehearsal on the balcony:
+
+*An invented rehearsal of the moment the rough voice shouts that the crowd wants the Bill*
+
+In this invented version Mr. Brooke hears the shout and puts his papers back in his pocket and leans over the balcony rail and asks the man who shouted to tell him his name and his trade. The man calls up that he is a weaver named Tom Ridley and that his loom stands idle three days a week and his family eats bread and dripping when there is bread at all. Mr. Brooke invites Tom up to the balcony and Tom climbs the stairs and stands beside him and tells the crowd in plain words what the Bill would mean for men like him. The echo falls silent because there is nothing funny to repeat and the effigy sinks out of sight. Mr. Brooke says to the crowd that he will visit every tenant on his land this month and fix every roof before he asks for another vote and Tom says that he will believe it when he sees the roofs.
+
+### The flourishing game in the market-place:
+
+A rich landowner who neglected his tenants stands on a balcony asking working people for votes while a rival's paid trickster mocks him and the crowd wants the Bill that would give them a voice which means the scene can be played as a flourishing game where the goal is that the weavers and tanners and Mr. Brooke's tenants have food and sound roofs and a voice in the laws that govern their work and that Mr. Brooke finds a real connection with the people he wants to serve and where the opponents are a landlord's neglect and a rival's hired ridicule and a mind that drifts away from the people in front of it and a crowd's eggs that turn protest into assault.
+
+**The opening score:** Food and shelter score high for Mr. Brooke and low for the weavers whose looms stand idle and for tenants like the Dagleys in their tumble-down farmhouse. Deep conversation scores near nothing because the candidate has never sat with the crowd and the crowd sees him as a parcel from London.
+
+**The book's first turn:** Mr. Brooke's opening slips away in fear and he rambles about machine-breaking and the Baltic. The rival's counter is the effigy and the ventriloquist echo. The crowd's answer is laughter that grows into a shout.
+
+**The book's second turn:** The rough voice shouts that the crowd wants the Bill and not ideas. Mr. Brooke's answer is a kindly promise that the man shall have the Bill. The echo's counter turns the Bill into an invoice for an election bought and lost.
+
+**The book's third turn:** The hired men in the crowd throw eggs at the effigy and the man. Mr. Brooke's answer is to retreat to the committee room and tell himself that the people did not give him time. The committee's answer is to begin brewing new plans.
+
+**An invented turn:** In this invented turn Mr. Brooke goes the next morning to the Dagleys' farmhouse to ask what repairs they need. Dagley's counter is to slam the door and shout that a man who wanted votes yesterday will forget the farm tomorrow which means the opponent is years of broken trust.
+
+**Dagley's invented counter and the answer:** The invented answer is that Mr. Brooke stands at the closed door and says plainly that Dagley is right and that he has done too little for too long and that a carpenter will arrive on Monday whether or not Dagley ever votes for him. The carpenter arrives on Monday and Dagley watches from the yard with his arms folded.
+
+**A third invented turn:** In this invented turn the Trumpet prints a story saying that Mr. Brooke is repairing cottages to buy votes which means the opponent becomes the rival newspaper turning a good deed into a cynical one. The invented answer is that Mr. Brooke withdraws from the election and keeps repairing the cottages and Dagley's wife tells her neighbours that the roof is dry for the first time in ten winters which means the deed outlives the campaign.
+
+**The closing score:** In the book Mr. Brooke soon withdraws from the election in favour of another candidate and decides to part with the Pioneer and Will Ladislaw begins planning to leave Middlemarch. The Reform Bill passes in 1832 and gives the vote to many more property-owning men while most working weavers remain without a vote. The open needs in the closing score belong to the weavers whose looms stood idle and the tenants whose roofs leaked while candidates bought dinners and hired ventriloquists.
+
+### An evil genius and a speaker at a town hall meeting:
+
+*An invented conversation in the back row of a present-day town hall meeting where a wealthy landlord running for city council is giving a rambling speech about housing*
+
+**The evil genius:** "I brought a cream pie. One good splat on camera and his campaign is over. It's political theatre."
+
+**The speaker:** "Political theatre is a soft way of saying you would throw something at a man's face in front of his family and a room full of cameras. A pie in the face is an assault even when the crowd laughs and it would hand him the sympathy of everyone watching."
+
+**The evil genius:** "It's for the tenants. His buildings have no heat. Somebody has to make him pay."
+
+**The speaker:** "I care about those tenants too and a building with no heat in winter puts people in danger of frostbite and illness. A pie heats no apartment. A question asked plainly at the microphone with twenty tenants standing behind the person asking can put the broken heat on every news report tonight."
+
+**The evil genius:** "Fine. I'll just hold up a sign with a cartoon of his face on a rat. Just a sign."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. A rat cartoon ends with the crowd laughing at an animal instead of hearing about cold apartments. I am going to line up at the open microphone and ask him when the heat will be fixed at his building on Fifth Street and I am going to read the names of the tenants who signed our letter if they want their names read."
+
+**The evil genius:** "Nobody in this town ever listened to me until I made a scene. I spoke at three of these meetings and they cut my mic every time."
+
+**The speaker:** "That sounds infuriating and lonely and I believe you. You know how these meetings work and you have timing and nerve and a voice people remember and those gifts could help twenty tenants be heard tonight. Stand at the microphone with me and tell me what you said at those three meetings so we can say it together."
+
+### Through the rough voice's side:
+
+Here is a possibility drawn from what the book shows of the crowd: the man who shouted blast your ideas we want the Bill may be a weaver or a tanner who has heard gentlemen talk about reform for years while his wages fell and his family ate less. A guess about his anger is that a working man who has watched rich men buy dinners and drinks for voters may be tired of ideas that never reach his table and may want a vote of his own so that he can choose instead of being talked at. His shout carries no threat and asks for one plain thing which suggests a man who knows exactly what he needs and has learned that the powerful will ramble around it unless someone cuts through. Every possibility shows a working man whose need for food and a fair wage and a voice in the laws of his country went unmet while a candidate on a balcony talked about the Baltic.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches Mr. Brooke step onto the balcony to loud cheers might predict that his neat opening will carry him through. A reader who hears the rough voice might predict that Mr. Brooke will finally speak plainly about the Bill.
+
+**An alternative route:** In a gentler invented branch Mr. Brooke spends the month before the speech visiting every tenant on his land and fixing roofs and learning the names of the weavers in town. When he steps onto the balcony the crowd recognises him as the man who sat in their kitchens and the ventriloquist's echo finds no laughter to ride on.
+
+**What really happens:** Mr. Brooke forgets his speech and drifts to the Baltic and is mocked by his own effigy and pelted with eggs and retreats to the committee room. He withdraws from the election in favour of another candidate and his political adventure ends.
+
+**Comparing the energies:** The gentle branch is quiet and earned because a man who listens before he speaks finds a crowd ready to listen back. The real route is farcical and stinging because a man who never sat with his neighbours discovers on a balcony that his ideas cannot stand in for the visits he never made.
+
+### A broken egg on a balcony rail:
+
+The balcony of the White Hart is empty after the candidate has gone inside and the fifes and whistles have faded into the converging streets. I picture a broken egg sliding slowly down the iron rail of the balcony with a crumpled memorandum of the schedules lying on the boards beneath it where a frightened man let it fall.
+
+Source: Middlemarch by George Eliot (1871–72) chapter 51 from Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145 with a local copy in [the source texts folder](../source-texts/middlemarch.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/moby-dick-not-my-commanders-vengeance.md
 
 # Not my commander's vengeance
@@ -62258,13 +63290,13 @@ A hungry boy from the slums sits at a golden table surrounded by hundreds of ser
 
 *An invented conversation at a present-day charity gala in a hotel ballroom where a scholarship student from a homeless shelter is quietly wrapping dinner rolls in a napkin and putting them in his jacket pocket*
 
-**The evil genius:** "Look at the scholarship kid stuffing rolls in his jacket. Let me film it for the foundation's page. It's an adorable moment."
+**The evil genius:** "Look at the scholarship student stuffing rolls in his jacket. Let me film it for the foundation's page. It's an adorable moment."
 
 **The speaker:** "Adorable moment is a soft way of saying he would be filmed doing something he plainly thinks is private. Every person who sees that clip would know he is hungry before he has chosen to tell anyone."
 
 **The evil genius:** "It's for the cause. Donors love authentic content. That clip could raise thousands for the shelter."
 
-**The speaker:** "I care about the shelter too and the money matters. Money raised by showing a teenager's hunger without asking him would feed the shelter and shame the boy in the same moment."
+**The speaker:** "I care about the shelter too and the money matters. Money raised by showing a student's hunger without asking him would feed the shelter and shame the boy in the same moment."
 
 **The evil genius:** "Just a five-second clip. I'll blur his face later."
 
@@ -70567,7 +71599,7 @@ A lonely girl meets a frightened queen whose rules keep jam in the future and pu
 
 **The evil genius:** "Nobody pays me on time either. I've been covering for this company for years and nobody notices."
 
-**The speaker:** "That sounds lonely and exhausting and I believe you. You know exactly how payroll works and that knowledge is a gift that could help her get paid this week and help you get paid too. Come to the labour office with us and I will listen to everything you want to say about those years."
+**The speaker:** "That sounds lonely and exhausting and I believe you. You know exactly how payroll works and that knowledge is a gift that could help her get paid this week and help you get paid too. Walk to the labour office with us and I will listen to everything you want to say about those years."
 
 ### Through the White Queen's side:
 
@@ -72409,6 +73441,313 @@ If you loved someone deeply and they built a life that has no room for you, you 
 *Afterward:* The deputy who taped the orange eviction notice to Simone's door was carrying out an order from people who chose to put a woman out, which left her sleeping in a gym parking lot until a friend's couch caught her. Antonio and Cordelia both gave without counting, and both were met by a face that showed no recognition, which can feel like the giving never happened. Here's a possibility: shame about a bad season can make the person who was rescued hide the rescuer, since the rescuer is a living reminder of the trash bags and the tears. Cordelia's stamped letter shows one gentle way through, which is naming plainly what was missed, cereal out of mugs at one in the morning, without asking for public credit.
 
 Source: William Shakespeare, Twelfth Night (about 1601), Act 3, Scenes 3 and 4, and Act 5, Scene 1, Project Gutenberg ebook 1526 at https://www.gutenberg.org/ebooks/1526, with a local copy in [the source texts folder](../source-texts/twelfth-night.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/twelfth-night-no-more-cakes-and-ale.md
+
+# No more cakes and ale
+
+**Emotional energy:** Tipsy and midnight-loud and curdling into spite because two knights and a jester bellow drinking songs in a grieving countess's house past midnight until her steward storms in to ask whether they are mad and tells her uncle that he may mend his ways or leave the house and the uncle answers by singing farewell songs at him and then asks whether the steward thinks that because he is virtuous there shall be no more cakes and ale and the moment the steward stalks out the whole party starts plotting to forge a love letter that will make him the laughingstock of the house.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with the midnight singers and also names the threat of eviction inside the steward's message and the beating Sir Andrew wishes on a man for his religion and the cruel prank that the party designs out of wounded pride. Each section follows what Sir Toby and Sir Andrew and Feste and Maria and Malvolio needed and how a quarrel over noise turned into a plan to break a man's mind.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [My masters are you mad](#my-masters-are-you-mad)
+3. [To gabble like tinkers](#to-gabble-like-tinkers)
+4. [She harbours you as her kinsman](#she-harbours-you-as-her-kinsman)
+5. [Farewell dear heart](#farewell-dear-heart)
+6. [But I will never die](#but-i-will-never-die)
+7. [Art any more than a steward](#art-any-more-than-a-steward)
+8. [No more cakes and ale](#no-more-cakes-and-ale-1)
+9. [Rub your chain with crumbs](#rub-your-chain-with-crumbs)
+10. [To drink when a man's a-hungry](#to-drink-when-a-mans-a-hungry)
+11. [I'd beat him like a dog](#id-beat-him-like-a-dog)
+12. [All that look on him love him](#all-that-look-on-him-love-him)
+13. [Obscure epistles of love](#obscure-epistles-of-love)
+14. [A rehearsal in the dark hall](#a-rehearsal-in-the-dark-hall)
+15. [The flourishing game in Olivia's house](#the-flourishing-game-in-olivias-house)
+16. [An evil genius and a speaker in an apartment hallway](#an-evil-genius-and-a-speaker-in-an-apartment-hallway)
+17. [Through Malvolio's side](#through-malvolios-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [A steward's chain on a hook](#a-stewards-chain-on-a-hook)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Twelfth Night* · Act II Scene 3 · A room in Olivia's house**
+
+Olivia is a young countess in the land of Illyria who is mourning the death of her brother and has shut her doors against visitors and suitors. Her uncle Sir Toby Belch lives in her house and drinks late into the night with Sir Andrew Aguecheek who is a rich and foolish knight that Toby keeps around because Andrew pays for the drinks while hoping to marry Olivia. Feste is Olivia's fool which means a jester paid to sing and joke and Maria is Olivia's gentlewoman who serves her closely. Malvolio is Olivia's steward which means the servant who runs the whole household and wears a chain of office around his neck. Past midnight the three revellers have been singing a loud round song and Maria has just warned them that Olivia may send Malvolio to turn them out of doors.
+
+[Read lines 1405–1551 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/twelfth-night.txt#L1405-L1551) · [Project Gutenberg 1526](https://www.gutenberg.org/ebooks/1526)
+
+> MALVOLIO.
+> My masters, are you mad? Or what are you? Have you no wit, manners, nor
+> honesty, but to gabble like tinkers at this time of night? Do ye make
+> an ale-house of my lady’s house, that ye squeak out your coziers’
+> catches without any mitigation or remorse of voice? Is there no respect
+> of place, persons, nor time, in you?
+>
+> SIR TOBY.
+> We did keep time, sir, in our catches. Sneck up!
+>
+> MALVOLIO.
+> Sir Toby, I must be round with you. My lady bade me tell you that,
+> though she harbours you as her kinsman she’s nothing allied to your
+> disorders. If you can separate yourself and your misdemeanours, you are
+> welcome to the house; if not, and it would please you to take leave of
+> her, she is very willing to bid you farewell.
+>
+> SIR TOBY.
+> [_Sings._] _Farewell, dear heart, since I must needs be gone._
+>
+> MARIA.
+> Nay, good Sir Toby.
+>
+> CLOWN.
+> [_Sings._] _His eyes do show his days are almost done._
+>
+> MALVOLIO.
+> Is’t even so?
+>
+> SIR TOBY.
+> [_Sings._] _But I will never die._
+>
+> CLOWN.
+> [_Sings._] _Sir Toby, there you lie._
+>
+> MALVOLIO.
+> This is much credit to you.
+>
+> SIR TOBY.
+> [_Sings._] _Shall I bid him go?_
+>
+> CLOWN.
+> [_Sings._] _What and if you do?_
+>
+> SIR TOBY.
+> [_Sings._] _Shall I bid him go, and spare not?_
+>
+> CLOWN.
+> [_Sings._] _O, no, no, no, no, you dare not._
+>
+> SIR TOBY.
+> Out o’ tune? sir, ye lie. Art any more than a steward? Dost thou think,
+> because thou art virtuous, there shall be no more cakes and ale?
+>
+> CLOWN.
+> Yes, by Saint Anne, and ginger shall be hot i’ the mouth too.
+>
+> SIR TOBY.
+> Th’art i’ the right. Go, sir, rub your chain with crumbs. A stoup of
+> wine, Maria!
+>
+> MALVOLIO.
+> Mistress Mary, if you prized my lady’s favour at anything more than
+> contempt, you would not give means for this uncivil rule; she shall
+> know of it, by this hand.
+>
+>  [_Exit._]
+>
+> MARIA.
+> Go shake your ears.
+>
+> SIR ANDREW.
+> ’Twere as good a deed as to drink when a man’s a-hungry, to challenge
+> him the field, and then to break promise with him and make a fool of
+> him.
+>
+> SIR TOBY.
+> Do’t, knight. I’ll write thee a challenge; or I’ll deliver thy
+> indignation to him by word of mouth.
+>
+> MARIA.
+> Sweet Sir Toby, be patient for tonight. Since the youth of the Count’s
+> was today with my lady, she is much out of quiet. For Monsieur
+> Malvolio, let me alone with him. If I do not gull him into a nayword,
+> and make him a common recreation, do not think I have wit enough to lie
+> straight in my bed. I know I can do it.
+>
+> SIR TOBY.
+> Possess us, possess us, tell us something of him.
+>
+> MARIA.
+> Marry, sir, sometimes he is a kind of Puritan.
+>
+> SIR ANDREW.
+> O, if I thought that, I’d beat him like a dog.
+>
+> SIR TOBY.
+> What, for being a Puritan? Thy exquisite reason, dear knight?
+>
+> SIR ANDREW.
+> I have no exquisite reason for’t, but I have reason good enough.
+>
+> MARIA.
+> The devil a Puritan that he is, or anything constantly but a
+> time-pleaser, an affectioned ass that cons state without book and
+> utters it by great swarths; the best persuaded of himself, so crammed
+> (as he thinks) with excellencies, that it is his grounds of faith that
+> all that look on him love him. And on that vice in him will my revenge
+> find notable cause to work.
+>
+> SIR TOBY.
+> What wilt thou do?
+>
+> MARIA.
+> I will drop in his way some obscure epistles of love, wherein by the
+> colour of his beard, the shape of his leg, the manner of his gait, the
+> expressure of his eye, forehead, and complexion, he shall find himself
+> most feelingly personated. I can write very like my lady your niece; on
+> a forgotten matter we can hardly make distinction of our hands.
+>
+> SIR TOBY.
+> Excellent! I smell a device.
+>
+> SIR ANDREW.
+> I have’t in my nose too.
+>
+> SIR TOBY.
+> He shall think, by the letters that thou wilt drop, that they come from
+> my niece, and that she is in love with him.
+>
+> MARIA.
+> My purpose is indeed a horse of that colour.
+>
+> SIR ANDREW.
+> And your horse now would make him an ass.
+>
+> MARIA.
+> Ass, I doubt not.
+>
+> SIR ANDREW.
+> O ’twill be admirable!
+>
+> MARIA.
+> Sport royal, I warrant you. I know my physic will work with him. I will
+> plant you two, and let the fool make a third, where he shall find the
+> letter. Observe his construction of it. For this night, to bed, and
+> dream on the event. Farewell.
+
+### My masters are you mad:
+
+Malvolio enters and asks the revellers whether they are mad or what they are and whether they have no wit or manners or honesty to gabble like tinkers at that time of night. The question about madness is the first line Malvolio speaks in the scene and the cruelest irony in the play because the people he calls mad will later lock him in a dark room and tell everyone that he is mad. The library names the irony plainly because a word thrown at someone in anger can return as a weapon aimed back at the thrower. Malvolio's question also carries real tiredness because a steward woken past midnight by drunken singing in a house of mourning has a household to run in the morning. A reader can picture the candle in Malvolio's hand and the nightgown under his chain of office and the three red faces turning toward him because Shakespeare stages the clash between sleep and revelry in a single doorway.
+
+### To gabble like tinkers:
+
+Malvolio asks whether they mean to make an ale-house of his lady's house and squeak out their cobblers' songs without any mitigation or remorse of voice and whether they have no respect of place or persons or time. The comparison to tinkers and cobblers is the sharpest class insult in the scene because Malvolio tells two knights that they sound like the poorest travelling workmen who mend pots in the street. The library notes the insult because a steward who measures behaviour by the rank of the people it resembles has learned to treat the poor as the standard for bad manners. The phrase ale-house of my lady's house names a real conflict because a house of grief and a tavern of noise cannot share the same night without someone losing sleep. Malvolio's appeal to respect of place and persons and time is the steward's whole creed which means he believes that every hour and every room has rules and that keeping them is how a household survives.
+
+### She harbours you as her kinsman:
+
+Malvolio tells Sir Toby that Olivia bade him say that though she harbours Toby as her kinsman she is nothing allied to his disorders and that if Toby can separate himself from his misdemeanours he is welcome in the house and if not then she is very willing to bid him farewell. The message is a polite eviction notice because an uncle who lives on his niece's generosity is told that he must change his behaviour or lose his room. The library names the stakes plainly because a man turned out of the house where he sleeps loses his bed and his meals and his place at the family table in one stroke. The word harbours is the tenderest word in the speech because a harbour is a place of shelter for a ship in a storm which means Olivia has been sheltering her uncle and the shelter now carries a condition. The library honours the clarity of the message and also notices that Malvolio delivers it with relish which means a fair warning can arrive wrapped in a tone that makes the warned person want to fight.
+
+### Farewell dear heart:
+
+Sir Toby answers the eviction notice by singing farewell dear heart since I must needs be gone and Maria begs him to stop and Feste joins in to sing that Toby's eyes show his days are almost done. The answer is the funniest response to a threat of eviction in the play because a drunken knight turns his own expulsion into a song. The library reads the song as a way to swallow a fear because a man who sings about leaving may be refusing to feel the real fear of losing his home. Feste's line about days almost done turns the song toward death which means the fool slips a truth about Toby's drinking and aging into the joke. Maria's plea of good Sir Toby shows a woman who cares about the old knight and sees the danger he is laughing at.
+
+### But I will never die:
+
+Sir Toby sings but I will never die and Feste sings back Sir Toby there you lie and the two of them trade lines of the song about whether Toby should bid the steward go until Feste sings that Toby dare not. The exchange is the most unhinged duet in the scene because a drunk man and a jester improvise a song mocking a steward who is standing right in front of them. The line I will never die is the boast of a man who drinks to forget that he will one day die which means the comedy dances on top of a grave. The library honours Feste's answer there you lie because a fool who tells a laughing man the truth about death inside a song is giving him the truth in the one form he will accept. Malvolio says this is much credit to you which means the steward answers a song of defiance with a cold sarcasm that ends any hope of talking.
+
+### Art any more than a steward:
+
+Sir Toby turns on Malvolio and says that the singers were not out of tune and that Malvolio lies and asks whether he is any more than a steward. The question is the turning point of the scene because a knight reminds a servant of his rank in the household and tells him that a steward has no right to order a knight. The library names the move plainly because a person who answers a complaint by reminding the complainer of his low position is using rank to silence a voice. The library also notices the irony that Toby himself depends on his niece's money for his bed which means a man with no house of his own sneers at a man who runs the house. The question cuts Malvolio deeper than any song because a steward who has worked to rise above his birth is told that he is a servant and nothing more.
+
+### No more cakes and ale:
+
+Sir Toby asks whether Malvolio thinks that because he is virtuous there shall be no more cakes and ale and Feste answers yes by Saint Anne and ginger shall be hot in the mouth too. The line is the most famous line in the play and has become a proverb for the defence of pleasure against killjoys. The library reads the line as a real question about food and joy because cakes and ale are the simple pleasures of a shared table and a person who forbids all pleasure in the name of virtue can leave a household fed and joyless. The library also reads the line from Malvolio's side because a steward who sees a drunk uncle draining his niece's cellar at midnight may be protecting the household's food from a man who takes without giving. Feste's ginger shall be hot in the mouth too means the pleasures of life will go on whatever any steward says which means the fool sides with joy against rules.
+
+### Rub your chain with crumbs:
+
+Sir Toby tells Malvolio to go and rub his chain with crumbs and calls for a stoup of wine from Maria. The chain is the steward's badge of office and rubbing it with crumbs was a way of polishing it which means Toby tells Malvolio to go and shine his little badge of authority. The library names the insult plainly as mockery of a working man's pride in his post because a chain earned by years of service is reduced to a trinket for a servant to fuss over. The call for more wine right after the insult shows a man who answers a threat to his home with more drinking. Malvolio turns to Maria and says that if she prized her lady's favour she would not give means for this uncivil rule and that her lady shall know of it which means the steward threatens Maria's position as well as Toby's.
+
+### To drink when a man's a-hungry:
+
+After Malvolio leaves Sir Andrew says that it would be as good a deed as to drink when a man is hungry to challenge Malvolio to a duel and then break the promise and make a fool of him. The comparison is the most revealing simile in the scene because a rich knight compares humiliating a servant to the pleasure of drinking on an empty stomach. The library names the plan plainly because a challenge to a duel is a threat of armed combat and breaking the promise makes the threat a trick designed to shame a man in front of the house. Sir Toby offers to write the challenge or deliver Andrew's indignation by word of mouth which means the uncle encourages the foolish knight into the scheme. Maria tells Toby to be patient for tonight because Olivia is much disturbed by a visit from the Count's young messenger which means the gentlewoman steers the revenge away from swords and toward a plan of her own.
+
+### I'd beat him like a dog:
+
+Maria says that sometimes Malvolio is a kind of Puritan which means a member of a strict religious movement that disapproved of drinking and theatre and Sir Andrew answers that if he thought so he would beat him like a dog. Sir Toby asks for Andrew's exquisite reason for beating a man for being a Puritan and Andrew says he has no exquisite reason but reason good enough. The library names the line plainly as a wish to beat a man for his faith because a person who would strike another person for his religion with no reason he can explain is voicing the oldest shape of persecution. The comparison to a dog turns Malvolio into an animal that may be beaten which means the knight makes violence sound like ordinary discipline of a pet. Toby's question shows a man who sees the foolishness of the threat which means even a drunk knight can notice that hating a man for his religion has no reason behind it.
+
+### All that look on him love him:
+
+Maria answers that Malvolio is no Puritan but a time-pleaser and an affected ass who learns grand phrases by heart and is so crammed with his own excellencies that it is his grounds of faith that all that look on him love him and that she will find notable cause for revenge in that vice. The description is the sharpest character sketch in the play because Maria names Malvolio's deepest belief as the belief that he is lovable. The library reads the vice Maria names as a picture of a lonely man because a person who believes everyone who looks at him loves him may be a person who has rarely been looked at with love. The library names the plan plainly because Maria chooses Malvolio's hope of being loved as the exact spot to wound him which means the revenge aims at the tenderest need a person can have. The word revenge in Maria's mouth shows that the plot is not a joke to her but a punishment for the steward's threat to her place.
+
+### Obscure epistles of love:
+
+Maria says she will drop in Malvolio's way some obscure love letters describing the colour of his beard and the shape of his leg and the manner of his walk so that he will find himself described and that she can write very like Olivia's hand. Sir Toby says that Malvolio will think the letters were written by Olivia and that she is in love with him and Maria says her purpose is indeed a horse of that colour and Sir Andrew says that her horse would make him an ass. Maria calls the plan sport royal and says she will plant the three of them where Malvolio will find the letter and tells them to go to bed and dream on the event. The library names the forgery plainly because a letter written in another person's hand to make a man believe he is loved is a lie aimed at his heart. The puns about horses and asses are the funniest lines in the plot and the library notes that the plan turns Malvolio into an animal again which means the prank and the threat of beating grow from the same contempt.
+
+### A rehearsal in the dark hall:
+
+*An invented rehearsal of the moment Malvolio tells Sir Toby he may leave the house*
+
+In this invented version Malvolio delivers Olivia's message and Sir Toby stops singing and sits down heavily on a bench. Toby says quietly that he has nowhere else to go and that the drinking is louder since his niece stopped speaking to anyone after her brother died. Malvolio stands with his candle for a long moment and then sits down at the other end of the bench and says that the house has been very quiet and that he too misses the young lord. Feste plays a soft tune on his pipe and Maria brings bread and cheese instead of wine and the four of them talk in low voices about the dead brother until the candle burns down. In the morning Malvolio tells Olivia that her uncle is grieving and Olivia joins the household at breakfast for the first time in weeks.
+
+### The flourishing game in Olivia's house:
+
+An old knight who depends on his niece for his bed sings drunken songs in a house of mourning and a steward threatens him with eviction and the party answers by plotting to humiliate the steward which means the scene can be played as a flourishing game where the goal is that Toby keeps his bed and his meals and finds a listener for his grief and that Malvolio keeps his dignity and his post and is seen with love and that Maria keeps her position and that Olivia's household shares its cakes and ale without losing sleep and where the opponents are the threat of eviction and the class contempt each side throws at the other and a wish to beat a man for his faith and a forged letter designed to break a man's mind.
+
+**The opening score:** Food and shelter score high for everyone in the house because Olivia is rich. Toby's shelter carries a condition because he lives on his niece's goodwill. Deep conversation scores near nothing because Olivia mourns alone and the revellers sing and the steward scolds and nobody speaks about the dead brother.
+
+**The book's first turn:** Malvolio's tool is the threat of eviction carried in his lady's name. Toby's answer is a mocking song and the question whether Malvolio is any more than a steward. The counter is Malvolio's threat to report Maria to Olivia.
+
+**The book's second turn:** Sir Andrew proposes a false duel and Toby encourages him. Maria steers the revenge away from swords and toward a forged letter. Andrew adds a wish to beat Malvolio like a dog for his religion.
+
+**The book's third turn:** Maria chooses Malvolio's hope of being loved as the place to wound him. Toby and Andrew agree with delight. The three go to bed to dream on the event.
+
+**An invented turn:** In this invented turn Feste the fool refuses to join the plot and goes to Malvolio's room the next morning to tell him that the household is planning a trick. The opponent adapts because Maria tells Feste that if he warns the steward she will tell Olivia that the fool was drunk and singing past midnight which means the opponent uses the threat of lost employment against the one person trying to stop the cruelty.
+
+**Maria's invented counter and the answer:** The invented answer is that Feste goes to Olivia himself and tells her that the whole house was singing past midnight because the house has been silent with grief for too long and that her uncle and her steward and her gentlewoman are each lonely in different ways. Olivia listens and decides to hold a supper for the whole household where everyone may sing until eleven and no later.
+
+**A third invented turn:** In this invented turn Sir Toby sulks at the supper because he wanted to sing until dawn and Malvolio sulks because he wanted no singing at all which means the opponent becomes each man's pride. The invented answer is that Olivia asks her uncle to sing a song her brother loved and asks Malvolio to hold the candle for the music and the two men find themselves standing side by side over a song about a dead young man they both miss.
+
+**The closing score:** In the book Maria's forged letter persuades Malvolio that Olivia loves him and asks him to wear yellow stockings and smile constantly and when he obeys Olivia thinks he is mad. Toby and Maria lock Malvolio in a dark room and Feste visits him disguised as a priest to tell him that the darkness he sees is light. When the trick is revealed at the end of the play Malvolio leaves vowing to be revenged on the whole pack of them and Toby marries Maria. The open needs in the closing score belong to Malvolio whose hope of being loved was used to wound him and who leaves the stage alone.
+
+### An evil genius and a speaker in an apartment hallway:
+
+*An invented conversation in a present-day apartment hallway after a building manager has left a written warning on a tenant's door about loud parties*
+
+**The evil genius:** "That manager thinks he runs the place. Let's teach him a lesson. Nothing bad. Just a little prank."
+
+**The speaker:** "A little prank is a soft way of saying we make a man look foolish in front of everyone he works with. The warning on the door is about noise after midnight and his job depends on keeping the building livable."
+
+**The evil genius:** "He's a joyless robot. Somebody has to defend fun in this building. Do it for everybody who likes a party."
+
+**The speaker:** "I love a good party and I want this building to have fun in it. Nobody gets more fun by sending a man a fake love message designed to make him look ridiculous. That kind of joke wounds the part of a person that hopes to be loved."
+
+**The evil genius:** "Just make one fake profile. Just send one message. He'll never trace it."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. One fake message ends with a man who stops trusting any kindness in this building and a lease warning that turns into an eviction for whoever gets caught. I am going to knock on his office door tomorrow and ask whether the community room can host a party on Saturday until eleven and I am going to invite him."
+
+**The evil genius:** "He wrote me up last year for my music and nobody in the building stood up for me. I just sat there feeling like a kid in trouble."
+
+**The speaker:** "That sounds lonely and I am sorry nobody stood with you. You are funny and quick and you can plan an evening that makes a whole floor laugh and those gifts could fill the community room on Saturday. Help me plan the music and tell me what that write-up felt like."
+
+### Through Malvolio's side:
+
+Here is a possibility drawn from what the play shows of Malvolio: Malvolio may be a man who rose from a modest birth to run a countess's household and who holds onto rules and his chain of office because they are the proof that he belongs in the great house. A guess about his midnight anger is that a steward who must keep a grieving household quiet and fed and orderly may feel every drunken song as a threat to the work that gives him his place. Maria's description of a man who believes all who look on him love him suggests a man who may have been praised for his work but never held in anyone's affection which means his vanity may cover a hunger to be loved. Every possibility shows a working man whose need for respect and belonging and deep conversation went unmet in a house where the people he scolded answered him with a plan to break his mind.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Malvolio's threat of eviction might predict that Olivia will turn her uncle out of the house. A reader who hears Maria's plan might predict that Malvolio will see through the forged letter.
+
+**An alternative route:** In a gentler invented branch Maria laughs off the scolding and tells Malvolio the next morning that the singers were missing the young lord and asks him to help plan a quiet evening of music for the household. Malvolio agrees and the evening brings Olivia out of her mourning room for an hour.
+
+**What really happens:** Maria forges the letter and Malvolio believes it and is locked in a dark room as a madman and taunted by Feste in disguise. When the trick is uncovered he storms away vowing revenge on the whole pack of them.
+
+**Comparing the energies:** The gentle branch is soft and healing because people who share grief can share music without anyone being wounded. The real route is riotous and cruel because a quarrel over noise grows into a prank that leaves a lonely man in the dark believing he has lost his mind.
+
+### A steward's chain on a hook:
+
+The room is quiet after Maria goes to bed and Toby and Andrew call for burnt sack because it is too late to go to bed now. I picture a steward's silver chain hanging on a hook beside a closed bedroom door with a few crumbs on the floor beneath where someone polished it carefully before sleep.
+
+Source: Twelfth Night by William Shakespeare (about 1601) act 2 scene 3 from Project Gutenberg ebook 1526 at https://www.gutenberg.org/ebooks/1526 with a local copy in [the source texts folder](../source-texts/twelfth-night.txt).
 
 
 ---
@@ -74279,6 +75618,491 @@ Hindley, master of the house, held the power to make Heathcliff part of the fami
 If you've been made to feel like you're nothing, you can tell someone you trust exactly what's happening, and ask them to tell you what they see in you. A teacher, a counselor, a friend, a warmline, or a chatbot can hear that, though some adults are required to report concerns about a child's safety to child protection agencies, which can lead to a caseworker visit, so asking first what would happen next can help.
 
 Source: Emily Brontë, Wuthering Heights (1847), chapter 7, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](../source-texts/wuthering-heights.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-a-stranger-is-a-stranger.md
+
+# A stranger is a stranger
+
+**Emotional energy:** Snowbound and scowling and absurdly hostile because a fussy gentleman tramps four miles through a gathering snowstorm to visit his landlord and pounds on a barred door while an old servant shouts from a barn window that nobody will open it and then sits through a tea where the young widow demands whether he was asked and flings the tea back in the pot and he mistakes a heap of dead rabbits for pet cats and mistakes the household's relationships one blunder after another and when the snow buries the road the master refuses him a bed and a guide and the old servant sets two huge dogs on him for borrowing a lantern and he lies pinned in the snow with a bleeding nose while the master and the young man laugh until the housekeeper pours a pint of icy water down his neck and drags him inside.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with Emily Brontë at Mr. Lockwood's blunders and also names a house that refuses shelter in a snowstorm and a young widow forbidden to walk past the garden wall and a young labourer mocked by a gentleman as a clown and dogs set on a guest in the dark. Each section follows what Mr. Lockwood and Catherine and Hareton and Zillah and Joseph needed and how a farmhouse full of warmth and food became the coldest place on the moor.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Emily Brontë's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Perpetual isolation from your species](#perpetual-isolation-from-your-species)
+3. [Motionless and mute](#motionless-and-mute)
+4. [A heap of dead rabbits](#a-heap-of-dead-rabbits)
+5. [Were you asked to tea](#were-you-asked-to-tea)
+6. [A life of such complete exile](#a-life-of-such-complete-exile)
+7. [The clown at my elbow](#the-clown-at-my-elbow)
+8. [I'd counsel you to respect it](#id-counsel-you-to-respect-it)
+9. [Modelled in wax and clay](#modelled-in-wax-and-clay)
+10. [They wouldn't let me go to the end of the garden wall](#they-wouldnt-let-me-go-to-the-end-of-the-garden-wall)
+11. [A stranger is a stranger be he rich or poor](#a-stranger-is-a-stranger-be-he-rich-or-poor)
+12. [A man's life is of more consequence](#a-mans-life-is-of-more-consequence)
+13. [Two hairy monsters flew at my throat](#two-hairy-monsters-flew-at-my-throat)
+14. [Are we going to murder folk on our very door-stones](#are-we-going-to-murder-folk-on-our-very-door-stones)
+15. [A rehearsal at the barred door](#a-rehearsal-at-the-barred-door)
+16. [The flourishing game at Wuthering Heights](#the-flourishing-game-at-wuthering-heights)
+17. [An evil genius and a speaker in a blizzard lobby](#an-evil-genius-and-a-speaker-in-a-blizzard-lobby)
+18. [Through Catherine's side](#through-catherines-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A lantern in the snow](#a-lantern-in-the-snow)
+
+---
+
+## The passage:
+
+**Emily Brontë · *Wuthering Heights* · Chapter II · Wuthering Heights in a snowstorm**
+
+Mr. Lockwood is a well-off gentleman from the south of England who calls himself a misanthropist which means a man who avoids other people and who has rented a fine house called Thrushcross Grange on the Yorkshire moors. His landlord is Heathcliff who owns both the Grange and the old farmhouse four miles away called Wuthering Heights where he lives with a small household. Lockwood visited the Heights the day before and found Heathcliff cold and the dogs savage yet he decided to walk back the next afternoon to escape a smoky study fire at the Grange. He does not yet know who anyone in the household is. The young woman he meets is Catherine Heathcliff who is about seventeen and is the widow of Heathcliff's dead son and the young man in rough clothes is Hareton Earnshaw whom Heathcliff has raised as an unschooled farm labourer. Joseph is an old servant who speaks in thick Yorkshire dialect and Zillah is the housekeeper.
+
+[Read lines 236–626 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/wuthering-heights.txt#L236-L626) · [Project Gutenberg 768](https://www.gutenberg.org/ebooks/768)
+
+> On that bleak hill top the earth was hard with a black frost, and the
+> air made me shiver through every limb. Being unable to remove the
+> chain, I jumped over, and, running up the flagged causeway bordered
+> with straggling gooseberry-bushes, knocked vainly for admittance, till
+> my knuckles tingled and the dogs howled.
+>
+> “Wretched inmates!” I ejaculated, mentally, “you deserve perpetual
+> isolation from your species for your churlish inhospitality. At least,
+> I would not keep my doors barred in the day-time. I don’t care—I will
+> get in!” So resolved, I grasped the latch and shook it vehemently.
+> Vinegar-faced Joseph projected his head from a round window of the
+> barn.
+>
+> “What are ye for?” he shouted. “T’ maister’s down i’ t’ fowld. Go round
+> by th’ end o’ t’ laith, if ye went to spake to him.”
+>
+> “Is there nobody inside to open the door?” I hallooed, responsively.
+>
+> “There’s nobbut t’ missis; and shoo’ll not oppen ’t an ye mak’ yer
+> flaysome dins till neeght.”
+>
+> “Why? Cannot you tell her whom I am, eh, Joseph?”
+>
+> “Nor-ne me! I’ll hae no hend wi’t,” muttered the head, vanishing.
+>
+> The snow began to drive thickly. I seized the handle to essay another
+> trial; when a young man without coat, and shouldering a pitchfork,
+> appeared in the yard behind. He hailed me to follow him, and, after
+> marching through a wash-house, and a paved area containing a coal-shed,
+> pump, and pigeon-cot, we at length arrived in the huge, warm, cheerful
+> apartment where I was formerly received. It glowed delightfully in the
+> radiance of an immense fire, compounded of coal, peat, and wood; and
+> near the table, laid for a plentiful evening meal, I was pleased to
+> observe the “missis,” an individual whose existence I had never
+> previously suspected. I bowed and waited, thinking she would bid me
+> take a seat. She looked at me, leaning back in her chair, and remained
+> motionless and mute.
+>
+> “Rough weather!” I remarked. “I’m afraid, Mrs. Heathcliff, the door
+> must bear the consequence of your servants’ leisure attendance: I had
+> hard work to make them hear me.”
+>
+> She never opened her mouth. I stared—she stared also: at any rate, she
+> kept her eyes on me in a cool, regardless manner, exceedingly
+> embarrassing and disagreeable.
+>
+> “Sit down,” said the young man, gruffly. “He’ll be in soon.”
+>
+> I obeyed; and hemmed, and called the villain Juno, who deigned, at this
+> second interview, to move the extreme tip of her tail, in token of
+> owning my acquaintance.
+>
+> “A beautiful animal!” I commenced again. “Do you intend parting with
+> the little ones, madam?”
+>
+> “They are not mine,” said the amiable hostess, more repellingly than
+> Heathcliff himself could have replied.
+>
+> “Ah, your favourites are among these?” I continued, turning to an
+> obscure cushion full of something like cats.
+>
+> “A strange choice of favourites!” she observed scornfully.
+>
+> Unluckily, it was a heap of dead rabbits. I hemmed once more, and drew
+> closer to the hearth, repeating my comment on the wildness of the
+> evening.
+
+*Catherine tells him he should not have walked out in such weather and reaches for the tea canisters on the chimney-piece and Lockwood moves to help her:*
+
+> “I don’t want your help,” she snapped; “I can get them for myself.”
+>
+> “I beg your pardon!” I hastened to reply.
+>
+> “Were you asked to tea?” she demanded, tying an apron over her neat
+> black frock, and standing with a spoonful of the leaf poised over the
+> pot.
+>
+> “I shall be glad to have a cup,” I answered.
+>
+> “Were you asked?” she repeated.
+>
+> “No,” I said, half smiling. “You are the proper person to ask me.”
+>
+> She flung the tea back, spoon and all, and resumed her chair in a pet;
+> her forehead corrugated, and her red under-lip pushed out, like a
+> child’s ready to cry.
+
+*The young man glowers at Lockwood until Heathcliff arrives and the household sits down to a silent meal:*
+
+> “It is strange,” I began, in the interval of swallowing one cup of tea
+> and receiving another—“it is strange how custom can mould our tastes
+> and ideas: many could not imagine the existence of happiness in a life
+> of such complete exile from the world as you spend, Mr. Heathcliff;
+> yet, I’ll venture to say, that, surrounded by your family, and with
+> your amiable lady as the presiding genius over your home and heart—”
+>
+> “My amiable lady!” he interrupted, with an almost diabolical sneer on
+> his face. “Where is she—my amiable lady?”
+>
+> “Mrs. Heathcliff, your wife, I mean.”
+>
+> “Well, yes—oh, you would intimate that her spirit has taken the post of
+> ministering angel, and guards the fortunes of Wuthering Heights, even
+> when her body is gone. Is that it?”
+>
+> Then it flashed upon me—“The clown at my elbow, who is drinking his tea
+> out of a basin and eating his bread with unwashed hands, may be her
+> husband: Heathcliff junior, of course. Here is the consequence of being
+> buried alive: she has thrown herself away upon that boor from sheer
+> ignorance that better individuals existed! A sad pity—I must beware how
+> I cause her to regret her choice.” The last reflection may seem
+> conceited; it was not. My neighbour struck me as bordering on
+> repulsive; I knew, through experience, that I was tolerably attractive.
+>
+> “Mrs. Heathcliff is my daughter-in-law,” said Heathcliff, corroborating
+> my surmise. He turned, as he spoke, a peculiar look in her direction: a
+> look of hatred; unless he has a most perverse set of facial muscles
+> that will not, like those of other people, interpret the language of
+> his soul.
+>
+> “Ah, certainly—I see now: you are the favoured possessor of the
+> beneficent fairy,” I remarked, turning to my neighbour.
+>
+> This was worse than before: the youth grew crimson, and clenched his
+> fist, with every appearance of a meditated assault. But he seemed to
+> recollect himself presently, and smothered the storm in a brutal curse,
+> muttered on my behalf: which, however, I took care not to notice.
+>
+> “Unhappy in your conjectures, sir,” observed my host; “we neither of us
+> have the privilege of owning your good fairy; her mate is dead. I said
+> she was my daughter-in-law: therefore, she must have married my son.”
+>
+> “And this young man is—”
+>
+> “Not my son, assuredly.”
+>
+> Heathcliff smiled again, as if it were rather too bold a jest to
+> attribute the paternity of that bear to him.
+>
+> “My name is Hareton Earnshaw,” growled the other; “and I’d counsel you
+> to respect it!”
+>
+> “I’ve shown no disrespect,” was my reply, laughing internally at the
+> dignity with which he announced himself.
+>
+> He fixed his eye on me longer than I cared to return the stare, for
+> fear I might be tempted either to box his ears or render my hilarity
+> audible. I began to feel unmistakably out of place in that pleasant
+> family circle. The dismal spiritual atmosphere overcame, and more than
+> neutralised, the glowing physical comforts round me; and I resolved to
+> be cautious how I ventured under those rafters a third time.
+>
+> The business of eating being concluded, and no one uttering a word of
+> sociable conversation, I approached a window to examine the weather. A
+> sorrowful sight I saw: dark night coming down prematurely, and sky and
+> hills mingled in one bitter whirl of wind and suffocating snow.
+>
+> “I don’t think it possible for me to get home now without a guide,” I
+> could not help exclaiming. “The roads will be buried already; and, if
+> they were bare, I could scarcely distinguish a foot in advance.”
+>
+> “Hareton, drive those dozen sheep into the barn porch. They’ll be
+> covered if left in the fold all night: and put a plank before them,”
+> said Heathcliff.
+>
+> “How must I do?” I continued, with rising irritation.
+>
+> There was no reply to my question; and on looking round I saw only
+> Joseph bringing in a pail of porridge for the dogs, and Mrs. Heathcliff
+> leaning over the fire, diverting herself with burning a bundle of
+> matches which had fallen from the chimney-piece as she restored the
+> tea-canister to its place. The former, when he had deposited his
+> burden, took a critical survey of the room, and in cracked tones grated
+> out—“Aw wonder how yah can faishion to stand thear i’ idleness un war,
+> when all on ’ems goan out! Bud yah’re a nowt, and it’s no use
+> talking—yah’ll niver mend o’yer ill ways, but goa raight to t’ divil,
+> like yer mother afore ye!”
+>
+> I imagined, for a moment, that this piece of eloquence was addressed to
+> me; and, sufficiently enraged, stepped towards the aged rascal with an
+> intention of kicking him out of the door. Mrs. Heathcliff, however,
+> checked me by her answer.
+>
+> “You scandalous old hypocrite!” she replied. “Are you not afraid of
+> being carried away bodily, whenever you mention the devil’s name? I
+> warn you to refrain from provoking me, or I’ll ask your abduction as a
+> special favour! Stop! look here, Joseph,” she continued, taking a long,
+> dark book from a shelf; “I’ll show you how far I’ve progressed in the
+> Black Art: I shall soon be competent to make a clear house of it. The
+> red cow didn’t die by chance; and your rheumatism can hardly be
+> reckoned among providential visitations!”
+>
+> “Oh, wicked, wicked!” gasped the elder; “may the Lord deliver us from
+> evil!”
+>
+> “No, reprobate! you are a castaway—be off, or I’ll hurt you seriously!
+> I’ll have you all modelled in wax and clay! and the first who passes
+> the limits I fix shall—I’ll not say what he shall be done to—but,
+> you’ll see! Go, I’m looking at you!”
+>
+> The little witch put a mock malignity into her beautiful eyes, and
+> Joseph, trembling with sincere horror, hurried out, praying, and
+> ejaculating “wicked” as he went. I thought her conduct must be prompted
+> by a species of dreary fun; and, now that we were alone, I endeavoured
+> to interest her in my distress.
+>
+> “Mrs. Heathcliff,” I said earnestly, “you must excuse me for troubling
+> you. I presume, because, with that face, I’m sure you cannot help being
+> good-hearted. Do point out some landmarks by which I may know my way
+> home: I have no more idea how to get there than you would have how to
+> get to London!”
+>
+> “Take the road you came,” she answered, ensconcing herself in a chair,
+> with a candle, and the long book open before her. “It is brief advice,
+> but as sound as I can give.”
+>
+> “Then, if you hear of me being discovered dead in a bog or a pit full
+> of snow, your conscience won’t whisper that it is partly your fault?”
+>
+> “How so? I cannot escort you. They wouldn’t let me go to the end of the
+> garden wall.”
+>
+> “_You_! I should be sorry to ask you to cross the threshold, for my
+> convenience, on such a night,” I cried. “I want you to _tell_ me my
+> way, not to _show_ it: or else to persuade Mr. Heathcliff to give me a
+> guide.”
+>
+> “Who? There is himself, Earnshaw, Zillah, Joseph and I. Which would you
+> have?”
+>
+> “Are there no boys at the farm?”
+>
+> “No; those are all.”
+>
+> “Then, it follows that I am compelled to stay.”
+>
+> “That you may settle with your host. I have nothing to do with it.”
+>
+> “I hope it will be a lesson to you to make no more rash journeys on
+> these hills,” cried Heathcliff’s stern voice from the kitchen entrance.
+> “As to staying here, I don’t keep accommodations for visitors: you must
+> share a bed with Hareton or Joseph, if you do.”
+>
+> “I can sleep on a chair in this room,” I replied.
+>
+> “No, no! A stranger is a stranger, be he rich or poor: it will not suit
+> me to permit any one the range of the place while I am off guard!” said
+> the unmannerly wretch.
+>
+> With this insult my patience was at an end. I uttered an expression of
+> disgust, and pushed past him into the yard, running against Earnshaw in
+> my haste. It was so dark that I could not see the means of exit; and,
+> as I wandered round, I heard another specimen of their civil behaviour
+> amongst each other. At first the young man appeared about to befriend
+> me.
+>
+> “I’ll go with him as far as the park,” he said.
+>
+> “You’ll go with him to hell!” exclaimed his master, or whatever
+> relation he bore. “And who is to look after the horses, eh?”
+>
+> “A man’s life is of more consequence than one evening’s neglect of the
+> horses: somebody must go,” murmured Mrs. Heathcliff, more kindly than I
+> expected.
+>
+> “Not at your command!” retorted Hareton. “If you set store on him,
+> you’d better be quiet.”
+>
+> “Then I hope his ghost will haunt you; and I hope Mr. Heathcliff will
+> never get another tenant till the Grange is a ruin,” she answered,
+> sharply.
+>
+> “Hearken, hearken, shoo’s cursing on ’em!” muttered Joseph, towards
+> whom I had been steering.
+>
+> He sat within earshot, milking the cows by the light of a lantern,
+> which I seized unceremoniously, and, calling out that I would send it
+> back on the morrow, rushed to the nearest postern.
+>
+> “Maister, maister, he’s staling t’ lanthern!” shouted the ancient,
+> pursuing my retreat. “Hey, Gnasher! Hey, dog! Hey Wolf, holld him,
+> holld him!”
+>
+> On opening the little door, two hairy monsters flew at my throat,
+> bearing me down, and extinguishing the light; while a mingled guffaw
+> from Heathcliff and Hareton put the copestone on my rage and
+> humiliation. Fortunately, the beasts seemed more bent on stretching
+> their paws, and yawning, and flourishing their tails, than devouring me
+> alive; but they would suffer no resurrection, and I was forced to lie
+> till their malignant masters pleased to deliver me: then, hatless and
+> trembling with wrath, I ordered the miscreants to let me out—on their
+> peril to keep me one minute longer—with several incoherent threats of
+> retaliation that, in their indefinite depth of virulency, smacked of
+> King Lear.
+>
+> The vehemence of my agitation brought on a copious bleeding at the
+> nose, and still Heathcliff laughed, and still I scolded. I don’t know
+> what would have concluded the scene, had there not been one person at
+> hand rather more rational than myself, and more benevolent than my
+> entertainer. This was Zillah, the stout housewife; who at length issued
+> forth to inquire into the nature of the uproar. She thought that some
+> of them had been laying violent hands on me; and, not daring to attack
+> her master, she turned her vocal artillery against the younger
+> scoundrel.
+>
+> “Well, Mr. Earnshaw,” she cried, “I wonder what you’ll have agait next?
+> Are we going to murder folk on our very door-stones? I see this house
+> will never do for me—look at t’ poor lad, he’s fair choking! Wisht,
+> wisht; you mun’n’t go on so. Come in, and I’ll cure that: there now,
+> hold ye still.”
+>
+> With these words she suddenly splashed a pint of icy water down my
+> neck, and pulled me into the kitchen. Mr. Heathcliff followed, his
+> accidental merriment expiring quickly in his habitual moroseness.
+>
+> I was sick exceedingly, and dizzy, and faint; and thus compelled
+> perforce to accept lodgings under his roof. He told Zillah to give me a
+> glass of brandy, and then passed on to the inner room; while she
+> condoled with me on my sorry predicament, and having obeyed his orders,
+> whereby I was somewhat revived, ushered me to bed.
+
+### Perpetual isolation from your species:
+
+Lockwood arrives at the garden gate just as the first flakes of snow begin and jumps over the chained gate and knocks until his knuckles tingle and the dogs howl and then says to himself that the wretched inmates deserve perpetual isolation from their species for their churlish inhospitality. The curse is the funniest line of the opening because a man who calls himself a misanthropist and moved to the moors to avoid people condemns his neighbours to the very isolation he claims to enjoy. The library names the truth inside the joke because a house that bars its door in the daytime with snow falling is a house that has already chosen isolation and Lockwood's curse describes their life exactly. Joseph shouts from a barn window that the mistress will not open the door and that he will have nothing to do with it which means a servant refuses to carry a stranger's name to the people inside. A reader can feel the black frost biting through Lockwood's boots and the snow beginning to drive because Brontë sets the knock against a sky that is closing in.
+
+### Motionless and mute:
+
+Hareton appears with a pitchfork and leads Lockwood through a wash-house and a yard to the huge warm cheerful room with an immense fire of coal and peat and wood and a table laid for a plentiful evening meal. The young widow leans back in her chair and looks at him and remains motionless and mute and when he makes a remark about the rough weather she never opens her mouth and stares at him in a cool and regardless manner. The contrast is the sharpest picture in the chapter because a room overflowing with warmth and food holds people who give a guest no warmth at all. The library names the gap plainly because shelter and food without any welcome leave a visitor as cold inside as the snow outside. The silence of the young woman is also a clue because a person who does not speak to a stranger in her own house may be a person who has learned that speaking brings trouble.
+
+### A heap of dead rabbits:
+
+Lockwood calls one of the dogs a beautiful animal and asks whether the young woman means to part with the little ones and she says they are not hers and he turns to an obscure cushion full of something like cats and asks whether her favourites are among these and she observes scornfully that they are a strange choice of favourites. Unluckily it is a heap of dead rabbits. The blunder is the funniest moment in the chapter because a gentleman trying to make polite conversation praises a pile of dead game as beloved pets. The library reads the blunder as a picture of a man who cannot read the house he has entered because Lockwood brings drawing-room manners into a farmhouse where rabbits are food and not pets. The library also notices that the rabbits are dinner which means even the food in this house carries the cold of death and the young woman's scorn.
+
+### Were you asked to tea:
+
+When Lockwood moves to help her reach the tea canisters she turns on him as a miser might turn on someone trying to help him count his gold and snaps that she does not want his help and can get them herself. She asks whether he was asked to tea and when he says he would be glad of a cup she asks again whether he was asked and he says no and that she is the proper person to ask him and she flings the tea back spoon and all and sits down in a pet with her red under-lip pushed out ready to cry. The exchange is the most absurd hospitality in the chapter because a hostess with tea in her hand refuses to pour it for a cold guest on a technicality. The library reads the question were you asked as a question about belonging because a person who has no power in her own house may cling to the one small rule she can enforce. The pushed-out lip ready to cry shows that the young woman's hostility covers a deep unhappiness which means the scorn and the tears grow from the same root.
+
+### A life of such complete exile:
+
+Over the silent meal Lockwood tries to dispel the cloud and says that custom can mould our tastes and that many could not imagine happiness in a life of such complete exile from the world but that surrounded by his family and his amiable lady Heathcliff must be happy. Heathcliff interrupts with an almost diabolical sneer and asks where his amiable lady is and says that perhaps Lockwood would intimate that her spirit guards the fortunes of Wuthering Heights even though her body is gone. The phrase complete exile from the world is the truest description in the chapter because the household lives cut off on a hilltop where the master forbids visitors. The library names the blunder plainly because Lockwood's attempt at a compliment lands on a dead wife and Heathcliff answers with a sneer instead of sorrow which means the house holds deaths that nobody mourns aloud. Lockwood realises he has blundered and tries again which means the gentleman's polite talk keeps landing on graves.
+
+### The clown at my elbow:
+
+Lockwood decides that the clown at his elbow who drinks his tea out of a basin and eats his bread with unwashed hands must be the young woman's husband and thinks that she has thrown herself away upon that boor out of ignorance that better individuals existed. Heathcliff says she is his daughter-in-law and Lockwood turns to the young man and calls him the favoured possessor of the beneficent fairy and the young man turns crimson and clenches his fist and smothers the storm in a muttered curse. The words clown and boor are the ugliest words in the chapter because a gentleman sorts a young labourer into a lower kind of person on sight because of his clothes and his hands. The library names the contempt plainly because a person judged as a boor by the dirt on his hands is being punished for the work that feeds the household. Hareton's clenched fist is a moment of near violence that he masters which means the young man who has been called a clown shows more self-control than the gentleman who insulted him.
+
+### I'd counsel you to respect it:
+
+Heathcliff says the young man is assuredly not his son and smiles as if it were too bold a jest to call that bear his own and the young man growls that his name is Hareton Earnshaw and that he would counsel Lockwood to respect it. Lockwood says he has shown no disrespect while laughing inwardly at the dignity with which the young man announces himself. The name is the proudest line in the chapter because a young labourer who has been called a clown and a bear claims his family name out loud. The library honours the claim because a person who insists on his name in a house where he is treated as a labourer is defending the one thing he owns that nobody can take. The word bear in Heathcliff's mouth and the word clown in Lockwood's mind are both labels that make Hareton into something less than a gentleman which means two powerful men mock the same young man in different ways.
+
+### Modelled in wax and clay:
+
+Joseph scolds the young woman for standing idle while the men work and says she will go straight to the devil like her mother before her and she calls him a scandalous old hypocrite and takes down a long dark book and says she is learning the Black Art and that the red cow did not die by chance and that she will have them all modelled in wax and clay and that the first who passes the limits she sets shall suffer what she will not say. Joseph runs out praying in sincere horror and Lockwood thinks her conduct must be prompted by a species of dreary fun. The threat of witchcraft is the most unhinged comedy in the chapter because a bored and lonely young woman terrifies a superstitious old servant with a book and a glare. The library names the threat plainly as a threat even though no magic exists because a person who tells another that she has harmed his cow and will harm him is using fear to make him leave her alone. The library also hears the loneliness inside the threat because a seventeen-year-old widow whose single entertainment is frightening an old man has very little else to fill her days.
+
+### They wouldn't let me go to the end of the garden wall:
+
+Lockwood asks the young woman to point out landmarks so he can find his way home and she tells him to take the road he walked in on and when he asks whether her conscience would trouble her if he were found dead in a bog she says she cannot escort him because they would not let her go to the end of the garden wall. The sentence is the saddest line in the chapter because a young woman reveals in passing that she is a prisoner in the house. The library names the captivity plainly because a person forbidden to walk past her own garden wall has lost the freedom to seek food or friendship or help anywhere else. Lockwood answers that he would not ask her to cross the threshold and wants her to tell him the way or persuade Heathcliff to give him a guide which means the gentleman misses the confession completely. The library honours the young woman's words as a call for help hidden in a shrug because a person who mentions her captivity to a stranger may be hoping someone will hear it.
+
+### A stranger is a stranger be he rich or poor:
+
+Heathcliff tells Lockwood that he hopes this will be a lesson to make no more rash journeys and that he does not keep accommodations for visitors and that Lockwood must share a bed with Hareton or Joseph if he stays. Lockwood offers to sleep on a chair and Heathcliff says no and that a stranger is a stranger be he rich or poor and that it will not suit him to let anyone have the range of the place while he is off guard. The line is the coldest rule in the chapter because a landlord refuses his own wealthy tenant a chair by the fire in a snowstorm. The library names the refusal plainly because a person turned away from shelter in a blizzard on the moors can die of cold in the dark on a moor where the road is buried under snow. The phrase rich or poor is the one fair-minded phrase in Heathcliff's cruelty because he treats a rich stranger with the same suspicion he would show a beggar which means the house shuts out everyone.
+
+### A man's life is of more consequence:
+
+Lockwood pushes past Heathcliff into the dark yard and Hareton offers to go with him as far as the park and Heathcliff shouts that Hareton will go with him to hell and asks who will look after the horses. The young woman murmurs more kindly than Lockwood expected that a man's life is of more consequence than one evening's neglect of the horses and that somebody must go. Hareton answers that he will not go at her command and that if she sets store on Lockwood she had better be quiet. The young woman's sentence is the clearest moral line in the chapter because a captive widow names the plain truth that a human life matters more than a chore. The library honours Hareton's first offer to help because a young man who is mocked and unschooled is the first person in the house to offer a guide. The quarrel that follows shows two young people so wounded by the house that a kind impulse in one turns into a fight with the other.
+
+### Two hairy monsters flew at my throat:
+
+Lockwood seizes Joseph's lantern and runs for the nearest door calling that he will send it back tomorrow and Joseph shouts that the stranger is stealing the lantern and calls the dogs by name to hold him. Two hairy monsters fly at Lockwood's throat and knock him down and put out the light while Heathcliff and Hareton burst into a guffaw and Lockwood lies pinned until the masters choose to call off the dogs and then he rises hatless and trembling and threatens them incoherently in a way that he says smacked of King Lear. The library names the attack plainly because an old servant set two large dogs on a man for borrowing a lantern on a night when he could not see the road. The comedy of the scene lies in the dogs who seem more interested in yawning and wagging their tails than in devouring him alive which means the danger was real and the outcome was lucky. The laughter of Heathcliff and Hareton is the cruelest sound in the chapter because men who watch a guest pinned in the snow and laugh have turned a man's fear into their evening's entertainment.
+
+### Are we going to murder folk on our very door-stones:
+
+Lockwood's agitation brings on a heavy nosebleed and Heathcliff laughs on and Lockwood scolds on until Zillah the housekeeper steps out to see what the uproar is and thinks someone has been laying violent hands on him and scolds Hareton and asks whether they are going to murder folk on their very door-stones. Zillah says that the house will never do for her and that the poor lad is fair choking and then splashes a pint of icy water down Lockwood's neck and pulls him into the kitchen. The question about murder on the door-stones is the plainest naming of violence in the chapter because a housekeeper calls the attack exactly what it could have become. The icy water is the funniest cure in the book because a kind woman's remedy for a nosebleed in a snowstorm is a cold drench. The library honours Zillah as the one person in the house who acts with care because a housekeeper who stands up to her employers for a stranger is risking her place to protect a body in danger.
+
+### A rehearsal at the barred door:
+
+*An invented rehearsal of the moment Lockwood first knocks at the barred door*
+
+In this invented version Joseph hears the knock and looks out of the barn window and sees a gentleman in thin shoes with snow on his hat and shouts that he will fetch the missis. Catherine opens the door and lets Lockwood in and pours him tea without asking whether he was asked and Lockwood thanks her and asks her name. Catherine says her name and says she has not spoken to anyone from outside the house in months and Lockwood sits by the fire and listens while she talks about the books she misses and the walks she is forbidden to take. When Hareton walks in from the yard Catherine introduces him by his full name and Lockwood shakes his hand and asks him about the sheep. When Heathcliff arrives he finds his tenant and his household talking by the fire and says nothing for a long while and then tells Hareton to make up a bed in the spare chamber.
+
+### The flourishing game at Wuthering Heights:
+
+A gentleman walks into a snowstorm to visit a household that refuses him welcome and then refuses him shelter and sets dogs on him which means the scene can be played as a flourishing game where the goal is that Lockwood reaches a safe bed for the night and that Catherine gains her freedom and a person to talk to and that Hareton gains respect and an education and that Zillah and Joseph keep their places in a house that treats people with care and where the opponents are a snowstorm that can kill a lost walker and a master who forbids visitors and keeps a young widow captive and a gentleman's contempt for a labourer and dogs set on a guest and a household so wounded that kindness turns into quarrels.
+
+**The opening score:** Food and shelter score high inside the farmhouse and near nothing for Lockwood outside the barred door in the snow. Deep conversation scores near nothing for everyone because Catherine is captive and silent and Hareton is mocked and Heathcliff speaks with sneers.
+
+**The book's first turn:** The house's tool is a barred door and a servant who refuses to carry a message. Lockwood's answer is to shake the latch until Hareton leads him in. The house's counter is a silent hostess and a tea that must be asked for.
+
+**The book's second turn:** Lockwood blunders through the household's grief and its labourer's pride. Heathcliff's answer is a sneer and the refusal of a bed or a guide. Catherine's answer is a quiet plea that a life matters more than horses and Hareton's offer of help collapses into a quarrel.
+
+**The book's third turn:** Lockwood takes the lantern and runs and Joseph sets the dogs on him. Heathcliff and Hareton laugh while he lies pinned and bleeding. Zillah's answer is to name the danger as murder and drag Lockwood inside with icy water and a glass of brandy and a bed.
+
+**An invented turn:** In this invented turn Lockwood the next morning offers Heathcliff a higher rent for the Grange if Catherine may walk on the moor with Zillah once a week. Heathcliff's invented counter is to say that a tenant who meddles in his household may find himself without a lease which means the landlord threatens the guest's own shelter.
+
+**Heathcliff's invented counter and the answer:** The invented answer is that Lockwood says plainly that he will keep his lease and keep his offer open and will ask the vicar to call on Catherine on Sundays since no landlord can forbid a widow her church. Heathcliff scowls and lets the vicar in once and Catherine talks with him for an hour about books.
+
+**A third invented turn:** In this invented turn Heathcliff tells Joseph to keep the vicar waiting at the gate in the cold which means the opponent returns to the barred door. The invented answer is that Hareton walks to the gate and lets the vicar in himself and Catherine sees Hareton do it and thanks him and the two young people speak to each other without quarrelling for the first time.
+
+**The closing score:** In the book Zillah puts Lockwood in an old closet-bed in a chamber Heathcliff keeps closed and Lockwood has a terrifying nightmare of a ghost at the window whose voice begs to be let in and his cries bring Heathcliff who opens the window and weeps into the storm calling for his lost Catherine. Lockwood walks home the next morning and falls ill and the housekeeper at the Grange tells him the whole history of the two houses. When Lockwood returns months later he finds Catherine teaching Hareton to read and after Heathcliff's death the two young people plan to marry and move to the Grange. The open needs in the closing score belong to every stranger turned away from a warm house on a winter night.
+
+### An evil genius and a speaker in a blizzard lobby:
+
+*An invented conversation in the lobby of a present-day apartment building during a blizzard where a stranded delivery driver has knocked on the glass door asking to wait inside until the roads are plowed*
+
+**The evil genius:** "Don't open that door. Call the security company and let them handle him. You never know who people are."
+
+**The speaker:** "Let security handle him is a soft way of saying we leave a man standing in a blizzard while someone drives out to remove him. The roads are closed and the wind chill can cause frostbite in thirty minutes."
+
+**The evil genius:** "I'm thinking of the families in this building. Their safety matters more than a stranger's comfort."
+
+**The speaker:** "I care about everyone's safety in this building including the families. Nobody has to let him into their apartment and nobody has to trust him with their keys. The lobby is warm and has a camera and a bench and he can wait there where everyone can see him."
+
+**The evil genius:** "Fine. Let him stand inside the door. But no coffee and no chair. Just inside the door."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. A man left standing by the door with nothing for hours ends with a man who remembers this building as the coldest place in the storm. We have hot coffee to spare in the lobby machine so I am bringing him a cup and a chair and I am calling the city's nonemergency line to ask when the plows will reach this street."
+
+**The evil genius:** "Last winter I locked myself out in the cold and knocked on three doors and nobody even answered. I stood out there for an hour."
+
+**The speaker:** "That sounds frightening and lonely and I am sorry nobody answered. You know exactly what that hour felt like and that memory is a gift because you can be the person who opens the door tonight. Sit with us in the lobby and tell the driver about that night if you want to."
+
+### Through Catherine's side:
+
+Here is a possibility drawn from what the book shows of Catherine: the young widow may be a girl who grew up loved and free in a gentle house and who was forced into a marriage with Heathcliff's dying son and then trapped at the Heights after her husband's death with no money and no way out. A guess about her scorn toward Lockwood is that a person who has been imprisoned and humiliated may treat every stranger as one more person who will see her captivity and do nothing. Her threat to model Joseph in wax and her plea that a man's life matters more than the horses suggest a person whose kindness and whose anger both look for a way out of a house that has shut both in. Every possibility shows a young woman whose need for freedom and a safe home and deep conversation went unmet in a house where she could not walk to the end of the garden wall.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Heathcliff refuse a bed might predict that Lockwood will walk home through the snow and be lost. A reader who hears the young woman say a man's life matters more than the horses might predict that she will find a way to help him.
+
+**An alternative route:** In a gentler invented branch Hareton walks Lockwood home with the lantern after the quarrel and the two men talk on the way about the farm and Hareton admits that he cannot read. Lockwood offers to lend him books and Hareton laughs and says he will think about it.
+
+**What really happens:** Joseph sets the dogs on Lockwood and Heathcliff and Hareton laugh while he bleeds in the snow and Zillah drags him inside and puts him to bed in a chamber where he dreams of a ghost. He walks home sick the next morning and hears the story of the house from his own housekeeper.
+
+**Comparing the energies:** The gentle branch is quiet and companionable because two men on a snowy path can become friends with a lantern between them. The real route is farcical and frightening because a gentleman who walked out looking for company finds a house so wounded that a guest must be half drowned in icy water before anyone will give him a bed.
+
+### A lantern in the snow:
+
+The yard of Wuthering Heights is dark after Zillah has led the gentleman inside and the dogs have gone back to their kennels. I picture Joseph's lantern lying on its side in the snow by the little door with its flame snuffed out and a single set of footprints leading toward the moor and stopping where the dogs knocked a man down.
+
+Source: Wuthering Heights by Emily Brontë (1847) chapter 2 from Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768 with a local copy in [the source texts folder](../source-texts/wuthering-heights.txt).
 
 
 ---

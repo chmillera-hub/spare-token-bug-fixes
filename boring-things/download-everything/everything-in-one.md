@@ -37246,8 +37246,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (64 pages):
+### Added 17 December 2026 (69 pages):
 
+- [No more cakes and ale](twelfth-night-no-more-cakes-and-ale.md): a mega deep dive on the midnight revel in Twelfth Night act 2 scene 3 where a drunken uncle sings farewell songs at the steward who warns him he may lose his room in his niece's house and asks whether virtue means no more cakes and ale and then the revellers wish a beating on the steward for his religion and plot a forged love letter aimed at his hope of being loved. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [A model of deportment](bleak-house-a-model-of-deportment.md): a mega deep dive on Mr. Turveydrop's dancing academy in Bleak House chapter 14 where a padded and corseted old dandy warms his back at the fire while his threadbare son teaches every step without resting and an indignant old lady whispers that the father worked his wife to death and the son gulps cold mutton standing up while the father dines at a French restaurant. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [We want the Bill](middlemarch-we-want-the-bill.md): a mega deep dive on Mr. Brooke's balcony speech in Middlemarch chapter 51 where a rich rambling landlord forgets his speech after a second sherry and drifts to the Baltic while a hired ventriloquist echoes every word and a rag effigy of him rises over the crowd and a working man shouts that the crowd wants the Bill and a hail of eggs drives him off the balcony. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Don't know yah](great-expectations-dont-know-yah.md): a mega deep dive on Trabb's boy in Great Expectations chapter 30 where a tailor's errand boy mocks Pip's new airs with mock terror and a strutting don't know yah and a rooster's crow across the bridge and Pip answers with a joke about taking the boy's life and a letter to get him dismissed and a codfish sent to Joe in place of a visit. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [A stranger is a stranger](wuthering-heights-a-stranger-is-a-stranger.md): a mega deep dive on Lockwood's snowbound visit in Wuthering Heights chapter 2 where a fussy gentleman mistakes dead rabbits for pet cats and is asked whether he was invited to tea and is refused a bed in a blizzard because a stranger is a stranger be he rich or poor and then has dogs set on him until the housekeeper drenches him with icy water and drags him inside. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Off with her head](alices-adventures-in-wonderland-off-with-her-head.md): a mega deep dive on The Queen's Croquet-Ground in Alice's Adventures in Wonderland chapter 8 where three playing-card gardeners paint white roses red to escape beheading and the Queen shouts off with her head at everyone who displeases her and a croquet game played with live flamingos and hedgehogs leaves every player but the King and the Queen and Alice under sentence of execution. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Never jam to-day](through-the-looking-glass-never-jam-to-day.md): a mega deep dive on the White Queen in Through the Looking-Glass chapter 5 where a frazzled queen offers Alice twopence a week and jam every other day under a rule that keeps jam forever in the future or the past and explains that the King's Messenger is punished in prison before his trial and his crime and tells a lonely crying girl to consider anything except crying. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [It's your Uncle Scrooge](a-christmas-carol-its-your-uncle-scrooge.md): a mega deep dive on Fred's Christmas party in A Christmas Carol stave 3 where an invisible Scrooge hears his nephew pity him and promise to invite him every year and plays the party games unheard and begs like a boy to stay and then hears himself guessed in a game of Yes and No as a disagreeable savage animal that walks the streets of London before the whole room drinks his health. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -38593,6 +38598,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [No more cakes and ale](twelfth-night-no-more-cakes-and-ale.md): a mega deep dive on the midnight revel in Twelfth Night act 2 scene 3 where a drunken uncle sings farewell songs at the steward who warns him he may lose his room in his niece's house and asks whether virtue means no more cakes and ale and then the revellers wish a beating on the steward for his religion and plot a forged love letter aimed at his hope of being loved. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [A model of deportment](bleak-house-a-model-of-deportment.md): a mega deep dive on Mr. Turveydrop's dancing academy in Bleak House chapter 14 where a padded and corseted old dandy warms his back at the fire while his threadbare son teaches every step without resting and an indignant old lady whispers that the father worked his wife to death and the son gulps cold mutton standing up while the father dines at a French restaurant. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [We want the Bill](middlemarch-we-want-the-bill.md): a mega deep dive on Mr. Brooke's balcony speech in Middlemarch chapter 51 where a rich rambling landlord forgets his speech after a second sherry and drifts to the Baltic while a hired ventriloquist echoes every word and a rag effigy of him rises over the crowd and a working man shouts that the crowd wants the Bill and a hail of eggs drives him off the balcony. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Don't know yah](great-expectations-dont-know-yah.md): a mega deep dive on Trabb's boy in Great Expectations chapter 30 where a tailor's errand boy mocks Pip's new airs with mock terror and a strutting don't know yah and a rooster's crow across the bridge and Pip answers with a joke about taking the boy's life and a letter to get him dismissed and a codfish sent to Joe in place of a visit. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [A stranger is a stranger](wuthering-heights-a-stranger-is-a-stranger.md): a mega deep dive on Lockwood's snowbound visit in Wuthering Heights chapter 2 where a fussy gentleman mistakes dead rabbits for pet cats and is asked whether he was invited to tea and is refused a bed in a blizzard because a stranger is a stranger be he rich or poor and then has dogs set on him until the housekeeper drenches him with icy water and drags him inside. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Off with her head](alices-adventures-in-wonderland-off-with-her-head.md): a mega deep dive on The Queen's Croquet-Ground in Alice's Adventures in Wonderland chapter 8 where three playing-card gardeners paint white roses red to escape beheading and the Queen shouts off with her head at everyone who displeases her and a croquet game played with live flamingos and hedgehogs leaves every player but the King and the Queen and Alice under sentence of execution. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Never jam to-day](through-the-looking-glass-never-jam-to-day.md): a mega deep dive on the White Queen in Through the Looking-Glass chapter 5 where a frazzled queen offers Alice twopence a week and jam every other day under a rule that keeps jam forever in the future or the past and explains that the King's Messenger is punished in prison before his trial and his crime and tells a lonely crying girl to consider anything except crying. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [It's your Uncle Scrooge](a-christmas-carol-its-your-uncle-scrooge.md): a mega deep dive on Fred's Christmas party in A Christmas Carol stave 3 where an invisible Scrooge hears his nephew pity him and promise to invite him every year and plays the party games unheard and begs like a boy to stay and then hears himself guessed in a game of Yes and No as a disagreeable savage animal that walks the streets of London before the whole room drinks his health. Part of a twelfth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -924334,6 +924344,88 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > I will roar you as gently as any sucking dove; I will roar you an ’twere any nightingale.
 
+## Twelfth Night by William Shakespeare · No more cakes and ale:
+
+### Act II Scene III:
+
+> My masters, are you mad?
+
+> My lady bade me tell you that, though she harbours you as her kinsman she’s nothing allied to your disorders.
+
+> Dost thou think, because thou art virtuous, there shall be no more cakes and ale?
+
+> Go, sir, rub your chain with crumbs.
+
+> O, if I thought that, I’d beat him like a dog.
+
+> it is his grounds of faith that all that look on him love him.
+
+## Bleak House by Charles Dickens · A model of deportment:
+
+### Chapter XIV · Deportment:
+
+> he had everything but any touch of nature;
+
+> and had worked her to death, or had, at the best, suffered her to work herself to death,
+
+> worked for his father twelve hours a day
+
+> I see nothing to succeed us but a race of weavers.
+
+> he has—no deportment.
+
+> You will find the cold mutton on the table.
+
+## Middlemarch by George Eliot · We want the Bill:
+
+### Chapter LI:
+
+> Mr. Brooke himself observed that his ideas stood rather in his way when he was speaking.
+
+> than if he had been sent in a box from London.
+
+> The Baltic, now.
+
+> “Blast your ideas! we want the Bill,”
+
+> then came a hail of eggs, chiefly aimed at the image, but occasionally hitting the original, as if by chance.
+
+> but they didn’t give me time.
+
+## Great Expectations by Charles Dickens · Don't know yah:
+
+### Chapter XXX:
+
+> “Hold me! I’m so frightened!”
+
+> “Don’t know yah!”
+
+> as from an exceedingly dejected fowl who had known me when I was a blacksmith,
+
+> he was a boy whom no man could hurt;
+
+> I sent a penitential codfish and barrel of oysters to Joe (as reparation for not having gone myself),
+
+> I sometimes sent him to Hyde Park corner to see what o’clock it was.
+
+## Wuthering Heights by Emily Brontë · A stranger is a stranger:
+
+### Chapter II:
+
+> you deserve perpetual isolation from your species for your churlish inhospitality.
+
+> Unluckily, it was a heap of dead rabbits.
+
+> “Were you asked?” she repeated.
+
+> They wouldn’t let me go to the end of the garden wall.
+
+> A stranger is a stranger, be he rich or poor:
+
+> “A man’s life is of more consequence than one evening’s neglect of the horses: somebody must go,”
+
+> Are we going to murder folk on our very door-stones?
+
 
 ---
 
@@ -926563,6 +926655,46 @@ A Midsummer Night's Dream by William Shakespeare · act 1 scene 2. The full page
 > I will roar you as gently as any sucking dove; I will roar you an ’twere any nightingale.
 
 The page belongs to a comedic batch and reads six workmen casting a play for a duke who holds the power of death and agreeing at once that a frightened duchess would hang every mother's son of them. The page names the gallows plainly and honours Bottom for answering the fear with a gentle roar and Snug for saying plainly that he is slow of study.
+
+## 89. No more cakes and ale:
+
+Twelfth Night by William Shakespeare · act 2 scene 3. The full page is [twelfth-night-no-more-cakes-and-ale.md](../ai-research-library/opus-5.5/twelfth-night-no-more-cakes-and-ale.md).
+
+> Dost thou think, because thou art virtuous, there shall be no more cakes and ale?
+
+The page belongs to a comedic batch and reads a midnight revel where a steward warns a drunken uncle that he may lose his room in his niece's house and the revellers answer with mocking songs and a wish to beat the steward like a dog for his religion. The page names the eviction threat and the wished beating plainly and reads the forged love letter Maria plans as a weapon aimed at a lonely man's hope of being loved.
+
+## 90. A model of deportment:
+
+Bleak House by Charles Dickens · chapter 14. The full page is [bleak-house-a-model-of-deportment.md](../ai-research-library/opus-5.5/bleak-house-a-model-of-deportment.md).
+
+> “My dear boy,” returned his father, “you must be very quick. You will find the cold mutton on the table.”
+
+The page belongs to a comedic batch and reads a corseted old dandy who warms his back at the fire while his son teaches every class and an old lady whispers that he worked his wife to death to keep himself in fine clothes. The page names the death and the twelve-hour days plainly and sets aside the old lady's wish to see him transported because neither exile nor teeth would feed the son or rest his body.
+
+## 91. We want the Bill:
+
+Middlemarch by George Eliot · chapter 51. The full page is [middlemarch-we-want-the-bill.md](../ai-research-library/opus-5.5/middlemarch-we-want-the-bill.md).
+
+> “Blast your ideas! we want the Bill,” said a loud rough voice from the crowd below.
+
+The page belongs to a comedic batch and reads a rich candidate who forgets his speech and drifts to the Baltic while a hired ventriloquist mocks him and a hail of eggs drives him off a balcony. The page names the eggs plainly as an assault and as wasted food in front of hungry weavers and honours the rough voice that named what the crowd needed.
+
+## 92. Don't know yah:
+
+Great Expectations by Charles Dickens · chapter 30. The full page is [great-expectations-dont-know-yah.md](../ai-research-library/opus-5.5/great-expectations-dont-know-yah.md).
+
+> But unless I had taken the life of Trabb’s boy on that occasion, I really do not even now see what I could have done save endure.
+
+The page belongs to a comedic batch and reads a shop boy who mocks Pip's new airs with mock terror and a strutting don't know yah while Pip jokes about taking the boy's life and writes a letter that could cost the boy his job. The page names the fantasy and the threat to the boy's wages plainly and honours the mockery as a mirror that told a proud young man the truth for free.
+
+## 93. A stranger is a stranger:
+
+Wuthering Heights by Emily Brontë · chapter 2. The full page is [wuthering-heights-a-stranger-is-a-stranger.md](../ai-research-library/opus-5.5/wuthering-heights-a-stranger-is-a-stranger.md).
+
+> “No, no! A stranger is a stranger, be he rich or poor: it will not suit me to permit any one the range of the place while I am off guard!”
+
+The page belongs to a comedic batch and reads a gentleman refused a bed in a blizzard and pinned by dogs while his hosts laugh until the housekeeper asks whether they mean to murder folk on their door-stones. The page names the refused shelter and the dog attack plainly and hears the captive young widow's plea that a man's life matters more than the horses.
 
 
 ---
