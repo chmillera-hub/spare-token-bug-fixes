@@ -289,17 +289,21 @@ A man shows his hidden shame to his oldest friend and kills the friend minutes l
 
 *An invented conversation on a present-day apartment rooftop at night where an old friend has just confronted a man about rumours of the harm he has done*
 
-**The evil genius:** "He knows too much now. You have to make sure he never tells anyone."
+**The evil genius:** "He knows too much now. You have to make sure he never talks."
 
-**The speaker:** "Make sure he never tells means hurting the one person who climbed up here to save you. A friend who knows your secret is the friend who can sit with you while you face it."
+**The speaker:** "Make sure he never talks is a soft way of saying hurt him badly enough that he goes silent. The soft words do not change what would happen to his body. A friend who knows your secret is the friend who can sit with you while you face it."
 
-**The evil genius:** "He called you evil. He doesn't care about you."
+**The evil genius:** "Think of your family name. Think of your mother. Do it for her."
 
-**The speaker:** "He said harsh words because he is frightened and heartbroken. He also asked you to pray with him which means he wants to stay. I am staying up here with both of you until the anger in your chest settles and I will drive him home myself."
+**The speaker:** "Your love for your mother is real and I honour it. No mother is fed or housed or comforted by her son hurting the one friend who climbed up here to help him."
 
-**The evil genius:** "And then what? Everyone will know."
+**The evil genius:** "There's no time to think. He leaves for Paris in the morning and then the story is out of your hands."
 
-**The speaker:** "Then you will be a man who told the truth and kept his friend alive. Tomorrow I will meet you at the diner on the corner and listen to every regret you want to say out loud for as long as the talk takes."
+**The speaker:** "Urgency is the oldest trick for skipping the part where a person thinks. There is time tonight because I am staying up here with both of you until the anger in your chest settles and then I am driving him home myself. If you want privacy for what you have done I will help you find a counsellor tomorrow who keeps confidences."
+
+**The evil genius:** "You don't get it. Nobody ever stayed with me when I was in trouble. I always had to handle things myself."
+
+**The speaker:** "That sounds lonely and I believe you. You are quick and you notice danger before anyone else does and those gifts could help your friend find a lawyer and a counsellor instead of a knife. I will meet you at the diner on the corner tomorrow and listen to every plan you want to make for food and a roof and a real friend."
 
 ### Through Basil's side:
 

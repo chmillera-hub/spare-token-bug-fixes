@@ -287,17 +287,21 @@ A young wife is brought to a house where nobody will give her a bed and the mast
 
 *An invented phone call in the present day between a woman who has just moved into her new husband's shared farmhouse and two people she calls for advice*
 
-**The evil genius:** "Every marriage has a rough start. Keep your head down and make it work. You chose him."
+**The evil genius:** "Every marriage has a rough start. Keep your head down and make it work."
 
-**The speaker:** "A rough start means she has no bed of her own and her husband's housemate showed her a gun he keeps for killing her husband. Make it work means she stays in a house where two men threaten violence every night."
+**The speaker:** "A rough start is a soft way of saying she has no bed of her own and her husband's housemate showed her a gun he keeps for killing her husband. Make it work means she stays in a house where two men threaten violence every night."
 
-**The evil genius:** "If she leaves now everyone will say I told you so."
+**The evil genius:** "After everything your family spent on that wedding you owe it to them to stay. You chose him."
 
-**The speaker:** "Let them say it. She needs a locked door and a warm meal tonight more than she needs to protect her pride. My spare room is empty and I am getting in my car right now. The drive is twenty minutes and I will be outside her door before dark."
+**The speaker:** "Guilt and debt are tricks for keeping a person in danger. No family is fed or housed by a daughter sleeping in fear and her family would rather lose the wedding money than lose her."
 
-**The evil genius:** "Her husband will be furious."
+**The evil genius:** "You're a wife now and not a little girl. Wives don't run home."
 
-**The speaker:** "Then she will be twenty minutes away from his fury with a friend beside her. When we get to my place I will make tea and sit up with her and listen to everything she has been holding in since the wedding."
+**The speaker:** "A new title does not change who owns her body or her safety. She needs a locked door and a warm meal tonight more than she needs to protect anyone's pride. My spare room is empty and I am getting in my car right now. The drive is twenty minutes and I will be outside her door before dark."
+
+**The evil genius:** "I stayed in my own marriage for thirty years and nobody ever showed up for me either."
+
+**The speaker:** "That sounds lonely and I am sorry nobody showed up for you. You know how to endure and how to hold a household together and those gifts could help her pack tonight and find work and a room of her own. When we get to my place I will make tea and sit up with her and if you want to call me tomorrow I will listen to your thirty years too."
 
 ### Through Hindley's side:
 

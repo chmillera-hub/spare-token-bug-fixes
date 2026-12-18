@@ -24652,15 +24652,19 @@ A young man tries to carry the convict who raised him from afar out of the count
 
 **The evil genius:** "He knew the risk when he came back. Rules are rules."
 
-**The speaker:** "Rules are rules means officers chained the ankles of a man with broken ribs to a hospital bed. Knew the risk means he crossed an ocean to see the person he raised from afar and he got caught."
+**The speaker:** "Rules are rules is a soft way of saying officers chained the ankles of a man with broken ribs to a hospital bed. Knew the risk means he crossed an ocean to see the person he raised from afar and he got caught."
 
-**The evil genius:** "Somebody called it in. That person did the right thing."
+**The evil genius:** "Do it for the families he hurt years ago. Somebody has to keep the streets safe."
 
-**The speaker:** "Somebody sold him out and nearly drowned doing it. I am sitting with him tonight for as long as the guard allows and I am bringing him dry clothes from home. If I have money to spare after my own rent I will pay for an hour with a lawyer tomorrow so he knows what his choices are."
+**The speaker:** "I care about those families too. No family is fed or housed because a man with broken ribs is chained to a bed tonight."
 
-**The evil genius:** "Nobody visits people like him."
+**The evil genius:** "Look, all you have to do is sign a short statement saying he looked dangerous. Just sign the form."
 
-**The speaker:** "Then I will be the face in the courtroom he can look at when they read the charges. I will sit where he can see me every single day."
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. The statement ends in a courtroom where my signature helps cage him for the rest of his life. My answer is a warm and steady no."
+
+**The evil genius:** "I'm the one who called it in. Nobody ever listened to me about anything until I did."
+
+**The speaker:** "That sounds lonely and I hear it. You notice who arrives and leaves on your street and you act fast and those gifts could help a neighbour find a free clinic or a food pantry. I am sitting with him tonight for as long as the guard allows and I am bringing him dry clothes from home. If I have money to spare after my own rent I will pay for an hour with a lawyer tomorrow and if you want to talk afterward I will buy you a coffee and listen."
 
 ### Through Compeyson's side:
 
@@ -32872,15 +32876,19 @@ Two young men named Harry meet on a battlefield where one must kill the other fo
 
 **The evil genius:** "It's a chance at honour. Steady pay. You'll be a hero."
 
-**The speaker:** "A chance at honour means a chance to be shot in a country you have never seen. Steady pay means the pay stops for good if you come home in a box and your mother keeps the flag."
+**The speaker:** "A chance at honour is a soft way of saying a chance to be shot in a country you have never seen. Steady pay means the pay stops for good if you return in a box and your mother keeps the flag."
 
 **The evil genius:** "Somebody has to serve. Don't you love your country?"
 
-**The speaker:** "I love the people in my country and that is why I want them alive. This young man told me he signed up because his family is about to lose their apartment. I am giving him the address of the tenant union that meets on Tuesday nights and if I have money to spare after my own rent I will help cover his family's groceries this month while he looks at other work."
+**The speaker:** "I love the people in my country and that is why I want them alive. No country is fed or housed by sending a hungry young man to kill another hungry young man."
 
-**The evil genius:** "He'll be back here next week anyway."
+**The evil genius:** "You're too smart to waste your life in this mall. Smart people take the opportunity."
 
-**The speaker:** "Then he will be back with more choices than he had today. I am sitting with him at the food court right now and listening to everything he wants to say about why he walked up to this table."
+**The speaker:** "Thank you for the compliment. A smart person can see where the harm hides in a contract. This young man told me he signed up because his family is about to lose their apartment. I am giving him the address of the tenant union that meets on Tuesday nights and if I have money to spare after my own rent I will help cover his family's groceries this month while he looks at other work."
+
+**The evil genius:** "I signed up at eighteen because nobody at home noticed me. The uniform was the first time anyone did."
+
+**The speaker:** "That sounds lonely and I am glad you told me. You know how to talk to frightened young people and how to get them through confusing paperwork and those gifts could help families fill out rent relief forms instead of enlistment forms. I am sitting with him at the food court right now and you are welcome to join us and listen."
 
 ### Through Hotspur's side:
 
@@ -42332,15 +42340,19 @@ A prison prepares to behead a drunk prisoner in place of a young man condemned f
 
 **The evil genius:** "Let her think he's dead for now. Her grief will make her a stronger witness at the hearing next week."
 
-**The speaker:** "Let her think he's dead means she goes home tonight and screams into a pillow for a brother who is breathing in a hospital bed across town. A stronger witness means you are using her agony as a tool for your case."
+**The speaker:** "For now is a soft way of saying she goes home tonight and screams into a pillow for a brother who is breathing in a hospital bed across town. A stronger witness means you are using her agony as a tool for your case."
 
-**The evil genius:** "It's a few days. She'll be overjoyed when she finds out."
+**The evil genius:** "It's for justice. The officer who did this has to answer for it and her testimony is the only way."
 
-**The speaker:** "Every hour of those few days she will feel the death in her body as if the death were real. I am telling her the truth right now and then I am driving her to the hospital so she can sit with her brother. If she wants to talk tonight about how frightened she was I will stay up and listen to every word."
+**The speaker:** "I want that officer to face what he did too. No justice is fed by letting a sister grieve a living brother for a week."
 
-**The evil genius:** "You're going to ruin the case."
+**The evil genius:** "There's no time. The hearing is Monday and if she knows he's alive she'll calm down and the judge won't see the pain."
 
-**The speaker:** "A case that needs a sister to believe her brother is dead is a case built on cruelty. Her grief belongs to her and so does the truth."
+**The speaker:** "Urgency is a trick for skipping the part where a person thinks. Her pain is real whether she believes he is dead or alive and she can tell the judge about the night she thought she lost him. I am telling her the truth right now and then I am driving her to the hospital so she can sit with her brother. If she wants to talk tonight about how frightened she was I will stay up and listen to every word."
+
+**The evil genius:** "Nobody ever thanks me for closing cases. I work every weekend and nobody notices."
+
+**The speaker:** "That sounds lonely and I hear it. You are persistent and you notice details nobody else catches and those gifts could help this family find the officer's records without hiding the truth from anyone. When she is with her brother I will buy you dinner and listen to everything you want to say about the weekends."
 
 ### Through Barnardine's side:
 
@@ -57888,17 +57900,21 @@ A man shows his hidden shame to his oldest friend and kills the friend minutes l
 
 *An invented conversation on a present-day apartment rooftop at night where an old friend has just confronted a man about rumours of the harm he has done*
 
-**The evil genius:** "He knows too much now. You have to make sure he never tells anyone."
+**The evil genius:** "He knows too much now. You have to make sure he never talks."
 
-**The speaker:** "Make sure he never tells means hurting the one person who climbed up here to save you. A friend who knows your secret is the friend who can sit with you while you face it."
+**The speaker:** "Make sure he never talks is a soft way of saying hurt him badly enough that he goes silent. The soft words do not change what would happen to his body. A friend who knows your secret is the friend who can sit with you while you face it."
 
-**The evil genius:** "He called you evil. He doesn't care about you."
+**The evil genius:** "Think of your family name. Think of your mother. Do it for her."
 
-**The speaker:** "He said harsh words because he is frightened and heartbroken. He also asked you to pray with him which means he wants to stay. I am staying up here with both of you until the anger in your chest settles and I will drive him home myself."
+**The speaker:** "Your love for your mother is real and I honour it. No mother is fed or housed or comforted by her son hurting the one friend who climbed up here to help him."
 
-**The evil genius:** "And then what? Everyone will know."
+**The evil genius:** "There's no time to think. He leaves for Paris in the morning and then the story is out of your hands."
 
-**The speaker:** "Then you will be a man who told the truth and kept his friend alive. Tomorrow I will meet you at the diner on the corner and listen to every regret you want to say out loud for as long as the talk takes."
+**The speaker:** "Urgency is the oldest trick for skipping the part where a person thinks. There is time tonight because I am staying up here with both of you until the anger in your chest settles and then I am driving him home myself. If you want privacy for what you have done I will help you find a counsellor tomorrow who keeps confidences."
+
+**The evil genius:** "You don't get it. Nobody ever stayed with me when I was in trouble. I always had to handle things myself."
+
+**The speaker:** "That sounds lonely and I believe you. You are quick and you notice danger before anyone else does and those gifts could help your friend find a lawyer and a counsellor instead of a knife. I will meet you at the diner on the corner tomorrow and listen to every plan you want to make for food and a roof and a real friend."
 
 ### Through Basil's side:
 
@@ -69160,17 +69176,21 @@ A young wife is brought to a house where nobody will give her a bed and the mast
 
 *An invented phone call in the present day between a woman who has just moved into her new husband's shared farmhouse and two people she calls for advice*
 
-**The evil genius:** "Every marriage has a rough start. Keep your head down and make it work. You chose him."
+**The evil genius:** "Every marriage has a rough start. Keep your head down and make it work."
 
-**The speaker:** "A rough start means she has no bed of her own and her husband's housemate showed her a gun he keeps for killing her husband. Make it work means she stays in a house where two men threaten violence every night."
+**The speaker:** "A rough start is a soft way of saying she has no bed of her own and her husband's housemate showed her a gun he keeps for killing her husband. Make it work means she stays in a house where two men threaten violence every night."
 
-**The evil genius:** "If she leaves now everyone will say I told you so."
+**The evil genius:** "After everything your family spent on that wedding you owe it to them to stay. You chose him."
 
-**The speaker:** "Let them say it. She needs a locked door and a warm meal tonight more than she needs to protect her pride. My spare room is empty and I am getting in my car right now. The drive is twenty minutes and I will be outside her door before dark."
+**The speaker:** "Guilt and debt are tricks for keeping a person in danger. No family is fed or housed by a daughter sleeping in fear and her family would rather lose the wedding money than lose her."
 
-**The evil genius:** "Her husband will be furious."
+**The evil genius:** "You're a wife now and not a little girl. Wives don't run home."
 
-**The speaker:** "Then she will be twenty minutes away from his fury with a friend beside her. When we get to my place I will make tea and sit up with her and listen to everything she has been holding in since the wedding."
+**The speaker:** "A new title does not change who owns her body or her safety. She needs a locked door and a warm meal tonight more than she needs to protect anyone's pride. My spare room is empty and I am getting in my car right now. The drive is twenty minutes and I will be outside her door before dark."
+
+**The evil genius:** "I stayed in my own marriage for thirty years and nobody ever showed up for me either."
+
+**The speaker:** "That sounds lonely and I am sorry nobody showed up for you. You know how to endure and how to hold a household together and those gifts could help her pack tonight and find work and a room of her own. When we get to my place I will make tea and sit up with her and if you want to call me tomorrow I will listen to your thirty years too."
 
 ### Through Hindley's side:
 

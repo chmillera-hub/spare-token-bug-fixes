@@ -367,15 +367,19 @@ A prison prepares to behead a drunk prisoner in place of a young man condemned f
 
 **The evil genius:** "Let her think he's dead for now. Her grief will make her a stronger witness at the hearing next week."
 
-**The speaker:** "Let her think he's dead means she goes home tonight and screams into a pillow for a brother who is breathing in a hospital bed across town. A stronger witness means you are using her agony as a tool for your case."
+**The speaker:** "For now is a soft way of saying she goes home tonight and screams into a pillow for a brother who is breathing in a hospital bed across town. A stronger witness means you are using her agony as a tool for your case."
 
-**The evil genius:** "It's a few days. She'll be overjoyed when she finds out."
+**The evil genius:** "It's for justice. The officer who did this has to answer for it and her testimony is the only way."
 
-**The speaker:** "Every hour of those few days she will feel the death in her body as if the death were real. I am telling her the truth right now and then I am driving her to the hospital so she can sit with her brother. If she wants to talk tonight about how frightened she was I will stay up and listen to every word."
+**The speaker:** "I want that officer to face what he did too. No justice is fed by letting a sister grieve a living brother for a week."
 
-**The evil genius:** "You're going to ruin the case."
+**The evil genius:** "There's no time. The hearing is Monday and if she knows he's alive she'll calm down and the judge won't see the pain."
 
-**The speaker:** "A case that needs a sister to believe her brother is dead is a case built on cruelty. Her grief belongs to her and so does the truth."
+**The speaker:** "Urgency is a trick for skipping the part where a person thinks. Her pain is real whether she believes he is dead or alive and she can tell the judge about the night she thought she lost him. I am telling her the truth right now and then I am driving her to the hospital so she can sit with her brother. If she wants to talk tonight about how frightened she was I will stay up and listen to every word."
+
+**The evil genius:** "Nobody ever thanks me for closing cases. I work every weekend and nobody notices."
+
+**The speaker:** "That sounds lonely and I hear it. You are persistent and you notice details nobody else catches and those gifts could help this family find the officer's records without hiding the truth from anyone. When she is with her brother I will buy you dinner and listen to everything you want to say about the weekends."
 
 ### Through Barnardine's side:
 

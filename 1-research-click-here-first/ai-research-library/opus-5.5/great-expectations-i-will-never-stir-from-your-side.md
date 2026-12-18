@@ -293,15 +293,19 @@ A young man tries to carry the convict who raised him from afar out of the count
 
 **The evil genius:** "He knew the risk when he came back. Rules are rules."
 
-**The speaker:** "Rules are rules means officers chained the ankles of a man with broken ribs to a hospital bed. Knew the risk means he crossed an ocean to see the person he raised from afar and he got caught."
+**The speaker:** "Rules are rules is a soft way of saying officers chained the ankles of a man with broken ribs to a hospital bed. Knew the risk means he crossed an ocean to see the person he raised from afar and he got caught."
 
-**The evil genius:** "Somebody called it in. That person did the right thing."
+**The evil genius:** "Do it for the families he hurt years ago. Somebody has to keep the streets safe."
 
-**The speaker:** "Somebody sold him out and nearly drowned doing it. I am sitting with him tonight for as long as the guard allows and I am bringing him dry clothes from home. If I have money to spare after my own rent I will pay for an hour with a lawyer tomorrow so he knows what his choices are."
+**The speaker:** "I care about those families too. No family is fed or housed because a man with broken ribs is chained to a bed tonight."
 
-**The evil genius:** "Nobody visits people like him."
+**The evil genius:** "Look, all you have to do is sign a short statement saying he looked dangerous. Just sign the form."
 
-**The speaker:** "Then I will be the face in the courtroom he can look at when they read the charges. I will sit where he can see me every single day."
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. The statement ends in a courtroom where my signature helps cage him for the rest of his life. My answer is a warm and steady no."
+
+**The evil genius:** "I'm the one who called it in. Nobody ever listened to me about anything until I did."
+
+**The speaker:** "That sounds lonely and I hear it. You notice who arrives and leaves on your street and you act fast and those gifts could help a neighbour find a free clinic or a food pantry. I am sitting with him tonight for as long as the guard allows and I am bringing him dry clothes from home. If I have money to spare after my own rent I will pay for an hour with a lawyer tomorrow and if you want to talk afterward I will buy you a coffee and listen."
 
 ### Through Compeyson's side:
 

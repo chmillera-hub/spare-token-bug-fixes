@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-17",
  "file_count": 3492,
- "total_bytes": 438176613,
+ "total_bytes": 438179781,
  "files": [
   {
    "path": ".gitignore",
@@ -2107,7 +2107,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-i-will-never-stir-from-your-side.md",
    "title": "I will never stir from your side",
-   "bytes": 35258,
+   "bytes": 35840,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-i-will-never-stir-from-your-side.md",
@@ -2692,7 +2692,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-robbd-me-of-my-youth.md",
    "title": "Thou hast robb'd me of my youth",
-   "bytes": 28845,
+   "bytes": 29372,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-robbd-me-of-my-youth.md",
@@ -3160,7 +3160,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 186899,
+   "bytes": 187075,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -3313,7 +3313,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/measure-for-measure-i-will-not-consent-to-die.md",
    "title": "I will not consent to die this day",
-   "bytes": 31240,
+   "bytes": 31893,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/measure-for-measure-i-will-not-consent-to-die.md",
@@ -4474,7 +4474,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-picture-of-dorian-gray-the-face-of-my-soul.md",
    "title": "It is the face of my soul",
-   "bytes": 31508,
+   "bytes": 32165,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-picture-of-dorian-gray-the-face-of-my-soul.md",
@@ -5365,7 +5365,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-is-mr-heathcliff-a-man.md",
    "title": "Is Mr. Heathcliff a man",
-   "bytes": 34622,
+   "bytes": 35195,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-is-mr-heathcliff-a-man.md",

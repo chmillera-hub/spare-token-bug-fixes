@@ -286,15 +286,19 @@ Two young men named Harry meet on a battlefield where one must kill the other fo
 
 **The evil genius:** "It's a chance at honour. Steady pay. You'll be a hero."
 
-**The speaker:** "A chance at honour means a chance to be shot in a country you have never seen. Steady pay means the pay stops for good if you come home in a box and your mother keeps the flag."
+**The speaker:** "A chance at honour is a soft way of saying a chance to be shot in a country you have never seen. Steady pay means the pay stops for good if you return in a box and your mother keeps the flag."
 
 **The evil genius:** "Somebody has to serve. Don't you love your country?"
 
-**The speaker:** "I love the people in my country and that is why I want them alive. This young man told me he signed up because his family is about to lose their apartment. I am giving him the address of the tenant union that meets on Tuesday nights and if I have money to spare after my own rent I will help cover his family's groceries this month while he looks at other work."
+**The speaker:** "I love the people in my country and that is why I want them alive. No country is fed or housed by sending a hungry young man to kill another hungry young man."
 
-**The evil genius:** "He'll be back here next week anyway."
+**The evil genius:** "You're too smart to waste your life in this mall. Smart people take the opportunity."
 
-**The speaker:** "Then he will be back with more choices than he had today. I am sitting with him at the food court right now and listening to everything he wants to say about why he walked up to this table."
+**The speaker:** "Thank you for the compliment. A smart person can see where the harm hides in a contract. This young man told me he signed up because his family is about to lose their apartment. I am giving him the address of the tenant union that meets on Tuesday nights and if I have money to spare after my own rent I will help cover his family's groceries this month while he looks at other work."
+
+**The evil genius:** "I signed up at eighteen because nobody at home noticed me. The uniform was the first time anyone did."
+
+**The speaker:** "That sounds lonely and I am glad you told me. You know how to talk to frightened young people and how to get them through confusing paperwork and those gifts could help families fill out rent relief forms instead of enlistment forms. I am sitting with him at the food court right now and you are welcome to join us and listen."
 
 ### Through Hotspur's side:
 
