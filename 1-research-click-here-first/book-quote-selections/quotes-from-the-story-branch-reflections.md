@@ -4556,3 +4556,101 @@ Quotes from public domain books that the AI research library revisited with a se
 > though I could, perhaps, bear to die, I could not bear to look upon my fate as it approached.
 
 > I lay and dreamed of home and the old Admiral Benbow.
+
+## Hamlet by William Shakespeare · Making night hideous:
+
+### Act I Scene IV · The platform at midnight:
+
+> The air bites shrewdly; it is very cold.
+
+> Angels and ministers of grace defend us!
+
+> Be thou a spirit of health or goblin damn’d,
+
+> Making night hideous, and we fools of nature
+
+> Say, why is this? Wherefore? What should we do?
+
+> But do not go with it.
+
+> He waxes desperate with imagination.
+
+> Something is rotten in the state of Denmark.
+
+## Mary Barton by Elizabeth Gaskell · In comparison with human life:
+
+### Chapter 5 · Carsons' mill and Dunham Street at night:
+
+> "Well, I think it's a fearful sight.
+
+> for there's not a drop o' water to be got.
+
+> And much Carsons will care, for they're well insured
+
+> what were falling timbers or tottering walls, in comparison with human life?
+
+> "Is no one gone for a ladder?" gasped Mary
+
+> the plugs were stiff, and water could not be got.
+
+> but still he never moved his head--he dared not look below.
+
+> dreading, with reason, the trampling of unheeding feet.
+
+## Moby-Dick by Herman Melville · Holding up hope:
+
+### Chapter 48 "The First Lowering" · The open ocean at night:
+
+> Soon we were running through a suffusing wide veil of mist; neither ship nor boat to be seen.
+
+> there is time to kill a fish yet before the squall comes.
+
+> Squall, whale, and harpoon had all blended together; and the whale, merely grazed by the iron, escaped.
+
+> In vain we hailed the other boats
+
+> the sign and symbol of a man without faith, hopelessly holding up hope in the midst of despair.
+
+> Wet, drenched through, and shivering cold, despairing of ship or boat
+
+> The ship had given us up
+
+## The Call of the Wild by Jack London · Go Buck Go:
+
+### Chapter VI "For the Love of a Man" · A cliff and the rapids of Forty-Mile Creek:
+
+> Nothing was too great for Buck to do, when Thornton commanded.
+
+> A thoughtless whim seized Thornton
+
+> “Jump, Buck!” he commanded, sweeping his arm out and over the chasm.
+
+> “No, it is splendid, and it is terrible, too. Do you know, it sometimes makes me afraid.”
+
+> a stretch of wild water in which no swimmer could live.
+
+> above the roar of the churning water shouted: “Go, Buck! Go!”
+
+> as though for a last look
+
+> finding three broken ribs.
+
+## Our Mutual Friend by Charles Dickens · I cannot sit so near it:
+
+### Book the First Chapter 1 · The Thames at nightfall:
+
+> But, in the intensity of her look there was a touch of dread or horror.
+
+> It was money.
+
+> ‘Take that thing off your face.’
+
+> I cannot sit so near it!’
+
+> ‘As if it wasn’t your living! As if it wasn’t meat and drink to you!’
+
+> The very basket that you slept in, the tide washed ashore.
+
+> ‘No. Has a dead man any use for money?
+
+> but Gaffer was no neophyte and had no fancies.
