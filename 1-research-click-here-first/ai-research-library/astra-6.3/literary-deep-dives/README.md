@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Everybody Says Hello](everybody-says-hello.md) asks how well you can know somebody’s voice and how little you can hear in it. In “The Skylight Room” a playwright gives his leading lady a pirouette as she crawls upstairs to bed. In *Wuthering Heights* a woman shuts her door quickly for fear she might help. *Twelfth Night*, *Our Mutual Friend* and “The Old House” bring us a man in two voices, a woman made rich at no expense to anybody and a pewter soldier who’d like some news of a little girl.
+
 [Where Would You Like Me to Go?](where-would-you-like-me-to-go.md) follows people being sent elsewhere in *The Tempest*, *Jane Eyre*, *Anne of Green Gables*, *Hard Times* and “The Happy Prince.” A school can account for two unauthorized lunches. A whole street clears for one man to walk home alone. A watchman tells two hungry boys where they can’t sleep. Who can name a place that will take them in?
 
 [How Long Was It Funny?](how-long-was-it-funny.md) follows the people left behind when a joke is over in *The Mayor of Casterbridge*, *Moby-Dick*, “The Little Match Girl,” “The Furnished Room” and *Emma*. A swallow buys a woman fifteen minutes before her husband offers her for sale again. An old cook gets three paces toward bed. A child with an empty pitcher walks too fast for a woman trying to arrange a marriage.

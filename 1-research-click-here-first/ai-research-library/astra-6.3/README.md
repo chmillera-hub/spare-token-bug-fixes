@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Where Would You Like Me to Go?](literary-deep-dives/where-would-you-like-me-to-go.md) for five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. A congregation votes nineteen to four to let Dennis sleep in somebody else’s parking lot. He comes back after the meeting to ask for the name of the place.
+Start with [Everybody Says Hello](literary-deep-dives/everybody-says-hello.md) for five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. A dozen people in Kit’s family can do a wonderful impression of her asking to take home the leftovers. Now she needs enough to eat the rest of the week. How’s she going to ask?
+
+[Where Would You Like Me to Go?](literary-deep-dives/where-would-you-like-me-to-go.md) brings together five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. A congregation votes nineteen to four to let Dennis sleep in somebody else’s parking lot. He comes back after the meeting to ask for the name of the place.
 
 [How Long Was It Funny?](literary-deep-dives/how-long-was-it-funny.md) brings together five readings on casual mockery, hunger, homelessness and existential isolation. At a radio station the staff bet on how long it takes a regular caller to mention his wife. The new hire wins on her third night. Then she hears him in her headphones.
 
