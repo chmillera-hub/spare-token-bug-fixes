@@ -5202,3 +5202,164 @@ Quotes from public domain books that the AI research library revisited with a se
 > I felt so ashamed because I had to wear this horrid old wincey dress.
 
 > I felt cheered up right away and I enjoyed my trip to the Island with all my might.
+
+## Hard Times by Charles Dickens · I only want a glimpse:
+
+### Book the First Chapter XII The Old Woman · The streets of Coketown:
+
+> It was not the touch he needed most at such a moment
+
+> newly come from a journey.
+
+> didn’t I see you come out of that gentleman’s house?
+
+> have you seen the gentleman?’
+
+> ‘And healthy,’ said the old woman, ‘as the fresh wind?’
+
+> as large and as loud as a Hummobee.’
+
+> ‘Thank you!’ said the old woman, with infinite content.
+
+> I came forty mile by Parliamentary this morning,
+
+> Once a year,
+
+> I ask no more!
+
+> I only want a glimpse
+
+> I have seen you, and you have seen him, and I must make that do.
+
+> ‘An’t you happy?’
+
+> he had not the heart to disappoint her.
+
+> It was the beautifullest bell she had ever heard,
+
+> ‘I must kiss the hand,’ said she, ‘that has worked in this fine factory for a dozen year!’
+
+## Shirley by Charlotte Brontë · No one cared to listen to her:
+
+### Chapter X Old Maids · Miss Mann's parlour in Briarfield:
+
+> Miss Mann was certainly not quite a lovable person.
+
+> Miss Mann did not make herself, or tune her voice, Robert.
+
+> briars and thorns;
+
+> perfect neatness, cleanliness, and comfort
+
+> To avoid excitement was one of Miss Mann's aims in life.
+
+> repaid her only by ingratitude
+
+> Censorious she certainly was.
+
+> not in sympathizing words, but with a sympathizing voice.
+
+> usually met with only coldness and ridicule,
+
+> because no one cared to listen to her;
+
+> be sure that there is a canker somewhere,
+
+> a crumb is not thrown once a year,
+
+> an unwearied watcher by lingering deathbeds;
+
+> Miss Helstone stayed the whole evening
+
+## Les Misérables by Victor Hugo · A smile and a dinner:
+
+### Volume III Book Fifth Chapters I and II Marius Indigent and Marius Poor · The Latin Quarter in Paris:
+
+> days without bread, nights without sleep, evenings without a candle, a hearth without a fire,
+
+> At that moment of his existence when a man needs his pride, because he needs love,
+
+> he dropped his eyes more than once on his dilapidated boots,
+
+> Noble and mysterious triumphs which no eye beholds,
+
+> which he carried off furtively to his attic as though he had stolen it.
+
+> made a profound bow to the butcher’s astonished wife,
+
+> On the first day he ate the meat, on the second he ate the fat, on the third he gnawed the bone.
+
+> Marius returned them on every occasion, saying that he needed nothing.
+
+> But his garments were quitting him.
+
+> As he wished always to appear in mourning, he clothed himself with the night.
+
+> a letter which was cold but full of submission and respect.
+
+> tore it in four pieces, and threw it into the waste-basket.
+
+> talking aloud to himself.
+
+> For sixteen sous he had a smile and a dinner.
+
+## The Four Million by O. Henry · All by my lonely self:
+
+### Lost on Dress Parade · Broadway and a restaurant and a Fifth Avenue mansion in New York:
+
+> Mr. Towers Chandler was pressing his evening suit in his hall bedroom.
+
+> he considered architecture to be truly an art;
+
+> he purchased one gentleman’s evening from the bargain counter of stingy old Father Time.
+
+> to him one evening in the limelight made up for many dark ones.
+
+> her eye was both merry and kind.
+
+> Here was the element that his splendid but solitary periodic feasts had lacked.
+
+> I was on my way to dine all by my lonely self when you came tumbling around the corner.
+
+> It is lonely dining all by one’s self.
+
+> the Bacillus of Brag, the Provincial Plague of Pose
+
+> Haven’t you any work to do in the world that might interest you more?
+
+> We do-nothings are the hardest workers in the land.
+
+> Perhaps if I’d told her the truth instead of all that razzle-dazzle we might—but, confound it! I had to play up to my clothes.
+
+> I would not care how poor he was if I could help him build his way up.
+
+## Little Women by Louisa May Alcott · I'm all alone:
+
+### Part Second Chapter XLII All Alone · The March home and its garret:
+
+> I can’t help seeing that you are very lonely,
+
+> I care more to be loved than when he went away.
+
+> I’d like to try all kinds.
+
+> the more I try to satisfy myself with all sorts of natural affections, the more I seem to want.
+
+> Mine is so elastic, it never seems full now,
+
+> for he lets me read his heart,
+
+> lots of love for ballast
+
+> I never knew how much like heaven this world could be, when two people love and live for one another!
+
+> the natural craving for affection was strong,
+
+> “Wait for me, my friend. I may be a little late, but I shall surely come.”
+
+> I didn’t value him half enough when I had him,
+
+> for everyone seems going away from me, and I’m all alone.
+
+> as if it were a promise yet to be fulfilled,
+

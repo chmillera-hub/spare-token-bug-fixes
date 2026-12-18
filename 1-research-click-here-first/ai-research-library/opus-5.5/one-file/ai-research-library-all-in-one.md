@@ -245,6 +245,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - hard-times-by-twelve-oclock-at-noon.md
 - hard-times-girl-number-twenty-unable-to-define-a-horse.md
 - hard-times-how-yo-are-awlus-right.md
+- hard-times-i-only-want-a-glimpse.md
 - hard-times-the-garden-that-should-have-bloomed.md
 - hard-times-the-life-of-solitude-among-a-familiar-crowd.md
 - hard-times-the-person-i-most-like-to-feed.md
@@ -325,6 +326,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - king-richard-ii-i-live-with-bread-like-you.md
 - king-richard-iii-if-sorrow-can-admit-society.md
 - king-richard-iii-wheres-thy-conscience-now.md
+- les-miserables-a-smile-and-a-dinner.md
 - les-miserables-dreadful-not-to-live.md
 - les-miserables-give-me-back-my-money.md
 - les-miserables-in-the-elephant.md
@@ -357,6 +359,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - little-women-angry-nearly-every-day-of-my-life.md
 - little-women-bread-and-milk.md
 - little-women-elegant-or-die.md
+- little-women-im-all-alone.md
 - little-women-it-died-in-my-lap.md
 - little-women-like-looking-at-a-picture.md
 - little-women-love-casts-out-fear.md
@@ -481,6 +484,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - shirley-go-you-shall-not.md
 - shirley-had-he-but-seen-me.md
 - shirley-like-a-brigand-who-demanded-my-purse.md
+- shirley-no-one-cared-to-listen-to-her.md
 - silas-marner-any-father-but-one.md
 - silas-marner-if-theres-good-anywhere.md
 - silas-marner-lined-with-downy-patience.md
@@ -511,6 +515,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-creature-who-stayed-until-the-grave.md
 - the-creatures-emotional-family-after-the-cottage.md
 - the-fortress-lifestyle-and-the-voice-that-wont-shut-up.md
+- the-four-million-all-by-my-lonely-self.md
 - the-four-million-crying-over-her-bill-of-fare.md
 - the-four-million-every-door-was-painted-green.md
 - the-four-million-good-bye-billy-jackson.md
@@ -702,8 +707,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (84 pages):
+### Added 18 December 2026 (89 pages):
 
+- [I'm all alone](little-women-im-all-alone.md): a mega deep dive on Little Women part second chapter 42 where Jo March admits to her mother that she is lonely and that her heart grows more elastic the more love she pours into it and then reads her sister Amy's letter about being loved and finds in the garret a note from Professor Bhaer that says wait for me my friend and cries on a rag bag against the rain because everyone seems to be going away from her
+- [All by my lonely self](the-four-million-all-by-my-lonely-self.md): a mega deep dive on O. Henry's story Lost on Dress Parade where a clerk earning eighteen dollars a week saves for ten weeks to rent one evening of looking rich and invites a kind young woman who slipped on the ice to dine with him because he was dining all by his lonely self and then hides his love of architecture behind an invented yacht while she hides her wealth behind a borrowed hat and each walks home to describe the person the other was hiding
+- [A smile and a dinner](les-miserables-a-smile-and-a-dinner.md): a mega deep dive on Les Misérables volume three book five chapters 1 and 2 where Marius estranged from his rich grandfather lives three days on one mutton cutlet and returns every coin his aunt sends and goes out after dark so his turned green coat looks like mourning while his grandfather tears his letter in four pieces and talks aloud to him in an empty room and the one warmth in Marius's day is the smile he gets with his sixteen-sou dinner
+- [No one cared to listen to her](shirley-no-one-cared-to-listen-to-her.md): a mega deep dive on Shirley chapter 10 where Caroline Helstone visits the sharp-tongued old maid Miss Mann whom she once mocked with her cousin Robert and sits under her stony stare until a sympathizing voice opens the story of a woman who wore out her health nursing her dying family and supports a ruined relative and who never spoke of herself because no one cared to listen to her
+- [I only want a glimpse](hard-times-i-only-want-a-glimpse.md): a mega deep dive on Hard Times book the first chapter 12 where an old woman in her holiday clothes who rides forty miles by train and walks nine miles each way once a year on her savings stops the weaver Stephen Blackpool to ask how the rich mill owner looked because she wants nothing more than a glimpse of him and kisses Stephen's hand and gazes at the mill as if its thunder were music while the book later reveals she is the mother the boastful owner keeps away
 - [I've never belonged to anybody](anne-of-green-gables-ive-never-belonged-to-anybody.md): a mega deep dive on Anne of Green Gables chapter 2 where an orphaned girl in an ugly borrowed uniform who planned to sleep in a cherry tree if nobody claimed her holds out her hand first to a farmer so shy that a strange girl frightens him more than a lion and pours out that she has never belonged to anybody and is dreadfully thin and too homely to be wanted while he decides he cannot tell her that he and his sister ordered a boy. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
 - [Thinking of its wings and never flying](middlemarch-thinking-of-its-wings-and-never-flying.md): a mega deep dive on Middlemarch chapter 29 where the narrator turns from Dorothea to her cold elderly husband Mr. Casaubon and reveals a frail anxious scholar who married because he felt lonely and chose a young wife partly as unpaid help and believed his happiness would begin and whose soul flutters thinking of its wings and never flying while he keeps a scornful review locked in his drawer and lets his wife into his study because she pleads and for no other reason. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
 - [Why do you keep it there](little-dorrit-why-do-you-keep-it-there.md): a mega deep dive on Little Dorrit Book the First chapter 24 where a young seamstress born in a debtors' prison hides her tears from the kind man she secretly loves and tells her friend Maggy a fairy tale about a tiny woman who lives alone spinning and guards the bright shadow of someone who passed by long ago until a Princess asks why do you keep it there and the tiny woman dies with the shadow sinking into her grave while Maggy says they ought to have taken her to the hospital. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
@@ -2070,6 +2080,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [I'm all alone](little-women-im-all-alone.md): a mega deep dive on Little Women part second chapter 42 where Jo March admits to her mother that she is lonely and that her heart grows more elastic the more love she pours into it and then reads her sister Amy's letter about being loved and finds in the garret a note from Professor Bhaer that says wait for me my friend and cries on a rag bag against the rain because everyone seems to be going away from her
+- [All by my lonely self](the-four-million-all-by-my-lonely-self.md): a mega deep dive on O. Henry's story Lost on Dress Parade where a clerk earning eighteen dollars a week saves for ten weeks to rent one evening of looking rich and invites a kind young woman who slipped on the ice to dine with him because he was dining all by his lonely self and then hides his love of architecture behind an invented yacht while she hides her wealth behind a borrowed hat and each walks home to describe the person the other was hiding
+- [A smile and a dinner](les-miserables-a-smile-and-a-dinner.md): a mega deep dive on Les Misérables volume three book five chapters 1 and 2 where Marius estranged from his rich grandfather lives three days on one mutton cutlet and returns every coin his aunt sends and goes out after dark so his turned green coat looks like mourning while his grandfather tears his letter in four pieces and talks aloud to him in an empty room and the one warmth in Marius's day is the smile he gets with his sixteen-sou dinner
+- [No one cared to listen to her](shirley-no-one-cared-to-listen-to-her.md): a mega deep dive on Shirley chapter 10 where Caroline Helstone visits the sharp-tongued old maid Miss Mann whom she once mocked with her cousin Robert and sits under her stony stare until a sympathizing voice opens the story of a woman who wore out her health nursing her dying family and supports a ruined relative and who never spoke of herself because no one cared to listen to her
+- [I only want a glimpse](hard-times-i-only-want-a-glimpse.md): a mega deep dive on Hard Times book the first chapter 12 where an old woman in her holiday clothes who rides forty miles by train and walks nine miles each way once a year on her savings stops the weaver Stephen Blackpool to ask how the rich mill owner looked because she wants nothing more than a glimpse of him and kisses Stephen's hand and gazes at the mill as if its thunder were music while the book later reveals she is the mother the boastful owner keeps away
 - [I've never belonged to anybody](anne-of-green-gables-ive-never-belonged-to-anybody.md): a mega deep dive on Anne of Green Gables chapter 2 where an orphaned girl in an ugly borrowed uniform who planned to sleep in a cherry tree if nobody claimed her holds out her hand first to a farmer so shy that a strange girl frightens him more than a lion and pours out that she has never belonged to anybody and is dreadfully thin and too homely to be wanted while he decides he cannot tell her that he and his sister ordered a boy. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
 - [Thinking of its wings and never flying](middlemarch-thinking-of-its-wings-and-never-flying.md): a mega deep dive on Middlemarch chapter 29 where the narrator turns from Dorothea to her cold elderly husband Mr. Casaubon and reveals a frail anxious scholar who married because he felt lonely and chose a young wife partly as unpaid help and believed his happiness would begin and whose soul flutters thinking of its wings and never flying while he keeps a scornful review locked in his drawer and lets his wife into his study because she pleads and for no other reason. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
 - [Why do you keep it there](little-dorrit-why-do-you-keep-it-there.md): a mega deep dive on Little Dorrit Book the First chapter 24 where a young seamstress born in a debtors' prison hides her tears from the kind man she secretly loves and tells her friend Maggy a fairy tale about a tiny woman who lives alone spinning and guards the bright shadow of someone who passed by long ago until a Princess asks why do you keep it there and the tiny woman dies with the shadow sinking into her grave while Maggy says they ought to have taken her to the hospital. Part of a thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the longing to the harm to a person and estimating the person's connection measure and on keeping every person's needs in view the whole time.
@@ -2753,6 +2768,26 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, thirty-fourth batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder: an old woman who spends her savings once a year to stand across from her rich son's door for one glimpse and a sharp-tongued old maid who nursed the dying and never spoke of herself because no one cared to listen and a young man estranged from his grandfather whose one daily warmth is a smile at a restaurant desk and a lonely clerk who rents one evening of looking rich and loses the woman who wanted his real life and a writer in a full house who finds a note that says wait for me and cries that she is all alone:
+
+- **A glimpse can be the whole of a connection when a powerful person sets the distance:** Mrs. Pegler walked eighteen miles and spent her savings for a few seconds of seeing her son because he had asked her to stay away which means the person with money and a reputation decided how much of him she was allowed.
+- **Pride can travel through a body that has nothing else:** the old woman straightened her own figure and held up her head while asking whether the gentleman was portly and bold which means love for someone far away can show itself in the posture of the person who misses him.
+- **Connection by proxy is real and it is thin:** she said I have seen you and you have seen him and I must make that do which means a stranger who stood near a loved one can carry a crumb of closeness while the eyes go dim with what is missing.
+- **Mockery builds the wall around a lonely person one joke at a time:** Robert called Miss Mann a briar and a Medusa and Caroline once laughed along which means ordinary people help isolate someone every time a laugh replaces a visit.
+- **Silence about oneself can be the result of nobody listening:** Miss Mann never spoke of her own life because no one cared to listen which means a person who talks about everyone else in sharp words may be filling the space where her own story was never asked for.
+- **A sympathizing voice can open a door that sympathizing words cannot:** Caroline spoke softly in tone instead of offering comforting phrases which means warmth carried in the voice lets a person feel cared for without feeling pitied.
+- **Caregivers left alone can lose their health and their company together:** Miss Mann wore out her body watching by deathbeds and was repaid with ingratitude which means a town that leaves one person nursing the dying leaves that person to grow ill and lonely at once.
+- **Two proud people can keep each other out of reach while both are aching:** Marius returned every coin while his grandfather tore up his letter and talked aloud to him in an empty room which means pride on both sides can cost a young man his bread and an old man his company.
+- **One smile a day can be a lifeline:** for sixteen sous Marius had a smile and a dinner and Hugo names the smile first which means a kind face at a counter may be the brightest moment in a lonely person's whole day.
+- **Clothing the grief in darkness deepens the isolation:** Marius went out after nightfall so his green coat would look like mourning which means loyalty to a loss can shrink the hours in which a person meets anyone at all.
+- **Naming loneliness out loud is the most powerful sentence in a meeting:** Towers Chandler said he was dining all by his lonely self and won Marian's company in a single breath which means stating the need upfront does what a costume cannot.
+- **A costume attracts people to the costume:** Chandler invented a yacht and clubs and lost a woman who wanted a man with work to do in the world which means a mask worn to be admired can hide the exact quality the other person was looking for.
+- **Both people at a table may be wearing masks:** Marian was a rich woman in a borrowed hat while Chandler was a clerk in a rented evening which means two lonely people can sit face to face and each fall for the other's disguise.
+- **A heart filled with love grows larger instead of fuller:** Jo said the more she tried to satisfy herself with natural affections the more she seemed to want and her heart was so elastic it never felt full which means asking a lonely person to be satisfied with the love she has asks a stretching heart to shrink.
+- **A full house can hold a person who is all alone:** Jo cried that everyone seemed to be going away while her parents sat downstairs which means loneliness is about the particular closeness a person needs and not the number of people under the roof.
+- **Waiting and hoping are different acts:** Jo held the Professor's old note as a promise yet to be fulfilled which means a person can turn a remembered kindness into a letter instead of a vigil.
+- **The single moment that stood out most in this batch:** Victor Hugo wrote that for sixteen sous Marius had a smile and a dinner and put the smile before the dinner which means a novelist counted a kind face as part of a starving young man's nourishment and listed it first.
 
 ## Mega deep dives, thirty-third batch on hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent drawn only from books already in the source texts folder: a man marooned three years who kneels before the first person to find him and asks for cheese and a woman bedridden fifteen years in a dark room who lets a curious visitor raise the curtain and a young seamstress who tells her secret love as a fairy tale about a tiny woman guarding a shadow and a cold aging scholar who married because he felt lonely and cannot let his wife near his fears and an orphan who has never belonged to anybody holding out her hand first to a farmer too shy to speak:
 
@@ -40777,6 +40812,389 @@ Source: Hard Times, by Charles Dickens (1854), Book 2, Chapter 5, quoted from th
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hard-times-i-only-want-a-glimpse.md
+
+# I only want a glimpse
+
+**Emotional energy:** Muddy-shoed and glowing and quietly heartbreaking because an old woman in her plain holiday clothes travels forty miles by train and walks nine miles on foot to stand across the street from a rich man's door for one glimpse of him and when he does not appear she asks a weaver how the gentleman looked and drinks in every word and kisses the weaver's hand because it has worked in the gentleman's factory and stands in the smoke gazing up at the building as if its thunder were music.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch keeps turning to hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent. The old woman in this passage spends her savings for one glimpse a year of a man who has forbidden her to stand near him which means her connection measure sits at a fraction of one percent and her whole year bends toward a few seconds of seeing him on his doorstep. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors her pride and her longing as fully valid and names plainly the rich man who keeps his own mother at a distance to protect a story about himself.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with hard-times.
+
+1. [The passage](#the-passage)
+2. [It was not the touch he needed most at such a moment](#it-was-not-the-touch-he-needed-most-at-such-a-moment)
+3. [Newly come from a journey](#newly-come-from-a-journey)
+4. [Didn't I see you come out of that gentleman's house](#didnt-i-see-you-come-out-of-that-gentlemans-house)
+5. [Have you seen the gentleman](#have-you-seen-the-gentleman)
+6. [Portly bold outspoken and hearty](#portly-bold-outspoken-and-hearty)
+7. [As the fresh wind](#as-the-fresh-wind)
+8. [As large and as loud as a Hummobee](#as-large-and-as-loud-as-a-hummobee)
+9. [Thank you said the old woman with infinite content](#thank-you-said-the-old-woman-with-infinite-content)
+10. [I came forty mile by Parliamentary this morning](#i-came-forty-mile-by-parliamentary-this-morning)
+11. [Once a year](#once-a-year)
+12. [That's enough for me I ask no more](#thats-enough-for-me-i-ask-no-more)
+13. [But he's late this year and I have not seen him](#but-hes-late-this-year-and-i-have-not-seen-him)
+14. [I only want a glimpse](#i-only-want-a-glimpse-1)
+15. [I have seen you and you have seen him and I must make that do](#i-have-seen-you-and-you-have-seen-him-and-i-must-make-that-do)
+16. [With all submission to the patricians of Coketown](#with-all-submission-to-the-patricians-of-coketown)
+17. [An't you happy](#ant-you-happy)
+18. [He had not the heart to disappoint her](#he-had-not-the-heart-to-disappoint-her)
+19. [They don't follow you to the Factory](#they-dont-follow-you-to-the-factory)
+20. [The beautifullest bell she had ever heard](#the-beautifullest-bell-she-had-ever-heard)
+21. [I must kiss the hand](#i-must-kiss-the-hand)
+22. [A something neither out of time nor place](#a-something-neither-out-of-time-nor-place)
+23. [She was gazing at it](#she-was-gazing-at-it)
+24. [From the longing to the body](#from-the-longing-to-the-body)
+25. [One glimpse in three hundred sixty-five days](#one-glimpse-in-three-hundred-sixty-five-days)
+26. [Keeping every need in view](#keeping-every-need-in-view)
+27. [A rehearsal on the doorstep](#a-rehearsal-on-the-doorstep)
+28. [The flourishing game across the street from the mill](#the-flourishing-game-across-the-street-from-the-mill)
+29. [An evil genius and a speaker in a corner office](#an-evil-genius-and-a-speaker-in-a-corner-office)
+30. [Through Bounderby's side](#through-bounderbys-side)
+31. [A station bench shared with Abel Magwitch](#a-station-bench-shared-with-abel-magwitch)
+32. [The same glimpse on a phone screen](#the-same-glimpse-on-a-phone-screen)
+33. [The emotional family on the platform](#the-emotional-family-on-the-platform)
+34. [Prediction and alternative route](#prediction-and-alternative-route)
+35. [A place set at the table](#a-place-set-at-the-table)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Hard Times* · Book the First Chapter XII The Old Woman · The streets of Coketown outside Mr. Bounderby's house and mill**
+
+Coketown is a smoky mill town of red brick and machinery. Stephen Blackpool is a weaver who has worked at a loom for years and lives in poverty. He has just left the house of his employer Josiah Bounderby who is a rich banker and mill owner and who boasts constantly that his mother abandoned him as a baby and that he raised himself out of the gutter by his own effort. Stephen went to ask Bounderby whether a poor man could ever be free of a marriage that had ruined his life and was told no. As he walks away in sorrow he feels a touch on his arm.
+
+[Read lines 3050–3190 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/hard-times.txt#L3050-L3190) · [Project Gutenberg 786](https://www.gutenberg.org/ebooks/786)
+
+> OLD STEPHEN descended the two white steps, shutting the black door with
+> the brazen door-plate, by the aid of the brazen full-stop, to which he
+> gave a parting polish with the sleeve of his coat, observing that his hot
+> hand clouded it.  He crossed the street with his eyes bent upon the
+> ground, and thus was walking sorrowfully away, when he felt a touch upon
+> his arm.
+>
+> It was not the touch he needed most at such a moment—the touch that could
+> calm the wild waters of his soul, as the uplifted hand of the sublimest
+> love and patience could abate the raging of the sea—yet it was a woman’s
+> hand too.  It was an old woman, tall and shapely still, though withered
+> by time, on whom his eyes fell when he stopped and turned.  She was very
+> cleanly and plainly dressed, had country mud upon her shoes, and was
+> newly come from a journey.  The flutter of her manner, in the unwonted
+> noise of the streets; the spare shawl, carried unfolded on her arm; the
+> heavy umbrella, and little basket; the loose long-fingered gloves, to
+> which her hands were unused; all bespoke an old woman from the country,
+> in her plain holiday clothes, come into Coketown on an expedition of rare
+> occurrence.  Remarking this at a glance, with the quick observation of
+> his class, Stephen Blackpool bent his attentive face—his face, which,
+> like the faces of many of his order, by dint of long working with eyes
+> and hands in the midst of a prodigious noise, had acquired the
+> concentrated look with which we are familiar in the countenances of the
+> deaf—the better to hear what she asked him.
+>
+> ‘Pray, sir,’ said the old woman, ‘didn’t I see you come out of that
+> gentleman’s house?’ pointing back to Mr. Bounderby’s.  ‘I believe it was
+> you, unless I have had the bad luck to mistake the person in following?’
+>
+> ‘Yes, missus,’ returned Stephen, ‘it were me.’
+>
+> ‘Have you—you’ll excuse an old woman’s curiosity—have you seen the
+> gentleman?’
+>
+> ‘Yes, missus.’
+>
+> ‘And how did he look, sir?  Was he portly, bold, outspoken, and hearty?’
+> As she straightened her own figure, and held up her head in adapting her
+> action to her words, the idea crossed Stephen that he had seen this old
+> woman before, and had not quite liked her.
+>
+> ‘O yes,’ he returned, observing her more attentively, ‘he were all that.’
+>
+> ‘And healthy,’ said the old woman, ‘as the fresh wind?’
+>
+> ‘Yes,’ returned Stephen.  ‘He were ett’n and drinking—as large and as
+> loud as a Hummobee.’
+>
+> ‘Thank you!’ said the old woman, with infinite content.  ‘Thank you!’
+>
+> He certainly never had seen this old woman before.  Yet there was a vague
+> remembrance in his mind, as if he had more than once dreamed of some old
+> woman like her.
+>
+> She walked along at his side, and, gently accommodating himself to her
+> humour, he said Coketown was a busy place, was it not?  To which she
+> answered ‘Eigh sure!  Dreadful busy!’  Then he said, she came from the
+> country, he saw?  To which she answered in the affirmative.
+>
+> ‘By Parliamentary, this morning.  I came forty mile by Parliamentary this
+> morning, and I’m going back the same forty mile this afternoon.  I walked
+> nine mile to the station this morning, and if I find nobody on the road
+> to give me a lift, I shall walk the nine mile back to-night.  That’s
+> pretty well, sir, at my age!’ said the chatty old woman, her eye
+> brightening with exultation.
+>
+> ‘’Deed ’tis.  Don’t do’t too often, missus.’
+>
+> ‘No, no.  Once a year,’ she answered, shaking her head.  ‘I spend my
+> savings so, once every year.  I come regular, to tramp about the streets,
+> and see the gentlemen.’
+>
+> ‘Only to see ’em?’ returned Stephen.
+>
+> ‘That’s enough for me,’ she replied, with great earnestness and interest
+> of manner.  ‘I ask no more!  I have been standing about, on this side of
+> the way, to see that gentleman,’ turning her head back towards Mr.
+> Bounderby’s again, ‘come out.  But, he’s late this year, and I have not
+> seen him.  You came out instead.  Now, if I am obliged to go back without
+> a glimpse of him—I only want a glimpse—well!  I have seen you, and you
+> have seen him, and I must make that do.’  Saying this, she looked at
+> Stephen as if to fix his features in her mind, and her eye was not so
+> bright as it had been.
+>
+> With a large allowance for difference of tastes, and with all submission
+> to the patricians of Coketown, this seemed so extraordinary a source of
+> interest to take so much trouble about, that it perplexed him.  But they
+> were passing the church now, and as his eye caught the clock, he
+> quickened his pace.
+>
+> He was going to his work? the old woman said, quickening hers, too, quite
+> easily.  Yes, time was nearly out.  On his telling her where he worked,
+> the old woman became a more singular old woman than before.
+>
+> ‘An’t you happy?’ she asked him.
+>
+> ‘Why—there’s awmost nobbody but has their troubles, missus.’  He answered
+> evasively, because the old woman appeared to take it for granted that he
+> would be very happy indeed, and he had not the heart to disappoint her.
+> He knew that there was trouble enough in the world; and if the old woman
+> had lived so long, and could count upon his having so little, why so much
+> the better for her, and none the worse for him.
+>
+> ‘Ay, ay!  You have your troubles at home, you mean?’ she said.
+>
+> ‘Times.  Just now and then,’ he answered, slightly.
+>
+> ‘But, working under such a gentleman, they don’t follow you to the
+> Factory?’
+>
+> No, no; they didn’t follow him there, said Stephen.  All correct there.
+> Everything accordant there.  (He did not go so far as to say, for her
+> pleasure, that there was a sort of Divine Right there; but, I have heard
+> claims almost as magnificent of late years.)
+>
+> They were now in the black by-road near the place, and the Hands were
+> crowding in.  The bell was ringing, and the Serpent was a Serpent of many
+> coils, and the Elephant was getting ready.  The strange old woman was
+> delighted with the very bell.  It was the beautifullest bell she had ever
+> heard, she said, and sounded grand!
+>
+> She asked him, when he stopped good-naturedly to shake hands with her
+> before going in, how long he had worked there?
+>
+> ‘A dozen year,’ he told her.
+>
+> ‘I must kiss the hand,’ said she, ‘that has worked in this fine factory
+> for a dozen year!’  And she lifted it, though he would have prevented
+> her, and put it to her lips.  What harmony, besides her age and her
+> simplicity, surrounded her, he did not know, but even in this fantastic
+> action there was a something neither out of time nor place: a something
+> which it seemed as if nobody else could have made as serious, or done
+> with such a natural and touching air.
+>
+> He had been at his loom full half an hour, thinking about this old woman,
+> when, having occasion to move round the loom for its adjustment, he
+> glanced through a window which was in his corner, and saw her still
+> looking up at the pile of building, lost in admiration.  Heedless of the
+> smoke and mud and wet, and of her two long journeys, she was gazing at
+> it, as if the heavy thrum that issued from its many stories were proud
+> music to her.
+
+### It was not the touch he needed most at such a moment:
+
+Stephen walks away from Bounderby's door with his eyes on the ground and feels a touch on his arm and it is not the touch he needs most at such a moment which would be the touch of the woman he loves. The words open the passage with two lonely people meeting by accident because a weaver in despair is touched by a stranger who longs for someone else. The library honors the touch because a hand on the arm of a man walking away in sorrow is a small human contact on a heavy day which means even the wrong touch reminds him he is not invisible. The library also names that the touch arrives without asking because the old woman reaches out to a stranger in the street. A touch that is not the one he needed is a touch all the same on a day when nobody else reached for him.
+
+### Newly come from a journey:
+
+The old woman is tall and shapely though withered by time and very cleanly and plainly dressed with country mud on her shoes and is newly arrived from a journey carrying a spare shawl and a heavy umbrella and a little basket and wearing loose long-fingered gloves her hands are not used to. The words show a woman dressed in her best for a rare trip because every detail says she saved and planned for this day. The library honors the gloves and the shawl because a person who puts on her holiday clothes and gloves she rarely wears is treating this day as sacred which means the trip carries the whole weight of her year. The library also names the country mud because it shows how far she walked before she reached the train. Country mud and borrowed gloves are the marks of a pilgrimage made on foot.
+
+### Didn't I see you come out of that gentleman's house:
+
+She asks whether she saw him leave that gentleman's house and points back to Bounderby's and says she believes it was him unless she has had the bad luck to mistake the person she followed. The words reveal that she has been watching the door and followed Stephen from it because anyone who has been near the gentleman carries something of him. The library honors the following because a person who longs for someone she cannot approach may reach for anyone who has stood near him which means Stephen is her bridge to the man she cannot reach. The library also names that following a stranger takes courage for an old woman in a loud town. Following a man from that gentleman's house is longing reaching for the nearest thread.
+
+### Have you seen the gentleman:
+
+She asks Stephen to excuse an old woman's curiosity and asks whether he has seen the gentleman and how he looked. The words show her longing for news of one person because every question circles back to him. The library honors the questions because a person who cannot see someone she loves asks everyone who has seen him for every detail which means her curiosity is love asking for crumbs. The library also names that she never says his name because the book later reveals she has promised to keep her connection to him secret. Have you seen the gentleman is a mother asking a stranger to describe her own son.
+
+### Portly bold outspoken and hearty:
+
+She asks whether he was portly and bold and outspoken and hearty and as she speaks she straightens her own figure and holds up her head as if acting out the words. The words show her pride in him because she describes the man she hopes he is and stands taller as she does. The library honors the straightening because a person who mirrors the strength she hopes for in someone she loves is sharing in his strength in the one way left to her which means her posture is love made visible. The library also names that Stephen feels he has seen her before and did not quite like her because the book shows that she has stood watching outside the house in other years. Portly and bold and hearty is a mother's picture of a son she is not allowed to visit.
+
+### As the fresh wind:
+
+She asks whether he was healthy as the fresh wind and Stephen says yes. The words show her deepest worry because more than his size or his manner she needs to know that his body is well. The library honors the question because a person who loves someone from afar fears most for his health since she would never hear if he fell ill which means healthy as the fresh wind is the answer she traveled forty miles to hear. The library also names that a mother who is shut out of her son's life has no way to nurse him if he sickens. Healthy as the fresh wind is a mother's prayer asked of a stranger.
+
+### As large and as loud as a Hummobee:
+
+Stephen says the gentleman was eating and drinking as large and as loud as a Hummobee which is his way of saying a humblebee. The words carry gentle comedy because Stephen compares the booming rich man to a big buzzing bee. The library laughs with the picture because a humblebee is round and loud and busy which fits a blustering man perfectly. The library also reads the bee for its gift because a bumblebee is industrious and keeps its whole hive alive which means the picture hints at a strength Bounderby could grow into if he cared for the people of his hive. As large and as loud as a Hummobee is a weaver making an old woman smile with a picture she can carry home.
+
+### Thank you said the old woman with infinite content:
+
+She says thank you with infinite content and thank you again. The words show how little she needs to feel joy because a single report of his health fills her with deep satisfaction. The library honors the content because a person who is grateful for a scrap of news is showing how long her heart has gone without contact which means a few words from a stranger are a feast. The library also names that infinite content over one sentence is a measure of how far she has been pushed from the person she loves. Infinite content from one sentence of news is a heart that has learned to live on very little.
+
+### I came forty mile by Parliamentary this morning:
+
+She says she came forty miles this morning on the cheap train and is going back the same forty miles this afternoon and walked nine miles to the station and if nobody gives her a lift she will walk the nine miles back tonight and says that is pretty well at her age with her eye bright with exultation. The words show the bodily cost of her longing because an old woman travels eighty miles and walks eighteen in a single day. The library names the cost plainly because an elderly person walking eighteen miles in a day and riding long hours on a cheap train risks exhaustion of body and falls and cold on the road home at night which means her love for one glimpse puts her mind and body at real risk. The library honors her exultation because she is proud of her strength and has every right to be. Forty miles and nine on foot is a mother's love measured in blistered feet.
+
+### Once a year:
+
+Stephen tells her not to do it too often and she says no and once a year and that she spends her savings so once every year and comes regularly to tramp the streets and see the gentlemen. The words reveal the ritual because she has made this journey every year and spends her savings on it. The library honors the ritual because a person who sets aside her savings all year for one day near someone she loves is building her whole life around a thread of connection which means once a year is the heartbeat of her year. The library also names that her savings could buy food and fuel which means she chooses connection over comfort and pays for it in her body. Once a year is a whole year's longing spent in one day.
+
+### That's enough for me I ask no more:
+
+Stephen asks whether she visits just to see them and she says that is enough for her and that she asks no more. The words show how small her request has grown because she has learned to ask for nothing but a look. The library honors her contentment as a real feeling and also names plainly that a mother who asks for nothing more than a glimpse of her son has been trained by his refusal to shrink her longing which means her I ask no more is the sound of a need made small by a person with power over her. The library also names that asking for nothing more keeps her safe from another refusal. I ask no more is a longing that learned to fit inside a doorway.
+
+### But he's late this year and I have not seen him:
+
+She says she has been standing across the way waiting to see the gentleman step out but he is late this year and she has not seen him. The words show the risk of her ritual because a whole year's journey can end without the glimpse she traveled for. The library honors the waiting because a person who stands for hours across a street watching a door is pouring her whole hope into a few seconds that may never arrive which means his lateness steals her year. The library also names that the gentleman has no idea she is there because she stands in the street like a stranger. He's late this year is a mother's year hanging on one opening of a door.
+
+### I only want a glimpse:
+
+She says that if she is obliged to go back without a glimpse of him and that she wants nothing but a glimpse. The words are the title of this page because they name her whole longing in four words. The library honors the glimpse because a person whose connection to someone she loves has shrunk to a single look a year is holding on with her last thread which means a glimpse is all the closeness she is allowed. The library also names plainly that a mother who should be at her son's table is reduced to begging the street for a glimpse because her son decided she must stay away. I only want a glimpse is a connection measure smaller than one percent spoken with a smile.
+
+### I have seen you and you have seen him and I must make that do:
+
+She says she has seen Stephen and Stephen has seen the gentleman and she must make that do and she looks at Stephen as if to fix his features in her mind and her eye is not so bright as it had been. The words show a mother settling for connection by proxy because seeing someone who saw her son is the closest she can get this year. The library honors the settling because a person who memorizes the face of a stranger who stood near the one she loves is making the most of the smallest thread which means Stephen's face will be her keepsake for the year. The library also names that her eye dims because the substitute cannot replace the glimpse. I must make that do is longing accepting a shadow because the person has been withheld.
+
+### With all submission to the patricians of Coketown:
+
+The narrator says that with a large allowance for difference of tastes and with all submission to the patricians of Coketown this seemed so extraordinary a source of interest that it puzzled Stephen. The words carry the narrator's irony because he bows sarcastically to the rich men of the town whom nobody in their right mind would travel eighty miles to admire. The library honors the irony because the narrator is pointing out that the rich men of Coketown have done nothing to earn such devotion which means the old woman's love is for something other than Bounderby's wealth. The library also names that Stephen's puzzlement is fair because he has just been coldly refused by the man she adores. With all submission to the patricians is a narrator laughing at the power that the old woman forgives.
+
+### An't you happy:
+
+On learning where he works the old woman asks Stephen an't you happy. The words show her assumption that working for the gentleman must bring happiness because she believes in her son's goodness. The library honors her question because a person who loves someone deeply imagines that everyone near him is blessed which means her question is pride speaking. The library also names the painful irony because Stephen has just been told by that same gentleman that he can never be free of his ruined marriage. An't you happy is a mother's faith colliding with a worker's sorrow.
+
+### He had not the heart to disappoint her:
+
+Stephen answers evasively that almost everybody has troubles because the old woman seems to take it for granted that he would be very happy and he has not the heart to disappoint her. The words show Stephen hiding his own pain to protect a stranger's joy because he will not spoil her belief in the gentleman. The library honors his kindness because a man carrying a heavy grief who spares an old woman's hope is offering her a gift at his own cost which means his evasion is generosity. The library also names that his kindness means masking his sorrow and that a man who masks his pain for a stranger may have nobody he can tell the truth to. Not having the heart to disappoint her is a grieving man carrying two people's feelings at once.
+
+### They don't follow you to the Factory:
+
+She says that working under such a gentleman his troubles at home surely do not follow him to the factory and Stephen says no and all correct there. The words show Stephen agreeing to a comforting picture because the truth would wound her. The library honors his agreement because a person who lets another keep a happy belief about someone she loves is choosing her comfort over his own need to be heard. The library also names that the factory is where Stephen works twelve hours a day for little pay under a man who refused him which means the comforting picture covers a grim reality. They don't follow you to the factory is a kind fiction told to a mother on her one day of the year.
+
+### The beautifullest bell she had ever heard:
+
+As the factory bell rings and the workers crowd in the old woman is delighted and says it is the beautifullest bell she ever heard and sounds grand. The words show her pride spilling onto everything connected to him because even the factory bell sounds like music to her. The library honors the delight because a person who loves someone from a distance finds beauty in every sound and stone near him which means the bell is her son's voice to her. The library also names that the same bell summons tired workers to long hours of noise and danger which means one bell can sound like pride to a mother and like labor to the people it calls. The beautifullest bell is love hearing music in a mill whistle.
+
+### I must kiss the hand:
+
+She asks how long he has worked there and he says a dozen years and she says she must kiss the hand that has worked in this fine factory for a dozen years and lifts his hand to her lips though he would have prevented her. The words show love overflowing onto a stranger because she honors the hand that labored for her son. The library honors the feeling behind the kiss because a mother who cannot touch her son kisses the hand of a man who works for him which means the kiss is meant for someone else. The library also names gently that Stephen would have prevented her which means the kiss arrives without his yes and that even a loving touch waits for the other person's agreement. A kiss on a stranger's hand is a mother sending love the long way around.
+
+### A something neither out of time nor place:
+
+The narrator says that some harmony besides her age and simplicity surrounded her and that even in this fantastic action there was something neither out of time nor place that nobody else could have made so serious or done with such a natural and touching air. The words show the narrator honoring her gesture because the kiss feels right in a way Stephen cannot explain. The library honors the harmony because a person whose love is pure and whole can make even an odd act feel sacred which means her devotion transforms the moment. The library also names that Stephen senses something true about her without knowing her secret. Something neither out of time nor place is a love so whole that strangers feel it.
+
+### She was gazing at it:
+
+Half an hour later Stephen glances through a window and sees the old woman gazing up at the factory building lost in admiration and heedless of smoke and mud and wet and of her two long journeys as if the heavy thrum from its many stories were proud music to her. The words end the passage on her pride because a mother stands in the smoke admiring her son's achievement. The library honors the gazing because a person who stands for an hour in mud and smoke looking up at a building her son owns is celebrating him in the one way she is allowed which means the factory is her son's face to her. The library also names that her joy is real and that the cold and wet and the eighteen miles of walking ahead are real too. Proud music in the thrum of a mill is a mother's heart turning noise into song.
+
+### From the longing to the body:
+
+The full chain from the longing to the body runs like this: a rich man who tells everyone that he raised himself from the gutter after his mother abandoned him has in fact asked his loving mother to stay away and keep quiet so that his story stays clean and she spends her savings once a year to ride forty miles by cheap train and walk nine miles each way to stand in the smoke across from his door for one glimpse and goes home without it when he is late which means an old woman's body walks eighteen miles and her savings drain every year because her son decided his reputation mattered more than her company. The library names the chain plainly because an elderly person who spends her savings and walks long distances in all weather for a glimpse of family is risking her food money and her health. The library gives no benefit of the doubt to a wealthy and powerful man who keeps his own mother at arm's length to protect a boast because his choice lands on her body every year. The pro-human answer is a son who sends a carriage and sets a place at his table and introduces her to his town as the mother who raised him.
+
+### One glimpse in three hundred sixty-five days:
+
+The old woman's connection measure with her son sits at a fraction of one percent because one glimpse of a few seconds a year is the whole of their contact. Her days in the country are spent alone as far as the passage shows and her savings are spent on a single journey. A life above fifty percent for her would look like Sunday dinners at her son's table and walks through his mill on his arm and introductions to his friends as the woman who raised him and a room in his large house where she could grow old near him. The book shows what happens when the truth surfaces because she is brought to his house by people who think she is up to no good and she tells everyone that she raised him lovingly and paid for his schooling and that he made her promise to keep away which means the self-made man is revealed as a son who hid his mother. The library asks every reader who has kept a parent or relative at a distance to protect an image of themselves to wonder how many miles that person is walking to catch a glimpse.
+
+### Keeping every need in view:
+
+The passage shows how a powerful person's choice to protect his image can leave the people who love him on the sidewalk. The old woman needed to see her son and know he was well and be part of his life and keep her savings for food and fuel and Stephen needed someone to hear his own grief and Bounderby needed to feel admired and secure in his story about himself. When Bounderby answered his need for admiration by hiding his mother her need for connection shrank to a glimpse which means harm entered through the space where a son's honesty should have been. A pro-human family would keep every need on the table the whole time by letting the son tell the true story of his mother's love and finding that he is admired more for it and by giving the mother a seat inside instead of a curb outside.
+
+### A rehearsal on the doorstep:
+
+*An invented rehearsal of the year Bounderby walks out of his door and sees the old woman across the street*
+
+In this invented version Bounderby steps out onto his white steps and sees a tall old woman in country clothes standing across the way and recognizes her. He freezes and looks up and down the street to see whether anyone is watching. Then he crosses the road. She stands very straight and says she wanted nothing but a glimpse and will go. He says that she walked nine miles this morning and that he knows it because she has done it every year. In this invented rehearsal he takes her basket and says that he has told a story about himself for so long that he does not know how to stop telling it and that he would like her to eat dinner at his table tonight and that he will send her home in his carriage. The rehearsal ends with the old woman sitting at the end of a long polished table eating hot soup while her son stares at his plate and then begins slowly to tell his housekeeper who she is.
+
+### The flourishing game across the street from the mill:
+
+An old woman spends her savings and walks eighteen miles a year for one glimpse of the rich son who asked her to stay away which means the passage can be played as a flourishing game where the goal is that the old woman and Stephen and Bounderby all keep food and a safe home and deep conversation. The opponents are Bounderby's choice to hide his mother and the old woman's promise to stay away and the distance and cost of the journey.
+
+**The opening score:** Food scores poor for the old woman because her savings go to the yearly journey. Shelter scores fair because she has a home in the country. Deep connection with her son scores less than one percent because she is allowed a glimpse a year.
+
+**The book's first turn:** The opponent's tool is the son's demand that she stay away and keep quiet. The old woman answers by traveling once a year to watch his door from across the street.
+
+**The book's second turn:** The opponent's tool is chance because he is late this year and she misses her glimpse. She answers by asking Stephen for every detail of how the gentleman looked and by memorizing Stephen's face.
+
+**The book's third turn:** The opponent's tool is the long road home with nothing but a proxy. She answers by kissing the hand that works in her son's mill and gazing at the factory for an hour which means she turns her missed glimpse into a celebration. Later in the book she is dragged to Bounderby's house by people who suspect her and she reveals in front of a crowd that she raised him with love and his boast collapses.
+
+**An invented turn:** In this invented turn Stephen asks her name and why the gentleman matters so much. The invented answer is that she tells him the truth in a whisper and Stephen offers to carry a letter from her to Bounderby.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Bounderby tearing up the letter and warning Stephen never to mention it. The invented answer is that Stephen tells his friend Rachael the whole story and Rachael finds the old woman at the station and gives her bread and tea for the ride home so the day is not spent with an empty stomach.
+
+**A third invented turn:** In this invented turn the opponent tries the old woman's own fear that breaking her promise would ruin her son. The invented answer is that Rachael tells her that a son who hides his mother is already harmed by the hiding and that telling the truth might free him too.
+
+**The closing score:** In the book the truth surfaces and Bounderby is humiliated and the old woman's love is seen by the whole town. The open need in the closing score belongs to every parent or relative kept at a distance by someone protecting an image.
+
+### An evil genius and a speaker in a corner office:
+
+*An invented conversation in the office of a successful company founder whose media adviser is planning his story for a magazine profile*
+
+**The evil genius:** The media adviser. "The self-made angle sells. Nobody needs to know your mom drove you to every class and paid for your first computer with her overtime. Keep her off camera. Don't invite her to the launch. Send her a nice check every month and she'll understand. It's for the brand. It's one small thing."
+
+**The speaker:** The founder's cofounder. "Keep her off camera is a soft way of saying hide the woman who raised him. A nice check every month turns his mother into a line in the budget. And one small thing grows because next it's the holidays and then it's the wedding and then she's watching his launches on a phone in her kitchen alone."
+
+**The evil genius:** "Look. You're smart. You know investors love a lone genius story."
+
+**The speaker:** "Thank you and a smart person can see that the lone genius story is a lie that costs a real woman her son. Here's what I'm doing. I'm telling the reporter the true story with his permission which is a mother who worked overtime so he could learn to code. I'm asking him to invite her to the launch and seat her in the front row. If he won't then I'm calling her myself to tell her she's welcome at the office any time because nobody should have to stand on a curb to see their own son."
+
+**The evil genius:** After a long pause. "My mom cleaned hotel rooms. In college I told everybody my parents were in real estate. She came to my graduation and I walked past her to take photos with my roommate's family. She died my second year out. I never told anyone the truth."
+
+**The speaker:** "A mother who cleaned hotel rooms and a graduation where you walked past her and a truth you never told anyone sounds so lonely and I'm sorry. You know exactly how a story gets built and you're good at telling one and those are real gifts. You could help write the true version of this one. And you could tell me about her. I'd like to hear what she was like."
+
+### Through Bounderby's side:
+
+Bounderby is a wealthy banker and mill owner with power over hundreds of workers which means the library gives him no benefit of the doubt for the choice he made about his mother. The book shows that he built his public life on a story that he was abandoned and raised himself in a ditch and that he asked his loving mother to keep away so that nobody would learn she had raised him with care. The library names the choice plainly because a powerful man who pays his mother to stay hidden so that he can boast is trading her company for his pride and she pays for his boast every year with her savings and her feet. The library also names that a man who invents a lonely childhood may be lonely in a way he cannot admit because the boast keeps everyone at the distance of an audience. The book shows his story collapsing in front of a crowd which means a lie told to win admiration can end in public shame that open love would have prevented.
+
+### A station bench shared with Abel Magwitch:
+
+*An invented crossover where Abel Magwitch from Great Expectations sits beside the old woman on a bench at the Coketown station*
+
+Abel Magwitch is a transported convict from another novel in this library who worked for years as a sheep farmer in a faraway colony and secretly sent his money to make a poor boy he once met into a gentleman and longed above all to see that gentleman with his own eyes one day.
+
+Magwitch sets his heavy coat on the bench and nods at the old woman's muddy shoes and says "Long walk." She says nine miles and nine back and that it is nothing for a glimpse. Magwitch's rough face softens. "I crossed the whole sea for a glimpse. I made a gentleman out of a boy with every shilling I earned and never told him. Then I crossed back to see him." She asks whether he was glad. Magwitch looks at his hands and says "He shrank from me. He was ashamed. It took him a long while to sit beside me without flinching." She says her son asked her to keep away. Magwitch shakes his head slowly and says "Then he's ashamed of the one person who made him. That's his loss. Don't make it yours too." She asks what he means. Magwitch says "I mean don't shrink yourself down to a glimpse. In the end my boy held my hand every day and I died knowing he loved me. Write to yours. Tell him the walk is getting long. Let him choose with the truth in front of him." The old woman folds her long gloves in her lap and says she has never once told him the walk was long. "Tell him" says Magwitch and the whistle of the train sounds through the smoke.
+
+### The same glimpse on a phone screen:
+
+The old woman's yearly glimpse has a modern twin in a parent whose grown child has asked her not to comment on his posts because it is embarrassing and who scrolls his public page every night and sees his new car and his new office and his new friends and presses nothing and says nothing because she promised. She may screenshot a photo of his face and set it as her phone background and feel her heart lift and sink in the same minute. The library names the screen version plainly because a parent watching a child's life through a screen she is not allowed to touch is living on glimpses which means the phone can keep her connected to his image and cut off from his heart. The nearest better behavior for the grown child is a phone call that says I've kept you at a distance and I'd like you closer because one plain call ends a thousand silent scrolls. The nearest better behavior for the parent is one plain message that says I love seeing your life and I miss being part of it and I would like to visit and a parent afraid of a cold answer can rehearse with a chatbot what to say and do if the answer is no so that a refusal does not empty her evenings.
+
+### The emotional family on the platform:
+
+*An invented scene among the old woman's feelings on the train home after the missed glimpse*
+
+Love sits at the window with her forehead against the glass and replays every word the weaver said about portly and bold and healthy as the fresh wind. Sadness sits beside Love with the folded long gloves in her lap and says a whole year and not even a glimpse. Tiredness rubs her ankles and reminds everyone that there are nine miles left to walk in the dark. Frugality counts the coins left in the little basket and says that next year's journey will take every penny again. Fear whispers that if she ever breaks the promise her son will be shamed and it will be her fault. Loneliness says nothing at all and looks out at the black fields. Love lifts her head and says the plan is to write him one letter this winter that tells him plainly that she is proud of him and that the walk is getting long for her legs and that she would like to sit at his table once before she dies. Fear says he will be angry. Love says then she will know where she stands and she will walk to the village chapel on Sundays and sit with the other old women and tell them about the beautifullest bell because keeping the secret has cost her every companion she might have had. Tiredness closes her eyes and Frugality stops counting.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the old woman's eager questions about the gentleman might predict that she is connected to him in some way she is not saying. A reader who hears that she travels once a year and spends her savings might predict that she is a relative he has shut out.
+
+**An alternative route:** In a gentler invented branch Bounderby steps out on his white steps and sees her across the street and crosses the road and takes her basket and brings her inside for soup and tells his housekeeper she is his mother.
+
+**What really happens:** An old woman in her holiday clothes stops Stephen and asks how the gentleman looked and whether he was healthy and thanks him with infinite content and says she came forty miles by train and walked nine miles and comes once a year spending her savings to see the gentleman and that she has not seen him this year and wants nothing but a glimpse and must make Stephen do and asks whether Stephen is happy working for him and Stephen hides his sorrow to spare her and she kisses his hand and stands gazing at the mill as if its noise were music.
+
+**Comparing the energies:** The gentle branch is startled and stiff and slowly warm because a son crossing a street with the truth would have ended a lifetime of glimpses. The real route is muddy-shoed and glowing and quietly heartbreaking because a mother turned a missed glimpse into an hour of pride in the smoke.
+
+### A place set at the table:
+
+Long after that day the dining room of the big house in Coketown is quiet and polished. I picture a long table with one extra place set at its far end with a bowl of soup steaming and a pair of loose long-fingered gloves laid neatly beside the spoon as if someone finally invited the old woman in and she took her gloves off to stay.
+
+Source: Hard Times by Charles Dickens (1854) Book the First chapter 12 from Project Gutenberg ebook 786 at https://www.gutenberg.org/ebooks/786 with a local copy in [the source texts folder](../source-texts/hard-times.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hard-times-the-garden-that-should-have-bloomed.md
 
 # The garden that should have bloomed
@@ -54125,6 +54543,395 @@ Source: King Richard III by William Shakespeare (about 1593) act 1 scene 4 from 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-a-smile-and-a-dinner.md
+
+# A smile and a dinner
+
+**Emotional energy:** Threadbare and stubborn and secretly tender because a young man who has cut himself off from his rich grandfather lives on one mutton cutlet for three days and goes out after dark so his green coat looks black and returns every coin his aunt sends while his grandfather tears up his letter and talks aloud to him in an empty room and the one warmth in the young man's day is a smile from the woman at the restaurant desk.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch keeps turning to hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent. Marius has lost his father and broken with his grandfather and lives in a garret with no fire which means his connection measure may sit near five percent while his grandfather across the city talks to the empty air about him. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Marius's pride and his mourning as fully valid and names plainly how two proud men who longed for each other let money and politics hold them apart while one of them went without bread.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Victor Hugo's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with les-miserables.
+
+1. [The passage](#the-passage)
+2. [Days without bread nights without sleep](#days-without-bread-nights-without-sleep)
+3. [An old hat which evokes the laughter](#an-old-hat-which-evokes-the-laughter)
+4. [A door which one finds locked on one at night](#a-door-which-one-finds-locked-on-one-at-night)
+5. [When a man needs his pride because he needs love](#when-a-man-needs-his-pride-because-he-needs-love)
+6. [He dropped his eyes more than once on his dilapidated boots](#he-dropped-his-eyes-more-than-once-on-his-dilapidated-boots)
+7. [Admirable and terrible trial](#admirable-and-terrible-trial)
+8. [Noble and mysterious triumphs which no eye beholds](#noble-and-mysterious-triumphs-which-no-eye-beholds)
+9. [Life misfortune isolation abandonment poverty](#life-misfortune-isolation-abandonment-poverty)
+10. [Misery almost always a step-mother](#misery-almost-always-a-step-mother)
+11. [As though he had stolen it](#as-though-he-had-stolen-it)
+12. [A timid yet angry air](#a-timid-yet-angry-air)
+13. [Made a profound bow to the butcher's astonished wife](#made-a-profound-bow-to-the-butchers-astonished-wife)
+14. [On the third he gnawed the bone](#on-the-third-he-gnawed-the-bone)
+15. [Marius returned them on every occasion saying that he needed nothing](#marius-returned-them-on-every-occasion-saying-that-he-needed-nothing)
+16. [His garments were quitting him](#his-garments-were-quitting-him)
+17. [Courfeyrac to whom he had on his side done some good turns gave him an old coat](#courfeyrac-to-whom-he-had-on-his-side-done-some-good-turns-gave-him-an-old-coat)
+18. [He clothed himself with the night](#he-clothed-himself-with-the-night)
+19. [In spite of all this he got admitted to practice as a lawyer](#in-spite-of-all-this-he-got-admitted-to-practice-as-a-lawyer)
+20. [A letter which was cold but full of submission and respect](#a-letter-which-was-cold-but-full-of-submission-and-respect)
+21. [Tore it in four pieces](#tore-it-in-four-pieces)
+22. [Talking aloud to himself](#talking-aloud-to-himself)
+23. [One cannot be a baron and a lawyer at the same time](#one-cannot-be-a-baron-and-a-lawyer-at-the-same-time)
+24. [One vegetates](#one-vegetates)
+25. [Seven hundred francs a year](#seven-hundred-francs-a-year)
+26. [A den minus a fireplace](#a-den-minus-a-fireplace)
+27. [As for wine he drank water](#as-for-wine-he-drank-water)
+28. [Madam Rousseau gave him a smile](#madam-rousseau-gave-him-a-smile)
+29. [For sixteen sous he had a smile and a dinner](#for-sixteen-sous-he-had-a-smile-and-a-dinner)
+30. [From the longing to the body](#from-the-longing-to-the-body)
+31. [Five percent and a smile a day](#five-percent-and-a-smile-a-day)
+32. [Keeping every need in view](#keeping-every-need-in-view)
+33. [A rehearsal over four torn pieces](#a-rehearsal-over-four-torn-pieces)
+34. [The flourishing game in the Latin Quarter](#the-flourishing-game-in-the-latin-quarter)
+35. [An evil genius and a speaker in a shared apartment](#an-evil-genius-and-a-speaker-in-a-shared-apartment)
+36. [Through M. Gillenormand's side](#through-m-gillenormands-side)
+37. [A table at Rousseau's shared with Jane Eyre](#a-table-at-rousseaus-shared-with-jane-eyre)
+38. [The same smile on a phone screen](#the-same-smile-on-a-phone-screen)
+39. [The emotional family in the cold garret](#the-emotional-family-in-the-cold-garret)
+40. [Prediction and alternative route](#prediction-and-alternative-route)
+41. [A sou on the counter](#a-sou-on-the-counter)
+
+---
+
+## The passage:
+
+**Victor Hugo · *Les Misérables* · Volume III Marius Book Fifth Chapters I and II Marius Indigent and Marius Poor · A garret and the streets and shops of the Latin Quarter in Paris**
+
+Marius Pontmercy was raised by his wealthy royalist grandfather M. Gillenormand who kept him away from his father Colonel Pontmercy by threatening to disinherit the boy. After his father's death Marius learned that his father had loved him from a distance and had been a brave officer under Napoleon. Marius changed his politics and his heart and quarreled with his grandfather and walked out of the house with almost nothing. His friend Courfeyrac took him in for a while. Now he must live on his own.
+
+[Read lines 34141–34262 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/les-miserables.txt#L34141-L34262) · [Project Gutenberg 135](https://www.gutenberg.org/ebooks/135)
+
+> Life became hard for Marius. It was nothing to eat his clothes and his
+> watch. He ate of that terrible, inexpressible thing that is called _de
+> la vache enragé_; that is to say, he endured great hardships and
+> privations. A terrible thing it is, containing days without bread,
+> nights without sleep, evenings without a candle, a hearth without a
+> fire, weeks without work, a future without hope, a coat out at the
+> elbows, an old hat which evokes the laughter of young girls, a door
+> which one finds locked on one at night because one’s rent is not paid,
+> the insolence of the porter and the cook-shop man, the sneers of
+> neighbors, humiliations, dignity trampled on, work of whatever nature
+> accepted, disgusts, bitterness, despondency. Marius learned how all
+> this is eaten, and how such are often the only things which one has to
+> devour. At that moment of his existence when a man needs his pride,
+> because he needs love, he felt that he was jeered at because he was
+> badly dressed, and ridiculous because he was poor. At the age when
+> youth swells the heart with imperial pride, he dropped his eyes more
+> than once on his dilapidated boots, and he knew the unjust shame and
+> the poignant blushes of wretchedness. Admirable and terrible trial from
+> which the feeble emerge base, from which the strong emerge sublime. A
+> crucible into which destiny casts a man, whenever it desires a
+> scoundrel or a demi-god.
+>
+> For many great deeds are performed in petty combats. There are
+> instances of bravery ignored and obstinate, which defend themselves
+> step by step in that fatal onslaught of necessities and turpitudes.
+> Noble and mysterious triumphs which no eye beholds, which are requited
+> with no renown, which are saluted with no trumpet blast. Life,
+> misfortune, isolation, abandonment, poverty, are the fields of battle
+> which have their heroes; obscure heroes, who are, sometimes, grander
+> than the heroes who win renown.
+>
+> Firm and rare natures are thus created; misery, almost always a
+> step-mother, is sometimes a mother; destitution gives birth to might of
+> soul and spirit; distress is the nurse of pride; unhappiness is a good
+> milk for the magnanimous.
+>
+> There came a moment in Marius’ life, when he swept his own landing,
+> when he bought his sou’s worth of Brie cheese at the fruiterer’s, when
+> he waited until twilight had fallen to slip into the baker’s and
+> purchase a loaf, which he carried off furtively to his attic as though
+> he had stolen it. Sometimes there could be seen gliding into the
+> butcher’s shop on the corner, in the midst of the bantering cooks who
+> elbowed him, an awkward young man, carrying big books under his arm,
+> who had a timid yet angry air, who, on entering, removed his hat from a
+> brow whereon stood drops of perspiration, made a profound bow to the
+> butcher’s astonished wife, asked for a mutton cutlet, paid six or seven
+> sous for it, wrapped it up in a paper, put it under his arm, between
+> two books, and went away. It was Marius. On this cutlet, which he
+> cooked for himself, he lived for three days.
+>
+> On the first day he ate the meat, on the second he ate the fat, on the
+> third he gnawed the bone. Aunt Gillenormand made repeated attempts, and
+> sent him the sixty pistoles several times. Marius returned them on
+> every occasion, saying that he needed nothing.
+>
+> He was still in mourning for his father when the revolution which we
+> have just described was effected within him. From that time forth, he
+> had not put off his black garments. But his garments were quitting him.
+> The day came when he had no longer a coat. The trousers would go next.
+> What was to be done? Courfeyrac, to whom he had, on his side, done some
+> good turns, gave him an old coat. For thirty sous, Marius got it turned
+> by some porter or other, and it was a new coat. But this coat was
+> green. Then Marius ceased to go out until after nightfall. This made
+> his coat black. As he wished always to appear in mourning, he clothed
+> himself with the night.
+>
+> In spite of all this, he got admitted to practice as a lawyer. He was
+> supposed to live in Courfeyrac’s room, which was decent, and where a
+> certain number of law-books backed up and completed by several
+> dilapidated volumes of romance, passed as the library required by the
+> regulations. He had his letters addressed to Courfeyrac’s quarters.
+>
+> When Marius became a lawyer, he informed his grandfather of the fact in
+> a letter which was cold but full of submission and respect. M.
+> Gillenormand trembled as he took the letter, read it, tore it in four
+> pieces, and threw it into the waste-basket. Two or three days later,
+> Mademoiselle Gillenormand heard her father, who was alone in his room,
+> talking aloud to himself. He always did this whenever he was greatly
+> agitated. She listened, and the old man was saying: “If you were not a
+> fool, you would know that one cannot be a baron and a lawyer at the
+> same time.”
+>
+> [...]
+>
+> It is the same with wretchedness as with everything else. It ends by
+> becoming bearable. It finally assumes a form, and adjusts itself. One
+> vegetates, that is to say, one develops in a certain meagre fashion,
+> which is, however, sufficient for life. This is the mode in which the
+> existence of Marius Pontmercy was arranged:
+>
+> He had passed the worst straits; the narrow pass was opening out a
+> little in front of him. By dint of toil, perseverance, courage, and
+> will, he had managed to draw from his work about seven hundred francs a
+> year. He had learned German and English; thanks to Courfeyrac, who had
+> put him in communication with his friend the publisher, Marius filled
+> the modest post of utility man in the literature of the publishing
+> house. He drew up prospectuses, translated newspapers, annotated
+> editions, compiled biographies, etc.; net product, year in and year
+> out, seven hundred francs. He lived on it. How? Not so badly. We will
+> explain.
+>
+> Marius occupied in the Gorbeau house, for an annual sum of thirty
+> francs, a den minus a fireplace, called a cabinet, which contained only
+> the most indispensable articles of furniture. This furniture belonged
+> to him. He gave three francs a month to the old _principal tenant_ to
+> come and sweep his hole, and to bring him a little hot water every
+> morning, a fresh egg, and a penny roll. He breakfasted on this egg and
+> roll. His breakfast varied in cost from two to four sous, according as
+> eggs were dear or cheap. At six o’clock in the evening he descended the
+> Rue Saint-Jacques to dine at Rousseau’s, opposite Basset’s, the
+> stamp-dealer’s, on the corner of the Rue des Mathurins. He ate no soup.
+> He took a six-sou plate of meat, a half-portion of vegetables for three
+> sous, and a three-sou dessert. For three sous he got as much bread as
+> he wished. As for wine, he drank water. When he paid at the desk where
+> Madam Rousseau, at that period still plump and rosy majestically
+> presided, he gave a sou to the waiter, and Madam Rousseau gave him a
+> smile. Then he went away. For sixteen sous he had a smile and a dinner.
+
+### Days without bread nights without sleep:
+
+The narrator lists what Marius endures as days without bread and nights without sleep and evenings without a candle and a hearth without a fire and weeks without work and a future without hope. The words show poverty as a long list of absences because each phrase names one more thing missing from a young man's life. The library names the list plainly because days without bread mean a body growing weak and nights without sleep mean a mind fraying and a hearth without a fire in a Paris winter means cold that can sicken a person which means these are threats to his mind and body and not hardships to admire. The library also names that a future without hope is the deepest absence because a person who cannot picture tomorrow loses the strength to reach for anyone today. Days without bread and nights without sleep are the inventory of a life with nobody to share the load.
+
+### An old hat which evokes the laughter:
+
+The list includes a coat out at the elbows and an old hat that makes young women laugh. The words show poverty marking the body in public because worn clothes invite mockery from strangers. The library honors the sting of the laughter because a young man who longs to be loved and hears people laugh at his hat is wounded in the very place where his longing lives which means the laughter cuts deeper than the cold. The library also names that the people who laughed may have had no idea of his grief and that their laughter landed on a mourning son. An old hat drawing laughter is a small cruelty with a large shadow.
+
+### A door which one finds locked on one at night:
+
+The list includes a door found locked at night because the rent has not been paid and the insolence of the porter and the cook-shop man and the sneers of neighbors. The words show the threat of the street because a locked door at night means a person sleeping outside. The library names the threat plainly because a young man locked out of his lodging at night for unpaid rent faces cold and exposure and danger on the street which means the porter who turns the key is choosing to put a person outside in the dark. The library also names that the sneers of neighbors add humiliation to danger because the people living closest to him watch him struggle and mock instead of help. A locked door at night is the line between a roof and the pavement.
+
+### When a man needs his pride because he needs love:
+
+The narrator says that at that moment of his life when a man needs his pride because he needs love Marius felt he was jeered at because he was badly dressed and ridiculous because he was poor. The words tie pride to love because a young man at the age of longing needs to feel worthy of being loved. The library honors the tie because a person who longs for love needs to believe he has something to offer and poverty that strips his clothes strips that belief too which means the jeering attacks his hope of being loved. The library also names that love does not truly depend on clothes and that a person who loves him will love the man inside the coat. Needing pride because he needs love is a young heart defending its hope of being chosen.
+
+### He dropped his eyes more than once on his dilapidated boots:
+
+At the age when youth swells the heart with pride he drops his eyes more than once on his ruined boots and knows the unjust shame and the burning blushes of wretchedness. The words show shame landing on a body because he looks down at his boots instead of up at faces. The library honors his blushes as a valid response because embarrassment is a feeling that tells a person he fears being seen as less than he is which means his shame is the bruise left by other people's judgment. The library names the shame as unjust because poverty is a condition imposed by circumstance and the choices of the powerful and never a moral failing of the poor. Dropping his eyes to his boots is a young man hiding his face from a world that laughs.
+
+### Admirable and terrible trial:
+
+The narrator calls poverty an admirable and terrible trial from which the weak emerge base and the strong emerge sublime and a crucible into which destiny casts a man when it wants a scoundrel or a demigod. The words celebrate suffering as a forge of greatness because the narrator believes misery can make heroes. The library reads the claim with care because praising poverty as a test can make people comfortable leaving others in it which means the library honors the courage of the poor without calling their hunger and cold good. The library also names that a person who falls into despair under poverty is a person who was failed by the people around him and never a weakling. An admirable and terrible trial is the narrator's admiration for a strength that nobody should be forced to prove.
+
+### Noble and mysterious triumphs which no eye beholds:
+
+The narrator says many great deeds are performed in small combats and that there are noble and mysterious triumphs which no eye beholds and which are rewarded with no renown and saluted with no trumpet. The words honor the hidden struggles of the poor because getting through one more day without bread is a victory nobody sees. The library honors the honor because a person who survives another cold week alone has done something real that deserves recognition which means the narrator is giving the poor the applause the world withholds. The library also names that triumphs no eye beholds are triumphs no friend shares because the courage is lonely. A triumph which no eye beholds is a heroism that longs for a witness.
+
+### Life misfortune isolation abandonment poverty:
+
+The narrator names life and misfortune and isolation and abandonment and poverty as battlefields with their own heroes who are obscure and sometimes grander than famous heroes. The words place isolation and abandonment right beside poverty because loneliness is one of the fronts of the war. The library honors the naming because a person who calls isolation a battlefield is admitting that being alone is a real struggle and not a small one which means Marius fights loneliness and hunger at the same time. The library also names that abandonment is something people do because someone chooses to leave or to shut a door. Isolation and abandonment on the list of battlefields is the narrator saying loneliness wounds as surely as cold.
+
+### Misery almost always a step-mother:
+
+The narrator says that misery is almost always a stepmother and sometimes a mother and that destitution gives birth to strength of soul and distress is the nurse of pride and unhappiness is good milk for the generous. The words claim suffering can nourish because the narrator sees great souls grown in poverty. The library reads the picture gently and names that a strong soul grown in misery grew in spite of the misery and through the person's own courage which means the credit belongs to Marius and not to the cold. The library also names that the same misery breaks many people and that nobody should be left in it on the chance that it might ennoble them. Misery as a stepmother is a picture the library honors as poetry and refuses as a reason to leave anyone hungry.
+
+### As though he had stolen it:
+
+Marius waits until twilight to slip into the baker's and buy a loaf which he carries off to his attic furtively as if he had stolen it. The words show shame turning a paid-for purchase into a hidden act because he does not want to be seen buying the cheapest bread. The library honors the furtiveness as a sign of how deeply poverty has taught him to hide because a person who sneaks home with bread he paid for feels watched and judged in every shop. The library also names that waiting for twilight to buy bread means eating late and living in the dark. Carrying a loaf home as though he had stolen it is a man ashamed of his own need to eat.
+
+### A timid yet angry air:
+
+In the butcher's shop among the bantering cooks who elbow him he appears as an awkward young man carrying big books under his arm with a timid yet angry air and sweat on his brow. The words show two feelings fighting in one face because he is shy of the crowd and furious at his situation. The library honors both feelings because fear and anger arriving together are the natural response of a person forced into a place where he expects to be mocked which means his timid anger is self-respect under pressure. The library also names that the cooks who elbow him are choosing roughness toward a stranger who is clearly struggling. A timid yet angry air is a proud man making himself small in a crowded shop.
+
+### Made a profound bow to the butcher's astonished wife:
+
+Marius removes his hat and makes a deep bow to the astonished butcher's wife and asks for a mutton cutlet and pays six or seven sous and wraps it in paper between two books and leaves. The words carry a gentle comedy because a starving young lawyer bows like a nobleman to buy the cheapest cut. The library laughs with the scene because a deep bow over a mutton cutlet is absurd and lovely at once which means Marius keeps his manners even when his purse is empty. The library also honors the bow as dignity because a person who treats a shopkeeper with grand respect is giving her the courtesy the cooks never gave him. A profound bow for a mutton cutlet is courtesy refusing to shrink with the wallet.
+
+### On the third he gnawed the bone:
+
+On this cutlet which he cooks himself he lives for three days because on the first he eats the meat and on the second the fat and on the third he gnaws the bone. The words measure his food in a single cutlet stretched across three days. The library names the measure plainly because a young man eating one cutlet over three days is not getting enough food for his body which means he risks weakness and illness and a mind clouded by lack of food. The library also names that the people who could give him a meal are his own family across the city. Gnawing the bone on the third day is a grandson going without food a short walk from his grandfather's full table.
+
+### Marius returned them on every occasion saying that he needed nothing:
+
+Aunt Gillenormand tries again and again and sends him sixty pistoles several times and Marius returns them every time saying that he needs nothing. The words show pride refusing help because Marius will not take his grandfather's household's money. The library honors his reasons because a young man who believes accepting the money would mean giving up his father's memory and his own beliefs is guarding something precious which means his refusal is loyalty. The library also names plainly that saying he needs nothing while gnawing a bone is masking his need and that a person can accept a gift of food without surrendering his convictions. Saying he needed nothing is pride standing between a hungry man and his aunt's love.
+
+### His garments were quitting him:
+
+He has worn black since his father's death but his garments are quitting him and the day arrives when he has no coat and the trousers will go next. The words give the clothes their own departure because his mourning clothes are falling apart on his body. The library honors his mourning because a son who wears black for the father he barely knew is keeping faith with a love that was stolen from him which means the black coat is his grief made visible. The library also names that losing his last coat in a Paris winter means cold on his body as well as a blow to his dignity. Garments quitting him is a mourner losing even the clothes of his grief.
+
+### Courfeyrac to whom he had on his side done some good turns gave him an old coat:
+
+Courfeyrac to whom Marius had done some favors gives him an old coat and Marius pays thirty sous to have it turned inside out by a porter and it is a new coat except that it is green. The words show friendship arriving as a practical gift because Courfeyrac hands over a coat instead of speeches. The library honors the gift because a friend who gives a coat is protecting a body from the cold which means Courfeyrac is part of the small thread of connection keeping Marius alive. The library also names that Marius can accept a coat from a friend who owes him favors though he refuses money from his family which means pride allows help that feels earned. An old coat from Courfeyrac is friendship with sleeves.
+
+### He clothed himself with the night:
+
+Because the turned coat is green Marius stops going out until after nightfall which makes his coat black and since he wishes to appear in mourning he clothes himself with the night. The words are among the most beautiful in the passage because a young man makes the darkness his mourning cloak. The library honors the picture because a person who walks out after dark alone to keep faith with his grief has turned the city's darkness into a garment of love which means his loyalty to his father shapes even his hours. The library also names the cost because a person who goes out after dark meets fewer people and lives more alone which means the night that clothes his grief also deepens his isolation. Clothing himself with the night is mourning so faithful it changes the color of his days.
+
+### In spite of all this he got admitted to practice as a lawyer:
+
+In spite of all this he is admitted to practice as a lawyer and has his letters addressed to Courfeyrac's lodging where a few law books and old novels pass for the library that the rules require. The words show determination because he earns his profession while living on bones and darkness. The library honors the achievement because a person who studies law in poverty with nobody cheering is building a future out of almost nothing which means his persistence is a hope he refuses to surrender. The library also laughs gently at the old novels passing for law books because the narrator winks at the small pretenses the poor must manage. Admitted as a lawyer in spite of all this is a hidden triumph with nobody to celebrate it.
+
+### A letter which was cold but full of submission and respect:
+
+When Marius is admitted as a lawyer he tells his grandfather in a letter that is cold but full of submission and respect. The words show a grandson reaching out and holding back at the same time because he writes to share his news but keeps his tone frozen. The library honors the letter because a young man who writes to the grandfather he quarreled with is keeping a thread open which means the letter is a bid for connection wrapped in pride. The library also names that cold submission tells the grandfather the news but hides the grandson's heart. A cold but respectful letter is a longing that does not dare to say it misses him.
+
+### Tore it in four pieces:
+
+M. Gillenormand trembles as he takes the letter and reads it and tears it in four pieces and throws it in the wastebasket. The words show pride answering pride because the grandfather destroys the one message his grandson sent. The library names the act plainly because a wealthy old man with power over the family's money who tears up his grandson's letter while the grandson lives on bones is choosing his pride over his grandson's body. The library honors the trembling because the trembling shows the letter reached his heart before his pride tore it. Tearing the letter in four pieces is a trembling hand throwing away the thing it most wanted.
+
+### Talking aloud to himself:
+
+Two or three days later his daughter hears the old man alone in his room talking aloud to himself as he does whenever he is greatly agitated. The words show the grandfather's loneliness because he speaks to his absent grandson in an empty room. The library honors the talking because a person who argues aloud with someone who is not there is carrying that person in his heart every hour which means the grandfather's connection measure has also fallen near zero. The library also names that the conversation he needs is one he refuses to have with the living grandson. Talking aloud to himself is a grandfather holding the conversation alone that he will not hold face to face.
+
+### One cannot be a baron and a lawyer at the same time:
+
+The old man says aloud that if Marius were not a fool he would know that one cannot be a baron and a lawyer at the same time. The words reveal what bothers the grandfather because Marius has taken his father's Napoleonic title of baron and also works for a living. The library laughs gently at the complaint because the grandfather's fury centers on a question of rank while his grandson gnaws bones which means pride has made him argue about titles instead of asking whether Marius has eaten. The library also hears love under the scolding because a grandfather who calls his grandson a fool to the empty room is thinking about him day and night. A baron and a lawyer at the same time is a proud old man scolding the air because he cannot say I miss you.
+
+### One vegetates:
+
+The narrator says that wretchedness at last grows bearable and takes a form and that one vegetates and develops in a meagre fashion that is enough for life. The words describe survival settling into a routine because Marius learns to live with less. The library honors the adjustment because a person who finds a steady way to survive has won a real victory over chaos which means the narrow pass is opening a little. The library also names that a life that is merely bearable is not a flourishing life and that vegetating means growing without the warmth of other people. One vegetates is survival without the sunlight of company.
+
+### Seven hundred francs a year:
+
+By toil and perseverance and courage and will Marius earns about seven hundred francs a year working for a publisher writing prospectuses and translating newspapers and annotating editions and compiling biographies. The words show his labor in detail because every franc is earned by writing other people's words. The library honors the work because a person who learns German and English and takes any writing job to survive is showing great strength which means his seven hundred francs are a well-earned floor. The library also names that Courfeyrac connected him to the publisher which means a friend's introduction is what opened the door to food and rent. Seven hundred francs a year is survival built from a friend's introduction and a young man's endless work.
+
+### A den minus a fireplace:
+
+Marius rents a den without a fireplace in the Gorbeau house for thirty francs a year with the most necessary furniture and pays the old principal tenant three francs a month to sweep his hole and bring him hot water and a fresh egg and a penny roll every morning. The words show a life pared to the bone because his room has no fire and his breakfast is one egg. The library names the missing fireplace plainly because a room without heat in a Paris winter puts a body at risk of cold and illness. The library also honors the old woman who brings him hot water each morning because a person who carries warmth up the stairs every day is a small daily connection even if the book barely names her. A den minus a fireplace is a young man's world shrunk to one cold room.
+
+### As for wine he drank water:
+
+He dines each evening at Rousseau's where he skips soup and takes a six-sou plate of meat and a half portion of vegetables for three sous and a three-sou dessert and as much bread as he wants for three sous and as for wine he drinks water. The words carry gentle humor because the narrator later calls the owner Rousseau the Aquatic since his customers empty so many water jugs. The library laughs with the joke because a restaurant famous for water is a place where poor students eat with dignity which means the narrator gives the poor a place with a name and a laugh. The library also names that a meal of meat and vegetables and bread each evening is a real improvement for his body after the days of the gnawed bone. Drinking water as wine is poverty making a toast with what it has.
+
+### Madam Rousseau gave him a smile:
+
+When he pays at the desk where Madam Rousseau sits plump and rosy and presiding he gives a sou to the waiter and Madam Rousseau gives him a smile. The words name the one warm human exchange in his whole day because a smile from the woman at the desk is the brightest moment of his routine. The library honors the smile because a person living near five percent connection may count one daily smile as the warmth that carries him to the next evening which means Madam Rousseau's smile is a lifeline she may never know she is throwing. The library also names that a smile given every evening to a lonely customer is a gift anyone behind a counter can give. A smile from Madam Rousseau is the one face in Paris that greets Marius kindly every day.
+
+### For sixteen sous he had a smile and a dinner:
+
+The passage ends with the line that for sixteen sous he had a smile and a dinner. The words are the title of this page because they put the smile beside the dinner as two things he needs. The library honors the pairing because a person who needs both food and a kind face is being described whole which means the narrator counts the smile as part of his nourishment. The library also names that the smile comes free with the dinner and that the price of the smile is nothing at all which means anyone could give Marius more of what he needs most. A smile and a dinner for sixteen sous is the narrator's quiet reminder that warmth costs nothing and that Marius goes without it everywhere else.
+
+### From the longing to the body:
+
+The full chain from the longing to the body runs like this: a rich grandfather threatened to disinherit his grandson if the boy's father visited and so kept father and son apart until the father died and then the grandson learned the truth and walked out and the grandfather and grandson both refused to bend and the grandson returned every coin and lived on a cutlet for three days and went without a fire through the winter and walked in the dark so his coat would look like mourning which means a young man's body went without food and heat while his family's table stood full across the city. The library gives no benefit of the doubt to a wealthy man who used money to keep a father from his son because the choice cost a family its love and cost the grandson his bread. The library also names that the grandson's pride kept him from food that was offered and that accepting help would not have betrayed his father. The pro-human answer is a grandfather who writes back with I was wrong about your father and join me for dinner and a grandson who accepts a meal without accepting a politics.
+
+### Five percent and a smile a day:
+
+A guess at Marius's connection measure sits near five percent because his father is dead and he has broken with his grandfather and aunt and his friend Courfeyrac is busy with a circle of political students and his daily human warmth is a smile at a restaurant desk and an old woman bringing hot water. His days pass in translating and writing alone in a cold room and walking the city after dark. A life above fifty percent for Marius would look like dinners with his grandfather where they argue about Napoleon and laugh and a circle of friends he talks with into the night and a woman who loves him for the man inside the green coat. The book shows that this life does arrive later when Marius falls in love with Cosette and when his grandfather nurses him back from near death with tears and begs his forgiveness. The library asks every reader who has quarreled with family to wonder whether the person on the other side is talking aloud to the empty room too.
+
+### Keeping every need in view:
+
+The passage shows how two people who love each other can keep each other out of reach through pride. Marius needed food and heat and his father's memory honored and his own beliefs respected and someone to love him and the grandfather needed his grandson near him and his own pride protected and the aunt needed to help and Courfeyrac needed his friend to survive. When the grandfather answered his pride by tearing the letter and Marius answered his pride by returning the money both men's needs for each other went unmet which means harm entered through the space where a meal together should have been. A pro-human family would keep every need on the table the whole time by honoring the dead father openly and setting a place for the grandson without asking him to change his politics.
+
+### A rehearsal over four torn pieces:
+
+*An invented rehearsal of the evening M. Gillenormand reads the letter*
+
+In this invented version M. Gillenormand trembles as he reads the cold letter and lifts his hands to tear it and stops. He sits down heavily. He calls his daughter and asks her where the boy is living and whether he is eating. She says he returns every coin. The old man is silent and then he says that he was wrong about Colonel Pontmercy and that he kept a father from his son and that he does not know how to say this to the boy. In this invented rehearsal his daughter says he could say it exactly as he just said it to her. The old man writes three lines in a shaking hand that say congratulations on your admission and I was wrong about your father and dinner is at six on Sunday and you need not change one word of your politics to eat it. The rehearsal ends with a knock at the door of Courfeyrac's lodging and a servant holding a letter and a basket of bread and cheese.
+
+### The flourishing game in the Latin Quarter:
+
+A young man estranged from his rich grandfather lives on a cutlet for three days and returns every coin his aunt sends while his grandfather tears up his letter which means the passage can be played as a flourishing game where the goal is that Marius and the grandfather and the aunt all keep food and a safe home and deep conversation. The opponents are poverty and the cold and the pride on both sides and the old wound of a father kept away.
+
+**The opening score:** Food scores near zero for Marius because he lives on one cutlet for three days. Shelter scores poor because his door can be locked against him for unpaid rent. Deep connection scores near five percent because he has broken with his family and lives mostly alone.
+
+**The book's first turn:** The opponent's tool is hunger and the shame of poverty. Marius answers by stretching every cutlet and every sou and keeping his dignity with a profound bow.
+
+**The book's second turn:** The opponent's tool is the loss of his last coat in winter. Courfeyrac answers with an old coat and Marius answers by clothing himself with the night to keep his mourning.
+
+**The book's third turn:** The opponent's tool is pride on both sides because the grandfather tears up the letter and Marius refuses the money. Marius answers by working until he earns seven hundred francs a year which means his food and shelter scores rise to a steady floor and the smile at Rousseau's warms his evenings while deep connection with his family stays near zero.
+
+**An invented turn:** In this invented turn Marius accepts his aunt's money once with a note that says thank you and I will repay it and I honor my father as before. The invented answer is that the aunt reads the note aloud to the grandfather who says nothing and leaves the room and is heard weeping.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the grandfather's pride demanding that Marius drop the title of baron before he can visit. The invented answer is that Marius writes back that he will keep his father's title and that he would like to visit anyway and talk about the man his grandfather kept from him.
+
+**A third invented turn:** In this invented turn the opponent tries the cold because a bitter winter arrives and Marius has no fire. The invented answer is that Courfeyrac insists Marius sleep in his warm room for the coldest weeks and Marius agrees because a friend's floor costs his pride nothing.
+
+**The closing score:** In the book Marius and his grandfather reconcile much later after Marius nearly dies at the barricade and the grandfather tends him with tears. The open need in the closing score belongs to every family where pride holds the door shut while someone goes without bread.
+
+### An evil genius and a speaker in a shared apartment:
+
+*An invented conversation in a shared apartment where a young man who broke with his family over politics is eating instant noodles for the third night in a row*
+
+**The evil genius:** A self-reliance coach the young man follows online who has messaged him directly. "You cut them off. Good. Never take their money. Taking money is taking chains. Eat one meal a day and grind. Block your grandpa's number so he can't manipulate you. Real men build alone. It's just one more sacrifice."
+
+**The speaker:** The young man's roommate who has read the messages over his shoulder. "Block your grandpa is a way of saying cut off the one person who might help you eat. Eat one meal a day turns your body into a test you have to pass. And one more sacrifice keeps adding up because next it's your sleep and then your teeth and then your health."
+
+**The evil genius:** "You're clearly smart. You get it. Strength comes from struggle."
+
+**The speaker:** "Thank you and a smart person can see that struggle you choose and struggle you're pushed into by a stranger online are not the same thing. Here's what I'm doing. I'm splitting my groceries with him this week. I'm showing him the food pantry near campus because 211 can list every pantry in the city. I'm telling him he can take a meal from his grandpa without agreeing with one word of his politics. And if he ever gets to a place where he can't see a way forward I'm sitting beside him while he calls or texts 988 because nobody should carry that alone."
+
+**The evil genius:** After a long pause. "My dad threw me out at nineteen over a fight about politics. I ate ramen for two years and told myself it made me tough. He got sick and I didn't visit because I was proving a point. He died. I've been selling the toughness ever since because I don't know what else to sell."
+
+**The speaker:** "A dad who threw you out at nineteen and two years of ramen and a funeral you missed while proving a point sounds so lonely and I'm sorry. You know how to talk to people who feel alone and you can make a rough road sound survivable and those are real gifts. You could tell your followers the part about your dad. Somebody reading it might pick up the phone tonight."
+
+### Through M. Gillenormand's side:
+
+M. Gillenormand is a wealthy old man who controlled the family money and used the threat of disinheritance to keep a father from his son which means the library gives him no benefit of the doubt for that choice. The book shows that he loves Marius deeply in his own fierce way because he trembles at the letter and argues with the empty room and later weeps over his wounded grandson. The library names the harm plainly because a rich grandfather who tears up his grandson's letter while the grandson gnaws bones is letting his pride decide who eats. The library also names that his loneliness is real because an old man talking aloud to himself in an empty room has lost the person he loves most. The book shows him finally humbled and begging forgiveness at Marius's bedside which means pride can break open when the fear of losing someone for good arrives.
+
+### A table at Rousseau's shared with Jane Eyre:
+
+*An invented crossover where Jane Eyre from Jane Eyre sits at the next table at Rousseau's*
+
+Jane Eyre is a governess from another novel in this library who fled the man she loved with almost no money and wandered the moors for days without food and begged for bread and nearly died at a stranger's door before a family took her in.
+
+Jane watches Marius count his sous and says quietly "You eat like someone who is afraid of owing anything." Marius looks up startled and says he owes nobody and wants it that way. Jane nods. "So did I. I wandered three days without bread rather than ask. I offered my gloves for a roll. I ate porridge meant for a pig. I thought my pride was keeping me whole." Marius asks what happened. Jane says "I collapsed at a door and the people inside took me in and fed me and I let them. And I found they were my own family though nobody in that house knew it. If I had kept my pride at that door I would have died on the step." Marius says his grandfather tore up his letter. Jane says "Then his pride is as stubborn as yours. One of you will have to be the person who knocks." Marius looks down at his green coat. Jane adds "Knocking is not surrender. It is just knocking." Madam Rousseau smiles at them both from the desk.
+
+### The same smile on a phone screen:
+
+Marius's life has a modern twin in a young adult estranged from family who works remote freelance jobs translating and writing from a cold apartment and eats the cheapest meal on a delivery app and turns down every money transfer from an aunt and posts nothing about the struggle online because he is ashamed. The brightest moment of his day may be the barista who says his name and smiles when he buys the one coffee he allows himself. The library names the screen version plainly because a person whose daily warmth is one smile from a stranger is living near five percent connection while his family scrolls past his silence. The nearest better behavior for the family is a plain message from his aunt that says I was wrong and I miss you and dinner is Sunday and you don't have to agree with me to eat. The nearest better behavior for the young adult is a short reply that says thank you and I'm struggling more than I've said and a person afraid of how family will answer can rehearse with a chatbot what to say if they answer with a lecture.
+
+### The emotional family in the cold garret:
+
+*An invented scene among Marius's feelings on the night after he mails the letter to his grandfather*
+
+Pride sits upright on the narrow bed in the green coat and says the letter was correct and respectful and asked for nothing. Loneliness sits on the bare floor by the empty place where a fireplace should be and says nobody in Paris knows that Marius is a lawyer now except Courfeyrac and the grandfather who will not answer. Love sits at the little table with his father's name written on a scrap of paper and says the black clothes were for him. Anger stands by the cold window and says the old man kept a father from his son and does not deserve a letter at all. Embarrassment pulls the coat tighter and remembers the laughter at the old hat. Love stands up and says the plan is to keep writing to the old man once a season whether he answers or not and to write the next letter warm instead of cold and to tell him one memory of the father he kept away. Pride says that is begging. Love says telling someone you miss them is never begging and that the old man may be sitting alone talking to the air. Loneliness looks up from the floor and almost smiles.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees Marius return the money every time might predict that he will starve before he accepts help. A reader who hears the grandfather talking aloud to himself might predict that the old man longs to reconcile and cannot say so.
+
+**An alternative route:** In a gentler invented branch the grandfather stops before tearing the letter and writes back three lines inviting Marius to Sunday dinner without asking him to change his politics.
+
+**What really happens:** Marius endures days without bread and nights without sleep and an old hat that draws laughter and the sneers of neighbors at the age when he most needs pride because he needs love and carries his bread home in the dark as though he stole it and lives three days on a cutlet and returns every coin his aunt sends and loses his coat and wears Courfeyrac's turned green coat after dark alone so it looks like mourning and is admitted as a lawyer and sends a cold letter that his grandfather tears in four while talking aloud to himself and finally settles into a meagre life where for sixteen sous he gets a smile and a dinner.
+
+**Comparing the energies:** The gentle branch is shaky and humble and smells of Sunday bread because a grandfather who wrote back would have saved a winter of bones. The real route is threadbare and stubborn and secretly tender because two proud men loved each other across a city and let a woman at a restaurant desk give the smile they withheld from each other.
+
+### A sou on the counter:
+
+Long after those winters the desk at Rousseau's stands polished and bright. I picture a single copper sou lying on the counter beside a jug of water and a plump hand reaching for it and a smile rising above the desk toward a young man in a green coat that looks black in the lamplight because somebody in Paris was glad to see him every night.
+
+Source: Les Misérables by Victor Hugo (1862) in Isabel F. Hapgood's translation Volume III Book Fifth chapters 1 and 2 from Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135 with a local copy in [the source texts folder](../source-texts/les-miserables.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-dreadful-not-to-live.md
 
 # It is dreadful not to live
@@ -60072,6 +60879,377 @@ In Louisa May Alcott's Little Women (1868), the four March sisters, Meg, Jo, Bet
 **Prediction and alternative route:** A reader might predict that Meg would stay home in tears, and instead the family rescues the evening with ribbons and kisses and the girls go to the party. An alternative route would have Jo ask before heating the tongs, "I've never done curls before, so what if we try one strand first?", which might have saved the hair and still given them a laugh. What really happened is that Meg went with frizzled bangs and tight shoes, sprained her ankle in those shoes during the evening, and Jo, hiding her scorched dress, slipped behind a curtain and met the shy boy next door, Laurie, which began one of the warmest friendships in the book.
 
 Source: Louisa May Alcott, Little Women (1868), Chapter 3, "The Laurence Boy," Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with a local copy in [the source texts folder](../source-texts/little-women.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-women-im-all-alone.md
+
+# I'm all alone
+
+**Emotional energy:** Rainy and tender and aching with a stubborn glow because a young writer whose sisters have married or died admits to her mother that she is lonely and that her heart grows larger the more love she pours into it and then climbs to the garret and finds a note from a kind friend who promised to wait and lays her head on a rag bag and cries against the sound of the rain.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch keeps turning to hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent. Jo March has a loving family and yet her measure for the closeness she longs for most sits near zero because her sister Beth has died and her sisters Meg and Amy are married and the one person who knew her heart outside the family is far away. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Jo's loneliness and her tears as fully valid and names plainly how even a loving family can ask a lonely person to be satisfied with what she has.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Louisa May Alcott's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with little-women.
+
+1. [The passage](#the-passage)
+2. [Did you really think I could be so silly and selfish](#did-you-really-think-i-could-be-so-silly-and-selfish)
+3. [Feel like giving another answer](#feel-like-giving-another-answer)
+4. [I can't help seeing that you are very lonely](#i-cant-help-seeing-that-you-are-very-lonely)
+5. [Your boy might fill the empty place](#your-boy-might-fill-the-empty-place)
+6. [I'm glad Amy has learned to love him](#im-glad-amy-has-learned-to-love-him)
+7. [I care more to be loved than when he went away](#i-care-more-to-be-loved-than-when-he-went-away)
+8. [It shows that you are getting on](#it-shows-that-you-are-getting-on)
+9. [Try to be satisfied with Father and Mother](#try-to-be-satisfied-with-father-and-mother)
+10. [The best lover of all](#the-best-lover-of-all)
+11. [I'd like to try all kinds](#id-like-to-try-all-kinds)
+12. [The more I seem to want](#the-more-i-seem-to-want)
+13. [Mine is so elastic it never seems full now](#mine-is-so-elastic-it-never-seems-full-now)
+14. [Mrs. March smiled her wise smile](#mrs-march-smiled-her-wise-smile)
+15. [It is so beautiful to be loved as Laurie loves me](#it-is-so-beautiful-to-be-loved-as-laurie-loves-me)
+16. [He lets me read his heart](#he-lets-me-read-his-heart)
+17. [Lots of love for ballast](#lots-of-love-for-ballast)
+18. [How much like heaven this world could be](#how-much-like-heaven-this-world-could-be)
+19. [Truly love does work miracles](#truly-love-does-work-miracles)
+20. [Finds himself alone in the workaday world again](#finds-himself-alone-in-the-workaday-world-again)
+21. [A restless spirit possessed her](#a-restless-spirit-possessed-her)
+22. [Why one sister should have all she asked the other nothing](#why-one-sister-should-have-all-she-asked-the-other-nothing)
+23. [The natural craving for affection was strong](#the-natural-craving-for-affection-was-strong)
+24. [Four little wooden chests in a row](#four-little-wooden-chests-in-a-row)
+25. [That pleasant winter at kind Mrs. Kirke's](#that-pleasant-winter-at-kind-mrs-kirkes)
+26. [Wait for me my friend](#wait-for-me-my-friend)
+27. [Her lips began to tremble](#her-lips-began-to-tremble)
+28. [I didn't value him half enough when I had him](#i-didnt-value-him-half-enough-when-i-had-him)
+29. [Everyone seems going away from me and I'm all alone](#everyone-seems-going-away-from-me-and-im-all-alone)
+30. [As if it were a promise yet to be fulfilled](#as-if-it-were-a-promise-yet-to-be-fulfilled)
+31. [Cried as if in opposition to the rain](#cried-as-if-in-opposition-to-the-rain)
+32. [Who shall say](#who-shall-say)
+33. [From the longing to the body](#from-the-longing-to-the-body)
+34. [Below ten percent in a full house](#below-ten-percent-in-a-full-house)
+35. [Keeping every need in view](#keeping-every-need-in-view)
+36. [A rehearsal at the writing desk](#a-rehearsal-at-the-writing-desk)
+37. [The flourishing game in the garret](#the-flourishing-game-in-the-garret)
+38. [An evil genius and a speaker at an engagement party](#an-evil-genius-and-a-speaker-at-an-engagement-party)
+39. [Through Marmee's side](#through-marmees-side)
+40. [Tea in the garret with Anne Elliot](#tea-in-the-garret-with-anne-elliot)
+41. [The same note on a phone screen](#the-same-note-on-a-phone-screen)
+42. [The emotional family in the garret](#the-emotional-family-in-the-garret)
+43. [Prediction and alternative route](#prediction-and-alternative-route)
+44. [A note held fast](#a-note-held-fast)
+
+---
+
+## The passage:
+
+**Louisa May Alcott · *Little Women* · Part Second Chapter XLII All Alone · The March family home and its garret in Concord**
+
+Jo March is a writer in her twenties. Years before she turned down the marriage proposal of her dear friend Laurie because she did not love him that way. Her sister Beth has recently died and her sister Meg is married with a family of her own. Now a letter has arrived from Europe announcing that her youngest sister Amy and Laurie are engaged. Jo is glad for them. Years earlier while working as a governess in a New York boardinghouse run by Mrs. Kirke she grew close to Professor Friedrich Bhaer who is a poor and kind German teacher who helped her see the worth of truthful writing. She has not seen him since.
+
+[Read lines 18542–18625 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-women.txt#L18542-L18625) · [Project Gutenberg 514](https://www.gutenberg.org/ebooks/514)
+
+> “Now, Mother, did you really think I could be so silly and selfish,
+> after I’d refused his love, when it was freshest, if not best?”
+>
+> “I knew you were sincere then, Jo, but lately I have thought that if he
+> came back, and asked again, you might perhaps, feel like giving another
+> answer. Forgive me, dear, I can’t help seeing that you are very lonely,
+> and sometimes there is a hungry look in your eyes that goes to my
+> heart. So I fancied that your boy might fill the empty place if he
+> tried now.”
+>
+> “No, Mother, it is better as it is, and I’m glad Amy has learned to
+> love him. But you are right in one thing. I am lonely, and perhaps if
+> Teddy had tried again, I might have said ‘Yes’, not because I love him
+> any more, but because I care more to be loved than when he went away.”
+>
+> “I’m glad of that, Jo, for it shows that you are getting on. There are
+> plenty to love you, so try to be satisfied with Father and Mother,
+> sisters and brothers, friends and babies, till the best lover of all
+> comes to give you your reward.”
+>
+> “Mothers are the best lovers in the world, but I don’t mind whispering
+> to Marmee that I’d like to try all kinds. It’s very curious, but the
+> more I try to satisfy myself with all sorts of natural affections, the
+> more I seem to want. I’d no idea hearts could take in so many. Mine is
+> so elastic, it never seems full now, and I used to be quite contented
+> with my family. I don’t understand it.”
+>
+> “I do,” and Mrs. March smiled her wise smile, as Jo turned back the
+> leaves to read what Amy said of Laurie.
+>
+> “It is so beautiful to be loved as Laurie loves me. He isn’t
+> sentimental, doesn’t say much about it, but I see and feel it in all he
+> says and does, and it makes me so happy and so humble that I don’t seem
+> to be the same girl I was. I never knew how good and generous and
+> tender he was till now, for he lets me read his heart, and I find it
+> full of noble impulses and hopes and purposes, and am so proud to know
+> it’s mine. He says he feels as if he ‘could make a prosperous voyage
+> now with me aboard as mate, and lots of love for ballast’. I pray he
+> may, and try to be all he believes me, for I love my gallant captain
+> with all my heart and soul and might, and never will desert him, while
+> God lets us be together. Oh, Mother, I never knew how much like heaven
+> this world could be, when two people love and live for one another!”
+>
+> “And that’s our cool, reserved, and worldly Amy! Truly, love does work
+> miracles. How very, very happy they must be!” and Jo laid the rustling
+> sheets together with a careful hand, as one might shut the covers of a
+> lovely romance, which holds the reader fast till the end comes, and he
+> finds himself alone in the workaday world again.
+>
+> By-and-by Jo roamed away upstairs, for it was rainy, and she could not
+> walk. A restless spirit possessed her, and the old feeling came again,
+> not bitter as it once was, but a sorrowfully patient wonder why one
+> sister should have all she asked, the other nothing. It was not true,
+> she knew that and tried to put it away, but the natural craving for
+> affection was strong, and Amy’s happiness woke the hungry longing for
+> someone to ‘love with heart and soul, and cling to while God let them
+> be together’. Up in the garret, where Jo’s unquiet wanderings ended
+> stood four little wooden chests in a row, each marked with its owners
+> name, and each filled with relics of the childhood and girlhood ended
+> now for all. Jo glanced into them, and when she came to her own, leaned
+> her chin on the edge, and stared absently at the chaotic collection,
+> till a bundle of old exercise books caught her eye. She drew them out,
+> turned them over, and relived that pleasant winter at kind Mrs.
+> Kirke’s. She had smiled at first, then she looked thoughtful, next sad,
+> and when she came to a little message written in the Professor’s hand,
+> her lips began to tremble, the books slid out of her lap, and she sat
+> looking at the friendly words, as they took a new meaning, and touched
+> a tender spot in her heart.
+>
+> “Wait for me, my friend. I may be a little late, but I shall surely
+> come.”
+>
+> “Oh, if he only would! So kind, so good, so patient with me always, my
+> dear old Fritz. I didn’t value him half enough when I had him, but now
+> how I should love to see him, for everyone seems going away from me,
+> and I’m all alone.”
+>
+> And holding the little paper fast, as if it were a promise yet to be
+> fulfilled, Jo laid her head down on a comfortable rag bag, and cried,
+> as if in opposition to the rain pattering on the roof.
+>
+> Was it all self-pity, loneliness, or low spirits? Or was it the waking
+> up of a sentiment which had bided its time as patiently as its
+> inspirer? Who shall say?
+
+### Did you really think I could be so silly and selfish:
+
+Jo asks her mother whether she really thought Jo could be so silly and selfish after refusing Laurie's love when it was freshest. The words open the passage with Jo defending her own choice because her mother worried the engagement would hurt her. The library honors the defense because a person who turned down love she could not return made a clear and kind choice which means Jo has nothing to apologize for. The library also names that Jo's word selfish turns a natural feeling into a fault because feeling a pang when a friend marries someone else would be human and never selfish. Silly and selfish are the words Jo uses to keep a pang from showing.
+
+### Feel like giving another answer:
+
+Marmee says she knew Jo was sincere then but lately she thought that if Laurie returned and asked again Jo might feel like giving another answer. The words show a mother watching her daughter closely because she imagined Jo's heart might have changed. The library honors the watching because a parent who notices that her daughter's feelings may be shifting is paying close attention which means Marmee sees more than Jo has said aloud. The library also names that Marmee guessed wrong about the reason and right about the feeling. Giving another answer is a mother wondering whether loneliness had changed her daughter's mind.
+
+### I can't help seeing that you are very lonely:
+
+Marmee asks Jo to forgive her and says she cannot help seeing that Jo is very lonely and that sometimes there is a look in Jo's eyes that goes to her heart. The words name the loneliness out loud because Marmee speaks the feeling Jo has been hiding. The library honors the naming because a parent who says plainly I can see you are lonely is giving her daughter permission to stop masking which means the whole conversation opens from this sentence. The library also names that Marmee asks forgiveness for noticing because she fears her words may sting. I can't help seeing that you are very lonely is a mother holding up a mirror with gentle hands.
+
+### Your boy might fill the empty place:
+
+Marmee says she fancied that Laurie might fill the empty place if he tried again. The words show a mother searching for a cure for her daughter's loneliness because she imagines the nearest possible partner. The library honors the wish because a parent who wants her daughter's empty place filled is wishing her joy. The library also names gently that an empty place cannot be filled by any warm body nearby because Jo needs someone who knows her heart and whom she loves in return which means Marmee's guess points at the right ache and the wrong person. An empty place is the shape of a longing that needs a particular person to fill it.
+
+### I'm glad Amy has learned to love him:
+
+Jo says no and that it is better as it is and that she is glad Amy has learned to love Laurie. The words show Jo's generosity because she blesses the match between her sister and her old friend. The library honors the gladness because a person who rejoices in others' love while lonely herself is giving a real gift which means Jo's heart is large even in its ache. The library also names that gladness and loneliness can live in one heart at the same time and neither cancels the other. Being glad Amy learned to love him is a lonely sister blessing a wedding she will watch from outside.
+
+### I care more to be loved than when he went away:
+
+Jo admits that her mother is right in one thing because she is lonely and that if Laurie had asked again she might have said yes not because she loves him any more but because she cares more to be loved than when he went away. The words are a startling confession because Jo admits loneliness might have led her into a marriage without love. The library honors the confession because a person who sees clearly how loneliness can push her toward the wrong bond is protecting herself by naming the danger which means her truthfulness keeps her safe. The library also names that many people have married for this reason and that a marriage built on the wish to be loved without love in return can leave both people lonely together. Caring more to be loved is loneliness speaking with alarming candor.
+
+### It shows that you are getting on:
+
+Marmee says she is glad of that because it shows Jo is getting on. The words show a mother reading the longing as growth because Jo's wish to be loved means her heart is opening. The library honors the reading because a person who once wanted nothing but independence and now longs to be loved has grown in tenderness which means loneliness can be a sign that the heart is ready. The library also names that growing does not make the ache hurt any less. Getting on is a mother seeing a door opening behind her daughter's tears.
+
+### Try to be satisfied with Father and Mother:
+
+Marmee says there are plenty to love Jo so she should try to be satisfied with Father and Mother and sisters and brothers and friends and babies until the best lover of all arrives to give her reward. The words offer comfort and a request at once because Marmee asks Jo to be content with family love for now. The library honors the comfort because family love is real and Jo is surrounded by it. The library also names gently that satisfaction cannot be ordered because a person who longs for a heart-and-soul partner cannot make the longing vanish by trying which means try to be satisfied can quietly ask a lonely person to mask the ache. Try to be satisfied is a loving request that asks a heart to shrink.
+
+### The best lover of all:
+
+Marmee promises that the best lover of all will arrive to give Jo her reward. The words offer hope because Marmee believes a true partner is on the way. The library honors the hope because a person who is told that love will find her is given something to hold onto. The library also names that the promise rests on no evidence in the moment and that a lonely person may hear it as a reason to wait instead of reach out. The best lover of all is a mother's promise that her daughter's longing will be answered.
+
+### I'd like to try all kinds:
+
+Jo says mothers are the best lovers in the world but whispers to Marmee that she would like to try all kinds. The words carry a gentle comedy because Jo teases her mother while telling the truth. The library laughs with the whisper because a daughter confessing to her mother that she wants every kind of love is both funny and brave. The library also honors the meaning because a person who longs for many kinds of closeness is naming the full range of human connection she needs which means family love is one kind and she needs others too. Trying all kinds is a whispered confession of a large heart reaching for every kind of closeness.
+
+### The more I seem to want:
+
+Jo says it is very curious but the more she tries to satisfy herself with all sorts of natural affections the more she seems to want. The words reveal how longing works because love given and received makes room for more love. The library honors the observation because a person who finds that affection grows her capacity for affection has discovered something true about the human heart which means trying to be satisfied with family love made her longing larger. The library also names that this is exactly why Marmee's request cannot work because filling a heart with love stretches it. The more I seem to want is a heart learning that love makes room for more love.
+
+### Mine is so elastic it never seems full now:
+
+Jo says she had no idea hearts could take in so many and that hers is so elastic it never seems full now though she used to be quite contented with her family. The words picture her heart as stretchable because it grows with every love she lets in. The library honors the picture because an elastic heart is a beautiful image of human capacity for connection which means Jo's loneliness is the sign of a large heart and never a small one. The library also names that a heart that never seems full is a heart that needs many people and deep bonds to thrive. An elastic heart is a longing with room for a whole village.
+
+### Mrs. March smiled her wise smile:
+
+Jo says she does not understand it and Marmee says I do and smiles her wise smile as Jo turns back to read what Amy wrote about Laurie. The words show a mother who knows something Jo has not yet discovered because Marmee has lived through the same stretching. The library honors the smile because a person who has felt the same longing and found its answer can hold her daughter's confusion with calm which means the smile is hope passed down. The library also names that Marmee does not explain the smile and leaves Jo to discover it herself. A wise smile is a mother keeping a secret she trusts her daughter to find.
+
+### It is so beautiful to be loved as Laurie loves me:
+
+Amy writes that it is so beautiful to be loved as Laurie loves her and that he does not say much about it but she sees and feels it in everything he says and does and it makes her so happy and so humble that she feels like a different person. The words show deep love from the inside because Amy describes the feeling of being truly loved. The library honors Amy's joy because a person who describes being loved in every word and act is describing the very thing Jo longs for which means Jo reads her own longing in her sister's handwriting. The library also names that reading another's joy while lonely can be both sweet and painful. So beautiful to be loved is a sister's happiness arriving in a lonely sister's hands.
+
+### He lets me read his heart:
+
+Amy writes that she never knew how good and generous and tender Laurie was until now because he lets her read his heart and she finds it full of noble impulses and hopes and purposes. The words name deep connection precisely because reading a person's heart means knowing their hopes and purposes from the inside. The library honors the phrase because a person who lets another read his heart is offering the deepest kind of closeness which means Amy has the connection Jo describes as her longing. The library also names that this kind of connection is what lifts a measure above fifty percent because it goes beyond shared activity into knowing another's mind. Reading his heart is the closeness every lonely reader is longing for.
+
+### Lots of love for ballast:
+
+Laurie says he feels he could make a prosperous voyage now with Amy aboard as mate and lots of love for ballast. The words carry gentle humor because Laurie turns marriage into a ship. The library laughs with the picture because ballast is the heavy weight in a ship's hull that keeps it steady which means love is what keeps their voyage from tipping over. The library also honors the picture because a person who sees love as the steadying weight of a life knows that connection is what keeps a person upright in storms. Love for ballast is a sailor's way of saying love keeps a person steady.
+
+### How much like heaven this world could be:
+
+Amy writes that she never knew how much like heaven this world could be when two people love and live for one another. The words describe the fullest connection because two people living for each other make the world feel heavenly. The library honors the description because a person who finds heaven in loving and being loved in this present life is pointing to the deepest human need which means connection is the gate to that heaven. The library also names that Jo reads these words in a house where her sister's bed stands empty and the rain falls. Heaven on earth when two people love is the joy that makes Jo's loneliness visible to her.
+
+### Truly love does work miracles:
+
+Jo laughs that this is their cool reserved worldly Amy and says truly love does work miracles and how very very happy they must be. The words show Jo's warm teasing because Amy has been transformed by love. The library honors the teasing because a sister who laughs fondly at another's transformation is celebrating it. The library also names that Jo's very very happy carries a little ache because she speaks it about a happiness she does not have. Love working miracles is a lonely sister marveling at a change she longs to feel.
+
+### Finds himself alone in the workaday world again:
+
+Jo lays the sheets together carefully as one shuts the covers of a lovely romance that holds the reader fast until the end and then he finds himself alone in the workaday world again. The words compare the letter to a novel because reading about love ends in solitude. The library honors the comparison because a person who closes a love story and looks up to find an empty room knows that reading about connection is never the same as having it which means Jo is back in her own life with nobody beside her. The library also names that Jo is a writer who knows this feeling well. Alone in the workaday world again is the silence after a love story closes.
+
+### A restless spirit possessed her:
+
+By and by Jo roams upstairs because it is rainy and she cannot walk and a restless spirit possesses her and the old feeling returns not bitter as it once was but a sorrowfully patient wonder why one sister should have all she asked and the other nothing. The words show loneliness moving her body because she wanders the house unable to settle. The library honors the restlessness because a person who cannot sit quietly with an ache is feeling it in her legs and hands which means the longing has a body. The library also names that the rain keeps her inside because a long walk would have given the feeling somewhere to go. A restless spirit is loneliness pacing the halls on a rainy afternoon.
+
+### Why one sister should have all she asked the other nothing:
+
+The old feeling is a sorrowfully patient wonder why one sister should have all she asked and the other nothing and Jo knows it is not true and tries to put it away. The words show Jo comparing her life to Amy's because Amy has love and travel and Jo has neither. The library honors the comparison as a natural feeling because a person who sees a sibling receive what she longs for will feel the gap which means envy here is a signal of her own need and never a sin. The library also names that Jo tries to put the feeling away which risks pushing it underground instead of letting it speak. All she asked and the other nothing is longing measuring itself against a sister's joy.
+
+### The natural craving for affection was strong:
+
+Jo tries to put the feeling away but the natural craving for affection is strong and Amy's happiness wakes the longing for someone to love with heart and soul and cling to while God lets them be together. The words name the need as natural because the narrator calls the craving part of being human. The library honors the naming because a person whose longing for affection is called natural is being told she is normal which means Jo's ache needs no apology. The library also names that the phrase to love with heart and soul is borrowed from Amy's letter which means Jo longs for exactly what her sister described. A natural craving for affection is the narrator's blessing on Jo's loneliness.
+
+### Four little wooden chests in a row:
+
+In the garret where Jo's wanderings end stand four little wooden chests in a row each marked with its owner's name and each filled with relics of the early years now ended for all. The words show the four sisters together in wooden boxes because the chests hold their shared past. The library honors the chests because a person who finds her sisters' names side by side in the attic is touching the closeness she has lost which means the row of chests is a picture of the family as it was. The library also names that one chest belongs to Beth who has died which makes the row a grief as well as a memory. Four little chests in a row are four sisters kept together in the dark under the roof.
+
+### That pleasant winter at kind Mrs. Kirke's:
+
+Jo leans her chin on the edge of her own chest and finds a bundle of old exercise books and turns them over and relives that pleasant winter at kind Mrs. Kirke's. The words show memory returning through objects because the books carry the winter she spent in New York. The library honors the remembering because a person who finds old notebooks can relive the time she was understood which means the exercise books are a doorway back to the friendship with the Professor. The library also names that Jo smiles first and then grows thoughtful and then sad which traces the path from happy memory to present ache. That pleasant winter is the season when Jo's heart was last read by someone outside her family.
+
+### Wait for me my friend:
+
+Jo finds a little message in the Professor's handwriting that says wait for me my friend and that he may be a little late but will surely arrive. The words are a promise kept in a notebook because the Professor wrote them long ago in her German lessons. The library honors the note because a person who finds a forgotten promise of friendship at her loneliest moment is finding hope written in a beloved hand which means the words take on a new meaning. The library also names that the note may have been written as a German exercise and that Jo now reads it with her whole heart. Wait for me my friend is a promise from the past answering a cry from the present.
+
+### Her lips began to tremble:
+
+As Jo reads the note her lips begin to tremble and the books slide from her lap and she sits looking at the friendly words as they take a new meaning and touch a tender spot in her heart. The words show the feeling reaching her body because her lips tremble and her hands let go. The library honors the trembling because a person whose body responds to a remembered kindness is discovering how much that kindness meant which means the tender spot was there all along. The library also names that the new meaning is the dawning of love. Trembling lips are a heart recognizing what it longs for.
+
+### I didn't value him half enough when I had him:
+
+Jo wishes aloud that he would and calls him so kind and so good and so patient with her and her dear old Fritz and says she did not value him half enough when she had him but now how she would love to see him. The words show regret and longing together because Jo realizes the worth of a friendship she let drift. The library honors the regret because a person who sees clearly what she missed is learning to value connection which means her longing now has a name and a face. The library also names that dear old Fritz is the first time Jo uses his first name in the passage which shows her heart moving toward him. Not valuing him half enough is a lonely heart recognizing the friend who read it.
+
+### Everyone seems going away from me and I'm all alone:
+
+Jo says that everyone seems going away from her and she is all alone. The words are the title of this page because they name her loneliness at its peak. The library honors the cry because a person whose sister has died and whose other sisters have married and moved away and whose old friend has married her sister feels everyone leaving which means all alone is how her life truly feels. The library also names that her parents are downstairs which shows that loneliness can be real in a full house when the particular closeness a person needs is missing. Everyone going away and I'm all alone is the plain cry of a heart whose people have all walked off to their own lives.
+
+### As if it were a promise yet to be fulfilled:
+
+Jo holds the little paper fast as if it were a promise yet to be fulfilled. The words show hope gripping a scrap of paper because she holds onto the note with both hands. The library honors the holding because a person who clings to a promise from a friend is keeping her hope alive against the rain which means the scrap of paper turns into her lifeline. The library also names that the note promises nothing new because it was written years ago and that Jo's hope is a choice to believe. A promise yet to be fulfilled is a longing that has decided to wait.
+
+### Cried as if in opposition to the rain:
+
+Jo lays her head on a comfortable rag bag and cries as if in opposition to the rain pattering on the roof. The words show tears matching the weather because Jo's crying and the rain fall together. The library honors the crying as a valid response because sadness releasing in tears is one way a lonely person lets her grief move which means Jo is letting her feeling speak instead of masking it. The library also laughs tenderly at the rag bag because a heroine crying on a bundle of old rags in an attic is both humble and true. Crying in opposition to the rain is a heart raining back at the sky.
+
+### Who shall say:
+
+The narrator asks whether it was all self-pity or loneliness or low spirits or the waking of a feeling that had bided its time as patiently as the man who inspired it and answers who shall say. The words close the chapter on a question because the narrator lets the reader decide. The library honors the question and also names that the word self-pity can belittle a lonely person's tears because it suggests she is wallowing. The library gives the caring reading that Jo's tears are both loneliness and the waking of love and that neither needs a dismissive label. Who shall say is a narrator leaving the door open for love to walk through in the next chapter.
+
+### From the longing to the body:
+
+The full chain from the longing to the body runs like this: a young woman refuses a friend she does not love and loses a beloved sister to illness and watches her other sisters marry and move away and hears her mother ask her to be satisfied with family love and reads her sister's letter about being loved with heart and soul and wanders the house unable to settle and cries in the garret on a rag bag which means her body carries the restless legs and trembling lips and tears of a person whose deepest longing has nobody to meet it. The library names the chain plainly because years of loneliness can wear on a person's sleep and spirit and health even inside a loving family. The book shows that Jo is safe in body because she has a home and food and her own earnings from writing. The pro-human answer is a world where a lonely person can say plainly to someone she misses that she misses him and would like to see him.
+
+### Below ten percent in a full house:
+
+A guess at Jo's connection measure for the heart-and-soul closeness she names sits below ten percent because the one friend outside her family who read her heart is far away and her closest sisters are gone or married and her family love is real but cannot fill the elastic space she describes. Her days pass in writing and caring for her parents and wandering the house on rainy afternoons. A life above fifty percent for Jo would look like a partner who lets her read his heart and reads hers in return and a house full of people and talk and a school or a village where her large heart has many people to love. The book shows that this life does arrive because the Professor appears in the very next chapter and later Jo and Fritz open a school full of boys at Plumfield. The library asks every reader in a full house who feels all alone to wonder which particular person they are missing and whether a letter might reach them.
+
+### Keeping every need in view:
+
+The passage shows how a lonely person inside a loving family can be asked to be satisfied when her heart is asking for more. Jo needed to grieve Beth and to bless Amy and Laurie and to be seen as lonely and to find someone who knows her heart and Marmee needed her daughter to be happy and Amy and Laurie needed Jo's blessing. When Marmee answered her wish for Jo's happiness by asking her to try to be satisfied Jo's need to reach for more went quiet which means harm risked entering through the space where a plan to reach out should have been. A pro-human family would keep every need on the table the whole time by honoring Jo's longing as wise and helping her write the letter to the friend she misses.
+
+### A rehearsal at the writing desk:
+
+*An invented rehearsal of the evening after the garret*
+
+In this invented version Jo carries the Professor's note downstairs and sets it on the table in front of her mother. Marmee reads it and smiles her wise smile. Jo says that she has been told to wait for the best lover of all and that she is tired of waiting for someone she does not know when she knows exactly whom she misses. Marmee says then write to him. In this invented rehearsal Jo sits at her desk and writes a plain letter that says she found his note and that she did not value him half enough and that she thinks of him often and would very much like to see him and that the house is quiet without Beth and she would like to hear his voice again. Marmee helps her find his address through Mrs. Kirke. The rehearsal ends with the letter sealed and propped against the clock for the morning post and Jo sleeping soundly for the first time in weeks.
+
+### The flourishing game in the garret:
+
+A young writer whose sisters have married or died confesses her loneliness to her mother and finds an old note from a faraway friend and cries in the garret which means the passage can be played as a flourishing game where the goal is that Jo and Marmee and the Professor all keep food and a safe home and deep conversation. The opponents are distance and the habit of waiting and the request to be satisfied.
+
+**The opening score:** Food scores well because the family has enough and Jo earns money writing. Shelter scores well because she lives in the family home. Deep connection of the heart-and-soul kind she longs for scores below ten percent because the friend who read her heart is far away.
+
+**The book's first turn:** The opponent's tool is hidden loneliness because Jo has been masking her ache. Marmee answers by saying plainly that she sees Jo is very lonely which lets Jo confess.
+
+**The book's second turn:** The opponent's tool is the advice to be satisfied with family until love arrives. Jo answers by whispering that she would like to try all kinds of love and that her heart is elastic and never full which means she refuses to shrink her longing.
+
+**The book's third turn:** The opponent's tool is the empty house on a rainy day. Jo answers by finding the Professor's note and naming him and crying and holding the note as a promise which means her longing finds a face. In the next chapter the Professor arrives at the door and the measure begins to rise.
+
+**An invented turn:** In this invented turn Jo writes to the Professor the same evening. The invented answer is that the Professor reads her letter in his small room in New York and buys a train ticket.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Jo's fear that he has forgotten her or married. The invented answer is that Jo decides that knowing is better than waiting and sends the letter anyway.
+
+**A third invented turn:** In this invented turn the opponent tries the voice that calls her tears self-pity. The invented answer is that Jo tells Marmee that her tears are loneliness and love waking and that she will not call them self-pity because a large heart crying for company is no fault.
+
+**The closing score:** In the book the Professor arrives and he and Jo marry and open a school where many people live and learn together. The open need in the closing score belongs to every person in a loving family who is told to be satisfied while her heart stretches toward someone far away.
+
+### An evil genius and a speaker at an engagement party:
+
+*An invented conversation at a sister's engagement party where a woman in her late twenties stands alone by the snack table*
+
+**The evil genius:** A cousin who has had two glasses of wine. "Smile. It's her day. Don't mope. And definitely don't text that guy from your old job. If he wanted you he'd have reached out. Men like to chase. Just wait. Your time will happen. It's just one more year of being patient."
+
+**The speaker:** The woman's oldest friend who flew in for the party. "Don't mope is a way of saying hide what you feel on a day you feel it most. If he wanted you he'd have reached out turns his silence into a verdict nobody gave. And one more year of being patient stacks up because next it's another engagement party and another and then she's forty and waiting for someone else to move first."
+
+**The evil genius:** "You're smart. You know how it works. Desperation is a turnoff."
+
+**The speaker:** "Thank you and a smart person can see that telling someone you miss them is truth and never desperation. Here's what I'm doing. I'm sitting with her in the car after the toasts so she can say everything she's been holding in. Then I'm helping her write a plain text to that friend that says I found an old note you wrote and I miss talking with you and I'd love to catch up. If she ever feels so alone that she can't see a way forward I'm staying on the phone with her while she calls 988 because a lonely night shouldn't be faced alone."
+
+**The evil genius:** After a long pause. "There was a guy in grad school. He wrote in my notebook wait for me. I thought it was a joke. I never asked. He married somebody else two years later. I married the man who asked first. I tell everybody to wait because I don't want to know what would have happened if I hadn't."
+
+**The speaker:** "A note in a notebook that said wait for me and a question you never asked and a marriage to the man who asked first sounds so lonely and I'm sorry. You know how to make a room feel lighter and you remember every detail about the people you love and those are real gifts. You could help your cousin write her text. You'd know exactly what to say."
+
+### Through Marmee's side:
+
+Here is a possibility drawn from what the book shows of Marmee: she may be a mother who has watched her daughter grieve and grow and who fears that Jo's independence will leave her alone. A guess about her advice to be satisfied with family is that she wants to protect Jo from rushing into a marriage for loneliness alone which is exactly the danger Jo names. Another guess is that her wise smile hides a hope that the Professor will return because she may have heard enough in Jo's letters from New York to suspect. The library honors Marmee's noticing and her tenderness because she names Jo's loneliness out loud which many parents never do. The library also names gently that the request to try to be satisfied can ask a lonely person to wait instead of reaching which means even the wisest love can ask a heart to shrink.
+
+### Tea in the garret with Anne Elliot:
+
+*An invented crossover where Anne Elliot from Persuasion sits beside Jo on the old chests in the garret*
+
+Anne Elliot is a quiet woman from another novel in this library who was persuaded at nineteen to break her engagement to a poor young naval officer named Frederick Wentworth and spent eight lonely years regretting it until he returned.
+
+Anne sits on the edge of Beth's chest and looks at the little note in Jo's hand. "He asked you to wait for him?" Jo says it was written in a German lesson and probably meant nothing. Anne smiles faintly. "I waited eight years for a man I had sent away. I told myself it was right to have listened to advice. I told myself I was satisfied with my family. I was not. I grew quieter every year." Jo asks what changed. Anne says "He returned and I could barely breathe in the same room. And then he wrote me a letter. He said he had loved none but me. If he had not written I think I would have let him walk away again because I had learned to wait so well." Jo looks at the note. "You think I should write to him?" Anne says "I think waiting is not the same as hoping. Hoping can hold a pen." Jo laughs through her tears and says that Anne sounds like a writer. Anne says "I am not. You are. Write to him."
+
+### The same note on a phone screen:
+
+Jo's garret has a modern twin in a person who scrolls through her sister's engagement photos and then opens an old message thread and finds a message from a friend who moved away years ago that says wait for me and I'll visit one day. She may read it over and over and close the app and cry into a pillow while rain hits the window. The library names the screen version plainly because an old message on a phone can be a lifeline or a monument depending on whether she answers it. The nearest better behavior is a plain reply that says I found your old message tonight and I miss you more than I knew and I'd love to talk because one message can carry what Jo held in her hands. A person afraid of silence in return can rehearse with a chatbot what to do if there is no answer so that the silence does not empty her week.
+
+### The emotional family in the garret:
+
+*An invented scene among Jo's feelings as she lies on the rag bag in the rain*
+
+Sadness lies beside Jo on the rag bag with her cheek on the rough cloth and lets the tears fall in time with the rain. Grief sits on Beth's chest with one hand on the lid and says this house has been too quiet for months. Envy stands by the window and says Amy has everything and is ashamed to have said it. Joy sits in the corner rereading Amy's letter and murmurs lots of love for ballast and smiles. Love has been holding the Professor's note the whole time and finally stands up and reads it aloud and says this is whom the heart is aching for. Fear says he may have forgotten her. Love says then a letter will find out and that is better than a lifetime of wondering in a garret. Love says the plan is to go downstairs and tell Marmee his name and write to him tonight and say plainly that she misses him and would like to see him. Envy turns from the window and says Amy would tell her to write. Grief takes her hand off Beth's chest and says Beth would say the same.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Marmee say Jo is very lonely might predict that Jo will deny it. A reader who sees Jo find the Professor's note might predict that he will return.
+
+**An alternative route:** In a gentler invented branch Jo carries the note downstairs and writes to the Professor that same evening and posts the letter in the morning.
+
+**What really happens:** Jo assures her mother that she is glad Amy loves Laurie and admits she is lonely and that she cares more to be loved than she used to and Marmee asks her to try to be satisfied with family until the best lover of all arrives and Jo whispers that she would like to try all kinds and that her heart is elastic and never full and then she reads Amy's letter about being loved and wanders restlessly to the garret where she finds the Professor's note wait for me my friend and says she did not value him half enough and that everyone is going away and she is all alone and cries on a rag bag holding the note as a promise while the rain falls.
+
+**Comparing the energies:** The gentle branch is brave and inky and full of morning light because a woman who wrote first would have shortened her wait. The real route is rainy and tender and aching with a stubborn glow because a lonely heart cried against the rain and held a promise until the next chapter answered it.
+
+### A note held fast:
+
+Long after that rainy afternoon the garret stands quiet with its four wooden chests in a row. I picture a scrap of paper in a careful foreign hand pinned to the inside lid of the chest marked Jo with the words wait for me my friend facing the light from the little window because the friend who wrote them arrived and the woman who held them stopped waiting and started living.
+
+Source: Little Women by Louisa May Alcott (1868–1869) Part Second chapter 42 from Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514 with a local copy in [the source texts folder](../source-texts/little-women.txt).
 
 
 ---
@@ -84827,6 +86005,403 @@ Source: Shirley by Charlotte Brontë (1849) chapter 30 from Project Gutenberg eb
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/shirley-no-one-cared-to-listen-to-her.md
+
+# No one cared to listen to her
+
+**Emotional energy:** Prickly and stony and then slowly thawing into tears because a young woman visits the sharp-tongued old woman whom the whole neighborhood mocks and sits under her cold stare while she cuts every family to pieces and then speaks to her in a gentle voice until the old woman opens a life of nursing the dying and supporting a fallen relative and the visitor stays the whole evening and promises to return every week.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch keeps turning to hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent. Miss Mann usually meets nothing but coldness and ridicule and never speaks of her own life because nobody cares to listen which means her sharp tongue may be the one voice left to a woman whose whole life was spent caring for others who never thanked her. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Miss Mann's grimness and her hidden suffering as fully valid and names plainly how a handsome young man's jokes about old maids helped build the wall around her.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charlotte Brontë's words apart from mine. Another lonely day in Caroline Helstone's life is read in the Opus 5.5 page [Had he but seen me](shirley-had-he-but-seen-me.md).
+
+1. [The passage](#the-passage)
+2. [Miss Mann was certainly not quite a lovable person](#miss-mann-was-certainly-not-quite-a-lovable-person)
+3. [She had joined her cousin Robert in laughing](#she-had-joined-her-cousin-robert-in-laughing)
+4. [Ah Robert you do not like old maids](#ah-robert-you-do-not-like-old-maids)
+5. [Even at fifty you will not be repulsive](#even-at-fifty-you-will-not-be-repulsive)
+6. [Miss Mann did not make herself](#miss-mann-did-not-make-herself)
+7. [Briars and thorns](#briars-and-thorns)
+8. [Perfect neatness cleanliness and comfort](#perfect-neatness-cleanliness-and-comfort)
+9. [To avoid excitement was one of Miss Mann's aims in life](#to-avoid-excitement-was-one-of-miss-manns-aims-in-life)
+10. [Fixed with Miss Mann's eye](#fixed-with-miss-manns-eye)
+11. [Goblin grimness scarcely went deeper than the angel sweetness](#goblin-grimness-scarcely-went-deeper-than-the-angel-sweetness)
+12. [Repaid her only by ingratitude](#repaid-her-only-by-ingratitude)
+13. [Censorious she certainly was](#censorious-she-certainly-was)
+14. [Not in sympathizing words but with a sympathizing voice](#not-in-sympathizing-words-but-with-a-sympathizing-voice)
+15. [Usually met with only coldness and ridicule](#usually-met-with-only-coldness-and-ridicule)
+16. [Because no one cared to listen to her](#because-no-one-cared-to-listen-to-her)
+17. [Her confidante shed tears](#her-confidante-shed-tears)
+18. [Be sure that there is a canker somewhere](#be-sure-that-there-is-a-canker-somewhere)
+19. [A starved ghostly longing for appreciation and affection](#a-starved-ghostly-longing-for-appreciation-and-affection)
+20. [A crumb is not thrown once a year](#a-crumb-is-not-thrown-once-a-year)
+21. [An unwearied watcher by lingering deathbeds](#an-unwearied-watcher-by-lingering-deathbeds)
+22. [Her hand which kept him from utter destitution](#her-hand-which-kept-him-from-utter-destitution)
+23. [Miss Helstone stayed the whole evening](#miss-helstone-stayed-the-whole-evening)
+24. [To come once a week](#to-come-once-a-week)
+25. [From the longing to the body](#from-the-longing-to-the-body)
+26. [Less than a crumb a year](#less-than-a-crumb-a-year)
+27. [Keeping every need in view](#keeping-every-need-in-view)
+28. [A rehearsal in the garden](#a-rehearsal-in-the-garden)
+29. [The flourishing game in the parlour](#the-flourishing-game-in-the-parlour)
+30. [An evil genius and a speaker on a front porch](#an-evil-genius-and-a-speaker-on-a-front-porch)
+31. [Through Robert's side](#through-roberts-side)
+32. [Tea with Marilla Cuthbert](#tea-with-marilla-cuthbert)
+33. [The same stare on a phone screen](#the-same-stare-on-a-phone-screen)
+34. [The emotional family in the parlour](#the-emotional-family-in-the-parlour)
+35. [Prediction and alternative route](#prediction-and-alternative-route)
+36. [Fresh flowers for Thursday](#fresh-flowers-for-thursday)
+
+---
+
+## The passage:
+
+**Charlotte Brontë · *Shirley* · Chapter X Old Maids · Miss Mann's parlour in the parish of Briarfield in Yorkshire**
+
+Caroline Helstone is a lonely young woman who lives with her stern uncle the rector and who has been forbidden to see her cousin Robert Moore whom she loves. Afraid that she herself may grow old alone she decides to visit two unmarried older women of the parish whom most people avoid. Miss Mann is known for her cold stare and her sharp tongue and Robert once joked cruelly about her looks in front of Caroline.
+
+[Read lines 6746–6891 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/shirley.txt#L6746-L6891) · [Project Gutenberg 30486](https://www.gutenberg.org/ebooks/30486)
+
+> She paid her visits--first to Miss Mann, for this was the most difficult
+> point. Miss Mann was certainly not quite a lovable person. Till now,
+> Caroline had always unhesitatingly declared she disliked her, and more
+> than once she had joined her cousin Robert in laughing at some of her
+> peculiarities. Moore was not habitually given to sarcasm, especially on
+> anything humbler or weaker than himself; but he had once or twice
+> happened to be in the room when Miss Mann had made a call on his sister,
+> and after listening to her conversation and viewing her features for a
+> time, he had gone out into the garden where his little cousin was
+> tending some of his favourite flowers, and while standing near and
+> watching her he had amused himself with comparing fair youth, delicate
+> and attractive, with shrivelled eld, livid and loveless, and in
+> jestingly repeating to a smiling girl the vinegar discourse of a
+> cankered old maid. Once on such an occasion Caroline had said to him,
+> looking up from the luxuriant creeper she was binding to its frame, "Ah!
+> Robert, you do not like old maids. I, too, should come under the lash of
+> your sarcasm if I were an old maid."
+>
+> "You an old maid!" he had replied. "A piquant notion suggested by lips
+> of that tint and form. I can fancy you, though, at forty, quietly
+> dressed, pale and sunk, but still with that straight nose, white
+> forehead, and those soft eyes. I suppose, too, you will keep your voice,
+> which has another 'timbre' than that hard, deep organ of Miss Mann's.
+> Courage, Cary! Even at fifty you will not be repulsive."
+>
+> "Miss Mann did not make herself, or tune her voice, Robert."
+>
+> "Nature made her in the mood in which she makes her briars and thorns;
+> whereas for the creation of some women she reserves the May morning
+> hours, when with light and dew she wooes the primrose from the turf and
+> the lily from the wood-moss."
+>
+>        *       *       *       *       *
+>
+> Ushered into Miss Mann's little parlour, Caroline found her, as she
+> always found her, surrounded by perfect neatness, cleanliness, and
+> comfort (after all, is it not a virtue in old maids that solitude rarely
+> makes them negligent or disorderly?)--no dust on her polished furniture,
+> none on her carpet, fresh flowers in the vase on her table, a bright
+> fire in the grate. She herself sat primly and somewhat grimly-tidy in a
+> cushioned rocking-chair, her hands busied with some knitting. This was
+> her favourite work, as it required the least exertion. She scarcely rose
+> as Caroline entered. To avoid excitement was one of Miss Mann's aims in
+> life. She had been composing herself ever since she came down in the
+> morning, and had just attained a certain lethargic state of tranquillity
+> when the visitor's knock at the door startled her, and undid her day's
+> work. She was scarcely pleased, therefore, to see Miss Helstone. She
+> received her with reserve, bade her be seated with austerity, and when
+> she got her placed opposite, she fixed her with her eye.
+>
+> This was no ordinary doom--to be fixed with Miss Mann's eye. Robert
+> Moore had undergone it once, and had never forgotten the circumstance.
+>
+> He considered it quite equal to anything Medusa could do. He professed
+> to doubt whether, since that infliction, his flesh had been quite what
+> it was before--whether there was not something stony in its texture. The
+> gaze had had such an effect on him as to drive him promptly from the
+> apartment and house; it had even sent him straightway up to the rectory,
+> where he had appeared in Caroline's presence with a very queer face, and
+> amazed her by demanding a cousinly salute on the spot, to rectify a
+> damage that had been done him.
+>
+> Certainly Miss Mann had a formidable eye for one of the softer sex. It
+> was prominent, and showed a great deal of the white, and looked as
+> steadily, as unwinkingly, at you as if it were a steel ball soldered in
+> her head; and when, while looking, she began to talk in an indescribably
+> dry, monotonous tone--a tone without vibration or inflection--you felt
+> as if a graven image of some bad spirit were addressing you. But it was
+> all a figment of fancy, a matter of surface. Miss Mann's goblin grimness
+> scarcely went deeper than the angel sweetness of hundreds of beauties.
+> She was a perfectly honest, conscientious woman, who had performed
+> duties in her day from whose severe anguish many a human Peri,
+> gazelle-eyed, silken-tressed, and silver-tongued, would have shrunk
+> appalled. She had passed alone through protracted scenes of suffering,
+> exercised rigid self-denial, made large sacrifices of time, money,
+> health for those who had repaid her only by ingratitude, and now her
+> main--almost her sole--fault was that she was censorious.
+>
+> Censorious she certainly was. Caroline had not sat five minutes ere her
+> hostess, still keeping her under the spell of that dread and Gorgon
+> gaze, began flaying alive certain of the families in the neighbourhood.
+> She went to work at this business in a singularly cool, deliberate
+> manner, like some surgeon practising with his scalpel on a lifeless
+> subject. She made few distinctions; she allowed scarcely any one to be
+> good; she dissected impartially almost all her acquaintance. If her
+> auditress ventured now and then to put in a palliative word she set it
+> aside with a certain disdain. Still, though thus pitiless in moral
+> anatomy, she was no scandal-monger. She never disseminated really
+> malignant or dangerous reports. It was not her heart so much as her
+> temper that was wrong.
+>
+> Caroline made this discovery for the first time to-day, and moved
+> thereby to regret divers unjust judgments she had more than once passed
+> on the crabbed old maid, she began to talk to her softly, not in
+> sympathizing words, but with a sympathizing voice. The loneliness of her
+> condition struck her visitor in a new light, as did also the character
+> of her ugliness--a bloodless pallor of complexion, and deeply worn lines
+> of feature. The girl pitied the solitary and afflicted woman; her looks
+> told what she felt. A sweet countenance is never so sweet as when the
+> moved heart animates it with compassionate tenderness. Miss Mann, seeing
+> such a countenance raised to her, was touched in her turn. She
+> acknowledged her sense of the interest thus unexpectedly shown in her,
+> who usually met with only coldness and ridicule, by replying to her
+> candidly. Communicative on her own affairs she usually was not, because
+> no one cared to listen to her; but to-day she became so, and her
+> confidante shed tears as she heard her speak, for she told of cruel,
+> slow-wasting, obstinate sufferings. Well might she be corpse-like; well
+> might she look grim, and never smile; well might she wish to avoid
+> excitement, to gain and retain composure! Caroline, when she knew all,
+> acknowledged that Miss Mann was rather to be admired for fortitude than
+> blamed for moroseness. Reader! when you behold an aspect for whose
+> constant gloom and frown you cannot account, whose unvarying cloud
+> exasperates you by its apparent causelessness, be sure that there is a
+> canker somewhere, and a canker not the less deeply corroding because
+> concealed.
+>
+> Miss Mann felt that she was understood partly, and wished to be
+> understood further; for, however old, plain, humble, desolate, afflicted
+> we may be, so long as our hearts preserve the feeblest spark of life,
+> they preserve also, shivering near that pale ember, a starved, ghostly
+> longing for appreciation and affection. To this extenuated spectre,
+> perhaps, a crumb is not thrown once a year, but when ahungered and
+> athirst to famine--when all humanity has forgotten the dying tenant of a
+> decaying house--Divine mercy remembers the mourner, and a shower of
+> manna falls for lips that earthly nutriment is to pass no more. Biblical
+> promises, heard first in health, but then unheeded, come whispering to
+> the couch of sickness; it is felt that a pitying God watches what all
+> mankind have forsaken. The tender compassion of Jesus is recalled and
+> relied on; the faded eye, gazing beyond time, sees a home, a friend, a
+> refuge in eternity.
+>
+> Miss Mann, drawn on by the still attention of her listener, proceeded to
+> allude to circumstances in her past life. She spoke like one who tells
+> the truth--simply, and with a certain reserve; she did not boast, nor
+> did she exaggerate. Caroline found that the old maid had been a most
+> devoted daughter and sister, an unwearied watcher by lingering
+> deathbeds; that to prolonged and unrelaxing attendance on the sick the
+> malady that now poisoned her own life owed its origin; that to one
+> wretched relative she had been a support and succour in the depths of
+> self-earned degradation, and that it was still her hand which kept him
+> from utter destitution. Miss Helstone stayed the whole evening, omitting
+> to pay her other intended visit; and when she left Miss Mann it was with
+> the determination to try in future to excuse her faults; never again to
+> make light of her peculiarities or to laugh at her plainness; and, above
+> all things, not to neglect her, but to come once a week, and to offer
+> her, from one human heart at least, the homage of affection and respect.
+
+### Miss Mann was certainly not quite a lovable person:
+
+Caroline visits Miss Mann first because this is the most difficult call and the narrator says Miss Mann is certainly not quite a lovable person. The words admit that the woman is prickly because the narrator refuses to pretend Miss Mann is sweet. The library honors the admission because a person who is difficult to love is a person who needs love all the same which means the visit begins exactly where most people turn away. The library also names that Caroline chooses the difficult visit first because she knows courage fades if she waits. Not quite a lovable person is the kind of person a lonely town forgets first.
+
+### She had joined her cousin Robert in laughing:
+
+Until now Caroline had said for years that she disliked Miss Mann and more than once had joined her cousin Robert in laughing at some of her peculiarities. The words show the visitor's own part in the old woman's isolation because Caroline laughed too. The library honors Caroline's honesty about her past because a person who admits she joined in mockery is taking the first step toward repair which means her visit carries an apology inside it. The library also names that laughter shared by two young people about an old woman's quirks can travel through a parish and harden into a reputation. Joining in the laughter is how ordinary people help build the wall around someone lonely.
+
+### Ah Robert you do not like old maids:
+
+Caroline once said to Robert that he did not like old maids and that she too would fall under his sarcasm if she ended up one. The words show Caroline testing her own future in the mirror of Miss Mann because a young woman who fears ending up alone wonders whether she will be mocked too. The library hears the question under the remark because a person who asks whether she would be scorned if she stayed single is asking whether she could be loved at forty and fifty which means her teasing hides real fear. The library gives the plain answer that a woman who never marries is a whole person who deserves company and respect at every age. You do not like old maids is a young woman asking whether her own lonely future would be laughed at.
+
+### Even at fifty you will not be repulsive:
+
+Robert says he can imagine Caroline at forty quietly dressed and pale and sunk and adds that even at fifty she will not be repulsive. The words show flattery wrapped around an insult because Robert praises her by measuring her against his disgust at older women. The library treats the disgust as a warning sign because a man who uses the word repulsive about aging women is sorting them into a category of the unlovable which means his compliment teaches Caroline to fear her own face growing old. The library also names that a woman's worth does not shrink with her bloom. Not repulsive at fifty is a compliment with contempt hiding in its pocket.
+
+### Miss Mann did not make herself:
+
+Caroline answers that Miss Mann did not make herself or tune her voice. The words are Caroline's quiet defense because she reminds Robert that nobody chooses her face or her voice. The library honors the defense because a person who points out that looks are not a person's fault is refusing to join the mockery which means Caroline has already begun to stand beside Miss Mann before ever visiting her. The library also names that this one sentence is the seed of the whole visit. Miss Mann did not make herself is a short sentence that turns a joke back toward its teller.
+
+### Briars and thorns:
+
+Robert says nature made Miss Mann in the mood in which she makes her briars and thorns while she saves the May mornings for creating women like Caroline. The picture of a woman as a briar deserves a careful reading. A briar is a thorny plant that people avoid touching which means Robert is turning a human being into something to step around. The library reads the picture for its hidden gift because a briar protects tender berries inside its thorns which means Miss Mann's sharpness may guard something soft and wounded underneath. A person can grow into the gift of the briar by guarding what is precious while letting a patient visitor reach the fruit.
+
+### Perfect neatness cleanliness and comfort:
+
+Caroline finds Miss Mann surrounded as usual by perfect neatness and cleanliness and comfort with no dust on her furniture and fresh flowers in a vase and a bright fire in the grate and the narrator asks whether it is not a virtue in old maids that solitude rarely makes them careless or disorderly. The words show dignity in a lonely home because Miss Mann keeps her room beautiful though nobody visits. The library honors the neatness because a person who keeps fresh flowers on her table for herself alone is caring for her own life with steady devotion which means her tidy parlour is self-respect made visible. The library also names that fresh flowers in a room nobody sees are a small hope that someone might. A bright fire for one person is a heart keeping warm in case anyone knocks.
+
+### To avoid excitement was one of Miss Mann's aims in life:
+
+Miss Mann scarcely rises when Caroline enters because to avoid excitement is one of her aims in life and she has spent the morning composing herself into a calm that the knock at the door undoes. The words show a body managing illness because Miss Mann guards her strength against every disturbance. The library honors the composure because a person living with a wasting illness may need to protect her energy from any jolt which means her stillness is care for her own body. The library also names that a visitor's knock costs her something because even welcome company spends strength she has carefully saved. Avoiding excitement is a sick woman budgeting her strength one quiet hour at a time.
+
+### Fixed with Miss Mann's eye:
+
+The narrator says to be fixed with Miss Mann's eye was no ordinary fate and that Robert claimed it was equal to anything Medusa could do and that afterward his flesh felt stony. The picture of a woman as Medusa is a warning sign worth naming. Medusa is a monster from old stories whose gaze turned people to stone which means the joke sorts Miss Mann into the category of monsters and makes her stare into a weapon. The library reads her prominent unblinking eye as a feature she did not choose and her steady gaze as the look of a person who has watched long nights by deathbeds. The plain answer is that a woman with a steady stare is a person and never a monster.
+
+### Goblin grimness scarcely went deeper than the angel sweetness:
+
+The narrator says Miss Mann's goblin grimness scarcely went deeper than the angel sweetness of hundreds of beauties and that she was a perfectly conscientious woman who had done duties in her day from which many pretty young women would shrink. The words show the narrator turning the mockery upside down because a grim face says as little about a heart as a sweet one. The library honors the reversal because a person who judges character by looks will misjudge both the grim and the lovely which means surfaces tell almost nothing. The library also names that the word goblin is the narrator borrowing the town's view in order to correct it. Goblin grimness and angel sweetness are both masks that a patient visitor can look behind.
+
+### Repaid her only by ingratitude:
+
+Miss Mann had passed alone through long scenes of suffering and exercised rigid self-denial and made large sacrifices of time and money and health for people who repaid her with ingratitude. The words reveal the hidden history behind the grim face because Miss Mann gave her life to others and received nothing back. The library names the chain plainly because a woman who spends her health and money nursing others and is thanked with coldness may end up sick and poor and alone which means her sacrifices left her body worn and her heart unthanked. The library also names that she passed through the suffering alone because nobody shared the nights. Sacrifice repaid by ingratitude is a life spent warming others while left out in the cold.
+
+### Censorious she certainly was:
+
+Caroline has hardly sat down before Miss Mann begins flaying the neighborhood families one after another as coolly as a surgeon at work and allowing scarcely anyone to be good though she never spreads dangerous rumors and the narrator says it was her temper and not her heart that was wrong. The words show sharp judgment pouring out of a lonely woman because criticism is the one way she speaks to the world. The library honors the distinction between temper and heart because a person whose words are harsh may carry a heart that has been hurt beyond endurance which means her censure may be anger at the people who forgot her. The library reads her criticism as a report of anger because anger lifts its voice when a person's own suffering has gone unheard for years. Censorious talk is a wound speaking in the one register it has left.
+
+### Not in sympathizing words but with a sympathizing voice:
+
+Caroline regrets her past judgments and begins to talk to Miss Mann softly not in sympathizing words but with a sympathizing voice. The words show care carried by tone because Caroline does not preach comfort but lets her voice carry warmth. The library honors the voice because a person who speaks gently to someone used to coldness is offering kindness without making the other person feel pitied which means the tone opens a door that words alone could not. The library also names that sympathizing is the very word Caroline could not say aloud to her uncle and here she gives the feeling itself to someone else. A sympathizing voice is warmth that does not need to announce itself.
+
+### Usually met with only coldness and ridicule:
+
+Miss Mann sees the compassionate face raised to her and is touched in turn and acknowledges the interest shown in her who usually met with nothing but coldness and ridicule. The words name her connection measure because the ordinary response to her is cold or mocking. The library names the measure plainly because a person who meets coldness and ridicule wherever she goes is living with a connection measure far below ten percent which means a single warm voice is a rare event in her life. The library also names that coldness and ridicule were given by living neighbors who chose to laugh or look away. Coldness and ridicule are the two answers a lonely woman has learned to expect from everyone.
+
+### Because no one cared to listen to her:
+
+The narrator says Miss Mann was not usually communicative about her own affairs because no one cared to listen to her but that today she spoke. The words are the title of this page because they explain her silence about herself. The library honors the explanation because a person who has learned that nobody wants to hear her story stops telling it and speaks in criticism alone which means her sharp talk about others fills the space where her own story should be. The library also names that the moment someone listens the story pours out. No one cared to listen to her is the reason a whole life of suffering stayed locked behind a stare.
+
+### Her confidante shed tears:
+
+Miss Mann tells of cruel slow-wasting obstinate sufferings and her listener sheds tears as she hears. The words show a story received because Caroline cries for Miss Mann's pain. The library honors Caroline's tears as one valid response among many because any nonviolent inner reaction to another person's pain is true and Caroline's crying shows Miss Mann that her suffering has landed in another heart. The library also names that Miss Mann does not need to cry for her story to be real. A confidante who weeps is a story finally reaching someone after years of silence.
+
+### Be sure that there is a canker somewhere:
+
+The narrator speaks directly to the reader and says that when you see a face whose constant gloom you cannot explain you may be sure there is a canker somewhere and that it eats no less deeply because it is hidden. A canker is a sore that eats away from inside which means the picture names hidden pain behind an unexplained frown. The library honors the advice because a person who assumes a hidden wound behind a grim face is giving the caring reading of an unknown motive which means the narrator teaches readers to look for the cause before judging the frown. The library also names that the canker in Miss Mann's case is both illness and loneliness. A canker somewhere is the narrator's reminder that every grim face has a history.
+
+### A starved ghostly longing for appreciation and affection:
+
+The narrator says that however old and plain and desolate a person may be as long as the heart keeps the feeblest spark of life it also keeps shivering near that pale ember a ghostly longing for appreciation and affection. The words name loneliness as universal because the narrator places Miss Mann's longing inside every human heart. The library honors the claim because a person who believes that every heart longs to be valued and loved until its last spark is treating the grim and the old as fully human which means Miss Mann's longing is the same longing every reader carries. The library reads the shivering ember as a picture of loneliness kept alive in the cold. A ghostly longing beside a pale ember is a heart that never stops wanting to be loved.
+
+### A crumb is not thrown once a year:
+
+The narrator says that perhaps to this thin and ghostly longing not even a crumb is thrown once a year. The words measure Miss Mann's loneliness in crumbs because she receives almost no appreciation at all. The library names the measure plainly because a person who receives less than a crumb of affection a year is living at a connection measure near zero which means her heart has gone years without being nourished by another person. The library also names that the people who could throw that crumb walk past her door every day. Not a crumb once a year is a whole parish forgetting one woman.
+
+### An unwearied watcher by lingering deathbeds:
+
+Caroline learns that the old maid had been a most devoted daughter and sister and an unwearied watcher by lingering deathbeds and that her own illness began from her long and unrelaxing nursing of the sick. The words reveal the source of her suffering because she wore out her own body caring for her dying family. The library names the chain plainly because a woman who nurses relatives through long illnesses with no relief may lose her own health from sleeplessness and strain and grief which means her caregiving cost her body and nobody cared for her in return. The library honors her devotion because sitting with the dying through long nights is among the deepest acts of love. An unwearied watcher by deathbeds is a caregiver who wore herself out for love.
+
+### Her hand which kept him from utter destitution:
+
+Caroline learns that Miss Mann had been a support to one wretched relative in the depths of his own ruin and that it is her hand to this day that keeps him from utter destitution. The words show Miss Mann's generosity continuing because she goes on feeding a relative though she is ill and poor herself. The library honors her support because a person who keeps someone from hunger and homelessness out of her own small means is protecting a body from the cold which means her grim face hides an open hand. The library also names that supporting a relative from a small income can leave the giver short of food and fuel herself. Her hand keeping him from destitution is the warmest truth hidden behind the coldest stare in the parish.
+
+### Miss Helstone stayed the whole evening:
+
+Caroline stays the whole evening and forgets her other planned visit. The words show connection taking time because Caroline lets the conversation run as long as Miss Mann needs. The library honors the long visit because a person who stays for hours with someone who has not been listened to in years is giving the gift of unhurried attention which means the whole evening is worth more than a dozen short calls. The library also names that staying the whole evening costs Caroline nothing she needs and gives Miss Mann everything she has missed. Staying the whole evening is listening without watching the clock.
+
+### To come once a week:
+
+Caroline leaves determined to excuse Miss Mann's faults and never again to mock her looks or her peculiarities and above all not to neglect her but to visit once a week and offer her from one human heart at least the homage of affection and respect. The words end the visit with a promise because Caroline commits to a weekly bond. The library honors the promise because a person who decides to visit a lonely woman every week is turning a single kind evening into a lasting connection which means Miss Mann's measure will rise from a crumb a year to a visitor a week. The library also names that one human heart at least is often all it takes to change a lonely life. Once a week is a lonely woman's year transformed by one person's calendar.
+
+### From the longing to the body:
+
+The full chain from the longing to the body runs like this: a woman spends her youth and health nursing dying relatives through long nights with no relief and supports a ruined relative from her small income and falls ill from the strain and is repaid with ingratitude and then is mocked by young people for her stare and her voice and called a briar and a Medusa until nobody visits and nobody listens which means her body wasted from caregiving and her heart wasted from neglect at the same time. The library names the chain plainly because caregivers who are left alone can lose their health and their company together and a town that laughs at them adds isolation to illness. The pro-human answer is a parish where someone relieves the caregiver at the bedside and visits the old woman every week and listens to the story behind the stare.
+
+### Less than a crumb a year:
+
+A guess at Miss Mann's connection measure sits near zero because she meets coldness and ridicule and nobody listens to her story and the narrator says not even a crumb of appreciation reaches her in a year. Her days pass in a neat parlour with fresh flowers and a bright fire for nobody but herself and a relative who depends on her money. A life above fifty percent for Miss Mann would look like a visitor every week who knows her history and neighbors who greet her by name and someone who brings her a little gift of tea and asks about the people she nursed and a young person who learns from her how to sit with the dying. The library asks every reader who knows a sharp-tongued older neighbor to wonder what deathbeds that person sat beside and whether anyone has ever asked.
+
+### Keeping every need in view:
+
+The passage shows how a caregiver's long sacrifice can end in isolation when nobody returns the care. Miss Mann needed relief from her illness and appreciation for her years of nursing and a listener for her story and a visitor who did not flinch at her stare and Caroline needed a way to face her own fear of growing old alone and the ruined relative needed the money that kept him fed. When the neighborhood mocked Miss Mann and stayed away her needs for company went unmet which means harm entered through the space where a visit should have been. A pro-human parish would keep every need on the table the whole time by sharing the burden of nursing the dying and by visiting the woman who nursed them and by treating her stare as a face and not a weapon.
+
+### A rehearsal in the garden:
+
+*An invented rehearsal of the afternoon Robert compares Miss Mann to briars and thorns*
+
+In this invented version Caroline sets down the creeper she is tying and says that she does not want to laugh at Miss Mann anymore. Robert asks why. Caroline says that she has heard Miss Mann nursed her mother and her sister through long illnesses and that nobody ever relieved her and that her sharp voice might be what is left after so many sleepless nights. Robert is quiet and then says he did not know that. Caroline says that neither did she until she asked the housekeeper. In this invented rehearsal Robert says that he will tip his hat to Miss Mann at church on Sunday and ask after her health. The rehearsal ends with the two cousins walking to Miss Mann's door together the next week carrying a jar of honey from the Hollow.
+
+### The flourishing game in the parlour:
+
+A sharp-tongued old woman who gave her health to nursing the dying is mocked and avoided until a young woman visits and listens which means the passage can be played as a flourishing game where the goal is that Miss Mann and Caroline and the ruined relative all keep food and a safe home and deep conversation. The opponents are the neighborhood's mockery and the illness worn into Miss Mann's body and the silence that has grown around her story.
+
+**The opening score:** Food scores fair and stretched for Miss Mann because her small income also feeds a relative. Shelter scores well because her parlour is neat and warm. Deep connection scores near zero because nobody listens to her.
+
+**The book's first turn:** The opponent's tool is mockery because Robert and others joke about briars and Medusa. Caroline answers by defending Miss Mann's face and voice and choosing to visit.
+
+**The book's second turn:** The opponent's tool is Miss Mann's own censorious talk which keeps visitors at a distance. Caroline answers by speaking with a sympathizing voice instead of arguing or leaving.
+
+**The book's third turn:** The opponent's tool is the long silence about her story. Miss Mann answers by telling of her sufferings and her nursing and Caroline answers by staying the whole evening and promising to visit every week which means the connection measure rises from a crumb to a weekly visitor.
+
+**An invented turn:** In this invented turn Caroline asks Miss Mann whether anyone ever sat up with her when she was ill. The invented answer is that Miss Mann says no and Caroline offers to sit with her on her worst nights.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as gossip in the parish that Caroline visits the Medusa. The invented answer is that Caroline says plainly to the gossips that Miss Mann nursed half the dying of Briarfield and deserves a visit from every family she helped.
+
+**A third invented turn:** In this invented turn the opponent tries money because the ruined relative needs more than Miss Mann can spare. The invented answer is that Caroline asks her uncle the rector to bring the relative's need to the parish relief fund so that Miss Mann does not go short of food and fuel to keep him fed.
+
+**The closing score:** In the book Caroline keeps her promise and grows in compassion for the lonely older women of the parish. The open need in the closing score belongs to every caregiver who wore out her own life for others and was mocked for the face that the wearing left.
+
+### An evil genius and a speaker on a front porch:
+
+*An invented conversation on a front porch where a neighbor is laughing about the older woman across the street*
+
+**The evil genius:** The neighbor. "You've seen her. The death stare lady. She yells at teenagers on bikes and posts angry notes on the mailboxes. Everybody on the block group chat calls her the Gorgon. Add this meme of her I made. It's just a joke. Everybody laughs. You'll be a hero."
+
+**The speaker:** The neighbor's houseguest. "The Gorgon is a monster name for a woman who lives alone across the street. Adding a meme to a group chat is one small step that ends with a whole block laughing every time she steps outside. It's just a joke means she's the one person who doesn't get to laugh."
+
+**The evil genius:** "She's mean. She deserves it."
+
+**The speaker:** "She might be sharp and the sharpness might hurt people and that's worth saying to her face kindly. Here's what I'm doing before I leave tomorrow. I'm knocking on her door this afternoon and telling her I'm visiting your house and asking how long she's lived on this street. If she snaps I'll say that's all right and leave a note with my name. If she's sick or short on food the number is 211 and I'll write it on the note. And I'm asking you to delete the meme because a woman who sees a picture of herself called a monster might never step out of that house again."
+
+**The evil genius:** "Look. You're too smart to waste time on a grump."
+
+**The speaker:** "Thank you and a smart person can see a grump is a person with a story nobody asked about."
+
+**The evil genius:** After a long pause. "My great-aunt was the lady everybody on the street called the witch. She took care of her mother for eleven years and then her brother. We used to ring her doorbell and run. When she died my mom was the one person at the funeral. I didn't go."
+
+**The speaker:** "A great-aunt who cared for her mother eleven years and then her brother and a doorbell you rang and ran from and a funeral with one person sounds so lonely and I'm sorry. You notice everything on this block and you can get a crowd moving and those are real gifts. You could walk across with me this afternoon. You could tell her about your great-aunt someday."
+
+### Through Robert's side:
+
+Here is a possibility drawn from what the book shows of Robert Moore: he may be a proud young man struggling to save a failing mill who mocks the ugly and the old partly to feel larger than his own worries. A guess about his briars and thorns speech is that he enjoys making his cousin laugh and never imagines that the old woman he mocks spent her youth at deathbeds. Another guess is that his joking cruelty grows from a world where men were taught to measure women by their beauty. The library gives Robert the caring reading about his worry and his ignorance and also names his jokes plainly because a handsome young man calling an aging woman a Medusa and a briar helps make her a figure of fun in a small parish which means his words add stones to the wall around her. The book shows Robert later humbled and changed by his own suffering which means a mocker can learn to see.
+
+### Tea with Marilla Cuthbert:
+
+*An invented crossover where Marilla Cuthbert from Anne of Green Gables visits Miss Mann's parlour*
+
+Marilla Cuthbert is a stern unmarried woman from another novel in this library who kept house for her shy brother for decades and was known in her village for her severe face and sharp tongue until an orphan girl arrived and softened her heart.
+
+Marilla sits upright on the stiff chair across from Miss Mann and the two women regard each other with matching stern eyes. "They call you grim" Marilla says. Miss Mann says they call her worse and that a young man once compared her to Medusa. Marilla nods. "They called me a cold old maid in Avonlea. I don't smile easily. I never have. I nursed my mother and kept house for my brother and nobody thought to ask if I was tired." Miss Mann's eyes shine for a moment and she says nobody ever asked her either. Marilla says "A girl moved into my house who talked more than any creature alive. She asked me everything. What I thought and what I wanted and whether I'd ever been in love. I was so shocked I answered." Miss Mann asks what that was like. Marilla almost smiles and says "Like a window opening in a room I didn't know was stuffy. Your young visitor today did the same. Let her keep opening it." Miss Mann looks at the fresh flowers on her table and says she kept them for years in case anyone knocked. Marilla says "So did I. Someone knocked."
+
+### The same stare on a phone screen:
+
+Miss Mann's parlour has a modern twin in an older neighbor who posts sharp complaints in a neighborhood group about parking and noise and bikes on the sidewalk and whose posts get screenshotted and passed around with mocking captions and a monster nickname. People who have never spoken to her laugh at her picture and her phrasing and she may see the screenshots and stop posting and stop going outside. The library names the screen version plainly because a lonely older person turned into a meme is being given ridicule instead of a crumb of appreciation which means a group chat can do in a week what a parish did over years. The nearest better behavior is one private message that asks how she is doing and how long she has lived in the neighborhood because a question in a gentle voice can do what Caroline's sympathizing voice did. A person afraid of a harsh reply can check that the message grows from care and can rehearse with a chatbot what to say if the neighbor snaps.
+
+### The emotional family in the parlour:
+
+*An invented scene among Miss Mann's feelings after Caroline leaves*
+
+Anger sits in the rocking chair with the knitting needles clicking fast and says that every family in Briarfield took her nursing and gave back nothing and somebody should say so. Sadness stands by the vase of fresh flowers and touches the petals and says the flowers were for nobody for years. Tiredness lies on the little sofa and reminds everyone that the illness started at the deathbeds and that the body has not rested since. Embarrassment sits by the window and says the girl saw her cry and she has not cried in front of anyone in twenty years. Fear whispers that the girl promised to return every week and that promises have been broken before. Love has been sitting quietly by the fire all evening and stands up and says the plan is to keep the flowers fresh and the fire bright for Thursday and to tell the girl one more story next week about the mother she nursed. Anger says the town will laugh at the girl for visiting the Medusa. Love says then the girl will learn what Miss Mann learned and the two of them will be stronger together for knowing it. Tiredness closes her eyes and the knitting needles slow and stop.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears that Miss Mann is not quite lovable and that Caroline laughed at her might predict that the visit will be cold and short. A reader who sees Caroline begin to speak with a sympathizing voice might predict that the old woman will open up.
+
+**An alternative route:** In a gentler invented branch Robert stops laughing in the garden when Caroline defends Miss Mann and asks what made her so grim and the two cousins visit her together and bring honey from the Hollow.
+
+**What really happens:** Caroline visits the old maid she once mocked with Robert and sits under her stony stare while Miss Mann coolly cuts down every family in the neighborhood and Caroline begins to speak softly with a sympathizing voice and Miss Mann who usually meets coldness and ridicule and never speaks of herself because nobody listens tells of her long sufferings and her nursing of the dying and her support of a ruined relative and Caroline weeps and stays the whole evening and promises to visit every week.
+
+**Comparing the energies:** The gentle branch is sheepish and warm and sweet with honey because a mocker who stopped laughing could have joined the visit. The real route is prickly and stony and then slowly thawing into tears because one young woman chose to sit in a cold stare long enough to find the warmth behind it.
+
+### Fresh flowers for Thursday:
+
+Long after that evening the little parlour in Briarfield stays neat and bright. I picture two teacups set out on the polished table with fresh flowers between them and the rocking chair turned toward the visitor's chair instead of the fire because somebody now arrives on Thursdays and the old woman wants to see her face when she walks in.
+
+Source: Shirley by Charlotte Brontë (1849) chapter 10 from Project Gutenberg ebook 30486 at https://www.gutenberg.org/ebooks/30486 with a local copy in [the source texts folder](../source-texts/shirley.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-any-father-but-one.md
 
 # I can't feel as I've got any father but one
@@ -88693,6 +90268,537 @@ Here's a guess about where the fortress strategy can lead. Comfortable lives can
 ## Source:
 
 This page is a reflection, written from conversation with the library's owner about people who keep their own needs met by dropping anyone awkward and telling lonely people online to shut up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-all-by-my-lonely-self.md
+
+# All by my lonely self
+
+**Emotional energy:** Glittering and wistful and quietly heartbreaking because a lonely clerk saves for ten weeks to rent one evening of looking rich and finally finds a kind young woman to share his dinner and then spends the dinner pretending to own a yacht while she pretends to be a shopgirl and each walks home alone to a room where the truth would have married them.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch keeps turning to hopeful longing seen from inside lives whose human connection sits far below ten percent and aches to rise above fifty percent. Towers Chandler lives alone in a hall bedroom and dines alone on his one bright evening in seventy which means his connection measure may sit near three percent until a young woman slips on the ice in front of him and he loses her by hiding the very life she was looking for. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Chandler's longing to be seen and Marian's longing for a man with purpose as fully valid and names plainly how a mask chosen for one evening can close the door on a whole future.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell O. Henry's words apart from mine. Other stories from the same collection are read in the Opus 5.5 pages whose file names begin with the-four-million.
+
+1. [The passage](#the-passage)
+2. [Pressing his evening suit in his hall bedroom](#pressing-his-evening-suit-in-his-hall-bedroom)
+3. [Those whom genteel poverty has driven to ignoble expedient](#those-whom-genteel-poverty-has-driven-to-ignoble-expedient)
+4. [Chandler's honorarium was $18 per week](#chandlers-honorarium-was-18-per-week)
+5. [He considered architecture to be truly an art](#he-considered-architecture-to-be-truly-an-art)
+6. [One gentleman's evening from the bargain counter of stingy old Father Time](#one-gentlemans-evening-from-the-bargain-counter-of-stingy-old-father-time)
+7. [To be looked upon by them](#to-be-looked-upon-by-them)
+8. [One evening in the limelight made up for many dark ones](#one-evening-in-the-limelight-made-up-for-many-dark-ones)
+9. [Fell plump upon the sidewalk](#fell-plump-upon-the-sidewalk)
+10. [Her eye was both merry and kind](#her-eye-was-both-merry-and-kind)
+11. [Here was the element that his splendid but solitary periodic feasts had lacked](#here-was-the-element-that-his-splendid-but-solitary-periodic-feasts-had-lacked)
+12. [Her lively appreciation of it would add to his own triumph](#her-lively-appreciation-of-it-would-add-to-his-own-triumph)
+13. [On my way to dine all by my lonely self](#on-my-way-to-dine-all-by-my-lonely-self)
+14. [But we don't know each other](#but-we-dont-know-each-other)
+15. [In this old dress and hat](#in-this-old-dress-and-hat)
+16. [It is lonely dining all by one's self](#it-is-lonely-dining-all-by-ones-self)
+17. [Chandler began to experience the real joy](#chandler-began-to-experience-the-real-joy)
+18. [The Bacillus of Brag](#the-bacillus-of-brag)
+19. [He was dressed for the part](#he-was-dressed-for-the-part)
+20. [Threw out hints of a yacht lying at Larchmont](#threw-out-hints-of-a-yacht-lying-at-larchmont)
+21. [The mist that his egotism had raised between him and all objects](#the-mist-that-his-egotism-had-raised-between-him-and-all-objects)
+22. [Haven't you any work to do in the world that might interest you more](#havent-you-any-work-to-do-in-the-world-that-might-interest-you-more)
+23. [We do-nothings are the hardest workers in the land](#we-do-nothings-are-the-hardest-workers-in-the-land)
+24. [Something about a game of bridge at his club](#something-about-a-game-of-bridge-at-his-club)
+25. [In his chilly bedroom](#in-his-chilly-bedroom)
+26. [Perhaps if I'd told her the truth](#perhaps-if-id-told-her-the-truth)
+27. [I had to play up to my clothes](#i-had-to-play-up-to-my-clothes)
+28. [Every one thought I was a shopgirl](#every-one-thought-i-was-a-shopgirl)
+29. [We will not be allowed to disappoint the public](#we-will-not-be-allowed-to-disappoint-the-public)
+30. [The kind of a man I could love](#the-kind-of-a-man-i-could-love)
+31. [The man who lives an idle life between society and his clubs](#the-man-who-lives-an-idle-life-between-society-and-his-clubs)
+32. [From the longing to the body](#from-the-longing-to-the-body)
+33. [Five bright evenings a year](#five-bright-evenings-a-year)
+34. [Keeping every need in view](#keeping-every-need-in-view)
+35. [A rehearsal at the first course](#a-rehearsal-at-the-first-course)
+36. [The flourishing game on Broadway](#the-flourishing-game-on-broadway)
+37. [An evil genius and a speaker at a rooftop bar](#an-evil-genius-and-a-speaker-at-a-rooftop-bar)
+38. [Through Marian's side](#through-marians-side)
+39. [A walk home with Pip](#a-walk-home-with-pip)
+40. [The same dress parade on a phone screen](#the-same-dress-parade-on-a-phone-screen)
+41. [The emotional family in the chilly bedroom](#the-emotional-family-in-the-chilly-bedroom)
+42. [Prediction and alternative route](#prediction-and-alternative-route)
+43. [The cathedral drawing on the stove](#the-cathedral-drawing-on-the-stove)
+
+---
+
+## The passage:
+
+**O. Henry · *The Four Million* · Lost on Dress Parade · A hall bedroom and Broadway and a restaurant and a mansion on Fifth Avenue in New York**
+
+This is a complete short story from O. Henry's 1906 collection of New York tales. One line in which the narrator calls Chandler a brave born in the wigwams of the tribe of the Manhattans is left out because the joke uses a stereotype of Native people as its punchline.
+
+[Read lines 5047–5296 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-four-million.txt#L5047-L5296) · [Project Gutenberg 2776](https://www.gutenberg.org/ebooks/2776)
+
+> Mr. Towers Chandler was pressing his evening suit in his hall bedroom.
+> One iron was heating on a small gas stove; the other was being pushed
+> vigorously back and forth to make the desirable crease that would be
+> seen later on extending in straight lines from Mr. Chandler’s patent
+> leather shoes to the edge of his low-cut vest. So much of the hero’s
+> toilet may be intrusted to our confidence. The remainder may be guessed
+> by those whom genteel poverty has driven to ignoble expedient. Our next
+> view of him shall be as he descends the steps of his lodging-house
+> immaculately and correctly clothed; calm, assured, handsome—in
+> appearance the typical New York young clubman setting out, slightly
+> bored, to inaugurate the pleasures of the evening.
+>
+> Chandler’s honorarium was $18 per week. He was employed in the office
+> of an architect. He was twenty-two years old; he considered
+> architecture to be truly an art; and he honestly believed—though he
+> would not have dared to admit it in New York—that the Flatiron Building
+> was inferior in design to the great cathedral in Milan.
+>
+> Out of each week’s earnings Chandler set aside $1. At the end of each
+> ten weeks with the extra capital thus accumulated, he purchased one
+> gentleman’s evening from the bargain counter of stingy old Father Time.
+> He arrayed himself in the regalia of millionaires and presidents; he
+> took himself to the quarter where life is brightest and showiest, and
+> there dined with taste and luxury. With ten dollars a man may, for a
+> few hours, play the wealthy idler to perfection. The sum is ample for a
+> well-considered meal, a bottle bearing a respectable label,
+> commensurate tips, a smoke, cab fare and the ordinary etceteras.
+>
+> This one delectable evening culled from each dull seventy was to
+> Chandler a source of renascent bliss. To the society bud comes but one
+> début; it stands alone sweet in her memory when her hair has whitened;
+> but to Chandler each ten weeks brought a joy as keen, as thrilling, as
+> new as the first had been. To sit among _bon vivants_ under palms in
+> the swirl of concealed music, to look upon the _habitués_ of such a
+> paradise and to be looked upon by them—what is a girl’s first dance and
+> short-sleeved tulle compared with this?
+>
+> Up Broadway Chandler moved with the vespertine dress parade. For this
+> evening he was an exhibit as well as a gazer. For the next sixty-nine
+> evenings he would be dining in cheviot and worsted at dubious _table
+> d’hôtes_, at whirlwind lunch counters, on sandwiches and beer in his
+> hall-bedroom. He was willing to do that, for he was a true son of the
+> great city of razzle-dazzle, and to him one evening in the limelight
+> made up for many dark ones.
+>
+> Chandler protracted his walk until the Forties began to intersect the
+> great and glittering primrose way, for the evening was yet young, and
+> when one is of the _beau monde_ only one day in seventy, one loves to
+> protract the pleasure. Eyes bright, sinister, curious, admiring,
+> provocative, alluring were bent upon him, for his garb and air
+> proclaimed him a devotee to the hour of solace and pleasure.
+>
+> At a certain corner he came to a standstill, proposing to himself the
+> question of turning back toward the showy and fashionable restaurant in
+> which he usually dined on the evenings of his especial luxury. Just
+> then a girl scuddled lightly around the corner, slipped on a patch of
+> icy snow and fell plump upon the sidewalk.
+>
+> Chandler assisted her to her feet with instant and solicitous courtesy.
+> The girl hobbled to the wall of the building, leaned against it, and
+> thanked him demurely.
+>
+> “I think my ankle is strained,” she said. “It twisted when I fell.”
+>
+> “Does it pain you much?” inquired Chandler.
+>
+> “Only when I rest my weight upon it. I think I will be able to walk in
+> a minute or two.”
+>
+> “If I can be of any further service,” suggested the young man, “I will
+> call a cab, or—”
+>
+> “Thank you,” said the girl, softly but heartily. “I am sure you need
+> not trouble yourself any further. It was so awkward of me. And my shoe
+> heels are horridly common-sense; I can’t blame them at all.”
+>
+> Chandler looked at the girl and found her swiftly drawing his interest.
+> She was pretty in a refined way; and her eye was both merry and kind.
+> She was inexpensively clothed in a plain black dress that suggested a
+> sort of uniform such as shop girls wear. Her glossy dark-brown hair
+> showed its coils beneath a cheap hat of black straw whose only ornament
+> was a velvet ribbon and bow. She could have posed as a model for the
+> self-respecting working girl of the best type.
+>
+> A sudden idea came into the head of the young architect. He would ask
+> this girl to dine with him. Here was the element that his splendid but
+> solitary periodic feasts had lacked. His brief season of elegant luxury
+> would be doubly enjoyable if he could add to it a lady’s society. This
+> girl was a lady, he was sure—her manner and speech settled that. And in
+> spite of her extremely plain attire he felt that he would be pleased to
+> sit at table with her.
+>
+> These thoughts passed swiftly through his mind, and he decided to ask
+> her. It was a breach of etiquette, of course, but oftentimes
+> wage-earning girls waived formalities in matters of this kind. They
+> were generally shrewd judges of men; and thought better of their own
+> judgment than they did of useless conventions. His ten dollars,
+> discreetly expended, would enable the two to dine very well indeed. The
+> dinner would no doubt be a wonderful experience thrown into the dull
+> routine of the girl’s life; and her lively appreciation of it would add
+> to his own triumph and pleasure.
+>
+> “I think,” he said to her, with frank gravity, “that your foot needs a
+> longer rest than you suppose. Now, I am going to suggest a way in which
+> you can give it that and at the same time do me a favour. I was on my
+> way to dine all by my lonely self when you came tumbling around the
+> corner. You come with me and we’ll have a cozy dinner and a pleasant
+> talk together, and by that time your game ankle will carry you home
+> very nicely, I am sure.”
+>
+> The girl looked quickly up into Chandler’s clear, pleasant countenance.
+> Her eyes twinkled once very brightly, and then she smiled ingenuously.
+>
+> “But we don’t know each other—it wouldn’t be right, would it?” she
+> said, doubtfully.
+>
+> “There is nothing wrong about it,” said the young man, candidly. “I’ll
+> introduce myself—permit me—Mr. Towers Chandler. After our dinner, which
+> I will try to make as pleasant as possible, I will bid you
+> good-evening, or attend you safely to your door, whichever you prefer.”
+>
+> “But, dear me!” said the girl, with a glance at Chandler’s faultless
+> attire. “In this old dress and hat!”
+>
+> “Never mind that,” said Chandler, cheerfully. “I’m sure you look more
+> charming in them than any one we shall see in the most elaborate dinner
+> toilette.”
+>
+> “My ankle does hurt yet,” admitted the girl, attempting a limping step.
+> “I think I will accept your invitation, Mr. Chandler. You may call
+> me—Miss Marian.”
+>
+> “Come then, Miss Marian,” said the young architect, gaily, but with
+> perfect courtesy; “you will not have far to walk. There is a very
+> respectable and good restaurant in the next block. You will have to
+> lean on my arm—so—and walk slowly. It is lonely dining all by one’s
+> self. I’m just a little bit glad that you slipped on the ice.”
+>
+> When the two were established at a well-appointed table, with a
+> promising waiter hovering in attendance, Chandler began to experience
+> the real joy that his regular outing always brought to him.
+>
+> The restaurant was not so showy or pretentious as the one further down
+> Broadway, which he always preferred, but it was nearly so. The tables
+> were well filled with prosperous-looking diners, there was a good
+> orchestra, playing softly enough to make conversation a possible
+> pleasure, and the cuisine and service were beyond criticism. His
+> companion, even in her cheap hat and dress, held herself with an air
+> that added distinction to the natural beauty of her face and figure.
+> And it is certain that she looked at Chandler, with his animated but
+> self-possessed manner and his kindling and frank blue eyes, with
+> something not far from admiration in her own charming face.
+>
+> Then it was that the Madness of Manhattan, the frenzy of Fuss and
+> Feathers, the Bacillus of Brag, the Provincial Plague of Pose seized
+> upon Towers Chandler. He was on Broadway, surrounded by pomp and style,
+> and there were eyes to look at him. On the stage of that comedy he had
+> assumed to play the one-night part of a butterfly of fashion and an
+> idler of means and taste. He was dressed for the part, and all his good
+> angels had not the power to prevent him from acting it.
+>
+> So he began to prate to Miss Marian of clubs, of teas, of golf and
+> riding and kennels and cotillions and tours abroad and threw out hints
+> of a yacht lying at Larchmont. He could see that she was vastly
+> impressed by this vague talk, so he endorsed his pose by random
+> insinuations concerning great wealth, and mentioned familiarly a few
+> names that are handled reverently by the proletariat. It was Chandler’s
+> short little day, and he was wringing from it the best that could be
+> had, as he saw it. And yet once or twice he saw the pure gold of this
+> girl shine through the mist that his egotism had raised between him and
+> all objects.
+>
+> “This way of living that you speak of,” she said, “sounds so futile and
+> purposeless. Haven’t you any work to do in the world that might
+> interest you more?”
+>
+> “My dear Miss Marian,” he exclaimed—“work! Think of dressing every day
+> for dinner, of making half a dozen calls in an afternoon—with a
+> policeman at every corner ready to jump into your auto and take you to
+> the station, if you get up any greater speed than a donkey cart’s gait.
+> We do-nothings are the hardest workers in the land.”
+>
+> The dinner was concluded, the waiter generously fed, and the two walked
+> out to the corner where they had met. Miss Marian walked very well now;
+> her limp was scarcely noticeable.
+>
+> “Thank you for a nice time,” she said, frankly. “I must run home now. I
+> liked the dinner very much, Mr. Chandler.”
+>
+> He shook hands with her, smiling cordially, and said something about a
+> game of bridge at his club. He watched her for a moment, walking rather
+> rapidly eastward, and then he found a cab to drive him slowly homeward.
+>
+> In his chilly bedroom Chandler laid away his evening clothes for a
+> sixty-nine days’ rest. He went about it thoughtfully.
+>
+> “That was a stunning girl,” he said to himself. “She’s all right, too,
+> I’d be sworn, even if she does have to work. Perhaps if I’d told her
+> the truth instead of all that razzle-dazzle we might—but, confound it!
+> I had to play up to my clothes.”
+>
+> [...]
+>
+> The girl, after leaving her entertainer, sped swiftly cross-town until
+> she arrived at a handsome and sedate mansion two squares to the east,
+> facing on that avenue which is the highway of Mammon and the auxiliary
+> gods. Here she entered hurriedly and ascended to a room where a
+> handsome young lady in an elaborate house dress was looking anxiously
+> out the window.
+>
+> “Oh, you madcap!” exclaimed the elder girl, when the other entered.
+> “When will you quit frightening us this way? It is two hours since you
+> ran out in that rag of an old dress and Marie’s hat. Mamma has been so
+> alarmed. She sent Louis in the auto to try to find you. You are a bad,
+> thoughtless Puss.”
+>
+> The elder girl touched a button, and a maid came in a moment.
+>
+> “Marie, tell mamma that Miss Marian has returned.”
+>
+> “Don’t scold, sister. I only ran down to Mme. Theo’s to tell her to use
+> mauve insertion instead of pink. My costume and Marie’s hat were just
+> what I needed. Every one thought I was a shopgirl, I am sure.”
+>
+> “Dinner is over, dear; you stayed so late.”
+>
+> “I know. I slipped on the sidewalk and turned my ankle. I could not
+> walk, so I hobbled into a restaurant and sat there until I was better.
+> That is why I was so long.”
+>
+> The two girls sat in the window seat, looking out at the lights and the
+> stream of hurrying vehicles in the avenue. The younger one cuddled down
+> with her head in her sister’s lap.
+>
+> “We will have to marry some day,” she said dreamily—“both of us. We
+> have so much money that we will not be allowed to disappoint the
+> public. Do you want me to tell you the kind of a man I could love,
+> Sis?”
+>
+> “Go on, you scatterbrain,” smiled the other.
+>
+> “I could love a man with dark and kind blue eyes, who is gentle and
+> respectful to poor girls, who is handsome and good and does not try to
+> flirt. But I could love him only if he had an ambition, an object, some
+> work to do in the world. I would not care how poor he was if I could
+> help him build his way up. But, sister dear, the kind of man we always
+> meet—the man who lives an idle life between society and his clubs—I
+> could not love a man like that, even if his eyes were blue and he were
+> ever so kind to poor girls whom he met in the street.”
+
+### Pressing his evening suit in his hall bedroom:
+
+The story opens with Towers Chandler pressing his evening suit in his hall bedroom with one iron heating on a small gas stove and the other pushed back and forth to make a crease from his patent leather shoes to the edge of his vest. The words show a young man preparing for his one great night in a tiny rented room. The library honors the pressing because a person who irons his one fine suit with such care is preparing to be seen which means every stroke of the iron carries his longing to matter to someone. The library also names that a hall bedroom is a narrow room at the end of a corridor that offers a bed and little else which means Chandler starts his glamorous night from a lonely cell. Pressing his evening suit in his hall bedroom is a lonely man ironing his hope into a crease.
+
+### Those whom genteel poverty has driven to ignoble expedient:
+
+The narrator says the rest of the hero's dressing may be guessed by those whom genteel poverty has driven to humble tricks. The words wink at readers who know the small dodges of looking respectable on little money. The library laughs with the wink because anyone who has blackened the scuffed toe of a shoe with ink or turned a frayed collar knows exactly what the narrator means. The library also honors the tricks as a form of courage because a person who keeps up appearances on almost nothing is fighting to be treated with respect. Genteel poverty and its tricks are the private labor behind a public bow.
+
+### Chandler's honorarium was $18 per week:
+
+Chandler earns eighteen dollars a week in an architect's office and is twenty-two years old. The words set out his means plainly because his whole week rests on a small clerk's wage. The library honors the plainness because a person whose income allows a hall bedroom and cheap lunches is living close to the line which means every saved dollar is a sacrifice from food. The library also names that the word honorarium is the narrator's joke because it is a grand word for a small salary. Eighteen dollars a week is the real life that Chandler's evening suit hides.
+
+### He considered architecture to be truly an art:
+
+Chandler considers architecture truly an art and privately believes the Flatiron Building is inferior to the great cathedral in Milan though he would not dare say so in New York. The words reveal a young man with real passion and real opinions because he loves beautiful buildings and has thought about them. The library honors the passion because a person who cares deeply about his work has exactly the purpose that Marian later says she longs for which means Chandler carries the very treasure she is looking for. The library also names that Chandler hides his opinion out of fear which shows early that he masks what he truly thinks. Considering architecture truly an art is the hidden gold that Chandler never shows at dinner.
+
+### One gentleman's evening from the bargain counter of stingy old Father Time:
+
+Out of each week's earnings Chandler sets aside one dollar and every ten weeks he buys one gentleman's evening from the bargain counter of stingy old Father Time and dines in luxury like a millionaire. The words show his ritual because ten weeks of saving buy a few hours of a different life. The library honors the ritual because a person who saves for weeks to taste beauty and elegance is feeding his spirit as well as his stomach which means the evening is a lifeline in a dull routine. The library also names that a dollar a week from eighteen is a real cut from his food and that the luxury evening is bought with ten weeks of thinner meals. An evening from the bargain counter of Father Time is a poor man buying a few hours of a dream.
+
+### To be looked upon by them:
+
+Chandler's joy is to sit among the pleasure-seekers under palms with hidden music and to look upon the regulars of such a paradise and to be looked upon by them. The words reveal what he truly buys because the meal matters less than being seen. The library honors the longing because a person who spends most evenings alone in a hall bedroom craves the eyes of other people on him which means being looked upon is a taste of connection even when nobody speaks to him. The library also names that being looked at by strangers is a thin connection because the eyes see a costume and never the man. To be looked upon by them is a lonely man paying for the feeling of being noticed.
+
+### One evening in the limelight made up for many dark ones:
+
+For the next sixty-nine evenings he will dine at cheap lunch counters and on sandwiches in his hall bedroom and he is willing because one evening in the limelight makes up for many dark ones. The words measure his life in light and dark because one bright night balances sixty-nine dim ones. The library names the measure plainly because a person who lives through sixty-nine dark evenings for one bright one has a connection measure near the bottom of the scale which means his whole year holds about five evenings of feeling seen. The library also names that dark evenings alone in a narrow room are the real shape of his life. One evening in the limelight for many dark ones is a ratio of loneliness written in nights.
+
+### Fell plump upon the sidewalk:
+
+As Chandler stands at a corner a young woman scuttles lightly around it and slips on a patch of icy snow and falls plump upon the sidewalk. The words carry gentle comedy and real danger because a fall on ice can hurt a person. The library honors the comedy of the word plump because the narrator makes the fall sound soft and almost funny. The library also names that a fall on icy pavement can twist an ankle or break a wrist which means Chandler's quick help protects her body. Falling plump upon the sidewalk is the accident that brings two lonely hearts face to face.
+
+### Her eye was both merry and kind:
+
+Chandler helps her up with instant courtesy and looks at her and finds her drawing his interest because she is pretty in a refined way and her eye is both merry and kind and she wears a plain black dress like a shop worker's uniform and a cheap black straw hat with a velvet ribbon. The words show Chandler noticing her kindness first because merry and kind eyes are what catch him. The library honors the noticing because a person who sees warmth in a stranger's eyes before her clothes is looking at the right thing which means Chandler's heart knows what it longs for. The library also names that the narrator calls her a model of the self-respecting working woman because her dignity shines through her plain dress. A merry and kind eye is the first spark of connection on a cold corner.
+
+### Here was the element that his splendid but solitary periodic feasts had lacked:
+
+A sudden idea strikes Chandler that he will ask her to dine because here is the element that his splendid but solitary feasts have lacked and his brief luxury would be doubly joyful with a lady's company. The words name the hole in his ritual because his grand evenings were eaten alone every time. The library honors the realization because a person who finally sees that his luxury felt empty without company has discovered what he was truly longing for which means the dinner he saved for was never about food. The library also names that solitary feasts are the loneliest kind because a person surrounded by laughing diners eats in silence. Splendid but solitary feasts are luxury without a voice across the table.
+
+### Her lively appreciation of it would add to his own triumph:
+
+Chandler thinks the dinner will be a wonderful experience in the dull routine of a working woman's life and that her lively appreciation of it will add to his own triumph and pleasure. The words show his kindness mixed with a wish to be admired because he imagines her gratitude as part of his reward. The library honors his generosity and also names gently that a person who imagines himself as the giver of a wonderful experience is already casting himself as superior which means the seed of his pose is planted before they sit down. The library also names that he assumes her life is dull without knowing a single thing about it. Adding to his own triumph is a kind invitation with a mirror hidden inside.
+
+### On my way to dine all by my lonely self:
+
+Chandler tells her that her foot needs a longer rest and that she can rest it and do him a favor at the same time because he was on his way to dine all by his lonely self when she tumbled around the corner. The words are the title of this page because Chandler names his loneliness out loud to a stranger. The library honors the naming because a person who tells someone plainly that he is lonely and would like company is stating his need upfront which means this is the most truthful moment of his whole evening. The library also honors the favor framing because he lets her feel that she is giving him something too. All by my lonely self is the one sentence of pure truth that Chandler speaks all night.
+
+### But we don't know each other:
+
+She looks up quickly into his face and her eyes twinkle once very brightly and she smiles and says they do not know each other and asks whether it would be right. The words show her caution and her interest at once because the twinkle arrives before the doubt. The library honors her question because a person asking whether a dinner with a stranger is safe and proper is looking after herself which means her caution is wise. The library also honors Chandler's answer because he introduces himself by name and offers to say good evening after dinner or see her safely home whichever she prefers which means he leaves the choice with her. Not knowing each other is a doubt that Chandler answers by offering his name and her choice.
+
+### In this old dress and hat:
+
+She glances at his faultless evening clothes and says dear me in this old dress and hat and Chandler says never mind that because she looks more charming in them than anyone in the most elaborate dinner clothes. The words show the clothes question rising between them because each is dressed as someone else. The library honors Chandler's answer because a man who tells a woman in plain clothes that she outshines the finely dressed is valuing her over her costume which means for one moment he sees clearly. The library also names the irony that Chandler praises her plain dress while hiding his own plain life under his rented elegance. In this old dress and hat is two costumes meeting on a street corner.
+
+### It is lonely dining all by one's self:
+
+Chandler tells her to lean on his arm and walk slowly and says it is lonely dining all by one's self and that he is just a little bit glad she slipped on the ice. The words repeat his loneliness because he says it twice in a few minutes. The library honors the repetition because a person who keeps naming his loneliness is telling the truth that sits at the center of his life which means his heart is speaking even while his clothes are performing. The library laughs gently with his gladness about the ice because a man who is grateful for a stranger's tumble is showing how rare company is for him. Lonely dining all by one's self is the confession that his whole ritual was built around.
+
+### Chandler began to experience the real joy:
+
+When they sit at a well-appointed table with a waiter hovering Chandler begins to feel the real joy his outing brings every time and his companion holds herself with an air that adds distinction to her face and looks at him with something not far from admiration. The words show the evening going beautifully because two people are enjoying each other's company. The library honors the joy because a person who shares a good table with someone who looks at him warmly has reached a high point of connection which means the measure jumps for a few minutes from near zero toward real closeness. The library also names that this is the moment where the truth would have sealed the bond. The real joy is two lonely people warming each other across a white tablecloth.
+
+### The Bacillus of Brag:
+
+Then the narrator says the Madness of Manhattan and the frenzy of Fuss and Feathers and the Bacillus of Brag and the Provincial Plague of Pose seize Towers Chandler. The words carry the narrator's comic alliteration because each phrase names the urge to show off as a disease. The library laughs with the list because Fuss and Feathers and the Bacillus of Brag are delightfully silly names for a familiar temptation. The library also names that calling the pose a disease hides that Chandler chooses it because he is a living person deciding what to say at the table. The Bacillus of Brag is a funny name for a lonely man's fear of being seen as he is.
+
+### He was dressed for the part:
+
+The narrator says Chandler is on Broadway surrounded by style with eyes to look at him and has taken on the one-night part of a butterfly of fashion and is dressed for the part so that all his good angels have not the power to stop him from acting it. The words show clothes pulling a man into a role because the suit invites the story. The library honors the insight because a person in a costume may feel trapped into playing the character that the costume promises which means the evening suit turns into a script. The library also names that Chandler holds the pen of that script and can set it down with a single true sentence. Dressed for the part is a costume deciding the lines until its wearer chooses his own.
+
+### Threw out hints of a yacht lying at Larchmont:
+
+Chandler chatters to Marian of clubs and teas and golf and riding and kennels and cotillions and tours abroad and throws out hints of a yacht lying at Larchmont and drops famous names. The words show the pose in full bloom because he invents a whole rich life in front of her. The library laughs gently at the yacht because a clerk earning eighteen dollars a week inventing a yacht is absurd and human at once. The library also names that every invented detail pushes the real Chandler further from her because she is getting to know a man who does not exist. Hints of a yacht are a lonely man hiding behind a boat he will never own.
+
+### The mist that his egotism had raised between him and all objects:
+
+Once or twice Chandler sees the pure gold of the young woman shine through the mist that his egotism has raised between him and everything. The words picture vanity as fog because it blurs his sight. The library honors the picture because a person showing off cannot see clearly the person across the table which means the pose blinds him to the gold he longed for. The library also names that he does glimpse her gold which means some part of him knows he is missing something real. The mist of egotism is a cloud a lonely man breathes out to hide in.
+
+### Haven't you any work to do in the world that might interest you more:
+
+Marian says that the way of living he describes sounds futile and purposeless and asks whether he has any work to do in the world that might interest him more. The words are an open door because she is asking for exactly the truth he is hiding. The library honors her question because a person who asks about purpose is inviting the other to show his real self which means Chandler is handed the perfect chance to say that he draws buildings and loves architecture. The library also names that her question shows she values work over idleness which is the key to her heart. Haven't you any work to do is the door that Chandler walks right past.
+
+### We do-nothings are the hardest workers in the land:
+
+Chandler exclaims work and jokes about dressing every day for dinner and making half a dozen calls an afternoon and a police officer at every corner ready to jump into his auto if he drives faster than a donkey cart and says that do-nothings are the hardest workers in the land. The words show him slamming the door with a joke because he doubles down on the pose. The library names the cost plainly because a man who mocks the idea of work in front of a woman who longs for a working man is throwing away the one thing she would have loved in him. The library laughs sadly at the joke because it is funny and it is a tragedy at the same moment. Do-nothings as the hardest workers is the punchline that loses him the woman.
+
+### Something about a game of bridge at his club:
+
+After dinner they walk to the corner where they met and Marian thanks him for a nice time and says she must run home and liked the dinner very much and Chandler shakes her hand smiling and says something about a game of bridge at his club. The words show the parting held inside the pose because he invents a club appointment instead of asking to see her again. The library names the loss plainly because a man who wanted company more than anything walks away without asking for her address or a second meeting which means the pose took even the goodbye. The library also names that Marian does not offer her address either because she too is guarding a mask. A game of bridge at his club is a lonely man inventing somewhere to be.
+
+### In his chilly bedroom:
+
+In his chilly bedroom Chandler lays away his evening clothes for a sixty-nine days' rest and goes about it thoughtfully. The words return him to his real life because the costume goes into storage and the cold room remains. The library names the chill plainly because a hall bedroom without enough heat is a cold place to sleep alone through a New York winter. The library also honors his thoughtfulness because a person who sits with what just happened is beginning to see it. A chilly bedroom is the place where the costume ends and the truth waits.
+
+### Perhaps if I'd told her the truth:
+
+Chandler says to himself that she was a stunning young woman and all right even if she has to work and that perhaps if he had told her the truth instead of all that razzle-dazzle they might and then he stops and says confound it. The words show regret arriving too late because he sees what the truth might have given him. The library honors the regret because a person who admits he might have won love by telling the truth is learning the lesson of the evening which means his perhaps is the most valuable word he says all night. The library also names that the sentence breaks off because the thought of what he lost is too painful to finish. Perhaps if I'd told her the truth is a door seen clearly after it has closed.
+
+### I had to play up to my clothes:
+
+Chandler finishes by saying he had to play up to his clothes. The words show him blaming the suit because it feels easier than blaming himself. The library honors the confession because a person who says his clothes made him do it is admitting that the costume felt stronger than his own voice. The library also names plainly that clothes cannot speak and that Chandler chose every word which means he can choose differently the next time he wears the suit. Playing up to his clothes is a lonely man handing his choices to a jacket.
+
+### Every one thought I was a shopgirl:
+
+The young woman hurries to a handsome mansion two blocks east on the avenue of the wealthy where her elder sister scolds her for running out in an old dress and the maid Marie's hat and says their mother sent the chauffeur to search for her and Marian says she ran out to tell the dressmaker to use mauve instead of pink and that everyone thought she was a shopgirl. The words reveal the twist because Marian is rich and was disguised by accident in borrowed plain clothes. The library honors the twist because both diners were wearing costumes which means each met the other's mask and neither met the other's heart. The library also names that Marian tells her sister she sat alone in a restaurant until her ankle healed which means she hides the dinner too. Every one thought I was a shopgirl is a rich woman delighted to have been seen as an ordinary person.
+
+### We will not be allowed to disappoint the public:
+
+Marian curls up with her head in her sister's lap and says they will both have to marry some day and that they have so much money that they will not be allowed to disappoint the public. The words reveal her own loneliness because her wealth fences her choices and fills her world with men who want her money or her name. The library honors her longing because a person surrounded by luxury can feel as alone as a clerk in a hall bedroom when nobody around her shares her values which means Marian's connection measure for the kind of love she longs for may be as low as Chandler's. The library also names that being watched by the public is its own cage. Not being allowed to disappoint the public is a rich woman longing for a choice of her own.
+
+### The kind of a man I could love:
+
+Marian tells her sister she could love a man with dark and kind blue eyes who is gentle and respectful to poor women and handsome and good and does not try to flirt but on one condition which is that he has an ambition and some work to do in the world and that she would not care how poor he was if she could help him build his way up. The words describe Chandler exactly because the man she longs for dined with her an hour ago. The library honors the description because a person who knows what she longs for and would share her fortune to help a working man rise is offering love without conditions of wealth which means her longing is generous and wise. The library also names the heartbreak plainly because every quality she named was sitting across the table hidden under a yacht. The kind of man I could love is a portrait of a clerk she will never see again.
+
+### The man who lives an idle life between society and his clubs:
+
+Marian says she could not love the kind of man she meets everywhere who lives an idle life between society and his clubs even if his eyes were blue and he were ever so kind to poor women he met in the street. The words close the story on the twist of the knife because she has rejected the very pose Chandler played. The library honors her clarity because a person who knows the kind of life she does not want is protecting her heart from a hollow match which means her rejection is wisdom. The library also names that Chandler lost her by pretending to be the man she was trying to escape. The idle man between society and his clubs is the mask that cost Chandler the woman who would have loved his face.
+
+### From the longing to the body:
+
+The full chain from the longing to the body runs like this: a clerk earns eighteen dollars a week and lives alone in a chilly hall bedroom and saves a dollar a week from his food to buy one evening of being seen every ten weeks and meets a woman who would have loved his work and his kindness and hides both behind an invented yacht while she hides her wealth behind a borrowed hat which means two people go home to sleep alone and Chandler returns to sixty-nine evenings of sandwiches in a cold room. The library names the chain plainly because thinner meals and a cold room and evenings alone wear on a mind and body over years. The library also names that the people with money and status in Chandler's city built a world where a working man feels he must pretend to be rich to be worth looking at which means the pose grows from real pressure. The pro-human answer is a city where a clerk who loves architecture can say so at any table and be admired for it.
+
+### Five bright evenings a year:
+
+A guess at Chandler's connection measure sits near three percent because he lives alone in a hall bedroom and eats at lunch counters and in his room and counts one evening in seventy as the time he is truly seen and even that evening is spent among strangers. A life above fifty percent for Chandler would look like dinners several times a week with someone who knows he earns eighteen dollars and loves cathedrals and a circle of friends who argue with him about the Flatiron Building and a partner who wants to help him build his way up as Marian said she would. The library asks every reader who saves for one night of looking successful to wonder whether the person across the table might love the real life more than the costume.
+
+### Keeping every need in view:
+
+The passage shows how masks worn for safety and pride can stop two people from finding each other. Chandler needed to be seen and to have company at dinner and to share his love of architecture and to be valued as more than his wage and Marian needed a man with purpose and kindness and someone who valued her for herself and her ankle needed rest. When Chandler answered his need to be seen by performing wealth his need to be known went unmet which means harm entered through the space where one true sentence should have been. A pro-human evening would keep every need on the table the whole time by letting each person say plainly who they are and what they long for at the very first course.
+
+### A rehearsal at the first course:
+
+*An invented rehearsal of the moment Marian asks whether Chandler has any work to do in the world*
+
+In this invented version Chandler sets down his fork when Marian asks about work. He looks at her for a long moment and says that he has a confession. He says the suit is the one fine thing he owns and that he saves a dollar a week for ten weeks to wear it for one evening and that he earns eighteen dollars a week drawing in an architect's office and that he believes the cathedral in Milan is more beautiful than any building in New York. Marian's eyes light up and she asks him why. In this invented rehearsal he talks for an hour about arches and light and stone and she listens with her chin on her hand. The rehearsal ends with Marian saying that she has a confession too and pulling off the maid's hat and laughing.
+
+### The flourishing game on Broadway:
+
+A lonely clerk saves ten weeks for one evening of looking rich and meets a kind young woman and loses her by pretending which means the passage can be played as a flourishing game where the goal is that Chandler and Marian both keep food and a safe home and deep conversation. The opponents are Chandler's pose and Marian's accidental disguise and the city's worship of wealth.
+
+**The opening score:** Food scores thin for Chandler because he saves from his meals and eats at lunch counters. Shelter scores fair because he has a chilly hall bedroom. Deep connection scores near three percent because he dines alone and is seen by strangers once in seventy evenings.
+
+**The book's first turn:** The opponent's tool is loneliness because Chandler's grand evenings are solitary. A patch of ice answers by tumbling Marian into his path and Chandler answers by naming his loneliness out loud and inviting her to dine.
+
+**The book's second turn:** The opponent's tool is the Bacillus of Brag because Chandler feels he must play up to his suit. Chandler answers badly by inventing clubs and a yacht and Marian answers by asking whether he has work to do in the world which offers him a way back.
+
+**The book's third turn:** The opponent's tool is the joke about do-nothings because Chandler slams the door. Both answer by parting at the corner with no address exchanged which means the connection measure falls back toward zero for both and Chandler regrets in his chilly bedroom while Marian describes his exact face to her sister.
+
+**An invented turn:** In this invented turn Chandler returns to the same corner the next evening in his everyday clothes hoping she will pass. The invented answer is that Marian passes in her own fine clothes and the two stare at each other's real outfits and both begin to laugh.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Marian's family who expect her to marry a man of means. The invented answer is that Marian tells her sister that she has found a man who loves cathedrals and she does not care that he earns eighteen dollars a week.
+
+**A third invented turn:** In this invented turn the opponent tries Chandler's pride because he fears she will think him a liar. The invented answer is that Chandler says plainly that he lied about the yacht because he was lonely and wanted her to stay and that he would like to start over with the truth.
+
+**The closing score:** In the book both walk away with their masks intact and nobody gains. The open need in the closing score belongs to every lonely person who wears a costume to be noticed and is noticed for the costume instead of the heart.
+
+### An evil genius and a speaker at a rooftop bar:
+
+*An invented conversation at a rooftop bar where a young man who works a modest job is getting advice before a first meeting with a woman he met at a friend's party*
+
+**The evil genius:** A friend who sells image coaching. "Rent the watch. Don't mention you work at a parts warehouse. Say you're in logistics consulting. Talk about the trip to Lisbon like you go every year. Women want a high-value man. It's just one night of polish."
+
+**The speaker:** The young man's older cousin who is sitting with them. "Rent the watch is a way of saying hide yourself before she even sees you. Logistics consulting turns your real job into a costume you'll have to keep wearing. And just one night grows into every date after that because the second time she asks about consulting you'll have to keep the story going."
+
+**The evil genius:** "You're smart enough to know first impressions are everything."
+
+**The speaker:** "Thank you and a smart person can see that a first impression of somebody else isn't an impression of you at all. Here's what I'd do. Wear your own watch. Tell her you run the floor at a parts warehouse and you love fixing old engines on weekends and say plainly that you're looking for someone to build a life with. If she wants the costume then you learned that in one dinner instead of one year. And if she leans in when you talk about engines then she's leaning toward you."
+
+**The evil genius:** After a long pause. "Three years ago I met someone amazing at a gallery. I told her I was a photographer. I was a waiter. She found out four months in from a friend of a friend. She said she didn't care about the job. She cared that I didn't trust her with it. That was the last time I talked to her."
+
+**The speaker:** "Somebody amazing at a gallery and a waiter story turned photographer and a breakup over trust sounds so lonely and I'm sorry. You notice what makes people light up and you know how to help someone stand taller and those are real gifts. You could coach people to stand tall in their own clothes. You'd probably be the best at it because you know exactly what the costume costs."
+
+### Through Marian's side:
+
+Here is a possibility drawn from what the book shows of Marian: she may be a wealthy young woman who feels watched and fenced by her family's money and who delights in being mistaken for a working woman because for one evening nobody treated her as a fortune. A guess about her silence at dinner is that she did not correct his idea of her because she enjoyed being seen without her wealth just as he enjoyed being seen with wealth he did not have. Another guess is that she hid the dinner from her sister because she wanted to keep the memory of the kind blue-eyed man private. The library gives Marian the caring reading because her longing for a man with purpose is wise and generous. The library also names that her mask helped close the door because if she had said I am rich and I long for a working man Chandler might have dropped his yacht on the spot.
+
+### A walk home with Pip:
+
+*An invented crossover where Pip from Great Expectations walks beside Chandler on the way to his hall bedroom*
+
+Pip is a blacksmith's apprentice from another novel in this library who suddenly received money to turn into a gentleman and grew so ashamed of his humble past that he was cold to Joe the kind blacksmith who raised him.
+
+Pip falls into step beside Chandler on the dark sidewalk and nods at the evening suit and says "Good dinner?" Chandler says the best and the worst of his life. Pip asks what happened. Chandler tells him about the yacht and the clubs and Marian's question about work. Pip winces. "I know that one. When Joe visited me in London I was so ashamed of his clothes and his manners that I treated him like a stranger. He sat on the edge of his chair and kept dropping his hat. He was the best man I ever knew and I let my new coat decide how to treat him." Chandler asks whether Pip made it right. Pip is quiet and then says "Years later. Joe nursed me when I was sick and never once mentioned how I'd treated him. I learned too slowly that the people worth having want the man under the coat." Chandler says he does not even know her last name. Pip says "Then go back to that corner tomorrow in your own clothes. If she walks by you'll know what to say this time." Chandler says what. Pip says "Start with the cathedral."
+
+### The same dress parade on a phone screen:
+
+Chandler's dress parade has a modern twin in a young worker who saves for weeks to rent a sports car for an afternoon and films himself in it for his social media profile and posts photos from an expensive restaurant he visits once a quarter while the rest of his evenings are spent eating cereal alone in a studio apartment. People who see his posts may admire the car and message him and he may answer in the voice of the rich man in the photos because he feels he has to play up to his posts. The library names the screen version plainly because a curated profile can attract people who want the costume and hide the person who is lonely which means the likes rise while the connection measure falls. The nearest better behavior is one post that shows his real work and the thing he loves about it and says plainly that he is looking for deep connection because the person who answers that post is answering him. A person afraid to drop the costume online can rehearse with a chatbot what to say when someone asks about the car.
+
+### The emotional family in the chilly bedroom:
+
+*An invented scene among Chandler's feelings as he hangs up his evening suit*
+
+Joy sits on the narrow bed humming the tune the orchestra played and remembers Marian's merry and kind eyes looking at him with something near admiration. Embarrassment stands by the gas stove with his face in his hands and replays the yacht at Larchmont and the joke about do-nothings. Loneliness sits in the corner by the cold window and says sixty-nine evenings of sandwiches have begun again. Love has been quiet all night and now she stands holding Chandler's drawing of the cathedral in Milan and says that this was what Marian asked about and this was what he hid. Fear whispers that she would have laughed at eighteen dollars a week. Love says she asked whether he had any work in the world that interested him and that she would have listened to every word about arches. Love says the plan is to go back to that corner every evening this week in his everyday coat with the cathedral drawing folded in his pocket and if she passes he will say plainly that he lied because he was lonely and that he draws buildings for a living and would like to tell her about Milan. Embarrassment lifts his face from his hands. Joy hums a little louder.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees Chandler press his suit and save for ten weeks might predict that he will make a fool of himself pretending. A reader who sees Marian's plain dress with her refined manner might predict that she is not what she seems.
+
+**An alternative route:** In a gentler invented branch Chandler answers Marian's question about work by telling her about the architect's office and the cathedral in Milan and she pulls off the maid's hat and confesses her own disguise.
+
+**What really happens:** Chandler saves a dollar a week for ten weeks to buy one gentleman's evening and strolls Broadway and helps a young woman who falls on the ice and invites her to dine because he was dining all by his lonely self and seats her in a fine restaurant and feels real joy until the Bacillus of Brag seizes him and he invents clubs and a yacht and answers her question about work with a joke about do-nothings and parts from her at the corner with a remark about bridge and lays away his suit in his chilly bedroom thinking perhaps if he had told her the truth while Marian runs home to her mansion and tells her sister she could love a gentle blue-eyed man with work to do in the world but never a man who lives idle among clubs.
+
+**Comparing the energies:** The gentle branch is giddy and laughing and full of arches and light because two people who dropped their masks at the first course would have found the exact person each was longing for. The real route is glittering and wistful and quietly heartbreaking because two lonely people sat across one table and each fell for a costume.
+
+### The cathedral drawing on the stove:
+
+Long after that winter the hall bedroom smells of pressing irons and gas. I picture a sketch of the cathedral in Milan pinned above the small gas stove with its arches drawn in careful pencil and a velvet ribbon from a cheap straw hat tied around one corner of the paper because one evening the clerk went back to the corner in his own coat and told the truth.
+
+Source: The Four Million by O. Henry (1906) story Lost on Dress Parade from Project Gutenberg ebook 2776 at https://www.gutenberg.org/ebooks/2776 with a local copy in [the source texts folder](../source-texts/the-four-million.txt).
 
 
 ---

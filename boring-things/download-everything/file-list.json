@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3670,
- "total_bytes": 463735378,
+ "file_count": 3681,
+ "total_bytes": 464773071,
  "files": [
   {
    "path": ".gitignore",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 17513,
+   "bytes": 17889,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -379,7 +379,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
    "title": "Literary Deep Dives",
-   "bytes": 24540,
+   "bytes": 25037,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
@@ -564,6 +564,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-didnt-know-we-liked-her.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-didnt-know-we-liked-her.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-have-never-called-anybody-buddy-in-my-life.md",
+   "title": "I Have Never Called Anybody Buddy in My Life",
+   "bytes": 272246,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-have-never-called-anybody-buddy-in-my-life.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-have-never-called-anybody-buddy-in-my-life.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-thought-the-other-boat-would-stop.md",
@@ -874,7 +883,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 623505,
+   "bytes": 625996,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -1493,6 +1502,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/anne-of-green-gables-i-meant-to-be-so-hospitable.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/anne-of-green-gables-ive-never-belonged-to-anybody.md",
+   "title": "I've never belonged to anybody",
+   "bytes": 50838,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/anne-of-green-gables-ive-never-belonged-to-anybody.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/anne-of-green-gables-ive-never-belonged-to-anybody.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/anne-of-green-gables-no-mistakes-in-it-yet.md",
    "title": "No mistakes in it yet",
    "bytes": 32755,
@@ -2044,7 +2062,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 393123,
+   "bytes": 398206,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -3023,6 +3041,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/hard-times-how-yo-are-awlus-right.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/hard-times-i-only-want-a-glimpse.md",
+   "title": "I only want a glimpse",
+   "bytes": 45587,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/hard-times-i-only-want-a-glimpse.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/hard-times-i-only-want-a-glimpse.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/hard-times-the-garden-that-should-have-bloomed.md",
    "title": "The garden that should have bloomed",
    "bytes": 12056,
@@ -3241,7 +3268,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 323658,
+   "bytes": 326149,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -3752,6 +3779,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-richard-iii-wheres-thy-conscience-now.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-a-smile-and-a-dinner.md",
+   "title": "A smile and a dinner",
+   "bytes": 50470,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-a-smile-and-a-dinner.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-a-smile-and-a-dinner.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-dreadful-not-to-live.md",
    "title": "It is dreadful not to live",
    "bytes": 15244,
@@ -3968,6 +4004,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-the-child-of-the-marshalsea.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-why-do-you-keep-it-there.md",
+   "title": "Why do you keep it there",
+   "bytes": 49439,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-why-do-you-keep-it-there.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-why-do-you-keep-it-there.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/little-lord-fauntleroy-a-very-big-house-for-just-two-people.md",
    "title": "A very big house for just two people",
    "bytes": 11401,
@@ -4029,6 +4074,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/little-women-elegant-or-die.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/little-women-elegant-or-die.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/little-women-im-all-alone.md",
+   "title": "I'm all alone",
+   "bytes": 46880,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/little-women-im-all-alone.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/little-women-im-all-alone.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/little-women-it-died-in-my-lap.md",
@@ -4105,7 +4159,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 215761,
+   "bytes": 217243,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -4391,6 +4445,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-the-evils-which-lie-under-our-own-hands.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-thinking-of-its-wings-and-never-flying.md",
+   "title": "Thinking of its wings and never flying",
+   "bytes": 46412,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-thinking-of-its-wings-and-never-flying.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-thinking-of-its-wings-and-never-flying.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-unhistoric-acts.md",
    "title": "The growing good of the world is partly dependent on unhistoric acts",
    "bytes": 14660,
@@ -4663,7 +4726,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 14222920,
+   "bytes": 14480298,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -4884,6 +4947,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/pollyanna-rather-see-jimmy-bean-grow-than-just-a-report.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/pollyanna-rather-see-jimmy-bean-grow-than-just-a-report.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/pollyanna-somebody-might-give-me-a-new-nightdress.md",
+   "title": "Somebody might give me a new nightdress",
+   "bytes": 54530,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/pollyanna-somebody-might-give-me-a-new-nightdress.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/pollyanna-somebody-might-give-me-a-new-nightdress.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/pollyanna-well-why-should-she.md",
@@ -5145,6 +5217,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/shirley-like-a-brigand-who-demanded-my-purse.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/shirley-like-a-brigand-who-demanded-my-purse.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/shirley-no-one-cared-to-listen-to-her.md",
+   "title": "No one cared to listen to her",
+   "bytes": 46499,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/shirley-no-one-cared-to-listen-to-her.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/shirley-no-one-cared-to-listen-to-her.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-any-father-but-one.md",
@@ -5415,6 +5496,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-fortress-lifestyle-and-the-voice-that-wont-shut-up.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-fortress-lifestyle-and-the-voice-that-wont-shut-up.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-all-by-my-lonely-self.md",
+   "title": "All by my lonely self",
+   "bytes": 57128,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-all-by-my-lonely-self.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-all-by-my-lonely-self.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-four-million-crying-over-her-bill-of-fare.md",
@@ -6560,6 +6650,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/treasure-island-not-one-would-help-us.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/treasure-island-the-first-that-found-me.md",
+   "title": "The first that found me",
+   "bytes": 43040,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/treasure-island-the-first-that-found-me.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/treasure-island-the-first-that-found-me.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/troilus-and-cressida-alms-for-oblivion.md",
    "title": "Alms for oblivion",
    "bytes": 21271,
@@ -6913,7 +7012,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 32058,
+   "bytes": 32166,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -8335,7 +8434,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 226590,
+   "bytes": 231308,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
