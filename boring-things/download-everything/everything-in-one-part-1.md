@@ -60686,8 +60686,13 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 18 December 2026 (21 pages):
+### Added 18 December 2026 (26 pages):
 
+- [Do you command me to go](daniel-deronda-do-you-command-me-to-go.md): a mega deep dive on Daniel Deronda chapter 27 where a cold rich heir calls on a proud young woman whose family has just lost its fortune and calls her cruel for leaving him and offers to lift her mother's poverty and asks whether she commands him to go until her no to his leaving turns into a yes she speaks as gravely as a prisoner answering to her name in court. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [What does it matter](hard-times-what-does-it-matter.md): a mega deep dive on Hard Times book 1 chapter 15 where a father lays a fifty-year-old banker's proposal before his twenty-year-old daughter as a question of fact and statistics and she asks him three times whether love has anything to do with it and says fire bursts out at night and then asks what does it matter and accepts. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [You are the ruin of me](our-mutual-friend-you-are-the-ruin-of-me.md): a mega deep dive on Our Mutual Friend book 2 chapter 15 where a young woman's brother leads her into a lonely churchyard and leaves her with his schoolmaster who tells her she is the ruin of him and offers his home and his influence over her brother's future and answers her kind no with a bleeding fist and a threat against her friend and a grip on her arm until she frees herself. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [I am your husband and am not obliged](the-woman-in-white-i-am-your-husband.md): a mega deep dive on The Woman in White where a baronet deep in debt holds the terms of a parchment hidden under his hand and orders his wife to sign and tells her a lawyer was her servant and obliged to explain while he is her husband and not obliged until her sister stands beside her and she throws down the pen and refuses to sign anything she has not read. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 - [It is only a little promise](far-from-the-madding-crowd-only-a-little-promise.md): a mega deep dive on Far from the Madding Crowd chapter 51 where a lonely neighbor whose heart was woken by a joke valentine rides beside Bathsheba's gig on a dark road and asks her to promise to marry him in six years as amends and calls it only a little promise until she feels the plain physical fear of the weak beside the strong and later confides that she fears he will lose his mind if she refuses. Part of a twenty-first batch on love scenes where a person's safety or good name or home or livelihood is held over a choice about love and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes a section on walking on eggshells within a loved one's physical reach.
 - [Cost him what it might](sense-and-sensibility-cost-him-what-it-might.md): a mega deep dive on Sense and Sensibility chapter 37 where John Dashwood reports how Mrs. Ferrars offered her son a rich estate to marry the heiress she chose and threatened him with poverty and exile and the sabotage of any profession if he kept his secret engagement and how Edward stood to his word cost him what it might while Mrs. Jennings offers him bed and board. Part of a twenty-first batch on love scenes where a person's safety or good name or home or livelihood is held over a choice about love and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes a section on walking on eggshells within a loved one's physical reach.
 - [You cannot in honour refuse me](the-mayor-of-casterbridge-you-cannot-in-honour-refuse-me.md): a mega deep dive on The Mayor of Casterbridge chapter 27 where a jealous former mayor overhears Lucetta accept a gentler suitor in a moonlit harvest field and follows her home and walks into her sitting-room without knocking and threatens to reveal their past to the whole town unless she promises before a witness to marry him and she says if you wish it I must agree and faints while Elizabeth-Jane begs him not to compel her. Part of a twenty-first batch on love scenes where a person's safety or good name or home or livelihood is held over a choice about love and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes a section on walking on eggshells within a loved one's physical reach.
@@ -61993,6 +61998,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Do you command me to go](daniel-deronda-do-you-command-me-to-go.md): a mega deep dive on Daniel Deronda chapter 27 where a cold rich heir calls on a proud young woman whose family has just lost its fortune and calls her cruel for leaving him and offers to lift her mother's poverty and asks whether she commands him to go until her no to his leaving turns into a yes she speaks as gravely as a prisoner answering to her name in court. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [I am your husband and am not obliged](the-woman-in-white-i-am-your-husband.md): a mega deep dive on The Woman in White where a baronet deep in debt holds the terms of a parchment hidden under his hand and orders his wife to sign and tells her a lawyer was her servant and obliged to explain while he is her husband and not obliged until her sister stands beside her and she throws down the pen and refuses to sign anything she has not read. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [You are the ruin of me](our-mutual-friend-you-are-the-ruin-of-me.md): a mega deep dive on Our Mutual Friend book 2 chapter 15 where a young woman's brother leads her into a lonely churchyard and leaves her with his schoolmaster who tells her she is the ruin of him and offers his home and his influence over her brother's future and answers her kind no with a bleeding fist and a threat against her friend and a grip on her arm until she frees herself. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
+- [What does it matter](hard-times-what-does-it-matter.md): a mega deep dive on Hard Times book 1 chapter 15 where a father lays a fifty-year-old banker's proposal before his twenty-year-old daughter as a question of fact and statistics and she asks him three times whether love has anything to do with it and says fire bursts out at night and then asks what does it matter and accepts. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 - [It's so quiet and we are alone](washington-square-so-quiet-and-we-are-alone.md): a mega deep dive on Washington Square chapter 24 where a rich physician leads his grown daughter off the road into a wild Alpine valley at nightfall and leaves her alone on a stone and returns to tell her he is very angry and not a very good man and that the place seemed good for flaring out because it is so quiet and they are alone and asks whether she would like to be left there to starve unless she gives up the man she loves. Part of a twenty-first batch on love scenes where a person's safety or good name or home or livelihood is held over a choice about love and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes a section on walking on eggshells within a loved one's physical reach.
 - [You cannot in honour refuse me](the-mayor-of-casterbridge-you-cannot-in-honour-refuse-me.md): a mega deep dive on The Mayor of Casterbridge chapter 27 where a jealous former mayor overhears Lucetta accept a gentler suitor in a moonlit harvest field and follows her home and walks into her sitting-room without knocking and threatens to reveal their past to the whole town unless she promises before a witness to marry him and she says if you wish it I must agree and faints while Elizabeth-Jane begs him not to compel her. Part of a twenty-first batch on love scenes where a person's safety or good name or home or livelihood is held over a choice about love and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes a section on walking on eggshells within a loved one's physical reach.
 - [It may be a disagreeable proximity](the-portrait-of-a-lady-a-disagreeable-proximity.md): a mega deep dive on The Portrait of a Lady chapter 51 where Isabel asks to go to her dying cousin in England and her husband keeps painting a tiny coin and calls her ungrateful and calls the journey the most deliberate opposition and an indecency and tells her that we is all he knows and that she is nearer to him than any human creature in a proximity that may be disagreeable but is of their own making. Part of a twenty-first batch on love scenes where a person's safety or good name or home or livelihood is held over a choice about love and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes a section on walking on eggshells within a loved one's physical reach.
@@ -72112,6 +72122,122 @@ Quotes from public domain books that the AI research library revisited with a se
 > I am sure he should be very welcome to bed and board at my house
 
 > “that is _her_ revenge.
+
+## Daniel Deronda by George Eliot · Do you command me to go:
+
+### Chapter XXVII:
+
+> “It was very cruel of you to go to Leubronn,”
+
+> Are you quite reckless about me?”
+
+> “No; but there is a woman.”
+
+> A fish honestly invited to come and be eaten has a clear course in declining, but how if it finds itself swimming against a net?
+
+> At that moment his strongest wish was to be completely master of this creature
+
+> You will give me the claim to provide against that.”
+
+> “Do you command me to go?”
+
+> that negative was a clutch.
+
+> as if she had been answering to her name in a court of justice.
+
+## The Woman in White by Wilkie Collins · I am your husband and am not obliged:
+
+### The Second Epoch · Marian Halcombe's diary at Blackwater Park:
+
+> “What is it I am to sign?” she asked quietly.
+
+> “Nonsense! What have women to do with business?
+
+> He was your servant, and was obliged to explain. I am your husband, and am NOT obliged.
+
+> “If my signature pledges me to anything,” she said, “surely I have some claim to know what that pledge is?”
+
+> I recommend you not to repay his hospitality by taking his wife’s side against him
+
+> “The right and the truth are with you—sign nothing, unless you have read it first.”
+
+> “I will sign with pleasure,” she said, “if you will only treat me as a responsible being.
+
+> when you made a virtue of necessity by marrying me.”
+
+> I refuse my signature until I have read every line in that parchment from the first word to the last.
+
+## Our Mutual Friend by Charles Dickens · You are the ruin of me:
+
+### Book the Second Chapter XV:
+
+> ‘It’s in my way, and my way is yours.’
+
+> ‘Now Liz, be a rational girl and a good sister,’
+
+> You are the ruin of me.’
+
+> I have no government of myself when you are near me or in my thoughts.
+
+> My circumstances are quite easy, and you would want for nothing.
+
+> it is certain that he would have my best influence and support.
+
+> But it is no.’
+
+> her right to be free from accountability to this man
+
+> I do not like you, and that I never have liked you from the first
+
+## Shirley by Charlotte Brontë · Like a brigand who demanded my purse:
+
+### Chapter XXX · Rushedge a Confessional:
+
+> "Hiram Yorke, I certainly believed she loved me.
+
+> Her wealth offered me the redemption of my honour and my standing.
+
+> I never felt as if nature meant her to be my other and better self.
+
+> I should be rich with her and ruined without her
+
+> You spoke like a brigand who demanded my purse rather than like a lover who asked my heart.'
+
+> 'Gérard Moore, you know you don't love Shirley Keeldar.'
+
+> You would immolate me to that mill, your Moloch!'
+
+> 'Why, I have been as frank with you as a sister--never shunned you, never feared you.
+
+> 'Some day we shall be friends again,'
+
+> never more will I mention marriage to a woman unless I feel love.
+
+## Hard Times by Charles Dickens · What does it matter:
+
+### Book the First Chapter XV · Father and Daughter:
+
+> wipe out all their tears with one dirty little bit of sponge.
+
+> ‘Father,’ said Louisa, ‘do you think I love Mr. Bounderby?’
+
+> ‘My dear Louisa, no. No. I ask nothing.’
+
+> ‘Father,’ she still pursued, ‘does Mr. Bounderby ask me to love him?’
+
+> The disparity I have mentioned, therefore, almost ceases to be disparity
+
+> Yet when the night comes, Fire bursts out, father!’
+
+> What does it matter?’
+
+> Since Mr. Bounderby likes to take me thus, I am satisfied to accept his proposal.
+
+> Whom have I seen? Where have I been? What are my heart’s experiences?’
+
+> You have been so careful of me, that I never had a child’s heart.
+
+> ‘you abundantly repay my care.
 
 
 ---

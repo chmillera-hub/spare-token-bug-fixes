@@ -3834,3 +3834,119 @@ Quotes from public domain books that the AI research library revisited with a se
 > I am sure he should be very welcome to bed and board at my house
 
 > “that is _her_ revenge.
+
+## Daniel Deronda by George Eliot · Do you command me to go:
+
+### Chapter XXVII:
+
+> “It was very cruel of you to go to Leubronn,”
+
+> Are you quite reckless about me?”
+
+> “No; but there is a woman.”
+
+> A fish honestly invited to come and be eaten has a clear course in declining, but how if it finds itself swimming against a net?
+
+> At that moment his strongest wish was to be completely master of this creature
+
+> You will give me the claim to provide against that.”
+
+> “Do you command me to go?”
+
+> that negative was a clutch.
+
+> as if she had been answering to her name in a court of justice.
+
+## The Woman in White by Wilkie Collins · I am your husband and am not obliged:
+
+### The Second Epoch · Marian Halcombe's diary at Blackwater Park:
+
+> “What is it I am to sign?” she asked quietly.
+
+> “Nonsense! What have women to do with business?
+
+> He was your servant, and was obliged to explain. I am your husband, and am NOT obliged.
+
+> “If my signature pledges me to anything,” she said, “surely I have some claim to know what that pledge is?”
+
+> I recommend you not to repay his hospitality by taking his wife’s side against him
+
+> “The right and the truth are with you—sign nothing, unless you have read it first.”
+
+> “I will sign with pleasure,” she said, “if you will only treat me as a responsible being.
+
+> when you made a virtue of necessity by marrying me.”
+
+> I refuse my signature until I have read every line in that parchment from the first word to the last.
+
+## Our Mutual Friend by Charles Dickens · You are the ruin of me:
+
+### Book the Second Chapter XV:
+
+> ‘It’s in my way, and my way is yours.’
+
+> ‘Now Liz, be a rational girl and a good sister,’
+
+> You are the ruin of me.’
+
+> I have no government of myself when you are near me or in my thoughts.
+
+> My circumstances are quite easy, and you would want for nothing.
+
+> it is certain that he would have my best influence and support.
+
+> But it is no.’
+
+> her right to be free from accountability to this man
+
+> I do not like you, and that I never have liked you from the first
+
+## Shirley by Charlotte Brontë · Like a brigand who demanded my purse:
+
+### Chapter XXX · Rushedge a Confessional:
+
+> "Hiram Yorke, I certainly believed she loved me.
+
+> Her wealth offered me the redemption of my honour and my standing.
+
+> I never felt as if nature meant her to be my other and better self.
+
+> I should be rich with her and ruined without her
+
+> You spoke like a brigand who demanded my purse rather than like a lover who asked my heart.'
+
+> 'Gérard Moore, you know you don't love Shirley Keeldar.'
+
+> You would immolate me to that mill, your Moloch!'
+
+> 'Why, I have been as frank with you as a sister--never shunned you, never feared you.
+
+> 'Some day we shall be friends again,'
+
+> never more will I mention marriage to a woman unless I feel love.
+
+## Hard Times by Charles Dickens · What does it matter:
+
+### Book the First Chapter XV · Father and Daughter:
+
+> wipe out all their tears with one dirty little bit of sponge.
+
+> ‘Father,’ said Louisa, ‘do you think I love Mr. Bounderby?’
+
+> ‘My dear Louisa, no. No. I ask nothing.’
+
+> ‘Father,’ she still pursued, ‘does Mr. Bounderby ask me to love him?’
+
+> The disparity I have mentioned, therefore, almost ceases to be disparity
+
+> Yet when the night comes, Fire bursts out, father!’
+
+> What does it matter?’
+
+> Since Mr. Bounderby likes to take me thus, I am satisfied to accept his proposal.
+
+> Whom have I seen? Where have I been? What are my heart’s experiences?’
+
+> You have been so careful of me, that I never had a child’s heart.
+
+> ‘you abundantly repay my care.
