@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Could You Take One With Me In It?](literary-deep-dives/could-you-take-one-with-me-in-it.md) A man takes a picture of six old friends and asks to be in one himself. Kit backs into the ornamental cabbage to get his shoes in. The Evil Geniuses have a wedding to work and five books to practice on.
+Start with [Is That What I Said Out Loud?](literary-deep-dives/is-that-what-i-said-out-loud.md) Five conversations, each with a small Evil Genius at the speaker’s elbow. The redheaded dancer gets a job offer. A boy sent for a surgeon would like to know where to find one.
+
+[Could You Take One With Me In It?](literary-deep-dives/could-you-take-one-with-me-in-it.md) A man takes a picture of six old friends and asks to be in one himself. Kit backs into the ornamental cabbage to get his shoes in. The Evil Geniuses have a wedding to work and five books to practice on.
 
 [He Was Just Going to Say](literary-deep-dives/he-was-just-going-to-say.md) brings together five readings on social awkwardness. Mr. Bell has a gift for giving interrupted people their turn back. His daughter June has spent thirty-seven years wishing he’d let one particular interruption stand.
 

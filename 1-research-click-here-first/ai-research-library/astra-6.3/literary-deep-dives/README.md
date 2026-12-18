@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Is That What I Said Out Loud?](is-that-what-i-said-out-loud.md) gives the private voices speaking parts in *Little Women*, *Anne of Green Gables*, *Emma*, *Romeo and Juliet* and *Les Misérables*. In the room over a tailor’s shop Ellis experiments with the timing of a laugh, Miss Bates improves on a joke at her expense and a bishop needs a minute to pray that he hasn’t got it wrong. He hasn’t got a minute.
+
 [Could You Take One With Me In It?](could-you-take-one-with-me-in-it.md) follows two Evil Geniuses who know how to get a whole room to help. Jo March ducks behind a curtain, Anne Shirley serves a cake, Anne Elliot gets an unexpected hand, a man apologizes for having his umbrella stolen and Jonathan Harker tries to shave. At a wedding Kit takes a beautiful picture of the very man she’s left out.
 
 [He Was Just Going to Say](he-was-just-going-to-say.md) sends one Evil Genius through *Pride and Prejudice*, *The Wind in the Willows*, *David Copperfield*, *Emma* and *The Secret Garden*. He gets better at making an awkward silence worse with every stop. At his own retirement dinner, his daughter gets a button that can stop the show.
