@@ -42,6 +42,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 Essays, thought experiments, and original dialogues explore questions about human needs, relationships, ethics, and power.
 
+[We Did It, Patrick! We Saved the City!](general-reflections/we-did-it-patrick-we-saved-the-city.md) follows an Evil Genius trying to get Patrick to announce a successful evacuation. The buses are here. The school opens Monday. It’s Friday.
+
 Start with [Would You Do It for My Country?](general-reflections/would-you-do-it-for-my-country.md). A father wants two men to teach somebody a lesson. His sister wants everyone fed. Neither has asked the cook what she wants.
 
 Explore the pressure to say yes in [I Could Tell He Wanted to Say No](general-reflections/what-the-evil-genius-understands.md), [What Are You Asking Me to Do?](general-reflections/what-are-you-asking-me-to-do.md) and [Creation, Do Nothing, Destruction](general-reflections/creation-do-nothing-destruction.md). Can someone refuse a violent order before they know how to help?

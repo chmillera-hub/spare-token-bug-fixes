@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## [We Did It, Patrick! We Saved the City!](we-did-it-patrick-we-saved-the-city.md)
+
+The Evil Genius wants a victory photograph. Patrick wants to know where 312 people are sleeping tonight. A microphone, a woman in a purple sweater and a little wooden bird complicate the announcement.
+
 ## [Would You Do It for My Country?](would-you-do-it-for-my-country.md)
 
 A father asks a chatbot for forty words in his grandmother’s voice. He wants two men to hurt the man who trapped his daughter in a kitchen. By supper the next day, a hundred people will have to eat somewhere, and the daughter has a question for her father about ninety-four of them.
