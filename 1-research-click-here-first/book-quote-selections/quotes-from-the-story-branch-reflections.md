@@ -4654,3 +4654,140 @@ Quotes from public domain books that the AI research library revisited with a se
 > ‘No. Has a dead man any use for money?
 
 > but Gaffer was no neophyte and had no fancies.
+## The Woman in White by Wilkie Collins · Will you promise:
+
+### The Story Begun by Walter Hartright Chapters 4 and 5 · The lonely high-road into London after midnight:
+
+> every drop of blood in my body was brought to a stop
+
+> dressed from head to foot in white garments
+
+> Is that the road to London?
+
+> I have done nothing wrong.
+
+> May I trust you?
+
+> The loneliness and helplessness of the woman touched me.
+
+> no earthly right existed on my part
+
+> Will you promise?
+
+> I have been cruelly used and cruelly wronged.
+
+> I was once happy in Cumberland.
+
+> She has escaped from my Asylum.
+
+> the most horrible of all false imprisonments
+
+## Julius Caesar by William Shakespeare · And I do fear them:
+
+### Act II Scene II · A room in Caesar’s house on the Ides of March:
+
+> Nor heaven nor earth have been at peace tonight:
+
+> Help, ho! They murder Caesar!
+
+> You shall not stir out of your house today.
+
+> And I do fear them!
+
+> When beggars die, there are no comets seen;
+
+> Cowards die many times before their deaths;
+
+> Your wisdom is consum’d in confidence.
+
+> Do not go forth today: call it my fear
+
+> Let me upon my knee prevail in this.
+
+> “Lo, Caesar is afraid”?
+
+> How foolish do your fears seem now, Calphurnia!
+
+> That every like is not the same, O Caesar,
+
+## Pericles Prince of Tyre by William Shakespeare · No light no fire:
+
+### Act III Scene I · On shipboard in a storm near Tarsus:
+
+> Is as a whisper in the ears of death,
+
+> midwife gentle To those that cry by night
+
+> take in your arms this piece Of your dead queen.
+
+> do not assist the storm.
+
+> Here’s all that is left living of your queen,
+
+> Now, mild may be thy life!
+
+> For a more blustrous birth had never babe:
+
+> this fresh new sea-farer,
+
+> Sir, your queen must overboard:
+
+> That’s your superstition.
+
+> A terrible childbed hast thou had, my dear;
+
+> No light, no fire:
+
+## Great Expectations by Charles Dickens · A whirl of fire:
+
+### Chapter 49 · Satis House at twilight:
+
+> So cold, so lonely, so dreary all!
+
+> I saw a great flaming light spring up.
+
+> with a whirl of fire blazing all about her,
+
+> we were on the ground struggling like desperate enemies,
+
+> which, a moment ago, had been her faded bridal dress.
+
+> both my hands were burnt;
+
+> “What have I done!”
+
+> “When she first came, I meant to save her from misery like mine.”
+
+> “Take the pencil and write under my name, ‘I forgive her!’”
+
+## The Railway Children by E. Nesbit · Somebody had to stay with you:
+
+### Chapters 11 and 12 · The long railway tunnel through the hill:
+
+> The last one, in a red jersey, seemed to be extinguished by the darkness like a candle that is blown out.
+
+> “They don't know what they're in for,”
+
+> Let's see the last of them come out.
+
+> We may need all our strength.
+
+> stand flat against the tunnel wall
+
+> I WON'T go on in the dark.
+
+> “Couldn't we go and send someone from the station?”
+
+> its eyes of fire growing bigger and brighter every instant.
+
+> Peter was lighting the candle end with a hand that trembled.
+
+> “Fear not, you are in the hands of friends.
+
+> Leave him here all alone because it's dark?
+
+> “Somebody had to stay with you,” said Bobbie.
+
+> “Let's hold hands,”
+
+> And it was very cold.

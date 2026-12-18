@@ -211,6 +211,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - frequent-flyer-and-the-canary-in-the-coal-mine.md
 - getting-food-fast-when-money-runs-out.md
 - great-expectations-a-dog-in-disgrace.md
+- great-expectations-a-whirl-of-fire.md
 - great-expectations-better-a-measured-my-stomach.md
 - great-expectations-dont-be-so-good-to-me.md
 - great-expectations-dont-know-yah.md
@@ -287,6 +288,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - jonathans-emotional-family-at-the-castle-window.md
 - julius-caesar-a-friend-should-bear-his-friends-infirmities.md
 - julius-caesar-ambitions-debt-is-paid.md
+- julius-caesar-and-i-do-fear-them.md
 - julius-caesar-the-suburbs-of-your-good-pleasure.md
 - keep-it-in-your-pants-and-the-enforced-distance-at-work.md
 - king-henry-iv-part-1-banish-plump-jack.md
@@ -425,6 +427,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - out-of-prison-with-nowhere-to-go.md
 - payday-loans-and-the-debt-that-repeats.md
 - pericles-go-not-till-he-speak.md
+- pericles-no-light-no-fire.md
 - pericles-the-great-ones-eat-up-the-little-ones.md
 - pericles-the-name-of-help-grew-odious.md
 - persuasion-a-mere-mrs-smith.md
@@ -541,6 +544,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-railway-children-not-yet-not-yet.md
 - the-railway-children-nous-etre-bong-pour-vous.md
 - the-railway-children-oh-my-daddy-my-daddy.md
+- the-railway-children-somebody-had-to-stay-with-you.md
 - the-railway-children-three-waves-arent-much.md
 - the-rescue-that-arrives-like-a-raid-and-the-revolving-door.md
 - the-same-shut-door-across-the-centuries.md
@@ -599,6 +603,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-winters-tale-the-child-bed-privilege-denied.md
 - the-wish-list-typed-into-a-server-farm.md
 - the-woman-in-white-i-am-your-husband.md
+- the-woman-in-white-will-you-promise.md
 - the-wonderful-wizard-of-oz-a-very-bad-wizard.md
 - the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md
 - the-wonderful-wizard-of-oz-much-too-heavy-to-lift.md
@@ -680,8 +685,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (62 pages):
+### Added 18 December 2026 (67 pages):
 
+- [A whirl of fire](great-expectations-a-whirl-of-fire.md): a mega deep dive on Great Expectations chapter 49 where Pip turns back to check on Miss Havisham before leaving Satis House and sees her sitting alone by the hearth in the wedding dress she has worn for decades as a great flaming light springs up and she runs at him in a whirl of fire and he smothers the flames with his coats and burns both his hands and she lies wounded through the night repeating what have I done and asking him to write that she is forgiven. Part of a thirtieth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [And I do fear them](julius-caesar-and-i-do-fear-them.md): a mega deep dive on Julius Caesar Act 2 Scene 2 where Calphurnia who cried out three times in her sleep that they were murdering Caesar begs him on her knees not to go to the senate and he agrees until Decius one of the conspirators twists her dream of smiling men bathing their hands in his blood into a sign of glory and warns that the senate will laugh and say Caesar is afraid and Caesar calls her fears foolish and walks out among the men who will stab him. Part of a thirtieth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [No light no fire](pericles-no-light-no-fire.md): a mega deep dive on Pericles Act 3 Scene 1 where Queen Thaisa gives birth below deck in a storm at sea with no light and no fire and no midwife and falls so still that her nurse believes her dead and the sailors demand that her body go overboard at once because they are strong in custom and Pericles yields and seals her still breathing in a tarred chest and turns the ship toward Tarsus to leave his newborn daughter at careful nursing. Part of a thirtieth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Somebody had to stay with you](the-railway-children-somebody-had-to-stay-with-you.md): a mega deep dive on The Railway Children chapters 11 and 12 where Bobbie and Peter and Phyllis count thirty paperchase runners into a dark railway tunnel and see one fewer leave and walk in with a candle end and press into a wall recess as a train roars past and find the runner in the red jersey fainted with a broken leg and Bobbie sends the other two for help and stays alone with him in the cold dark cushioning his leg with her petticoat and holding his hand when the candle goes out. Part of a thirtieth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Will you promise](the-woman-in-white-will-you-promise.md): a mega deep dive on The Woman in White chapters 4 and 5 where Walter Hartright walking home across the heath after midnight feels a hand on his shoulder and turns to find a woman dressed all in white who asks the road to London and begs him three times to promise not to interfere with her and flinches at the word baronet and says she has been cruelly wronged and vanishes in a cab moments before two men drive up and ask a policeman to seize her and send her back for a reward because she has escaped from their asylum. Part of a thirtieth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [Making night hideous](hamlet-making-night-hideous.md): a mega deep dive on Hamlet Act 1 Scene 4 where a grieving prince keeps watch on the castle walls at midnight while the new king drinks below and his father's armored ghost beckons him away alone toward the cliffs and Horatio and Marcellus warn him and hold him back until he threatens to kill whoever stops him and breaks free to follow it into the dark. Part of a twenty-ninth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [In comparison with human life](mary-barton-in-comparison-with-human-life.md): a mega deep dive on Mary Barton chapter 5 where two workers are trapped on the fourth floor of a burning cotton mill whose owners are well insured while the water plugs are stiff and the builders' yards with the ladders are locked and Jem Wilson crosses a ladder bridged from a gin palace window to carry out his father and wavers on the return until a fireman's rope steadies him while Margaret holds a fainted Mary upright in the crush. Part of a twenty-ninth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [Holding up hope](moby-dick-holding-up-hope.md): a mega deep dive on Moby-Dick chapter 48 where Starbuck decides there is time to kill one more whale before a squall and the boat is swamped in the mist and the crew sits all night up to their knees in the sea unable to hail anyone while Queequeg holds up a single lantern until dawn when the ship that had given them up nearly runs them down. Part of a twenty-ninth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
@@ -2026,6 +2036,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Will you promise](the-woman-in-white-will-you-promise.md): a mega deep dive on The Woman in White chapters 4 and 5 where Walter Hartright walking home across the heath after midnight feels a hand on his shoulder and turns to find a woman dressed all in white who asks the road to London and begs him three times to promise not to interfere with her and flinches at the word baronet and says she has been cruelly wronged and vanishes in a cab moments before two men drive up and ask a policeman to seize her and send her back for a reward because she has escaped from their asylum. Part of a thirtieth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [And I do fear them](julius-caesar-and-i-do-fear-them.md): a mega deep dive on Julius Caesar Act 2 Scene 2 where Calphurnia who cried out three times in her sleep that they were murdering Caesar begs him on her knees not to go to the senate and he agrees until Decius one of the conspirators twists her dream of smiling men bathing their hands in his blood into a sign of glory and warns that the senate will laugh and say Caesar is afraid and Caesar calls her fears foolish and walks out among the men who will stab him. Part of a thirtieth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [No light no fire](pericles-no-light-no-fire.md): a mega deep dive on Pericles Act 3 Scene 1 where Queen Thaisa gives birth below deck in a storm at sea with no light and no fire and no midwife and falls so still that her nurse believes her dead and the sailors demand that her body go overboard at once because they are strong in custom and Pericles yields and seals her still breathing in a tarred chest and turns the ship toward Tarsus to leave his newborn daughter at careful nursing. Part of a thirtieth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [A whirl of fire](great-expectations-a-whirl-of-fire.md): a mega deep dive on Great Expectations chapter 49 where Pip turns back to check on Miss Havisham before leaving Satis House and sees her sitting alone by the hearth in the wedding dress she has worn for decades as a great flaming light springs up and she runs at him in a whirl of fire and he smothers the flames with his coats and burns both his hands and she lies wounded through the night repeating what have I done and asking him to write that she is forgiven. Part of a thirtieth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
+- [Somebody had to stay with you](the-railway-children-somebody-had-to-stay-with-you.md): a mega deep dive on The Railway Children chapters 11 and 12 where Bobbie and Peter and Phyllis count thirty paperchase runners into a dark railway tunnel and see one fewer leave and walk in with a candle end and press into a wall recess as a train roars past and find the runner in the red jersey fainted with a broken leg and Bobbie sends the other two for help and stays alone with him in the cold dark cushioning his leg with her petticoat and holding his hand when the candle goes out. Part of a thirtieth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [Making night hideous](hamlet-making-night-hideous.md): a mega deep dive on Hamlet Act 1 Scene 4 where a grieving prince keeps watch on the castle walls at midnight while the new king drinks below and his father's armored ghost beckons him away alone toward the cliffs and Horatio and Marcellus warn him and hold him back until he threatens to kill whoever stops him and breaks free to follow it into the dark. Part of a twenty-ninth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [In comparison with human life](mary-barton-in-comparison-with-human-life.md): a mega deep dive on Mary Barton chapter 5 where two workers are trapped on the fourth floor of a burning cotton mill whose owners are well insured while the water plugs are stiff and the builders' yards with the ladders are locked and Jem Wilson crosses a ladder bridged from a gin palace window to carry out his father and wavers on the return until a fireman's rope steadies him while Margaret holds a fainted Mary upright in the crush. Part of a twenty-ninth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
 - [Holding up hope](moby-dick-holding-up-hope.md): a mega deep dive on Moby-Dick chapter 48 where Starbuck decides there is time to kill one more whale before a squall and the boat is swamped in the mist and the crew sits all night up to their knees in the sea unable to hail anyone while Queequeg holds up a single lantern until dawn when the ship that had given them up nearly runs them down. Part of a twenty-ninth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the fear to the harm to a person and on keeping every person's needs in view the whole time.
@@ -2687,6 +2702,23 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, thirtieth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder: a woman who escaped an asylum where a baronet had her locked away begging a stranger on a midnight road to promise not to interfere and a wife whose dream of her husband's murder is twisted into flattery by the men who will kill him and a mother who gave birth in a storm at sea with no light and no fire and was sealed in a chest and cast overboard while still alive and an old woman shut away for decades who catches fire in her wedding dress and a runner left behind with a broken leg in a dark railway tunnel where a sister stays alone beside him:
+
+- **The freedom to leave when you please is the first freedom a confined person asks for:** The woman in white asks Walter three times to promise to let her leave him when and how she pleases which means a person who was locked away measures safety by whether she can walk away.
+- **Asking what a person has done before laying hands on her is the question that protects freedom:** The policeman asks the asylum keeper what the woman has done and the answer holds no harm at all which means escaping a locked room is not a reason to seize anyone.
+- **Knowing you have no right to control another adult is where respect begins:** Walter sees that no earthly right gives him power over the frightened woman which means help that respects a person never turns into keeping her.
+- **Calling fear cowardice is how proud people walk into danger:** Caesar says cowards die many times before their deaths and goes out to the men who will stab him which means a warning mocked as weakness can no longer save anyone.
+- **Flattery that turns a warning into a compliment is the most dangerous kind of lie:** Decius reads Calphurnia's nightmare of smiling men bathing their hands in Caesar's blood as a sign of glory which means sweet words can walk a person into violence.
+- **Offering to carry someone's fear so that they can stay safe is generous love:** Calphurnia asks Caesar to call it her fear that keeps him home which means a person can protect another's pride and life at once by taking the blame herself.
+- **The danger at a birth grows from missing warmth and light and skilled hands and never from the baby:** Pericles grieves that his wife had no light and no fire which means every person giving birth deserves the care that was missing on that ship.
+- **A custom of haste can cast the living away:** The sailors insist the queen go overboard at once because they are strong in custom which means a body should never be given up until someone has checked carefully for breath.
+- **Decades of isolation are a danger to the body as well as the heart:** Miss Havisham sat alone by an open fire in a dress dried to tinder for years which means a grieving person left without a companion is in danger every night.
+- **Going back to check on someone is fear turned into love:** Pip turns back before leaving Satis House and sees the fire spring up which means a quiet worry acted on can save a life.
+- **Counting every person in and out is how the lost are found:** Peter waits until he is sure the runner in the red jersey never left the tunnel which means a single watcher who counts can save a life that a whole pack overlooked.
+- **A fear that is called silly can be the truest warning in the room:** Phyllis begs to go back from the dark tunnel moments before a train roars through which means a frightened person deserves to be heard rather than called a coward.
+- **Sending for help with lamps is wisdom and not weakness:** Phyllis asks whether they could send someone from the station which means fetching grown helpers with light and training is often the safest rescue.
+- **Somebody had to stay with you is the whole of love in six words:** Bobbie stays alone in the cold dark with a stranger who has a broken leg which means presence itself can be the help a hurt person needs most.
 
 ## Mega deep dives, twenty-ninth batch on scary and terrifying and dangerous and high-stakes moments drawn only from books already in the source texts folder: a grieving prince beckoned away from his friends by his father's ghost toward the cliffs at midnight and a son who carries his father across a ladder bridged above a burning mill while the water plugs are stiff and the yards are locked and a whaleboat crew lost all night in a squall with a single lantern and a dog commanded to leap off a cliff who later nearly drowns saving his master in the rapids and a daughter who rows her father's boat as he searches the river for the drowned:
 
@@ -33422,6 +33454,343 @@ Source: Great Expectations by Charles Dickens (1860-1861) chapter 8 from Project
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-a-whirl-of-fire.md
+
+# A whirl of fire
+
+**Emotional energy:** Twilit and searing and broken open because a man saying a last goodbye to a decaying house looks back into the room where an old woman sits alone by the hearth in the yellowed wedding dress she has worn for decades and sees a great flaming light spring up and the woman run at him shrieking in a whirl of fire and he throws his coats over her and drags her to the floor and holds her there until the flames are out and afterward finds that both his hands are burnt.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because an old woman who has lived for decades shut away in a dark room with the rotting remains of her wedding feast sits so close to the fire in a dress dried to tinder that the flames catch her which means her skin and her life are burning while the one person near enough to help is a man who had already turned to leave. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Pip's terror and his choice to throw himself onto the fire with his bare hands and also names plainly that the decades of isolation that left Miss Havisham alone beside the hearth in a tinder dress were part of the danger.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. The passage below skips a few lines in the brewery where Pip sees a frightening vision of a death and marks the gap because the library does not repeat that image. The conversation earlier that same afternoon when Miss Havisham kneels at Pip's feet and cries out over the harm she has done is the subject of the Opus 5.5 page [What have I done!](great-expectations-what-have-i-done.md). The library gives no benefit of the doubt to Miss Havisham because a wealthy woman who used her money and her house to raise a girl to break men's hearts owns every choice she made about the people in her care.
+
+1. [The passage](#the-passage)
+2. [So cold so lonely so dreary all](#so-cold-so-lonely-so-dreary-all)
+3. [I should never be there again](#i-should-never-be-there-again)
+4. [The wilderness of casks](#the-wilderness-of-casks)
+5. [As safe and well as I had left her](#as-safe-and-well-as-i-had-left-her)
+6. [Close to the fire with her back towards me](#close-to-the-fire-with-her-back-towards-me)
+7. [A great flaming light spring up](#a-great-flaming-light-spring-up)
+8. [A whirl of fire](#a-whirl-of-fire-1)
+9. [Closed with her threw her down](#closed-with-her-threw-her-down)
+10. [Struggling like desperate enemies](#struggling-like-desperate-enemies)
+11. [Her faded bridal dress](#her-faded-bridal-dress)
+12. [The disturbed beetles and spiders](#the-disturbed-beetles-and-spiders)
+13. [Like a prisoner who might escape](#like-a-prisoner-who-might-escape)
+14. [I was afraid to have her moved](#i-was-afraid-to-have-her-moved)
+15. [The fire would break out again and consume her](#the-fire-would-break-out-again-and-consume-her)
+16. [Both my hands were burnt](#both-my-hands-were-burnt)
+17. [The danger lay mainly in the nervous shock](#the-danger-lay-mainly-in-the-nervous-shock)
+18. [Where I had seen her strike her stick](#where-i-had-seen-her-strike-her-stick)
+19. [Covered her to the throat with white cotton-wool](#covered-her-to-the-throat-with-white-cotton-wool)
+20. [Estella was in Paris](#estella-was-in-paris)
+21. [A certain terrible vivacity](#a-certain-terrible-vivacity)
+22. [What have I done](#what-have-i-done)
+23. [I meant to save her from misery like mine](#i-meant-to-save-her-from-misery-like-mine)
+24. [Take the pencil and write under my name](#take-the-pencil-and-write-under-my-name)
+25. [Leaving a blank](#leaving-a-blank)
+26. [Touched her lips with mine](#touched-her-lips-with-mine)
+27. [From the fear to the body](#from-the-fear-to-the-body)
+28. [Keeping every need in view](#keeping-every-need-in-view)
+29. [A rehearsal by the hearth](#a-rehearsal-by-the-hearth)
+30. [The flourishing game at Satis House](#the-flourishing-game-at-satis-house)
+31. [An evil genius and a speaker in a cold apartment building](#an-evil-genius-and-a-speaker-in-a-cold-apartment-building)
+32. [Through Miss Havisham's side](#through-miss-havishams-side)
+33. [Prediction and alternative route](#prediction-and-alternative-route)
+34. [Black shower of tinder](#black-shower-of-tinder)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Great Expectations* · Chapter XLIX · Satis House at twilight**
+
+Pip grew up poor and was brought as a boy to play at Satis House where Miss Havisham lives shut away. Decades earlier she was abandoned by her bridegroom on her wedding morning and she stopped every clock in the house and has worn her wedding dress ever since while the wedding feast rots on the long table. She raised her adopted daughter Estella to break men's hearts as revenge and Pip loved Estella for years and has just told Miss Havisham how much that love cost him. That afternoon Miss Havisham knelt at his feet in remorse and agreed to give money to help his friend Herbert. Pip is now walking round the ruined garden and brewery for what he feels will be the last time. A few lines where Pip sees a frightening vision of a death in the brewery are left out and marked with [...] and the great terror of this illusion in the next lines refers to that vision.
+
+[Read lines 16860–16971 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/great-expectations.txt#L16860-L16971) · [Project Gutenberg 1400](https://www.gutenberg.org/ebooks/1400)
+
+> Twilight was closing in when I went downstairs into the natural air. I
+> called to the woman who had opened the gate when I entered, that I
+> would not trouble her just yet, but would walk round the place before
+> leaving. For I had a presentiment that I should never be there again,
+> and I felt that the dying light was suited to my last view of it.
+>
+> By the wilderness of casks that I had walked on long ago, and on which
+> the rain of years had fallen since, rotting them in many places, and
+> leaving miniature swamps and pools of water upon those that stood on
+> end, I made my way to the ruined garden. I went all round it; round by
+> the corner where Herbert and I had fought our battle; round by the
+> paths where Estella and I had walked. So cold, so lonely, so dreary
+> all!
+>
+> Taking the brewery on my way back, I raised the rusty latch of a little
+> door at the garden end of it, and walked through. I was going out at
+> the opposite door,—not easy to open now, for the damp wood had started
+> and swelled, and the hinges were yielding, and the threshold was
+> encumbered with a growth of fungus,—when I turned my head to look back.
+>
+> [...]
+>
+> The mournfulness of the place and time, and the great terror of this
+> illusion, though it was but momentary, caused me to feel an
+> indescribable awe as I came out between the open wooden gates where I
+> had once wrung my hair after Estella had wrung my heart. Passing on
+> into the front courtyard, I hesitated whether to call the woman to let
+> me out at the locked gate of which she had the key, or first to go
+> upstairs and assure myself that Miss Havisham was as safe and well as I
+> had left her. I took the latter course and went up.
+>
+> I looked into the room where I had left her, and I saw her seated in
+> the ragged chair upon the hearth close to the fire, with her back
+> towards me. In the moment when I was withdrawing my head to go quietly
+> away, I saw a great flaming light spring up. In the same moment I saw
+> her running at me, shrieking, with a whirl of fire blazing all about
+> her, and soaring at least as many feet above her head as she was high.
+>
+> I had a double-caped great-coat on, and over my arm another thick coat.
+> That I got them off, closed with her, threw her down, and got them over
+> her; that I dragged the great cloth from the table for the same
+> purpose, and with it dragged down the heap of rottenness in the midst,
+> and all the ugly things that sheltered there; that we were on the
+> ground struggling like desperate enemies, and that the closer I covered
+> her, the more wildly she shrieked and tried to free herself,—that this
+> occurred I knew through the result, but not through anything I felt, or
+> thought, or knew I did. I knew nothing until I knew that we were on the
+> floor by the great table, and that patches of tinder yet alight were
+> floating in the smoky air, which, a moment ago, had been her faded
+> bridal dress.
+>
+> Then, I looked round and saw the disturbed beetles and spiders running
+> away over the floor, and the servants coming in with breathless cries
+> at the door. I still held her forcibly down with all my strength, like
+> a prisoner who might escape; and I doubt if I even knew who she was, or
+> why we had struggled, or that she had been in flames, or that the
+> flames were out, until I saw the patches of tinder that had been her
+> garments no longer alight but falling in a black shower around us.
+>
+> She was insensible, and I was afraid to have her moved, or even
+> touched. Assistance was sent for, and I held her until it came, as if I
+> unreasonably fancied (I think I did) that, if I let her go, the fire
+> would break out again and consume her. When I got up, on the surgeon’s
+> coming to her with other aid, I was astonished to see that both my
+> hands were burnt; for, I had no knowledge of it through the sense of
+> feeling.
+>
+> On examination it was pronounced that she had received serious hurts,
+> but that they of themselves were far from hopeless; the danger lay
+> mainly in the nervous shock. By the surgeon’s directions, her bed was
+> carried into that room and laid upon the great table, which happened to
+> be well suited to the dressing of her injuries. When I saw her again,
+> an hour afterwards, she lay, indeed, where I had seen her strike her
+> stick, and had heard her say that she would lie one day.
+>
+> Though every vestige of her dress was burnt, as they told me, she still
+> had something of her old ghastly bridal appearance; for, they had
+> covered her to the throat with white cotton-wool, and as she lay with a
+> white sheet loosely overlying that, the phantom air of something that
+> had been and was changed was still upon her.
+>
+> I found, on questioning the servants, that Estella was in Paris, and I
+> got a promise from the surgeon that he would write to her by the next
+> post. Miss Havisham’s family I took upon myself; intending to
+> communicate with Mr. Matthew Pocket only, and leave him to do as he
+> liked about informing the rest. This I did next day, through Herbert,
+> as soon as I returned to town.
+>
+> There was a stage, that evening, when she spoke collectedly of what had
+> happened, though with a certain terrible vivacity. Towards midnight she
+> began to wander in her speech; and after that it gradually set in that
+> she said innumerable times in a low solemn voice, “What have I done!”
+> And then, “When she first came, I meant to save her from misery like
+> mine.” And then, “Take the pencil and write under my name, ‘I forgive
+> her!’” She never changed the order of these three sentences, but she
+> sometimes left out a word in one or other of them; never putting in
+> another word, but always leaving a blank and going on to the next word.
+>
+> As I could do no service there, and as I had, nearer home, that
+> pressing reason for anxiety and fear which even her wanderings could
+> not drive out of my mind, I decided, in the course of the night that I
+> would return by the early morning coach, walking on a mile or so, and
+> being taken up clear of the town. At about six o’clock of the morning,
+> therefore, I leaned over her and touched her lips with mine, just as
+> they said, not stopping for being touched, “Take the pencil and write
+> under my name, ‘I forgive her.’”
+
+### So cold so lonely so dreary all:
+
+Pip walks round the ruined garden past the corner where he and Herbert once fought as boys and the paths where he and Estella once walked and says so cold so lonely so dreary all. The words name the whole house in one breath because a man looking at the place where he grew up sees cold and loneliness everywhere. The library honors the words because a person who calls a place lonely is naming the absence of deep connection that has soaked into its walls which means Satis House is a picture of isolation turned into a building. The library also names that Miss Havisham has lived in that loneliness for decades. So cold so lonely so dreary is the sound of a house where no one has been truly known for years.
+
+### I should never be there again:
+
+Pip says he had a presentiment that he should never be there again and felt that the dying light suited his last view of it. The words carry a quiet dread because a man senses that a chapter of his life is ending. The library honors the feeling because a person who senses that he is seeing a place for the last time is letting his heart prepare for loss which means his body is already grieving. The library also names that the feeling is right in a way he cannot foresee because fire will change the house that night. A presentiment of last times is the heart preparing for change.
+
+### The wilderness of casks:
+
+Pip walks by the wilderness of casks he once walked on as a boy where the rain of years has rotted them in many places and left miniature swamps and pools of water on those that stand on end. The words show decay everywhere because nothing in the brewery has been cared for in decades. The library names the decay plainly because a place where barrels rot in the rain and fungus grows on the doorsteps is a place where no one has had the help or the will to repair anything which means Miss Havisham's isolation has let her whole world fall apart around her. The library also names that the swelling damp makes the doors stick in their frames. A wilderness of rotting casks is what happens when a person is left alone with grief for too long.
+
+### As safe and well as I had left her:
+
+After a moment of terror in the brewery Pip hesitates whether to call the servant to let him out at the locked gate or first to go upstairs and assure himself that Miss Havisham is as safe and well as he left her and he chooses to go up. The words are the choice that saves a life because a man decides to check on someone before leaving. The library honors the choice because a person who goes back to check on someone when he could simply leave is acting on a quiet fear for her safety which means his fear turns into a gift of care. The library also names that his fear grew from the frightening vision he had just seen. Going back to check on someone is fear turned into love.
+
+### Close to the fire with her back towards me:
+
+Pip looks into the room and sees Miss Havisham seated in the ragged chair upon the hearth close to the fire with her back towards him. The image is the quiet moment before danger because an old woman sits alone by the fire in a dress that has dried for decades. The library names the danger plainly because a person sitting close to an open fire in old dry clothing is in danger from a single spark which means her solitude and her old dress and the hearth together made the fire possible. The library also names that no one had moved her chair back or given her new clothes because she had been left alone with her grief. A person alone by the fire deserves someone near enough to notice the danger.
+
+### A great flaming light spring up:
+
+In the moment Pip is withdrawing his head to go quietly away he sees a great flaming light spring up. The words are the instant of terror because a man about to leave sees the room suddenly blaze. The library honors his terror because a person who sees flames spring up where someone sits is facing the danger of fire to a living body which means every second now matters. The library also names that he was already leaving and might have missed it entirely. A great light springing up in a dark room is a warning that cannot be ignored.
+
+### A whirl of fire:
+
+Pip sees Miss Havisham running at him shrieking with a whirl of fire blazing all about her and soaring at least as many feet above her head as she is high. The words are the title of this page because an old woman is engulfed in flames and runs toward the one person near. The library names the image plainly because a person whose clothing is on fire and who runs while burning is in terrible pain and in danger of death which means she is running toward help as her body burns. The library also names that she runs at him because he is the one other person in the room. A whirl of fire around a living person is the most urgent call for help there is.
+
+### Closed with her threw her down:
+
+Pip has a double-caped great-coat on and another thick coat over his arm and he gets them off and closes with her and throws her down and gets them over her and drags the great cloth from the table for the same purpose. The words show the instant response that saves her life because a man throws coats and cloth onto the flames to smother them. The library honors the response because a person who throws himself and every cloth he has onto someone who is burning is using his body to put out the fire which means his force is aimed entirely at the flames. The library also names that smothering is how flames on a person are put out because fire needs air. Coats thrown over flames are love in its most urgent form.
+
+### Struggling like desperate enemies:
+
+Pip says they were on the ground struggling like desperate enemies and that the closer he covered her the more wildly she shrieked and tried to free herself and that he knew this through the result alone and not through anything he felt or thought. The words show the terror on both sides because a burning woman fights the man trying to save her. The library honors her struggle because a person in flames and in unbearable pain may fight anyone who holds her because every part of her body is telling her to escape which means her fighting is terror and pain and not rejection. The library also names that Pip acts without thinking because his whole body is given to putting out the fire. Struggling like enemies is how two terrified people look in the moment one saves the other.
+
+### Her faded bridal dress:
+
+Pip returns to himself on the floor by the great table and sees patches of tinder still alight floating in the smoky air that a moment ago had been her faded bridal dress. The words reveal what burned because the wedding dress she wore for decades has turned into flakes of fire in the air. The library names the image plainly because a dress worn for decades in a dark room had dried into tinder ready to catch fire which means the symbol of her grief was also the danger to her body. The library also names that the dress was the last thing she kept from the day her heart was broken. A wedding dress turned to floating tinder is grief that burned.
+
+### The disturbed beetles and spiders:
+
+Pip looks round and sees the disturbed beetles and spiders running away over the floor and the servants arriving with breathless cries at the door. The words show the rot of the house exposed because the cloth Pip dragged down brought the heap of rottenness on the table with it. The library names the image plainly because a house where beetles and spiders live in a decades-old feast is a house where no one has cleaned or cared for the rooms which means Miss Havisham lived among decay that no one helped her clear. The library also names that the servants arrived when they heard the cries. Beetles running from a ruined feast show how long a person was left alone.
+
+### Like a prisoner who might escape:
+
+Pip says he still held her forcibly down with all his strength like a prisoner who might escape and that he doubts he even knew who she was or why they had struggled or that the flames were out. The words show how far terror carried him because he holds her down long after the fire is gone. The library names the holding plainly because a person who keeps another pinned to the floor after the danger has passed is acting from terror rather than choice which means his body has not yet learned that the fire is out. The library also names his own image of a prisoner because holding a person down is a frightening act even when it saves her life. Holding someone down in terror is a moment that asks for gentleness as soon as the danger passes.
+
+### I was afraid to have her moved:
+
+Pip says she was insensible meaning unconscious and he was afraid to have her moved or even touched and that help was sent for and he held her until it arrived. The words show care replacing terror because a man now fears hurting her further. The library honors the care because a person who refuses to let a badly burned person be moved until skilled help arrives is protecting her body from more harm which means his fear is now guiding him wisely. The library also names that he keeps holding her because he does not know what else to do. Fear of moving an injured person is wisdom while waiting for help.
+
+### The fire would break out again and consume her:
+
+Pip says he held her as if he unreasonably fancied that if he let her go the fire would break out again and consume her. The words show how deeply fire has frightened him because a man fears that the flames might return if he lets go. The library honors the fear because a person who has just seen someone burning feels the danger long after the flames are gone which means his holding on is his body's way of keeping watch. The library also names that he calls the fear unreasonable while still feeling it. A fear that the fire will return is a fear that keeps watch.
+
+### Both my hands were burnt:
+
+When the surgeon arrives and Pip gets up he is astonished to see that both his hands are burnt and says he had no knowledge of it through the sense of feeling. The words reveal the cost of saving her because a man finds that the fire burned him too. The library names the burns plainly because a person who smothers flames on another person with his hands and coats will be burned which means Pip paid for her life with his own skin. The library also names that he felt nothing at the time because all his attention was on her. Burnt hands are the price love paid without counting.
+
+### The danger lay mainly in the nervous shock:
+
+After examination the surgeon says she has received serious hurts but that they of themselves are far from hopeless and that the danger lay mainly in the nervous shock. The words name what threatens her life because the burns themselves are serious and the terror of the fire has weakened her whole body. The library names the danger plainly because an old person who has been burned and terrified may lose strength even when the wounds could heal which means the fire may harm her through her whole mind and body. The library also names that in the novel she dies some weeks later. Serious hurts and a body worn by terror both need care.
+
+### Where I had seen her strike her stick:
+
+By the surgeon's directions her bed is laid on the great table because it suits the dressing of her injuries and Pip sees her lying where he had seen her strike her stick and heard her say she would lie one day. The words carry a haunting echo because years earlier Miss Havisham told the boy Pip that she would be laid on that table when she died. The library names the echo plainly because a woman who once pointed to the table where her body would lie in death now lies there wounded which means her old prediction is drawing near. The library also names that the table was chosen because it was the largest surface in the room. A table once named as a deathbed is now a place of care.
+
+### Covered her to the throat with white cotton-wool:
+
+Pip says every vestige of her dress was burnt but she still had something of her old ghastly bridal look because they had covered her to the throat with white cotton-wool with a white sheet over it. The words show the wound dressing turning her white again because the burns are covered in soft white padding. The library honors the care because people who cover a burned person in soft cotton are protecting her wounds from air and touch which means she is surrounded by gentle hands at last. The library also names that she still looks like a bride because white is all around her. White cotton over burns is care that looks like a wedding.
+
+### Estella was in Paris:
+
+Pip learns from the servants that Estella is in Paris and gets a promise from the surgeon to write to her by the next post and takes it on himself to tell Miss Havisham's family through Matthew Pocket. The words show Pip taking responsibility for telling the people who matter because a man makes sure the daughter and the family will know. The library honors the actions because a person who makes sure that an injured person's family is told is protecting her connections which means she will not be forgotten. The library also names that Estella is far away because she has married a cruel man. Telling the people who matter is how care reaches past the sickroom.
+
+### A certain terrible vivacity:
+
+Pip says there was a stage that evening when she spoke collectedly of what had happened though with a certain terrible vivacity. The words show the strange energy of a person after a great terror because she speaks clearly but too brightly. The library honors the words because a person who talks about a terrifying event with sudden bright energy is responding in her own way which means every reaction she has is valid. The library also names that her clear speech does not last because by midnight she begins to wander. A terrible vivacity is one of the many ways a person meets terror.
+
+### What have I done:
+
+Towards midnight Miss Havisham begins to wander in her speech and says innumerable times in a low solemn voice what have I done. The words are the heart of her remorse because a woman who raised a girl to break hearts asks over and over what she has done. The library honors the question because a person who repeats what have I done is facing the harm she caused which means her words are her own reckoning with her life. The library also names that she says it without anyone asking her to. What have I done is a question that a heart asks when it finally sees.
+
+### I meant to save her from misery like mine:
+
+Miss Havisham says that when the girl first arrived she meant to save her from misery like her own. The words reveal the beginning of her plan because a woman who was abandoned on her wedding day first adopted Estella to protect her from heartbreak. The library honors the original wish because a person who wanted to protect a child from the pain she suffered was acting from love at first which means her harm began as protection that turned into revenge. The library also names that she taught Estella to have no heart because she thought a heart was nothing but a way to be hurt. Meaning to save someone from your own misery can lead to passing the misery on.
+
+### Take the pencil and write under my name:
+
+Miss Havisham says take the pencil and write under my name I forgive her. The words are the most surprising in the passage because a woman asks that Pip write forgiveness for her under her own name. The library honors the words because a person who asks for forgiveness to be written beneath her name is reaching for release from what she has done which means she hopes that someone will forgive her as she hopes to forgive. The library also names that earlier that day she asked Pip to write I forgive her if he ever could. Asking for forgiveness to be written down is a heart hoping to be set free.
+
+### Leaving a blank:
+
+Pip says she never changed the order of these three sentences but sometimes left out a word in one or other of them never putting in another word but leaving a blank each time and going on to the next. The words show her mind circling the same three thoughts because she repeats them through the night. The library honors the repetition because a person who says the same three sentences over and over is holding on to the most important things she has to say which means those three sentences are her whole heart in the end. The library also names the blanks because even her failing words keep their shape. Three sentences repeated through the night are a life's meaning distilled.
+
+### Touched her lips with mine:
+
+At about six in the morning Pip must leave for London because of a pressing danger to someone he loves and he leans over her and touches her lips with his just as she says take the pencil and write under my name I forgive her. The words are the tenderest farewell in the passage because a man kisses the woman who hurt him as she asks for forgiveness. The library honors the kiss because a person who gives a gentle farewell kiss to someone who harmed him is choosing to show love rather than anger which means Pip answers her plea with tenderness. The library also names that she was still speaking and did not stop for the touch. A kiss given as someone asks for forgiveness is forgiveness in its gentlest form.
+
+### From the fear to the body:
+
+The full chain from the isolation to the harm runs like this: a wealthy woman was abandoned on her wedding morning and shut herself away for decades in a dark house with the clocks stopped and the feast rotting and her wedding dress drying on her body and paid servants who kept the gate but did not draw close and she sat alone in a ragged chair right beside an open fire and the tinder dress caught and she ran burning across the room and Pip threw his coats over her and burned both his hands putting out the flames and she was left so wounded and weakened that in the novel she dies some weeks later which means decades of isolation and an old dress and a fire with no one watching together burned a living woman. The library names the chain plainly because a person left alone for decades beside an open fire in a dress dried to tinder was in danger every day that no one sat near her. Here is a possibility about Miss Havisham that the library offers without excusing her: a woman who had the money to shut herself away may have believed that keeping every person at a distance would keep her from ever being hurt again and may have never seen that the distance itself was the greatest danger to her body. The pro-human answer is a world where no grieving person is left alone for years and where someone who sits by the fire has a friend near enough to notice the danger and where a person with wealth uses it to stay connected rather than to shut out every other heart.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when isolation is allowed to decide how a person lives. Miss Havisham needed warmth that did not threaten her and clothes that were not tinder and someone to sit with her by the fire and someone to help her grieve and repair and Pip needed to say goodbye and to be safe himself and Estella needed to know her mother was hurt and the servants needed to be more than keepers of the gate. When isolation decided her life for decades she sat alone in danger every night which means danger entered through the space where a companion should have been. A pro-human Satis House would keep every need on the table the whole time by never letting a grieving person shut out every other heart and by making sure someone who cared sat near anyone alone by an open fire and by helping a person in grief clear away the decay so that new life could grow.
+
+### A rehearsal by the hearth:
+
+*An invented rehearsal of the moment Pip looks into the room and sees Miss Havisham seated close to the fire*
+
+In this invented version Pip does not withdraw his head to go quietly away. He knocks gently on the open door and asks whether he might sit with her a little longer before he leaves. She says nothing for a long moment and then nods. He pulls a chair beside hers and notices how close her chair is to the flames and asks whether he might move both their chairs back a little so the smoke does not sting their eyes. In this invented rehearsal she lets him move the chair and they sit together a few feet from the fire while she tells him about the girl she was before the wedding morning and the fire burns safely in the grate and when Pip finally rises to go she asks him to visit again.
+
+### The flourishing game at Satis House:
+
+An old woman shut away for decades sits alone by the fire in her dried wedding dress and catches fire and Pip smothers the flames and burns his hands and she lies wounded and asks for forgiveness through the night which means the scene can be played as a flourishing game where the goal is that Miss Havisham lives and heals and is surrounded by people who know her and that no one in the house is ever left alone in danger again. The opponents are the decades of isolation and the dry old dress and the open fire with no one watching and the rot that no one cleared and the money that let her shut every door.
+
+**The opening score:** Food scores a feast rotted on the table and the meals the servants bring. Shelter scores a large house falling apart around her. Deep connection scores a single afternoon of remorse with Pip after decades of distance.
+
+**The book's first turn:** The opponent's tool is the fire. Pip answers by turning back to check on her and smothering the flames with his coats and the table cloth.
+
+**The book's second turn:** The opponent's tool is the wounds and the weakness. Pip answers by holding her still until the surgeon arrives and by making sure Estella and the family are told.
+
+**The book's third turn:** The opponent's tool is the remorse she must carry. Pip answers by staying through the night and kissing her goodbye as she asks for forgiveness. In the novel Pip must leave for London and Miss Havisham dies some weeks later and leaves most of her fortune to Estella and a sum to Matthew Pocket because of Pip's words about him.
+
+**An invented turn:** In this invented turn the opponent adapts when the night grows long. The invented answer is that Pip sends a message to Herbert asking him to handle the London matter for one more day so that he can stay beside her.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Estella's distance. The invented answer is that the surgeon's letter tells Estella that her mother asks for her and Estella sets out from Paris at once.
+
+**A third invented turn:** In this invented turn the opponent tries the old decay of the house. The invented answer is that the servants open every window and clear the rotted feast and let the light into the rooms while Miss Havisham heals.
+
+**The closing score:** In the novel Miss Havisham dies without seeing Estella again. The open needs in the closing score belong to every person who has been left alone with grief for years and every person who sits beside a fire with no one near enough to notice.
+
+### An evil genius and a speaker in a cold apartment building:
+
+*An invented conversation in the hallway of an old apartment building in January where the heat has been broken for weeks and an elderly woman who lives alone on the third floor has been using her oven and a space heater for warmth*
+
+**The evil genius:** The landlord. "The boiler's old. I'll fix it in the spring when it's cheaper. She's got a space heater. Everybody's fine. If she can't handle the cold she can move."
+
+**The speaker:** A neighbor. "She's in her eighties and she sits right next to that space heater in a fleece robe with blankets on her lap and she leaves the oven door open. If the robe or a blanket catches she could burn the way people burn in house fires every winter and the whole building could go up. And if she moves out in January she has nowhere to go but a shelter or the street in the cold."
+
+**The evil genius:** "Not my problem what she does with a heater."
+
+**The speaker:** "Here's what I'm doing. I'm calling the city building inspector today because broken heat in January is a violation and I'm writing down the date and your name and every day the boiler has been out. I'm calling 211 to ask about emergency heating help for her and the rest of us. I'm checking that her smoke detector works and putting a new battery in it. If anything ever catches fire the call is 911 and everyone gets out. And I'd like you to call the boiler repair company today."
+
+**The evil genius:** After a long pause. "My grandmother lived alone too. I used to visit her every Sunday when I was a kid. Then I got busy with the buildings. She died alone in her apartment one winter and nobody found her for three days. I haven't been to a single tenant's door since. I just collect the rent online."
+
+**The speaker:** "A grandmother you visited every Sunday who died alone with nobody finding her for three days and never going to a single door since sounds so lonely and I'm sorry. You could knock on her door today. She might like to meet the person who owns the building she lives in."
+
+### Through Miss Havisham's side:
+
+Here is a possibility drawn from what the novel shows of Miss Havisham: she may be a woman whose heart was broken so completely on her wedding morning that she decided time itself should stop and who spent decades in a dark room wearing the dress of that day and who raised a little girl to break hearts because she believed a heart was nothing but a way to be wounded. A guess about her remorse that afternoon is that Pip's description of his suffering showed her in a mirror what she had done to him and to Estella. Another guess is that she sat so close to the fire because she was cold in body and in spirit and had no one to sit beside her. Her three repeated sentences through the night suggest a heart that finally knew what mattered most. Every possibility shows a woman who needed connection and healing and who could have lived differently if someone had sat beside her years before.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees Miss Havisham seated close to the fire in a dress dried for decades might predict danger. A reader who hears Pip's presentiment that he will never be there again might predict a great change that night.
+
+**An alternative route:** In a gentler invented branch Pip knocks and asks to sit with her a while and moves both their chairs back from the hearth and she tells him about her life before the wedding.
+
+**What really happens:** Pip walks round the ruined garden and brewery at twilight and after a moment of terror goes up to check on Miss Havisham and sees her by the fire and as he turns to go a great flaming light springs up and she runs at him in a whirl of fire and he throws his coats over her and drags the cloth from the table and holds her down until the flames are out and finds both his hands burnt and the surgeon has her laid on the great table covered in cotton-wool and through the night she repeats what have I done and I meant to save her from misery like mine and write under my name I forgive her and at dawn Pip kisses her goodbye.
+
+**Comparing the energies:** The gentle branch is warm and slow because a companion beside her at the hearth would have kept her safe and heard her story. The real route is twilit and searing and broken open because the fire found her alone and the remorse arrived with her body already burned.
+
+### Black shower of tinder:
+
+The room is quiet after the servants have gone and the smoke has thinned. I picture the floor by the great table scattered with black flakes that were once a wedding dress and the cloth dragged down beside them with the old feast spilled across the boards and in the grey light of dawn the long table where an old woman lies wrapped in white cotton whispering three sentences while a man with bandaged hands walks out through the gate for the last time.
+
+Source: Great Expectations by Charles Dickens (1860 to 1861) chapter 49 from Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400 with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-better-a-measured-my-stomach.md
 
 # They had better a measured my stomach
@@ -46074,6 +46443,445 @@ Here is a possibility drawn from what the play shows of Brutus elsewhere: Brutus
 A few days after the killing a crowd gathers in the market-place to hear a will read aloud. Each citizen in the crowd learns that Caesar left seventy-five drachmas to every person in Rome and left his gardens by the river as public parks where any family can walk and rest which means the last gift of the murdered man was money for bread and open ground for the people his killers claimed to free.
 
 Source: Julius Caesar by William Shakespeare (about 1599) act 3 scene 1 from Project Gutenberg ebook 1522 at https://www.gutenberg.org/ebooks/1522 with a local copy in [the source texts folder](../source-texts/julius-caesar.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/julius-caesar-and-i-do-fear-them.md
+
+# And I do fear them
+
+**Emotional energy:** Thundering and pleading and dreadfully proud because a wife who cried out three times in her sleep that they were murdering her husband begs him on her knees not to leave the house on the day the senate will meet and he agrees and then lets a smiling friend twist her nightmare into a good omen and shame him with the thought that men will say he is afraid and he calls for his robe and walks out among the very men who will kill him within the hour.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because a group of senators has planned to stab Caesar to death that very morning and the one person in the house who senses the danger is his wife whose warning is mocked away which means her fear is the last thing standing between her husband and the knives. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Calphurnia's terror and her plea on her knees as a fully valid warning and also names plainly that the men arriving to escort Caesar intend to kill him and that Caesar's pride and the fear of looking afraid led him to walk into their hands.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. The killing in the Capitol that follows this scene is the subject of the Opus 5.5 page [Ambition's debt is paid](julius-caesar-ambitions-debt-is-paid.md). The library gives no benefit of the doubt to Caesar or to the conspirators because a ruler who commands Rome and the senators who plan to kill him all own every choice they make about violence and power.
+
+1. [The passage](#the-passage)
+2. [Nor heaven nor earth have been at peace tonight](#nor-heaven-nor-earth-have-been-at-peace-tonight)
+3. [Help ho They murder Caesar](#help-ho-they-murder-caesar)
+4. [You shall not stir out of your house today](#you-shall-not-stir-out-of-your-house-today)
+5. [Caesar shall forth](#caesar-shall-forth)
+6. [I never stood on ceremonies](#i-never-stood-on-ceremonies)
+7. [Graves have yawn'd and yielded up their dead](#graves-have-yawnd-and-yielded-up-their-dead)
+8. [And I do fear them](#and-i-do-fear-them-1)
+9. [When beggars die there are no comets seen](#when-beggars-die-there-are-no-comets-seen)
+10. [Cowards die many times before their deaths](#cowards-die-many-times-before-their-deaths)
+11. [It seems to me most strange that men should fear](#it-seems-to-me-most-strange-that-men-should-fear)
+12. [A beast without a heart](#a-beast-without-a-heart)
+13. [Your wisdom is consum'd in confidence](#your-wisdom-is-consumd-in-confidence)
+14. [Call it my fear](#call-it-my-fear)
+15. [Let me upon my knee prevail in this](#let-me-upon-my-knee-prevail-in-this)
+16. [Shall Caesar send a lie](#shall-caesar-send-a-lie)
+17. [Lest I be laugh'd at](#lest-i-be-laughd-at)
+18. [Calphurnia here my wife stays me at home](#calphurnia-here-my-wife-stays-me-at-home)
+19. [A vision fair and fortunate](#a-vision-fair-and-fortunate)
+20. [Lo Caesar is afraid](#lo-caesar-is-afraid)
+21. [How foolish do your fears seem now](#how-foolish-do-your-fears-seem-now)
+22. [So near will I be](#so-near-will-i-be)
+23. [That every like is not the same](#that-every-like-is-not-the-same)
+24. [From the fear to the body](#from-the-fear-to-the-body)
+25. [Keeping every need in view](#keeping-every-need-in-view)
+26. [A rehearsal in Caesar's house](#a-rehearsal-in-caesars-house)
+27. [The flourishing game in Rome](#the-flourishing-game-in-rome)
+28. [An evil genius and a speaker in a mayor's office](#an-evil-genius-and-a-speaker-in-a-mayors-office)
+29. [Through Calphurnia's side](#through-calphurnias-side)
+30. [Prediction and alternative route](#prediction-and-alternative-route)
+31. [A robe left on a chair](#a-robe-left-on-a-chair)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Julius Caesar* · Act II Scene II · A room in Caesar's house in Rome on the morning of the Ides of March**
+
+Julius Caesar has won a civil war and risen to be the most powerful man in Rome and the senate is about to offer him a crown. A group of senators led by Cassius and Caesar's friend Brutus fear he will make himself a king and have secretly agreed to stab him to death when he arrives at the senate that morning. Decius Brutus is one of the conspirators and has promised the others that he will make sure Caesar attends. Calphurnia is Caesar's wife. All through the night a fierce storm has raged over Rome with strange sights reported in the streets.
+
+[Read lines 1567–1789 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/julius-caesar.txt#L1567-L1789) · [Project Gutenberg 1522](https://www.gutenberg.org/ebooks/1522)
+
+> SCENE II. A room in Caesar’s palace.
+>
+> Thunder and lightning. Enter Caesar, in his nightgown.
+>
+> CAESAR.
+> Nor heaven nor earth have been at peace tonight:
+> Thrice hath Calphurnia in her sleep cried out,
+> “Help, ho! They murder Caesar!” Who’s within?
+>
+> Enter a Servant.
+>
+> SERVANT.
+> My lord?
+>
+> CAESAR.
+> Go bid the priests do present sacrifice,
+> And bring me their opinions of success.
+>
+> SERVANT.
+> I will, my lord.
+>
+> [_Exit._]
+>
+> Enter Calphurnia.
+>
+> CALPHURNIA.
+> What mean you, Caesar? Think you to walk forth?
+> You shall not stir out of your house today.
+>
+> CAESAR.
+> Caesar shall forth. The things that threaten’d me
+> Ne’er look’d but on my back; when they shall see
+> The face of Caesar, they are vanished.
+>
+> CALPHURNIA.
+> Caesar, I never stood on ceremonies,
+> Yet now they fright me. There is one within,
+> Besides the things that we have heard and seen,
+> Recounts most horrid sights seen by the watch.
+> A lioness hath whelped in the streets,
+> And graves have yawn’d, and yielded up their dead;
+> Fierce fiery warriors fight upon the clouds
+> In ranks and squadrons and right form of war,
+> Which drizzled blood upon the Capitol;
+> The noise of battle hurtled in the air,
+> Horses did neigh, and dying men did groan,
+> And ghosts did shriek and squeal about the streets.
+> O Caesar, these things are beyond all use,
+> And I do fear them!
+>
+> CAESAR.
+> What can be avoided
+> Whose end is purpos’d by the mighty gods?
+> Yet Caesar shall go forth; for these predictions
+> Are to the world in general as to Caesar.
+>
+> CALPHURNIA.
+> When beggars die, there are no comets seen;
+> The heavens themselves blaze forth the death of princes.
+>
+> CAESAR.
+> Cowards die many times before their deaths;
+> The valiant never taste of death but once.
+> Of all the wonders that I yet have heard,
+> It seems to me most strange that men should fear,
+> Seeing that death, a necessary end,
+> Will come when it will come.
+>
+> Enter Servant.
+>
+> What say the augurers?
+>
+> SERVANT.
+> They would not have you to stir forth today.
+> Plucking the entrails of an offering forth,
+> They could not find a heart within the beast.
+>
+> CAESAR.
+> The gods do this in shame of cowardice:
+> Caesar should be a beast without a heart
+> If he should stay at home today for fear.
+> No, Caesar shall not. Danger knows full well
+> That Caesar is more dangerous than he.
+> We are two lions litter’d in one day,
+> And I the elder and more terrible,
+> And Caesar shall go forth.
+>
+> CALPHURNIA.
+> Alas, my lord,
+> Your wisdom is consum’d in confidence.
+> Do not go forth today: call it my fear
+> That keeps you in the house, and not your own.
+> We’ll send Mark Antony to the Senate-house,
+> And he shall say you are not well today.
+> Let me upon my knee prevail in this.
+>
+> CAESAR.
+> Mark Antony shall say I am not well,
+> And for thy humour, I will stay at home.
+>
+> Enter Decius.
+>
+> Here’s Decius Brutus, he shall tell them so.
+>
+> DECIUS.
+> Caesar, all hail! Good morrow, worthy Caesar.
+> I come to fetch you to the Senate-house.
+>
+> CAESAR.
+> And you are come in very happy time
+> To bear my greeting to the Senators,
+> And tell them that I will not come today.
+> Cannot, is false; and that I dare not, falser:
+> I will not come today. Tell them so, Decius.
+>
+> CALPHURNIA.
+> Say he is sick.
+>
+> CAESAR.
+> Shall Caesar send a lie?
+> Have I in conquest stretch’d mine arm so far,
+> To be afeard to tell grey-beards the truth?
+> Decius, go tell them Caesar will not come.
+>
+> DECIUS.
+> Most mighty Caesar, let me know some cause,
+> Lest I be laugh’d at when I tell them so.
+>
+> CAESAR.
+> The cause is in my will; I will not come.
+> That is enough to satisfy the Senate.
+> But for your private satisfaction,
+> Because I love you, I will let you know:
+> Calphurnia here, my wife, stays me at home.
+> She dreamt tonight she saw my statue,
+> Which like a fountain with an hundred spouts
+> Did run pure blood; and many lusty Romans
+> Came smiling, and did bathe their hands in it.
+> And these does she apply for warnings and portents
+> And evils imminent; and on her knee
+> Hath begg’d that I will stay at home today.
+>
+> DECIUS.
+> This dream is all amiss interpreted:
+> It was a vision fair and fortunate.
+> Your statue spouting blood in many pipes,
+> In which so many smiling Romans bath’d,
+> Signifies that from you great Rome shall suck
+> Reviving blood, and that great men shall press
+> For tinctures, stains, relics, and cognizance.
+> This by Calphurnia’s dream is signified.
+>
+> CAESAR.
+> And this way have you well expounded it.
+>
+> DECIUS.
+> I have, when you have heard what I can say;
+> And know it now. The Senate have concluded
+> To give this day a crown to mighty Caesar.
+> If you shall send them word you will not come,
+> Their minds may change. Besides, it were a mock
+> Apt to be render’d, for someone to say,
+> “Break up the Senate till another time,
+> When Caesar’s wife shall meet with better dreams.”
+> If Caesar hide himself, shall they not whisper
+> “Lo, Caesar is afraid”?
+> Pardon me, Caesar; for my dear dear love
+> To your proceeding bids me tell you this,
+> And reason to my love is liable.
+>
+> CAESAR.
+> How foolish do your fears seem now, Calphurnia!
+> I am ashamed I did yield to them.
+> Give me my robe, for I will go.
+>
+> Enter Brutus, Ligarius, Metellus, Casca, Trebonius, Cinna and Publius.
+>
+> And look where Publius is come to fetch me.
+>
+> PUBLIUS.
+> Good morrow, Caesar.
+>
+> CAESAR.
+> Welcome, Publius.
+> What, Brutus, are you stirr’d so early too?
+> Good morrow, Casca. Caius Ligarius,
+> Caesar was ne’er so much your enemy
+> As that same ague which hath made you lean.
+> What is’t o’clock?
+>
+> BRUTUS.
+> Caesar, ’tis strucken eight.
+>
+> CAESAR.
+> I thank you for your pains and courtesy.
+>
+> Enter Antony.
+>
+> See! Antony, that revels long a-nights,
+> Is notwithstanding up. Good morrow, Antony.
+>
+> ANTONY.
+> So to most noble Caesar.
+>
+> CAESAR.
+> Bid them prepare within.
+> I am to blame to be thus waited for.
+> Now, Cinna; now, Metellus; what, Trebonius!
+> I have an hour’s talk in store for you:
+> Remember that you call on me today;
+> Be near me, that I may remember you.
+>
+> TREBONIUS.
+> Caesar, I will. [_Aside._] and so near will I be,
+> That your best friends shall wish I had been further.
+>
+> CAESAR.
+> Good friends, go in, and taste some wine with me;
+> And we, like friends, will straightway go together.
+>
+> BRUTUS.
+> [_Aside._] That every like is not the same, O Caesar,
+> The heart of Brutus yearns to think upon.
+
+### Nor heaven nor earth have been at peace tonight:
+
+Caesar enters in his nightgown amid thunder and lightning and says that neither heaven nor earth has been at peace tonight. The words open the scene in unrest because even the most powerful man in Rome has not slept. The library honors Caesar's unease because a person who cannot rest on a night of storm and strange sounds is feeling the weight of something wrong which means his body is already sensing danger. The library also names that the storm matches the plot gathering in the city. A sleepless night before a great day is a warning the body sends.
+
+### Help ho They murder Caesar:
+
+Caesar says that three times in her sleep Calphurnia cried out help ho they murder Caesar. The words are the most frightening in the scene because a wife screams in her sleep that her husband is being killed. The library honors Calphurnia's dream because a person who cries out three times in the night that someone she loves is being murdered is feeling a terror that her waking mind cannot name which means her body is warning her of a danger that is real. The library also names that the men she dreamed of are already planning the killing. A cry of murder from a sleeping person is a warning worth waking for.
+
+### You shall not stir out of your house today:
+
+Calphurnia enters and asks what he means and whether he thinks to walk forth and says you shall not stir out of your house today. The words are the most forceful in the scene because a wife commands the most powerful man in Rome to stay home. The library honors Calphurnia's command because a person who uses every bit of her voice to keep someone she loves away from danger is fighting for his life which means her firmness is love speaking. The library also names that she has no army and no office and nothing but her voice. A command spoken from fear for someone's life is a plea in its strongest form.
+
+### Caesar shall forth:
+
+Caesar answers that Caesar shall go forth and that the things that threatened him never looked on anything but his back and that when they see the face of Caesar they vanish. The words reveal the pride that will kill him because a man speaks of himself in the third person and claims that danger flees from his face. The library names the pride plainly because a person who believes that his own greatness makes him safe from harm is refusing to hear any warning which means his confidence leaves him open to the knives. The library also names that he speaks of himself as Caesar because he now sees himself as more than a man. A person who believes danger flees from his face will walk straight into it.
+
+### I never stood on ceremonies:
+
+Calphurnia says she never stood on ceremonies which means she never put much faith in omens and yet now they frighten her and that someone in the house reports horrid sights seen by the watch. The words show how serious her fear is because a woman who never believed in signs now believes them. The library honors the change because a person who was never superstitious and is now terrified is telling her husband that something unusual is happening which means her fear deserves more weight because it is new. The library also names that she gathers reports from the watchmen because she is trying to give her fear evidence. Fear in someone who never fears is a signal to listen.
+
+### Graves have yawn'd and yielded up their dead:
+
+Calphurnia describes the horrid sights reported in the night that a lioness gave birth in the streets and graves have yawned and yielded up their dead and fierce fiery warriors fought upon the clouds and drizzled blood upon the Capitol and horses neighed and dying men groaned and ghosts shrieked in the streets. The images are the most terrifying in the scene because a whole city seems to be warning of death. The library honors the images because a person who has heard of such sights and repeats them in terror is reaching for every warning she can find which means her list is her way of saying that the danger is everywhere. The library also names that the blood falling on the Capitol pictures the very place where Caesar will be killed. A city full of omens is a city that knows something is about to happen.
+
+### And I do fear them:
+
+Calphurnia says O Caesar these things are beyond all use and I do fear them. The words are the title of this page because a wife names her fear plainly to the most powerful man in the world. The library honors her words because a person who says I do fear them is letting her fear be fully known which means she is giving her husband the plainest warning she has. The library also names that she does not pretend to be brave because her openness about her fear is the most useful thing she can offer. I do fear them is a warning spoken with the whole heart.
+
+### When beggars die there are no comets seen:
+
+When Caesar says the predictions apply to the world in general as much as to him Calphurnia answers that when beggars die there are no comets seen and that the heavens themselves blaze forth the death of princes. The words are sharp and revealing because a wife points out that omens are about the powerful. The library names the words plainly because a world where the heavens are said to mark the death of princes and not of beggars is a world where some lives are treated as worth more than others which means even the sky is imagined to rank people by rank. The library also names that her point is that these signs are about Caesar because he is the one who matters most to the powerful. Every death deserves a comet whether a prince or a beggar.
+
+### Cowards die many times before their deaths:
+
+Caesar answers that cowards die many times before their deaths and the valiant never taste of death but once. The line is among the most famous in the play because a proud man dismisses fear as cowardice. The library names the line plainly because a person who calls fear cowardice is teaching himself and everyone around him to ignore warnings which means his famous courage is also his blindness. The library also names that his wife's fear is not cowardice but love. Calling fear cowardice is how proud people walk into danger.
+
+### It seems to me most strange that men should fear:
+
+Caesar says that of all the wonders he has heard it seems most strange that men should fear seeing that death is a necessary end. The words show a man who claims to be beyond fear because he says that fearing death is the strangest thing in the world. The library names the claim plainly because a person who says that fear of death is strange has cut himself off from the very feeling that protects human life which means he cannot hear the warnings that could save him. The library also names that fear of death is not strange but the most natural feeling a living body has. Fear of death is the body's love of living.
+
+### A beast without a heart:
+
+The servant returns and says the augurers who read omens in animal sacrifices would not have Caesar stir forth today because when they opened the animal they could not find a heart within it and Caesar answers that the gods do this to shame cowardice and that Caesar would be a beast without a heart if he stayed home today for fear. The words twist a warning into a challenge because a man turns a sign of danger into a test of his courage. The library names the twist plainly because a person who hears that a sacrificed animal had no heart and decides that staying home would make him heartless is turning every warning into proof that he must go which means no warning can reach him. The library also names that an animal was killed and cut open to read the future. A warning turned into a dare is a warning that can no longer save anyone.
+
+### Your wisdom is consum'd in confidence:
+
+Calphurnia sighs alas and tells him that his wisdom is consumed in confidence and asks him not to go forth today. The words are the clearest diagnosis in the scene because a wife sees that her husband's pride has eaten his good sense. The library honors her words because a person who tells someone she loves that their confidence has swallowed their wisdom is naming the danger plainly which means she sees exactly why he will not listen. The library also names how gently she says it with alas because she is grieving even as she warns. Confidence that consumes wisdom is pride that walks toward harm.
+
+### Call it my fear:
+
+Calphurnia says call it my fear that keeps you in the house and not your own and suggests that they send Mark Antony to the senate to say Caesar is not well. The words are the wisest plan in the scene because a wife offers to carry the blame for his staying home so that his pride is not wounded. The library honors the plan because a person who offers to let others think she is the frightened one so that her husband can stay safe is putting his life above her own reputation which means she gives him an easy way out. The library also names that she has thought of how to protect his image as well as his body. Offering to carry someone's fear so they can stay safe is love at its most generous.
+
+### Let me upon my knee prevail in this:
+
+Calphurnia kneels and says let me upon my knee prevail in this and Caesar agrees that Mark Antony shall say he is not well and that for her humour he will stay at home. The words show her winning for a moment because a wife on her knees persuades her husband to stay. The library honors her kneeling because a person who gets down on her knees to beg for someone's life is using every bit of her body to plead which means her love is in her knees on the floor. The library also names that Caesar calls her fear a humour which means a passing mood. A plea made on the knees is a plea from the deepest part of a person.
+
+### Shall Caesar send a lie:
+
+When Decius arrives Caesar tells him to tell the senate he will not attend and Calphurnia says say he is sick and Caesar asks shall Caesar send a lie and says to tell them simply that he will not attend. The words show pride undoing the plan because a man refuses to let his wife's protective excuse be used. The library names the refusal plainly because a person who will not say he is unwell even to save his life is valuing his image of truthfulness over his safety which means his pride now blocks the very plan that could protect him. The library also names that Calphurnia's excuse would have protected his life and harmed nobody. A small untruth to save a life is far less than the harm of walking into knives.
+
+### Lest I be laugh'd at:
+
+Decius asks Caesar to give some cause lest he be laughed at when he tells the senate and Caesar answers that the cause is in his will and then for Decius's private satisfaction tells him that Calphurnia's dream keeps him home. The words show the conspirator's first move because Decius uses the fear of ridicule to pry out Caesar's reason. The library names the move plainly because a person who uses the threat of laughter to make someone explain himself is setting up a way to mock the explanation which means Decius is preparing to shame Caesar into going. The library also names that Caesar shares his wife's dream with a man who plans to kill him. Fear of being laughed at is a lever the manipulative know how to pull.
+
+### Calphurnia here my wife stays me at home:
+
+Caesar says that Calphurnia his wife stays him at home because she dreamed she saw his statue running with pure blood like a fountain with a hundred spouts and many smiling Romans bathing their hands in it and that she begged on her knee that he stay home. The words reveal the dream in full because a wife dreamed of her husband's blood being washed over by smiling men. The library names the dream plainly because a dream of many men smiling as they bathe their hands in a man's blood is a picture of the murder that lies ahead which means Calphurnia's dream was a true warning of a real plot. The library also names that the men who will kill him will smile at him in the next scene. A dream of smiling men covered in blood is a warning about smiles.
+
+### A vision fair and fortunate:
+
+Decius says the dream has been wrongly read and that it was a vision fair and fortunate meaning that great Rome will draw reviving blood from Caesar and that great men will press for tokens and relics. The words are the cleverest manipulation in the scene because a conspirator turns a nightmare of murder into a promise of glory. The library names the manipulation plainly because a person who reinterprets a warning of death as a sign of honor is using flattery to walk someone into danger which means Decius's sweet words are the first step of the killing. The library also names that Caesar accepts the new reading at once because it flatters him. Flattery that turns a warning into a compliment is the most dangerous kind of lie.
+
+### Lo Caesar is afraid:
+
+Decius says that the senate plans to offer Caesar a crown today and might change their minds and that someone might mock him by saying break up the senate until Caesar's wife has better dreams and that if Caesar hides they will whisper lo Caesar is afraid. The words are the final push because a conspirator uses the fear of mockery and the bait of a crown to overrule a wife's warning. The library names the push plainly because a person who tells someone that others will call him afraid if he listens to his wife is using shame to separate him from the one who is trying to save him which means mockery of fear is the weapon that brings Caesar to the knives. The library also names that Decius calls his words dear dear love because the manipulation hides inside a claim of care. Lo Caesar is afraid is a whisper that kills.
+
+### How foolish do your fears seem now:
+
+Caesar says how foolish do your fears seem now Calphurnia and that he is ashamed he yielded to them and calls for his robe. The words are the cruellest in the scene because a husband mocks his wife's fear in front of the man who arrived to lead him to his death. The library names the words plainly because a person who calls someone's warning foolish and says he is ashamed to have listened is shaming her for trying to save him which means Calphurnia is humiliated and left alone with her fear. The library also names that her fear was correct and his confidence was wrong. Calling a true warning foolish is how pride silences the people who love us.
+
+### So near will I be:
+
+When Caesar tells Trebonius to stay near him that day Trebonius says aside that he will be so near that Caesar's best friends shall wish he had been further away. The words are a whispered threat because a man smiles at Caesar while promising himself to be close enough to kill him. The library names the threat plainly because a person who promises to stay near someone while planning to stab him is using closeness as cover for violence which means every friendly face in the room is a danger. The library also names that Caesar invites them all to drink wine with him like friends. Closeness used as cover for violence is betrayal in its plainest form.
+
+### That every like is not the same:
+
+As Caesar says they will go together like friends Brutus says aside that every like is not the same and that his heart yearns to think of it. The words are the saddest in the scene because a friend who plans to help kill Caesar grieves that being like a friend is not the same as being one. The library names the grief plainly because a person who feels his heart ache as he walks beside someone he plans to kill knows that what he is about to do is a betrayal which means his conscience is speaking even as he goes on. The library also names that grief does not stop the knife because Brutus goes through with it. A heart that yearns over a betrayal still ahead still has time to turn back.
+
+### From the fear to the body:
+
+The full chain from the plot to the harm runs like this: a group of senators plans to stab Caesar to death at the senate and a storm rages and Calphurnia dreams three times that he is being murdered and begs him on her knees to stay home and he agrees until a conspirator twists her nightmare into a good omen and tells him the senate will laugh and call him afraid and he calls her fears foolish and goes with the smiling men who will kill him within the hour which means a wife's true warning was mocked away by pride and flattery and her husband walked to a death dealt by many blades. The library names the chain plainly because a plot of violence and a husband's pride and the fear of being called afraid together carried a man into the knives. Here is a possibility about Caesar that the library offers without excusing him: a man who had won every battle by refusing to show fear may have believed that any sign of fear would make his enemies bolder and may never have learned that listening to someone who loves you is not weakness. The pro-human answer is a world where no person settles a question of power by killing and where every warning of danger is heard without shame and where a person can say I am afraid and be honored for it.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when pride and the fear of mockery are treated as more important than life. Calphurnia needed her husband to listen and to stay safe and to be believed and Caesar needed to be safe and to be free of the fear of looking weak and the conspirators needed their fear of tyranny heard in some way other than murder and Rome needed its quarrels settled without blood and Brutus needed to listen to the ache in his own heart. When Caesar's pride and Decius's flattery were allowed to decide the morning the wife's warning was mocked and the husband walked to his death which means danger entered through the space where her fear should have been honored. A pro-human Rome would keep every need on the table the whole time by letting every fear be spoken without shame and by settling disputes over power with words in the open and by never letting a man's image matter more than his life.
+
+### A rehearsal in Caesar's house:
+
+*An invented rehearsal of the moment Decius says the senate will whisper that Caesar is afraid*
+
+In this invented version Caesar looks from Decius's smiling face to Calphurnia still kneeling on the floor. He sees her hands shaking. He tells Decius that the senate may whisper whatever it likes and that a man who will not listen to his own wife's terror is not fit to wear any crown. In this invented rehearsal he helps Calphurnia to her feet and sends Decius away with a message that Caesar will meet the senators tomorrow in the open forum before all the people and Decius leaves with his face gone pale and Caesar sits with his wife by the window watching the storm clear.
+
+### The flourishing game in Rome:
+
+A wife begs her husband on her knees not to go to the senate after dreaming of his murder and a conspirator twists her dream and shames him with the thought of mockery until he goes which means the scene can be played as a flourishing game where the goal is that Caesar lives and that the conspirators' fear of tyranny is answered without murder and that Calphurnia's warning is honored. The opponents are the plot and the storm and Caesar's pride and Decius's flattery and the fear of being called afraid and a Rome that settles questions of power with knives.
+
+**The opening score:** Food scores plentiful in the house of the most powerful man in Rome. Shelter scores secure for now. Deep connection scores tender but strained between Caesar and Calphurnia and false between Caesar and the men who smile at him.
+
+**The book's first turn:** The opponent's tool is the plot already laid. Calphurnia answers with her dream and the reports of omens and her plea not to go.
+
+**The book's second turn:** The opponent's tool is Caesar's pride. Calphurnia answers by kneeling and offering to take the blame for his staying home and Caesar agrees.
+
+**The book's third turn:** The opponent's tool is Decius's flattery and the threat of mockery. In the play Caesar calls for his robe and goes to the senate where the conspirators stab him to death and Rome falls into a civil war that kills Brutus and Cassius and thousands more.
+
+**An invented turn:** In this invented turn the opponent adapts when Caesar first agrees to stay home. The invented answer is that Calphurnia sends a servant to Mark Antony at once so that the message of Caesar's absence is carried by a friend before any conspirator can arrive.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Decius's sweet reinterpretation of the dream. The invented answer is that Calphurnia says plainly that she knows what she saw and that smiling men bathing their hands in blood is no omen of glory.
+
+**A third invented turn:** In this invented turn the opponent tries the conspirators' fear of a king. The invented answer is that Brutus listens to the ache in his own heart and goes to Caesar alone to tell him to his face that he fears Caesar is turning into a king.
+
+**The closing score:** In the play Calphurnia's warning is mocked and Caesar is killed and Rome burns with civil war. The open needs in the closing score belong to every person whose true warning was called foolish and every person who walked into danger rather than be thought afraid.
+
+### An evil genius and a speaker in a mayor's office:
+
+*An invented conversation in a mayor's office on the morning of a large outdoor town hall where the mayor has received a specific written threat and her spouse is begging her to move the event while a senior aide pushes her to go ahead*
+
+**The evil genius:** The aide. "If you cancel because of one letter the press will eat you alive. They'll say you're scared. Your opponents will put it in every ad. A strong mayor shows up. Your husband had a bad dream. That's not a security plan."
+
+**The speaker:** Her spouse. "The letter names the park and the time. Somebody wrote down exactly where you'll be standing. If that person shows up with a weapon you could be shot and so could the people standing in front of the stage. A headline can be fixed. A funeral can't."
+
+**The evil genius:** "So we let some crank decide where the mayor goes?"
+
+**The speaker:** "No. Here's what I'm doing. I'm sending the letter to the police and the county prosecutor this morning. I'm asking the staff to move the town hall indoors to the library with a livestream so everybody can still ask questions. If anyone at the event shows a weapon the call is 911 and everyone moves away from the stage. And I'd like you to stand next to her when she tells the press she moved it because someone threatened the people who would have been standing in that park."
+
+**The evil genius:** After a long pause. "My father was a city councilman. He told me never to let them see you sweat. When he got sick he never told anyone until the end. I've never told anybody I was scared of anything. I don't really have anyone to tell."
+
+**The speaker:** "A father who taught you never to let anyone see you sweat and kept his own illness secret until the end and nobody you can tell when you're afraid sounds so lonely and I'm sorry. You can tell us. And you can help her be the kind of mayor who says out loud when something is dangerous."
+
+### Through Calphurnia's side:
+
+Here is a possibility drawn from what the play shows of Calphurnia: she may be a woman who has stood beside the most powerful man in Rome through war and triumph and who has never been one for omens and who woke three times in one night screaming that he was being murdered and spent the dark hours gathering every report of strange sights she could find so that he would believe her. A guess about her plea on her knees is that she felt the danger in her body more surely than any reason could explain. Another guess is that when her husband called her fears foolish in front of Decius she felt both humiliated and terrified at once. Her offer to let the world think she was the frightened one suggests a love willing to give up its own reputation for his life. Every possibility shows a woman who needed to be believed and who deserved a husband who honored her fear rather than mocking it in front of his murderers.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Calphurnia cry in her sleep that they murder Caesar might predict that the conspirators will succeed. A reader who hears Decius twist the dream into good fortune might predict that Caesar will be lured out.
+
+**An alternative route:** In a gentler invented branch Caesar honors his wife's fear and sends Decius away and meets the senators the next day in the open before the people.
+
+**What really happens:** On the stormy morning Calphurnia begs Caesar not to leave the house and lists the omens seen in the night and says she fears them and Caesar says cowards die many times and that Caesar shall go forth and then hears the augurers found no heart in the sacrifice and Calphurnia kneels and he agrees to stay home until Decius arrives and reinterprets her dream of his bleeding statue as a sign of glory and warns that the senate will laugh and say Caesar is afraid and Caesar calls her fears foolish and calls for his robe and goes out with the conspirators who will kill him.
+
+**Comparing the energies:** The gentle branch is steady and humble because a ruler who listened to his wife would have lived to face his critics in daylight. The real route is thundering and pleading and dreadfully proud because a man would rather walk into knives than be called afraid.
+
+### A robe left on a chair:
+
+The house is quiet after the men have gone out into the wet morning. I picture Calphurnia standing alone at the window in the grey light watching her husband walk away down the street surrounded by smiling men in white togas and on the floor where she knelt a faint damp mark from the rain on her knees and behind her the night's storm clouds breaking slowly over the Capitol.
+
+Source: Julius Caesar by William Shakespeare (written about 1599) Act 2 Scene 2 from Project Gutenberg ebook 1522 at https://www.gutenberg.org/ebooks/1522 with a local copy in [the source texts folder](../source-texts/julius-caesar.txt).
 
 
 ---
@@ -71523,6 +72331,367 @@ Source: William Shakespeare, Pericles, Prince of Tyre (about 1608), Act 5, Scene
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pericles-no-light-no-fire.md
+
+# No light no fire
+
+**Emotional energy:** Storm-tossed and grieving and rushed because a king on a pitching ship in a roaring tempest is handed his newborn daughter by the nurse who tells him the mother died giving birth with no light and no fire and no midwife and then the sailors tell him the dead queen must go overboard at once to calm the sea and he gives way and seals her in a caulked chest and turns the ship toward the nearest port so the baby can live.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because a woman gave birth on a ship in a storm with no warm room and no lamp and no skilled hands to help her and then her still body was sealed in a chest and thrown into the sea while she was in fact still alive which means the cold and the dark and a rushed custom together nearly drowned a living mother. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the baby and the birth as the arrival of a new person into the world and names plainly that the danger grew from the storm and from the missing light and fire and care and from the sailors' custom of casting the dead overboard and never from the birth or the child.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. A later moment when the governor of Tarsus and his wife fail the daughter left in their care is part of the Opus 5.5 page [The name of help grew odious to repeat](pericles-the-name-of-help-grew-odious.md). The library gives no benefit of the doubt to Pericles because a king who commands a ship and a kingdom owns every choice he makes about his wife's body and his daughter's care.
+
+1. [The passage](#the-passage)
+2. [Rebuke these surges](#rebuke-these-surges)
+3. [As a whisper in the ears of death](#as-a-whisper-in-the-ears-of-death)
+4. [Midwife gentle to those that cry by night](#midwife-gentle-to-those-that-cry-by-night)
+5. [Make swift the pangs](#make-swift-the-pangs)
+6. [This piece of your dead queen](#this-piece-of-your-dead-queen)
+7. [Do not assist the storm](#do-not-assist-the-storm)
+8. [All that is left living of your queen](#all-that-is-left-living-of-your-queen)
+9. [Be manly and take comfort](#be-manly-and-take-comfort)
+10. [And snatch them straight away](#and-snatch-them-straight-away)
+11. [Now mild may be thy life](#now-mild-may-be-thy-life)
+12. [A more blustrous birth had never babe](#a-more-blustrous-birth-had-never-babe)
+13. [The rudeliest welcome to this world](#the-rudeliest-welcome-to-this-world)
+14. [This fresh new sea-farer](#this-fresh-new-sea-farer)
+15. [I do not fear the flaw](#i-do-not-fear-the-flaw)
+16. [Your queen must overboard](#your-queen-must-overboard)
+17. [That's your superstition](#thats-your-superstition)
+18. [We are strong in custom](#we-are-strong-in-custom)
+19. [A terrible childbed hast thou had](#a-terrible-childbed-hast-thou-had)
+20. [No light no fire](#no-light-no-fire-1)
+21. [Scarcely coffin'd in the ooze](#scarcely-coffind-in-the-ooze)
+22. [Lying with simple shells](#lying-with-simple-shells)
+23. [Caulked and bitumed ready](#caulked-and-bitumed-ready)
+24. [At careful nursing](#at-careful-nursing)
+25. [From the fear to the body](#from-the-fear-to-the-body)
+26. [Keeping every need in view](#keeping-every-need-in-view)
+27. [A rehearsal on the deck](#a-rehearsal-on-the-deck)
+28. [The flourishing game on the stormy sea](#the-flourishing-game-on-the-stormy-sea)
+29. [An evil genius and a speaker at a rural hospital in a blizzard](#an-evil-genius-and-a-speaker-at-a-rural-hospital-in-a-blizzard)
+30. [Through Lychorida's side](#through-lychoridas-side)
+31. [Prediction and alternative route](#prediction-and-alternative-route)
+32. [A chest on the waves](#a-chest-on-the-waves)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Pericles Prince of Tyre* · Act III Scene I · On shipboard in a storm off the coast near Tarsus**
+
+Pericles is the prince of Tyre who married Thaisa the daughter of King Simonides of Pentapolis. When he learns that he must return home to Tyre to keep his throne he sets sail with Thaisa who is about to give birth and with her nurse Lychorida. A violent storm strikes the ship at sea and Thaisa goes into labor below deck in the dark. Lucina whom Pericles calls on is the Roman goddess of childbirth. The audience learns in the next scene that Thaisa was not dead and that a healer named Cerimon at Ephesus opens the chest and brings her back to life with warmth and music and care.
+
+[Read lines 1840–1979 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/pericles.txt#L1840-L1979) · [Project Gutenberg 1537](https://www.gutenberg.org/ebooks/1537)
+
+> SCENE I.
+>
+>  Enter Pericles, on shipboard.
+>
+> PERICLES.
+> Thou god of this great vast, rebuke these surges,
+> Which wash both heaven and hell; and thou that hast
+> Upon the winds command, bind them in brass,
+> Having call’d them from the deep! O, still
+> Thy deafening, dreadful thunders; gently quench
+> Thy nimble, sulphurous flashes! O, how, Lychorida,
+> How does my queen? Thou stormest venomously;
+> Wilt thou spit all thyself? The seaman’s whistle
+> Is as a whisper in the ears of death,
+> Unheard. Lychorida! - Lucina, O!
+> Divinest patroness, and midwife gentle
+> To those that cry by night, convey thy deity
+> Aboard our dancing boat; make swift the pangs
+> Of my queen’s travails! Now, Lychorida!
+>
+>  Enter Lychorida with an infant.
+>
+> LYCHORIDA.
+> Here is a thing too young for such a place,
+> Who, if it had conceit, would die, as I
+> Am like to do: take in your arms this piece
+> Of your dead queen.
+>
+> PERICLES.
+> How? how, Lychorida?
+>
+> LYCHORIDA.
+> Patience, good sir; do not assist the storm.
+> Here’s all that is left living of your queen,
+> A little daughter: for the sake of it,
+> Be manly, and take comfort.
+>
+> PERICLES.
+> O you gods!
+> Why do you make us love your goodly gifts,
+> And snatch them straight away? We here below
+> Recall not what we give, and therein may
+> Vie honour with you.
+>
+> LYCHORIDA.
+> Patience, good sir.
+> Even for this charge.
+>
+> PERICLES.
+> Now, mild may be thy life!
+> For a more blustrous birth had never babe:
+> Quiet and gentle thy conditions! for
+> Thou art the rudeliest welcome to this world
+> That ever was prince’s child. Happy what follows!
+> Thou hast as chiding a nativity
+> As fire, air, water, earth, and heaven can make,
+> To herald thee from the womb.
+> Even at the first thy loss is more than can
+> Thy portage quit, with all thou canst find here,
+> Now, the good gods throw their best eyes upon’t!
+>
+>  Enter two Sailors
+>
+> FIRST SAILOR.
+> What courage, sir? God save you!
+>
+> PERICLES.
+> Courage enough: I do not fear the flaw;
+> It hath done to me the worst. Yet, for the love
+> Of this poor infant, this fresh new sea-farer,
+> I would it would be quiet.
+>
+> FIRST SAILOR.
+> Slack the bolins there! Thou wilt not, wilt thou? Blow, and split
+> thyself.
+>
+> SECOND SAILOR.
+> But sea-room, and the brine and cloudy billow kiss the moon, I care
+> not.
+>
+> FIRST SAILOR.
+> Sir, your queen must overboard: the sea works high, the wind is loud
+> and will not lie till the ship be cleared of the dead.
+>
+> PERICLES.
+> That’s your superstition.
+>
+> FIRST SAILOR.
+> Pardon us, sir; with us at sea it has been still observed; and we are
+> strong in custom. Therefore briefly yield her; for she must overboard
+> straight.
+>
+> PERICLES.
+> As you think meet. Most wretched queen!
+>
+> LYCHORIDA.
+> Here she lies, sir.
+>
+> PERICLES.
+> A terrible childbed hast thou had, my dear;
+> No light, no fire: th’unfriendly elements
+> Forgot thee utterly; nor have I time
+> To give thee hallow’d to thy grave, but straight
+> Must cast thee, scarcely coffin’d, in the ooze;
+> Where, for a monument upon thy bones,
+> And e’er-remaining lamps, the belching whale
+> And humming water must o’erwhelm thy corpse,
+> Lying with simple shells. O Lychorida.
+> Bid Nestor bring me spices, ink and paper,
+> My casket and my jewels; and bid Nicander
+> Bring me the satin coffer: lay the babe
+> Upon the pillow: hie thee, whiles I say
+> A priestly farewell to her: suddenly, woman.
+>
+>  [_Exit Lychorida._]
+>
+> SECOND SAILOR.
+> Sir, we have a chest beneath the hatches, caulked and bitumed ready.
+>
+> PERICLES.
+> I thank thee. Mariner, say what coast is this?
+>
+> SECOND SAILOR.
+> We are near Tarsus.
+>
+> PERICLES.
+> Thither, gentle mariner,
+> Alter thy course for Tyre. When canst thou reach it?
+>
+> SECOND SAILOR.
+> By break of day, if the wind cease.
+>
+> PERICLES.
+> O, make for Tarsus!
+> There will I visit Cleon, for the babe
+> Cannot hold out to Tyrus. There I’ll leave it
+> At careful nursing. Go thy ways, good mariner:
+> I’ll bring the body presently.
+>
+>  [_Exeunt._]
+
+### Rebuke these surges:
+
+Pericles stands on the shipboard deck and calls on the power that rules the vast sea to rebuke these surges and on the master of the winds to bind them in brass and to still the deafening and dreadful thunders. The words open the scene in terror because a man on a pitching ship begs the sky to stop. The library honors his plea because a person who cries out to the storm itself is facing a danger so large that no human hand can stop it which means his words are the sound of helplessness. The library also names that his wife is giving birth below him in the dark while he shouts at the wind. A cry to the storm is a cry from a person who has nothing else to try.
+
+### As a whisper in the ears of death:
+
+Pericles says that the seaman's whistle is as a whisper in the ears of death and is unheard. The words show how loud the storm is because the sailors' signals cannot be heard over the wind. The library names the image plainly because a ship where the crew cannot hear each other's whistles is a ship where every order may fail which means every person aboard is in danger of drowning. The library also names that the word death appears before anyone has died because Pericles feels it near. A whistle lost in the wind is a warning that no one can hear.
+
+### Midwife gentle to those that cry by night:
+
+Pericles calls on Lucina as the divinest patroness and midwife gentle to those that cry by night and asks her to step aboard the dancing boat. The words reveal the missing person at the birth because a woman is in labor with no midwife beside her. The library names the absence plainly because a person giving birth in the dark of a storm-tossed ship with just her nurse and no skilled midwife is facing danger from the missing hands and the missing light which means Pericles is praying for the care that should have been there. The library also honors the phrase those that cry by night because every person in labor at night deserves a gentle helper. A prayer for a gentle midwife names the need for care at every birth.
+
+### Make swift the pangs:
+
+Pericles asks that the pangs of his queen's travails be made swift. The words show a husband's helplessness at his wife's pain because he can do nothing but ask for it to end. The library honors his wish because a person who hears someone he loves in pain and cannot reach her asks for the pain to pass quickly which means his love is reaching through the storm toward her. The library also names that he is on deck and she is below with just Lychorida. A wish for swift pangs is love that cannot touch the person it loves.
+
+### This piece of your dead queen:
+
+Lychorida enters carrying the baby and tells Pericles to take in his arms this piece of his dead queen. The words are the most devastating in the scene because a nurse hands a father his newborn and tells him in the same breath that his wife is gone. The library honors Lychorida's words because a person who must carry both a new life and the news of a death to the same man is bearing an unbearable message which means she gives him the baby first so his arms have something to hold. The library also names that she is wrong and that Thaisa is not dead. A newborn placed in a father's arms with news of death is joy and grief arriving in one moment.
+
+### Do not assist the storm:
+
+When Pericles cries out how how Lychorida asks him for patience and tells him do not assist the storm. The words are the wisest in the scene because a nurse asks a grieving man not to add his own wildness to the tempest. The library honors the words because a person who asks someone in shock to stay steady for the sake of a baby is trying to keep the one living child safe which means her plea is about the infant in his arms. The library also names that his grief is fully valid because his wife has just been taken from him in the dark. Do not assist the storm is a plea to hold steady for the person who most needs it.
+
+### All that is left living of your queen:
+
+Lychorida says here is all that is left living of his queen and that it is a little daughter. The words name the baby as both an ending and a beginning because a nurse calls the child all that remains of her mother. The library honors the baby because a newborn daughter is a whole new person who has just arrived in the world which means she is a life of her own and more than a piece of the dead. The library also names that the baby is safe in her father's arms while the storm rages because Lychorida carried her up from the dark. A little daughter is a whole new person and a new hope.
+
+### Be manly and take comfort:
+
+Lychorida tells Pericles to be manly for the sake of the child and to take comfort. The words carry an old expectation because a grieving father is told to control his grief because he is a man. The library names the expectation plainly because telling a grieving person to be manly can teach him that his tears are weakness which means men are pushed to hide grief that deserves to be expressed. The library also honors that Lychorida wants him steady because the baby needs to be held safely on a pitching deck. Grief expressed fully and a baby held safely can both happen in the same arms.
+
+### And snatch them straight away:
+
+Pericles cries out to the heavens asking why they make people love their goodly gifts and then snatch them straight away and says that people below do not take back what they give. The words are the rawest grief in the scene because a man accuses the powers above of giving love and tearing it away. The library honors his grief because a person who has just lost his wife cries out against the unfairness of loving and losing which means his anger is the sound of love that has lost its home. The library also names that he says humans do not recall what they give because he feels that the heavens are less faithful than people. Love snatched away cries out against whatever took it.
+
+### Now mild may be thy life:
+
+Pericles turns to the baby and says now mild may be thy life. The words are the gentlest in the scene because a grieving father blesses his newborn with the wish for a gentle life. The library honors the blessing because a person in the middle of grief who turns to a baby and wishes her mildness is choosing to love the living which means his first words to his daughter are a prayer for her peace. The library also names that her life will not be mild because those meant to care for her will betray her. A blessing spoken over a newborn in a storm is love choosing the future.
+
+### A more blustrous birth had never babe:
+
+Pericles says that a more blustrous birth had never babe and wishes her a quiet and gentle nature. The words name the storm around her arrival because a baby was born in a tempest. The library honors the words because a person who notices how wild a baby's birth was and wishes her gentleness is hoping that her life will not take after its first hour which means he hopes the storm will not follow her. The library also names that the storm was the danger and never the baby. A stormy birth deserves a gentle life to follow.
+
+### The rudeliest welcome to this world:
+
+Pericles says that the baby has had the rudeliest welcome to this world that ever was given to a prince's child and that she has had as chiding a nativity as fire and air and water and earth and heaven can make. The words name the harshness of her arrival because a baby was welcomed by thunder and waves and her mother's apparent death. The library honors the words because a person who sees that a newborn's first moments were filled with danger and loss is grieving for her too which means the baby's welcome is part of the harm the storm caused. The library also names that every newborn deserves a warm and quiet welcome. The rudest welcome to the world calls for the gentlest care afterward.
+
+### This fresh new sea-farer:
+
+When the sailors ask whether he has courage Pericles says he does not fear the storm because it has already done its worst and that for the love of this poor infant this fresh new sea-farer he wishes it would be quiet. The words are the tenderest naming of the baby in the scene because a father calls his newborn a fresh new sailor. The library honors the name because a person who calls a newborn a sea-farer is welcoming her as a member of the ship's company which means she belongs aboard from her first breath. The library also names that his wish for calm is for her sake. A fresh new sea-farer deserves calm waters.
+
+### I do not fear the flaw:
+
+Pericles says courage enough I do not fear the flaw meaning the sudden gust and says it has done to him the worst. The words show grief overtaking fear because a man who has lost his wife no longer fears the storm for himself. The library names the words plainly because a person who feels the worst has already happened may stop caring for his own safety which means his grief has numbed his fear. The library also honors that he still fears for the baby. A person who no longer fears for himself may still fear for those he loves.
+
+### Your queen must overboard:
+
+The first sailor says sir your queen must overboard and that the sea works high and the wind is loud and will not lie until the ship is cleared of the dead. The words are the most frightening demand in the scene because sailors insist that a woman's body be thrown into the sea at once. The library names the demand plainly because a crew that insists on casting a body overboard immediately to calm the storm is acting on a belief that a dead body brings danger which means a grieving husband is given no time to be sure his wife is truly gone. The library also names that she is alive. A demand to cast someone overboard in haste is a demand that leaves no time to check for breath.
+
+### That's your superstition:
+
+Pericles answers that's your superstition. The words are the clearest pushback in the scene because a king names the sailors' belief for what it is. The library honors the pushback because a person who calls a frightening custom a superstition is questioning whether the custom is true which means he sees that it is based on fear rather than evidence. The library also names that he yields anyway because the sailors insist. Naming a superstition is the first step toward refusing it.
+
+### We are strong in custom:
+
+The sailor asks for pardon and says that with them at sea the practice has been observed for as long as they remember and that they are strong in custom and that he must therefore yield her briefly because she must go overboard straight. The words show how custom overrides doubt because sailors insist on a practice simply because it is old. The library names the custom plainly because a group that acts on a belief because it is old rather than because it is true can harm a living person which means Thaisa nearly drowns because of habit. Here is a possibility about the sailors that the library offers with care: men who have watched the sea take friends may cling to any custom that promises to calm it because the fear of drowning is so large. Strong custom without evidence can cast the living into the sea.
+
+### A terrible childbed hast thou had:
+
+Pericles speaks to his wife and says a terrible childbed hast thou had my dear. The words are the most tender in the scene because a husband speaks to his wife as if she can still hear. The library honors the words because a person who speaks gently to someone he believes is dead is offering her the farewell she deserves which means his love continues past what he thinks is the end. The library also names that she was giving birth in terrible conditions because the ship had no warm room and no light and no skilled help. A terrible childbed is a failure of care and never the fault of the person giving birth.
+
+### No light no fire:
+
+Pericles says no light no fire and that the unfriendly elements forgot her utterly. The words are the title of this page because a husband names exactly what was missing when his wife gave birth. The library names the missing things plainly because a person giving birth without light to see by or fire to keep her warm is in danger from cold and from the hands that cannot see which means the danger grew from the absence of care and never from the birth itself. The library also names that the light and fire were missing because the ship was caught in a storm. No light and no fire is a list of the care every birth deserves.
+
+### Scarcely coffin'd in the ooze:
+
+Pericles says he has no time to give her a hallowed grave but must cast her scarcely coffined in the ooze of the sea floor. The words show the haste forced on him because a husband must throw his wife into the sea without the time to honor her. The library names the haste plainly because a person forced to cast someone he loves into the sea without a proper farewell is being robbed of his grief which means the custom takes both his wife and his mourning. The library also names that the haste also took the time to check whether she lived. A burial with no time is a burial with no time to notice breath.
+
+### Lying with simple shells:
+
+Pericles says that the belching whale and humming water will overwhelm her body and that she will lie with simple shells. The words are the most haunting in the scene because a husband imagines his wife at the bottom of the sea among shells. The library honors the image because a person who pictures someone he loves lying among shells is grieving with his whole imagination which means his mind follows her down into the dark water. The library also names that in the play she never sinks because the chest floats to Ephesus. Simple shells are a grave that grief imagines.
+
+### Caulked and bitumed ready:
+
+The second sailor says they have a chest beneath the hatches caulked and bitumed ready which means sealed with oakum and tar against water. The words are the strangest mercy in the scene because the sailors have a watertight chest ready for the dead. The library names the chest plainly because a sealed chest kept on a ship for bodies shows how often the sea took lives which means sailors lived with death so close that they kept a coffin waiting. The library also names that the chest's seals are what keep Thaisa alive as it floats to shore. A watertight chest meant for the dead carried the living to safety.
+
+### At careful nursing:
+
+When Pericles learns they are near Tarsus he orders the ship to turn there because the baby cannot hold out to Tyre and says he will leave her at Tarsus with Cleon at careful nursing. The words show a father choosing to protect his newborn because he trusts a friend to care for her. The library honors the choice because a person who changes course to bring a newborn to warmth and food as quickly as possible is putting her survival first which means he chooses the nearest shelter for her. The library also names that the careful nursing he trusts will turn to betrayal when Cleon's wife plots the daughter's murder years later. Careful nursing is a promise that deserves to be kept.
+
+### From the fear to the body:
+
+The full chain from the storm to the harm runs like this: a king sets sail with his wife late in her pregnancy because he must return to keep his throne and a storm strikes and she gives birth below deck with no light and no fire and no midwife and falls so still that her nurse believes her dead and the sailors demand that her body be thrown overboard at once because their custom says the storm will not stop until the dead are gone and the king yields and seals her in a tarred chest and casts it into the sea and changes course to leave the newborn with a friend at Tarsus which means a living woman was nearly drowned and her daughter was left in the care of people who would later plot to kill her. The library names the chain plainly because a storm and missing care and a custom of haste together put a living mother into the sea and a newborn into danger. Here is a possibility about Pericles that the library offers without excusing him: a king who had just lost what he believed was his wife may have been too stunned by grief to argue with the sailors and may have felt that the baby's life depended on keeping the crew calm. The pro-human answer is a world where every person giving birth has light and warmth and skilled hands beside her and where no body is ever cast away until someone has checked carefully for breath and where a newborn is left with people who have shown they will care for her.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when a single custom is allowed to decide what happens to a person's body. Thaisa needed light and warmth and a midwife and someone to check whether she breathed and Pericles needed time to grieve and to be sure and the baby needed warmth and milk and her mother and Lychorida needed help in the dark and the sailors needed to feel the ship was safe. When the custom of casting the dead overboard was allowed to decide Thaisa's fate there was no time to check her breath which means danger entered through the haste. A pro-human ship would keep every need on the table the whole time by carrying a lamp and a brazier and a skilled helper for any birth at sea and by waiting until someone was sure before any body left the ship and by finding a way to calm the crew's fear that did not risk a living person.
+
+### A rehearsal on the deck:
+
+*An invented rehearsal of the moment the sailors say the queen must go overboard*
+
+In this invented version Pericles hands the baby to Lychorida and kneels beside Thaisa and asks for a lamp from below and shields it with his cloak from the wind. He holds his polished ring close to her lips and watches. He tells the sailors that he understands their fear and that they can put the empty chest overboard if their custom needs something given to the sea but that no one will touch his wife until the storm passes and a healer sees her. In this invented rehearsal a faint mist clouds the ring and Pericles wraps Thaisa in every blanket on the ship and the sailors pray in silence and at dawn the wind drops and Thaisa opens her eyes to find her daughter asleep against her shoulder.
+
+### The flourishing game on the stormy sea:
+
+A woman gives birth in a storm at sea with no light and no fire and falls so still that she is believed dead and the sailors demand that her body go overboard and her husband yields which means the scene can be played as a flourishing game where the goal is that Thaisa lives and is cared for and the baby is warm and fed and stays with people who love her. The opponents are the storm and the missing light and fire and the missing midwife and the custom of haste and the betrayal waiting at Tarsus.
+
+**The opening score:** Food scores uncertain for the newborn with her mother still and no nurse with milk aboard. Shelter scores a pitching ship in a storm. Deep connection scores a father's love and a nurse's care and a mother lost from both.
+
+**The book's first turn:** The opponent's tool is the storm and the dark. Lychorida answers by delivering the baby alone and carrying her up to her father.
+
+**The book's second turn:** The opponent's tool is the sailors' custom. Pericles names it as superstition and then yields and seals Thaisa in the tarred chest with jewels and a letter asking whoever finds her to bury her.
+
+**The book's third turn:** The opponent's tool is the long voyage to Tyre. Pericles turns for Tarsus and leaves the baby with Cleon. In the play the chest washes ashore at Ephesus where Cerimon revives Thaisa with warmth and music and she lives on as a priestess believing her husband lost and years later Cleon's wife Dionyza orders the daughter Marina murdered out of envy and Marina escapes because pirates seize her before the murder.
+
+**An invented turn:** In this invented turn the opponent adapts when the sailors demand the queen go overboard. The invented answer is that Lychorida tells them she has seen women fall still after a long and painful birth and wake hours later and asks for time.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the crew's rising fear. The invented answer is that Pericles offers the sea the empty chest and his own crown so that the sailors' custom is honored without risking a life.
+
+**A third invented turn:** In this invented turn the opponent tries the danger at Tarsus. The invented answer is that Pericles leaves Lychorida to stay with the baby and to write to him every month so that someone who loves her keeps watch.
+
+**The closing score:** In the play Thaisa lives but is parted from her family for many years and Marina survives a murder plot and captivity before they are all reunited. The open needs in the closing score belong to every person who gives birth without warmth and skilled care and every person whose body was given up before anyone checked for life.
+
+### An evil genius and a speaker at a rural hospital in a blizzard:
+
+*An invented conversation at a small rural hospital that closed its birthing unit last year when a woman in active labor arrives during a blizzard that has closed the highway and the power is flickering*
+
+**The evil genius:** The administrator on the phone. "We don't do births anymore. Labor and delivery closed. Put her in an ambulance and send her to the city. That's policy. If something goes wrong here it's our liability."
+
+**The speaker:** The night nurse. "The highway is closed and the ambulance can't get through the snow. If we put her in a vehicle she could deliver on the shoulder of the road in the dark with no heat and she or the baby could bleed or freeze. She's here now with a warm room and a generator and three of us who have delivered babies before."
+
+**The evil genius:** "We're not staffed for it."
+
+**The speaker:** "Here's what I'm doing. I'm keeping her in the emergency department in the warmest room and checking her and the baby every fifteen minutes. I'm calling the obstetrician at the city hospital on video so she can guide us through every step. I'm asking the fire station to plow the route for the ambulance if she needs surgery. I'm writing down the time of every call including this one. And tomorrow I'm writing to the county board and the state health department with the names of everyone who decided to close this unit so they know what happened tonight."
+
+**The evil genius:** After a long pause. "My mom had me at home in a snowstorm because the roads were closed. She almost died. Nobody arrived. I went into hospital management so that would never happen. And then I spent ten years cutting the very units that would have helped her. I don't even call her anymore."
+
+**The speaker:** "A mother who almost died giving birth to you in a snowstorm with nobody arriving and ten years cutting the units that would have saved her and not calling her anymore sounds so lonely and I'm sorry. You could call her tonight. And you could stop by tomorrow and help us keep this unit open."
+
+### Through Lychorida's side:
+
+Here is a possibility drawn from what the play shows of Lychorida: she may be a nurse who has cared for Thaisa since Thaisa was a girl and who found herself alone below deck in a pitching ship with no lamp and no help as the woman she loved gave birth in agony and then fell still. A guess about her words this piece of your dead queen is that she was so shaken that she could do nothing but hand the baby over and say what she believed. Another guess is that her plea do not assist the storm rose from someone who had just caught a newborn in the dark and needed the father to hold steady so the baby would be safe. Her quick obedience when told to fetch spices and the satin coffer suggests a woman so practiced at serving that she had no space to grieve. Every possibility shows a woman who needed help and light and warmth and who deserved to be honored as the person who brought the baby safely into the world.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Lychorida call Thaisa dead might predict that the queen is truly gone. A reader who sees the caulked and tarred chest might predict that it could float.
+
+**An alternative route:** In a gentler invented branch Pericles refuses the sailors and waits with a lamp shielded from the wind until a mist on his ring shows his wife still breathes.
+
+**What really happens:** Pericles calls out to the storm as his wife labors below and Lychorida brings up the newborn daughter and says the queen is dead and Pericles grieves and blesses the baby and then the sailors demand that the queen go overboard and he calls it superstition and yields and grieves that she had no light and no fire and must lie with simple shells and has her sealed in a tarred chest and turns the ship for Tarsus to leave the baby at careful nursing.
+
+**Comparing the energies:** The gentle branch is quiet and watchful because a husband who waited would have found his wife alive and kept his family together. The real route is storm-tossed and grieving and rushed because a custom of haste sent a living woman into the sea and a newborn into the arms of strangers.
+
+### A chest on the waves:
+
+The ship turns its prow toward Tarsus as the storm begins to ease. I picture a small dark chest sealed with tar riding the grey swells behind the ship rising and falling with the waves and inside it in the dark a woman wrapped in spices and satin breathing so faintly that no one heard and drifting toward a shore where someone will open the lid and light a fire.
+
+Source: Pericles Prince of Tyre by William Shakespeare (written about 1607 to 1608) Act 3 Scene 1 from Project Gutenberg ebook 1537 at https://www.gutenberg.org/ebooks/1537 with a local copy in [the source texts folder](../source-texts/pericles.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pericles-the-great-ones-eat-up-the-little-ones.md
 
 # The great ones eat up the little ones
@@ -89597,6 +90766,700 @@ E. Nesbit, The Railway Children (1906), chapters 10, 11 and 14, Project Gutenber
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-railway-children-somebody-had-to-stay-with-you.md
+
+# Somebody had to stay with you
+
+**Emotional energy:** Echoing and dripping and pitch-black because three siblings who counted thirty runners into a railway tunnel and saw one fewer leave walk into the dark with a single candle end and press themselves into a wall recess as a train roars past a yard away and then find the missing runner fainted against the wall with a broken leg and the eldest sister sends the other two for help and stays alone with him in the cold dark holding his hand when the last candle goes out.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because a runner tripped over a signal wire in a working railway tunnel and lay fainted beside the track with a broken leg while trains thundered through and the rest of the pack ran on without noticing which means his life depended on whether anyone outside had counted who went in and who walked back out. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Phyllis's fear of the dark tunnel and her wish to fetch grown helpers as a fully valid warning and honors Bobbie's choice to stay beside a hurt stranger in the dark and also names plainly that a pack of thirty ran through a tunnel with live trains and left one of their own behind without a single person turning back.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell E. Nesbit's words apart from mine. The earlier day when Bobbie and Peter and Phyllis tore up their red flannel petticoats to stop a train before a landslide is the subject of the Opus 5.5 page [Not yet not yet](the-railway-children-not-yet-not-yet.md). The library gives no benefit of the doubt to the grown people who ran the railway and the school paperchase because those with the power to light a tunnel or post a watch or count a pack of runners own every choice they made about who was left in the dark.
+
+1. [The passage](#the-passage)
+2. [Extinguished by the darkness like a candle](#extinguished-by-the-darkness-like-a-candle)
+3. [They don't know what they're in for](#they-dont-know-what-theyre-in-for)
+4. [The tunnel takes two or three turns](#the-tunnel-takes-two-or-three-turns)
+5. [Let's see the last of them](#lets-see-the-last-of-them)
+6. [We may need all our strength](#we-may-need-all-our-strength)
+7. [Stand flat against the tunnel wall](#stand-flat-against-the-tunnel-wall)
+8. [Dull sticky sickly green](#dull-sticky-sickly-green)
+9. [I won't go on in the dark](#i-wont-go-on-in-the-dark)
+10. [A low humming sound](#a-low-humming-sound)
+11. [Quick Manhole](#quick-manhole)
+12. [Its eyes of fire growing bigger and brighter](#its-eyes-of-fire-growing-bigger-and-brighter)
+13. [Phyllis and Bobbie clung to each other](#phyllis-and-bobbie-clung-to-each-other)
+14. [With a hand that trembled](#with-a-hand-that-trembled)
+15. [Couldn't we go and send someone from the station](#couldnt-we-go-and-send-someone-from-the-station)
+16. [His arms hung limply by his sides](#his-arms-hung-limply-by-his-sides)
+17. [For my sake speak](#for-my-sake-speak)
+18. [Fear not you are in the hands of friends](#fear-not-you-are-in-the-hands-of-friends)
+19. [I believe I've broken my leg](#i-believe-ive-broken-my-leg)
+20. [Leave him here all alone because it's dark](#leave-him-here-all-alone-because-its-dark)
+21. [An odd feeling](#an-odd-feeling)
+22. [Said Roberta to Bobbie](#said-roberta-to-bobbie)
+23. [She wondered who had knitted it](#she-wondered-who-had-knitted-it)
+24. [What useful things flannel petticoats are](#what-useful-things-flannel-petticoats-are)
+25. [Somebody had to stay with you](#somebody-had-to-stay-with-you-1)
+26. [Aren't you afraid of the dark](#arent-you-afraid-of-the-dark)
+27. [Let's hold hands](#lets-hold-hands)
+28. [And it was very cold](#and-it-was-very-cold)
+29. [From the fear to the body](#from-the-fear-to-the-body)
+30. [Keeping every need in view](#keeping-every-need-in-view)
+31. [A rehearsal at the tunnel mouth](#a-rehearsal-at-the-tunnel-mouth)
+32. [The flourishing game in the tunnel](#the-flourishing-game-in-the-tunnel)
+33. [An evil genius and a speaker at a trailhead](#an-evil-genius-and-a-speaker-at-a-trailhead)
+34. [Through Phyllis's side](#through-phylliss-side)
+35. [Prediction and alternative route](#prediction-and-alternative-route)
+36. [A candle stub on a broken brick](#a-candle-stub-on-a-broken-brick)
+
+---
+
+## The passage:
+
+**E. Nesbit · *The Railway Children* · Chapters XI and XII · A railway cutting and the long tunnel through the hill**
+
+Roberta who is called Bobbie and her brother Peter and sister Phyllis live with their mother in a cottage near a railway line after their father was taken away to prison on a false charge. They spend their days watching the trains and making friends with the porter and the station master. On this day they have walked to a cutting where workmen are clearing the line after a landslip to watch a paperchase run by the local grammar school. In a paperchase one runner called the hare scatters a trail of torn paper and the rest called the hounds follow it. The hare has just run along the line and into the mouth of a long tunnel while the workmen watched and decided not to report him. The passage skips a stretch where the three climb the hill above the tunnel and wait on top and also skips the break between the two chapters.
+
+[Read lines 5989–6546 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-railway-children.txt#L5989-L6546) · [Project Gutenberg 1874](https://www.gutenberg.org/ebooks/1874)
+
+> And now, following the track of the hare by the little white blots of
+> scattered paper, came the hounds. There were thirty of them, and they
+> all came down the steep, ladder-like steps by ones and twos and threes
+> and sixes and sevens. Bobbie and Phyllis and Peter counted them as they
+> passed. The foremost ones hesitated a moment at the foot of the ladder,
+> then their eyes caught the gleam of scattered whiteness along the line
+> and they turned towards the tunnel, and, by ones and twos and threes and
+> sixes and sevens, disappeared in the dark mouth of it. The last one, in
+> a red jersey, seemed to be extinguished by the darkness like a candle
+> that is blown out.
+>
+> “They don't know what they're in for,” said the foreman; “it isn't so
+> easy running in the dark. The tunnel takes two or three turns.”
+>
+> “They'll take a long time to get through, you think?” Peter asked.
+>
+> “An hour or more, I shouldn't wonder.”
+>
+> “Then let's cut across the top and see them come out at the other end,”
+>  said Peter; “we shall get there long before they do.”
+>
+> [...]
+>
+> “Not yet,” said Peter. “That's not the last. There's the one in the red
+> jersey to come yet. Let's see the last of them come out.”
+>
+> But though they waited and waited and waited, the boy in the red jersey
+> did not appear.
+>
+> “Oh, let's have lunch,” said Phyllis; “I've got a pain in my front with
+> being so hungry. You must have missed seeing the red-jerseyed one when
+> he came out with the others--”
+>
+> But Bobbie and Peter agreed that he had not come out with the others.
+>
+> “Let's get down to the tunnel mouth,” said Peter; “then perhaps we shall
+> see him coming along from the inside. I expect he felt spun-chuck, and
+> rested in one of the manholes. You stay up here and watch, Bob, and when
+> I signal from below, you come down. We might miss seeing him on the way
+> down, with all these trees.”
+>
+> So the others climbed down and Bobbie waited till they signalled to her
+> from the line below. And then she, too, scrambled down the roundabout
+> slippery path among roots and moss till she stepped out between two
+> dogwood trees and joined the others on the line. And still there was no
+> sign of the hound with the red jersey.
+>
+> “Oh, do, DO let's have something to eat,” wailed Phyllis. “I shall die
+> if you don't, and then you'll be sorry.”
+>
+> “Give her the sandwiches, for goodness' sake, and stop her silly mouth,”
+>  said Peter, not quite unkindly. “Look here,” he added, turning to
+> Bobbie, “perhaps we'd better have one each, too. We may need all our
+> strength. Not more than one, though. There's no time.”
+>
+> “What?” asked Bobbie, her mouth already full, for she was just as hungry
+> as Phyllis.
+>
+> “Don't you see,” replied Peter, impressively, “that red-jerseyed hound
+> has had an accident--that's what it is. Perhaps even as we speak he's
+> lying with his head on the metals, an unresisting prey to any passing
+> express--”
+>
+> “Oh, don't try to talk like a book,” cried Bobbie, bolting what was left
+> of her sandwich; “come on. Phil, keep close behind me, and if a train
+> comes, stand flat against the tunnel wall and hold your petticoats close
+> to you.”
+>
+> “Give me one more sandwich,” pleaded Phyllis, “and I will.”
+>
+> “I'm going first,” said Peter; “it was my idea,” and he went.
+>
+> Of course you know what going into a tunnel is like? The engine gives
+> a scream and then suddenly the noise of the running, rattling train
+> changes and grows different and much louder. Grown-up people pull up the
+> windows and hold them by the strap. The railway carriage suddenly grows
+> like night--with lamps, of course, unless you are in a slow local train,
+> in which case lamps are not always provided. Then by and by the darkness
+> outside the carriage window is touched by puffs of cloudy whiteness,
+> then you see a blue light on the walls of the tunnel, then the sound of
+> the moving train changes once more, and you are out in the good open air
+> again, and grown-ups let the straps go. The windows, all dim with the
+> yellow breath of the tunnel, rattle down into their places, and you see
+> once more the dip and catch of the telegraph wires beside the line, and
+> the straight-cut hawthorn hedges with the tiny baby trees growing up out
+> of them every thirty yards.
+>
+> All this, of course, is what a tunnel means when you are in a train. But
+> everything is quite different when you walk into a tunnel on your own
+> feet, and tread on shifting, sliding stones and gravel on a path that
+> curves downwards from the shining metals to the wall. Then you see
+> slimy, oozy trickles of water running down the inside of the tunnel,
+> and you notice that the bricks are not red or brown, as they are at the
+> tunnel's mouth, but dull, sticky, sickly green. Your voice, when you
+> speak, is quite changed from what it was out in the sunshine, and it is
+> a long time before the tunnel is quite dark.
+>
+> It was not yet quite dark in the tunnel when Phyllis caught at Bobbie's
+> skirt, ripping out half a yard of gathers, but no one noticed this at
+> the time.
+>
+> “I want to go back,” she said, “I don't like it. It'll be pitch dark
+> in a minute. I WON'T go on in the dark. I don't care what you say, I
+> WON'T.”
+>
+> “Don't be a silly cuckoo,” said Peter; “I've got a candle end and
+> matches, and--what's that?”
+>
+> “That” was a low, humming sound on the railway line, a trembling of the
+> wires beside it, a buzzing, humming sound that grew louder and louder as
+> they listened.
+>
+> “It's a train,” said Bobbie.
+>
+> “Which line?”
+>
+> “Let me go back,” cried Phyllis, struggling to get away from the hand by
+> which Bobbie held her.
+>
+> “Don't be a coward,” said Bobbie; “it's quite safe. Stand back.”
+>
+> “Come on,” shouted Peter, who was a few yards ahead. “Quick! Manhole!”
+>
+> The roar of the advancing train was now louder than the noise you hear
+> when your head is under water in the bath and both taps are running, and
+> you are kicking with your heels against the bath's tin sides. But Peter
+> had shouted for all he was worth, and Bobbie heard him. She dragged
+> Phyllis along to the manhole. Phyllis, of course, stumbled over the
+> wires and grazed both her legs. But they dragged her in, and all three
+> stood in the dark, damp, arched recess while the train roared louder and
+> louder. It seemed as if it would deafen them. And, in the distance, they
+> could see its eyes of fire growing bigger and brighter every instant.
+>
+> “It IS a dragon--I always knew it was--it takes its own shape in here,
+> in the dark,” shouted Phyllis. But nobody heard her. You see the train
+> was shouting, too, and its voice was bigger than hers.
+>
+> And now, with a rush and a roar and a rattle and a long dazzling flash
+> of lighted carriage windows, a smell of smoke, and blast of hot air, the
+> train hurtled by, clanging and jangling and echoing in the vaulted roof
+> of the tunnel. Phyllis and Bobbie clung to each other. Even Peter
+> caught hold of Bobbie's arm, “in case she should be frightened,” as he
+> explained afterwards.
+>
+> And now, slowly and gradually, the tail-lights grew smaller and smaller,
+> and so did the noise, till with one last WHIZ the train got itself out
+> of the tunnel, and silence settled again on its damp walls and dripping
+> roof.
+>
+> “OH!” said the children, all together in a whisper.
+>
+> Peter was lighting the candle end with a hand that trembled.
+>
+> “Come on,” he said; but he had to clear his throat before he could speak
+> in his natural voice.
+>
+> “Oh,” said Phyllis, “if the red-jerseyed one was in the way of the
+> train!”
+>
+> “We've got to go and see,” said Peter.
+>
+> “Couldn't we go and send someone from the station?” said Phyllis.
+>
+> “Would you rather wait here for us?” asked Bobbie, severely, and of
+> course that settled the question.
+>
+> So the three went on into the deeper darkness of the tunnel. Peter led,
+> holding his candle end high to light the way. The grease ran down his
+> fingers, and some of it right up his sleeve. He found a long streak from
+> wrist to elbow when he went to bed that night.
+>
+> It was not more than a hundred and fifty yards from the spot where
+> they had stood while the train went by that Peter stood still, shouted
+> “Hullo,” and then went on much quicker than before. When the others
+> caught him up, he stopped. And he stopped within a yard of what they had
+> come into the tunnel to look for. Phyllis saw a gleam of red, and
+> shut her eyes tight. There, by the curved, pebbly down line, was the
+> red-jerseyed hound. His back was against the wall, his arms hung limply
+> by his sides, and his eyes were shut.
+>
+> “Was the red, blood? Is he all killed?” asked Phyllis, screwing her
+> eyelids more tightly together.
+>
+> “Killed? Nonsense!” said Peter. “There's nothing red about him except
+> his jersey. He's only fainted. What on earth are we to do?”
+>
+> “Can we move him?” asked Bobbie.
+>
+> “I don't know; he's a big chap.”
+>
+> “Suppose we bathe his forehead with water. No, I know we haven't any,
+> but milk's just as wet. There's a whole bottle.”
+>
+> “Yes,” said Peter, “and they rub people's hands, I believe.”
+>
+> “They burn feathers, I know,” said Phyllis.
+>
+> “What's the good of saying that when we haven't any feathers?”
+>
+> “As it happens,” said Phyllis, in a tone of exasperated triumph, “I've
+> got a shuttlecock in my pocket. So there!”
+>
+> And now Peter rubbed the hands of the red-jerseyed one. Bobbie burned
+> the feathers of the shuttlecock one by one under his nose, Phyllis
+> splashed warmish milk on his forehead, and all three kept on saying as
+> fast and as earnestly as they could:--
+>
+> “Oh, look up, speak to me! For my sake, speak!”
+>
+> [...]
+>
+> “Oh, look up! Speak to me! For MY sake, speak!” The children said the
+> words over and over again to the unconscious hound in a red jersey, who
+> sat with closed eyes and pale face against the side of the tunnel.
+>
+> “Wet his ears with milk,” said Bobbie. “I know they do it to people that
+> faint--with eau-de-Cologne. But I expect milk's just as good.”
+>
+> So they wetted his ears, and some of the milk ran down his neck under
+> the red jersey. It was very dark in the tunnel. The candle end Peter had
+> carried, and which now burned on a flat stone, gave hardly any light at
+> all.
+>
+> “Oh, DO look up,” said Phyllis. “For MY sake! I believe he's dead.”
+>
+> “For MY sake,” repeated Bobbie. “No, he isn't.”
+>
+> “For ANY sake,” said Peter; “come out of it.” And he shook the sufferer
+> by the arm.
+>
+> And then the boy in the red jersey sighed, and opened his eyes, and shut
+> them again and said in a very small voice, “Chuck it.”
+>
+> “Oh, he's NOT dead,” said Phyllis. “I KNEW he wasn't,” and she began to
+> cry.
+>
+> “What's up? I'm all right,” said the boy.
+>
+> “Drink this,” said Peter, firmly, thrusting the nose of the milk bottle
+> into the boy's mouth. The boy struggled, and some of the milk was upset
+> before he could get his mouth free to say:--
+>
+> “What is it?”
+>
+> “It's milk,” said Peter. “Fear not, you are in the hands of friends.
+> Phil, you stop bleating this minute.”
+>
+> “Do drink it,” said Bobbie, gently; “it'll do you good.”
+>
+> So he drank. And the three stood by without speaking to him.
+>
+> “Let him be a minute,” Peter whispered; “he'll be all right as soon as
+> the milk begins to run like fire through his veins.”
+>
+> He was.
+>
+> “I'm better now,” he announced. “I remember all about it.” He tried to
+> move, but the movement ended in a groan. “Bother! I believe I've broken
+> my leg,” he said.
+>
+> “Did you tumble down?” asked Phyllis, sniffing.
+>
+> “Of course not--I'm not a kiddie,” said the boy, indignantly; “it was
+> one of those beastly wires tripped me up, and when I tried to get up
+> again I couldn't stand, so I sat down. Gee whillikins! it does hurt,
+> though. How did YOU get here?”
+>
+> “We saw you all go into the tunnel and then we went across the hill to
+> see you all come out. And the others did--all but you, and you didn't.
+> So we are a rescue party,” said Peter, with pride.
+>
+> “You've got some pluck, I will say,” remarked the boy.
+>
+> “Oh, that's nothing,” said Peter, with modesty. “Do you think you could
+> walk if we helped you?”
+>
+> “I could try,” said the boy.
+>
+> He did try. But he could only stand on one foot; the other dragged in a
+> very nasty way.
+>
+> “Here, let me sit down. I feel like dying,” said the boy. “Let go of
+> me--let go, quick--” He lay down and closed his eyes. The others looked
+> at each other by the dim light of the little candle.
+>
+> “What on earth!” said Peter.
+>
+> “Look here,” said Bobbie, quickly, “you must go and get help. Go to the
+> nearest house.”
+>
+> “Yes, that's the only thing,” said Peter. “Come on.”
+>
+> “If you take his feet and Phil and I take his head, we could carry him
+> to the manhole.”
+>
+> They did it. It was perhaps as well for the sufferer that he had fainted
+> again.
+>
+> “Now,” said Bobbie, “I'll stay with him. You take the longest bit of
+> candle, and, oh--be quick, for this bit won't burn long.”
+>
+> “I don't think Mother would like me leaving you,” said Peter,
+> doubtfully. “Let me stay, and you and Phil go.”
+>
+> “No, no,” said Bobbie, “you and Phil go--and lend me your knife. I'll
+> try to get his boot off before he wakes up again.”
+>
+> “I hope it's all right what we're doing,” said Peter.
+>
+> “Of course it's right,” said Bobbie, impatiently. “What else WOULD you
+> do? Leave him here all alone because it's dark? Nonsense. Hurry up,
+> that's all.”
+>
+> So they hurried up.
+>
+> Bobbie watched their dark figures and the little light of the little
+> candle with an odd feeling of having come to the end of everything. She
+> knew now, she thought, what nuns who were bricked up alive in convent
+> walls felt like. Suddenly she gave herself a little shake.
+>
+> “Don't be a silly little girl,” she said. She was always very angry when
+> anyone else called her a little girl, even if the adjective that went
+> first was not “silly” but “nice” or “good” or “clever.” And it was only
+> when she was very angry with herself that she allowed Roberta to use
+> that expression to Bobbie.
+>
+> She fixed the little candle end on a broken brick near the red-jerseyed
+> boy's feet. Then she opened Peter's knife. It was always hard to
+> manage--a halfpenny was generally needed to get it open at all. This
+> time Bobbie somehow got it open with her thumbnail. She broke the nail,
+> and it hurt horribly. Then she cut the boy's bootlace, and got the boot
+> off. She tried to pull off his stocking, but his leg was dreadfully
+> swollen, and it did not seem to be the proper shape. So she cut the
+> stocking down, very slowly and carefully. It was a brown, knitted
+> stocking, and she wondered who had knitted it, and whether it was the
+> boy's mother, and whether she was feeling anxious about him, and how she
+> would feel when he was brought home with his leg broken. When Bobbie had
+> got the stocking off and saw the poor leg, she felt as though the tunnel
+> was growing darker, and the ground felt unsteady, and nothing seemed
+> quite real.
+>
+> “SILLY little girl!” said Roberta to Bobbie, and felt better.
+>
+> “The poor leg,” she told herself; “it ought to have a cushion--ah!”
+>
+> She remembered the day when she and Phyllis had torn up their red
+> flannel petticoats to make danger signals to stop the train and prevent
+> an accident. Her flannel petticoat to-day was white, but it would be
+> quite as soft as a red one. She took it off.
+>
+> “Oh, what useful things flannel petticoats are!” she said; “the man who
+> invented them ought to have a statue directed to him.” And she said
+> it aloud, because it seemed that any voice, even her own, would be a
+> comfort in that darkness.
+>
+> “WHAT ought to be directed? Who to?” asked the boy, suddenly and very
+> feebly.
+>
+> “Oh,” said Bobbie, “now you're better! Hold your teeth and don't let it
+> hurt too much. Now!”
+>
+> She had folded the petticoat, and lifting his leg laid it on the cushion
+> of folded flannel.
+>
+> “Don't faint again, PLEASE don't,” said Bobbie, as he groaned. She
+> hastily wetted her handkerchief with milk and spread it over the poor
+> leg.
+>
+> “Oh, that hurts,” cried the boy, shrinking. “Oh--no, it doesn't--it's
+> nice, really.”
+>
+> “What's your name?” said Bobbie.
+>
+> “Jim.”
+>
+> “Mine's Bobbie.”
+>
+> “But you're a girl, aren't you?”
+>
+> “Yes, my long name's Roberta.”
+>
+> “I say--Bobbie.”
+>
+> “Yes?”
+>
+> “Wasn't there some more of you just now?”
+>
+> “Yes, Peter and Phil--that's my brother and sister. They've gone to get
+> someone to carry you out.”
+>
+> “What rum names. All boys'.”
+>
+> “Yes--I wish I was a boy, don't you?”
+>
+> “I think you're all right as you are.”
+>
+> “I didn't mean that--I meant don't you wish YOU were a boy, but of
+> course you are without wishing.”
+>
+> “You're just as brave as a boy. Why didn't you go with the others?”
+>
+> “Somebody had to stay with you,” said Bobbie.
+>
+> “Tell you what, Bobbie,” said Jim, “you're a brick. Shake.” He reached
+> out a red-jerseyed arm and Bobbie squeezed his hand.
+>
+> “I won't shake it,” she explained, “because it would shake YOU, and that
+> would shake your poor leg, and that would hurt. Have you got a hanky?”
+>
+> “I don't expect I have.” He felt in his pocket. “Yes, I have. What for?”
+>
+> She took it and wetted it with milk and put it on his forehead.
+>
+> “That's jolly,” he said; “what is it?”
+>
+> “Milk,” said Bobbie. “We haven't any water--”
+>
+> “You're a jolly good little nurse,” said Jim.
+>
+> “I do it for Mother sometimes,” said Bobbie--“not milk, of course,
+> but scent, or vinegar and water. I say, I must put the candle out now,
+> because there mayn't be enough of the other one to get you out by.”
+>
+> “By George,” said he, “you think of everything.”
+>
+> Bobbie blew. Out went the candle. You have no idea how black-velvety the
+> darkness was.
+>
+> “I say, Bobbie,” said a voice through the blackness, “aren't you afraid
+> of the dark?”
+>
+> “Not--not very, that is--”
+>
+> “Let's hold hands,” said the boy, and it was really rather good of him,
+> because he was like most boys of his age and hated all material tokens
+> of affection, such as kissing and holding of hands. He called all such
+> things “pawings,” and detested them.
+>
+> The darkness was more bearable to Bobbie now that her hand was held in
+> the large rough hand of the red-jerseyed sufferer; and he, holding her
+> little smooth hot paw, was surprised to find that he did not mind it so
+> much as he expected. She tried to talk, to amuse him, and “take his mind
+> off” his sufferings, but it is very difficult to go on talking in the
+> dark, and presently they found themselves in a silence, only broken now
+> and then by a--
+>
+> “You all right, Bobbie?”
+>
+> or an--
+>
+> “I'm afraid it's hurting you most awfully, Jim. I AM so sorry.”
+>
+> And it was very cold.
+
+### Extinguished by the darkness like a candle:
+
+The thirty hounds follow the white blots of scattered paper down the steep steps and turn toward the tunnel and disappear into its dark mouth by ones and twos and threes and the last one in a red jersey seems to be extinguished by the darkness like a candle that is blown out. The image is the first warning in the passage because a runner vanishes into the dark as completely as a flame that goes out. The library honors the image because a person who sees someone swallowed by darkness feels a chill of fear that the darkness might keep him which means the narrator is already telling the reader to watch the red jersey. The library also names that Bobbie and Peter and Phyllis counted every runner as they passed because counting is what lets them notice later that one is missing. A runner vanishing like a blown-out candle is a warning written in light and dark.
+
+### They don't know what they're in for:
+
+The foreman says they don't know what they're in for and that it isn't so easy running in the dark. The words are a grown worker's warning because a man who knows the tunnel knows the danger. The library honors the warning because a person who sees others run into danger and names the danger out loud is noticing the risk which means his knowledge could protect them. The library also names that he says it to three watchers rather than calling after the runners or sending someone in with a lamp. A warning spoken to the wrong people is a warning that cannot reach the ones in danger.
+
+### The tunnel takes two or three turns:
+
+The foreman adds that the tunnel takes two or three turns and that the runners may take an hour or more to get through. The words reveal why the dark is so dangerous because a curving tunnel hides both the light at either end and any oncoming train. The library names the danger plainly because a person running through a curved tunnel in the dark cannot see a train or a wire or a fallen stone ahead which means every step risks a fall or worse. The library also names that trains still use the line because it is a working railway. Two or three turns in the dark are two or three places where danger can hide.
+
+### Let's see the last of them:
+
+When the hare and the hounds leave the tunnel at the far end and the stragglers trail out long after the others Peter says not yet and that the one in the red jersey has still to appear and that they should see the last of them leave. The words are the moment that saves a life because Peter refuses to stop counting before every runner is accounted for. The library honors Peter's patience because a person who waits until the very last person in a group has safely appeared is doing the counting that the group itself did not do which means a watcher on a hill is keeping track of a stranger's safety. The library also names that they wait and wait and the red jersey never appears. Seeing the last of them is how lost people are found.
+
+### We may need all our strength:
+
+Peter says the red-jerseyed hound must have had an accident and that he might be lying with his head on the metals of the track and tells the others to eat one sandwich each because they may need all their strength. The words show a plan forming in fear because Peter imagines the worst and prepares to act. The library honors Peter's fear because a person who imagines someone hurt on a railway line is picturing a real danger which means his dramatic words carry a true warning. The library also honors his practical thought to eat before going because bodies need food to do demanding rescues. Eating before a rescue is care for the rescuers too.
+
+### Stand flat against the tunnel wall:
+
+Bobbie tells Phyllis to keep close behind her and if a train appears to stand flat against the tunnel wall and hold her petticoats close. The words are the first safety plan in the passage because Bobbie names exactly what to do if a train appears. The library honors the plan because a person who tells someone frightened what to do before the danger arrives is giving her a way to protect her body which means Phyllis will know how to move when the noise begins. The library also names that a plan made beforehand is easier to follow in terror than a plan shouted in the moment. Standing flat against the wall is a plan that keeps a body out of a train's path.
+
+### Dull sticky sickly green:
+
+The narrator describes walking into a tunnel on your own feet on shifting sliding stones and gravel with slimy oozy trickles of water running down the inside and bricks that are no longer red or brown but dull sticky sickly green and a voice that sounds quite changed from what it was in the sunshine. The words make the tunnel a place of dread because every sense tells the walker that this is not a place for people. The library honors the dread because a person entering a dripping dark tunnel feels her body warning her that this is a dangerous place which means her unease is accurate. The library also names that the tunnel was built for trains and never for walkers. Sickly green bricks and a changed voice are the body noticing danger before the mind can name it.
+
+### I won't go on in the dark:
+
+Before the tunnel is fully dark Phyllis catches Bobbie's skirt so tightly that she rips out half a yard of gathers and says she wants to go back and doesn't like it and that it will be pitch dark in a minute and she won't go on in the dark whatever anyone says. The words are the clearest statement of fear in the passage because Phyllis names her terror and refuses to go further. The library honors Phyllis's refusal because a person who says she will not walk into a pitch-dark railway tunnel is listening to a fear that is exactly right which means her body is warning of a danger that arrives moments later. The library also names that Peter calls her a silly cuckoo and that her fear deserved to be heard instead. I won't go on in the dark is a valid warning spoken with the whole body.
+
+### A low humming sound:
+
+As Peter speaks of his candle end and matches there is a low humming sound on the railway line and a trembling of the wires beside it and a buzzing humming that grows louder and louder. The words are the train announcing itself because the rails and wires vibrate before the engine can be seen. The library honors the moment because a person who hears the rails begin to hum in a dark tunnel knows that a train is on its way which means every second now matters. The library also names that Phyllis was right about the danger because the train arrives just as she begged to go back. A humming rail is a warning that a train is near.
+
+### Quick Manhole:
+
+When Phyllis cries let me go back and struggles against Bobbie's hand and Bobbie tells her not to be a coward and that it is quite safe Peter shouts from ahead quick manhole meaning one of the recesses cut into the tunnel wall where workers can stand while trains pass. The words are the shout that saves them because Peter has found a safe place. The library names the moment plainly because Bobbie calls Phyllis a coward and says it is quite safe when a train is about to roar past a yard away which means a frightened person was shamed for a fear that was correct. The library also honors Peter for finding the recess and shouting with all his might. A shout pointing to a safe place is a gift in the dark.
+
+### Its eyes of fire growing bigger and brighter:
+
+Bobbie drags Phyllis to the manhole and Phyllis stumbles over the wires and grazes both her legs and they pull her in and all three stand in the dark damp arched recess as the train roars louder and they see its eyes of fire growing bigger and brighter every instant. The words are the most frightening in the passage because three people pressed into a hole in the wall watch the lamps of a train rush toward them. The library honors their terror because a person who watches a train bear down on her in a narrow tunnel is facing death a yard away which means her body is flooded with fear for good reason. The library also names Phyllis's grazed legs because the wires that tripped Jim tripped her too. Eyes of fire in the dark are the face of a danger that can kill.
+
+### Phyllis and Bobbie clung to each other:
+
+With a rush and a roar and a rattle and a long dazzling flash of lighted carriage windows and a smell of smoke and a blast of hot air the train hurtles by and Phyllis and Bobbie cling to each other and even Peter catches hold of Bobbie's arm in case she should be frightened as he explains afterward. The words show fear turning into holding because three siblings grab one another as the train passes. The library honors the clinging because people who hold each other in terror are giving each other the comfort of touch which means their fear is shared rather than borne alone. The library also names with tenderness that Peter claims he held on for Bobbie's sake because he did not want to say he was afraid too. Holding each other as a train roars past is love in its plainest shape.
+
+### With a hand that trembled:
+
+As the tail-lights shrink and silence settles on the dripping walls the three whisper oh all together and Peter lights the candle end with a hand that trembles and has to clear his throat before he can speak in his natural voice. The words show fear lingering in the body because Peter's hands shake after the danger has passed. The library honors the trembling because a person whose hands shake after a near miss is feeling the full weight of what nearly happened which means his body is processing the terror. The library also names that he goes on anyway because someone else may be hurt. A trembling hand lighting a candle is courage made of fear.
+
+### Couldn't we go and send someone from the station:
+
+When Phyllis says she hopes the red-jerseyed one was not in the way of the train and Peter says they have to go and see Phyllis asks whether they could go and send someone from the station and Bobbie asks severely whether she would rather wait here alone and that settles the question. The words are the wisest plan in the passage because Phyllis suggests fetching grown helpers with lamps. The library honors Phyllis's plan because a person who suggests calling for help from people with lanterns and training is choosing the safest way to rescue someone in a dangerous place which means her idea deserved real consideration. The library also names that Bobbie's severe question shamed her into silence when both ideas could have been done at once. Sending for help is wisdom and not weakness.
+
+### His arms hung limply by his sides:
+
+About a hundred and fifty yards on Peter stops and there by the curved pebbly line is the red-jerseyed hound with his back against the wall and his arms hanging limply by his sides and his eyes shut and Phyllis asks whether the red is blood and whether he is all killed. The words are the moment of finding because the three discover the missing runner unconscious in the dark. The library honors Phyllis's terrified question because a person who sees red near a still body fears the worst which means her question is fear speaking plainly. The library also names that Peter reassures her that the red is the jersey. Arms hanging limply in the dark are a sight that stops the heart.
+
+### For my sake speak:
+
+Peter rubs the runner's hands and Bobbie burns the feathers of Phyllis's shuttlecock under his nose and Phyllis splashes warm milk on his forehead and all three keep saying as fast and as earnestly as they can oh look up speak to me for my sake speak. The words are the most tender in the passage because three strangers beg a fainted runner to wake. The library honors their pleas because people who beg someone they have never met to wake for their sake are offering him their care which means he is not alone in the dark. The library also names that they use everything they have including milk from their lunch and a toy from a pocket. For my sake speak is love offered to a stranger.
+
+### Fear not you are in the hands of friends:
+
+When the runner wakes and struggles as Peter thrusts the milk bottle into his mouth Peter tells him it is milk and says fear not you are in the hands of friends. The words are the first comfort spoken to the hurt runner because Peter names the three as friends. The library honors the words because a person who wakes in the dark among strangers needs to know at once that they mean him no harm which means Peter's words give him safety. The library also names that thrusting a bottle into a waking person's mouth frightened him and that Bobbie's gentle do drink it worked better. Fear not you are in the hands of friends is the sentence every hurt person hopes to hear.
+
+### I believe I've broken my leg:
+
+The runner tries to move and the movement ends in a groan and he says he believes he has broken his leg and explains that one of the wires tripped him and when he tried to get up he could not stand. The words name the injury plainly because a runner in the dark discovers his leg is broken. The library names the harm plainly because a person with a broken leg alone in a working railway tunnel cannot move out of a train's path which means the wire that tripped him nearly cost him his life. The library also names that the wires lay where any runner could trip on them because the tunnel was never made safe for people on foot. A broken leg in a railway tunnel is a danger far greater than the break itself.
+
+### Leave him here all alone because it's dark:
+
+When Peter worries that their mother would not like him leaving Bobbie and says he hopes what they are doing is right Bobbie says of course it is right and asks what else he would do and whether he would leave him here all alone because it's dark. The words are the moral center of the passage because Bobbie refuses to leave a hurt stranger alone. The library honors Bobbie's refusal because a person who will not leave someone hurt and frightened alone in the dark is choosing connection over her own fear which means her love reaches a stranger. The library also names Peter's worry because he wants to protect his sister. Refusing to leave someone alone because it is dark is love that stays.
+
+### An odd feeling:
+
+Bobbie watches the dark figures of Peter and Phyllis and the little light of their candle move away with an odd feeling of having reached the end of everything and thinks she now knows how it would feel to be walled up alive. The words are the loneliest in the passage because a person left in the dark feels as if the world has closed around her. The library honors her dread because a person who watches the last light leave her in a pitch-dark tunnel feels the terror of being shut away which means her fear is fully valid. The library also names that she stays anyway because Jim needs her. An odd feeling of the end of everything is what aloneness in the dark feels like.
+
+### Said Roberta to Bobbie:
+
+Bobbie tells herself not to be a silly little girl and when she sees the swollen leg and the tunnel seems to grow darker and the ground unsteady she says it again as Roberta speaking to Bobbie and feels better. The words show a person steadying herself with a sharp inner voice because she calls herself silly to push her fear down. The library honors her fear and her steadying both because a person who feels faint at the sight of a broken leg in the dark is responding exactly as a caring body responds which means nothing about her fear was silly. The library also offers a gentler inner voice she could use such as telling herself that she is frightened and that she is doing a brave and kind thing. A person can steady herself without calling her own fear silly.
+
+### She wondered who had knitted it:
+
+Bobbie cuts the runner's swollen leg free of a brown knitted stocking and wonders who knitted it and whether it was his mother and whether she was anxious about him and how she would feel when he was brought home with his leg broken. The words are among the most loving in the passage because Bobbie thinks of a stranger's mother in the middle of the emergency. The library honors the thought because a person who imagines the family of someone she is caring for is seeing him as a whole person with people who love him which means her care reaches beyond the tunnel. The library also names that Bobbie's own father has been taken away and her mother is anxious every day. Wondering who knitted a stocking is love that sees a whole life in a small thing.
+
+### What useful things flannel petticoats are:
+
+Bobbie remembers the day she and Phyllis tore their red flannel petticoats to stop a train and takes off her white flannel petticoat which is an underskirt worn beneath her dress and folds it into a cushion for his leg and says aloud what useful things flannel petticoats are and that the man who invented them ought to have a statue. The words show Bobbie using what she has to comfort a hurt person because she gives her own clothing to cushion his leg. The library honors the gift because a person who gives up her own warm layer in a cold tunnel to ease someone's pain is putting his comfort before her own which means the petticoat is love made soft. The library also names that she speaks aloud because any voice even her own is a comfort in the darkness. A folded petticoat under a broken leg is care made from what a person has.
+
+### Somebody had to stay with you:
+
+When Jim asks why Bobbie did not go with the others she says somebody had to stay with you. The words are the title of this page because Bobbie names the simplest truth about care. The library honors the words because a person who stays with someone hurt in the dark because he must not be alone is offering the most basic human connection which means her presence is itself the help. The library also names that Jim answers that she is a brick and reaches out his hand. Somebody had to stay with you is the whole of love in six words.
+
+### Aren't you afraid of the dark:
+
+After Bobbie blows out her candle to save the other for carrying Jim out the darkness is black velvet and Jim's voice asks whether she is afraid of the dark and she says not very that is. The words show two frightened people naming fear to each other because Jim asks and Bobbie half admits it. The library honors the exchange because a person who asks another whether she is afraid is inviting her to share her fear rather than hide it which means the question itself is a gift. The library also names that her trailing answer tells him the truth. Aren't you afraid of the dark is a question that opens a door for fear to be shared.
+
+### Let's hold hands:
+
+Jim says let's hold hands and the narrator notes that this was rather good of him because he usually disliked such gestures and that the darkness grew more bearable to Bobbie now that her hand was held. The words show comfort offered in the dark because a hurt runner reaches out to the person keeping watch over him. The library honors the hand-holding because two frightened people in pitch darkness who hold hands are telling each other through touch that neither is alone which means the gesture is comfort and courage shared. The library also names that Jim offers it to help Bobbie even though he is the one in pain. Holding hands in the dark is how two people make the darkness smaller.
+
+### And it was very cold:
+
+They try to talk but it is difficult in the dark and they fall into a silence broken now and then by Jim asking whether Bobbie is all right and Bobbie saying she is so sorry it is hurting him and it is very cold. The words end the passage in cold and waiting because two people sit in the dark until help arrives. The library names the cold plainly because a hurt person sitting still on damp stones in a tunnel loses body heat and a broken leg in the cold can weaken a whole body dangerously which means every minute of waiting is a danger. The library also honors their small questions to each other because checking on each other is what keeps hope alive. It was very cold is the sound of two people waiting together for rescue.
+
+### From the fear to the body:
+
+The full chain from the paperchase to the harm runs like this: a school paperchase sent thirty runners through a working railway tunnel that curves in the dark and the workmen watched and chose not to report or stop them and a runner in a red jersey tripped over a signal wire and broke his leg and fainted against the wall beside the track while the rest of the pack ran on and left by the far end and nobody in the pack counted heads or went back and trains still ran through the tunnel which means a hurt runner lay unconscious a yard from passing trains and three siblings walking in to find him were nearly struck by a train themselves and the eldest sat alone in the cold dark with him for a long time while the others went for help. The library names the chain plainly because an unlit tunnel and loose wires and an uncounted pack and workers who looked away together left a living person in danger of being crushed or chilled. Here is a possibility about the runners in the pack that the library offers with care: tired runners chasing a trail through the dark may have been so focused on their own feet and breath that no one thought to ask who was behind them. The pro-human answer is a world where every group that goes into danger counts its people in and out and where no one runs through a working tunnel and where every worker who sees a person head into danger sends a lamp and a helper after them.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when a group does not keep track of every person in it. Jim needed someone to know he was missing and light to see by and a splint and warmth and a way out before the next train and Bobbie and Peter and Phyllis needed light and a safe path and grown helpers and Phyllis needed her fear heard and the foreman needed a way to stop runners from entering a dangerous place and the pack needed a leader who counted. When no one counted the pack and no one went in with a lamp Jim lay alone in the dark beside the track which means danger entered through the gap where a count should have been. A pro-human railway and school would keep every need on the table the whole time by never letting a race pass through a working tunnel and by counting every runner at every stage and by giving every worker a simple way to signal and stop trains when someone is on the line.
+
+### A rehearsal at the tunnel mouth:
+
+*An invented rehearsal of the moment Phyllis asks whether they could go and send someone from the station*
+
+In this invented version Bobbie stops and looks at Phyllis's frightened face in the last of the daylight. She says that Phyllis is right and that a train could arrive at any moment. She sends Phyllis running back along the cutting to the foreman and his men to tell them a runner is missing in the tunnel and to bring lamps and a stretcher and to ask the signalman to stop the trains. In this invented rehearsal Bobbie and Peter walk in slowly along the wall with the candle end and find Jim and within a few minutes lanterns bob in the dark behind them and the foreman's voice calls out and four men lift Jim gently onto a plank and carry him out into the evening light while Phyllis waits at the tunnel mouth with the station master and the trains stand still until everyone is out.
+
+### The flourishing game in the tunnel:
+
+A runner breaks his leg in a dark railway tunnel and the pack runs on without him and three siblings walk in and nearly meet a train and find him and the eldest stays alone with him in the cold dark while the others fetch help which means the scene can be played as a flourishing game where the goal is that Jim lives and heals and that Bobbie and Peter and Phyllis leave the tunnel safely and that no one is ever left behind in the dark again. The opponents are the dark curving tunnel and the loose wires and the passing trains and the pack that did not count and the workmen who looked away and the cold.
+
+**The opening score:** Food scores one bottle of milk and a few sandwiches. Shelter scores a dripping tunnel with a stone recess. Deep connection scores three siblings who love each other and a stranger they have never met.
+
+**The book's first turn:** The opponent's tool is the vanished runner. Peter answers by counting and waiting until he is sure the red jersey never appeared.
+
+**The book's second turn:** The opponent's tool is the train in the dark. Peter answers by finding the manhole and shouting and Bobbie answers by dragging Phyllis in and all three hold each other as it passes.
+
+**The book's third turn:** The opponent's tool is Jim's broken leg and the dark and the cold. Bobbie answers by staying with him and cushioning his leg with her petticoat and holding his hand. In the novel Peter and Phyllis find the signalman asleep on duty because he has been up for five nights caring for his sick child and the railway could find no one to take his shift and they wake him and bring men from a nearby farm who carry Jim out on a hurdle and Jim is taken to the siblings' home where the doctor sets his leg and their mother nurses him and Jim's grandfather turns out to be the old gentleman who later helps free their father.
+
+**An invented turn:** In this invented turn the opponent adapts when the hounds disappear into the tunnel. The invented answer is that the foreman sends one of his men in with a lamp behind the last runner to make sure every one of them gets through.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the next train. The invented answer is that the signalman is told a runner is missing and holds every train until the tunnel is clear.
+
+**A third invented turn:** In this invented turn the opponent tries the cold. The invented answer is that Peter leaves his jacket with Bobbie so she can wrap Jim and herself while they wait.
+
+**The closing score:** In the novel Jim heals and Bobbie's care opens a door that helps her family. The open needs in the closing score belong to every person who was left behind in the dark because no one counted and every person whose fear was called silly when it was right.
+
+### An evil genius and a speaker at a trailhead:
+
+*An invented conversation at a trailhead at dusk after a group hike where one hiker who lagged behind has not returned and the trip leader wants to drive everyone home*
+
+**The evil genius:** The trip leader. "Everybody else is back. She's an adult. She probably took the other trail down and caught a ride. We're losing light and I'm not keeping twelve people standing in a parking lot because one person can't keep up."
+
+**The speaker:** Another hiker. "She was limping at the last fork. If she fell on the ridge trail she could be lying there with a broken ankle and the temperature drops below freezing tonight. She could freeze before morning. We counted twelve when we started and there are eleven of us here."
+
+**The evil genius:** "So what do you want me to do? Go wander around in the dark?"
+
+**The speaker:** "Here's what I'm doing. I'm calling 911 right now and asking for search and rescue and giving them the trail name and the last place we saw her. I'm staying here at the trailhead with my headlamp and blankets in my car so rescuers have someone who knows the route. I'm writing down the time we last saw her and the names of everyone in the group. And I'd like you to stay too because you know the trail better than anyone."
+
+**The evil genius:** After a long pause. "Back in grade school I got lost on a camping trip. They didn't notice I was gone until dinner. I sat under a tree for hours. When they found me the teacher yelled at me for slowing everybody down. I've led every hike since so fast that nobody could ever say that about me again. I don't think anybody on these hikes actually likes me."
+
+**The speaker:** "Getting lost on a school trip and nobody noticing until dinner and sitting under a tree for hours and then being yelled at for slowing everybody down sounds so lonely and I'm sorry. You don't have to lead fast anymore. You could stay with me tonight and be the one who waits for her."
+
+### Through Phyllis's side:
+
+Here is a possibility drawn from what the novel shows of Phyllis: she may be the third of three siblings who is used to having her worries waved away and who felt the danger of the tunnel in her whole body before anyone else did and who said plainly that she would not go on in the dark and that they should send for grown helpers. A guess about her grip on Bobbie's skirt that ripped out half a yard of gathers is that her terror was strong enough to make her hold on with all her might. Another guess is that when the train roared past exactly as she feared she felt both terrified and unheard because she had been called a coward a moment before. Her wish to fetch help from the station suggests a person who understood that some dangers need more hands and more light than three siblings have. Every possibility shows a person whose fear was a true warning and who deserved to be thanked for it rather than shamed.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees the last hound vanish like a candle that is blown out might predict that he will not reappear. A reader who hears the foreman say the tunnel takes two or three turns might predict that someone will be hurt in the dark.
+
+**An alternative route:** In a gentler invented branch Bobbie agrees with Phyllis and sends her for the foreman and the signalman stops the trains and men with lamps carry Jim out within minutes.
+
+**What really happens:** The thirty hounds vanish into the tunnel and the three siblings climb over the hill to watch them leave the other end and the pack trails out but the runner in the red jersey never does and they eat a sandwich each and walk into the tunnel and Phyllis begs to go back and a train roars through and they press into a manhole and cling to each other and then go on with Peter's candle and find the runner fainted with a broken leg and wake him with milk and feathers and Peter and Phyllis go for help while Bobbie stays and cushions his leg with her petticoat and blows out her candle and holds his hand in the cold dark.
+
+**Comparing the energies:** The gentle branch is lantern-lit and quick because grown helpers with lamps and a stopped train would have made the rescue safe. The real route is echoing and dripping and pitch-black because three siblings did the rescue alone with one candle and a bottle of milk.
+
+### A candle stub on a broken brick:
+
+The tunnel is silent except for the dripping of water down the walls. I picture a stub of candle standing cold on a broken brick beside the track and a white folded petticoat under a leg in a brown stocking cut open at the seam and two hands clasped together in the dark and far off down the curve of the tunnel the faint yellow bob of a lantern carried by someone on the way.
+
+Source: The Railway Children by E. Nesbit (1906) chapters 11 and 12 from Project Gutenberg ebook 1874 at https://www.gutenberg.org/ebooks/1874 with a local copy in [the source texts folder](../source-texts/the-railway-children.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-railway-children-three-waves-arent-much.md
 
 # Three waves aren't much
@@ -97979,6 +99842,616 @@ Here is a possibility drawn from what the novel shows of Marian Halcombe: she ma
 The library at Blackwater Park is quiet after the door closes and the dog-cart waits at the steps. I picture a quill lying where it fell across a strip of blank parchment with its little wafers and a man sitting with his elbow on the folded document and his head on his fist while another man stands smoking by the window watching the flowers and down the corridor two sisters walk side by side with their hands joined and their faces pale and their minds made up.
 
 Source: The Woman in White by Wilkie Collins (1860) from the second epoch in Marian Halcombe's diary at Blackwater Park from Project Gutenberg ebook 583 at https://www.gutenberg.org/ebooks/583 with a local copy in [the source texts folder](../source-texts/the-woman-in-white.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-woman-in-white-will-you-promise.md
+
+# Will you promise
+
+**Emotional energy:** Moonlit and startled and uneasy because a man walking home alone across the heath after midnight feels a hand on his shoulder and turns to find a woman dressed all in white who asks the road to London and begs him again and again to promise not to interfere with her and then vanishes into a cab moments before two men drive up asking a policeman to stop her and send her back because she has escaped from their asylum.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to scary and terrifying and dangerous and high-stakes moments because fear is the part of a person that notices danger first and a story set inside a frightening moment can show a reader how to honor fear as a valid warning and turn the warning into a plan that keeps every person fed and housed and connected. The stakes are bodily and not imaginary because a woman who has fled a locked asylum is alone on a dark road at one in the morning with men hunting her and a policeman being paid to seize her which means her freedom and her body both depend on whether the stranger she trusts keeps his word. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the woman's terror and her plea to be left free as fully valid and honors Walter's choice to keep his promise and also names plainly that the men chasing her were asking a police officer to lay hands on a woman and return her to a locked room for a reward.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Wilkie Collins's words apart from mine. The later moment when the woman in white's tormentor shows his power over the household is part of the Opus 5.5 page [I am your husband and am not obliged](the-woman-in-white-i-am-your-husband.md). The library gives no benefit of the doubt to the asylum's owner or to the baronet who had the woman locked away because men who can have a person confined behind locked doors own every choice they make about her freedom.
+
+1. [The passage](#the-passage)
+2. [Every drop of blood in my body was brought to a stop](#every-drop-of-blood-in-my-body-was-brought-to-a-stop)
+3. [My fingers tightening round the handle of my stick](#my-fingers-tightening-round-the-handle-of-my-stick)
+4. [Dressed from head to foot in white garments](#dressed-from-head-to-foot-in-white-garments)
+5. [Is that the road to London](#is-that-the-road-to-london)
+6. [I have done nothing wrong](#i-have-done-nothing-wrong)
+7. [To see what sort of man you were](#to-see-what-sort-of-man-you-were)
+8. [May I trust you](#may-i-trust-you)
+9. [The loneliness and helplessness of the woman touched me](#the-loneliness-and-helplessness-of-the-woman-touched-me)
+10. [You may trust me for any harmless purpose](#you-may-trust-me-for-any-harmless-purpose)
+11. [Let me leave you when and how I please](#let-me-leave-you-when-and-how-i-please)
+12. [Utterly and helplessly at my mercy](#utterly-and-helplessly-at-my-mercy)
+13. [No earthly right existed on my part](#no-earthly-right-existed-on-my-part)
+14. [Will you promise](#will-you-promise-1)
+15. [Many men of the rank of Baronet](#many-men-of-the-rank-of-baronet)
+16. [I may trust him](#i-may-trust-him)
+17. [Cruelly used and cruelly wronged](#cruelly-used-and-cruelly-wronged)
+18. [I was once happy in Cumberland](#i-was-once-happy-in-cumberland)
+19. [Did you hear anybody calling after us](#did-you-hear-anybody-calling-after-us)
+20. [I want to shut myself in and be driven away](#i-want-to-shut-myself-in-and-be-driven-away)
+21. [Remember your promise](#remember-your-promise)
+22. [The woman in white was gone](#the-woman-in-white-was-gone)
+23. [She has escaped from my Asylum](#she-has-escaped-from-my-asylum)
+24. [What has she done](#what-has-she-done)
+25. [The most horrible of all false imprisonments](#the-most-horrible-of-all-false-imprisonments)
+26. [Mercifully to control](#mercifully-to-control)
+27. [From the fear to the body](#from-the-fear-to-the-body)
+28. [Keeping every need in view](#keeping-every-need-in-view)
+29. [A rehearsal at the cab door](#a-rehearsal-at-the-cab-door)
+30. [The flourishing game on the London road](#the-flourishing-game-on-the-london-road)
+31. [An evil genius and a speaker at an all-night diner](#an-evil-genius-and-a-speaker-at-an-all-night-diner)
+32. [Through the woman in white's side](#through-the-woman-in-whites-side)
+33. [Prediction and alternative route](#prediction-and-alternative-route)
+34. [Wheels fading into the dark](#wheels-fading-into-the-dark)
+
+---
+
+## The passage:
+
+**Wilkie Collins · *The Woman in White* · The Story Begun by Walter Hartright · Chapters IV and V · The lonely high-road into London after midnight**
+
+Walter Hartright is a drawing teacher in London who has just accepted a post teaching watercolor painting to two ladies at Limmeridge House in Cumberland in the north of England. On his last night before leaving he has visited his mother and sister in Hampstead and is walking home across the heath on a hot summer night because his rooms in the city feel airless. The woman he is about to meet is named Anne Catherick though he does not yet know it. The reader learns later that she was locked in a private asylum by a baronet named Sir Percival Glyde because she knew a secret that could ruin him.
+
+[Read lines 628–1006 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-woman-in-white.txt#L628-L1006) · [Project Gutenberg 583](https://www.gutenberg.org/ebooks/583)
+
+> I had now arrived at that particular point of my walk where four roads
+> met—the road to Hampstead, along which I had returned, the road to
+> Finchley, the road to West End, and the road back to London. I had
+> mechanically turned in this latter direction, and was strolling along
+> the lonely high-road—idly wondering, I remember, what the Cumberland
+> young ladies would look like—when, in one moment, every drop of blood
+> in my body was brought to a stop by the touch of a hand laid lightly
+> and suddenly on my shoulder from behind me.
+>
+> I turned on the instant, with my fingers tightening round the handle of
+> my stick.
+>
+> There, in the middle of the broad bright high-road—there, as if it had
+> that moment sprung out of the earth or dropped from the heaven—stood
+> the figure of a solitary Woman, dressed from head to foot in white
+> garments, her face bent in grave inquiry on mine, her hand pointing to
+> the dark cloud over London, as I faced her.
+>
+> I was far too seriously startled by the suddenness with which this
+> extraordinary apparition stood before me, in the dead of night and in
+> that lonely place, to ask what she wanted. The strange woman spoke
+> first.
+>
+> “Is that the road to London?” she said.
+>
+> I looked attentively at her, as she put that singular question to me.
+> It was then nearly one o’clock. All I could discern distinctly by the
+> moonlight was a colourless, youthful face, meagre and sharp to look
+> at about the cheeks and chin; large, grave, wistfully attentive eyes;
+> nervous, uncertain lips; and light hair of a pale, brownish-yellow
+> hue. There was nothing wild, nothing immodest in her manner: it was
+> quiet and self-controlled, a little melancholy and a little touched by
+> suspicion; not exactly the manner of a lady, and, at the same time,
+> not the manner of a woman in the humblest rank of life. The voice,
+> little as I had yet heard of it, had something curiously still and
+> mechanical in its tones, and the utterance was remarkably rapid. She
+> held a small bag in her hand: and her dress—bonnet, shawl, and gown all
+> of white—was, so far as I could guess, certainly not composed of very
+> delicate or very expensive materials. Her figure was slight, and rather
+> above the average height—her gait and actions free from the slightest
+> approach to extravagance. This was all that I could observe of her
+> in the dim light and under the perplexingly strange circumstances of
+> our meeting. What sort of a woman she was, and how she came to be out
+> alone in the high-road, an hour after midnight, I altogether failed to
+> guess. The one thing of which I felt certain was, that the grossest of
+> mankind could not have misconstrued her motive in speaking, even at
+> that suspiciously late hour and in that suspiciously lonely place.
+>
+> “Did you hear me?” she said, still quietly and rapidly, and without
+> the least fretfulness or impatience. “I asked if that was the way to
+> London.”
+>
+> “Yes,” I replied, “that is the way: it leads to St. John’s Wood and
+> the Regent’s Park. You must excuse my not answering you before. I was
+> rather startled by your sudden appearance in the road; and I am, even
+> now, quite unable to account for it.”
+>
+> “You don’t suspect me of doing anything wrong, do you? I have done
+> nothing wrong. I have met with an accident—I am very unfortunate in
+> being here alone so late. Why do you suspect me of doing wrong?”
+>
+> She spoke with unnecessary earnestness and agitation, and shrank back
+> from me several paces. I did my best to reassure her.
+>
+> “Pray don’t suppose that I have any idea of suspecting you,” I said,
+> “or any other wish than to be of assistance to you, if I can. I only
+> wondered at your appearance in the road, because it seemed to me to be
+> empty the instant before I saw you.”
+>
+> She turned, and pointed back to a place at the junction of the road to
+> London and the road to Hampstead, where there was a gap in the hedge.
+>
+> “I heard you coming,” she said, “and hid there to see what sort of man
+> you were, before I risked speaking. I doubted and feared about it till
+> you passed; and then I was obliged to steal after you, and touch you.”
+>
+> Steal after me and touch me? Why not call to me? Strange, to say the
+> least of it.
+>
+> “May I trust you?” she asked. “You don’t think the worse of me because
+> I have met with an accident?” She stopped in confusion; shifted her bag
+> from one hand to the other; and sighed bitterly.
+>
+> The loneliness and helplessness of the woman touched me. The natural
+> impulse to assist her and to spare her got the better of the judgment,
+> the caution, the worldly tact, which an older, wiser, and colder man
+> might have summoned to help him in this strange emergency.
+>
+> “You may trust me for any harmless purpose,” I said. “If it troubles
+> you to explain your strange situation to me, don’t think of returning
+> to the subject again. I have no right to ask you for any explanations.
+> Tell me how I can help you; and if I can, I will.”
+>
+> “You are very kind, and I am very, very thankful to have met you.” The
+> first touch of womanly tenderness that I had heard from her trembled in
+> her voice as she said the words; but no tears glistened in those large,
+> wistfully attentive eyes of hers, which were still fixed on me. “I have
+> only been in London once before,” she went on, more and more rapidly,
+> “and I know nothing about that side of it, yonder. Can I get a fly, or
+> a carriage of any kind? Is it too late? I don’t know. If you could show
+> me where to get a fly—and if you will only promise not to interfere
+> with me, and to let me leave you, when and how I please—I have a friend
+> in London who will be glad to receive me—I want nothing else—will you
+> promise?”
+>
+> She looked anxiously up and down the road; shifted her bag again from
+> one hand to the other; repeated the words, “Will you promise?” and
+> looked hard in my face, with a pleading fear and confusion that it
+> troubled me to see.
+>
+> What could I do? Here was a stranger utterly and helplessly at my
+> mercy—and that stranger a forlorn woman. No house was near; no one was
+> passing whom I could consult; and no earthly right existed on my part
+> to give me a power of control over her, even if I had known how to
+> exercise it. I trace these lines, self-distrustfully, with the shadows
+> of after-events darkening the very paper I write on; and still I say,
+> what could I do?
+>
+> What I did do, was to try and gain time by questioning her. “Are you
+> sure that your friend in London will receive you at such a late hour as
+> this?” I said.
+>
+> “Quite sure. Only say you will let me leave you when and how I
+> please—only say you won’t interfere with me. Will you promise?”
+>
+> As she repeated the words for the third time, she came close to me and
+> laid her hand, with a sudden gentle stealthiness, on my bosom—a thin
+> hand; a cold hand (when I removed it with mine) even on that sultry
+> night. Remember that I was young; remember that the hand which touched
+> me was a woman’s.
+>
+> “Will you promise?”
+>
+> “Yes.”
+>
+> One word! The little familiar word that is on everybody’s lips, every
+> hour in the day. Oh me! and I tremble, now, when I write it.
+>
+> We set our faces towards London, and walked on together in the first
+> still hour of the new day—I, and this woman, whose name, whose
+> character, whose story, whose objects in life, whose very presence by
+> my side, at that moment, were fathomless mysteries to me. It was like
+> a dream. Was I Walter Hartright? Was this the well-known, uneventful
+> road, where holiday people strolled on Sundays? Had I really left,
+> little more than an hour since, the quiet, decent, conventionally
+> domestic atmosphere of my mother’s cottage? I was too bewildered—too
+> conscious also of a vague sense of something like self-reproach—to
+> speak to my strange companion for some minutes. It was her voice again
+> that first broke the silence between us.
+>
+> “I want to ask you something,” she said suddenly. “Do you know many
+> people in London?”
+>
+> “Yes, a great many.”
+>
+> “Many men of rank and title?” There was an unmistakable tone of
+> suspicion in the strange question. I hesitated about answering it.
+>
+> “Some,” I said, after a moment’s silence.
+>
+> “Many”—she came to a full stop, and looked me searchingly in the
+> face—“many men of the rank of Baronet?”
+>
+> Too much astonished to reply, I questioned her in my turn.
+>
+> “Why do you ask?”
+>
+> “Because I hope, for my own sake, there is one Baronet that you don’t
+> know.”
+>
+> “Will you tell me his name?”
+>
+> “I can’t—I daren’t—I forget myself when I mention it.” She spoke loudly
+> and almost fiercely, raised her clenched hand in the air, and shook it
+> passionately; then, on a sudden, controlled herself again, and added,
+> in tones lowered to a whisper “Tell me which of them YOU know.”
+>
+> I could hardly refuse to humour her in such a trifle, and I mentioned
+> three names. Two, the names of fathers of families whose daughters I
+> taught; one, the name of a bachelor who had once taken me a cruise in
+> his yacht, to make sketches for him.
+>
+> “Ah! you DON’T know him,” she said, with a sigh of relief. “Are you a
+> man of rank and title yourself?”
+>
+> “Far from it. I am only a drawing-master.”
+>
+> As the reply passed my lips—a little bitterly, perhaps—she took my arm
+> with the abruptness which characterised all her actions.
+>
+> “Not a man of rank and title,” she repeated to herself. “Thank God! I
+> may trust HIM.”
+>
+> I had hitherto contrived to master my curiosity out of consideration
+> for my companion; but it got the better of me now.
+>
+> “I am afraid you have serious reason to complain of some man of rank
+> and title?” I said. “I am afraid the baronet, whose name you are
+> unwilling to mention to me, has done you some grievous wrong? Is he the
+> cause of your being out here at this strange time of night?”
+>
+> “Don’t ask me: don’t make me talk of it,” she answered. “I’m not fit
+> now. I have been cruelly used and cruelly wronged. You will be kinder
+> than ever, if you will walk on fast, and not speak to me. I sadly want
+> to quiet myself, if I can.”
+>
+> We moved forward again at a quick pace; and for half an hour, at least,
+> not a word passed on either side. From time to time, being forbidden to
+> make any more inquiries, I stole a look at her face. It was always the
+> same; the lips close shut, the brow frowning, the eyes looking straight
+> forward, eagerly and yet absently. We had reached the first houses, and
+> were close on the new Wesleyan college, before her set features relaxed
+> and she spoke once more.
+>
+> “Do you live in London?” she said.
+>
+> “Yes.” As I answered, it struck me that she might have formed some
+> intention of appealing to me for assistance or advice, and that I ought
+> to spare her a possible disappointment by warning her of my approaching
+> absence from home. So I added, “But to-morrow I shall be away from
+> London for some time. I am going into the country.”
+>
+> “Where?” she asked. “North or south?”
+>
+> “North—to Cumberland.”
+>
+> “Cumberland!” she repeated the word tenderly. “Ah! I wish I was going
+> there too. I was once happy in Cumberland.”
+>
+> I tried again to lift the veil that hung between this woman and me.
+>
+> “Perhaps you were born,” I said, “in the beautiful Lake country.”
+>
+> “No,” she answered. “I was born in Hampshire; but I once went to school
+> for a little while in Cumberland. Lakes? I don’t remember any lakes.
+> It’s Limmeridge village, and Limmeridge House, I should like to see
+> again.”
+>
+> It was my turn now to stop suddenly. In the excited state of my
+> curiosity, at that moment, the chance reference to Mr. Fairlie’s place
+> of residence, on the lips of my strange companion, staggered me with
+> astonishment.
+>
+> “Did you hear anybody calling after us?” she asked, looking up and down
+> the road affrightedly, the instant I stopped.
+>
+> “No, no. I was only struck by the name of Limmeridge House. I heard it
+> mentioned by some Cumberland people a few days since.”
+>
+> “Ah! not my people. Mrs. Fairlie is dead; and her husband is dead; and
+> their little girl may be married and gone away by this time. I can’t
+> say who lives at Limmeridge now. If any more are left there of that
+> name, I only know I love them for Mrs. Fairlie’s sake.”
+>
+> She seemed about to say more; but while she was speaking, we came
+> within view of the turnpike, at the top of the Avenue Road. Her hand
+> tightened round my arm, and she looked anxiously at the gate before us.
+>
+> “Is the turnpike man looking out?” she asked.
+>
+> He was not looking out; no one else was near the place when we passed
+> through the gate. The sight of the gas-lamps and houses seemed to
+> agitate her, and to make her impatient.
+>
+> “This is London,” she said. “Do you see any carriage I can get? I am
+> tired and frightened. I want to shut myself in and be driven away.”
+>
+> I explained to her that we must walk a little further to get to a
+> cab-stand, unless we were fortunate enough to meet with an empty
+> vehicle; and then tried to resume the subject of Cumberland. It was
+> useless. That idea of shutting herself in, and being driven away,
+> had now got full possession of her mind. She could think and talk of
+> nothing else.
+>
+> We had hardly proceeded a third of the way down the Avenue Road when I
+> saw a cab draw up at a house a few doors below us, on the opposite side
+> of the way. A gentleman got out and let himself in at the garden door.
+> I hailed the cab, as the driver mounted the box again. When we crossed
+> the road, my companion’s impatience increased to such an extent that
+> she almost forced me to run.
+>
+> “It’s so late,” she said. “I am only in a hurry because it’s so late.”
+>
+> “I can’t take you, sir, if you’re not going towards Tottenham Court
+> Road,” said the driver civilly, when I opened the cab door. “My horse
+> is dead beat, and I can’t get him no further than the stable.”
+>
+> “Yes, yes. That will do for me. I’m going that way—I’m going that way.”
+> She spoke with breathless eagerness, and pressed by me into the cab.
+>
+> I had assured myself that the man was sober as well as civil before
+> I let her enter the vehicle. And now, when she was seated inside, I
+> entreated her to let me see her set down safely at her destination.
+>
+> “No, no, no,” she said vehemently. “I’m quite safe, and quite happy
+> now. If you are a gentleman, remember your promise. Let him drive on
+> till I stop him. Thank you—oh! thank you, thank you!”
+>
+> My hand was on the cab door. She caught it in hers, kissed it, and
+> pushed it away. The cab drove off at the same moment—I started into
+> the road, with some vague idea of stopping it again, I hardly knew
+> why—hesitated from dread of frightening and distressing her—called,
+> at last, but not loudly enough to attract the driver’s attention. The
+> sound of the wheels grew fainter in the distance—the cab melted into
+> the black shadows on the road—the woman in white was gone.
+>
+>
+> Ten minutes or more had passed. I was still on the same side of the
+> way; now mechanically walking forward a few paces; now stopping again
+> absently. At one moment I found myself doubting the reality of my own
+> adventure; at another I was perplexed and distressed by an uneasy sense
+> of having done wrong, which yet left me confusedly ignorant of how
+> I could have done right. I hardly knew where I was going, or what I
+> meant to do next; I was conscious of nothing but the confusion of my
+> own thoughts, when I was abruptly recalled to myself—awakened, I might
+> almost say—by the sound of rapidly approaching wheels close behind me.
+>
+> I was on the dark side of the road, in the thick shadow of some garden
+> trees, when I stopped to look round. On the opposite and lighter side
+> of the way, a short distance below me, a policeman was strolling along
+> in the direction of the Regent’s Park.
+>
+> The carriage passed me—an open chaise driven by two men.
+>
+> “Stop!” cried one. “There’s a policeman. Let’s ask him.”
+>
+> The horse was instantly pulled up, a few yards beyond the dark place
+> where I stood.
+>
+> “Policeman!” cried the first speaker. “Have you seen a woman pass this
+> way?”
+>
+> “What sort of woman, sir?”
+>
+> “A woman in a lavender-coloured gown——”
+>
+> “No, no,” interposed the second man. “The clothes we gave her were
+> found on her bed. She must have gone away in the clothes she wore when
+> she came to us. In white, policeman. A woman in white.”
+>
+> “I haven’t seen her, sir.”
+>
+> “If you or any of your men meet with the woman, stop her, and send her
+> in careful keeping to that address. I’ll pay all expenses, and a fair
+> reward into the bargain.”
+>
+> The policeman looked at the card that was handed down to him.
+>
+> “Why are we to stop her, sir? What has she done?”
+>
+> “Done! She has escaped from my Asylum. Don’t forget; a woman in white.
+> Drive on.”
+>
+>
+>
+>
+> V
+>
+> “She has escaped from my Asylum!”
+>
+> I cannot say with truth that the terrible inference which those words
+> suggested flashed upon me like a new revelation. Some of the strange
+> questions put to me by the woman in white, after my ill-considered
+> promise to leave her free to act as she pleased, had suggested the
+> conclusion either that she was naturally flighty and unsettled, or that
+> some recent shock of terror had disturbed the balance of her faculties.
+> But the idea of absolute insanity which we all associate with the very
+> name of an Asylum, had, I can honestly declare, never occurred to me,
+> in connection with her. I had seen nothing, in her language or her
+> actions, to justify it at the time; and even with the new light thrown
+> on her by the words which the stranger had addressed to the policeman,
+> I could see nothing to justify it now.
+>
+> What had I done? Assisted the victim of the most horrible of all false
+> imprisonments to escape; or cast loose on the wide world of London an
+> unfortunate creature, whose actions it was my duty, and every man’s
+> duty, mercifully to control? I turned sick at heart when the question
+> occurred to me, and when I felt self-reproachfully that it was asked
+> too late.
+
+### Every drop of blood in my body was brought to a stop:
+
+Walter is strolling along the lonely high-road idly wondering about the ladies he will teach when every drop of blood in his body is brought to a stop by the touch of a hand laid lightly and suddenly on his shoulder from behind. The words are the first shock in the passage because a man alone at night is touched by someone he did not hear approaching. The library honors Walter's shock because a person touched without warning from behind in a dark and lonely place has every reason to freeze which means his body is reacting to a possible threat. The library also names that the touch is light because the person behind him is herself afraid. A hand on the shoulder in the dark is a question the body answers before the mind can.
+
+### My fingers tightening round the handle of my stick:
+
+Walter turns at once with his fingers tightening round the handle of his walking stick. The detail is the body's first defense because a startled man grips the one object he could use to protect himself. The library names the grip plainly because a person who tightens his hand on a stick when surprised in the dark is preparing to defend his body which means his fear could have turned toward violence if the figure had been a threat. The library also names that he does not raise the stick because he sees who is there. A hand that tightens on a stick and then loosens is fear finding out it can rest.
+
+### Dressed from head to foot in white garments:
+
+In the middle of the broad bright high-road as if she had sprung out of the earth or dropped from the heaven stands the figure of a solitary woman dressed from head to foot in white garments with her face turned gravely toward his and her hand pointing to the dark cloud over London. The image is the most famous in the novel because a woman in white appears alone on a moonlit road at one in the morning. The library honors the strangeness of the image because a person who sees a solitary figure in white on an empty road at night feels the eerie fear that something otherworldly has appeared which means Walter's alarm is valid. The library also names that she is a living woman in plain cheap clothes who has run from a locked building. A figure in white on a dark road may be a person running for her life.
+
+### Is that the road to London:
+
+The woman speaks first and asks is that the road to London. The words are the plainest in the passage because a frightened woman alone at night asks the simplest question a lost person can ask. The library honors the question because a person who asks the way when she is far from anyone she knows is trusting a stranger with her first need which means the question carries her whole hope of reaching safety. The library also names that she has been to London just once before. A request for directions in the dark is a request for a path to safety.
+
+### I have done nothing wrong:
+
+When Walter says he was startled the woman asks whether he suspects her of doing anything wrong and says I have done nothing wrong and that she has met with an accident and is unfortunate to be here alone so late and asks why he suspects her and shrinks back several paces. The words reveal how she has been treated because a woman who has done nothing wrong expects to be accused. The library names the fear plainly because a person who expects every stranger to suspect her has been accused and controlled so often that she defends herself before anyone speaks which means the asylum has taught her that her very presence is treated as wrong. The library also honors Walter for reassuring her at once. A person who insists she has done nothing wrong may have been treated as wrong for a very long time.
+
+### To see what sort of man you were:
+
+The woman points to a gap in the hedge and says she heard him approaching and hid there to see what sort of man he was before she risked speaking and that she doubted and feared until he passed and then had to steal after him and touch him. The words reveal the care she took to stay safe because a woman alone at night watched a stranger before deciding whether to trust him. The library honors her caution because a person who hides and watches before approaching a stranger is protecting her body with the one tool she has which means her fear was guiding her wisely. The library also names that she touched rather than called because a call might have been heard by those hunting her. Watching before trusting is fear doing its best work.
+
+### May I trust you:
+
+The woman asks may I trust you and whether he thinks the worse of her because she has met with an accident and stops in confusion and shifts her bag and sighs bitterly. The question is the heart of the passage because a frightened woman asks a stranger for the one thing she needs most. The library honors the question because a person who asks whether she can trust someone is naming her vulnerability out loud which means she is placing her freedom in the answer. The library also names that trust for a woman in her place is earned through what a stranger does rather than what he says. May I trust you is a question every frightened person asks with their whole body.
+
+### The loneliness and helplessness of the woman touched me:
+
+Walter writes that the loneliness and helplessness of the woman touched him and that the natural impulse to help her and spare her got the better of the judgment and caution and worldly tact that an older and colder man might have used. The words show how a stranger's need can move a person past caution because Walter chooses to help before he understands. The library honors Walter's impulse because a person who is moved by another's loneliness to offer help is letting compassion lead which means his heart sees her need before his mind can weigh it. The library also names that he describes caution as cold because in this moment caution would have meant leaving her alone. Being touched by another's loneliness is how help begins.
+
+### You may trust me for any harmless purpose:
+
+Walter says she may trust him for any harmless purpose and that if it troubles her to explain she need not and that he has no right to ask for explanations and asks simply how he can help. The words are the most respectful in the passage because a man offers help without demanding her story. The library honors the offer because a person who helps without requiring the frightened person to explain herself is respecting her privacy and her pain which means she does not have to relive whatever drove her to the road. The library also names the phrase any harmless purpose because he sets a boundary of his own while offering help. Help offered without demanding an explanation is help that respects a person's story.
+
+### Let me leave you when and how I please:
+
+The woman asks whether she can get a carriage and says that if he will just promise not to interfere with her and to let her leave him when and how she pleases she has a friend in London who will receive her and wants nothing else. The words name her deepest need because a woman who has been held against her will asks above all to be free to go. The library honors the request because a person who asks a stranger to promise that he will let her leave when she pleases is asking for the freedom that someone took from her which means her plea is about her right to move her own body. The library also names that she asks three times because she has learned that promises can be broken. The freedom to leave when you please is the first freedom a confined person asks for.
+
+### Utterly and helplessly at my mercy:
+
+Walter thinks that here was a stranger utterly and helplessly at his mercy and a forlorn woman and that no house was near and no one passing whom he could consult. The words name the imbalance of the moment because a man realizes that a frightened woman's safety depends entirely on him. The library names the imbalance plainly because a person who is alone at night with someone vulnerable holds power over them whether he wants it or not which means every choice Walter makes now matters for her body and her freedom. The library also honors that he sees the power and thinks carefully about it. Seeing that someone is at your mercy is the first step toward using that power gently.
+
+### No earthly right existed on my part:
+
+Walter writes that no earthly right existed on his part to give him a power of control over her even if he had known how to use it. The words are the most important in the passage because a man recognizes that he has no right to control a free woman. The library honors the recognition because a person who knows he has no right to direct another adult's movements is respecting her autonomy which means Walter refuses to take the role of keeper. The library also names that the men chasing her believe they do have that right because they paid for it or were paid. Knowing you have no right to control another person is the beginning of respect.
+
+### Will you promise:
+
+The woman asks will you promise a third time and lays her thin cold hand suddenly on his chest and asks again will you promise and Walter says yes. The words are the title of this page because a frightened woman asks a stranger again and again to promise her freedom and he gives his word. The library honors the promise because a person who promises a frightened stranger that he will let her go her own way is giving her the one thing she asked for which means his yes is a gift of freedom. The library also names Walter's later trembling over that one word because the promise will help her escape her pursuers and will also leave her alone in the night. A promise of freedom given to a frightened person is a promise worth keeping.
+
+### Many men of the rank of Baronet:
+
+As they walk the woman asks whether he knows many people in London and many men of rank and title and many men of the rank of baronet and says she hopes there is one baronet he does not know. The question reveals the source of her terror because a woman fleeing in the night fears a particular powerful man. The library names the fear plainly because a person who asks a stranger whether he knows a baronet is checking whether he might be connected to the man who harmed her which means the baronet's power reaches even into her chance meeting on a road. The library also names that a baronet is a man of hereditary title and wealth. Fear of a powerful man can follow a person into every new meeting.
+
+### I may trust him:
+
+When Walter says he is just a drawing-master she repeats not a man of rank and title and says with relief that she may trust him. The words reveal what power has taught her because a woman trusts Walter more because he is not powerful. The library names the lesson plainly because a person who feels safer with a stranger because he has no rank has learned that men with rank have used their power to harm her which means wealth and title have turned into signs of danger. The library also names that Walter feels a little bitterness at being just a drawing-master because his low rank is what makes him safe to her. Trust given because someone has no power is a lesson taught by those who abused theirs.
+
+### Cruelly used and cruelly wronged:
+
+When Walter asks whether the baronet has done her some wrong and is the cause of her being out at this hour she says don't ask me and don't make me talk of it and I have been cruelly used and cruelly wronged and asks him to walk on fast and not speak to her because she wants to quiet herself. The words are the plainest naming of harm in the passage because a woman says she has been treated cruelly but cannot yet say more. The library honors her words because a person who names her harm and then asks not to be made to talk of it is setting a boundary around a wound that is still raw which means Walter's silence is the kindest answer. The library also honors Walter for walking on without another question. A person who says she has been cruelly wronged deserves to be believed without being made to prove it.
+
+### I was once happy in Cumberland:
+
+When Walter mentions Cumberland the woman repeats the word tenderly and says she wishes she were going there too and that she was once happy in Cumberland and that she remembers Limmeridge House and loves the people there for Mrs. Fairlie's sake. The words are the tenderest in the passage because a woman on the run remembers a place where she was once cared for. The library honors the memory because a person who recalls a place of happiness in the middle of terror is reaching for a time when she was safe and loved which means her heart still holds a home. The library also names that Mrs. Fairlie was kind to her as a girl. A memory of happiness is a shelter the heart carries everywhere.
+
+### Did you hear anybody calling after us:
+
+When Walter stops suddenly in surprise the woman asks did you hear anybody calling after us and looks up and down the road in fright. The words show the constant fear of pursuit because a woman who has escaped hears danger in every pause. The library honors her fear because a person who has fled confinement listens for footsteps and voices at every moment which means her body stays ready to run. The library also names that she was right to fear pursuit because the men from the asylum are close behind. Listening for pursuit is how a person who has escaped keeps her freedom.
+
+### I want to shut myself in and be driven away:
+
+At the turnpike the woman says this is London and asks whether he sees any carriage and says I am tired and frightened and I want to shut myself in and be driven away. The words name her exhaustion plainly because a woman who has walked through the night wants nothing but a closed carriage between her and her pursuers. The library honors the wish because a person who says she is tired and frightened and wants to be carried away is naming exactly what her body needs which means her plea is a full statement of need. The library also names the irony that a woman who fled a locked room now longs for a closed carriage because a door she chooses is shelter and a door locked on her is a cage. Tired and frightened is a full answer to how a person is.
+
+### Remember your promise:
+
+When Walter asks to see her set down safely she says no no no and that she is quite safe and happy now and that if he is a gentleman he will remember his promise and let the driver go on until she stops him and she thanks him and kisses his hand and pushes it away. The words are the moment the promise is tested because Walter wants to protect her and she wants to be free. The library honors Walter's keeping of his word because a person who lets a frightened adult go her own way when he wants to follow is respecting her freedom over his own worry which means he chooses her autonomy. The library also names his uneasy sense afterward that he had done wrong without knowing how he could have done right. Keeping a promise to let someone go is a form of love that hurts.
+
+### The woman in white was gone:
+
+The cab drives off and Walter starts into the road with some vague idea of stopping it and hesitates from dread of frightening her and calls but not loudly enough and the sound of the wheels grows fainter and the cab melts into the shadows and the woman in white is gone. The words end the meeting with a loss because a man watches a frightened woman disappear into the city night. The library honors Walter's hesitation because a person who stops himself from chasing someone because chasing would frighten her is putting her feelings above his own wish to help which means his restraint is respect. The library also names the ache he feels because he does not know if she is safe. A stranger disappearing into the night carries part of your heart with her.
+
+### She has escaped from my Asylum:
+
+Moments later an open carriage with two men pulls up beside a policeman and one man asks whether he has seen a woman in white and says the clothes they gave her were found on her bed and tells the policeman to stop her and send her in careful keeping to his address and promises to pay all expenses and a fair reward and when the policeman asks why he says she has escaped from my asylum. The words reveal the danger she fled because men are using a police officer and money to hunt a woman back into confinement. The library names the hunt plainly because a man asking a police officer to stop a woman and send her back for a reward is asking armed agents of the government to lay hands on her body without her consent and return her to a locked room which means her freedom is being bought and sold on a street corner. The library also names the phrase my asylum because the man speaks as if she were his property. My asylum spoken about a woman is ownership dressed as care.
+
+### What has she done:
+
+The policeman asks why are we to stop her and what has she done and the man answers done and says she has escaped from my asylum. The question is the wisest in the passage because a police officer asks what crime justifies seizing a woman. The library honors the question because a person asked to seize someone who asks first what she has done is checking whether there is any harm to justify force which means the policeman sees that escaping a locked room is not the same as harming anyone. The library also names that the asylum keeper's answer contains no harm at all because leaving is the whole of what she did. A person who has done nothing but leave deserves to be left free.
+
+### The most horrible of all false imprisonments:
+
+Walter asks himself what he has done and whether he assisted the victim of the most horrible of all false imprisonments to escape or cast loose on London an unfortunate creature whose actions it was his duty and every man's duty to control. The words name the two stories Walter must choose between because he does not know whether the woman was wrongly confined or needed care. The library honors the phrase false imprisonment because a person locked in an asylum without cause has lost her freedom and her voice and her name which means her escape is an escape from a cage. The library also names that the novel later reveals that she was locked away by a powerful man to hide his secret. False imprisonment in the name of care is among the cruelest cages there is.
+
+### Mercifully to control:
+
+Walter wonders whether it was his duty and every man's duty mercifully to control her. The phrase is the most troubling in the passage because it imagines that controlling a woman against her will can be mercy. The library names the phrase plainly because the idea that every man has a duty to control a woman thought to be unwell is the idea that lets people lock others away without asking what they need which means the word mercifully can hide force behind kindness. The library also honors Walter for asking the question rather than answering it with force. Control imposed without consent is not mercy whatever word is used.
+
+### From the fear to the body:
+
+The full chain from the asylum to the harm runs like this: a powerful baronet has a woman who knows his secret locked in a private asylum and she escapes in the night in her own white clothes leaving the asylum's clothes on her bed and walks alone toward London at one in the morning with nowhere to go but a friend and touches a stranger on the shoulder and begs him to promise not to interfere and the asylum keeper drives up behind her asking a policeman to seize her and send her back for a reward which means a woman who had done nothing wrong was being hunted through the night by men who would use the hands of the police to put her back behind a locked door. The library names the chain plainly because a rich man's secret and a private asylum and a reward offered to the police together put a free woman's body in danger of being seized and caged. Here is a possibility about the asylum keeper that the library offers without excusing him: a man paid well by a baronet to hold a woman may have told himself she needed confinement because believing so let him keep the fee and never ask why a powerful man wanted her locked away. The pro-human answer is a world where no person is ever locked away on the word of someone powerful and where anyone in distress is offered care in the open that they can walk away from and where the police are never paid to drag a person back to a cage.
+
+### Keeping every need in view:
+
+The passage shows how danger grows when one powerful person's secret is allowed to decide another person's freedom. The woman in white needed her freedom and a safe place to sleep and a friend who would receive her and someone to believe that she had been wronged and Walter needed to know she was safe and to keep his word and the policeman needed to know what harm if any justified seizing her and the people at Limmeridge needed to know that someone they once loved was in danger. When the baronet's secret was allowed to decide her fate she was locked away and then hunted which means danger entered through the space where her own voice should have been heard. A pro-human London would keep every need on the table the whole time by never confining anyone without their consent unless they were about to harm someone and by giving every person who walks out of a locked place a safe bed and a lawyer and a friend and by asking what she has done before anyone lays a hand on her.
+
+### A rehearsal at the cab door:
+
+*An invented rehearsal of the moment the woman asks Walter to remember his promise*
+
+In this invented version Walter keeps his promise and steps back from the cab door. Then he takes a card from his pocket and writes his mother's address in Hampstead on it and holds it out through the window. He says that he will not follow her and will not tell anyone where she went but that if she ever needs a door to knock on at any hour she can knock at that one and his mother will open it and ask her nothing. In this invented rehearsal the woman looks at the card for a long moment and then takes it and folds it into her glove and the cab drives off into the dark and Walter walks home with his promise kept and one door left open behind it.
+
+### The flourishing game on the London road:
+
+A woman who has escaped from an asylum where a baronet had her confined meets a stranger on a dark road and begs him to promise not to interfere and disappears in a cab moments before her pursuers ask a policeman to seize her for a reward which means the passage can be played as a flourishing game where the goal is that the woman stays free and safe and is believed and that nobody is ever locked away to hide a powerful man's secret. The opponents are the asylum's locked doors and the baronet's secret and the keeper's money and the police being paid to seize her and the dark lonely road and the idea that controlling a woman against her will can be mercy.
+
+**The opening score:** Food scores uncertain for the woman on the road with nothing but a small bag. Shelter scores a friend's house somewhere in London if she can reach it. Deep connection scores a single moment of trust between two strangers and a memory of love at Limmeridge.
+
+**The book's first turn:** The opponent's tool is the lonely road and the dark. The woman answers by watching from the hedge and choosing a stranger she judges safe.
+
+**The book's second turn:** The opponent's tool is the chance that the stranger will hand her over. The woman answers by asking three times for his promise and Walter answers by giving it and keeping it.
+
+**The book's third turn:** The opponent's tool is the asylum keeper and the policeman. The woman escapes in the cab before they arrive. In the novel Walter later learns that she was confined by Sir Percival Glyde to hide his secret and she is hunted again and dies before she can be freed for good and her likeness to Laura Fairlie is used by Glyde and his friend to lock Laura away in the same asylum under the dead woman's name.
+
+**An invented turn:** In this invented turn the opponent adapts when the asylum keeper offers the police a reward. The invented answer is that the policeman refuses to seize anyone who has done no harm and writes down the keeper's name and address in his own notebook.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the baronet's power to have her confined again. The invented answer is that Walter tells the people at Limmeridge about the woman who loved them for Mrs. Fairlie's sake so that they begin asking where she is and why.
+
+**A third invented turn:** In this invented turn the opponent tries the woman's exhaustion and fear. The invented answer is that her friend in London takes her in and sits with her through the night and asks her nothing except whether she is hungry.
+
+**The closing score:** In the novel the woman in white is never safe from the man who locked her away and her death is used to cage another woman. The open needs in the closing score belong to every person locked away on the word of someone powerful and every person hunted back to confinement for the crime of leaving.
+
+### An evil genius and a speaker at an all-night diner:
+
+*An invented conversation at an all-night diner at two in the morning where a woman in a thin cardigan who walked out of a private residential facility is sitting in a booth and the facility's owner arrives and talks to the night cook while a police car idles outside*
+
+**The evil genius:** "She's one of mine. She walked out tonight. Her family signed her in and they pay good money. I've got an officer outside who'll take her back. Just keep her talking until he walks in. There's a hundred bucks in it for you."
+
+**The speaker:** The night cook. "She told me she wants to go to her sister's and that she never agreed to stay at your place. She hasn't hurt anybody. If that officer puts hands on her and drags her into a car she could get hurt and she'll be locked up again for leaving a building. That's not my call to make and it's not yours either."
+
+**The evil genius:** "She's not competent to decide."
+
+**The speaker:** "She ordered pancakes and asked for her sister's number. Here's what I'm doing. I'm letting her use the diner phone to call her sister right now. I'm keeping her coffee hot and I'm not telling the officer anything except that she's a paying customer who hasn't done anything wrong. In the morning I'm giving her the number for the state's patient rights advocate and legal aid so she can find out what papers were signed. And I'd like you to leave your card and go home."
+
+**The evil genius:** After a long pause. "My mother was put in a place like mine when I was a kid. I never visited. I told myself she was better off there. I guess I've been telling myself that about everybody ever since. I live alone above the office."
+
+**The speaker:** "A mother put away when you were small and never visiting and telling yourself she was better off and living alone above the office sounds so lonely and I'm sorry. You don't have to keep telling yourself that. You could sit down and have a cup of coffee and ask her what she needs."
+
+### Through the woman in white's side:
+
+Here is a possibility drawn from what the novel shows of the woman in white: she may be a woman who was locked away by a powerful man because she knew something about him and who spent months or years behind asylum walls being told that her own mind could not be trusted and who slipped out one night in her own white clothes and walked toward the one friend she had. A guess about her insistence that she had done nothing wrong is that she had been treated as wrong so often that she expected every stranger to accuse her. Another guess is that her tender memory of Cumberland was the last place she felt loved before her life was taken over by others. Her thanks and her kiss on Walter's hand suggest a woman who had not been treated kindly in a very long time. Every possibility shows a woman who needed freedom and belief and a safe place and who deserved never to have been caged for a powerful man's convenience.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees the woman flinch at the word baronet might predict that a powerful man has harmed her. A reader who hears her ask Walter three times to promise not to interfere might predict that someone is hunting her.
+
+**An alternative route:** In a gentler invented branch Walter keeps his promise and also gives her an address where she can find a door at any hour that opens and asks no questions.
+
+**What really happens:** A hand touches Walter's shoulder on the lonely road and he turns to see a woman in white who asks the way to London and insists she has done nothing wrong and asks if she can trust him and begs him three times to promise not to interfere with her and he promises and they walk toward London as she asks about baronets and says she has been cruelly wronged and remembers being happy in Cumberland and then she takes a cab and is gone and moments later two men drive up and tell a policeman she has escaped from their asylum and ask him to send her back for a reward.
+
+**Comparing the energies:** The gentle branch is quiet and open-doored because a stranger who kept his promise and left a door open would have given her both freedom and a place to land. The real route is moonlit and startled and uneasy because a frightened woman found one moment of trust on a dark road and then vanished with the hunters close behind.
+
+### Wheels fading into the dark:
+
+The policeman walks on toward the park and the open chaise rattles away. I picture the empty high-road under the moon with the faint marks of cab wheels in the summer dust leading off into the black shadows of the city and beside them a single small footprint from a woman's thin shoe pointed toward London and nowhere else.
+
+Source: The Woman in White by Wilkie Collins (1860) The Story Begun by Walter Hartright chapters 4 and 5 from Project Gutenberg ebook 583 at https://www.gutenberg.org/ebooks/583 with a local copy in [the source texts folder](../source-texts/the-woman-in-white.txt).
 
 
 ---
