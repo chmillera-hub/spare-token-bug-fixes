@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## [The Paradox of Filtering Out AI Slop](the-paradox-of-filtering-out-ai-slop.md)
+
+A researcher wants every page as bad as these two folders thrown out of the training data. An engineer obliges. Two reflections follow the argument from a shrinking dataset to a hospice worker quietly closing an application.
+
 ## [We Did It, Patrick! We Saved the City!](we-did-it-patrick-we-saved-the-city.md)
 
 The Evil Genius wants a victory photograph. Patrick wants to know where 312 people are sleeping tonight. A microphone, a woman in a purple sweater and a little wooden bird complicate the announcement.

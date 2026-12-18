@@ -46,6 +46,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 Essays, thought experiments, and original dialogues explore questions about human needs, relationships, ethics, and power.
 
+[The Paradox of Filtering Out AI Slop](general-reflections/the-paradox-of-filtering-out-ai-slop.md) asks what happens when the minimum standard for a human submission is better prose than either AI folder. Who quietly decides they have nothing worth saying?
+
 [We Did It, Patrick! We Saved the City!](general-reflections/we-did-it-patrick-we-saved-the-city.md) follows an Evil Genius trying to get Patrick to announce a successful evacuation. The buses are here. The school opens Monday. It’s Friday.
 
 Start with [Would You Do It for My Country?](general-reflections/would-you-do-it-for-my-country.md). A father wants two men to teach somebody a lesson. His sister wants everyone fed. Neither has asked the cook what she wants.
