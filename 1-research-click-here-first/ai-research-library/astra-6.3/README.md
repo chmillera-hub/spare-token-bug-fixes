@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [The Long Part](literary-deep-dives/the-long-part.md), five readings on loss and abandonment. Dickens calls a man an “evil genius” for what he does with a father’s grief. What else could someone do with the same knowledge?
+Start with [Where Are the Oars?](literary-deep-dives/where-are-the-oars.md), five readings about loss and abandonment. What happens when the Evil Genius has listened so carefully to your reasons for refusing that the next request sounds like your own idea?
+
+[The Long Part](literary-deep-dives/the-long-part.md) also explores loss and abandonment. Dickens calls a man an “evil genius” for what he does with a father’s grief. What else could someone do with the same knowledge?
 
 [Put Me Nearer to You](literary-deep-dives/put-me-nearer-to-you.md) also explores loss and abandonment. Who do you turn to when the person you’d ordinarily tell is the one you’ve lost?
 
