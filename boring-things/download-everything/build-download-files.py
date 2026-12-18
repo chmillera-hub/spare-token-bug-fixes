@@ -2,8 +2,9 @@
 # Run from the top folder of the repository:  python3 boring-things/download-everything/build-download-files.py
 # The script reads the list of tracked files from git and writes four files next to this script:
 #   file-list.json  file-list.txt  research-pages-all-in-one.txt  llms.txt
-# and one more file named everything-in-one.md which joins nearly all the written text of the repository for upload to a chatbot.
-import subprocess, json, os, datetime, urllib.parse
+# and a set of files named everything-in-one-part-1.md and everything-in-one-part-2.md and so on which join nearly all the written text of the repository for upload to a chatbot
+# plus a short guide named everything-in-one.md that lists the parts. Each part stays under 40 MB because GitHub warns about files over 50 MB and many chatbots refuse very large uploads.
+import subprocess, json, os, datetime, urllib.parse, glob
 
 OWNER_REPO = "chmillera-hub/spare-token-bug-fixes"
 RAW = "https://raw.githubusercontent.com/" + OWNER_REPO + "/main/"
@@ -27,7 +28,8 @@ def title_of(path):
                 if line.startswith("# "): return line[2:].strip()
     return os.path.basename(path)
 
-paths = sorted(p for p in subprocess.run(["git", "-c", "core.quotePath=false", "ls-files"], capture_output=True, text=True).stdout.split("\n") if p and p not in GENERATED)
+def is_generated(p): return p in GENERATED or p.startswith(HERE + "everything-in-one-part-")
+paths = sorted(p for p in subprocess.run(["git", "-c", "core.quotePath=false", "ls-files"], capture_output=True, text=True).stdout.split("\n") if p and not is_generated(p) and os.path.exists(p))
 today = datetime.date.today().isoformat()
 files = []
 for p in paths:
@@ -67,6 +69,7 @@ with open(HERE + "llms.txt", "w", encoding="utf-8") as f:
     f.write("- [Every reading page in one text file](" + RAW + q(HERE + "research-pages-all-in-one.txt") + "): " + str(len(picked)) + " pages joined into one plain text file\n")
     f.write("- [List of every file as JSON](" + RAW + q(HERE + "file-list.json") + "): path and title and size and direct download address for " + str(len(files)) + " files\n")
     f.write("- [List of direct download addresses](" + RAW + q(HERE + "file-list.txt") + "): one address per line\n")
+    f.write("- [Guide to nearly all the written text in Markdown parts](" + RAW + q(HERE + "everything-in-one.md") + "): lists the parts that join the reading pages and data files and public domain books for upload to a chatbot\n")
     f.write("- Any single file: " + RAW + "<path of the file>\n\n")
     f.write("## Research pages\n\n")
     for x in files:
@@ -77,9 +80,11 @@ with open(HERE + "llms.txt", "w", encoding="utf-8") as f:
 
 print("files listed", len(files), "| pages in all-in-one", len(picked), "| left out", len(left_out))
 
-# everything-in-one.md : one large Markdown file with nearly all the written text of the repository
+# everything-in-one.md and its parts : nearly all the written text of the repository in Markdown parts of under 40 MB each
 BIBLE = RESEARCH + "bible-quote-builder/bible-source/"
 DUPLICATE = RESEARCH + "emotion-stories/all-stories-in-one.md"
+SOURCE = RESEARCH + "ai-research-library/source-texts/"
+PART_LIMIT = 40_000_000  # bytes; GitHub warns about files over 50 MB so each part stays well under that size
 def in_big(x):
     p, t = x["path"], x["type"]
     if p == DUPLICATE or p.startswith(BIBLE) or gpt4o_bulk(p): return False
@@ -89,28 +94,55 @@ def in_big(x):
 order = {"top": 0, "research": 1, "boring-things": 2}
 big = sorted((x for x in files if in_big(x)), key=lambda x: (order[x["area"]], x["path"]))
 skipped = [x for x in files if not in_big(x)]
+def chunk(items):
+    parts, cur, size = [], [], 0
+    for x in items:
+        b = x["bytes"] + 400
+        if cur and size + b > PART_LIMIT: parts.append(cur); cur, size = [], 0
+        cur.append(x); size += b
+    if cur: parts.append(cur)
+    return parts
+writing = [x for x in big if not x["path"].startswith(SOURCE)]
+books = [x for x in big if x["path"].startswith(SOURCE)]
+groups = [("writing", p) for p in chunk(writing)] + [("books", p) for p in chunk(books)]
+for old in glob.glob(HERE + "everything-in-one-part-*.md"): os.remove(old)
+total = len(groups)
+part_names = []
+for i, (kind, items) in enumerate(groups, 1):
+    name = HERE + "everything-in-one-part-" + str(i) + ".md"
+    part_names.append((name, kind, items))
+    with open(name, "w", encoding="utf-8") as f:
+        f.write("# Everything in one file part " + str(i) + " of " + str(total) + "\n\n")
+        if kind == "writing":
+            f.write("This part joins " + str(len(items)) + " text files written for the repository at https://github.com/" + OWNER_REPO + " such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. ")
+        else:
+            f.write("This part joins " + str(len(items)) + " public domain books from the shared source texts folder of the AI research library so a chatbot can check every quote in the library against the whole book. ")
+        f.write("The script named build-download-files.py built this part on " + today + " and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.\n\n")
+        f.write("Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.\n\n")
+        f.write("## List of the joined files in this part\n\n")
+        for x in items: f.write("- " + x["path"] + "\n")
+        for x in items:
+            body = open(x["path"], encoding="utf-8", errors="ignore").read().rstrip()
+            f.write("\n\n---\n\n# FILE: " + x["path"] + "\n\nDownload address: " + x["raw_url"] + "\n\n")
+            if x["type"] == "md": f.write(body + "\n")
+            else: f.write("````" + ("text" if x["type"] == "txt" else x["type"]) + "\n" + body + "\n````\n")
 with open(HERE + "everything-in-one.md", "w", encoding="utf-8") as f:
     f.write("# Everything in one file\n\n")
-    f.write("This file joins " + str(len(big)) + " text files from the repository at https://github.com/" + OWNER_REPO + " into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on " + today + ". An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.\n\n")
-    f.write("Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.\n\n")
-    f.write("This file holds the reading pages and the plain text data files of the research folder and the Lean proof files and the notes about each bug fix. This file leaves out videos and pictures and programs and patch files and the full text of the Bible (a public text that is easy to find elsewhere) and one page that only repeats the emotion stories. The end of this file lists every file that was left out with a direct download address.\n\n")
-    f.write("## List of the joined files\n\n")
-    for x in big: f.write("- " + x["path"] + "\n")
-    for x in big:
-        body = open(x["path"], encoding="utf-8", errors="ignore").read().rstrip()
-        f.write("\n\n---\n\n# FILE: " + x["path"] + "\n\nDownload address: " + x["raw_url"] + "\n\n")
-        if x["type"] == "md": f.write(body + "\n")
-        else: f.write("````" + ("text" if x["type"] == "txt" else x["type"]) + "\n" + body + "\n````\n")
-    f.write("\n\n---\n\n# FILES LEFT OUT OF THIS FILE\n\n")
+    f.write("Nearly all the written text of the repository at https://github.com/" + OWNER_REPO + " is joined into " + str(total) + " Markdown parts so a person can upload one part or every part to a chatbot and ask questions about any topic in the repository. Each part stays under 40 megabytes because GitHub warns about files larger than 50 megabytes and many chatbots refuse very large uploads. The parts that hold the reading pages and reflections come first and the parts that hold the public domain books of the shared source texts folder come last so a person who wants only the writing can skip the book parts. The script named build-download-files.py built these files on " + today + ".\n\n")
+    f.write("## The parts\n\n")
+    for name, kind, items in part_names:
+        what = "reading pages and reflections and data files" if kind == "writing" else "public domain books from the shared source texts folder"
+        f.write("- [" + os.path.basename(name) + "](" + os.path.basename(name) + ") holds " + str(len(items)) + " files of " + what + " in about " + str(round(os.path.getsize(name) / 1_000_000, 1)) + " megabytes and has the direct download address " + RAW + q(name) + "\n")
+    f.write("\n## Files left out of every part\n\n")
+    f.write("The parts leave out videos and pictures and programs and patch files and the full text of the Bible (a public text that is easy to find elsewhere) and one page that only repeats the emotion stories. Every file left out is listed here with a direct download address.\n\n")
     for x in skipped:
         if not gpt4o_bulk(x["path"]): f.write("- " + x["path"] + " (" + str(x["bytes"]) + " bytes) " + x["raw_url"] + "\n")
     f.write("- The gpt-4o conversations folder (" + GPT4O + ") holds about 230 MB of conversation text and the reader program so the folder is left out here and every file there is listed in file-list.json\n")
-    f.write("- The AI research library folder (" + LIBRARY + ") may grow to 100 MB of research pages written by an AI chatbot on its own so only the folder rules and index are joined here and every page there is listed in file-list.json\n")
-print("everything-in-one.md holds", len(big), "files |", os.path.getsize(HERE + "everything-in-one.md"), "bytes")
+    f.write("- The AI research library folder (" + LIBRARY + ") may grow to 100 MB of research pages written by an AI chatbot on its own so only the folder rules and index are joined here and the whole folder is joined in " + LIBRARY + "one-file/ai-research-library-all-in-one.md\n")
+print("everything-in-one parts:", [(os.path.basename(n), len(i), os.path.getsize(n)) for n, k, i in part_names])
 for n in sorted(GENERATED): print(n, os.path.getsize(n))
 
 # ai-research-library-all-in-one.md : every page of the AI research library in one Markdown file, kept inside the library folder
-import glob
 LIB_ONE = LIBRARY + "one-file/ai-research-library-all-in-one.md"
 os.makedirs(LIBRARY + "one-file", exist_ok=True)
 first = ["README.md", "index.md", "discoveries-from-each-batch.md"]

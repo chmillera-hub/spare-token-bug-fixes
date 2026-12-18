@@ -190107,6 +190107,9 @@ https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-res
 1-research-click-here-first/ai-research-library/source-texts/the-tempest.txt (100675 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-tempest.txt
 
+1-research-click-here-first/ai-research-library/source-texts/the-tenant-of-wildfell-hall.txt (957003 bytes)
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-tenant-of-wildfell-hall.txt
+
 1-research-click-here-first/ai-research-library/source-texts/the-time-machine.txt (181720 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-time-machine.txt
 

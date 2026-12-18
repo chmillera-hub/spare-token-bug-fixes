@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3557,
- "total_bytes": 442968278,
+ "file_count": 3563,
+ "total_bytes": 444417630,
  "files": [
   {
    "path": ".gitignore",
@@ -2555,6 +2555,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/hard-times-aw-a-muddle.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/hard-times-by-twelve-oclock-at-noon.md",
+   "title": "By twelve o'clock at noon",
+   "bytes": 53832,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/hard-times-by-twelve-oclock-at-noon.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/hard-times-by-twelve-oclock-at-noon.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/hard-times-girl-number-twenty-unable-to-define-a-horse.md",
    "title": "Girl number twenty unable to define a horse",
    "bytes": 13154,
@@ -3149,6 +3158,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-lear-each-man-have-enough.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-lear-loves-not-love.md",
+   "title": "Love's not love",
+   "bytes": 39181,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/king-lear-loves-not-love.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-lear-loves-not-love.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-lear-no-cause-no-cause.md",
    "title": "No cause, no cause",
    "bytes": 9740,
@@ -3372,6 +3390,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-nothing-for-the-spent-toiler-to-do.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-nothing-for-the-spent-toiler-to-do.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-she-might-lead-him-on.md",
+   "title": "She might lead him on",
+   "bytes": 47906,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-she-might-lead-him-on.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-she-might-lead-him-on.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-such-a-evnly-place.md",
@@ -3734,6 +3761,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/men-losing-close-friends.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-a-pledge-to-do-i-know-not-what.md",
+   "title": "A pledge to do I know not what",
+   "bytes": 49952,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-a-pledge-to-do-i-know-not-what.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-a-pledge-to-do-i-know-not-what.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-anterooms-and-winding-passages.md",
    "title": "Anterooms and winding passages",
    "bytes": 11915,
@@ -4033,7 +4069,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 10837869,
+   "bytes": 11089592,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -5271,6 +5307,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-tempest-to-feed-my-innocent-people.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-tempest-to-feed-my-innocent-people.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-tenant-of-wildfell-hall-a-confiscation-of-property.md",
+   "title": "A confiscation of property",
+   "bytes": 46664,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-tenant-of-wildfell-hall-a-confiscation-of-property.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-tenant-of-wildfell-hall-a-confiscation-of-property.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-threat-scale-and-the-witness-who-holds-a-key.md",
@@ -6666,6 +6711,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-tempest.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-tempest.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-tenant-of-wildfell-hall.txt",
+   "title": "the-tenant-of-wildfell-hall.txt",
+   "bytes": 957003,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-tenant-of-wildfell-hall.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-tenant-of-wildfell-hall.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/the-time-machine.txt",
@@ -27190,7 +27244,7 @@
   {
    "path": "boring-things/download-everything/build-download-files.py",
    "title": "build-download-files.py",
-   "bytes": 11156,
+   "bytes": 14247,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/build-download-files.py",
