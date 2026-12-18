@@ -104,6 +104,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - cymbeline-here-is-money-for-my-meat.md
 - david-copperfield-a-lone-lorn-creetur.md
 - david-copperfield-be-umble-and-youll-get-on.md
+- david-copperfield-hurt-his-feelings.md
 - david-copperfield-i-should-wash-him.md
 - david-copperfield-no-advice-no-counsel-no-encouragement.md
 - david-copperfield-that-mans-been-a-waitin-for-a-answer.md
@@ -256,6 +257,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - king-henry-iv-part-2-smoky-cribs.md
 - king-henry-v-for-pax-of-little-price.md
 - king-henry-v-the-king-is-but-a-man.md
+- king-henry-v-their-cheeks-are-paper.md
 - king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md
 - king-henry-vi-part-2-poor-mens-causes.md
 - king-henry-vi-part-3-poor-harmless-lambs.md
@@ -307,6 +309,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - lonely-at-work.md
 - looked-at-as-though-air.md
 - loves-labours-lost-visit-the-speechless-sick.md
+- macbeth-i-have-done-no-harm.md
 - macbeth-i-must-also-feel-it-as-a-man.md
 - macbeth-more-needs-she-the-divine.md
 - macbeth-the-patient-must-minister-to-himself.md
@@ -344,6 +347,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - nowhere-to-just-sit-together.md
 - nowhere-to-use-the-bathroom.md
 - oliver-twist-a-long-grace-over-the-short-commons.md
+- oliver-twist-a-peal-of-joy.md
 - oliver-twist-do-not-make-me-steal.md
 - oliver-twist-give-the-paupers-exactly-what-they-dont-want.md
 - oliver-twist-none-relieved-him.md
@@ -474,6 +478,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-taming-of-the-shrew-starved-for-meat.md
 - the-tempest-do-you-love-me-master.md
 - the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md
+- the-tempest-let-them-be-hunted-soundly.md
 - the-tempest-mine-would-sir-were-i-human.md
 - the-tempest-strange-bed-fellows.md
 - the-tempest-the-isle-is-full-of-noises.md
@@ -591,8 +596,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (39 pages):
+### Added 17 December 2026 (44 pages):
 
+- [Hurt his feelings and lost him his situation](david-copperfield-hurt-his-feelings.md): a mega deep dive on Mr. Mell in David Copperfield chapter 7 who is mocked for his poverty and called a beggar by the school's favourite and fired on the spot when the favourite reveals that his mother lives in an alms-house and on Traddles caned for crying while the school cheers. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [A peal of joy from the populace](oliver-twist-a-peal-of-joy.md): a mega deep dive on Fagin's trial and last night in Oliver Twist chapter 52 where a packed courtroom shows him no sympathy and a crowd cheers the news that he will hang and a boy offers to pray and talk with him till morning. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Their cheeks are paper](king-henry-v-their-cheeks-are-paper.md): a mega deep dive on King Henry V act 2 scene 2 where a king who knows of a paid plot against his life traps three lords with their own advice against mercy and sends them to their deaths before sailing for war. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Let them be hunted soundly](the-tempest-let-them-be-hunted-soundly.md): a mega deep dive on The Tempest act 4 scene 1 where Caliban leads two drunk men to murder Prospero in his sleep and the master answers with bait and spirit hounds and ordered cramps. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [I have done no harm](macbeth-i-have-done-no-harm.md): a mega deep dive on Macbeth act 4 scene 2 where Lady Macduff left behind by her fleeing husband talks with her son about birds and traitors and receives a warning that leaves too soon before murderers stab the boy. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [We heard it all](hamlet-we-heard-it-all.md): a mega deep dive on Ophelia used as bait in Hamlet act 3 scene 1 while her father and the king hide to watch and on Hamlet denying his gifts and ordering her to a nunnery again and again and on her father telling her afterward that her account is not needed because they heard it all. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Do not make me steal](oliver-twist-do-not-make-me-steal.md): a mega deep dive on Bill Sikes forcing Oliver through a small window at gunpoint in Oliver Twist chapter 22 and on Oliver's secret resolve to run upstairs and warn the family before frightened servants shoot him in the dark. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Why will they sell that cursed drink](black-beauty-why-will-they-sell-that-cursed-drink.md): a mega deep dive on the groom Reuben Smith in Black Beauty chapters 25 and 26 who breaks his promise at an inn and whips Black Beauty at a gallop over sharp stones until the horse falls and the man dies and on his widow and six little ones losing their home to the workhouse. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -1910,6 +1920,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Hurt his feelings and lost him his situation](david-copperfield-hurt-his-feelings.md): a mega deep dive on Mr. Mell in David Copperfield chapter 7 who is mocked for his poverty and called a beggar by the school's favourite and fired on the spot when the favourite reveals that his mother lives in an alms-house and on Traddles caned for crying while the school cheers. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [A peal of joy from the populace](oliver-twist-a-peal-of-joy.md): a mega deep dive on Fagin's trial and last night in Oliver Twist chapter 52 where a packed courtroom shows him no sympathy and a crowd cheers the news that he will hang and a boy offers to pray and talk with him till morning. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Their cheeks are paper](king-henry-v-their-cheeks-are-paper.md): a mega deep dive on King Henry V act 2 scene 2 where a king who knows of a paid plot against his life traps three lords with their own advice against mercy and sends them to their deaths before sailing for war. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Let them be hunted soundly](the-tempest-let-them-be-hunted-soundly.md): a mega deep dive on The Tempest act 4 scene 1 where Caliban leads two drunk men to murder Prospero in his sleep and the master answers with bait and spirit hounds and ordered cramps. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [I have done no harm](macbeth-i-have-done-no-harm.md): a mega deep dive on Macbeth act 4 scene 2 where Lady Macduff left behind by her fleeing husband talks with her son about birds and traitors and receives a warning that leaves too soon before murderers stab the boy. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [We heard it all](hamlet-we-heard-it-all.md): a mega deep dive on Ophelia used as bait in Hamlet act 3 scene 1 while her father and the king hide to watch and on Hamlet denying his gifts and ordering her to a nunnery again and again and on her father telling her afterward that her account is not needed because they heard it all. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Do not make me steal](oliver-twist-do-not-make-me-steal.md): a mega deep dive on Bill Sikes forcing Oliver through a small window at gunpoint in Oliver Twist chapter 22 and on Oliver's secret resolve to run upstairs and warn the family before frightened servants shoot him in the dark. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Why will they sell that cursed drink](black-beauty-why-will-they-sell-that-cursed-drink.md): a mega deep dive on the groom Reuben Smith in Black Beauty chapters 25 and 26 who breaks his promise at an inn and whips Black Beauty at a gallop over sharp stones until the horse falls and the man dies and on his widow and six little ones losing their home to the workhouse. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -2459,6 +2474,19 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, eighth batch on violent and disturbing passages played as flourishing games: a poor teacher fired for his mother's poverty and an old man cheered toward the gallows and three lords trapped by their own advice and drunk plotters hunted by spirit hounds and a mother and son left alone with murderers:
+
+- **A secret shared in admiration can become a weapon in someone else's hand:** David tells Steerforth about Mr. Mell's mother in the alms-house and Steerforth uses the story to cost Mr. Mell his post which means a person's private need for shelter can be turned against that person by anyone who hears about the need and wants to win a fight.
+- **Punishing tears teaches a whole room to mask grief:** Mr. Creakle canes Traddles for crying while the other boys cheer which means a person with power who beats one mourner teaches every watcher that sorrow at an injustice is dangerous to show.
+- **A crowd can surround a person and leave him completely alone:** Fagin stands in a courtroom paved with faces and finds no sympathy in any of them which means being watched by many people is not the same as being seen by one.
+- **Cheering a death sentence teaches that killing can be good news:** the peal of joy outside the court greets the news that an old man will hang on Monday which means a crowd that celebrates a killing spreads that lesson to every listener on the street.
+- **A person's words against mercy can be collected and turned into the trap that kills them:** Henry uses the three lords' advice to punish a drunk man as his reason to deny them mercy which means a person with power can gather someone's words for later use and the habit of urging harshness toward others can return to the speaker.
+- **Confession under a death sentence changes nothing when the killing is already decided:** the three lords repent fully and are led away to die anyway which means demanding remorse from a person who will be killed regardless is a ritual for the watchers and not a path to anyone's survival.
+- **Calling someone a born devil gives the namer permission for any cruelty:** Prospero declares that nurture can never stick on Caliban and then orders cramps to grind his joints which means a label that says a person cannot change clears the way for treating that person as a target.
+- **Trading one master for another keeps a person in servitude:** Caliban offers to be Stephano's foot-licker to escape Prospero and ends up loaded with stolen clothes under a threat of exile which means a person who has known no bond except servitude may picture freedom as a kinder master.
+- **A warning without a way out leaves the fear and none of the shelter:** the messenger at Fife tells Lady Macduff to flee and then runs before naming a place to go which means a person who warns someone in danger helps most by staying long enough to offer a road and a roof.
+- **Dehumanizing words spoken right before violence clear the path for the blow:** the murderer calls Lady Macduff's son an egg and a fry of treachery before stabbing him which means the labels that strip a person of humanity are often the last step before the violence.
 
 ## Mega deep dives, seventh batch on violent and disturbing passages played as flourishing games: a young woman used as bait and a boy pushed through a window at gunpoint and a groom's last ride and a husband bound as a madman and a soldier provoked into exile:
 
@@ -14968,6 +14996,422 @@ If you get a little power, you can ask the person below you what's going on befo
 ## Source:
 
 Charles Dickens, *David Copperfield*, chapter 39. Project Gutenberg ebook 766. The full text is in [source-texts/david-copperfield.txt](../source-texts/david-copperfield.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-hurt-his-feelings.md
+
+# Hurt his feelings and lost him his situation
+
+**Emotional energy:** Hot and shaming and sick because a room full of schoolboys mocks a poor teacher's worn boots and old coat and his mother and the favoured pupil calls the teacher a beggar in front of the whole school and then tells the principal that the teacher's mother lives on charity in an alms-house and the principal fires the teacher on the spot and the teacher walks out with his flute under his arm and the principal canes the one boy who cried and the whole school gives three cheers.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what Mr. Mell and the boys and the principal needed and how mockery and a leaked secret and a firing took a poor man's wages and what moves could have kept Mr. Mell fed and housed and heard.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. The page names the mockery and the firing and the caning plainly because a man losing his wages and a boy beaten for crying are harms to real minds and bodies.
+
+1. [The passage](#the-passage)
+2. [Mimicking his poverty](#mimicking-his-poverty)
+3. [How can you do it to me boys](#how-can-you-do-it-to-me-boys)
+4. [Sit down yourself](#sit-down-yourself)
+5. [The power you can establish over any mind here](#the-power-you-can-establish-over-any-mind-here)
+6. [An impudent beggar](#an-impudent-beggar)
+7. [It would have saved me something sir](#it-would-have-saved-me-something-sir)
+8. [His mother lives on charity in an alms-house](#his-mother-lives-on-charity-in-an-alms-house)
+9. [Yes I thought so](#yes-i-thought-so)
+10. [We'll part if you please](#well-part-if-you-please)
+11. [Ashamed of what you have done today](#ashamed-of-what-you-have-done-today)
+12. [Caned Tommy Traddles for being discovered in tears](#caned-tommy-traddles-for-being-discovered-in-tears)
+13. [Hurt his feelings and lost him his situation](#hurt-his-feelings-and-lost-him-his-situation)
+14. [Take care that he gets some money](#take-care-that-he-gets-some-money)
+15. [A rehearsal in the schoolroom](#a-rehearsal-in-the-schoolroom)
+16. [The flourishing game at Salem House](#the-flourishing-game-at-salem-house)
+17. [An evil genius and a speaker in a restaurant kitchen](#an-evil-genius-and-a-speaker-in-a-restaurant-kitchen)
+18. [Through Steerforth's side](#through-steerforths-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A flute under his arm](#a-flute-under-his-arm)
+
+---
+
+## The passage:
+
+**Charles Dickens · *David Copperfield* · Chapter 7 · My First Half at Salem House**
+
+David Copperfield is a young boy whose stepfather Mr. Murdstone sent him away to Salem House which is a boarding school near London run by Mr. Creakle who canes the boys nearly every day. Mr. Mell is the poor assistant master who met David at the coach office in London and on the way to the school took David to an alms-house where Mr. Mell's mother lives and where David ate his breakfast while Mr. Mell played her the flute. David told the story of that visit to James Steerforth who is an older pupil that David admires and that Mr. Creakle treats as a favourite because Steerforth's mother is a rich widow. Tommy Traddles is a boy who is caned so often that he draws skeletons on his slate to get through the pain. One morning Mr. Creakle stays in his rooms because he is ill and the boys run wild while Mr. Mell tries to keep the lessons going with David standing beside his desk.
+
+[Read lines 4240–4494 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/david-copperfield.txt#L4240-L4494) · [Project Gutenberg 766](https://www.gutenberg.org/ebooks/766)
+
+> Boys started in and out of their places, playing at puss in the corner
+> with other boys; there were laughing boys, singing boys, talking boys,
+> dancing boys, howling boys; boys shuffled with their feet, boys whirled
+> about him, grinning, making faces, mimicking him behind his back and
+> before his eyes; mimicking his poverty, his boots, his coat, his mother,
+> everything belonging to him that they should have had consideration for.
+>
+> ‘Silence!’ cried Mr. Mell, suddenly rising up, and striking his desk
+> with the book. ‘What does this mean! It’s impossible to bear it. It’s
+> maddening. How can you do it to me, boys?’
+>
+> It was my book that he struck his desk with; and as I stood beside him,
+> following his eye as it glanced round the room, I saw the boys all stop,
+> some suddenly surprised, some half afraid, and some sorry perhaps.
+>
+> Steerforth’s place was at the bottom of the school, at the opposite end
+> of the long room. He was lounging with his back against the wall, and
+> his hands in his pockets, and looked at Mr. Mell with his mouth shut up
+> as if he were whistling, when Mr. Mell looked at him.
+>
+> ‘Silence, Mr. Steerforth!’ said Mr. Mell.
+>
+> ‘Silence yourself,’ said Steerforth, turning red. ‘Whom are you talking
+> to?’
+>
+> ‘Sit down,’ said Mr. Mell.
+>
+> ‘Sit down yourself,’ said Steerforth, ‘and mind your business.’
+>
+> There was a titter, and some applause; but Mr. Mell was so white, that
+> silence immediately succeeded; and one boy, who had darted out behind
+> him to imitate his mother again, changed his mind, and pretended to want
+> a pen mended.
+>
+> ‘If you think, Steerforth,’ said Mr. Mell, ‘that I am not acquainted
+> with the power you can establish over any mind here’--he laid his hand,
+> without considering what he did (as I supposed), upon my head--‘or that
+> I have not observed you, within a few minutes, urging your juniors on to
+> every sort of outrage against me, you are mistaken.’
+>
+> ‘I don’t give myself the trouble of thinking at all about you,’ said
+> Steerforth, coolly; ‘so I’m not mistaken, as it happens.’
+>
+> ‘And when you make use of your position of favouritism here, sir,’
+> pursued Mr. Mell, with his lip trembling very much, ‘to insult a
+> gentleman--’
+>
+> ‘A what?--where is he?’ said Steerforth.
+>
+> Here somebody cried out, ‘Shame, J. Steerforth! Too bad!’ It was
+> Traddles; whom Mr. Mell instantly discomfited by bidding him hold his
+> tongue. --‘To insult one who is not fortunate in life, sir, and who
+> never gave you the least offence, and the many reasons for not insulting
+> whom you are old enough and wise enough to understand,’ said Mr. Mell,
+> with his lips trembling more and more, ‘you commit a mean and base
+> action. You can sit down or stand up as you please, sir. Copperfield, go
+> on.’
+>
+> ‘Young Copperfield,’ said Steerforth, coming forward up the room,
+> ‘stop a bit. I tell you what, Mr. Mell, once for all. When you take the
+> liberty of calling me mean or base, or anything of that sort, you are
+> an impudent beggar. You are always a beggar, you know; but when you do
+> that, you are an impudent beggar.’
+>
+> I am not clear whether he was going to strike Mr. Mell, or Mr. Mell was
+> going to strike him, or there was any such intention on either side.
+> I saw a rigidity come upon the whole school as if they had been turned
+> into stone, and found Mr. Creakle in the midst of us, with Tungay at his
+> side, and Mrs. and Miss Creakle looking in at the door as if they were
+> frightened. Mr. Mell, with his elbows on his desk and his face in his
+> hands, sat, for some moments, quite still.
+>
+> ‘Mr. Mell,’ said Mr. Creakle, shaking him by the arm; and his whisper
+> was so audible now, that Tungay felt it unnecessary to repeat his words;
+> ‘you have not forgotten yourself, I hope?’
+>
+> ‘No, sir, no,’ returned the Master, showing his face, and shaking his
+> head, and rubbing his hands in great agitation. ‘No, sir. No. I have
+> remembered myself, I--no, Mr. Creakle, I have not forgotten myself, I--I
+> have remembered myself, sir. I--I--could wish you had remembered me a
+> little sooner, Mr. Creakle. It--it--would have been more kind, sir, more
+> just, sir. It would have saved me something, sir.’
+>
+> Mr. Creakle, looking hard at Mr. Mell, put his hand on Tungay’s
+> shoulder, and got his feet upon the form close by, and sat upon the
+> desk. After still looking hard at Mr. Mell from his throne, as he
+> shook his head, and rubbed his hands, and remained in the same state of
+> agitation, Mr. Creakle turned to Steerforth, and said:
+>
+> ‘Now, sir, as he don’t condescend to tell me, what is this?’
+>
+> Steerforth evaded the question for a little while; looking in scorn and
+> anger on his opponent, and remaining silent. I could not help thinking
+> even in that interval, I remember, what a noble fellow he was in
+> appearance, and how homely and plain Mr. Mell looked opposed to him.
+>
+> ‘What did he mean by talking about favourites, then?’ said Steerforth at
+> length.
+>
+> ‘Favourites?’ repeated Mr. Creakle, with the veins in his forehead
+> swelling quickly. ‘Who talked about favourites?’
+>
+> ‘He did,’ said Steerforth.
+>
+> ‘And pray, what did you mean by that, sir?’ demanded Mr. Creakle,
+> turning angrily on his assistant.
+>
+> ‘I meant, Mr. Creakle,’ he returned in a low voice, ‘as I said; that
+> no pupil had a right to avail himself of his position of favouritism to
+> degrade me.’
+>
+> ‘To degrade YOU?’ said Mr. Creakle. ‘My stars! But give me leave to ask
+> you, Mr. What’s-your-name’; and here Mr. Creakle folded his arms, cane
+> and all, upon his chest, and made such a knot of his brows that his
+> little eyes were hardly visible below them; ‘whether, when you talk
+> about favourites, you showed proper respect to me? To me, sir,’ said Mr.
+> Creakle, darting his head at him suddenly, and drawing it back again,
+> ‘the principal of this establishment, and your employer.’
+>
+> ‘It was not judicious, sir, I am willing to admit,’ said Mr. Mell. ‘I
+> should not have done so, if I had been cool.’
+>
+> Here Steerforth struck in.
+>
+> ‘Then he said I was mean, and then he said I was base, and then I called
+> him a beggar. If I had been cool, perhaps I shouldn’t have called him a
+> beggar. But I did, and I am ready to take the consequences of it.’
+>
+> Without considering, perhaps, whether there were any consequences to
+> be taken, I felt quite in a glow at this gallant speech. It made an
+> impression on the boys too, for there was a low stir among them, though
+> no one spoke a word.
+>
+> ‘I am surprised, Steerforth--although your candour does you honour,’
+> said Mr. Creakle, ‘does you honour, certainly--I am surprised,
+> Steerforth, I must say, that you should attach such an epithet to any
+> person employed and paid in Salem House, sir.’
+>
+> Steerforth gave a short laugh.
+>
+> ‘That’s not an answer, sir,’ said Mr. Creakle, ‘to my remark. I expect
+> more than that from you, Steerforth.’
+>
+> If Mr. Mell looked homely, in my eyes, before the handsome boy, it would
+> be quite impossible to say how homely Mr. Creakle looked. ‘Let him deny
+> it,’ said Steerforth.
+>
+> ‘Deny that he is a beggar, Steerforth?’ cried Mr. Creakle. ‘Why, where
+> does he go a-begging?’
+>
+> ‘If he is not a beggar himself, his near relation’s one,’ said
+> Steerforth. ‘It’s all the same.’
+>
+> He glanced at me, and Mr. Mell’s hand gently patted me upon the
+> shoulder. I looked up with a flush upon my face and remorse in my heart,
+> but Mr. Mell’s eyes were fixed on Steerforth. He continued to pat me
+> kindly on the shoulder, but he looked at him.
+>
+> ‘Since you expect me, Mr. Creakle, to justify myself,’ said Steerforth,
+> ‘and to say what I mean,--what I have to say is, that his mother lives
+> on charity in an alms-house.’
+>
+> Mr. Mell still looked at him, and still patted me kindly on the
+> shoulder, and said to himself, in a whisper, if I heard right: ‘Yes, I
+> thought so.’
+>
+> Mr. Creakle turned to his assistant, with a severe frown and laboured
+> politeness:
+>
+> ‘Now, you hear what this gentleman says, Mr. Mell. Have the goodness, if
+> you please, to set him right before the assembled school.’
+>
+> ‘He is right, sir, without correction,’ returned Mr. Mell, in the midst
+> of a dead silence; ‘what he has said is true.’
+>
+> ‘Be so good then as declare publicly, will you,’ said Mr. Creakle,
+> putting his head on one side, and rolling his eyes round the school,
+> ‘whether it ever came to my knowledge until this moment?’
+>
+> ‘I believe not directly,’ he returned.
+>
+> ‘Why, you know not,’ said Mr. Creakle. ‘Don’t you, man?’
+>
+> ‘I apprehend you never supposed my worldly circumstances to be very
+> good,’ replied the assistant. ‘You know what my position is, and always
+> has been, here.’
+>
+> ‘I apprehend, if you come to that,’ said Mr. Creakle, with his veins
+> swelling again bigger than ever, ‘that you’ve been in a wrong position
+> altogether, and mistook this for a charity school. Mr. Mell, we’ll part,
+> if you please. The sooner the better.’
+>
+> ‘There is no time,’ answered Mr. Mell, rising, ‘like the present.’
+>
+> ‘Sir, to you!’ said Mr. Creakle.
+>
+> ‘I take my leave of you, Mr. Creakle, and all of you,’ said Mr. Mell,
+> glancing round the room, and again patting me gently on the shoulders.
+> ‘James Steerforth, the best wish I can leave you is that you may come to
+> be ashamed of what you have done today. At present I would prefer to see
+> you anything rather than a friend, to me, or to anyone in whom I feel an
+> interest.’
+>
+> Once more he laid his hand upon my shoulder; and then taking his
+> flute and a few books from his desk, and leaving the key in it for his
+> successor, he went out of the school, with his property under his arm.
+> Mr. Creakle then made a speech, through Tungay, in which he thanked
+> Steerforth for asserting (though perhaps too warmly) the independence
+> and respectability of Salem House; and which he wound up by shaking
+> hands with Steerforth, while we gave three cheers--I did not quite know
+> what for, but I supposed for Steerforth, and so joined in them ardently,
+> though I felt miserable. Mr. Creakle then caned Tommy Traddles for
+> being discovered in tears, instead of cheers, on account of Mr. Mell’s
+> departure; and went back to his sofa, or his bed, or wherever he had
+> come from.
+>
+> We were left to ourselves now, and looked very blank, I recollect, on
+> one another. For myself, I felt so much self-reproach and contrition for
+> my part in what had happened, that nothing would have enabled me to keep
+> back my tears but the fear that Steerforth, who often looked at me, I
+> saw, might think it unfriendly--or, I should rather say, considering our
+> relative ages, and the feeling with which I regarded him, undutiful--if
+> I showed the emotion which distressed me. He was very angry with
+> Traddles, and said he was glad he had caught it.
+>
+> Poor Traddles, who had passed the stage of lying with his head upon the
+> desk, and was relieving himself as usual with a burst of skeletons, said
+> he didn’t care. Mr. Mell was ill-used.
+>
+> ‘Who has ill-used him, you girl?’ said Steerforth.
+>
+> ‘Why, you have,’ returned Traddles.
+>
+> ‘What have I done?’ said Steerforth.
+>
+> ‘What have you done?’ retorted Traddles. ‘Hurt his feelings, and lost
+> him his situation.’
+>
+> ‘His feelings?’ repeated Steerforth disdainfully. ‘His feelings will
+> soon get the better of it, I’ll be bound. His feelings are not like
+> yours, Miss Traddles. As to his situation--which was a precious one,
+> wasn’t it?--do you suppose I am not going to write home, and take care
+> that he gets some money? Polly?’
+>
+> We thought this intention very noble in Steerforth, whose mother was
+> a widow, and rich, and would do almost anything, it was said, that he
+> asked her. We were all extremely glad to see Traddles so put down,
+> and exalted Steerforth to the skies: especially when he told us, as he
+> condescended to do, that what he had done had been done expressly for
+> us, and for our cause; and that he had conferred a great boon upon us
+> by unselfishly doing it. But I must say that when I was going on with a
+> story in the dark that night, Mr. Mell’s old flute seemed more than once
+> to sound mournfully in my ears; and that when at last Steerforth was
+> tired, and I lay down in my bed, I fancied it playing so sorrowfully
+> somewhere, that I was quite wretched.
+
+### Mimicking his poverty:
+
+The boys whirl around Mr. Mell and mimic him behind his back and before his eyes and the book lists what they mock as his poverty and his boots and his coat and his mother which means a crowd of boys turns a man's lack of money into a show. Mr. Mell's worn boots and old coat are the visible marks of low wages because an assistant master at Salem House is paid so little that he cannot replace his boots or his coat. David names the mocked things as everything belonging to Mr. Mell that the boys "should have had consideration for" which means the grown narrator looking back sees the cruelty that the boy in the room joined. The library's rules ask that harm be traced down to the body and the chain here runs from mockery to a man's standing in the schoolroom and from his standing to the wages that feed him. A crowd laughing at a poor man's boots teaches every boy in the room that poverty is a reason for contempt and that lesson can follow those boys into every workplace they enter as men.
+
+### How can you do it to me boys:
+
+Mr. Mell rises and strikes his desk with a book and cries that the noise is impossible to bear and maddening and asks the boys how they can do it to him. The question is a plea for connection because a man who asks a room full of boys how they can treat him this way is asking them to see him as a person with feelings. The book Mr. Mell strikes the desk with is the book David was reading aloud which means the blow lands on wood and not on any boy and the man's frustration goes into sound instead of into a hand raised against someone. Some boys stop surprised and some half afraid and some sorry perhaps which means Mr. Mell's cry reaches part of the room for a moment. A pro-human reading honours the question because Mr. Mell names his suffering out loud in front of the people causing his suffering instead of hiding his pain behind a stern face.
+
+### Sit down yourself:
+
+Steerforth lounges against the back wall with his hands in his pockets and when Mr. Mell tells him to be silent Steerforth turns red and answers silence yourself and then sit down yourself and mind your business. The answer is a public refusal to treat the assistant master as anyone with standing because Steerforth hands Mr. Mell's own words back to him like a mirror held up for the room to laugh at. The titter and the applause from the room show that the boys read Steerforth's words as permission which means one favoured boy's contempt spreads through a crowd in a heartbeat. A boy who had darted out behind Mr. Mell to imitate his mother again stops and pretends to want a pen mended because Mr. Mell has turned so white that silence falls. The whiteness of Mr. Mell's face is the body's report of what the mockery costs him because a man laughed at for his mother's poverty feels the blood leave his face in front of the whole school.
+
+### The power you can establish over any mind here:
+
+Mr. Mell tells Steerforth that he knows the power Steerforth can establish over any mind in the school and that he has watched Steerforth urging the younger boys on to every sort of outrage against him. Mr. Mell lays his hand on David's head as he speaks which means the man reaches for the nearest boy as if for a steadying touch while he names the force arrayed against him. The naming is accurate because the book shows Steerforth's laughter setting off the room's laughter and Steerforth's favour deciding which boys feel safe. Mr. Mell calls Steerforth's conduct "a mean and base action" and those words are the strongest weapon Mr. Mell reaches for because the man answers mockery with a moral judgement and not with a cane. Steerforth replies that he does not give himself the trouble of thinking about Mr. Mell at all which means the opponent's tool in this exchange is the claim that Mr. Mell is not worth a single thought.
+
+### An impudent beggar:
+
+Steerforth walks up the room and tells Mr. Mell that whenever Mr. Mell calls him mean or base Mr. Mell is an impudent beggar and that Mr. Mell is a beggar in any case. The word beggar takes Mr. Mell's lack of money and turns the lack into a label that strips him of the right to correct anyone which means poverty becomes the reason his words do not count. David cannot tell whether Steerforth was about to strike Mr. Mell or Mr. Mell was about to strike Steerforth and the whole school goes rigid as stone which means the room stands one breath away from a fight. Traddles alone calls out shame on Steerforth and Mr. Mell tells Traddles to hold his tongue which means the one boy who defends the teacher gets silenced by the teacher he defended. The label of beggar works as a livelihood-destroying label because in the next minutes the label reaches the employer who decides whether Mr. Mell keeps his wages and his bed.
+
+### It would have saved me something sir:
+
+Mr. Creakle appears with his man Tungay and shakes Mr. Mell by the arm and asks whether Mr. Mell has forgotten himself and Mr. Mell answers in great agitation that he has remembered himself and that he could wish Mr. Creakle had remembered him a little sooner. The answer is the most fully expressive sentence in the passage because Mr. Mell tells the man who pays him that earlier attention would have been more kind and more just and would have saved him something. A reader can feel the stammer in the broken phrases because the man's breath catches as he speaks to the person who controls his wages. Mr. Mell's complaint names a pattern of neglect because a principal who stays in his rooms while boys torment his assistant leaves the assistant alone against the crowd. Mr. Creakle answers by climbing onto the desk and looking down at Mr. Mell from what David calls his throne which means the employer meets a plea for kindness with a display of height and power.
+
+### His mother lives on charity in an alms-house:
+
+Steerforth tells Mr. Creakle that if Mr. Mell is not a beggar himself his near relation is one and then says that Mr. Mell's mother lives on charity in an alms-house. The secret reached Steerforth through David because David told Steerforth about the visit to the alms-house on his first morning and now David looks up with a flush on his face and remorse in his heart. The exposure uses an old woman's poverty as a weapon against her son which means a woman who is nowhere near the schoolroom gets dragged into the fight to make her son look unworthy. A pro-human reading names the chain of harm because a mother's need for shelter in an alms-house becomes the reason her son loses the wages that might help keep her fed. David's remorse shows how a boy who shares a secret with a friend he admires can find the secret turned into a blade in front of the whole school.
+
+### Yes I thought so:
+
+While Steerforth speaks Mr. Mell keeps patting David gently on the shoulder and looks at Steerforth and whispers to himself that he thought so. The patting is the gentlest motion in the passage because Mr. Mell comforts the very boy whose talk exposed his mother. Here is a possibility since the book gives no reason for the whisper: Mr. Mell may have guessed long before that David would tell Steerforth and may have expected that the secret would one day be used against him. The whisper suggests a man who has lived so long with contempt for his poverty that the exposure arrives as a blow he had already braced for. Mr. Mell then tells Mr. Creakle that Steerforth is right without correction and that what Steerforth said is true which means Mr. Mell refuses to deny his mother even when a denial might save his wages.
+
+### We'll part if you please:
+
+Mr. Creakle asks Mr. Mell to declare publicly whether the alms-house ever reached Mr. Creakle's knowledge and then tells Mr. Mell that he has mistaken Salem House for a charity school and that the two of them will part and the sooner the better. The phrase about parting is a polite wrapper around a firing which means a man loses the wages that pay for his food and his lodging in one sentence spoken in front of the boys. Mr. Creakle's question about what he knew shows the principal protecting his own reputation first because he wants the school to hear that he did not knowingly employ the son of a woman in an alms-house. Mr. Mell answers that there is no time like the present and rises which means he takes his leave with the one dignity the room leaves him. The library's rules ask that money loss be named as the bodily harm that follows so the translation is that a man who loses his post without notice may soon lack a bed and a meal and may have nothing left to help his mother.
+
+### Ashamed of what you have done today:
+
+Mr. Mell takes his leave and tells Steerforth that the best wish he can leave him is that Steerforth may one day feel ashamed of what he has done today and that for now Mr. Mell would rather see Steerforth anything but a friend to him or to anyone he cares about. The wish is a nonviolent parting move because Mr. Mell answers the loss of his livelihood with a hope that Steerforth's conscience will wake. Mr. Mell lays his hand on David's shoulder once more and takes his flute and a few books from his desk and leaves the key in the desk for his successor which means a man stripped of his post in public leaves his workplace in order. The flute matters because the flute is the instrument Mr. Mell played for his mother at the alms-house and now the flute leaves the school under his arm with the rest of his property. The key left in the desk shows a man caring for the next person who will sit at that desk even as the room prepares to cheer his removal.
+
+### Caned Tommy Traddles for being discovered in tears:
+
+Mr. Creakle makes a speech through Tungay thanking Steerforth for asserting the independence and respectability of Salem House and shakes Steerforth's hand while the boys give three cheers and then Mr. Creakle canes Traddles for being found in tears instead of cheers. The caning is a beating for grief because a boy who cries when a kind teacher is driven out gets struck for the tears on his face. The library's rules hold that a person may voice sorrow at any moment and the caning teaches every boy in the room the opposite lesson because sorrow at an injustice earns pain at Salem House. David joins the cheers ardently while feeling miserable which means the boy masks his own grief because the crowd and the principal reward cheering. The speech praising Steerforth turns a boy's cruelty into a defence of the school's respectability which means the people with power rename the harm as a service.
+
+### Hurt his feelings and lost him his situation:
+
+Traddles lifts his head from the desk and says that Mr. Mell was ill-used and when Steerforth demands who ill-used him Traddles answers that Steerforth did and names the harm as hurting Mr. Mell's feelings and losing him his situation. Traddles's sentence is the clearest account of the harm in the whole passage because a beaten boy names both the wound to Mr. Mell's mind and the loss of the wages that feed Mr. Mell's body. Steerforth calls Traddles a girl and Miss Traddles and Polly which means the opponent answers a boy's tears and truth with mockery aimed at making tenderness shameful. Traddles relieves himself by drawing skeletons as he usually does after a caning which means the boy's own way of carrying pain is a pencil and a slate. The library honours Traddles because a boy who has just been caned for crying speaks up anyway and tells the most admired boy in the school exactly what he did.
+
+### Take care that he gets some money:
+
+Steerforth says that Mr. Mell's feelings will soon get the better of the blow and asks whether anyone supposes Steerforth is not going to write home and make sure Mr. Mell gets some money and the boys think the intention very noble. The offer treats a public humiliation and a lost livelihood as a debt that money can settle which means Steerforth's answer never touches the shame he caused. Here is a possibility since the book does not say whether any money reaches Mr. Mell: Steerforth may have meant the offer and his rich widowed mother may have sent a sum and the sum might have bought Mr. Mell food for a few weeks. The boys exalt Steerforth to the skies when he tells them he did everything for their sake which means the crowd forgives the cruelty the moment the cruel boy offers to pay. That night David hears Mr. Mell's old flute sounding mournfully in his ears and feels quite wretched which means the boy's conscience keeps the dismissed teacher in the dormitory after the man is gone.
+
+### A rehearsal in the schoolroom:
+
+*An invented rehearsal of the moment Steerforth calls Mr. Mell a beggar*
+
+In this invented version Mr. Mell sits down after Steerforth's words and speaks to the whole room in a low voice. Mr. Mell tells the boys that his boots are worn because Salem House pays him very little and that his mother lives in an alms-house because she grew old and poor and that he visits her on his free days and plays her the flute. Mr. Mell tells the boys that he wants the laughter about his mother to stop because his mother has done nothing to any of them and because hearing her mocked feels to him like a hand closing around his throat. Traddles says he will stop and two other boys look at the floor and the room goes quiet. Steerforth laughs alone for a moment and then stops because no one joins the laugh and Mr. Mell picks up David's book and asks David to go on reading.
+
+### The flourishing game at Salem House:
+
+A poor assistant master is mocked and exposed and fired in front of a school which means the scene can be played as a flourishing game where the goal is that Mr. Mell keeps food and a roof and his dignity and that his mother stays housed and that every boy in the room can grieve and speak without being beaten and where the opponents are a favoured pupil who uses mockery and a leaked secret and a principal who uses dismissal and the cane and a crowd that cheers for whoever holds power.
+
+**The opening score:** Food and shelter score low for Mr. Mell because his wages are so small that his boots and coat are worn and his mother lives on charity. Deep conversation scores low because the boys mock him and the principal stays in his rooms and the one boy who visited the alms-house with him has told the secret to the school's favourite. Traddles scores nothing on safety because he is caned nearly every day.
+
+**The book's first turn:** The boys' tool is mockery of Mr. Mell's poverty and his mother. Mr. Mell's answer is a cry for silence and a question asking the boys how they can treat him this way. Steerforth's counter is open defiance and the label of impudent beggar.
+
+**The book's second turn:** Mr. Creakle's tool is dismissal because he fires Mr. Mell the moment the alms-house is named. Mr. Mell's answer is to tell the truth about his mother and to leave his key for his successor and to wish Steerforth a waking conscience. The principal's next tool is the cane because Mr. Creakle beats Traddles for crying.
+
+**The book's third turn:** Steerforth's counter to Traddles's truth is ridicule and a promise of money. Traddles's answer is to name the harm plainly and to draw skeletons. David's answer is silence in the dormitory and a conscience that hears the flute.
+
+**An invented turn:** In this invented turn David stands up when Mr. Creakle asks Mr. Mell whether the principal knew about the alms-house and tells Mr. Creakle that David was the one who told Steerforth about the visit and that Mr. Mell had shown David nothing but kindness from the first morning. The principal's invented counter is the cane raised over David because a boy who contradicts the school's favourite in front of the principal becomes the next target.
+
+**Mr. Creakle's invented counter and the answer:** Mr. Creakle repeats the dismissal and sends David to his room which means the opponent adapts by isolating the new defender. The invented answer is a letter because David writes that night to his old nurse Peggotty and asks her to find Mr. Mell at the alms-house and to send him word of any house in Yarmouth that needs a teacher or a clerk.
+
+**A third invented turn:** In this invented turn Mr. Mell reaches London with his flute and no post and stands outside the alms-house afraid to tell his mother that he lost his wages. The invented answer is that he goes in and tells her everything and she tells him about a parish clerk who needs a man who writes a fair hand and the two of them sit together until evening which means a mother and son who have been shamed in public find a plan in each other's company.
+
+**The closing score:** In the book Mr. Mell leaves with his flute and his books and the school soon gets a new master from a grammar school who is introduced to Steerforth first. Food and shelter for Mr. Mell drop to an unknown score for most of the novel because the book leaves him walking out of the gate with no post. Near the end of the novel David reads in a newspaper from Australia that Doctor Mell runs a grammar school in a colonial town which means a man fired for his mother's poverty builds a life on the far side of the world. The open needs in the closing score belong to Traddles and every boy who remains at Salem House because the cane stays in Mr. Creakle's hand.
+
+### An evil genius and a speaker in a restaurant kitchen:
+
+*An invented conversation in a present-day restaurant kitchen where a dishwasher has just been fired after a regular customer mocked him*
+
+**The evil genius:** "He talked back to a customer. We had to let him go. It's nothing personal."
+
+**The speaker:** "Let him go means he loses Friday's pay and next month's rent. Nothing personal means you fired him because a man with money laughed at his shoes and he answered."
+
+**The evil genius:** "That customer spends a lot here. Somebody had to make a choice."
+
+**The speaker:** "You made the choice and the customer kept his table. He rents a room week to week and his mother is in a care home that he visits on Sundays. If I have money to spare after my own rent this week I am buying his groceries and I am asking my landlord whether the empty room downstairs can be his until he finds work."
+
+**The evil genius:** "You'll make yourself a target. People will think you're taking his side."
+
+**The speaker:** "I am on his side and on yours too because I would rather you sat down with him and heard what that customer said to him. I will sit at that table with both of you after closing and listen as long as the talk needs."
+
+### Through Steerforth's side:
+
+Here is a possibility drawn from what the book shows of Steerforth: Steerforth may have grown up as the one son of a rich widow who gave him whatever he asked for and may have learned that people around him would give way to him. A guess about his red face when Mr. Mell called his conduct mean and base is that a boy who has rarely heard no from anyone hears a poor man's correction as an insult to his station. His offer of money suggests a boy who knows one way to settle harm because money has settled every trouble in his life so far. His later choices in the novel tear a fisherman's family in Yarmouth apart and he drowns in a storm off that same shore which means the pattern David glimpses in the schoolroom grows larger as Steerforth grows older. None of these possibilities makes the word beggar anything other than a weapon aimed at a man's livelihood and every possibility shows a boy whose need for deep connection was met with money and praise and almost never with an adult who sat him down and named the harm he did.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Traddles call out shame might predict that other boys will join him. A reader who sees the veins swell in Mr. Creakle's forehead might predict that the principal will cane Steerforth for insolence.
+
+**An alternative route:** In a gentler invented branch Mr. Creakle hears the word beggar and tells the school that Mr. Mell's wages are low because Mr. Creakle set them low and that Mr. Mell will stay and will receive a better wage from this day. Mr. Creakle asks Steerforth whether he would be willing to hear Mr. Mell's story after lessons and Steerforth shrugs and agrees.
+
+**What really happens:** Mr. Mell is fired and leaves with his flute and the school cheers and Traddles is caned for crying and Steerforth takes some of the classes until a new master arrives. David forgets Mr. Mell for a time in his admiration for Steerforth and many years later learns from a newspaper that Mr. Mell became a respected schoolmaster in Australia.
+
+**Comparing the energies:** The gentle branch is quick and tidy because the man with the power over wages simply uses the power for good. The real route is cold and long because a poor man loses his post in one morning and the book carries him across an ocean before he finds a school of his own.
+
+### A flute under his arm:
+
+The schoolroom is empty after dark and the desk at the front has its key in the lock. I picture a few notes of an old flute drifting across a London street toward the window of an alms-house where an old woman waits for her son's next visit.
+
+Source: David Copperfield by Charles Dickens (1850) chapter 7 from Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766 with a local copy in [the source texts folder](../source-texts/david-copperfield.txt).
 
 
 ---
@@ -32128,6 +32572,375 @@ Source: William Shakespeare, King Henry V (about 1599), Act 4, Scene 1 and Scene
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-henry-v-their-cheeks-are-paper.md
+
+# Their cheeks are paper
+
+**Emotional energy:** Cold and smiling and sickening because a king who already knows that three of his closest lords have taken French gold to murder him asks their advice about a drunk man who shouted against him and the three men urge harsh punishment and then the king hands them papers that reveal the plot and watches the blood leave their faces and turns their own words against mercy and sends them away under guard to be killed and sails for a war in France that same night.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what King Henry and the three lords and the drunk prisoner and the soldiers waiting on the ships needed and how a paid plan to kill and a staged trap and three executions turned a council table into a place of death and what moves could have kept every person at the table alive and heard.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. The page names the plot to murder the king plainly and names the king's sentence just as plainly because both are plans to end human lives.
+
+1. [The passage](#the-passage)
+2. [Heart-grief and uneasiness](#heart-grief-and-uneasiness)
+3. [Enlarge the man committed yesterday](#enlarge-the-man-committed-yesterday)
+4. [Lest example breed](#lest-example-breed)
+5. [Chew'd swallow'd and digested](#chewd-swallowd-and-digested)
+6. [Read them and know I know your worthiness](#read-them-and-know-i-know-your-worthiness)
+7. [Their cheeks are paper](#their-cheeks-are-paper)
+8. [By your own counsel is suppress'd and kill'd](#by-your-own-counsel-is-suppressd-and-killd)
+9. [For a few light crowns](#for-a-few-light-crowns)
+10. [That knew'st the very bottom of my soul](#that-knewst-the-very-bottom-of-my-soul)
+11. [I will weep for thee](#i-will-weep-for-thee)
+12. [I repent my fault more than my death](#i-repent-my-fault-more-than-my-death)
+13. [Poor miserable wretches to your death](#poor-miserable-wretches-to-your-death)
+14. [Cheerly to sea](#cheerly-to-sea)
+15. [A rehearsal the night before](#a-rehearsal-the-night-before)
+16. [The flourishing game at Southampton](#the-flourishing-game-at-southampton)
+17. [An evil genius and a speaker in a security office](#an-evil-genius-and-a-speaker-in-a-security-office)
+18. [Through Scroop's side](#through-scroops-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [Papers on the council table](#papers-on-the-council-table)
+
+---
+
+## The passage:
+
+**William Shakespeare · *King Henry V* · Act II Scene II · Southampton · A council-chamber**
+
+Henry the Fifth is the King of England and he has claimed the crown of France and gathered an army at the port of Southampton to invade France. Agents of the French court have paid three English lords to murder Henry at Southampton before he sails and the three are Richard Earl of Cambridge and Henry Lord Scroop of Masham and Sir Thomas Grey of Northumberland. Scroop has been Henry's closest friend and the keeper of his private counsels. Henry's uncle Exeter and the lords Bedford and Westmorland have told the audience at the start of the scene that Henry learned of the plot through intercepted messages and that the three traitors do not know he knows.
+
+[Read lines 991–1214 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-v.txt#L991-L1214) · [Project Gutenberg 1521](https://www.gutenberg.org/ebooks/1521)
+
+>  Trumpets sound. Enter King Henry, Scroop, Cambridge and Grey.
+>
+> KING HENRY.
+> Now sits the wind fair, and we will aboard.
+> My Lord of Cambridge, and my kind Lord of Masham,
+> And you, my gentle knight, give me your thoughts.
+> Think you not that the powers we bear with us
+> Will cut their passage through the force of France,
+> Doing the execution and the act
+> For which we have in head assembled them?
+>
+> SCROOP.
+> No doubt, my liege, if each man do his best.
+>
+> KING HENRY.
+> I doubt not that, since we are well persuaded
+> We carry not a heart with us from hence
+> That grows not in a fair consent with ours,
+> Nor leave not one behind that doth not wish
+> Success and conquest to attend on us.
+>
+> CAMBRIDGE.
+> Never was monarch better fear’d and lov’d
+> Than is your Majesty. There’s not, I think, a subject
+> That sits in heart-grief and uneasiness
+> Under the sweet shade of your government.
+>
+> GREY.
+> True; those that were your father’s enemies
+> Have steep’d their galls in honey, and do serve you
+> With hearts create of duty and of zeal.
+>
+> KING HENRY.
+> We therefore have great cause of thankfulness,
+> And shall forget the office of our hand
+> Sooner than quittance of desert and merit
+> According to the weight and worthiness.
+>
+> SCROOP.
+> So service shall with steeled sinews toil,
+> And labour shall refresh itself with hope,
+> To do your Grace incessant services.
+>
+> KING HENRY.
+> We judge no less. Uncle of Exeter,
+> Enlarge the man committed yesterday,
+> That rail’d against our person. We consider
+> It was excess of wine that set him on,
+> And on his more advice we pardon him.
+>
+> SCROOP.
+> That’s mercy, but too much security.
+> Let him be punish’d, sovereign, lest example
+> Breed, by his sufferance, more of such a kind.
+>
+> KING HENRY.
+> O, let us yet be merciful.
+>
+> CAMBRIDGE.
+> So may your Highness, and yet punish too.
+>
+> GREY.
+> Sir,
+> You show great mercy if you give him life
+> After the taste of much correction.
+>
+> KING HENRY.
+> Alas, your too much love and care of me
+> Are heavy orisons ’gainst this poor wretch!
+> If little faults, proceeding on distemper,
+> Shall not be wink’d at, how shall we stretch our eye
+> When capital crimes, chew’d, swallow’d, and digested,
+> Appear before us? We’ll yet enlarge that man,
+> Though Cambridge, Scroop, and Grey, in their dear care
+> And tender preservation of our person,
+> Would have him punish’d. And now to our French causes.
+> Who are the late commissioners?
+>
+> CAMBRIDGE.
+> I one, my lord.
+> Your Highness bade me ask for it today.
+>
+> SCROOP.
+> So did you me, my liege.
+>
+> GREY.
+> And I, my royal sovereign.
+>
+> KING HENRY.
+> Then, Richard Earl of Cambridge, there is yours;
+> There yours, Lord Scroop of Masham; and, sir knight,
+> Grey of Northumberland, this same is yours.
+> Read them, and know I know your worthiness.
+> My Lord of Westmorland, and uncle Exeter,
+> We will aboard tonight.—Why, how now, gentlemen!
+> What see you in those papers that you lose
+> So much complexion?—Look ye, how they change!
+> Their cheeks are paper.—Why, what read you there,
+> That have so cowarded and chas’d your blood
+> Out of appearance?
+>
+> CAMBRIDGE.
+> I do confess my fault,
+> And do submit me to your Highness’ mercy.
+>
+> GREY, SCROOP.
+> To which we all appeal.
+
+*Henry turns on the three men:*
+
+> KING HENRY.
+> The mercy that was quick in us but late,
+> By your own counsel is suppress’d and kill’d.
+> You must not dare, for shame, to talk of mercy,
+> For your own reasons turn into your bosoms,
+> As dogs upon their masters, worrying you.
+> See you, my princes and my noble peers,
+> These English monsters! My Lord of Cambridge here,
+> You know how apt our love was to accord
+> To furnish him with an appertinents
+> Belonging to his honour; and this man
+> Hath, for a few light crowns, lightly conspir’d
+> And sworn unto the practices of France
+> To kill us here in Hampton; to the which
+> This knight, no less for bounty bound to us
+> Than Cambridge is, hath likewise sworn. But, O
+> What shall I say to thee, Lord Scroop? thou cruel,
+> Ingrateful, savage, and inhuman creature!
+> Thou that didst bear the key of all my counsels,
+> That knew’st the very bottom of my soul,
+> That almost mightst have coin’d me into gold,
+> Wouldst thou have practis’d on me for thy use,—
+> May it be possible that foreign hire
+> Could out of thee extract one spark of evil
+> That might annoy my finger? ’Tis so strange,
+> That, though the truth of it stands off as gross
+> As black and white, my eye will scarcely see it.
+
+*Henry's speech to Scroop runs through a long list of devils and then turns to what the betrayal has cost:*
+
+> O, how hast thou with jealousy infected
+> The sweetness of affiance! Show men dutiful?
+> Why, so didst thou. Seem they grave and learned?
+> Why, so didst thou. Come they of noble family?
+> Why, so didst thou. Seem they religious?
+> Why, so didst thou. Or are they spare in diet,
+> Free from gross passion or of mirth or anger,
+> Constant in spirit, not swerving with the blood,
+> Garnish’d and deck’d in modest complement,
+> Not working with the eye without the ear,
+> And but in purged judgement trusting neither?
+> Such and so finely bolted didst thou seem.
+> And thus thy fall hath left a kind of blot
+> To mark the full-fraught man and best indued
+> With some suspicion. I will weep for thee;
+> For this revolt of thine, methinks, is like
+> Another fall of man. Their faults are open.
+> Arrest them to the answer of the law;
+> And God acquit them of their practices!
+>
+> EXETER.
+> I arrest thee of high treason, by the name of Richard Earl of
+> Cambridge.
+> I arrest thee of high treason, by the name of Henry Lord Scroop of
+> Masham.
+> I arrest thee of high treason, by the name of Thomas Grey, knight, of
+> Northumberland.
+>
+> SCROOP.
+> Our purposes God justly hath discover’d,
+> And I repent my fault more than my death,
+> Which I beseech your Highness to forgive,
+> Although my body pay the price of it.
+>
+> CAMBRIDGE.
+> For me, the gold of France did not seduce,
+> Although I did admit it as a motive
+> The sooner to effect what I intended.
+> But God be thanked for prevention,
+> Which I in sufferance heartily will rejoice,
+> Beseeching God and you to pardon me.
+>
+> GREY.
+> Never did faithful subject more rejoice
+> At the discovery of most dangerous treason
+> Than I do at this hour joy o’er myself,
+> Prevented from a damned enterprise.
+> My fault, but not my body, pardon, sovereign.
+>
+> KING HENRY.
+> God quit you in his mercy! Hear your sentence.
+> You have conspir’d against our royal person,
+> Join’d with an enemy proclaim’d, and from his coffers
+> Received the golden earnest of our death;
+> Wherein you would have sold your king to slaughter,
+> His princes and his peers to servitude,
+> His subjects to oppression and contempt,
+> And his whole kingdom into desolation.
+> Touching our person seek we no revenge;
+> But we our kingdom’s safety must so tender,
+> Whose ruin you have sought, that to her laws
+> We do deliver you. Get you therefore hence,
+> Poor miserable wretches, to your death,
+> The taste whereof God of his mercy give
+> You patience to endure, and true repentance
+> Of all your dear offences! Bear them hence.
+>
+>  [_Exeunt Cambridge, Scroop and Grey, guarded._]
+
+### Heart-grief and uneasiness:
+
+Henry asks the three lords whether his army will cut its way through the force of France and Scroop answers that there is no doubt if each man does his best and Cambridge says that no monarch was ever better feared and loved and that not one subject sits in heart-grief and uneasiness under Henry's government. The flattery erases every suffering person in England because a lord who claims that no subject feels heart-grief is telling the king that hunger and grief and fear do not exist in his kingdom. Grey adds that the men who were enemies to Henry's father have steeped their galls in honey which means the three conspirators paint a picture of perfect loyalty while carrying a plan to kill the man they praise. The lie lands in a room where Henry already knows about the plot which means every sweet word from the three lords sinks them deeper into a trap they cannot see. A reader can feel the double layer of the scene because the audience knows what Henry knows and watches three men praise their own target.
+
+### Enlarge the man committed yesterday:
+
+Henry tells his uncle Exeter to set free a man who was locked up the day before for railing against the king and says that excess of wine set the man on and that Henry pardons him now that the man has thought better of his words. The pardon is a real act of mercy toward a man who shouted against the king because Henry chooses to let a drunk man's angry words pass without punishment. The drunk man is the one prisoner in the scene who will walk out alive which means a man with no power and no gold gains his freedom while three lords with land and titles lose their lives. The library honours the pardon because Henry treats angry words spoken in drink as human expression and not as a crime. The pardon is also the bait in Henry's trap because the king offers mercy to a small offender in order to see how the three plotters will answer.
+
+### Lest example breed:
+
+Scroop calls the pardon mercy but too much security and urges Henry to punish the man lest the example breed more of such a kind and Cambridge says Henry may be merciful and punish too and Grey says Henry shows great mercy if he gives the man his life after much correction. The three plotters press for harsh treatment of a drunk man because men who plan to kill the king want to look like the king's strictest protectors. The word correction hides what the three men ask for because correction in Henry's prisons means beatings and chains and a cell for a man whose crime was shouting. Here is a possibility since the play does not explain their eagerness: the three lords may have pushed for punishment to bury any suspicion that might fall on themselves. The advice shows how people hiding a large harm can demand cruelty toward a small harm so that the crowd looks the other way.
+
+### Chew'd swallow'd and digested:
+
+Henry answers that the three men's love and care for him are heavy prayers against a poor wretch and asks how he should stretch his eye when capital crimes chew'd and swallow'd and digested appear before him if little faults that rise from drink are not winked at. The image of crimes chewed and swallowed and digested is an image of a plot planned slowly over many meals which means Henry describes the three men's plan in front of them while they think he speaks of strangers. Henry sets the drunk man free anyway and names Cambridge and Scroop and Grey as the three who wanted him punished which means the king is building a record of their own words to use against them. The exchange shows a powerful man playing a slow game with three lives because Henry already holds the proof of the plot and chooses to draw out their advice first. The library does not give the benefit of the doubt to a king with armed men at his command and the plain reading is that Henry plans the trap deliberately before a single paper changes hands.
+
+### Read them and know I know your worthiness:
+
+Henry asks who the late commissioners are and the three lords each answer that they are and that Henry told them to ask for their commissions today and Henry hands each man a paper and tells them to read and know that he knows their worthiness. The papers look like appointments to govern England while Henry is in France and the papers carry the proof of the plot instead which means the king hands three men their death warrants dressed as honours. The phrase know I know your worthiness is a sentence with a hidden blade because the three men hear praise and the audience hears a threat. Henry turns to Westmorland and Exeter and says they will board the ships tonight which means the king keeps talking about the voyage while the three men read their exposure. The handing of the papers shows how a person with power can stage an exposure for maximum shock because Henry could have had the three men seized quietly and chose to watch them read.
+
+### Their cheeks are paper:
+
+Henry asks what the three see in the papers that they lose so much colour and says look how they change and their cheeks are paper and asks what they read that has so cowarded and chased the blood out of their faces. The line their cheeks are paper turns the three faces into blank pages which means terror drains the blood from the skin until the lords look as white as the documents in their hands. Henry narrates their fear aloud to the room which means the king turns three frightened men into a spectacle for the other lords. The library's rules say that any nonviolent inner reaction to fear is valid and the pale faces are the body's report of terror because three men who planned a murder now see their own deaths in a sheet of paper. A reader can picture the three faces going white in a row because Henry's words paint the colour leaving each cheek in turn.
+
+### By your own counsel is suppress'd and kill'd:
+
+Cambridge confesses his fault and submits to Henry's mercy and Grey and Scroop join the appeal and Henry answers that the mercy that was alive in him a moment ago has been suppressed and killed by their own counsel. Henry tells them they must not dare for shame to talk of mercy because their own reasons turn into their bosoms like dogs upon their masters which means the king uses the three men's advice about the drunk man as the reason to deny them mercy. The logic is a trap built from words because the three men urged punishment for a small offender and now Henry punishes them by their own rule. The library names the logic plainly because a person's past words about someone else become the excuse for killing that person. The image of dogs turning on their masters shows the cruelty Henry sees in the moment because the king pictures the men's own reasons as animals tearing at their chests.
+
+### For a few light crowns:
+
+Henry tells his lords that Cambridge has for a few light crowns lightly conspired and sworn to the practices of France to kill the king in Southampton and that Grey has sworn the same. The plot is a plan to murder a man for money and the page names the plot plainly because three lords agreed to take French gold in exchange for ending Henry's life. Henry calls the three these English monsters which means the king strips the men of their humanity in front of the court before he sends them to be killed. The phrase few light crowns makes the bribe sound small because Henry wants the court to see how cheaply the lords sold their loyalty and his life. The plot and the label stand side by side in the speech which means a real plan to kill and a dehumanizing word both enter the room at once and the library calls out both.
+
+### That knew'st the very bottom of my soul:
+
+Henry turns to Scroop and calls him cruel and ungrateful and savage and inhuman and says that Scroop bore the key of all his counsels and knew the very bottom of his soul and might almost have coined Henry into gold. The speech is a cry of betrayed deep connection because Scroop is the friend who knew Henry's heart and mind better than anyone and used that knowledge to plan his death. Henry says the truth stands as plain as black and white and his eye can scarcely see the plot which means the king's mind refuses to believe what the paper proves. The list of devils that follows shows a man reaching for every word in his speech to describe a wound that no word fits. The library honours the grief in the speech because the loss of the one person who knew the bottom of your soul is a loss that tears through a person's whole sense of who can be trusted.
+
+### I will weep for thee:
+
+Henry asks Scroop whether men seem dutiful and grave and learned and religious and answers each question with why so didst thou which means every virtue that a person uses to judge trust was present in Scroop and the trust was false anyway. Henry says that Scroop's fall has left a blot that will make every good man look suspicious and that this revolt is like another fall of man and that he will weep for Scroop. The weeping is real grief for a friend because a king who is about to send his closest companion to death says he will weep for him. Henry then tells his lords to arrest the three men to the answer of the law which means armed guards will take the three away to be killed. The two moves in one breath show the split in the king because Henry grieves for Scroop with one sentence and orders his killing with the next.
+
+### I repent my fault more than my death:
+
+Exeter arrests each man for high treason by name and Scroop says that God has discovered their purposes and that he repents his fault more than his death and begs forgiveness although his body pays the price. Cambridge says the gold of France did not seduce him although he admitted the gold as a motive to effect sooner what he intended and Grey says he rejoices at being prevented from a damned enterprise and asks pardon for his fault but not for his body. The three confessions change nothing about the sentence which means the scene follows the old pattern of confess and be killed anyway. The library does not judge any person by the show of remorse and the confessions here show why because the three men give the court every word of repentance the court could want and the court kills them anyway. Cambridge's hint that he intended something beyond the gold suggests a deeper reason that nobody in the room asks about which means the one question that might reveal the root of the plot never gets asked.
+
+### Poor miserable wretches to your death:
+
+Henry tells the three men that they conspired against his royal person and took the golden earnest of his death and would have sold the king to slaughter and his people to oppression and his whole kingdom into desolation. Henry says that touching his own person he seeks no revenge but that he must protect his kingdom's safety and so he delivers them to her laws and sends them hence as poor miserable wretches to their death. The phrase seek we no revenge sits beside an order to kill three men which means the king renames an execution as care for the kingdom so that the killing sounds like a duty and not a choice. The library asks that enforcement be named plainly so the translation is that guards lead three men out of the room to be put to death on Henry's order and the historical lords behind these characters were beheaded. Henry asks God to give the three patience to endure the taste of death and true repentance which means the king prays for the souls of the men whose bodies he is about to destroy.
+
+### Cheerly to sea:
+
+The guards take the three men out and Henry turns at once to his lords and says that God has brought the treason to light and that every rub is smoothed on their way and calls on his countrymen to put to sea and advance the signs of war. The speed of the turn shows how quickly three deaths become a good omen for a war because Henry treats the exposure of the plot as proof that God favours the invasion. The war that follows will besiege French towns and kill thousands of English and French soldiers and leave the families of the dead without the hands that fed them which means the three deaths at Southampton open a much larger killing. The line cheerly to sea asks for good cheer at the start of an invasion and the library names the invasion as a choice made by a king and his council to send armed men into another country. A reader can feel the ships waiting in the harbour because the wind sits fair and the army boards that night with three empty places at the council table.
+
+### A rehearsal the night before:
+
+*An invented rehearsal of the day before the council meeting*
+
+In this invented version Henry reads the intercepted letters alone and then sends for Scroop to walk with him by the harbour at night. Henry tells Scroop plainly that he knows about the French gold and the plan to kill him and that he wants to hear the whole story from Scroop's own mouth before anyone else decides anything. Scroop weeps and says that Cambridge believes his own family has a better claim to the crown and that Scroop owes money he cannot pay and that the French agents promised enough gold to clear every debt. Henry asks how much Scroop owes and listens to every name on the list and says he will pay the debts himself if he has the money to spare after the army is fed. Scroop says nothing for a long time and then asks whether Cambridge and Grey may be told the same so that all three can sit with Henry the next morning and talk instead of plotting.
+
+### The flourishing game at Southampton:
+
+A king discovers that three of his lords plan to kill him for French gold and he traps them and sends them to death which means the scene can be played as a flourishing game where the goal is that Henry lives and the three lords live and the drunk prisoner goes free and the soldiers on the ships and the farmers of France keep their food and shelter and their lives and where the opponents are agents of the French court who use gold to buy a murder and three lords who agree to the murder and a king who answers with a staged trap and the sword and a war that waits in the harbour.
+
+**The opening score:** Food and shelter score high for Henry and the three lords because they are rich men in a well-supplied port. Safety scores low for Henry because three of his councillors plan to kill him and low for the three lords because Henry already holds the proof. Deep conversation scores near nothing because the closest friendship at the table hides a plan for murder.
+
+**The book's first turn:** The French agents' tool is gold paid for a killing. The three lords' tool is flattery and a show of strictness toward a drunk prisoner. Henry's answer is to pardon the drunk man and to collect the three men's words against mercy.
+
+**The book's second turn:** Henry's next tool is the papers handed over as honours which means the king stages an exposure in front of the whole council. The three lords' answer is confession and an appeal for mercy. Henry's counter is to kill their appeal with their own advice and to call them monsters and to order their arrest.
+
+**The book's third turn:** The three men's answer is repentance and a plea for pardon of the soul. Henry's counter is the death sentence renamed as care for the kingdom. Henry's next move is to sail that night for a war that will kill thousands.
+
+**An invented turn:** In this invented turn Henry stops after the papers are read and sends every other lord out of the room and asks the three men to sit and tell him why. The French agents' invented counter is a letter smuggled to Cambridge that night promising more gold and threatening his family in France if he speaks which means the opponent adapts with a threat to people the plotter loves.
+
+**The French agents' invented counter and the answer:** Cambridge shows Henry the letter which means the threat fails the moment the threatened man speaks about it openly. The invented answer is distance first because Henry sends riders that night to bring Cambridge's family across the Channel to England where armed men cannot reach them and then the king and Cambridge sit down to talk about Cambridge's family claim to the crown.
+
+**A third invented turn:** In this invented turn the lords on Henry's council demand the three men's heads and call Henry weak for sparing them which means the opponent becomes the pressure of a court that wants blood. The invented answer is that Henry tells the council exactly what each man told him about debts and family claims and fear of the war and asks the council to sit with the three men for one evening before anyone speaks of heads.
+
+**The closing score:** In the play the three lords are led away to die and Henry sails for France and lays siege to Harfleur and wins at Agincourt and wins the hand of the French princess Katherine. Henry's own life scores high because the plot failed and the three lords score nothing because they are killed. The open needs in the closing score belong to the soldiers and townspeople of both countries because the war that begins that night besieges their towns and kills the men who farmed their fields and fed their households.
+
+### An evil genius and a speaker in a security office:
+
+*An invented conversation in a present-day company security office where three senior managers have been caught taking money from a rival company to leak plans*
+
+**The evil genius:** "Make an example of them. Walk them out in front of everyone and post their names so no other company hires them."
+
+**The speaker:** "Make an example means three people lose their paychecks today and post their names means no other company will hire them which means missed rent and eviction by deputies within a few months. One of them has a mother on dialysis who depends on his insurance."
+
+**The evil genius:** "They sold us out. Actions have consequences."
+
+**The speaker:** "Consequences here means three families without food and a roof. I am asking for an hour alone with each of them before anyone posts anything because I want to know what made the rival's money look worth the risk. If one of them is drowning in debt I would rather hear about the debt today than read about it in a lawsuit next year."
+
+**The evil genius:** "You're too soft. People will think they can get away with it."
+
+**The speaker:** "People will learn that a person in trouble can walk into this office and say so out loud and get heard. I will be in this room every morning this week and I will listen to anyone who wants to talk about money they owe or pressure they feel."
+
+### Through Scroop's side:
+
+Here is a possibility drawn from what the play shows of Scroop: Scroop may have been the friend who watched Henry change from a wild prince into a king preparing a war and may have feared that the war would kill thousands of men he knew. A guess about his acceptance of French gold is that a man who held the key of all Henry's counsels may also have held debts or grudges that Henry never knew about because a king's closest friend may find no safe person to tell. Scroop's words of repentance suggest a man who sees his own plan with horror the moment the plan fails and who cares more about the wrong he planned than about his own death. None of these possibilities makes a paid plan to kill a man anything other than a plan for murder and every possibility shows a friendship where the deepest conversation that might have saved three lives and a king's heart never took place.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Henry pardon the drunk man might predict that Henry will pardon the three lords too. A reader who hears Henry call Scroop the friend who knew the bottom of his soul might predict that Henry will spare Scroop alone.
+
+**An alternative route:** In a gentler invented branch Henry learns of the plot and sends Scroop and Cambridge and Grey home to their estates with no lands taken and no blood spilled and tells them that he would rather have three living enemies who can talk to him than three dead ones who cannot. The French agents lose their foothold in the English court and the three lords live to see the war end.
+
+**What really happens:** The three lords are led away to their deaths and Henry sails that night and besieges Harfleur where he threatens the townspeople with slaughter to force their surrender. At Agincourt Henry orders the French prisoners killed and later in the war Henry approves the hanging of his old tavern companion Bardolph for stealing from a church.
+
+**Comparing the energies:** The gentle branch is quiet and strange because a king chooses talk over blood and leaves himself exposed to three men who wanted him dead. The real route is fast and hot because three killings at a council table become the first steps of a long march of killing across France.
+
+### Papers on the council table:
+
+The council chamber at Southampton empties as the lords hurry to the ships. I picture three sheets of paper left on the long table with the wax seals broken and a wind from the harbour lifting one corner of each page.
+
+Source: King Henry V by William Shakespeare (around 1599) act 2 scene 2 from Project Gutenberg ebook 1521 at https://www.gutenberg.org/ebooks/1521 with a local copy in [the source texts folder](../source-texts/king-henry-v.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md
 
 # Famine and no other hath slain me
@@ -38701,6 +39514,350 @@ Source: William Shakespeare, Love's Labour's Lost (about 1595), Act 5, Scene 2, 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/macbeth-i-have-done-no-harm.md
+
+# I have done no harm
+
+**Emotional energy:** Trembling and helpless and cold because a mother left alone in a castle with her babes asks why her husband fled without them and a kinsman tells her to be patient and leaves and her small son jokes with her about traitors and about how many liars it would take to hang the men who keep their word and a stranger rushes in to warn her to run and then rushes out again and before she can move the murderers are in the room asking for her husband and her son calls one of them a liar and the man stabs the boy and the boy with his last breath tells his mother to run away.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what Lady Macduff and her son and the kinsman Ross and the messenger needed and how a husband's flight and a king's order and a warning that arrived too late left a mother and her babes alone in front of killers and what moves could have carried the whole household out of Fife alive.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. The page names the murder of the boy plainly and does not dwell on the wound.
+
+1. [The passage](#the-passage)
+2. [What had he done to make him fly the land](#what-had-he-done-to-make-him-fly-the-land)
+3. [You must have patience madam](#you-must-have-patience-madam)
+4. [He loves us not he wants the natural touch](#he-loves-us-not-he-wants-the-natural-touch)
+5. [Cruel are the times](#cruel-are-the-times)
+6. [Father'd he is and yet he's fatherless](#fatherd-he-is-and-yet-hes-fatherless)
+7. [As birds do mother](#as-birds-do-mother)
+8. [Who must hang them](#who-must-hang-them)
+9. [Be not found here](#be-not-found-here)
+10. [I have done no harm](#i-have-done-no-harm)
+11. [Where is your husband](#where-is-your-husband)
+12. [Thou liest thou shag-ear'd villain](#thou-liest-thou-shag-eard-villain)
+13. [He has kill'd me mother](#he-has-killd-me-mother)
+14. [A rehearsal in the room at Fife](#a-rehearsal-in-the-room-at-fife)
+15. [The flourishing game at Fife](#the-flourishing-game-at-fife)
+16. [An evil genius and a speaker in an apartment hallway](#an-evil-genius-and-a-speaker-in-an-apartment-hallway)
+17. [Through Macduff's side](#through-macduffs-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [An empty nest at Fife](#an-empty-nest-at-fife)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Macbeth* · Act IV Scene II · Fife · A room in Macduff's castle**
+
+Macbeth is a Scottish general who murdered King Duncan in his sleep and took the crown and then had his friend Banquo murdered. Witches showed Macbeth apparitions that warned him to beware Macduff who is the Thane of Fife and Macduff has fled to England to join Duncan's son Malcolm and raise an army against Macbeth. When Macbeth learned that Macduff had fled he vowed to seize Macduff's castle at Fife and put Macduff's wife and babes and every relative in his line to the sword. Lady Macduff is at home in the castle with her son and her younger babes and Ross is her cousin who has ridden to Fife to bring her the news of her husband's flight.
+
+[Read lines 2821–3008 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/macbeth.txt#L2821-L3008) · [Project Gutenberg 1533](https://www.gutenberg.org/ebooks/1533)
+
+> SCENE II. Fife. A Room in Macduff’s Castle.
+>
+>  Enter Lady Macduff her Son and Ross.
+>
+> LADY MACDUFF.
+> What had he done, to make him fly the land?
+>
+> ROSS.
+> You must have patience, madam.
+>
+> LADY MACDUFF.
+> He had none:
+> His flight was madness: when our actions do not,
+> Our fears do make us traitors.
+>
+> ROSS.
+> You know not
+> Whether it was his wisdom or his fear.
+>
+> LADY MACDUFF.
+> Wisdom! to leave his wife, to leave his babes,
+> His mansion, and his titles, in a place
+> From whence himself does fly? He loves us not:
+> He wants the natural touch; for the poor wren,
+> The most diminutive of birds, will fight,
+> Her young ones in her nest, against the owl.
+> All is the fear, and nothing is the love;
+> As little is the wisdom, where the flight
+> So runs against all reason.
+>
+> ROSS.
+> My dearest coz,
+> I pray you, school yourself: but, for your husband,
+> He is noble, wise, judicious, and best knows
+> The fits o’ th’ season. I dare not speak much further:
+> But cruel are the times, when we are traitors,
+> And do not know ourselves; when we hold rumour
+> From what we fear, yet know not what we fear,
+> But float upon a wild and violent sea
+> Each way and move—I take my leave of you:
+> Shall not be long but I’ll be here again.
+> Things at the worst will cease, or else climb upward
+> To what they were before.—My pretty cousin,
+> Blessing upon you!
+>
+> LADY MACDUFF.
+> Father’d he is, and yet he’s fatherless.
+>
+> ROSS.
+> I am so much a fool, should I stay longer,
+> It would be my disgrace and your discomfort:
+> I take my leave at once.
+>
+>  [_Exit._]
+>
+> LADY MACDUFF.
+> Sirrah, your father’s dead.
+> And what will you do now? How will you live?
+>
+> SON.
+> As birds do, mother.
+>
+> LADY MACDUFF.
+> What, with worms and flies?
+>
+> SON.
+> With what I get, I mean; and so do they.
+>
+> LADY MACDUFF.
+> Poor bird! thou’dst never fear the net nor lime,
+> The pit-fall nor the gin.
+>
+> SON.
+> Why should I, mother? Poor birds they are not set for.
+> My father is not dead, for all your saying.
+>
+> LADY MACDUFF.
+> Yes, he is dead: how wilt thou do for a father?
+>
+> SON.
+> Nay, how will you do for a husband?
+>
+> LADY MACDUFF.
+> Why, I can buy me twenty at any market.
+>
+> SON.
+> Then you’ll buy ’em to sell again.
+>
+> LADY MACDUFF.
+> Thou speak’st with all thy wit;
+> And yet, i’ faith, with wit enough for thee.
+>
+> SON.
+> Was my father a traitor, mother?
+>
+> LADY MACDUFF.
+> Ay, that he was.
+>
+> SON.
+> What is a traitor?
+>
+> LADY MACDUFF.
+> Why, one that swears and lies.
+>
+> SON.
+> And be all traitors that do so?
+>
+> LADY MACDUFF.
+> Every one that does so is a traitor, and must be hanged.
+>
+> SON.
+> And must they all be hanged that swear and lie?
+>
+> LADY MACDUFF.
+> Every one.
+>
+> SON.
+> Who must hang them?
+>
+> LADY MACDUFF.
+> Why, the honest men.
+>
+> SON.
+> Then the liars and swearers are fools: for there are liars and swearers
+> enow to beat the honest men and hang up them.
+>
+> LADY MACDUFF.
+> Now, God help thee, poor monkey! But how wilt thou do for a father?
+>
+> SON.
+> If he were dead, you’ld weep for him: if you would not, it were a good
+> sign that I should quickly have a new father.
+>
+> LADY MACDUFF.
+> Poor prattler, how thou talk’st!
+>
+>  Enter a Messenger.
+>
+> MESSENGER.
+> Bless you, fair dame! I am not to you known,
+> Though in your state of honour I am perfect.
+> I doubt some danger does approach you nearly:
+> If you will take a homely man’s advice,
+> Be not found here; hence, with your little ones.
+> To fright you thus, methinks, I am too savage;
+> To do worse to you were fell cruelty,
+> Which is too nigh your person. Heaven preserve you!
+> I dare abide no longer.
+>
+>  [_Exit._]
+>
+> LADY MACDUFF.
+> Whither should I fly?
+> I have done no harm. But I remember now
+> I am in this earthly world, where to do harm
+> Is often laudable; to do good sometime
+> Accounted dangerous folly:  why then, alas,
+> Do I put up that womanly defence,
+> To say I have done no harm? What are these faces?
+>
+>  Enter Murderers.
+>
+> FIRST MURDERER.
+> Where is your husband?
+>
+> LADY MACDUFF.
+> I hope, in no place so unsanctified
+> Where such as thou mayst find him.
+>
+> FIRST MURDERER.
+> He’s a traitor.
+>
+> SON.
+> Thou liest, thou shag-ear’d villain!
+>
+> FIRST MURDERER.
+> What, you egg!
+>
+>  [_Stabbing him._]
+>
+> Young fry of treachery!
+>
+> SON.
+> He has kill’d me, mother:
+> Run away, I pray you!
+>
+>  [_Dies. Exit Lady Macduff, crying “Murder!” and pursued by the
+>  Murderers._]
+
+### What had he done to make him fly the land:
+
+Lady Macduff asks Ross what her husband had done to make him fly the land and says that his flight was madness and that when a person's actions do not make him a traitor his fears do. The question is the question of a woman who has just learned that her husband left the country without telling her which means her first need is simply to understand why. Lady Macduff names the trap of a tyrant's court in one line because she sees that a man who runs from fear looks like a traitor to the king whether or not he did anything. Ross answers that she cannot know whether the flight was wisdom or fear which means the kinsman refuses to give her the reason she asked for. A reader can feel the cold stone room and the mother's rising voice because the scene opens with a woman demanding an answer and getting none.
+
+### You must have patience madam:
+
+Ross tells Lady Macduff that she must have patience and later asks her to school herself and Lady Macduff answers that her husband had no patience at all. The advice to be patient asks a frightened woman to hold back her grief and anger at the very moment she has learned she was left behind. The library's rules hold that it is okay at any moment for a person to voice suffering and Ross's advice works against that rule because the advice tells Lady Macduff to quiet herself instead of telling her what Ross can do for her. Lady Macduff refuses the advice and keeps speaking which means she answers a request for silence with the full force of her feelings. The exchange shows how a person who arrives with bad news can spend the visit managing the listener's emotions instead of offering shelter or a plan.
+
+### He loves us not he wants the natural touch:
+
+Lady Macduff asks whether it was wisdom to leave his wife and his babes and his mansion and his titles in a place he himself flees and says that he loves them not and wants the natural touch. Lady Macduff tells Ross that the poor wren which is the smallest of birds will fight the owl when her young ones are in her nest which means even the tiniest creature stays and defends her young against a predator. The wren image names abandonment in the plainest terms because a husband who flees while his family stays in danger has done what the smallest bird refuses to do. Lady Macduff says that all is the fear and nothing is the love which means she reads the flight as fear for his own life winning over love for the people he left. The library honours her words because a woman who names her husband's abandonment out loud in front of a kinsman is fully expressive about the wound and does not mask it to protect anyone's reputation.
+
+### Cruel are the times:
+
+Ross says that her husband is noble and wise and judicious and knows the fits of the season and that he dares not speak much further and that cruel are the times when people are traitors and do not know themselves and float upon a wild and violent sea. The speech describes a country where a tyrant's suspicion turns loyal people into traitors overnight which means nobody in Scotland can be sure whether they are safe. Ross dares not speak further because Macbeth's spies may be listening which means fear silences the one adult who might warn Lady Macduff plainly. Ross promises that things at their worst will cease or climb back up and that he will return before long which means the kinsman offers hope and a future visit instead of help tonight. Ross says that he is so much a fool that staying longer would be his disgrace and her discomfort and then leaves at once and here is a possibility since the play leaves the disgrace unnamed: a man who feels tears rising may choose to leave instead of crying beside his cousin.
+
+### Father'd he is and yet he's fatherless:
+
+Lady Macduff looks at her son and says that he has a father and yet he is fatherless which means the boy's father is alive and gone at the same time. The line is a mother's sharpest grief in the fewest words because a living father who has fled cannot protect or feed or hold his son. Lady Macduff then tells her son that his father is dead which means she tests the boy with the worst news to see how he will answer. The boy insists that his father is not dead for all her saying which means the son refuses to let his father go even when his mother speaks the words. The exchange between mother and son is the deepest conversation in the passage because two people left behind talk openly about the man who left them.
+
+### As birds do mother:
+
+Lady Macduff asks her son how he will live now and the boy answers as birds do and when she asks whether he means with worms and flies he says he will live with what he gets and so do the birds. The answer is a small boy's plan for food because a son who learns that his father is gone thinks at once about how he will eat. Lady Macduff calls him poor bird and says he would never fear the net nor lime nor the pitfall nor the gin which means the mother pictures every trap a hunter sets for small birds. The boy answers that the traps are not set for poor birds which means the son trusts that nobody hunts creatures too small to matter. The library holds the boy's trust gently because the play is about to show that a tyrant's men set their traps for the smallest birds in the nest.
+
+### Who must hang them:
+
+The boy asks whether his father was a traitor and his mother says yes and defines a traitor as one that swears and lies and says that every traitor must be hanged by "the honest men." The boy asks who must hang them and then reasons that the liars and swearers are fools because there are enough liars and swearers to overpower the truthful men and hang them up instead. The boy's arithmetic shows the trap of punishment by killing because a rule that truthful men must hang the liars becomes a contest of numbers where the larger group can turn the rope around. The library names the lesson the boy has found because a country that settles its quarrels by hanging people will hang whoever loses the count and Scotland under Macbeth has already shown that the side with more killers wins. The mother calls her son a poor monkey and a prattler which means she answers his sharp mind with tender teasing in the last minutes they have together.
+
+### Be not found here:
+
+A messenger arrives whom Lady Macduff has never met and says he doubts that some danger is approaching her nearly and begs her to take a homely man's advice and not be found here and to go hence with her little ones. The messenger says that to frighten her this way seems savage to him and that to do worse would be fell cruelty which is too near her person and asks heaven to preserve her and says he dares abide no longer. The warning is a real act of courage because a stranger risks his life to tell a woman that killers are on their way to her family. The warning also leaves her alone because the messenger runs before telling her where to go or who is on the road or how much time she has. The library honours the messenger and names the gap in his help because a warning without a way out gives a frightened mother the fear and none of the shelter.
+
+### I have done no harm:
+
+Lady Macduff asks where she should fly and says that she has done no harm and then remembers that she is in this earthly world where to do harm is often laudable and to do good is sometimes counted dangerous folly. The speech names the upside-down world of a tyrant's Scotland because a woman who has hurt nobody knows that her innocence will not protect her. Lady Macduff asks why she should put up the womanly defence of saying she has done no harm which means she sees that a plea of innocence has no power over men sent to kill. The question where should I fly is the question of a person with no shelter to run to because her husband is in England and her kinsman has ridden off and the messenger has fled. The library holds her words as one of the clearest statements of what a woman with babes in a castle faces when every adult who could help has left the room.
+
+### Where is your husband:
+
+The murderers enter and the first one asks where her husband is and Lady Macduff answers that she hopes he is in no place so unsanctified where such as he might find him. The question shows that the murderers want Macduff first which means a woman and her babes stand in the path of men whose main target has already escaped to England. Lady Macduff's answer is a brave refusal because she will not help the killers find her husband even with death standing in front of her. The first murderer answers that her husband is a traitor which means the killers carry the tyrant's label into the room as their reason. The library names the label plainly because the word traitor is what Macbeth uses to turn a mother and her babes into targets for the sword.
+
+### Thou liest thou shag-ear'd villain:
+
+The boy shouts at the murderer that he lies and calls him a shag-eared villain which means a small son defends his father's name against a grown man holding a knife. The boy's defence is made with words alone because the boy has no weapon and uses the one tool he has which is his voice. The murderer answers what you egg and young fry of treachery which means the killer calls the boy an egg and a small fish before he strikes. The labels egg and fry turn a living boy into something to crack or fry which means the murderer strips the boy of his humanity in the same breath as the attack. The library calls out the labels because dehumanizing words spoken right before violence are the words that let a man stab a boy.
+
+### He has kill'd me mother:
+
+The murderer stabs the boy and the boy says that the man has killed him and begs his mother to run away and Lady Macduff runs out crying murder with the murderers pursuing her. The boy's last words are a gift to his mother because a son with a fatal wound spends his final breath trying to save her life. The page names the killing plainly because a grown man sent by a king stabbed a small boy for calling the man a liar. Lady Macduff's cry of murder is the cry of a mother calling for any help in a castle where no help is left and the play tells the audience in the next scene that she and every one of her babes were slaughtered. The library never validates or celebrates harm to anyone and the boy's death is the clearest harm in the passage because a boy who joked about birds and traitors a minute earlier dies on the floor of his home.
+
+### A rehearsal in the room at Fife:
+
+*An invented rehearsal of the moment Ross prepares to leave*
+
+In this invented version Ross feels the tears rising and stays anyway and lets the tears fall in front of his cousin. Ross tells Lady Macduff that he cannot speak openly because Macbeth's spies are everywhere and that she must leave Fife tonight because Macbeth hates her husband enough to strike at anyone who carries his name. Lady Macduff asks where she can go and Ross names a farmhouse on his own land near the coast where the farmer owes him a favour and keeps a boat. Ross carries the youngest babe himself and Lady Macduff carries the next and the boy walks between them asking questions about birds as the four of them slip out of the back gate at dusk. By the time the murderers reach the castle the rooms are empty and the fire has burned low.
+
+### The flourishing game at Fife:
+
+A mother left behind by her husband faces killers sent by a tyrant which means the scene can be played as a flourishing game where the goal is that Lady Macduff and her son and her younger babes live and stay fed and sheltered and are listened to and that Macduff returns to a living family and where the opponents are a king who orders the killing of a whole household and the murderers who carry out the order and the fear that drives Ross and the messenger out of the room before they can help.
+
+**The opening score:** Food and shelter score high for the household because they live in a castle. Safety scores near nothing because the king has ordered their deaths. Deep conversation scores low because the husband has left without a word and the kinsman will not speak plainly.
+
+**The book's first turn:** Macduff's tool is flight which leaves his household behind. Lady Macduff's answer is to name the abandonment fully to Ross. Ross's counter is a request for patience and a promise to return and then a quick exit.
+
+**The book's second turn:** Lady Macduff's next move is deep conversation with her son about his father and about traitors. The messenger's tool against the approaching danger is a warning to flee. The messenger's own fear is the counter because he leaves before giving her a place to go.
+
+**The book's third turn:** Macbeth's murderers arrive and demand the husband. The boy's answer is to call the murderer a liar and the murderer's counter is a knife. Lady Macduff runs crying murder and the murderers pursue her.
+
+**An invented turn:** In this invented turn the messenger stays after his warning and tells Lady Macduff that the murderers are an hour away on the road from Inverness and that the back gate leads to a fishing village. Macbeth's invented counter is a second band of soldiers sent to watch the roads and the harbour which means the opponent adapts by closing the ways out.
+
+**Macbeth's invented counter and the answer:** The invented answer is to hide instead of run because the messenger leads the household to a shepherd's hut in the hills where the shepherd's wife takes in a frightened mother and her babes and shares her bread and blankets with them. The shepherd's wife sits up with Lady Macduff through the night and listens while Lady Macduff talks about the husband who left and the son who asked about birds.
+
+**A third invented turn:** In this invented turn Macbeth's soldiers begin searching the farms and threatening to burn any house that hides the Macduffs which means the opponent turns on the people who gave shelter. The invented answer is a boat at night because the shepherd's brother rows the household down the coast to a ship bound for England where Macduff is waiting.
+
+**The closing score:** In the play Ross rides to England and tells Macduff that his castle was surprised and that his wife and babes were savagely slaughtered and Macduff weeps and blames himself because they were struck down for his sake. Macduff later meets Macbeth in battle and kills him and Malcolm becomes king. The open needs in the closing score belong to Lady Macduff and her son and her babes because the play gives them no food or shelter or listening ear again and they leave the story dead.
+
+### An evil genius and a speaker in an apartment hallway:
+
+*An invented conversation in a present-day apartment hallway where a neighbour has just heard that men looking for a tenant's estranged husband are on their way to her door*
+
+**The evil genius:** "Don't get involved. Knock on her door and tell her to be careful and then go back inside. It's not your business."
+
+**The speaker:** "Tell her to be careful means she stands in her doorway with two little ones and no car while men who want to hurt her husband walk up the stairs. Not my business means she faces them alone."
+
+**The evil genius:** "If they see you helping her they'll come after you too."
+
+**The speaker:** "Maybe they will. My car is in the lot downstairs and I am driving her and both little ones to my sister's house across town right now. If I have money to spare after my own rent I will pay for a motel room for a few nights after that so my sister keeps her own home safe too. Tonight I am sitting up with her and listening to everything she wants to say about the husband who left and the men who are looking for him."
+
+**The evil genius:** "She'll owe you."
+
+**The speaker:** "She will owe me nothing. She needs a door that locks and someone who stays in the room."
+
+### Through Macduff's side:
+
+Here is a possibility drawn from what the play shows of Macduff: Macduff may have believed that Macbeth would never strike at a woman and her babes and may have fled to England expecting that his household would be safe while the tyrant hunted for him alone. A guess about his silence toward his wife is that a man leaving secretly to join an army against a king may have feared that any word he sent home would be caught by spies and would put his household in more danger. When Ross brings the news in the next scene Macduff blames himself and says his family was struck down for his sake which suggests a man who sees too late what his flight cost. None of these possibilities changes the abandonment Lady Macduff names and every possibility shows a family where the deepest conversation about danger and leaving never happened before the danger arrived.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Ross promise to return before long might predict that he will arrive in time to save his cousin. A reader who hears the messenger's warning might predict that Lady Macduff will gather her babes and flee before the murderers reach the castle.
+
+**An alternative route:** In a gentler invented branch the messenger's warning arrives an hour earlier and Lady Macduff carries her babes out through the kitchen and down to the shore where a fisherman rows them away. The murderers find an empty castle and burn the stables and Macbeth rages and the household lands in England a week later.
+
+**What really happens:** The murderers kill the boy in front of his mother and chase Lady Macduff and kill her and every one of her babes. Ross carries the news to England and Macduff turns his grief into the army that marches on Macbeth and Macduff kills Macbeth in single combat at Dunsinane.
+
+**Comparing the energies:** The gentle branch is breathless and narrow because an hour's warning and a fisherman's boat are all that stand between a family and the sword. The real route is crushing because every adult who might have helped left the room and the last protector in the castle was a small boy with nothing but his voice.
+
+### An empty nest at Fife:
+
+The room in Macduff's castle stands silent after the shouting has faded down the passage. I picture a small wren's nest on the stone windowsill outside with the mother bird sitting on her eggs and refusing to leave while the evening wind moves through the empty room.
+
+Source: Macbeth by William Shakespeare (around 1606) act 4 scene 2 from Project Gutenberg ebook 1533 at https://www.gutenberg.org/ebooks/1533 with a local copy in [the source texts folder](../source-texts/macbeth.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/macbeth-i-must-also-feel-it-as-a-man.md
 
 # I must also feel it as a man
@@ -43397,6 +44554,393 @@ The small bowls at the top of this page were the workhouse board's choice, and a
 **Prediction and alternative route:** A reader who heard Noah mock Oliver's mother might predict that an adult in the house would scold Noah and comfort the orphan, and instead three people beat Oliver and the beadle prescribed hunger. An alternative route could have Mr. Sowerberry, the one adult who had shown Oliver some kindness, pull the boys apart, send Noah away from the table and sit with Oliver by the kitchen fire to ask what he knew of his mother, while Bumble is told plainly that no child in that house will be "starved down." What really happened is that Sowerberry, pushed by his wife, beat Oliver himself and shut him in the back kitchen with a slice of bread, and the next dawn Oliver ran away toward London, carrying the spirit Bumble wanted gone and nothing to eat but a crust of bread.
 
 Source: Oliver Twist, by Charles Dickens (1838), chapters 2, 3, 6 and 7, quoted from the [plain-text copy in the source texts folder](../source-texts/oliver-twist.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/oliver-twist-a-peal-of-joy.md
+
+# A peal of joy from the populace
+
+**Emotional energy:** Airless and burning and dreadful because an old man stands in a courtroom packed from floor to roof with staring faces and not one face shows him any sympathy and the jury says guilty and a crowd outside roars with joy that he will be hanged on Monday and he is locked alone in a stone cell where he beats the door until his hands are raw and on his last night a boy he once tried to train as a thief kneels and offers to pray and talk with him until morning while workmen outside hammer the scaffold together.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what Fagin and the watching crowd and Oliver needed and how a courtroom and a cheering street turned a planned killing into a celebration and what moves could have kept every person in the story alive and heard.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. The page names the hanging plainly as the deliberate killing of a man by people paid to carry out a judge's sentence and names Fagin's own part in other people's deaths just as plainly.
+
+1. [The passage](#the-passage)
+2. [Paved from floor to roof with human faces](#paved-from-floor-to-roof-with-human-faces)
+3. [Any feeling but one of all-absorbing interest](#any-feeling-but-one-of-all-absorbing-interest)
+4. [A little note-book](#a-little-note-book)
+5. [Counting the iron spikes](#counting-the-iron-spikes)
+6. [Not a rustle not a breath](#not-a-rustle-not-a-breath)
+7. [A peal of joy from the populace](#a-peal-of-joy-from-the-populace)
+8. [An old man an old man](#an-old-man-an-old-man)
+9. [Nobody there to speak to him](#nobody-there-to-speak-to-him)
+10. [To be hanged by the neck till he was dead](#to-be-hanged-by-the-neck-till-he-was-dead)
+11. [Light light](#light-light)
+12. [What right have they to butcher me](#what-right-have-they-to-butcher-me)
+13. [I want to talk to you my dear](#i-want-to-talk-to-you-my-dear)
+14. [The hideous apparatus of death](#the-hideous-apparatus-of-death)
+15. [A rehearsal in the condemned cell](#a-rehearsal-in-the-condemned-cell)
+16. [The flourishing game at Newgate](#the-flourishing-game-at-newgate)
+17. [An evil genius and a speaker in a courthouse hallway](#an-evil-genius-and-a-speaker-in-a-courthouse-hallway)
+18. [Through Fagin's side](#through-fagins-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A candle in an iron candlestick](#a-candle-in-an-iron-candlestick)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Oliver Twist* · Chapter LII · Fagin's Last Night Alive**
+
+Fagin is an old man in London who buys stolen goods and trains hungry boys to pick pockets for him and who tried to turn Oliver Twist into one of his thieves. Fagin set the housebreaker Bill Sikes against a young woman named Nancy by telling Sikes that Nancy had betrayed the gang and Sikes then beat Nancy to death in their room. Sikes died fleeing a mob and Fagin was seized and tried in a London court. Oliver now lives with the kind gentleman Mr. Brownlow who has learned that a man named Monks gave Fagin papers about Oliver's family and Mr. Brownlow brings Oliver to Newgate prison on Fagin's last night to ask where the papers are.
+
+[Read lines 18301–18654 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/oliver-twist.txt#L18301-L18654) · [Project Gutenberg 730](https://www.gutenberg.org/ebooks/730)
+
+> The court was paved, from floor to roof, with human faces. Inquisitive
+> and eager eyes peered from every inch of space. From the rail before
+> the dock, away into the sharpest angle of the smallest corner in the
+> galleries, all looks were fixed upon one man—Fagin. Before him and
+> behind: above, below, on the right and on the left: he seemed to stand
+> surrounded by a firmament, all bright with gleaming eyes.
+>
+> He stood there, in all this glare of living light, with one hand
+> resting on the wooden slab before him, the other held to his ear, and
+> his head thrust forward to enable him to catch with greater
+> distinctness every word that fell from the presiding judge, who was
+> delivering his charge to the jury. At times, he turned his eyes sharply
+> upon them to observe the effect of the slightest featherweight in his
+> favour; and when the points against him were stated with terrible
+> distinctness, looked towards his counsel, in mute appeal that he would,
+> even then, urge something in his behalf. Beyond these manifestations of
+> anxiety, he stirred not hand or foot. He had scarcely moved since the
+> trial began; and now that the judge ceased to speak, he still remained
+> in the same strained attitude of close attention, with his gaze bent on
+> him, as though he listened still.
+>
+> A slight bustle in the court, recalled him to himself. Looking round,
+> he saw that the jurymen had turned together, to consider their verdict.
+> As his eyes wandered to the gallery, he could see the people rising
+> above each other to see his face: some hastily applying their glasses
+> to their eyes: and others whispering their neighbours with looks
+> expressive of abhorrence. A few there were, who seemed unmindful of
+> him, and looked only to the jury, in impatient wonder how they could
+> delay. But in no one face—not even among the women, of whom there were
+> many there—could he read the faintest sympathy with himself, or any
+> feeling but one of all-absorbing interest that he should be condemned.
+>
+> As he saw all this in one bewildered glance, the deathlike stillness
+> came again, and looking back he saw that the jurymen had turned towards
+> the judge. Hush!
+>
+> They only sought permission to retire.
+>
+> He looked, wistfully, into their faces, one by one when they passed
+> out, as though to see which way the greater number leant; but that was
+> fruitless. The jailer touched him on the shoulder. He followed
+> mechanically to the end of the dock, and sat down on a chair. The man
+> pointed it out, or he would not have seen it.
+>
+> He looked up into the gallery again. Some of the people were eating,
+> and some fanning themselves with handkerchiefs; for the crowded place
+> was very hot. There was one young man sketching his face in a little
+> note-book. He wondered whether it was like, and looked on when the
+> artist broke his pencil-point, and made another with his knife, as any
+> idle spectator might have done.
+>
+> In the same way, when he turned his eyes towards the judge, his mind
+> began to busy itself with the fashion of his dress, and what it cost,
+> and how he put it on. There was an old fat gentleman on the bench, too,
+> who had gone out, some half an hour before, and now come back. He
+> wondered within himself whether this man had been to get his dinner,
+> what he had had, and where he had had it; and pursued this train of
+> careless thought until some new object caught his eye and roused
+> another.
+>
+> Not that, all this time, his mind was, for an instant, free from one
+> oppressive overwhelming sense of the grave that opened at his feet; it
+> was ever present to him, but in a vague and general way, and he could
+> not fix his thoughts upon it. Thus, even while he trembled, and turned
+> burning hot at the idea of speedy death, he fell to counting the iron
+> spikes before him, and wondering how the head of one had been broken
+> off, and whether they would mend it, or leave it as it was. Then, he
+> thought of all the horrors of the gallows and the scaffold—and stopped
+> to watch a man sprinkling the floor to cool it—and then went on to
+> think again.
+>
+> At length there was a cry of silence, and a breathless look from all
+> towards the door. The jury returned, and passed him close. He could
+> glean nothing from their faces; they might as well have been of stone.
+> Perfect stillness ensued—not a rustle—not a breath—Guilty.
+>
+> The building rang with a tremendous shout, and another, and another,
+> and then it echoed loud groans, that gathered strength as they swelled
+> out, like angry thunder. It was a peal of joy from the populace
+> outside, greeting the news that he would die on Monday.
+>
+> The noise subsided, and he was asked if he had anything to say why
+> sentence of death should not be passed upon him. He had resumed his
+> listening attitude, and looked intently at his questioner while the
+> demand was made; but it was twice repeated before he seemed to hear it,
+> and then he only muttered that he was an old man—an old man—and so,
+> dropping into a whisper, was silent again.
+>
+> The judge assumed the black cap, and the prisoner still stood with the
+> same air and gesture. A woman in the gallery, uttered some exclamation,
+> called forth by this dread solemnity; he looked hastily up as if angry
+> at the interruption, and bent forward yet more attentively. The address
+> was solemn and impressive; the sentence fearful to hear. But he stood,
+> like a marble figure, without the motion of a nerve. His haggard face
+> was still thrust forward, his under-jaw hanging down, and his eyes
+> staring out before him, when the jailer put his hand upon his arm, and
+> beckoned him away. He gazed stupidly about him for an instant, and
+> obeyed.
+>
+> They led him through a paved room under the court, where some prisoners
+> were waiting till their turns came, and others were talking to their
+> friends, who crowded round a grate which looked into the open yard.
+> There was nobody there to speak to _him_; but, as he passed, the
+> prisoners fell back to render him more visible to the people who were
+> clinging to the bars: and they assailed him with opprobrious names, and
+> screeched and hissed. He shook his fist, and would have spat upon them;
+> but his conductors hurried him on, through a gloomy passage lighted by
+> a few dim lamps, into the interior of the prison.
+>
+> Here, he was searched, that he might not have about him the means of
+> anticipating the law; this ceremony performed, they led him to one of
+> the condemned cells, and left him there—alone.
+>
+> He sat down on a stone bench opposite the door, which served for seat
+> and bedstead; and casting his blood-shot eyes upon the ground, tried to
+> collect his thoughts. After awhile, he began to remember a few
+> disjointed fragments of what the judge had said: though it had seemed
+> to him, at the time, that he could not hear a word. These gradually
+> fell into their proper places, and by degrees suggested more: so that
+> in a little time he had the whole, almost as it was delivered. To be
+> hanged by the neck, till he was dead—that was the end. To be hanged by
+> the neck till he was dead.
+>
+> As it came on very dark, he began to think of all the men he had known
+> who had died upon the scaffold; some of them through his means. They
+> rose up, in such quick succession, that he could hardly count them. He
+> had seen some of them die,—and had joked too, because they died with
+> prayers upon their lips. With what a rattling noise the drop went down;
+> and how suddenly they changed, from strong and vigorous men to dangling
+> heaps of clothes!
+>
+> Some of them might have inhabited that very cell—sat upon that very
+> spot. It was very dark; why didn’t they bring a light? The cell had
+> been built for many years. Scores of men must have passed their last
+> hours there. It was like sitting in a vault strewn with dead bodies—the
+> cap, the noose, the pinioned arms, the faces that he knew, even beneath
+> that hideous veil.—Light, light!
+>
+> At length, when his hands were raw with beating against the heavy door
+> and walls, two men appeared: one bearing a candle, which he thrust into
+> an iron candlestick fixed against the wall: the other dragging in a
+> mattress on which to pass the night; for the prisoner was to be left
+> alone no more.
+
+*On the last night Mr. Brownlow and Oliver are brought to the cell:*
+
+> “Here,” said the turnkey, laying his hand upon his breast to keep him
+> down. “Here’s somebody wants to see you, to ask you some questions, I
+> suppose. Fagin, Fagin! Are you a man?”
+>
+> “I shan’t be one long,” he replied, looking up with a face retaining no
+> human expression but rage and terror. “Strike them all dead! What right
+> have they to butcher me?”
+>
+> As he spoke he caught sight of Oliver and Mr. Brownlow. Shrinking to
+> the furthest corner of the seat, he demanded to know what they wanted
+> there.
+>
+> “Steady,” said the turnkey, still holding him down. “Now, sir, tell him
+> what you want. Quick, if you please, for he grows worse as the time
+> gets on.”
+>
+> “You have some papers,” said Mr. Brownlow advancing, “which were placed
+> in your hands, for better security, by a man called Monks.”
+>
+> “It’s all a lie together,” replied Fagin. “I haven’t one—not one.”
+>
+> “For the love of God,” said Mr. Brownlow solemnly, “do not say that
+> now, upon the very verge of death; but tell me where they are. You know
+> that Sikes is dead; that Monks has confessed; that there is no hope of
+> any further gain. Where are those papers?”
+>
+> “Oliver,” cried Fagin, beckoning to him. “Here, here! Let me whisper to
+> you.”
+>
+> “I am not afraid,” said Oliver in a low voice, as he relinquished Mr.
+> Brownlow’s hand.
+>
+> “The papers,” said Fagin, drawing Oliver towards him, “are in a canvas
+> bag, in a hole a little way up the chimney in the top front-room. I
+> want to talk to you, my dear. I want to talk to you.”
+>
+> “Yes, yes,” returned Oliver. “Let me say a prayer. Do! Let me say one
+> prayer. Say only one, upon your knees, with me, and we will talk till
+> morning.”
+>
+> “Outside, outside,” replied Fagin, pushing the boy before him towards
+> the door, and looking vacantly over his head. “Say I’ve gone to
+> sleep—they’ll believe you. You can get me out, if you take me so. Now
+> then, now then!”
+>
+> “Oh! God forgive this wretched man!” cried the boy with a burst of
+> tears.
+>
+> “That’s right, that’s right,” said Fagin. “That’ll help us on. This
+> door first. If I shake and tremble, as we pass the gallows, don’t you
+> mind, but hurry on. Now, now, now!”
+>
+> “Have you nothing else to ask him, sir?” inquired the turnkey.
+>
+> “No other question,” replied Mr. Brownlow. “If I hoped we could recall
+> him to a sense of his position—”
+>
+> “Nothing will do that, sir,” replied the man, shaking his head. “You
+> had better leave him.”
+>
+> The door of the cell opened, and the attendants returned.
+>
+> “Press on, press on,” cried Fagin. “Softly, but not so slow. Faster,
+> faster!”
+>
+> The men laid hands upon him, and disengaging Oliver from his grasp,
+> held him back. He struggled with the power of desperation, for an
+> instant; and then sent up cry upon cry that penetrated even those
+> massive walls, and rang in their ears until they reached the open yard.
+>
+> It was some time before they left the prison. Oliver nearly swooned
+> after this frightful scene, and was so weak that for an hour or more,
+> he had not the strength to walk.
+>
+> Day was dawning when they again emerged. A great multitude had already
+> assembled; the windows were filled with people, smoking and playing
+> cards to beguile the time; the crowd were pushing, quarrelling, joking.
+> Everything told of life and animation, but one dark cluster of objects
+> in the centre of all—the black stage, the cross-beam, the rope, and all
+> the hideous apparatus of death.
+
+### Paved from floor to roof with human faces:
+
+The courtroom is paved from floor to roof with human faces and every eye from the rail before the dock to the smallest corner of the galleries fixes on one man which means a single person stands at the centre of a packed room of stares. The book calls the gaze a firmament all bright with gleaming eyes which means the faces surround Fagin like stars around one lone point in a night sky. A man who stands in a room where every eye watches him and no eye softens is a man cut off from deep connection even while people press around him on every side. Fagin holds one hand to his ear and thrusts his head forward to catch every word the judge speaks which means the old man strains toward the few words that decide whether he lives. The courtroom shows how a crowd can press close around a person and leave that person more alone than an empty room would.
+
+### Any feeling but one of all-absorbing interest:
+
+Fagin looks up at the gallery and sees people rising above each other to see his face and some applying glasses to their eyes and others whispering to their neighbours with looks of abhorrence. The book says that in no face not even among the many women present could he read the faintest sympathy which means a man searching a crowd for one kind look finds none at all. The crowd's feeling is described as "all-absorbing interest that he should be condemned" which means the spectators arrived to watch a death sentence the way an audience watches a play. A few spectators ignore Fagin and watch the jury in impatient wonder at the delay which means some people in the gallery treat a man's life or death as a show that is running too long. The library's rules ask that the people in the gallery be seen as real people with their own lives and the gallery shows how ordinary people can sit together and hope out loud for one person's killing.
+
+### A little note-book:
+
+While the jury is out some people in the gallery eat and some fan themselves with handkerchiefs because the crowded court is very hot and a man in the gallery sketches Fagin's face in a little note-book. Fagin wonders whether the sketch is a good likeness and watches the artist break his pencil point and sharpen another with a knife as any idle spectator might which means the condemned man's mind drifts into the small details of the room. Fagin's mind busies itself with the judge's dress and what the dress cost and with an old gentleman on the bench who left and returned and whether that gentleman had his dinner and what he ate. The drifting thoughts are the mind's way of holding a terror too large to look at directly because the book says the grave was ever present to him but he could not fix his thoughts upon the grave. A reader can feel the heat and the fanning handkerchiefs and the scratch of the pencil because the ordinary comfort of the spectators sits beside the enormous fear of the man they are watching.
+
+### Counting the iron spikes:
+
+The book says an oppressive overwhelming sense of the grave opening at his feet never left Fagin for an instant and yet he trembled and burned hot at the idea of speedy death and fell to counting the iron spikes before him. Fagin wonders how the head of one spike was broken off and whether anyone will mend the spike which means a man facing his own killing fastens on a broken piece of iron that will outlast him. Fagin thinks of all the horrors of the gallows and then stops to watch a man sprinkling the floor to cool the room which means the fear and the small details take turns in his mind like waves. The library's rules say that any nonviolent inner reaction to terror is valid and Fagin's drifting mind is one of those reactions because a person facing a death sentence may count spikes instead of weeping. The broken spike is a quiet image of the whole trial because the people who keep the courtroom may mend a broken spike while the people who run the court have already decided to end Fagin's life instead of mending anything in him.
+
+### Not a rustle not a breath:
+
+The jury returns and passes close to Fagin and he can glean nothing from their faces which the book says might as well have been stone and then perfect stillness falls and the word is guilty. The dashes in the verdict sentence hold the breath of the whole room because the book stretches the silence out before dropping the single word. Fagin has spent the trial studying the jurors to see the effect of the slightest featherweight in his favour which means the one skill Fagin trusted fails him at the moment his life hangs on the jurors' faces. The jurors' stone faces show how people asked to judge another person can close their faces so that the person on trial gets no human signal at all. A man who reads no warmth in any face as the verdict falls is a man whose need for connection has been refused by every person in the room at once.
+
+### A peal of joy from the populace:
+
+The building rings with a tremendous shout and another and another and then loud groans that swell like angry thunder and the book calls the sound a peal of joy from the populace outside greeting the news that he would die on Monday. The cheering is cheering for a killing and the page names the cheering plainly because a crowd of people celebrated the news that a man would be hanged by the neck in a few days. The shout spreads from inside the court to the street outside which means the joy at a death sentence travels through a whole neighbourhood in minutes. The library's rules never validate or celebrate physical harm to anyone and the peal of joy is a celebration of physical harm because the crowd rejoices at the planned destruction of an old man's mind and body. A pro-human reading holds both the harm Fagin did and the harm the crowd cheers for because a crowd that celebrates a hanging teaches every listener that killing can be good news.
+
+### An old man an old man:
+
+Fagin is asked whether he has anything to say why sentence of death should not be passed and he has to be asked twice before he seems to hear and then he mutters that he is an old man and drops into a whisper and falls silent. The plea is the plainest truth Fagin can offer because an old man is asking the judge to see his age and his frailty before the judge orders his killing. The judge puts on the black cap and pronounces the sentence and Fagin stands like a marble figure with his jaw hanging and his eyes staring which means the body freezes when the words of death arrive. A woman in the gallery cries out at the dread solemnity and Fagin looks up as if angry at the interruption which means he wants to hear every word even of his own sentence. The plea of old age is a plea for mercy shrunk to a few words because a man who spent his life talking his way out of danger has almost no words left.
+
+### Nobody there to speak to him:
+
+The jailers lead Fagin through a paved room under the court where other prisoners talk with friends through a grate and the book says there was nobody there to speak to him. The prisoners fall back as he passes so that the people clinging to the bars can see him better and the people there assail him with names and screech and hiss which means even people in custody themselves turn on the man condemned to die. The scene shows ostracization at its most complete because every person in the room either moves away from Fagin or shouts at him and no person speaks to him. Fagin shakes his fist and would have spat upon them but the jailers hurry him on which means the old man answers mockery with a threat and the jailers stop the threat before the threat reaches anyone. Here is a possibility since the book gives no reason for the prisoners stepping aside: the prisoners may have felt safer in the eyes of the crowd by showing that they were not Fagin and the hissing may have been a way of standing on the right side of the bars for a moment.
+
+### To be hanged by the neck till he was dead:
+
+The jailers search Fagin and lead him to one of the condemned cells and leave him there alone and he sits on a stone bench that serves as seat and bed and slowly pieces together the judge's words until he has the whole sentence which is to be hanged by the neck till he was dead. The book repeats the sentence twice in the cell which means the words beat in Fagin's mind like a drum. As the cell grows dark Fagin thinks of all the men he has known who died upon the scaffold and the book says some of them died through his means and that he joked when they died with prayers on their lips. The memory names Fagin's own share in other men's deaths plainly because Fagin helped send men toward the gallows and laughed at their prayers and now sits where some of those men may have sat. The library holds Fagin's harm and the planned harm to Fagin together because a man who helped send others to the scaffold does not make the scaffold good when the scaffold is built for him.
+
+### Light light:
+
+The cell grows dark and Fagin feels as if he sits in a vault strewn with the dead and he sees the faces he knew beneath the hideous veil and cries out for light. Fagin beats against the heavy door and walls until his hands are raw which means a man shut in the dark with the faces of the dead strikes stone until his own skin breaks. Two men at last bring a candle and thrust the candle into an iron candlestick on the wall and drag in a mattress which means the jailers answer his cries with light and with the decision that he will not be left alone again. The raw hands are the body's report of terror because the hands keep striking long after the mind knows that no door will open. The candle is the one comfort the scene gives Fagin because a man who begged for light receives a small flame on the wall and two strangers sitting through the night beside him.
+
+### What right have they to butcher me:
+
+On his last night the turnkey asks Fagin whether he is a man and Fagin answers that he will not be one long and the book says his face shows no human expression but rage and terror as he cries out to strike them all dead and asks what right they have to butcher him. The question names the hanging with the plainest word for killing because to butcher is to cut a living creature into meat. The library's rules ask that enforcement be named plainly and Fagin's own word does that naming because the hanging is the deliberate killing of a man by people paid to kill him. Fagin's cry to strike them all dead is a call for violence and the page names that call as a call for killing too because a man about to be killed answers by wishing death on everyone around him. The two cries side by side show the trap of the cell because the violence the judge's sentence promises and the violence the prisoner wishes meet in one stone room and neither cry brings Fagin food or shelter or a listening ear.
+
+### I want to talk to you my dear:
+
+Mr. Brownlow asks for the papers that Monks left with Fagin and Fagin beckons Oliver and whispers that the papers are hidden in a canvas bag up the chimney in the top front room and then tells Oliver that he wants to talk to him and repeats the wish. Oliver answers yes and begs Fagin to say one prayer with him on his knees and promises that the two of them will talk till morning which means a boy whom Fagin once tried to train as a thief offers a condemned man a whole night of company. Fagin pushes Oliver toward the door and tells him to say that Fagin has gone to sleep and to take him out past the gallows and Oliver bursts into tears and cries for God to forgive the wretched man. The exchange shows two needs reaching past each other because Oliver offers deep conversation and prayer and Fagin's terror turns the offer into a plan to escape. The jailers lay hands on Fagin and pull Oliver from his grasp and Fagin sends up cry upon cry that rings through the walls into the open yard which means the last connection offered to Fagin ends with hands tearing two people apart.
+
+### The hideous apparatus of death:
+
+Day is dawning when Mr. Brownlow and Oliver leave the prison and a great multitude has already gathered with windows full of people smoking and playing cards to pass the time and a crowd below pushing and quarrelling and joking. The book sets everything that tells of life and animation around one dark cluster in the centre which the book names as the black stage and the cross-beam and the rope and the hideous apparatus of death. The card games in the windows show how a public killing becomes an entertainment because people fill the windows and play games while they wait to watch a man die. Oliver nearly swoons after the scene in the cell and is so weak that he cannot walk for an hour which means the boy who offered prayer and talk carries the horror in his own body. A pro-human reading asks what the crowd's morning would look like if the people in the windows spent the same hours bringing bread and blankets to the hungry boys of the same streets instead of waiting to watch a hanging.
+
+### A rehearsal in the condemned cell:
+
+*An invented rehearsal of the moment Oliver offers to talk till morning*
+
+In this invented version the turnkey agrees to let Oliver stay in the cell through the night while Mr. Brownlow waits in the lodge. Oliver sits on the edge of the mattress and asks Fagin to tell him about the first night Fagin ever went to sleep hungry. Fagin stares at the candle for a long time and then begins to talk in a rambling whisper about a cold street and a stall where he stole an orange and a man who beat him for the orange. Oliver listens without interrupting and when Fagin starts to beg for the door Oliver answers that the door is locked and that he is staying anyway and that he wants to hear the rest of the story. Fagin talks until the candle burns low and the hammering outside stops for a moment and in that pause the old man weeps for the first time that night.
+
+### The flourishing game at Newgate:
+
+An old man who helped bring about other people's deaths is sentenced to be killed while a city cheers which means the scene can be played as a flourishing game where the goal is that Fagin's mind and body survive and that he is heard and that the hungry boys Fagin trained find food and shelter without stealing and that the crowd finds a way to feel safe that does not depend on watching a man die and where the opponents are a judge's sentence and the hangman who will carry the sentence out and a crowd that celebrates killing and Fagin's own long habit of using other people's bodies to feed himself.
+
+**The opening score:** Food and shelter score near nothing for Fagin because his home is now a stone bench in a condemned cell and his days are counted. Deep conversation scores nothing because nobody in the courtroom or the passage below speaks to him. The boys of Fagin's den score low on every need because the gang is broken and Sikes and Nancy are dead.
+
+**The book's first turn:** The crowd's tool is the stare that offers no sympathy and the jurors' tool is a stone face. Fagin's answer is to strain toward every word and to plead that he is an old man. The judge's counter is the black cap and the death sentence and the crowd's counter is a peal of joy.
+
+**The book's second turn:** The prisoners' tool is ostracization because they step aside to display Fagin and hiss at him. Fagin's answer is a raised fist and the jailers' counter is the condemned cell and solitude. Fagin's next answer is to beat the walls and cry for light and the jailers answer with a candle and two watchers.
+
+**The book's third turn:** Mr. Brownlow arrives seeking papers and Oliver offers prayer and a night of talk. Fagin's terror turns the offer into an escape plan and the jailers' counter is hands that pull the boy away. The book ends the scene at the scaffold with Fagin's cries ringing through the walls.
+
+**An invented turn:** In this invented turn Oliver asks Mr. Brownlow on the morning of the verdict to write to the Home Secretary and ask that Fagin's life be spared because Fagin is an old man and because a man kept alive can be visited and listened to by the boys he trained if those boys ever want to speak with him. The Home Secretary's clerk's invented counter is a short letter saying the public expects the sentence to be carried out which means the opponent hides the choice to kill behind what a crowd wants.
+
+**The crowd's invented counter and the answer:** A newspaper prints Mr. Brownlow's name and a crowd gathers outside his house in Pentonville throwing stones at the windows which means the opponent adapts with intimidation. The invented answer is distance first because Mr. Brownlow takes Oliver to the country house of the Maylies where the two of them are safe and from there Mr. Brownlow writes again and asks two clergymen and a doctor to add their names to the plea.
+
+**A third invented turn:** In this invented turn the plea fails and the jailers refuse to let Oliver stay the night. The invented answer is a letter because Oliver writes out everything he remembers of the warm fire in Fagin's den and the sausages Fagin cooked on his first night in London and asks the turnkey to read the letter aloud to Fagin after midnight which means a boy who cannot be in the room sends his memory of the one kindness Fagin showed him.
+
+**The closing score:** In the book Fagin is hanged on Monday morning before the waiting crowd and the chapter closes at the scaffold. Oliver receives his share of his father's money with Mr. Brownlow's help and Mr. Brownlow adopts him and Charley Bates who was horrified by Sikes's crime leaves thieving and becomes a cheerful grazier in Northamptonshire. The open needs in the closing score belong to Fagin whose life ends at the rope and to the cheering crowd whose sense of safety now rests on watching a man killed.
+
+### An evil genius and a speaker in a courthouse hallway:
+
+*An invented conversation in a present-day courthouse hallway just after a judge has sentenced a man to death*
+
+**The evil genius:** "Justice was served today. The families finally get closure."
+
+**The speaker:** "Justice served means that one morning guards will strap him to a table and inject him until his heart stops. Closure means the families get one more death and their own loss stays exactly as large as the loss was this morning."
+
+**The evil genius:** "He hurt people. He doesn't deserve your sympathy."
+
+**The speaker:** "I am not asking anyone to forget what he did to those families. I am saying that a killing in a locked room with witnesses behind glass is a killing too. I am writing to him this week and asking whether he wants a visitor because I would like to hear about his life from him. If the families want company I will sit with them too and listen to every word they want to say about the people they lost."
+
+**The evil genius:** "Nobody visits men like him."
+
+**The speaker:** "Then my letter will be the first one and I will tell him that I want to know who he was before any of this happened."
+
+### Through Fagin's side:
+
+Here is a possibility drawn from what the book shows of Fagin: Fagin may have grown up hungry on the same London streets where he later trained boys and may have learned that an old man survives by making younger hands do the stealing for him. His habit of calling the boys my dear suggests a man who learned that warmth could be a tool for keeping boys close and keeping them working. His last wish to talk to Oliver may have been a plea for company as much as a plan to escape because a man who repeats that he wants to talk is asking for something a canvas bag of papers cannot buy. None of these possibilities makes Fagin's part in Nancy's death anything other than a killing he helped bring about and every possibility shows a man whose need for food and connection was met for decades by using other people's bodies and whose last night held a boy's offer of deep conversation that his terror would not let him accept.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches Fagin study the jurors for a featherweight in his favour might predict that the old schemer will find some last trick. A reader who hears Oliver offer to talk till morning might predict that Fagin will kneel and pray with the boy.
+
+**An alternative route:** In a gentler invented branch a reprieve reaches the prison at midnight and the crowd at the lodge gate goes home angry. Fagin lives out his days in a cell where Oliver visits him once a month and listens to the stories of his early life.
+
+**What really happens:** Fagin pushes Oliver toward the door and the jailers tear the boy away and Fagin's cries ring through the walls. At dawn the multitude gathers around the scaffold and Fagin is hanged and Oliver lives on with Mr. Brownlow and the Maylies in the country.
+
+**Comparing the energies:** The gentle branch is quiet and slow because a man kept alive keeps his chance to be heard. The real route is loud and final because a city turns a killing into a morning's entertainment and the one person who offered Fagin a night of talk leaves the prison too weak to walk.
+
+### A candle in an iron candlestick:
+
+The condemned cell stands empty at sunrise and a mattress lies rumpled on the stone bench. I picture the candle the jailers thrust into the iron candlestick burned down to a stub and a few drops of wax hardened on the wall beside the place where an old man begged for light.
+
+Source: Oliver Twist by Charles Dickens (1838) chapter 52 from Project Gutenberg ebook 730 at https://www.gutenberg.org/ebooks/730 with a local copy in [the source texts folder](../source-texts/oliver-twist.txt).
 
 
 ---
@@ -57440,6 +58984,340 @@ If you feel other people's suffering so strongly that it overwhelms you, you can
 *Afterward:* Miranda's father chose to raise the storm and then told a shaking girl that no harm was done. The managers who set up content moderation work chose quotas, nine-minute wellness timers and papers that forbid workers from describing what they saw, which means a man watches the worst things humans do to each other for eight hours and then can't tell his own mother why his hands shake on Sunday. The platform owners who hand that work to contractors choose not to see the gray cubicles at all. Teodoro's "yeah" by the vending machine and Walt's Saturday counter show what reaches someone carrying unspeakable images: another person who has seen the same kind of thing and stands nearby without demanding the details.
 
 Source: William Shakespeare, The Tempest (about 1611), Act 1, Scene 2 and Act 5, Scene 1, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](../source-texts/the-tempest.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-tempest-let-them-be-hunted-soundly.md
+
+# Let them be hunted soundly
+
+**Emotional energy:** Wet and stinking and menacing because three drunk men soaked from a filthy pool creep toward a sleeping man's cell to murder him and the enslaved islander who leads them begs them to keep quiet and do the murder first while the other two grab at fine clothes hung on a line as bait and threaten to throw him out of their pretend kingdom and then spirits in the shape of hunting dogs burst out of the dark and chase all three away screaming while the master of the island orders cramps to grind their joints and says that every one of his enemies lies at his mercy.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what Caliban and Stephano and Trinculo and Prospero needed and how a murder plot and a dehumanizing label and a pack of spirit hounds turned a small island into a hunting ground and what moves could have given every person on the island food and shelter and a hearing.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. The page names the murder plot and the hunt and the ordered torment plainly because each one aims at a person's mind and body.
+
+1. [The passage](#the-passage)
+2. [Tooth'd briers sharp furzes pricking goss and thorns](#toothd-briers-sharp-furzes-pricking-goss-and-thorns)
+3. [A devil a born devil](#a-devil-a-born-devil)
+4. [I will plague them all even to roaring](#i-will-plague-them-all-even-to-roaring)
+5. [Tread softly that the blind mole may not hear](#tread-softly-that-the-blind-mole-may-not-hear)
+6. [Thou wert but a lost monster](#thou-wert-but-a-lost-monster)
+7. [For aye thy foot-licker](#for-aye-thy-foot-licker)
+8. [I do begin to have bloody thoughts](#i-do-begin-to-have-bloody-thoughts)
+9. [Do the murder first](#do-the-murder-first)
+10. [I'll turn you out of my kingdom](#ill-turn-you-out-of-my-kingdom)
+11. [Fury Fury There Tyrant there](#fury-fury-there-tyrant-there)
+12. [Grind their joints with dry convulsions](#grind-their-joints-with-dry-convulsions)
+13. [Lies at my mercy all mine enemies](#lies-at-my-mercy-all-mine-enemies)
+14. [A rehearsal at the mouth of the cell](#a-rehearsal-at-the-mouth-of-the-cell)
+15. [The flourishing game on the island](#the-flourishing-game-on-the-island)
+16. [An evil genius and a speaker in a backyard at night](#an-evil-genius-and-a-speaker-in-a-backyard-at-night)
+17. [Through Caliban's side](#through-calibans-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [Fine clothes in the mud](#fine-clothes-in-the-mud)
+
+---
+
+## The passage:
+
+**William Shakespeare · *The Tempest* · Act IV Scene I · Before Prospero's cell**
+
+Prospero was the Duke of Milan until his brother Antonio seized the dukedom and set Prospero adrift in a rotten boat with his daughter Miranda. The two reached an island where Prospero uses his books of magic to command spirits including Ariel whom he freed from a cloven pine and keeps in service with the promise of freedom. Caliban is the son of a witch named Sycorax who ruled the island before Prospero arrived and Prospero first taught Caliban to speak and then confined him to a rock and forces him to carry wood under threat of cramps and pinches after accusing Caliban of assaulting Miranda. A storm that Prospero raised has shipwrecked a drunk butler named Stephano and a jester named Trinculo and Caliban has sworn to serve Stephano as a god in exchange for wine and has urged the two men to kill Prospero in his sleep and rule the island. Ariel overheard the plot and has led the three through thorns into a filthy pool and Prospero has broken off a wedding celebration for Miranda to deal with the plotters.
+
+[Read lines 3062–3239 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-tempest.txt#L3062-L3239) · [Project Gutenberg 1540](https://www.gutenberg.org/ebooks/1540)
+
+> PROSPERO.
+> Say again, where didst thou leave these varlets?
+>
+> ARIEL.
+> I told you, sir, they were red-hot with drinking;
+> So full of valour that they smote the air
+> For breathing in their faces; beat the ground
+> For kissing of their feet; yet always bending
+> Towards their project. Then I beat my tabor;
+> At which, like unback’d colts, they prick’d their ears,
+> Advanc’d their eyelids, lifted up their noses
+> As they smelt music: so I charm’d their ears,
+> That calf-like they my lowing follow’d through
+> Tooth’d briers, sharp furzes, pricking goss, and thorns,
+> Which enter’d their frail shins: at last I left them
+> I’ th’ filthy-mantled pool beyond your cell,
+> There dancing up to th’ chins, that the foul lake
+> O’erstunk their feet.
+>
+> PROSPERO.
+> This was well done, my bird.
+> Thy shape invisible retain thou still:
+> The trumpery in my house, go bring it hither
+> For stale to catch these thieves.
+>
+> ARIEL.
+> I go, I go.
+>
+>  [_Exit._]
+>
+> PROSPERO.
+> A devil, a born devil, on whose nature
+> Nurture can never stick; on whom my pains,
+> Humanely taken, all, all lost, quite lost;
+> And as with age his body uglier grows,
+> So his mind cankers. I will plague them all,
+> Even to roaring.
+>
+>  Re-enter Ariel, loaden with glistering apparel, &c.
+>
+> Come, hang them on this line.
+>
+>  Prospero and Ariel remain invisible. Enter Caliban, Stephano and
+>  Trinculo all wet.
+>
+> CALIBAN.
+> Pray you, tread softly, that the blind mole may not
+> Hear a foot fall: we now are near his cell.
+>
+> STEPHANO.
+> Monster, your fairy, which you say is a harmless fairy, has done little
+> better than played the Jack with us.
+>
+> TRINCULO.
+> Monster, I do smell all horse-piss; at which my nose is in great
+> indignation.
+>
+> STEPHANO.
+> So is mine. Do you hear, monster? If I should take a displeasure
+> against you, look you,—
+>
+> TRINCULO.
+> Thou wert but a lost monster.
+>
+> CALIBAN.
+> Good my lord, give me thy favour still.
+> Be patient, for the prize I’ll bring thee to
+> Shall hoodwink this mischance: therefore speak softly.
+> All’s hush’d as midnight yet.
+>
+> TRINCULO.
+> Ay, but to lose our bottles in the pool!
+>
+> STEPHANO.
+> There is not only disgrace and dishonour in that, monster, but an
+> infinite loss.
+>
+> TRINCULO.
+> That’s more to me than my wetting: yet this is your harmless fairy,
+> monster.
+>
+> STEPHANO.
+> I will fetch off my bottle, though I be o’er ears for my labour.
+>
+> CALIBAN.
+> Prithee, my King, be quiet. Seest thou here,
+> This is the mouth o’ th’ cell: no noise, and enter.
+> Do that good mischief which may make this island
+> Thine own for ever, and I, thy Caliban,
+> For aye thy foot-licker.
+>
+> STEPHANO.
+> Give me thy hand. I do begin to have bloody thoughts.
+>
+> TRINCULO.
+> O King Stephano! O peer! O worthy Stephano!
+> Look what a wardrobe here is for thee!
+>
+> CALIBAN.
+> Let it alone, thou fool; it is but trash.
+>
+> TRINCULO.
+> O, ho, monster! we know what belongs to a frippery. O King Stephano!
+>
+> STEPHANO.
+> Put off that gown, Trinculo; by this hand, I’ll have that gown.
+>
+> TRINCULO.
+> Thy Grace shall have it.
+>
+> CALIBAN.
+> The dropsy drown this fool! What do you mean
+> To dote thus on such luggage? Let’t alone,
+> And do the murder first. If he awake,
+> From toe to crown he’ll fill our skins with pinches,
+> Make us strange stuff.
+>
+> STEPHANO.
+> Be you quiet, monster. Mistress line, is not this my jerkin? Now is the
+> jerkin under the line: now, jerkin, you are like to lose your hair, and
+> prove a bald jerkin.
+>
+> TRINCULO.
+> Do, do: we steal by line and level, an’t like your Grace.
+>
+> STEPHANO.
+> I thank thee for that jest. Here’s a garment for ’t: wit shall not go
+> unrewarded while I am King of this country. “Steal by line and level,”
+> is an excellent pass of pate. There’s another garment for ’t.
+>
+> TRINCULO.
+> Monster, come, put some lime upon your fingers, and away with the rest.
+>
+> CALIBAN.
+> I will have none on’t. We shall lose our time,
+> And all be turn’d to barnacles, or to apes
+> With foreheads villainous low.
+>
+> STEPHANO.
+> Monster, lay-to your fingers: help to bear this away where my hogshead
+> of wine is, or I’ll turn you out of my kingdom. Go to, carry this.
+>
+> TRINCULO.
+> And this.
+>
+> STEPHANO.
+> Ay, and this.
+>
+>  A noise of hunters heard. Enter divers Spirits, in shape of dogs and
+>  hounds, and hunt them about; Prospero and Ariel setting them on.
+>
+> PROSPERO.
+> Hey, Mountain, hey!
+>
+> ARIEL.
+> Silver! there it goes, Silver!
+>
+> PROSPERO.
+> Fury, Fury! There, Tyrant, there! hark, hark!
+>
+>  [_Caliban, Stephano and Trinculo are driven out._]
+>
+> Go, charge my goblins that they grind their joints
+> With dry convulsions; shorten up their sinews
+> With aged cramps, and more pinch-spotted make them
+> Than pard, or cat o’ mountain.
+>
+> ARIEL.
+> Hark, they roar.
+>
+> PROSPERO.
+> Let them be hunted soundly. At this hour
+> Lies at my mercy all mine enemies.
+> Shortly shall all my labours end, and thou
+> Shalt have the air at freedom. For a little
+> Follow, and do me service.
+>
+>  [_Exeunt._]
+
+### Tooth'd briers sharp furzes pricking goss and thorns:
+
+Ariel tells Prospero that the three plotters were red-hot with drinking and so full of valour that they struck the air for breathing in their faces and beat the ground for kissing their feet. Ariel charmed their ears with a drum so that they followed the sound like calves through toothed briers and sharp furzes and pricking gorse and thorns that entered their frail shins and then left them dancing up to their chins in a filthy pool beyond the cell. The report describes three drunk men led on purpose through thorns until their legs bleed which means the first move against the plotters is pain dressed up as a prank. The book shows the plotters' drunken violence aimed at the air and the ground which means the three men are swinging at nothing while a spirit they cannot see guides them into harm. A reader can feel the thorns in the shins and the stinking water at the chin because Ariel's report is full of sharp and foul words that make the body flinch.
+
+### A devil a born devil:
+
+Prospero calls Caliban a devil and a born devil on whose nature nurture can never stick and says that all his pains taken humanely with Caliban are all lost and quite lost. The label born devil declares that a person is evil from birth which means Prospero writes off a living person as beyond any change before the person has done anything new. Prospero adds that as Caliban's body grows uglier with age his mind cankers which means the master ties a person's worth to the person's appearance. The library calls out the label because a man with the power to command spirits and torment bodies has decided that the person he enslaved cannot learn and the decision gives Prospero permission for any cruelty that follows. The phrase all lost and quite lost also carries grief because Prospero once taught Caliban to speak and the repetition sounds like a teacher mourning a pupil even as he condemns him.
+
+### I will plague them all even to roaring:
+
+Prospero promises to plague all three plotters even to roaring which means the master of the island vows to torment three men until they scream. Ariel returns loaded with glistering apparel and Prospero tells Ariel to hang the clothes on a line which means the plan is bait first and pain second. The vow is a plan for torture and the page names the plan plainly because a man with power over spirits decides in advance to make three human beings roar with pain. Prospero's anger is real because three men are on their way to kill him in his sleep and a person facing a murder plot has every reason to protect his life. The library separates protection from torment because Prospero could stop the plot with distance and spirits standing guard and he chooses to add roaring pain on top of the protection.
+
+### Tread softly that the blind mole may not hear:
+
+Caliban leads Stephano and Trinculo to the cell and begs them to tread softly so that the blind mole may not hear a foot fall because they are near Prospero's cell. Caliban's care is the care of a person who knows exactly how dangerous his master is because Caliban has felt Prospero's cramps and pinches for years. The image of the blind mole shows how Caliban imagines Prospero as a creature listening underground which means the enslaved man fears that the master hears every step on the island. Caliban is the most sober and careful of the three plotters which means the person with the most at stake is the one trying to keep the plan quiet and the other two are making noise. The care in Caliban's whisper and the violence in Caliban's plan sit side by side because a man who whispers about soft steps is leading two drunk men toward a killing.
+
+### Thou wert but a lost monster:
+
+Stephano complains that Caliban's harmless fairy has played the Jack with them and warns Caliban to look out if Stephano should take a displeasure against him and Trinculo finishes the threat by saying that Caliban would then be but a lost monster. The threat is a threat of abandonment because two shipwrecked strangers tell the man who adores them that he will be lost the moment they stop liking him. The word monster is a dehumanizing label that Stephano and Trinculo use for Caliban in nearly every line which means the two men who call Caliban their servant never call him a person. Trinculo mourns losing the bottles in the pool and Stephano calls the loss of the bottles an infinite loss which means the two drunk men grieve their wine more than their own danger. Caliban begs his lord for continued favour and promises that the prize will hoodwink this mischance which means the enslaved man spends his energy calming the two men who threaten to abandon him.
+
+### For aye thy foot-licker:
+
+Caliban shows Stephano the mouth of the cell and urges him to do that good mischief which may make this island his forever and promises that he Caliban will be Stephano's foot-licker for all time. The promise is the price Caliban offers for belonging because a man who has been enslaved by one master offers to lick the feet of a new master in exchange for freedom from the old one. The phrase good mischief renames a murder as a small naughty act which means Caliban hides the killing inside a gentle word. The library translates the phrase plainly because the good mischief Caliban asks for is the murder of a sleeping man. Caliban's offer shows the trap of a person who has known no deep connection except servitude because the one kind of bond Caliban can picture is one where he kneels at someone's feet.
+
+### I do begin to have bloody thoughts:
+
+Stephano takes Caliban's hand and says that he begins to have bloody thoughts which means the drunk butler says aloud that he is imagining a killing. The words show how a plan for murder can spread from one person to another through wine and flattery because Stephano had no quarrel with Prospero before Caliban offered him an island. The library names the bloody thoughts as violence in the mind because a man who says he is starting to think about blood is a man warming himself up to kill. Stephano's handshake with Caliban is the closest touch Caliban receives in the passage which means the warmest gesture Caliban gets from his new lord is a handshake over a murder. A reader can feel the cold wet hands meeting in the dark outside the cell because the two men clasp each other on the edge of a killing.
+
+### Do the murder first:
+
+Trinculo sees the glistering clothes on the line and cries out to King Stephano to look at the wardrobe and Caliban tells him to let the clothes alone because they are but trash and Stephano and Trinculo grab at gowns and jerkins anyway. Caliban begs them to let the luggage alone and do the murder first and warns that if Prospero wakes he will fill their skins with pinches from toe to crown. The scene shows the bait working exactly as Prospero planned because two drunk men forget the killing the moment fine clothes appear. Caliban's demand to do the murder first is the plainest statement of violence in the passage and the page names the demand plainly because a man urges two others to kill a sleeping person before they take anything else. The clothes on the line also save Prospero's life because two men busy stealing jerkins are not entering the cell which means greed for cloth interrupts a killing.
+
+### I'll turn you out of my kingdom:
+
+Stephano tells Caliban to lay his fingers to the work and help carry the clothes away to where the hogshead of wine is or Stephano will turn Caliban out of his kingdom and then loads Caliban with one garment after another. The threat to turn Caliban out of the kingdom is a threat of exile because a man who has no home but the island is told that his new master can throw him out of the one belonging he has found. Caliban warns that they will lose their time and all be turned to barnacles or to apes with foreheads villainous low which means the enslaved man sees the danger the other two refuse to see. Stephano and Trinculo turn Caliban into a pack animal in the very moment Caliban hoped to win his freedom which means the plan to escape one master delivers Caliban to two new masters who make him carry their loot. The library names the pattern because a person who trades one servitude for another finds the new chain looks very much like the old one.
+
+### Fury Fury There Tyrant there:
+
+A noise of hunters sounds and spirits in the shape of dogs and hounds burst in and hunt the three men about while Prospero and Ariel set the hounds on them and call out the dogs' names Mountain and Silver and Fury and Tyrant. The hunt is a pack of dogs set on three men which means the master of the island answers a murder plot with teeth and terror. The names Fury and Tyrant are names a reader can feel because the dogs carry the master's rage in their very names. Caliban and Stephano and Trinculo are driven out which means the hounds chase three people through the dark of an island with nowhere to run but the sea. The library names the hunt plainly because human beings chased by dogs feel the same terror whether the dogs are flesh or spirit.
+
+### Grind their joints with dry convulsions:
+
+Prospero tells Ariel to charge his goblins to grind the three men's joints with dry convulsions and shorten their sinews with aged cramps and pinch them until they are more spotted than a leopard or a wildcat. The order is an order for torture because cramps that grind joints and pinches that cover the skin with marks are physical pain inflicted on purpose. Ariel answers hark they roar which means the vow Prospero made to plague them even to roaring has become real in the scream of three men. The library never validates physical harm to anyone and the order to grind joints is a choice made by a man who has already stopped the murder and is adding pain for its own sake. Prospero's spirits can torment bodies without touching the master's hands which means the man ordering the pain never has to feel or see the cramps he commands.
+
+### Lies at my mercy all mine enemies:
+
+Prospero tells Ariel to let the three be hunted soundly and says that at this hour all his enemies lie at his mercy and that shortly his labours will end and Ariel shall have the air at freedom. The line shows a man at the height of his power because Prospero holds his brother and the King of Naples and the three plotters in his grip at once. The promise of freedom to Ariel sits beside the order of torment for Caliban which means the master offers liberty to the spirit who obeys and cramps to the man who rebels. The word mercy here means power over life and pain because every enemy lies where Prospero can choose what happens to them. In the next act Prospero chooses to forgive his enemies and says that the rarer action is in virtue than in vengeance which means the man who ordered the hunt turns toward mercy when he sees his enemies suffering.
+
+### A rehearsal at the mouth of the cell:
+
+*An invented rehearsal of the moment the plotters reach the cell*
+
+In this invented version Prospero sends Ariel to take away the clothesline and the hounds and walks out of his cell in plain clothes with a lantern. Prospero tells Caliban and Stephano and Trinculo that he knows they crept here to kill him and that he wants to hear from Caliban what Caliban needs before anything else happens. Caliban answers in a shaking voice that he wants the island back and that he wants never again to feel cramps in his joints or to carry wood with a spirit pinching him. Prospero is silent for a long time and then tells Caliban that the cramps will stop tonight and that the two of them will walk the island tomorrow and talk about which part of the island Caliban wants as his own. Stephano and Trinculo sit down in the mud and ask whether there is anything to eat and Prospero brings bread from the cell for all three.
+
+### The flourishing game on the island:
+
+Three drunk plotters creep toward a sleeping man's cell to murder him and the man answers with bait and hounds and ordered torment which means the scene can be played as a flourishing game where the goal is that Prospero lives and that Caliban gains his freedom and a home on his own island and that Stephano and Trinculo get dry clothes and food and a way home and that Ariel goes free and where the opponents are a murder plan and the wine that fuels the plan and two masters who threaten Caliban with exile and a third master who commands spirits to hunt and cramp the people who oppose him.
+
+**The opening score:** Food and shelter score low for Caliban because he is confined to a rock and forced to carry wood. Food and shelter score low for Stephano and Trinculo because they are shipwrecked and soaked and have lost their bottles. Deep conversation scores near nothing for everyone because Caliban's bond with Stephano rests on wine and worship and Prospero's bond with Caliban has become the bond of master and slave.
+
+**The book's first turn:** The plotters' tool is a plan to kill Prospero in his sleep. Ariel's answer on Prospero's behalf is to lead the plotters through thorns into a stinking pool. Stephano's counter is a threat to abandon Caliban if the plan goes badly.
+
+**The book's second turn:** Prospero's tool is bait because glistering clothes hang on a line by the cell. Caliban's answer is to plead with the others to do the murder first. Stephano's counter is to threaten Caliban with exile and to load him with stolen clothes.
+
+**The book's third turn:** Prospero's tool is a pack of spirit hounds and ordered cramps and pinches. The plotters' answer is to run screaming into the dark. Prospero's next move is to declare that all his enemies lie at his mercy.
+
+**An invented turn:** In this invented turn Caliban stops at the mouth of the cell and tells Stephano that he wants his freedom more than he wants Prospero dead. Stephano's invented counter is a threat to turn Caliban out of the kingdom and to tell Prospero that the murder was Caliban's idea which means the opponent adapts by threatening exile and betrayal at once.
+
+**Stephano's invented counter and the answer:** The invented answer is that Caliban walks into the cell himself and wakes Prospero and tells him about the plot and asks in the same breath for the cramps to stop which means the enslaved man turns the opponent's threat of betrayal into a confession that buys a hearing.
+
+**A third invented turn:** In this invented turn Prospero hears the confession and reaches for his staff to call the hounds anyway which means the master's anger becomes the next opponent. The invented answer is that Miranda steps between them and asks her father to let Caliban finish speaking because the man in front of Prospero has just told him about a plan that could have killed him.
+
+**The closing score:** In the play the hounds drive the plotters off and Prospero later releases them aching and dazed and acknowledges Caliban as his own responsibility with the words this thing of darkness I acknowledge mine although the acknowledgment calls Caliban a thing. Caliban says he will be wise hereafter and seek for grace and Prospero frees Ariel and prepares to sail home to Milan with his daughter and his former enemies. The open needs in the closing score belong to Caliban because the play never shows anyone asking him what he wants for the island or for himself and leaves open whether he keeps the island he claimed from the start.
+
+### An evil genius and a speaker in a backyard at night:
+
+*An invented conversation in a present-day backyard at two in the morning where a homeowner has found three drunk men sleeping in his shed*
+
+**The evil genius:** "Let the dogs out. They'll learn not to come back here."
+
+**The speaker:** "Let the dogs out means teeth in a man's legs and blood on your grass. Learn not to come back means three men who had nowhere warm to sleep go looking for another shed tonight with torn skin."
+
+**The evil genius:** "They were probably going to rob me. One of them was talking about my tools."
+
+**The speaker:** "Maybe they were. A man who is cold and drunk and hungry at two in the morning might reach for anything in a shed. I am going to sit on your back step with them for ten minutes and ask what they need and then I am driving them to the overnight shelter on Fifth Street. If I have money to spare after my own groceries this week I am buying the three of them breakfast at the diner on the corner."
+
+**The evil genius:** "You're rewarding them for trespassing."
+
+**The speaker:** "I am answering three people who are cold and hungry. You can keep the dogs inside and lock the shed and nobody bleeds tonight."
+
+### Through Caliban's side:
+
+Here is a possibility drawn from what the play shows of Caliban: Caliban may have grown up on the island as its lone heir after his mother died and may have loved Prospero once because the play has Caliban remember showing Prospero all the qualities of the isle in exchange for kindness and for words. A guess about his plan to kill Prospero is that a man confined to a rock and cramped and pinched for years may see the death of his master as the one door out of servitude that anyone has shown him. His offer to be Stephano's foot-licker suggests a man who has known so little deep connection that worship of a drunk stranger feels like friendship. None of these possibilities makes a plan to kill a sleeping man anything other than a plan for murder and every possibility shows a person whose needs for shelter and freedom and a listening ear went unmet so long that violence looked like the one way left to reach them.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Caliban beg the others to do the murder first might predict that Caliban will slip into the cell alone. A reader who hears Prospero vow to plague them all even to roaring might predict that Prospero will kill the three plotters.
+
+**An alternative route:** In a gentler invented branch Stephano and Trinculo fall asleep drunk in the clothes on the line and Caliban sits alone at the mouth of the cell until dawn. Prospero wakes and finds Caliban there and the two of them talk for the first time in years about the island and about the day Prospero arrived.
+
+**What really happens:** The hounds drive the three men off and Prospero's spirits cramp and pinch them. In the final act Prospero chooses forgiveness over vengeance toward his brother and the king and pardons Caliban and the two drunk men and frees Ariel and gives up his magic before sailing home.
+
+**Comparing the energies:** The gentle branch is quiet and grey like the first light because a sleeping pair of drunk men lets one sober man stay behind and talk. The real route is loud and cruel before the mercy arrives because the hunt and the cramps fall on three men before Prospero decides to forgive.
+
+### Fine clothes in the mud:
+
+The line by Prospero's cell hangs empty in the moonlight and the barking fades toward the shore. I picture one glistering gown lying in the mud where a drunk man let go of it when the dogs burst out and a line of bare footprints leading away from the cell where Caliban ran.
+
+Source: The Tempest by William Shakespeare (around 1611) act 4 scene 1 from Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540 with a local copy in [the source texts folder](../source-texts/the-tempest.txt).
 
 
 ---

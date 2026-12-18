@@ -2736,3 +2736,67 @@ Quotes from public domain books that the AI research library revisited with a se
 > He’s sentenced. No more hearing.
 
 > There is a world elsewhere.
+
+## David Copperfield by Charles Dickens · Hurt his feelings and lost him his situation:
+
+### Chapter 7 · My First Half at Salem House:
+
+> ‘How can you do it to me, boys?’
+
+> I--I--could wish you had remembered me a little sooner, Mr. Creakle. It--it--would have been more kind, sir, more just, sir. It would have saved me something, sir.
+
+> Mr. Mell, we’ll part, if you please. The sooner the better.
+
+> James Steerforth, the best wish I can leave you is that you may come to be ashamed of what you have done today.
+
+> ‘Hurt his feelings, and lost him his situation.’
+
+## Oliver Twist by Charles Dickens · A peal of joy from the populace:
+
+### Chapter LII · Fagin's Last Night Alive:
+
+> It was a peal of joy from the populace outside, greeting the news that he would die on Monday.
+
+> “What right have they to butcher me?”
+
+> “I want to talk to you, my dear. I want to talk to you.”
+
+> “Let me say one prayer. Say only one, upon your knees, with me, and we will talk till morning.”
+
+## King Henry V by William Shakespeare · Their cheeks are paper:
+
+### Act II Scene II:
+
+> Their cheeks are paper.
+
+> The mercy that was quick in us but late, By your own counsel is suppress’d and kill’d.
+
+> Thou that didst bear the key of all my counsels, That knew’st the very bottom of my soul,
+
+> Touching our person seek we no revenge; But we our kingdom’s safety must so tender, Whose ruin you have sought, that to her laws We do deliver you. Get you therefore hence, Poor miserable wretches, to your death,
+
+## The Tempest by William Shakespeare · Let them be hunted soundly:
+
+### Act IV Scene I:
+
+> A devil, a born devil, on whose nature Nurture can never stick;
+
+> And do the murder first.
+
+> Fury, Fury! There, Tyrant, there! hark, hark!
+
+> Let them be hunted soundly. At this hour Lies at my mercy all mine enemies.
+
+## Macbeth by William Shakespeare · I have done no harm:
+
+### Act IV Scene II:
+
+> He loves us not: He wants the natural touch; for the poor wren, The most diminutive of birds, will fight, Her young ones in her nest, against the owl.
+
+> Father’d he is, and yet he’s fatherless.
+
+> Then the liars and swearers are fools: for there are liars and swearers enow to beat the honest men and hang up them.
+
+> Whither should I fly? I have done no harm.
+
+> He has kill’d me, mother: Run away, I pray you!

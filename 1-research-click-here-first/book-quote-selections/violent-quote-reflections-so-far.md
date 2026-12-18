@@ -2020,3 +2020,43 @@ Coriolanus by William Shakespeare · act 3 scene 3. The full page is [coriolanus
 > Put him to choler straight.
 
 The page reads two tribunes who script a crowd to cry death on cue and plan to provoke a proud soldier's rage and names the cry for the cliff and the soldier's curses plainly. The page follows how a real grievance about grain was steered into an exile that fed nobody and imagines the soldier answering the word traitor with a question about bread.
+
+## 64. Hurt his feelings and lost him his situation:
+
+David Copperfield by Charles Dickens · chapter 7. The full page is [david-copperfield-hurt-his-feelings.md](../ai-research-library/opus-5.5/david-copperfield-hurt-his-feelings.md).
+
+> ‘Hurt his feelings, and lost him his situation.’
+
+The page reads a poor assistant master mocked for his boots and his mother and called a beggar by the school's favourite and fired on the spot when the favourite reveals that the master's mother lives in an alms-house. The page names the caning of the one boy who cried plainly and follows how a firing becomes hunger and a lost bed and imagines the master telling the room why his boots are worn.
+
+## 65. A peal of joy from the populace:
+
+Oliver Twist by Charles Dickens · chapter 52. The full page is [oliver-twist-a-peal-of-joy.md](../ai-research-library/opus-5.5/oliver-twist-a-peal-of-joy.md).
+
+> It was a peal of joy from the populace outside, greeting the news that he would die on Monday.
+
+The page reads an old man condemned in a courtroom packed with faces that show no sympathy and a crowd cheering the news that he will hang and names the hanging plainly as a killing and names Fagin's own part in other people's deaths just as plainly. The page follows a boy's offer to pray and talk until morning and imagines the boy staying the night to hear about the first time the old man went to sleep hungry.
+
+## 66. Their cheeks are paper:
+
+King Henry V by William Shakespeare · act 2 scene 2. The full page is [king-henry-v-their-cheeks-are-paper.md](../ai-research-library/opus-5.5/king-henry-v-their-cheeks-are-paper.md).
+
+> Their cheeks are paper.
+
+The page reads a king who knows of a paid plot against his life and traps the three plotting lords with their own advice against mercy and sends them to their deaths before sailing to war. The page names the plot and the executions as plans to end human lives and imagines the king meeting his closest friend by the harbour the night before to hear about debts and fear.
+
+## 67. Let them be hunted soundly:
+
+The Tempest by William Shakespeare · act 4 scene 1. The full page is [the-tempest-let-them-be-hunted-soundly.md](../ai-research-library/opus-5.5/the-tempest-let-them-be-hunted-soundly.md).
+
+> Let them be hunted soundly. At this hour Lies at my mercy all mine enemies.
+
+The page reads three drunk plotters creeping toward a sleeping man's cell and the enslaved islander who begs the others to do the murder first and the spirit hounds and ordered cramps that answer them. The page names the murder plan and the hunt and the torment plainly and imagines the master walking out with a lantern to ask Caliban what he needs.
+
+## 68. I have done no harm:
+
+Macbeth by William Shakespeare · act 4 scene 2. The full page is [macbeth-i-have-done-no-harm.md](../ai-research-library/opus-5.5/macbeth-i-have-done-no-harm.md).
+
+> Whither should I fly? I have done no harm.
+
+The page reads a mother left behind by her fleeing husband and her small son's talk about birds and traitors and a stranger's warning that leaves too soon and the murderers who stab the boy. The page names the killing plainly and imagines a kinsman who stays and carries the youngest babe out through the back gate at dusk.

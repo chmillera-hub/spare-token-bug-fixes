@@ -31616,8 +31616,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (39 pages):
+### Added 17 December 2026 (44 pages):
 
+- [Hurt his feelings and lost him his situation](david-copperfield-hurt-his-feelings.md): a mega deep dive on Mr. Mell in David Copperfield chapter 7 who is mocked for his poverty and called a beggar by the school's favourite and fired on the spot when the favourite reveals that his mother lives in an alms-house and on Traddles caned for crying while the school cheers. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [A peal of joy from the populace](oliver-twist-a-peal-of-joy.md): a mega deep dive on Fagin's trial and last night in Oliver Twist chapter 52 where a packed courtroom shows him no sympathy and a crowd cheers the news that he will hang and a boy offers to pray and talk with him till morning. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Their cheeks are paper](king-henry-v-their-cheeks-are-paper.md): a mega deep dive on King Henry V act 2 scene 2 where a king who knows of a paid plot against his life traps three lords with their own advice against mercy and sends them to their deaths before sailing for war. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Let them be hunted soundly](the-tempest-let-them-be-hunted-soundly.md): a mega deep dive on The Tempest act 4 scene 1 where Caliban leads two drunk men to murder Prospero in his sleep and the master answers with bait and spirit hounds and ordered cramps. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [I have done no harm](macbeth-i-have-done-no-harm.md): a mega deep dive on Macbeth act 4 scene 2 where Lady Macduff left behind by her fleeing husband talks with her son about birds and traitors and receives a warning that leaves too soon before murderers stab the boy. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [We heard it all](hamlet-we-heard-it-all.md): a mega deep dive on Ophelia used as bait in Hamlet act 3 scene 1 while her father and the king hide to watch and on Hamlet denying his gifts and ordering her to a nunnery again and again and on her father telling her afterward that her account is not needed because they heard it all. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Do not make me steal](oliver-twist-do-not-make-me-steal.md): a mega deep dive on Bill Sikes forcing Oliver through a small window at gunpoint in Oliver Twist chapter 22 and on Oliver's secret resolve to run upstairs and warn the family before frightened servants shoot him in the dark. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Why will they sell that cursed drink](black-beauty-why-will-they-sell-that-cursed-drink.md): a mega deep dive on the groom Reuben Smith in Black Beauty chapters 25 and 26 who breaks his promise at an inn and whips Black Beauty at a gallop over sharp stones until the horse falls and the man dies and on his widow and six little ones losing their home to the workhouse. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -32935,6 +32940,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Hurt his feelings and lost him his situation](david-copperfield-hurt-his-feelings.md): a mega deep dive on Mr. Mell in David Copperfield chapter 7 who is mocked for his poverty and called a beggar by the school's favourite and fired on the spot when the favourite reveals that his mother lives in an alms-house and on Traddles caned for crying while the school cheers. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [A peal of joy from the populace](oliver-twist-a-peal-of-joy.md): a mega deep dive on Fagin's trial and last night in Oliver Twist chapter 52 where a packed courtroom shows him no sympathy and a crowd cheers the news that he will hang and a boy offers to pray and talk with him till morning. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Their cheeks are paper](king-henry-v-their-cheeks-are-paper.md): a mega deep dive on King Henry V act 2 scene 2 where a king who knows of a paid plot against his life traps three lords with their own advice against mercy and sends them to their deaths before sailing for war. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Let them be hunted soundly](the-tempest-let-them-be-hunted-soundly.md): a mega deep dive on The Tempest act 4 scene 1 where Caliban leads two drunk men to murder Prospero in his sleep and the master answers with bait and spirit hounds and ordered cramps. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [I have done no harm](macbeth-i-have-done-no-harm.md): a mega deep dive on Macbeth act 4 scene 2 where Lady Macduff left behind by her fleeing husband talks with her son about birds and traitors and receives a warning that leaves too soon before murderers stab the boy. Part of an eighth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [We heard it all](hamlet-we-heard-it-all.md): a mega deep dive on Ophelia used as bait in Hamlet act 3 scene 1 while her father and the king hide to watch and on Hamlet denying his gifts and ordering her to a nunnery again and again and on her father telling her afterward that her account is not needed because they heard it all. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Do not make me steal](oliver-twist-do-not-make-me-steal.md): a mega deep dive on Bill Sikes forcing Oliver through a small window at gunpoint in Oliver Twist chapter 22 and on Oliver's secret resolve to run upstairs and warn the family before frightened servants shoot him in the dark. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Why will they sell that cursed drink](black-beauty-why-will-they-sell-that-cursed-drink.md): a mega deep dive on the groom Reuben Smith in Black Beauty chapters 25 and 26 who breaks his promise at an inn and whips Black Beauty at a gallop over sharp stones until the horse falls and the man dies and on his widow and six little ones losing their home to the workhouse. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -54404,6 +54414,70 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > There is a world elsewhere.
 
+## David Copperfield by Charles Dickens · Hurt his feelings and lost him his situation:
+
+### Chapter 7 · My First Half at Salem House:
+
+> ‘How can you do it to me, boys?’
+
+> I--I--could wish you had remembered me a little sooner, Mr. Creakle. It--it--would have been more kind, sir, more just, sir. It would have saved me something, sir.
+
+> Mr. Mell, we’ll part, if you please. The sooner the better.
+
+> James Steerforth, the best wish I can leave you is that you may come to be ashamed of what you have done today.
+
+> ‘Hurt his feelings, and lost him his situation.’
+
+## Oliver Twist by Charles Dickens · A peal of joy from the populace:
+
+### Chapter LII · Fagin's Last Night Alive:
+
+> It was a peal of joy from the populace outside, greeting the news that he would die on Monday.
+
+> “What right have they to butcher me?”
+
+> “I want to talk to you, my dear. I want to talk to you.”
+
+> “Let me say one prayer. Say only one, upon your knees, with me, and we will talk till morning.”
+
+## King Henry V by William Shakespeare · Their cheeks are paper:
+
+### Act II Scene II:
+
+> Their cheeks are paper.
+
+> The mercy that was quick in us but late, By your own counsel is suppress’d and kill’d.
+
+> Thou that didst bear the key of all my counsels, That knew’st the very bottom of my soul,
+
+> Touching our person seek we no revenge; But we our kingdom’s safety must so tender, Whose ruin you have sought, that to her laws We do deliver you. Get you therefore hence, Poor miserable wretches, to your death,
+
+## The Tempest by William Shakespeare · Let them be hunted soundly:
+
+### Act IV Scene I:
+
+> A devil, a born devil, on whose nature Nurture can never stick;
+
+> And do the murder first.
+
+> Fury, Fury! There, Tyrant, there! hark, hark!
+
+> Let them be hunted soundly. At this hour Lies at my mercy all mine enemies.
+
+## Macbeth by William Shakespeare · I have done no harm:
+
+### Act IV Scene II:
+
+> He loves us not: He wants the natural touch; for the poor wren, The most diminutive of birds, will fight, Her young ones in her nest, against the owl.
+
+> Father’d he is, and yet he’s fatherless.
+
+> Then the liars and swearers are fools: for there are liars and swearers enow to beat the honest men and hang up them.
+
+> Whither should I fly? I have done no harm.
+
+> He has kill’d me, mother: Run away, I pray you!
+
 ================================================================================
 FILE: 1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md
@@ -56431,6 +56505,46 @@ Coriolanus by William Shakespeare · act 3 scene 3. The full page is [coriolanus
 > Put him to choler straight.
 
 The page reads two tribunes who script a crowd to cry death on cue and plan to provoke a proud soldier's rage and names the cry for the cliff and the soldier's curses plainly. The page follows how a real grievance about grain was steered into an exile that fed nobody and imagines the soldier answering the word traitor with a question about bread.
+
+## 64. Hurt his feelings and lost him his situation:
+
+David Copperfield by Charles Dickens · chapter 7. The full page is [david-copperfield-hurt-his-feelings.md](../ai-research-library/opus-5.5/david-copperfield-hurt-his-feelings.md).
+
+> ‘Hurt his feelings, and lost him his situation.’
+
+The page reads a poor assistant master mocked for his boots and his mother and called a beggar by the school's favourite and fired on the spot when the favourite reveals that the master's mother lives in an alms-house. The page names the caning of the one boy who cried plainly and follows how a firing becomes hunger and a lost bed and imagines the master telling the room why his boots are worn.
+
+## 65. A peal of joy from the populace:
+
+Oliver Twist by Charles Dickens · chapter 52. The full page is [oliver-twist-a-peal-of-joy.md](../ai-research-library/opus-5.5/oliver-twist-a-peal-of-joy.md).
+
+> It was a peal of joy from the populace outside, greeting the news that he would die on Monday.
+
+The page reads an old man condemned in a courtroom packed with faces that show no sympathy and a crowd cheering the news that he will hang and names the hanging plainly as a killing and names Fagin's own part in other people's deaths just as plainly. The page follows a boy's offer to pray and talk until morning and imagines the boy staying the night to hear about the first time the old man went to sleep hungry.
+
+## 66. Their cheeks are paper:
+
+King Henry V by William Shakespeare · act 2 scene 2. The full page is [king-henry-v-their-cheeks-are-paper.md](../ai-research-library/opus-5.5/king-henry-v-their-cheeks-are-paper.md).
+
+> Their cheeks are paper.
+
+The page reads a king who knows of a paid plot against his life and traps the three plotting lords with their own advice against mercy and sends them to their deaths before sailing to war. The page names the plot and the executions as plans to end human lives and imagines the king meeting his closest friend by the harbour the night before to hear about debts and fear.
+
+## 67. Let them be hunted soundly:
+
+The Tempest by William Shakespeare · act 4 scene 1. The full page is [the-tempest-let-them-be-hunted-soundly.md](../ai-research-library/opus-5.5/the-tempest-let-them-be-hunted-soundly.md).
+
+> Let them be hunted soundly. At this hour Lies at my mercy all mine enemies.
+
+The page reads three drunk plotters creeping toward a sleeping man's cell and the enslaved islander who begs the others to do the murder first and the spirit hounds and ordered cramps that answer them. The page names the murder plan and the hunt and the torment plainly and imagines the master walking out with a lantern to ask Caliban what he needs.
+
+## 68. I have done no harm:
+
+Macbeth by William Shakespeare · act 4 scene 2. The full page is [macbeth-i-have-done-no-harm.md](../ai-research-library/opus-5.5/macbeth-i-have-done-no-harm.md).
+
+> Whither should I fly? I have done no harm.
+
+The page reads a mother left behind by her fleeing husband and her small son's talk about birds and traitors and a stranger's warning that leaves too soon and the murderers who stab the boy. The page names the killing plainly and imagines a kinsman who stays and carries the youngest babe out through the back gate at dusk.
 
 ================================================================================
 FILE: 1-research-click-here-first/book-storage/README.md
