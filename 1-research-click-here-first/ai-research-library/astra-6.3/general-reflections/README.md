@@ -6,6 +6,18 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## [The Book Club Was on the Other Side of the Door](the-book-club-was-on-the-other-side-of-the-door.md)
+
+Jane Eyre has found people who share her interests. The door is bolted. Five novels put hobbies, dating apps, therapy, 211, 988, 911 and the chatbot’s own advice to the test.
+
+## [The Literary Holodeck](the-literary-holodeck.md)
+
+Give the chatbot a chapter of Frankenstein and a chance to help. Then let everybody else answer back. Two women have decisions to make and Victor has picked a spectacularly bad date to tell the truth.
+
+## [Where Did the Eleven Million Words Go?](where-did-the-eleven-million-words-go.md)
+
+A tap on the arm, a pile of firewood and a man waiting for a ride to choir practice. What would count as evidence that a reader had learned something from a book?
+
 ## [Twenty Unhinged Reactions](twenty-unhinged-reactions.md)
 
 Jesus gets flagged on a dating app, Irene pays for somebody else’s spiritual awakening and a pharmacist finally gets to see what her unanswered email was worth.

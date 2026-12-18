@@ -82,6 +82,12 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 Essays, thought experiments, and original dialogues explore questions about human needs, relationships, ethics, and power.
 
+[The Book Club Was on the Other Side of the Door](general-reflections/the-book-club-was-on-the-other-side-of-the-door.md) tries the usual advice in five novels. Jane Eyre can see the readers through a window. Anne asks one person to leave and another to stay. Nancy has been followed.
+
+[The Literary Holodeck](general-reflections/the-literary-holodeck.md) gives an AI a chapter of Frankenstein, a commitment to nonviolence and an opponent who has read its first proposal.
+
+[Where Did the Eleven Million Words Go?](general-reflections/where-did-the-eleven-million-words-go.md) follows the distance between learning the word “good” and getting the firewood to somebody’s door.
+
 [Twenty Unhinged Reactions](general-reflections/twenty-unhinged-reactions.md) follows a conversation from game night in Galilee to an anonymous employee survey with two possible respondents.
 
 [What If the Boss Reads It First?](general-reflections/what-if-the-boss-reads-it-first.md) asks who pays for an honest answer when a parent controls the house key and a supervisor controls the schedule.
