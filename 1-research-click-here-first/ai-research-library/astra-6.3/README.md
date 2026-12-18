@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Is There Anybody Else Here?](literary-deep-dives/is-there-anybody-else-here.md) for five readings about hiding, being found and the fear that someone has stopped looking. Every man on the list has come up out of the St. Agnes mine. The high school band starts to play. Then the telephone rings. A boy underground wants to know who’s playing.
+Start with [Are We Too Late?](literary-deep-dives/are-we-too-late.md) for five readings on what people do with the last few minutes they have to change what happens next. At a county fair two dollars buys a telephone call to your house a year from today. One afternoon everybody from Bellwether gets the same woman. She can tell you how many people they got out.
+
+[Is There Anybody Else Here?](literary-deep-dives/is-there-anybody-else-here.md) brings together five readings about hiding, being found and the fear that someone has stopped looking. Every man on the list has come up out of the St. Agnes mine. The high school band starts to play. Then the telephone rings. A boy underground wants to know who’s playing.
 
 [Try to Act Natural](literary-deep-dives/try-to-act-natural.md) brings together five readings on the terror of being found out by the look on your face. A woman hires six people to act natural at her father’s funeral lunch. Then he walks in. He taught them the job, and he knows what every one of them is going to do next.
 

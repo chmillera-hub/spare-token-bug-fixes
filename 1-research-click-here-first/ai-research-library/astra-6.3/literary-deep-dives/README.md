@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Are We Too Late?](are-we-too-late.md) follows a train heading for a damaged bridge in *Around the World in Eighty Days*, a ride for the doctor in *Black Beauty*, two people high above a farm in a storm in *Far from the Madding Crowd* and a telegram delivered twenty-two hours late in *Dracula*. In *King Lear* a man sent running with a reprieve has a question to ask before he can leave.
+
 [Is There Anybody Else Here?](is-there-anybody-else-here.md) follows a knock on the friar’s door in *Romeo and Juliet*, a request for a tow in *Adventures of Huckleberry Finn* and a man listening under London Bridge in *Oliver Twist*. A child’s tracks lead a weaver out into the snow in *Silas Marner*. In *Les Misérables* a nun who has never told a lie is asked if she’s alone in the room.
 
 [Try to Act Natural](try-to-act-natural.md) follows a boy trying to hide a shudder in *Treasure Island*, a king watching a murder in *Hamlet*, a fugitive on the last train in *The Wind in the Willows* and a woman trying to keep a straight face under a widow’s veil in *The Tenant of Wildfell Hall*. In *Frankenstein* a man promises to tell his bride about a dreadful secret the morning after their wedding. The threat is for tonight.
