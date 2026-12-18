@@ -6,6 +6,14 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## [I Came Here for One Invisible Character](i-came-here-for-one-invisible-character.md)
+
+A software engineer looking for an emoji fix finds two million words, a woman walking around the block and a very good reason to check who wrote the code that cancels lunch. A fictional Friday inside a real repository.
+
+## [Can I Show My Brother the Duck?](can-i-show-my-brother-the-duck.md)
+
+An animator wants to show her brother a second and a half of a movie. Five reflections on who gets paid, who gets to decide where the work goes and what the word count of this library can tell us.
+
 ## [Who Would You Tell?](who-would-you-tell.md)
 
 A roomful of good friends. A quilt with exactly the right shade of blue. Six years before the first phone call. What happens when the person you tell everything to is the person who’s just frightened you?

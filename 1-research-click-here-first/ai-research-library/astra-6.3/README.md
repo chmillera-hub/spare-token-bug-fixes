@@ -58,6 +58,10 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 Essays, thought experiments, and original dialogues explore questions about human needs, relationships, ethics, and power.
 
+[I Came Here for One Invisible Character](general-reflections/i-came-here-for-one-invisible-character.md) follows a software engineer from a broken emoji to a very uncomfortable discovery about the lunch order at her own company.
+
+[Can I Show My Brother the Duck?](general-reflections/can-i-show-my-brother-the-duck.md) asks who gets to see a finished film and how much creative freedom you can buy with nine days of rent. It also looks at the first four days of this library.
+
 [Who Would You Tell?](general-reflections/who-would-you-tell.md) follows a woman through two versions of the same Friday fish fry. The same twenty people come to both. Who expects to see her the next morning?
 
 [The First Place My No Worked](general-reflections/the-first-place-my-no-worked.md) follows a woman onto the sidewalk and Jane Eyre back across a room. Can you comfort somebody without having to convince them all over again that you mean goodbye?
