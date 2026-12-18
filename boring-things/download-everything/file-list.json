@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3608,
- "total_bytes": 457358378,
+ "file_count": 3615,
+ "total_bytes": 458143576,
  "files": [
   {
    "path": ".gitignore",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 10692,
+   "bytes": 11407,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -271,7 +271,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
    "title": "Literary Deep Dives",
-   "bytes": 19485,
+   "bytes": 20321,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
@@ -402,6 +402,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-brought-his-own-fork.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-brought-his-own-fork.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-long-was-it-funny.md",
+   "title": "How Long Was It Funny?",
+   "bytes": 170968,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-long-was-it-funny.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-long-was-it-funny.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-many-people-did-i-just-break-up-with.md",
@@ -629,6 +638,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/where-are-the-oars.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/where-would-you-like-me-to-go.md",
+   "title": "Where Would You Like Me to Go?",
+   "bytes": 175443,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/where-would-you-like-me-to-go.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/where-would-you-like-me-to-go.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-gets-to-read-this.md",
    "title": "Who Gets to Read This?",
    "bytes": 62032,
@@ -658,7 +676,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 585073,
+   "bytes": 589752,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -1601,6 +1619,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/coming-home-from-service.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/coriolanus-did-not-deserve-corn-gratis.md",
+   "title": "Did not deserve corn gratis",
+   "bytes": 38433,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/coriolanus-did-not-deserve-corn-gratis.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/coriolanus-did-not-deserve-corn-gratis.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/coriolanus-in-hunger-for-bread.md",
    "title": "In hunger for bread, not in thirst for revenge",
    "bytes": 18574,
@@ -1736,6 +1763,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-the-kings-bench-prison.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-will-you-go-for-twopence-more.md",
+   "title": "Will you go for twopence more",
+   "bytes": 36922,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-will-you-go-for-twopence-more.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-will-you-go-for-twopence-more.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/deep-conversation-with-strangers-goes-better-than-expected.md",
    "title": "Deep conversation with strangers and why hesitation makes sense",
    "bytes": 17374,
@@ -1774,7 +1810,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 356185,
+   "bytes": 360891,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -2935,7 +2971,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 285226,
+   "bytes": 289905,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -3763,7 +3799,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 207349,
+   "bytes": 208369,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -3858,6 +3894,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/macbeth-whiles-i-threat-he-lives.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/macbeth-whiles-i-threat-he-lives.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/mary-barton-he-only-laughed.md",
+   "title": "He only laughed",
+   "bytes": 38447,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/mary-barton-he-only-laughed.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/mary-barton-he-only-laughed.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/mary-barton-i-dont-know-the-name.md",
@@ -4157,6 +4202,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-if-neighbours-doesnt-see-after-neighbours.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-make-them-learn-their-place.md",
+   "title": "Make them learn their place",
+   "bytes": 45901,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-make-them-learn-their-place.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-make-them-learn-their-place.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-theres-hot-pot-for-dinner.md",
    "title": "Master, there's hot-pot for dinner to-day, win yo' come in?",
    "bytes": 15514,
@@ -4285,7 +4339,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 12093745,
+   "bytes": 12314582,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -5118,6 +5172,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-they-were-simply-not-counting-him-at-all.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-they-were-simply-not-counting-him-at-all.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-we-dont-feed-tramps-here.md",
+   "title": "We don't feed tramps here",
+   "bytes": 38197,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-we-dont-feed-tramps-here.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-we-dont-feed-tramps-here.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-little-match-girl.md",
@@ -7777,7 +7840,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 198248,
+   "bytes": 201663,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",

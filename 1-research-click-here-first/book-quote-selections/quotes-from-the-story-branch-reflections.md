@@ -4258,3 +4258,103 @@ Quotes from public domain books that the AI research library revisited with a se
 > That ever this fellow should have fewer words than a parrot, and yet the son of a woman!
 
 > His industry is upstairs and downstairs; his eloquence the parcel of a reckoning.
+
+## Coriolanus by William Shakespeare · Did not deserve corn gratis:
+
+### Act III Scene I · A street in Rome:
+
+> The tongues o’ th’ common mouth. I do despise them
+
+> When corn was given them gratis, you repined
+
+> Tell me of corn? This was my speech, and I will speak’t again.
+
+> The mutable, rank-scented many
+
+> You speak o’ th’ people As if you were a god to punish, not A man of their infirmity.
+
+> The corn o’ th’ storehouse gratis
+
+> This kind of service Did not deserve corn gratis.
+
+> The crows to peck the eagles.
+
+## North and South by Elizabeth Gaskell · Make them learn their place:
+
+### Chapter 20 "Men and Gentlemen" · The Hales' house and the Thorntons' dinner beside the mill:
+
+> how am I to dress up in my finery, and go off and away to smart parties, after the sorrow I’ve seen to-day?
+
+> it was clear enough that the kindest thing was to refuse all help which might bolster them up in their folly.
+
+> there seems no other resource now that their weekly wages are stopped, but the pawn-shop.
+
+> Margaret, with her London cultivated taste, felt the number of delicacies to be oppressive
+
+> it disturbs me no more than the humming of a hive of bees.
+
+> the steps he is going to take to make them learn their place.
+
+> She did not yet know how coolly such things were taken by the masters
+
+> And they chuckled inwardly at the idea of the workmen’s discomfiture and defeat
+
+## The Jungle by Upton Sinclair · We don't feed tramps here:
+
+### Chapter 22 · The countryside outside Chicago:
+
+> he had literally never seen a tree!
+
+> “We don’t serve breakfast after 7 A.M.”
+
+> “I am very hungry,” said Jurgis gravely
+
+> The water was free
+
+> “We don’t feed tramps here. Get out!”
+
+> “I couldn’t keep ye after November—I ain’t got a big enough place for that.”
+
+> When you get through working your horses this fall, will you turn them out in the snow?
+
+> when they have to beg or steal to live, then people ask ’em why they don’t go into the country, where help is scarce.
+
+## David Copperfield by Charles Dickens · Will you go for twopence more:
+
+### Chapter 13 · A marine-store shop in Chatham:
+
+> I took the jacket off, that I might learn to do without it
+
+> seized me by the hair of my head.
+
+> ‘Get out of the shop! Oh, my lungs, get out of the shop!
+
+> And I sat there so many hours, that the shade became sunlight, and the sunlight became shade again, and still I sat there waiting for the money.
+
+> each time asking him, with tears in my eyes, for my money or my jacket.
+
+> ‘I can’t,’ I said; ‘I shall be starved.’
+
+> ‘I would go for nothing, if I could,’ I said, ‘but I want the money badly.’
+
+> went away more hungry and thirsty than I had ever been
+
+## Mary Barton by Elizabeth Gaskell · He only laughed:
+
+### Chapter 9 "Barton's London Experiences" · The Bartons' house in Manchester:
+
+> Th' food stuck in their throats when they thought o' them at home, wives and little ones
+
+> such a set of thin, wan, wretched-looking chaps as they were!
+
+> Th' horses were too fat to move quick; they'n never known want o' food
+
+> police pushed us back when we tried to cross.
+
+> One or two on 'em struck wi' their sticks, and coachmen laughed
+
+> many a little one clemming at home in Lancashire?
+
+> "But I might as well ha' held my peace, for he only laughed."
+
+> As long as I live, our rejection that day will bide in my heart

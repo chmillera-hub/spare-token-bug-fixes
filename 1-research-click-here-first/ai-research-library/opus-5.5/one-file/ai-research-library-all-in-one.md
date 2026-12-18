@@ -111,6 +111,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - bleak-house-you-had-better-turn-him-out.md
 - cash-with-no-strings-and-what-people-did-with-it.md
 - coming-home-from-service.md
+- coriolanus-did-not-deserve-corn-gratis.md
 - coriolanus-in-hunger-for-bread.md
 - coriolanus-o-mother-mother-what-have-you-done.md
 - coriolanus-put-him-to-choler-straight.md
@@ -126,6 +127,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - david-copperfield-no-advice-no-counsel-no-encouragement.md
 - david-copperfield-that-mans-been-a-waitin-for-a-answer.md
 - david-copperfield-the-kings-bench-prison.md
+- david-copperfield-will-you-go-for-twopence-more.md
 - deep-conversation-with-strangers-goes-better-than-expected.md
 - defending-the-last-thread-why-people-try-to-silence-and-shame.md
 - disabled-and-left-out.md
@@ -359,6 +361,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - macbeth-the-patient-must-minister-to-himself.md
 - macbeth-the-vile-blows-and-buffets-of-the-world.md
 - macbeth-whiles-i-threat-he-lives.md
+- mary-barton-he-only-laughed.md
 - mary-barton-i-dont-know-the-name.md
 - mary-barton-the-last-look-i-ever-had-on-her.md
 - mary-barton-we-donnot-want-dainties-we-want-bellyfuls.md
@@ -392,6 +395,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - north-and-south-hushed-up-to-sleep-by-its-mothers-lullaby.md
 - north-and-south-i-wish-thered-been-a-wheel.md
 - north-and-south-if-neighbours-doesnt-see-after-neighbours.md
+- north-and-south-make-them-learn-their-place.md
 - north-and-south-theres-hot-pot-for-dinner.md
 - north-and-south-you-owe-me-no-gratitude.md
 - nowhere-to-just-sit-together.md
@@ -498,6 +502,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-jungle-i-will-work-harder.md
 - the-jungle-their-home.md
 - the-jungle-they-were-simply-not-counting-him-at-all.md
+- the-jungle-we-dont-feed-tramps-here.md
 - the-little-match-girl.md
 - the-master-list-of-excuses-for-keeping-the-door-shut.md
 - the-mayor-of-casterbridge-you-cannot-in-honour-refuse-me.md
@@ -659,8 +664,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (41 pages):
+### Added 18 December 2026 (46 pages):
 
+- [Did not deserve corn gratis](coriolanus-did-not-deserve-corn-gratis.md): a mega deep dive on Coriolanus Act 3 Scene 1 where the people's tribunes stop a war hero on his way to be confirmed as consul and remind him that he complained when free corn was given to the hungry in a famine and he repeats his speech louder and calls the people a rank-scented herd and measles and a many-headed monster and argues that because they would not march to war they did not deserve corn gratis and that feeding them nourished disobedience. Part of a twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Will you go for twopence more](david-copperfield-will-you-go-for-twopence-more.md): a mega deep dive on David Copperfield chapter 13 where a robbed runaway child tries to sell his jacket for bread and a drunken old dealer seizes him by the hair and haggles him down and takes the jacket and refuses to pay and keeps him waiting outside from morning until sunset while neighborhood boys pelt him and then pays him a halfpenny at a time and haggles him down again until the child leaves more hungry and thirsty than ever. Part of a twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [He only laughed](mary-barton-he-only-laughed.md): a mega deep dive on Mary Barton chapter 9 where a starving weaver who carried his neighbors' petition to Parliament tells how carriages going to the palace blocked the thin delegates and police struck them with sticks while coachmen laughed and officers stared through spy-glasses and when he said children were clemming at home the policeman only laughed and Parliament refused to hear them at all. Part of a twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Make them learn their place](north-and-south-make-them-learn-their-place.md): a mega deep dive on North and South chapter 20 where Margaret grieves at dressing for a party after seeing a striking worker's children go hungry and her father repeats the mill owner's teaching that refusing all help to the strikers is the kindest thing and at the mill owner's lavish dinner his mother speaks of making the workers learn their place and the masters never mention the strike except to call the hands fools and chuckle at their defeat. Part of a twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [We don't feed tramps here](the-jungle-we-dont-feed-tramps-here.md): a mega deep dive on The Jungle chapter 22 where a grieving homeless man who has lost his wife and son walks into the countryside and one farmer mocks him about breakfast hours and another calls him a tramp and orders him off at supper-time and a third feeds him and lets him sleep in the barn but admits he would let a hired man go in November and the man asks whether the farmer would turn his horses out in the snow. Part of a twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [A dog in disgrace](great-expectations-a-dog-in-disgrace.md): a mega deep dive on Great Expectations chapter 8 where a hungry child is fed crumbs and watered milk while Mr. Pumblechook eats bacon and hot rolls and quizzes him and then Estella mocks his coarse hands and thick boots and hands him bread and meat on the stones of the yard as if he were a dog in disgrace and laughs at his tears and locks the gate behind him. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [Fewer words than a parrot](king-henry-iv-part-1-fewer-words-than-a-parrot.md): a mega deep dive on King Henry IV Part 1 Act 2 Scene 4 where Prince Hal sets his friend to call a bound serving-boy from one room while he calls him from another and asks about his years of bondage without letting him finish and promises him a thousand pounds for a gift of sugar and laughs that the boy has fewer words than a parrot. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [Traduced by ignorant tongues](king-henry-viii-traduced-by-ignorant-tongues.md): a mega deep dive on King Henry VIII Act 1 Scene 2 where Queen Katherine kneels to report that a crushing tax has thrown weavers and spinners out of work and left them desperate with hunger and Cardinal Wolsey claims to know only a single part of it and calls his critics ignorant tongues and ravenous fishes and then after the king cancels the tax quietly orders his secretary to spread word that the pardon was his own doing. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
@@ -1984,6 +1994,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Did not deserve corn gratis](coriolanus-did-not-deserve-corn-gratis.md): a mega deep dive on Coriolanus Act 3 Scene 1 where the people's tribunes stop a war hero on his way to be confirmed as consul and remind him that he complained when free corn was given to the hungry in a famine and he repeats his speech louder and calls the people a rank-scented herd and measles and a many-headed monster and argues that because they would not march to war they did not deserve corn gratis and that feeding them nourished disobedience. Part of a twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Make them learn their place](north-and-south-make-them-learn-their-place.md): a mega deep dive on North and South chapter 20 where Margaret grieves at dressing for a party after seeing a striking worker's children go hungry and her father repeats the mill owner's teaching that refusing all help to the strikers is the kindest thing and at the mill owner's lavish dinner his mother speaks of making the workers learn their place and the masters never mention the strike except to call the hands fools and chuckle at their defeat. Part of a twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [We don't feed tramps here](the-jungle-we-dont-feed-tramps-here.md): a mega deep dive on The Jungle chapter 22 where a grieving homeless man who has lost his wife and son walks into the countryside and one farmer mocks him about breakfast hours and another calls him a tramp and orders him off at supper-time and a third feeds him and lets him sleep in the barn but admits he would let a hired man go in November and the man asks whether the farmer would turn his horses out in the snow. Part of a twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [Will you go for twopence more](david-copperfield-will-you-go-for-twopence-more.md): a mega deep dive on David Copperfield chapter 13 where a robbed runaway child tries to sell his jacket for bread and a drunken old dealer seizes him by the hair and haggles him down and takes the jacket and refuses to pay and keeps him waiting outside from morning until sunset while neighborhood boys pelt him and then pays him a halfpenny at a time and haggles him down again until the child leaves more hungry and thirsty than ever. Part of a twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
+- [He only laughed](mary-barton-he-only-laughed.md): a mega deep dive on Mary Barton chapter 9 where a starving weaver who carried his neighbors' petition to Parliament tells how carriages going to the palace blocked the thin delegates and police struck them with sticks while coachmen laughed and officers stared through spy-glasses and when he said children were clemming at home the policeman only laughed and Parliament refused to hear them at all. Part of a twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [Traduced by ignorant tongues](king-henry-viii-traduced-by-ignorant-tongues.md): a mega deep dive on King Henry VIII Act 1 Scene 2 where Queen Katherine kneels to report that a crushing tax has thrown weavers and spinners out of work and left them desperate with hunger and Cardinal Wolsey claims to know only a single part of it and calls his critics ignorant tongues and ravenous fishes and then after the king cancels the tax quietly orders his secretary to spread word that the pardon was his own doing. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [A dog in disgrace](great-expectations-a-dog-in-disgrace.md): a mega deep dive on Great Expectations chapter 8 where a hungry child is fed crumbs and watered milk while Mr. Pumblechook eats bacon and hot rolls and quizzes him and then Estella mocks his coarse hands and thick boots and hands him bread and meat on the stones of the yard as if he were a dog in disgrace and laughs at his tears and locks the gate behind him. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
 - [Cheap with nothing at all](oliver-twist-cheap-with-nothing-at-all.md): a mega deep dive on Oliver Twist chapter 3 where the workhouse board haggles down the price of a starving nine-year-old with a chimney-sweep who beats his donkey and has bruised boys to death and a gentleman laughs that the child would be cheap with nothing at all since he has never been overfed until a half-blind magistrate sees the child's terror and refuses to sign. Part of a twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections tracing the chain from the shrug to the harm to a person and on keeping every person's needs in view the whole time.
@@ -2624,6 +2639,26 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, twenty-sixth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder: a war hero who calls the hungry a herd and a disease and argues they did not deserve free corn and a mill owner's family who feast during a strike and chuckle at the workers' defeat and farmers who mock a grieving homeless man about breakfast hours and call him a tramp and a dealer who seizes a hungry child by the hair and keeps him waiting all day for the price of his jacket and a policeman who strikes a starving petitioner and laughs when he hears about the children clemming at home:
+
+- **Making bread a reward for bloodshed puts food behind a wall of violence:** Coriolanus says the people did not deserve corn gratis because they would not march to war which means a ruler can turn the right to eat into a prize that only soldiers may win.
+- **Calling the hungry a disease prepares the ground for treating them as one:** Coriolanus calls the citizens measles and a many-headed monster and crows which means contempt in the mouth of a future ruler names hungry people as something to be cured or cut away.
+- **Fed people are called disobedient by people who want them weak:** Coriolanus says free grain nourished disobedience which means hunger can be kept on purpose as a tool to keep the poor quiet.
+- **Calling hunger kindness reverses the meaning of the word:** Mr. Hale repeats that the kindest thing is to refuse all help to the strikers which means a powerful man's teaching can persuade a gentle person that letting children go hungry is a mercy.
+- **A silence about hunger at a full table speaks loudly:** The mill owners talk of trade all evening and never mention the strike which means the hungry families in the back streets do not exist in the room where their wages are decided.
+- **A chuckle at the defeat of hungry workers is laughter at empty plates:** The masters chuckle inwardly at the workmen's discomfiture which means amusement at someone's losing fight for bread shows what the laughing heart has stopped feeling.
+- **A sarcastic joke told to a hungry man keeps him hungry:** The first farmer tells Jurgis they do not serve breakfast after seven which means mockery can withhold food as surely as a refusal.
+- **A label like tramp shuts the door before a face is seen:** The second farmer says we don't feed tramps here to a polite man holding money which means one word can turn a grieving father into someone not worth feeding.
+- **Seasonal work that ends in November sends workers into the snow:** The third farmer feeds Jurgis and offers him work but admits he could not keep him past November which means a kind table can still sit inside a system that leaves workers homeless every winter.
+- **A horse given winter shelter while a worker is not shows what a society values:** Jurgis asks whether the farmer will turn his horses out in the snow which means a homeless man can name a cruelty that the comfortable never put into words.
+- **Paying a hungry child a halfpenny at a time stretches out his hunger:** The dealer counts out David's money in tiny coins over hours which means delay itself can be a harm when the person waiting has no food.
+- **Mockery of a lonely person spreads harm to everyone near him:** The neighborhood boys taunt the old dealer and then pelt the child sitting at his door which means cruelty aimed at one person can land on the most defenseless person in reach.
+- **A child who says he will starve should be believed at once:** David tells the dealer plainly that he shall be starved and the dealer asks again which means a stated need can be heard and still bargained against.
+- **Horses better fed than children reveal who a society chooses to feed:** John Barton sees that the carriage horses have never known want of food which means hunger is a decision about who is worth feeding.
+- **Calling peaceful petitioners molesters turns the victims into the danger:** The policeman says his business is to keep the hungry men from molesting the ladies and gentlemen while he strikes them which means force against the poor can be described as protection of the rich.
+- **Laughter at starving children from someone holding a stick is cruelty with power behind it:** The policeman only laughs when John names the children clemming at home which means an armed agent of the government can answer the plainest plea with mockery.
+- **People who refuse to hear the hungry own the hunger that follows:** Parliament refuses to hear the yards-long petition which means lawmakers who close their doors send thousands of children back to empty tables.
 
 ## Mega deep dives, twenty-fifth batch on casual indifference and casual mockery in the face of hunger and homelessness and deep isolation drawn only from books already in the source texts folder: a cardinal who calls hungry weavers ignorant tongues and ravenous fishes and then steals credit for their pardon and a pompous man who feeds a child crumbs while eating bacon and a girl who hands the child bread like a dog in disgrace and a workhouse board that laughs while selling a starving orphan to a sweep who has killed boys and a lord who feeds his hounds well and turns a sleeping tinker into a prank and a prince who traps a bound serving-boy between two calls and calls him a parrot:
 
@@ -20031,6 +20066,458 @@ One extreme says veterans should toughen up and move on. The other extreme treat
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/coriolanus-did-not-deserve-corn-gratis.md
+
+# Did not deserve corn gratis
+
+**Emotional energy:** Scorching and clenched and contemptuous because in a Roman street a war hero on his way to be confirmed as consul is stopped by the people's tribunes and reminded that he mocked the hungry when free corn was given them and instead of softening he repeats his speech louder and calls the people a rank-scented many and a disease of measles and a many-headed monster and argues that because they did not fight well enough they did not deserve corn gratis.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to casual indifference and cruel contempt in the face of hunger and homelessness and deep isolation because a sneer or a speech or a wave of the hand can withdraw food or a roof or human company as surely as a locked door. The stakes are bodily and not abstract because the people Coriolanus scorns had rioted in a famine and had been given grain from the public storehouse to keep them alive which means his argument against free corn is an argument about whether hungry people should eat. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the hungry citizens' right to food and their tribunes' refusal to let contempt pass unanswered and also names plainly that Coriolanus used his fame and his rank to argue that the poor should earn their bread by bleeding in war or go without.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. The famine riot that opens the play is the subject of the Opus 5.5 page [In hunger for bread not in thirst for revenge](coriolanus-in-hunger-for-bread.md). The library gives no benefit of the doubt to Coriolanus because a man about to hold the highest office in Rome owns every word he speaks about the people he would govern.
+
+1. [The passage](#the-passage)
+2. [The tongues o' th' common mouth](#the-tongues-o-th-common-mouth)
+3. [I do despise them](#i-do-despise-them)
+4. [Have I had children's voices](#have-i-had-childrens-voices)
+5. [Are these your herd](#are-these-your-herd)
+6. [When corn was given them gratis you repined](#when-corn-was-given-them-gratis-you-repined)
+7. [Tell me of corn](#tell-me-of-corn)
+8. [The mutable rank-scented many](#the-mutable-rank-scented-many)
+9. [Which they have given to beggars](#which-they-have-given-to-beggars)
+10. [Those measles](#those-measles)
+11. [A man of their infirmity](#a-man-of-their-infirmity)
+12. [Triton of the minnows](#triton-of-the-minnows)
+13. [Given Hydra leave to choose an officer](#given-hydra-leave-to-choose-an-officer)
+14. [The corn o' th' storehouse gratis](#the-corn-o-th-storehouse-gratis)
+15. [They nourished disobedience](#they-nourished-disobedience)
+16. [Did not deserve corn gratis](#did-not-deserve-corn-gratis-1)
+17. [This bosom multitude](#this-bosom-multitude)
+18. [The crows to peck the eagles](#the-crows-to-peck-the-eagles)
+19. [Real necessities](#real-necessities)
+20. [From the shrug to the body](#from-the-shrug-to-the-body)
+21. [Keeping every need in view](#keeping-every-need-in-view)
+22. [A rehearsal in the Roman street](#a-rehearsal-in-the-roman-street)
+23. [The flourishing game in Rome](#the-flourishing-game-in-rome)
+24. [An evil genius and a speaker in a council chamber](#an-evil-genius-and-a-speaker-in-a-council-chamber)
+25. [Through the citizens' side](#through-the-citizens-side)
+26. [Prediction and alternative route](#prediction-and-alternative-route)
+27. [A storehouse door](#a-storehouse-door)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Coriolanus* · Act III Scene I · A street in Rome**
+
+At the start of the play the common people of Rome rioted because there was a famine and they believed the patricians who ruled the city were hoarding grain while they starved. The proud soldier Caius Martius despised them and said so. He then won a great victory at the Volscian town of Corioles and earned the name Coriolanus and the senate nominated him to be consul. By custom a candidate had to ask the common people for their voices or votes while wearing a humble gown and Coriolanus did so with open mockery. The people's two tribunes Brutus and Sicinius have since persuaded the citizens to withdraw their votes. Now Coriolanus walks with the senators toward the marketplace expecting to be confirmed. Menenius is an elderly patrician who tries to keep the peace and Cominius is a general and friend of Coriolanus. A while ago the senate gave the people free grain from the public storehouse during the famine and Coriolanus spoke against it.
+
+[Read lines 2815–3070 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/coriolanus.txt#L2815-L3070) · [Project Gutenberg 1535](https://www.gutenberg.org/ebooks/1535)
+
+> Enter Sicinius and Brutus.
+>
+> Behold, these are the tribunes of the people,
+> The tongues o’ th’ common mouth. I do despise them,
+> For they do prank them in authority
+> Against all noble sufferance.
+>
+> SICINIUS.
+> Pass no further.
+>
+> CORIOLANUS.
+> Ha? What is that?
+>
+> BRUTUS.
+> It will be dangerous to go on. No further.
+>
+> CORIOLANUS.
+> What makes this change?
+>
+> MENENIUS.
+> The matter?
+>
+> COMINIUS.
+> Hath he not passed the noble and the common?
+>
+> BRUTUS.
+> Cominius, no.
+>
+> CORIOLANUS.
+> Have I had children’s voices?
+>
+> FIRST SENATOR.
+> Tribunes, give way. He shall to the marketplace.
+>
+> BRUTUS.
+> The people are incensed against him.
+>
+> SICINIUS.
+> Stop,
+> Or all will fall in broil.
+>
+> CORIOLANUS.
+> Are these your herd?
+> Must these have voices, that can yield them now
+> And straight disclaim their tongues? What are your offices?
+> You being their mouths, why rule you not their teeth?
+> Have you not set them on?
+>
+> MENENIUS.
+> Be calm, be calm.
+>
+> CORIOLANUS.
+> It is a purposed thing, and grows by plot,
+> To curb the will of the nobility.
+> Suffer’t, and live with such as cannot rule
+> Nor ever will be ruled.
+>
+> BRUTUS.
+> Call’t not a plot.
+> The people cry you mocked them; and, of late,
+> When corn was given them gratis, you repined,
+> Scandaled the suppliants for the people, called them
+> Timepleasers, flatterers, foes to nobleness.
+>
+> CORIOLANUS.
+> Why, this was known before.
+>
+> BRUTUS.
+> Not to them all.
+>
+> CORIOLANUS.
+> Have you informed them sithence?
+>
+> BRUTUS.
+> How? I inform them?
+>
+> COMINIUS.
+> You are like to do such business.
+>
+> BRUTUS.
+> Not unlike, each way, to better yours.
+>
+> CORIOLANUS.
+> Why then should I be consul? By yond clouds,
+> Let me deserve so ill as you, and make me
+> Your fellow tribune.
+>
+> SICINIUS.
+> You show too much of that
+> For which the people stir. If you will pass
+> To where you are bound, you must inquire your way,
+> Which you are out of, with a gentler spirit,
+> Or never be so noble as a consul,
+> Nor yoke with him for tribune.
+>
+> MENENIUS.
+> Let’s be calm.
+>
+> COMINIUS.
+> The people are abused, set on. This palt’ring
+> Becomes not Rome, nor has Coriolanus
+> Deserved this so dishonoured rub, laid falsely
+> I’ th’ plain way of his merit.
+>
+> CORIOLANUS.
+> Tell me of corn?
+> This was my speech, and I will speak’t again.
+>
+> MENENIUS.
+> Not now, not now.
+>
+> FIRST SENATOR.
+> Not in this heat, sir, now.
+>
+> CORIOLANUS.
+> Now, as I live, I will.
+> My nobler friends, I crave their pardons. For
+> The mutable, rank-scented many, let them
+> Regard me, as I do not flatter, and
+> Therein behold themselves. I say again,
+> In soothing them we nourish ’gainst our senate
+> The cockle of rebellion, insolence, sedition,
+> Which we ourselves have ploughed for, sowed, and scattered
+> By mingling them with us, the honoured number,
+> Who lack not virtue, no, nor power, but that
+> Which they have given to beggars.
+>
+> MENENIUS.
+> Well, no more.
+>
+> FIRST SENATOR.
+> No more words, we beseech you.
+>
+> CORIOLANUS.
+> How? No more?
+> As for my country I have shed my blood,
+> Not fearing outward force, so shall my lungs
+> Coin words till their decay against those measles
+> Which we disdain should tetter us, yet sought
+> The very way to catch them.
+>
+> BRUTUS.
+> You speak o’ th’ people
+> As if you were a god to punish, not
+> A man of their infirmity.
+>
+> SICINIUS.
+> ’Twere well
+> We let the people know’t.
+>
+> MENENIUS.
+> What, what? His choler?
+>
+> CORIOLANUS.
+> Choler?
+> Were I as patient as the midnight sleep,
+> By Jove, ’twould be my mind.
+>
+> SICINIUS.
+> It is a mind
+> That shall remain a poison where it is,
+> Not poison any further.
+>
+> CORIOLANUS.
+> “Shall remain”?
+> Hear you this Triton of the minnows? Mark you
+> His absolute “shall”?
+>
+> COMINIUS.
+> ’Twas from the canon.
+>
+> CORIOLANUS.
+> “Shall”?
+> O good but most unwise patricians, why,
+> You grave but reckless senators, have you thus
+> Given Hydra leave to choose an officer,
+> That with his peremptory “shall,” being but
+> The horn and noise o’ th’ monster’s, wants not spirit
+> To say he’ll turn your current in a ditch
+> And make your channel his? If he have power,
+> Then vail your ignorance; if none, awake
+> Your dangerous lenity. If you are learned,
+> Be not as common fools; if you are not,
+> Let them have cushions by you. You are plebeians,
+> If they be senators; and they are no less
+> When, both your voices blended, the great’st taste
+> Most palates theirs. They choose their magistrate,
+> And such a one as he, who puts his “shall,”
+> His popular “shall,” against a graver bench
+> Than ever frowned in Greece. By Jove himself,
+> It makes the consuls base! And my soul aches
+> To know, when two authorities are up,
+> Neither supreme, how soon confusion
+> May enter ’twixt the gap of both and take
+> The one by th’ other.
+>
+> COMINIUS.
+> Well, on to th’ marketplace.
+>
+> CORIOLANUS.
+> Whoever gave that counsel to give forth
+> The corn o’ th’ storehouse gratis, as ’twas used
+> Sometime in Greece—
+>
+> MENENIUS.
+> Well, well, no more of that.
+>
+> CORIOLANUS.
+> Though there the people had more absolute power,
+> I say they nourished disobedience, fed
+> The ruin of the state.
+>
+> BRUTUS.
+> Why shall the people give
+> One that speaks thus their voice?
+>
+> CORIOLANUS.
+> I’ll give my reasons,
+> More worthier than their voices. They know the corn
+> Was not our recompense, resting well assured
+> They ne’er did service for’t. Being pressed to th’ war,
+> Even when the navel of the state was touched,
+> They would not thread the gates. This kind of service
+> Did not deserve corn gratis. Being i’ th’ war,
+> Their mutinies and revolts, wherein they showed
+> Most valour, spoke not for them. Th’ accusation
+> Which they have often made against the Senate,
+> All cause unborn, could never be the native
+> Of our so frank donation. Well, what then?
+> How shall this bosom multitude digest
+> The senate’s courtesy? Let deeds express
+> What’s like to be their words: “We did request it;
+> We are the greater poll, and in true fear
+> They gave us our demands.” Thus we debase
+> The nature of our seats and make the rabble
+> Call our cares fears, which will in time
+> Break ope the locks o’ th’ Senate and bring in
+> The crows to peck the eagles.
+>
+> MENENIUS.
+> Come, enough.
+>
+> BRUTUS.
+> Enough, with over-measure.
+>
+> CORIOLANUS.
+> No, take more!
+> What may be sworn by, both divine and human,
+> Seal what I end withal! This double worship—
+> Where one part does disdain with cause, the other
+> Insult without all reason, where gentry, title, wisdom
+> Cannot conclude but by the yea and no
+> Of general ignorance—it must omit
+> Real necessities and give way the while
+> To unstable slightness. Purpose so barred, it follows
+> Nothing is done to purpose.
+
+### The tongues o' th' common mouth:
+
+As the tribunes enter Coriolanus says to his friends behold these are the tribunes of the people and the tongues of the common mouth. The phrase is the first sneer of the scene because a powerful man describes the elected voices of the poor as nothing more than tongues in a single crowd's mouth. The library names the sneer plainly because a person who treats the people's representatives as a mouth without minds is denying that the poor have thoughts and needs worth hearing which means their hunger will sound to him like mere noise. The library also honors the tribunes' office because a city that gives its poorest citizens officials who speak for them has built one small door through which hunger can reach power. A mouth that speaks for the hungry is speaking for real stomachs.
+
+### I do despise them:
+
+Coriolanus says plainly I do despise them because they prank themselves in authority against all noble sufferance. The words are the clearest statement of contempt in the play because a man about to rule the city says out loud that he despises the people's officers. The library names the contempt plainly because a ruler who despises the representatives of the poor will make decisions about food and safety that ignore the poor which means his contempt is not only a feeling but a policy waiting to happen. The library also notes that his reason is that they act with authority above their station because a person who thinks power belongs only to his own class will see any power in the hands of the poor as an insult. Contempt in the mouth of a future ruler is a forecast of hunger.
+
+### Have I had children's voices:
+
+When the tribunes tell him he cannot go further because the people have withdrawn their votes Coriolanus asks whether he has had children's voices. The question is a mocking dismissal of the citizens' choice because a man compares grown voters to children whose promises mean nothing. The library names the dismissal plainly because a person who treats the votes of the poor as childish whims is refusing to accept that they have the right to change their minds about him which means their judgment is denied the weight of adult judgment. The library also names why the people changed their minds because they watched him mock them in the gown of humility and remembered his words about their hunger. Adults who withdraw support from someone who scorned their hunger are thinking clearly.
+
+### Are these your herd:
+
+Coriolanus asks the tribunes whether these are their herd and whether these must have voices that can give them and immediately take them back and asks why the tribunes do not rule the people's teeth if they are their mouths. The image is one of the most dehumanizing in the scene because a man calls the citizens of Rome a herd of animals. The library names the word herd plainly because a person who sees the poor as a herd has decided that they are livestock to be driven and fed or not fed at their owner's will which means their hunger turns into a matter of management rather than of human need. The library also names the phrase rule their teeth because it pictures the people as biting animals to be muzzled. People who rioted over grain were not biting but begging to eat.
+
+### When corn was given them gratis you repined:
+
+Brutus answers that it is not a plot and that the people cry that Coriolanus mocked them and that lately when corn was given them gratis he repined and scandalized the people's supporters and called them timepleasers and flatterers and foes to nobleness. The reminder is the turning point of the scene because a tribune names the exact moment when Coriolanus revealed his indifference to hunger. The library honors Brutus's words because a person who reminds a powerful man of what he said about feeding the hungry is keeping the record of his cruelty alive which means the poor have not forgotten who opposed their bread. The library also names the word repined because it means that Coriolanus complained and grumbled when starving people received grain. A man who grumbles when the hungry are fed has shown everyone where his heart stands.
+
+### Tell me of corn:
+
+When Cominius says the people have been set on and Coriolanus does not deserve this dishonor Coriolanus says tell me of corn and that this was his speech and he will speak it again. The line is the most defiant in the scene because a man who has just been reminded of his cruelty to the hungry insists on repeating it. The library names the defiance plainly because a person who doubles down on opposing food for the starving when given a chance to reconsider has chosen his pride over their survival which means the moment for mercy has been turned into a moment for more contempt. The library also notes that his friends beg him not now and not in this heat because even his allies sense that he is about to make things worse. A man who will speak against bread again and again has made bread his enemy.
+
+### The mutable rank-scented many:
+
+Coriolanus begs pardon of his noble friends and says that as for the mutable rank-scented many let them regard him as he does not flatter and therein behold themselves. The phrase is the most notorious insult in the play because a war hero describes the hungry citizens of Rome as changeable and foul-smelling. The library names the insult plainly because a person who calls the poor smelly is mocking the conditions forced on them by poverty since people without money for soap or clean water or a second set of clothes may not be able to wash which means he sneers at the marks of their deprivation. The library also names that the word mutable mocks them for changing their votes when they had good reason to. Calling hungry people foul is a way of making their hunger seem deserved.
+
+### Which they have given to beggars:
+
+Coriolanus says that in soothing the people the senators nourish against their own senate the cockle of rebellion which they have ploughed and sown by mingling the people with the honored few who lack neither virtue nor power except that which they have given to beggars. The phrase is the clearest statement of his view of the poor because a man calls the citizens of Rome beggars who should never have been given any share of power. The library names the word beggars plainly because a person who treats everyone without wealth as a beggar is refusing to see them as citizens with rights which means any food or voice they receive is described as charity taken from their betters. The library also names the image of the cockle which is a weed in a field of grain because he pictures the hungry as weeds choking the crop. People who grow and carry and grind the grain are not weeds in it.
+
+### Those measles:
+
+When the senators beg him to say no more Coriolanus says that as he has shed his blood for his country so his lungs shall coin words till they decay against those measles which the nobles disdain should infect them yet sought the very way to catch them. The image is the most dehumanizing in the scene because a man compares the hungry people of Rome to a disease. The library names the comparison plainly because a person who calls a group of human beings a sickness has prepared the ground for treating them as something to be cured or cut away which means contempt in a ruler's mouth can lead to violence against the people he names. The library also names that he offers to spend his lungs against them as he spent his blood against enemies because he now sees the poor as an enemy within. A disease is something to destroy and people are never a disease.
+
+### A man of their infirmity:
+
+Brutus answers that Coriolanus speaks of the people as if he were a god to punish and not a man of their infirmity. The reply is the wisest line in the scene because a tribune reminds the proud soldier that he shares the same human weakness as the people he scorns. The library honors the reply because a person who points out that a ruler is as mortal and fallible as the poorest citizen is calling him back to their shared humanity which means the tribune offers him a way to see the people as his equals. The library also names the phrase a god to punish because a man who stands above the hungry as their judge has forgotten that he too needs food and shelter and company. Every ruler shares the infirmity of the ruled.
+
+### Triton of the minnows:
+
+When Sicinius says that Coriolanus's mind shall remain a poison where it is and not poison any further Coriolanus mocks the word shall and calls Sicinius this Triton of the minnows. The insult is the most cutting mockery of the tribune because a man compares an elected officer of the poor to a minor sea god ruling over tiny fish. The library names the mockery plainly because a person who calls the poor minnows is saying that they are too small to matter and that their representative is ridiculous for standing up for them which means he mocks both the officer and the people. The library also notes that the tribune's shall is the voice of the people setting a limit on a powerful man. Small fish are still alive and still need to eat.
+
+### Given Hydra leave to choose an officer:
+
+Coriolanus turns on the senators and calls them good but most unwise patricians and reckless senators who have given Hydra leave to choose an officer whose shall is but the horn and noise of the monster's. The image is the most fearful in the scene because a man compares the people of Rome to the many-headed monster of myth. The library names the image plainly because a person who sees the people as a monster to be feared has convinced himself that their needs are threats which means any concession of food or voice looks to him like feeding a beast. The library also names that the monster in his mind is made of hungry human beings who asked for grain. Fear of the hungry is often a fear of being asked to share.
+
+### The corn o' th' storehouse gratis:
+
+Coriolanus says that whoever gave the counsel to give out the corn of the storehouse gratis as was done sometime in Greece and Menenius tries to stop him and he answers that though the people there had more absolute power the free grain nourished disobedience and fed the ruin of the state. The speech is the heart of the scene because a man argues directly against giving free grain to hungry people. The library names the argument plainly because a person who says that feeding the hungry from a public storehouse feeds the ruin of the state has placed the comfort of the powerful above the lives of the poor which means his politics would let people starve to keep them obedient. The library also names that a storehouse of grain in a famine exists to keep people alive. Grain kept locked while people starve is a choice made by living hands.
+
+### They nourished disobedience:
+
+Coriolanus says that giving free corn nourished disobedience. The phrase reveals the logic beneath his contempt because a man believes that fed people are dangerous people. The library names the logic plainly because a person who thinks hunger keeps the poor obedient is using hunger as a tool of control which means he would rather the people be weak and quiet than fed and free. The library also names the cruelty of the word nourished because he uses the language of feeding to describe a danger. A person who has eaten is not disobedient for wanting to keep eating.
+
+### Did not deserve corn gratis:
+
+When Brutus asks why the people should give their voice to one who speaks thus Coriolanus says he will give his reasons and that the people know the corn was not their reward since they never did service for it and that when pressed to war they would not go through the gates and that this kind of service did not deserve corn gratis and he mocks them by saying that the only valor they showed in war was in their mutinies. The speech is the title of this page because a man argues that people who did not fight well enough in war do not deserve to eat. The library names the argument plainly because a person who makes food a reward for military service is saying that the poor must risk death in battle before they are allowed to live which means bread is placed behind a wall of blood. The library also names that many of the people who refused to march were hungry and weak and frightened and had families to feed. No one should have to earn the right to eat by fighting.
+
+### This bosom multitude:
+
+Coriolanus asks how this bosom multitude will digest the senate's courtesy and imagines them saying we did request it and we are the greater poll and they gave us our demands in fear and says this debases the nature of the senators' seats. The image is the most cynical in the scene because a man imagines that the hungry will treat free grain as proof of their power over the rich. The library names the cynicism plainly because a person who believes that every gift to the poor will be read as weakness has decided never to give which means his fear of looking weak turns into a reason for others to go hungry. The library also names the word digest because he uses the language of eating to mock the people's understanding. A hungry person given grain digests grain and not politics.
+
+### The crows to peck the eagles:
+
+Coriolanus says that giving the people their demands will in time break open the locks of the senate and bring in the crows to peck the eagles. The image is his final picture of the people because a man casts the patricians as noble eagles and the hungry citizens as scavenging crows. The library names the image plainly because a person who calls the poor crows is describing them as birds that feed on carrion which means he sees their hunger as something ugly and threatening rather than as a human need. The library also names the locks of the senate because he imagines the people breaking in when in fact the people only asked for the locks on the storehouse to be opened. Crows and eagles both need to eat.
+
+### Real necessities:
+
+Coriolanus says that a government split between the noble and the general ignorance must omit real necessities and give way to unstable slightness so that nothing is done to purpose. The phrase is the most ironic in the scene because a man who opposes feeding the hungry speaks of real necessities being neglected. The library names the irony plainly because the most real necessity in a famine is food and a person who calls the people's demand for grain slightness has turned the meaning of necessity upside down which means his idea of necessity is the comfort of his class. The library also honors the phrase itself because a pro-human government would put real necessities first and real necessities are bread and shelter and the company of people who care.
+
+### From the shrug to the body:
+
+The full chain from Coriolanus's speech to the harm runs like this: in a famine a storehouse of grain holds the food that could keep the poor alive and a famous soldier argues that the grain should not be given freely because the poor did not fight well enough and because fed people grow disobedient and if his view had ruled the storehouse would have stayed locked and families would have gone without bread until children weakened and old people sickened and some died of hunger while the grain sat behind the doors. The library names the chain plainly because contempt spoken by a man about to rule a city decides who eats. The library also names that his scorn led the people to rise against him and that the conflict ended in his banishment and later in war against his own city which shows how contempt toward the hungry can bring violence to everyone. Here is a possibility about Coriolanus that the library offers without excusing him: a man raised by his mother to measure his worth in wounds may have learned to see anyone who did not bleed for Rome as worthless and may never have sat long enough at a hungry family's table to know their faces. The pro-human answer is to keep every storehouse open to every hungry person in every famine with no service demanded and to honor soldiers with gratitude rather than with the power to decide who eats.
+
+### Keeping every need in view:
+
+The scene shows how contempt spreads when one powerful person's pride is treated as the need that decides policy. The citizens needed grain and a voice and respect and the tribunes needed to speak for them without being mocked and the senators needed peace in the city and Coriolanus needed recognition for his service and the honor of the consulship and Menenius needed his friend to stop talking before he ruined himself. When Coriolanus's pride was allowed to answer a question about bread the hungry became a herd and a disease and crows and the grain became a reward for blood which means contempt entered through the space where the people's hunger should have been counted. A pro-human Rome would keep every need on the table the whole time by keeping the storehouse open in every famine and by honoring soldiers without making food depend on soldiering and by giving the people's tribunes a respected place in every decision about grain.
+
+### A rehearsal in the Roman street:
+
+*An invented rehearsal of the moment Brutus reminds Coriolanus that he repined when corn was given gratis*
+
+In this invented version Coriolanus stops. He looks past the tribunes at the crowd gathered at the end of the street and sees a woman holding a thin child on her hip. He is silent for a long moment and then says that he remembers the speech and that he spoke it in anger after the war. He says that he has eaten every day of his life and that he does not know what it is to watch a child go without bread. In this invented rehearsal Coriolanus asks the tribunes to tell the people that he will vote to keep the storehouse open through any famine as long as he holds office and Menenius grips his arm in astonishment and the woman with the child stares at him and then nods.
+
+### The flourishing game in Rome:
+
+A famous soldier on his way to be confirmed as consul is reminded that he complained when the hungry were given free grain and instead of reconsidering he calls the people a rank-scented herd and a disease and a monster and argues that because they did not fight well enough they did not deserve corn gratis which means the scene can be played as a flourishing game where the goal is that every citizen of Rome is fed through every famine and that the people's voice is respected and that Coriolanus learns to see the poor as his equals. The opponents are a famine and a locked storehouse and a class of rulers who fear the hungry and a soldier's pride that equates worth with bloodshed and a habit of describing poor people as animals and diseases.
+
+**The opening score:** Food scores near zero for the poorest citizens in the famine and full for the patricians. Shelter scores crowded for the poor. Deep connection scores warm among the citizens and their tribunes and broken between the people and Coriolanus.
+
+**The book's first turn:** The opponent's tool is Coriolanus's contempt for the tribunes. The tribunes answer by stopping him in the street and reminding him of what he said about corn.
+
+**The book's second turn:** Coriolanus repeats his speech against free corn and calls the people foul and diseased and monstrous. Brutus answers that he speaks as a god to punish and not a man of their infirmity.
+
+**The book's third turn:** Coriolanus argues that the people did not deserve corn because they did not fight well enough. In the play the tribunes call for his arrest and a brawl breaks out and he is later banished from Rome and joins his old enemy Aufidius to march on the city until his mother persuades him to spare it and he is killed by the Volscians.
+
+**An invented turn:** In this invented turn the opponent adapts when the senate considers closing the storehouse after Coriolanus's speech. The invented answer is that Menenius rises in the senate and says that he has known hunger once as a young soldier on campaign and that he will not vote to let any Roman feel it again.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Coriolanus's pride when he refuses to apologize. The invented answer is that his mother Volumnia visits the poorest street in Rome with him and asks a grandmother there to tell him how many grandchildren she buried in the last famine and Coriolanus listens without speaking.
+
+**A third invented turn:** In this invented turn the opponent tries the famine itself when the next harvest fails. The invented answer is that the tribunes and the senate together open the storehouse on the first day of hunger and appoint citizens from every street to share out the grain so that no household is missed.
+
+**The closing score:** In the play Coriolanus is banished and later killed and Rome survives his attack only because his mother pleads with him and the play never shows the people fed. The open needs in the closing score belong to every hungry person told that they must earn their bread with service and every person whose need for food was described by the powerful as a disease or a threat.
+
+### An evil genius and a speaker in a council chamber:
+
+*An invented conversation in a city council chamber where a council member who is running for mayor and is a decorated veteran speaks against continuing a free grocery program at the city's food bank warehouse during a time of high unemployment*
+
+**The evil genius:** "When we handed out free groceries last year I said it was a mistake and I'll say it again. These people didn't earn it. When the city needed volunteers for the flood they didn't show up. Free food breeds dependence. They smell like the streets they live on and now they're a mob demanding more. If we keep feeding them they'll think they run this city."
+
+**The speaker:** The food bank director. "Four thousand families picked up groceries last month. Most of them have jobs that don't pay enough to cover rent and food. If we close the warehouse they choose between the rent and the groceries and if they pick groceries they fall behind and the landlord files and deputies put their furniture on the curb. If they pick rent their kids skip meals. Some of them couldn't volunteer during the flood because they were working double shifts or their own homes were underwater."
+
+**The evil genius:** "You're making excuses for them. I served. I earned what I have."
+
+**The speaker:** "You did serve and I'm grateful. Food shouldn't depend on whether someone carried sandbags. Here's what I'm doing. I'm asking the council to vote tonight to fund the warehouse through the winter. I'm bringing three families who use it to the next meeting so you can hear from them yourself. And I'd like you to stand in the pickup line with me Saturday morning and hand out bags. If the council votes no I'm handing every family a card with 211 on it and telling them that if 211 has no food or bed the hospital emergency room is the next door to knock on. I'm writing down the name of every council member who votes to close the warehouse and posting the vote at the pickup tables and taking it to the county board."
+
+**The evil genius:** After a long pause. "My father returned from his war and nobody ever said thank you. He told me nobody gives you anything and you have to earn every bite. I've never let anyone close because they always want something."
+
+**The speaker:** "A father who returned home to no thanks and taught you that you have to earn every bite and nobody close to you because they all want something sounds so lonely and I'm sorry. The people in that line aren't asking for your love. They're asking for groceries. Saturday morning I'd be glad of your company."
+
+### Through the citizens' side:
+
+Here is a possibility drawn from what the play shows of the citizens of Rome: they may be laborers and craftsmen and their families who watched their children go hungry in the famine while the patricians' storehouses stayed full and who rioted because nobody listened until they did. A guess about their withdrawal of their votes is that they remembered Coriolanus's mockery in the gown of humility and his speech against their grain and decided that a man who despised them should not rule them. Another guess is that many of them refused to march to war because they were too weak from hunger or could not leave their families without bread. Their willingness to hear the tribunes suggests people who want to be represented rather than ruled. Every possibility shows people who wanted to eat and to be heard and who deserved a consul who saw them as his equals rather than a herd and a disease.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Coriolanus say he despises the tribunes might predict that he will make his contempt worse when challenged. A reader who hears Brutus mention the corn might predict that Coriolanus will repeat his speech.
+
+**An alternative route:** In a gentler invented branch Coriolanus sees a hungry child in the crowd and promises to keep the storehouse open through every famine and the people restore their votes.
+
+**What really happens:** The tribunes stop Coriolanus and remind him that he mocked the people when they were given free corn and he repeats his speech louder and calls the people rank-scented and a disease and a monster and argues that because they did not fight well enough they did not deserve corn gratis and that feeding them nourishes disobedience.
+
+**Comparing the energies:** The gentle branch is humbling and nourishing because a soldier who saw a hungry child would have fed a city. The real route is scorching and clenched and contemptuous because a proud man made the bread of the hungry into a prize he refused to share.
+
+### A storehouse door:
+
+The street empties as the shouting moves toward the marketplace. I picture a heavy wooden door on a stone storehouse at the edge of the forum with an iron bar across it and sacks of grain stacked high in the dimness beyond the cracks and outside on the step a woman sitting with a thin child in her lap and an empty basket at her feet looking up at the bar and waiting for someone to lift it.
+
+Source: Coriolanus by William Shakespeare (written about 1608) Act 3 Scene 1 from Project Gutenberg ebook 1535 at https://www.gutenberg.org/ebooks/1535 with a local copy in [the source texts folder](../source-texts/coriolanus.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/coriolanus-in-hunger-for-bread.md
 
 # In hunger for bread, not in thirst for revenge
@@ -22679,6 +23166,341 @@ If you're drowning in debt, or facing jail, eviction, or license loss over fines
 *Afterward:* The creditors who had Mr. Micawber locked in a debtors' prison chose cages for a six-pence gap, and in Reggie's story the dealership owners who pay salespeople only by commission let a father's income swing six hundred dollars short for a year, and the mortgage company's red notices pushed his family toward the day deputies could tape an eviction to their door. "Something will turn up" can keep a family laughing over supper while the gap grows in the dark. Mrs. Micawber's "I will never desert Mr. Micawber," Nkiru's "you don't get to drown alone," the free housing counselor on speakerphone and an eleven-year-old's forty dollars in a Hello Kitty envelope show what turns up once the secret is laid on the kitchen table.
 
 Source: Charles Dickens, David Copperfield (1850), chapters 11 and 12, Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766, with a local copy in [the source texts folder](../source-texts/david-copperfield.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-will-you-go-for-twopence-more.md
+
+# Will you go for twopence more
+
+**Emotional energy:** Dusty and frightened and endless because a runaway child who has been robbed of his money and is walking alone to find his only living relative tries to sell his jacket for bread and an old dealer seizes him by the hair and haggles him down and then refuses to pay and keeps him waiting outside the shop from morning until sunset while boys pelt him and the dealer pays a halfpenny at a time and asks whether the child will go away for twopence on top of the shilling he has counted out which is still short of the price they agreed and the child answers that he will starve.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to casual indifference and casual mockery in the face of hunger and homelessness and deep isolation because a shrug or a joke or a wave of the hand can withdraw food or a roof or human company as surely as a locked door. The stakes are bodily and not abstract because the child in this chapter has no money and no food and no bed and sleeps under haystacks which means every penny the dealer withholds is a piece of bread the child cannot buy before another night on the road. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors David's patience and his refusal to give up his only means of buying food and also names plainly that the dealer seized a child by the hair and withheld his money all day and that the neighborhood boys pelted a half-dressed hungry child for sport.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. David's long walk to Dover is mentioned in summary on the Opus 5.5 page [I should wash him!](david-copperfield-i-should-wash-him.md) and his years of child labor in the bottling warehouse are the subject of the Opus 5.5 page [No advice no counsel no encouragement](david-copperfield-no-advice-no-counsel-no-encouragement.md). The library gives the dealer the caring reading it gives every person without power and also names every harm he did to a hungry child.
+
+1. [The passage](#the-passage)
+2. [That I might learn to do without it](#that-i-might-learn-to-do-without-it)
+3. [Rendered timid by the costly nature of their dealings](#rendered-timid-by-the-costly-nature-of-their-dealings)
+4. [Seized me by the hair of my head](#seized-me-by-the-hair-of-my-head)
+5. [Oh my lungs and liver what do you want](#oh-my-lungs-and-liver-what-do-you-want)
+6. [Eighteenpence](#eighteenpence)
+7. [Get out of the shop](#get-out-of-the-shop)
+8. [Don't ask for money](#dont-ask-for-money)
+9. [Nothing else was of any use to me](#nothing-else-was-of-any-use-to-me)
+10. [The shade became sunlight](#the-shade-became-sunlight)
+11. [You ain't poor you know](#you-aint-poor-you-know)
+12. [Take me for one of them](#take-me-for-one-of-them)
+13. [Pelted me and used me very ill all day](#pelted-me-and-used-me-very-ill-all-day)
+14. [At another with a fiddle](#at-another-with-a-fiddle)
+15. [With tears in my eyes](#with-tears-in-my-eyes)
+16. [To pay me in halfpence at a time](#to-pay-me-in-halfpence-at-a-time)
+17. [Will you go for twopence more](#will-you-go-for-twopence-more-1)
+18. [I shall be starved](#i-shall-be-starved)
+19. [I would go for nothing if I could](#i-would-go-for-nothing-if-i-could)
+20. [More hungry and thirsty than I had ever been](#more-hungry-and-thirsty-than-i-had-ever-been)
+21. [From the shrug to the body](#from-the-shrug-to-the-body)
+22. [Keeping every need in view](#keeping-every-need-in-view)
+23. [A rehearsal at the shop door](#a-rehearsal-at-the-shop-door)
+24. [The flourishing game in Chatham](#the-flourishing-game-in-chatham)
+25. [An evil genius and a speaker at a pawn counter](#an-evil-genius-and-a-speaker-at-a-pawn-counter)
+26. [Through the dealer's side](#through-the-dealers-side)
+27. [Prediction and alternative route](#prediction-and-alternative-route)
+28. [Coins in a small hand](#coins-in-a-small-hand)
+
+---
+
+## The passage:
+
+**Charles Dickens · *David Copperfield* · Chapter 13 "The Sequel of My Resolution" · A marine-store shop in Chatham**
+
+David Copperfield lost his father before he was born and his mother died when he was a small boy and his cruel stepfather sent him at ten to work long days washing and labeling bottles in a London warehouse. Unable to bear it any longer he decided to run away to Dover to find his father's aunt Betsey Trotwood whom he had never met. On the first day a young man with a donkey cart stole his box and his half-guinea. David set out walking with only a few pence and sold his waistcoat to a dealer for ninepence and slept under haystacks and against a school wall. He has now reached the garrison town of Chatham with sore feet and no money and decides to sell his jacket so that he can eat for the rest of the walk. The dealer he finds is a drunken old man known in the neighborhood as Charley.
+
+[Read lines 8030–8163 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/david-copperfield.txt#L8030-L8163) · [Project Gutenberg 766](https://www.gutenberg.org/ebooks/766)
+
+> Very stiff and sore of foot I was in the morning, and quite dazed by the
+> beating of drums and marching of troops, which seemed to hem me in on
+> every side when I went down towards the long narrow street. Feeling
+> that I could go but a very little way that day, if I were to reserve any
+> strength for getting to my journey’s end, I resolved to make the sale
+> of my jacket its principal business. Accordingly, I took the jacket off,
+> that I might learn to do without it; and carrying it under my arm, began
+> a tour of inspection of the various slop-shops.
+>
+> It was a likely place to sell a jacket in; for the dealers in
+> second-hand clothes were numerous, and were, generally speaking, on the
+> look-out for customers at their shop doors. But as most of them had,
+> hanging up among their stock, an officer’s coat or two, epaulettes and
+> all, I was rendered timid by the costly nature of their dealings, and
+> walked about for a long time without offering my merchandise to anyone.
+>
+> This modesty of mine directed my attention to the marine-store shops,
+> and such shops as Mr. Dolloby’s, in preference to the regular dealers.
+> At last I found one that I thought looked promising, at the corner of a
+> dirty lane, ending in an enclosure full of stinging-nettles, against the
+> palings of which some second-hand sailors’ clothes, that seemed to have
+> overflowed the shop, were fluttering among some cots, and rusty guns,
+> and oilskin hats, and certain trays full of so many old rusty keys of so
+> many sizes that they seemed various enough to open all the doors in the
+> world.
+>
+> Into this shop, which was low and small, and which was darkened
+> rather than lighted by a little window, overhung with clothes, and was
+> descended into by some steps, I went with a palpitating heart; which was
+> not relieved when an ugly old man, with the lower part of his face all
+> covered with a stubbly grey beard, rushed out of a dirty den behind it,
+> and seized me by the hair of my head. He was a dreadful old man to look
+> at, in a filthy flannel waistcoat, and smelling terribly of rum. His
+> bedstead, covered with a tumbled and ragged piece of patchwork, was in
+> the den he had come from, where another little window showed a prospect
+> of more stinging-nettles, and a lame donkey.
+>
+> ‘Oh, what do you want?’ grinned this old man, in a fierce, monotonous
+> whine. ‘Oh, my eyes and limbs, what do you want? Oh, my lungs and liver,
+> what do you want? Oh, goroo, goroo!’
+>
+> I was so much dismayed by these words, and particularly by the
+> repetition of the last unknown one, which was a kind of rattle in his
+> throat, that I could make no answer; hereupon the old man, still holding
+> me by the hair, repeated:
+>
+> ‘Oh, what do you want? Oh, my eyes and limbs, what do you want? Oh, my
+> lungs and liver, what do you want? Oh, goroo!’--which he screwed out of
+> himself, with an energy that made his eyes start in his head.
+>
+> ‘I wanted to know,’ I said, trembling, ‘if you would buy a jacket.’
+>
+> ‘Oh, let’s see the jacket!’ cried the old man. ‘Oh, my heart on fire,
+> show the jacket to us! Oh, my eyes and limbs, bring the jacket out!’
+>
+> With that he took his trembling hands, which were like the claws of a
+> great bird, out of my hair; and put on a pair of spectacles, not at all
+> ornamental to his inflamed eyes.
+>
+> ‘Oh, how much for the jacket?’ cried the old man, after examining it.
+> ‘Oh--goroo!--how much for the jacket?’
+>
+> ‘Half-a-crown,’ I answered, recovering myself.
+>
+> ‘Oh, my lungs and liver,’ cried the old man, ‘no! Oh, my eyes, no! Oh,
+> my limbs, no! Eighteenpence. Goroo!’
+>
+> Every time he uttered this ejaculation, his eyes seemed to be in danger
+> of starting out; and every sentence he spoke, he delivered in a sort
+> of tune, always exactly the same, and more like a gust of wind, which
+> begins low, mounts up high, and falls again, than any other comparison I
+> can find for it.
+>
+> ‘Well,’ said I, glad to have closed the bargain, ‘I’ll take
+> eighteenpence.’
+>
+> ‘Oh, my liver!’ cried the old man, throwing the jacket on a shelf. ‘Get
+> out of the shop! Oh, my lungs, get out of the shop! Oh, my eyes and
+> limbs--goroo!--don’t ask for money; make it an exchange.’ I never was
+> so frightened in my life, before or since; but I told him humbly that
+> I wanted money, and that nothing else was of any use to me, but that I
+> would wait for it, as he desired, outside, and had no wish to hurry
+> him. So I went outside, and sat down in the shade in a corner. And I sat
+> there so many hours, that the shade became sunlight, and the sunlight
+> became shade again, and still I sat there waiting for the money.
+>
+> There never was such another drunken madman in that line of business,
+> I hope. That he was well known in the neighbourhood, and enjoyed the
+> reputation of having sold himself to the devil, I soon understood from
+> the visits he received from the boys, who continually came skirmishing
+> about the shop, shouting that legend, and calling to him to bring out
+> his gold. ‘You ain’t poor, you know, Charley, as you pretend. Bring out
+> your gold. Bring out some of the gold you sold yourself to the devil
+> for. Come! It’s in the lining of the mattress, Charley. Rip it open
+> and let’s have some!’ This, and many offers to lend him a knife for
+> the purpose, exasperated him to such a degree, that the whole day was a
+> succession of rushes on his part, and flights on the part of the boys.
+> Sometimes in his rage he would take me for one of them, and come at me,
+> mouthing as if he were going to tear me in pieces; then, remembering
+> me, just in time, would dive into the shop, and lie upon his bed, as I
+> thought from the sound of his voice, yelling in a frantic way, to his
+> own windy tune, the ‘Death of Nelson’; with an Oh! before every line,
+> and innumerable Goroos interspersed. As if this were not bad enough for
+> me, the boys, connecting me with the establishment, on account of the
+> patience and perseverance with which I sat outside, half-dressed, pelted
+> me, and used me very ill all day.
+>
+> He made many attempts to induce me to consent to an exchange; at one
+> time coming out with a fishing-rod, at another with a fiddle, at another
+> with a cocked hat, at another with a flute. But I resisted all these
+> overtures, and sat there in desperation; each time asking him, with
+> tears in my eyes, for my money or my jacket. At last he began to pay me
+> in halfpence at a time; and was full two hours getting by easy stages to
+> a shilling.
+>
+> ‘Oh, my eyes and limbs!’ he then cried, peeping hideously out of the
+> shop, after a long pause, ‘will you go for twopence more?’
+>
+> ‘I can’t,’ I said; ‘I shall be starved.’
+>
+> ‘Oh, my lungs and liver, will you go for threepence?’
+>
+> ‘I would go for nothing, if I could,’ I said, ‘but I want the money
+> badly.’
+>
+> ‘Oh, go-roo!’ (it is really impossible to express how he twisted this
+> ejaculation out of himself, as he peeped round the door-post at me,
+> showing nothing but his crafty old head); ‘will you go for fourpence?’
+>
+> I was so faint and weary that I closed with this offer; and taking the
+> money out of his claw, not without trembling, went away more hungry and
+> thirsty than I had ever been, a little before sunset. But at an expense
+> of threepence I soon refreshed myself completely; and, being in better
+> spirits then, limped seven miles upon my road.
+
+### That I might learn to do without it:
+
+David takes off his jacket before he even finds a buyer so that he might learn to do without it. The words are some of the saddest in the chapter because a small boy is training himself to go cold so that he can afford to eat. The library names the choice plainly because a child forced to choose between warmth and food has already been failed by every adult who should have cared for him which means his self-discipline is a sign of how alone he is. The library also honors his courage because he faces the trade with a clear mind. No child should have to learn to do without a coat in order to buy bread.
+
+### Rendered timid by the costly nature of their dealings:
+
+David walks past the regular clothes dealers because he sees officers' coats with epaulettes hanging in their shops and is rendered timid by the costly nature of their dealings. The detail shows how poverty shapes a child's choices because a hungry boy feels too small and too poor to walk into a respectable shop. The library names the timidity plainly because a person who has been made to feel he does not belong in ordinary places will seek out the dimmest and roughest corners which means he walks straight toward the people most likely to cheat him. The library also names that his modesty was taught by every adult who treated him as worth nothing. A hungry child deserves to feel welcome in any shop.
+
+### Seized me by the hair of my head:
+
+An ugly old man rushes out of a dirty den behind the shop and seizes David by the hair of his head. The act is the first physical harm in the scene because a grown man grabs a frightened child by the hair before a single word is spoken. The library names the act plainly as an assault on a child's body because a hand twisted in a child's hair causes pain and terror and holds him so he cannot run which means the trade begins with the child already overpowered. The library also names that David's heart was already pounding as he walked down the steps. No adult should ever lay a hand on a child to frighten or control him.
+
+### Oh my lungs and liver what do you want:
+
+The dealer grins and asks in a fierce whine oh what do you want and oh my eyes and limbs what do you want and oh my lungs and liver what do you want and oh goroo. The chant is the strangest sound in the chapter because a drunken old man greets a hungry child with a frightening rhythm of body parts and a rattle from his throat. The library names the chant plainly because a child already held by the hair and then met with wild cries is too frightened to speak which means the dealer's manner alone silences the child's need. The library also names that the chant may be the habit of a lonely mind that has talked mostly to itself for years. A frightened child deserves a calm voice that asks what he needs.
+
+### Eighteenpence:
+
+When David asks half a crown for his jacket the dealer cries no and no and no and offers eighteenpence. The haggling is a quiet form of contempt because a grown man drives down the price of a child's only coat by more than half. The library names the haggling plainly because a person who bargains fiercely with a hungry child is using the child's desperation to take his warmth cheaply which means every penny knocked off is a meal taken from the road ahead. The library also names that David is glad to accept because he needs the money too badly to argue. A coat sold by a hungry child should fetch at least what it is worth.
+
+### Get out of the shop:
+
+As soon as David accepts eighteenpence the dealer throws the jacket on a shelf and cries get out of the shop. The words are the cruelest turn in the bargain because a man takes the child's coat and then orders him out without paying. The library names the order plainly because a person who keeps the goods and refuses the money has taken something from a child by force of age and size which means David now has neither his jacket nor his bread. The library also names that David has nowhere else to go because his coat is now on the dealer's shelf. Taking a child's coat and refusing to pay him leaves him cold and hungry at once.
+
+### Don't ask for money:
+
+The dealer cries don't ask for money and make it an exchange. The demand is a trap because a man tries to give a hungry child goods instead of the coins he needs to buy food. The library names the trap plainly because a fishing-rod or a fiddle or a cocked hat cannot be eaten and a starving child on the road cannot sell them again which means the exchange would leave him without food. The library also names that the dealer knows the child needs money because the child said so. A hungry child asking for money is asking for bread.
+
+### Nothing else was of any use to me:
+
+David tells the dealer humbly that he wanted money and that nothing else was of any use to him but that he would wait for it outside and had no wish to hurry him. The words are astonishingly gentle because a frightened child who has just been cheated answers with patience and courtesy. The library honors David's words because a person who states his need plainly and politely and offers to wait has done everything right which means the failure belongs to the man inside the shop. The library also names that David says he was never so frightened in his life before or since. A child's politeness should never be the thing that keeps him waiting.
+
+### The shade became sunlight:
+
+David sits outside in a corner so many hours that the shade turns to sunlight and the sunlight turns to shade again. The image is a picture of the whole day passing because a hungry child sits on the ground from morning to evening waiting for money he is owed. The library names the waiting plainly because a person who keeps a hungry child waiting all day is keeping him from food for all that time which means every hour that passes weakens a body that has already walked for days. The library also names that David had no food and no water and no shelter except the corner where he sat. A day spent waiting for what is owed is a day spent hungry.
+
+### You ain't poor you know:
+
+The neighborhood boys gather around the shop shouting that the dealer sold himself to the devil and that he ain't poor as he pretends and telling him to bring out his gold from the lining of his mattress. The taunts show a whole neighborhood's mockery because children have learned to treat a lonely old drunk as a figure of fun. The library names the taunts plainly because a group of boys who torment a lonely old man for sport are teaching each other that his feelings do not matter which means he is surrounded every day by voices that mock him. The library also names that the taunts make the dealer more enraged and that his rage falls on the child at his door. Mockery of a lonely person spreads harm to everyone near him.
+
+### Take me for one of them:
+
+Sometimes in his rage the dealer takes David for one of the boys and rushes at him as if he would tear him in pieces and then remembers him just in time and dives back into the shop to lie on his bed yelling an old song. The moment is the most frightening in the scene because a small hungry child is nearly attacked by a man who has confused him with his tormentors. The library names the danger plainly because a child sitting in reach of an enraged adult has no protection and no way to defend himself which means David spends the day in fear of being hurt. The library also names the loneliness of an old man who answers mockery by shouting a song alone on his bed. A child should never have to sit within reach of an adult's rage.
+
+### Pelted me and used me very ill all day:
+
+The boys connect David with the shop because he sits so patiently outside it half-dressed and so they pelt him and use him very ill all day. The cruelty is casual and shared because a group of children pelt a hungry stranger without knowing anything about him. The library names the cruelty plainly because a half-dressed hungry child struck again and again with whatever the boys throw is being hurt in his body while he waits for money he needs to eat which means the mockery has turned into violence. The library also names that no adult in the street steps in to stop them. A hungry child at a shop door deserves someone to stand beside him.
+
+### At another with a fiddle:
+
+The dealer steps out again and again to tempt David into an exchange at one time with a fishing-rod and at another with a fiddle and at another with a cocked hat and at another with a flute. The parade of objects is darkly comic and also cruel because a man offers a starving child a fiddle and a flute when what he needs is bread. The library names the parade plainly because a person who offers a hungry child music instead of money is treating his hunger as something to be bargained away which means the child must keep refusing while his strength drains. The library also names David's steady refusal because he knows what he needs. A flute cannot fill an empty stomach.
+
+### With tears in my eyes:
+
+David resists every offer and sits in desperation and each time asks the dealer with tears in his eyes for his money or his jacket. The words are the plainest picture of the child's suffering because a boy who has held himself together all day finally weeps as he repeats his simple request. The library honors the tears because a child who cries while asking for what he is owed is fully expressing the fear and hunger he has carried all day which means his tears are a true signal of need. The library also names that the dealer sees the tears and still makes him wait. Tears in a hungry child's eyes are a call for food and care.
+
+### To pay me in halfpence at a time:
+
+At last the dealer begins to pay David in halfpence at a time and takes two full hours to work his way up to a shilling. The slow payment is the most drawn-out cruelty in the scene because a man counts out a child's money one tiny coin at a time across hours. The library names the payment plainly because a person who pays a hungry child in halfpennies over hours is stretching out his hunger for no reason which means each delay is another stretch of time without food. The library also names that a shilling is still less than the eighteenpence agreed. Money owed to a hungry child should be paid all at once.
+
+### Will you go for twopence more:
+
+After a long pause the dealer peeps hideously out of the shop and asks will you go for twopence more which means will David leave if he is paid only twopence on top of the shilling and so give up the fourpence still owed. The question is the title of this page because a grown man keeps haggling a hungry child down even after cheating him all day. The library names the question plainly because a person who asks a starving child to give up fourpence of what he is owed is treating the child's hunger as a bargaining chip which means the dealer is trying to profit from the very weakness he caused. The library also names the word hideously because David sees the dealer's face peering out as a mask of greed. Every penny matters to a hungry child.
+
+### I shall be starved:
+
+David answers I can't and I shall be starved. The words are the plainest statement of need in the chapter because a child tells a grown man directly that giving up fourpence of his price will leave him without food. The library honors the words because a person who says I shall be starved is naming the bodily stakes of the bargain without exaggeration which means the dealer now knows exactly what his haggling will cost. The library also names that the dealer hears the words and asks again. A child who says he will starve should be believed and fed.
+
+### I would go for nothing if I could:
+
+When the dealer asks whether David will go for threepence David says he would go for nothing if he could but he wants the money badly. The words are the most generous in the chapter because a cheated and frightened child tells the man cheating him that he would gladly ask for nothing if he were not hungry. The library honors the words because a child who would give away what he is owed except for his hunger is showing a heart that does not hold grudges which means the only thing keeping him at the door is his body's need. The library also names that he must stay and plead because hunger allows him no other choice. A child who would ask for nothing if he could deserves to be given everything he needs.
+
+### More hungry and thirsty than I had ever been:
+
+David finally accepts fourpence on top of the shilling which is twopence short of the price they agreed and takes the money from the dealer's claw and walks away trembling and more hungry and thirsty than he had ever been a little before sunset. The words are the plain result of the day because a child who began the morning hungry ends it hungrier than at any time in his life. The library names the result plainly because a person kept waiting all day without food or water by someone who owed him money has been harmed in his body which means the dealer's haggling took a full day of food from a growing child. The library also honors David for spending threepence on food and then limping seven miles further. A child who walks on after such a day deserves a home at the end of the road.
+
+### From the shrug to the body:
+
+The full chain from the dealer's indifference to the harm runs like this: a robbed and homeless child sells his only jacket to buy food and the dealer seizes him by the hair and haggles the price down and then takes the jacket and refuses to pay and tries to trade him useless goods and makes him wait all day in the sun and then the shade while boys pelt him and then pays him a halfpenny at a time and haggles him down again until the child leaves at sunset without his coat and with less money than he was promised and more hungry and thirsty than ever before which means a child already weakened by days of walking loses a whole day of food and water and faces the nights ahead without a jacket and with fewer coins for bread. The library names the chain plainly because a cheated jacket and a day of waiting take food and warmth from a small boy's body. Here is a possibility about the dealer that the library offers with care because he holds no power over anyone but the child at his door: a lonely old man mocked every day by the neighborhood children and drinking to bear it may have learned to hold onto every coin as the only thing standing between him and the workhouse and may have stopped seeing the children around him as anything but tormentors. The pro-human answer is a town where every child walking alone is met with food and a bed and a coat and where a lonely old man is visited by neighbors who sit with him rather than shouting at his door.
+
+### Keeping every need in view:
+
+The passage shows how indifference spreads when an old man's fear and the boys' fun are allowed to decide a hungry child's day. David needed food and water and his jacket's price and a safe place to rest and an adult to protect him and the dealer needed money and freedom from the boys' torment and company in his loneliness and the boys needed something better to do than torment an old man and a stranger. When the dealer's grip on his coins and the boys' sport were allowed to decide everything the hungry child was cheated and made to wait and pelted which means indifference entered through the space where the child's hunger should have been counted. A pro-human Chatham would keep every need on the table the whole time by paying a child the full price at once and by bringing a hungry stranger inside for bread and water and by giving the neighborhood's children and its lonely old man a reason to know each other.
+
+### A rehearsal at the shop door:
+
+*An invented rehearsal of the moment the dealer cries get out of the shop*
+
+In this invented version the dealer opens his mouth to shout and then stops and looks at the boy standing barefoot on the steps in his shirt. He sees that the child is trembling and very thin. He goes back into the den and returns with eighteenpence in his hand and a heel of bread from his own shelf and presses both into the boy's palm. In this invented rehearsal the boys who were gathering at the corner see the old man hand the child bread and they go quiet and one of them walks over and asks the child where he is walking to.
+
+### The flourishing game in Chatham:
+
+A robbed and homeless child tries to sell his jacket for bread and a drunken old dealer seizes him by the hair and cheats him and makes him wait all day while boys pelt him and haggles him down until he leaves more hungry than ever which means the passage can be played as a flourishing game where the goal is that the child is fed and paid and kept warm and that the old man is no longer alone and tormented. The opponents are the dealer's fear and greed and the boys' habit of mocking and the absence of any adult in the street willing to step in and the poverty that forced a child to sell his coat.
+
+**The opening score:** Food scores near zero for David because he has spent his last pennies. Shelter scores zero because he sleeps under haystacks. Deep connection scores zero because he is walking alone toward a relative he has never met.
+
+**The book's first turn:** The opponent's tool is the dealer's grip on David's hair and his refusal to pay. David answers by asking for his money politely and offering to wait outside.
+
+**The book's second turn:** The opponent's tool is the boys' pelting and the dealer's offers of useless goods. David answers by refusing every exchange and asking with tears for his money or his jacket.
+
+**The book's third turn:** The dealer pays a halfpenny at a time and haggles David down to twopence short of the agreed price. David spends threepence on food and limps seven miles and later reaches Dover where his aunt takes him in and feeds him and gives him a home.
+
+**An invented turn:** In this invented turn the opponent adapts when the boys start pelting David. The invented answer is that a woman selling fish across the lane calls the child over to sit beside her stall and gives him a cup of water and a piece of bread while he waits.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the dealer's haggling. The invented answer is that the fish seller walks over to the shop and tells the dealer that the boy is owed eighteenpence and that she will stand there until he gets it.
+
+**A third invented turn:** In this invented turn the opponent tries the old man's loneliness. The invented answer is that the fish seller brings the dealer a hot pie the next evening and sits on his step while he eats it and the boys at the corner stop shouting.
+
+**The closing score:** In the novel David reaches his aunt and is fed and clothed and sent to school and grows up loved. The open needs in the closing score belong to every child who must sell his coat to eat and every lonely old person whose neighbors only shout at his door.
+
+### An evil genius and a speaker at a pawn counter:
+
+*An invented conversation at a pawnshop counter where the owner is haggling with a boy who has no home and who is trying to sell a winter jacket and a social worker from a nearby youth drop-in center is waiting in line behind him*
+
+**The evil genius:** To the social worker while the boy steps outside to take a phone call. "Kids like that bring me stuff every day. I tell them twenty bucks then I say I'll pay them later. Half of them don't wait. The other half I give them fifteen. They're not going anywhere. It's kind of a game."
+
+**The speaker:** "That jacket is the only thing between him and the cold tonight. If you give him fifteen dollars and make him wait he gets one meal and then sleeps outside without a coat. If the temperature drops he could end up in the ER with frostbite or worse. It's not a game to him."
+
+**The evil genius:** "Business is business. Nobody made him sell it."
+
+**The speaker:** "Hunger made him sell it. Here's what I'm doing. I'm giving him the address of our drop-in center where he can get a meal and a coat from the donation room tonight. I'm giving him the 211 number and telling him that if 211 has no bed he can walk into the hospital emergency room and ask for the social worker on shift. I'm writing down the name of this shop and what you offered him and passing it to the city's licensing office. And I'd like you to pay him the full twenty right now and give him back his jacket."
+
+**The evil genius:** After a long pause. "My old man ran this shop and he used to say the minute you go soft somebody robs you blind. I work here alone fourteen hours a day. I don't really talk to anybody except people trying to sell me stuff."
+
+**The speaker:** "A father who taught you that going soft means getting robbed and fourteen hours a day alone with nobody to talk to except people selling things sounds so lonely and I'm sorry. The kids who walk through that door might be the only people who see you every day. Our drop-in center has a community dinner on Thursdays and you'd be welcome."
+
+### Through the dealer's side:
+
+Here is a possibility drawn from what the novel shows of the dealer: he may be an old man who drinks alone in a dark den behind his shop and whom every child in the neighborhood has been taught to mock as a man who sold himself to the devil and who answers their shouting with rage and a song sung alone on his bed. A guess about his refusal to pay is that years of being taunted about hidden gold have made him clutch every coin as if it were the last. Another guess is that his frightening chant of eyes and limbs and lungs and liver is the habit of a mind that has had no one to talk to for a very long time. His stopping just in time when he rushes at David suggests that some part of him does not want to hurt the child. Every possibility shows a man who needed company and peace from the boys' torment and who also owed a hungry child his money and his care.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees the dealer seize David by the hair might predict that the sale will go badly. A reader who sees the boys taunting the dealer might predict that the child will be caught up in the conflict.
+
+**An alternative route:** In a gentler invented branch a fish seller across the lane feeds David while he waits and insists that the dealer pay him in full.
+
+**What really happens:** David takes off his jacket to learn to do without it and finds a marine-store shop where a drunken old dealer seizes him by the hair and haggles him down to eighteenpence and takes the jacket and refuses to pay and tries to trade him a fishing-rod and a fiddle and a cocked hat and a flute while David waits outside all day and boys pelt him until the dealer pays him in halfpennies and haggles him down to twopence short of the agreed price and David leaves more hungry and thirsty than ever and limps seven miles on.
+
+**Comparing the energies:** The gentle branch is warm and safe because a neighbor who stepped in would have fed the child and made the dealer pay. The real route is dusty and frightened and endless because a hungry child waited from morning until sunset for money he was owed while a whole street watched or joined in.
+
+### Coins in a small hand:
+
+The sun is low over the garrison town and the drums are sounding from the barracks. I picture a small boy in a shirt walking away from the dark steps of the shop with his fist closed tight around the coins and a trail of small stones in the dust behind him where the boys threw them and an old man's face at the low window watching him go and then turning back into the dark.
+
+Source: David Copperfield by Charles Dickens (1850) chapter 13 from Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766 with a local copy in [the source texts folder](../source-texts/david-copperfield.txt).
 
 
 ---
@@ -57310,6 +58132,329 @@ Source: William Shakespeare, Macbeth (about 1606), Acts 1, 2 and 5, Project Gute
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/mary-barton-he-only-laughed.md
+
+# He only laughed
+
+**Emotional energy:** Bitter and dusty and heartbroken because a starving mill worker chosen by his neighbors to carry their petition to Parliament tells his daughter and his old friend how the delegates were fed a lavish breakfast and then walked for hours through London streets blocked by the carriages of lords and ladies going to the Queen's reception while coachmen laughed and officers stared through spy-glasses and police beat them back with sticks and when he said that children were starving at home in Lancashire the policeman only laughed and Parliament refused to hear them at all.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to casual indifference and casual mockery in the face of hunger and homelessness and deep isolation because a shrug or a joke or a wave of the hand can withdraw food or a roof or human company as surely as a locked door. The stakes are bodily and not abstract because the petition John Barton carried was a plea from families who were going without bread in a time of mill closures and low wages which means the laughter in the London street and the refusal in the Parliament House left those families with no hope of help from the people who made the laws. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors John Barton's courage in carrying his neighbors' plea and his plain question about whose business matters most and also names plainly that police struck hungry petitioners with sticks and laughed at the mention of starving children and that the members of Parliament who refused to hear them chose to leave those children hungry.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Elizabeth Gaskell's words apart from mine. The passage below leaves out a few words in which John mocks the way Londoners speak and marks the gap because the library does not repeat jokes about how a group of people talks. The hunger in the Manchester cellars that drove the petition is the subject of the Opus 5.5 page [We donnot want dainties we want bellyfuls](mary-barton-we-donnot-want-dainties-we-want-bellyfuls.md). The library gives no benefit of the doubt to the police and the officers and the members of Parliament because people who hold sticks and commissions and the power to make laws own every choice they make about whether hungry people are heard.
+
+1. [The passage](#the-passage)
+2. [They are having their good things now](#they-are-having-their-good-things-now)
+3. [As big as six Manchesters](#as-big-as-six-manchesters)
+4. [Such a spread for breakfast](#such-a-spread-for-breakfast)
+5. [Food stuck in their throats](#food-stuck-in-their-throats)
+6. [Such a set of thin wan wretched-looking chaps](#such-a-set-of-thin-wan-wretched-looking-chaps)
+7. [The petition as was yards long](#the-petition-as-was-yards-long)
+8. [Stone men and women as wanted clothes](#stone-men-and-women-as-wanted-clothes)
+9. [Hired one o' them plumes for the day](#hired-one-o-them-plumes-for-the-day)
+10. [Sticks to keep off folk](#sticks-to-keep-off-folk)
+11. [They'n never known want o' food](#theyn-never-known-want-o-food)
+12. [Police pushed us back](#police-pushed-us-back)
+13. [Coachmen laughed](#coachmen-laughed)
+14. [Put their spy-glasses in their eye](#put-their-spy-glasses-in-their-eye)
+15. [One o' th' police struck me](#one-o-th-police-struck-me)
+16. [To keep you from molesting the ladies and gentlemen](#to-keep-you-from-molesting-the-ladies-and-gentlemen)
+17. [Many a little one clemming at home in Lancashire](#many-a-little-one-clemming-at-home-in-lancashire)
+18. [Which business is of most consequence](#which-business-is-of-most-consequence)
+19. [He only laughed](#he-only-laughed-1)
+20. [So cruelly refused to hear us](#so-cruelly-refused-to-hear-us)
+21. [Just as a piece of London news](#just-as-a-piece-of-london-news)
+22. [From the shrug to the body](#from-the-shrug-to-the-body)
+23. [Keeping every need in view](#keeping-every-need-in-view)
+24. [A rehearsal in the London street](#a-rehearsal-in-the-london-street)
+25. [The flourishing game in London](#the-flourishing-game-in-london)
+26. [An evil genius and a speaker on the capitol steps](#an-evil-genius-and-a-speaker-on-the-capitol-steps)
+27. [Through John Barton's side](#through-john-bartons-side)
+28. [Prediction and alternative route](#prediction-and-alternative-route)
+29. [A rolled petition](#a-rolled-petition)
+
+---
+
+## The passage:
+
+**Elizabeth Gaskell · *Mary Barton* · Chapter 9 "Barton's London Experiences" · The Bartons' house in Manchester**
+
+John Barton is a weaver in the cotton mills of Manchester whose wife has died and who has watched neighbors and his own small son suffer and die in years of low wages and mill closures. His daughter Mary is a dressmaker's apprentice. When the working people of the north drew up a great petition asking Parliament for relief and a voice in their own government John Barton was chosen as one of the delegates to carry it to London. He has returned home silent and full of despair. Mary has asked their neighbor Job Legh who is an old weaver and a lover of insects and plants and his granddaughter Margaret who is losing her sight to visit and cheer him. The passage begins as John at last begins to talk.
+
+[Read lines 4391–4509 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/mary-barton.txt#L4391-L4509) · [Project Gutenberg 2153](https://www.gutenberg.org/ebooks/2153)
+
+> There is no describing the looks and tones that have power over an
+> aching, heavy laden heart; but in an hour or so John Barton was
+> talking away as freely as ever, though all his talk ran, as was
+> natural, on the disappointment of his fond hope, of the forlorn hope
+> of many.
+>
+> "Ay, London's a fine place," said he, "and finer folk live in it than
+> I ever thought on, or ever heerd tell on except in th' story-books.
+> They are having their good things now, that afterwards they may be
+> tormented."
+>
+> Still at the old parable of Dives and Lazarus! Does it haunt the
+> minds of the rich as it does those of the poor?
+>
+> "Do tell us all about London, dear father," asked Mary, who was
+> sitting at her old post by her father's knee.
+>
+> "How can I tell yo a' about it, when I never seed one-tenth of it.
+> It's as big as six Manchesters, they telled me. One-sixth may be made
+> up o' grand palaces, and three-sixths o' middling kind, and th' rest
+> o' holes o' iniquity and filth, such as Manchester knows nought on,
+> I'm glad to say."
+>
+> "Well, father, but did you see th' Queen?"
+>
+> "I believe I didn't, though one day I thought I'd seen her many a
+> time. You see," said he, turning to Job Legh, "there were a day
+> appointed for us to go to Parliament House. We were most on us biding
+> at a public-house in Holborn, where they did very well for us. Th'
+> morning of taking our petition we'd such a spread for breakfast as
+> th' Queen hersel might ha' sitten down to. I suppose they thought
+> we wanted putting in heart. There were mutton kidneys, and sausages,
+> and broiled ham, and fried beef and onions; more like a dinner nor
+> a breakfast. Many on our chaps though, I could see, could eat but
+> little. Th' food stuck in their throats when they thought o' them
+> at home, wives and little ones, as had, may be at that very time,
+> nought to eat. Well, after breakfast, we were all set to walk in
+> procession, and a time it took to put us in order, two and two, and
+> the petition as was yards long, carried by th' foremost pairs. The
+> men looked grave enough, yo may be sure; and such a set of thin, wan,
+> wretched-looking chaps as they were!"
+>
+> "Yourself is none to boast on."
+>
+> "Ay, but I were fat and rosy to many a one. Well, we walked on and
+> on through many a street, much the same as Deansgate. We had to walk
+> slowly, slowly, for th' carriages an' cabs as thronged th' streets.
+> I thought by-and-bye we should may be get clear on 'em, but as th'
+> streets grew wider they grew worse, and at last we were fairly
+> blocked up at Oxford Street. We getten across at last though, and my
+> eyes! the grand streets we were in then! They're sadly puzzled how
+> to build houses though in London; there'd be an opening for a good
+> steady master-builder there, as know'd his business. For yo see the
+> houses are many on 'em built without any proper shape for a body
+> to live in; some on 'em they've after thought would fall down, so
+> they've stuck great ugly pillars out before 'em. And some on 'em (we
+> thought they must be th' tailor's sign) had getten stone men and
+> women as wanted clothes stuck on 'em. I were like a child, I forgot
+> a' my errand in looking about me. By this it were dinner-time, or
+> better, as we could tell by th' sun, right above our heads, and we
+> were dusty and tired, going a step now and a step then. Well, at
+> last we getten into a street grander nor all, leading to th' Queen's
+> palace, and there it were I thought I saw th' Queen. Yo've seen th'
+> hearses wi' white plumes, Job?"
+>
+> Job assented.
+>
+> "Well, them undertaker folk are driving a pretty trade in London.
+> Wellnigh every lady we saw in a carriage had hired one o' them plumes
+> for the day, and had it niddle noddling on her head. It were th'
+> Queen's Drawing-room, they said, and th' carriages went bowling along
+> toward her house, some wi' dressed up gentlemen like circus folk in
+> 'em, and rucks [28] o' ladies in others. Carriages themselves were
+> great shakes too. Some o' th' gentlemen as couldn't get inside hung
+> on behind, wi' nosegays to smell at, and sticks to keep off folk as
+> might splash their silk stockings. I wondered why they didn't hire a
+> cab rather than hang on like a whip-behind boy; but I suppose they
+> wished to keep wi' their wives, Darby and Joan like. Coachmen were
+> little squat men, wi' wigs like th' oud fashioned parsons. Well, we
+> could na get on for these carriages, though we waited and waited.
+> Th' horses were too fat to move quick; they'n never known want o'
+> food, one might tell by their sleek coats; and police pushed us
+> back when we tried to cross. One or two on 'em struck wi' their
+> sticks, and coachmen laughed, and some officers as stood nigh put
+> their spy-glasses in their eye, and left 'em sticking there like
+> mountebanks. One o' th' police struck me. 'Whatten business have yo
+> to do that?' said I.
+>
+>
+>    [Footnote 28: "Rucks," a great quantity.]
+>
+>
+> "'You're frightening them horses,' says he [...] 'and it's our business to keep you from molesting the
+> ladies and gentlemen going to her Majesty's Drawing-room.'
+>
+> "'And why are we to be molested?' asked I, 'going decently about
+> our business, which is life and death to us, and many a little one
+> clemming at home in Lancashire? Which business is of most consequence
+> i' the sight o' God, think yo, our'n or them gran ladies and
+> gentlemen as yo think so much on?'
+>
+> "But I might as well ha' held my peace, for he only laughed."
+>
+> John ceased. After waiting a little to see if he would go on of
+> himself, Job said,
+>
+> "Well, but that's not a' your story, man. Tell us what happened when
+> yo got to th' Parliament House."
+>
+> After a little pause John answered,
+>
+> "If yo please, neighbour, I'd rather say nought about that. It's not
+> to be forgotten or forgiven either by me or many another; but I canna
+> tell of our down-casting just as a piece of London news. As long as
+> I live, our rejection that day will bide in my heart; and as long as
+> I live I shall curse them as so cruelly refused to hear us; but I'll
+> not speak of it no [29] more."
+
+### They are having their good things now:
+
+John says that London is a fine place and that finer folk live in it than he ever imagined and that they are having their good things now that afterwards they may be tormented. The words open the story with grief turned to bitterness because a weaver who has seen the wealth of the capital can only hope that the rich will suffer later for their comfort now. The library names the bitterness plainly because a person who has watched the rich feast while his neighbors starve and has found no justice in this life turns to the hope of justice in the next which means his despair has nowhere else to go. The library also notes that Gaskell asks whether the old story of the rich man and the beggar at his gate haunts the rich as it haunts the poor. A hungry person should not have to wait for another life to be fed.
+
+### As big as six Manchesters:
+
+John says London is as big as six Manchesters and that one-sixth may be grand palaces and three-sixths middling houses and the rest holes of misery and filth worse than anything Manchester knows. The picture is a map of the city's divisions because a visiting worker sees at once that the capital is built in layers of wealth and want. The library names the map plainly because a city where a sixth of the space is palaces and another large share is slums has chosen to house some people in splendor while leaving others in squalor which means the poverty of the back streets sits a short walk from the palaces. The library also names that John noticed the slums even while walking among the grand streets. A city that sees its slums is a city that can end them.
+
+### Such a spread for breakfast:
+
+On the morning of taking the petition the delegates were given such a spread for breakfast as the Queen herself might have sat down to with mutton kidneys and sausages and broiled ham and fried beef and onions. The breakfast is a strange gift because the men about to plead for their starving neighbors were fed like lords. The library names the strangeness plainly because a feast set before men whose families are going hungry at home is a reminder of what their families lack which means the meal makes the distance between the delegates and their children even plainer. The library also names John's guess that the hosts thought they wanted putting in heart. Food given to one hungry person is good and food given to his whole family is better.
+
+### Food stuck in their throats:
+
+John says that many of the men could eat but little because the food stuck in their throats when they thought of their wives and little ones at home who might at that very moment have nothing to eat. The words are the most loving in the passage because grown men cannot swallow a feast while picturing their children hungry. The library honors the men's grief because a person who cannot eat while his family starves is carrying his children in his heart even at a table far from home which means their love reaches across the whole country. The library also names that this grief is the same love that drove them to carry the petition. A father's throat closes when his children are hungry.
+
+### Such a set of thin wan wretched-looking chaps:
+
+John describes the delegates walking two by two in procession with the yards-long petition carried at the front and says they looked grave and were such a set of thin wan wretched-looking chaps as anyone could see. The image is a portrait of hunger on the march because the men carrying the plea of the poor are themselves visibly starved. The library names the image plainly because a procession of thin pale men walking through London is a living picture of the need written on the petition which means anyone who looked at them could see the truth of their plea without reading a word. The library also honors Job's teasing that John is none to boast of because a friend's joke at John's thinness is offered with love. A thin face on a petitioner is the plea written on a body.
+
+### The petition as was yards long:
+
+The petition was so long that it measured yards and was carried by the foremost pairs in the procession. The detail shows how many people signed because a document stretching for yards holds the names and marks of an enormous number of hungry families. The library honors the petition because a plea signed by so many people is the voice of a whole region asking to be heard which means every name on it is a family that needed bread and a say in the laws that kept them poor. The library also names that each signature was an act of hope by a person who believed that the people in power might listen. Yards of names deserve at least a hearing.
+
+### Stone men and women as wanted clothes:
+
+John describes the grand London houses with great pillars and stone men and women who wanted clothes stuck on them and says he was like a child and forgot his errand looking about him. The moment is tender and also sharp because a weaver from the north is amazed by statues and pillars he has never seen before. The library honors his wonder because a person who can still marvel at new sights after years of hunger has a living spirit which means his joy is real even in the middle of his errand. The library also names the sharpness in his joke because the statues are given fine homes while the people in his town lack clothes and bread. Stone figures standing in splendor while living people shiver is a choice the builders made.
+
+### Hired one o' them plumes for the day:
+
+John says that nearly every lady in a carriage had hired one of the white plumes used on funeral hearses for the day and wore it nodding on her head because it was the Queen's Drawing-room which was a grand reception at the palace. The joke is the bitterest humor in the passage because a weaver compares the finery of the rich to the trappings of a funeral. The library names the bitterness plainly because a man whose neighbors die of hunger sees the plumes on the ladies' heads and thinks of the hearses that carry the poor to their graves which means his mind cannot separate the wealth before him from the deaths at home. The library also names that the cost of a single hired plume could have fed a family for days. Finery bought for a single day is a measure of what the hungry lack.
+
+### Sticks to keep off folk:
+
+John describes gentlemen who could not fit inside the carriages hanging on behind with nosegays to smell at and sticks to keep off folk who might splash their silk stockings. The detail is a small picture of contempt because wealthy men carry sticks to drive the poor away from their clothes. The library names the sticks plainly because a person who carries a stick to keep ordinary people at a distance has decided that the poor are a dirt to be beaten off which means the walk to the palace is guarded against the very people the petition speaks for. The library also names the nosegays because the gentlemen carried flowers to hold against the smell of the crowd. A stick held against the poor is a promise of violence.
+
+### They'n never known want o' food:
+
+John says the carriage horses were too fat to move quickly and that they had never known want of food as anyone could tell by their sleek coats. The observation is one of the sharpest in the passage because a starving weaver notices that the horses of the rich are better fed than the children of the poor. The library names the comparison plainly because a society that keeps its horses sleek while its weavers' children go hungry has chosen to feed animals that carry the wealthy before people who make their cloth which means hunger is a decision about who is worth feeding. The library also names that John's own thinness stands in contrast to the horses' sleekness. Every child deserves to be as well fed as a rich man's horse.
+
+### Police pushed us back:
+
+John says the delegates could not get on for the carriages though they waited and waited and that police pushed them back when they tried to cross. The words describe armed agents of the government putting their hands on peaceful petitioners because the police shoved the hungry men away so that the carriages could pass. The library names the shoving plainly because officers who push back men carrying a plea for bread so that ladies in plumes can reach a palace reception are using force to put the comfort of the rich ahead of the needs of the poor which means the delegates were blocked from their errand by bodies and hands. The library also names that the delegates were doing nothing but trying to cross a street. Hands laid on peaceful people to clear a path for luxury are hands that choose a side.
+
+### Coachmen laughed:
+
+John says that one or two of the police struck the delegates with their sticks and coachmen laughed. The laughter is the clearest moment of casual mockery in the passage because men driving the carriages of the rich found it funny to watch hungry men struck. The library names the laughter plainly because a person who laughs while a starving man is hit with a stick is treating the man's pain as entertainment which means the blow and the laughter together tell the petitioners that their suffering amuses the people around them. Here is a possibility about the coachmen that the library offers with care because they were working people themselves: men who spent their days serving the rich and being looked down on may have laughed to feel above someone for a moment. The laughter still landed on hungry men being beaten.
+
+### Put their spy-glasses in their eye:
+
+John says some officers standing nearby put their spy-glasses in their eye and left them sticking there like clowns at a fair. The image is a picture of cold amusement because military officers stared at the hungry petitioners through their eyeglasses as if they were a curious show. The library names the staring plainly because a person in uniform who looks at a procession of starving men as a spectacle is refusing to see them as fellow citizens in need which means the officers chose to watch rather than help. The library also names John's comparison to mountebanks because he sees through their finery to men performing indifference for each other. A hungry person should be met with help and never with a stare.
+
+### One o' th' police struck me:
+
+John says one of the police struck him and he asked what business the officer had to do that. The words describe violence against a peaceful petitioner because an armed agent of the government hit a hungry weaver who was only trying to cross a street to deliver his neighbors' plea. The library names the blow plainly because a stick brought down on a man's body causes pain and bruising and can break bone which means the police met a plea for bread with physical harm. The library also honors John's question because a person who asks an officer by what right he struck him is refusing to accept violence as normal. No one should be struck for carrying a petition.
+
+### To keep you from molesting the ladies and gentlemen:
+
+The policeman answers that John is frightening the horses and that it is the police's business to keep the petitioners from molesting the ladies and gentlemen going to the Queen's Drawing-room. The words reveal whose comfort the police were sent to guard because an officer calls hungry men walking in a procession a threat to the rich. The library names the reversal plainly because a person who calls starving petitioners molesters while striking them with sticks has turned the victims into the danger which means the force used against them is described as protection of the comfortable. The library also names that the ladies and gentlemen were never touched by the petitioners at all. The people being molested that day were the hungry men being struck.
+
+### Many a little one clemming at home in Lancashire:
+
+John asks why the petitioners should be molested when they are going decently about business that is life and death to them with many a little one clemming at home in Lancashire. The word clemming is a Lancashire word for starving and the line is the heart of the passage because a father tells an officer plainly that children are starving while he is being beaten. The library honors John's words because a person who names starving children to the officer striking him is speaking the truth that the officer most needs to hear which means the policeman now knows exactly what is at stake. The library also names the phrase life and death because John is not exaggerating since children in his town were dying of hunger. A child starving at home is the most urgent business in any city.
+
+### Which business is of most consequence:
+
+John asks the officer which business is of most consequence between the petitioners' errand and that of the grand ladies and gentlemen the officer thinks so much of. The question is the plainest challenge in the passage because a weaver asks whether feeding starving children matters more than escorting the rich to a palace party. The library honors the question because a person who asks which matters more between children's hunger and a reception at the palace is asking the question every society must answer which means John speaks for every hungry family in the country. The library also names that the answer is plain since a child's life outweighs any party. Feeding the hungry is the business of most consequence.
+
+### He only laughed:
+
+John says he might as well have held his peace because the policeman only laughed. The laughter is the title of this page because an officer who has just struck a hungry man and heard that children are starving answers with a laugh. The library names the laughter plainly because a person who laughs at the mention of starving children is telling the father that his children's hunger is a joke which means the officer has chosen mockery over the slightest care. The library also names that the officer carried a stick and the authority of the government behind him. Laughter at starving children from someone holding a stick is cruelty with power behind it.
+
+### So cruelly refused to hear us:
+
+When Job asks what happened at the Parliament House John says he would rather say nothing because their rejection that day will stay in his heart as long as he lives and as long as he lives he will curse those who so cruelly refused to hear them. The words are the deepest wound in the passage because a man who carried the hope of a whole region learned that the lawmakers would not even listen. The library names the refusal plainly because the members of Parliament who would not hear the petition chose to leave the hungry families who signed it without relief which means their refusal sent thousands of children back to empty tables. The library also names that John's curse is the cry of a heart that has nowhere left to take its grief and the library does not repeat or urge harm against anyone. People who refuse to hear the hungry own the hunger that follows.
+
+### Just as a piece of London news:
+
+John says he cannot tell of their down-casting just as a piece of London news. The words show how deep the wound goes because a man cannot bear to turn the day his hopes were crushed into a story for a winter evening. The library honors John's silence because a person who refuses to make light of the rejection is keeping faith with the hungry families he represented which means the wound is too serious to be told as gossip. The library also honors Job for finding a gentler subject so that John's gloom does not swallow the evening again. A rejection that sends children back to hunger is never just a piece of news.
+
+### From the shrug to the body:
+
+The full chain from London's indifference to the harm runs like this: families across the north are going hungry from low wages and mill closures and they sign a petition yards long and send thin delegates to London and the delegates are blocked by the carriages of the rich and shoved and struck with sticks by police and laughed at by coachmen and stared at by officers and when one of them says that children are starving at home the policeman laughs and then the members of Parliament refuse to hear the petition at all so the delegates go home with nothing and the families who signed it go on without bread and children weaken and fall sick and some die of hunger and fever in cold cellars while the people who refused to listen go home to full tables. The library names the chain plainly because laughter in the street and refusal in the Parliament House each left hungry children without help. Here is a possibility about the members of Parliament that the library offers without excusing them: men who had never gone a day without food and who lived surrounded by others like them may have heard the petition as a threat to their own power rather than as a cry from hungry families and may have chosen to protect that power. The pro-human answer is a government that hears every petition from the hungry in full and acts on it the same week and a police force that never lays a stick on a person carrying a plea for bread.
+
+### Keeping every need in view:
+
+The passage shows how indifference spreads when the comfort of the rich is treated as the only need in the street. The delegates needed to deliver their petition and be heard and their families needed bread and a say in the laws and the police needed to keep traffic moving and the ladies and gentlemen needed to reach the palace and the coachmen needed to keep their horses calm and the members of Parliament needed to decide what the country could do. When the comfort of the carriages was allowed to decide everything the petitioners were shoved and struck and laughed at and their plea was refused which means indifference entered through the space where the hunger of the north should have been counted. A pro-human London would keep every need on the table the whole time by clearing a path for the petitioners as gladly as for the carriages and by having the lawmakers walk out to meet the procession and by reading every name on the petition aloud.
+
+### A rehearsal in the London street:
+
+*An invented rehearsal of the moment John Barton asks the policeman which business is of most consequence*
+
+In this invented version the policeman lowers his stick and looks at John for a long moment. He says that his own mother worked in a mill as a girl and that he knows what clemming means. He turns and steps into the road and holds up his hand until a gap opens in the line of carriages and then waves the procession across. In this invented rehearsal a lady in one of the carriages leans out and asks what the long roll of paper is and when John tells her she asks to see the names and reads them in silence while her horses wait.
+
+### The flourishing game in London:
+
+A delegation of starving mill workers carries a yards-long petition to Parliament and is blocked by carriages and struck by police and laughed at by coachmen and officers and refused a hearing by the lawmakers which means the passage can be played as a flourishing game where the goal is that every family who signed the petition is fed and that their plea is heard in full and that no petitioner is ever struck. The opponents are the carriages of the rich blocking the street and the police who guard them with sticks and the laughter of the people watching and the closed doors of the Parliament House.
+
+**The opening score:** Food scores near zero for the families who signed the petition and overflowing for the people in the carriages. Shelter scores cold and damp for the petitioners' families in the cellars of Manchester. Deep connection scores warm among the delegates and between John and his neighbors and broken between the petitioners and the people in power.
+
+**The book's first turn:** The opponent's tool is the blocked street and the police who push the delegates back. John answers by asking the policeman by what right he struck him.
+
+**The book's second turn:** The opponent's tool is the policeman's claim that the petitioners are molesting the rich. John answers by naming the starving children at home and asking which business matters most.
+
+**The book's third turn:** The policeman laughs and Parliament refuses to hear the petition. In the novel John Barton sinks deeper into despair and bitterness and is drawn into a secret union plot that ends in violence and great sorrow for everyone involved including his own daughter.
+
+**An invented turn:** In this invented turn the opponent adapts when the delegates reach the doors of Parliament. The invented answer is that a single member of Parliament walks out onto the steps and asks the delegates to read the petition aloud and stands there in the cold until every name has been read.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the refusal of the rest of Parliament to act. The invented answer is that the member who listened sends a letter to every newspaper describing the thin faces of the delegates and the yards of names.
+
+**A third invented turn:** In this invented turn the opponent tries the despair that follows John home. The invented answer is that Job and Margaret and Mary sit with John every evening that week and Job brings his neighbors to hear the full story so that John's grief is held by many hearts rather than one.
+
+**The closing score:** In the novel the petition fails and John's despair leads him toward violence and ruin. The open needs in the closing score belong to every hungry family whose plea was refused and every petitioner struck and laughed at on the way to be heard.
+
+### An evil genius and a speaker on the capitol steps:
+
+*An invented conversation on the steps of a state capitol where a lawmaker on his way into a fundraising gala passes a group of parents holding a petition asking for school meal funding and a pediatrician from the group stops him*
+
+**The evil genius:** Laughing to his aide. "Look at this. They bused them in from the mill towns again. Another petition. Did security clear a path for the guests? Good. Tell them to leave it at the front desk. Nobody reads those things."
+
+**The speaker:** "There are eleven thousand signatures on this petition. I see these kids in my clinic. Some of them show up dizzy because their only meal is the one they get at school and the program loses funding in June. If you refuse to hear us those kids go hungry all summer and some of them land in the ER and a few could end up in the hospital for weeks."
+
+**The evil genius:** "I'm late for an event. My office will look at it."
+
+**The speaker:** "Your office has had it for three months. Here's what I'm doing. I'm giving every family on this petition the 211 number for summer food sites and telling them that if 211 has nothing near them the hospital emergency room has to see any child who's sick from hunger. I'm writing down the name of every lawmaker who walks past us tonight and publishing the list. And I'd like you to take five minutes right now and hear one parent read the first page of names."
+
+**The evil genius:** After a long pause. "I grew up with a single mom who worked nights. I ate cereal alone most evenings. I don't remember the last time anybody wanted to talk to me who wasn't asking for something."
+
+**The speaker:** "Cereal alone every night with your mom working and nobody talking to you now except people who want something sounds so lonely and I'm sorry. The kids on this petition are eating cereal alone tonight too. Five minutes. These parents aren't asking anything of you except to listen."
+
+### Through John Barton's side:
+
+Here is a possibility drawn from what the novel shows of John Barton: he may be a man who lost his small son to fever in a time of hunger and later lost his wife to a sudden death and who poured all his remaining hope into the petition because it was the only peaceful path he could see to feeding his neighbors' children. A guess about his silence when he returned home is that the policeman's laughter and the Parliament's refusal confirmed his fear that the rich did not see the poor as people at all. Another guess is that he could not bear to tell the story of the rejection because telling it would make it real a second time. His question about which business matters most suggests a man who still believed that the truth spoken plainly could move a heart. Every possibility shows a father and neighbor who needed his plea heard and his neighbors fed and who deserved to be met in London with open doors rather than sticks and laughter.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears John say the rich are having their good things now might predict that his story of London will be bitter. A reader who hears him say he will curse those who refused to hear them might predict that his despair will lead somewhere dark.
+
+**An alternative route:** In a gentler invented branch the policeman stops the carriages to let the procession cross and a member of Parliament walks out to hear the petition read.
+
+**What really happens:** The delegates are fed a lavish breakfast and then walk for hours through London until the carriages going to the Queen's reception block them and police push them back and strike them with sticks while coachmen laugh and officers stare through spy-glasses and when John tells the policeman that children are starving at home in Lancashire the policeman only laughs and Parliament refuses to hear the petition and John returns home in silent despair.
+
+**Comparing the energies:** The gentle branch is opening and hopeful because a city that cleared a path for the hungry would have heard them. The real route is bitter and dusty and heartbroken because a father who named his neighbors' starving children was answered with a stick and a laugh.
+
+### A rolled petition:
+
+The fire is low in the Bartons' kitchen and the clock ticks. I picture the yards-long petition rolled up and tied with string lying unread on a table in a back room of the Parliament House with the dust settling on it and in the cellars of Manchester a mother writing her mark on a scrap of paper of her own and folding it and setting it under a cup on the table for whoever might one day ask.
+
+Source: Mary Barton by Elizabeth Gaskell (1848) chapter 9 from Project Gutenberg ebook 2153 at https://www.gutenberg.org/ebooks/2153 with a local copy in [the source texts folder](../source-texts/mary-barton.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/mary-barton-i-dont-know-the-name.md
 
 # I don't pretend to know the names of the men I employ
@@ -62892,6 +64037,428 @@ The starving child at the top of this page, little Jack "clemming," is the son o
 ## Source:
 
 Elizabeth Gaskell, *North and South*, chapter 19. Project Gutenberg ebook 4276. The full text is in [source-texts/north-and-south.txt](../source-texts/north-and-south.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-make-them-learn-their-place.md
+
+# Make them learn their place
+
+**Emotional energy:** Glittering and stifling and smug because while the mill workers of Milton are on strike and their children are going without bread a mill owner's mother sets a table so loaded with delicacies that a guest finds the quantity oppressive and speaks of the steps her son will take to make the workers learn their place and the masters around the table never mention the strike except to agree that the hands are cutting their own throats and chuckle inwardly at the thought of the workers' defeat.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to casual indifference and casual mockery in the face of hunger and homelessness and deep isolation because a shrug or a joke or a wave of the hand can withdraw food or a roof or human company as surely as a locked door. The stakes are bodily and not abstract because the striking workers in this chapter have no wages arriving and their families are pawning furniture and going hungry which means a feast set a few yards from the silent mill and a quiet chuckle over the workers' defeat are happening while children in the back streets have empty plates. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Margaret's grief at dressing for a party after seeing a starving family and Mrs. Hale's basket of food sent that very night and also names plainly that the mill owners used hunger as a weapon to break the strike and laughed about it over dinner.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Elizabeth Gaskell's words apart from mine. The passage below skips a stretch where Margaret is dressed for the party and a stretch where Mr. Thornton watches her across the room and marks each gap because those stretches turn from the strike to her appearance. The striking workers' hunger is also the subject of the Opus 5.5 page [If neighbours doesn't see after neighbours](north-and-south-if-neighbours-doesnt-see-after-neighbours.md). The library gives no benefit of the doubt to the mill owners because men who hold the wages of a whole town in their hands own every choice they make about whether those families eat.
+
+1. [The passage](#the-passage)
+2. [Let 'em all eat](#let-em-all-eat)
+3. [How am I to dress up in my finery](#how-am-i-to-dress-up-in-my-finery)
+4. [Those were no true friends](#those-were-no-true-friends)
+5. [The kindest thing was to refuse all help](#the-kindest-thing-was-to-refuse-all-help)
+6. [Bolster them up in their folly](#bolster-them-up-in-their-folly)
+7. [The invention of some machine](#the-invention-of-some-machine)
+8. [No other resource now that their weekly wages are stopped](#no-other-resource-now-that-their-weekly-wages-are-stopped)
+9. [The number of delicacies to be oppressive](#the-number-of-delicacies-to-be-oppressive)
+10. [An exchange of superb meals](#an-exchange-of-superb-meals)
+11. [The bald ugliness of the look-out](#the-bald-ugliness-of-the-look-out)
+12. [The source of my son's wealth and power](#the-source-of-my-sons-wealth-and-power)
+13. [The humming of a hive of bees](#the-humming-of-a-hive-of-bees)
+14. [Ungrateful enough to turn out](#ungrateful-enough-to-turn-out)
+15. [Make them learn their place](#make-them-learn-their-place-1)
+16. [No allusion was made to the strike then pending](#no-allusion-was-made-to-the-strike-then-pending)
+17. [How coolly such things were taken by the masters](#how-coolly-such-things-were-taken-by-the-masters)
+18. [They must take the consequence](#they-must-take-the-consequence)
+19. [As iron a chap as any in Milton](#as-iron-a-chap-as-any-in-milton)
+20. [They chuckled inwardly](#they-chuckled-inwardly)
+21. [From the shrug to the body](#from-the-shrug-to-the-body)
+22. [Keeping every need in view](#keeping-every-need-in-view)
+23. [A rehearsal at the Thorntons' table](#a-rehearsal-at-the-thorntons-table)
+24. [The flourishing game in Milton](#the-flourishing-game-in-milton)
+25. [An evil genius and a speaker at a fundraising dinner](#an-evil-genius-and-a-speaker-at-a-fundraising-dinner)
+26. [Through Boucher's side](#through-bouchers-side)
+27. [Prediction and alternative route](#prediction-and-alternative-route)
+28. [A plate on the other side of the gates](#a-plate-on-the-other-side-of-the-gates)
+
+---
+
+## The passage:
+
+**Elizabeth Gaskell · *North and South* · Chapter 20 "Men and Gentlemen" · The Hales' house and the Thorntons' house beside the mill in Milton**
+
+Margaret Hale is a clergyman's daughter from a quiet village in the south of England who has moved with her parents to Milton which is a smoky cotton-mill town in the north. She has befriended a mill worker named Bessy Higgins who is dying of a lung disease from the cotton fluff in the mills and Bessy's father Nicholas Higgins who is a leader in the workers' strike for better wages. In the chapter before this one Margaret watched a striking worker named Boucher beg Higgins for help because his wife was ill and his children were going without food. Mr. Thornton is the owner of the largest mill in Milton and a pupil of Margaret's father Mr. Hale who tutors him in the classics. Mrs. Thornton is his proud mother and Fanny is his sister. The strike has shut the mill and the Thorntons are giving a long-planned dinner for the other mill owners and Margaret and her father are invited.
+
+[Read lines 6771–7043 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/north-and-south.txt#L6771-L7043) · [Project Gutenberg 4276](https://www.gutenberg.org/ebooks/4276)
+
+> CHAPTER XX.
+>
+> MEN AND GENTLEMEN.
+>
+>     “Old and young, boy, let ’em all eat, I have it;
+>     Let ’em have ten tire of teeth a-piece, I care not.”
+>               ROLLO, DUKE OF NORMANDY.
+>
+>
+> Margaret went home so painfully occupied with what she had heard and
+> seen that she hardly knew how to rouse herself up to the duties which
+> awaited her; the necessity for keeping up a constant flow of cheerful
+> conversation for her mother, who, now that she was unable to go out,
+> always looked to Margaret’s return from the shortest walk as bringing in
+> some news.
+>
+> “And can your factory friend come on Thursday to see you dressed?”
+>
+> “She was so ill I never thought of asking her,” said Margaret,
+> dolefully.
+>
+> “Dear! Everybody is ill now, I think,” said Mrs. Hale, with a little of
+> the jealousy which one invalid is apt to feel of another. “But it must
+> be very sad to be ill in one of those little back streets.” (Her kindly
+> nature prevailing, and the old Helstone habits of thought returning.)
+> “It’s bad enough here. What could you do for her, Margaret? Mr. Thornton
+> has sent me some of his old port wine since you went out. Would a bottle
+> of that do her good, think you?”
+>
+> “No, mamma! I don’t believe they are very poor,—at least, they don’t
+> speak as if they were; and, at any rate, Bessy’s illness is
+> consumption—she won’t want wine. Perhaps, I might take her a little
+> preserve, made of our dear Helstone fruit. No! there’s another family to
+> whom I should like to give—Oh mamma, mamma! how am I to dress up in my
+> finery, and go off and away to smart parties, after the sorrow I’ve seen
+> to-day?” exclaimed Margaret, bursting the bounds she had preordained for
+> herself before she came in, and telling her mother what she had seen and
+> heard at Higgins’s cottage.
+>
+> It distressed Mrs. Hale excessively. It made her restlessly irritated
+> till she could do something. She directed Margaret to pack up a basket
+> in the very drawing-room, to be sent there and then to the family; and
+> was almost angry with her for saying, that it would not signify if it
+> did not go till morning, as she knew Higgins had provided for their
+> immediate wants, and she herself had left money with Bessy. Mrs. Hale
+> called her unfeeling for saying this; and never gave herself
+> breathing-time till the basket was sent out of the house. Then she said:
+>
+> “After all, we may have been doing wrong. It was only the last time Mr.
+> Thornton was here that he said, those were no true friends who helped to
+> prolong the struggle by assisting the turn-outs. And this Boucher-man
+> was a turn-out, was he not?”
+>
+> The question was referred to Mr. Hale by his wife, when he came
+> upstairs, fresh from giving a lesson to Mr. Thornton, which had ended in
+> conversation, as was their wont. Margaret did not care if their gifts
+> had prolonged the strife; she did not think far enough for that, in her
+> present excited state.
+>
+> Mr. Hale listened, and tried to be as calm as a judge; he recalled all
+> that had seemed so clear not half-an-hour before, as it came out of Mr.
+> Thornton’s lips; and then he made an unsatisfactory compromise. His wife
+> and daughter had not only done quite right in this instance, but he did
+> not see for a moment how they could have done otherwise. Nevertheless,
+> as a general rule, it was very true what Mr. Thornton said, that as the
+> strike, if prolonged, must end in the masters bringing hands from a
+> distance (if, indeed, the final result were not, as it had often been
+> before, the invention of some machine which would diminish the need of
+> hands at all), why, it was clear enough that the kindest thing was to
+> refuse all help which might bolster them up in their folly. But as to
+> this Boucher, he would go and see him the first thing in the morning,
+> and try and find out what could be done for him.
+>
+> Mr. Hale went the next morning, as he proposed. He did not find Boucher
+> at home, but he had a long talk with his wife; promised to ask for an
+> Infirmary order for her; and, seeing the plenty provided by Mrs. Hale, and
+> somewhat lavishly used by the children, who were masters downstairs in
+> their father’s absence, he came back with a more consoling and cheerful
+> account than Margaret had dared to hope for; indeed, what she had said
+> the night before had prepared her father for so much worse a state of
+> things that, by a re-action of his imagination, he described all as
+> better than it really was.
+>
+> “But I will go again, and see the man himself,” said Mr. Hale. “I hardly
+> know as yet how to compare one of these houses with our Helstone
+> cottages. I see furniture here which our labourers would never have
+> thought of buying, and food commonly used which they would consider
+> luxuries; yet for these very families there seems no other resource now
+> that their weekly wages are stopped, but the pawn-shop. One had need to
+> learn a different standard, up here in Milton.”
+>
+> Bessy, too, was rather better this day. Still she was so weak that she
+> seemed to have entirely forgotten her wish to see Margaret dressed—if,
+> indeed, that had not been the feverish desire of a half delirious state.
+>
+>
+> [...]
+>
+> Mrs. Hale would have been more than interested,—she would have been
+> astonished, if she had seen the sumptuousness of the dinner-table and
+> its appointments. Margaret, with her London cultivated taste, felt the
+> number of delicacies to be oppressive; one half of the quantity would
+> have been enough, and the effect tighter and more elegant. But it was
+> one of Mrs. Thornton’s rigorous laws of hospitality, that of each
+> separate dainty enough should be provided for all the guests to partake,
+> if they felt inclined. Careless to abstemiousness in her daily habits,
+> it was part of her pride to set a feast before such of her guests as
+> cared for it. Her son shared this feeling. He had never known—though he
+> might have imagined, and had the capability to relish—any kind of
+> society but that which depended on an exchange of superb meals: and even
+> now, though he was denying himself the personal expenditure of an
+> unnecessary sixpence, and had more than once regretted that the
+> invitations for this dinner had been sent out, still, as it was to be,
+> he was glad to see the old magnificence of preparation.
+>
+> Margaret and her father were the first to arrive. Mr. Hale was anxiously
+> punctual to the time specified. There was no one upstairs in the
+> drawing-room but Mrs. Thornton and Fanny. Every cover was taken off, and
+> the apartment blazed forth in yellow silk damask and a brilliantly
+> flowered carpet. Every corner seemed filled up with ornament, until it
+> became a weariness to the eye, and presented a strange contrast to the
+> bald ugliness of the look-out into the great mill-yard, where wide
+> folding gates were thrown open for the admission of carriages. The mill
+> loomed high on the left-hand side of the windows, casting a shadow down
+> from its many stories, which darkened the summer evening before its
+> time.
+>
+> “My son was engaged up to the last moment on business. He will be here
+> directly, Mr. Hale. May I beg you to take a seat?”
+>
+> Mr. Hale was standing at one of the windows as Mrs. Thornton spoke. He
+> turned away, saying,
+>
+> “Don’t you find such close neighbourhood to the mill rather unpleasant
+> at times?”
+>
+> She drew herself up:
+>
+> “Never. I am not become so fine as to desire to forget the source of my
+> son’s wealth and power. Besides, there is not such another factory in
+> Milton. One room alone is two hundred and twenty square yards.”
+>
+> “I meant that the smoke and the noise—the constant going out and coming
+> in of the workpeople, might be annoying!”
+>
+> “I agree with you, Mr. Hale!” said Fanny. “There is a continual smell of
+> steam and oily machinery—and the noise is perfectly deafening.”
+>
+> “I have heard noise that was called music far more deafening. The
+> engine-room is at the street-end of the factory; we hardly hear it,
+> except in summer weather, when all the windows are open; and as for the
+> continual murmur of the workpeople, it disturbs me no more than the
+> humming of a hive of bees. If I think of it at all, I connect it with my
+> son, and feel how all belongs to him, and that his is the head that
+> directs it. Just now, there are no sounds to come from the mill; the
+> hands have been ungrateful enough to turn out, as perhaps you have
+> heard. But the very business (of which I spoke when you entered), had
+> reference to the steps he is going to take to make them learn their
+> place.” The expression on her face, always stern, deepened into dark
+> anger, as she said this. Nor did it clear away when Mr. Thornton entered
+> the room; for she saw in an instant, the weight of care and anxiety
+> which he could not shake off, although his guests received from him a
+> greeting that appeared both cheerful and cordial.
+>
+> [...]
+>
+> More people came—more and more. Fanny left Margaret’s side and helped
+> her mother to receive her guests. Mr. Thornton felt that in this influx
+> no one was speaking to Margaret, and was restless under this apparent
+> neglect. But he never went near her himself; he did not look at her.
+> Only, he knew what she was doing—or not doing—better than he knew the
+> movements of any one else in the room. Margaret was so unconscious of
+> herself, and so much amused by watching other people, that she never
+> thought whether she was left unnoticed or not. Somebody took her down to
+> dinner; she did not catch the name; nor did he seem much inclined to
+> talk to her. There was a very animated conversation going on among the
+> gentlemen; the ladies, for the most part, were silent, employing
+> themselves in taking notes of the dinner and criticising each other’s
+> dresses. Margaret caught the clue to the general conversation, grew
+> interested and listened attentively. Mr. Horsfall, the stranger, whose
+> visit to the town was the original germ of the party, was asking
+> questions relative to the trade and manufactures of the place; and the
+> rest of the gentlemen—all Milton men—were giving him answers and
+> explanations. Some dispute arose, which was warmly contested; it was
+> referred to Mr. Thornton, who had hardly spoken before; but who now
+> gave an opinion, the grounds of which were so clearly stated that even
+> the opponents yielded. Margaret’s attention was thus called to her host;
+> his whole manner, as master of the house, and entertainer of his
+> friends, was so straightforward, yet simple and modest, as to be
+> thoroughly dignified. Margaret thought she had never seen him to so much
+> advantage. When he had come to their house, there had been always
+> something, either of over-eagerness or of that kind of vexed annoyance
+> which seemed ready to pre-suppose that he was unjustly judged, and yet
+> felt too proud to try and make himself better understood. But now, among
+> his fellows, there was no uncertainty as to his position. He was
+> regarded by them as a man of great force of character; of power in many
+> ways. There was no need to struggle for their respect. He had it, and he
+> knew it; and the security of this gave a fine grand quietness to his
+> voice and ways, which Margaret had missed before.
+>
+> He was not in the habit of talking to ladies; and what he did say was a
+> little formal. To Margaret herself he hardly spoke at all. She was
+> surprised to think how much she enjoyed this dinner. She knew enough now
+> to understand many local interests—nay, even some of the technical
+> words employed by the eager millowners. She silently took a very decided
+> part in the question they were discussing. At any rate, they talked in
+> desperate earnest,—not in the used-up style that wearied her so in the
+> old London parties. She wondered that, with all this dwelling on the
+> manufacturers and trade of the place, no allusion was made to the strike
+> then pending. She did not yet know how coolly such things were taken by
+> the masters, as having only one possible end. To be sure, the men were
+> cutting their own throats, as they had done many a time before; but if
+> they would be fools, and put themselves into the hands of a rascally set
+> of paid delegates, they must take the consequence. One or two thought
+> Thornton looked out of spirits; and, of course, he must lose by this
+> turn-out. But it was an accident that might happen to themselves any
+> day; and Thornton was as good to manage a strike as any one; for he was
+> as iron a chap as any in Milton. The hands had mistaken their man in
+> trying that dodge on him. And they chuckled inwardly at the idea of the
+> workmen’s discomfiture and defeat, in their attempt to alter one iota of
+> what Thornton had decreed.
+
+### Let 'em all eat:
+
+The chapter opens with an epigraph from an old play in which a speaker says let them all eat old and young and let them have ten rows of teeth apiece because he does not care. The words hang over the chapter like a sign because they describe a feast where everyone at the table may eat as much as they like while outside the gates the strikers' families have nothing. The library names the irony plainly because Gaskell placed a line about everyone eating above a chapter where only the rich eat which means the reader is invited to ask who the word all leaves out. The library also honors the words themselves because a pro-human town would mean them literally so that every person old and young in Milton could sit down to a meal. The word all is only true when it reaches the back streets.
+
+### How am I to dress up in my finery:
+
+Margaret bursts out to her mother asking how she is to dress up in her finery and go off to smart parties after the sorrow she has seen that day. The cry is the moral heart of the chapter because a young woman who has just watched a father plead for bread for his children cannot bring herself to enjoy the luxury waiting for her. The library honors Margaret's grief because a person who feels sick at the thought of a feast while others go hungry is letting the hunger of strangers into her own heart which means her compassion is working the way it should. The library also names that her mother answers by packing a basket of food and sending it to Boucher's family that very night. A basket sent the same night carries more than food because it tells a hungry family that someone heard them.
+
+### Those were no true friends:
+
+Mrs. Hale worries that she may have done wrong because Mr. Thornton said that those were no true friends who helped to prolong the struggle by assisting the workers on strike. The words are Thornton's policy repeated in a kind woman's mouth because a mill owner has taught his circle that giving food to a striking family is harmful. The library names the policy plainly because a person who calls feeding the hungry a false friendship has turned kindness into a betrayal which means anyone who sends a loaf to a striker's children is told that they are hurting the workers. The library also names who gains from that teaching because the mill owner wins the strike faster if no one feeds the strikers. A friend who brings bread is a true friend whatever a mill owner says.
+
+### The kindest thing was to refuse all help:
+
+Mr. Hale repeats Thornton's argument that because a long strike would only end with the masters bringing in workers from elsewhere or inventing a machine to replace them the kindest thing was to refuse all help which might bolster the strikers up in their folly. The words are the coldest in the chapter because a gentle clergyman has been persuaded that refusing food to hungry families is the kindest choice. The library names the argument plainly because a person who calls hunger kindness has reversed the meaning of the word which means the strikers' children are expected to go without bread for their own good. The library also honors that Mr. Hale cannot bring himself to apply the rule to Boucher and promises to visit him in the morning because his heart refuses what his reasoning accepted. Refusing bread to a hungry child is never the kindest thing.
+
+### Bolster them up in their folly:
+
+Thornton's argument calls the workers' strike their folly and calls any help that keeps them alive a way of bolstering them up in that folly. The phrase is mocking because a mill owner describes grown workers demanding a living wage as foolish people who must be starved out of their mistake. The library names the mockery plainly because a person who calls a demand for enough wages to feed one's family folly is denying that the workers have reasons and needs of their own which means their hunger is treated as the price of their stupidity. The library also names that the strikers knew their wages were too low to live on and that the dying Bessy breathed cotton fluff in the mills for years. People who strike for bread are not fools.
+
+### The invention of some machine:
+
+Mr. Hale recalls that the strike might end with the invention of some machine which would diminish the need of hands at all. The phrase is a quiet threat because a mill owner reminds the workers that if they ask for too much he can replace them with machines. The library names the threat plainly because a person who answers a demand for wages by planning to need no workers at all is saying that their livelihoods and therefore their food and homes can be erased which means the strikers face hunger now and permanent hunger later. The library also names that a machine which diminishes the need of hands is chosen and paid for by living people who decide whether the workers it replaces will eat. Every machine that replaces a worker should arrive with a plan to keep that worker fed and housed.
+
+### No other resource now that their weekly wages are stopped:
+
+Mr. Hale returns from Boucher's house and says that for these families there seems no other resource now that their weekly wages are stopped but the pawn-shop. The observation is the plainest picture of the strike's cost because a clergyman sees that striking families are selling their furniture piece by piece to buy food. The library names the pawn-shop plainly because a family pawning its chairs and pots to eat is one step away from having nothing left to sell and then going hungry and falling behind on rent until the landlord sends bailiffs to put them out on the street. The library also honors Mr. Hale for seeing it with his own eyes and for asking for an Infirmary order for Boucher's sick wife. A town where families eat by selling their furniture is a town in an emergency.
+
+### The number of delicacies to be oppressive:
+
+At the Thorntons' dinner Margaret feels the number of delicacies to be oppressive and thinks half the quantity would have been enough. The feeling is the sharpest contrast in the chapter because a young woman who saw hungry children that morning is now surrounded by more food than the guests can eat. The library honors Margaret's discomfort because a person who feels oppressed by excess while she knows others are starving is carrying the hungry in her mind to the table which means she cannot simply enjoy the feast. The library also names that Mrs. Thornton's rule was that enough of every dainty should be provided for every guest to taste it if they liked because her pride lay in abundance for her guests. Half the food on that table could have fed a family on strike for a week.
+
+### An exchange of superb meals:
+
+Gaskell writes that Thornton had never known any kind of society but that which depended on an exchange of superb meals. The phrase is a quiet critique of the masters' world because a man's only experience of company was trading lavish dinners with other wealthy men. The library names the critique plainly because a social life built on exchanging feasts among the rich shuts out everyone who cannot return the feast which means the poor are never at the table and their hunger never enters the conversation. The library also names the loneliness under it because a man who knows company only as a trade of meals may never have sat with someone simply to know their heart. A feast traded among the full is a wall around the hungry.
+
+### The bald ugliness of the look-out:
+
+The drawing-room blazes with yellow silk and flowered carpet and ornaments in every corner which make a strange contrast to the bald ugliness of the look-out into the great mill-yard where the wide gates stand open for the carriages. The image is a picture of the whole town because the luxury of the owners and the bare yard where the workers labor sit side by side with only a window between them. The library names the image plainly because the gates that open for the guests' carriages are the same gates that will stay closed to the strikers which means the open gates on this night are open only for the rich. The library also names that the mill casts its shadow over the house and darkens the summer evening before its time. A house built in the shadow of the mill lives on the work of the people who are now hungry outside it.
+
+### The source of my son's wealth and power:
+
+Mrs. Thornton says she is not so fine as to want to forget the source of her son's wealth and power and boasts that one room in the mill alone is two hundred and twenty square yards. The words are proud and revealing because a mother admits that the mill is the source of her son's power while never naming the workers who make the mill run. The library names the omission plainly because the source of the wealth is the labor of the hands who spin and weave and the mother who celebrates the size of the room does not mention the people who fill it which means their work is counted while their hunger is not. The library also honors her refusal to look away from the mill because a person who keeps the source of her comfort in view has a chance to see the people in it. The source of the Thorntons' power was on strike and hungry that night.
+
+### The humming of a hive of bees:
+
+Mrs. Thornton says the continual murmur of the workpeople disturbs her no more than the humming of a hive of bees and that when she thinks of it she connects it with her son and feels how all belongs to him. The image is the most dehumanizing in the chapter because a woman hears hundreds of human voices as the hum of insects working for her son. The library names the image plainly because a person who hears workers as bees has stopped hearing their words and their needs which means a strike for bread sounds to her like a hive gone silent rather than like families pleading to eat. The library also names the phrase all belongs to him because she counts the workers' labor among her son's possessions. People are not bees and their work does not belong to anyone but themselves.
+
+### Ungrateful enough to turn out:
+
+Mrs. Thornton says the hands have been ungrateful enough to turn out which means to go on strike. The word ungrateful is a quiet weapon because a mill owner's mother casts the workers' demand for living wages as ingratitude for the wages they already had. The library names the word plainly because a person who calls hungry workers ungrateful is saying that they should be thankful for whatever pay keeps them barely alive which means any request for more is treated as a moral failing. The library also names that gratitude cannot be owed for wages that do not cover bread and rent. Asking for enough to eat is not ingratitude.
+
+### Make them learn their place:
+
+Mrs. Thornton says the business that kept her son late concerned the steps he is going to take to make them learn their place and her stern face deepens into dark anger as she says it. The words are the title of this page because a powerful woman speaks of crushing the strike as teaching the workers where they belong. The library names the phrase plainly because a place in her meaning is a place below the owners where workers take what they are given and never ask for more which means making them learn their place requires keeping them hungry until they give up. The library also names that the steps Thornton took were to bring in workers from Ireland to replace the strikers which in the following chapters leads to a riot at the mill gates. A person's place is at a table with enough to eat.
+
+### No allusion was made to the strike then pending:
+
+Margaret wonders that with all the talk of manufactures and trade no allusion was made to the strike then pending. The silence is the most chilling detail of the dinner because a table of mill owners can talk eagerly about their business all evening without mentioning that hundreds of their workers are going hungry. The library names the silence plainly because a person who discusses trade at length while never naming the strike has decided that the workers' hunger is not worth mentioning at dinner which means the families in the back streets do not exist in the room. The library also honors Margaret for noticing the silence because a guest who listens for the people missing from the conversation is keeping them in mind. A silence about hunger at a full table speaks loudly.
+
+### How coolly such things were taken by the masters:
+
+Gaskell writes that Margaret did not yet know how coolly such things were taken by the masters as having only one possible end. The phrase is the clearest statement of casual indifference in the chapter because the mill owners are so sure that hunger will break the strike that they do not trouble to talk about it. The library names the coolness plainly because a person who calmly expects other people's hunger to end a dispute in his favor is using starvation as a tool and feeling nothing about it which means children going without bread are part of a plan the masters consider settled. The library also names the phrase only one possible end because the masters had decided that the workers must lose. Coolness in the face of another person's hunger is a choice.
+
+### They must take the consequence:
+
+The masters agree among themselves that the men were cutting their own throats as they had done many times before and that if they would be fools and put themselves in the hands of a set of paid union delegates they must take the consequence. The words are the bluntest dismissal in the chapter because the mill owners decide that hunger is the strikers' own fault. The library names the dismissal plainly because a person who says that hungry workers must take the consequence is naming hunger and eviction and illness as a punishment the workers chose which means the masters wash their hands of the families they could feed by paying a living wage. The library also names that the consequence falls on children who never voted to strike. A consequence that lands on a child's empty stomach is a choice made by the people who hold the wages.
+
+### As iron a chap as any in Milton:
+
+The masters say Thornton was as good at managing a strike as anyone because he was as iron a chap as any in Milton and the hands had mistaken their man in trying that dodge on him. The praise is revealing because the mill owners admire Thornton most for being unbending toward hungry workers. The library names the praise plainly because a circle of powerful men who call hardness against the hungry a virtue are teaching each other to feel nothing which means the most admired master is the one most willing to let the strikers starve. The library also names the word dodge because the masters call a demand for living wages a trick. Iron is admired in machines and never needed in a heart.
+
+### They chuckled inwardly:
+
+The chapter ends with the masters chuckling inwardly at the idea of the workmen's discomfiture and defeat in their attempt to alter one iota of what Thornton had decreed. The chuckle is the cruelest moment in the chapter because grown men at a feast laugh quietly at the thought of hungry workers being beaten. The library names the chuckle plainly because a person who finds amusement in the defeat of families who are pawning their furniture to eat is mocking their hunger which means the laughter at the table is laughter at empty plates. The library also names the word decreed because the masters treat Thornton's wage terms as a decree from a ruler rather than a bargain between people. Laughter at another person's hunger reveals what the laughing heart has stopped feeling.
+
+### From the shrug to the body:
+
+The full chain from the masters' indifference to the harm runs like this: the mill owners refuse to raise wages and teach everyone around them that feeding the strikers is false kindness so the striking families have no income and no help and they pawn their furniture until there is nothing left to pawn and then the children go hungry and the sick go without medicine and the rent goes unpaid until bailiffs carry the family's last belongings out and the family is left in the street while across town the masters sit at a table with twice the food they can eat and chuckle at the thought of the workers' defeat. The library names the chain plainly because a mill owner who uses hunger to win a strike is choosing to let children go without bread. Here is a possibility about Thornton that the library offers without excusing him: a man who as a boy watched his own family lose everything after his father's ruin may have decided that hardness was the only shield against poverty and may fear that any softness toward the workers would bring that poverty back to his own door. The pro-human answer is a living wage set by masters and workers together at the same table and a town where no striking family is ever left without food or a roof while the bargaining goes on.
+
+### Keeping every need in view:
+
+The chapter shows how indifference spreads when the owners' need to win is treated as the only need in the room. The striking workers needed wages that covered bread and rent and their children needed food that day and Boucher's sick wife needed medicine and Margaret needed to grieve what she had seen and Mr. Hale needed a way to be kind without being called foolish and Thornton needed his mill to survive in a tough market and the masters needed their businesses to stay open. When the masters' need to win was allowed to decide everything the workers' hunger was called folly and feeding them was called false friendship and their defeat was something to chuckle about which means indifference entered through the space where the families' hunger should have been counted. A pro-human Milton would keep every need on the table the whole time by keeping every striking family fed while the dispute is settled and by setting wages with the workers rather than decreeing them and by inviting the people who make the mill run to the same table as the people who own it.
+
+### A rehearsal at the Thorntons' table:
+
+*An invented rehearsal of the moment the masters agree that the men must take the consequence*
+
+In this invented version Margaret sets down her fork and speaks across the table. She says that she visited a family this morning whose children had not eaten since yesterday and whose mother is ill and that the father begged a neighbor for help with tears on his face. The table falls quiet. In this invented rehearsal Thornton is silent for a long moment and then says that he will send the dishes left from this dinner to the families in the back streets tonight and that he will meet the workers' delegates on Monday. His mother's face goes rigid and one of the masters laughs uneasily and Mr. Horsfall the visitor asks Margaret for the family's name.
+
+### The flourishing game in Milton:
+
+A mill owner's family sets a lavish dinner while the workers are on strike and the masters around the table never mention the strike except to call the workers fools who must take the consequence and chuckle at the thought of their defeat which means the chapter can be played as a flourishing game where the goal is that every family in Milton is fed through the strike and that wages are set by masters and workers together and that the people who make the mill run are heard. The opponents are a set of wages too low to live on and a habit of calling hunger the strikers' own fault and a teaching that feeding the hungry is false kindness and a dinner-table silence that leaves the hungry out of the conversation.
+
+**The opening score:** Food scores near zero for the striking families and overflowing at the Thorntons' table. Shelter scores slipping for the strikers as they pawn their furniture. Deep connection scores warm between Margaret and the Higgins family and absent between the masters and their workers.
+
+**The book's first turn:** The opponent's tool is Thornton's teaching that helping strikers is false friendship. Mrs. Hale answers by sending a basket of food to Boucher's family that very night.
+
+**The book's second turn:** Mr. Hale repeats that the kindest thing is to refuse all help. His own heart answers by visiting Boucher the next morning and asking for an Infirmary order for his sick wife.
+
+**The book's third turn:** The masters chuckle at the thought of the workers' defeat. In the novel Thornton brings in workers from elsewhere and a crowd of strikers gathers at his gates and Margaret is struck by a stone while trying to stop the violence and the strike later collapses and Boucher in despair drowns himself. Much later Thornton begins to talk with Higgins as one man to another and sets up a dining room at the mill where the workers can eat together and he sometimes eats with them.
+
+**An invented turn:** In this invented turn the opponent adapts when the strike stretches into a third week. The invented answer is that Margaret and her mother gather the women of their street to cook a pot of stew each day and carry it to the families on strike without asking whose side anyone is on.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the masters' warning that anyone feeding the strikers is prolonging the trouble. The invented answer is that Mr. Hale writes to Thornton that he will go on feeding every hungry child he can reach and that he hopes Thornton will join him.
+
+**A third invented turn:** In this invented turn the opponent tries the wage decree itself. The invented answer is that Thornton invites Higgins to sit at his own dinner table and asks him what a family needs each week to eat and pay rent and writes down the answer.
+
+**The closing score:** In the novel the strike fails and Boucher dies and Thornton later learns to talk with his workers and starts a dining room for them. The open needs in the closing score belong to every worker told that asking for enough to eat is folly and every family whose hunger was a joke at someone else's feast.
+
+### An evil genius and a speaker at a fundraising dinner:
+
+*An invented conversation at a fundraising dinner at a hotel ballroom where a company owner whose warehouse workers are on strike over wages talks with a nurse from the local clinic seated at his table*
+
+**The evil genius:** "Don't worry about the strike. They'll be back in two weeks. Nobody's paying their rent and the food bank is running low. My lawyer says just wait it out. They're cutting their own throats. It's a little funny watching them try."
+
+**The speaker:** "I saw three of your workers' kids at the clinic this week. One had gone two days on crackers. If you wait it out those kids keep missing meals and the families fall behind on rent and the landlords file and deputies arrive to put their things on the curb. That isn't funny to me. Waiting them out means using their kids' hunger to win."
+
+**The evil genius:** "That's their choice. They walked out."
+
+**The speaker:** "They walked out because the wages don't cover groceries and rent. Here's what I'm doing. I'm taking the leftover food from this dinner to the strike hall tonight. I'm telling every family that visits the clinic to call 211 and if 211 has no food or bed for them to go to the hospital emergency room and ask for the social worker. I'm writing down the name of every person who turns them away and passing those names to the county board and to the newspaper. And I'd like you to ride with me to the strike hall tonight and hear what they need from you directly."
+
+**The evil genius:** After a long pause. "When I started the company I ate cereal for dinner for two years and nobody helped me. I swore I'd never be in that position again. I don't really have friends. Just people who want something from me."
+
+**The speaker:** "Two years of cereal for dinner with nobody helping and no friends now just people who want something sounds so lonely and I'm sorry. The families at that hall know exactly what eating cereal for dinner feels like. You might find that you have more in common with them than with anyone in this ballroom. The car leaves at nine."
+
+### Through Boucher's side:
+
+Here is a possibility drawn from what the novel shows of Boucher: he may be a worker with a sick wife and a houseful of small children who joined the strike because his wages had never covered their needs and who is now watching his children cry from hunger while his wages are stopped. A guess about his despair is that he felt trapped between a union that told him to hold out and a master who would not raise his pay and a town where helping him was called false friendship. Another guess is that he never heard about the dinner at the Thorntons' and would have been stunned to learn that the masters laughed at the strikers' defeat over a table loaded with food. His pleading with Higgins suggests a father who would do anything to feed his children. Every possibility shows a man who needed wages that fed his family and a town that would feed his children while the dispute was settled and who deserved to be seen as a person rather than as one of the fools who must take the consequence.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Mrs. Thornton speak of making the workers learn their place might predict that Thornton will take harsh steps against the strike. A reader who hears the masters chuckle might predict that the strike will end in suffering.
+
+**An alternative route:** In a gentler invented branch Margaret speaks at the table about the hungry family and Thornton sends the leftover food to the back streets and meets the workers' delegates.
+
+**What really happens:** Margaret grieves at dressing for a party after seeing a starving family and her mother sends food that night and Mr. Hale repeats Thornton's teaching that refusing help is the kindest thing and at the Thorntons' lavish dinner Mrs. Thornton speaks of making the workers learn their place and the masters never mention the strike except to call the workers fools and chuckle at their defeat.
+
+**Comparing the energies:** The gentle branch is warming and nourishing because a mill owner who heard about a hungry child at his table would have shared his feast. The real route is glittering and stifling and smug because men with full plates laughed at the hunger they were using to win.
+
+### A plate on the other side of the gates:
+
+The carriages roll out of the mill-yard late in the evening and the wide gates close behind them. I picture a single plate left over from the feast with a slice of game pie and a bread roll on it set on a step in the back street beyond the gates by someone who slipped out of the kitchen and a small child in a doorway across the lane looking at the plate and then at the dark windows of the Thorntons' house and then running to it before anyone can take it away.
+
+Source: North and South by Elizabeth Gaskell (1855) chapter 20 from Project Gutenberg ebook 4276 at https://www.gutenberg.org/ebooks/4276 with a local copy in [the source texts folder](../source-texts/north-and-south.txt).
 
 
 ---
@@ -79469,6 +81036,354 @@ If you're the one inside, writing or calling to tell your children the truth in 
 ## Source:
 
 Upton Sinclair, *The Jungle*, chapters 16 and 17. Project Gutenberg ebook 140. The full text is in [source-texts/the-jungle.txt](../source-texts/the-jungle.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-we-dont-feed-tramps-here.md
+
+# We don't feed tramps here
+
+**Emotional energy:** Sun-warmed and then slammed shut and then thoughtful because a grieving man who has fled the city after losing his wife and his small son walks into the green countryside for the first time in years and asks a farmer for breakfast and is mocked with a joke about serving hours and then asks another farmer for something to eat with money in his hand and hears we don't feed tramps here get out and then finds a third farmer who feeds him and offers him work but admits he would let him go in November into the snow.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns again to casual indifference and casual mockery in the face of hunger and homelessness and deep isolation because a shrug or a joke or a wave of the hand can withdraw food or a roof or human company as surely as a locked door. The stakes are bodily and not abstract because the man in this chapter is walking the roads with a little money and no home which means a farmer's sarcastic joke or a slammed door decides whether he eats that day and whether he sleeps under a roof or in a ditch. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Jurgis's hunger and his right to be fed and the third farmer's family who shared their table and also names plainly that the first farmers mocked and dismissed a hungry man and that Jurgis answered one refusal by tearing out a farmer's young peach trees which the library does not excuse.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Upton Sinclair's words apart from mine. The packing plant and the family's lost home are the subject of the Opus 5.5 page [Their home! They had lost it!](the-jungle-their-home.md) and the city's indifference to Jurgis later in the novel is the subject of the Opus 5.5 page [They were simply not counting him at all](the-jungle-they-were-simply-not-counting-him-at-all.md).
+
+1. [The passage](#the-passage)
+2. [He had literally never seen a tree](#he-had-literally-never-seen-a-tree)
+3. [Do you want to work](#do-you-want-to-work)
+4. [Then you can't get anything here](#then-you-cant-get-anything-here)
+5. [We don't serve breakfast after 7 A.M.](#we-dont-serve-breakfast-after-7-am)
+6. [I am very hungry](#i-am-very-hungry)
+7. [Ask the woman](#ask-the-woman)
+8. [The water was free](#the-water-was-free)
+9. [Sickness and cold and hunger and discouragement](#sickness-and-cold-and-hunger-and-discouragement)
+10. [Can I have something to eat](#can-i-have-something-to-eat)
+11. [We don't feed tramps here](#we-dont-feed-tramps-here-1)
+12. [He jerked up a row of them by the roots](#he-jerked-up-a-row-of-them-by-the-roots)
+13. [I'll be glad to sleep in the barn](#ill-be-glad-to-sleep-in-the-barn)
+14. [I won't charge ye for the barn](#i-wont-charge-ye-for-the-barn)
+15. [Too hungry to talk](#too-hungry-to-talk)
+16. [Help's terrible scarce round here](#helps-terrible-scarce-round-here)
+17. [I couldn't keep ye after November](#i-couldnt-keep-ye-after-november)
+18. [Will you turn them out in the snow](#will-you-turn-them-out-in-the-snow)
+19. [When they have to beg or steal to live](#when-they-have-to-beg-or-steal-to-live)
+20. [How about when your money's gone](#how-about-when-your-moneys-gone)
+21. [From the shrug to the body](#from-the-shrug-to-the-body)
+22. [Keeping every need in view](#keeping-every-need-in-view)
+23. [A rehearsal at the kitchen door](#a-rehearsal-at-the-kitchen-door)
+24. [The flourishing game on the country road](#the-flourishing-game-on-the-country-road)
+25. [An evil genius and a speaker at a farm stand](#an-evil-genius-and-a-speaker-at-a-farm-stand)
+26. [Through Jurgis's side](#through-jurgiss-side)
+27. [Prediction and alternative route](#prediction-and-alternative-route)
+28. [A dish of strawberries](#a-dish-of-strawberries)
+
+---
+
+## The passage:
+
+**Upton Sinclair · *The Jungle* · Chapter 22 · The countryside outside Chicago**
+
+Jurgis Rudkus moved from Lithuania to Chicago with his family hoping for a good life and worked for years in the meatpacking plants of the stockyards. The family was cheated out of the house they had bought and Jurgis was injured on the job and later jailed and his wife Ona died in childbirth while they were too poor to pay a doctor in time. At the start of this chapter Jurgis returns home from work to learn that his small son Antanas has drowned in the deep mud of the unpaved street in front of their lodging. Without a word he walks out and climbs onto a freight train leaving the city. The passage begins as he jumps off the train in the open country with a little money in his pocket and no home.
+
+[Read lines 8539–8685 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-jungle.txt#L8539-L8685) · [Project Gutenberg 140](https://www.gutenberg.org/ebooks/140)
+
+> Only think that he had been a countryman all his life; and for three
+> long years he had never seen a country sight nor heard a country sound!
+> Excepting for that one walk when he left jail, when he was too much
+> worried to notice anything, and for a few times that he had rested in
+> the city parks in the winter time when he was out of work, he had
+> literally never seen a tree! And now he felt like a bird lifted up and
+> borne away upon a gale; he stopped and stared at each new sight of
+> wonder—at a herd of cows, and a meadow full of daisies, at hedgerows
+> set thick with June roses, at little birds singing in the trees.
+>
+> Then he came to a farm-house, and after getting himself a stick for
+> protection, he approached it. The farmer was greasing a wagon in front
+> of the barn, and Jurgis went to him. “I would like to get some
+> breakfast, please,” he said.
+>
+> “Do you want to work?” said the farmer.
+>
+> “No,” said Jurgis. “I don’t.”
+>
+> “Then you can’t get anything here,” snapped the other.
+>
+> “I meant to pay for it,” said Jurgis.
+>
+> “Oh,” said the farmer; and then added sarcastically, “We don’t serve
+> breakfast after 7 A.M.”
+>
+> “I am very hungry,” said Jurgis gravely; “I would like to buy some
+> food.”
+>
+> “Ask the woman,” said the farmer, nodding over his shoulder. The
+> “woman” was more tractable, and for a dime Jurgis secured two thick
+> sandwiches and a piece of pie and two apples. He walked off eating the
+> pie, as the least convenient thing to carry. In a few minutes he came
+> to a stream, and he climbed a fence and walked down the bank, along a
+> woodland path. By and by he found a comfortable spot, and there he
+> devoured his meal, slaking his thirst at the stream. Then he lay for
+> hours, just gazing and drinking in joy; until at last he felt sleepy,
+> and lay down in the shade of a bush.
+>
+> When he awoke the sun was shining hot in his face. He sat up and
+> stretched his arms, and then gazed at the water sliding by. There was a
+> deep pool, sheltered and silent, below him, and a sudden wonderful idea
+> rushed upon him. He might have a bath! The water was free, and he might
+> get into it—all the way into it! It would be the first time that he had
+> been all the way into the water since he left Lithuania!
+>
+> When Jurgis had first come to the stockyards he had been as clean as
+> any workingman could well be. But later on, what with sickness and cold
+> and hunger and discouragement, and the filthiness of his work, and the
+> vermin in his home, he had given up washing in winter, and in summer
+> only as much of him as would go into a basin. He had had a shower bath
+> in jail, but nothing since—and now he would have a swim!
+>
+> The water was warm, and he splashed about like a very boy in his glee.
+> Afterward he sat down in the water near the bank, and proceeded to
+> scrub himself—soberly and methodically, scouring every inch of him with
+> sand. While he was doing it he would do it thoroughly, and see how it
+> felt to be clean. He even scrubbed his head with sand, and combed what
+> the men called “crumbs” out of his long, black hair, holding his head
+> under water as long as he could, to see if he could not kill them all.
+> Then, seeing that the sun was still hot, he took his clothes from the
+> bank and proceeded to wash them, piece by piece; as the dirt and grease
+> went floating off downstream he grunted with satisfaction and soused
+> the clothes again, venturing even to dream that he might get rid of the
+> fertilizer.
+>
+> He hung them all up, and while they were drying he lay down in the sun
+> and had another long sleep. They were hot and stiff as boards on top,
+> and a little damp on the underside, when he awakened; but being hungry,
+> he put them on and set out again. He had no knife, but with some labor
+> he broke himself a good stout club, and, armed with this, he marched
+> down the road again.
+>
+> Before long he came to a big farmhouse, and turned up the lane that led
+> to it. It was just supper-time, and the farmer was washing his hands at
+> the kitchen door. “Please, sir,” said Jurgis, “can I have something to
+> eat? I can pay.” To which the farmer responded promptly, “We don’t feed
+> tramps here. Get out!”
+>
+> Jurgis went without a word; but as he passed round the barn he came to
+> a freshly ploughed and harrowed field, in which the farmer had set out
+> some young peach trees; and as he walked he jerked up a row of them by
+> the roots, more than a hundred trees in all, before he reached the end
+> of the field. That was his answer, and it showed his mood; from now on
+> he was fighting, and the man who hit him would get all that he gave,
+> every time.
+>
+> Beyond the orchard Jurgis struck through a patch of woods, and then a
+> field of winter grain, and came at last to another road. Before long he
+> saw another farmhouse, and, as it was beginning to cloud over a little,
+> he asked here for shelter as well as food. Seeing the farmer eying him
+> dubiously, he added, “I’ll be glad to sleep in the barn.”
+>
+> “Well, I dunno,” said the other. “Do you smoke?”
+>
+> “Sometimes,” said Jurgis, “but I’ll do it out of doors.” When the man
+> had assented, he inquired, “How much will it cost me? I haven’t very
+> much money.”
+>
+> “I reckon about twenty cents for supper,” replied the farmer. “I won’t
+> charge ye for the barn.”
+>
+> So Jurgis went in, and sat down at the table with the farmer’s wife and
+> half a dozen children. It was a bountiful meal—there were baked beans
+> and mashed potatoes and asparagus chopped and stewed, and a dish of
+> strawberries, and great, thick slices of bread, and a pitcher of milk.
+> Jurgis had not had such a feast since his wedding day, and he made a
+> mighty effort to put in his twenty cents’ worth.
+>
+> They were all of them too hungry to talk; but afterward they sat upon
+> the steps and smoked, and the farmer questioned his guest. When Jurgis
+> had explained that he was a workingman from Chicago, and that he did
+> not know just whither he was bound, the other said, “Why don’t you stay
+> here and work for me?”
+>
+> “I’m not looking for work just now,” Jurgis answered.
+>
+> “I’ll pay ye good,” said the other, eying his big form—“a dollar a day
+> and board ye. Help’s terrible scarce round here.”
+>
+> “Is that winter as well as summer?” Jurgis demanded quickly.
+>
+> “N—no,” said the farmer; “I couldn’t keep ye after November—I ain’t got
+> a big enough place for that.”
+>
+> “I see,” said the other, “that’s what I thought. When you get through
+> working your horses this fall, will you turn them out in the snow?”
+> (Jurgis was beginning to think for himself nowadays.)
+>
+> “It ain’t quite the same,” the farmer answered, seeing the point.
+> “There ought to be work a strong fellow like you can find to do, in the
+> cities, or some place, in the winter time.”
+>
+> “Yes,” said Jurgis, “that’s what they all think; and so they crowd into
+> the cities, and when they have to beg or steal to live, then people ask
+> ’em why they don’t go into the country, where help is scarce.” The
+> farmer meditated awhile.
+>
+> “How about when your money’s gone?” he inquired, finally. “You’ll have
+> to, then, won’t you?”
+>
+> “Wait till she’s gone,” said Jurgis; “then I’ll see.”
+>
+> He had a long sleep in the barn and then a big breakfast of coffee and
+> bread and oatmeal and stewed cherries, for which the man charged him
+> only fifteen cents, perhaps having been influenced by his arguments.
+> Then Jurgis bade farewell, and went on his way.
+
+### He had literally never seen a tree:
+
+Sinclair writes that Jurgis had been a countryman all his life and that in three years in the city he had literally never seen a tree except on a few walks and rests in the winter parks. The detail is a quiet accusation against the stockyards because a man raised among fields was kept for years in a district of smoke and mud and slaughterhouses with no green thing in sight. The library names the deprivation plainly because a person shut away from sky and trees and open ground for years loses one of the oldest comforts the earth offers which means his grief and exhaustion had no place to rest. The library also honors his joy at the daisies and the June roses and the birds because a grieving man who can still feel wonder has a living heart. Every worker deserves a tree to look at.
+
+### Do you want to work:
+
+When Jurgis asks the first farmer for some breakfast the farmer answers do you want to work. The question is the first gate in the scene because a man greasing his wagon will not consider feeding a hungry stranger unless the stranger offers labor in return. The library names the gate plainly because a person who makes food depend on work is saying that a hungry man who cannot or will not work that day may go without which means bread is placed behind a wall of labor. The library also names that Jurgis has just lost his son and has been working until he could barely stand for years. A hungry person deserves breakfast whether or not they work that morning.
+
+### Then you can't get anything here:
+
+When Jurgis says he does not want to work the farmer snaps then you can't get anything here. The words are a door slammed on a hungry man because a farmer with a full kitchen behind him refuses all food to a stranger in a single sentence. The library names the refusal plainly because a person who tells a hungry traveler he can get nothing is leaving him to walk on with an empty stomach which means the next meal depends on whether some other door opens before he weakens. The library also names the word snapped because the farmer did not even pause to ask why. A slammed door on an empty stomach is felt in the body.
+
+### We don't serve breakfast after 7 A.M.:
+
+When Jurgis says he meant to pay the farmer adds sarcastically that they do not serve breakfast after seven in the morning. The joke is the clearest moment of casual mockery in the passage because a farmer makes fun of a hungry man by pretending his farmhouse is a hotel with serving hours. The library names the mockery plainly because a person who answers hunger with a sarcastic joke is telling the hungry person that his need is funny and not worth a straight answer which means the joke itself withholds food. The library also names that the farmer still offers no food even when money is on the table. A joke told to a hungry man keeps him hungry.
+
+### I am very hungry:
+
+Jurgis says gravely that he is very hungry and would like to buy some food. The words are the simplest and plainest in the passage because a grieving man states his need without anger or pretense. The library honors the words because a person who names his hunger out loud is giving the farmer every chance to answer with food which means the responsibility now sits with the person who has the kitchen. The library also names that a hungry man should never have to repeat himself or offer payment twice to be fed. Every person who says I am very hungry deserves to be heard the first time.
+
+### Ask the woman:
+
+The farmer nods over his shoulder and says ask the woman and Sinclair puts the word woman in quotation marks and writes that she was more tractable and sold Jurgis two thick sandwiches and a piece of pie and two apples for a dime. The moment shows two people at the same farm answering hunger in two ways because the farmer refuses and mocks while his wife sells food. The library honors the farmer's wife because a person who hands a hungry stranger sandwiches and pie and apples is meeting his need even if she asks a dime for it which means the meal he eats by the stream is a gift from her hands. The library also names the farmer's dismissive way of calling her the woman without her name. A woman who feeds a hungry man deserves her own name.
+
+### The water was free:
+
+When Jurgis wakes by the stream Sinclair writes that the water was free and he might get into it all the way. The words are joyful and also sharp because the stream is the first thing in years that Jurgis has been allowed to use without paying. The library names the sharpness plainly because a man who lived in the city where every bit of food and every inch of shelter had a price feels a stream that costs nothing as a wonder which means the city's system of prices had made the most basic comforts feel impossible. The library also honors his bath in the warm water as the first time he has been clean since he left Lithuania. Water and food and rest should be free to every person who needs them.
+
+### Sickness and cold and hunger and discouragement:
+
+Sinclair writes that what with sickness and cold and hunger and discouragement and the filthiness of his work and the vermin in his home Jurgis had given up washing in winter. The list is a portrait of what poverty does to a person's body because a man who began as clean as any worker could be was worn down until he could not keep himself clean. The library names the list plainly because a person who is cold and hungry and sick and living with vermin has no warm water and no strength left to wash which means the dirt that others sneer at is the mark of the deprivation forced on him. The library also names that the farmers who call him a tramp are reacting to the marks of that deprivation. Dirt on a poor person's skin tells the story of everyone who refused to help.
+
+### Can I have something to eat:
+
+At the second farm Jurgis says please sir can I have something to eat and adds I can pay. The words are humble and plain because a hungry man with money in his pocket asks politely at supper-time for food. The library honors the words because a person who says please and offers payment has done everything anyone could ask of a stranger at the door which means any refusal now belongs entirely to the person inside. The library also names that he arrives at supper-time when the farmer is washing his hands for a meal that is already cooked. A please spoken at a supper-time door deserves a plate.
+
+### We don't feed tramps here:
+
+The farmer responds promptly we don't feed tramps here and get out. The words are the title of this page because a farmer about to sit down to supper sends away a polite hungry man with money in his hand by calling him a tramp. The library names the refusal plainly because a person who calls a hungry traveler a tramp has decided from his clothes and his dirt that he is not worth feeding which means the label does the work of shutting the door. The library also names the word promptly because the farmer did not hesitate or look at Jurgis's face long enough to see a grieving father. No one should be turned away from food because of how they look.
+
+### He jerked up a row of them by the roots:
+
+As Jurgis walks away past the barn he jerks up a row of the farmer's young peach trees by the roots and Sinclair says it was more than a hundred trees and that from now on he was fighting and the man who hit him would get all that he gave. The library names the act plainly as destruction because a hundred young peach trees were years of a farmer's work and future food for his family and for everyone who would have eaten the peaches which means tearing them out answered one refusal with harm that could take food from more people. The library does not excuse the destruction and also does not excuse the refusal that preceded it. The pro-human answer is a countryside where no hungry person is ever called a tramp and sent away at supper-time and where a man who is refused can walk to the next door knowing it will open. Every tree and every person can be spared when every hungry person is fed.
+
+### I'll be glad to sleep in the barn:
+
+At the third farm Jurgis asks for shelter as well as food and when the farmer eyes him doubtfully he adds that he will be glad to sleep in the barn. The words show how low a homeless man's request has fallen because he asks not for a bed but only for straw under a roof. The library names the request plainly because a person who offers to sleep in a barn to avoid the rain has already given up any expectation of a room which means homelessness has taught him to ask for the least. The library also honors his offer to smoke out of doors because he is trying to show the farmer that he will take care with the barn. A person asking for a barn deserves at least a barn.
+
+### I won't charge ye for the barn:
+
+The farmer says he reckons about twenty cents for supper and that he won't charge Jurgis for the barn. The words are the first full welcome in the passage because a farmer opens both his table and his barn to a hungry stranger. The library honors the farmer for this welcome because a person who gives a traveler a free roof for the night is meeting one of the deepest needs a homeless person has which means Jurgis sleeps dry that night because of him. The library also names that he still charges for the meal because the farm's food has a price even when the barn does not. A free roof for a night is a gift that keeps a body safe.
+
+### Too hungry to talk:
+
+Jurgis sits at the table with the farmer's wife and half a dozen children and Sinclair writes that it was a bountiful meal of beans and potatoes and asparagus and strawberries and thick bread and milk and that they were all too hungry to talk. The scene is the warmest in the passage because a grieving man eats a full meal among a family for the first time since his wedding day. The library honors the scene because a person who sits at a table with children and shares their food is being given more than nourishment since he is also given company which means for one evening Jurgis is not alone. The library also names the sorrow underneath because he lost his own son only the day before. A shared table is where food and company arrive together.
+
+### Help's terrible scarce round here:
+
+After supper the farmer asks Jurgis to stay and work and offers a dollar a day and board because help's terrible scarce round there. The offer looks generous because a farmer who needs hands offers a stranger wages and meals. The library honors the offer for what it is because a dollar a day and board would feed and house Jurgis through the summer which means the farm could give him a place for months. The library also names that the farmer is eyeing his big form as he makes the offer because what the farm needs is strength for the season. An offer of work is kindest when it lasts as long as the worker's need.
+
+### I couldn't keep ye after November:
+
+When Jurgis asks whether the job lasts through winter the farmer admits he couldn't keep him after November because he hasn't got a big enough place. The words are the quietest form of indifference in the passage because a farmer who welcomes a worker for the warm months plans to send him away when the cold arrives. The library names the plan plainly because a person who lets a worker go in November is leaving him without wages or shelter at the start of winter which means the man must find a roof before the first snow or sleep in the cold. The library also names that the farmer may truly lack room and money for a winter hand because a small farm may barely feed its own family through the cold months. A worker sent away in November carries the whole winter on his own back.
+
+### Will you turn them out in the snow:
+
+Jurgis asks the farmer whether when he gets through working his horses in the fall he will turn them out in the snow. The question is the sharpest moment in the passage because a homeless man points out that the farmer would never treat his horses the way the farming system treats its hired men. The library honors the question because a person who compares the care given to animals with the neglect of workers is naming a cruelty that no one at the table had put into words which means the farmer is forced to see it. The library also names the farmer's answer that it ain't quite the same and that a strong fellow can find work in the cities in winter because the answer pushes the problem away rather than solving it. A worker deserves at least the winter shelter a horse is given.
+
+### When they have to beg or steal to live:
+
+Jurgis answers that this is what they all think and so the workers crowd into the cities and when they have to beg or steal to live people ask them why they don't go into the country where help is scarce. The words are a full map of the trap because a homeless man describes how farms send workers to the cities in winter and the cities then blame them for being poor and send them back to the farms. The library names the trap plainly because a person caught between a farm that will not keep him in winter and a city that has no work for him is pushed toward begging or theft just to eat which means the people who blame him are blaming him for a trap they built. The library also honors Jurgis for thinking it through out loud because Sinclair notes he was beginning to think for himself. A person who sees the trap clearly can help others see it.
+
+### How about when your money's gone:
+
+The farmer asks how about when Jurgis's money is gone and says he will have to work then won't he. The question is a quiet reminder of the threat behind every refusal in the passage because a man without money will be forced to work on whatever terms are offered or go hungry. The library names the threat plainly because a person who points out that a homeless man's money will run out is describing the hunger that will push him back into labor which means work is not offered as a free choice but as the only alternative to starving. The library also names Jurgis's answer wait till she's gone then I'll see because a grieving man is choosing a few days of freedom before the trap closes again. Work chosen freely is work that respects the worker.
+
+### From the shrug to the body:
+
+The full chain from the farmers' indifference to the harm runs like this: a grieving homeless man walks from farm to farm asking for food and one farmer mocks him with a joke about serving hours and another calls him a tramp and orders him off at supper-time and a third feeds him but plans to send any hired man away in November and the man learns that in summer he is wanted for his strength and in winter he is sent to the cities where there is no work and when he must beg or steal to eat people ask why he does not go back to the country which means he moves through a circle of doors that close on him in the cold until his money is gone and his body weakens from hunger and he sleeps outside in the snow. The library names the chain plainly because a farmer's sarcasm and a slammed door and a seasonal layoff each take away a meal or a roof from a living person. Here is a possibility about the second farmer that the library offers without excusing him: a man who had heard frightening stories about tramps robbing farms may have decided to turn away every stranger without looking at any of them and may have grown used to the feeling of shutting the door. The pro-human answer is a countryside and a city where every hungry traveler can eat at the first door he knocks on and where every worker has a roof through the winter whether or not there is work for him.
+
+### Keeping every need in view:
+
+The passage shows how indifference spreads when each farmer's need for labor decides whether a hungry man eats. Jurgis needed food and a roof and rest and grief and company after losing his wife and son and the first farmer needed help with his work and the second farmer needed to feel safe from strangers and the third farmer needed a strong hand for the summer and his family needed the farm to support them through the winter and the hired men who crowd into the cities needed winter shelter. When labor was allowed to decide everything the hungry man was called a tramp and mocked about breakfast hours and offered a job that ended in the snow which means indifference entered through the space where his hunger and grief should have been counted. A pro-human countryside would keep every need on the table the whole time by feeding every hungry traveler at the first door and by keeping hired workers housed through the winter and by letting a grieving man rest without demanding that he work first.
+
+### A rehearsal at the kitchen door:
+
+*An invented rehearsal of the moment the second farmer says we don't feed tramps here*
+
+In this invented version the farmer looks up from washing his hands and sees a tall man in stiff damp clothes holding out a coin. He hesitates and then dries his hands and says that supper is on the table and that Jurgis can wash at the pump and sit down. At the table Jurgis eats without speaking and the farmer's youngest daughter slides the bread plate toward him. In this invented rehearsal Jurgis leaves at dawn and passes the young peach trees in the field and stops to straighten one that the wind has pushed toward the ground and walks on.
+
+### The flourishing game on the country road:
+
+A grieving homeless man walks from farm to farm and is mocked by one farmer and called a tramp and sent away by another and fed by a third who would let him go in November which means the passage can be played as a flourishing game where the goal is that every hungry traveler is fed at the first door and that every hired worker has a roof through the winter and that a grieving man can rest. The opponents are a habit of making food depend on labor and a word like tramp that shuts doors before faces are seen and a system of seasonal work that sends workers into the snow and a city that blames the poor for being poor.
+
+**The opening score:** Food scores near zero for Jurgis at the start of the day. Shelter scores zero because he has no home and sleeps under bushes. Deep connection scores zero because he has just lost his son and left his family.
+
+**The book's first turn:** The opponent's tool is the first farmer's mockery about breakfast hours. The farmer's wife answers by selling Jurgis two sandwiches and a piece of pie and two apples.
+
+**The book's second turn:** The opponent's tool is the second farmer's order to get out. Jurgis answers by tearing out the farmer's young peach trees which the library does not excuse because it harms the farmer's family and everyone who would have eaten the fruit.
+
+**The book's third turn:** The third farmer feeds Jurgis and lets him sleep in the barn and offers him work until November. In the novel Jurgis wanders the countryside through the summer and works on farms in harvest season and then drifts back to Chicago as the cold arrives and finds himself homeless and hungry in the city again.
+
+**An invented turn:** In this invented turn the opponent adapts when November arrives. The invented answer is that the third farmer and his neighbors agree to share one hired man's winter keep among three farms so that Jurgis has a bed and meals until spring.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the second farmer's fear of tramps. The invented answer is that the farmer's wife puts a bench by the kitchen door with a pot of soup on it every evening for anyone walking the road.
+
+**A third invented turn:** In this invented turn the opponent tries the city's blame when Jurgis returns. The invented answer is that a church hall in the stockyards district opens its doors every winter night for anyone sent away from the farms.
+
+**The closing score:** In the novel Jurgis finds some kindness in the countryside but drifts back to Chicago where hunger and homelessness and the cold close in on him again. The open needs in the closing score belong to every worker who is wanted in summer and sent away in winter and every hungry person turned away from a supper-time door because someone called them a tramp.
+
+### An evil genius and a speaker at a farm stand:
+
+*An invented conversation at a roadside farm stand at the end of the day where the owner is boxing up unsold vegetables to throw on the compost pile and a church volunteer who runs a weekend meal for people without homes stops to buy tomatoes*
+
+**The evil genius:** "Some guy stopped by this morning asking if he could have the bruised stuff. I told him we don't do handouts. If he wants food he can pick strawberries like everybody else. Then he said he'd pay and I told him we close at noon on Tuesdays. He didn't think that was funny. These drifters think the world owes them."
+
+**The speaker:** "That box you're about to compost would make dinner for twenty people. The man who asked this morning probably slept under the bridge on Route 9 last night. If nobody along this road gives him food he walks another day on an empty stomach and his legs give out and he ends up in the ER or sleeping in a ditch when the frost arrives."
+
+**The evil genius:** "Not my problem."
+
+**The speaker:** "I'm asking you to make it a little bit your problem. Here's what I'm doing. I'll take that box tonight for the meal at the church hall. I'll leave a card at the stand with the hall's address and the 211 number and a note that if 211 has no bed the hospital emergency room has to see anyone who walks in. I'm writing down the names of the stands on this road that turn people away and the ones that don't and posting the list at the hall. And I'd like you to set a box of the bruised produce on that end of the table every evening marked free."
+
+**The evil genius:** After a long pause. "My dad used to say if you give a drifter a meal he'll return with ten friends. He never let anybody on the place. We didn't have people over. I guess I don't either."
+
+**The speaker:** "A father who never let anybody on the place and a house where nobody visited and you living that way now sounds so lonely and I'm sorry. If ten people do show up for a box of free tomatoes that's ten more people who know your name. The meal is Saturday at six and there's a seat for you."
+
+### Through Jurgis's side:
+
+Here is a possibility drawn from what the novel shows of Jurgis: he may be a man so emptied by grief for his wife and son that the green fields and the clean water feel like the only things left that have not hurt him and who walks up to each farmhouse hoping for nothing more than breakfast and a place to rest. A guess about his answer to the first farmer is that after years of being worked until his body broke he simply could not bear the thought of working that morning. Another guess is that when he hears we don't feed tramps here the word tramp lands on a man who was a husband and a father only days before and who now sees himself through a stranger's contempt. His question about the horses suggests a man beginning to understand the trap he has lived in. Every possibility shows a grieving man who needed food and rest and a roof through the winter and who deserved to be welcomed at the first door rather than mocked and sent away.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the first farmer's joke about breakfast hours might predict that Jurgis will meet more scorn on the road. A reader who hears the third farmer say he couldn't keep a worker after November might predict that Jurgis will be back in the cold by winter.
+
+**An alternative route:** In a gentler invented branch the second farmer invites Jurgis to supper and the third farmer's neighbors share his winter keep so that he has a roof until spring.
+
+**What really happens:** Jurgis jumps off a freight train in the green countryside and the first farmer refuses him food unless he works and mocks him about breakfast hours and the farmer's wife sells him food and Jurgis bathes in a free stream and then the second farmer calls him a tramp and orders him off and Jurgis tears out the farmer's young peach trees and the third farmer feeds him and lets him sleep in the barn and offers him work until November and Jurgis asks whether he would turn his horses out in the snow.
+
+**Comparing the energies:** The gentle branch is warm and rooted because a man fed at every door would have been able to rest and grieve. The real route is sun-warmed and then slammed shut and then thoughtful because a hungry man met mockery and a door and then a table that would only last until the snow.
+
+### A dish of strawberries:
+
+The lamp is lit in the farm kitchen and the children are sent to bed. I picture the empty dish that held the strawberries sitting on the scrubbed table with a few red stains in the bottom and the farmer's wife lifting it to wash it and pausing at the window to look at the barn where a stranger is sleeping in the straw and the moon rising over a field where a row of young trees once stood.
+
+Source: The Jungle by Upton Sinclair (1906) chapter 22 from Project Gutenberg ebook 140 at https://www.gutenberg.org/ebooks/140 with a local copy in [the source texts folder](../source-texts/the-jungle.txt).
 
 
 ---
