@@ -105,3 +105,25 @@ Let the advocate use a soft word too. “We’ll find him somewhere safe.” The
 Keep the people at risk free to leave the argument. Get them out of immediate danger first. When the facts are uncertain, ask. When a beating is proposed, name the beating and refuse it. Let the scene continue far enough to learn who ate, which key worked, who came back to listen and what the help cost. A person can win the argument and strand somebody outside.
 
 In a literary reading, start with what the characters actually did. Mark the point where the invented conversation begins. In a reflection about real people, keep a possible motive a possibility. “Evil Genius” is a part in an imagined conversation. A person asking for privacy, declining a hug or disputing an offer of help has every right to do so.
+
+### What else could the Evil Genius do with the same insight?
+
+Keep one detail the character has noticed. Write two possible uses for it. In this invented exchange, a supper organizer knows that June will agree to almost anything to spare a roomful of people an awkward silence.
+
+**Organizer** — I need June to tell the donors what it was like to sleep in her car. I’ll ask her when I bring up the microphone.
+
+**Cook** — What did she say when you asked her in the kitchen?
+
+**Organizer** — She said no. But if I get everybody clapping first, she’ll come up.
+
+**Cook** — You know exactly how hard it is for her to disappoint a roomful of people. What else could you do with that information?
+
+Give the organizer a moment. The money for next month’s suppers still matters. Try two answers.
+
+**A quieter way to apply pressure.** “I’ll leave her name off the program. I’ll have her table ask her instead.”
+
+**A way to protect June’s choice.** “I’ll tell the host to skip the introductions. I can show the donors what it cost to feed eighty people last night. I’ll take their questions myself.”
+
+Follow the choice into the next scene. When a donor asks to meet June, who has to say no all over again? What happens to June’s place at supper?
+
+In [I Could Tell He Wanted to Say No](astra-6.3/general-reflections/what-the-evil-genius-understands.md), a friend who once spotted a chance to spare someone public embarrassment sees a chance to exploit it. Explore movement in either direction when the story supports it.

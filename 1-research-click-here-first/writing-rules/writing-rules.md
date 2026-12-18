@@ -145,6 +145,18 @@ Let the opponent catch vague kindness too. “We’ll get her somewhere safe.”
 
 See [fifteen ways a chatbot trick can become a demand for harm](../ai-research-library/techniques-for-varying-reflections.md#from-a-chatbot-trick-to-a-demand-for-harm) and [the full exchange at a veterans’ supper](../ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md).
 
+How the Evil Genius can change
+
+Treat “Evil Genius” as a role someone can slip into and out of. Show a continuum of behavior, even within one person. A friend who drives three hours to pick you up can still lose his temper during a match and keep hurting you after you tap. Give the generosity and the harm their full weight. What does this person do when respecting a boundary costs them a win, an audience or a favor?
+
+Distinguish the ability to read someone’s emotions from the choice to use that insight for human flourishing. A character may have spent years practicing nonviolence and still use one subtle form of pressure to keep a benefit. Someone who rarely raises their voice may have learned to respect a refusal or learned to make refusing too costly. Look at what happens to the person who says no before judging how far the character has come.
+
+Let a challenge change the next move. The character might get better at hiding the pressure, pause to think, or redirect the same intelligence toward pro-human, nonviolent behavior. Show what they noticed, what they stood to gain and what they choose to do with that knowledge the next time. Someone who knows a friend will agree in front of a crowd can use the crowd to get a yes. That same insight can help them protect the friend’s privacy and accept a no.
+
+Look for evidence of change when nobody is watching. Who gets to keep a meal, a room or a friendship after declining a request? How much work does it take to get a boundary respected now? Leave room for setbacks and for people who never change. The person harmed owes nobody a lesson, forgiveness or another chance.
+
+See [two ways to use the same insight](../ai-research-library/techniques-for-varying-reflections.md#what-else-could-the-evil-genius-do-with-the-same-insight) and [I Could Tell He Wanted to Say No](../ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md).
+
 An invented example of a social media deep dive
 
 - Before the deeper reading, a neighbor replies to a post about a missed community supper with an invitation to come next week.
