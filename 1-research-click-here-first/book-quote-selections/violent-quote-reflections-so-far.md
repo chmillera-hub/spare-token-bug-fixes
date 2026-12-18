@@ -2260,3 +2260,44 @@ Wuthering Heights by Emily Brontë · chapter 2. The full page is [wuthering-hei
 > “No, no! A stranger is a stranger, be he rich or poor: it will not suit me to permit any one the range of the place while I am off guard!”
 
 The page belongs to a comedic batch and reads a gentleman refused a bed in a blizzard and pinned by dogs while his hosts laugh until the housekeeper asks whether they mean to murder folk on their door-stones. The page names the refused shelter and the dog attack plainly and hears the captive young widow's plea that a man's life matters more than the horses.
+
+## 94. If you can mock a leek:
+
+King Henry V by William Shakespeare · act 5 scene 1. The full page is [king-henry-v-if-you-can-mock-a-leek.md](../ai-research-library/opus-5.5/king-henry-v-if-you-can-mock-a-leek.md).
+
+> I pray you, fall to; if you can mock a leek, you can eat a leek.
+
+The page belongs to a comedic batch and reads a Welsh captain who beats a braggart with a cudgel between polite requests until the braggart chews a raw leek with a bleeding head. The page names the beating and the forced eating plainly and also names the wound underneath because the braggart had mocked the captain's accent and the badge of his people.
+
+## 95. For want of language:
+
+All's Well That Ends Well by William Shakespeare · act 4 scene 1. The full page is [alls-well-that-ends-well-for-want-of-language.md](../ai-research-library/opus-5.5/alls-well-that-ends-well-for-want-of-language.md).
+
+> I know you are the Muskos’ regiment,
+> And I shall lose my life for want of language.
+
+The page belongs to a comedic batch and reads a boastful soldier seized and blindfolded by his own comrades who chant invented gibberish and threaten him with seventeen daggers until he offers to betray his army. The page names the terror plainly and reads the test as a measure of fear rather than character and honours the old lord who later tells the humiliated man that he shall eat.
+
+## 96. No mistakes in it yet:
+
+Anne of Green Gables by L. M. Montgomery · chapter 21. The full page is [anne-of-green-gables-no-mistakes-in-it-yet.md](../ai-research-library/opus-5.5/anne-of-green-gables-no-mistakes-in-it-yet.md).
+
+> “Marilla, isn’t it nice to think that tomorrow is a new day with no mistakes in it yet?”
+
+The page belongs to a comedic batch and reads an orphan girl who flavours a cake with liniment and fears she will be pointed at forever and suspected of poison like an orphan in a neighbour's gossip. The page names the gossip and the jab at the hired boy plainly and honours the minister's wife who climbs the stairs to ask about the flower garden.
+
+## 97. Rather have the headache:
+
+Three Men in a Boat by Jerome K. Jerome · chapter 14. The full page is [three-men-in-a-boat-rather-have-the-headache.md](../ai-research-library/opus-5.5/three-men-in-a-boat-rather-have-the-headache.md).
+
+> The evidence against him was very clear, and he was bound over to keep the peace for six months.
+
+The page belongs to a comedic batch and reads a stew made of every leftover beside a dog scalded by a kettle and a friend whose banjo is refused and howled at and then silenced by a police watch and a court order. The page names the boot thrown at the dog and the officers sent for a beginner's music plainly and honours the wish to make music as a need for expression and connection.
+
+## 98. Sentence first verdict afterwards:
+
+Alice's Adventures in Wonderland by Lewis Carroll · chapters 11 and 12. The full page is [alices-adventures-in-wonderland-sentence-first.md](../ai-research-library/opus-5.5/alices-adventures-in-wonderland-sentence-first.md).
+
+> Here one of the guinea-pigs cheered, and was immediately suppressed by the officers of the court.
+
+The page belongs to a comedic batch and reads a trembling witness threatened with execution three times and guinea-pigs smothered in a bag for cheering and a queen who throws an inkstand at a juror and demands punishment before guilt. The page names every threat and blow plainly and honours Alice for calling the court nothing but a pack of cards until nobody moved.

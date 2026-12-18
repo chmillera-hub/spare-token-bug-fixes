@@ -48,7 +48,9 @@ This file joins every page of the AI research library at https://github.com/chmi
 - aging-out-of-foster-care.md
 - alices-adventures-in-wonderland-no-room-no-room.md
 - alices-adventures-in-wonderland-off-with-her-head.md
+- alices-adventures-in-wonderland-sentence-first.md
 - alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md
+- alls-well-that-ends-well-for-want-of-language.md
 - alls-well-that-ends-well-i-say-i-am-your-mother.md
 - andersens-fairy-tales-a-fine-exterior-is-what-people-look-at.md
 - andersens-fairy-tales-black-and-blue-from-three-little-peas.md
@@ -70,6 +72,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - anne-of-green-gables-as-long-as-the-sun-and-moon-shall-endure.md
 - anne-of-green-gables-green-hair-is-proof-enough.md
 - anne-of-green-gables-i-meant-to-be-so-hospitable.md
+- anne-of-green-gables-no-mistakes-in-it-yet.md
 - anne-of-green-gables-nobody-wanted-me-even-then.md
 - anne-of-green-gables-not-dressed-like-the-other-girls.md
 - anne-of-green-gables-rather-than-a-dozen-boys.md
@@ -267,6 +270,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - king-henry-iv-part-1-robbd-me-of-my-youth.md
 - king-henry-iv-part-2-smoky-cribs.md
 - king-henry-v-for-pax-of-little-price.md
+- king-henry-v-if-you-can-mock-a-leek.md
 - king-henry-v-the-king-is-but-a-man.md
 - king-henry-v-their-cheeks-are-paper.md
 - king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md
@@ -527,6 +531,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md
 - three-days-to-grieve.md
 - three-men-in-a-boat-not-a-comic-song-at-all.md
+- three-men-in-a-boat-rather-have-the-headache.md
 - three-men-in-a-boat-the-first-turning-to-the-right.md
 - three-men-in-a-boat-then-we-all-got-mad.md
 - three-men-in-a-boat-you-leave-that-to-me.md
@@ -621,8 +626,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (69 pages):
+### Added 17 December 2026 (74 pages):
 
+- [If you can mock a leek](king-henry-v-if-you-can-mock-a-leek.md): a mega deep dive on the leek scene in King Henry V act 5 scene 1 where a Welsh captain whose accent and national badge were mocked beats the mocker with a cudgel between polite requests until he eats a raw leek and then pays him a groat to heal his head while the beaten braggart swears that all hell shall stir. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [For want of language](alls-well-that-ends-well-for-want-of-language.md): a mega deep dive on the drum ambush in All's Well That Ends Well act 4 scene 1 where a boastful soldier hides in the dark planning fake wounds until his own comrades seize and blindfold him while chanting invented gibberish and threaten him with seventeen daggers until he offers to betray every secret of his army. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [No mistakes in it yet](anne-of-green-gables-no-mistakes-in-it-yet.md): a mega deep dive on the liniment cake in Anne of Green Gables chapter 21 where an orphan girl bakes a golden layer cake for the minister's wife with a bottle of medicinal liniment mislabelled as vanilla and weeps that she is disgraced forever until the minister's wife climbs the stairs laughing and asks to see her flower garden. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Rather have the headache](three-men-in-a-boat-rather-have-the-headache.md): a mega deep dive on the Irish stew in Three Men in a Boat chapter 14 where three friends peel potatoes into peanuts and fill a stew with every leftover while their dog offers a dead water-rat and then the dog is scalded by a kettle and a friend's banjo is refused and howled at and finally silenced by a police watch. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Sentence first verdict afterwards](alices-adventures-in-wonderland-sentence-first.md): a mega deep dive on the trial of the Knave of Hearts in Alice's Adventures in Wonderland chapters 11 and 12 where a trembling Hatter is threatened with execution three times and guinea-pigs who cheer are smothered in a bag and the Queen throws an inkstand at a juror and demands the sentence before the verdict until Alice calls the court a pack of cards. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [No more cakes and ale](twelfth-night-no-more-cakes-and-ale.md): a mega deep dive on the midnight revel in Twelfth Night act 2 scene 3 where a drunken uncle sings farewell songs at the steward who warns him he may lose his room in his niece's house and asks whether virtue means no more cakes and ale and then the revellers wish a beating on the steward for his religion and plot a forged love letter aimed at his hope of being loved. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [A model of deportment](bleak-house-a-model-of-deportment.md): a mega deep dive on Mr. Turveydrop's dancing academy in Bleak House chapter 14 where a padded and corseted old dandy warms his back at the fire while his threadbare son teaches every step without resting and an indignant old lady whispers that the father worked his wife to death and the son gulps cold mutton standing up while the father dines at a French restaurant. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [We want the Bill](middlemarch-we-want-the-bill.md): a mega deep dive on Mr. Brooke's balcony speech in Middlemarch chapter 51 where a rich rambling landlord forgets his speech after a second sherry and drifts to the Baltic while a hired ventriloquist echoes every word and a rag effigy of him rises over the crowd and a working man shouts that the crowd wants the Bill and a hail of eggs drives him off the balcony. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -1971,6 +1981,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [If you can mock a leek](king-henry-v-if-you-can-mock-a-leek.md): a mega deep dive on the leek scene in King Henry V act 5 scene 1 where a Welsh captain whose accent and national badge were mocked beats the mocker with a cudgel between polite requests until he eats a raw leek and then pays him a groat to heal his head while the beaten braggart swears that all hell shall stir. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [For want of language](alls-well-that-ends-well-for-want-of-language.md): a mega deep dive on the drum ambush in All's Well That Ends Well act 4 scene 1 where a boastful soldier hides in the dark planning fake wounds until his own comrades seize and blindfold him while chanting invented gibberish and threaten him with seventeen daggers until he offers to betray every secret of his army. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [No mistakes in it yet](anne-of-green-gables-no-mistakes-in-it-yet.md): a mega deep dive on the liniment cake in Anne of Green Gables chapter 21 where an orphan girl bakes a golden layer cake for the minister's wife with a bottle of medicinal liniment mislabelled as vanilla and weeps that she is disgraced forever until the minister's wife climbs the stairs laughing and asks to see her flower garden. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Rather have the headache](three-men-in-a-boat-rather-have-the-headache.md): a mega deep dive on the Irish stew in Three Men in a Boat chapter 14 where three friends peel potatoes into peanuts and fill a stew with every leftover while their dog offers a dead water-rat and then the dog is scalded by a kettle and a friend's banjo is refused and howled at and finally silenced by a police watch. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Sentence first verdict afterwards](alices-adventures-in-wonderland-sentence-first.md): a mega deep dive on the trial of the Knave of Hearts in Alice's Adventures in Wonderland chapters 11 and 12 where a trembling Hatter is threatened with execution three times and guinea-pigs who cheer are smothered in a bag and the Queen throws an inkstand at a juror and demands the sentence before the verdict until Alice calls the court a pack of cards. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [No more cakes and ale](twelfth-night-no-more-cakes-and-ale.md): a mega deep dive on the midnight revel in Twelfth Night act 2 scene 3 where a drunken uncle sings farewell songs at the steward who warns him he may lose his room in his niece's house and asks whether virtue means no more cakes and ale and then the revellers wish a beating on the steward for his religion and plot a forged love letter aimed at his hope of being loved. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [A model of deportment](bleak-house-a-model-of-deportment.md): a mega deep dive on Mr. Turveydrop's dancing academy in Bleak House chapter 14 where a padded and corseted old dandy warms his back at the fire while his threadbare son teaches every step without resting and an indignant old lady whispers that the father worked his wife to death and the son gulps cold mutton standing up while the father dines at a French restaurant. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [We want the Bill](middlemarch-we-want-the-bill.md): a mega deep dive on Mr. Brooke's balcony speech in Middlemarch chapter 51 where a rich rambling landlord forgets his speech after a second sherry and drifts to the Baltic while a hired ventriloquist echoes every word and a rag effigy of him rises over the crowd and a working man shouts that the crowd wants the Bill and a hail of eggs drives him off the balcony. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -2550,6 +2565,24 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, fourteenth batch on comedic and absurd and unhinged passages played as flourishing games: a captain who answers mockery of his language with a cudgel and a raw leek and a braggart ambushed by his own comrades in invented gibberish and an orphan's cake flavoured with liniment and a stew made of every leftover beside a banjo silenced by the police and a court that wants the sentence before the verdict:
+
+- **Mocking a person's accent and national badge is mocking the people behind them:** Pistol sneers at Fluellen's leek and his Welsh speech and the cudgel that answers him grows from that wound which means the first harm in a fight is often a word aimed at someone's heritage.
+- **A lesson taught with a stick teaches the stick:** Fluellen forces Pistol to eat the leek between blows and Pistol leaves swearing that all hell shall stir which means a beating that settles a quarrel on the surface plants a new wish for revenge underneath.
+- **Grief can hide inside swagger:** Pistol has lost Falstaff and Bardolph and Nym and the boy in one campaign and answers the world with grand oaths and sneers which means a mocker may be a mourner with no ordinary words for his pain.
+- **Taking away a person's language takes away his last tool for staying alive:** the soldiers ambush Parolles in invented gibberish and he cries that he shall lose his life for want of language which means a person who cannot make himself understood in front of power is in mortal danger whatever he has done.
+- **A test built on terror measures fear and not character:** the lords threaten Parolles with seventeen daggers and he offers to betray the whole camp which means almost anyone will say anything to make the fear stop and a plain question would have revealed more.
+- **There is place and means for every man alive:** after Parolles is stripped of every pretence the old lord who mocked him first tells him that though he is a fool and a knave he shall eat which means a person exposed and humiliated can find food and a place again when someone chooses mercy over scorn.
+- **An orphan may hear every mistake as a threat to her home:** Anne weeps that she is disgraced forever over a ruined cake and fears she will be suspected of poison like an orphan in a neighbour's gossip which means a girl who has been passed between households carries the fear of being cast out into every small failure.
+- **Sharing the blame lifts a weight from a frightened person:** Marilla admits that the broken liniment bottle was partly her fault which means a grown person who says out loud that a mistake was shared turns a girl's lonely shame into a household accident.
+- **Comfort that offers something to share turns shame into friendship:** Mrs. Allan climbs the stairs laughing and asks to see Anne's flower garden which means the kindest answer to a person's humiliation can be an invitation to talk about something she loves.
+- **A pot that welcomes every leftover is a picture of a household where nothing is wasted:** three friends throw every scrap from their hampers into an Irish stew and call it the best meal of the trip which means food shared and stretched together can feed the friendship as fully as the body.
+- **Refusing a friend's music refuses a piece of his heart:** Harris says he would rather have the headache than hear George's banjo which means a person who offers a gift of sound and hears that pain is preferable has been wounded in the place where he hoped to connect.
+- **Sending the police for a beginner's music turns a neighbourhood problem into enforcement:** the people round the square had officers capture George and a court bound him over for six months which means a knock on a door and a talk about practice hours could have protected everyone's sleep without putting hands on a man holding a banjo.
+- **Terror makes the body forget the simplest acts:** the Hatter bites a piece out of his teacup and shakes off his shoes while the King threatens him with death for being nervous which means a court that frightens its witnesses destroys the very calm that truth needs.
+- **Smothering the people who cheer is how a court silences support:** officers stuff the guinea-pigs head first into a canvas bag and sit on them for cheering which means a cheer for a frightened person in a hostile room is an act of courage that the powerful rush to crush.
+- **Power that has been named for what it is can lose its grip:** the Queen shouts off with her head and nobody moves once Alice calls the court nothing but a pack of cards which means a sentence shouted at full volume falls apart when the people expected to carry it out refuse.
 
 ## Mega deep dives, thirteenth batch on comedic and absurd and unhinged passages played as flourishing games: a midnight revel that answers an eviction warning with a forged love letter and a dandy who lives on his son's labour and a candidate pelted with eggs while the crowd shouts for the vote and a shop boy whose mockery tells a proud young man the truth and a farmhouse that refuses a bed in a blizzard:
 
@@ -10046,6 +10079,350 @@ Source: Alice's Adventures in Wonderland by Lewis Carroll (1865) chapter 8 from 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/alices-adventures-in-wonderland-sentence-first.md
+
+# Sentence first verdict afterwards
+
+**Emotional energy:** Trembling and ink-spattered and spiralling into glorious defiance because a terrified hatter called as a witness at a trial over stolen tarts is threatened with execution three times for being nervous and bites a chunk out of his teacup and shakes his shoes off and pleads that he is a poor man while two guinea-pigs who cheer are stuffed head first into a canvas bag and sat upon and the Queen throws an inkstand at a lizard on the jury and then demands the sentence before the verdict until a girl who has grown to her full height shouts stuff and nonsense and tells the whole court that they are nothing but a pack of cards.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with the Wonderland court and also names the death threats made against a frightened witness and the guinea-pigs smothered in a bag for cheering and the inkstand thrown at a juror and a queen who wants punishment before anyone has been found guilty. Each section follows what the Hatter and the guinea-pigs and Bill the Lizard and the chained Knave and Alice needed and how a girl growing to her full size found the voice to end a court built on terror.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Lewis Carroll's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [It isn't mine](#it-isnt-mine)
+3. [Don't be nervous or I'll have you executed](#dont-be-nervous-or-ill-have-you-executed)
+4. [A large piece out of his teacup](#a-large-piece-out-of-his-teacup)
+5. [You've no right to grow here](#youve-no-right-to-grow-here)
+6. [The list of the singers in the last concert](#the-list-of-the-singers-in-the-last-concert)
+7. [I'm a poor man your Majesty](#im-a-poor-man-your-majesty)
+8. [He denies it leave out that part](#he-denies-it-leave-out-that-part)
+9. [Immediately suppressed](#immediately-suppressed)
+10. [I'm on the floor as it is](#im-on-the-floor-as-it-is)
+11. [Just take his head off outside](#just-take-his-head-off-outside)
+12. [Throwing an inkstand at the Lizard](#throwing-an-inkstand-at-the-lizard)
+13. [Sentence first verdict afterwards](#sentence-first-verdict-afterwards-1)
+14. [Nothing but a pack of cards](#nothing-but-a-pack-of-cards)
+15. [A rehearsal in the court of justice](#a-rehearsal-in-the-court-of-justice)
+16. [The flourishing game in the court of Hearts](#the-flourishing-game-in-the-court-of-hearts)
+17. [An evil genius and a speaker in a warehouse office](#an-evil-genius-and-a-speaker-in-a-warehouse-office)
+18. [Through the Hatter's side](#through-the-hatters-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A teacup with a bite out of it](#a-teacup-with-a-bite-out-of-it)
+
+---
+
+## The passage:
+
+**Lewis Carroll · *Alice's Adventures in Wonderland* · Chapters XI and XII · Who Stole the Tarts and Alice's Evidence**
+
+Alice is a girl of about seven who fell down a rabbit hole into Wonderland where she keeps changing size and meets creatures who argue with her about everything. The King and Queen of Hearts are playing cards who rule Wonderland and the Queen orders beheadings for every small offence. The Knave of Hearts stands in chains before the court accused of stealing the Queen's tarts and the King sits as judge wearing his crown over his wig. Twelve creatures sit in the jury box writing on slates and one of them is Bill the Lizard and the White Rabbit acts as herald. The first witness is the Hatter who earlier hosted a mad tea party with the March Hare and the Dormouse and who once sang at a concert for the Queen until she shouted that he was murdering the time and called for his head. Alice is watching from the court and has just begun to grow larger again.
+
+[Read lines 2930–3325 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/alices-adventures-in-wonderland.txt#L2930-L3325) · [Project Gutenberg 11](https://www.gutenberg.org/ebooks/11)
+
+> “Take off your hat,” the King said to the Hatter.
+>
+> “It isn’t mine,” said the Hatter.
+>
+> “_Stolen!_” the King exclaimed, turning to the jury, who instantly made
+> a memorandum of the fact.
+>
+> “I keep them to sell,” the Hatter added as an explanation; “I’ve none
+> of my own. I’m a hatter.”
+>
+> Here the Queen put on her spectacles, and began staring at the Hatter,
+> who turned pale and fidgeted.
+>
+> “Give your evidence,” said the King; “and don’t be nervous, or I’ll
+> have you executed on the spot.”
+>
+> This did not seem to encourage the witness at all: he kept shifting
+> from one foot to the other, looking uneasily at the Queen, and in his
+> confusion he bit a large piece out of his teacup instead of the
+> bread-and-butter.
+>
+> Just at this moment Alice felt a very curious sensation, which puzzled
+> her a good deal until she made out what it was: she was beginning to
+> grow larger again, and she thought at first she would get up and leave
+> the court; but on second thoughts she decided to remain where she was
+> as long as there was room for her.
+>
+> “I wish you wouldn’t squeeze so,” said the Dormouse, who was sitting
+> next to her. “I can hardly breathe.”
+>
+> “I can’t help it,” said Alice very meekly: “I’m growing.”
+>
+> “You’ve no right to grow _here_,” said the Dormouse.
+>
+> “Don’t talk nonsense,” said Alice more boldly: “you know you’re growing
+> too.”
+>
+> “Yes, but _I_ grow at a reasonable pace,” said the Dormouse: “not in
+> that ridiculous fashion.” And he got up very sulkily and crossed over
+> to the other side of the court.
+>
+> All this time the Queen had never left off staring at the Hatter, and,
+> just as the Dormouse crossed the court, she said to one of the officers
+> of the court, “Bring me the list of the singers in the last concert!”
+> on which the wretched Hatter trembled so, that he shook both his shoes
+> off.
+>
+> “Give your evidence,” the King repeated angrily, “or I’ll have you
+> executed, whether you’re nervous or not.”
+>
+> “I’m a poor man, your Majesty,” the Hatter began, in a trembling voice,
+> “—and I hadn’t begun my tea—not above a week or so—and what with the
+> bread-and-butter getting so thin—and the twinkling of the tea—”
+>
+> “The twinkling of the _what?_” said the King.
+>
+> “It _began_ with the tea,” the Hatter replied.
+>
+> “Of course twinkling begins with a T!” said the King sharply. “Do you
+> take me for a dunce? Go on!”
+>
+> “I’m a poor man,” the Hatter went on, “and most things twinkled after
+> that—only the March Hare said—”
+>
+> “I didn’t!” the March Hare interrupted in a great hurry.
+>
+> “You did!” said the Hatter.
+>
+> “I deny it!” said the March Hare.
+>
+> “He denies it,” said the King: “leave out that part.”
+>
+> “Well, at any rate, the Dormouse said—” the Hatter went on, looking
+> anxiously round to see if he would deny it too: but the Dormouse denied
+> nothing, being fast asleep.
+>
+> “After that,” continued the Hatter, “I cut some more bread-and-butter—”
+>
+> “But what did the Dormouse say?” one of the jury asked.
+>
+> “That I can’t remember,” said the Hatter.
+>
+> “You _must_ remember,” remarked the King, “or I’ll have you executed.”
+>
+> The miserable Hatter dropped his teacup and bread-and-butter, and went
+> down on one knee. “I’m a poor man, your Majesty,” he began.
+>
+> “You’re a _very_ poor _speaker_,” said the King.
+>
+> Here one of the guinea-pigs cheered, and was immediately suppressed by
+> the officers of the court. (As that is rather a hard word, I will just
+> explain to you how it was done. They had a large canvas bag, which tied
+> up at the mouth with strings: into this they slipped the guinea-pig,
+> head first, and then sat upon it.)
+>
+> “I’m glad I’ve seen that done,” thought Alice. “I’ve so often read in
+> the newspapers, at the end of trials, “There was some attempts at
+> applause, which was immediately suppressed by the officers of the
+> court,” and I never understood what it meant till now.”
+>
+> “If that’s all you know about it, you may stand down,” continued the
+> King.
+>
+> “I can’t go no lower,” said the Hatter: “I’m on the floor, as it is.”
+>
+> “Then you may _sit_ down,” the King replied.
+>
+> Here the other guinea-pig cheered, and was suppressed.
+>
+> “Come, that finished the guinea-pigs!” thought Alice. “Now we shall get
+> on better.”
+>
+> “I’d rather finish my tea,” said the Hatter, with an anxious look at
+> the Queen, who was reading the list of singers.
+>
+> “You may go,” said the King, and the Hatter hurriedly left the court,
+> without even waiting to put his shoes on.
+>
+> “—and just take his head off outside,” the Queen added to one of the
+> officers: but the Hatter was out of sight before the officer could get
+> to the door.
+
+*The Duchess's cook refuses to give evidence and Alice herself is called as a witness and knocks over the jury box in her surprise at her new size and the King reads out Rule Forty-two that all persons more than a mile high must leave the court and the White Rabbit produces a set of unsigned verses that the King says prove the Knave's guilt and Alice says there is not an atom of meaning in them:*
+
+> “If there’s no meaning in it,” said the King, “that saves a world of
+> trouble, you know, as we needn’t try to find any. And yet I don’t
+> know,” he went on, spreading out the verses on his knee, and looking at
+> them with one eye; “I seem to see some meaning in them, after all.
+> “—_said I could not swim_—” you can’t swim, can you?” he added, turning
+> to the Knave.
+>
+> The Knave shook his head sadly. “Do I look like it?” he said. (Which he
+> certainly did _not_, being made entirely of cardboard.)
+>
+> “All right, so far,” said the King, and he went on muttering over the
+> verses to himself: “‘_We know it to be true_—’ that’s the jury, of
+> course—‘_I gave her one, they gave him two_—’ why, that must be what he
+> did with the tarts, you know—”
+>
+> “But, it goes on ‘_they all returned from him to you_,’” said Alice.
+>
+> “Why, there they are!” said the King triumphantly, pointing to the
+> tarts on the table. “Nothing can be clearer than _that_. Then
+> again—‘_before she had this fit_—’ you never had fits, my dear, I
+> think?” he said to the Queen.
+>
+> “Never!” said the Queen furiously, throwing an inkstand at the Lizard
+> as she spoke. (The unfortunate little Bill had left off writing on his
+> slate with one finger, as he found it made no mark; but he now hastily
+> began again, using the ink, that was trickling down his face, as long
+> as it lasted.)
+>
+> “Then the words don’t _fit_ you,” said the King, looking round the
+> court with a smile. There was a dead silence.
+>
+> “It’s a pun!” the King added in an offended tone, and everybody
+> laughed, “Let the jury consider their verdict,” the King said, for
+> about the twentieth time that day.
+>
+> “No, no!” said the Queen. “Sentence first—verdict afterwards.”
+>
+> “Stuff and nonsense!” said Alice loudly. “The idea of having the
+> sentence first!”
+>
+> “Hold your tongue!” said the Queen, turning purple.
+>
+> “I won’t!” said Alice.
+>
+> “Off with her head!” the Queen shouted at the top of her voice. Nobody
+> moved.
+>
+> “Who cares for you?” said Alice, (she had grown to her full size by
+> this time.) “You’re nothing but a pack of cards!”
+>
+> At this the whole pack rose up into the air, and came flying down upon
+> her: she gave a little scream, half of fright and half of anger, and
+> tried to beat them off, and found herself lying on the bank, with her
+> head in the lap of her sister, who was gently brushing away some dead
+> leaves that had fluttered down from the trees upon her face.
+
+### It isn't mine:
+
+The King tells the Hatter to take off his hat and the Hatter says it isn't his and the King exclaims stolen and turns to the jury who instantly make a note of the fact and the Hatter explains that he keeps hats to sell and has none of his own because he is a hatter. The exchange is the first absurdity of the testimony because a working man is suspected of theft for carrying the goods he makes and sells. The library names the pattern plainly because a poor tradesman who owns nothing but his stock can be accused of stealing that stock by anyone who wants to find him guilty. The jury's instant note shows a court that writes down suspicion before the explanation arrives which means the trial is already leaning toward guilt. The Hatter's line I've none of my own is the quietest sad line in the scene because a man who makes hats for everyone else cannot afford one for himself.
+
+### Don't be nervous or I'll have you executed:
+
+The Queen puts on her spectacles and stares at the Hatter who turns pale and fidgets and the King tells him to give his evidence and not to be nervous or he will have him executed on the spot. The order is the funniest contradiction in the chapter because a threat of death is the surest way to make anyone nervous. The library names the threat plainly because a witness told that his nerves alone could cost him his life is being terrorised in the place that should protect the truth. The Queen's stare through her spectacles is the silent threat behind the spoken one which means the Hatter is caught between a king who threatens out loud and a queen who threatens with her eyes. A reader can feel the cold of the courtroom and the Hatter's knees shaking because Carroll lets one sentence of the King's swallow every hope of calm.
+
+### A large piece out of his teacup:
+
+The Hatter shifts from one foot to the other looking uneasily at the Queen and in his confusion bites a large piece out of his teacup instead of his bread-and-butter. The bitten teacup is the most unhinged image in the testimony because terror makes a man eat china. The library reads the bite as a picture of what fear does to the body because a person frightened enough can lose track of the simplest acts like telling a cup from a slice of bread. The detail that the Hatter brought his tea and bread-and-butter into court shows a man who clings to his small daily comforts even at his trial which means the meal is his last piece of home. A reader can almost hear the crunch of porcelain because Carroll slips the absurdity in without comment.
+
+### You've no right to grow here:
+
+Alice feels herself beginning to grow and decides to stay as long as there is room and the Dormouse beside her complains that she is squeezing him so he can hardly breathe and that she has no right to grow here and Alice says he knows he is growing too and the Dormouse says he grows at a reasonable pace and not in that ridiculous fashion and moves sulkily to the other side of the court. The quarrel is the funniest side argument in the trial because two creatures debate the proper speed of growing up. The library reads Alice's growth as the hidden engine of the chapter because a girl who grows in size grows in confidence until she can stand up to the Queen. The library also hears the Dormouse's complaint as a real need because a small creature squeezed until he cannot breathe deserves room which means even in Wonderland one person's growth can crowd another.
+
+### The list of the singers in the last concert:
+
+The Queen never stops staring at the Hatter and calls for the list of the singers in the last concert and the Hatter trembles so much that he shakes both his shoes off. The call for the list is the most sinister moment in the testimony because the Queen is reaching back to the concert where she condemned the Hatter for murdering the time. The library names the menace plainly because a ruler who checks an old list for a reason to punish a witness is using the court to settle a private grudge. The shoes shaken off are the funniest physical detail in the chapter because a man trembles so violently that his feet slip out of his shoes. The King repeats give your evidence or I'll have you executed whether you're nervous or not which means the second threat drops even the pretence that calm would save him.
+
+### I'm a poor man your Majesty:
+
+The Hatter begins in a trembling voice that he is a poor man and that he hadn't begun his tea not above a week or so and that the bread-and-butter was getting so thin and the twinkling of the tea and the King says the twinkling of what and the Hatter says it began with the tea and the King says of course twinkling begins with a T and asks whether the Hatter takes him for a dunce. The phrase I'm a poor man is the plea the Hatter repeats three times in the scene which means he knows that poverty is the first thing a powerful court will see in him. The library names the hunger hidden in the testimony because bread-and-butter getting so thin is a picture of food running short for a man who has been stuck at a tea table for a long time. The King's pun on T is the funniest misunderstanding in the scene because a judge who should be listening for evidence is listening for wordplay. The library honours the Hatter's attempt to speak because a frightened poor man who keeps trying to explain himself in front of threatening rulers is showing courage under the trembling.
+
+### He denies it leave out that part:
+
+The Hatter says that the March Hare said something and the March Hare interrupts in a hurry that he didn't and the Hatter says he did and the March Hare says he denies it and the King says he denies it so leave out that part. The Hatter says the Dormouse said something and looks round anxiously but the Dormouse is asleep and denies nothing and when a juror asks what the Dormouse said the Hatter says he can't remember and the King says he must remember or he will be executed. The exchange is the most absurd rule of evidence in the chapter because any testimony can be erased simply by denying it. The library names the danger plainly because a witness whose friends deny everything is left alone to carry the blame which means fear has turned the tea party friends against each other. The third threat of execution for failing to remember shows a court where every weakness of memory or nerve is punishable by death.
+
+### Immediately suppressed:
+
+The Hatter drops his teacup and bread-and-butter and goes down on one knee and says he is a poor man and the King says he is a very poor speaker and one of the guinea-pigs in the gallery cheers and is immediately suppressed by the officers of the court. Carroll explains the difficult word by telling the reader that the officers had a large canvas bag tied at the mouth with strings and slipped the guinea-pig into it head first and then sat upon it. The explanation is the darkest joke in the book because a phrase from newspaper reports of real trials is shown to mean smothering a living creature for cheering. The library names the violence plainly because a creature stuffed head first into a bag and sat upon cannot breathe and the punishment is for the crime of making a sound of support. Alice thinks she is glad to have seen how it is done which means a girl learns how courts silence their audiences by watching a creature crushed in a sack.
+
+### I'm on the floor as it is:
+
+The King says that if that is all the Hatter knows he may stand down and the Hatter says he can't go no lower because he is on the floor as it is and the King says then he may sit down and the other guinea-pig cheers and is suppressed. The Hatter's reply is the funniest literal answer in the trial because a man on his knees points out that he cannot stand down any further. The library reads the reply as a picture of a person already as low as the powerful can push him because a poor man on his knees before a king who threatens his life has nowhere lower to go. Alice thinks that finishes the guinea-pigs and now they will get on better which means the girl has absorbed the court's logic for a moment and sees the silencing as progress. The library honours both guinea-pigs as creatures who cheered for a frightened man because a sound of support in a hostile room is an act of courage that the court punishes.
+
+### Just take his head off outside:
+
+The Hatter says he would rather finish his tea and looks anxiously at the Queen who is reading the list of singers and the King says he may go and the Hatter hurries out without even putting his shoes back on and the Queen tells an officer to just take his head off outside but the Hatter is out of sight before the officer reaches the door. The Queen's order is the most casual death sentence in the book because she tosses off an execution as an afterthought while reading a list. The library names the order plainly because a ruler who commands a man's death on the way out the door is treating a life as a small errand. The library honours the Hatter's flight because a terrified man who runs barefoot from a court that wants his head is choosing his life over every rule of the room. The Hatter's wish to finish his tea is the most human line in his testimony because a man in mortal danger longs for the small comfort of an unfinished meal.
+
+### Throwing an inkstand at the Lizard:
+
+The King reads the unsigned verses as evidence against the Knave and asks the Queen whether she ever had fits and the Queen answers never furiously while throwing an inkstand at the Lizard. Bill the Lizard had stopped writing on his slate with his finger because it made no mark but now hurriedly begins again using the ink trickling down his face for as long as it lasts. The inkstand is the most unhinged act of violence in the chapter because a queen hits a juror in the face with a heavy object to punctuate a denial. The library names the blow plainly because an inkstand thrown at a small creature's head can stun or wound him. Bill's response of writing with the ink running down his face is the funniest and saddest image in the trial because a juror who has been struck uses the very weapon that hit him to keep doing his duty.
+
+### Sentence first verdict afterwards:
+
+The King says for about the twentieth time that day let the jury consider their verdict and the Queen says no no sentence first verdict afterwards and Alice says loudly stuff and nonsense and the idea of having the sentence first. The Queen's demand is the most famous line of injustice in any storybook because a ruler wants punishment decided before anyone has been found guilty. The library names the order plainly because a court that sentences before it judges is a court that has already chosen its victim and holds the trial as a costume for the punishment. Alice's stuff and nonsense is the first time anyone in the court has named the madness out loud which means a girl's plain words cut through a whole room's fear. The library honours Alice because a person who says loudly that an unjust rule is nonsense is giving everyone else permission to see it too.
+
+### Nothing but a pack of cards:
+
+The Queen turns purple and tells Alice to hold her tongue and Alice says she won't and the Queen shouts off with her head at the top of her voice and nobody moves. Alice who has grown to her full size says who cares for you and that they are nothing but a pack of cards and the whole pack rises into the air and flies down upon her and she gives a little scream half of fright and half of anger and tries to beat them off and finds herself lying on the bank with her head in her sister's lap. The phrase nobody moved is the most powerful line in the chapter because a death sentence shouted at full volume has lost its force the moment the people expected to carry it out refuse. The library reads Alice's line as a picture of seeing through power because a person who recognises that the people threatening her are made of paper has found the truth that ends their spell. The flying cards are the last attack of the dream which means power that has been named for what it is makes one final rush and then dissolves into falling leaves.
+
+### A rehearsal in the court of justice:
+
+*An invented rehearsal of the moment the first guinea-pig cheers for the Hatter*
+
+In this invented version the officers lift the canvas bag toward the cheering guinea-pig and Alice who has grown tall enough to see over the jury box stands up and says loudly that a cheer is not a crime. The officers freeze with the bag in their hands and look at the King and the King looks at the Queen and the Queen opens her mouth to shout and Alice says that if the court suppresses the guinea-pig it must suppress her too and she is much too big for the bag. The guinea-pig scrambles down from the gallery and sits by the Hatter on the floor and the second guinea-pig follows and the Hatter offers each of them a piece of his bread-and-butter. The King clears his throat and says that perhaps the witness may sit on a chair and an officer brings one and the Hatter sits down for the first time and finishes his tea.
+
+### The flourishing game in the court of Hearts:
+
+A frightened poor witness is threatened with death three times and creatures who cheer for him are smothered in a bag and a queen demands the sentence before the verdict which means the scene can be played as a flourishing game where the goal is that the Hatter testifies in safety and finishes his tea and that the guinea-pigs may cheer without harm and that Bill the Lizard sits in the jury unhurt and that the Knave is judged by evidence and that Alice finds her voice and where the opponents are a king who threatens death for nervousness and a queen who settles old grudges through the court and officers who silence support with a canvas bag and an inkstand thrown in anger and a rule that puts punishment before guilt.
+
+**The opening score:** Food scores low for the Hatter whose bread-and-butter is getting thin and who has not started his tea in a week. Shelter scores middling because the court has a roof but no safety. Deep conversation scores near nothing because the court twists every word into a threat or a pun.
+
+**The book's first turn:** The King's tool is the threat of execution for nervousness and for forgetting. The Hatter's answer is to keep explaining that he is a poor man. The court's counter is the King's pun and the March Hare's denial.
+
+**The book's second turn:** The guinea-pigs cheer and the officers suppress them in a canvas bag. The Hatter's answer is to flee barefoot. The Queen's counter is a casual order to take his head off outside which fails because he is too quick.
+
+**The book's third turn:** The Queen throws an inkstand at Bill the Lizard and demands sentence first and verdict afterwards. Alice's answer is stuff and nonsense and the refusal to hold her tongue. The Queen's counter is off with her head and nobody moves and Alice calls them a pack of cards.
+
+**An invented turn:** In this invented turn the King tries to restore order by appointing a new jury of twelve officers loyal to the Queen. The opponent adapts by replacing the creatures who might hesitate with people who will obey which means the court's answer to Alice is to remove the doubters.
+
+**The King's invented counter and the answer:** The invented answer is that Bill the Lizard with ink drying on his face stands up in the old jury box and says that he and the other eleven jurors were appointed for this trial and will not leave. The other creatures stand with him and the Gryphon says loudly that a jury that can be swapped is no jury at all.
+
+**A third invented turn:** In this invented turn the Queen orders the officers to bring the canvas bag for the whole jury which means the opponent returns to its oldest tool of silencing support. The invented answer is that the officers look at the bag and at the twelve small creatures and at the girl who is now taller than the courtroom door and set the bag down on the floor and the Knave of Hearts asks quietly whether anyone would like to know where the tarts really went.
+
+**The closing score:** In the book Alice wakes on the riverbank with her head in her sister's lap and tells her sister her curious dream and runs off to tea. Her sister stays sitting by the river and dreams of Alice and of the Wonderland creatures and imagines Alice grown up and telling her own stories to other young listeners. The open needs in the closing score belong to the Hatter who ran barefoot from a death sentence and to every witness who has stood trembling before a court that had chosen its verdict in advance.
+
+### An evil genius and a speaker in a warehouse office:
+
+*An invented conversation in a present-day warehouse manager's office after a box of merchandise has gone missing and a night-shift worker is the first name on the list*
+
+**The evil genius:** "Just let him go tonight. We'll sort out the details later. It's cleaner that way."
+
+**The speaker:** "Let him go is a soft way of saying fire a man before anyone knows whether he took anything. Losing this job means losing the rent money for his family next week and a firing for theft follows him to every application he fills out."
+
+**The evil genius:** "We have to protect the company. Every manager has a duty to stop theft before it spreads. Think of everyone else's jobs."
+
+**The speaker:** "I care about the company and about everyone who works here and stopping theft matters. A company that fires first and checks later teaches every worker that the truth does not matter here and that fear is the real rule."
+
+**The evil genius:** "Fine. Just suspend him without pay while we look. Just a week. That's not firing anybody."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. A week without pay ends with a family short on groceries and a man who knows he was judged before anyone looked. I am going to pull the camera footage from the loading dock tonight and sit down with him tomorrow with the footage and ask him what he saw and if the footage clears him I am going to say so to the whole shift."
+
+**The evil genius:** "Twenty years ago I got fired from a stockroom because something went missing and nobody ever found out who did it. I never told my family why I lost that job."
+
+**The speaker:** "That sounds painful and lonely and I believe you were treated unfairly. You know exactly what a sentence before a verdict does to a person and that knowledge is a gift tonight because you can make sure it does not happen here. Watch the footage with me and tell me about that stockroom."
+
+### Through the Hatter's side:
+
+Here is a possibility drawn from what the book shows of the Hatter: the Hatter may be a poor tradesman who has lived under a death sentence since the day he sang badly at the Queen's concert and who has spent every hour since then stuck at a tea table where the clock never moves past six. A guess about his trembling is that a man who knows the Queen wants his head and sees her reading the list of singers may believe every word he says could be the word that kills him. His repeated plea that he is a poor man suggests a person who has learned that poverty is the first thing the powerful see and the last thing they forgive. Every possibility shows a frightened and inventive man whose need for food and safety and a fair hearing went unmet in a court where his friends denied him and the creatures who cheered for him were smothered in a bag.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the King threaten the Hatter three times might predict that the Hatter will be beheaded. A reader who watches Alice grow during the trial might predict that her size will change the outcome.
+
+**An alternative route:** In a gentler invented branch the King asks the Hatter to sit down and finish his tea before testifying and the Hatter relaxes and remembers clearly that the March Hare and the Dormouse had nothing to do with the tarts. The jury writes down the plain facts and the Knave admits that he took the tarts because he was hungry and the Queen is persuaded to share them with the whole court.
+
+**What really happens:** The Hatter is threatened and flees barefoot and the guinea-pigs are suppressed and the Queen throws an inkstand and demands sentence first. Alice shouts that the court is nothing but a pack of cards and wakes on the riverbank.
+
+**Comparing the energies:** The gentle branch is calm and fair because a witness who is fed and safe can tell the truth. The real route is frantic and defiant because a whole court built on terror collapses the moment one person stops being afraid of it.
+
+### A teacup with a bite out of it:
+
+The court of Hearts is a heap of falling cards and dead leaves as Alice wakes on the bank beside her sister. I picture a china teacup lying on its side on the empty floor of the courtroom with a large half-moon bite taken out of its rim and a pair of small shoes beside it where a frightened man ran out barefoot.
+
+Source: Alice's Adventures in Wonderland by Lewis Carroll (1865) chapters 11 and 12 from Project Gutenberg ebook 11 at https://www.gutenberg.org/ebooks/11 with a local copy in [the source texts folder](../source-texts/alices-adventures-in-wonderland.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md
 
 # Speak roughly to your little boy
@@ -10468,6 +10845,353 @@ Here is a possibility drawn from what the book shows of the Duchess: the Duchess
 The Duchess's kitchen falls quiet after the frying-pan hits the doorframe and the pepper smoke drifts out through the open door. I picture a small pig trotting between the trees in the cool air sneezing one last time and then breathing easily for the first time in its life.
 
 Source: Alice's Adventures in Wonderland by Lewis Carroll (1865) chapter 6 from Project Gutenberg ebook 11 at https://www.gutenberg.org/ebooks/11 with a local copy in [the source texts folder](../source-texts/alices-adventures-in-wonderland.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/alls-well-that-ends-well-for-want-of-language.md
+
+# For want of language
+
+**Emotional energy:** Pitch-dark and gibbering and gleefully cruel because a boastful soldier who promised to recapture a lost drum sneaks out at night to hide for a few hours and wonders aloud which fake wounds he should give himself to make his lie believable while his own comrades crouch in a hedge listening and then leap out shouting made-up nonsense words so that he believes foreign enemies have captured him and with a blindfold over his eyes and a threat of seventeen daggers at his chest he begs for his life in every language he can name and offers to betray every secret of his own army.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs at Parolles's catalogue of fake injuries and at the nonsense words of the ambush and also names plainly that a man was blindfolded and threatened with death by his own comrades and locked in the dark for their entertainment. Each section follows what Parolles and the French lords and the absent Count Bertram needed and how a joke designed to expose a liar became a lesson in what terror does to a frightened man.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Speak what terrible language you will](#speak-what-terrible-language-you-will)
+3. [Choughs' language gabble enough](#choughs-language-gabble-enough)
+4. [What shall I say I have done](#what-shall-i-say-i-have-done)
+5. [My tongue is too foolhardy](#my-tongue-is-too-foolhardy)
+6. [I must give myself some hurts](#i-must-give-myself-some-hurts)
+7. [Know what he is and be that he is](#know-what-he-is-and-be-that-he-is)
+8. [Thirty fathom](#thirty-fathom)
+9. [A drum now of the enemy's](#a-drum-now-of-the-enemys)
+10. [Throca movousus cargo cargo cargo](#throca-movousus-cargo-cargo-cargo)
+11. [I shall lose my life for want of language](#i-shall-lose-my-life-for-want-of-language)
+12. [Seventeen poniards are at thy bosom](#seventeen-poniards-are-at-thy-bosom)
+13. [All the secrets of our camp I'll show](#all-the-secrets-of-our-camp-ill-show)
+14. [Keep him dark and safely locked](#keep-him-dark-and-safely-locked)
+15. [A rehearsal at the hedge-corner](#a-rehearsal-at-the-hedge-corner)
+16. [The flourishing game outside the Florentine camp](#the-flourishing-game-outside-the-florentine-camp)
+17. [An evil genius and a speaker at a company retreat](#an-evil-genius-and-a-speaker-at-a-company-retreat)
+18. [Through Parolles's side](#through-parolless-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A blindfold on a hedge](#a-blindfold-on-a-hedge)
+
+---
+
+## The passage:
+
+**William Shakespeare · *All's Well That Ends Well* · Act IV Scene 1 · Outside the Florentine camp**
+
+Bertram is a young French count who was ordered by the King of France to marry Helena a physician's daughter who had cured the King and who ran away from his new wife to fight in the wars of the Duke of Florence. Parolles is Bertram's follower and companion who dresses in bright scarves and talks constantly of his own bravery. In a recent battle the regiment lost its drum which was a symbol of the regiment's honour and Parolles boasted that he would recover it single-handed. Two French lords who are brothers serving in the same army believe Parolles is a liar and a coward and have persuaded Bertram to let them test him. They plan to ambush Parolles with soldiers who speak an invented language so that he will believe enemies have captured him and to see whether he will betray his own side to save his life.
+
+[Read lines 3095–3276 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/alls-well-that-ends-well.txt#L3095-L3276) · [Project Gutenberg 1529](https://www.gutenberg.org/ebooks/1529)
+
+> SCENE I. Without the Florentine camp.
+>
+>  Enter first Lord with five or six Soldiers in ambush.
+>
+> FIRST LORD.
+> He can come no other way but by this hedge-corner. When you sally upon
+> him, speak what terrible language you will; though you understand it
+> not yourselves, no matter; for we must not seem to understand him,
+> unless someone among us, whom we must produce for an interpreter.
+>
+> FIRST SOLDIER.
+> Good captain, let me be th’ interpreter.
+>
+> FIRST LORD.
+> Art not acquainted with him? Knows he not thy voice?
+>
+> FIRST SOLDIER.
+> No sir, I warrant you.
+>
+> FIRST LORD.
+> But what linsey-woolsey has thou to speak to us again?
+>
+> FIRST SOLDIER.
+> E’en such as you speak to me.
+>
+> FIRST LORD.
+> He must think us some band of strangers i’ the adversary’s
+> entertainment. Now he hath a smack of all neighbouring languages,
+> therefore we must every one be a man of his own fancy; not to know what
+> we speak one to another, so we seem to know, is to know straight our
+> purpose: choughs’ language, gabble enough, and good enough. As for you,
+> interpreter, you must seem very politic. But couch, ho! Here he comes;
+> to beguile two hours in a sleep, and then to return and swear the lies
+> he forges.
+>
+>  Enter Parolles.
+>
+> PAROLLES.
+> Ten o’clock. Within these three hours ’twill be time enough to go home.
+> What shall I say I have done? It must be a very plausive invention that
+> carries it. They begin to smoke me, and disgraces have of late knock’d
+> too often at my door. I find my tongue is too foolhardy, but my heart
+> hath the fear of Mars before it, and of his creatures, not daring the
+> reports of my tongue.
+>
+> FIRST LORD.
+> [_Aside._] This is the first truth that e’er thine own tongue was
+> guilty of.
+>
+> PAROLLES.
+> What the devil should move me to undertake the recovery of this drum,
+> being not ignorant of the impossibility, and knowing I had no such
+> purpose? I must give myself some hurts, and say I got them in exploit;
+> yet slight ones will not carry it. They will say “Came you off with so
+> little?” and great ones I dare not give. Wherefore, what’s the
+> instance? Tongue, I must put you into a butter-woman’s mouth, and buy
+> myself another of Bajazet’s mule, if you prattle me into these perils.
+>
+> FIRST LORD.
+> [_Aside._] Is it possible he should know what he is, and be that he is?
+>
+> PAROLLES.
+> I would the cutting of my garments would serve the turn, or the
+> breaking of my Spanish sword.
+>
+> FIRST LORD.
+> [_Aside._] We cannot afford you so.
+>
+> PAROLLES.
+> Or the baring of my beard, and to say it was in stratagem.
+>
+> FIRST LORD.
+> [_Aside._] ’Twould not do.
+>
+> PAROLLES.
+> Or to drown my clothes, and say I was stripped.
+>
+> FIRST LORD.
+> [_Aside._] Hardly serve.
+>
+> PAROLLES.
+> Though I swore I leap’d from the window of the citadel,—
+>
+> FIRST LORD.
+> [_Aside._] How deep?
+>
+> PAROLLES.
+> Thirty fathom.
+>
+> FIRST LORD.
+> [_Aside._] Three great oaths would scarce make that be believed.
+>
+> PAROLLES.
+> I would I had any drum of the enemy’s; I would swear I recover’d it.
+>
+> FIRST LORD.
+> [_Aside._] You shall hear one anon.
+>
+> PAROLLES.
+> A drum now of the enemy’s!
+>
+>  [_Alarum within._]
+>
+> FIRST LORD.
+> _Throca movousus, cargo, cargo, cargo._
+>
+> ALL.
+> _Cargo, cargo, cargo, villianda par corbo, cargo._
+>
+>  [_They seize and blindfold him._]
+>
+> PAROLLES.
+> O, ransom, ransom! Do not hide mine eyes.
+>
+> FIRST SOLDIER.
+> _Boskos thromuldo boskos._
+>
+> PAROLLES.
+> I know you are the Muskos’ regiment,
+> And I shall lose my life for want of language.
+> If there be here German, or Dane, Low Dutch,
+> Italian, or French, let him speak to me,
+> I’ll discover that which shall undo the Florentine.
+>
+> FIRST SOLDIER.
+> _Boskos vauvado._ I understand thee, and can speak thy tongue.
+> _Kerelybonto._ Sir, Betake thee to thy faith, for seventeen poniards
+> are at thy bosom.
+>
+> PAROLLES.
+> O!
+>
+> FIRST SOLDIER.
+> O, pray, pray, pray!
+> _Manka revania dulche._
+>
+> FIRST LORD.
+> _Oscorbidulchos volivorco._
+>
+> FIRST SOLDIER.
+> The General is content to spare thee yet;
+> And, hoodwink’d as thou art, will lead thee on
+> To gather from thee. Haply thou mayst inform
+> Something to save thy life.
+>
+> PAROLLES.
+> O, let me live,
+> And all the secrets of our camp I’ll show,
+> Their force, their purposes; nay, I’ll speak that
+> Which you will wonder at.
+>
+> FIRST SOLDIER.
+> But wilt thou faithfully?
+>
+> PAROLLES.
+> If I do not, damn me.
+>
+> FIRST SOLDIER.
+> _Acordo linta._
+> Come on; thou art granted space.
+>
+>  [_Exit, with Parolles guarded._]
+>
+>  A short alarum within.
+>
+> FIRST LORD.
+> Go tell the Count Rossillon and my brother
+> We have caught the woodcock, and will keep him muffled
+> Till we do hear from them.
+>
+> SECOND SOLDIER.
+> Captain, I will.
+>
+> FIRST LORD.
+> ’A will betray us all unto ourselves;
+> Inform on that.
+>
+> SECOND SOLDIER.
+> So I will, sir.
+>
+> FIRST LORD.
+> Till then I’ll keep him dark, and safely lock’d.
+
+### Speak what terrible language you will:
+
+The First Lord tells his soldiers that Parolles can pass no other way than by this hedge-corner and that when they leap out they should speak any terrible language they like even if they do not understand it themselves because nobody must seem to understand Parolles except one soldier who will play the interpreter. The plan is the most inventive trick in the play because a group of soldiers will create a nonsense language on the spot to frighten a man. The library names the plan plainly because men who hide in ambush to seize a comrade and convince him he has been captured by the enemy are planning to terrify him. The library also notices the creativity in the plan because soldiers who usually carry swords are being asked to invent words which means the same men who fight could have used that inventiveness to talk with Parolles instead. A reader can picture the soldiers crouched in the wet hedge in the dark trying not to laugh because Shakespeare builds the comedy before the victim arrives.
+
+### Choughs' language gabble enough:
+
+The First Lord says that Parolles has a smattering of all the neighbouring languages and so each soldier must be a man of his own fancy and speak nonsense to the others as if they understood it and that the language of choughs which are noisy crows will be gabble enough. The phrase choughs' language is the funniest description of the plan because the lords will speak like a flock of crows and call it a foreign tongue. The library reads the joke as a picture of how frightening an unfamiliar language can be because a person surrounded by voices he cannot understand loses every way to plead or explain. The detail that Parolles knows a little of every neighbouring language shows a man who has worked to understand others which means the trick is designed to strip away the one skill he has. The library names the cruelty inside the cleverness because a joke that takes away a man's ability to be understood takes away his deepest tool for staying alive.
+
+### What shall I say I have done:
+
+Parolles arrives at ten o'clock and says to himself that within three hours it will be time enough to go home and asks what he shall say he has done and that it must be a very believable invention. He says the others begin to suspect him and that disgraces have knocked too often at his door. The speech is the most revealing soliloquy in the scene because a man who boasted he would recapture a drum has crept out in the dark to hide for three hours and invent a story. The library reads the phrase disgraces have knocked too often at my door as a picture of a man who knows his reputation is failing and feels the shame pressing on him. The library honours Parolles's candour with himself here because a person who admits in private that he plans to lie is at least telling himself the truth about what he is doing.
+
+### My tongue is too foolhardy:
+
+Parolles says that his tongue is too foolhardy but his heart has the fear of Mars and his soldiers before it and does not dare to back up the reports of his tongue. The First Lord whispers that this is the first truth Parolles's tongue was ever guilty of. The line is the most self-aware confession in the play because a braggart admits that his mouth makes promises his heart is too frightened to keep. The library honours the confession because a person who knows that his words outrun his courage has seen the exact gap between who he pretends to be and who he is. The First Lord's whisper is the cruelest joke in the hedge because a man who hears a comrade confess his fear answers with a sneer instead of compassion.
+
+### I must give myself some hurts:
+
+Parolles asks why he ever undertook to recover the drum knowing it was impossible and says he must give himself some hurts and say he got them in the action but that slight ones will not convince anyone and great ones he dares not give. He considers cutting his clothes or breaking his Spanish sword or shaving his beard and saying it was a stratagem or drowning his clothes and saying he was stripped. The catalogue is the most absurd speech in the scene because a soldier lists every way to fake a battle without fighting one. The library names the idea of self-inflicted wounds plainly as harm because a person who considers hurting his own body to save his reputation is in real distress about how others see him. The library honours Parolles's refusal to give himself great wounds because a frightened man who will not seriously hurt his own body is choosing his life over his pride.
+
+### Know what he is and be that he is:
+
+The First Lord whispers to himself whether it is possible that Parolles should know what he is and be that he is. The question is the deepest line in the scene because it asks how a person can see his own faults so clearly and remain unchanged. The library reads the question as a question about every person because most people know some of their own failings and go on living with them which means the lord's wonder could be turned on himself. The library also hears a door in the question because a man who knows exactly what he is has already done the hardest part of changing which means Parolles needs a listener more than an ambush. The lord answers each of Parolles's schemes with a dry aside that it would not do which means the man in the hedge sits judging while the man in the open thinks aloud.
+
+### Thirty fathom:
+
+Parolles says that he could swear he leapt from the window of the enemy's citadel and the First Lord whispers how deep and Parolles says thirty fathom which is about a hundred and eighty feet. The First Lord whispers that three great oaths would scarcely make that believed. The exchange is the funniest moment before the ambush because the listener in the hedge seems to ask the question and the liar in the open seems to answer it. The library reads the height of the leap as a picture of a lie growing as it is told because a man who must make his story more impressive each time ends up claiming the impossible. The library notices that Parolles never hears the question he answers which means the joke rests on a hidden audience that he does not know is there.
+
+### A drum now of the enemy's:
+
+Parolles wishes he had any drum of the enemy's so he could swear he had recovered it and the First Lord whispers that he shall hear one soon and then Parolles says a drum now of the enemy's and an alarm sounds. The wish is the hinge of the scene because a man who wishes for an enemy drum gets exactly what he asked for in the worst possible way. The library reads the moment as a picture of how a wish spoken aloud can be overheard and used by people who want to trap the speaker. The alarm is a signal to the ambushers which means the soldiers in the hedge have been waiting for this cue. A reader can almost hear the sudden drumming in the dark and the scrape of men leaping through the hedge because Shakespeare drops the scene from comic monologue into chaos.
+
+### Throca movousus cargo cargo cargo:
+
+The First Lord shouts throca movousus cargo cargo cargo and all the soldiers answer cargo cargo cargo villianda par corbo cargo and they seize Parolles and blindfold him. Parolles cries ransom ransom and do not hide my eyes. The nonsense words are the most famous gibberish in Shakespeare because soldiers chant made-up syllables as if they were a war cry. The library names the blindfold plainly because a man whose eyes are covered while strangers hold him can see no faces and read no intentions and is left with nothing but terror. Parolles's cry do not hide my eyes is the most human plea in the scene because a person who has lost his sight in the hands of captors begs first to see.
+
+### I shall lose my life for want of language:
+
+A soldier says boskos thromuldo boskos and Parolles says he knows they are of the Muskos' regiment and that he shall lose his life for want of language and begs that if there is any German or Dane or Low Dutch or Italian or French among them let him speak to Parolles and he will reveal what will destroy the Florentines. The line I shall lose my life for want of language is the title of this page and the deepest fear in the scene because a man believes he will die because he cannot make himself understood. The library reads the line as a picture of every person who has stood before power in a language they do not share because a refugee or a traveller or a prisoner who cannot explain himself can lose everything for want of a few words. The library honours Parolles's desperate list of languages because a person who tries every tongue he knows to be understood is reaching for connection at the edge of death.
+
+### Seventeen poniards are at thy bosom:
+
+The soldier who plays the interpreter says boskos vauvado and claims he understands Parolles and can speak his tongue and tells him to commit himself to his faith because seventeen poniards are at his bosom. A poniard is a small dagger which means the interpreter tells Parolles that seventeen blades are pointed at his chest. Parolles cries oh and the soldier tells him to pray pray pray. The library names the threat plainly because a blindfolded man told that seventeen daggers are at his heart believes he is about to be stabbed to death. The comedy of the number seventeen sits on top of real terror which means the audience laughs at the precise count while the man in the blindfold feels his life ending.
+
+### All the secrets of our camp I'll show:
+
+The interpreter says that the general is content to spare Parolles for now and will lead him blindfolded to question him and that perhaps he may tell something to save his life and Parolles begs to live and promises to show all the secrets of the camp and their force and their purposes and to tell things that will make them wonder. The soldier asks whether he will do so faithfully and Parolles says if I do not damn me. The promise is the outcome the lords designed because a man under threat of death offers to betray his own side. The library names the design plainly because a test that threatens death and then measures what a person will say to survive measures fear and not character. The library honours Parolles's wish to live because a terrified person who begs for his life is doing what almost any person would do with seventeen daggers at his chest.
+
+### Keep him dark and safely locked:
+
+The soldiers lead Parolles away and the First Lord tells a soldier to tell Count Bertram and his brother that they have caught the woodcock and will keep him muffled until they hear from them and says that Parolles will betray them all to themselves and that until then he will keep him dark and safely locked. A woodcock is a bird thought to be foolish and easy to snare which means the lord calls a comrade a trapped bird. The library names the imprisonment plainly because a man held blindfolded in a locked place believing he is a prisoner of the enemy is suffering real fear for hours. The library notices that the lords plan to let Bertram watch the interrogation which means the cruelty is staged for an audience. The words keep him dark echo another comedy where a steward named Malvolio was locked in a dark room by people who laughed at him which means Shakespeare returned more than once to the cruelty of laughing at a person in the dark.
+
+### A rehearsal at the hedge-corner:
+
+*An invented rehearsal of the moment Parolles confesses that his tongue is too foolhardy*
+
+In this invented version the First Lord hears Parolles say that his heart has the fear of Mars before it and signals his soldiers to stay down in the hedge. The lord steps out alone into the road and says plainly that he has heard everything and that he is not there to hurt anyone. Parolles freezes and then laughs a thin laugh and says that he supposes the whole army will know by morning. The lord says that the army does not need to know anything and asks Parolles why he promised to fetch the drum and Parolles says that nobody listens to a man in scarves unless he promises something grand. The lord sits down on the bank beside him and says that he would rather have a comrade who tells the truth about his fear than one who swears to impossible deeds and asks whether Parolles would like to help him carry messages between the companies where a quick tongue is more useful than a sword.
+
+### The flourishing game outside the Florentine camp:
+
+A frightened braggart sneaks out to hide instead of recovering a drum and his own comrades ambush him with nonsense words and a blindfold and the threat of daggers to make him betray his side which means the scene can be played as a flourishing game where the goal is that Parolles keeps his food and shelter as a soldier and finds a place where his skills are honoured and a listener for his fear and that Bertram learns the truth about his companion without anyone being terrorised and that the company keeps its trust and where the opponents are Parolles's habit of lying and a regiment's honour fixed on a lost drum and the lords' contempt and a test built on the threat of death.
+
+**The opening score:** Food and shelter score middling for Parolles as a soldier in a camp at war. Deep conversation scores near nothing because the lords whisper about him in hedges and Bertram listens to their schemes instead of talking to his friend.
+
+**The book's first turn:** Parolles's tool is the boast that he will recover the drum. The lords' answer is to let him go so that his lie will trap him. Parolles's counter is to hide in the dark and plan fake wounds.
+
+**The book's second turn:** The lords spring the ambush with gibberish and a blindfold. Parolles's answer is to beg in every language he knows. The lords' counter is the threat of seventeen daggers.
+
+**The book's third turn:** Parolles offers to betray the whole camp to save his life. The lords' answer is to keep him dark and locked and summon Bertram to watch. In the next scene Parolles is interrogated blindfolded and slanders Bertram and the lords to their faces until the blindfold is removed.
+
+**An invented turn:** In this invented turn the Second Lord who loves a joke as much as his brother arrives at the hedge as Parolles is led away and sees him shaking under the blindfold. The opponent is the lords' own momentum because the First Lord says that the joke must be finished now that it is started.
+
+**The First Lord's invented counter and the answer:** The invented answer is that the Second Lord says that a joke which makes a man believe he is about to die has finished being a joke and he lifts the blindfold himself and tells Parolles that he is among friends. Parolles stares at the familiar faces and sits down in the road and weeps and the soldiers stop laughing.
+
+**A third invented turn:** In this invented turn Bertram arrives and demands to know why the test was stopped which means the opponent becomes a count who wanted to see his friend exposed. The invented answer is that the Second Lord tells Bertram that if he wants to know what Parolles is he should ask him and not frighten him and Bertram sits down beside Parolles in the road and for the first time asks his companion what he is afraid of.
+
+**The closing score:** In the book Parolles betrays everyone under interrogation and is unmasked and mocked by the whole company and left alone. He says that the plain thing he is shall make him live and that he will eat and drink and sleep as soft as any captain and that there is place and means for every man alive. Back in France the old lord Lafew who first saw through him takes pity and tells him that though he is a fool and a knave he shall eat and invites him to follow which means the most mocked man in the play is fed by the man who mocked him first. The open needs in the closing score belong to Parolles whose fear was used as a stage show and to every person tested with terror instead of being asked a question.
+
+### An evil genius and a speaker at a company retreat:
+
+*An invented conversation at a present-day company retreat where a sales manager who brags constantly about his bravery has promised to lead the night hike alone*
+
+**The evil genius:** "Let's stage a little ambush on the night trail. Masks and toy guns. It's a team-building prank. We'll film his face when he cracks."
+
+**The speaker:** "A team-building prank is a soft way of saying we jump a man in the dark with masks and fake guns until he believes he is about to be shot. A person who believes that can have a panic attack or run off a trail in the dark and break a leg."
+
+**The evil genius:** "Somebody has to expose him. He lies to clients and he lies to us. Do it for the truth."
+
+**The speaker:** "I care about the truth and I think his boasting is hurting the team. Terror is a bad way to find the truth because a frightened man will say anything to make the fear stop. A plain question at breakfast with the team listening will tell us more than any ambush."
+
+**The evil genius:** "Fine. No guns. Just the masks and some shouting in a made-up language. Just enough to make him sweat."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. Masks and shouting in the dark end with a man who knows his own team hunted him for fun and who will never tell us the truth about anything again. I am going to walk the trail with him tonight and ask him why he needs everyone to think he is fearless and tomorrow I am going to suggest he lead the client calls where his quick talk actually helps us."
+
+**The evil genius:** "He got the promotion I wanted. He talked his way into it while I did the real work. Nobody noticed me."
+
+**The speaker:** "That sounds lonely and unfair and I believe you did the real work. You notice details nobody else notices and you plan carefully and those gifts could earn you the next promotion out in the open. Walk the trail with us tonight and tell me about the work you did that nobody saw."
+
+### Through Parolles's side:
+
+Here is a possibility drawn from what the play shows of Parolles: Parolles may be a man without land or title who attached himself to a young count because a poor soldier with no family name needs a powerful friend to have a place at the table. A guess about his boasting is that a man who knows his courage is small may have learned that grand words and bright scarves are the one way to be noticed in a world of lords. His later words that the plain thing he is shall make him live and that there is place and means for every man alive suggest a man who once stripped of every pretence finds a strange peace in being exactly himself. Every possibility shows a frightened and inventive man whose need for food and shelter and a respected place and deep conversation about his fear went unmet in an army where his comrades preferred to ambush him in the dark.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Parolles plan his fake wounds might predict that he will return to camp with a ridiculous story. A reader who hears the threat of seventeen daggers might predict that Parolles will faint or confess everything.
+
+**An alternative route:** In a gentler invented branch the lords tell Bertram their suspicion openly and Bertram asks Parolles at supper whether he truly means to fetch the drum. Parolles laughs and admits that he spoke too quickly and Bertram sets him a task he can manage and the lost drum is never mentioned again.
+
+**What really happens:** The lords ambush Parolles with gibberish and a blindfold and the threat of death and he offers to betray everyone and does so under interrogation while Bertram listens. When the blindfold is removed he is mocked by the whole company and left alone and later fed out of pity by the old lord who first saw through him.
+
+**Comparing the energies:** The gentle branch is mild and healing because a friend who asks a plain question leaves the liar room to tell the truth. The real route is riotous and cold because a man's terror becomes the evening's entertainment and the truth it produces is a truth nobody wanted.
+
+### A blindfold on a hedge:
+
+The road by the hedge-corner is empty after the soldiers have led Parolles away and the alarm has gone quiet. I picture a scarf torn from a bright costume and tied as a blindfold hanging from a thorn on the hedge and swaying in the night wind beside the road where a frightened man once stood thinking aloud about his drum.
+
+Source: All's Well That Ends Well by William Shakespeare (about 1604) act 4 scene 1 from Project Gutenberg ebook 1529 at https://www.gutenberg.org/ebooks/1529 with a local copy in [the source texts folder](../source-texts/alls-well-that-ends-well.txt).
 
 
 ---
@@ -12210,6 +12934,334 @@ In L. M. Montgomery's Anne of Green Gables (1908), Anne Shirley is an orphan gir
 **Prediction and alternative route:** A reader might predict that the friendship was over forever, and instead it is saved later when Diana's little sister falls dangerously ill with croup while the grown-ups are away and Anne, who learned how to treat croup caring for younger children in her old foster homes, saves the little girl's life. An alternative route would have Mrs. Barry believe Anne's tearful explanation at the door, take her hands and say, "You meant to be kind, and I was frightened for my daughter. Step inside and see Diana," so that the friendship never had to be broken at all. What really happened is that the girls were kept apart for weeks, and Mrs. Barry only relented after Anne saved her younger daughter, which suggests that a child's word was not enough to open the door and a child's heroism was what finally did.
 
 Source: L. M. Montgomery, Anne of Green Gables (1908), chapters 16 to 18, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45, with a local copy in [the source texts folder](../source-texts/anne-of-green-gables.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/anne-of-green-gables-no-mistakes-in-it-yet.md
+
+# No mistakes in it yet
+
+**Emotional energy:** Rose-scented and scarlet-cheeked and dissolving into sobs because a red-haired orphan girl bakes a golden layer cake for the minister's wife whom she adores and decorates the tea table with ferns and wild roses until the guests exclaim over its loveliness and then the minister's wife takes one bite and quietly keeps eating while the girl's guardian tastes it and discovers that the vanilla bottle was full of medicinal liniment and the girl flees upstairs to weep that she is disgraced forever and will be pointed at for the rest of her life until the minister's wife climbs the stairs laughing and asks to see her flower garden.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with Anne's catastrophe and also names the terror of an orphan who believes one mistake can cost her a home and the gossip that tells her orphans are suspected of poison and the jab at a hired boy that ranks him below other people. Each section follows what Anne and Marilla and Mrs. Allan and Matthew and the absent hired boy needed and how a ruined cake became the doorway to a friendship.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell L. M. Montgomery's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Too excited to sleep](#too-excited-to-sleep)
+3. [What if that cake doesn't rise](#what-if-that-cake-doesnt-rise)
+4. [Light and feathery as golden foam](#light-and-feathery-as-golden-foam)
+5. [It's the eatables that matter](#its-the-eatables-that-matter)
+6. [Matthew talked to the minister](#matthew-talked-to-the-minister)
+7. [Anne made it on purpose for you](#anne-made-it-on-purpose-for-you)
+8. [Steadily ate away at it](#steadily-ate-away-at-it)
+9. [Anodyne Liniment](#anodyne-liniment)
+10. [I'm disgraced forever](#im-disgraced-forever)
+11. [An orphan girl who tried to poison her benefactor](#an-orphan-girl-who-tried-to-poison-her-benefactor)
+12. [A funny mistake that anybody might make](#a-funny-mistake-that-anybody-might-make)
+13. [A new day with no mistakes in it yet](#a-new-day-with-no-mistakes-in-it-yet)
+14. [Give that cake to the pigs](#give-that-cake-to-the-pigs)
+15. [A rehearsal in the gable chamber](#a-rehearsal-in-the-gable-chamber)
+16. [The flourishing game at Green Gables](#the-flourishing-game-at-green-gables)
+17. [An evil genius and a speaker at a neighbourhood potluck](#an-evil-genius-and-a-speaker-at-a-neighbourhood-potluck)
+18. [Through Marilla's side](#through-marillas-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A plate on the pantry shelf](#a-plate-on-the-pantry-shelf)
+
+---
+
+## The passage:
+
+**L. M. Montgomery · *Anne of Green Gables* · Chapter XXI · A New Departure in Flavorings**
+
+Anne Shirley is an orphan girl of about twelve with red hair and an enormous imagination who spent her early years being passed between households that used her as unpaid help. She was sent by mistake to Green Gables in the village of Avonlea on Prince Edward Island where the elderly brother and sister Matthew and Marilla Cuthbert had asked for an orphan boy to help on the farm and they decided to keep her. Matthew is painfully shy and adores Anne and Marilla is stern and practical and has grown to love her in her own gruff way. A new minister named Mr. Allan has arrived in Avonlea with his young wife and Anne has decided that Mrs. Allan is a kindred spirit. Marilla has invited the Allans to tea and Anne has been allowed to bake a layer cake. Mrs. Rachel Lynde is a neighbour who knows and repeats everything that happens in Avonlea. The evening before the tea Anne played in a cold spring pretending a wood spirit lived there.
+
+[Read lines 6185–6350 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/anne-of-green-gables.txt#L6185-L6350) · [Project Gutenberg 45](https://www.gutenberg.org/ebooks/45)
+
+> Wednesday morning came. Anne got up at sunrise because she was too
+> excited to sleep. She had caught a severe cold in the head by reason of
+> her dabbling in the spring on the preceding evening; but nothing short
+> of absolute pneumonia could have quenched her interest in culinary
+> matters that morning. After breakfast she proceeded to make her cake.
+> When she finally shut the oven door upon it she drew a long breath.
+>
+> “I’m sure I haven’t forgotten anything this time, Marilla. But do you
+> think it will rise? Just suppose perhaps the baking powder isn’t good? I
+> used it out of the new can. And Mrs. Lynde says you can never be sure of
+> getting good baking powder nowadays when everything is so adulterated.
+> Mrs. Lynde says the Government ought to take the matter up, but she says
+> we’ll never see the day when a Tory Government will do it. Marilla, what
+> if that cake doesn’t rise?”
+>
+> “We’ll have plenty without it” was Marilla’s unimpassioned way of
+> looking at the subject.
+>
+> The cake did rise, however, and came out of the oven as light and
+> feathery as golden foam. Anne, flushed with delight, clapped it together
+> with layers of ruby jelly and, in imagination, saw Mrs. Allan eating it
+> and possibly asking for another piece!
+>
+> “You’ll be using the best tea set, of course, Marilla,” she said. “Can I
+> fix the table with ferns and wild roses?”
+>
+> “I think that’s all nonsense,” sniffed Marilla. “In my opinion it’s the
+> eatables that matter and not flummery decorations.”
+>
+> “Mrs. Barry had _her_ table decorated,” said Anne, who was not entirely
+> guiltless of the wisdom of the serpent, “and the minister paid her an
+> elegant compliment. He said it was a feast for the eye as well as the
+> palate.”
+>
+> “Well, do as you like,” said Marilla, who was quite determined not to
+> be surpassed by Mrs. Barry or anybody else. “Only mind you leave enough
+> room for the dishes and the food.”
+>
+> Anne laid herself out to decorate in a manner and after a fashion that
+> should leave Mrs. Barry’s nowhere. Having abundance of roses and ferns
+> and a very artistic taste of her own, she made that tea table such a
+> thing of beauty that when the minister and his wife sat down to it they
+> exclaimed in chorus over it loveliness.
+>
+> “It’s Anne’s doings,” said Marilla, grimly just; and Anne felt that Mrs.
+> Allan’s approving smile was almost too much happiness for this world.
+>
+> Matthew was there, having been inveigled into the party only goodness
+> and Anne knew how. He had been in such a state of shyness and
+> nervousness that Marilla had given him up in despair, but Anne took him
+> in hand so successfully that he now sat at the table in his best clothes
+> and white collar and talked to the minister not uninterestingly.
+> He never said a word to Mrs. Allan, but that perhaps was not to be
+> expected.
+>
+> All went merry as a marriage bell until Anne’s layer cake was passed.
+> Mrs. Allan, having already been helped to a bewildering variety,
+> declined it. But Marilla, seeing the disappointment on Anne’s face, said
+> smilingly:
+>
+> “Oh, you must take a piece of this, Mrs. Allan. Anne made it on purpose
+> for you.”
+>
+> “In that case I must sample it,” laughed Mrs. Allan, helping herself to
+> a plump triangle, as did also the minister and Marilla.
+>
+> Mrs. Allan took a mouthful of hers and a most peculiar expression
+> crossed her face; not a word did she say, however, but steadily ate away
+> at it. Marilla saw the expression and hastened to taste the cake.
+>
+> “Anne Shirley!” she exclaimed, “what on earth did you put into that
+> cake?”
+>
+> “Nothing but what the recipe said, Marilla,” cried Anne with a look of
+> anguish. “Oh, isn’t it all right?”
+>
+> “All right! It’s simply horrible. Mr. Allan, don’t try to eat it. Anne,
+> taste it yourself. What flavoring did you use?”
+>
+> “Vanilla,” said Anne, her face scarlet with mortification after tasting
+> the cake. “Only vanilla. Oh, Marilla, it must have been the baking
+> powder. I had my suspicions of that bak--”
+>
+> “Baking powder fiddlesticks! Go and bring me the bottle of vanilla you
+> used.”
+>
+> Anne fled to the pantry and returned with a small bottle partially
+> filled with a brown liquid and labeled yellowly, “Best Vanilla.”
+>
+> Marilla took it, uncorked it, smelled it.
+>
+> “Mercy on us, Anne, you’ve flavored that cake with _Anodyne Liniment_. I
+> broke the liniment bottle last week and poured what was left into an
+> old empty vanilla bottle. I suppose it’s partly my fault--I should have
+> warned you--but for pity’s sake why couldn’t you have smelled it?”
+>
+> Anne dissolved into tears under this double disgrace.
+>
+> “I couldn’t--I had such a cold!” and with this she fairly fled to the
+> gable chamber, where she cast herself on the bed and wept as one who
+> refuses to be comforted.
+>
+> Presently a light step sounded on the stairs and somebody entered the
+> room.
+>
+> “Oh, Marilla,” sobbed Anne, without looking up, “I’m disgraced forever.
+> I shall never be able to live this down. It will get out--things always
+> do get out in Avonlea. Diana will ask me how my cake turned out and I
+> shall have to tell her the truth. I shall always be pointed at as the
+> girl who flavored a cake with anodyne liniment. Gil--the boys in school
+> will never get over laughing at it. Oh, Marilla, if you have a spark
+> of Christian pity don’t tell me that I must go down and wash the dishes
+> after this. I’ll wash them when the minister and his wife are gone, but
+> I cannot ever look Mrs. Allan in the face again. Perhaps she’ll think I
+> tried to poison her. Mrs. Lynde says she knows an orphan girl who tried
+> to poison her benefactor. But the liniment isn’t poisonous. It’s meant
+> to be taken internally--although not in cakes. Won’t you tell Mrs. Allan
+> so, Marilla?”
+>
+> “Suppose you jump up and tell her so yourself,” said a merry voice.
+>
+> Anne flew up, to find Mrs. Allan standing by her bed, surveying her with
+> laughing eyes.
+>
+> “My dear little girl, you mustn’t cry like this,” she said, genuinely
+> disturbed by Anne’s tragic face. “Why, it’s all just a funny mistake
+> that anybody might make.”
+>
+> “Oh, no, it takes me to make such a mistake,” said Anne forlornly. “And
+> I wanted to have that cake so nice for you, Mrs. Allan.”
+>
+> “Yes, I know, dear. And I assure you I appreciate your kindness and
+> thoughtfulness just as much as if it had turned out all right. Now,
+> you mustn’t cry any more, but come down with me and show me your flower
+> garden. Miss Cuthbert tells me you have a little plot all your own. I
+> want to see it, for I’m very much interested in flowers.”
+>
+> Anne permitted herself to be led down and comforted, reflecting that it
+> was really providential that Mrs. Allan was a kindred spirit. Nothing
+> more was said about the liniment cake, and when the guests went away
+> Anne found that she had enjoyed the evening more than could have been
+> expected, considering that terrible incident. Nevertheless, she sighed
+> deeply.
+>
+> “Marilla, isn’t it nice to think that tomorrow is a new day with no
+> mistakes in it yet?”
+>
+> “I’ll warrant you’ll make plenty in it,” said Marilla. “I never saw your
+> beat for making mistakes, Anne.”
+>
+> “Yes, and well I know it,” admitted Anne mournfully. “But have you ever
+> noticed one encouraging thing about me, Marilla? I never make the same
+> mistake twice.”
+>
+> “I don’t know as that’s much benefit when you’re always making new
+> ones.”
+>
+> “Oh, don’t you see, Marilla? There must be a limit to the mistakes one
+> person can make, and when I get to the end of them, then I’ll be through
+> with them. That’s a very comforting thought.”
+>
+> “Well, you’d better go and give that cake to the pigs,” said Marilla.
+> “It isn’t fit for any human to eat, not even Jerry Boute.”
+
+### Too excited to sleep:
+
+Wednesday morning arrives and Anne gets up at sunrise because she is too excited to sleep and she has caught a severe cold in the head from dabbling in the spring the evening before but nothing short of pneumonia could have quenched her interest in cooking that morning. She makes her cake after breakfast and shuts the oven door and draws a long breath. The detail of the cold is the hidden fuse of the whole catastrophe because a girl with a blocked nose cannot smell what she is pouring into her cake. The library honours Anne's excitement because a girl who rises at dawn to bake for someone she admires is pouring her longing for connection into flour and eggs. A reader can picture the small figure at the stove with a red nose and a pounding heart because Montgomery makes the morning shine with hope.
+
+### What if that cake doesn't rise:
+
+Anne asks Marilla whether the cake will rise and worries that the baking powder may be bad because Mrs. Lynde says you can never be sure of good baking powder nowadays when everything is so adulterated and that the Government ought to take the matter up. Marilla answers that they will have plenty without it. The worry is the funniest anxiety spiral in the chapter because a girl moves from her own cake to the purity of baking powder to the failures of the Tory Government in three breaths. The library reads the worry as a picture of a girl who has learned that things often go wrong because an orphan who has lived in uncertain homes may expect every good thing to collapse. Marilla's plenty without it is the steadiest line in the scene because a guardian who reminds a worried girl that there will be enough food either way is offering the calm of a secure home.
+
+### Light and feathery as golden foam:
+
+The cake rises and leaves the oven as light and feathery as golden foam and Anne flushed with delight claps it together with layers of ruby jelly and in her imagination sees Mrs. Allan eating it and perhaps asking for another piece. The image of golden foam is the most joyful picture in the chapter because a girl's first great success at baking looks like sunlight. The library honours the daydream of Mrs. Allan asking for more because a person who imagines someone she loves enjoying the food she made is imagining a moment of deep connection. The ruby jelly between golden layers is a feast for the eye which means the cake is already a gift of beauty before anyone tastes it. A reader can smell the warm sponge and see the red jelly shining because Montgomery lets the cake triumph completely before the fall.
+
+### It's the eatables that matter:
+
+Anne asks whether she may decorate the table with ferns and wild roses and Marilla sniffs that it is all nonsense and that in her opinion it is the eatables that matter and not decorations. Anne mentions that Mrs. Barry decorated her table and the minister said it was a feast for the eye as well as the palate and Marilla quite determined not to be outdone tells her to do as she likes but to leave room for the dishes. The exchange is the most clever manoeuvre in the chapter because Anne uses a little of the wisdom of the serpent to win her roses by appealing to Marilla's pride. The library reads Marilla's eatables that matter as a fair point about food because the first need at any table is enough to eat. The library also honours Anne's roses because a table that feeds the eye and the heart as well as the stomach is a table where people feel welcomed and seen.
+
+### Matthew talked to the minister:
+
+Matthew is at the table having been coaxed into the party by means that goodness and Anne alone know and he had been so shy and nervous that Marilla had given him up in despair but Anne took him in hand so successfully that he sits in his best clothes and white collar and talks to the minister not uninterestingly. He never says a word to Mrs. Allan. The detail is the tenderest triumph in the chapter because a painfully shy old farmer sits at a tea party and talks because a girl he loves helped him find his courage. The library honours Anne's gift for bringing Matthew out because a person who helps a shy person into conversation is giving him one of the deepest needs the library tracks. Matthew's silence toward Mrs. Allan shows that his courage has limits which means Anne's help opened one door and left another closed for another day.
+
+### Anne made it on purpose for you:
+
+Everything goes merry as a marriage bell until Anne's layer cake is passed and Mrs. Allan who has already been served a bewildering variety declines it. Marilla sees the disappointment on Anne's face and says smilingly that Mrs. Allan must take a piece because Anne made it on purpose for her and Mrs. Allan laughs and helps herself to a plump triangle as do the minister and Marilla. Marilla's intervention is the most loving act in the scene because a stern woman notices a girl's face fall and speaks up for her. The library honours the act because a guardian who makes sure a girl's gift is received is protecting the girl's heart in front of guests. The irony is that Marilla's kindness is exactly what serves the liniment to the minister's wife which means love and disaster arrive on the same plate.
+
+### Steadily ate away at it:
+
+Mrs. Allan takes a mouthful and a most peculiar expression crosses her face but she says not a word and steadily eats away at it. Marilla sees the expression and quickly tastes the cake. Mrs. Allan's silent eating is the bravest kindness in the chapter because a guest who tastes something dreadful keeps eating rather than embarrass a girl who baked for her. The library honours the kindness and also notices the cost because a person who swallows something unpleasant to spare another's feelings is putting the other person's heart above her own stomach. The peculiar expression is the funniest detail of the scene because a minister's wife's face says everything while her mouth says nothing.
+
+### Anodyne Liniment:
+
+Marilla exclaims at Anne and asks what on earth she put in the cake and Anne cries that she used nothing but what the recipe said and when Marilla tells the minister not to eat it Anne tastes it and turns scarlet and says she used vanilla and blames the baking powder. Marilla sends her for the vanilla bottle and smells it and says that Anne has flavoured the cake with Anodyne Liniment because Marilla broke the liniment bottle the week before and poured what was left into an old vanilla bottle. Marilla says she supposes it is partly her fault because she should have warned Anne but asks why Anne could not have smelled it. The discovery is the comic climax of the chapter because the golden cake turns out to be flavoured with a household medicine for aches. The library honours Marilla's admission that the mistake was partly hers because a grown person who shares the blame for an accident lifts some of the weight from a girl who believes she has failed alone.
+
+### I'm disgraced forever:
+
+Anne dissolves into tears under the double disgrace and cries that she could not smell it because she had such a cold and flees to her room in the gable and throws herself on the bed and weeps as one who refuses to be comforted. When a step sounds on the stairs she sobs without looking up that she is disgraced forever and will never live it down and will be pointed at as the girl who flavoured a cake with anodyne liniment and that the boys at school will never get over laughing. The speech is the most dramatic despair in the chapter because a girl turns one spoiled cake into a lifetime of public shame. The library honours the despair as real because a girl who has been unwanted in household after household may feel that every mistake could prove she does not belong. The phrase pointed at shows the depth of the fear because a person who imagines being pointed at in the street is imagining being cut off from the whole community.
+
+### An orphan girl who tried to poison her benefactor:
+
+Anne begs Marilla not to make her wash the dishes and says she cannot ever look Mrs. Allan in the face again and that perhaps Mrs. Allan will think she tried to poison her because Mrs. Lynde says she knows an orphan girl who tried to poison her benefactor. Anne adds that the liniment is not poisonous because it is meant to be taken internally although not in cakes. The fear is the darkest thread in the comedy because gossip has taught an orphan girl that people like her are suspected of trying to kill the people who take them in. The library names the harm in Mrs. Lynde's story plainly because a tale about a dangerous orphan teaches every orphan who hears it that her place in a home depends on never being suspected of anything. The library honours Anne's anxious explanation that the liniment is harmless because a girl defending herself against a charge nobody has made shows how deeply she fears being cast out.
+
+### A funny mistake that anybody might make:
+
+A merry voice says suppose Anne jumps up and tells Mrs. Allan so herself and Anne flies up to find Mrs. Allan standing by her bed with laughing eyes and genuinely disturbed by Anne's tragic face. Mrs. Allan tells her not to cry like this because it is all just a funny mistake that anybody might make and that she appreciates Anne's kindness as much as if the cake had turned out right and asks Anne to show her the flower garden. The visit is the most healing moment in the chapter because the person Anne feared most climbs the stairs to comfort her. The library honours Mrs. Allan's words because a person who says that anybody might make the same mistake is telling a frightened girl that she belongs inside the circle of ordinary people. The invitation to see the garden is the deepest gift in the scene because Mrs. Allan offers Anne something to share and talk about which turns a moment of shame into the beginning of a friendship.
+
+### A new day with no mistakes in it yet:
+
+When the guests are gone Anne sighs and says to Marilla that it is nice to think that tomorrow is a new day with no mistakes in it yet. Marilla says she will warrant Anne will make plenty in it and Anne admits it but says that she never makes the same mistake twice and that there must be a limit to the mistakes one person can make and when she reaches the end of them she will be through with them. The line about a new day is the most quoted line in the book and the most hopeful line in the chapter because a girl who wept that she was disgraced forever wakes into the thought that every morning begins clean. The library honours the thought because a person who can see tomorrow as fresh has found a way to carry shame without being crushed by it. Anne's theory of a limit to mistakes is the funniest piece of comforting logic in the chapter because a girl decides that every error she makes brings her closer to running out of errors.
+
+### Give that cake to the pigs:
+
+Marilla tells Anne to go and give the cake to the pigs because it is not fit for any human to eat not even Jerry Boute. Jerry Boute is the hired boy who works on the farm at Green Gables. The line is the sharpest jab in the chapter because Marilla ranks the hired farm boy below every other human being at the table as the last person who might be expected to eat spoiled food. The library names the jab plainly because a joke that places a working boy at the bottom of the human ladder teaches everyone who hears it that hired help deserves the worst. The library also notes that the cake goes on to feed the pigs which means even a ruined dish returns to the farm as food and nothing is wholly wasted.
+
+### A rehearsal in the gable chamber:
+
+*An invented rehearsal of the moment Anne flees to her room*
+
+In this invented version Marilla follows Anne up the stairs before Mrs. Allan can and sits on the edge of the bed and puts a hand on Anne's back. Marilla says that the broken liniment bottle was her own carelessness and that she will tell Mrs. Allan so herself and that Anne made the finest-looking cake Marilla has seen in that kitchen in thirty years. Anne turns her wet face up and asks whether Marilla will send her back to the orphanage and Marilla says firmly that nobody at Green Gables is sent away for a cake. Mrs. Allan arrives at the door and the three of them laugh until Anne's cold makes her sneeze and Marilla brings up a cup of tea for everyone and they drink it sitting on the bed.
+
+### The flourishing game at Green Gables:
+
+An orphan girl who fears losing her home bakes a cake for a woman she adores and the cake is ruined by a mislabelled bottle which means the scene can be played as a flourishing game where the goal is that Anne keeps her secure place at Green Gables and finds a friend in Mrs. Allan and that Matthew keeps his new courage and that everyone at the table is fed and that the hired boy is respected and where the opponents are a mislabelled bottle and a head cold and a village gossip who tells stories about dangerous orphans and Anne's own fear of being pointed at forever and a household habit of ranking hired help at the bottom.
+
+**The opening score:** Food scores high because the table is full and the cake is golden. Shelter scores high and fragile in Anne's own heart because she knows she was once almost sent back. Deep conversation scores middling because Anne adores Mrs. Allan from a distance and Matthew talks to the minister for the first time.
+
+**The book's first turn:** The opponent is the hidden liniment and the head cold that keeps Anne from smelling it. Marilla's answer is to make sure Mrs. Allan takes a piece so that Anne's gift is received. Mrs. Allan's answer is to eat it in silence to spare Anne.
+
+**The book's second turn:** Marilla discovers the liniment and Anne's shame drives her to her room in tears. Marilla's answer is to admit that the mistake was partly hers. Anne's fear counters with the gossip about orphans who poison their benefactors.
+
+**The book's third turn:** Mrs. Allan climbs the stairs laughing and calls it a funny mistake that anybody might make and asks to see the garden. Anne's answer is to accept the comfort and enjoy the evening. Anne ends the night with the thought that tomorrow has no mistakes in it yet.
+
+**An invented turn:** In this invented turn Mrs. Lynde hears about the liniment cake the next morning and begins telling everyone in Avonlea that the Cuthberts' orphan nearly poisoned the minister's wife. The opponent adapts because gossip spreads faster than the truth which means Anne's fear of being pointed at begins to happen.
+
+**Mrs. Lynde's invented counter and the answer:** The invented answer is that Mrs. Allan tells the whole story herself from the pulpit steps after Sunday service laughing at her own peculiar expression and says that she has never been so touched by a cake in her life. The congregation laughs with her and the story becomes a funny tale about kindness instead of a warning about orphans.
+
+**A third invented turn:** In this invented turn some boys at school chant liniment cake at Anne in the playground which means the opponent becomes the mockery she feared. The invented answer is that Anne laughs along and announces that she will bring a second cake on Friday made with real vanilla and that anyone who chanted must taste it first and the boys line up for cake.
+
+**The closing score:** In the book nothing more is said about the liniment cake at the tea and Mrs. Allan becomes one of Anne's dearest friends and teaches her Sunday school class. Anne goes on making new mistakes and never the same one twice and grows up at Green Gables secure in Marilla's and Matthew's love. The open needs in the closing score belong to Jerry Boute who was ranked below every human at the table and to every orphan who hears that people like her are suspected of poison.
+
+### An evil genius and a speaker at a neighbourhood potluck:
+
+*An invented conversation at a present-day neighbourhood potluck where a new neighbour's homemade cake turns out to have been made with salt instead of sugar*
+
+**The evil genius:** "Did you see her face when the pastor bit into that cake? I got it on video. It's hilarious. I'm posting it to the neighbourhood page."
+
+**The speaker:** "Hilarious is a soft way of saying you would put a new neighbour's worst moment in front of every family on this street. She just moved here and has nobody to stand up for her yet."
+
+**The evil genius:** "People deserve to know. It's about food safety. Somebody could have gotten sick."
+
+**The speaker:** "I care about everyone's safety and nobody here is in danger from a salty cake. A video of a stranger's face teaches the street nothing about food safety. A quiet word to her that the containers got mixed up teaches her the one thing she needs to know."
+
+**The evil genius:** "Fine. I'll blur the pastor's face. Just a short clip. Just a cake fail."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. A cake fail clip ends with every neighbour knowing whose kitchen it was by tomorrow morning. I am going to tell her that my own first pie had a whole cup of salt in it and ask whether she would like to bake with me next week and we have plenty of other food to spare tonight so I am packing the leftovers for the family on the corner whose father lost his job."
+
+**The evil genius:** "When I brought my first casserole to this potluck years ago people laughed and somebody called it dog food. I never brought anything again."
+
+**The speaker:** "That sounds lonely and humiliating and I am sorry they said that. You know exactly how she will feel if she hears laughter tonight and that understanding is a gift. Help me carry the leftovers to the corner house and tell me what was in that casserole because I would like to try making it."
+
+### Through Marilla's side:
+
+Here is a possibility drawn from what the book shows of Marilla: Marilla may be a woman who spent most of her life in a quiet house with her shy brother and who never expected to raise a girl and who shows her love through practical care because tender words do not rise easily to her tongue. A guess about her quick defence of Anne's cake is that a woman who saw Anne's face fall may have felt a protective love so strong that it surprised her. Her admission that the liniment was partly her fault suggests a woman who knows how heavy a mistake feels on a girl's shoulders and who wants to carry part of it. Every possibility shows a gruff and loving woman whose need for deep conversation with the girl she is raising was beginning to be met in small moments like a whispered admission at a tea table.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches the cake rise like golden foam might predict that it will be the triumph of the tea. A reader who remembers Anne's cold might predict that something will go wrong with the flavour.
+
+**An alternative route:** In a gentler invented branch Marilla labels the old vanilla bottle liniment in large letters the week before and Anne's cake is perfect and Mrs. Allan asks for a second piece. Anne glows with joy and the evening ends with Mrs. Allan asking her to help bake for the church social.
+
+**What really happens:** The liniment ruins the cake and Mrs. Allan eats it in silence and Anne flees in tears and Mrs. Allan climbs the stairs to comfort her. The disaster begins a friendship that a perfect cake might never have started.
+
+**Comparing the energies:** The gentle branch is sweet and tidy because a successful cake earns a polite compliment. The real route is mortifying and tender because a ruined cake opens a door to a kindness deep enough to turn a girl's shame into a new day.
+
+### A plate on the pantry shelf:
+
+The kitchen at Green Gables is dark after the guests have gone and the pigs have had their unusual supper. I picture an old vanilla bottle on the pantry shelf with a new paper label pasted over the old one in Marilla's firm handwriting reading LINIMENT and beside it a clean cake plate waiting for tomorrow.
+
+Source: Anne of Green Gables by L. M. Montgomery (1908) chapter 21 from Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45 with a local copy in [the source texts folder](../source-texts/anne-of-green-gables.txt).
 
 
 ---
@@ -36572,6 +37624,282 @@ Pistol at the top of this page begs for the life of his old friend Bardolph, who
 **Prediction and alternative route:** A reader who heard Henry promise that "nothing taken but paid for" in the French villages might predict a king who would treat surrendered men with the same restraint, and instead fear in the battle's chaos produced the order to kill them. An alternative route could have one captain, perhaps Fluellen, who loved to argue about the rules of war, step up and say, "Sire, it is expressly against the law of arms," so Henry pauses long enough to learn that the trumpet was only scattered men, and the prisoners live to be ransomed. What really happened is that the prisoners were killed, the camp boys were killed by the other side, Henry won the battle and the princess, and Pistol walked home alone to England, his friends Bardolph and Nym hanged and the woman he loved dead of sickness in a hospital, saying he would steal and lie and pretend his scars were earned in the wars.
 
 Source: William Shakespeare, King Henry V (about 1599), Act 3, Scene 6, and Act 4, Scenes 6 and 7, Project Gutenberg ebook 1521 at https://www.gutenberg.org/ebooks/1521, with a local copy in [the source texts folder](../source-texts/king-henry-v.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-henry-v-if-you-can-mock-a-leek.md
+
+# If you can mock a leek
+
+**Emotional energy:** Pungent and cudgel-loud and bruised under the laughter because a Welsh captain wears a leek in his cap a day after a swaggering ensign mocked him for it and then corners the braggart in the English camp and beats him with a stick between every polite request until the braggart chews a raw leek with a bleeding head while the captain courteously offers more sauce and a coin to heal his skull and the braggart swears that all hell shall stir for this and is left alone in a foreign country with his friends hanged and his pride in pieces.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs at Fluellen's elaborate courtesy and Pistol's thunderous oaths and also names plainly that a man was beaten over the head with a cudgel and forced to eat and that the beating answered a real wound because Pistol had mocked a man's language and the symbol of his people. Each section follows what Fluellen and Pistol and Gower needed and how a quarrel about a vegetable carried the hurt of a man whose speech was laughed at and the grief of a man whose friends were dead.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Why wear you your leek today](#why-wear-you-your-leek-today)
+3. [Bread and salt yesterday](#bread-and-salt-yesterday)
+4. [Swelling like a turkey-cock](#swelling-like-a-turkey-cock)
+5. [I am qualmish at the smell of leek](#i-am-qualmish-at-the-smell-of-leek)
+6. [There is one goat for you](#there-is-one-goat-for-you)
+7. [Eat your victuals](#eat-your-victuals)
+8. [If you can mock a leek](#if-you-can-mock-a-leek-1)
+9. [Good for your green wound](#good-for-your-green-wound)
+10. [Quiet thy cudgel](#quiet-thy-cudgel)
+11. [A groat to heal your pate](#a-groat-to-heal-your-pate)
+12. [All hell shall stir for this](#all-hell-shall-stir-for-this)
+13. [He could not speak English in the native garb](#he-could-not-speak-english-in-the-native-garb)
+14. [A rehearsal in the English camp](#a-rehearsal-in-the-english-camp)
+15. [The flourishing game in the English camp](#the-flourishing-game-in-the-english-camp)
+16. [An evil genius and a speaker in a warehouse lunchroom](#an-evil-genius-and-a-speaker-in-a-warehouse-lunchroom)
+17. [Through Pistol's side](#through-pistols-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [A leek on a camp stool](#a-leek-on-a-camp-stool)
+
+---
+
+## The passage:
+
+**William Shakespeare · *King Henry V* · Act V Scene 1 · The English camp in France**
+
+King Henry V of England has invaded France to claim its crown and has won a great battle at Agincourt and the English army is waiting in France while peace is arranged. Fluellen is a Welsh captain who loves the old rules of war and speaks English with a strong Welsh accent which Shakespeare writes out phonetically. The leek is the badge of Wales which Welsh people wear on Saint David's Day to honour the patron saint of their country and the old tradition says Welsh soldiers once wore leeks in battle. Pistol is a swaggering ensign from the taverns of London who speaks in grand borrowed phrases from old plays. During the campaign his old drinking companions Bardolph and Nym were hanged for stealing and the boy who served them was killed when the French attacked the English baggage camp. Gower is an English captain and a friend of Fluellen's.
+
+[Read lines 4286–4401 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-v.txt#L4286-L4401) · [Project Gutenberg 1521](https://www.gutenberg.org/ebooks/1521)
+
+> GOWER.
+> Nay, that’s right; but why wear you your leek today?
+> Saint Davy’s day is past.
+>
+> FLUELLEN.
+> There is occasions and causes why and wherefore in all things. I will
+> tell you ass my friend, Captain Gower. The rascally, scald, beggarly,
+> lousy, pragging knave, Pistol, which you and yourself and all the world
+> know to be no petter than a fellow, look you now, of no merits, he is
+> come to me and prings me pread and salt yesterday, look you, and bid me
+> eat my leek. It was in a place where I could not breed no contention
+> with him; but I will be so bold as to wear it in my cap till I see him
+> once again, and then I will tell him a little piece of my desires.
+>
+>  Enter Pistol.
+>
+> GOWER.
+> Why, here he comes, swelling like a turkey-cock.
+>
+> FLUELLEN.
+> ’Tis no matter for his swellings nor his turkey-cocks. God pless you,
+> Anchient Pistol! you scurvy, lousy knave, God pless you!
+>
+> PISTOL.
+> Ha! art thou bedlam? Dost thou thirst, base Trojan,
+> To have me fold up Parca’s fatal web?
+> Hence! I am qualmish at the smell of leek.
+>
+> FLUELLEN.
+> I peseech you heartily, scurfy, lousy knave, at my desires, and my
+> requests, and my petitions, to eat, look you, this leek. Because, look
+> you, you do not love it, nor your affections and your appetites and
+> your digestions does not agree with it, I would desire you to eat it.
+>
+> PISTOL.
+> Not for Cadwallader and all his goats.
+>
+> FLUELLEN.
+> There is one goat for you. [_Strikes him._] Will you be so good, scald
+> knave, as eat it?
+>
+> PISTOL.
+> Base Trojan, thou shalt die.
+>
+> FLUELLEN.
+> You say very true, scald knave, when God’s will is. I will desire you
+> to live in the mean time, and eat your victuals. Come, there is sauce
+> for it. [_Strikes him._] You call’d me yesterday mountain-squire; but I
+> will make you today a squire of low degree. I pray you, fall to; if you
+> can mock a leek, you can eat a leek.
+>
+> GOWER.
+> Enough, captain; you have astonish’d him.
+>
+> FLUELLEN.
+> I say, I will make him eat some part of my leek, or I will peat his
+> pate four days. Bite, I pray you; it is good for your green wound and
+> your ploody coxcomb.
+>
+> PISTOL.
+> Must I bite?
+>
+> FLUELLEN.
+> Yes, certainly, and out of doubt and out of question too, and
+> ambiguities.
+>
+> PISTOL.
+> By this leek, I will most horribly revenge. I eat and eat, I swear—
+>
+> FLUELLEN.
+> Eat, I pray you. Will you have some more sauce to your leek? There is
+> not enough leek to swear by.
+>
+> PISTOL.
+> Quiet thy cudgel; thou dost see I eat.
+>
+> FLUELLEN.
+> Much good do you, scald knave, heartily. Nay, pray you, throw none
+> away; the skin is good for your broken coxcomb. When you take occasions
+> to see leeks hereafter, I pray you, mock at ’em; that is all.
+>
+> PISTOL.
+> Good.
+>
+> FLUELLEN.
+> Ay, leeks is good. Hold you, there is a groat to heal your pate.
+>
+> PISTOL.
+> Me a groat!
+>
+> FLUELLEN.
+> Yes, verily and in truth you shall take it; or I have another leek in
+> my pocket, which you shall eat.
+>
+> PISTOL.
+> I take thy groat in earnest of revenge.
+>
+> FLUELLEN.
+> If I owe you anything I will pay you in cudgels. You shall be a
+> woodmonger, and buy nothing of me but cudgels. God be wi’ you, and keep
+> you, and heal your pate.
+>
+>  [_Exit._]
+>
+> PISTOL.
+> All hell shall stir for this.
+>
+> GOWER.
+> Go, go; you are a couterfeit cowardly knave. Will you mock at an
+> ancient tradition, begun upon an honourable respect, and worn as a
+> memorable trophy of predeceased valour, and dare not avouch in your
+> deeds any of your words? I have seen you gleeking and galling at this
+> gentleman twice or thrice. You thought, because he could not speak
+> English in the native garb, he could not therefore handle an English
+> cudgel. You find it otherwise; and henceforth let a Welsh correction
+> teach you a good English condition. Fare ye well.
+
+### Why wear you your leek today:
+
+Gower asks Fluellen why he is wearing his leek today when Saint David's day is past and Fluellen answers that there are occasions and causes why and wherefore in all things. The question is the opening of the comedy because a leek worn after its holiday has a story behind it and Fluellen is about to tell it with the loving fussiness of a man who explains every reason three ways. The library honours the leek as a badge of belonging because a symbol worn in a foreign country far from home reminds a soldier of the people and the land he loves. Fluellen's phrase occasions and causes why and wherefore is the funniest stack of words in the opening because a man who never uses one word where four will do is warming up for a long revenge. A reader can picture the green leek drooping from the cap of a proud captain in a muddy camp because Shakespeare makes the vegetable the centre of the scene.
+
+### Bread and salt yesterday:
+
+Fluellen tells Gower that Pistol whom he calls a rascally beggarly lousy bragging knave brought him bread and salt yesterday and bid him eat his leek and that it was in a place where Fluellen could not start a quarrel but that he will wear the leek in his cap until he sees Pistol again and tell him a little piece of his desires. The bread and salt were a mocking offer of seasoning because Pistol meant that Fluellen should eat the badge of his own country like a common vegetable. The library names the insult plainly because a person who mocks the symbol another person wears to honour his homeland is mocking the people and the history behind the symbol. Fluellen's restraint in the moment shows a man who held his anger because the place was wrong which means he carried the hurt overnight and planned the answer. The phrase a little piece of my desires is the most ominous politeness in the scene because the courteous words hide a cudgel.
+
+### Swelling like a turkey-cock:
+
+Gower sees Pistol approaching and says he is swelling like a turkey-cock and Fluellen says it is no matter for his swellings nor his turkey-cocks and greets Pistol with God bless you Ancient Pistol you scurvy lousy knave God bless you. The greeting is the funniest mixture in the scene because a blessing and an insult arrive in the same breath. The library notices the turkey-cock image because a man who puffs himself up to look large is often a man who feels small inside and Pistol's swagger may be armour over fear. The library reads Fluellen's blessing wrapped in insults as a picture of anger that wants to stay polite because a man raised on courtesy may keep its forms even while he prepares to strike. A reader can picture Pistol's chest pushed out and his chin raised and the turkey wattle of his pride wobbling because Gower's image makes the swagger visible.
+
+### I am qualmish at the smell of leek:
+
+Pistol asks whether Fluellen is mad and whether he thirsts to have Pistol cut the thread of his life and tells him to go away because Pistol is qualmish at the smell of leek. Fluellen begs him heartily to eat the leek because Pistol does not love it and his affections and appetites and digestions do not agree with it. Pistol answers that he would not eat it for Cadwallader and all his goats which is a sneer at an ancient Welsh king and at the goats of the Welsh hills. The exchange is the most absurd negotiation in the scene because one man's reason for refusing to eat is the exact reason the other man gives for insisting. The library names Pistol's line about goats plainly because a man who sneers at a people's ancient king and their farm animals is mocking their whole history with one word.
+
+### There is one goat for you:
+
+Fluellen says there is one goat for you and strikes Pistol and asks whether he will be so good as to eat the leek. The blow is the turning point of the scene because a quarrel of words becomes a beating. The library names the violence plainly because a stick brought down on a man's head can split the skin and crack the skull and leave a person dizzy and bleeding. The joke one goat for you turns the blow into a gift which means Fluellen gives Pistol a goat of the kind Pistol mocked in the form of a cudgel. The library never validates the blow and also notices the hurt that raised the stick because a man whose language and homeland were mocked in front of others reached for the oldest and worst answer there is.
+
+### Eat your victuals:
+
+Pistol says base Trojan thou shalt die and Fluellen answers that Pistol says very true when God's will is but that in the meantime he desires Pistol to live and eat his victuals and strikes him again saying that there is sauce for it. The phrase eat your victuals is the most unhinged courtesy in the scene because a man being beaten is invited to dinner with the beating as the sauce. The library names the forced eating plainly because a person made to eat under threat of more blows has lost control over his own mouth and his own body. Fluellen's answer to Pistol's death threat is calm because he turns the threat back into a reminder that every person dies when God wills which means the Welsh captain answers a threat of killing with a sermon and a stick. The library honours the wish that Pistol should live even while naming the blows because the scene keeps both men alive and the wish to keep an enemy alive is the seed of a better answer.
+
+### If you can mock a leek:
+
+Fluellen says that Pistol called him a mountain-squire yesterday but that he will make Pistol a squire of low degree today and tells him to fall to because if you can mock a leek you can eat a leek. The line is the title of this page and the moral of the whole scene because Fluellen makes the man who mocked a symbol swallow it. The library reads the line two ways because a person who mocks something should be willing to face it up close and also because forcing a person to swallow his words with a stick in the air teaches fear and not respect. The insult mountain-squire was a sneer at Welsh people as poor hill farmers pretending to be gentlemen which means Pistol mocked Fluellen's class and his country at once. The library names the mockery and the forced eating plainly as two harms which means the scene holds a wounded man and a beaten man and no winner.
+
+### Good for your green wound:
+
+Gower says enough and that Fluellen has astonished him and Fluellen says he will make Pistol eat some part of the leek or beat his head four days and tells him to bite because the leek is good for his green wound and his bloody coxcomb. Pistol asks must I bite and Fluellen says yes certainly and out of doubt and out of question too and ambiguities. Gower's enough is the one voice of restraint in the scene because a friend who sees the beating go too far says so plainly. The phrase good for your green wound is the most twisted kindness in the passage because a man who opened the wound recommends the leek as medicine for it. Pistol's small question must I bite is the most human line he speaks because the swaggering voice shrinks to a plea when a man realises he has no way out.
+
+### Quiet thy cudgel:
+
+Pistol says by this leek he will most horribly revenge and then says I eat and eat I swear and Fluellen asks whether he will have some more sauce to his leek because there is not enough leek to swear by. Pistol says quiet thy cudgel thou dost see I eat. The phrase quiet thy cudgel is the saddest line in the scene because a man chewing a raw leek with a bleeding head asks the stick to stop. The library names the scene plainly because a person who eats under the threat of a raised stick is eating in terror and no flavour reaches him. Pistol's oath of horrible revenge while he chews shows a man trying to keep a scrap of pride in his mouth alongside the leek which means the beating has planted a new wish for violence instead of ending the old quarrel.
+
+### A groat to heal your pate:
+
+Fluellen tells Pistol to throw none of the leek away because the skin is good for his broken head and that when he sees leeks hereafter he should mock at them and that is all and then offers him a groat to heal his head. Pistol says me a groat and Fluellen says he shall take it or there is another leek in his pocket which Pistol shall eat and Pistol takes the groat in earnest of revenge. A groat is a small silver coin worth fourpence which means Fluellen pays a tiny sum toward the injury he caused. The library reads the coin two ways because a man who pays for the wound he gave is admitting that the wound is real and also because a coin forced on a beaten man under threat of a second leek is one more humiliation. Fluellen says that if he owes Pistol anything he will pay him in cudgels which means the courtesy and the threat stay tangled together to the very end.
+
+### All hell shall stir for this:
+
+Fluellen leaves with God be with you and keep you and heal your head and Pistol says all hell shall stir for this. The line is the emptiest threat in the scene because a man alone with a bleeding head and a leek in his stomach promises an army of devils. The library hears the line as a cry of humiliation because a person who has been beaten in front of a witness may reach for the biggest words he knows to cover the smallness he feels. The library names the threat plainly as a wish for harm and also notes that Pistol has no power to make hell stir which means his rage has nowhere to go but inward. A reader can feel the cold air of the camp around a lone figure holding his head because Shakespeare leaves Pistol with nobody on his side.
+
+### He could not speak English in the native garb:
+
+Gower tells Pistol that he is a counterfeit cowardly knave and asks whether he dares mock an ancient tradition begun upon an honourable respect and worn as a memorable trophy of past valour and says he has seen Pistol jeering at Fluellen twice or three times. Gower says that Pistol thought that because Fluellen could not speak English in the native way he could not handle an English cudgel and that he has found otherwise and that a Welsh correction should teach him good English manners. The speech names the real root of the quarrel plainly because Pistol mocked Fluellen for his accent and assumed that a man who speaks differently must be weaker. The library honours Gower's defence of Fluellen's tradition because a friend who stands up for another man's heritage is meeting the deepest need under the whole scene which is the need to be respected for who one is. The library sets aside the cudgel as the teacher because a lesson in manners taught with a stick teaches the stick and not the manners.
+
+### A rehearsal in the English camp:
+
+*An invented rehearsal of the moment Pistol mocks Fluellen with bread and salt*
+
+In this invented version Pistol holds out bread and salt and tells Fluellen to eat his leek and Fluellen takes the bread and breaks it and offers half back to Pistol. Fluellen says that the leek is worn for the Welsh soldiers who died long ago in a garden full of leeks and asks Pistol whether he has anything he wears for friends he has lost. Pistol opens his mouth for a grand speech and no words arrive and then says in his ordinary voice that Bardolph and Nym were hanged and the boy was killed with the luggage and that he has nothing to wear for them. Fluellen pulls a second leek from his pocket and gives it to Pistol and says that a man may wear a leek for any friend he has lost and the two of them sit on a camp stool and eat the bread with salt.
+
+### The flourishing game in the English camp:
+
+A Welsh captain whose language and homeland were mocked beats the mocker with a cudgel and forces him to eat a raw leek which means the scene can be played as a flourishing game where the goal is that Fluellen is respected in his language and his heritage and that Pistol is fed and unhurt and finds a listener for the grief of his dead friends and that both men return home to food and shelter after the war and where the opponents are mockery of a man's accent and people and a cudgel used as a teacher and a soldier's poverty and grief that turn into swagger and threats.
+
+**The opening score:** Food and shelter score low to middling for both men because they are soldiers in a camp in a foreign country. Deep conversation scores near nothing because Pistol has lost every friend he had and Fluellen has been mocked by the one man who visited him with bread.
+
+**The book's first turn:** Pistol's tool was mockery of the leek and of Fluellen's speech. Fluellen's answer was patience for a day while he planned. Fluellen then wears the leek in his cap as a challenge.
+
+**The book's second turn:** Pistol repeats the insult with a sneer about goats. Fluellen's answer is a cudgel and forced eating with elaborate courtesy. Gower's answer is a plain enough that Fluellen ignores.
+
+**The book's third turn:** Pistol eats and swears revenge and takes the groat. Gower names the real wound that Pistol mocked a man's accent and tradition. Pistol is left alone swearing that all hell shall stir.
+
+**An invented turn:** In this invented turn Gower takes Pistol to the surgeon's tent to have his head bound and sits with him while the surgeon works. Pistol's own pride is the counter because he tells the surgeon the wound was given by ten Frenchmen which means the opponent is a habit of lying to cover shame.
+
+**Pistol's invented counter and the answer:** The invented answer is that Gower says quietly that he saw the whole thing and that nobody in the tent will think less of Pistol for telling the truth. Pistol is silent for a long time and then says that he mocked Fluellen because the Welshman reminded him of the boy who used to laugh at Pistol's speeches and who is dead now.
+
+**A third invented turn:** In this invented turn Fluellen hears that Pistol is in the surgeon's tent and walks there with his cudgel which means the opponent becomes Fluellen's anger returning. The invented answer is that Gower meets Fluellen at the tent door and tells him about the dead boy and Fluellen sets the cudgel against the tent pole and goes in and says that he too has buried friends in France and that he would like to hear about the boy.
+
+**The closing score:** In the book Pistol stays alone after Gower leaves and resolves to steal his way back to England and to stick patches on his cudgel scars and swear he got them in the French wars. King Henry makes peace with France and wins the hand of the French princess Katharine. Fluellen's leek is respected by the end of the scene but Pistol leaves the play hungry for revenge and with no friend left alive. The open needs in the closing score belong to Pistol whose grief was never heard and to every soldier whose language was mocked in a camp far from home.
+
+### An evil genius and a speaker in a warehouse lunchroom:
+
+*An invented conversation in a present-day warehouse lunchroom where a worker has been mocked for days by a coworker who imitates his accent and calls his home cooking smelly*
+
+**The evil genius:** "Time to teach that guy a lesson. Make him eat his words. Shove your lunch right in his face and let everybody see."
+
+**The speaker:** "Make him eat his words is a soft way of saying grab a man and push food into his face. A shove like that is an assault and it would cost you your job and the paycheck that pays for your rent and your groceries."
+
+**The evil genius:** "Do it for your culture. Your grandmother's recipe deserves respect. You owe it to your whole family."
+
+**The speaker:** "I love that this recipe carries your grandmother's hands and your family's whole history. Nobody honours a grandmother's recipe by smearing it on a stranger. You honour it by sharing it with the people willing to taste it and the people who mocked it can watch."
+
+**The evil genius:** "Fine. Just bump into him so his tray falls. Just a little bump. Nobody can prove anything."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. A little bump ends with a written warning on your record and a man who now has a story to tell about you. I am bringing a container of your grandmother's stew tomorrow and putting it on the break table with a card that says what it is and where it comes from and I am going with you to tell the supervisor in writing about the accent jokes so there is a record."
+
+**The evil genius:** "When I was in school they laughed at my accent every single day and not one teacher said a word. I learned to keep my mouth shut."
+
+**The speaker:** "That sounds lonely and painful and I am sorry nobody spoke up for you. You understand exactly what he is going through and you have the courage to say it now and that courage is a gift. Sit with us at the break table tomorrow and tell me what your mother used to cook."
+
+### Through Pistol's side:
+
+Here is a possibility drawn from what the play shows of Pistol: Pistol may be a man who grew up in the taverns of London learning grand speeches from the actors and who used those speeches to seem large in a world that treated him as small. A guess about his mockery of Fluellen is that a man who has lost Falstaff and Bardolph and Nym and the boy in one campaign may be full of grief that spills out as sneers at anyone who seems to belong somewhere. His oath that all hell shall stir suggests a man with no ordinary words for pain and his plan to fake war wounds shows a man who believes he must lie to be respected. Every possibility shows a soldier whose need for food and a home after the war and deep conversation about the friends he lost went unmet in a camp where his grief turned into mockery and his mockery was answered with a stick.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Fluellen promise to tell Pistol a little piece of his desires might predict a sharp exchange of words. A reader who hears Pistol swear revenge might predict that he will attack Fluellen in the night.
+
+**An alternative route:** In a gentler invented branch Fluellen tells Pistol plainly that the bread and salt hurt him and explains why the leek matters to the Welsh. Pistol shrugs and then asks Fluellen to teach him one sentence in Welsh and the two men are seen drinking together the next evening.
+
+**What really happens:** Fluellen beats Pistol with a cudgel and forces him to eat the leek and gives him a groat for his head. Pistol is left alone swearing revenge and resolves to steal his way home and pass off his cudgel scars as war wounds.
+
+**Comparing the energies:** The gentle branch is quiet and surprising because a man who explains his hurt gives the mocker a chance to become curious. The real route is raucous and bitter because a beating that settles a quarrel on the surface leaves both men angrier and one man alone.
+
+### A leek on a camp stool:
+
+The camp is quiet after Fluellen and Gower walk away and Pistol stands holding his head. I picture a half-eaten leek lying on an upturned camp stool with tooth marks along its white stem and a small silver groat beside it shining in the grey French light.
+
+Source: King Henry V by William Shakespeare (about 1599) act 5 scene 1 from Project Gutenberg ebook 1521 at https://www.gutenberg.org/ebooks/1521 with a local copy in [the source texts folder](../source-texts/king-henry-v.txt).
 
 
 ---
@@ -69580,6 +70908,321 @@ Here is a possibility drawn from what the book shows of Herr Slossenn Boschen: t
 The drawing-room is empty and the piano lid stands open with the sheet music of a German ballad on the stand. I picture a row of hooks in the hall with a single hat left hanging where one guest was too ashamed to ask the servant for it.
 
 Source: Three Men in a Boat (To Say Nothing of the Dog) by Jerome K. Jerome (1889) chapter 8 from Project Gutenberg ebook 308 at https://www.gutenberg.org/ebooks/308 with a local copy in [the source texts folder](../source-texts/three-men-in-a-boat.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/three-men-in-a-boat-rather-have-the-headache.md
+
+# Rather have the headache
+
+**Emotional energy:** Steaming and peel-strewn and gloriously ridiculous because three friends camped on a river island decide to make an Irish stew and peel four potatoes into peanuts and then throw in every scrap left in their hampers from pork pie to cracked eggs to potted salmon while their dog lays a dead water-rat beside the pot as his contribution and the stew turns out to be the finest meal of the trip and then the dog picks a fight with a boiling kettle and is scalded and races three times round the island and then one friend takes out his banjo and the other says he would rather have the headache and the banjo is silenced by howls and flying boots and finally by the police.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with the stew and the kettle and the banjo and also names the boot thrown at a dog and the scalded nose and the man arrested and bound over for practising music at night and the slow discouragement that made him give up the instrument he wanted to learn. Each section follows what George and Harris and the narrator and Montmorency the dog needed and how a feast made of leftovers and a song nobody wanted to hear show two sides of the same hunger.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jerome K. Jerome's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [A good slap-up supper](#a-good-slap-up-supper)
+3. [There was no potato left](#there-was-no-potato-left)
+4. [Scraping ourselves](#scraping-ourselves)
+5. [A lot of room to spare](#a-lot-of-room-to-spare)
+6. [Nothing was wasted](#nothing-was-wasted)
+7. [A dead water-rat in his mouth](#a-dead-water-rat-in-his-mouth)
+8. [Think of the man who first tried German sausage](#think-of-the-man-who-first-tried-german-sausage)
+9. [A taste like nothing else on earth](#a-taste-like-nothing-else-on-earth)
+10. [It up and spit at him](#it-up-and-spit-at-him)
+11. [He would rather have the headache](#he-would-rather-have-the-headache)
+12. [Taking aim at him with a boot](#taking-aim-at-him-with-a-boot)
+13. [Bound over to keep the peace](#bound-over-to-keep-the-peace)
+14. [The same want of sympathy](#the-same-want-of-sympathy)
+15. [A rehearsal on the island](#a-rehearsal-on-the-island)
+16. [The flourishing game on the Shiplake island](#the-flourishing-game-on-the-shiplake-island)
+17. [An evil genius and a speaker in an apartment stairwell](#an-evil-genius-and-a-speaker-in-an-apartment-stairwell)
+18. [Through George's side](#through-georges-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A banjo for sale](#a-banjo-for-sale)
+
+---
+
+## The passage:
+
+**Jerome K. Jerome · *Three Men in a Boat* · Chapter XIV · An island near Shiplake**
+
+Three Men in a Boat is a comic account of a boating holiday on the River Thames told by a narrator called J. who sets out with his friends George and Harris and his fox terrier Montmorency to row upriver from London. The three men sleep in the boat under a canvas cover at night and cook their meals over a fire or a small stove and carry their food in hampers. George works in a bank and Harris is married and the narrator is a writer who claims to suffer from every disease in a medical dictionary except housemaid's knee. Montmorency is a cheerful and quarrelsome little dog who believes every cat and every kettle on the river is an enemy. They have spent the afternoon in the pretty village of Sonning and decide to camp for the night on one of the small islands near Shiplake.
+
+[Read lines 5324–5479 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/three-men-in-a-boat.txt#L5324-L5479) · [Project Gutenberg 308](https://www.gutenberg.org/ebooks/308)
+
+> We roamed about sweet Sonning for an hour or so, and then, it being
+> too late to push on past Reading, we decided to go back to one of the
+> Shiplake islands, and put up there for the night. It was still early
+> when we got settled, and George said that, as we had plenty of time, it
+> would be a splendid opportunity to try a good, slap-up supper. He said
+> he would show us what could be done up the river in the way of cooking,
+> and suggested that, with the vegetables and the remains of the cold
+> beef and general odds and ends, we should make an Irish stew.
+>
+> It seemed a fascinating idea. George gathered wood and made a fire, and
+> Harris and I started to peel the potatoes. I should never have thought
+> that peeling potatoes was such an undertaking. The job turned out to
+> be the biggest thing of its kind that I had ever been in. We began
+> cheerfully, one might almost say skittishly, but our light-heartedness
+> was gone by the time the first potato was finished. The more we peeled,
+> the more peel there seemed to be left on; by the time we had got all
+> the peel off and all the eyes out, there was no potato left—at least
+> none worth speaking of. George came and had a look at it—it was about
+> the size of a pea-nut. He said:
+>
+> “Oh, that won’t do! You’re wasting them. You must scrape them.”
+>
+> So we scraped them, and that was harder work than peeling. They are
+> such an extraordinary shape, potatoes—all bumps and warts and hollows.
+> We worked steadily for five-and-twenty minutes, and did four potatoes.
+> Then we struck. We said we should require the rest of the evening for
+> scraping ourselves.
+>
+> I never saw such a thing as potato-scraping for making a fellow in a
+> mess. It seemed difficult to believe that the potato-scrapings in which
+> Harris and I stood, half smothered, could have come off four potatoes.
+> It shows you what can be done with economy and care.
+>
+> George said it was absurd to have only four potatoes in an Irish stew,
+> so we washed half-a-dozen or so more, and put them in without peeling.
+> We also put in a cabbage and about half a peck of peas. George stirred
+> it all up, and then he said that there seemed to be a lot of room to
+> spare, so we overhauled both the hampers, and picked out all the odds
+> and ends and the remnants, and added them to the stew. There were half
+> a pork pie and a bit of cold boiled bacon left, and we put them in.
+> Then George found half a tin of potted salmon, and he emptied that into
+> the pot.
+>
+> He said that was the advantage of Irish stew: you got rid of such a lot
+> of things. I fished out a couple of eggs that had got cracked, and put
+> those in. George said they would thicken the gravy.
+>
+> I forget the other ingredients, but I know nothing was wasted; and I
+> remember that, towards the end, Montmorency, who had evinced great
+> interest in the proceedings throughout, strolled away with an earnest
+> and thoughtful air, reappearing, a few minutes afterwards, with a dead
+> water-rat in his mouth, which he evidently wished to present as his
+> contribution to the dinner; whether in a sarcastic spirit, or with a
+> genuine desire to assist, I cannot say.
+>
+> We had a discussion as to whether the rat should go in or not.
+> Harris said that he thought it would be all right, mixed up with the
+> other things, and that every little helped; but George stood up for
+> precedent. He said he had never heard of water-rats in Irish stew, and
+> he would rather be on the safe side, and not try experiments.
+>
+> Harris said:
+>
+> “If you never try a new thing, how can you tell what it’s like? It’s
+> men such as you that hamper the world’s progress. Think of the man who
+> first tried German sausage!”
+>
+> It was a great success, that Irish stew. I don’t think I ever enjoyed
+> a meal more. There was something so fresh and piquant about it. One’s
+> palate gets so tired of the old hackneyed things: here was a dish with
+> a new flavour, with a taste like nothing else on earth.
+>
+> And it was nourishing, too. As George said, there was good stuff in
+> it. The peas and potatoes might have been a bit softer, but we all had
+> good teeth, so that did not matter much: and as for the gravy, it was a
+> poem—a little too rich, perhaps, for a weak stomach, but nutritious.
+>
+> We finished up with tea and cherry tart. Montmorency had a fight with
+> the kettle during tea-time, and came off a poor second.
+>
+> Throughout the trip, he had manifested great curiosity concerning
+> the kettle. He would sit and watch it, as it boiled, with a puzzled
+> expression, and would try and rouse it every now and then by growling
+> at it. When it began to splutter and steam, he regarded it as a
+> challenge, and would want to fight it, only, at that precise moment,
+> some one would always dash up and bear off his prey before he could get
+> at it.
+>
+> To-day he determined he would be beforehand. At the first sound
+> the kettle made, he rose, growling, and advanced towards it in a
+> threatening attitude. It was only a little kettle, but it was full of
+> pluck, and it up and spit at him.
+>
+> “Ah! would ye!” growled
+> Montmorency, showing his teeth; “I’ll teach ye to cheek a hard-working,
+> respectable dog; ye miserable, long-nosed, dirty-looking scoundrel, ye.
+> Come on!”
+>
+> And he rushed at that poor little kettle, and seized it by the spout.
+>
+> Then, across the evening stillness, broke a blood-curdling yelp, and
+> Montmorency left the boat, and did a constitutional three times round
+> the island at the rate of thirty-five miles an hour, stopping every now
+> and then to bury his nose in a bit of cool mud.
+>
+> From that day Montmorency regarded the kettle with a mixture of awe,
+> suspicion, and hate. Whenever he saw it he would growl and back at a
+> rapid rate, with his tail shut down, and the moment it was put upon the
+> stove he would promptly climb out of the boat, and sit on the bank,
+> till the whole tea business was over.
+>
+> George got out his banjo after supper, and wanted to play it, but
+> Harris objected: he said he had got a headache, and did not feel strong
+> enough to stand it. George thought the music might do him good—said
+> music often soothed the nerves and took away a headache; and he twanged
+> two or three notes, just to show Harris what it was like.
+>
+> Harris said he would rather have the headache.
+>
+> George has never learned to play the banjo to this day. He has had
+> too much all-round discouragement to meet. He tried on two or three
+> evenings, while we were up the river, to get a little practice, but it
+> was never a success. Harris’s language used to be enough to unnerve any
+> man; added to which, Montmorency would sit and howl steadily, right
+> through the performance. It was not giving the man a fair chance.
+>
+> “What’s he want to howl like that for when I’m playing?” George would
+> exclaim indignantly, while taking aim at him with a boot.
+>
+> “What do you want to play like that for when he is howling?” Harris
+> would retort, catching the boot. “You let him alone. He can’t help
+> howling. He’s got a musical ear, and your playing _makes_ him howl.”
+>
+> Then George tried taking it out with him late at night, and practising
+> round the square. But the inhabitants complained to the police about
+> it, and a watch was set for him one night, and he was captured. The
+> evidence against him was very clear, and he was bound over to keep the
+> peace for six months.
+>
+> He seemed to lose heart in the business after that. He did make one
+> or two feeble efforts to take up the work again when the six months
+> had elapsed, but there was always the same coldness—the same want of
+> sympathy on the part of the world to fight against; and, after awhile,
+> he despaired altogether, and advertised the instrument for sale at a
+> great sacrifice—“owner having no further use for same”—and took to
+> learning card tricks instead.
+>
+> It must be disheartening work learning a musical instrument. You would
+> think that Society, for its own sake, would do all it could to assist a
+> man to acquire the art of playing a musical instrument. But it doesn’t!
+
+### A good slap-up supper:
+
+The friends roam about Sonning for an hour and then return to an island near Shiplake for the night and George says that since they have plenty of time it would be a splendid opportunity for a good slap-up supper and that he will show them what can be done up the river in the way of cooking and suggests an Irish stew made from the vegetables and the remains of the cold beef and general odds and ends. The proposal is the happiest moment of the chapter because three friends with an evening free decide to cook together. The library honours the plan because a meal cooked together by friends feeds the body and the friendship at the same time. George's offer to show them what can be done shows a man who takes pride in sharing a skill which means the stew is also a gift of his attention. A reader can picture the green island at dusk and the smoke rising from George's fire because Jerome sets the stage with an easy peace before the chaos.
+
+### There was no potato left:
+
+Harris and the narrator start peeling potatoes cheerfully and almost skittishly but their light-heartedness is gone by the time the first potato is finished because the more they peel the more peel seems to be left and by the time all the peel and all the eyes are out there is no potato left at least none worth speaking of. George walks over to look and finds it about the size of a peanut and says that won't do and that they are wasting them and must scrape them. The peeling disaster is the funniest food scene in the chapter because two grown men peel a potato into nothing. The library notices the lesson inside the joke because a person who removes every flaw from a thing can remove the thing itself. George's correction that they are wasting the potatoes is the first plain voice for food in the chapter which means even in a comedy someone notices when food is thrown away.
+
+### Scraping ourselves:
+
+The friends scrape the potatoes instead and find that even harder work because potatoes are all bumps and warts and hollows and after twenty-five minutes they have done four potatoes and they strike and say they will need the rest of the evening for scraping themselves. The narrator says that he and Harris stood half smothered in potato-scrapings that could hardly have been peeled from four potatoes and that it shows what can be done with economy and care. The phrase scraping ourselves is the funniest strike in the chapter because two men refuse further labour on the grounds that they are covered in the evidence of their work. The library reads the joke about economy and care as a gentle satire because a great mess made in the name of thrift shows how good intentions can waste more than they save. A reader can picture the two men standing ankle deep in curling brown scrapings with knives in their hands because Jerome makes the heap grow absurdly large.
+
+### A lot of room to spare:
+
+George says it is absurd to have four potatoes in an Irish stew so they wash half a dozen more and put them in unpeeled and add a cabbage and half a peck of peas and then George says there seems to be a lot of room to spare so they go through both hampers and add all the odds and ends including half a pork pie and a bit of cold boiled bacon and half a tin of potted salmon and the narrator adds a couple of cracked eggs that George says will thicken the gravy. The list is the most generous ingredient list in comic literature because a stew becomes a home for every scrap the friends own. The library honours the method because a pot that welcomes every leftover is a picture of a household that wastes nothing and feeds everyone. George says that is the advantage of Irish stew because you get rid of such a lot of things which means the stew is a feast and a clean-out at once.
+
+### Nothing was wasted:
+
+The narrator says he forgets the other ingredients but knows that nothing was wasted. The phrase nothing was wasted is the quiet heart of the stew scene because three comfortable men on holiday accidentally practise the thrift that poor households depend on. The library names the contrast plainly because a family with little money makes this kind of stew every week out of necessity while the friends make it once for fun. The library honours the principle in either case because a meal built from what is on hand means no food goes into the river or the rubbish heap while someone somewhere goes hungry. A reader can smell the strange rich steam rising from the pot because Jerome lets every ingredient crowd into the same small space.
+
+### A dead water-rat in his mouth:
+
+Toward the end Montmorency who has shown great interest throughout strolls away with an earnest and thoughtful air and returns a few minutes later with a dead water-rat in his mouth which he evidently wishes to present as his contribution to the dinner and the narrator cannot say whether in a sarcastic spirit or with a genuine desire to assist. The rat is the most unhinged gift in the chapter because a small dog offers a dead rodent to a pot of human food. The library honours the dog's gesture because a creature that brings what it has caught to share with its companions is offering the oldest kind of contribution to a meal. The narrator's uncertainty about whether the gift is sarcastic or sincere is the funniest line of the scene because a man attributes irony to a terrier. The library reads the question warmly because a gift whose motive is unknown deserves the generous reading which means the rat was most likely a sincere offering from a dog who wanted to help.
+
+### Think of the man who first tried German sausage:
+
+The friends discuss whether the rat should go in and Harris says it would be all right mixed with the other things and that every little helps but George stands up for precedent and says he has never heard of water-rats in Irish stew and would rather be on the safe side. Harris says that if you never try a new thing you cannot tell what it is like and that it is men such as George who hamper the world's progress and asks him to think of the man who first tried German sausage. The debate is the most absurd philosophical argument in the chapter because two grown men argue about innovation and tradition over a dead rat. The library notices that George's caution is the wiser choice here because a dead river rat can carry illness and a cook who refuses it is protecting his friends' bodies. Harris's speech about progress is the funniest defence of bad ideas in the book because a man uses the language of great discoveries to argue for putting a rodent in the dinner.
+
+### A taste like nothing else on earth:
+
+The narrator says the Irish stew was a great success and that he never enjoyed a meal more and that there was something so fresh and piquant about it with a new flavour and a taste like nothing else on earth. He says it was nourishing too because there was good stuff in it and the peas and potatoes might have been softer but they all had good teeth and the gravy was a poem a little rich for a weak stomach but nutritious. The praise is the happiest ending to a cooking disaster in literature because a stew made of potato peelings and leftovers becomes the best meal of the trip. The library honours the joy because food eaten together after shared work and laughter often tastes better than food bought finished. The narrator's careful note that the peas might have been softer but everyone had good teeth is the funniest backhanded compliment in the chapter which means the friends love the stew enough to forgive every flaw.
+
+### It up and spit at him:
+
+Montmorency has been curious about the kettle the whole trip and watches it boil and growls at it and when it splutters he wants to fight it but someone rescues the kettle first every time and on this evening he decides to be beforehand and rises growling and advances and the little kettle full of pluck spits at him and he seizes it by the spout. A blood-curdling yelp breaks across the evening stillness and Montmorency leaves the boat and runs three times round the island at thirty-five miles an hour stopping to bury his nose in cool mud. The library names the injury plainly because a small dog who bites a boiling kettle scalds his mouth and nose and suffers real pain. The comedy of the speech the narrator invents for the dog is the funniest part of the scene because Montmorency calls the kettle a long-nosed dirty-looking scoundrel and challenges it to fight. The library notices that from that day Montmorency backs away from the kettle with awe and suspicion and hate which means a creature learns from pain to fear the thing that hurt him and nobody thought to keep the kettle out of his reach.
+
+### He would rather have the headache:
+
+After supper George gets out his banjo and wants to play but Harris objects that he has a headache and does not feel strong enough to stand it. George says music might do him good because it often soothes the nerves and takes away a headache and twangs two or three notes to show him and Harris says he would rather have the headache. The line is the title of this page and the funniest put-down in the chapter because a man chooses physical pain over his friend's music. The library names the sting under the joke because a person who offers music to soothe a friend and hears that the friend would rather suffer has had his gift refused in the most wounding way. The library also honours Harris's right to rest because a man with a real headache may need quiet which means the scene holds two needs that collide in one small boat.
+
+### Taking aim at him with a boot:
+
+George never learns the banjo because of the discouragement he meets and he tries on two or three evenings during the trip but Harris's language is enough to unnerve any man and Montmorency sits and howls steadily through the whole performance. George asks indignantly why the dog wants to howl when he is playing while taking aim at the dog with a boot and Harris catches the boot and asks why George wants to play when the dog is howling and says the dog cannot help it because he has a musical ear and the playing makes him howl. The library names the thrown boot plainly because a heavy boot aimed at a small dog can bruise or injure the animal and Harris's catch is the one act of protection in the scene. The exchange is the funniest circular argument in the chapter because each man blames the other's noise on the other noise. The library reads the howling as the dog's own song because a creature that sings along to music may be joining in rather than complaining.
+
+### Bound over to keep the peace:
+
+George tries taking the banjo out with him late at night and practising round the square but the inhabitants complain to the police and a watch is set for him one night and he is captured and the evidence against him is very clear and he is bound over to keep the peace for six months. Bound over means that a court ordered him to promise good behaviour on pain of a fine or prison. The scene is the most unhinged escalation in the passage because a man learning a musical instrument ends up arrested and brought before a magistrate. The library names the enforcement plainly because neighbours who called the police on a man for practising music brought officers who seized him in the street and a court that threatened him with punishment for a song. The library honours the neighbours' need for sleep and names the better path because a knock on a door and a talk about hours could have protected their sleep without bringing officers to put hands on a man holding a banjo.
+
+### The same want of sympathy:
+
+George makes one or two feeble efforts after the six months but there is the same coldness every time and the same want of sympathy on the part of the world to fight against and he despairs and advertises the banjo for sale at a great sacrifice with the words owner having no further use for same and takes to learning card tricks instead. The narrator says it must be disheartening work learning a musical instrument and that you would think Society would do all it could to help a man learn to play but it doesn't. The advertisement is the saddest joke in the chapter because a man who wanted to make music writes his own surrender in five dry words. The library names the loss plainly because a person who gives up a way of expressing himself after years of mockery and complaints and a police record has lost a voice. The library reads the narrator's complaint about Society as a true observation dressed as a joke because a world that sends officers for a beginner's banjo and offers no practice room has made learning music a battle against everyone nearby.
+
+### A rehearsal on the island:
+
+*An invented rehearsal of the moment Harris says he would rather have the headache*
+
+In this invented version George puts the banjo down and says quietly that he wanted to play something for the two of them and nothing more. Harris looks up from his pillow and says he is sorry and that his head truly aches and asks whether George would play very softly in the morning when the headache is gone. The narrator suggests that George take the banjo to the far end of the island where the water will carry the sound away and George walks off with Montmorency trotting behind. In the morning Harris wakes to a slow and clumsy tune drifting across the river and lies quietly listening and Montmorency sits beside George with his head tilted and does not howl once.
+
+### The flourishing game on the Shiplake island:
+
+Three friends share a feast of leftovers and then one friend's music is refused and mocked and finally silenced by the police which means the scene can be played as a flourishing game where the goal is that everyone on the island is well fed and the dog is kept safe from the kettle and the boot and George has a place and a time to learn his music and the neighbours at home can sleep and where the opponents are a scalding kettle left within a dog's reach and a friend's mocking refusal and a thrown boot and a neighbourhood that reached for the police instead of a conversation and a slow coldness that made a man give up his instrument.
+
+**The opening score:** Food scores high because the stew is plentiful and delicious. Shelter scores high because the friends have a boat and a canvas cover on a peaceful island. Deep conversation scores high at supper and drops when the banjo appears because George's wish to share music meets refusal.
+
+**The book's first turn:** The kettle spits at Montmorency and scalds him when he seizes it. Montmorency's answer is to run round the island and bury his nose in mud. The friends' counter is to laugh and nobody moves the kettle out of his reach.
+
+**The book's second turn:** Harris refuses George's music and says he would rather have the headache. George's answer is to try again on later evenings. Montmorency's howling and Harris's language answer back and George takes aim at the dog with a boot until Harris catches it.
+
+**The book's third turn:** Back in London George practises late at night round the square and the people living there complain to the police. The police capture George and he is bound over for six months. George's answer is to give up and sell the banjo and learn card tricks.
+
+**An invented turn:** In this invented turn George's landlady suggests he practise in the church hall on weekday mornings when nobody is there. The opponent adapts because the vicar's housekeeper says the hall is reserved for respectable purposes which means the barrier becomes a judgement that a banjo is not respectable.
+
+**The housekeeper's invented counter and the answer:** The invented answer is that George offers to play hymns on the banjo at the Thursday tea for the old people of the parish if he may practise in the hall on Tuesdays. The old people laugh at the first hymn and clap at the second and one old man brings a fiddle the next week.
+
+**A third invented turn:** In this invented turn Harris hears of the hall and teases George that the old people must be deaf which means the opponent becomes a friend's mockery returning. The invented answer is that George invites Harris to the Thursday tea and Harris sits among the old people and watches them sing along and admits on the walk home that the banjo has improved and that his headache is quite gone.
+
+**The closing score:** In the book the three friends continue their trip up the river with more misadventures and finally give up in the rain and sneak away to London for a dinner at a restaurant. George never learns the banjo and the narrator ends his tale of musical discouragement with a friend who learned the bagpipes in a shed at the bottom of the garden. The open needs in the closing score belong to George whose music was silenced by mockery and a police watch and to Montmorency whose scalded nose nobody tended.
+
+### An evil genius and a speaker in an apartment stairwell:
+
+*An invented conversation in a present-day apartment stairwell where a tenant has been practising the trumpet in the evenings*
+
+**The evil genius:** "Just call the police on the trumpet guy. File a noise complaint. Let them deal with him."
+
+**The speaker:** "Let them deal with him is a soft way of saying send armed officers to a man's door because he is learning an instrument. A visit from the police can end in a citation or worse and it will make him afraid of every neighbour in this building."
+
+**The evil genius:** "Everybody in this building deserves sleep. There are families here with work in the morning. Think of them."
+
+**The speaker:** "I care about everyone's sleep too and rest matters for every person's health. The people in this building sleep better when a problem is solved by a conversation than when it is solved by a squad car in the parking lot."
+
+**The evil genius:** "Fine. I'll just leave an anonymous note on his door. Just a short one. Nobody has to know who wrote it."
+
+**The speaker:** "Every small step leads somewhere so I asked where this one ends. An anonymous note ends with a man who suspects everyone and stops saying hello in the hallway. I am going to knock on his door tomorrow at a decent hour and tell him the trumpet carries through the vents after nine and ask whether he knows that the library downtown has free practice rooms. I will also tell him I would like to hear him play a song someday."
+
+**The evil genius:** "I quit piano in school because my parents said it was just noise. To this day I can't listen to piano music without feeling sick."
+
+**The speaker:** "That sounds painful and lonely and I am sorry they called your music noise. You know exactly what it feels like when the people around you want silence more than your song and that knowledge is a gift tonight. Walk upstairs with me tomorrow when I knock on his door and tell him about your piano."
+
+### Through George's side:
+
+Here is a possibility drawn from what the book shows of George: George may be a man who spends his days in a bank doing quiet careful work and who found in the banjo a way to make something joyful and loud that belonged to him alone. A guess about his offer to play for Harris's headache is that a man who believes music soothes the nerves may have found that music soothed his own nerves and wanted to share the comfort with a friend. His advertisement owner having no further use for same suggests a man who hid his disappointment behind dry words because admitting that he loved the instrument would hurt too much. Every possibility shows a cheerful and generous man whose need for a way to express himself and a listener for his music went unmet in a world that answered his first clumsy notes with mockery and howls and a police watch.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches two men peel potatoes into peanuts might predict that the stew will be a disaster. A reader who hears George take out his banjo might predict that Harris will grumble and then enjoy the music.
+
+**An alternative route:** In a gentler invented branch Harris asks George to wait until morning and George plays softly at dawn while the others make tea. Back in London George joins a banjo club that meets in a shop basement where every beginner plays as badly as he does and he learns three songs by Christmas.
+
+**What really happens:** The stew is a triumph and the kettle scalds the dog and Harris would rather have the headache and George is mocked and howled at and arrested and gives up. He sells the banjo and learns card tricks instead.
+
+**Comparing the energies:** The gentle branch is warm and encouraging because a beginner given patience and a place to play can grow into a musician. The real route is hilarious and quietly sad because the same friends who share every scrap of food cannot share a few minutes of clumsy music.
+
+### A banjo for sale:
+
+The island near Shiplake is dark after supper and the river laps against the boat while three men and a dog settle under the canvas. I picture a banjo hanging in a shop window in London with a card propped against its strings that reads owner having no further use for same and a single string slightly out of tune.
+
+Source: Three Men in a Boat (To Say Nothing of the Dog) by Jerome K. Jerome (1889) chapter 14 from Project Gutenberg ebook 308 at https://www.gutenberg.org/ebooks/308 with a local copy in [the source texts folder](../source-texts/three-men-in-a-boat.txt).
 
 
 ---

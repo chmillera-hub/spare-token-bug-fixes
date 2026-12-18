@@ -3146,3 +3146,83 @@ Quotes from public domain books that the AI research library revisited with a se
 > “A man’s life is of more consequence than one evening’s neglect of the horses: somebody must go,”
 
 > Are we going to murder folk on our very door-stones?
+
+## King Henry V by William Shakespeare · If you can mock a leek:
+
+### Act V Scene I:
+
+> There is one goat for you.
+
+> I will desire you to live in the mean time, and eat your victuals.
+
+> if you can mock a leek, you can eat a leek.
+
+> Quiet thy cudgel; thou dost see I eat.
+
+> Hold you, there is a groat to heal your pate.
+
+> All hell shall stir for this.
+
+## All's Well That Ends Well by William Shakespeare · For want of language:
+
+### Act IV Scene I:
+
+> I find my tongue is too foolhardy, but my heart hath the fear of Mars before it,
+
+> Is it possible he should know what he is, and be that he is?
+
+> O, ransom, ransom! Do not hide mine eyes.
+
+> And I shall lose my life for want of language.
+
+> Sir, Betake thee to thy faith, for seventeen poniards are at thy bosom.
+
+> Till then I’ll keep him dark, and safely lock’d.
+
+## Anne of Green Gables by L. M. Montgomery · No mistakes in it yet:
+
+### Chapter XXI · A New Departure in Flavorings:
+
+> not a word did she say, however, but steadily ate away at it.
+
+> I suppose it’s partly my fault--I should have warned you--
+
+> I’m disgraced forever.
+
+> Mrs. Lynde says she knows an orphan girl who tried to poison her benefactor.
+
+> Why, it’s all just a funny mistake that anybody might make.
+
+> isn’t it nice to think that tomorrow is a new day with no mistakes in it yet?
+
+## Three Men in a Boat by Jerome K. Jerome · Rather have the headache:
+
+### Chapter XIV:
+
+> by the time we had got all the peel off and all the eyes out, there was no potato left
+
+> I forget the other ingredients, but I know nothing was wasted;
+
+> with a dead water-rat in his mouth, which he evidently wished to present as his contribution to the dinner;
+
+> Harris said he would rather have the headache.
+
+> he was bound over to keep the peace for six months.
+
+> owner having no further use for same
+
+## Alice's Adventures in Wonderland by Lewis Carroll · Sentence first verdict afterwards:
+
+### Chapters XI and XII · Who Stole the Tarts and Alice's Evidence:
+
+> “and don’t be nervous, or I’ll have you executed on the spot.”
+
+> in his confusion he bit a large piece out of his teacup instead of the bread-and-butter.
+
+> “I’m a poor man, your Majesty,”
+
+> into this they slipped the guinea-pig, head first, and then sat upon it.
+
+> “No, no!” said the Queen. “Sentence first—verdict afterwards.”
+
+> Nobody moved.

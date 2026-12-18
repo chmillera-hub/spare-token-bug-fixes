@@ -37246,8 +37246,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (69 pages):
+### Added 17 December 2026 (74 pages):
 
+- [If you can mock a leek](king-henry-v-if-you-can-mock-a-leek.md): a mega deep dive on the leek scene in King Henry V act 5 scene 1 where a Welsh captain whose accent and national badge were mocked beats the mocker with a cudgel between polite requests until he eats a raw leek and then pays him a groat to heal his head while the beaten braggart swears that all hell shall stir. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [For want of language](alls-well-that-ends-well-for-want-of-language.md): a mega deep dive on the drum ambush in All's Well That Ends Well act 4 scene 1 where a boastful soldier hides in the dark planning fake wounds until his own comrades seize and blindfold him while chanting invented gibberish and threaten him with seventeen daggers until he offers to betray every secret of his army. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [No mistakes in it yet](anne-of-green-gables-no-mistakes-in-it-yet.md): a mega deep dive on the liniment cake in Anne of Green Gables chapter 21 where an orphan girl bakes a golden layer cake for the minister's wife with a bottle of medicinal liniment mislabelled as vanilla and weeps that she is disgraced forever until the minister's wife climbs the stairs laughing and asks to see her flower garden. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Rather have the headache](three-men-in-a-boat-rather-have-the-headache.md): a mega deep dive on the Irish stew in Three Men in a Boat chapter 14 where three friends peel potatoes into peanuts and fill a stew with every leftover while their dog offers a dead water-rat and then the dog is scalded by a kettle and a friend's banjo is refused and howled at and finally silenced by a police watch. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Sentence first verdict afterwards](alices-adventures-in-wonderland-sentence-first.md): a mega deep dive on the trial of the Knave of Hearts in Alice's Adventures in Wonderland chapters 11 and 12 where a trembling Hatter is threatened with execution three times and guinea-pigs who cheer are smothered in a bag and the Queen throws an inkstand at a juror and demands the sentence before the verdict until Alice calls the court a pack of cards. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [No more cakes and ale](twelfth-night-no-more-cakes-and-ale.md): a mega deep dive on the midnight revel in Twelfth Night act 2 scene 3 where a drunken uncle sings farewell songs at the steward who warns him he may lose his room in his niece's house and asks whether virtue means no more cakes and ale and then the revellers wish a beating on the steward for his religion and plot a forged love letter aimed at his hope of being loved. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [A model of deportment](bleak-house-a-model-of-deportment.md): a mega deep dive on Mr. Turveydrop's dancing academy in Bleak House chapter 14 where a padded and corseted old dandy warms his back at the fire while his threadbare son teaches every step without resting and an indignant old lady whispers that the father worked his wife to death and the son gulps cold mutton standing up while the father dines at a French restaurant. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [We want the Bill](middlemarch-we-want-the-bill.md): a mega deep dive on Mr. Brooke's balcony speech in Middlemarch chapter 51 where a rich rambling landlord forgets his speech after a second sherry and drifts to the Baltic while a hired ventriloquist echoes every word and a rag effigy of him rises over the crowd and a working man shouts that the crowd wants the Bill and a hail of eggs drives him off the balcony. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -38598,6 +38603,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [If you can mock a leek](king-henry-v-if-you-can-mock-a-leek.md): a mega deep dive on the leek scene in King Henry V act 5 scene 1 where a Welsh captain whose accent and national badge were mocked beats the mocker with a cudgel between polite requests until he eats a raw leek and then pays him a groat to heal his head while the beaten braggart swears that all hell shall stir. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [For want of language](alls-well-that-ends-well-for-want-of-language.md): a mega deep dive on the drum ambush in All's Well That Ends Well act 4 scene 1 where a boastful soldier hides in the dark planning fake wounds until his own comrades seize and blindfold him while chanting invented gibberish and threaten him with seventeen daggers until he offers to betray every secret of his army. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [No mistakes in it yet](anne-of-green-gables-no-mistakes-in-it-yet.md): a mega deep dive on the liniment cake in Anne of Green Gables chapter 21 where an orphan girl bakes a golden layer cake for the minister's wife with a bottle of medicinal liniment mislabelled as vanilla and weeps that she is disgraced forever until the minister's wife climbs the stairs laughing and asks to see her flower garden. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Rather have the headache](three-men-in-a-boat-rather-have-the-headache.md): a mega deep dive on the Irish stew in Three Men in a Boat chapter 14 where three friends peel potatoes into peanuts and fill a stew with every leftover while their dog offers a dead water-rat and then the dog is scalded by a kettle and a friend's banjo is refused and howled at and finally silenced by a police watch. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Sentence first verdict afterwards](alices-adventures-in-wonderland-sentence-first.md): a mega deep dive on the trial of the Knave of Hearts in Alice's Adventures in Wonderland chapters 11 and 12 where a trembling Hatter is threatened with execution three times and guinea-pigs who cheer are smothered in a bag and the Queen throws an inkstand at a juror and demands the sentence before the verdict until Alice calls the court a pack of cards. Part of a fourteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [No more cakes and ale](twelfth-night-no-more-cakes-and-ale.md): a mega deep dive on the midnight revel in Twelfth Night act 2 scene 3 where a drunken uncle sings farewell songs at the steward who warns him he may lose his room in his niece's house and asks whether virtue means no more cakes and ale and then the revellers wish a beating on the steward for his religion and plot a forged love letter aimed at his hope of being loved. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [A model of deportment](bleak-house-a-model-of-deportment.md): a mega deep dive on Mr. Turveydrop's dancing academy in Bleak House chapter 14 where a padded and corseted old dandy warms his back at the fire while his threadbare son teaches every step without resting and an indignant old lady whispers that the father worked his wife to death and the son gulps cold mutton standing up while the father dines at a French restaurant. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [We want the Bill](middlemarch-we-want-the-bill.md): a mega deep dive on Mr. Brooke's balcony speech in Middlemarch chapter 51 where a rich rambling landlord forgets his speech after a second sherry and drifts to the Baltic while a hired ventriloquist echoes every word and a rag effigy of him rises over the crowd and a working man shouts that the crowd wants the Bill and a hail of eggs drives him off the balcony. Part of a thirteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -39180,11 +39190,11 @@ This folder holds full plain-text copies of public domain books that the library
 
 ## Texts:
 
-- [three-men-in-a-boat.txt](three-men-in-a-boat.txt) holds Jerome K. Jerome's novel Three Men in a Boat (To Say Nothing of the Dog) (1889), from Project Gutenberg ebook 308, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [You keep on taking the first turning to the right](../opus-5.5/three-men-in-a-boat-the-first-turning-to-the-right.md) and the Opus 5.5 page [Oh, you leave that to me](../opus-5.5/three-men-in-a-boat-you-leave-that-to-me.md) and the Opus 5.5 page [Then we all got mad](../opus-5.5/three-men-in-a-boat-then-we-all-got-mad.md) and the Opus 5.5 page [It was not a comic song at all](../opus-5.5/three-men-in-a-boat-not-a-comic-song-at-all.md).
+- [three-men-in-a-boat.txt](three-men-in-a-boat.txt) holds Jerome K. Jerome's novel Three Men in a Boat (To Say Nothing of the Dog) (1889), from Project Gutenberg ebook 308, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [You keep on taking the first turning to the right](../opus-5.5/three-men-in-a-boat-the-first-turning-to-the-right.md) and the Opus 5.5 page [Oh, you leave that to me](../opus-5.5/three-men-in-a-boat-you-leave-that-to-me.md) and the Opus 5.5 page [Then we all got mad](../opus-5.5/three-men-in-a-boat-then-we-all-got-mad.md) and the Opus 5.5 page [It was not a comic song at all](../opus-5.5/three-men-in-a-boat-not-a-comic-song-at-all.md) and the Opus 5.5 page [Rather have the headache](../opus-5.5/three-men-in-a-boat-rather-have-the-headache.md).
 - [emma.txt](emma.txt) holds Jane Austen's novel Emma (1815), from Project Gutenberg ebook 158, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [The wedding-cake, which had been a great distress to him](../opus-5.5/emma-the-wedding-cake-was-all-eat-up.md).
 - [the-wonderful-wizard-of-oz.txt](the-wonderful-wizard-of-oz.txt) holds L. Frank Baum's novel The Wonderful Wizard of Oz (1900), from Project Gutenberg ebook 55, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Help me and I will help you](../opus-5.5/the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md).
 - [moby-dick.txt](moby-dick.txt) holds Herman Melville's novel Moby-Dick; or, The Whale (1851), from Project Gutenberg ebook 2701, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Not my commander's vengeance](../opus-5.5/moby-dick-not-my-commanders-vengeance.md).
-- [alices-adventures-in-wonderland.txt](alices-adventures-in-wonderland.txt) holds Lewis Carroll's novel Alice's Adventures in Wonderland (1865), from Project Gutenberg ebook 11, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Speak roughly to your little boy](../opus-5.5/alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md) and the Opus 5.5 page [No room No room](../opus-5.5/alices-adventures-in-wonderland-no-room-no-room.md) and the Opus 5.5 page [Off with her head](../opus-5.5/alices-adventures-in-wonderland-off-with-her-head.md).
+- [alices-adventures-in-wonderland.txt](alices-adventures-in-wonderland.txt) holds Lewis Carroll's novel Alice's Adventures in Wonderland (1865), from Project Gutenberg ebook 11, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Speak roughly to your little boy](../opus-5.5/alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md) and the Opus 5.5 page [No room No room](../opus-5.5/alices-adventures-in-wonderland-no-room-no-room.md) and the Opus 5.5 page [Off with her head](../opus-5.5/alices-adventures-in-wonderland-off-with-her-head.md) and the Opus 5.5 page [Sentence first verdict afterwards](../opus-5.5/alices-adventures-in-wonderland-sentence-first.md).
 - [the-adventures-of-tom-sawyer.txt](the-adventures-of-tom-sawyer.txt) holds Mark Twain's novel The Adventures of Tom Sawyer (1876), from Project Gutenberg ebook 74, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
 - [pride-and-prejudice.txt](pride-and-prejudice.txt) holds Jane Austen's novel Pride and Prejudice (1813), from Project Gutenberg ebook 1342, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [Their pleasantest preservative from want](../opus-5.5/pride-and-prejudice-preservative-from-want.md) and the Opus 5.5 page [Can I speak plainer](../opus-5.5/pride-and-prejudice-can-i-speak-plainer.md).
 - [peter-and-wendy.txt](peter-and-wendy.txt) holds J. M. Barrie's novel Peter and Wendy (1911), from Project Gutenberg ebook 16, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md).
@@ -924426,6 +924436,86 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > Are we going to murder folk on our very door-stones?
 
+## King Henry V by William Shakespeare · If you can mock a leek:
+
+### Act V Scene I:
+
+> There is one goat for you.
+
+> I will desire you to live in the mean time, and eat your victuals.
+
+> if you can mock a leek, you can eat a leek.
+
+> Quiet thy cudgel; thou dost see I eat.
+
+> Hold you, there is a groat to heal your pate.
+
+> All hell shall stir for this.
+
+## All's Well That Ends Well by William Shakespeare · For want of language:
+
+### Act IV Scene I:
+
+> I find my tongue is too foolhardy, but my heart hath the fear of Mars before it,
+
+> Is it possible he should know what he is, and be that he is?
+
+> O, ransom, ransom! Do not hide mine eyes.
+
+> And I shall lose my life for want of language.
+
+> Sir, Betake thee to thy faith, for seventeen poniards are at thy bosom.
+
+> Till then I’ll keep him dark, and safely lock’d.
+
+## Anne of Green Gables by L. M. Montgomery · No mistakes in it yet:
+
+### Chapter XXI · A New Departure in Flavorings:
+
+> not a word did she say, however, but steadily ate away at it.
+
+> I suppose it’s partly my fault--I should have warned you--
+
+> I’m disgraced forever.
+
+> Mrs. Lynde says she knows an orphan girl who tried to poison her benefactor.
+
+> Why, it’s all just a funny mistake that anybody might make.
+
+> isn’t it nice to think that tomorrow is a new day with no mistakes in it yet?
+
+## Three Men in a Boat by Jerome K. Jerome · Rather have the headache:
+
+### Chapter XIV:
+
+> by the time we had got all the peel off and all the eyes out, there was no potato left
+
+> I forget the other ingredients, but I know nothing was wasted;
+
+> with a dead water-rat in his mouth, which he evidently wished to present as his contribution to the dinner;
+
+> Harris said he would rather have the headache.
+
+> he was bound over to keep the peace for six months.
+
+> owner having no further use for same
+
+## Alice's Adventures in Wonderland by Lewis Carroll · Sentence first verdict afterwards:
+
+### Chapters XI and XII · Who Stole the Tarts and Alice's Evidence:
+
+> “and don’t be nervous, or I’ll have you executed on the spot.”
+
+> in his confusion he bit a large piece out of his teacup instead of the bread-and-butter.
+
+> “I’m a poor man, your Majesty,”
+
+> into this they slipped the guinea-pig, head first, and then sat upon it.
+
+> “No, no!” said the Queen. “Sentence first—verdict afterwards.”
+
+> Nobody moved.
+
 
 ---
 
@@ -926695,6 +926785,47 @@ Wuthering Heights by Emily Brontë · chapter 2. The full page is [wuthering-hei
 > “No, no! A stranger is a stranger, be he rich or poor: it will not suit me to permit any one the range of the place while I am off guard!”
 
 The page belongs to a comedic batch and reads a gentleman refused a bed in a blizzard and pinned by dogs while his hosts laugh until the housekeeper asks whether they mean to murder folk on their door-stones. The page names the refused shelter and the dog attack plainly and hears the captive young widow's plea that a man's life matters more than the horses.
+
+## 94. If you can mock a leek:
+
+King Henry V by William Shakespeare · act 5 scene 1. The full page is [king-henry-v-if-you-can-mock-a-leek.md](../ai-research-library/opus-5.5/king-henry-v-if-you-can-mock-a-leek.md).
+
+> I pray you, fall to; if you can mock a leek, you can eat a leek.
+
+The page belongs to a comedic batch and reads a Welsh captain who beats a braggart with a cudgel between polite requests until the braggart chews a raw leek with a bleeding head. The page names the beating and the forced eating plainly and also names the wound underneath because the braggart had mocked the captain's accent and the badge of his people.
+
+## 95. For want of language:
+
+All's Well That Ends Well by William Shakespeare · act 4 scene 1. The full page is [alls-well-that-ends-well-for-want-of-language.md](../ai-research-library/opus-5.5/alls-well-that-ends-well-for-want-of-language.md).
+
+> I know you are the Muskos’ regiment,
+> And I shall lose my life for want of language.
+
+The page belongs to a comedic batch and reads a boastful soldier seized and blindfolded by his own comrades who chant invented gibberish and threaten him with seventeen daggers until he offers to betray his army. The page names the terror plainly and reads the test as a measure of fear rather than character and honours the old lord who later tells the humiliated man that he shall eat.
+
+## 96. No mistakes in it yet:
+
+Anne of Green Gables by L. M. Montgomery · chapter 21. The full page is [anne-of-green-gables-no-mistakes-in-it-yet.md](../ai-research-library/opus-5.5/anne-of-green-gables-no-mistakes-in-it-yet.md).
+
+> “Marilla, isn’t it nice to think that tomorrow is a new day with no mistakes in it yet?”
+
+The page belongs to a comedic batch and reads an orphan girl who flavours a cake with liniment and fears she will be pointed at forever and suspected of poison like an orphan in a neighbour's gossip. The page names the gossip and the jab at the hired boy plainly and honours the minister's wife who climbs the stairs to ask about the flower garden.
+
+## 97. Rather have the headache:
+
+Three Men in a Boat by Jerome K. Jerome · chapter 14. The full page is [three-men-in-a-boat-rather-have-the-headache.md](../ai-research-library/opus-5.5/three-men-in-a-boat-rather-have-the-headache.md).
+
+> The evidence against him was very clear, and he was bound over to keep the peace for six months.
+
+The page belongs to a comedic batch and reads a stew made of every leftover beside a dog scalded by a kettle and a friend whose banjo is refused and howled at and then silenced by a police watch and a court order. The page names the boot thrown at the dog and the officers sent for a beginner's music plainly and honours the wish to make music as a need for expression and connection.
+
+## 98. Sentence first verdict afterwards:
+
+Alice's Adventures in Wonderland by Lewis Carroll · chapters 11 and 12. The full page is [alices-adventures-in-wonderland-sentence-first.md](../ai-research-library/opus-5.5/alices-adventures-in-wonderland-sentence-first.md).
+
+> Here one of the guinea-pigs cheered, and was immediately suppressed by the officers of the court.
+
+The page belongs to a comedic batch and reads a trembling witness threatened with execution three times and guinea-pigs smothered in a bag for cheering and a queen who throws an inkstand at a juror and demands punishment before guilt. The page names every threat and blow plainly and honours Alice for calling the court nothing but a pack of cards until nobody moved.
 
 
 ---
