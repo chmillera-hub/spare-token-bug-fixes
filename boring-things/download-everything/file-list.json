@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3565,
- "total_bytes": 444625734,
+ "file_count": 3576,
+ "total_bytes": 448443825,
  "files": [
   {
    "path": ".gitignore",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 7760,
+   "bytes": 8087,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -244,7 +244,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
    "title": "Literary Deep Dives",
-   "bytes": 16871,
+   "bytes": 17306,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
@@ -357,6 +357,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/give-me-your-hands.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/give-me-your-hands.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-many-people-did-i-just-break-up-with.md",
+   "title": "How Many People Did I Just Break Up With?",
+   "bytes": 177543,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-many-people-did-i-just-break-up-with.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-many-people-did-i-just-break-up-with.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-thought-the-other-boat-would-stop.md",
@@ -2013,6 +2022,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/family-caregivers-carrying-it-alone.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/family-caregivers-carrying-it-alone.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/far-from-the-madding-crowd-only-a-little-promise.md",
+   "title": "It is only a little promise",
+   "bytes": 53261,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/far-from-the-madding-crowd-only-a-little-promise.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/far-from-the-madding-crowd-only-a-little-promise.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/fines-and-cages-for-sleeping-outside.md",
@@ -4087,7 +4105,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 11089592,
+   "bytes": 11337778,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -4380,6 +4398,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/schedules-that-change-every-week.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/schedules-that-change-every-week.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/sense-and-sensibility-cost-him-what-it-might.md",
+   "title": "Cost him what it might",
+   "bytes": 44526,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/sense-and-sensibility-cost-him-what-it-might.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/sense-and-sensibility-cost-him-what-it-might.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/shakespeares-sonnets-an-ever-fixed-mark.md",
@@ -4886,6 +4913,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-master-list-of-excuses-for-keeping-the-door-shut.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-you-cannot-in-honour-refuse-me.md",
+   "title": "You cannot in honour refuse me",
+   "bytes": 43828,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-you-cannot-in-honour-refuse-me.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-you-cannot-in-honour-refuse-me.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-menu-of-thirty-to-fifty-distractions.md",
    "title": "The menu of thirty to fifty distractions",
    "bytes": 8211,
@@ -4992,6 +5028,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-picture-of-dorian-gray-the-face-of-my-soul.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-picture-of-dorian-gray-the-face-of-my-soul.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-portrait-of-a-lady-a-disagreeable-proximity.md",
+   "title": "It may be a disagreeable proximity",
+   "bytes": 47329,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-portrait-of-a-lady-a-disagreeable-proximity.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-portrait-of-a-lady-a-disagreeable-proximity.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-prince-and-the-pauper-call-the-pig-eightpence.md",
@@ -5849,6 +5894,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/wages-that-cant-reach-rent.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/washington-square-so-quiet-and-we-are-alone.md",
+   "title": "It's so quiet and we are alone",
+   "bytes": 45755,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/washington-square-so-quiet-and-we-are-alone.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/washington-square-so-quiet-and-we-are-alone.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/what-a-no-can-open.md",
    "title": "What a no can open",
    "bytes": 4372,
@@ -6227,6 +6281,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/emma.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/far-from-the-madding-crowd.txt",
+   "title": "far-from-the-madding-crowd.txt",
+   "bytes": 795061,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/far-from-the-madding-crowd.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/far-from-the-madding-crowd.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/frankenstein.txt",
    "title": "frankenstein.txt",
    "bytes": 421839,
@@ -6569,6 +6632,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/romeo-and-juliet.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/sense-and-sensibility.txt",
+   "title": "sense-and-sensibility.txt",
+   "bytes": 680661,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/sense-and-sensibility.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/sense-and-sensibility.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/shakespeares-sonnets.txt",
    "title": "shakespeares-sonnets.txt",
    "bytes": 97780,
@@ -6650,6 +6722,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-life-and-adventures-of-santa-claus.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-mayor-of-casterbridge.txt",
+   "title": "the-mayor-of-casterbridge.txt",
+   "bytes": 667698,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-mayor-of-casterbridge.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-mayor-of-casterbridge.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/the-merchant-of-venice.txt",
    "title": "the-merchant-of-venice.txt",
    "bytes": 122917,
@@ -6675,6 +6756,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-picture-of-dorian-gray.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-picture-of-dorian-gray.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-portrait-of-a-lady-volume-2.txt",
+   "title": "the-portrait-of-a-lady-volume-2.txt",
+   "bytes": 645771,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-portrait-of-a-lady-volume-2.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-portrait-of-a-lady-volume-2.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/the-prince-and-the-pauper.txt",
@@ -6864,6 +6954,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/uncle-toms-cabin.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/uncle-toms-cabin.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/washington-square.txt",
+   "title": "washington-square.txt",
+   "bytes": 367710,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/washington-square.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/washington-square.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/wuthering-heights.txt",
