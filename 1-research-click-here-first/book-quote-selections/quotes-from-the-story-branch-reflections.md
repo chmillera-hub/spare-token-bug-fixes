@@ -3306,3 +3306,83 @@ Quotes from public domain books that the AI research library revisited with a se
 > who, when asked if she could stand the smell, replied, “What smell?”
 
 > He said it was a plot to deprive him of his living by waking up the corpses.
+
+## Little Women by Louisa May Alcott · Two by two out of the window:
+
+### Chapter Seven · Amy's Valley of Humiliation:
+
+> “Why, I owe at least a dozen pickled limes, and I can’t pay them, you know, till I have money
+
+> If she’s mad with her, she eats one before her face, and doesn’t offer even a suck.
+
+> I felt delicate about taking any, as I couldn’t return them, and I’m actually suffering for one.”
+
+> “So I see. Now take these disgusting things two by two, and throw them out of the window.”
+
+> during the twelve years of her life she had been governed by love alone
+
+> the great charm of all power is modesty.”
+
+## Anne of Green Gables by L. M. Montgomery · Carrots Carrots:
+
+### Chapter XV · A Tempest in the School Teapot:
+
+> driving crickets harnessed to strings, up and down aisle.
+
+> “Carrots! Carrots!”
+
+> cracked it--slate not head--clear across.
+
+> “It was my fault Mr. Phillips. I teased her.”
+
+> “And Mr. Phillips spelled my name without an e, too. The iron has entered into my soul, Diana.”
+
+> “There’s a great deal of difference between being called a crow and being called carrots,”
+
+## Twelfth Night by William Shakespeare · Some have greatness thrust upon them:
+
+### Act II Scene V:
+
+> he has been yonder i’ the sun practising behaviour to his own shadow this half hour
+
+> To be Count Malvolio.
+
+> Pistol him, pistol him.
+
+> I knew ’twas I, for many do call me fool.
+
+> Some are born great, some achieve greatness, and some have greatness thrust upon ’em.
+
+> I will smile, I will do everything that thou wilt have me.
+
+## Emma by Jane Austen · Three things very dull indeed:
+
+### Volume III Chapter VII:
+
+> or three things very dull indeed, and she engages to laugh heartily at them all.”
+
+> Emma could not resist.
+
+> “Ah! ma’am, but there may be a difficulty. Pardon me—but you will be limited as to number—only three at once.”
+
+> I must make myself very disagreeable, or she would not have said such a thing to an old friend.”
+
+> She is poor; she has sunk from the comforts she was born to
+
+> Emma felt the tears running down her cheeks almost all the way home
+
+## Great Expectations by Charles Dickens · The office is one thing and private life is another:
+
+### Chapter XXV:
+
+> if you can suppose the little place besieged, it would hold out a devil of a time in point of provisions.”
+
+> It brushes the Newgate cobwebs away, and pleases the Aged.
+
+> “O yes,” said Wemmick, “I have got hold of it, a bit at a time. It’s a freehold, by George!”
+
+> No; the office is one thing, and private life is another.
+
+> “He’s fired! I heerd him!”
+
+> his mouth tightened into a post-office again.

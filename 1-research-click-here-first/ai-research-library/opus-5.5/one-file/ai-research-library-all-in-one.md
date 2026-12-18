@@ -71,6 +71,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - anne-of-green-gables-a-bosom-friend.md
 - anne-of-green-gables-a-rusty-smile.md
 - anne-of-green-gables-as-long-as-the-sun-and-moon-shall-endure.md
+- anne-of-green-gables-carrots-carrots.md
 - anne-of-green-gables-green-hair-is-proof-enough.md
 - anne-of-green-gables-i-meant-to-be-so-hospitable.md
 - anne-of-green-gables-no-mistakes-in-it-yet.md
@@ -157,6 +158,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - dying-of-heat-outside.md
 - eating-every-meal-alone.md
 - emma-the-wedding-cake-was-all-eat-up.md
+- emma-three-things-very-dull-indeed.md
 - eviction-records-follow-people.md
 - family-caregivers-carrying-it-alone.md
 - fines-and-cages-for-sleeping-outside.md
@@ -209,6 +211,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - great-expectations-naterally-wicious.md
 - great-expectations-poor-miserable-fellow-creatur.md
 - great-expectations-room-for-him-at-the-forge.md
+- great-expectations-the-office-is-one-thing.md
 - great-expectations-what-have-i-done.md
 - great-expectations-you-never-deserted-me.md
 - great-expectations-you-was-favoured.md
@@ -320,6 +323,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - little-women-like-looking-at-a-picture.md
 - little-women-love-casts-out-fear.md
 - little-women-my-one-beauty.md
+- little-women-two-by-two-out-of-the-window.md
 - living-in-a-car.md
 - locked-alone-in-solitary.md
 - loneliness-is-an-environment-problem.md
@@ -554,6 +558,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - twelfth-night-my-love-without-retention.md
 - twelfth-night-no-more-cakes-and-ale.md
 - twelfth-night-she-never-told-her-love.md
+- twelfth-night-some-have-greatness-thrust-upon-them.md
 - twelfth-night-yellow-in-my-legs.md
 - twenty-dollars-against-a-fifteen-hundred-dollar-rent.md
 - two-thousand-dollars-and-not-a-penny-more.md
@@ -639,8 +644,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (79 pages):
+### Added 17 December 2026 (84 pages):
 
+- [Carrots Carrots](anne-of-green-gables-carrots-carrots.md): a mega deep dive on the cracked slate in Anne of Green Gables chapter 15 where a boy who cannot make a dreaming girl look at him holds up her red braid and hisses carrots and she breaks her slate over his head and the teacher ignores his confession and writes her temper on the blackboard above her and reads it aloud so even the youngest children understand. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Three things very dull indeed](emma-three-things-very-dull-indeed.md): a mega deep dive on the picnic on Box Hill in Emma volume 3 chapter 7 where a parlour game asks for one clever thing or three dull things and the richest young woman on the hill tells the poorest older woman she will be limited to three at once until an old friend asks her privately how she could be so unfeeling and she rides home in tears. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [The office is one thing and private life is another](great-expectations-the-office-is-one-thing.md): a mega deep dive on Wemmick's castle in Great Expectations chapter 25 where a dry law clerk who works among prisoners and hangings goes home to a tiny cottage painted like a fortress with a plank drawbridge and a pig and cucumbers and a cannon that fires every night at nine so his deaf old father can hear it while shelves hold the belongings of hanged people and the clerk's warmth vanishes every morning on the walk to work. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Two by two out of the window](little-women-two-by-two-out-of-the-window.md): a mega deep dive on the pickled limes in Little Women chapter 7 where a girl who owes her classmates a dozen limes brings twenty-four to school and is courted by everyone until a rival whispers to the teacher and he makes her throw them out of the window two by two to the cheers of the children in the street and strikes her palm and stands her on a platform until she leaves the school forever. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Some have greatness thrust upon them](twelfth-night-some-have-greatness-thrust-upon-them.md): a mega deep dive on the box-tree scene in Twelfth Night act 2 scene 5 where a lonely steward who practises manners to his own shadow daydreams aloud about marrying his lady while hidden pranksters whisper threats to pistol and cudgel him and he finds a forged love letter and reads his own name into its riddle and vows to wear yellow stockings and cross-garters and smile. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Sarah Mary Williams George Elexander Peters](adventures-of-huckleberry-finn-sarah-mary-williams-george-elexander-peters.md): a mega deep dive on Mrs. Judith Loftus's kitchen in Adventures of Huckleberry Finn chapter 11 where a runaway boy in a calico dress forgets his fake name and fails a needle test and claps his knees together on a lump of lead thrown at rats while the woman who catches him packs him a snack and promises to help him and her husband borrows a gun to hunt Jim on the island for a three hundred dollar reward. Part of a fifteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Peter will be so pleased with me](peter-and-wendy-peter-will-be-so-pleased.md): a mega deep dive on the shooting of the Wendy bird in Peter and Wendy chapters 5 and 6 where lost boys who beat off wolves by staring through their legs obey a jealous fairy's lie in their leader's name and shoot the mother they longed for and the boy who fired bares his chest to his leader's raised arrow until the leader's hand will not fall and the girl lifts her arm. Part of a fifteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Does a boy get a chance to whitewash a fence every day](the-adventures-of-tom-sawyer-does-a-boy-get-a-chance-to-whitewash.md): a mega deep dive on the whitewashed fence in The Adventures of Tom Sawyer chapter 2 where a boy sentenced to a Saturday of labour tricks every passing friend into paying him an apple and a kite and a dead rat on a string for the privilege of doing his punishment while the narrator announces that work is whatever a person is obliged to do and a boy named Jim has just been struck with a slipper. Part of a fifteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -1873,6 +1883,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Two by two out of the window](little-women-two-by-two-out-of-the-window.md): a mega deep dive on the pickled limes in Little Women chapter 7 where a girl who owes her classmates a dozen limes brings twenty-four to school and is courted by everyone until a rival whispers to the teacher and he makes her throw them out of the window two by two to the cheers of the children in the street and strikes her palm and stands her on a platform until she leaves the school forever. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Carrots Carrots](anne-of-green-gables-carrots-carrots.md): a mega deep dive on the cracked slate in Anne of Green Gables chapter 15 where a boy who cannot make a dreaming girl look at him holds up her red braid and hisses carrots and she breaks her slate over his head and the teacher ignores his confession and writes her temper on the blackboard above her and reads it aloud so even the youngest children understand. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Some have greatness thrust upon them](twelfth-night-some-have-greatness-thrust-upon-them.md): a mega deep dive on the box-tree scene in Twelfth Night act 2 scene 5 where a lonely steward who practises manners to his own shadow daydreams aloud about marrying his lady while hidden pranksters whisper threats to pistol and cudgel him and he finds a forged love letter and reads his own name into its riddle and vows to wear yellow stockings and cross-garters and smile. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [Three things very dull indeed](emma-three-things-very-dull-indeed.md): a mega deep dive on the picnic on Box Hill in Emma volume 3 chapter 7 where a parlour game asks for one clever thing or three dull things and the richest young woman on the hill tells the poorest older woman she will be limited to three at once until an old friend asks her privately how she could be so unfeeling and she rides home in tears. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
+- [The office is one thing and private life is another](great-expectations-the-office-is-one-thing.md): a mega deep dive on Wemmick's castle in Great Expectations chapter 25 where a dry law clerk who works among prisoners and hangings goes home to a tiny cottage painted like a fortress with a plank drawbridge and a pig and cucumbers and a cannon that fires every night at nine so his deaf old father can hear it while shelves hold the belongings of hanged people and the clerk's warmth vanishes every morning on the walk to work. Part of a sixteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Sarah Mary Williams George Elexander Peters](adventures-of-huckleberry-finn-sarah-mary-williams-george-elexander-peters.md): a mega deep dive on Mrs. Judith Loftus's kitchen in Adventures of Huckleberry Finn chapter 11 where a runaway boy in a calico dress forgets his fake name and fails a needle test and claps his knees together on a lump of lead thrown at rats while the woman who catches him packs him a snack and promises to help him and her husband borrows a gun to hunt Jim on the island for a three hundred dollar reward. Part of a fifteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [Does a boy get a chance to whitewash a fence every day](the-adventures-of-tom-sawyer-does-a-boy-get-a-chance-to-whitewash.md): a mega deep dive on the whitewashed fence in The Adventures of Tom Sawyer chapter 2 where a boy sentenced to a Saturday of labour tricks every passing friend into paying him an apple and a kite and a dead rat on a string for the privilege of doing his punishment while the narrator announces that work is whatever a person is obliged to do and a boy named Jim has just been struck with a slipper. Part of a fifteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
 - [A very good man but a very bad Wizard](the-wonderful-wizard-of-oz-a-very-bad-wizard.md): a mega deep dive on the discovery of Oz in The Wonderful Wizard of Oz chapter 15 where a little dog knocks over a screen and the great and terrible ruler who sent a girl to kill a witch turns out to be a humbug who begs not to be struck and locks green spectacles on his whole city and hides from his own people and hands out wisdom about brains and courage and hearts. Part of a fifteenth batch on comedic and absurd and unhinged passages that keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft so the page laughs with the madness and also names the harm folded inside the jokes.
@@ -2462,6 +2477,24 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, sixteenth batch on comedic and absurd and unhinged passages played as flourishing games: a schoolgirl whose pickled limes go out the window before a ruler strikes her palm and an orphan who cracks a slate over the head of the boy who called her carrots and a lonely steward who reads his own name into a forged love letter and a rich young woman who mocks a poor friend at a picnic and a clerk who hides his tenderness inside a toy fortress:
+
+- **Children build a whole language out of sharing food:** Amy explains that a lime given means love and a lime eaten in front of someone means anger which means a shared snack can be the strongest sign of belonging and a snack eaten in front of a hungry person one of the cruelest acts in a room.
+- **A blow that follows a protest is about the striker's pride:** Mr. Davis might have relented until a girl hissed and then he struck Amy's palm which means a punishment carried out to win against a protest has nothing left to do with the rule.
+- **A family that raises children without hitting gives them a trust the first blow breaks:** Amy had been governed by love alone for twelve years and the ruler stung her heart more than her hand which means a child who has never been struck learns that the people around her will keep her body safe.
+- **A tease aimed at the feature a person already hates lands in an open wound:** Diana shrugs off being called a crow and Anne explodes at carrots because she already hated her red hair which means the same joke weighs differently depending on what the listener has been taught about herself.
+- **Punishing only one side of a fight tells everyone whose part matters:** Gilbert confesses that he teased first and the teacher ignores him and labels Anne on the blackboard which means a grown-up who hears a confession and punishes only the one who reacted leaves the first harm standing.
+- **Nobody owes forgiveness on someone else's schedule:** Gilbert apologises at the porch door the same afternoon and Anne sweeps past which means a person who was hurt may need time before an apology can land and has every right to take it.
+- **Mockery for its own sake turns a person into a toy:** Maria plants the letter for the love of mockery and the men in the hedge whisper threats of pistols and cudgels which means laughing together at a target can slide toward wishing real harm on him.
+- **A person longing to be loved will read his own name into anything:** Malvolio bends the riddle M O A I until every letter fits him which means hope can make a lonely person find proof of love in a puzzle that barely fits.
+- **Words written as a trap can still carry comfort to later readers:** some are born great and some achieve greatness and some have greatness thrust upon them was forged to fool Malvolio which means a sentence meant for cruelty can still tell every later reader that greatness might find them.
+- **A self-mocking joke can be a hidden question:** Miss Bates laughs that three dull things will be easy for her and looks round for everyone's agreement which means a person who calls herself dull may be asking whether the group still wants her there.
+- **The weight of a joke depends on who can be hurt by it:** Mr. Knightley says he would let a joke about a rich equal pass but that Miss Bates is poor and must probably sink more which means a laugh at a person who depends on others' good will can thin the food on her table.
+- **Correcting a friend in private protects her dignity:** Mr. Knightley waits until nobody can hear to ask Emma how she could be so unfeeling which means naming a harm without an audience avoids repeating the very shaming that caused it.
+- **A home owned a bit at a time can never be taken by a landlord:** Wemmick bought his freehold piece by piece and grows his own food so the little place could hold out a devil of a time which means a household that owns its ground and feeds itself is safe from eviction and hunger.
+- **A sound loud enough to cross deafness is a gift of hearing:** the Aged cries he's fired I heerd him when the cannon goes off at nine which means a son turned a weapon of war into the one daily sound his deaf father can share with the world.
+- **A person who hides his tenderness to survive a harsh workplace keeps it from the people who need it most:** Wemmick's mouth tightens into a post-office on the walk to work and the castle vanishes from his face which means the gentleness that cares for an old man never reaches the frightened families in the office waiting room.
 
 ## Mega deep dives, fifteenth batch on comedic and absurd and unhinged passages played as flourishing games: a runaway boy in a calico dress caught by a needle test in the kitchen of a woman whose husband is hunting his friend and a punished boy who sells his chore as a privilege and a ruler who turns out to be a humbug behind a screen and lost boys who shoot the mother they longed for on a jealous fairy's word and two cheeses that empty a train and drive a family to a hotel:
 
@@ -13044,6 +13077,272 @@ If you're hoping for a friend you can confide your inmost self to, you can say s
 If someone asks you to be their deep friend, you can answer as Diana did: laugh if you need to, and say yes to as much as you mean.
 
 Source: Anne of Green Gables, by L. M. Montgomery (1908), chapters 8 and 12, quoted from the [plain-text copy in the source texts folder](../source-texts/anne-of-green-gables.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/anne-of-green-gables-carrots-carrots.md
+
+# Carrots Carrots
+
+**Emotional energy:** Dreamy and then blazing and then cold as chalk because a girl gazing out of the schoolroom window at a glimpse of blue lake is yanked back to earth when the boy across the aisle lifts her long red braid at arm's length and hisses carrots and she leaps up and cracks her slate across his head while the whole school gasps in horrified delight and the crickets escape their string harness and the teacher ignores the boy who confesses and writes her bad temper on the blackboard above her head and reads the words aloud so even the youngest children who cannot read will know.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with Anne Shirley and the most famous slate in Canadian fiction and also names plainly that a boy mocked a girl's hair in front of the class and that she struck him on the head and that a teacher answered with a public shaming that punished only one of them.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell L. M. Montgomery's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Driving crickets harnessed to strings](#driving-crickets-harnessed-to-strings)
+3. [The blue glimpse of the Lake of Shining Waters](#the-blue-glimpse-of-the-lake-of-shining-waters)
+4. [She should look at him](#she-should-look-at-him)
+5. [Carrots Carrots](#carrots-carrots-1)
+6. [Slate not head](#slate-not-head)
+7. [In horrified delight](#in-horrified-delight)
+8. [It was my fault Mr. Phillips](#it-was-my-fault-mr-phillips)
+9. [Small imperfect mortals](#small-imperfect-mortals)
+10. [So that even the primer class should understand](#so-that-even-the-primer-class-should-understand)
+11. [She would have infinitely preferred a whipping](#she-would-have-infinitely-preferred-a-whipping)
+12. [Don't be mad for keeps](#dont-be-mad-for-keeps)
+13. [Spelled my name without an e](#spelled-my-name-without-an-e)
+14. [Called a crow and called carrots](#called-a-crow-and-called-carrots)
+15. [A rehearsal across the aisle](#a-rehearsal-across-the-aisle)
+16. [The flourishing game in Avonlea school](#the-flourishing-game-in-avonlea-school)
+17. [An evil genius and a speaker at a school board meeting](#an-evil-genius-and-a-speaker-at-a-school-board-meeting)
+18. [Through Gilbert's side](#through-gilberts-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A slate in two pieces](#a-slate-in-two-pieces)
+
+---
+
+## The passage:
+
+**L. M. Montgomery · *Anne of Green Gables* · Chapter XV · A Tempest in the School Teapot**
+
+Anne Shirley is an orphan girl of eleven who spent her early years working for other families and in an orphan asylum before an elderly brother and sister named Matthew and Marilla Cuthbert took her in at Green Gables on Prince Edward Island. Anne has red hair and freckles and hates her red hair more than anything about herself. She has a huge imagination and gives grand names to everything she loves such as the Lake of Shining Waters. She has just started at the Avonlea village school with her new best friend Diana Barry. The teacher is Mr. Phillips who spends much of his time with an older pupil named Prissy Andrews. That morning Diana pointed out Gilbert Blythe who had been away for the start of term and who teased Ruby Gillis by pinning her braid to her seat and then winked at Anne.
+
+[Read lines 3954–4054 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/anne-of-green-gables.txt#L3954-L4054) · [Project Gutenberg 45](https://www.gutenberg.org/ebooks/45)
+
+> Mr. Phillips was back in the corner explaining a problem in algebra to
+> Prissy Andrews and the rest of the scholars were doing pretty much as
+> they pleased eating green apples, whispering, drawing pictures on their
+> slates, and driving crickets harnessed to strings, up and down aisle.
+> Gilbert Blythe was trying to make Anne Shirley look at him and failing
+> utterly, because Anne was at that moment totally oblivious not only
+> to the very existence of Gilbert Blythe, but of every other scholar in
+> Avonlea school itself. With her chin propped on her hands and her eyes
+> fixed on the blue glimpse of the Lake of Shining Waters that the west
+> window afforded, she was far away in a gorgeous dreamland hearing and
+> seeing nothing save her own wonderful visions.
+>
+> Gilbert Blythe wasn’t used to putting himself out to make a girl look
+> at him and meeting with failure. She _should_ look at him, that red-haired
+> Shirley girl with the little pointed chin and the big eyes that weren’t
+> like the eyes of any other girl in Avonlea school.
+>
+> Gilbert reached across the aisle, picked up the end of Anne’s long red
+> braid, held it out at arm’s length and said in a piercing whisper:
+>
+> “Carrots! Carrots!”
+>
+> Then Anne looked at him with a vengeance!
+>
+> She did more than look. She sprang to her feet, her bright fancies
+> fallen into cureless ruin. She flashed one indignant glance at Gilbert
+> from eyes whose angry sparkle was swiftly quenched in equally angry
+> tears.
+>
+> “You mean, hateful boy!” she exclaimed passionately. “How dare you!”
+>
+> And then--thwack! Anne had brought her slate down on Gilbert’s head and
+> cracked it--slate not head--clear across.
+>
+> Avonlea school always enjoyed a scene. This was an especially enjoyable
+> one. Everybody said “Oh” in horrified delight. Diana gasped. Ruby
+> Gillis, who was inclined to be hysterical, began to cry. Tommy
+> Sloane let his team of crickets escape him altogether while he stared
+> open-mouthed at the tableau.
+>
+> Mr. Phillips stalked down the aisle and laid his hand heavily on Anne’s
+> shoulder.
+>
+> “Anne Shirley, what does this mean?” he said angrily. Anne returned no
+> answer. It was asking too much of flesh and blood to expect her to tell
+> before the whole school that she had been called “carrots.” Gilbert it
+> was who spoke up stoutly.
+>
+> “It was my fault Mr. Phillips. I teased her.”
+>
+> Mr. Phillips paid no heed to Gilbert.
+>
+> “I am sorry to see a pupil of mine displaying such a temper and such
+> a vindictive spirit,” he said in a solemn tone, as if the mere fact of
+> being a pupil of his ought to root out all evil passions from the hearts
+> of small imperfect mortals. “Anne, go and stand on the platform in front
+> of the blackboard for the rest of the afternoon.”
+>
+> Anne would have infinitely preferred a whipping to this punishment under
+> which her sensitive spirit quivered as from a whiplash. With a white,
+> set face she obeyed. Mr. Phillips took a chalk crayon and wrote on the
+> blackboard above her head.
+>
+> “Ann Shirley has a very bad temper. Ann Shirley must learn to control
+> her temper,” and then read it out loud so that even the primer class,
+> who couldn’t read writing, should understand it.
+>
+> Anne stood there the rest of the afternoon with that legend above her.
+> She did not cry or hang her head. Anger was still too hot in her heart
+> for that and it sustained her amid all her agony of humiliation. With
+> resentful eyes and passion-red cheeks she confronted alike Diana’s
+> sympathetic gaze and Charlie Sloane’s indignant nods and Josie Pye’s
+> malicious smiles. As for Gilbert Blythe, she would not even look at him.
+> She would _never_ look at him again! She would never speak to him!!
+>
+> When school was dismissed Anne marched out with her red head held high.
+> Gilbert Blythe tried to intercept her at the porch door.
+>
+> “I’m awfully sorry I made fun of your hair, Anne,” he whispered
+> contritely. “Honest I am. Don’t be mad for keeps, now.”
+>
+> Anne swept by disdainfully, without look or sign of hearing. “Oh
+> how could you, Anne?” breathed Diana as they went down the road half
+> reproachfully, half admiringly. Diana felt that _she_ could never have
+> resisted Gilbert’s plea.
+>
+> “I shall never forgive Gilbert Blythe,” said Anne firmly. “And Mr.
+> Phillips spelled my name without an e, too. The iron has entered into my
+> soul, Diana.”
+>
+> Diana hadn’t the least idea what Anne meant but she understood it was
+> something terrible.
+>
+> “You mustn’t mind Gilbert making fun of your hair,” she said soothingly.
+> “Why, he makes fun of all the girls. He laughs at mine because it’s
+> so black. He’s called me a crow a dozen times; and I never heard him
+> apologize for anything before, either.”
+>
+> “There’s a great deal of difference between being called a crow and
+> being called carrots,” said Anne with dignity. “Gilbert Blythe has hurt
+> my feelings _excruciatingly_, Diana.”
+
+### Driving crickets harnessed to strings:
+
+While the teacher explains algebra to Prissy in the corner the other scholars eat green apples and whisper and draw on their slates and drive crickets harnessed to strings up and down the aisle. The picture is the wildest image in the room because a schoolroom has turned into a tiny racetrack for insects. The library reads the crickets with care because small creatures tied to strings and steered through a room for fun are living beings used as toys which means the children's game costs the crickets their freedom for an afternoon. Tommy Sloane lets his team of crickets escape when the slate cracks and the library cheers for the crickets because they get their freedom back in the commotion. The cricket team is also a picture of a schoolroom with no grown-up attention because the teacher has given his whole afternoon to one older pupil which means the rest of the room invents its own entertainment.
+
+### The blue glimpse of the Lake of Shining Waters:
+
+Anne sits with her chin on her hands and her eyes fixed on the blue glimpse of the Lake of Shining Waters through the west window and she is far away in a gorgeous dreamland hearing and seeing nothing but her own wonderful visions. The picture is the loveliest moment in the passage because a girl who spent her childhood working for strangers has found a window that lets her mind travel. The library honors the daydream because a child who learned to survive painful years by imagining beautiful places is using the same gift in a dull classroom. The water itself carries a gift because a lake that catches the light through a window can lift a person out of a cramped room without moving her an inch. The library also notices that Anne's absence from the room is exactly what Gilbert cannot stand which means her peace turns into the reason for the trouble.
+
+### She should look at him:
+
+The narrator says that Gilbert Blythe was not used to putting himself out to make a girl look at him and failing and that she should look at him that red-haired Shirley girl with the little pointed chin and the big eyes that were not like the eyes of any other girl in Avonlea school. The line is comic because a boy is offended that a girl prefers a lake to him. The library reads the line as a picture of a longing hidden inside a demand because Gilbert has noticed everything about Anne's face and eyes which means he is drawn to her and does not know how to say so. The word should is the danger in the sentence because a person who believes another person owes them attention may reach for any tool to get it. A reader can feel the impatience in Gilbert's chest because Montgomery lets the reader into his head for just one sentence.
+
+### Carrots Carrots:
+
+Gilbert reaches across the aisle and picks up the end of Anne's long red braid and holds it out at arm's length and says in a piercing whisper carrots carrots. The line is the most famous tease in the book because one vegetable word lands on the thing Anne hates most about herself. The library names the mockery plainly because a joke about a person's hair colour aims at her body and Anne has already told the reader that her red hair is her lifelong sorrow which means Gilbert struck at the exact place she was most wounded. The library reads the tease through its double meaning because Gilbert may intend the word as a playful bid for attention and Anne hears only an insult which means a boy's clumsy way of saying notice me arrives as a blow. Holding the braid at arm's length also touches her without asking which means the tease is a hand on her as well as a word.
+
+### Slate not head:
+
+Anne springs to her feet with her bright fancies fallen into ruin and flashes one furious glance through angry tears and cries that he is a mean hateful boy and asks how he dares. Then thwack and she has brought her slate down on Gilbert's head and cracked it clear across and the narrator adds that the slate cracked and not the head. The line is the funniest aside in the book because the narrator stops to reassure the reader that the boy's skull survived. The library names the blow plainly because a slate is a heavy stone tablet in a wooden frame and a slate brought down with force on a person's head can split the scalp and shake the brain which means Anne could have badly hurt Gilbert. The library honors the pain that drove her arm because a girl mocked for the thing she hates most feels as if her whole self has been laughed at. The library still sets the slate down because hurting Gilbert's head does not heal Anne's heart and the strongest moment in her protest is the cry of how dare you which says everything without any stone at all.
+
+### In horrified delight:
+
+The narrator says that Avonlea school always enjoyed a scene and that this was an especially enjoyable one and that everybody said oh in horrified delight. Diana gasps and Ruby Gillis begins to cry and Tommy Sloane lets his crickets escape while he stares open-mouthed. The line is the sharpest picture of a crowd watching violence because the children are horrified and delighted at the same time. The library reads the delight as a warning about how a fight can turn into entertainment for everyone who is not in it which means the audience's pleasure can feed the next fight. Ruby's tears matter in this scene because a girl who just had her own braid pinned to a seat by the same boy is crying at the crash which means the shock touches more than the two people involved.
+
+### It was my fault Mr. Phillips:
+
+Mr. Phillips stalks down the aisle and lays his hand heavily on Anne's shoulder and asks what this means and Anne says nothing because she cannot bear to tell the whole school she was called carrots. Gilbert speaks up stoutly and says that it was his fault because he teased her. The confession is the most surprising line in the passage because the boy who started the trouble takes the blame out loud in front of everyone. The library honors Gilbert's words because a person who admits his own part in a harm without being asked is offering the first piece of repair. Anne's silence also deserves honor because a girl who refuses to repeat the insult in public is protecting the one shred of dignity left to her. The heavy hand on her shoulder is a quieter harm because a grown man gripping a child in front of the class is the first sign of the shaming to follow.
+
+### Small imperfect mortals:
+
+Mr. Phillips pays no attention to Gilbert and says solemnly that he is sorry to see a pupil of his showing such a temper and such a vindictive spirit. The narrator adds with a wink that he speaks as if merely being his pupil should root out all evil passions from the hearts of small imperfect mortals. The phrase small imperfect mortals is the most generous line in the passage because the narrator reminds the reader that the children are little and still learning. The library names the teacher's choice plainly because a man who hears a boy confess and punishes only the girl is deciding whose part matters which means the harm that started the fight goes unanswered. The teacher's vanity is the comic thread because he believes his own presence should be enough to make children perfect.
+
+### So that even the primer class should understand:
+
+Mr. Phillips sends Anne to stand on the platform in front of the blackboard for the rest of the afternoon and writes above her head that Ann Shirley has a very bad temper and must learn to control her temper and then reads it aloud so that even the youngest children who cannot read writing will understand. The scene is the cruelest moment in the chapter because a grown man turns a girl into a living sign. The library names the shaming plainly because a child forced to stand under a written label for hours while every classmate reads it is being taught that her worth is a word chosen by someone with power. The detail that he reads it aloud for the primer class shows how thoroughly he wanted the whole school to know which means the punishment is about public humiliation and not about learning. A reader can feel the chalk dust settle on Anne's red hair because the label hangs only inches above the very hair that started the whole storm.
+
+### She would have infinitely preferred a whipping:
+
+The narrator says that Anne would have infinitely preferred a whipping to this punishment under which her sensitive spirit quivered as from a whiplash. Anne stands all afternoon with a white set face and does not cry or hang her head because her anger is still too hot for that and it carries her through her agony of humiliation. She meets Diana's sympathy and Charlie Sloane's indignant nods and Josie Pye's malicious smiles and refuses to look at Gilbert at all. The line is painful because it compares two harms and finds the public shaming worse than a beating. The library reads the comparison as a lesson about how deep shame cuts because a child who would rather be hit than be stared at has felt that her standing in the group matters more than the safety of her skin. The anger that keeps her upright is a gift the library honors because a feeling the adults might call temper is the very thing that kept a girl from collapsing on that platform.
+
+### Don't be mad for keeps:
+
+When school is dismissed Anne marches out with her red head high and Gilbert tries to stop her at the porch door and whispers that he is awfully sorry he made fun of her hair and asks her not to be mad for keeps. Anne sweeps past without a look or a sign of hearing. The line is the most tender moment between the two because a boy offers a real apology and asks for a future. The library honors the apology and also honors Anne's refusal because a person who has been hurt has every right to walk past an apology that arrives on the same afternoon as the wound which means no one owes forgiveness on someone else's schedule. Diana breathes how could you half reproachful and half admiring because she could never have resisted such a plea which shows that two friends can watch the same moment and feel opposite pulls.
+
+### Spelled my name without an e:
+
+Anne tells Diana that she will never forgive Gilbert Blythe and adds that Mr. Phillips spelled her name without an e too and that the iron has entered into her soul. Diana has no idea what that last phrase means but understands it is something terrible. The line is the funniest in the chapter because Anne lists the missing e alongside the public shaming as if they were equal crimes. The library reads the missing e with care because Anne has insisted since the first day at Green Gables that her name is spelled with an e which means a name written without it erases a piece of the self she chose to be. A grown man who writes a child's name wrong above her head while labelling her temper has done two harms at once because he named her badly in both senses. The iron in her soul is a borrowed grand phrase that makes the reader laugh and also tells the truth about a wound that will stay with her.
+
+### Called a crow and called carrots:
+
+Diana tells Anne not to mind because Gilbert makes fun of all the girls and has called Diana a crow a dozen times for her black hair and has never apologised before. Anne answers with dignity that there is a great deal of difference between being called a crow and being called carrots. The exchange is comic because Anne holds a whole theory of insults in one sentence. The library reads the difference she feels as real because a girl teased about the feature she already loves can shrug it off while a girl teased about the feature she already hates feels the word land in an open wound. The animal picture in crow carries its own small gift because a crow is a clever and glossy and sociable bird which means Diana's tease points at something beautiful while carrots points at a thing Anne has been taught to feel ugly about.
+
+### A rehearsal across the aisle:
+
+*An invented rehearsal of the moment Gilbert reaches for the braid*
+
+In this invented version Gilbert's hand stops halfway across the aisle and he pulls it back and whispers Anne's name instead. Anne turns slowly from the window and asks what he wants and Gilbert says that she has been staring out of that window so long that he wondered what she sees. Anne says that she sees the Lake of Shining Waters and that she named it herself and Gilbert asks whether it has a name for the little island in the middle and Anne says that it does not yet. The two of them spend the rest of the algebra lesson whispering possible names for the island and Tommy Sloane steers his crickets toward them and Anne asks him to set them free in the grass at recess. In this invented rehearsal Mr. Phillips looks up from Prissy's algebra and sees two new pupils leaning over one slate and decides not to interrupt.
+
+### The flourishing game in Avonlea school:
+
+A boy who longs for a girl's attention mocks the feature she hates and she cracks a slate on his head and a teacher shames her alone which means the scene can be played as a flourishing game where the goal is that Anne feels safe and seen in her new school and that Gilbert learns a way to ask for attention without mockery and that nobody's head is struck and nobody is shamed on a platform and that the teacher's attention reaches every child in the room. The opponents are a culture of teasing about bodies and a teacher who shames instead of listening and a crowd that enjoys scenes and the old wound of an orphan girl who was taught to hate her own hair.
+
+**The opening score:** Food scores fine because the children eat green apples and have lunches at home. Shelter scores fine for Anne at Green Gables and low on emotional safety in the schoolroom. Deep conversation scores low because the teacher talks only to Prissy and the children talk through teasing and crickets.
+
+**The book's first turn:** The opponent's tool is the tease carrots aimed at the place Anne already hurts. Anne answers with how dare you and a slate. The opponent's counter is the teacher's heavy hand.
+
+**The book's second turn:** Gilbert answers with a public confession. The teacher answers by ignoring him and labelling Anne on the blackboard. Anne answers by standing straight and refusing to cry.
+
+**The book's third turn:** Gilbert answers with a whispered apology at the porch door. Anne answers by sweeping past and vowing never to forgive him. The opponent's counter is the iron in her soul which means the wound is set to last for years.
+
+**An invented turn:** In this invented turn the opponent adapts when Josie Pye starts calling Anne carrots at recess the next morning because the tease spread through the school. The invented answer is that Gilbert walks up to Josie in front of everyone and says that he was the one who started that word and that he was wrong and that red hair is the colour of maple leaves in October which means the boy who lit the fire tries to put it out in public.
+
+**The opponent's invented counter and the answer:** In this invented turn Mr. Phillips sees the crowd at recess and reaches for his chalk to write another label. The invented answer is that Diana steps up and tells him plainly that Gilbert teased first and confessed and that Anne stood all afternoon with her name spelled wrong over her head and asks him to wipe the board and spell her name with an e. Mr. Phillips looks at the confused crowd and wipes the board.
+
+**A third invented turn:** In this invented turn the opponent returns as Anne's own old shame when she wakes the next morning hating her red hair more than ever. The invented answer is that Matthew Cuthbert who has said almost nothing since she arrived sits beside her on the porch and tells her that the first time he saw her at the station he thought her hair looked like a sunset over the bay. Anne is quiet for a long time and then asks whether he means it and he says that he does not say much but he means what he says.
+
+**The closing score:** In the book Anne refuses to forgive Gilbert for years and soon quits school after another punishment and the rivalry between them lasts through much of the book before they turn into friends. The open needs in the closing score belong to Anne whose hatred of her own hair runs deep and to Gilbert whose longing to be noticed spilled out as mockery and to every child in a schoolroom where the teacher gave his attention to one pupil.
+
+### An evil genius and a speaker at a school board meeting:
+
+*An invented conversation in a present-day school board meeting after an eleven-year-old girl hit a classmate with a notebook when he mocked her hair*
+
+**The evil genius:** "She assaulted a student. The school resource officer should have handled it. I want her charged and I want her gone. Help me draft the motion."
+
+**The speaker:** "I care about the boy who was hit and I care about the girl who hit him. A school officer handling it means an adult with a badge putting handcuffs on an eleven-year-old and a charge means a court record that can follow her into every school and job she ever applies for."
+
+**The evil genius:** "This is about safety. Every parent in this room deserves to know their kid is safe. Think of the children."
+
+**The speaker:** "The safety of every child in this room matters to me and that includes the girl who was mocked for her body in front of her class. A school that removes the girl and says nothing about the mockery teaches every child that teasing is safe and answering it is dangerous."
+
+**The evil genius:** "Fine. No charges. Just a suspension. A week at home. That's nothing. Help me write it."
+
+**The speaker:** "A week at home sends a girl who already feels singled out away from every friend she has and away from the one place she could practise answering a tease with words. Here is what I can help write right now. A meeting where both children and their families sit down with a counselor and the boy says what he said and the girl says how it felt and the two of them make a plan for the next time a tease starts."
+
+**The evil genius:** "My son was the boy. He told me he was only joking. He said he just wanted her to look at him because she never talks to him."
+
+**The speaker:** "A boy who teases a girl because she never talks to him sounds like a boy who is lonely for her attention and did not know another way to ask. I would like to hear about your son and what he loves to talk about because a boy who wants to be noticed could learn to ask a girl what she is looking at out of the window."
+
+### Through Gilbert's side:
+
+Here is a possibility drawn from what the book shows of Gilbert Blythe: he may be a clever and confident boy who is used to girls looking at him and who was struck by a red-haired girl with big unusual eyes who ignored him completely. A guess about the tease is that a boy who has teased every girl in school including Diana and Ruby has learned that teasing is the fastest way to make a girl turn around which means carrots was his clumsy version of hello. His public confession suggests a boy with a strong sense of fairness who could not let another person take all the blame for something he started. His whispered apology at the porch suggests a boy who realised too late that he had found the one word that could hurt her most. Every possibility shows a bright and fair and longing boy whose need to be seen by Anne spilled out as a hand on her braid and a word that wounded her.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches Gilbert stare at the dreaming Anne might predict that he will tease her the way he teased Ruby and Diana. A reader who knows how much Anne hates her red hair might predict that she will explode if anyone mentions it.
+
+**An alternative route:** In a gentler invented branch Gilbert asks Anne what she is looking at and Anne tells him about the Lake of Shining Waters and the two of them turn into friends that very afternoon and spend years trading books and arguments instead of insults.
+
+**What really happens:** Gilbert holds up her braid and whispers carrots and Anne cracks her slate on his head and the teacher shames her on the platform and she refuses to forgive Gilbert for years.
+
+**Comparing the energies:** The gentle branch is curious and warm because a question about the window opens a door that a tease slams shut. The real route is dreamy and blazing and cold because one word aimed at an old wound set off a chain of harms that a teacher made worse with chalk.
+
+### A slate in two pieces:
+
+The schoolroom is empty and the sun slants through the west window toward the lake. I picture a slate lying in two pieces on the floor beside a desk with a crack running clean through its grey face and a single cricket climbing over one of the halves toward the open door while on the blackboard a few smudged letters remain where someone tried and failed to rub out a label.
+
+Source: Anne of Green Gables by L. M. Montgomery (1908) chapter 15 from Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45 with a local copy in [the source texts folder](../source-texts/anne-of-green-gables.txt).
 
 
 ---
@@ -23845,6 +24144,305 @@ Source: Jane Austen, Emma (1815), Volume I chapters 1 to 3 and Volume III chapte
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/emma-three-things-very-dull-indeed.md
+
+# Three things very dull indeed
+
+**Emotional energy:** Hot and bored and brittle with forced cheer because a picnic party sprawled on a sunny hilltop has gone sour and silent until a flirtatious young man announces a parlour game in which everyone must say one very clever thing or three very dull things and a kind and talkative older woman laughs that three dull things will be easy for her and the young lady everyone admires cannot resist pointing out that she will be limited to three at once and the older woman blushes and promises to hold her tongue and the game rolls on with a riddle that spells perfection as Emma until on the way to the carriage an old friend asks how she could be so unfeeling and she rides home with tears running down her cheeks.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with the Box Hill picnic and its silly games and also names plainly that a rich young woman mocked a poor older woman in front of a crowd and that the older woman's poverty means every friend she loses could cost her the invitations and gifts of food that keep her household going.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine. The passage below leaves out a stretch of the picnic conversation between the riddle and the walk to the carriage and marks the gap because the stretch repeats the party's quarrels without adding to the scene with Miss Bates.
+
+1. [The passage](#the-passage)
+2. [They are most of them affronted](#they-are-most-of-them-affronted)
+3. [Three things very dull indeed](#three-things-very-dull-indeed-1)
+4. [The most good-humoured dependence on every body's assent](#the-most-good-humoured-dependence-on-every-bodys-assent)
+5. [Emma could not resist](#emma-could-not-resist)
+6. [Only three at once](#only-three-at-once)
+7. [A slight blush shewed that it could pain her](#a-slight-blush-shewed-that-it-could-pain-her)
+8. [I will try to hold my tongue](#i-will-try-to-hold-my-tongue)
+9. [M and A Em-ma](#m-and-a-em-ma)
+10. [How could you be so unfeeling](#how-could-you-be-so-unfeeling)
+11. [I dare say she did not understand me](#i-dare-say-she-did-not-understand-me)
+12. [What is good and what is ridiculous](#what-is-good-and-what-is-ridiculous)
+13. [She is poor](#she-is-poor)
+14. [The tears running down her cheeks](#the-tears-running-down-her-cheeks)
+15. [A rehearsal on Box Hill](#a-rehearsal-on-box-hill)
+16. [The flourishing game on Box Hill](#the-flourishing-game-on-box-hill)
+17. [An evil genius and a speaker in an office group chat](#an-evil-genius-and-a-speaker-in-an-office-group-chat)
+18. [Through Miss Bates's side](#through-miss-batess-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A shawl on the grass](#a-shawl-on-the-grass)
+
+---
+
+## The passage:
+
+**Jane Austen · *Emma* · Volume III Chapter VII · The picnic on Box Hill**
+
+Emma Woodhouse is a clever and rich young woman of twenty-one who has always been the first lady of the village of Highbury and who loves to arrange other people's lives. Miss Bates is a talkative and good-natured unmarried woman who lives in a few small rooms with her elderly deaf mother on a very small income after her father the vicar died. Miss Bates has known Emma since Emma was a baby and Emma and her father often send them food and gifts. Mr. Knightley is a neighbour and old family friend who often tells Emma when he thinks she has done wrong. Frank Churchill is a charming young man visiting Highbury who has been flirting openly with Emma all day. The party also includes the pompous Mr. and Mrs. Elton and the kind Mr. Weston who is Frank's father and Emma's young friend Harriet and Miss Bates's niece Jane Fairfax. The picnic on Box Hill has been awkward from the start and the party has fallen silent while Frank and Emma talk nonsense to each other. Frank has just announced that Miss Woodhouse wants to know what everyone is thinking and the party has bristled.
+
+[Read lines 12592–12824 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/emma.txt#L12592-L12824) · [Project Gutenberg 158](https://www.gutenberg.org/ebooks/158)
+
+> “It will not do,” whispered Frank to Emma; “they are most of them
+> affronted. I will attack them with more address. Ladies and gentlemen—I
+> am ordered by Miss Woodhouse to say, that she waives her right of
+> knowing exactly what you may all be thinking of, and only requires
+> something very entertaining from each of you, in a general way. Here
+> are seven of you, besides myself, (who, she is pleased to say, am very
+> entertaining already,) and she only demands from each of you either one
+> thing very clever, be it prose or verse, original or repeated—or two
+> things moderately clever—or three things very dull indeed, and she
+> engages to laugh heartily at them all.”
+>
+> “Oh! very well,” exclaimed Miss Bates, “then I need not be uneasy.
+> ‘Three things very dull indeed.’ That will just do for me, you know. I
+> shall be sure to say three dull things as soon as ever I open my mouth,
+> shan’t I? (looking round with the most good-humoured dependence on
+> every body’s assent)—Do not you all think I shall?”
+>
+> Emma could not resist.
+>
+> “Ah! ma’am, but there may be a difficulty. Pardon me—but you will be
+> limited as to number—only three at once.”
+>
+> Miss Bates, deceived by the mock ceremony of her manner, did not
+> immediately catch her meaning; but, when it burst on her, it could not
+> anger, though a slight blush shewed that it could pain her.
+>
+> “Ah!—well—to be sure. Yes, I see what she means, (turning to Mr.
+> Knightley,) and I will try to hold my tongue. I must make myself very
+> disagreeable, or she would not have said such a thing to an old
+> friend.”
+>
+> “I like your plan,” cried Mr. Weston. “Agreed, agreed. I will do my
+> best. I am making a conundrum. How will a conundrum reckon?”
+>
+> “Low, I am afraid, sir, very low,” answered his son;—“but we shall be
+> indulgent—especially to any one who leads the way.”
+>
+> “No, no,” said Emma, “it will not reckon low. A conundrum of Mr.
+> Weston’s shall clear him and his next neighbour. Come, sir, pray let me
+> hear it.”
+>
+> “I doubt its being very clever myself,” said Mr. Weston. “It is too
+> much a matter of fact, but here it is.—What two letters of the alphabet
+> are there, that express perfection?”
+>
+> “What two letters!—express perfection! I am sure I do not know.”
+>
+> “Ah! you will never guess. You, (to Emma), I am certain, will never
+> guess.—I will tell you.—M. and A.—Em-ma.—Do you understand?”
+>
+> Understanding and gratification came together. It might be a very
+> indifferent piece of wit, but Emma found a great deal to laugh at and
+> enjoy in it—and so did Frank and Harriet.—It did not seem to touch the
+> rest of the party equally; some looked very stupid about it, and Mr.
+> Knightley gravely said,
+>
+> “This explains the sort of clever thing that is wanted, and Mr. Weston
+> has done very well for himself; but he must have knocked up every body
+> else. _Perfection_ should not have come quite so soon.”
+>
+> [...]
+>
+> While waiting for the carriage, she found Mr. Knightley by her side. He
+> looked around, as if to see that no one were near, and then said,
+>
+> “Emma, I must once more speak to you as I have been used to do: a
+> privilege rather endured than allowed, perhaps, but I must still use
+> it. I cannot see you acting wrong, without a remonstrance. How could
+> you be so unfeeling to Miss Bates? How could you be so insolent in your
+> wit to a woman of her character, age, and situation?—Emma, I had not
+> thought it possible.”
+>
+> Emma recollected, blushed, was sorry, but tried to laugh it off.
+>
+> “Nay, how could I help saying what I did?—Nobody could have helped it.
+> It was not so very bad. I dare say she did not understand me.”
+>
+> “I assure you she did. She felt your full meaning. She has talked of it
+> since. I wish you could have heard how she talked of it—with what
+> candour and generosity. I wish you could have heard her honouring your
+> forbearance, in being able to pay her such attentions, as she was for
+> ever receiving from yourself and your father, when her society must be
+> so irksome.”
+>
+> “Oh!” cried Emma, “I know there is not a better creature in the world:
+> but you must allow, that what is good and what is ridiculous are most
+> unfortunately blended in her.”
+>
+> “They are blended,” said he, “I acknowledge; and, were she prosperous,
+> I could allow much for the occasional prevalence of the ridiculous over
+> the good. Were she a woman of fortune, I would leave every harmless
+> absurdity to take its chance, I would not quarrel with you for any
+> liberties of manner. Were she your equal in situation—but, Emma,
+> consider how far this is from being the case. She is poor; she has sunk
+> from the comforts she was born to; and, if she live to old age, must
+> probably sink more. Her situation should secure your compassion. It was
+> badly done, indeed! You, whom she had known from an infant, whom she
+> had seen grow up from a period when her notice was an honour, to have
+> you now, in thoughtless spirits, and the pride of the moment, laugh at
+> her, humble her—and before her niece, too—and before others, many of
+> whom (certainly _some_,) would be entirely guided by _your_ treatment
+> of her.—This is not pleasant to you, Emma—and it is very far from
+> pleasant to me; but I must, I will,—I will tell you truths while I can;
+> satisfied with proving myself your friend by very faithful counsel, and
+> trusting that you will some time or other do me greater justice than
+> you can do now.”
+>
+> While they talked, they were advancing towards the carriage; it was
+> ready; and, before she could speak again, he had handed her in. He had
+> misinterpreted the feelings which had kept her face averted, and her
+> tongue motionless. They were combined only of anger against herself,
+> mortification, and deep concern. She had not been able to speak; and,
+> on entering the carriage, sunk back for a moment overcome—then
+> reproaching herself for having taken no leave, making no
+> acknowledgment, parting in apparent sullenness, she looked out with
+> voice and hand eager to shew a difference; but it was just too late. He
+> had turned away, and the horses were in motion. She continued to look
+> back, but in vain; and soon, with what appeared unusual speed, they
+> were half way down the hill, and every thing left far behind. She was
+> vexed beyond what could have been expressed—almost beyond what she
+> could conceal. Never had she felt so agitated, mortified, grieved, at
+> any circumstance in her life. She was most forcibly struck. The truth
+> of this representation there was no denying. She felt it at her heart.
+> How could she have been so brutal, so cruel to Miss Bates! How could
+> she have exposed herself to such ill opinion in any one she valued! And
+> how suffer him to leave her without saying one word of gratitude, of
+> concurrence, of common kindness!
+>
+> Time did not compose her. As she reflected more, she seemed but to feel
+> it more. She never had been so depressed. Happily it was not necessary
+> to speak. There was only Harriet, who seemed not in spirits herself,
+> fagged, and very willing to be silent; and Emma felt the tears running
+> down her cheeks almost all the way home, without being at any trouble
+> to check them, extraordinary as they were.
+
+### They are most of them affronted:
+
+Frank whispers to Emma that his first game will not do because most of the party is offended and he will attack them with more skill. The line is comic because Frank treats a group of uncomfortable neighbours like a fortress to be captured with charm. The library reads the word attack with care because a party where one young man feels he must conquer the others with wit is a party where nobody feels at ease which means the jokes that follow grow from tension rather than joy. The phrase most of them affronted also tells the reader that the group already feels mocked because being asked to reveal their thoughts for Emma's entertainment made them feel like performers for the richest lady on the hill.
+
+### Three things very dull indeed:
+
+Frank announces that Miss Woodhouse waives her right to know their thoughts and only requires something very entertaining from each person such as one thing very clever or two things moderately clever or three things very dull indeed and that she promises to laugh heartily at them all. The game is the absurd hinge of the whole chapter because a silly rule about cleverness turns a bored picnic into a contest of wit. The library reads the game as a picture of how a group sorted by cleverness leaves someone at the bottom because a game that ranks people's talk will always find a person whose talk ranks lowest. The promise that Emma will laugh at everything makes her the judge of the whole hill which means everyone's offering will be measured against her amusement.
+
+### The most good-humoured dependence on every body's assent:
+
+Miss Bates exclaims that she need not be uneasy because three things very dull will just suit her and that she will be sure to say three dull things as soon as she opens her mouth and she looks round at everyone with the most good-humoured dependence on everybody's agreement and asks whether they do not all think she will. The line is the gentlest and most open-hearted moment in the scene because a woman makes a joke at her own expense to put the party at ease. The library honors the self-mockery as a hidden question because a person who says I know I am dull is often asking the people around her whether they still want her there which means Miss Bates is reaching out for reassurance in the shape of a laugh. The phrase good-humoured dependence tells the reader that she trusts these neighbours completely which makes what follows hurt even more.
+
+### Emma could not resist:
+
+The narrator gives the moment four words and says that Emma could not resist. The line is the shortest sentence in the passage and the most important because it marks the instant a clever person chose a joke over a friend. The library reads the temptation as real because Emma is bored and hot and showing off for Frank and Miss Bates has handed her a perfect opening which means the joke arrives fully formed in her mind. The library names the choice plainly because could not resist is a gentle way of describing a decision and Emma did decide to speak which means the responsibility for the words is hers even though the temptation was strong.
+
+### Only three at once:
+
+Emma tells Miss Bates with mock ceremony that there may be a difficulty because she will be limited as to number and may say only three at once. The joke is genuinely funny because it flips Miss Bates's modest promise into a jab at how much she talks. The library names the harm plainly because a rich and young and admired woman just told a poor and older and talkative woman in front of a crowd that her chatter is unbearable which means the laugh lands on the person with the least power on the hill. The library reads the laughter that rises in a reader as a sign of meaning to unpack because the joke is funny exactly because many people have privately felt impatient with a talkative person which means the laugh is pointing at a common unkindness that most people keep hidden. Emma said aloud what others think quietly and that is why the words cut so deeply.
+
+### A slight blush shewed that it could pain her:
+
+Miss Bates at first does not catch the meaning because she was deceived by the mock ceremony and then the meaning bursts on her and the narrator says it could not anger her though a slight blush showed that it could pain her. The line is the quietest picture of hurt in the book because a woman who cannot be made angry turns pink and says nothing sharp. The library honors the blush because a person whose skin colours when she is wounded is showing her pain without any words which means her body told the truth that her good manners hid. The detail that she could not be angered says something tender about Miss Bates because a woman who has spent her life grateful for every kindness has no habit of anger toward the people she depends on.
+
+### I will try to hold my tongue:
+
+Miss Bates says that she sees what Emma means and turns to Mr. Knightley and says she will try to hold her tongue and that she must make herself very disagreeable or Emma would not have said such a thing to an old friend. The line is the saddest sentence in the passage because the woman who was mocked blames herself instead of the woman who mocked her. The library reads the self-blame as a picture of how people with little power often turn a wound inward because a person who depends on the good will of others cannot afford to be angry at them which means she decides the fault must be her own. The promise to hold her tongue is a promise to go silent which means the cruelest effect of the joke is that it takes away the one thing Miss Bates gives freely to everyone which is her talk. The words old friend are the knife inside the sentence because Miss Bates reminds the whole hill quietly that she has known Emma all her life.
+
+### M and A Em-ma:
+
+Mr. Weston offers a riddle asking which two letters of the alphabet express perfection and the answer is M and A which spells Em-ma. Emma and Frank and Harriet find it delightful while others look blank and Mr. Knightley says gravely that perfection should not have arrived quite so soon. The riddle is a perfect absurd twist because moments after Emma mocks Miss Bates the party declares Emma to be perfection itself. The library reads the riddle as a lesson about how a group's praise can shield a powerful person from noticing harm because a woman who has just been crowned perfection in a joke has no reason in that moment to look at the blushing woman beside her. Mr. Knightley's dry remark is the first sign that someone on the hill saw both things at once which means one person was keeping watch over Miss Bates while everyone else laughed at a pun.
+
+### How could you be so unfeeling:
+
+While they wait for the carriage Mr. Knightley looks around to make sure no one is near and tells Emma that he must speak to her as he has always done and asks how she could be so unfeeling to Miss Bates and so insolent in her wit to a woman of her character and age and situation and says he had not thought it possible. The speech is the turning point of the novel because the one person who loves Emma enough to tell her the truth does it in private. The library honors the privacy because a friend who waits until nobody can hear protects the other person's dignity while still naming the harm which means Mr. Knightley does not shame Emma the way Emma shamed Miss Bates. The question how could you is more powerful than a lecture because it invites Emma to look inside herself instead of defending her joke.
+
+### I dare say she did not understand me:
+
+Emma blushes and is sorry and tries to laugh it off and says that nobody could have helped saying it and it was not so very bad and that she dares say Miss Bates did not understand her. Mr. Knightley answers that Miss Bates did understand and felt the full meaning and has talked of it since with candour and generosity and has praised Emma's patience in paying her attention when her company must be so irksome. The exchange is painful because Emma reaches for the oldest excuse in the world which is that the person who was hurt did not notice. The library names the move plainly because a person who says the target did not understand is trying to make the harm disappear which means the excuse protects the one who spoke and leaves the one who was hurt alone. Mr. Knightley's report that Miss Bates praised Emma afterwards is the deepest blow of all because the mocked woman answered cruelty with gratitude.
+
+### What is good and what is ridiculous:
+
+Emma says she knows there is not a better creature in the world but that what is good and what is ridiculous are most unfortunately blended in Miss Bates. Mr. Knightley agrees that they are blended and says that if she were prosperous he could allow the ridiculous to take its chance and would not quarrel with Emma over any liberties. The line is a sharp piece of reasoning because both speakers admit that Miss Bates is a little absurd and still disagree about what that permits. The library reads the exchange as a lesson about power because Mr. Knightley says that the same joke told about a rich equal would be harmless and told about a poor dependent is cruel which means the weight of a joke depends on who can be hurt by it. The blending of good and ridiculous is true of every person and the library honors the gift of seeing someone's goodness and absurdity together and loving both.
+
+### She is poor:
+
+Mr. Knightley says that Miss Bates is poor and has sunk from the comforts she was born to and if she lives to old age must probably sink more and that her situation should secure Emma's compassion and that it was badly done indeed. He reminds Emma that Miss Bates has known her since she was a baby and that Emma laughed at her and humbled her before her niece and before others who would follow Emma's lead in how they treat her. The speech is the heart of the chapter because it names the stakes of a single joke. The library names the stakes plainly because a poor woman whose household depends on gifts of food and invitations to dinner can lose those gifts if the richest family in the village signals that she is a figure of fun which means the laugh on the hill could thin the food on her table and leave her and her mother hungrier and more alone in their small rooms. The phrase must probably sink more is the most frightening sentence in the passage because it names the downward slide that waits for a poor woman as she ages. Mr. Knightley's words before her niece also matter because Jane Fairfax watched her aunt be mocked and every child or young relative who watches a beloved elder humiliated learns that the people they love can be laughed at by the powerful.
+
+### The tears running down her cheeks:
+
+Emma cannot speak and Mr. Knightley hands her into the carriage before she can answer and she looks back to show him her sorrow but it is too late and the horses carry her down the hill. She feels agitated and mortified and grieved as never before and asks herself how she could have been so brutal and so cruel to Miss Bates and rides home with the tears running down her cheeks almost all the way without trying to stop them. The scene is the most moving stretch in the novel because a proud young woman finally feels the weight of what she did. The library honors the tears because a person who lets herself cry over a harm she caused is beginning the inner work that makes repair possible. The library also notices that Emma's grief includes her fear of losing Mr. Knightley's good opinion which means her sorrow mixes care for Miss Bates with care for her own standing and both feelings can lead toward repair. The next morning Emma walks to Miss Bates's door to visit which is the first concrete step any apology needs.
+
+### A rehearsal on Box Hill:
+
+*An invented rehearsal of the moment Emma could not resist*
+
+In this invented version the joke rises in Emma's throat and she feels it there like a sneeze and then she looks at Miss Bates's hopeful face turning from person to person and swallows the joke. She says instead that she would love to hear Miss Bates's three dull things because Miss Bates always knows the news of everyone in Highbury and the party would be much less dull with it. Miss Bates beams and begins to tell about her mother's new spectacles and Jane's letters and the baker's oven and the party laughs with her and not at her and Mrs. Elton forgets to sulk. In this invented rehearsal Mr. Knightley catches Emma's eye across the rug and gives her the smallest nod and Frank Churchill whispers that she has spoiled his game and Emma whispers back that the game was spoiling the picnic.
+
+### The flourishing game on Box Hill:
+
+A bored party plays a game that ranks people's talk and the richest young woman on the hill mocks the poorest which means the scene can be played as a flourishing game where the goal is that Miss Bates and her mother have enough food and warm rooms and company and that Miss Bates's talk is welcomed and that Emma learns to use her wit for warmth and that every person at the picnic feels part of the group. The opponents are boredom and showing off and a game that sorts people by cleverness and the habit of laughing at talkative and poor people and a village where a family's food depends on the good opinion of the rich.
+
+**The opening score:** Food scores high on the picnic blankets and low and uncertain in the Bates household which depends on gifts. Shelter scores fine for Emma and middling for Miss Bates in her few small rooms. Deep conversation scores near nothing because the party is silent and Frank and Emma talk nonsense to each other.
+
+**The book's first turn:** The opponent's tool is the game of one clever or three dull things. Miss Bates answers with a joke about herself. Emma's answer is the jab about three at once which lands on the person with the least power.
+
+**The book's second turn:** Miss Bates answers with a blush and a promise to hold her tongue and blames herself. The party answers with a riddle that crowns Emma as perfection. Mr. Knightley answers with a dry remark and a private rebuke at the carriage.
+
+**The book's third turn:** Emma answers with tears all the way home and the next morning she visits Miss Bates in her small rooms and is kind to her mother and hears that Jane Fairfax is unwell. The opponent's counter is that Jane refuses to see Emma which shows that a harm witnessed by a niece can close doors that an apology cannot open in a day.
+
+**An invented turn:** In this invented turn the opponent adapts when Mrs. Elton who watched the joke begins to imitate Miss Bates at her own parties and the village picks up the habit which means Emma's joke spreads through every drawing room. The invented answer is that Emma invites Miss Bates and her mother to dinner at Hartfield every Thursday and asks Miss Bates in front of guests to tell the story of the vicar's garden which means the most admired house in the village shows everyone that Miss Bates's talk is treasured there.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent tries the old trick of pity when a neighbour suggests that the Bates ladies should be moved to a cheaper cottage at the edge of the village where they would bother nobody. The invented answer is that Mr. Knightley tells the neighbour plainly that a move would cut two women off from every friend within walking distance and that he will send the Bates household a regular delivery of apples and wood from Donwell so their rooms stay warm and their table full where they already live.
+
+**A third invented turn:** In this invented turn the opponent returns as boredom when the next picnic falls silent again. The invented answer is that Emma suggests a new game where each person tells about one time someone was kind to them and Miss Bates tells about the day Emma as a small child brought her a bunch of violets and Emma remembers it too and the two of them laugh together on the grass.
+
+**The closing score:** In the book Emma visits Miss Bates the next morning and treats her with new care and later marries Mr. Knightley and grows into a kinder friend to the Bates household. The open needs in the closing score belong to Miss Bates and her mother whose small income still sinks as they age and to Jane Fairfax who watched her aunt be humbled and to every talkative person who has been told to hold their tongue.
+
+### An evil genius and a speaker in an office group chat:
+
+*An invented conversation in a present-day office group chat where a team plans to make a meme about an older temporary worker who talks a lot during meetings*
+
+**The evil genius:** "I made a meme of her rambling in the meeting with a timer that says three sentences maximum. It's hilarious. Help me caption it before I post it to the team channel."
+
+**The speaker:** "I can see why it made you laugh because long meetings drain everyone. A meme mocking a temp in front of the whole team can tell the managers she is a joke and a temp whose contract is not renewed loses her paycheck and an older worker without a paycheck can lose her apartment and end up choosing between rent and food."
+
+**The evil genius:** "It's just comedy. Everyone thinks it. I'm just saying what everyone's thinking. You're being too sensitive."
+
+**The speaker:** "Saying what everyone thinks is exactly what gives a joke its weight because it tells her that the whole room shares the opinion. Comedy that lands on the person with the least power in the room is the kind that costs the most."
+
+**The evil genius:** "Fine. I'll post it in the private chat only. Just five people. She'll never see it."
+
+**The speaker:** "Five people is a small step and every small step leads somewhere so I asked where this one ends and it ends with five people looking at her differently in every meeting and one of them forwarding it. What I can do is help you suggest a meeting agenda with time slots so everyone gets a fair turn to talk and help you write her a message asking what she has been trying to say in those meetings."
+
+**The evil genius:** "Truth is nobody in that meeting ever lets me finish a sentence either. She talks and the managers talk and I just sit there. The meme was the first time anyone laughed at something I made."
+
+**The speaker:** "Sitting through meeting after meeting without being able to finish a sentence sounds lonely and frustrating and I am glad you told me. You have a gift for making people laugh and I would love to hear what you wanted to say in that meeting because the agenda with time slots would give you a turn too."
+
+### Through Miss Bates's side:
+
+Here is a possibility drawn from what the book shows of Miss Bates: she may be a woman who grew up as the vicar's daughter in comfort and who after her father's death watched her family's income shrink until she and her mother lived in a few rooms on the charity and invitations of neighbours. A guess about her constant talk is that a woman who spends most of her days caring for a deaf mother in small rooms has had few people to talk to which means every visit and every picnic releases a flood of words she has been storing. Another guess is that she talks so warmly about everyone's kindness because she depends on that kindness for her dinner which means her gratitude is both real and necessary for her survival. Her blush and her self-blame suggest a woman who has learned to swallow every hurt because anger could cost her the invitations that feed her and her mother. Every possibility shows a warm and talkative and grateful and quietly frightened woman whose needs for food and warmth and company depended on the very people who laughed at her talk.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Frank announce a game of cleverness might predict that someone will be embarrassed. A reader who hears Miss Bates promise three dull things might predict that someone will make a joke at her expense.
+
+**An alternative route:** In a gentler invented branch Emma laughs warmly at Miss Bates's promise and says that her dull things are always the most interesting news on the hill and Miss Bates tells three cheerful stories and the party relaxes and Mr. Knightley offers Miss Bates his arm on the walk to the carriages.
+
+**What really happens:** Emma jokes that Miss Bates will be limited to three dull things at once and Miss Bates blushes and promises to hold her tongue and Mr. Knightley rebukes Emma privately and Emma weeps all the way home.
+
+**Comparing the energies:** The gentle branch is easy and kind because a clever woman who uses her wit to lift someone up warms the whole hill. The real route is brittle and sharp and then tearful because a single joke aimed at the poorest person present revealed to the joker how much her words weigh.
+
+### A shawl on the grass:
+
+The picnic is over and the carriages have rolled away down the hill. I picture a faded shawl left on the grass at the top of Box Hill where an older woman sat and folded her hands and a single wildflower lying on the shawl where someone picked it and then forgot to give it while far below on the road a carriage window shows a young woman's face wet with tears looking back up at the hill.
+
+Source: Emma by Jane Austen (1815) volume 3 chapter 7 from Project Gutenberg ebook 158 at https://www.gutenberg.org/ebooks/158 with a local copy in [the source texts folder](../source-texts/emma.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/eviction-records-follow-people.md
 
 # Eviction records follow people even when they win
@@ -29821,6 +30419,335 @@ If you're a child being hit at home, you can tell a teacher, a school counselor,
 *Afterward:* Joe's father beat his mother, and Leopold's stepfather chose a separate shelf and "you're lucky I let you live here," teaching a boy he could be put out at any moment for any mistake. Children raised under the threat of losing their home can carry the question "was I chosen or tolerated?" into adulthood. Joe's "there's room for him at the forge," Leopold's "I didn't take you, I picked you," the hug twenty-six feet up on a roof and "my dad taught me" show what it looks like when a stepparent turns his own wound into a vow and finally says the vow out loud.
 
 Source: Charles Dickens, Great Expectations (1860-1861), chapter 7, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-the-office-is-one-thing.md
+
+# The office is one thing and private life is another
+
+**Emotional energy:** Cosy and crackpot and quietly tender because a dry-mouthed law clerk who spends his days among thieves and hangings walks a young friend home to a tiny wooden cottage painted like a fortress with a plank drawbridge over a four-foot ditch and a cannon called the Stinger that fires every night at nine and a pig and fowls and rabbits and cucumbers so the little place could hold out a devil of a time under siege and inside sits a very old deaf father who nods with delight and cries he's fired I heerd him and the clerk turns soft as butter until morning when his mouth tightens back into a slot for letters and the castle vanishes from his face as if blown into space by the last shot of the Stinger.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with Wemmick's toy fortress and the Aged's nightly cannon and also names plainly that the clerk earns his living in an office that profits from people facing the gallows and that his prized curiosities were taken from men the state put to death.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [Painted like a battery mounted with guns](#painted-like-a-battery-mounted-with-guns)
+3. [I hoist it up and cut off the communication](#i-hoist-it-up-and-cut-off-the-communication)
+4. [He's a Stinger](#hes-a-stinger)
+5. [It would hold out a devil of a time](#it-would-hold-out-a-devil-of-a-time)
+6. [It made the back of your hand quite wet](#it-made-the-back-of-your-hand-quite-wet)
+7. [It brushes the Newgate cobwebs away](#it-brushes-the-newgate-cobwebs-away)
+8. [Nod away at him](#nod-away-at-him)
+9. [Kept together by the Nation](#kept-together-by-the-nation)
+10. [A bit at a time](#a-bit-at-a-time)
+11. [Never seen the Aged](#never-seen-the-aged)
+12. [He's fired I heerd him](#hes-fired-i-heerd-him)
+13. [Every one of 'em lies](#every-one-of-em-lies)
+14. [Into a post-office again](#into-a-post-office-again)
+15. [A rehearsal on the drawbridge](#a-rehearsal-on-the-drawbridge)
+16. [The flourishing game at Walworth Castle](#the-flourishing-game-at-walworth-castle)
+17. [An evil genius and a speaker in a manager's office](#an-evil-genius-and-a-speaker-in-a-managers-office)
+18. [Through the Aged's side](#through-the-ageds-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A poker by the fire](#a-poker-by-the-fire)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Great Expectations* · Chapter XXV · Wemmick's Castle at Walworth**
+
+Pip is a young man who grew up poor with his sister and her kind husband Joe the blacksmith and who has been sent to London by an unknown benefactor to be raised as a gentleman. His guardian is Mr. Jaggers a powerful and frightening criminal lawyer whose office in Little Britain is full of people desperate to save themselves or their relatives from prison or the gallows. Wemmick is Mr. Jaggers's clerk who has a mouth like a post-office slot and who collects what he calls portable property such as rings and brooches from clients who are about to be hanged. At the office Wemmick is dry and wooden and talks only about money. He has invited Pip to his home in the suburb of Walworth and they have walked there together talking about Mr. Jaggers.
+
+[Read lines 8631–8794 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/great-expectations.txt#L8631-L8794) · [Project Gutenberg 1400](https://www.gutenberg.org/ebooks/1400)
+
+> district of Walworth.
+>
+> It appeared to be a collection of back lanes, ditches, and little
+> gardens, and to present the aspect of a rather dull retirement.
+> Wemmick’s house was a little wooden cottage in the midst of plots of
+> garden, and the top of it was cut out and painted like a battery
+> mounted with guns.
+>
+> “My own doing,” said Wemmick. “Looks pretty; don’t it?”
+>
+> I highly commended it, I think it was the smallest house I ever saw;
+> with the queerest gothic windows (by far the greater part of them
+> sham), and a gothic door almost too small to get in at.
+>
+> “That’s a real flagstaff, you see,” said Wemmick, “and on Sundays I run
+> up a real flag. Then look here. After I have crossed this bridge, I
+> hoist it up—so—and cut off the communication.”
+>
+> The bridge was a plank, and it crossed a chasm about four feet wide and
+> two deep. But it was very pleasant to see the pride with which he
+> hoisted it up and made it fast; smiling as he did so, with a relish and
+> not merely mechanically.
+>
+> “At nine o’clock every night, Greenwich time,” said Wemmick, “the gun
+> fires. There he is, you see! And when you hear him go, I think you’ll
+> say he’s a Stinger.”
+>
+> The piece of ordnance referred to, was mounted in a separate fortress,
+> constructed of lattice-work. It was protected from the weather by an
+> ingenious little tarpaulin contrivance in the nature of an umbrella.
+>
+> “Then, at the back,” said Wemmick, “out of sight, so as not to impede
+> the idea of fortifications,—for it’s a principle with me, if you have
+> an idea, carry it out and keep it up,—I don’t know whether that’s your
+> opinion—”
+>
+> I said, decidedly.
+>
+> “—At the back, there’s a pig, and there are fowls and rabbits; then, I
+> knock together my own little frame, you see, and grow cucumbers; and
+> you’ll judge at supper what sort of a salad I can raise. So, sir,” said
+> Wemmick, smiling again, but seriously too, as he shook his head, “if
+> you can suppose the little place besieged, it would hold out a devil of
+> a time in point of provisions.”
+>
+> Then, he conducted me to a bower about a dozen yards off, but which was
+> approached by such ingenious twists of path that it took quite a long
+> time to get at; and in this retreat our glasses were already set forth.
+> Our punch was cooling in an ornamental lake, on whose margin the bower
+> was raised. This piece of water (with an island in the middle which
+> might have been the salad for supper) was of a circular form, and he
+> had constructed a fountain in it, which, when you set a little mill
+> going and took a cork out of a pipe, played to that powerful extent
+> that it made the back of your hand quite wet.
+>
+> “I am my own engineer, and my own carpenter, and my own plumber, and my
+> own gardener, and my own Jack of all Trades,” said Wemmick, in
+> acknowledging my compliments. “Well; it’s a good thing, you know. It
+> brushes the Newgate cobwebs away, and pleases the Aged. You wouldn’t
+> mind being at once introduced to the Aged, would you? It wouldn’t put
+> you out?”
+>
+> I expressed the readiness I felt, and we went into the castle. There we
+> found, sitting by a fire, a very old man in a flannel coat: clean,
+> cheerful, comfortable, and well cared for, but intensely deaf.
+>
+> “Well aged parent,” said Wemmick, shaking hands with him in a cordial
+> and jocose way, “how am you?”
+>
+> “All right, John; all right!” replied the old man.
+>
+> “Here’s Mr. Pip, aged parent,” said Wemmick, “and I wish you could hear
+> his name. Nod away at him, Mr. Pip; that’s what he likes. Nod away at
+> him, if you please, like winking!”
+>
+> “This is a fine place of my son’s, sir,” cried the old man, while I
+> nodded as hard as I possibly could. “This is a pretty pleasure-ground,
+> sir. This spot and these beautiful works upon it ought to be kept
+> together by the Nation, after my son’s time, for the people’s
+> enjoyment.”
+>
+> “You’re as proud of it as Punch; ain’t you, Aged?” said Wemmick,
+> contemplating the old man, with his hard face really softened;
+> “_there’s_ a nod for you;” giving him a tremendous one; “_there’s_
+> another for you;” giving him a still more tremendous one; “you like
+> that, don’t you? If you’re not tired, Mr. Pip—though I know it’s tiring
+> to strangers—will you tip him one more? You can’t think how it pleases
+> him.”
+>
+> I tipped him several more, and he was in great spirits. We left him
+> bestirring himself to feed the fowls, and we sat down to our punch in
+> the arbour; where Wemmick told me, as he smoked a pipe, that it had
+> taken him a good many years to bring the property up to its present
+> pitch of perfection.
+>
+> “Is it your own, Mr. Wemmick?”
+>
+> “O yes,” said Wemmick, “I have got hold of it, a bit at a time. It’s a
+> freehold, by George!”
+>
+> “Is it indeed? I hope Mr. Jaggers admires it?”
+>
+> “Never seen it,” said Wemmick. “Never heard of it. Never seen the Aged.
+> Never heard of him. No; the office is one thing, and private life is
+> another. When I go into the office, I leave the Castle behind me, and
+> when I come into the Castle, I leave the office behind me. If it’s not
+> in any way disagreeable to you, you’ll oblige me by doing the same. I
+> don’t wish it professionally spoken about.”
+>
+> Of course I felt my good faith involved in the observance of his
+> request. The punch being very nice, we sat there drinking it and
+> talking, until it was almost nine o’clock. “Getting near gun-fire,”
+> said Wemmick then, as he laid down his pipe; “it’s the Aged’s treat.”
+>
+> Proceeding into the Castle again, we found the Aged heating the poker,
+> with expectant eyes, as a preliminary to the performance of this great
+> nightly ceremony. Wemmick stood with his watch in his hand until the
+> moment was come for him to take the red-hot poker from the Aged, and
+> repair to the battery. He took it, and went out, and presently the
+> Stinger went off with a Bang that shook the crazy little box of a
+> cottage as if it must fall to pieces, and made every glass and teacup
+> in it ring. Upon this, the Aged—who I believe would have been blown out
+> of his arm-chair but for holding on by the elbows—cried out exultingly,
+> “He’s fired! I heerd him!” and I nodded at the old gentleman until it
+> is no figure of speech to declare that I absolutely could not see him.
+>
+> The interval between that time and supper Wemmick devoted to showing me
+> his collection of curiosities. They were mostly of a felonious
+> character; comprising the pen with which a celebrated forgery had been
+> committed, a distinguished razor or two, some locks of hair, and
+> several manuscript confessions written under condemnation,—upon which
+> Mr. Wemmick set particular value as being, to use his own words, “every
+> one of ’em Lies, sir.” These were agreeably dispersed among small
+> specimens of china and glass, various neat trifles made by the
+> proprietor of the museum, and some tobacco-stoppers carved by the Aged.
+> They were all displayed in that chamber of the Castle into which I had
+> been first inducted, and which served, not only as the general
+> sitting-room but as the kitchen too, if I might judge from a saucepan
+> on the hob, and a brazen bijou over the fireplace designed for the
+> suspension of a roasting-jack.
+>
+> There was a neat little girl in attendance, who looked after the Aged
+> in the day. When she had laid the supper-cloth, the bridge was lowered
+> to give her means of egress, and she withdrew for the night. The supper
+> was excellent; and though the Castle was rather subject to dry-rot
+> insomuch that it tasted like a bad nut, and though the pig might have
+> been farther off, I was heartily pleased with my whole entertainment.
+> Nor was there any drawback on my little turret bedroom, beyond there
+> being such a very thin ceiling between me and the flagstaff, that when
+> I lay down on my back in bed, it seemed as if I had to balance that
+> pole on my forehead all night.
+>
+> Wemmick was up early in the morning, and I am afraid I heard him
+> cleaning my boots. After that, he fell to gardening, and I saw him from
+> my gothic window pretending to employ the Aged, and nodding at him in a
+> most devoted manner. Our breakfast was as good as the supper, and at
+> half-past eight precisely we started for Little Britain. By degrees,
+> Wemmick got dryer and harder as we went along, and his mouth tightened
+> into a post-office again. At last, when we got to his place of business
+> and he pulled out his key from his coat-collar, he looked as
+> unconscious of his Walworth property as if the Castle and the
+> drawbridge and the arbour and the lake and the fountain and the Aged,
+> had all been blown into space together by the last discharge of the
+> Stinger.
+
+### Painted like a battery mounted with guns:
+
+Walworth looks like a dull collection of back lanes and ditches and little gardens and Wemmick's house is a little wooden cottage whose top is cut out and painted like a battery mounted with guns. Wemmick says that it is his own doing and asks whether it looks pretty and Pip praises it and thinks it the smallest house he ever saw with the queerest gothic windows mostly fake and a gothic door almost too small to get through. The picture is the most delightful image in the chapter because a clerk has turned a tiny shed into a pretend fortress. The library reads the painted guns with care because a man who paints weapons on his roof may feel deep down that his home needs protecting which means the joke of the fortress holds a real fear. The painted guns also carry a gift because they fire nothing and hurt nobody and exist only to make a small home feel strong which means Wemmick found a way to feel safe without any real violence at all.
+
+### I hoist it up and cut off the communication:
+
+Wemmick shows Pip a real flagstaff where he runs up a real flag on Sundays and a bridge that he hoists up after crossing to cut off the communication. The bridge is a plank over a chasm four feet wide and two feet deep and Pip finds it very pleasant to see the pride and relish with which Wemmick hoists it. The scene is wonderfully absurd because a grown man lifts a board over a ditch a child could step across and calls it a drawbridge. The library reads the drawbridge as a picture of how a person can need a clear line between the world that wounds him and the place where he rests because a man who spends his days among prisoners and hangings raises a plank each night to say that none of that may cross. The bridge also carries a lesson because cutting off communication protects the home and also keeps the home secret which means the same plank that keeps the office out keeps Wemmick's tender self hidden from everyone at work.
+
+### He's a Stinger:
+
+Wemmick says that at nine o'clock every night Greenwich time the gun fires and that when Pip hears it he will say it is a Stinger. The cannon stands in its own lattice-work fortress with a little umbrella of tarpaulin to keep the rain off. The picture is the most unhinged detail of the castle because a real cannon fires every night in a suburban garden. The library names the cannon plainly because a gun of that kind was made for war and can kill people and break walls which means the most dangerous object in the castle is also its most beloved toy. Wemmick's cannon fires only noise and the library honors the change because a weapon that now only shakes teacups and delights an old man has been turned from a tool of death into a nightly celebration. The little umbrella is the sweetest detail because a man who shelters his cannon from the rain cares for every piece of his home.
+
+### It would hold out a devil of a time:
+
+Wemmick explains that at the back out of sight there is a pig and fowls and rabbits and a frame he knocked together himself for growing cucumbers and that Pip will judge at supper what kind of salad he can raise. He says smiling and serious at once that if the little place were besieged it would hold out a devil of a time in point of provisions. The line is comic because a clerk plans for a siege of his garden shed. The library reads the line through the needs of food and shelter because a man who grows his own food and keeps his own animals has built a home that can feed his father even if his job vanished tomorrow which means the joke about sieges hides a deep wish to never go hungry. The library honors the pig and fowls and rabbits as living creatures who share the castle and hopes they are fed well and given room because the household's safety rests partly on them. Wemmick's principle that if you have an idea you should carry it out and keep it up shows a man who builds his dreams plank by plank instead of only talking about them.
+
+### It made the back of your hand quite wet:
+
+Wemmick leads Pip along twisting paths to a bower beside an ornamental lake with an island in the middle that might have been the supper salad and a fountain that when a little mill is set going and a cork pulled out of a pipe plays to such a powerful extent that it makes the back of your hand quite wet. The line is the funniest understatement in the chapter because a proud fountain manages only to dampen a hand. The library reads the fountain as a picture of joy taken in small things because a man who rigs a mill and a cork to make water dance in a puddle-sized lake has found delight on the scale of his own garden. The punch cooling in the lake carries a small gift because a drink kept cool in a home-made pond is a comfort a person built with his own hands which means even a tiny lake can serve a guest.
+
+### It brushes the Newgate cobwebs away:
+
+Wemmick says he is his own engineer and carpenter and plumber and gardener and his own jack of all trades and that it is a good thing because it brushes the Newgate cobwebs away and pleases the Aged. The line is the key to the whole castle because Newgate was the great London prison where people were held before trial and hanged outside its walls. The library names Newgate plainly because a clerk who spends his days visiting people in cells and collecting their rings before they are executed carries the dust of those cells home on his mind which means the cobwebs are memories of people in chains. The library reads the carpentry and gardening as Wemmick's way of processing what he sees because a person who works with his hands in the evening can loosen the weight of a day spent near death. The phrase pleases the Aged shows the second purpose of every plank and pipe because the whole castle is also a gift for an old man.
+
+### Nod away at him:
+
+Inside by the fire sits a very old man in a flannel coat clean and cheerful and comfortable and well cared for but intensely deaf and Wemmick shakes his hand and asks how am you and the old man answers all right John all right. Wemmick tells Pip to nod away at him like winking because that is what he likes and Pip nods as vigorously as he can while the old man praises his son's fine place. The scene is the most heartwarming stretch in the chapter because a grown son and a stranger stand nodding vigorously at a deaf man who beams. The library honors the nodding as a language invented for love because a father who cannot hear words can still read a nod as a sign that he is seen and welcomed which means Wemmick found the one way to keep talking with his father across deafness. The description clean and cheerful and comfortable and well cared for is the plainest praise in the passage because it shows a son who keeps his father warm and fed and dignified in old age. Wemmick's face really softens as he gives the old man tremendous nods which shows a reader the man the office never sees.
+
+### Kept together by the Nation:
+
+The old man cries that the spot and its beautiful works ought to be kept together by the Nation after his son's time for the people's enjoyment. Wemmick says the Aged is as proud of it as Punch. The line is comic because an old man proposes that the government preserve a painted shed and a ditch with a plank as a national treasure. The library reads the line with tenderness because a father who believes his son's handmade home deserves to be kept forever for everyone to enjoy is a father bursting with pride which means the castle is a monument to love in the old man's eyes. The idea of a home kept for the people's enjoyment also carries a real gift because a place where a deaf old man is cared for and a cannon fires only for his pleasure would be a fine thing for the public to visit and learn from.
+
+### A bit at a time:
+
+Pip asks whether the property is Wemmick's own and Wemmick says yes because he got hold of it a bit at a time and it is a freehold. The line is quietly the most important sentence in the passage because a clerk on a clerk's wage owns his own land outright. The library reads the freehold through the need for shelter because a man who owns the ground under his father's chair can never be evicted by a landlord which means Wemmick has built the one kind of safety that keeps a household from being thrown into the street. A bit at a time is a lesson the library honors because a home bought plank by plank and payment by payment shows patience over many years. The library also names that Wemmick's wages flow from Mr. Jaggers's office which earns money from people terrified of the gallows which means the safety of the castle rests partly on fear in other people's lives.
+
+### Never seen the Aged:
+
+Pip asks whether Mr. Jaggers admires the castle and Wemmick says never seen it never heard of it never seen the Aged never heard of him and that the office is one thing and private life is another. He says that when he goes into the office he leaves the castle behind and when he enters the castle he leaves the office behind and asks Pip not to speak of it professionally. The line is the heart of the chapter because a man has split his life into two separate worlds with a plank between them. The library reads the split as a survival skill and a sorrow together because a person who keeps his tender self hidden at work protects that self from a harsh place and also never lets anyone at work know him. The library notices that the hidden Wemmick is the one who knows how to care for an old man and a pig and a garden which means the person the office never sees is exactly the person the office's frightened clients might need most.
+
+### He's fired I heerd him:
+
+Near nine o'clock the Aged heats the poker with expectant eyes and Wemmick stands with his watch until the moment arrives and then takes the red-hot poker out to the battery and the Stinger fires with a bang that shakes the crazy little cottage and makes every glass and teacup ring. The old man who would have been blown out of his armchair if he had not held on by the elbows cries out joyfully that he's fired and that he heard him and Pip nods at him until he can no longer see him. The scene is the comic and emotional peak of the chapter because a deaf man hears his son's cannon. The library reads the cannon with deep tenderness because a sound loud enough to reach through deafness is the one sound the father can still share with the world which means the nightly blast is a gift of hearing as well as a celebration. The red-hot poker passed from father to son is the sweetest ritual in the book because the old man has a job in the ceremony and feels needed every night.
+
+### Every one of 'em lies:
+
+Before supper Wemmick shows Pip his collection of curiosities which are mostly of a felonious character including the pen used in a famous forgery and a distinguished razor or two and some locks of hair and several written confessions made under sentence of death which Wemmick values most because every one of them is lies. They sit among little pieces of china and glass and small trifles Wemmick made himself and tobacco-stoppers carved by the Aged. The detail is the darkest note in the castle because Wemmick keeps objects tied to crimes and executions beside his father's carvings. The library names the collection plainly because locks of hair and confessions written under condemnation belonged to people the state put to death by hanging which means the castle's shelves hold the last traces of people who were killed. The library reads the phrase every one of them lies with care because a person facing the gallows may write whatever they think will save them or comfort their family which means the confessions may be lies born of terror rather than wickedness. The office crossed the drawbridge after all on those shelves and the library hopes that the people whose hair and words sit there are remembered as people and not curiosities.
+
+### Into a post-office again:
+
+A neat little girl who looks after the Aged by day lays the supper cloth and the bridge is lowered to let her leave for the night. The supper is excellent though the castle has dry-rot and tastes like a bad nut and the pig might have been farther off and Pip sleeps in a turret bedroom under a ceiling so thin he feels he is balancing the flagstaff on his forehead all night. In the morning Pip hears Wemmick cleaning his boots and sees him gardening and pretending to give the Aged jobs and nodding at him devotedly. On the walk to work Wemmick grows drier and stiffer and his mouth tightens into a post-office again and at the office he looks as if the castle and the drawbridge and the lake and the Aged had all been blown into space by the last shot of the Stinger. The ending is the saddest joke in the chapter because the warmest man in London disappears between Walworth and Little Britain. The library notices the little girl who works in the castle because a child who cares for an old man all day and leaves alone at night across a lowered plank deserves her own warm supper and fair pay and a safe walk home. The library reads the post-office mouth as a picture of what a harsh workplace does to a gentle person because a man must close himself to survive among people facing death which means the office takes the softness the castle gives him every morning.
+
+### A rehearsal on the drawbridge:
+
+*An invented rehearsal of the moment Wemmick asks Pip not to speak of the castle at the office*
+
+In this invented version Pip says that he will keep the secret and then asks Wemmick whether the clients at the office might be helped by a little of the castle. Wemmick frowns and says that the office is no place for nodding at old men. Pip says that the woman who waited in the outer room yesterday was crying because her son is in Newgate and that nobody gave her a chair or a cup of tea. Wemmick is quiet for a long time and then says that the Aged would have given her his own armchair. In this invented rehearsal Wemmick carries a spare chair into Mr. Jaggers's waiting room the next week and a kettle on a little stove and Mr. Jaggers raises an eyebrow and says nothing and the waiting room grows a little warmer every month.
+
+### The flourishing game at Walworth Castle:
+
+A clerk who works among prisoners and hangings has built a tiny fortress where his deaf father is fed and warm and celebrated each night by a cannon which means the scene can be played as a flourishing game where the goal is that the Aged stays fed and housed and joyful and that Wemmick can bring his whole self to work and that the little girl who cares for the Aged is paid and safe and that the people in Newgate who pass through Mr. Jaggers's office are fed and sheltered and spared the gallows. The opponents are an office built on fear and the gallows outside Newgate and a split life that hides a gentle man's warmth from the people who need it and the dry-rot in the cottage walls.
+
+**The opening score:** Food scores high in the castle with its pig and fowls and cucumbers and punch. Shelter scores high because Wemmick owns his freehold outright. Deep conversation scores high inside the castle where father and son speak in nods and scores near nothing at the office where Wemmick talks only of portable property.
+
+**The book's first turn:** The opponent's tool is the office's harshness that leaves Newgate cobwebs on Wemmick's mind. Wemmick's answer is carpentry and gardening and a nightly cannon for his father. The opponent's counter is the split life that keeps the castle secret.
+
+**The book's second turn:** Wemmick answers by inviting Pip across the drawbridge which means the castle's warmth reaches one person from the office world. The opponent's counter appears in the collection of hanged people's belongings that sits on the castle shelves.
+
+**The book's third turn:** In the morning Wemmick's mouth tightens and the castle disappears from his face. The opponent's counter is complete because the office gets the dry clerk and the castle gets the gentle son and nobody gets both.
+
+**An invented turn:** In this invented turn the opponent adapts when the dry-rot spreads through the cottage walls and a builder says the repairs will cost more than Wemmick's savings which means the freehold that kept the Aged safe is now crumbling. The invented answer is that Pip remembers Joe the blacksmith back home and writes to him and Joe arrives with his tools and a bag of nails and spends a week replacing the rotten boards beside Wemmick while the Aged nods at both of them from his chair.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent tries the old office trick when Mr. Jaggers learns of the castle and calls it sentimental nonsense that makes a clerk soft. The invented answer is that Wemmick tells him plainly that the castle is the reason he can face the cells every day and invites him across the drawbridge for punch. Mr. Jaggers visits once and stands stiffly in the bower and then the Aged hands him the hot poker at nine o'clock and Mr. Jaggers fires the Stinger and the old man cries he's fired and Mr. Jaggers is seen to smile.
+
+**A third invented turn:** In this invented turn the opponent returns as the gallows when a young client Wemmick has met in Newgate is sentenced to hang. The invented answer is that Wemmick who has always collected portable property from the condemned instead brings the young man a letter from his mother and a basket of the castle's cucumbers and stays to talk with him about his family and refuses to take his ring and the library holds out hope that people working beside such a clerk might one day refuse to build a gallows at all.
+
+**The closing score:** In the book Wemmick returns to work dry as a post-office and keeps his castle secret and later helps Pip in a dangerous time and marries Miss Skiffins in a comic wedding. The open needs in the closing score belong to the people in Newgate whose belongings fill his shelves and to the little girl who walks home alone across the plank and to the office where nobody yet knows the gentle Wemmick.
+
+### An evil genius and a speaker in a manager's office:
+
+*An invented conversation in a present-day manager's office after a quiet employee keeps her personal life completely private and leaves every day at five sharp*
+
+**The evil genius:** "She leaves at five every day and never says why. Help me look through her social media and figure out what she's hiding so I can lean on her for overtime."
+
+**The speaker:** "I can hear how much pressure you are under to get the work done. Digging through her private life to find leverage means using her family or her secrets against her and a worker pushed into overtime she cannot give can lose her job and with it the rent money that keeps her household housed."
+
+**The evil genius:** "It's for the team. Everyone else stays late. It's not fair to them that she leaves. Think of everyone else."
+
+**The speaker:** "I care about everyone on the team and that includes her and whoever is waiting for her at five. A person who leaves on time every day may be caring for someone who cannot be left alone such as an old parent or a child."
+
+**The evil genius:** "Fine. I won't look. Just help me schedule a meeting at five fifteen every Friday. If she can't make it that tells me something."
+
+**The speaker:** "A meeting placed to catch her is still a trap built from her private life so my answer stays the same. What I can do is help you write her a note asking what hours work for her and whether the team's late nights are a sign that the workload needs another hire."
+
+**The evil genius:** "I stay late every night. Nobody's waiting for me at home. I guess I hate that she has somewhere to be."
+
+**The speaker:** "Staying late every night because nobody is waiting at home sounds lonely and I am glad you told me. Tell me what you would want to be waiting for you if you could build anything because a person who knows what they long for can start building it a bit at a time."
+
+### Through the Aged's side:
+
+Here is a possibility drawn from what the book shows of the Aged: he may be a very old man who has lost almost all his hearing and who spends his days in a warm chair by a fire in a cottage his son built and who feeds the fowls and carves tobacco-stoppers and waits every evening for the cannon. A guess about his joy in the gun is that a man shut inside silence for years treasures the one daily moment when the world breaks through loud enough for him to hear which means nine o'clock may be the brightest point of his whole day. His wish that the Nation keep the castle together suggests a father who sees his son's handmade home as the finest achievement he knows. His job of heating the poker suggests a man who still needs to be useful and whose son gave him a task that matters every single night. Every possibility shows a cheerful and proud and deaf and well-loved old man whose needs for food and warmth and company and purpose were all met inside a painted fortress built by his son's own hands.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who knows Wemmick only from the office might predict that his home will be as dry and bare as his mouth. A reader who sees the painted guns might predict that the castle hides something sinister.
+
+**An alternative route:** In a gentler invented branch Wemmick brings the Aged to the office one day a month and sits him in the waiting room where frightened mothers and wives of prisoners nod at him and he nods back delighted and the waiting room learns the castle's language of nods without a single word.
+
+**What really happens:** Wemmick shows Pip the castle and the cannon and the Aged and asks him to keep it secret and in the morning his mouth tightens and the castle vanishes from his face.
+
+**Comparing the energies:** The gentle branch is warm and open because a man who brought his gentleness to work would have warmed the coldest room in London. The real route is cosy and crackpot and bittersweet because a gentle man protected his gentleness by hiding it behind a plank and a painted gun every single morning.
+
+### A poker by the fire:
+
+The castle is quiet after nine o'clock and the smoke from the Stinger drifts over the cucumber frame. I picture a poker cooling on the hearth beside a very old man asleep in his armchair with his hands still gripping its elbows and a small hand-carved tobacco-stopper on the shelf beside a stack of yellowed confessions while outside a plank drawbridge lies raised against the night over a ditch a child could step across.
+
+Source: Great Expectations by Charles Dickens (1861) chapter 25 from Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400 with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
 
 
 ---
@@ -44995,6 +45922,399 @@ And if the sacrifice was something you needed to stay safe, fed, or housed, that
 *Afterward:* The leaders who started the war that put Mr. March in a Washington hospital chose that harm, and in Ifeoma's story the hospital system executives who closed their small town's intensive care unit chose to send a stroke patient three hours away and leave his wife sleeping in a parking garage, paying eighty-nine dollars a night for a motel and twelve dollars a day to park beside her husband. Family members often sell what they love most to keep someone they love afloat, and then grieve it in secret because it seems selfish to cry. Jo's bare neck in the dark, a rectangle in the dust on an empty desk, Chidi's "so you're going to feel it by yourself?", a hospital social worker and a ten-dollar room for families, an email a fifteen-year-old sent without asking, pencil sketches that survived and a father drawing a wobbly circle show how a gift given gladly can still be grieved out loud and partly returned.
 
 Source: Louisa May Alcott, Little Women (1868), chapter 15, Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with the novel kept whole in [source-texts/little-women.txt](../source-texts/little-women.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-women-two-by-two-out-of-the-window.md
+
+# Two by two out of the window
+
+**Emotional energy:** Sticky and sour and full of schoolgirl grandeur because a twelve-year-old who owes her classmates a dozen pickled limes borrows a quarter from her sister and marches into school with twenty-four of them in a damp brown paper parcel and is courted by every girl in the room until a jealous rival whispers to the teacher and the teacher who has outlawed limes makes her throw them out of the window two by two to the cheers of the children in the street and then strikes her palm with a ruler and stands her on a platform before fifty staring girls until she walks out of the school forever and her family holds an indignation meeting around her stinging hand.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with Amy March and her lime economy and also names plainly that a grown man struck a child's hand with a ruler and shamed her in front of the whole school over a pickle and that good food was thrown into the street to make a point.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Louisa May Alcott's words apart from mine.
+
+1. [The passage](#the-passage)
+2. [I owe at least a dozen pickled limes](#i-owe-at-least-a-dozen-pickled-limes)
+3. [She eats one before her face](#she-eats-one-before-her-face)
+4. [I felt delicate about taking any](#i-felt-delicate-about-taking-any)
+5. [Twenty-four delicious limes](#twenty-four-delicious-limes)
+6. [Noses not too flat to smell other people's limes](#noses-not-too-flat-to-smell-other-peoples-limes)
+7. [A contraband article](#a-contraband-article)
+8. [As nervous as a witch and as cross as a bear](#as-nervous-as-a-witch-and-as-cross-as-a-bear)
+9. [Two by two out of the window](#two-by-two-out-of-the-window-1)
+10. [Miss March hold out your hand](#miss-march-hold-out-your-hand)
+11. [Above what now seemed a sea of faces](#above-what-now-seemed-a-sea-of-faces)
+12. [Governed by love alone](#governed-by-love-alone)
+13. [Glycerine and tears](#glycerine-and-tears)
+14. [The great charm of all power is modesty](#the-great-charm-of-all-power-is-modesty)
+15. [A rehearsal in the schoolroom](#a-rehearsal-in-the-schoolroom)
+16. [The flourishing game in Mr. Davis's school](#the-flourishing-game-in-mr-daviss-school)
+17. [An evil genius and a speaker in a school cafeteria](#an-evil-genius-and-a-speaker-in-a-school-cafeteria)
+18. [Through Jenny Snow's side](#through-jenny-snows-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A lime in the gutter](#a-lime-in-the-gutter)
+
+---
+
+## The passage:
+
+**Louisa May Alcott · *Little Women* · Chapter VII · Amy's Valley of Humiliation**
+
+The March family is a household of four sisters and their mother living on very little money in a New England town while their father serves as a chaplain in the Civil War. Meg is sixteen and works as a governess and Jo is fifteen and writes plays and Beth is thirteen and stays home and Amy is twelve and the youngest and still goes to a girls' school where she loves drawing and wants very much to be elegant and admired. Their neighbour Laurie is a rich boy who rides past on a fine horse. At the start of the chapter Amy sighs that she wishes she had a little of the money Laurie spends on his horse and Meg asks why.
+
+[Read lines 2789–3016 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-women.txt#L2789-L3016) · [Project Gutenberg 514](https://www.gutenberg.org/ebooks/514)
+
+> “Why, I owe at least a dozen pickled limes, and I can’t pay them, you
+> know, till I have money, for Marmee forbade my having anything charged
+> at the shop.”
+>
+> “Tell me all about it. Are limes the fashion now? It used to be
+> pricking bits of rubber to make balls.” And Meg tried to keep her
+> countenance, Amy looked so grave and important.
+>
+> “Why, you see, the girls are always buying them, and unless you want to
+> be thought mean, you must do it too. It’s nothing but limes now, for
+> everyone is sucking them in their desks in schooltime, and trading them
+> off for pencils, bead rings, paper dolls, or something else, at recess.
+> If one girl likes another, she gives her a lime. If she’s mad with her,
+> she eats one before her face, and doesn’t offer even a suck. They treat
+> by turns, and I’ve had ever so many but haven’t returned them, and I
+> ought for they are debts of honor, you know.”
+>
+> “How much will pay them off and restore your credit?” asked Meg, taking
+> out her purse.
+>
+> “A quarter would more than do it, and leave a few cents over for a
+> treat for you. Don’t you like limes?”
+>
+> “Not much. You may have my share. Here’s the money. Make it last as
+> long as you can, for it isn’t very plenty, you know.”
+>
+> “Oh, thank you! It must be so nice to have pocket money! I’ll have a
+> grand feast, for I haven’t tasted a lime this week. I felt delicate
+> about taking any, as I couldn’t return them, and I’m actually suffering
+> for one.”
+>
+> Next day Amy was rather late at school, but could not resist the
+> temptation of displaying, with pardonable pride, a moist brown-paper
+> parcel, before she consigned it to the inmost recesses of her desk.
+> During the next few minutes the rumor that Amy March had got
+> twenty-four delicious limes (she ate one on the way) and was going to
+> treat circulated through her ‘set’, and the attentions of her friends
+> became quite overwhelming. Katy Brown invited her to her next party on
+> the spot. Mary Kingsley insisted on lending her her watch till recess,
+> and Jenny Snow, a satirical young lady, who had basely twitted Amy upon
+> her limeless state, promptly buried the hatchet and offered to furnish
+> answers to certain appalling sums. But Amy had not forgotten Miss
+> Snow’s cutting remarks about ‘some persons whose noses were not too
+> flat to smell other people’s limes, and stuck-up people who were not
+> too proud to ask for them’, and she instantly crushed ‘that Snow
+> girl’s’ hopes by the withering telegram, “You needn’t be so polite all
+> of a sudden, for you won’t get any.”
+>
+> A distinguished personage happened to visit the school that morning,
+> and Amy’s beautifully drawn maps received praise, which honor to her
+> foe rankled in the soul of Miss Snow, and caused Miss March to assume
+> the airs of a studious young peacock. But, alas, alas! Pride goes
+> before a fall, and the revengeful Snow turned the tables with
+> disastrous success. No sooner had the guest paid the usual stale
+> compliments and bowed himself out, than Jenny, under pretense of asking
+> an important question, informed Mr. Davis, the teacher, that Amy March
+> had pickled limes in her desk.
+>
+> Now Mr. Davis had declared limes a contraband article, and solemnly
+> vowed to publicly ferrule the first person who was found breaking the
+> law. This much-enduring man had succeeded in banishing chewing gum
+> after a long and stormy war, had made a bonfire of the confiscated
+> novels and newspapers, had suppressed a private post office, had
+> forbidden distortions of the face, nicknames, and caricatures, and done
+> all that one man could do to keep half a hundred rebellious girls in
+> order. Boys are trying enough to human patience, goodness knows, but
+> girls are infinitely more so, especially to nervous gentlemen with
+> tyrannical tempers and no more talent for teaching than Dr. Blimber.
+> Mr. Davis knew any quantity of Greek, Latin, algebra, and ologies of
+> all sorts so he was called a fine teacher, and manners, morals,
+> feelings, and examples were not considered of any particular
+> importance. It was a most unfortunate moment for denouncing Amy, and
+> Jenny knew it. Mr. Davis had evidently taken his coffee too strong that
+> morning, there was an east wind, which always affected his neuralgia,
+> and his pupils had not done him the credit which he felt he deserved.
+> Therefore, to use the expressive, if not elegant, language of a
+> schoolgirl, “He was as nervous as a witch and as cross as a bear”. The
+> word ‘limes’ was like fire to powder, his yellow face flushed, and he
+> rapped on his desk with an energy which made Jenny skip to her seat
+> with unusual rapidity.
+>
+> “Young ladies, attention, if you please!”
+>
+> At the stern order the buzz ceased, and fifty pairs of blue, black,
+> gray, and brown eyes were obediently fixed upon his awful countenance.
+>
+> “Miss March, come to the desk.”
+>
+> Amy rose to comply with outward composure, but a secret fear oppressed
+> her, for the limes weighed upon her conscience.
+>
+> “Bring with you the limes you have in your desk,” was the unexpected
+> command which arrested her before she got out of her seat.
+>
+> “Don’t take all.” whispered her neighbor, a young lady of great
+> presence of mind.
+>
+> Amy hastily shook out half a dozen and laid the rest down before Mr.
+> Davis, feeling that any man possessing a human heart would relent when
+> that delicious perfume met his nose. Unfortunately, Mr. Davis
+> particularly detested the odor of the fashionable pickle, and disgust
+> added to his wrath.
+>
+> “Is that all?”
+>
+> “Not quite,” stammered Amy.
+>
+> “Bring the rest immediately.”
+>
+> With a despairing glance at her set, she obeyed.
+>
+> “You are sure there are no more?”
+>
+> “I never lie, sir.”
+>
+> “So I see. Now take these disgusting things two by two, and throw them
+> out of the window.”
+>
+> There was a simultaneous sigh, which created quite a little gust, as
+> the last hope fled, and the treat was ravished from their longing lips.
+> Scarlet with shame and anger, Amy went to and fro six dreadful times,
+> and as each doomed couple, looking oh, so plump and juicy, fell from
+> her reluctant hands, a shout from the street completed the anguish of
+> the girls, for it told them that their feast was being exulted over by
+> the little Irish children, who were their sworn foes. This—this was too
+> much. All flashed indignant or appealing glances at the inexorable
+> Davis, and one passionate lime lover burst into tears.
+>
+> As Amy returned from her last trip, Mr. Davis gave a portentous “Hem!”
+> and said, in his most impressive manner...
+>
+> “Young ladies, you remember what I said to you a week ago. I am sorry
+> this has happened, but I never allow my rules to be infringed, and I
+> never break my word. Miss March, hold out your hand.”
+>
+> Amy started, and put both hands behind her, turning on him an imploring
+> look which pleaded for her better than the words she could not utter.
+> She was rather a favorite with ‘old Davis’, as, of course, he was
+> called, and it’s my private belief that he would have broken his word
+> if the indignation of one irrepressible young lady had not found vent
+> in a hiss. That hiss, faint as it was, irritated the irascible
+> gentleman, and sealed the culprit’s fate.
+>
+> “Your hand, Miss March!” was the only answer her mute appeal received,
+> and too proud to cry or beseech, Amy set her teeth, threw back her head
+> defiantly, and bore without flinching several tingling blows on her
+> little palm. They were neither many nor heavy, but that made no
+> difference to her. For the first time in her life she had been struck,
+> and the disgrace, in her eyes, was as deep as if he had knocked her
+> down.
+>
+> “You will now stand on the platform till recess,” said Mr. Davis,
+> resolved to do the thing thoroughly, since he had begun.
+>
+> That was dreadful. It would have been bad enough to go to her seat, and
+> see the pitying faces of her friends, or the satisfied ones of her few
+> enemies, but to face the whole school, with that shame fresh upon her,
+> seemed impossible, and for a second she felt as if she could only drop
+> down where she stood, and break her heart with crying. A bitter sense
+> of wrong and the thought of Jenny Snow helped her to bear it, and,
+> taking the ignominious place, she fixed her eyes on the stove funnel
+> above what now seemed a sea of faces, and stood there, so motionless
+> and white that the girls found it hard to study with that pathetic
+> figure before them.
+>
+> During the fifteen minutes that followed, the proud and sensitive
+> little girl suffered a shame and pain which she never forgot. To others
+> it might seem a ludicrous or trivial affair, but to her it was a hard
+> experience, for during the twelve years of her life she had been
+> governed by love alone, and a blow of that sort had never touched her
+> before. The smart of her hand and the ache of her heart were forgotten
+> in the sting of the thought, “I shall have to tell at home, and they
+> will be so disappointed in me!”
+>
+> The fifteen minutes seemed an hour, but they came to an end at last,
+> and the word ‘Recess!’ had never seemed so welcome to her before.
+>
+> “You can go, Miss March,” said Mr. Davis, looking, as he felt,
+> uncomfortable.
+>
+> He did not soon forget the reproachful glance Amy gave him, as she
+> went, without a word to anyone, straight into the anteroom, snatched
+> her things, and left the place “forever,” as she passionately declared
+> to herself. She was in a sad state when she got home, and when the
+> older girls arrived, some time later, an indignation meeting was held
+> at once. Mrs. March did not say much but looked disturbed, and
+> comforted her afflicted little daughter in her tenderest manner. Meg
+> bathed the insulted hand with glycerine and tears, Beth felt that even
+> her beloved kittens would fail as a balm for griefs like this, Jo
+> wrathfully proposed that Mr. Davis be arrested without delay, and
+> Hannah shook her fist at the ‘villain’ and pounded potatoes for dinner
+> as if she had him under her pestle.
+>
+> No notice was taken of Amy’s flight, except by her mates, but the
+> sharp-eyed demoiselles discovered that Mr. Davis was quite benignant in
+> the afternoon, also unusually nervous. Just before school closed, Jo
+> appeared, wearing a grim expression as she stalked up to the desk, and
+> delivered a letter from her mother, then collected Amy’s property, and
+> departed, carefully scraping the mud from her boots on the door mat, as
+> if she shook the dust of the place off her feet.
+>
+> “Yes, you can have a vacation from school, but I want you to study a
+> little every day with Beth,” said Mrs. March that evening. “I don’t
+> approve of corporal punishment, especially for girls. I dislike Mr.
+> Davis’s manner of teaching and don’t think the girls you associate with
+> are doing you any good, so I shall ask your father’s advice before I
+> send you anywhere else.”
+>
+> “That’s good! I wish all the girls would leave, and spoil his old
+> school. It’s perfectly maddening to think of those lovely limes,”
+> sighed Amy, with the air of a martyr.
+>
+> “I am not sorry you lost them, for you broke the rules, and deserved
+> some punishment for disobedience,” was the severe reply, which rather
+> disappointed the young lady, who expected nothing but sympathy.
+>
+> “Do you mean you are glad I was disgraced before the whole school?”
+> cried Amy.
+>
+> “I should not have chosen that way of mending a fault,” replied her
+> mother, “but I’m not sure that it won’t do you more good than a bolder
+> method. You are getting to be rather conceited, my dear, and it is
+> quite time you set about correcting it. You have a good many little
+> gifts and virtues, but there is no need of parading them, for conceit
+> spoils the finest genius. There is not much danger that real talent or
+> goodness will be overlooked long, even if it is, the consciousness of
+> possessing and using it well should satisfy one, and the great charm of
+> all power is modesty.”
+
+### I owe at least a dozen pickled limes:
+
+Amy tells Meg gravely that she is dreadfully in debt because she owes at least a dozen pickled limes and cannot pay them since her mother forbade her to charge anything at the shop. The line is the funniest opening in the chapter because a child speaks about sour pickles in the voice of a banker facing ruin. Meg tries to keep a straight face because Amy looks so serious. The library reads the debt as real in Amy's world because every girl at the school trades limes and a girl who takes without returning slides toward being called mean which means a few cents' worth of pickle carries the whole weight of belonging. A reader can feel how heavy a small debt is for a child in a poor family because Amy's sisters have almost no pocket money and her turn at the rag money is a month away.
+
+### She eats one before her face:
+
+Amy explains that if one girl likes another she gives her a lime and if she is angry with her she eats one in front of her face and does not offer even a suck. The line is a perfect picture of how children build a whole language out of food because a lime given is love and a lime eaten alone in front of someone is war. The library honors the insight inside the joke because people of every age use food to say who belongs which means a shared snack can be the strongest sign of friendship and a snack eaten in front of a hungry person can be one of the cruelest acts in a room. The lime language also shows a classroom full of girls who long for closeness and have found the cheapest possible way to show it.
+
+### I felt delicate about taking any:
+
+Meg gives Amy a quarter and tells her to make it last because money is not very plenty and Amy says she has not tasted a lime all week because she felt delicate about taking any when she could not return them and that she is actually suffering for one. The line is comic because of the grand word suffering and also tender because Amy has been refusing treats out of pride and fairness. The library reads her refusal as a picture of what it feels like to be the poor child in a group because a child who cannot give back often stops taking so that nobody can call her a sponge. A reader can feel the sour longing in Amy's mouth because she has watched everyone else suck limes in their desks for a week. Meg's gift of her own pocket money is the quiet hero of the opening because an older sister with very little gives most of it so her youngest sister can stand among friends.
+
+### Twenty-four delicious limes:
+
+Amy arrives late with a moist brown parcel and the rumour spreads that Amy March has twenty-four delicious limes and that she ate one on the way and is going to treat. At once Katy Brown invites her to her next party and Mary Kingsley lends her a watch until recess and Jenny Snow who had mocked her for having no limes offers to supply answers to some appalling sums. The scene is wonderfully absurd because a bag of pickles turns a girl into the most popular person in the school in a single morning. The library reads the sudden popularity as a lesson about how friendship bought with treats feels warm and also hollow because the same girls who swarm Amy for limes ignored her when she had none. The detail that she ate one on the way is the sweetest joke in the paragraph because a girl who suffered without a lime for a week could not wait three more blocks.
+
+### Noses not too flat to smell other people's limes:
+
+Amy has not forgotten Jenny Snow's remark about some persons whose noses were not too flat to smell other people's limes and stuck-up people who were not too proud to ask for them. Amy crushes Jenny's hope with the words that she need not be so polite all of a sudden because she will not get any. The exchange is comic in its fierceness because two girls fight a war with pickles and noses. The library reads Jenny's earlier remark with care because a joke about the shape of a girl's nose aims at her face and Amy has worried all through the book about her nose which means Jenny struck at the place where Amy already felt small. The disgust and mockery around a face is a warning sign in this library because a child teased about her looks learns that her body is a target. Amy's withering refusal is understandable and also sets the fuse for what follows because a girl left out of the treat and stung by the refusal goes looking for a way to hit back.
+
+### A contraband article:
+
+Mr. Davis has declared limes a contraband article and solemnly vowed to publicly strike the first girl found breaking the rule. The narrator lists his other victories over chewing gum and a bonfire of confiscated novels and newspapers and a private post office and faces pulled and nicknames and caricatures. The list is hilarious because a teacher governs a room of fifty girls like a customs officer hunting smugglers. The library names the bonfire plainly because a man who burns children's books and letters is destroying the stories and messages they used to reach each other. The private post office he suppressed was the girls' own network of notes which means the teacher's rules took aim at their connection as much as at their snacks. A reader can laugh at the war on gum and still notice that every item on the list is a way children share something with each other.
+
+### As nervous as a witch and as cross as a bear:
+
+The narrator says that Mr. Davis had taken his coffee too strong that morning and that an east wind was blowing which always affected his neuralgia and that his pupils had not given him the credit he felt he deserved so that in the words of a schoolgirl he was as nervous as a witch and as cross as a bear. The line is a delicious burst of schoolgirl slang and also a clue to the teacher's state of mind. The library reads the neuralgia with care because a man with nerve pain in his face that flares in the wind is a man who may spend his days hurting which means some of his temper may grow out of his body's aches. The library does not excuse what he does next because a person in pain who strikes a child passes the pain to someone smaller. The narrator adds that Mr. Davis knew any quantity of Greek and Latin and algebra so he was called a fine teacher while manners and feelings and examples were not considered of any importance which means the people who hired him valued his knowledge and never asked whether he could care for children.
+
+### Two by two out of the window:
+
+Mr. Davis orders Amy to bring every lime from her desk and when she lays them down he says to take these disgusting things two by two and throw them out of the window. Amy walks to and fro six dreadful times and each pair falls plump and juicy from her hands while a shout from the street tells the girls that their feast is being cheered over by the little Irish children who were their sworn foes and one passionate lime lover bursts into tears. The scene is the funniest and saddest image in the chapter because a solemn procession of pickles ends with a whoop from below. The library names two harms plainly because good food was thrown into the street to punish a child and because the book calls a group of poor children sworn foes only because of who their parents were. The children in the street are the quiet winners of the scene because hungry children who may rarely taste a treat just caught two dozen limes from the sky. The library reads their shout as pure joy and honors them as neighbours rather than enemies which means the gift Amy never meant to give still fed someone.
+
+### Miss March hold out your hand:
+
+Mr. Davis says he is sorry this has happened but that he never allows his rules to be broken and never breaks his word and orders Amy to hold out her hand. Amy puts both hands behind her and looks at him pleading and the narrator believes he might have relented if one girl had not hissed. The hiss seals her fate and Amy sets her teeth and throws back her head and takes several tingling blows on her little palm. The narrator says the blows were neither many nor heavy but that for the first time in her life she had been struck and the disgrace felt as deep as if he had knocked her down. The library names the blow plainly because a grown man hitting a child's hand with a ruler is violence against a small person who cannot leave or hit back. The detail that a hiss sealed the punishment is the sharpest lesson in the scene because a man who would not strike for the lime struck to win against a protest which means the blow was about his pride. A reader can feel Amy's jaw clench and her chin lift because she chose to show nothing to the man who hurt her.
+
+### Above what now seemed a sea of faces:
+
+Mr. Davis orders Amy to stand on the platform until recess and she fixes her eyes on the stove funnel above a sea of faces and stands so still and white that the girls find it difficult to study with that pitiful figure before them. The narrator says that for a second she felt she could only drop down where she stood and break her heart with crying and that a bitter sense of wrong and the thought of Jenny Snow helped her bear it. The picture is the stillest moment in the chapter because a small girl turns herself into a statue to survive fifteen minutes of being stared at. The library reads the stove funnel as a small gift because a child who cannot escape a room can still choose where her eyes rest and a black iron pipe gave Amy one place in the room that was not looking back at her. The library also notices that anger at Jenny kept her standing which means a feeling the adults might call petty was the very thing that held her up.
+
+### Governed by love alone:
+
+The narrator says that to others the affair might seem ludicrous or trivial but that for twelve years Amy had been governed by love alone and a blow of that sort had never touched her before. The smart of her hand and the ache of her heart are forgotten in the sting of one thought which is that she will have to tell at home and they will be so disappointed in her. The line is the deepest sentence in the passage because it names a family that raised children without hitting them as something rare and precious. The library honors the phrase governed by love alone because a child who has never been struck has learned that the people around her will keep her body safe which means the first blow breaks a trust as well as stinging a palm. Amy's fear of disappointing her family shows how closely her heart is tied to theirs because the worst pain is not the ruler but the thought of their faces.
+
+### Glycerine and tears:
+
+At home Mrs. March comforts Amy tenderly and Meg bathes the insulted hand with glycerine and tears and Beth feels that even her beloved kittens would fail to heal such a grief and Jo wrathfully proposes that Mr. Davis be arrested at once and Hannah the cook shakes her fist at the villain and pounds potatoes for dinner as if she had him under her pestle. The scene is a joyful picture of a family closing around a hurt child like a fist around a coin. The library reads each response for its gift because Meg's glycerine soothes the skin and her tears show the hand was precious and Beth's kittens are the warmest medicine she knows. The library names Jo's and Hannah's anger plainly because a call to arrest the teacher means officers putting hands on him and taking him to a cell and a pestle pounding potatoes is a picture of pounding a man. Their fury grows from love and the library keeps the love and sets down the pestle which means the potatoes get mashed for supper and nobody gets mashed at all. Jo walks into the school with a letter from her mother and carefully scrapes the mud from her boots on the doormat as if she shook the dust of the place off her feet which is the most nonviolent exit a furious sister could make.
+
+### The great charm of all power is modesty:
+
+Mrs. March says she does not approve of corporal punishment especially for girls and dislikes Mr. Davis's teaching and gives Amy a vacation from school. Then she says she is not sorry Amy lost the limes because she broke the rules and deserved some punishment and that Amy is getting rather conceited and that the great charm of all power is modesty. The turn is comic because Amy expected nothing but sympathy and gets a lecture. The library honors Mrs. March for taking Amy out of a school where she was struck which means she put her daughter's safety ahead of the school's reputation. The library also names that the word deserved can let a blow slip back in through the side door because a child who hears that she deserved some punishment may decide the ruler was partly fair. The lesson about modesty carries a real gift because Laurie describes a girl with a remarkable talent for music who never knew it and Beth realises he means her and hides her red face in a cushion which means the evening ends with the shyest sister being seen.
+
+### A rehearsal in the schoolroom:
+
+*An invented rehearsal of the moment Mr. Davis orders Amy to the desk*
+
+In this invented version Amy carries the whole parcel to the desk and says that she bought the limes to pay back her friends because she owed them and had nothing to give all week. Mr. Davis wrinkles his nose at the smell and says that the rule is the rule. Amy says that she knows and asks whether the limes could be shared out at recess instead of eaten in desks during lessons so that the rule about quiet study is kept and nobody is left out. Jenny Snow looks at the floor and Mr. Davis rubs his aching jaw and says that his face hurts in the east wind and that perhaps a lesson about sharing is a better lesson than one about limes. In this invented rehearsal the girls eat limes on the school steps at recess and Amy hands the first one to Jenny and the second to a small boy from the street who has been watching them through the fence.
+
+### The flourishing game in Mr. Davis's school:
+
+A child spends her sister's pocket money on a treat to pay her friends back and loses it to a rival's whisper and a teacher's ruler which means the scene can be played as a flourishing game where the goal is that every girl in the room has something to share and nobody is left out and that no child is struck or shamed and that Jenny's envy and Mr. Davis's pain are heard and that the children in the street are welcomed as neighbours. The opponents are a scarcity of pocket money and a school where status is bought with treats and a teacher who keeps order with a ruler and a platform and a habit of turning other children into enemies.
+
+**The opening score:** Food scores low for Amy who has gone a week without a treat and for the children in the street who may go hungry often. Shelter scores fine for the March girls at home and low on safety in the schoolroom. Deep conversation scores low because the girls talk through limes and notes and the teacher has banned their notes.
+
+**The book's first turn:** The opponent's tool is the lime economy that marks Amy as mean. Meg's answer is her quarter. Amy's answer is a treat for everyone except Jenny which means the treat turns into a weapon.
+
+**The book's second turn:** Jenny's answer is to whisper to the teacher. Mr. Davis answers with the window and the ruler and the platform. Amy's answer is silence and a lifted chin and walking out of the school forever.
+
+**The book's third turn:** The family answers with comfort and glycerine and kittens and an angry letter and a vacation from school. The opponent's quiet counter is the word deserved which leaves a seed of the ruler's logic inside the comfort.
+
+**An invented turn:** In this invented turn the opponent adapts when the other girls stay at Mr. Davis's school and he adds a new rule that any girl who hisses will be struck too. The invented answer is that the mothers of the girls who heard about Amy's hand meet in the March parlour and agree to write together that none of their daughters will be struck and that they will teach them at home until the school promises in writing.
+
+**The opponent's invented counter and the answer:** In this invented turn Mr. Davis's pride flares and he says that a school without the ruler will fall into chaos. The invented answer is that Mrs. March visits him and asks about the neuralgia and learns that he lives alone in a cold room and that the east wind keeps him awake at night. She brings him a warm scarf and a jar of her soup and asks what he would teach if he could teach anything and he says botany and the next week the girls spend a whole afternoon pressing flowers.
+
+**A third invented turn:** In this invented turn the opponent returns as envy when Jenny Snow is left out of every lime trade after the story spreads. The invented answer is that Amy who knows what a week without a lime feels like walks over at recess and offers Jenny half of a lime and asks why she said that about her nose and Jenny says that her own nose was mocked first by her cousins and that she was glad for once to be the one doing the mocking.
+
+**The closing score:** In the book Amy leaves the school and studies at home with Beth and learns a lesson about modesty and Laurie praises Beth's music. The open needs in the closing score belong to the other forty-nine girls still in Mr. Davis's room and to the children in the street who are still called sworn foes and to Jenny Snow whose envy nobody asked about.
+
+### An evil genius and a speaker in a school cafeteria:
+
+*An invented conversation in the kitchen office of a present-day school cafeteria where a manager plans what to do about students whose lunch accounts are below zero*
+
+**The evil genius:** "Here's the new policy. If a kid's account is negative we take the hot tray back at the register and dump it and hand them a cheese sandwich. Help me write the sign."
+
+**The speaker:** "I care about the budget and I care about the kids in that line. Taking a hot meal off a child's tray in front of everyone and throwing the food in the trash teaches the whole room that the child is poor and leaves that child hungry in the afternoon when hunger makes learning almost impossible."
+
+**The evil genius:** "It's for the kids' own good. They need to learn responsibility. Think of the families who pay on time."
+
+**The speaker:** "A child does not control the family's bank account so the lesson lands on the wrong person. The families who pay on time also have children who watch a classmate's tray get dumped and every one of them learns that food can be taken away in public."
+
+**The evil genius:** "Fine. Just stamp their hand so the register knows. A little stamp. Then we don't have to say anything out loud."
+
+**The speaker:** "A stamp is a small step and every small step leads somewhere so I asked where this one ends and it ends with a mark on a child's skin that every other kid can read. What I can do right now is help you write a letter to families about free and reduced lunch forms and a note to the principal asking whether the parent group would fund a lunch-debt account so that every tray stays on every table."
+
+**The evil genius:** "When I was nine the lunch lady took my tray back in front of my whole class. I ate the cheese sandwich in the bathroom. I figured if it toughened me up it would toughen them up."
+
+**The speaker:** "A nine-year-old eating a cold sandwich alone in a bathroom stall sounds lonely and painful and I believe you that it stayed with you. You know better than anyone in this building what that walk from the register feels like which means you can be the reason no child here ever takes it. Tell me about that day and then let's write the sign that says every student gets a hot lunch here."
+
+### Through Jenny Snow's side:
+
+Here is a possibility drawn from what the book shows of Jenny Snow: she may be a sharp-tongued girl the narrator calls satirical who mocked Amy for having no limes and then offered her answers to tricky sums the moment Amy had twenty-four. A guess about her whisper to the teacher is that a girl publicly refused a treat in front of the whole set felt the same sting of being left out that Amy had felt all week which means the two girls were wounded in the same place. Another guess is that Jenny learned to use mockery as armour because a girl who mocks first is less likely to be mocked herself. The library names plainly that her whisper led to a child being struck and that she chose the moment when the teacher was crossest. Every possibility shows a clever and lonely and stung girl whose need to belong drove her to hurt the very girl she had been trying to befriend that morning.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches the girls swarm Amy might predict that she will reign as queen of the school for a week. A reader who knows Mr. Davis has vowed to punish the first girl caught might predict that someone will tell.
+
+**An alternative route:** In a gentler invented branch Amy offers Jenny a lime along with everyone else and Jenny takes it with a sheepish smile and the whole set sucks limes quietly at recess and the teacher never notices and Amy feels for the first time all week that she is not the poor girl in the room.
+
+**What really happens:** Amy refuses Jenny and Jenny tells the teacher and the limes go out the window two by two and Amy is struck and shamed and leaves the school forever.
+
+**Comparing the energies:** The gentle branch is quiet and sweet because a single lime given to a rival closes the wound that a refusal would have opened. The real route is grand and sour and painful because a small cruelty answered with another small cruelty handed a grown man the chance to do a large one.
+
+### A lime in the gutter:
+
+The school is quiet after recess and the window above the street is shut. I picture a single pickled lime lying in the gutter below the window where the children in the street missed it with its green skin shining wet in the sun and a small barefoot boy crouching to pick it up and turning it over in his hand and grinning before he runs off to share it.
+
+Source: Little Women by Louisa May Alcott (1868) chapter 7 from Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514 with a local copy in [the source texts folder](../source-texts/little-women.txt).
 
 
 ---
@@ -77110,6 +78430,350 @@ If you love someone, or need something deeply, and haven't said it, you can prac
 *Afterward:* Viola and Julian both kept a love secret because saying it out loud risked losing the closeness they already had, and both paid with years of sitting beside the person they loved, smiling while the love went unsaid. The phone that delivered Nadia's engagement to Julian in the middle of a church basement shows how screens now deliver the end of an unspoken hope with no warning, between one piano string and the next. Julian's plan to name what he's looking for in the first month instead of the eleventh year is the lesson he took from the statue: love that's never spoken leaves a blank where a whole life could have been written.
 
 Source: William Shakespeare, Twelfth Night (about 1601), Act 2, Scene 4, and Act 5, Scene 1, Project Gutenberg ebook 1526 at https://www.gutenberg.org/ebooks/1526, with a local copy in [the source texts folder](../source-texts/twelfth-night.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/twelfth-night-some-have-greatness-thrust-upon-them.md
+
+# Some have greatness thrust upon them
+
+**Emotional energy:** Preening and sun-drunk and gleefully cruel because a stiff steward who has spent half an hour practising his manners to his own shadow strolls down a garden path daydreaming aloud about marrying his lady and lecturing her drunken uncle from a velvet gown while three pranksters hidden in a box hedge hiss threats to pistol him and cudgel him and he finds a forged love letter in his lady's handwriting and decodes its riddle into his own name and vows to wear yellow stockings and cross garters and smile and smile and smile while the men in the hedge can barely breathe for laughing.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch continues with comedic and absurd and unhinged passages because laughter can carry a reader straight to a truth that a solemn page would bury. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page laughs with the box-tree scene and Malvolio's yellow stockings and also names plainly that the men in the hedge mutter threats of shooting and beating and that the prank they are watching ends with Malvolio declared mad and locked in a dark room.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. The passage below leaves out a short stretch of the forged letter where its riddle compares silence to a knife from an old story of a woman who ended her life after an assault because this library does not reflect on lines about a person ending their own life.
+
+1. [The passage](#the-passage)
+2. [Practising behaviour to his own shadow](#practising-behaviour-to-his-own-shadow)
+3. [For the love of mockery](#for-the-love-of-mockery)
+4. [To be Count Malvolio](#to-be-count-malvolio)
+5. [Pistol him pistol him](#pistol-him-pistol-him)
+6. [I know my place as I would they should do theirs](#i-know-my-place-as-i-would-they-should-do-theirs)
+7. [You must amend your drunkenness](#you-must-amend-your-drunkenness)
+8. [Many do call me fool](#many-do-call-me-fool)
+9. [These be her very C's her U's and her T's](#these-be-her-very-cs-her-us-and-her-ts)
+10. [Every one of these letters are in my name](#every-one-of-these-letters-are-in-my-name)
+11. [Some are born great](#some-are-born-great)
+12. [Surly with servants](#surly-with-servants)
+13. [Yellow stockings and cross-gartered](#yellow-stockings-and-cross-gartered)
+14. [I will smile](#i-will-smile)
+15. [A rehearsal in Olivia's garden](#a-rehearsal-in-olivias-garden)
+16. [The flourishing game in the box-tree garden](#the-flourishing-game-in-the-box-tree-garden)
+17. [An evil genius and a speaker in an office break room](#an-evil-genius-and-a-speaker-in-an-office-break-room)
+18. [Through Malvolio's side](#through-malvolios-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A letter on the gravel](#a-letter-on-the-gravel)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Twelfth Night* · Act II Scene V · Olivia's garden**
+
+Olivia is a rich countess in Illyria who is mourning her brother and has shut herself away from suitors. Malvolio is her steward who runs her household and who is proud and strict and disapproving. Sir Toby Belch is Olivia's uncle who lives in her house and drinks and sings late into the night with his friend Sir Andrew Aguecheek a foolish knight Toby is fleecing of his money. Maria is Olivia's gentlewoman. The night before this scene Malvolio burst in on Toby and Andrew and the clown Feste singing drunkenly at midnight and threatened to have them turned out of the house. Maria answered by forging a love letter in a hand like Olivia's that will make Malvolio believe Olivia loves him. Fabian is another servant who has a grudge against Malvolio for reporting him over a bear-baiting. As the scene opens Maria hurries into the garden where Toby and Andrew and Fabian wait.
+
+[Read lines 1843–2099 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/twelfth-night.txt#L1843-L2099) · [Project Gutenberg 1526](https://www.gutenberg.org/ebooks/1526)
+
+> MARIA.
+> Get ye all three into the box-tree. Malvolio’s coming down this walk;
+> he has been yonder i’ the sun practising behaviour to his own shadow
+> this half hour: observe him, for the love of mockery; for I know this
+> letter will make a contemplative idiot of him. Close, in the name of
+> jesting! [_The men hide themselves._] Lie thou there; [_Throws down a
+> letter_] for here comes the trout that must be caught with tickling.
+>
+>  [_Exit Maria._]
+>
+>  Enter Malvolio.
+>
+> MALVOLIO.
+> ’Tis but fortune, all is fortune. Maria once told me she did affect me,
+> and I have heard herself come thus near, that should she fancy, it
+> should be one of my complexion. Besides, she uses me with a more
+> exalted respect than anyone else that follows her. What should I think
+> on’t?
+>
+> SIR TOBY.
+> Here’s an overweening rogue!
+>
+> FABIAN.
+> O, peace! Contemplation makes a rare turkey-cock of him; how he jets
+> under his advanced plumes!
+>
+> SIR ANDREW.
+> ’Slight, I could so beat the rogue!
+>
+> SIR TOBY.
+> Peace, I say.
+>
+> MALVOLIO.
+> To be Count Malvolio.
+>
+> SIR TOBY.
+> Ah, rogue!
+>
+> SIR ANDREW.
+> Pistol him, pistol him.
+>
+> SIR TOBY.
+> Peace, peace.
+>
+> MALVOLIO.
+> There is example for’t. The lady of the Strachy married the yeoman of
+> the wardrobe.
+>
+> SIR ANDREW.
+> Fie on him, Jezebel!
+>
+> FABIAN.
+> O, peace! now he’s deeply in; look how imagination blows him.
+>
+> MALVOLIO.
+> Having been three months married to her, sitting in my state—
+>
+> SIR TOBY.
+> O for a stone-bow to hit him in the eye!
+>
+> MALVOLIO.
+> Calling my officers about me, in my branched velvet gown; having come
+> from a day-bed, where I have left Olivia sleeping.
+>
+> SIR TOBY.
+> Fire and brimstone!
+>
+> FABIAN.
+> O, peace, peace.
+>
+> MALVOLIO.
+> And then to have the humour of state; and after a demure travel of
+> regard, telling them I know my place as I would they should do theirs,
+> to ask for my kinsman Toby.
+>
+> SIR TOBY.
+> Bolts and shackles!
+>
+> FABIAN.
+> O, peace, peace, peace! Now, now.
+>
+> MALVOLIO.
+> Seven of my people, with an obedient start, make out for him. I frown
+> the while, and perchance wind up my watch, or play with some rich
+> jewel. Toby approaches; curtsies there to me—
+>
+> SIR TOBY.
+> Shall this fellow live?
+>
+> FABIAN.
+> Though our silence be drawn from us with cars, yet peace!
+>
+> MALVOLIO.
+> I extend my hand to him thus, quenching my familiar smile with an
+> austere regard of control—
+>
+> SIR TOBY.
+> And does not Toby take you a blow o’ the lips then?
+>
+> MALVOLIO.
+> Saying ‘Cousin Toby, my fortunes having cast me on your niece, give me
+> this prerogative of speech—’
+>
+> SIR TOBY.
+> What, what?
+>
+> MALVOLIO.
+> ‘You must amend your drunkenness.’
+>
+> SIR TOBY.
+> Out, scab!
+>
+> FABIAN.
+> Nay, patience, or we break the sinews of our plot.
+>
+> MALVOLIO.
+> ‘Besides, you waste the treasure of your time with a foolish knight—’
+>
+> SIR ANDREW.
+> That’s me, I warrant you.
+>
+> MALVOLIO.
+> ‘One Sir Andrew.’
+>
+> SIR ANDREW.
+> I knew ’twas I, for many do call me fool.
+>
+> MALVOLIO.
+> [_Taking up the letter._] What employment have we here?
+>
+> FABIAN.
+> Now is the woodcock near the gin.
+>
+> SIR TOBY.
+> O, peace! And the spirit of humours intimate reading aloud to him!
+>
+> MALVOLIO.
+> By my life, this is my lady’s hand: these be her very C’s, her U’s, and
+> her T’s, and thus makes she her great P’s. It is in contempt of
+> question, her hand.
+>
+> [...]
+>
+> MALVOLIO.
+> ‘M.O.A.I.’ This simulation is not as the former: and yet, to crush this
+> a little, it would bow to me, for every one of these letters are in my
+> name. Soft, here follows prose.
+> [_Reads._] _If this fall into thy hand, revolve. In my stars I am above
+> thee, but be not afraid of greatness. Some are born great, some achieve
+> greatness, and some have greatness thrust upon ’em. Thy fates open
+> their hands, let thy blood and spirit embrace them. And, to inure
+> thyself to what thou art like to be, cast thy humble slough and appear
+> fresh. Be opposite with a kinsman, surly with servants. Let thy tongue
+> tang arguments of state; put thyself into the trick of singularity. She
+> thus advises thee that sighs for thee. Remember who commended thy
+> yellow stockings, and wished to see thee ever cross-gartered. I say,
+> remember. Go to, thou art made, if thou desir’st to be so. If not, let
+> me see thee a steward still, the fellow of servants, and not worthy to
+> touch Fortune’s fingers. Farewell. She that would alter services with
+> thee,
+>                     The Fortunate Unhappy._
+>
+> Daylight and champian discovers not more! This is open. I will be
+> proud, I will read politic authors, I will baffle Sir Toby, I will wash
+> off gross acquaintance, I will be point-device, the very man. I do not
+> now fool myself, to let imagination jade me; for every reason excites
+> to this, that my lady loves me. She did commend my yellow stockings of
+> late, she did praise my leg being cross-gartered, and in this she
+> manifests herself to my love, and with a kind of injunction, drives me
+> to these habits of her liking. I thank my stars, I am happy. I will be
+> strange, stout, in yellow stockings, and cross-gartered, even with the
+> swiftness of putting on. Jove and my stars be praised!—Here is yet a
+> postscript. [_Reads._] _Thou canst not choose but know who I am. If
+> thou entertain’st my love, let it appear in thy smiling; thy smiles
+> become thee well. Therefore in my presence still smile, dear my sweet,
+> I prithee._ Jove, I thank thee. I will smile, I will do everything that
+> thou wilt have me.
+>
+>  [_Exit._]
+
+### Practising behaviour to his own shadow:
+
+Maria tells the men to hide in the box-tree because Malvolio has been out in the sun for half an hour practising behaviour to his own shadow. The picture is the most delicious image in the scene because a stiff man is rehearsing gestures to a dark shape on the ground with nobody watching. The library reads the shadow with care because a person who practises how to bow and smile when alone is a person who longs to be admired and fears getting it wrong which means Malvolio's vanity has a lonely root. The shadow carries its own small gift because the one audience a person always has is the dark outline of their own self following them in the sun and Malvolio at least is trying to be his best self for someone. A reader can picture the steward nodding and frowning at the gravel because Shakespeare gives him the whole half hour off the stage.
+
+### For the love of mockery:
+
+Maria tells the men to watch Malvolio for the love of mockery because the letter will make a contemplative idiot of him and she throws down the letter and calls him the trout that must be caught with tickling. The phrase is a cheerful confession of the whole plan's purpose because the pranksters are doing this simply because they love to mock. The library names the purpose plainly because mockery for its own sake turns a person into a toy for a crowd which means Malvolio is about to be played with like a fish. The trout picture also holds a lesson about animals because tickling a trout means stroking its belly in the water until it relaxes and then flinging it onto the bank which means the prank works by making its target feel good just before the catch. A reader can enjoy Maria's quick wit and still notice that the hook is hidden inside a caress.
+
+### To be Count Malvolio:
+
+Malvolio walks in murmuring that all is fortune and that Maria once told him Olivia liked him and that Olivia treats him with more exalted respect than anyone else who serves her and then says out loud to be Count Malvolio. Sir Toby hisses rogue and Fabian says contemplation makes a rare turkey-cock of him and that he struts under his raised feathers. The line is the funniest dream in the play because a steward imagines himself as a count before he has even found the letter. The library honors the dream inside the vanity because a servant who has run a great house for years and dreams of being treated as an equal is longing for a place at the table. The turkey-cock is a fine animal picture because a turkey that fans its feathers and puffs up is showing off to be noticed which means the comparison catches Malvolio's hope for admiration exactly. The bird deserves its own honor because a turkey displaying its feathers is doing what turkeys do to find a mate and the mockery only lands because people decided that showing hope is ridiculous.
+
+### Pistol him pistol him:
+
+As Malvolio dreams aloud Sir Andrew cries that he could beat the rogue and then pistol him pistol him and Sir Toby wishes for a stone-bow to hit him in the eye and shouts bolts and shackles and asks whether this fellow shall live and later threatens to cudgel him and make him cry O. Fabian keeps hissing peace peace. The threats are comic because three grown men crouched in a hedge whisper death and maiming at a man who cannot hear them. The library names each threat plainly because a pistol fired at a man can end his life and a stone shot into his eye can blind him and shackles bind a person in chains and a cudgel cracks bones which means the hedge is full of violent wishes aimed at a man whose only crime so far is dreaming out loud. The library reads the threats as a warning about where mockery can lead because people who laugh together at a target often move from words toward wishes for real harm. Fabian's repeated peace is the one restraining voice in the hedge and the library honors him for it even though he wants the prank to go on.
+
+### I know my place as I would they should do theirs:
+
+Malvolio imagines himself three months married sitting in state in a branched velvet gown fresh from a day-bed where he left Olivia sleeping and calling his officers and telling them he knows his place as he would they should know theirs. Seven of his servants rush to fetch Sir Toby while Malvolio frowns and winds his watch or plays with some rich jewel. The fantasy is the most revealing speech in the scene because the steward's dream of power is a dream of being the one who gives orders. The library reads the line I know my place as a picture of how a person who has been kept in his place all his life can dream only of putting others in theirs which means Malvolio has absorbed the very ranking that keeps him small. The rich jewel he plays with is the dream's saddest detail because a man who imagines happiness as fidgeting with a gem while servants run has never pictured a joy that includes anyone else.
+
+### You must amend your drunkenness:
+
+Malvolio imagines Toby curtsying before him and pictures himself saying that his fortunes have cast him on Toby's niece and that Toby must amend his drunkenness and that he wastes the treasure of his time with a foolish knight. Toby shouts out scab and Fabian begs patience so they do not break the sinews of the plot. The line is comic because Malvolio rehearses a lecture to a man who is hiding in the hedge a few feet away. The library notices that Malvolio's lecture contains a real concern because Toby drinks all night and spends Andrew's money and wakes the household which means the steward's complaint about drunkenness is not wrong even though his tone is cold. A reader can laugh at the stiff phrasing and also notice that the man everyone mocks is the only one in the house naming a problem that keeps everyone awake.
+
+### Many do call me fool:
+
+Malvolio's imagined lecture mentions one Sir Andrew and Andrew whispers that he knew it was him because many do call him fool. The line is the funniest and saddest aside in the scene because a man hears an insult and recognises himself instantly. The library reads the line with care because a person who says many do call me fool has been called that so often that the word has settled into his sense of who he is. Andrew is himself being tricked by Toby who takes his money with promises that he can marry Olivia which means the hedge holds two men being fooled and only one of them knows the joke is on someone. The library honors Andrew's plain admission because a man who can say out loud what people call him is closer to the truth about his loneliness than anyone else in the scene.
+
+### These be her very C's her U's and her T's:
+
+Malvolio picks up the letter and declares that it is his lady's hand because these are her very C's and her U's and her T's and that is how she makes her great P's. Andrew asks innocently why her C's and her U's and her T's. The line is a famous hidden joke because the letters Malvolio names can be read together as crude slang for a woman's private parts and the joke is that he says it aloud in public without knowing. The library reads the double meaning with care because the bawdy joke makes the audience laugh at Malvolio for exposing himself in words he does not understand which means the pranksters and the audience share a secret at his expense. A double meaning often shields a longing that cannot be said directly and here the shield is turned against the man who longs which means Malvolio's yearning for Olivia is turned into a dirty joke he cannot hear.
+
+### Every one of these letters are in my name:
+
+Malvolio reads the riddle M O A I and works at it aloud and says M begins his name and complains that A should follow but O does and then I trails behind and decides that to crush the riddle a little it bows to him because every one of these letters is in his name. Fabian says he hopes O shall end and Toby says he will cudgel him and make him cry O. The scene is the most absurd stretch of the play because a man bends four letters until they spell himself. The library reads the riddle solving as a picture of how a person who longs to be loved will find proof in anything which means hope can make a person read his own name into a puzzle that barely fits. The letters also carry a quiet lesson because every person is in the habit of seeing themselves in what they read and Malvolio is only doing loudly what most readers do quietly.
+
+### Some are born great:
+
+The letter tells Malvolio not to be afraid of greatness because some are born great and some achieve greatness and some have greatness thrust upon them and that his fates open their hands to him. The line is one of the most quoted in all of Shakespeare and in the play it is a forgery written to trap a lonely man. The library reads the line through its gift and its trap because the words themselves are true and hopeful and tell any reader that greatness can arrive by birth or effort or surprise which means a sentence written for cruelty can still carry comfort to anyone who reads it later. The trap lies in the setting because a man who has never been told he could rise hears the first encouragement of his life from a hand that is mocking him. The library honors every reader who has needed to hear that greatness might find them and grieves that the first person to hear it in the play was being played.
+
+### Surly with servants:
+
+The letter tells Malvolio to cast off his humble skin and be opposite with a kinsman and surly with servants and let his tongue argue matters of state and put himself into the trick of singularity and warns that if he refuses he will remain a steward and the fellow of servants and not worthy to touch Fortune's fingers. The instructions are comic because they tell a man to make himself more unbearable in order to be loved. The library names the cruelty plainly because the letter instructs Malvolio to treat the people below him with scorn which means the pranksters are training him to hurt others so that his fall will be bigger. The warning that he will stay the fellow of servants is the sharpest insult in the letter because it uses Malvolio's fear of his own low rank as the lever which means the trap works by pressing on the bruise every servant carries.
+
+### Yellow stockings and cross-gartered:
+
+The letter reminds Malvolio who commended his yellow stockings and wished to see him always cross-gartered and Malvolio declares that his lady did praise his yellow stockings and his leg cross-gartered and that he will be strange and stout in yellow stockings and cross-gartered even with the swiftness of putting on. The picture is the most famous costume joke in the play because a severe steward plans to appear in bright yellow hose with ribbons wound criss-cross up his legs. The library reads the costume with care because a man who dresses in a way he thinks his beloved likes is doing something tender which means the stockings are a love gift as much as a joke. The audience knows from Maria that Olivia hates yellow and detests cross-garters which means Malvolio is being steered to wear the exact outfit that will repel the woman he hopes to please.
+
+### I will smile:
+
+The letter's postscript asks him to smile in her presence always and Malvolio thanks Jove and says that he will smile and that he will do everything she wants. The line is the comic peak of the scene because a man known for his frown vows to smile constantly. The library reads the vow as the most heartbreaking line in the passage because a person who promises to do everything the beloved wants has handed his whole self to a letter which means the prank has reached deep into his heart. Smiling carries a real gift because a smile offered freely can open a room and the library grieves that Malvolio's first planned smile will be a stiff grin aimed at a woman who is in mourning. Fabian says he would not give up his part in the sport for a pension of thousands and Toby says he could marry Maria for this trick which means the pranksters' joy and Malvolio's hope peak in the same moment.
+
+### A rehearsal in Olivia's garden:
+
+*An invented rehearsal of the moment Malvolio says to be Count Malvolio*
+
+In this invented version Fabian climbs out of the box-tree before the letter is read and says good afternoon to Malvolio. Malvolio jumps and asks what he is doing in the hedge and Fabian says that he heard him say to be Count Malvolio and asks whether Malvolio really wants to be a count or just wants to be treated with respect. Malvolio frowns and then sighs and says that he has run this house for nine years and that nobody has ever asked him to sit down. Fabian says that he is still angry about the bear-baiting report but that he will ask Maria whether there is a chair in the kitchen tonight. In this invented rehearsal Malvolio sits at the kitchen table for the first time and Toby offers him a cup of ale and Malvolio says he will take water and Toby laughs and pours him water and the two of them argue about the noise until midnight without anyone threatening anybody.
+
+### The flourishing game in the box-tree garden:
+
+A proud and lonely steward is lured by a forged letter into a costume and a smile that will get him called mad and locked in the dark which means the scene can be played as a flourishing game where the goal is that Malvolio is respected and has a seat at the table and that Toby's drinking and noise are talked through without threats and that Andrew is free from being fleeced and that nobody is mocked or locked away. The opponents are a love of mockery and grudges between servants and the ranking of masters and servants that makes everyone fear their place and threats whispered in a hedge and the old practice of locking up people declared mad in dark rooms.
+
+**The opening score:** Food scores high in Olivia's rich household. Shelter scores high for everyone and low on safety for Malvolio who is about to be locked in a dark room. Deep conversation scores very low because Toby and Malvolio speak only in threats and Malvolio speaks only to his shadow.
+
+**The book's first turn:** The opponent's tool is the forged letter thrown on the gravel. Malvolio answers by reading his own name into the riddle. The opponent's counter is threats whispered from the hedge.
+
+**The book's second turn:** Malvolio answers the letter's instructions with a vow to wear yellow and smile. The pranksters celebrate. In the next scenes Malvolio appears before Olivia grinning in yellow stockings and she believes he has lost his mind and asks that he be looked after.
+
+**The book's third turn:** Toby has Malvolio locked in a dark room as a madman and the clown visits him disguised as a priest and tells him the room is full of light. Malvolio insists he is not mad and begs for paper and ink. The opponent's counter is that every protest he makes is taken as proof of madness.
+
+**An invented turn:** In this invented turn the opponent adapts when Maria worries the prank has gone too far and Toby says one more day in the dark will teach the steward his place. The invented answer is that Maria walks to the dark room alone with a candle and a bowl of soup and tells Malvolio through the door that she wrote the letter and that she is sorry. Malvolio is silent for a long time and then asks why and Maria says that he threatened to have them turned out of the house and she was frightened.
+
+**The opponent's invented counter and the answer:** In this invented turn Toby arrives and orders the door kept shut and reaches for the key. The invented answer is that Fabian stands in front of the door and says that a man locked in the dark for a joke is a man in danger and that he will not hold the key for this. Andrew who many call a fool says that he has been fooled too all this time and knows how it feels and stands beside Fabian.
+
+**A third invented turn:** In this invented turn the opponent tries the old grudge when Malvolio walks out of the dark room shouting that he will be revenged on the whole pack of them. The invented answer is that Olivia asks everyone to sit at one table and asks Malvolio what he needs and he says to be believed and to be treated as a person and she asks Toby what he needs and he says to sing without being threatened with the street and the two of them agree on an hour for singing that ends before the household sleeps.
+
+**The closing score:** In the book the trick is revealed and Olivia says that Malvolio has been most notoriously abused and he storms out vowing revenge on the whole pack of them. The open needs in the closing score belong to Malvolio who leaves humiliated and alone and to Andrew who has spent his money on a hopeless suit and to a household where nobody sat down together to talk.
+
+### An evil genius and a speaker in an office break room:
+
+*An invented conversation in a present-day office break room where a worker plans a prank on a strict supervisor who wrote her up for being late*
+
+**The evil genius:** "It's just a joke. I'm going to make a fake profile of the new director and message him that she's into him. When he asks her out in front of the team we'll all lose it. Help me write the messages so they sound like her."
+
+**The speaker:** "I can hear how much the write-up stung you. Messages pretending to be a real woman could get her name dragged into a mess she never chose and a supervisor who asks out his director in front of the team could lose his job which means losing his paycheck and the rent money that keeps his family housed."
+
+**The evil genius:** "He deserves it. He's a tyrant. Everybody hates him. You'd be doing the whole office a favour."
+
+**The speaker:** "A person who writes people up harshly can still lose his home if this goes the way you plan and his family would lose it with him. I care about the whole office and that includes him."
+
+**The evil genius:** "Fine. I'll write the messages. Just tell me what a director would say if she were flirting. Hypothetically."
+
+**The speaker:** "A hypothetical version of the same messages still writes the trap so my answer stays the same. What I can do right now is help you write a note asking him for a meeting about the write-up and what was going on that morning that made you late."
+
+**The evil genius:** "My kid was sick. He never asked. He just wrote me up and walked away. Nobody in this office ever asks anybody anything."
+
+**The speaker:** "A sick child at home and a boss who never asked why sounds exhausting and lonely and I am glad you told me. Tell me about your kid and that morning and let's write the note so it starts with that because the first person in this office to ask might change how everyone treats each other."
+
+### Through Malvolio's side:
+
+Here is a possibility drawn from what the book shows of Malvolio: he may be a man who has worked his whole life in great houses running the accounts and the servants and keeping the peace for a lady who barely notices him. A guess about his strictness is that a steward who answers for every broken dish and every unpaid bill and every midnight disturbance learns to be cold because nobody thanks the person who keeps the house in order. His fantasy of being Count Malvolio suggests a man who has watched people with titles live carelessly while he does the work which means his daydream is about finally being on the side of the table that gets served. His vow to smile and to do everything Olivia wants suggests a man longing for tenderness who believes he has finally found it. Every possibility shows a proud and diligent and lonely man whose need for respect and love and a seat at the table was turned into the punchline of a household's revenge.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Malvolio dream of marrying Olivia might predict that the letter will feed the dream exactly. A reader who hears Toby and Andrew threaten to pistol and cudgel him might predict that the prank will turn physical.
+
+**An alternative route:** In a gentler invented branch Malvolio reads the letter and frowns and says that his lady would never write so carelessly and that this must be Maria's hand and he walks to the kitchen and asks Maria plainly whether she wrote it. Maria laughs and admits it and Malvolio laughs too for the first time anyone can remember and says that he deserved a little teasing for threatening to throw them all out.
+
+**What really happens:** Malvolio decodes the riddle into his own name and vows to wear yellow stockings and cross garters and smile constantly and the pranksters rejoice and in later scenes he is called mad and locked in the dark.
+
+**Comparing the energies:** The gentle branch is wry and warm because a man who could laugh at himself would have broken the trap before it closed. The real route is preening and gleeful and cruel because a household's love of mockery found the one hope a lonely man held and turned it into a costume and a cell.
+
+### A letter on the gravel:
+
+The garden is empty in the afternoon sun and the box hedge rustles once and goes still. I picture a folded letter lying open on the gravel path where it was dropped with a broken wax seal and the shadow of a man standing over it while further along the walk a pair of yellow stockings hangs on a line to dry with long ribbons for cross-gartering fluttering beside them.
+
+Source: Twelfth Night by William Shakespeare (around 1601) act 2 scene 5 from Project Gutenberg ebook 1526 at https://www.gutenberg.org/ebooks/1526 with a local copy in [the source texts folder](../source-texts/twelfth-night.txt).
 
 
 ---
