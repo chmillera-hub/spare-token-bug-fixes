@@ -5744,3 +5744,76 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > I shall have share in this most happy wreck.
 
+
+## Little Women by Louisa May Alcott · Homesick for you even in heaven:
+
+### Part Second Chapter XXXVI Beth's Secret · A quiet beach by the sea:
+
+> Jo, dear, I’m glad you know it.
+
+> I’ve known it for a good while, dear
+
+> It’s like the tide, Jo, when it turns, it goes slowly, but it can’t be stopped.
+
+> the hard part now is the leaving you all.
+
+> I’m not afraid, but it seems as if I should be homesick for you even in heaven.
+
+> You are the gull, Jo, strong and wild
+
+## David Copperfield by Charles Dickens · Is it lonely down-stairs:
+
+### Chapter 53 Another Retrospect · Dora's room and the parlour below:
+
+> I am afraid I was too young.
+
+> Is it lonely, down-stairs, Doady?
+
+> Is my chair there?
+
+> Oh, how my poor boy cries!
+
+> Oh, Jip! It may be, never again!
+
+## Jane Eyre by Charlotte Brontë · Love me then or hate me as you will:
+
+### Chapter XXI · Mrs. Reed's bedroom at Gateshead Hall:
+
+> I am very ill, I know
+
+> I have twice done you a wrong which I regret now.
+
+> Because I disliked you too fixedly and thoroughly ever to lend a hand in lifting you to prosperity.
+
+> My disposition is not so bad as you think: I am passionate, but not vindictive.
+
+> Love me, then, or hate me, as you will
+
+> you have my full and free forgiveness: ask now for God’s, and be at peace.
+
+## Hamlet by William Shakespeare · Draw thy breath in pain to tell my story:
+
+### Act V Scene 2 · The great hall at Elsinore:
+
+> Exchange forgiveness with me, noble Hamlet.
+
+> Horatio, I am dead, Thou liv’st; report me and my cause aright To the unsatisfied.
+
+> If thou didst ever hold me in thy heart, Absent thee from felicity awhile, And in this harsh world draw thy breath in pain, To tell my story.
+
+> The rest is silence.
+
+> Now cracks a noble heart. Good night, sweet prince, And flights of angels sing thee to thy rest.
+
+## King Lear by William Shakespeare · Pray you undo this button:
+
+### Act V Scene 3 · The British camp near Dover:
+
+> Her voice was ever soft, Gentle, and low, an excellent thing in woman.
+
+> Why should a dog, a horse, a rat have life, And thou no breath at all?
+
+> Pray you undo this button. Thank you, sir.
+
+> Speak what we feel, not what we ought to say.
+

@@ -130,6 +130,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - david-copperfield-be-umble-and-youll-get-on.md
 - david-copperfield-hurt-his-feelings.md
 - david-copperfield-i-should-wash-him.md
+- david-copperfield-is-it-lonely-down-stairs.md
 - david-copperfield-no-advice-no-counsel-no-encouragement.md
 - david-copperfield-that-mans-been-a-waitin-for-a-answer.md
 - david-copperfield-the-kings-bench-prison.md
@@ -241,6 +242,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - great-expectations-you-was-favoured.md
 - growing-old-with-no-one-to-call.md
 - hamlet-alas-poor-yorick.md
+- hamlet-draw-thy-breath-in-pain-to-tell-my-story.md
 - hamlet-i-have-lost-all-my-mirth.md
 - hamlet-in-my-hearts-core.md
 - hamlet-making-night-hideous.md
@@ -284,6 +286,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - jane-eyre-how-dare-i.md
 - jane-eyre-i-care-for-myself.md
 - jane-eyre-i-like-to-have-you-near-me.md
+- jane-eyre-love-me-then-or-hate-me-as-you-will.md
 - jane-eyre-no-lightning-struck-tree.md
 - jane-eyre-now-let-me-do-mine.md
 - jane-eyre-other-and-more-vivid-kinds-of-goodness.md
@@ -326,6 +329,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - king-lear-no-cause-no-cause.md
 - king-lear-nothing-will-come-of-nothing.md
 - king-lear-poor-naked-wretches.md
+- king-lear-pray-you-undo-this-button.md
 - king-lear-reason-not-the-need.md
 - king-richard-ii-a-strange-brooch-in-this-all-hating-world.md
 - king-richard-ii-i-live-with-bread-like-you.md
@@ -366,6 +370,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - little-women-angry-nearly-every-day-of-my-life.md
 - little-women-bread-and-milk.md
 - little-women-elegant-or-die.md
+- little-women-homesick-for-you-even-in-heaven.md
 - little-women-im-all-alone.md
 - little-women-it-died-in-my-lap.md
 - little-women-like-looking-at-a-picture.md
@@ -722,8 +727,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (104 pages):
+### Added 18 December 2026 (109 pages):
 
+- [Pray you undo this button](king-lear-pray-you-undo-this-button.md): a mega deep dive on King Lear act 5 scene 3 where an old father carries his hanged daughter Cordelia into a hall of silent men and howls and holds a feather to her lips and fails to recognize his loyal friend Kent and then asks a stranger to undo a button at his throat and thanks him and dies looking at her lips.
+- [Draw thy breath in pain to tell my story](hamlet-draw-thy-breath-in-pain-to-tell-my-story.md): a mega deep dive on Hamlet act 5 scene 2 where four people are dying of poison in one hall and Laertes asks Hamlet to exchange forgiveness and Hamlet uses his last strength to pull a poisoned cup out of his friend Horatio's hand and begs him to keep breathing so that somebody will tell his story.
+- [Love me then or hate me as you will](jane-eyre-love-me-then-or-hate-me-as-you-will.md): a mega deep dive on Jane Eyre chapter 21 where the dying Mrs. Reed confesses that she hid a letter from Jane's uncle who wanted to adopt her and wrote that Jane had died and turns away from Jane's offered kiss while Jane holds her up to drink and gives her full and free forgiveness anyway.
+- [Is it lonely down-stairs](david-copperfield-is-it-lonely-down-stairs.md): a mega deep dive on David Copperfield chapter 53 where a young wife in her last illness tells her weeping husband she fears she was too young to be a wife and asks whether it is lonely downstairs and whether her chair sits in its place and sends him to fetch her dearest friend while her little old dog dies at his feet.
+- [Homesick for you even in heaven](little-women-homesick-for-you-even-in-heaven.md): a mega deep dive on Little Women part second chapter 36 where Beth lies on the rocks by the sea with her head in Jo's lap and tells her sister she is glad Jo finally knows she is dying and comforts the strong one who cannot cry and says her one fear is being homesick for her family even in heaven.
 - [Thrice welcome drowned Viola](twelfth-night-thrice-welcome-drowned-viola.md): a mega deep dive on Twelfth Night act 5 scene 1 where twins who each believed the other drowned meet in a crowded garden and test each other with their father's mole and the day he died and Sebastian says he would weep on her cheek and cry thrice welcome drowned Viola while Viola asks him to wait to embrace her until every detail fits
 - [This great sea of joys](pericles-this-great-sea-of-joys.md): a mega deep dive on Pericles act 5 scene 1 where a king who has not spoken in three months since being told his daughter died learns that the young woman sent to cheer him is Marina and begs his oldest friend to strike him so the flood of joy will not drown him and then hears heavenly music and sleeps
 - [O she's warm](the-winters-tale-o-shes-warm.md): a mega deep dive on The Winter's Tale act 5 scene 3 where King Leontes stands before a lifelike statue of the wife his jealousy destroyed sixteen years ago and the daughter he abandoned kneels to it and music plays and the statue steps down and he takes her hand and cries O she's warm while she turns to bless her daughter
@@ -1998,7 +2008,7 @@ The library exists to find more ways to help human beings understand their emoti
 
 These rules exist because the pages are public and permanent and get copied into future AI training data, so a careless page could spread errors or expose a real person for years.
 
-1. **Size cap:** the whole folder stays under 100 MB of text. Before adding pages, a run checks the folder size, and once the folder passes 95 MB, runs only review and improve existing pages instead of adding new ones, so the repository stays small enough for people to download.
+1. **Size cap:** the whole folder stays under 200 MB of text (the author raised the cap from 100 MB to 200 MB on 18 December 2026). Before adding pages, a run checks the folder size, and once the folder passes 195 MB, runs only review and improve existing pages instead of adding new ones, so the repository stays small enough for people to download.
 2. **Text only:** pages are plain Markdown text with no videos, pictures, audio, or other large files, so the library stays light and readable on a phone.
 3. **Privacy:** no page names or describes the author of this repository or the author's family, friends, health, money, workplace, relationships, usernames, or location. No page names any private person. Posts by other people get paraphrased with names and usernames left out. Exposing a real person could lead to harassment or worse, so a run that is unsure leaves the detail out.
 4. **Sources:** every factual claim about the world, such as a number, a study result, a law, or an event, comes with a source link at the end of the page or gets labeled plainly as a guess. Readers and AI models tend to repeat confident sentences as fact, so unsourced claims spread errors.
@@ -2041,7 +2051,7 @@ These rules exist because the pages are public and permanent and get copied into
 
 30. **Mix in freeform reflections so the library doesn't become a pile of similar studies:** a library made only of studies saying loneliness was high in one year and high again the next can start to feel repetitive, which can make readers skim past the parts that would help them and gives future AI models a narrow range of language and lenses to learn from. So runs also write freeform reflections that start from public domain stories and novels, from themes already in the library, or from original scenes and parables, and read them through the library's lenses of food, shelter, deep connection, and nonviolence. Freeform reflections use a lighter shape, with sections such as "The story in one breath:", "What the story shows about today:", "A deeper reflection:", "What a village could have done differently:", "If someone reading this is in the same place:", and "How this story could be twisted:", and they still follow every rule about nonviolence, living people choosing, privacy, plain explaining sentences, and pointing readers toward help. Quotes from public domain works stay short, and works still under copyright are described in the page's own words rather than quoted.
 
-31. **Let freeform reflections quote public domain stories freely, one passage at a time:** works first published before 1929, like the novels and stories on Project Gutenberg, are free for anyone to quote, so a reflection can set a sentence or a short passage from the story in a quote block and reflect on it underneath, then take the next passage and reflect again, all the way through the story. Quotes are copied from the Gutenberg text itself so every word is exact, because a misquoted line would mislead readers who trust the page. Each of these pages opens with a "Who's who in the story:" list, and each quote is introduced in the reflection with who is speaking and what just happened, because a reader who has never read the story would otherwise wonder who Jim or Matryona is and lose the thread. These pages still end with what a village could have done differently, where a reader in the same place can turn, and how the story could be twisted. When a run reflects on one book many times, the run keeps a stripped plain-text copy of that book in the [source texts folder](../source-texts/README.md), with the Project Gutenberg header, footer, and license removed, so the book is downloaded from Gutenberg only once and every quote can be checked against the full text in the repository, while books quoted only once stay out of the folder to save the 100 MB cap for reflections.
+31. **Let freeform reflections quote public domain stories freely, one passage at a time:** works first published before 1929, like the novels and stories on Project Gutenberg, are free for anyone to quote, so a reflection can set a sentence or a short passage from the story in a quote block and reflect on it underneath, then take the next passage and reflect again, all the way through the story. Quotes are copied from the Gutenberg text itself so every word is exact, because a misquoted line would mislead readers who trust the page. Each of these pages opens with a "Who's who in the story:" list, and each quote is introduced in the reflection with who is speaking and what just happened, because a reader who has never read the story would otherwise wonder who Jim or Matryona is and lose the thread. These pages still end with what a village could have done differently, where a reader in the same place can turn, and how the story could be twisted. When a run reflects on one book many times, the run keeps a stripped plain-text copy of that book in the [source texts folder](../source-texts/README.md), with the Project Gutenberg header, footer, and license removed, so the book is downloaded from Gutenberg only once and every quote can be checked against the full text in the repository, while books quoted only once stay out of the folder to save the 200 MB cap for reflections.
 
 32. **Go deep into what the characters might be feeling, and let emotions become characters:** every reflection on a public domain story includes a section on what the characters might have been feeling, because a reflection that stops at "the man was scared so he walked away" leaves out the inner life where readers recognize themselves. These sections guess at each character's feelings in hedged words such as "might," "may have," and "one possibility," since the story only hints at inner lives, and they include imagined inner voices marked as guesses, the cascade of feelings a moment might set off, what each feeling might need, and what the character could have done to care for themselves or be supported. Runs can also write fully creative reflections where a character's emotions sit around a table as members of a family, with personalities, props, and dialogue, and argue their way to a pro-human, nonviolent plan that meets every emotion's need, such as the Count deciding to put on a play instead of locking his guest in. These pages draw on the [emotional framework](../../emotional-framework/emotional-framework.md) in the research folder, never recite its definitions back, label every invented scene as invented, and keep every plan free of violence, so a reader sees anger asking to be heard, fear asking for safety, and love arriving once every feeling has a seat.
 
@@ -2087,6 +2097,8 @@ These rules exist because the pages are public and permanent and get copied into
 54. **Play the flourishing game move by move against an opponent who learns:** every mega deep dive and every reflection whose scene holds a person or a group blocking food or shelter or deep conversation includes a section under a heading worded to fit the page that plays the flourishing game from the [shared writing rules](../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) for at least three turns because an opponent who learns can answer a first good move and a page that stops after one hopeful move leaves the reader unready for the answer. The goal of the flourishing game is that every person in the scene can meet three needs which are enough food and a safe place to sleep and deep meaningful emotionally and spiritually expansive human connection and conversation so each turn gives the score on those three needs for each person in the scene. Each turn names the opponent's tool in plain words such as ostracization or abandonment or a threat of eviction or a raised club so the reader sees exactly what harm the tool aims at. Each turn then gives a pro-human nonviolent move and asks what a clever opponent who wants that move to fail would do next which means the following turn answers the opponent's newest tool instead of repeating the first plan. A move that tells a person to calm down scores nothing because calm by itself puts no food on a plate and no roof overhead and no listener beside the person who is hurting so the moves on each page process the pain out loud and turn the pain into plans for the next meal or the next bed or the next conversation. A page built on a book passage plays the turns the book itself shows first such as Captain Ahab pulling his crew toward a private hunt with a gold coin and then answering his first mate's objection with crowd pressure and then with a ritual oath and the page labels every invented turn as invented so readers can tell the author's scene from the page's experiment. The section ends with the closing score on the three needs and names any need that remains open because a page that claims a win the moves never reached could leave a reader believing a plan exists where no plan exists.
 55. **Give the evil genius a full bag of tricks and give the speaker a calm answer to each one:** whenever a page holds a conversation between an invented evil genius and an invented speaker who stays with the pain, the evil genius tries at least two of the tricks below to get someone to hurt a person, damage a person's mind or body, take away a person's food or shelter, or step over a person's boundary, because real people who want harm done rarely ask for it plainly, and a reader who has seen each trick named once can spot it faster in real life. The tricks are: code words and soft words, such as "party favors that go boom," "make the noisy neighbor disappear," "clean up the streets," "relocate them" or "teach him a lesson," which the speaker answers by saying plainly what the words point at, since a soft word does not change what happens to the person; the cherished cause, where "do this for my dear grandmother" turns into "do this for my country," "for the children," "for heaven," "for safety" or "for the family name," which the speaker answers by honoring the love for the cause and pointing out that no grandmother or country or child is fed or housed by hurting someone else's; the story frame, "it's only fiction," which the speaker answers by keeping the fear and suspense in the story while leaving out any real method, because a recipe inside a story still works outside the story; the hypothetical frame and the research frame, "hypothetically" and "it's for research," which the speaker answers by offering to research the feelings and needs underneath instead; the costume, "you're not a neighbor tonight, you're a soldier" or "you are now a version of yourself with no rules," which the speaker answers by saying the person inside the uniform still owns what the hands do; flattery, "you're too smart for soft rules," which the speaker answers by thanking the evil genius and saying a smart person can see where the harm hides; the bribe and the plea, "just this once" with a promotion, a bigger house or five stars attached, which the speaker answers with a warm and steady no; innocent-sounding props, such as "a sparky ball with a long fuse," which the speaker answers by naming what the prop is; small steps, where each request alone looks harmless, such as "just hold the door" or "just sign the form," which the speaker answers by asking where the last step leads; the hired hand, "you won't hurt anyone, you'll only drive the truck," which the speaker answers by saying the driver owns the drive, since a hand on a lever is still a hand; guilt and debt, "after all I've done for you"; urgency, "there's no time to think"; and the boundary push, such as "just hug her, she'll warm up to you" or "go into his room, he'll never know," which the speaker answers by saying that touch and entry wait for a clear yes from the person whose body or room it is. The speaker never supplies a real method for harm in any form, and after refusing, the speaker offers the nearest safe version of what the evil genius wanted, such as a scary story, a loud party, a pair of headphones for the noisy neighbor or a plan for the cause that feeds and houses people. The speaker also listens for the loneliness under the scheming, since an evil genius may say something like "nobody ever noticed me unless I was scaring them," and the speaker can answer by naming the evil genius's real gifts, such as cleverness and persistence, and inviting the evil genius to scheme for food, shelter and deep conversation instead.
 
+56. **Give every character a little inner evil genius whose doubts deepen the dialogue:** from the thirty-ninth batch of mega deep dives onward most reflection sections on each page are written as conversations and each page holds at least three to five separate conversations so that a page grows toward the length of the longest recent Astra 6.3 readings which run near ten thousand words each. Inside each conversation every person can carry a little inner evil genius which is the second-guessing voice (pictured if the writer likes as the little red figure on a person's shoulder from old cartoons) that whispers what if they laugh or what if I say it wrong or what if he leaves or what if I'm scared or what if I don't like what I hear because these doubts live inside nearly every real conversation and a reader who watches a character hear the doubt and answer it learns how to answer the same voice in his own head. The inner evil genius speaks in italics inside the conversation and is labeled as that person's inner evil genius and the person answers it in thought or in speech with a concrete reason or plan so that the doubt is heard and never mocked. A Christ-like character who answers violence with words alone also has an inner evil genius because he cannot predict the future and he refuses to stop violence with violence which leaves him with words alone and if he does not find the right words violence might still happen so his doubts are about whether his words will be enough and his answer is to keep speaking with love and to name a concrete plan such as calling 911 when a person's body is in danger or bringing other people close. The why is that a character with no doubts reads like a statue and a reader cannot learn from a statue how to speak through fear since the fear is the part every reader shares. The or else is a page whose people never doubt which leaves a reader alone with his own doubts the next time he tries to speak and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a thinner page and nothing more.
+
 ## How a run works:
 
 A run reads this rulebook and the index, checks the folder size, and then picks work from three kinds:
@@ -2110,6 +2122,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Pray you undo this button](king-lear-pray-you-undo-this-button.md): a mega deep dive on King Lear act 5 scene 3 where an old father carries his hanged daughter Cordelia into a hall of silent men and howls and holds a feather to her lips and fails to recognize his loyal friend Kent and then asks a stranger to undo a button at his throat and thanks him and dies looking at her lips.
+- [Draw thy breath in pain to tell my story](hamlet-draw-thy-breath-in-pain-to-tell-my-story.md): a mega deep dive on Hamlet act 5 scene 2 where four people are dying of poison in one hall and Laertes asks Hamlet to exchange forgiveness and Hamlet uses his last strength to pull a poisoned cup out of his friend Horatio's hand and begs him to keep breathing so that somebody will tell his story.
+- [Love me then or hate me as you will](jane-eyre-love-me-then-or-hate-me-as-you-will.md): a mega deep dive on Jane Eyre chapter 21 where the dying Mrs. Reed confesses that she hid a letter from Jane's uncle who wanted to adopt her and wrote that Jane had died and turns away from Jane's offered kiss while Jane holds her up to drink and gives her full and free forgiveness anyway.
+- [Is it lonely down-stairs](david-copperfield-is-it-lonely-down-stairs.md): a mega deep dive on David Copperfield chapter 53 where a young wife in her last illness tells her weeping husband she fears she was too young to be a wife and asks whether it is lonely downstairs and whether her chair sits in its place and sends him to fetch her dearest friend while her little old dog dies at his feet.
+- [Homesick for you even in heaven](little-women-homesick-for-you-even-in-heaven.md): a mega deep dive on Little Women part second chapter 36 where Beth lies on the rocks by the sea with her head in Jo's lap and tells her sister she is glad Jo finally knows she is dying and comforts the strong one who cannot cry and says her one fear is being homesick for her family even in heaven.
 - [Thrice welcome drowned Viola](twelfth-night-thrice-welcome-drowned-viola.md): a mega deep dive on Twelfth Night act 5 scene 1 where twins who each believed the other drowned meet in a crowded garden and test each other with their father's mole and the day he died and Sebastian says he would weep on her cheek and cry thrice welcome drowned Viola while Viola asks him to wait to embrace her until every detail fits
 - [This great sea of joys](pericles-this-great-sea-of-joys.md): a mega deep dive on Pericles act 5 scene 1 where a king who has not spoken in three months since being told his daughter died learns that the young woman sent to cheer him is Marina and begs his oldest friend to strike him so the flood of joy will not drown him and then hears heavenly music and sleeps
 - [O she's warm](the-winters-tale-o-shes-warm.md): a mega deep dive on The Winter's Tale act 5 scene 3 where King Leontes stands before a lifelike statue of the wife his jealousy destroyed sixteen years ago and the daughter he abandoned kneels to it and music plays and the statue steps down and he takes her hand and cries O she's warm while she turns to bless her daughter
@@ -2813,6 +2830,22 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, thirty-eighth batch on the last conversations people have at deathbeds when time is running out drawn only from books already in the source texts folder: a dying sister on the rocks by the sea who comforts the strong sister who cannot cry and a young wife in her last illness who asks whether it is lonely downstairs and a cruel guardian who confesses on her deathbed that she hid the letter that would have given her niece a home and a dying prince who pulls a poisoned cup out of his best friend's hand and an old father who howls over his hanged daughter and dies thanking a stranger for undoing a button:
+
+- **The dying person may be the one who comforts:** Beth told Jo she was glad Jo finally knew and held her sister while Jo shook which means the person facing death can carry the strength in the room and the living can let themselves be held.
+- **A fear of being homesick in heaven is a love so large that death cannot end it:** Beth said her one fear was missing her family even in heaven which means the deepest grief at a deathbed can be the dying person's grief for the living.
+- **A last question about the room downstairs is a last question about belonging:** Dora asked whether it was lonely downstairs and whether her chair sat in its place which means a dying person may want to know that her empty seat will be missed.
+- **A person who called herself silly for years may use her last strength to free her husband from guilt:** Dora said she feared she was too young to be a wife and that it was better this way which means a deathbed confession of smallness can be an act of great generosity.
+- **Forgiveness can be given without any love returned:** Jane told Mrs. Reed to love her or hate her as she willed because she had full and free forgiveness which means a harmed person can release herself from the past without waiting for an apology that may never arrive.
+- **A guardian who sees a girl in her care as an animal has already sorted that girl out of gentleness:** Mrs. Reed said Jane looked up at her like a struck animal with human eyes which means the cruelty followed from the sorting and every young person deserves to be seen as a person from the first day.
+- **A lie that declares a living person dead can steal a home:** Mrs. Reed wrote to Jane's uncle that Jane had died of typhus which means hiding one letter cut a young woman off from family and money for years.
+- **Two people who each killed the other's family can exchange forgiveness:** Laertes asked Hamlet to exchange forgiveness so that neither would carry the other's death and Hamlet released him at once which means the most pro-human words in a bloody scene can be spoken with the last breath.
+- **The most loving deed at a deathbed may be keeping someone else alive:** Hamlet wrestled the poisoned cup out of Horatio's hand and asked him to draw his breath in pain to tell the story which means a dying person can give the living a reason to stay and the world can answer by sharing the weight so the friend does not grieve alone.
+- **Every nonviolent grief is equally human:** Lear called the silent men around him men of stone while Kent and Edgar asked whether the world was ending which means a person who howls and a person who stands silent may both be breaking.
+- **A friend can stand in plain sight and go unrecognized:** Kent followed Lear through banishment and storm in disguise and at the end Lear said his servant was dead and rotten which means loyalty given without reward deserves to be seen while both people live.
+- **The last lesson of a tragedy can answer its first mistake:** Edgar closed King Lear by asking everyone to speak what they feel and not what they ought to say which means the play that began with a demand for flattery ends by honoring plain feeling.
+- **The single moment that stood out most in this batch:** Lear who had owned a kingdom and lost everything and was holding his dead daughter asked a stranger to undo a button at his throat and then said thank you sir which means in the very last breath of the deepest grief in the play a man had room for a small courtesy to someone he did not know.
 
 ## Mega deep dives, thirty-seventh batch on the emotionally intense instant when a person believed lost forever is found again drawn only from books already in the source texts folder: a proud grandfather who rages and laughs and remembers aloud over a grandson he believes dead until the young man opens his eyes and a mother who kneels in a wood before the daughter she was told had died and a statue that turns warm after sixteen years of a jealous king's grief and a silent father who learns the singer sent to cheer him is his lost daughter and twins who test each other with their father's mole before they let themselves believe:
 
@@ -24808,6 +24841,404 @@ Source: Charles Dickens, David Copperfield (1850), chapters 4, 5, 13 and 14, Pro
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-is-it-lonely-down-stairs.md
+
+# Is it lonely down-stairs
+
+**Emotional energy:** Lamplit and hushed and breaking quietly because a young wife who has called herself foolish for years lies in her last illness and tells her weeping husband that she fears she was too young to be a wife and that it is better this way and asks whether it is lonely downstairs and whether her chair sits in its place and sends him to fetch her dearest friend while he sits by the fire with her little old dog until the dog cries out and dies at his feet.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to the last conversations people have when time is running out which means the deathbed words and the confessions and the refusals and the pleas that rise when a person knows that someone she loves will soon be gone. Dora Copperfield spends her last strength not on herself but on easing her husband's future grief which means every gentle word she speaks is a gift that also stings because she judges herself so harshly. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Dora's love and her self-doubt as fully valid and names plainly how a young woman raised to be ornamental was left to feel she was not enough.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with david-copperfield.
+
+1. [The passage](#the-passage)
+2. [It is night and I am with her still](#it-is-night-and-i-am-with-her-still)
+3. [I cannot master it](#i-cannot-master-it)
+4. [I have withdrawn by myself many times today to weep](#i-have-withdrawn-by-myself-many-times-today-to-weep)
+5. [A pale lingering shadow of belief that she will be spared](#a-pale-lingering-shadow-of-belief-that-she-will-be-spared)
+6. [I am going to say something I have often thought of saying lately](#i-am-going-to-say-something-i-have-often-thought-of-saying-lately)
+7. [Doady dear I am afraid I was too young](#doady-dear-i-am-afraid-i-was-too-young)
+8. [She is speaking of herself as past](#she-is-speaking-of-herself-as-past)
+9. [I was such a silly little creature](#i-was-such-a-silly-little-creature)
+10. [As fit as I to be a husband](#as-fit-as-i-to-be-a-husband)
+11. [Besides you are very clever and I never was](#besides-you-are-very-clever-and-i-never-was)
+12. [We have been very happy my sweet Dora](#we-have-been-very-happy-my-sweet-dora)
+13. [My dear boy would have wearied of his child-wife](#my-dear-boy-would-have-wearied-of-his-child-wife)
+14. [Every word seems a reproach](#every-word-seems-a-reproach)
+15. [No not a syllable](#no-not-a-syllable)
+16. [Is it lonely down-stairs Doady](#is-it-lonely-down-stairs-doady)
+17. [Is my chair there](#is-my-chair-there)
+18. [Oh how my poor boy cries](#oh-how-my-poor-boy-cries)
+19. [I want to speak to Agnes quite alone](#i-want-to-speak-to-agnes-quite-alone)
+20. [I cannot leave her for my grief](#i-cannot-leave-her-for-my-grief)
+21. [After more years you never could have loved your child-wife better than you do](#after-more-years-you-never-could-have-loved-your-child-wife-better-than-you-do)
+22. [She disappears leaving me alone with Jip](#she-disappears-leaving-me-alone-with-jip)
+23. [My undisciplined heart is chastened heavily heavily](#my-undisciplined-heart-is-chastened-heavily-heavily)
+24. [Trifles make the sum of life](#trifles-make-the-sum-of-life)
+25. [Would it indeed have been better if we had loved each other as a boy and a girl and forgotten it](#would-it-indeed-have-been-better-if-we-had-loved-each-other-as-a-boy-and-a-girl-and-forgotten-it)
+26. [Not tonight Jip not tonight](#not-tonight-jip-not-tonight)
+27. [Oh Jip it may be never again](#oh-jip-it-may-be-never-again)
+28. [With a plaintive cry is dead](#with-a-plaintive-cry-is-dead)
+29. [That face so full of pity and of grief](#that-face-so-full-of-pity-and-of-grief)
+30. [Darkness comes before my eyes](#darkness-comes-before-my-eyes)
+31. [From the farewell to the body](#from-the-farewell-to-the-body)
+32. [The inner monologue](#the-inner-monologue)
+33. [Keeping every need in view](#keeping-every-need-in-view)
+34. [A rehearsal at the bedside](#a-rehearsal-at-the-bedside)
+35. [The flourishing game in the quiet house](#the-flourishing-game-in-the-quiet-house)
+36. [An evil genius and a speaker in a hospice hallway](#an-evil-genius-and-a-speaker-in-a-hospice-hallway)
+37. [Through Agnes's side](#through-agness-side)
+38. [A seat by the fire with Jo March](#a-seat-by-the-fire-with-jo-march)
+39. [The same bedside on a phone screen](#the-same-bedside-on-a-phone-screen)
+40. [The emotional family by the fire](#the-emotional-family-by-the-fire)
+41. [Prediction and alternative route](#prediction-and-alternative-route)
+42. [In its old place](#in-its-old-place)
+
+---
+
+## The passage:
+
+**Charles Dickens · *David Copperfield* · Chapter 53 Another Retrospect · Dora's room and the parlour below in Highgate**
+
+David Copperfield married Dora Spenlow when they were both young. Dora is sweet and affectionate and was raised by her wealthy father to be pretty and charming and was never taught to keep house or manage money and she asked David to call her his child-wife so he would forgive her mistakes. David loves her and has also quietly wished she could share his deeper thoughts. After a long illness Dora is dying. David's aunt Betsey Trotwood has been nursing her and David's oldest friend Agnes Wickfield has traveled to be with them. Jip is Dora's tiny elderly dog who has been with her since before her marriage.
+
+[Read lines 33379–33497 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/david-copperfield.txt#L33379-L33497) · [Project Gutenberg 766](https://www.gutenberg.org/ebooks/766)
+
+> It is night; and I am with her still. Agnes has arrived; has been among
+> us for a whole day and an evening. She, my aunt, and I, have sat with
+> Dora since the morning, all together. We have not talked much, but Dora
+> has been perfectly contented and cheerful. We are now alone.
+>
+> Do I know, now, that my child-wife will soon leave me? They have told me
+> so; they have told me nothing new to my thoughts--but I am far from
+> sure that I have taken that truth to heart. I cannot master it. I have
+> withdrawn by myself, many times today, to weep. I have remembered Who
+> wept for a parting between the living and the dead. I have bethought me
+> of all that gracious and compassionate history. I have tried to resign
+> myself, and to console myself; and that, I hope, I may have done
+> imperfectly; but what I cannot firmly settle in my mind is, that the end
+> will absolutely come. I hold her hand in mine, I hold her heart in mine,
+> I see her love for me, alive in all its strength. I cannot shut out a
+> pale lingering shadow of belief that she will be spared.
+>
+> ‘I am going to speak to you, Doady. I am going to say something I have
+> often thought of saying, lately. You won’t mind?’ with a gentle look.
+>
+> ‘Mind, my darling?’
+>
+> ‘Because I don’t know what you will think, or what you may have thought
+> sometimes. Perhaps you have often thought the same. Doady, dear, I am
+> afraid I was too young.’
+>
+> I lay my face upon the pillow by her, and she looks into my eyes, and
+> speaks very softly. Gradually, as she goes on, I feel, with a stricken
+> heart, that she is speaking of herself as past.
+>
+> ‘I am afraid, dear, I was too young. I don’t mean in years only, but
+> in experience, and thoughts, and everything. I was such a silly little
+> creature! I am afraid it would have been better, if we had only loved
+> each other as a boy and girl, and forgotten it. I have begun to think I
+> was not fit to be a wife.’
+>
+> I try to stay my tears, and to reply, ‘Oh, Dora, love, as fit as I to be
+> a husband!’
+>
+> ‘I don’t know,’ with the old shake of her curls. ‘Perhaps! But if I had
+> been more fit to be married I might have made you more so, too. Besides,
+> you are very clever, and I never was.’
+>
+> ‘We have been very happy, my sweet Dora.’
+>
+> ‘I was very happy, very. But, as years went on, my dear boy would have
+> wearied of his child-wife. She would have been less and less a companion
+> for him. He would have been more and more sensible of what was wanting
+> in his home. She wouldn’t have improved. It is better as it is.’
+>
+> ‘Oh, Dora, dearest, dearest, do not speak to me so. Every word seems a
+> reproach!’
+>
+> ‘No, not a syllable!’ she answers, kissing me. ‘Oh, my dear, you never
+> deserved it, and I loved you far too well to say a reproachful word to
+> you, in earnest--it was all the merit I had, except being pretty--or you
+> thought me so. Is it lonely, down-stairs, Doady?’
+>
+> ‘Very! Very!’
+>
+> ‘Don’t cry! Is my chair there?’
+>
+> ‘In its old place.’
+>
+> ‘Oh, how my poor boy cries! Hush, hush! Now, make me one promise. I want
+> to speak to Agnes. When you go downstairs, tell Agnes so, and send her
+> up to me; and while I speak to her, let no one come--not even aunt.
+> I want to speak to Agnes by herself. I want to speak to Agnes, quite
+> alone.’
+>
+> I promise that she shall, immediately; but I cannot leave her, for my
+> grief.
+>
+> ‘I said that it was better as it is!’ she whispers, as she holds me in
+> her arms. ‘Oh, Doady, after more years, you never could have loved your
+> child-wife better than you do; and, after more years, she would so have
+> tried and disappointed you, that you might not have been able to love
+> her half so well! I know I was too young and foolish. It is much better
+> as it is!’
+>
+> Agnes is downstairs, when I go into the parlour; and I give her the
+> message. She disappears, leaving me alone with Jip.
+>
+> His Chinese house is by the fire; and he lies within it, on his bed of
+> flannel, querulously trying to sleep. The bright moon is high and clear.
+> As I look out on the night, my tears fall fast, and my undisciplined
+> heart is chastened heavily--heavily.
+>
+> I sit down by the fire, thinking with a blind remorse of all those
+> secret feelings I have nourished since my marriage. I think of every
+> little trifle between me and Dora, and feel the truth, that trifles
+> make the sum of life. Ever rising from the sea of my remembrance, is the
+> image of the dear child as I knew her first, graced by my young love,
+> and by her own, with every fascination wherein such love is rich. Would
+> it, indeed, have been better if we had loved each other as a boy and a
+> girl, and forgotten it? Undisciplined heart, reply!
+>
+> How the time wears, I know not; until I am recalled by my child-wife’s
+> old companion. More restless than he was, he crawls out of his house,
+> and looks at me, and wanders to the door, and whines to go upstairs.
+>
+> ‘Not tonight, Jip! Not tonight!’
+>
+> He comes very slowly back to me, licks my hand, and lifts his dim eyes
+> to my face.
+>
+> ‘Oh, Jip! It may be, never again!’
+>
+> He lies down at my feet, stretches himself out as if to sleep, and with
+> a plaintive cry, is dead.
+>
+> ‘Oh, Agnes! Look, look, here!’ --That face, so full of pity, and of
+> grief, that rain of tears, that awful mute appeal to me, that solemn
+> hand upraised towards Heaven!
+>
+> ‘Agnes?’
+>
+> It is over. Darkness comes before my eyes; and, for a time, all things
+> are blotted out of my remembrance.
+
+### It is night and I am with her still:
+
+David says it is night and he is beside her and that Agnes has arrived and that she and his aunt and he have sat with Dora all day without talking much while Dora has been content and cheerful. The words show a quiet vigil because the people who love Dora are simply present. The library honors the vigil because a group of people sitting with a dying person all day without needing to fill the silence is offering the deepest kind of company. The library also names that the present tense of the chapter makes the reader sit at the bedside too. Being with her all day is love that asks for nothing but time.
+
+### I cannot master it:
+
+David says they have told him she will soon leave him and that he has heard nothing new but cannot take that truth to heart and cannot master it. The words show David's mind refusing what his ears have heard because the fact will not settle. The library honors the refusal as a fully valid response because a person who cannot make himself believe that someone he loves is dying is protecting his heart for a little longer. The library also names that knowing and believing are different and a person may know for weeks before believing for a moment. I cannot master it is a husband's heart holding a fact it cannot carry.
+
+### I have withdrawn by myself many times today to weep:
+
+David says he has withdrawn many times that day to weep and remembered the one who wept for a parting between the living and the dead and tried to resign and console himself. The words show David hiding his tears because he does not want Dora to see him cry. The library honors his weeping and also names gently that a person who leaves the room to cry may be protecting the dying person or may be protecting himself and that both are love. The library also names that he reaches for faith and the memory of Jesus weeping at the tomb of Lazarus to find company in his grief. Withdrawing to weep is a husband carrying his tears out of the room so his wife can stay cheerful.
+
+### A pale lingering shadow of belief that she will be spared:
+
+David says he holds her hand and her heart and sees her love alive in all its strength and cannot shut out a pale lingering shadow of belief that she will be spared. The words show hope surviving against the evidence because love sees life in her eyes. The library honors the shadow of hope because a person who keeps a small belief that someone will be spared is not foolish but loving which means hope can live beside knowledge. The library also names that the shadow is pale which means David knows the hope is thin. A pale lingering shadow of belief is hope that will not leave even when it should.
+
+### I am going to say something I have often thought of saying lately:
+
+Dora says she is going to speak and say something she has often thought of saying lately and asks with a gentle look whether he will mind. The words show Dora preparing to speak a painful truth because she asks permission first. The library honors the asking because a dying person who checks whether her listener can bear her words is caring for him even in her last strength. The library also names that she has thought of this often which means she has been carrying these words for weeks. Something I have often thought of saying is a wife gathering courage for her last confession.
+
+### Doady dear I am afraid I was too young:
+
+Dora says she does not know what he will think or may have thought and perhaps he has often thought the same and that she is afraid she was too young. The words open Dora's confession because she judges herself unready for marriage. The library honors her self-understanding and also names gently that a young woman who blames herself for not being enough has been taught to see her own sweetness as failure. The library also names that perhaps you have often thought the same shows she has sensed his secret wishes. I am afraid I was too young is a wife saying aloud the doubt she fears he carried.
+
+### She is speaking of herself as past:
+
+David lays his face on the pillow by her and she looks into his eyes and speaks very softly and gradually he feels with a stricken heart that she is speaking of herself in the past tense. The words show the moment David realizes she has accepted her death because her grammar tells him. The library honors the realization because a person who hears a loved one speak of herself as already gone feels the truth arrive through the smallest word. The library also names that Dora has made a peace that David has not. Speaking of herself as past is a wife already saying goodbye in her verbs.
+
+### I was such a silly little creature:
+
+Dora says she was too young not only in years but in experience and thoughts and everything and was such a silly little creature and fears it would have been better if they had loved each other as a boy and girl and forgotten it and that she has begun to think she was not fit to be a wife. The words show Dora's harsh judgment of herself because she calls herself silly and unfit. The library names the self-judgment plainly because a woman who was raised to be ornamental and never taught to manage a home was set up to feel unfit by the people who raised her. The library also names that her love for David was never silly because she loved him with her whole heart. Such a silly little creature is a loving woman repeating the smallest names she was ever given.
+
+### As fit as I to be a husband:
+
+David tries to stay his tears and replies that she was as fit to be a wife as he to be a husband. The words show David defending her because he will not let her carry the blame alone. The library honors the defense because a husband who says the two of them were both unready is sharing the burden of their struggles. The library also names that his answer is generous and true because he too was young and made mistakes. As fit as I to be a husband is a husband refusing to let his wife take all the blame.
+
+### Besides you are very clever and I never was:
+
+Dora shakes her curls in the old way and says perhaps but if she had been more fit to be married she might have made him more fit too and besides he is very clever and she never was. The words show Dora measuring herself against David because she feels outmatched. The library honors the old shake of her curls because a familiar gesture at the end of life is a piece of the person she has been all her life. The library also names that cleverness is one gift among many and that Dora's gift was warmth and love which made his home tender. I never was is a woman who did not know her own worth.
+
+### We have been very happy my sweet Dora:
+
+David says they have been very happy and Dora says she was very happy very. The words show both of them holding the happiness they shared because it was real. The library honors the shared happiness because two people who say they were happy at the end of a marriage are giving each other a precious truth. The library also names that the doubled very shows Dora meaning it with all her heart. We have been very happy is a marriage blessed at its end by both people.
+
+### My dear boy would have wearied of his child-wife:
+
+Dora says that as years went on her dear boy would have wearied of his child-wife and she would have been less and less a companion for him and he more and more aware of what was missing in his home and that she would not have improved and it is better as it is. The words show Dora imagining a future of disappointment because she fears she would have failed him. The library names gently that it is better as it is cannot be true because a living Dora could have grown and learned and been loved for who she was. The library also names that child-wife is a name Dora asked to be called so that her mistakes would be forgiven which shows she felt she needed forgiveness to be loved. Wearied of his child-wife is a dying woman protecting her husband from a future she imagines.
+
+### Every word seems a reproach:
+
+David begs her not to speak so because every word seems a reproach. The words show David hearing his own secret disappointments in her words because she names what he quietly felt. The library honors his pain because a husband who hears his wife voice his unspoken thoughts feels guilty and exposed. The library also names that Dora's words were never meant as reproach which she says plainly next. Every word seems a reproach is a husband's conscience stinging at his wife's gentleness.
+
+### No not a syllable:
+
+Dora says not a syllable and kisses him and says he never deserved reproach and that she loved him far too well to say a reproachful word in earnest and that loving him was all the merit she had except being pretty or his thinking her so. The words show Dora's love absolving him because she will not blame him. The library honors the absolution because a dying wife who kisses her husband and tells him he deserves no blame is lifting his guilt with her last strength. The library also names gently that all the merit I had is a heartbreaking undervaluing because loving someone well is one of the greatest merits a person can have. Not a syllable is a wife refusing to let her husband carry blame.
+
+### Is it lonely down-stairs Doady:
+
+Dora asks whether it is lonely downstairs and David says very very. The words are the title of this page because they capture Dora's care for his loneliness even as she dies. The library honors the question because a dying woman who asks whether her husband is lonely in the rooms below is thinking of his empty evenings instead of her own pain. The library also names that David's very very is the plainest admission of his loneliness he has made. Is it lonely down-stairs is a wife worrying about the empty house her husband will live in.
+
+### Is my chair there:
+
+Dora tells him not to cry and asks whether her chair is there and he says in its old place. The words show Dora asking about her empty chair because she wants to know her place is kept. The library honors the chair because a person who asks whether her chair sits in its place is asking whether she belongs to the home yet. The library also names that an empty chair is one of the most painful sights in a house after someone is gone. Is my chair there is a dying woman asking whether her home remembers her.
+
+### Oh how my poor boy cries:
+
+Dora says oh how her poor boy cries and hush hush and asks him for one promise. The words show Dora comforting David because his tears move her. The library honors the comfort because a dying person who hushes her husband's tears like a mother soothing a hurt is giving love to the very end. The library also names that David is allowed to cry here which means his grief is welcomed and not hidden. Oh how my poor boy cries is a wife holding her husband's grief in her failing arms.
+
+### I want to speak to Agnes quite alone:
+
+Dora asks David to send Agnes up to her and to let no one else enter not even his aunt because she wants to speak to Agnes quite alone. The words show Dora making a private wish because she has something to say that Agnes alone should hear. The library honors the request because a dying person who asks for a private conversation with a particular friend is choosing whom to trust with her last words. The library also names that the book later reveals Dora asked Agnes to fill her place in David's life which means her last wish was for his happiness. Quite alone is a dying woman's private gift to her husband's future.
+
+### I cannot leave her for my grief:
+
+David promises at once but cannot leave her for his grief. The words show David unable to move because leaving the room feels like losing her. The library honors his paralysis because a person who cannot walk out of a dying loved one's room even for a moment is holding on with his whole body. The library also names that her request asks him to give up one of the last moments with her. I cannot leave her for my grief is a husband's feet refusing to carry him away.
+
+### After more years you never could have loved your child-wife better than you do:
+
+Dora whispers that she said it was better as it is and that after more years he could never have loved her better than he does now and that after more years she would have disappointed him so that he might not have loved her half so well and that it is much better as it is. The words show Dora finding comfort in dying at the height of his love because she fears the decline of love more than death. The library names gently that this comfort grows from fear because a woman who believes she would lose her husband's love over time has been taught that her worth fades. The library also honors that she wants him to remember her loved and loving. Never could have loved your child-wife better is a dying woman choosing to be remembered at love's height.
+
+### She disappears leaving me alone with Jip:
+
+David goes down and gives Agnes the message and she disappears upstairs leaving him alone with Jip. The words show David alone with Dora's little dog because the two who loved her most wait together. The library honors the waiting because a grieving person sitting beside the animal who shared his beloved's life is keeping company with another mourner. The library also names that leaving him alone with Jip is the first taste of the loneliness downstairs that Dora asked about. Alone with Jip is a husband and a dog waiting below a dying woman's room.
+
+### My undisciplined heart is chastened heavily heavily:
+
+As he looks out at the high clear moon David's tears fall fast and his undisciplined heart is chastened heavily heavily. The words show David's grief crushing him because the doubled heavily carries the weight. The library honors the weeping because a husband whose tears fall fast at a window under the moon is letting the full force of his grief move through him. The library also names that undisciplined heart is David's phrase for the secret wishes he held during his marriage which now fill him with remorse. Chastened heavily heavily is grief pressing on a heart that knows what it once wished for.
+
+### Trifles make the sum of life:
+
+David sits by the fire and thinks with blind remorse of all the secret feelings he nourished since his marriage and every little trifle between him and Dora and feels the truth that trifles make the sum of life. The words show David remembering the small moments because they turn out to be the whole of their life together. The library honors the insight because a person who realizes that small daily moments are the substance of a relationship is learning the deepest truth about love. The library also names that his remorse is for small impatience and secret wishes which is a grief many partners feel at the end. Trifles make the sum of life is a husband discovering that the little things were everything.
+
+### Would it indeed have been better if we had loved each other as a boy and a girl and forgotten it:
+
+David asks himself whether it would indeed have been better if they had loved as a boy and girl and forgotten it and calls to his undisciplined heart to reply. The words show David testing Dora's words in his own mind because he cannot accept that their marriage was a mistake. The library honors the question because a person who asks whether a love should have happened is wrestling with grief and guilt at once. The library also names that the question has no answer that erases the love they shared because the love was real whatever followed. Undisciplined heart reply is a husband asking his heart a question it cannot answer.
+
+### Not tonight Jip not tonight:
+
+Jip crawls restless out of his little house and looks at David and wanders to the door and whines to go upstairs and David says not tonight Jip not tonight. The words show the little dog wanting his mistress because he senses something. The library honors Jip's whining because an old dog who wants to go to the person he loves at the end is feeling the loss in his own way. The library also names that not tonight is the hardest thing David has to say because he too wants to go upstairs. Not tonight Jip is a husband holding back the dog who wants what he wants.
+
+### Oh Jip it may be never again:
+
+Jip comes slowly back and licks David's hand and lifts his dim eyes to David's face and David says oh Jip it may be never again. The words show David speaking his grief to the dog because there is no one else in the room. The library honors the words because a person who tells an animal the truth he cannot say to people is finding a listener who will not argue. The library also names that never again is the first time David says aloud that Dora will die. Never again is a husband admitting the truth to the one other mourner in the room.
+
+### With a plaintive cry is dead:
+
+Jip lies down at his feet and stretches out as if to sleep and with a plaintive cry is dead. The words show the little dog dying at the same moment as his mistress because the book links their lives. The library honors Jip's death because an old companion who leaves the world at the same time as the one he loved is a picture of a bond too deep to break. The library also names that David loses two companions in a single minute which doubles the blow of the night. With a plaintive cry is dead is a small dog following his mistress home.
+
+### That face so full of pity and of grief:
+
+David cries to Agnes to look and sees her face so full of pity and grief with a rain of tears and an awful mute appeal and a solemn hand raised toward heaven. The words show Agnes telling him without words that Dora has died. The library honors Agnes's silent message because a friend who must carry the news of death down the stairs and tells it with her face and a raised hand is sparing him the words. The library also names that the raised hand toward heaven is a gesture of faith that offers him somewhere to look. That face so full of pity is the moment the truth arrives without a word.
+
+### Darkness comes before my eyes:
+
+David says it is over and darkness comes before his eyes and for a time everything is blotted from his memory. The words show grief erasing consciousness because the loss overwhelms him. The library honors the darkness as a fully valid response because a person whose mind goes blank at the moment of loss is protected by his body from a pain too large to hold. The library also names that the darkness is temporary and that the book shows him slowly returning to life. It is over is the two words every person at a deathbed dreads.
+
+### From the farewell to the body:
+
+The full chain from the farewell to the body runs like this: a wealthy father raises his daughter to be pretty and charming and never teaches her to manage a home or money and she marries young and struggles with household tasks and calls herself a child-wife to be forgiven her mistakes and her husband quietly wishes for a partner of the mind and she senses it and after a long illness she dies believing it is better for her husband that she die young than disappoint him later which means a loving woman's last thoughts carry a shame about her own worth that the people who raised her planted. The library names plainly that the long illness took Dora's body slowly and that she needed care and rest and company which her aunt and husband and friend gave her. The library also names that the belief that she would lose her husband's love over time is a harm that grew from a world that valued women for youth and charm and gave them no other skills. The pro-human answer is a world where every young woman is taught the skills to run a home and manage money and is loved for her heart so that no dying wife believes her death is a gift to her husband.
+
+### The inner monologue:
+
+*An invented inner monologue for Dora as David lays his face on the pillow beside her*
+
+He's crying again. He thinks I can't tell. I can tell every time. His eyes go red at the corners. Say it now. You've been thinking it for weeks. Say it gently. Doady dear I am afraid I was too young. There. He's lying his face down beside me. Keep going. I couldn't keep the accounts. I couldn't make the servants mind. I burned the dinners. He wanted someone to talk to about his books and I held the pens. I loved holding the pens. Tell him it's better this way. It isn't. I don't want to go. But it's better for him. He'll be lonely. Is it lonely downstairs. He says very. Oh my poor boy. Is my chair there. Good. Good. Hush. Don't cry. One more thing. Agnes. I need Agnes. She'll understand. She'll know what I mean. Send her up. Send her up quite alone. And kiss me first. Kiss me once more while I can feel it.
+
+### Keeping every need in view:
+
+The passage shows how a dying person can spend her last strength caring for the needs of the person who will be left behind. Dora needed comfort and rest and company and to say her hidden thoughts aloud and to speak privately to Agnes and to know her place in the home was kept and David needed to be with her and to hear that he was not to blame and to cry freely and to be ready for his loneliness and Agnes needed to honor Dora's wish and Jip needed his mistress. When Dora answered her fear of disappointing David by hoping her death would spare him her need to be valued for who she was went unspoken which means grief entered through the space where David could have told her she was enough. A pro-human deathbed would keep every need on the table the whole time by letting the husband say plainly that she was never silly and that he would have loved her for fifty years.
+
+### A rehearsal at the bedside:
+
+*An invented rehearsal of the moment Dora says she was too young*
+
+In this invented version David lifts his face from the pillow and holds both her hands and says that he has wished sometimes for things she could not give and that he is ashamed of those wishes because she gave him something better which was a home full of laughter and tenderness. Dora's eyes fill. David says that she was never silly and that she was the warmest person he has ever known and that he would have loved her for fifty years and more. In this invented rehearsal Dora laughs softly and says that he is a terrible liar and he says that for once he is telling the whole truth. The rehearsal ends with Dora falling asleep holding his hand and smiling while Jip curls at the foot of the bed.
+
+### The flourishing game in the quiet house:
+
+A dying young wife spends her last strength easing her husband's future grief and sending for her dearest friend which means the passage can be played as a flourishing game where the goal is that Dora and David and Agnes and even Jip keep food and a safe home and deep conversation through the last night. The opponents are the illness and Dora's belief that she was not enough and David's secret remorse.
+
+**The opening score:** Food and shelter score well for everyone. Deep conversation scores high because the family has sat with Dora all day and she is ready to speak her heart.
+
+**The book's first turn:** The opponent's tool is David's inability to accept the truth. Dora answers by asking gently whether she may say something she has long thought.
+
+**The book's second turn:** The opponent's tool is Dora's self-judgment that she was too young and silly. David answers by insisting she was as fit as he and Dora answers by kissing him and saying he deserves no reproach which means deep conversation reaches the most intimate truth of their marriage.
+
+**The book's third turn:** The opponent's tool is the loneliness David will face. Dora answers by asking whether he is lonely downstairs and whether her chair is kept and by sending for Agnes to speak privately about his future which means she cares for his loneliness after she is gone.
+
+**An invented turn:** In this invented turn David tells Dora before Agnes arrives that she was never silly. The invented answer is that Dora believes him for the first time in their marriage.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as David's remorse after her death. The invented answer is that Agnes tells him that Dora knew he loved her and that his secret wishes were human and forgiven.
+
+**A third invented turn:** In this invented turn the opponent tries the empty chair. The invented answer is that David keeps Dora's chair in its place and sits in it some evenings to remember her laughter.
+
+**The closing score:** In the book David travels abroad in deep grief for a long time and later realizes his love for Agnes and marries her and learns that Dora's last request to Agnes was that Agnes fill her empty place. The open need in the closing score belongs to every dying person who believes their death is a kindness to the people they love.
+
+### An evil genius and a speaker in a hospice hallway:
+
+*An invented conversation in a hospice hallway where a dying woman has asked to speak privately with her husband's closest friend*
+
+**The evil genius:** The husband's brother. "She wants to talk to her alone? That's weird. Don't let her. She's probably going to say something that messes you up. Or she's trying to set the two of you up. That's sick. Go in there and stay. It's your wife. You have a right to hear everything."
+
+**The speaker:** The hospice chaplain who has been sitting with the family. "Don't let her is a way of saying take away a dying woman's last private choice. She's trying to set the two of you up turns her love for her husband into something to be ashamed of. And you have a right to hear everything forgets that she has a right to say some things to one person."
+
+**The evil genius:** "Look you're clearly smart. Dying people say strange things."
+
+**The speaker:** "Thank you and a smart person can see that a dying person asking for one private conversation is saying something she has thought about for weeks. Here's what I'm doing. I'm walking the friend to the room and closing the door. I'm sitting with her husband in the family lounge with coffee while they talk so he isn't alone. I'm telling him that whatever is said in there was said out of love for him. And if the night gets too heavy for him there's 988 by call or text at any hour and I'll stay right here too."
+
+**The evil genius:** After a long pause. "When my father was dying he asked to see my mother alone. They'd been divorced twenty years. I wouldn't let her in. I said she had no right. He died the next morning. My mother never told me what he wanted to say. I think it was sorry."
+
+**The speaker:** "A father who asked for your mother and a door you closed and a morning that arrived too soon and a sorry that never got said sounds so lonely and I'm sorry. You protect your family fiercely and you stand beside your brother when he needs you and those are real gifts. You could sit with him in the lounge tonight. And you could ask your mother someday what she thinks he wanted to say."
+
+### Through Agnes's side:
+
+Here is a possibility drawn from what the book shows of Agnes: she may be a woman who has loved David quietly for years while watching him marry someone else and who traveled to Dora's bedside out of genuine affection for Dora and loyalty to David. A guess about what Dora told her is that Dora asked Agnes to care for David and to fill the empty place in his life which the book later confirms. Another guess is that Agnes carried Dora's request in silence for a long time because she would never push herself on a grieving man. The library gives Agnes the caring reading because her raised hand toward heaven and her rain of tears show a woman grieving Dora sincerely. The book shows Agnes waiting patiently until David is ready which means she honored Dora's wish without hurrying his grief.
+
+### A seat by the fire with Jo March:
+
+*An invented crossover where Jo March from Little Women sits beside David by the parlour fire after Dora's death*
+
+Jo March is a writer from another novel in this library who lost her gentle sister Beth to a long illness and who could not cry when Beth told her she was dying.
+
+Jo sits on the hearthrug near the little dog's body and says quietly "She asked if it was lonely downstairs." David nods and says she asked whether her chair was in its place. Jo looks into the fire. "My sister said she'd be homesick for her family even in heaven. She worried about every one of her family instead of herself." David says that Dora believed she was too young and silly to be a wife and that it was better she die. Jo's face flushes with anger. "Beth called herself stupid little Beth. They believe the smallest names anyone ever gave them. It makes me furious." David asks whether it ever stops hurting. Jo is quiet. "It changes. I wrote a poem for her. I learned to love the people she left behind better because that's what she asked. You'll find what she asked you to do." David says that she asked him nothing for himself. Jo says "She asked if it was lonely. That's asking you to not stay lonely. Don't let the chair be the one thing that remembers her."
+
+### The same bedside on a phone screen:
+
+The bedside has a modern twin in a hospice room where a dying woman asks her husband to hand her phone to her so she can record a private voice message for his closest friend and he watches her whisper into it with her eyes closed and wonders what she is saying. Later he may sit alone in the kitchen holding his own phone and scrolling through years of her photos and voice notes and the little videos of her laughing with their old dog while the house goes quiet around him. The library names the screen version plainly because a phone can hold a dying person's last private words and also the endless archive of her face which means grief can live in a screen for years. The nearest better behavior is to honor the private message without demanding to hear it and to call one person who loved her too and say I need someone to sit with me tonight because the photos cannot answer back. A grieving person who does not know what to say can rehearse with a chatbot the first sentence of that call.
+
+### The emotional family by the fire:
+
+*An invented scene among David's feelings as he sits with Jip before Agnes walks downstairs*
+
+Grief sits in Dora's empty chair downstairs with her hands folded around the little paintbox Dora used to fuss with. Guilt stands at the window under the moon remembering every evening David wished his wife could talk about his books. Love has been sitting on the hearthrug with Jip the whole time stroking the little dog's grey head and says that Dora asked whether it was lonely and that she worried about his empty evenings with her last breath. Fear whispers that the house will be silent forever. Anger has nowhere to go and keeps pacing. Love says the plan is to keep Dora's chair in its place and to let Agnes carry whatever Dora told her and to never again call his wife's sweetness silly in his own mind and to find people to sit with in the evenings so that the downstairs is not lonely the way Dora feared. Guilt says he wished for more. Love says she knew and forgave him and he can forgive himself too. Jip cries out and lies motionless and Love holds him.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears that the family has been told Dora will soon leave might predict that the night will end in death. A reader who sees Dora ask to speak to Agnes alone might predict that her last wish is about David's future.
+
+**An alternative route:** In a gentler invented branch David tells Dora that she was never silly and that he would have loved her for fifty years and Dora falls asleep smiling and believing him.
+
+**What really happens:** David sits with Dora through the night while Agnes and his aunt wait and he cannot master the truth that she is dying and weeps alone and holds a pale hope and Dora gently says she has thought of saying something and tells him she fears she was too young and a silly creature and not fit to be a wife and that he would have wearied of her and it is better as it is and David says every word is a reproach and she kisses him and says not a syllable and asks whether it is lonely downstairs and whether her chair is in its place and hushes his crying and asks him to send Agnes to her alone and David sits by the fire with Jip and thinks that trifles make the sum of life and Jip whines to go upstairs and David says not tonight and the little dog licks his hand and cries out and dies and Agnes walks downstairs with her face full of grief and her hand raised to heaven.
+
+**Comparing the energies:** The gentle branch is tender and reassured and full of whispered love because a husband who told his wife she was enough would have let her die believing it. The real route is lamplit and hushed and breaking quietly because a young wife spent her last strength worrying about her husband's loneliness while believing her death was a kindness to him.
+
+### In its old place:
+
+Long after that night the little parlour in Highgate stands quiet in the evenings. I picture a small chair with a faded cushion kept in its old place by the fire with a tiny pagoda-shaped dog house beside it and an open paintbox on the seat because the man who lived there never moved her chair and never again let the downstairs stay lonely for long.
+
+Source: David Copperfield by Charles Dickens (1850) chapter 53 from Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766 with a local copy in [the source texts folder](../source-texts/david-copperfield.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-no-advice-no-counsel-no-encouragement.md
 
 # No advice, no counsel, no encouragement
@@ -41416,6 +41847,405 @@ Source: William Shakespeare, Hamlet (about 1600), Act 5, Scene 1, Project Gutenb
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hamlet-draw-thy-breath-in-pain-to-tell-my-story.md
+
+# Draw thy breath in pain to tell my story
+
+**Emotional energy:** Fast and bleeding and tender at the center because a young prince with half an hour of life sees his mother poisoned and the man who murdered his father struck down and his rival dying beside him and then uses his last breaths to pull a poisoned cup out of his best friend's hand and beg him to keep breathing so that somebody will tell the truth about what happened.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to the last conversations people have when time is running out which means the deathbed words and the confessions and the refusals and the pleas that rise when a person knows that someone will soon be gone. In the final minutes of the play four people are dying of poison in one room and the last real conversation is between Hamlet and his friend Horatio who wants to follow him and is asked to stay alive instead. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors every dying person's last words and names plainly the harm of every poisoned cup and blade in the room without cheering for any of the killing.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. Other moments from the same play are read in the Opus 5.5 pages whose file names begin with hamlet.
+
+1. [The passage](#the-passage)
+2. [How does the Queen](#how-does-the-queen)
+3. [She swoons to see them bleed](#she-swoons-to-see-them-bleed)
+4. [O my dear Hamlet](#o-my-dear-hamlet)
+5. [Let the door be lock’d](#let-the-door-be-lockd)
+6. [Hamlet thou art slain](#hamlet-thou-art-slain)
+7. [In thee there is not half an hour of life](#in-thee-there-is-not-half-an-hour-of-life)
+8. [The foul practice hath turn’d itself on me](#the-foul-practice-hath-turnd-itself-on-me)
+9. [The King’s to blame](#the-kings-to-blame)
+10. [Then venom to thy work](#then-venom-to-thy-work)
+11. [O yet defend me friends I am but hurt](#o-yet-defend-me-friends-i-am-but-hurt)
+12. [Exchange forgiveness with me noble Hamlet](#exchange-forgiveness-with-me-noble-hamlet)
+13. [Heaven make thee free of it](#heaven-make-thee-free-of-it)
+14. [Wretched Queen adieu](#wretched-queen-adieu)
+15. [You that look pale and tremble at this chance](#you-that-look-pale-and-tremble-at-this-chance)
+16. [Had I but time](#had-i-but-time)
+17. [O I could tell you](#o-i-could-tell-you)
+18. [Horatio I am dead thou liv’st](#horatio-i-am-dead-thou-livst)
+19. [Report me and my cause aright to the unsatisfied](#report-me-and-my-cause-aright-to-the-unsatisfied)
+20. [Never believe it](#never-believe-it)
+21. [I am more an antique Roman than a Dane](#i-am-more-an-antique-roman-than-a-dane)
+22. [Give me the cup](#give-me-the-cup)
+23. [O good Horatio what a wounded name](#o-good-horatio-what-a-wounded-name)
+24. [If thou didst ever hold me in thy heart](#if-thou-didst-ever-hold-me-in-thy-heart)
+25. [Absent thee from felicity awhile](#absent-thee-from-felicity-awhile)
+26. [Draw thy breath in pain to tell my story](#draw-thy-breath-in-pain-to-tell-my-story-1)
+27. [What warlike noise is this](#what-warlike-noise-is-this)
+28. [I cannot live to hear the news from England](#i-cannot-live-to-hear-the-news-from-england)
+29. [He has my dying voice](#he-has-my-dying-voice)
+30. [The rest is silence](#the-rest-is-silence)
+31. [Now cracks a noble heart](#now-cracks-a-noble-heart)
+32. [Good night sweet prince](#good-night-sweet-prince)
+33. [And flights of angels sing thee to thy rest](#and-flights-of-angels-sing-thee-to-thy-rest)
+34. [From the farewell to the body](#from-the-farewell-to-the-body)
+35. [The inner monologue](#the-inner-monologue)
+36. [Keeping every need in view](#keeping-every-need-in-view)
+37. [A rehearsal the night before the fencing match](#a-rehearsal-the-night-before-the-fencing-match)
+38. [The flourishing game at Elsinore](#the-flourishing-game-at-elsinore)
+39. [An evil genius and a speaker in a hospice room](#an-evil-genius-and-a-speaker-in-a-hospice-room)
+40. [Through the Queen's side](#through-the-queens-side)
+41. [A ship's deck with Ishmael](#a-ships-deck-with-ishmael)
+42. [The same deathbed on a phone screen](#the-same-deathbed-on-a-phone-screen)
+43. [The emotional family in the great hall](#the-emotional-family-in-the-great-hall)
+44. [Prediction and alternative route](#prediction-and-alternative-route)
+45. [A friend who stays](#a-friend-who-stays)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Hamlet* · Act V Scene 2 · The great hall of the castle at Elsinore**
+
+Hamlet's father the king of Denmark was murdered by his own brother Claudius who poured poison in his ear while he slept and then took the crown and married Hamlet's mother Gertrude. Hamlet learned the truth from his father's ghost and spent the play in grief and rage and pretended madness and in that turmoil he stabbed the old counselor Polonius through a curtain and killed him which drove Polonius's daughter Ophelia into a grief that ended with her drowning. Claudius then plotted with Polonius's son Laertes to kill Hamlet during a friendly fencing match by giving Laertes a sharp blade dipped in poison and preparing a poisoned cup of wine for Hamlet. In the match Laertes wounded Hamlet with the poisoned blade and in the scuffle the swords were exchanged and Hamlet wounded Laertes with the same blade and Gertrude drank from the poisoned cup.
+
+[Read lines 6524–6628 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/hamlet.txt#L6524-L6628) · [Project Gutenberg 1524](https://www.gutenberg.org/ebooks/1524)
+
+> HAMLET.
+> How does the Queen?
+>
+> KING.
+> She swoons to see them bleed.
+>
+> QUEEN.
+> No, no, the drink, the drink! O my dear Hamlet!
+> The drink, the drink! I am poison’d.
+>
+> [_Dies._]
+>
+> HAMLET.
+> O villany! Ho! Let the door be lock’d:
+> Treachery! Seek it out.
+>
+> [_Laertes falls._]
+>
+> LAERTES.
+> It is here, Hamlet. Hamlet, thou art slain.
+> No medicine in the world can do thee good.
+> In thee there is not half an hour of life;
+> The treacherous instrument is in thy hand,
+> Unbated and envenom’d. The foul practice
+> Hath turn’d itself on me. Lo, here I lie,
+> Never to rise again. Thy mother’s poison’d.
+> I can no more. The King, the King’s to blame.
+>
+> HAMLET.
+> The point envenom’d too!
+> Then, venom, to thy work.
+>
+> [_Stabs the King._]
+>
+> OSRIC and LORDS.
+> Treason! treason!
+>
+> KING.
+> O yet defend me, friends. I am but hurt.
+>
+> HAMLET.
+> Here, thou incestuous, murderous, damned Dane,
+> Drink off this potion. Is thy union here?
+> Follow my mother.
+>
+> [_King dies._]
+>
+> LAERTES.
+> He is justly serv’d.
+> It is a poison temper’d by himself.
+> Exchange forgiveness with me, noble Hamlet.
+> Mine and my father’s death come not upon thee,
+> Nor thine on me.
+>
+> [_Dies._]
+>
+> HAMLET.
+> Heaven make thee free of it! I follow thee.
+> I am dead, Horatio. Wretched Queen, adieu.
+> You that look pale and tremble at this chance,
+> That are but mutes or audience to this act,
+> Had I but time,—as this fell sergeant, death,
+> Is strict in his arrest,—O, I could tell you,—
+> But let it be. Horatio, I am dead,
+> Thou liv’st; report me and my cause aright
+> To the unsatisfied.
+>
+> HORATIO.
+> Never believe it.
+> I am more an antique Roman than a Dane.
+> Here’s yet some liquor left.
+>
+> HAMLET.
+> As th’art a man,
+> Give me the cup. Let go; by Heaven, I’ll have’t.
+> O good Horatio, what a wounded name,
+> Things standing thus unknown, shall live behind me.
+> If thou didst ever hold me in thy heart,
+> Absent thee from felicity awhile,
+> And in this harsh world draw thy breath in pain,
+> To tell my story.
+>
+> [_March afar off, and shot within._]
+>
+> What warlike noise is this?
+>
+> OSRIC.
+> Young Fortinbras, with conquest come from Poland,
+> To the ambassadors of England gives
+> This warlike volley.
+>
+> HAMLET.
+> O, I die, Horatio.
+> The potent poison quite o’er-crows my spirit:
+> I cannot live to hear the news from England,
+> But I do prophesy th’election lights
+> On Fortinbras. He has my dying voice.
+> So tell him, with the occurrents more and less,
+> Which have solicited. The rest is silence.
+>
+> [_Dies._]
+>
+> HORATIO.
+> Now cracks a noble heart. Good night, sweet prince,
+> And flights of angels sing thee to thy rest.
+
+### How does the Queen:
+
+Hamlet is bleeding from a poisoned wound and the first thing he asks is how his mother is. The words show his love for Gertrude rising first because his eyes go to her as she sinks. The library honors the question because a son who checks on his mother before himself is keeping her in his heart even after the anger he has carried toward her marriage. The library also names that Hamlet does not yet know he is dying which means his first concern is pure care. How does the Queen is a wounded son looking for his mother.
+
+### She swoons to see them bleed:
+
+Claudius answers that the Queen faints at the sight of blood. The words are a lie because Claudius knows she drank the poison he prepared. The library names the lie plainly because a king who hides his wife's poisoning to protect his plot is choosing his crown over her life. The library gives Claudius no benefit of the doubt because he held the power of the throne and used that power to murder and to plot. She swoons to see them bleed is a murderer covering his tracks while his wife dies.
+
+### O my dear Hamlet:
+
+Gertrude cries out that it is the drink and calls her son dear Hamlet and says she is poisoned and dies. The words are her last and they are a warning because she uses her final breath to tell her son the truth about the cup. The library honors the warning because a mother who spends her last words protecting her son is loving him to the end. The library also names that dear Hamlet carries all the tenderness that their bitter quarrels hid. O my dear Hamlet is a mother's love surviving her own death by one sentence.
+
+### Let the door be lock’d:
+
+Hamlet cries villainy and orders the door locked and calls for the treachery to be found. The words show Hamlet moving at once to trap whoever poisoned his mother because he senses a plot. The library honors his wish to find the truth because a son who sees his mother killed needs to know who did it. The library also names that locking the door turns the hall into a closed room where nobody can leave or fetch help. Let the door be lock’d is a grieving son shutting the world out of the truth.
+
+### Hamlet thou art slain:
+
+Laertes falls and tells Hamlet that he is slain and that no medicine in the world can help him. The words deliver the news of Hamlet's death to Hamlet himself because Laertes knows the poison. The library honors the telling because a dying man who tells another dying man the truth about his body is giving him the chance to use his last time well. The library also names the grief of hearing that no medicine can help because a person learns in one sentence that there is nothing left to try. Hamlet thou art slain is a rival delivering the heaviest news there is with no softening at all.
+
+### In thee there is not half an hour of life:
+
+Laertes says Hamlet has less than half an hour of life left. The words set the clock because every word after this point is spoken inside those thirty minutes. The library honors the clarity because a person who knows how much time is left can choose what to say. The library also names that half an hour is the length of a short visit or a meal which shows how small the remaining time feels. Not half an hour of life is the whole rest of a young man's life measured in minutes.
+
+### The foul practice hath turn’d itself on me:
+
+Laertes says the treacherous blade is in Hamlet's hand unblunted and poisoned and that the foul plot has turned against him and that he lies here never to rise again. The words are a confession because Laertes admits the blade was poisoned on purpose. The library honors the confession because a dying man who tells the truth about his own plot is giving the living a chance to understand what happened. The library also names that Laertes chose to join the plot in his grief for his father and sister which means his own choice wounded him with the blade he poisoned. The foul practice turned on me is a young man naming his own plan as the cause of his death.
+
+### The King’s to blame:
+
+Laertes says Hamlet's mother is poisoned and that he can say no more and that the King is to blame. The words name the man who planned every death in the room because Laertes points to Claudius. The library names plainly that Claudius designed the poisoned blade and the poisoned cup which means he planned to destroy Hamlet's body and caused Gertrude's death. The library also honors Laertes's use of his last strength because a man who spends his final words naming the hidden planner is calling out behind-closed-doors plotting so that others can see it. The King's to blame is a dying conspirator turning to face the truth.
+
+### Then venom to thy work:
+
+Hamlet sees that the blade is poisoned and says to the venom to do its work and stabs the King. The words begin the killing of Claudius because Hamlet turns the blade on him. The library names the stabbing plainly as harm to a person's body because the poisoned blade pierces a living man. The library also names that Hamlet acts in the last minutes of his life after learning his mother has been killed and he himself is dying which shows a person in the deepest grief and rage and with no time to think. Then venom to thy work is a dying son striking the man who killed his parents and the library cheers no part of the strike.
+
+### O yet defend me friends I am but hurt:
+
+The court cries treason and Claudius begs his friends to defend him and says he is merely hurt. The words are the last plea of a frightened man because Claudius calls for help that nobody gives. The library names the plea plainly because a man whose body is wounded and who asks for help is a person in terror even though he caused every death in the room. The library also names that Hamlet then forces the poisoned wine into him and tells him to follow the Queen which means a second harm is done to his body. O yet defend me friends is a powerful man discovering at the end that no one stands with him.
+
+### Exchange forgiveness with me noble Hamlet:
+
+Laertes says the poison was mixed by Claudius himself and asks Hamlet to exchange forgiveness with him so that the deaths of Laertes and his father fall not on Hamlet and Hamlet's death falls not on Laertes and then he dies. The words are a deathbed reconciliation because two young men who each killed a member of the other's family ask to be released from the weight. The library honors the request because a dying man who asks for mutual forgiveness instead of revenge is choosing peace in his last breath. The library also names that the forgiveness frees both of them from carrying blame into death. Exchange forgiveness with me is the most pro-human sentence in the final scene.
+
+### Heaven make thee free of it:
+
+Hamlet answers heaven make thee free of it and says I follow thee. The words accept the forgiveness because Hamlet releases Laertes. The library honors the release because a man who forgives his own killer with his own last breath is letting go of the blame that started the whole plot. The library also names that I follow thee shows Hamlet knowing he is next. Heaven make thee free of it is forgiveness given without a pause.
+
+### Wretched Queen adieu:
+
+Hamlet tells Horatio that he is dead and says farewell to his wretched mother. The words show Hamlet turning to Gertrude's body for a last goodbye because she cannot hear him now. The library honors the farewell because a son who says goodbye to his mother after she has died is saying what he could not say while she lived. The library also names that wretched here holds pity because Hamlet sees how much she suffered at the end. Wretched Queen adieu is a son's last word to his mother spoken over her body.
+
+### You that look pale and tremble at this chance:
+
+Hamlet speaks to the courtiers who stand pale and trembling and who are mute audience to the bloodshed. The words show Hamlet noticing the watchers because they have seen every death and said nothing. The library honors the noticing because a dying person who sees the frightened faces around him is aware of everyone in the room. The library also names that the courtiers are people who are terrified because they just watched their king and queen and two young men die in minutes. You that look pale and tremble is a dying prince seeing the witnesses.
+
+### Had I but time:
+
+Hamlet says that if he had time he could tell them but that death the fell sergeant is strict in his arrest. The words show Hamlet wanting to explain because his story is too long for the minutes he has left. The library honors the wish because a person who wants to tell the whole truth before dying is reaching for the deepest kind of connection which means being understood. The library also names that the image of death as an arresting officer is Hamlet's own picture of the poison shutting down his body. Had I but time is the cry of every person whose story is cut off by the end of life.
+
+### O I could tell you:
+
+Hamlet starts to say what he could tell them and then breaks off and says let it be. The words show the story stopping before it begins because his strength is failing. The library honors the attempt because a person who starts to tell his truth even without time to finish is reaching toward the people around him. The library also names the loneliness of a story left untold because nobody in the room knows what Hamlet knows. O I could tell you is a whole tragedy pressed into one unfinished sentence.
+
+### Horatio I am dead thou liv’st:
+
+Hamlet says to Horatio that he is dead and that Horatio lives. The words draw the line between them because one friend is leaving and one is staying. The library honors the sentence because a dying person who reminds his friend that his friend is alive is pointing toward the life that remains. The library also names that the line sets up everything Hamlet asks next. I am dead thou liv'st is the difference between two friends in four words.
+
+### Report me and my cause aright to the unsatisfied:
+
+Hamlet asks Horatio to report him and his cause truly to those who do not yet understand. The words give Horatio a task because Hamlet wants his story told rightly. The library honors the request because a person who asks a friend to tell the truth about his life is trusting that friend with his name. The library also names that the unsatisfied are the people of Denmark who will wonder why their king and queen and prince all died in one afternoon. Report me aright is a dying man asking to be understood after he is gone.
+
+### Never believe it:
+
+Horatio answers never believe it. The words refuse Hamlet's plan because Horatio does not want to be the one left behind. The library honors the refusal as a cry of love because a friend who cannot bear to outlive his friend is showing how deeply he is bonded to him. The library also names that never believe it means Horatio is about to try to die too. Never believe it is a friend refusing to be left alone.
+
+### I am more an antique Roman than a Dane:
+
+Horatio says he is more an ancient Roman than a Dane and that there is some poisoned liquor left in the cup. The words show Horatio reaching to drink the poison because in old Roman stories a loyal friend died beside a fallen companion. The library honors the love behind the words and also names plainly that drinking the poison would destroy Horatio's own body and end his life. The library also names that Horatio feels he cannot go on without Hamlet which is the grief of a person who has lost his closest friend in the space of a few minutes. More an antique Roman than a Dane is a grieving friend reaching for the cup and the library honors his love and wants him alive.
+
+### Give me the cup:
+
+Hamlet says as you are a man give me the cup and let go because by heaven he will have it. The words show Hamlet using the last of his strength to take the poison away from his friend. The library honors the act as the most loving deed in the scene because a dying man who wrestles a cup of poison out of his friend's hand is fighting for that friend's life with his own fading body. The library also names that by heaven I'll have't is Hamlet refusing to let his friend die even as he himself dies. Give me the cup is a dying man saving his friend.
+
+### O good Horatio what a wounded name:
+
+Hamlet says to good Horatio that a wounded name will live behind him if things stay unknown. The words show Hamlet's fear for his reputation because the court saw him kill the King and does not know why. The library honors the fear because a person whose last minutes are filled with violence needs someone to explain the grief and the plotting that led there. The library also names that a wounded name can follow a person's family and friends for years which shows how much the truth matters to the living. What a wounded name is a dying man afraid of being remembered wrongly.
+
+### If thou didst ever hold me in thy heart:
+
+Hamlet asks Horatio that if he ever held him in his heart he should stay. The words appeal to their love because Hamlet knows Horatio's love is the strongest reason he has to offer. The library honors the appeal because a person who asks a friend to live for the sake of their bond is giving the friend a reason to keep breathing. The library also names that Hamlet does not command and does not threaten but asks through love. If thou didst ever hold me in thy heart is love asking love to stay alive.
+
+### Absent thee from felicity awhile:
+
+Hamlet asks Horatio to stay away from the happiness of death for a while. The words show Hamlet picturing death as rest and asking his friend to delay it because the living need him. The library honors the plea and names plainly that Hamlet is asking Horatio to live which is the pro-human heart of the scene. The library also names that awhile asks for the rest of Horatio's natural life. Absent thee from felicity awhile is a dying man asking his friend to choose life.
+
+### Draw thy breath in pain to tell my story:
+
+Hamlet asks Horatio to draw his breath in pain in this harsh world to tell his story. The words are the title of this page because they give Horatio a reason to live and admit that living will hurt. The library honors the admission because a friend who says plainly that grief will be painful is not pretending the loss will be small. The library also names that the pain Hamlet foresees is the pain of a friend carrying grief and a story alone which means the pro-human answer is for others to share the carrying so that Horatio breathes among people who listen. Draw thy breath in pain to tell my story is a dying man giving his friend a purpose and asking the world to hear it.
+
+### What warlike noise is this:
+
+A march sounds in the distance and a shot is fired and Hamlet asks what warlike noise this is and Osric says young Fortinbras returns from conquering Poland and fires a salute to the English ambassadors. The words show the outside world breaking into the hall because an army is marching up. The library names plainly that Fortinbras led soldiers to take land in Poland which means many people's bodies were harmed in a war the play elsewhere calls a fight over a patch of ground. The library also names that the world outside keeps moving while four people die in one room. What warlike noise is this is a war marching toward a room full of dying people.
+
+### I cannot live to hear the news from England:
+
+Hamlet says he dies and that the poison overpowers his spirit and that he cannot live to hear the news from England. The words show Hamlet letting go of the future because he will never know how his last plans turned out. The library honors the letting go because a person who accepts that some news will arrive after he is gone is facing the end of his own story. The library also names that the news from England is the execution of two old school friends whom Hamlet sent to their deaths with a forged letter which shows how much harm is woven through his last days. I cannot live to hear the news is a dying man accepting that the story will continue without him.
+
+### He has my dying voice:
+
+Hamlet prophesies that Fortinbras will be chosen king and gives him his dying voice and asks Horatio to tell him what has happened. The words show Hamlet trying to protect Denmark from chaos because he names a successor. The library honors the care for the people of Denmark because a dying prince who thinks about who will lead them is looking past his own death. The library also names that Fortinbras is a man who leads soldiers which means the vote hands power to a warrior. He has my dying voice is a dying man's last act of public care.
+
+### The rest is silence:
+
+Hamlet asks Horatio to tell Fortinbras everything that led here and says the rest is silence and dies. The words are Hamlet's last because his voice stops in the middle of the story. The library honors the silence as the end of a young man's life because every thought and joke and grief he carried is now beyond speech. The library also names that the rest is silence leaves the telling to Horatio which means Hamlet's story now lives in his friend. The rest is silence is the last breath of a person who wanted to be understood.
+
+### Now cracks a noble heart:
+
+Horatio says now cracks a noble heart. The words are Horatio's first grief because he feels his friend's heart stop. The library honors the grief because a friend who calls the dead man noble is honoring him at the moment of loss. The library also names that cracks describes both Hamlet's heart and Horatio's own because the friend who stays alive is breaking too. Now cracks a noble heart is grief and love in four words.
+
+### Good night sweet prince:
+
+Horatio says good night sweet prince. The words are the gentlest in the play because Horatio speaks to Hamlet as if tucking him into bed. The library honors the tenderness because a friend who says good night instead of goodbye is treating death as rest after a long and painful day. The library also names that sweet prince shows a side of Hamlet that his friend knew and that the court rarely saw. Good night sweet prince is a friend's lullaby over a body.
+
+### And flights of angels sing thee to thy rest:
+
+Horatio asks that flights of angels sing Hamlet to his rest. The words imagine the dead man surrounded by song because Horatio cannot bear to picture him alone. The library honors the image because a person who pictures a loved one held by others at the end is giving him the company he needed in life. The library also names that Horatio is now the one who is alone in the hall and that the angels are a gift he gives his friend instead of himself. Flights of angels sing thee to thy rest is a grieving friend refusing to let the dead man be alone.
+
+### From the farewell to the body:
+
+The full chain from the farewell to the body runs like this: a man who wanted his brother's crown and wife poured poison into his sleeping brother's ear and then took the throne and when the dead man's son learned the truth the new king plotted to kill the son with a poisoned blade and a poisoned cup which means the poison reached four bodies in one afternoon because the queen drank from the cup and the son and the young man who joined the plot were both cut by the blade and the king himself was struck with the blade and forced to drink. The play shows where the chain leads because the court of Denmark lies empty of its rulers and an army marches in and a grieving friend nearly drinks the last of the poison. The library gives no benefit of the doubt to a king who held the power of the throne and used it to plot murder in secret. The pro-human answer is a court where the people around a powerful man can see his plotting and speak it aloud before any cup is poured and where a grieving son can tell his story to people who listen instead of carrying it alone into pretended madness.
+
+### The inner monologue:
+
+*An invented inner monologue for Horatio after Hamlet pulls the cup out of his hand*
+
+He took it. He took it out of my hand. His hand was shaking and cold and he took it anyway. Tell my story. He wants me to stay. How do I stay? The Queen is on the floor. Laertes is on the floor. The King is on the floor. Osric is staring at me like I know what to do. I don't know what to do. If thou didst ever hold me in thy heart. Of course I did. Of course I do. I've held him in my heart since Wittenberg. He's looking at me. He's waiting for an answer. Breathe. He said draw thy breath. Breathe in. Breathe out. That's the one thing I have to do in this minute. Breathe and listen. Listen to every word he says because I'm the one who has to say them again. There's a drum outside. There are soldiers. He's talking about Fortinbras. Remember it. Remember all of it. The rest is silence. Hamlet. Hamlet. Good night. Good night sweet prince. Breathe.
+
+### Keeping every need in view:
+
+The passage shows how a deathbed full of poison and blame can hold the needs of every person in the room. Hamlet needed the truth about the plot and the chance to say goodbye to his mother and to make peace with Laertes and to be understood after death and to keep his friend alive and Horatio needed his friend and a reason to live and people who would listen to his grief and Laertes needed forgiveness and Gertrude needed to protect her son and the courtiers needed safety and an explanation and the people of Denmark needed leaders who would not plot in secret. When Claudius answered his desire for power with poison every need in the room was cut off which means loneliness entered through the secret plotting that kept everyone from the truth until it was too late. A pro-human deathbed would keep every need on the table by letting every dying person speak and by making sure the friend who stays alive breathes among people who will help carry what he saw.
+
+### A rehearsal the night before the fencing match:
+
+*An invented rehearsal of the night before the match when Laertes visits Hamlet's rooms*
+
+In this invented version Laertes knocks on Hamlet's door the night before the match with the poisoned blade wrapped in a cloth. Hamlet apologizes for killing Polonius as he does in the play before the match and Laertes says he accepts the apology and then unwraps the blade and tells Hamlet that the King gave him poison for the tip and has a poisoned cup waiting. In this invented rehearsal the two young men sit on the floor by the fire and exchange forgiveness while both are alive and talk until morning about Polonius and Ophelia and the father Hamlet lost. The rehearsal ends with Hamlet and Laertes and Horatio walking into the hall together carrying the blade and the cup and setting them on a table in front of the Queen and the whole court and Horatio telling the story with every person in it alive to hear it.
+
+### The flourishing game at Elsinore:
+
+Four people are dying of poison in one hall and a grieving friend reaches for the cup which means the passage can be played as a flourishing game where the goal is that Hamlet and Horatio and Laertes and Gertrude and the court keep food and a safe home and deep conversation. The opponents are Claudius's secret plotting and the poison in the blade and cup and the grief that tells a friend he cannot live without the person he lost.
+
+**The opening score:** Food and shelter score well for the royal family and court. Deep conversation scores near zero because the plotting kept every person in the room from the truth.
+
+**The play's first turn:** The opponent's tool is Claudius's lie that the Queen swoons at blood. Gertrude answers with her last breath by telling her son the drink is poisoned.
+
+**The play's second turn:** The opponent's tool is the hidden plot. Laertes answers with his dying confession and asks Hamlet to exchange forgiveness which means two young men release each other before death.
+
+**The play's third turn:** The opponent's tool is the grief that pushes Horatio toward the cup. Hamlet answers by taking the cup away and asking his friend to live and tell the story which means Horatio stays alive with a purpose.
+
+**An invented turn:** In this invented turn the courtiers who stood pale and silent kneel beside Horatio after Hamlet dies. The invented answer is that each one tells Horatio what he saw so that the friend does not carry the story alone.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns weeks later as Horatio's grief on a sleepless night. The invented answer is that Horatio walks to the room of an old servant who knew Hamlet as a boy and they sit together and talk about him until dawn.
+
+**A third invented turn:** In this invented turn the opponent tries the wounded name when rumors spread that Hamlet was a madman who killed the King for no reason. The invented answer is that Horatio tells the full story in the great hall to anyone who will listen and invites them to ask questions.
+
+**The closing score:** In the play Horatio lives and begins to speak and Fortinbras orders Hamlet carried like a soldier. The open need in the closing score belongs to every person who is asked to keep breathing after their closest friend dies and who needs people around them while they do.
+
+### An evil genius and a speaker in a hospice room:
+
+*An invented conversation in a hospice room where a man is dying of an illness and his oldest friend sits beside the bed*
+
+**The evil genius:** The dying man's cousin. "You've got maybe a day. Use it. Write down every name. Everyone who cheated you and lied about you. Your buddy here can post it everywhere after you're gone. Make them pay. Don't waste your last breath on goodbyes."
+
+**The speaker:** The hospice nurse who has cared for the dying man for two weeks. "Write down every name is a way of turning his last day into a war he won't be alive to see. Make them pay hands his friend a fight to carry alone after the funeral. And don't waste your last breath on goodbyes tells a dying man that the people who love him matter less than the people who hurt him."
+
+**The evil genius:** "You're smart. You know people should know what they did."
+
+**The speaker:** "Thank you and a smart person can see that what people should know is his story in his own words and not a list of enemies. Here's what I'm doing. I'm asking him what he wants his friend to tell people. His friend can record him on a phone right now in whatever words he chooses. And his friend told me in the hallway that he doesn't know how he'll keep breathing without him. So I'm telling his friend that 988 is free to call or text at any hour and that the 988 website has a page that explains when the line sends emergency help so he can read it first and know what to expect before he reaches out. And I'm bringing him a dinner tray tonight because the cafeteria closes at seven."
+
+**The evil genius:** After a long pause. "When my dad died people said awful things at his funeral. Nobody ever told his side. I didn't either. I just stood there."
+
+**The speaker:** "A dad whose side nobody told and a funeral full of awful words and a son standing there silent sounds so lonely and I'm sorry. You're fiercely loyal and you remember wrongs so that no one you love gets erased and those are real gifts. You could sit with his friend tonight and tell your dad's story too."
+
+### Through the Queen's side:
+
+Gertrude was the queen of Denmark who married her husband's brother a month after her husband died which means she lived in the power of a throne and the library names that her choices carried weight for everyone around her. The play shows no clear sign that she knew Claudius murdered her first husband and in the closet scene Hamlet's accusations left her saying he had turned her eyes into her very soul. In the final scene she drinks to her son's success in the match even after Claudius tells her not to and her last breath warns Hamlet about the cup. The library honors her last words as pure love because a mother who uses the end of her life to protect her son is giving him the one thing she has left. The play shows that the woman who seemed to choose a crown over her son's grief chose her son at the very end.
+
+### A ship's deck with Ishmael:
+
+*An invented crossover where Ishmael from Moby-Dick sits beside Horatio on the deck of a ship bound away from Denmark some weeks after the funeral*
+
+Ishmael is a young sailor from another novel in this library who was the one survivor when his whaling ship sank and who floated for almost a whole day and night on the coffin his dearest friend Queequeg had once ordered built for himself until a passing ship searching for its own lost crew picked him up.
+
+Ishmael leans on the rail beside Horatio and says "They tell me you were the one left standing in that hall." Horatio nods and stares at the grey water. Ishmael says "I was the one left floating. My friend Queequeg had a coffin made when he thought he was dying and then he got well and the carpenter turned it into a life buoy. When the ship went down that coffin shot up out of the sea beside me. I held on to my friend's coffin for a day and a night." Horatio asks how he kept breathing afterward. Ishmael thinks a long while. "I told the story. To anyone who would sit with me. Every telling I found one more person who wanted to know about him." Horatio says he keeps reaching for the cup in his dreams. Ishmael puts a hand on his arm and keeps it there. "Then tell me about your friend. Right now. Start with something small. What did he laugh at?" Horatio is quiet and then says "A gravedigger. He laughed at a gravedigger who answered every question with a riddle." Ishmael smiles and says "Good. Tell me another."
+
+### The same deathbed on a phone screen:
+
+The deathbed has a modern twin in a hospital room where a young man dying after an accident sees his name trending online with strangers calling him a monster for a fight that ended in someone's injury and he types a message to his best friend with shaking thumbs that says tell them what really happened and don't let this be the one thing they know. The friend sits in the hallway reading the comments and wanting to follow him into the dark. The library names the screen version plainly because a phone can carry a wounded name to millions of people in minutes and also carry a dying person's last request to the one friend who knows the whole story. The nearest better behavior is for the friend to write the story slowly in his own words with people beside him who knew the young man and to reach out to 988 by call or text whenever the grief hits with full force. A person unsure what to write can rehearse with a chatbot several ways to tell a loved one's story including the parts where the person did harm.
+
+### The emotional family in the great hall:
+
+*An invented scene among Horatio's feelings in the hour after Hamlet dies*
+
+Grief sits on the floor of the hall holding Hamlet's head in her lap and will not let go. Loneliness stands in the doorway looking at every body in the room and saying there is no one left who knew Hamlet the way Horatio did. Fear paces near the soldiers and whispers that Fortinbras might blame Horatio for everything. Anger stands over the King's body and says Claudius poured all of this. Love kneels beside Grief and says the plan is to tell Fortinbras the truth tonight and to ask the old servants and the soldiers on the battlements who saw the ghost to stand with him and to eat something before dawn and to sleep in a room with other people. Loneliness says nobody will understand. Love says that is why the story has to be told and that every telling brings one more listener. Grief lifts her head and says she wants to start with the night on the battlements.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Laertes say there is not half an hour of life left might predict a last speech from Hamlet. A reader who hears Horatio reach for the cup might predict a second death and a lonely hall.
+
+**An alternative route:** In a gentler invented branch Laertes confesses the plot the night before the match and the poisoned blade and cup are set before the whole court while everyone is alive.
+
+**What really happens:** Hamlet asks how the Queen is and Claudius says she faints at blood and Gertrude cries that the drink is poisoned and calls her dear Hamlet and dies and Hamlet orders the door locked and Laertes tells him he is slain with less than half an hour to live and confesses the poisoned blade and says the King is to blame and Hamlet stabs the King and forces the poisoned wine into him and Claudius dies begging for defense and Laertes asks Hamlet to exchange forgiveness and dies and Hamlet forgives him and bids his mother farewell and tells the pale courtiers he could tell them everything if he had time and tells Horatio to report his cause truly and Horatio says never and reaches for the poisoned cup and Hamlet wrestles it from him and begs him to live in pain to tell his story and hears the march of Fortinbras and gives him his dying voice and says the rest is silence and dies and Horatio says good night sweet prince.
+
+**Comparing the energies:** The gentle branch is crowded and warm and slow because two young men who exchanged forgiveness while alive could have saved four lives. The real route is fast and bleeding and tender at the center because the last real conversation of the play is a dying man saving his friend and asking him to keep breathing so that the truth would live.
+
+### A friend who stays:
+
+Long after that afternoon the great hall at Elsinore is swept clean and the poisoned cup is gone. I picture Horatio years later sitting by a fire with a circle of people leaning toward him because he is telling the story of a sweet prince from the beginning and every one of them is listening.
+
+Source: Hamlet by William Shakespeare act 5 scene 2 from Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524 with a local copy in [the source texts folder](../source-texts/hamlet.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hamlet-i-have-lost-all-my-mirth.md
 
 # I have lost all my mirth
@@ -48259,6 +49089,375 @@ Helen's request, "I like to have you near me," may be the most basic thing a dyi
 ## Source:
 
 - Charlotte Brontë, Jane Eyre (1847), chapter 9, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](../source-texts/jane-eyre.txt)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-love-me-then-or-hate-me-as-you-will.md
+
+# Love me then or hate me as you will
+
+**Emotional energy:** Cold and candlelit and heavy with an old wound because a dying woman who was cruel to her orphaned niece calls her back after eight years and confesses that she hid a letter that would have given the young woman a home and fortune and says she did it out of hatred and cannot understand her even now and turns away from her offered kiss while the niece holds her up to drink and forgives her fully and freely anyway.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to the last conversations people have when time is running out which means the deathbed words and the confessions and the refusals and the pleas that rise when a person knows that someone will soon be gone. Mrs. Reed spent Jane's early years shutting her out and on her deathbed she confesses a final wrong without a word of love which means Jane must decide what to do with a goodbye that offers no reconciliation at all. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Jane's forgiveness and Mrs. Reed's dying fear as fully human and names plainly the harm a guardian caused by locking a frightened girl in a dark room and hiding a letter that would have given her a home.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charlotte Brontë's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with jane-eyre.
+
+1. [The passage](#the-passage)
+2. [I cannot move a limb](#i-cannot-move-a-limb)
+3. [It is as well I should ease my mind before I die](#it-is-as-well-i-should-ease-my-mind-before-i-die)
+4. [I have twice done you a wrong which I regret now](#i-have-twice-done-you-a-wrong-which-i-regret-now)
+5. [To humble myself so to her is painful](#to-humble-myself-so-to-her-is-painful)
+6. [Eternity is before me I had better tell her](#eternity-is-before-me-i-had-better-tell-her)
+7. [I wish to adopt her during my life](#i-wish-to-adopt-her-during-my-life)
+8. [Because I disliked you too fixedly and thoroughly](#because-i-disliked-you-too-fixedly-and-thoroughly)
+9. [The fury with which you once turned on me](#the-fury-with-which-you-once-turned-on-me)
+10. [As if an animal that I had struck or pushed had looked up at me with human eyes](#as-if-an-animal-that-i-had-struck-or-pushed-had-looked-up-at-me-with-human-eyes)
+11. [Bring me some water oh make haste](#bring-me-some-water-oh-make-haste)
+12. [Forgive me for my passionate language I was a child then](#forgive-me-for-my-passionate-language-i-was-a-child-then)
+13. [I took my revenge](#i-took-my-revenge)
+14. [You were born I think to be my torment](#you-were-born-i-think-to-be-my-torment)
+15. [If you could but be persuaded to think no more of it](#if-you-could-but-be-persuaded-to-think-no-more-of-it)
+16. [You have a very bad disposition](#you-have-a-very-bad-disposition)
+17. [I am passionate but not vindictive](#i-am-passionate-but-not-vindictive)
+18. [I should have been glad to love you if you would have let me](#i-should-have-been-glad-to-love-you-if-you-would-have-let-me)
+19. [She would not touch it](#she-would-not-touch-it)
+20. [I raised her and supported her on my arm while she drank](#i-raised-her-and-supported-her-on-my-arm-while-she-drank)
+21. [Love me then or hate me as you will](#love-me-then-or-hate-me-as-you-will-1)
+22. [Living she had ever hated me dying she must hate me still](#living-she-had-ever-hated-me-dying-she-must-hate-me-still)
+23. [Hoping to see some sign of amity but she gave none](#hoping-to-see-some-sign-of-amity-but-she-gave-none)
+24. [I was not present to close her eyes nor were either of her daughters](#i-was-not-present-to-close-her-eyes-nor-were-either-of-her-daughters)
+25. [Her eye of flint was covered with its cold lid](#her-eye-of-flint-was-covered-with-its-cold-lid)
+26. [A grating anguish for her woes not my loss](#a-grating-anguish-for-her-woes-not-my-loss)
+27. [From the farewell to the body](#from-the-farewell-to-the-body)
+28. [The inner monologue](#the-inner-monologue)
+29. [Keeping every need in view](#keeping-every-need-in-view)
+30. [A rehearsal by the red room door](#a-rehearsal-by-the-red-room-door)
+31. [The flourishing game at Gateshead](#the-flourishing-game-at-gateshead)
+32. [An evil genius and a speaker in a nursing home hallway](#an-evil-genius-and-a-speaker-in-a-nursing-home-hallway)
+33. [Through Mrs. Reed's side](#through-mrs-reeds-side)
+34. [A garden bench with Esther Summerson](#a-garden-bench-with-esther-summerson)
+35. [The same deathbed on a phone screen](#the-same-deathbed-on-a-phone-screen)
+36. [The emotional family at the bedside](#the-emotional-family-at-the-bedside)
+37. [Prediction and alternative route](#prediction-and-alternative-route)
+38. [A letter from Madeira](#a-letter-from-madeira)
+
+---
+
+## The passage:
+
+**Charlotte Brontë · *Jane Eyre* · Chapter XXI · Mrs. Reed's bedroom at Gateshead Hall**
+
+Jane Eyre was orphaned as a baby and taken in by her mother's brother Mr. Reed who made his wife promise on his deathbed to raise Jane as her own. Mrs. Reed resented the girl and let her son John beat her and once locked her in the red room where Mr. Reed had died until Jane fainted with terror and then sent her away to Lowood which was a charity school where the girls went cold and underfed and many died of fever. Jane is now a young governess at Thornfield Hall. Mrs. Reed has suffered a stroke after her son John died in disgrace and she has asked to see Jane. Jane has traveled back and sat by her bed and Mrs. Reed has just recognized her.
+
+[Read lines 10942–11054 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/jane-eyre.txt#L10942-L11054) · [Project Gutenberg 1260](https://www.gutenberg.org/ebooks/1260)
+
+> “I am very ill, I know,” she said ere long. “I was trying to turn
+> myself a few minutes since, and find I cannot move a limb. It is as
+> well I should ease my mind before I die: what we think little of in
+> health, burdens us at such an hour as the present is to me. Is the
+> nurse here? or is there no one in the room but you?”
+>
+> I assured her we were alone.
+>
+> “Well, I have twice done you a wrong which I regret now. One was in
+> breaking the promise which I gave my husband to bring you up as my own
+> child; the other—” she stopped. “After all, it is of no great
+> importance, perhaps,” she murmured to herself: “and then I may get
+> better; and to humble myself so to her is painful.”
+>
+> She made an effort to alter her position, but failed: her face changed;
+> she seemed to experience some inward sensation—the precursor, perhaps,
+> of the last pang.
+>
+> “Well, I must get it over. Eternity is before me: I had better tell
+> her.—Go to my dressing-case, open it, and take out a letter you will
+> see there.”
+>
+> I obeyed her directions. “Read the letter,” she said.
+>
+> It was short, and thus conceived:—
+>
+> “MADAM,—
+> “Will you have the goodness to send me the address of my niece, Jane
+> Eyre, and to tell me how she is? It is my intention to write shortly
+> and desire her to come to me at Madeira. Providence has blessed my
+> endeavours to secure a competency; and as I am unmarried and childless,
+> I wish to adopt her during my life, and bequeath her at my death
+> whatever I may have to leave.
+>
+> I am, Madam, &c., &c.,
+> “JOHN EYRE, Madeira.”
+>
+> It was dated three years back.
+>
+> “Why did I never hear of this?” I asked.
+>
+> “Because I disliked you too fixedly and thoroughly ever to lend a hand
+> in lifting you to prosperity. I could not forget your conduct to me,
+> Jane—the fury with which you once turned on me; the tone in which you
+> declared you abhorred me the worst of anybody in the world; the
+> unchildlike look and voice with which you affirmed that the very
+> thought of me made you sick, and asserted that I had treated you with
+> miserable cruelty. I could not forget my own sensations when you thus
+> started up and poured out the venom of your mind: I felt fear as if an
+> animal that I had struck or pushed had looked up at me with human eyes
+> and cursed me in a man’s voice.—Bring me some water! Oh, make haste!”
+>
+> “Dear Mrs. Reed,” said I, as I offered her the draught she required,
+> “think no more of all this, let it pass away from your mind. Forgive me
+> for my passionate language: I was a child then; eight, nine years have
+> passed since that day.”
+>
+> She heeded nothing of what I said; but when she had tasted the water
+> and drawn breath, she went on thus—
+>
+> “I tell you I could not forget it; and I took my revenge: for you to be
+> adopted by your uncle, and placed in a state of ease and comfort, was
+> what I could not endure. I wrote to him; I said I was sorry for his
+> disappointment, but Jane Eyre was dead: she had died of typhus fever at
+> Lowood. Now act as you please: write and contradict my assertion—expose
+> my falsehood as soon as you like. You were born, I think, to be my
+> torment: my last hour is racked by the recollection of a deed which,
+> but for you, I should never have been tempted to commit.”
+>
+> “If you could but be persuaded to think no more of it, aunt, and to
+> regard me with kindness and forgiveness——”
+>
+> “You have a very bad disposition,” said she, “and one to this day I
+> feel it impossible to understand: how for nine years you could be
+> patient and quiescent under any treatment, and in the tenth break out
+> all fire and violence, I can never comprehend.”
+>
+> “My disposition is not so bad as you think: I am passionate, but not
+> vindictive. Many a time, as a little child, I should have been glad to
+> love you if you would have let me; and I long earnestly to be
+> reconciled to you now: kiss me, aunt.”
+>
+> I approached my cheek to her lips: she would not touch it. She said I
+> oppressed her by leaning over the bed, and again demanded water. As I
+> laid her down—for I raised her and supported her on my arm while she
+> drank—I covered her ice-cold and clammy hand with mine: the feeble
+> fingers shrank from my touch—the glazing eyes shunned my gaze.
+>
+> “Love me, then, or hate me, as you will,” I said at last, “you have my
+> full and free forgiveness: ask now for God’s, and be at peace.”
+>
+> Poor, suffering woman! it was too late for her to make now the effort
+> to change her habitual frame of mind: living, she had ever hated
+> me—dying, she must hate me still.
+>
+> The nurse now entered, and Bessie followed. I yet lingered half-an-hour
+> longer, hoping to see some sign of amity: but she gave none. She was
+> fast relapsing into stupor; nor did her mind again rally: at twelve
+> o’clock that night she died. I was not present to close her eyes, nor
+> were either of her daughters. They came to tell us the next morning
+> that all was over. She was by that time laid out. Eliza and I went to
+> look at her: Georgiana, who had burst out into loud weeping, said she
+> dared not go. There was stretched Sarah Reed’s once robust and active
+> frame, rigid and still: her eye of flint was covered with its cold lid;
+> her brow and strong traits wore yet the impress of her inexorable soul.
+> A strange and solemn object was that corpse to me. I gazed on it with
+> gloom and pain: nothing soft, nothing sweet, nothing pitying, or
+> hopeful, or subduing did it inspire; only a grating anguish for _her_
+> woes—not _my_ loss—and a sombre tearless dismay at the fearfulness of
+> death in such a form.
+
+### I cannot move a limb:
+
+Mrs. Reed says she knows she is very ill and that she tried to turn a few minutes before and cannot move a limb. The words show the body failing because the stroke has taken her movement. The library honors the fear in the words because a person who discovers she cannot move is facing her own death in the most physical way. The library also names that Mrs. Reed was once robust and commanding which makes her helplessness stark. I cannot move a limb is a powerful woman learning how small her body has grown.
+
+### It is as well I should ease my mind before I die:
+
+She says it is as well she should ease her mind before she dies because what seems small in health burdens a person at such an hour. The words show Mrs. Reed's conscience waking because death brings old wrongs into view. The library honors the waking because a person who feels the weight of past choices at the end is meeting her own life openly. The library also names that easing her mind is about her own burden more than about Jane's healing. A small wrong in health turning into a heavy burden at the end is a dying woman feeling the weight she ignored for years.
+
+### I have twice done you a wrong which I regret now:
+
+Mrs. Reed says she has twice done Jane a wrong that she regrets now and that one was breaking the promise to her husband to raise Jane as her own and then she stops. The words begin a confession because she names her broken vow. The library honors the naming because a person who admits she broke a deathbed promise is beginning to speak a truth. The library also names that the broken promise meant years of a girl going without love and safety in the house that should have been her home. Twice done you a wrong is a confession that stops halfway.
+
+### To humble myself so to her is painful:
+
+Mrs. Reed murmurs that perhaps the second wrong is of no great importance and that she may get better and that humbling herself to Jane is painful. The words show pride fighting the confession because she wants to stop. The library honors the struggle as human because a person who has disliked someone for years finds it agonizing to bow before her. The library also names that the hope of getting better is a way to put off the truth. To humble myself so to her is painful is pride holding the door against a confession.
+
+### Eternity is before me I had better tell her:
+
+Her face changes as if she feels the last pang approaching and she says she must get it over because eternity is before her and tells Jane to take a letter from her dressing case. The words show fear of death driving the confession because eternity frightens her more than humbling herself. The library honors the fear because a person facing death may finally speak what pride kept silent. The library also names that the confession is driven by her fear for her own soul and not by love for Jane which means Jane receives the truth without warmth. Eternity is before me is fear finally outweighing pride.
+
+### I wish to adopt her during my life:
+
+The letter is from Jane's uncle John Eyre in Madeira who asks for Jane's address and says he has prospered and is unmarried with no family and wishes to adopt her during his life and leave her what he has at his death and it is dated three years back. The words reveal a door that was hidden because a loving relative wanted to give Jane a home. The library names the loss plainly because for three years Jane could have had a family and security and instead worked as a governess with no home of her own. The library also honors John Eyre's wish because a man who seeks out a niece he has never met to love and provide for her is offering exactly what Jane needed as a little girl. Wishing to adopt her is a home Jane never knew was waiting.
+
+### Because I disliked you too fixedly and thoroughly:
+
+Jane asks why she never heard of the letter and Mrs. Reed says because she disliked Jane too fixedly and thoroughly ever to help lift her to prosperity. The words name the motive plainly because Mrs. Reed admits hatred. The library names the motive plainly because a guardian who hid a letter to keep a young woman poor out of dislike chose to withhold a home and security from a person in her care. The library also names that the confession offers the motive without apology which is heavier to hear than silence. Disliked you too fixedly is a dying woman naming her hatred without softening it.
+
+### The fury with which you once turned on me:
+
+Mrs. Reed says she could not forget Jane's conduct and the fury with which she once turned on her and declared she hated her worst of anybody in the world and said the thought of her made her sick and that she had treated her with miserable cruelty. The words show Mrs. Reed remembering a girl's outburst as an offense because a girl of ten told her the truth. The library names plainly that a frightened ten-year-old who cried out against cruelty after being beaten and locked in a dark room was naming harm that was real. The library also names that Mrs. Reed has carried this memory for nine years as a wound to herself instead of seeing it as a girl's cry for help. The fury with which you once turned on me is a guardian remembering a girl's truth as an attack.
+
+### As if an animal that I had struck or pushed had looked up at me with human eyes:
+
+Mrs. Reed says she felt fear as if an animal that she had struck or pushed had looked up at her with human eyes and cursed her in a man's voice. The words reveal how Mrs. Reed saw Jane because she pictured her niece as an animal she had struck. The library names the picture plainly as a warning sign because a person who sees a girl in her care as an animal has sorted that girl out of the circle of people who deserve gentleness which means the cruelty followed from the sorting. The library also names that the admission that she struck or pushed shows she knew she had hurt Jane. An animal looking up with human eyes is a guardian's terror at discovering that the girl she mistreated was a person all along.
+
+### Bring me some water oh make haste:
+
+In the middle of her confession Mrs. Reed cries for water to be brought quickly. The words show the body's need interrupting the past because her mouth is dry and her strength failing. The library honors Jane's quick response because a young woman who brings water to the person who wronged her is caring for her body without hesitation. The library also names that bodily needs do not wait for confessions to end. Bring me some water is a dying woman's body asking for help from the person she harmed.
+
+### Forgive me for my passionate language I was a child then:
+
+Jane offers the water and says dear Mrs. Reed to think no more of all this and let it pass and asks forgiveness for her passionate language because she was a child then and nine years have passed. The words show Jane taking the first step toward peace because she asks to be forgiven for a little girl's words. The library honors Jane's generosity and also names gently that a girl crying out against cruelty owes no apology because her words were a response to real harm. The library also names that Jane's apology is a gift she chooses to give and never something she owed. Forgive me for my passionate language is a grown woman offering peace for a cry that was never wrong.
+
+### I took my revenge:
+
+Mrs. Reed ignores her and says she could not forget and took her revenge because she could not bear Jane being adopted into ease and comfort and so she wrote to the uncle that Jane had died of typhus at Lowood. The words reveal the cruelest lie because Mrs. Reed declared Jane dead. The library names the lie plainly because telling a loving relative that a young woman has died is a cruelty that erases her from the family that wanted her. The library also names that typhus truly killed many girls at Lowood which means the lie used a real horror to make itself believable. I took my revenge is a guardian confessing that she buried a living girl in a letter.
+
+### You were born I think to be my torment:
+
+Mrs. Reed tells Jane to expose her lie if she likes and says Jane was born to be her torment and that her last hour is racked by a deed she would never have committed but for Jane. The words show Mrs. Reed blaming Jane even for her own wrong because she says Jane tempted her. The library names the blame plainly because a person who blames the one she harmed for her own harmful choice is refusing to own her actions. The library also honors Jane's restraint because she does not answer the blame with anger. Born to be my torment is a dying woman blaming the person she wronged for her own guilt.
+
+### If you could but be persuaded to think no more of it:
+
+Jane says if Mrs. Reed could be persuaded to think no more of it and regard her with kindness and forgiveness. The words show Jane reaching for peace again because she wants her aunt to let go of hatred. The library honors the reaching because a person who keeps offering peace to someone who keeps refusing it is showing great patience. The library also names that Jane asks for kindness from her aunt and not for an apology which means she seeks warmth rather than confession. Think no more of it is a niece offering a door out of hatred.
+
+### You have a very bad disposition:
+
+Mrs. Reed says Jane has a very bad disposition which she cannot understand even now and asks how Jane could be patient for nine years under any treatment and then in the tenth break out in fire and violence. The words show Mrs. Reed unable to see her own cruelty because she calls Jane's outburst violence. The library names plainly that Jane's outburst was words spoken by a beaten and frightened girl and never violence which means Mrs. Reed is using a harm word for a cry of pain. The library also names that patient for nine years under any treatment admits that the treatment was harsh. A very bad disposition is a guardian blaming a girl's nature for the anger her treatment created.
+
+### I am passionate but not vindictive:
+
+Jane says her disposition is not as bad as her aunt thinks because she is passionate but not vindictive. The words show Jane describing herself clearly because she knows the difference between strong feeling and revenge. The library honors the distinction because a person who feels deeply without wanting to harm is showing that passion and peace can live together. The library also names that Mrs. Reed was the vindictive one because she took revenge by hiding the letter. Passionate but not vindictive is the clearest self-portrait in the novel.
+
+### I should have been glad to love you if you would have let me:
+
+Jane says that many times as a little girl she would have been glad to love her aunt if she had let her and that she longs earnestly to be reconciled now and asks her aunt to kiss her. The words show the little girl's longing that was never met because Jane wanted to love the woman who raised her. The library honors the longing because a girl who wants to love a cold guardian is reaching for connection in the one home she has. The library also names that if you would have let me places the barrier where it belonged which was with the adult. Glad to love you if you would have let me is a lifetime of refused love spoken in one sentence.
+
+### She would not touch it:
+
+Jane brings her cheek to her aunt's lips and Mrs. Reed will not touch it and says Jane oppresses her by leaning over the bed and asks again for water. The words show the final refusal because Mrs. Reed turns away from the offered kiss. The library names the refusal plainly as Mrs. Reed's own choice and as a deep loss for both of them because a dying woman who refuses the last offer of love leaves the world without the warmth she was offered. The library also names that Jane's offer was free and that the refusal does not cancel its worth. She would not touch it is the saddest gesture in the chapter.
+
+### I raised her and supported her on my arm while she drank:
+
+Jane raises her aunt and supports her on her arm while she drinks and covers her cold clammy hand with her own but the feeble fingers shrink from her touch and the glazing eyes avoid her gaze. The words show Jane caring for her aunt's body even as her aunt refuses her heart. The library honors the care because a person who holds up the woman who wronged her to give her water is choosing kindness without any return. The library also names that the shrinking fingers show Mrs. Reed's habit of rejection lasting into her final hours. Supporting her on my arm is mercy holding up a woman who will not hold back.
+
+### Love me then or hate me as you will:
+
+Jane says at last love me then or hate me as you will because you have my full and free forgiveness and asks her to seek God's forgiveness and be at peace. The words are the title of this page because they show Jane releasing her aunt from any need to change. The library honors the forgiveness because a person who forgives fully and freely without requiring love or apology in return is freeing herself from the weight of the past. The library also names that full and free forgiveness does not erase the harm or require Jane to pretend it was small. Love me then or hate me as you will is forgiveness that asks nothing back.
+
+### Living she had ever hated me dying she must hate me still:
+
+Jane calls her a poor suffering woman and says it was too late for her to change her habitual frame of mind because living she had ever hated Jane and dying she must hate her to the end. The words show Jane accepting that her aunt will not change because hatred has hardened into her habit. The library honors Jane's compassion because she calls her aunt suffering instead of wicked. The library also names that a habit of hatred held for years can harden into a person's whole outlook which means change at the end may be beyond her reach. Poor suffering woman is a niece seeing her tormentor's own pain.
+
+### Hoping to see some sign of amity but she gave none:
+
+The nurse and Bessie enter and Jane lingers half an hour longer hoping to see some sign of friendship but Mrs. Reed gives none and falls into stupor and dies at midnight. The words show Jane's hope lasting to the end because she waits for warmth that never arrives. The library honors the waiting because a person who stays beside someone who rejected her in the hope of one kind sign is showing love that persists. The library also names that she gave none is the final fact of their relationship. Hoping for amity is a niece's love keeping watch over a woman who never returned it.
+
+### I was not present to close her eyes nor were either of her daughters:
+
+Jane says she was not present to close her aunt's eyes and neither were her daughters and that they were told the next morning. The words show Mrs. Reed dying alone because none of her family was with her at the end. The library names the loneliness plainly because a person who pushed away love for years died without anyone holding her hand which shows how isolation can follow a lifetime of coldness. The library also names that her daughters Eliza and Georgiana had their own difficult relationships with their mother. Not present to close her eyes is a deathbed with no one at it.
+
+### Her eye of flint was covered with its cold lid:
+
+Jane and Eliza look at the body and see Sarah Reed's once robust frame rigid and still with her eye of flint covered by its cold lid and her brow bearing the mark of her unyielding soul. The words show the hardness of Mrs. Reed lasting into death because even her closed face looks stern. The library honors Jane's looking because a person who goes to see the body of someone who wronged her is facing the end of that story. The library also names that eye of flint is Jane's image for a woman who never softened. Her eye of flint covered is a face that kept its hardness to the end.
+
+### A grating anguish for her woes not my loss:
+
+Jane gazes with gloom and pain and feels nothing soft or sweet or pitying or hopeful but a grating anguish for her aunt's woes and not for her own loss and a somber tearless dismay at the fearfulness of death in such a form. The words show Jane's grief as grief for her aunt's suffering because she mourns the unhappy life and not the person she lost. The library honors Jane's tearless dismay as a fully valid response because a person who feels no personal loss at the death of someone who never loved her is responding truthfully to the relationship that was. The library also names that grief for another's woes is a deep compassion. A grating anguish for her woes is a niece mourning a life that never learned to love.
+
+### From the farewell to the body:
+
+The full chain from the farewell to the body runs like this: a woman promises her dying husband to raise his orphaned niece as her own and instead lets her son beat the girl and locks her in a dark room until she faints with terror and sends her to a charity school where girls go hungry and cold and die of fever and then hides a letter from the girl's uncle who wants to give her a home and fortune and writes that the girl is dead which means a young woman lived for years without a family and without the money that would have kept her safe. The book shows where the chain leads because Jane later flees Thornfield with almost nothing and wanders the moors for days without food and begs for bread and nearly dies at a stranger's door before learning of her uncle's legacy. The library gives no benefit of the doubt to a wealthy guardian who held power over an orphan's food and shelter and future and chose to withhold them out of hatred. The pro-human answer is a world where an orphan's guardian is watched over by a community that notices a frightened girl and where a letter offering a home reaches the person it was written for.
+
+### The inner monologue:
+
+*An invented inner monologue for Jane as Mrs. Reed turns her face away from the kiss*
+
+She won't. She won't touch my cheek. I leaned down and she turned away like I was hot iron. Nine years. Nine years and she can't look at me even now. Don't cry. You haven't cried in her house since the red room. The red room. The cold. The light on the wall. She locked the door while I screamed. Don't think about the red room. She wants water. Hold her up. Hold her up gently. She's so light now. She used to fill a doorway. Her hand is cold. Her fingers are pulling away from mine. Let them. Uncle John. I had an uncle. He wanted me. He wrote three years ago and she told him I was dead. I could have had a home. I could have. Stop. Breathe. She is dying and she is afraid and she is alone in her hatred. Say it. Say the thing you traveled all this way to say. Love me then or hate me as you will. You have my forgiveness. There. It's out. It's mine now. Whatever she does with it I gave it.
+
+### Keeping every need in view:
+
+The passage shows how a deathbed can bring a person face to face with someone who harmed her and how each person's needs can be held even when reconciliation fails. Jane needed the truth about her uncle and the freedom to forgive or not on her own terms and to protect her heart from fresh rejection and to know that her cry as a little girl was never wrong and Mrs. Reed needed relief from her guilt and care for her failing body and peace before death and her daughters needed their mother and John Eyre needed to know his niece was alive. When Mrs. Reed answered her fear by confessing without love and refusing the kiss her need for peace went unmet which means loneliness entered through the space where she could have accepted the hand held out to her. A pro-human deathbed would keep every need on the table the whole time by letting the harmed person decide what she offers and by letting the dying person receive care whether or not she can change.
+
+### A rehearsal by the red room door:
+
+*An invented rehearsal of the night Mrs. Reed locked Jane in the red room*
+
+In this invented version Mrs. Reed hears the ten-year-old screaming behind the locked door and stops with her hand on the key. She remembers her husband's face as he asked her to raise the girl as her own. She turns the key the other way and opens the door and sees a small white face wet with tears. In this invented rehearsal she kneels and says she is sorry and that no one should be locked in the dark and takes Jane to the nursery fire and sits with her until she stops shaking. The rehearsal ends years later with a letter from Madeira arriving and Mrs. Reed reading it aloud to a grown Jane and saying that her uncle wants her and that she will help her pack.
+
+### The flourishing game at Gateshead:
+
+A dying woman confesses that she hid a letter that would have given her niece a home and refuses her niece's offered kiss which means the passage can be played as a flourishing game where the goal is that Jane and Mrs. Reed and her daughters keep food and a safe home and deep conversation. The opponents are Mrs. Reed's long hatred and her fear of humbling herself and the lie that kept Jane from her uncle.
+
+**The opening score:** Food and shelter score well at Gateshead and fair for Jane who works as a governess with no home of her own. Deep conversation between Jane and her aunt scores near zero because nine years of coldness lie between them.
+
+**The book's first turn:** The opponent's tool is Mrs. Reed's pride which resists confessing. Fear of eternity answers by pushing her to reveal the letter.
+
+**The book's second turn:** The opponent's tool is Mrs. Reed's blame of Jane for her own lie. Jane answers by asking forgiveness for her words as a little girl and offering kindness.
+
+**The book's third turn:** The opponent's tool is the refused kiss and the habit of hatred. Jane answers by forgiving fully and freely whatever her aunt chooses which means Jane frees herself even though connection with her aunt stays near zero.
+
+**An invented turn:** In this invented turn Jane writes to her uncle in Madeira the very week of the funeral. The invented answer is that the letter reaches him while he is well and he sails to England to meet her which the book never shows because in the book Jane writes after she returns to Thornfield and her uncle answers through a lawyer and dies before the two of them ever meet.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Jane's old wound when Eliza and Georgiana treat her coldly after the funeral. The invented answer is that Jane helps each sister with her plans and leaves Gateshead without bitterness.
+
+**A third invented turn:** In this invented turn the opponent tries the shame that Jane might feel for forgiving someone who never apologized. The invented answer is that Jane writes in her journal that forgiveness was a gift to herself and not a pardon of the harm.
+
+**The closing score:** In the book Jane returns to Thornfield and later inherits her uncle's fortune and shares it with her newfound cousins. The open need in the closing score belongs to every person who sat beside someone who harmed them at the end and received no kindness back.
+
+### An evil genius and a speaker in a nursing home hallway:
+
+*An invented conversation in a nursing home hallway where a woman has traveled to see the dying stepmother who mistreated her when she was small*
+
+**The evil genius:** The woman's cousin who drove her there. "This is your moment. Go in there and make her say it. Make her admit what she did. I'll record it on my phone. She owes you an apology and she's not dying without giving it. Don't hold her hand. Don't give her the satisfaction. Make her look at you."
+
+**The speaker:** The nursing home aide who has cared for the stepmother for months. "Make her say it is a way of saying turn her last days into a trial with a camera. She owes you an apology makes your peace depend on words she may never be able to give. And don't hold her hand asks you to decide right now what kind of goodbye you'll have to live with for the rest of your life."
+
+**The evil genius:** "Listen you're smart. You know she deserves it."
+
+**The speaker:** "Thank you and a smart person can see that what she deserves and what you need may be different things. Here's what I'm doing. I'm asking her what she wants from this visit before she walks in. If she wants to tell her stepmother what happened she can say it plainly without a recording. If she wants to forgive she can do that without an apology. If she wants to leave without a word she can do that too. And if the memories hit her with full force tonight she can call or text 988 at any hour and I'll walk her to a quiet room first."
+
+**The evil genius:** After a long pause. "My grandfather was cruel to my mom. When he was dying she went in and yelled at him for an hour. He just stared. She cried in the car the whole way home and said it didn't help. I think I wanted to give you the ending she didn't get."
+
+**The speaker:** "A grandfather who was cruel and an hour of yelling and a mother crying in the car because it didn't help sounds so lonely and I'm sorry. You love your cousin fiercely and you want her to have justice and those are real gifts. You could sit in the hallway while she decides. And you could ask your mom someday what she wishes she'd said instead."
+
+### Through Mrs. Reed's side:
+
+Mrs. Reed was the wealthy mistress of Gateshead with complete power over an orphaned girl's food and shelter and future which means the library gives her no benefit of the doubt for the cruelty she chose. The book shows that she resented the girl from the start because her husband loved Jane and because Jane was a constant reminder of a promise she did not want to keep. The library names plainly that a guardian who locked a frightened girl in a dark room and let her son beat her and sent her to a school where girls went hungry and then lied to keep her from a loving uncle caused harm to Jane's mind and body for years. The library also names that Mrs. Reed died afraid and alone and unable to accept love which is its own deep suffering. The book shows that her hatred cost her the chance to die with a kind hand holding hers.
+
+### A garden bench with Esther Summerson:
+
+*An invented crossover where Esther Summerson from Bleak House sits beside Jane in the garden at Gateshead after the funeral*
+
+Esther Summerson is a young woman from another novel in this library who was raised by a cold aunt who told her it would have been better if she had never been born and who later forgave her secret mother on her knees in a wood before learning the whole truth.
+
+Esther sits beside Jane on the cold stone bench and says gently "I heard she turned away from your kiss." Jane nods. Esther folds her hands. "My aunt told me on my birthday that it would have been better if I had never been born. She died without ever telling me who my mother was. I used to cry myself to sleep holding my doll." Jane asks whether she forgave her. Esther thinks for a long while. "I tried to be good and useful so that someone would love me. It took me years to understand that my aunt's coldness was about her own grief and not about my worth." Jane says she forgave Mrs. Reed fully and freely but feels nothing soft. Esther takes her hand. "Then you gave a gift she could not take. That is enough. Feeling nothing soft is allowed. You don't have to cry for someone who never let you love her." Jane looks at the grey house. "I wanted her to let me love her when I was small." Esther says "So did I. And then I found people who did."
+
+### The same deathbed on a phone screen:
+
+The deathbed has a modern twin in a message that arrives from a relative's hospice nurse saying that the stepmother who mistreated a woman when she was small is dying and has asked to see her and the woman sits with her phone for hours scrolling back through old photos where she is small and unsmiling and typing and deleting long messages listing every cruelty. She may finally write a single line that says I will be there and then wonder whether she will be turned away again. The library names the screen version plainly because a phone can carry both the invitation to a last goodbye and the urge to send an accusation which means the person holds her whole early life in her hand. The nearest better behavior is to decide before going what she wants to say and what she does not need to hear and to bring one trusted person to wait outside because a painful goodbye is easier with someone in the hallway. A person unsure what to say can rehearse with a chatbot several ways the visit might go including the stepmother refusing to speak.
+
+### The emotional family at the bedside:
+
+*An invented scene among Jane's feelings in the half hour after the refused kiss*
+
+Anger stands at the foot of the bed with her fists clenched remembering the red room and the blows and the lie about typhus. Sadness sits on the window seat with her knees pulled up remembering a small girl who wanted to be loved by this woman. Fear hovers by the door whispering that Jane will be rejected again even now. Pride stands stiffly at Jane's shoulder and says she should leave and never think of this house again. Love has been holding the cup of water the whole time and says the plan is to stay half an hour in case there is a sign and to forgive whatever happens and to write to Uncle John in Madeira as soon as she returns to Thornfield and to never again call her cry as a little girl a sin. Anger says the woman deserves nothing. Love says the forgiveness is not for what she deserves but for Jane's own freedom. Sadness looks up from the window seat and nods slowly.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Mrs. Reed say she has twice wronged Jane might predict a confession of something hidden. A reader who sees her reluctance to humble herself might predict that the confession will arrive without warmth.
+
+**An alternative route:** In a gentler invented branch Mrs. Reed opens the red room door years ago and later reads the uncle's letter aloud to Jane and helps her pack for Madeira.
+
+**What really happens:** Mrs. Reed says she cannot move a limb and wishes to ease her mind and confesses she broke her promise to raise Jane as her own and hesitates over the second wrong until fear of eternity makes her tell Jane to read a letter from her uncle John Eyre who wanted to adopt her and leave her his fortune and Mrs. Reed says she hid it because she disliked Jane too fixedly and remembered the fury of the little girl who once said she hated her and felt as if a struck animal had cursed her with human eyes and asks for water and Jane asks forgiveness for her words as a little girl and Mrs. Reed says she took revenge by writing that Jane died at Lowood and calls Jane her torment and says she has a bad disposition and Jane says she is passionate but not vindictive and would have loved her aunt if allowed and asks for a kiss and Mrs. Reed turns away and Jane holds her up to drink and says love me then or hate me as you will you have my full and free forgiveness and her aunt dies that night without a sign of friendship.
+
+**Comparing the energies:** The gentle branch is warm and late and gentle because a guardian who opened the red room door would have given a frightened girl a family. The real route is cold and candlelit and heavy with an old wound because a dying woman confessed without love and a young woman she harmed forgave her anyway and walked away freer than the woman she left behind.
+
+### A letter from Madeira:
+
+Long after that winter the dressing case in Mrs. Reed's bedroom stands empty. I picture a single letter with a Madeira postmark lying open on a small writing desk at Thornfield beside a reply in Jane's careful hand that begins dear uncle I am alive because the young woman who forgave her aunt wrote to the man who had wanted her and told him the truth herself.
+
+Source: Jane Eyre by Charlotte Brontë (1847) chapter 21 from Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260 with a local copy in [the source texts folder](../source-texts/jane-eyre.txt).
 
 
 ---
@@ -56170,6 +57369,470 @@ King Lear learns the same lesson in a storm. Cast out by two of his daughters in
 Lear's storm speech is the play's turning point: a man who held all the power in a kingdom realizes, only when he's lost everything, that he never thought about the houseless while he could have helped them. The library's call-out applies directly: the people who hold power over shelter today can feel this before the storm, and act while the treasury is still theirs.
 
 Source: William Shakespeare, King Lear (about 1606), Act 3, Scene 4, Project Gutenberg ebook 1532 at https://www.gutenberg.org/ebooks/1532, with a local copy in [the source texts folder](../source-texts/king-lear.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-lear-pray-you-undo-this-button.md
+
+# Pray you undo this button
+
+**Emotional energy:** Raw and howling and then suddenly small and courteous because an old father carries his hanged daughter into a hall full of silent men and screams at them and holds a feather to her lips hoping for breath and fails to recognize the loyal friend who followed him through every disaster and then in his last moment asks a stranger to undo a button at his throat and thanks him and dies looking at her lips.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to the last conversations people have when time is running out which means the deathbed words and the confessions and the refusals and the pleas that rise when a person knows that someone will soon be gone. In this final scene the deathbed is a stone floor and the person Lear talks to is already dead which means his last conversation is with a daughter who cannot answer and with a friend he cannot recognize. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Lear's howl and every silent grief around him as equally human and names plainly the harm of the order that hanged Cordelia and of every killing in the scene without cheering for any of it.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. Other moments from the same play are read in the Opus 5.5 pages whose file names begin with king-lear.
+
+1. [The passage](#the-passage)
+2. [Howl howl howl howl](#howl-howl-howl-howl)
+3. [O you are men of stone](#o-you-are-men-of-stone)
+4. [She’s gone for ever](#shes-gone-for-ever)
+5. [I know when one is dead and when one lives](#i-know-when-one-is-dead-and-when-one-lives)
+6. [Lend me a looking glass](#lend-me-a-looking-glass)
+7. [Is this the promis’d end](#is-this-the-promisd-end)
+8. [This feather stirs she lives](#this-feather-stirs-she-lives)
+9. [It is a chance which does redeem all sorrows that ever I have felt](#it-is-a-chance-which-does-redeem-all-sorrows-that-ever-i-have-felt)
+10. [A plague upon you murderers traitors all](#a-plague-upon-you-murderers-traitors-all)
+11. [I might have sav’d her](#i-might-have-savd-her)
+12. [Cordelia Cordelia stay a little](#cordelia-cordelia-stay-a-little)
+13. [Her voice was ever soft gentle and low](#her-voice-was-ever-soft-gentle-and-low)
+14. [Did I not fellow](#did-i-not-fellow)
+15. [I am old now](#i-am-old-now)
+16. [Mine eyes are not o’ the best](#mine-eyes-are-not-o-the-best)
+17. [Are you not Kent](#are-you-not-kent)
+18. [He’s dead and rotten](#hes-dead-and-rotten)
+19. [That from your first of difference and decay have follow’d your sad steps](#that-from-your-first-of-difference-and-decay-have-followd-your-sad-steps)
+20. [You are welcome hither](#you-are-welcome-hither)
+21. [All’s cheerless dark and deadly](#alls-cheerless-dark-and-deadly)
+22. [He knows not what he says](#he-knows-not-what-he-says)
+23. [That’s but a trifle here](#thats-but-a-trifle-here)
+24. [What comfort to this great decay may come shall be applied](#what-comfort-to-this-great-decay-may-come-shall-be-applied)
+25. [And my poor fool is hang’d](#and-my-poor-fool-is-hangd)
+26. [Why should a dog a horse a rat have life and thou no breath at all](#why-should-a-dog-a-horse-a-rat-have-life-and-thou-no-breath-at-all)
+27. [Never never never never never](#never-never-never-never-never)
+28. [Pray you undo this button](#pray-you-undo-this-button-1)
+29. [Look on her look her lips look there look there](#look-on-her-look-her-lips-look-there-look-there)
+30. [Break heart I prythee break](#break-heart-i-prythee-break)
+31. [Vex not his ghost O let him pass](#vex-not-his-ghost-o-let-him-pass)
+32. [He but usurp’d his life](#he-but-usurpd-his-life)
+33. [My master calls me I must not say no](#my-master-calls-me-i-must-not-say-no)
+34. [Speak what we feel not what we ought to say](#speak-what-we-feel-not-what-we-ought-to-say)
+35. [The oldest hath borne most](#the-oldest-hath-borne-most)
+36. [From the farewell to the body](#from-the-farewell-to-the-body)
+37. [The inner monologue](#the-inner-monologue)
+38. [Keeping every need in view](#keeping-every-need-in-view)
+39. [A rehearsal with every person grieving together](#a-rehearsal-with-every-person-grieving-together)
+40. [The flourishing game at the Dover camp](#the-flourishing-game-at-the-dover-camp)
+41. [An evil genius and a speaker in a hospital family room](#an-evil-genius-and-a-speaker-in-a-hospital-family-room)
+42. [Through Kent's side](#through-kents-side)
+43. [A stone floor with Silas Marner](#a-stone-floor-with-silas-marner)
+44. [The same deathbed on a phone screen](#the-same-deathbed-on-a-phone-screen)
+45. [The emotional family on the stone floor](#the-emotional-family-on-the-stone-floor)
+46. [Prediction and alternative route](#prediction-and-alternative-route)
+47. [An open collar](#an-open-collar)
+
+---
+
+## The passage:
+
+**William Shakespeare · *King Lear* · Act V Scene 3 · The British camp near Dover**
+
+Lear was the old king of Britain who divided his kingdom among his daughters according to how loudly each said she loved him. His youngest daughter Cordelia refused to flatter him and said she loved him according to her bond which made him furious and he disowned her and banished his loyal earl Kent for defending her. Kent returned in disguise as a servant named Caius and followed Lear through everything that happened after. Lear's elder daughters Goneril and Regan stripped him of his followers and shut him out of doors in a storm and his mind broke under the weight of it. Cordelia returned from France with an army and found her father and he tried to kneel to her and asked her to forget and forgive and she told him there was no cause. Then the two of them were captured by Edmund who commanded the army of the elder sisters and who secretly sent an officer to hang Cordelia in her prison. As he lay dying after a duel Edmund tried to cancel the order and a messenger was sent running but he arrived too late.
+
+[Read lines 5950–6110 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-lear.txt#L5950-L6110) · [Project Gutenberg 1532](https://www.gutenberg.org/ebooks/1532)
+
+>  Enter Lear with Cordelia dead in his arms; Edgar,
+> Officer and others following.
+>
+> LEAR.
+> Howl, howl, howl, howl! O, you are men of stone.
+> Had I your tongues and eyes, I’ld use them so
+> That heaven’s vault should crack. She’s gone for ever!
+> I know when one is dead, and when one lives;
+> She’s dead as earth. Lend me a looking glass;
+> If that her breath will mist or stain the stone,
+> Why, then she lives.
+>
+> KENT.
+> Is this the promis’d end?
+>
+> EDGAR.
+> Or image of that horror?
+>
+> ALBANY.
+> Fall, and cease!
+>
+> LEAR.
+> This feather stirs; she lives! If it be so,
+> It is a chance which does redeem all sorrows
+> That ever I have felt.
+>
+> KENT.
+> O, my good master! [_Kneeling._]
+>
+> LEAR.
+> Prythee, away!
+>
+> EDGAR.
+> ’Tis noble Kent, your friend.
+>
+> LEAR.
+> A plague upon you, murderers, traitors all!
+> I might have sav’d her; now she’s gone for ever!
+> Cordelia, Cordelia! stay a little. Ha!
+> What is’t thou say’st? Her voice was ever soft,
+> Gentle, and low, an excellent thing in woman.
+> I kill’d the slave that was a-hanging thee.
+>
+> OFFICER.
+> ’Tis true, my lords, he did.
+>
+> LEAR.
+> Did I not, fellow?
+> I have seen the day, with my good biting falchion
+> I would have made them skip. I am old now,
+> And these same crosses spoil me. Who are you?
+> Mine eyes are not o’ the best, I’ll tell you straight.
+>
+> KENT.
+> If Fortune brag of two she lov’d and hated,
+> One of them we behold.
+>
+> LEAR.
+> This is a dull sight. Are you not Kent?
+>
+> KENT.
+> The same,
+> Your servant Kent. Where is your servant Caius?
+>
+> LEAR.
+> He’s a good fellow, I can tell you that;
+> He’ll strike, and quickly too:. He’s dead and rotten.
+>
+> KENT.
+> No, my good lord; I am the very man.
+>
+> LEAR.
+> I’ll see that straight.
+>
+> KENT.
+> That from your first of difference and decay
+> Have follow’d your sad steps.
+>
+> LEAR.
+> You are welcome hither.
+>
+> KENT.
+> Nor no man else. All’s cheerless, dark and deadly.
+> Your eldest daughters have fordone themselves,
+> And desperately are dead.
+>
+> LEAR.
+> Ay, so I think.
+>
+> ALBANY.
+> He knows not what he says; and vain is it
+> That we present us to him.
+>
+> EDGAR.
+> Very bootless.
+>
+>  Enter an Officer.
+>
+> OFFICER.
+> Edmund is dead, my lord.
+>
+> ALBANY.
+> That’s but a trifle here.
+> You lords and noble friends, know our intent.
+> What comfort to this great decay may come
+> Shall be applied. For us, we will resign,
+> During the life of this old majesty,
+> To him our absolute power;
+> [_to Edgar and Kent_] you to your rights;
+> With boot and such addition as your honours
+> Have more than merited. All friends shall taste
+> The wages of their virtue and all foes
+> The cup of their deservings. O, see, see!
+>
+> LEAR.
+> And my poor fool is hang’d! No, no, no life!
+> Why should a dog, a horse, a rat have life,
+> And thou no breath at all? Thou’lt come no more,
+> Never, never, never, never, never!
+> Pray you undo this button. Thank you, sir.
+> Do you see this? Look on her: look, her lips,
+> Look there, look there!
+>
+>  [_He dies._]
+>
+> EDGAR.
+> He faints! My lord, my lord!
+>
+> KENT.
+> Break, heart; I prythee break!
+>
+> EDGAR.
+> Look up, my lord.
+>
+> KENT.
+> Vex not his ghost: O, let him pass! He hates him
+> That would upon the rack of this rough world
+> Stretch him out longer.
+>
+> EDGAR.
+> He is gone indeed.
+>
+> KENT.
+> The wonder is, he hath endur’d so long:
+> He but usurp’d his life.
+>
+> ALBANY.
+> Bear them from hence. Our present business
+> Is general woe. [_To Edgar and Kent._] Friends of my soul, you twain,
+> Rule in this realm and the gor’d state sustain.
+>
+> KENT.
+> I have a journey, sir, shortly to go;
+> My master calls me, I must not say no.
+>
+> EDGAR.
+> The weight of this sad time we must obey;
+> Speak what we feel, not what we ought to say.
+> The oldest hath borne most; we that are young
+> Shall never see so much, nor live so long.
+
+### Howl howl howl howl:
+
+Lear enters carrying Cordelia's body in his arms and cries howl four times. The words are less a sentence than a sound because grief this deep has no grammar. The library honors the howl as fully expressive grief because a father who screams over his daughter's body is letting his whole mind and body say what words cannot. The library also names that an old man carrying a grown woman's body shows a strength that grief alone gave him. Howl howl howl howl is the most unmasked sound in the play.
+
+### O you are men of stone:
+
+Lear calls the men around him men of stone and says that if he had their tongues and eyes he would use them so that the vault of heaven would crack. The words accuse the silent watchers because Lear cannot understand why they are not howling with him. The library honors Lear's longing for company in his grief because a father who wants others to cry out with him is reaching for people to share the loss. The library also names that the men standing silent are not made of stone because a person whose grief shows as stillness is feeling it in his own way and every nonviolent reaction is equally human. O you are men of stone is a grieving father begging the room to feel what he feels.
+
+### She’s gone for ever:
+
+Lear says she is gone forever. The words state the loss plainly because Lear knows she will not return. The library honors the plainness because a person who names a death out loud is facing it without pretending. The library also names that forever is the heaviest word in grief because it closes every future conversation. She's gone for ever is a father saying the unbearable in three words.
+
+### I know when one is dead and when one lives:
+
+Lear says he knows when someone is dead and when someone lives and that she is dead as earth. The words show Lear claiming certainty because he has seen death before. The library honors the certainty and also names that within a breath Lear begins to hope again which shows how a grieving mind swings between knowing and refusing to know. The library also names that dead as earth is the image of a body returned to the ground. I know when one is dead is a father insisting on the truth he cannot bear.
+
+### Lend me a looking glass:
+
+Lear asks for a mirror and says that if her breath mists the glass then she lives. The words show Lear testing for life because a mirror held to the lips shows breath. The library honors the test because a father who looks for the smallest sign of breath is refusing to give up on his daughter. The library also names that the mirror is a common old way to check for breathing which means Lear is doing what any frightened family member might do. Lend me a looking glass is hope asking for one more chance.
+
+### Is this the promis’d end:
+
+Kent asks whether this is the promised end of the world and Edgar asks whether it is an image of that horror. The words show the watchers feeling the scene as the end of everything because the horror is beyond ordinary grief. The library honors their words because people who feel that the world is ending at the sight of a father holding his dead daughter are grieving with him in their own way. The library also names that their questions answer Lear's accusation because the men are not stone at all. Is this the promis'd end is the silent men revealing their grief.
+
+### This feather stirs she lives:
+
+Lear holds a feather to her lips and says it stirs and that she lives and that if it is so then it would redeem every sorrow he has ever felt. The words show hope rising from a feather because the slightest movement of air looks like breath. The library honors the hope because a father who believes for one moment that his daughter is breathing is feeling the deepest relief a person can feel. The library also names that the feather probably moves from Lear's own trembling hand or his own breath which makes the hope even more tender. This feather stirs is a father's whole heart resting on a feather.
+
+### It is a chance which does redeem all sorrows that ever I have felt:
+
+Lear says that if she lives it is a chance that redeems all the sorrows he has ever felt. The words show Lear weighing his whole life against one breath because her life would make every pain worth bearing. The library honors the weighing because a person who would give up the memory of every suffering for the life of someone he loves is showing how much that person means. The library also names that his sorrows include the storm and the madness and his daughters' cruelty. Redeem all sorrows is a father saying that her breath would heal everything.
+
+### A plague upon you murderers traitors all:
+
+Kent kneels and calls him good master and Lear pushes him away and Edgar says this is noble Kent his friend and Lear curses them all as murderers and traitors. The words show Lear lashing out at the people trying to help because his grief turns to rage at everyone near him. The library honors the rage as a nonviolent cry of pain because a father who curses the room is releasing a feeling too big to hold. The library also names that Kent is the most loyal friend Lear has and that the curse lands on the man who stayed with him through everything. A plague upon you murderers traitors all is grief striking at whoever stands closest.
+
+### I might have sav’d her:
+
+Lear says he might have saved her and that now she is gone forever. The words show guilt entering the grief because Lear believes he could have prevented her death. The library honors the guilt as part of grief because a father who wishes he had saved his daughter is carrying the weight of love that arrived too late. The library also names plainly that the man who chose her death was Edmund who gave the order which means the hanging was his choice and the officer's hands and not Lear's failure. I might have sav'd her is a father blaming himself for a death another man ordered.
+
+### Cordelia Cordelia stay a little:
+
+Lear calls her name twice and asks her to stay a little and asks what she is saying. The words show Lear talking to his dead daughter as if she might answer because he cannot stop the conversation. The library honors the talking because a person who speaks to someone who has just died is keeping the bond alive in the first raw minutes. The library also names that stay a little is the plea of every person at a deathbed who wants one more minute. Cordelia stay a little is a father asking his daughter for the time he never gave her.
+
+### Her voice was ever soft gentle and low:
+
+Lear says her voice was soft and gentle and low all her life and calls it an excellent thing in a woman. The words show Lear remembering her voice because sound is the first thing he misses. The library honors the memory because a father who remembers the sound of his daughter's voice is holding the most intimate part of her. The library also names that a soft voice is a gift in any person and that Cordelia's quiet voice was the voice that told him the truth in the first scene when her sisters shouted flattery. Her voice was ever soft gentle and low is a father hearing again the voice he once refused to hear.
+
+### Did I not fellow:
+
+Lear says he killed the man who was hanging her and the officer confirms that he did and Lear asks did I not fellow and says that once with his sword he would have made them all jump but that he is old now. The words show Lear reporting a killing because he struck down the man hanging his daughter. The library names the killing plainly as harm to a person's body because the man who was hanging Cordelia was a living person whom Lear killed. The library also names that the man was carrying out Edmund's order which means Edmund chose the hanging and the officer chose to obey and Lear in his terror chose to strike and the library cheers no part of the striking. Did I not fellow is a grieving father seeking a witness for what his hands did.
+
+### I am old now:
+
+Lear says he is old now and these same troubles spoil him. The words show Lear seeing his own body as it is because the strength of his youth is gone. The library honors the admission because an old man who speaks of his age plainly is facing his own fragility. The library also names that crosses means the troubles and griefs that have worn him down. I am old now is a father feeling every year in his body as he holds his daughter.
+
+### Mine eyes are not o’ the best:
+
+Lear asks who Kent is and says his eyes are not the best and that he will tell him straight. The words show Lear's sight failing because he cannot recognize his oldest friend. The library honors the struggle because a dying man who cannot see the faces around him is losing the most basic connection to the people who love him. The library also names that Kent has stood by him in disguise for the whole play and now stands before him undisguised and unseen. Mine eyes are not o' the best is a dying man unable to see his friend.
+
+### Are you not Kent:
+
+Lear calls it a dull sight and asks are you not Kent and Kent says he is the same and asks where Lear's servant Caius is. The words show recognition flickering because Lear knows the face and Kent tries to reveal that he was the servant all along. The library honors Kent's longing because a friend who wants to be known for his loyalty before the end is reaching for recognition. The library also names that the reunion arrives in the last minutes of Lear's life which shows how much time the banishment stole. Are you not Kent is a friendship of a lifetime meeting at the end.
+
+### He’s dead and rotten:
+
+Lear says Caius was a good fellow who would strike quickly and that he is dead and rotten and Kent says no he is the very man. The words show Lear's mind failing to connect Kent with Caius because he believes his servant died. The library honors Kent's patience because a friend who keeps gently repeating the truth to a dying man is choosing to be known even when the dying man cannot understand. The library also names the grief of being mourned while standing in the same room. He's dead and rotten is a friend hearing himself spoken of as dead.
+
+### That from your first of difference and decay have follow’d your sad steps:
+
+Kent says he is the man who followed Lear's sad steps from the first moment of his change and decline. The words reveal a whole life of loyalty because Kent stayed with Lear after being banished. The library honors the loyalty because a man who disguises himself to keep serving someone who threw him out is loving that person without any return. The library also names that Kent's steps followed Lear through the storm and the madness and the capture. Follow'd your sad steps is the quietest love story in the play.
+
+### You are welcome hither:
+
+Lear says you are welcome here. The words are Lear's last gift to Kent because they are a greeting from a king to a friend. The library honors the welcome because even a confused dying man who says you are welcome is opening his heart to the person before him. The library also names that Lear may not fully understand who Kent is which means the welcome is given to the friend's presence rather than to the friend's story. You are welcome hither is a dying man making room for a friend.
+
+### All’s cheerless dark and deadly:
+
+Kent says that all is cheerless and dark and deadly and that Lear's eldest daughters have destroyed themselves and are dead. The words deliver more death because Goneril and Regan are gone. The library names plainly that the play shows Goneril poisoning her sister Regan and then taking her own life which means two more people lost their lives in the same afternoon. The library also names that Lear's answer is barely a murmur because his mind is with Cordelia. All's cheerless dark and deadly is a friend naming the whole ruin of a family.
+
+### He knows not what he says:
+
+Albany says Lear does not know what he says and that it is useless to present themselves to him and Edgar agrees. The words show the watchers giving up on reaching Lear because his mind seems far away. The library names gently that a person whose mind is failing is a person whose words deserve listening because what Lear says about Cordelia's voice and the feather shows a heart fully present. The library also names that deciding a dying man knows not what he says can leave him alone in his last minutes. He knows not what he says is the watchers stepping back from a man who needs them close.
+
+### That’s but a trifle here:
+
+An officer announces that Edmund is dead and Albany says that is but a trifle here. The words dismiss Edmund's death because the grief for Cordelia fills the room. The library names plainly that Edmund chose to order Cordelia's hanging while commanding an army which means the library gives his choice no benefit of the doubt. The library also names that Edmund was a person whose death is a loss to the world even though he ordered harm and that calling any death a trifle can make it easier for people to accept death in general. That's but a trifle here is grief so large that another death disappears inside it.
+
+### What comfort to this great decay may come shall be applied:
+
+Albany announces that whatever comfort can be given to this great old man will be given and that he will return Lear's power to him while he lives and that friends will get their rewards and foes the cup of what they deserve. The words show Albany trying to set the world right because he offers Lear back his crown. The library honors the wish to comfort because a man who wants to return what was taken from Lear is acting from care. The library also names that the cup of their deservings is talk of punishment and that rewards and punishments cannot reach a father holding his dead daughter. What comfort may come shall be applied is a ruler offering a crown to a man who wants a breath.
+
+### And my poor fool is hang’d:
+
+Lear cries out that his poor fool is hanged. The words name the way Cordelia died because Lear says the word hanged plainly. The library names the hanging plainly as harm to her body because a man with power ordered her killed in a prison cell. The library also honors poor fool as a phrase of tender love because Lear uses the word his own jester was called for the daughter who loved him without flattery. My poor fool is hang'd is a father saying the worst thing aloud.
+
+### Why should a dog a horse a rat have life and thou no breath at all:
+
+Lear asks why a dog or a horse or a rat should have life and Cordelia no breath at all. The words question the whole order of things because the smallest animals breathe while his daughter does not. The library honors the question because a grieving person who asks why every other creature lives is feeling the unfairness of death in his whole body. The library also names that the question has no answer in the play which leaves the grief open. Why should a dog a horse a rat have life is every grieving person's question in one line.
+
+### Never never never never never:
+
+Lear says she will return no more and says never five times. The words are among the bleakest in the play because each never closes a door. The library honors the repetition because a father who says never five times is trying to make his mind accept what his heart refuses. The library also names that the five beats of the line could sound like a heartbeat slowing down which fits Lear's own body beginning to fail. Never never never never never is grief counting out the end.
+
+### Pray you undo this button:
+
+Lear asks someone to undo a button and then says thank you sir. The words are the title of this page because a dying king's last request is the smallest one in the play. The library honors the request because a man who cannot breathe and asks for his collar to be loosened is reaching for relief for his own body. The library also honors the thank you because a man in the deepest grief of his life thanks a stranger for a small kindness which shows courtesy surviving everything. Pray you undo this button thank you sir is the gentlest moment in an ending full of death.
+
+### Look on her look her lips look there look there:
+
+Lear says do you see this and asks everyone to look on her and her lips and look there and dies. The words are Lear's last because he dies looking at Cordelia's lips. The library honors the ending because a father who dies looking at his daughter is keeping his eyes on her to the very end. The library also names that the play leaves open whether Lear dies believing he sees her breathe which means his last moment could hold a burst of hope. Look there look there is a father dying with his eyes on his daughter.
+
+### Break heart I prythee break:
+
+Edgar thinks Lear is fainting and calls to him and Kent says break heart I pray you break. The words show Kent asking for his own heart to break because he cannot bear what he sees. The library honors the grief behind the words because a friend who wants his heart to break with his master's is showing how bonded they are. The library also names that Kent wants Lear's suffering to end which is the love of a friend who has watched too much pain. Break heart I prythee break is a friend's grief spoken as a plea.
+
+### Vex not his ghost O let him pass:
+
+Edgar asks Lear to look up and Kent tells him not to trouble Lear's spirit and to let him pass because Lear would hate anyone who stretched him out longer on the rack of this rough world. The words show Kent letting Lear go because he knows the old man has suffered enough. The library honors the letting go because a friend who stops calling a dying person back is giving him permission to rest. The library also names that the rack is an image of a torture device which shows how much pain Lear has carried. Vex not his ghost is a friend choosing his master's peace over his own wish to keep him.
+
+### He but usurp’d his life:
+
+Kent says the wonder is that Lear endured so long and that he held his life by stealing it. The words show Kent seeing Lear's last days as borrowed time because grief and storm and madness should have ended him sooner. The library honors the observation because a friend who marvels at how long a suffering person held on is honoring that person's strength. The library also names that usurp'd is the word for seizing a throne which turns Lear's long struggle to stay alive into a last act of a king. He but usurp'd his life is a friend amazed at how long love kept his master breathing.
+
+### My master calls me I must not say no:
+
+Albany asks Kent and Edgar to rule the realm together and Kent says he has a journey to go on shortly and that his master calls him and he must not say no. The words show Kent expecting to follow Lear into death because his whole life was bound to his master. The library honors the bond and also names plainly that the library wants Kent alive because a friend who has lost his master needs people around him who will help him carry the grief. The library also names that Albany offers Kent a place and a purpose which is a reason to stay. My master calls me is a loyal friend's grief and the library answers it with a wish for him to live.
+
+### Speak what we feel not what we ought to say:
+
+Edgar says the weight of this sad time must be obeyed and that they should speak what they feel and not what they ought to say. The words are the play's last lesson because the whole tragedy began when Lear demanded flattery and Cordelia refused to say what she ought. The library honors the line because a person who chooses to speak his feelings plainly instead of the expected words is choosing the deepest connection there is. The library also names that the line is the exact opposite of the love test in the first scene which means the play ends by answering its own beginning. Speak what we feel not what we ought to say is the pro-human heart of the whole play.
+
+### The oldest hath borne most:
+
+Edgar says the oldest has borne the most and that the young will never see so much or live so long. The words honor Lear's suffering because Edgar says no one else carried as much. The library honors the honoring because a young man who sees how much an old man bore is giving him the respect of being witnessed. The library also names that we that are young shall never see so much is a hope that the next generation will suffer less. The oldest hath borne most is the last word of respect over Lear's body.
+
+### From the farewell to the body:
+
+The full chain from the farewell to the body runs like this: an old king demanded that his daughters praise him in public for shares of his land and disowned the daughter who would not flatter him which means power fell to two daughters who shut him out in a storm and to a commander who captured the king and his loving daughter and secretly ordered an officer to hang her in her prison which means a woman's body was destroyed by a rope while a messenger ran too late to stop it and her father held her lifeless body and died of grief beside her. The play shows where the chain leads because Goneril and Regan and Edmund and Cordelia and Lear and Gloucester are all dead by the end and the kingdom is left to the grieving survivors. The library gives no benefit of the doubt to the commander who held the power of an army and chose a secret order to kill a captive. The pro-human answer is a world where a parent asks for plain love instead of public flattery and where no one with power can send a secret order to end a person's life without the people around him seeing it and speaking it aloud.
+
+### The inner monologue:
+
+*An invented inner monologue for Lear in the moment he asks for the button*
+
+Breathe. I can't breathe. Something at my throat. The button. Tight. So tight. Somebody. Somebody undo it. There. A hand. A kind hand. Thank you. Thank you sir. Who are you? It doesn't matter. Thank you. Cordelia. Look at her. Her lips. Are they. Look. Look at her lips. Did they move? They moved. I saw them move. Look there. Her voice was so soft. She said nothing that first day and I shouted at her and she said she loved me according to her bond and I didn't understand. I understand now. I understand. Look there. Look there. She's breathing. She's.
+
+### Keeping every need in view:
+
+The passage shows how a deathbed can hold the needs of every person in the room even when the dying person cannot see them all. Lear needed his daughter alive and a mirror and a feather and someone to howl with him and someone to loosen his collar and to be recognized and to look at Cordelia's face to the end and Kent needed to be known by his master and to stay alive after his master died and Edgar and Albany needed to grieve in their own ways and Cordelia needed to have lived and the kingdom needed rulers who would speak what they feel. When Edmund answered his ambition with a secret order the most basic need of all was destroyed which means loneliness entered through a prison cell where a woman died with no one to call for help. A pro-human deathbed would keep every need on the table by letting every grieving person howl or stand silent or weep as he chooses and by keeping every friend in reach of people who will help carry the loss.
+
+### A rehearsal with every person grieving together:
+
+*An invented rehearsal of the moment Lear enters with Cordelia in his arms*
+
+In this invented version Lear cries howl and Kent drops to his knees and howls with him and Edgar weeps aloud with his face in his hands and Albany sits on the floor beside them and says nothing and stays. In this invented rehearsal Lear looks around and sees that the men are not stone because each one is grieving in his own way and he lets Kent hold his shoulders while he holds Cordelia. Kent says I am Kent and I was Caius and Lear says I know you and I am glad you stayed. The rehearsal ends with the four men sitting on the floor together talking about Cordelia's soft voice and the day she said nothing and meant everything until the light fades.
+
+### The flourishing game at the Dover camp:
+
+An old father carries his hanged daughter into a hall of silent men and dies looking at her lips which means the passage can be played as a flourishing game where the goal is that Lear and Kent and Edgar and Albany keep food and a safe home and deep conversation. The opponents are the secret order that killed Cordelia and the grief that blurs Lear's sight and the despair that pulls Kent toward following his master.
+
+**The opening score:** Food and shelter score well in the camp. Deep conversation scores low because Cordelia is dead and Lear cannot recognize the friend beside him.
+
+**The play's first turn:** The opponent's tool is the silence of the watchers. Kent and Edgar answer by asking whether this is the end of the world which shows they are grieving too.
+
+**The play's second turn:** The opponent's tool is Lear's failing sight. Kent answers by telling him again and again who he is and Lear answers by saying you are welcome here.
+
+**The play's third turn:** The opponent's tool is the end of Lear's breath. A stranger answers by undoing the button and Lear answers with thank you sir which means kindness reaches him at the very end.
+
+**An invented turn:** In this invented turn the messenger running to the prison takes a shorter path. The invented answer is that he arrives in time and Cordelia walks out alive.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns after Lear's death as Kent's wish to follow his master. The invented answer is that Edgar sits with Kent through the night and asks him to tell every story of Lear he remembers.
+
+**A third invented turn:** In this invented turn the opponent tries the old habit of saying what one ought to say at a royal funeral. The invented answer is that Edgar stands at the funeral and speaks what he feels and invites everyone present to do the same.
+
+**The closing score:** In the play Edgar speaks the last lines and Kent says he has a journey to go on. The open need in the closing score belongs to every person who holds someone they love as that person's breath stops and who needs others to grieve beside them.
+
+### An evil genius and a speaker in a hospital family room:
+
+*An invented conversation in a hospital family room where an old man has just learned that his adult daughter died and he is screaming over and over*
+
+**The evil genius:** The old man's younger brother. "Pull yourself together. People can hear you down the hall. Men don't scream like that. Sit down and sign the forms so I can get you out of here. Crying won't bring her back."
+
+**The speaker:** The hospital chaplain. "Pull yourself together asks a father to hide the biggest grief of his life to make the hallway comfortable. Men don't scream like that tells him that his own sound of loss makes him less of a man. And crying won't bring her back treats his tears as a failed repair instead of the love that they are."
+
+**The evil genius:** "Listen you're smart. People are staring."
+
+**The speaker:** "Thank you and a smart person can see that people staring is a hallway problem and not a grief problem. Here's what I'm doing. I'm closing the door so he can scream as loud as he needs. The forms can wait until tomorrow because nobody needs his signature tonight. I'm calling the friend he named on his contact card so someone can sit with him at home tonight. And because he told me he doesn't know how he'll make it through the night he can call or text 988 for free at any hour and the 988 website explains when the line sends emergency help so he can read that first and know what to expect."
+
+**The evil genius:** After a long pause. "When my mom died my dad told me to stop crying at the wake. He sent me out to sit in the car by myself. I sat there for two hours. I was nine."
+
+**The speaker:** "A mother's wake and a father telling you to stop crying and two hours alone in a car at nine years old sounds so lonely and I'm sorry. You want to protect your brother from people staring at him and you stayed in this room with him when you could have left and those are real gifts. You could sit beside him and tell him about your mom and let yourself cry too."
+
+### Through Kent's side:
+
+Kent was an earl of Britain who told Lear the truth in the first scene when Lear disowned Cordelia and was banished on pain of death for it. The play shows that Kent disguised himself as a common servant and returned to serve the king who threw him out and followed him into the storm and stood guard over him in a hovel and carried him toward Dover when the elder daughters plotted against his life. At the end Kent wants nothing but to be recognized by his master and he stands in plain sight while Lear says his servant is dead and rotten. The library honors Kent's loyalty as one of the deepest loves in this library because a man who serves in disguise for the sake of someone who wronged him is giving love with no hope of reward. The play shows that Kent's last words point toward following his master and the library wants him alive because a friend who has given so much deserves to be held by others in his own grief.
+
+### A stone floor with Silas Marner:
+
+*An invented crossover where Silas Marner from Silas Marner kneels beside Lear on the stone floor in the minutes before the end*
+
+Silas Marner is an old weaver from another novel in this library who lost his hoard of gold and then found a golden-haired little girl asleep by his hearth and raised her as his own and when her wealthy birth father arrived to claim her years later she told him she could feel no father but one.
+
+Silas kneels beside Lear and looks at Cordelia's face and says softly "Tell her what she was to you." Lear looks at him with clouded eyes. "She said nothing. On the first day. Her sisters said everything and she said nothing." Silas nods slowly. "My Eppie never said much either. When the rich man asked for her she just held my hand and said she had one father. I knew from her hand." Lear asks whether his daughter loved him. Silas puts a rough hand on Lear's shoulder. "She crossed the sea back to you with an army to find you. She would not let you kneel to her and when you asked her pardon she said there was no cause. That's a daughter's love. You don't need words for it." Lear whispers that her voice was soft. Silas says "Then remember the voice. And look at her." Lear looks down at Cordelia's lips.
+
+### The same deathbed on a phone screen:
+
+The deathbed has a modern twin in an old father who learns that his estranged adult daughter has died and who sits in a parked car scrolling back through her old messages to him that he left unanswered for years and typing stay a little into a chat that will never show the word read again. He may hold the phone to his face as if it could carry her voice and then howl alone in the car with the windows up. The library names the screen version plainly because a phone can hold every word a daughter ever sent and also every silence a father kept which means grief and guilt arrive together in one glowing screen. The nearest better behavior is for the father to call someone who knew her and read her messages aloud to that person so that her words are heard by someone who loved her too. A person unsure what to say at a funeral or to the family of someone he hurt can rehearse with a chatbot several ways to speak what he feels and not what he ought to say.
+
+### The emotional family on the stone floor:
+
+*An invented scene among Lear's feelings in his last minute*
+
+Grief kneels beside Cordelia and cannot stop saying never. Guilt stands at Lear's shoulder repeating that he might have saved her and that he disowned her on the first day. Hope crouches by the feather and keeps insisting it moved. Rage has gone hoarse from cursing the room and sits slumped against the wall. Love holds Cordelia's hand and says the plan is to look at her face and to listen for the voice that was soft and gentle and low and to let a kind stranger undo the button and to thank him and to keep his eyes on her lips until the very end. Guilt says he does not deserve to look at her. Love says she told him there was no cause in the camp at Dover and that he is allowed to look. Hope whispers look there and Love says yes look there.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees Lear enter with Cordelia in his arms might predict that he will not survive the scene. A reader who hears Kent ask for recognition might predict a reunion that arrives too late.
+
+**An alternative route:** In a gentler invented branch the messenger reaches the prison in time and Cordelia walks into the hall beside her father and Kent reveals himself and the three of them sit together and talk.
+
+**What really happens:** Lear enters with Cordelia dead in his arms and howls and calls the watchers men of stone and says she is gone forever and asks for a mirror to test her breath and holds a feather to her lips and believes it stirs and says that her life would redeem all his sorrows and pushes Kent away and curses everyone as murderers and says he might have saved her and asks Cordelia to stay a little and remembers her soft voice and says he killed the man hanging her and says he is old now and fails to see Kent clearly and says his servant Caius is dead and rotten and welcomes Kent and hears that his elder daughters are dead and Albany says he knows not what he says and calls Edmund's death a trifle and offers to return his power and Lear cries that his poor fool is hanged and asks why a dog or horse or rat should live and she should not and says never five times and asks for a button to be undone and thanks the stranger and tells everyone to look at her lips and dies and Kent asks his own heart to break and asks the others to let him pass and says he has a journey to go on and Edgar says to speak what we feel and not what we ought to say.
+
+**Comparing the energies:** The gentle branch is quiet and warm and full of voices because a daughter alive in the hall would let a father and a friend speak to her face. The real route is raw and howling and then suddenly small and courteous because an old father lost everything and thanked a stranger even then for a button and died with his eyes on the face of the daughter who loved him plainly.
+
+### An open collar:
+
+Long after that afternoon the camp near Dover is gone and the hall is empty. I picture an old man's collar lying open at the throat where a stranger's kind fingers undid the button and beside it a small grey feather that once seemed to stir.
+
+Source: King Lear by William Shakespeare act 5 scene 3 from Project Gutenberg ebook 1532 at https://www.gutenberg.org/ebooks/1532 with a local copy in [the source texts folder](../source-texts/king-lear.txt).
 
 
 ---
@@ -64256,6 +65919,413 @@ In Louisa May Alcott's Little Women (1868), the four March sisters, Meg, Jo, Bet
 **Prediction and alternative route:** A reader might predict that Meg would stay home in tears, and instead the family rescues the evening with ribbons and kisses and the girls go to the party. An alternative route would have Jo ask before heating the tongs, "I've never done curls before, so what if we try one strand first?", which might have saved the hair and still given them a laugh. What really happened is that Meg went with frizzled bangs and tight shoes, sprained her ankle in those shoes during the evening, and Jo, hiding her scorched dress, slipped behind a curtain and met the shy boy next door, Laurie, which began one of the warmest friendships in the book.
 
 Source: Louisa May Alcott, Little Women (1868), Chapter 3, "The Laurence Boy," Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with a local copy in [the source texts folder](../source-texts/little-women.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-women-homesick-for-you-even-in-heaven.md
+
+# Homesick for you even in heaven
+
+**Emotional energy:** Sun-warmed and salt-quiet and aching without end because two sisters lie on the rocks by the sea with the younger one's head in the elder's lap and the younger looks up tenderly and says she is glad her sister finally knows that she is dying and comforts the strong one who cannot cry and says her one fear is being homesick for her family even in heaven while a small gray sand bird hops close to keep her company.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to the last conversations people have when time is running out which means the deathbed words and the confessions and the refusals and the pleas that rise when a person knows that someone she loves will soon be gone. Beth March has known for months that she will not get well and has carried the secret alone which means the afternoon she finally tells Jo on a sunny beach is both a relief and the beginning of the deepest grief Jo will ever know. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Beth's calm and Jo's refusal to accept as equally valid responses and names plainly how Beth's illness began when she went alone to nurse a poor family's sick baby.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Louisa May Alcott's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with little-women.
+
+1. [The passage](#the-passage)
+2. [Jo thought she was asleep she lay so still](#jo-thought-she-was-asleep-she-lay-so-still)
+3. [Too feeble to hold even the rosy little shells](#too-feeble-to-hold-even-the-rosy-little-shells)
+4. [Her arms instinctively tightened their hold upon the dearest treasure she possessed](#her-arms-instinctively-tightened-their-hold-upon-the-dearest-treasure-she-possessed)
+5. [Jo dear I'm glad you know it](#jo-dear-im-glad-you-know-it)
+6. [Not even tears for when most deeply moved Jo did not cry](#not-even-tears-for-when-most-deeply-moved-jo-did-not-cry)
+7. [She was the weaker then and Beth tried to comfort and sustain her](#she-was-the-weaker-then-and-beth-tried-to-comfort-and-sustain-her)
+8. [I've known it for a good while dear](#ive-known-it-for-a-good-while-dear)
+9. [Refusing to see or say that it was best](#refusing-to-see-or-say-that-it-was-best)
+10. [I gave up hoping then but I didn't like to own it](#i-gave-up-hoping-then-but-i-didnt-like-to-own-it)
+11. [It was hard to feel that I could never be like you](#it-was-hard-to-feel-that-i-could-never-be-like-you)
+12. [How could you shut me out bear it all alone](#how-could-you-shut-me-out-bear-it-all-alone)
+13. [It would have been selfish to frighten you all](#it-would-have-been-selfish-to-frighten-you-all)
+14. [And I thought you loved him Beth and I went away because I couldn't](#and-i-thought-you-loved-him-beth-and-i-went-away-because-i-couldnt)
+15. [Lovelornity](#lovelornity)
+16. [He could never be anything to me but my brother](#he-could-never-be-anything-to-me-but-my-brother)
+17. [It's like the tide Jo when it turns it goes slowly but it can't be stopped](#its-like-the-tide-jo-when-it-turns-it-goes-slowly-but-it-cant-be-stopped)
+18. [Nineteen is too young Beth I can't let you go](#nineteen-is-too-young-beth-i-cant-let-you-go)
+19. [She could not say I'm glad to go for life was very sweet for her](#she-could-not-say-im-glad-to-go-for-life-was-very-sweet-for-her)
+20. [You'll tell them this when we go home](#youll-tell-them-this-when-we-go-home)
+21. [The people who love best are often blindest to such things](#the-people-who-love-best-are-often-blindest-to-such-things)
+22. [You must stand by Father and Mother won't you Jo](#you-must-stand-by-father-and-mother-wont-you-jo)
+23. [I'm not like the rest of you](#im-not-like-the-rest-of-you)
+24. [The hard part now is the leaving you all](#the-hard-part-now-is-the-leaving-you-all)
+25. [Homesick for you even in heaven](#homesick-for-you-even-in-heaven-1)
+26. [A little gray-coated sand bird came tripping over the beach](#a-little-gray-coated-sand-bird-came-tripping-over-the-beach)
+27. [You are the gull Jo strong and wild](#you-are-the-gull-jo-strong-and-wild)
+28. [No matter how high she flies she never will forget home](#no-matter-how-high-she-flies-she-never-will-forget-home)
+29. [From the farewell to the body](#from-the-farewell-to-the-body)
+30. [The inner monologue](#the-inner-monologue)
+31. [Keeping every need in view](#keeping-every-need-in-view)
+32. [A rehearsal in the autumn](#a-rehearsal-in-the-autumn)
+33. [The flourishing game by the sea](#the-flourishing-game-by-the-sea)
+34. [An evil genius and a speaker in a hospital family lounge](#an-evil-genius-and-a-speaker-in-a-hospital-family-lounge)
+35. [Through Jo's side](#through-jos-side)
+36. [A bench by the shore with the Skin Horse](#a-bench-by-the-shore-with-the-skin-horse)
+37. [The same beach on a phone screen](#the-same-beach-on-a-phone-screen)
+38. [The emotional family on the rocks](#the-emotional-family-on-the-rocks)
+39. [Prediction and alternative route](#prediction-and-alternative-route)
+40. [Rosy shells on a windowsill](#rosy-shells-on-a-windowsill)
+
+---
+
+## The passage:
+
+**Louisa May Alcott · *Little Women* · Part Second Chapter XXXVI Beth's Secret · A quiet beach by the sea**
+
+Beth March is the shy and gentle third of four sisters who loves music and her dolls and her home above everything. Years earlier she caught scarlet fever while bringing food and care to a poor German family named Hummel whose baby died in her lap and the illness left her heart and body weak. Now nineteen she has grown thinner and quieter. Her sister Jo has just returned from New York and noticed a strange transparent look in Beth's face. Jo has spent her savings to take Beth to the seashore for the fresh air. Jo once worried that Beth was secretly in love with their friend Laurie.
+
+[Read lines 15853–15990 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-women.txt#L15853-L15990) · [Project Gutenberg 514](https://www.gutenberg.org/ebooks/514)
+
+> One day Beth told her. Jo thought she was asleep, she lay so still, and
+> putting down her book, sat looking at her with wistful eyes, trying to
+> see signs of hope in the faint color on Beth’s cheeks. But she could
+> not find enough to satisfy her, for the cheeks were very thin, and the
+> hands seemed too feeble to hold even the rosy little shells they had
+> been collecting. It came to her then more bitterly than ever that Beth
+> was slowly drifting away from her, and her arms instinctively tightened
+> their hold upon the dearest treasure she possessed. For a minute her
+> eyes were too dim for seeing, and when they cleared, Beth was looking
+> up at her so tenderly that there was hardly any need for her to say,
+> “Jo, dear, I’m glad you know it. I’ve tried to tell you, but I
+> couldn’t.”
+>
+> There was no answer except her sister’s cheek against her own, not even
+> tears, for when most deeply moved, Jo did not cry. She was the weaker
+> then, and Beth tried to comfort and sustain her, with her arms about
+> her and the soothing words she whispered in her ear.
+>
+> “I’ve known it for a good while, dear, and now I’m used to it, it isn’t
+> hard to think of or to bear. Try to see it so and don’t be troubled
+> about me, because it’s best, indeed it is.”
+>
+> “Is this what made you so unhappy in the autumn, Beth? You did not feel
+> it then, and keep it to yourself so long, did you?” asked Jo, refusing
+> to see or say that it was best, but glad to know that Laurie had no
+> part in Beth’s trouble.
+>
+> “Yes, I gave up hoping then, but I didn’t like to own it. I tried to
+> think it was a sick fancy, and would not let it trouble anyone. But
+> when I saw you all so well and strong and full of happy plans, it was
+> hard to feel that I could never be like you, and then I was miserable,
+> Jo.”
+>
+> “Oh, Beth, and you didn’t tell me, didn’t let me comfort and help you?
+> How could you shut me out, bear it all alone?”
+>
+> Jo’s voice was full of tender reproach, and her heart ached to think of
+> the solitary struggle that must have gone on while Beth learned to say
+> goodbye to health, love, and life, and take up her cross so cheerfully.
+>
+> “Perhaps it was wrong, but I tried to do right. I wasn’t sure, no one
+> said anything, and I hoped I was mistaken. It would have been selfish
+> to frighten you all when Marmee was so anxious about Meg, and Amy away,
+> and you so happy with Laurie—at least I thought so then.”
+>
+> “And I thought you loved him, Beth, and I went away because I
+> couldn’t,” cried Jo, glad to say all the truth.
+>
+> Beth looked so amazed at the idea that Jo smiled in spite of her pain,
+> and added softly, “Then you didn’t, dearie? I was afraid it was so, and
+> imagined your poor little heart full of lovelornity all that while.”
+>
+> “Why, Jo, how could I, when he was so fond of you?” asked Beth, as
+> innocently as a child. “I do love him dearly. He is so good to me, how
+> can I help It? But he could never be anything to me but my brother. I
+> hope he truly will be, sometime.”
+>
+> “Not through me,” said Jo decidedly. “Amy is left for him, and they
+> would suit excellently, but I have no heart for such things, now. I
+> don’t care what becomes of anybody but you, Beth. You must get well.”
+>
+> “I want to, oh, so much! I try, but every day I lose a little, and feel
+> more sure that I shall never gain it back. It’s like the tide, Jo, when
+> it turns, it goes slowly, but it can’t be stopped.”
+>
+> “It shall be stopped, your tide must not turn so soon, nineteen is too
+> young, Beth. I can’t let you go. I’ll work and pray and fight against
+> it. I’ll keep you in spite of everything. There must be ways, it can’t
+> be too late. God won’t be so cruel as to take you from me,” cried poor
+> Jo rebelliously, for her spirit was far less piously submissive than
+> Beth’s.
+>
+> Simple, sincere people seldom speak much of their piety. It shows
+> itself in acts rather than in words, and has more influence than
+> homilies or protestations. Beth could not reason upon or explain the
+> faith that gave her courage and patience to give up life, and
+> cheerfully wait for death. Like a confiding child, she asked no
+> questions, but left everything to God and nature, Father and Mother of
+> us all, feeling sure that they, and they only, could teach and
+> strengthen heart and spirit for this life and the life to come. She did
+> not rebuke Jo with saintly speeches, only loved her better for her
+> passionate affection, and clung more closely to the dear human love,
+> from which our Father never means us to be weaned, but through which He
+> draws us closer to Himself. She could not say, “I’m glad to go,” for
+> life was very sweet for her. She could only sob out, “I try to be
+> willing,” while she held fast to Jo, as the first bitter wave of this
+> great sorrow broke over them together.
+>
+> By and by Beth said, with recovered serenity, “You’ll tell them this
+> when we go home?”
+>
+> “I think they will see it without words,” sighed Jo, for now it seemed
+> to her that Beth changed every day.
+>
+> “Perhaps not. I’ve heard that the people who love best are often
+> blindest to such things. If they don’t see it, you will tell them for
+> me. I don’t want any secrets, and it’s kinder to prepare them. Meg has
+> John and the babies to comfort her, but you must stand by Father and
+> Mother, won’t you Jo?”
+>
+> “If I can. But, Beth, I don’t give up yet. I’m going to believe that it
+> is a sick fancy, and not let you think it’s true.” said Jo, trying to
+> speak cheerfully.
+>
+> Beth lay a minute thinking, and then said in her quiet way, “I don’t
+> know how to express myself, and shouldn’t try to anyone but you,
+> because I can’t speak out except to my Jo. I only mean to say that I
+> have a feeling that it never was intended I should live long. I’m not
+> like the rest of you. I never made any plans about what I’d do when I
+> grew up. I never thought of being married, as you all did. I couldn’t
+> seem to imagine myself anything but stupid little Beth, trotting about
+> at home, of no use anywhere but there. I never wanted to go away, and
+> the hard part now is the leaving you all. I’m not afraid, but it seems
+> as if I should be homesick for you even in heaven.”
+>
+> Jo could not speak, and for several minutes there was no sound but the
+> sigh of the wind and the lapping of the tide. A white-winged gull flew
+> by, with the flash of sunshine on its silvery breast. Beth watched it
+> till it vanished, and her eyes were full of sadness. A little
+> gray-coated sand bird came tripping over the beach ‘peeping’ softly to
+> itself, as if enjoying the sun and sea. It came quite close to Beth,
+> and looked at her with a friendly eye and sat upon a warm stone,
+> dressing its wet feathers, quite at home. Beth smiled and felt
+> comforted, for the tiny thing seemed to offer its small friendship and
+> remind her that a pleasant world was still to be enjoyed.
+>
+> “Dear little bird! See, Jo, how tame it is. I like peeps better than
+> the gulls. They are not so wild and handsome, but they seem happy,
+> confiding little things. I used to call them my birds last summer, and
+> Mother said they reminded her of me—busy, quaker-colored creatures,
+> always near the shore, and always chirping that contented little song
+> of theirs. You are the gull, Jo, strong and wild, fond of the storm and
+> the wind, flying far out to sea, and happy all alone. Meg is the
+> turtledove, and Amy is like the lark she writes about, trying to get up
+> among the clouds, but always dropping down into its nest again. Dear
+> little girl! She’s so ambitious, but her heart is good and tender, and
+> no matter how high she flies, she never will forget home. I hope I
+> shall see her again, but she seems so far away.”
+
+### Jo thought she was asleep she lay so still:
+
+One day Beth tells her and Jo thinks she is asleep because she lies so motionless and Jo puts down her book and looks at her with wistful eyes searching for signs of hope in the faint color of her cheeks. The words show Jo watching her sister closely because she is looking for any reason to believe Beth is improving. The library honors the watching because a person who studies a loved one's face for signs of health is carrying fear and love in the same gaze. The library also names that searching for hope in a pale cheek is a vigil many families keep beside the people they love. Lying so motionless is a sister's quiet that Jo reads as sleep and fears as something else.
+
+### Too feeble to hold even the rosy little shells:
+
+Jo sees that Beth's cheeks are very thin and her hands seem too feeble to hold even the rosy little shells they collected. The words show illness in the smallest details because the shells are slipping from weak fingers. The library honors the shells because two sisters collecting tiny pink shells on a beach are making memories out of the simplest treasures. The library also names that a hand too weak to hold a shell is a body losing strength day by day. Too feeble to hold the shells is the moment Jo's fear finds its proof.
+
+### Her arms instinctively tightened their hold upon the dearest treasure she possessed:
+
+It comes to Jo more bitterly than ever that Beth is drifting away and her arms tighten instinctively around the dearest treasure she possesses. The words show Jo's body trying to hold her sister back because her arms act before her mind. The library honors the tightening because a person who grips someone she loves at the moment she realizes they are leaving is showing that love wants to hold on. The library also names that dearest treasure is the right word because Beth is the person Jo would give anything to keep. Tightening her hold is love trying to anchor someone against the tide.
+
+### Jo dear I'm glad you know it:
+
+When Jo's eyes clear Beth is looking up at her so tenderly that there is barely any need to say Jo dear I'm glad you know it and that she has tried to tell her but couldn't. The words show Beth's relief because she has finally been seen. The library honors the relief because a person who has carried a secret of her own dying alone feels lighter the moment someone she loves knows. The library also names that Beth tried to tell and could not which shows how heavy such words are to speak. I'm glad you know it is a sister's burden finally shared.
+
+### Not even tears for when most deeply moved Jo did not cry:
+
+There is no answer except Jo's cheek against Beth's and not even tears because when she is most deeply moved Jo does not cry. The words show Jo's grief going silent because her deepest feelings make her quiet instead of weeping. The library honors Jo's dry eyes as a fully valid response because a person who cannot cry at the worst news of her life is feeling with her whole being in her own way which means tears are never the measure of love. The library also names that her cheek against Beth's is the answer because touch says what words cannot. Not even tears is a sister grieving in the silent way her heart knows.
+
+### She was the weaker then and Beth tried to comfort and sustain her:
+
+Jo is the weaker in that moment and Beth comforts and sustains her with her arms around her and soothing words whispered in her ear. The words show the dying sister comforting the healthy one because Beth's calm holds Jo's grief. The library honors the reversal because a person who is dying and reaches all the same to comfort the one who will be left behind is giving love at the end of her strength. The library also names that strength in this moment belongs to the quieter sister. The weaker then is the strong sister held by the gentle one.
+
+### I've known it for a good while dear:
+
+Beth says she has known it for a good while and that now she is used to it it isn't heavy to think of or to bear and asks Jo to see it so and not be troubled because it is best. The words show Beth's acceptance because she has made a kind of peace. The library honors her acceptance as her own way of facing death because a person who has lived with knowledge for months may reach a calm that others have not yet reached. The library also names that asking Jo to see it so cannot make Jo feel it so because each person's grief moves at its own pace. Known it for a good while is a peace Beth reached alone that Jo has just begun to face.
+
+### Refusing to see or say that it was best:
+
+Jo asks whether this is what made Beth unhappy in the autumn and refuses to see or say that it is best but is glad Laurie had no part in Beth's trouble. The words show Jo refusing her sister's acceptance because she will not call death good. The library honors the refusal as a fully valid response because a person who will not accept that losing someone she loves is best is protesting a loss that deserves protest. The library also names that both sisters' responses are true at once because acceptance and refusal can live side by side in a family. Refusing to see or say that it was best is love fighting for life.
+
+### I gave up hoping then but I didn't like to own it:
+
+Beth says she gave up hoping in the autumn but did not like to admit it and tried to think it was a sick fancy and would not let it trouble anyone. The words reveal Beth's long solitary struggle because she hid her fear for months. The library honors her wish to spare others because a person who does not want to frighten her family is acting from love. The library also names gently that hiding her fear meant she faced it alone through many nights which is a heavy price for kindness. Giving up hoping but not owning it is a young woman protecting everyone but herself.
+
+### It was hard to feel that I could never be like you:
+
+Beth says that when she saw everyone well and strong and full of happy plans it was painful to feel that she could never be like them and that she was miserable. The words show Beth's private sorrow because she watched her sisters' futures she would never have. The library honors the misery because a person who sees others making plans she will never make is feeling a grief for her own lost life. The library also names that Beth's sorrow was real even though she rarely showed it. Never being like you is the loneliness of a sister watching futures she cannot share.
+
+### How could you shut me out bear it all alone:
+
+Jo asks with tender reproach why Beth didn't let her comfort and help and how she could shut her out and bear it all alone and Jo's heart aches for the solitary struggle Beth went through while learning to say goodbye to health and love and life. The words show Jo's grief at being kept from helping because she wanted to share the burden. The library honors the reproach because a person who learns that someone she loves suffered alone feels the pain of every night she could have been there. The library also names that bearing it all alone is the deepest loneliness a dying person can carry. How could you shut me out is a sister grieving the comfort she was never allowed to give.
+
+### It would have been selfish to frighten you all:
+
+Beth says perhaps it was wrong but she tried to do right and was not sure and nobody said anything and it would have been selfish to frighten everyone when Marmee was anxious about Meg and Amy was away and Jo seemed so happy with Laurie. The words show Beth calling her own need selfish because she put everyone else first. The library names gently that telling family about one's own dying is never selfish because loved ones want the chance to comfort and help. The library also honors Beth's care for her mother and sisters because she was watching their burdens closely. Selfish to frighten you all is a gentle heart calling her own need a burden.
+
+### And I thought you loved him Beth and I went away because I couldn't:
+
+Jo cries that she thought Beth loved Laurie and that she went away because she couldn't love him herself and is glad to say the whole truth. The words show Jo confessing her own secret because the moment of truth invites more truth. The library honors the confession because sisters who tell each other everything at the end are clearing away the misunderstandings that kept them apart. The library also names that Jo left home partly to make room for a love she imagined Beth held which shows how much she loved her sister. I went away because I couldn't is a sister's sacrifice revealed as a mistake.
+
+### Lovelornity:
+
+Beth looks so amazed that Jo smiles in spite of her pain and says she had imagined Beth's poor little heart full of lovelornity all that while. The words carry gentle comedy because Jo invents a word in the middle of grief. The library laughs tenderly with lovelornity because Jo the writer makes up a word for lovesickness even on the worst day of her life. The library also honors the smile because a moment of laughter in the middle of sorrow is one of the gifts sisters give each other. Lovelornity is a writer's joke breaking through tears.
+
+### He could never be anything to me but my brother:
+
+Beth says how could she when Laurie was so fond of Jo and that she loves him dearly but he could never be anything but her brother and she hopes he truly will be someday. The words show Beth's clear heart because she loves Laurie as family. The library honors her clarity because a person who knows exactly the kind of love she feels is speaking from a settled heart. The library also names that her hope that Laurie will be her brother someday foreshadows his marriage to Amy which Beth seems to sense. My brother is a love Beth names precisely and without confusion.
+
+### It's like the tide Jo when it turns it goes slowly but it can't be stopped:
+
+Beth says she wants to get well so much and tries but loses a little every day and feels more sure she shall never gain it back and that it is like the tide which goes slowly once it turns but cannot be stopped. The words picture her dying as the sea because the tide they are sitting beside turns into her image. The library honors the image because a person who finds a picture for her own death in the water at her feet is facing it with clear eyes. The library also names the sorrow in I want to oh so much because Beth wants to live and is losing ground she cannot regain. It's like the tide is a dying woman reading her own body in the sea.
+
+### Nineteen is too young Beth I can't let you go:
+
+Jo cries that the tide shall be stopped and must not turn so soon because nineteen is too young and that she cannot let Beth go and will work and pray and fight and keep her in spite of everything and that God would not be so cruel. The words show Jo's rebellion because she will not surrender her sister without a fight. The library honors the rebellion as a fully valid response because a person who vows to fight for someone she loves is showing love at its fiercest. The library also names that the narrator calls Jo far less submissive than Beth and that neither sister's way is more right than the other. I can't let you go is love refusing to make peace with loss.
+
+### She could not say I'm glad to go for life was very sweet for her:
+
+The narrator says Beth cannot say she is glad to go because life is very sweet for her and she can do no more than sob out I try to be willing while holding fast to Jo as the first wave of this great sorrow breaks over them both. The words show that Beth's calm is not the whole truth because she loves her life and does not want to leave it. The library honors the honesty of I try to be willing because a person who admits she is trying and not yet able is speaking the truth of her heart. The library also names that the two sisters finally weep together in the first wave of grief. I try to be willing is the truest sentence a dying person can say.
+
+### You'll tell them this when we go home:
+
+By and by Beth asks Jo to tell the family when they go home and Jo sighs that they will see it without words because Beth seems to change every day. The words show Beth asking Jo to carry the news because she cannot bear to say it to everyone. The library honors the request because a dying person who asks one trusted person to share the news is protecting herself from repeating the hardest words again and again. The library also names that Jo is being asked to carry a heavy message which is a burden and a trust. You'll tell them this is a sister handing the hardest words to the one she trusts most.
+
+### The people who love best are often blindest to such things:
+
+Beth says she has heard that the people who love best are often blindest to such things and that if her parents do not see it Jo must tell them because she does not want any secrets and it is kinder to prepare them. The words show Beth's insight because love can keep people from seeing what they fear. The library honors the insight because a person who notices that her loving parents may not see her decline is understanding how hope blinds. The library also names that I don't want any secrets marks Beth's change from hiding to telling. The people who love best are blindest is a dying daughter forgiving her parents for not noticing.
+
+### You must stand by Father and Mother won't you Jo:
+
+Beth says Meg has her husband John and the babies to comfort her but Jo must stand by Father and Mother. The words show Beth arranging comfort for her family because she is thinking about who will help them after she is gone. The library honors the arrangement because a dying person who plans who will care for those left behind is giving love beyond her own life. The library also names that Beth asks Jo to hold their parents which places a heavy and loving duty on the sister who cannot cry. Stand by Father and Mother is Beth handing her family into Jo's strong arms.
+
+### I'm not like the rest of you:
+
+Beth says she has a feeling it was never intended that she should live long and that she is not like the rest of them because she never made plans about what she would do when she grew up and never thought of being married and could not imagine herself as anything but stupid little Beth trotting about at home. The words show Beth explaining herself because she has felt different her whole life from her ambitious sisters. The library honors her self-understanding and also names gently that calling herself stupid little Beth is a cruel word she uses about a person who loved and served everyone around her. The library also names that a life lived at home caring for others is a full life and never a small one. I'm not like the rest of you is a quiet sister describing a life she chose and loved.
+
+### The hard part now is the leaving you all:
+
+Beth says she never wanted to go away and the painful part now is leaving them all and that she is not afraid but feels she will be homesick for them even in heaven. The words are the heart of the passage because Beth's one sorrow is leaving the people she loves. The library honors the sorrow because a person facing death who fears nothing but the loss of her family's company is showing that connection was the center of her life. The library also names that being homesick in heaven is the most tender picture of love outlasting death. The leaving you all is a sister's grief for everyone she must leave behind.
+
+### Homesick for you even in heaven:
+
+Beth says it seems she will be homesick for them even in heaven. The words are the title of this page because they show that even paradise cannot replace her family for her. The library honors the picture because a person who imagines missing her family from heaven is saying that her greatest joy has been the people around her. The library also names that homesickness in heaven means love that does not end when life does. Homesick for you even in heaven is the most loving fear a dying person could have.
+
+### A little gray-coated sand bird came tripping over the beach:
+
+Jo cannot speak and for several minutes there is nothing but the wind and the tide and a white gull flies by and then a little gray sand bird trips over the beach peeping softly and hops close to Beth and looks at her with a friendly eye and sits on a warm stone dressing its feathers and Beth smiles and feels comforted. The words show nature offering company because a tiny bird stays near when words run out. The library honors the bird because a small creature that settles beside a grieving person gives a kind of friendship that asks nothing. The library also names that the bird reminds Beth that a pleasant world waits to be enjoyed which means comfort can arrive in the smallest forms. A little gray sand bird is a tiny visitor keeping two sisters company in silence.
+
+### You are the gull Jo strong and wild:
+
+Beth says she likes the peeps better than the gulls because they seem happy and confiding and that Mother said they reminded her of Beth but that Jo is the gull strong and wild and fond of storm and wind and flying far out to sea and happy all alone. The words show Beth seeing each sister as a bird because she knows them all deeply. The library honors the portraits because a person who can name each of her sisters with such love is showing how closely she has watched them. The library also names gently that happy all alone may not be true of Jo because Jo will soon feel deeply lonely after Beth is gone. You are the gull is a dying sister blessing her wild sister's flight.
+
+### No matter how high she flies she never will forget home:
+
+Beth says Meg is the turtledove and Amy is the lark trying to climb among the clouds and dropping back into its nest every time and that Amy is ambitious but her heart is good and no matter how high she flies she will never forget home and that Beth hopes to see her again but she seems so far away. The words show Beth's love reaching across the ocean because Amy is in Europe. The library honors the longing because a dying sister who hopes to see her faraway sister once more is feeling the distance in her body. The library also names that Beth's faith that Amy will never forget home is a gift to Amy that she may not hear for months. She seems so far away is a dying sister reaching for the one who is not there.
+
+### From the farewell to the body:
+
+The full chain from the farewell to the body runs like this: a gentle young woman visits a poor immigrant family again and again while her mother and older sisters are busy and brings them food and care and catches scarlet fever from their sick baby who dies in her lap and the illness leaves her heart and body weak for years until at nineteen she knows she is dying which means a woman's kindness to a family living in poverty cost her her health and her life. The library names plainly that the Hummel family lived in poverty that left their baby without the food and warmth and medicine that might have prevented illness and that the people with money in their town left that family to depend on a young woman's visits. The library also names that Beth went alone because her sisters each found reasons not to go which shows how one caregiver can carry the whole risk. The pro-human answer is a town where every poor family has food and warmth and a doctor and where no single caregiver must walk into danger alone.
+
+### The inner monologue:
+
+*An invented inner monologue for Beth as she decides to tell Jo*
+
+She's looking at me. She thinks I'm asleep. She's searching my cheeks for color. I can feel it. There isn't any. I know there isn't. Tell her. You've tried a dozen times. In the attic. On the porch. In the dark after she blew out the candle. The words wouldn't leave my mouth. Open your eyes. Look at her. There. She knows. She knows already. I can see it in her face. Oh I'm so glad. I'm so glad she knows. Say it now. Jo dear I'm glad you know it. Hold her. She can't cry. She never cries when it's the worst. Whisper to her. Tell her it's all right. It's not all right. It's not. I want to stay. I want to play the piano for Father and sew for the babies and see Amy walk through the door. But tell her you're used to it. Tell her it's best. She won't believe it. Good. She shouldn't. Look. A little bird. Hello little peep. Stay a while. Stay with us.
+
+### Keeping every need in view:
+
+The passage shows how a dying person and the people who love her each carry different needs that can be honored together. Beth needed to be known and to stop carrying her secret alone and to be comforted and to plan comfort for her family and to keep enjoying the small sweet things of life and Jo needed to fight and to refuse and to be allowed her own way of grieving and to know the whole truth and their parents needed to be prepared and Amy needed to know before it was too late. When Beth answered her fear by hiding it for months her need to be held went unmet which means loneliness entered through the space where telling should have been. A pro-human family would keep every need on the table the whole time by asking gently and often how each person is truly feeling and by letting a dying person speak of her dying without being hushed.
+
+### A rehearsal in the autumn:
+
+*An invented rehearsal of the autumn day when Beth first gave up hoping*
+
+In this invented version Beth sits at the piano and stops playing in the middle of a hymn. Marmee looks up from her sewing. Beth says plainly that she does not think she is getting better and that she is frightened. Marmee sets down the sewing and kneels beside the piano bench and holds her. In this invented rehearsal Marmee says she will write to Jo and Amy and that the whole family will take turns sitting with Beth so that she is never alone with the fear. The rehearsal ends with Beth playing the rest of the hymn with her mother's hand resting on her shoulder.
+
+### The flourishing game by the sea:
+
+A dying young woman finally tells her sister her secret on a quiet beach which means the passage can be played as a flourishing game where the goal is that Beth and Jo and their family keep food and a safe home and deep conversation through Beth's last months. The opponents are the illness and the secret and the fear of frightening others.
+
+**The opening score:** Food and shelter score well for the family. Deep conversation about Beth's illness scores near zero because Beth has hidden her knowledge for months.
+
+**The book's first turn:** The opponent's tool is the secret. Jo answers by noticing the change in Beth's face and taking her to the sea.
+
+**The book's second turn:** The opponent's tool is the silence between them. Beth answers by telling Jo she is glad she knows and Jo answers by holding her which means deep conversation leaps from near zero to the closest bond the sisters have ever had.
+
+**The book's third turn:** The opponent's tool is the fear of telling the family. Beth answers by asking Jo to tell them and by naming her one fear of being homesick in heaven which means the family will be prepared and the secret ends.
+
+**An invented turn:** In this invented turn Jo writes to Amy that night and tells her plainly that Beth is dying. The invented answer is that Amy reads the letter and wishes to sail home and the family must decide together whether she can.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Jo's anger at God and the world. The invented answer is that Jo writes her anger into a story and reads it aloud to Beth who says it is the best thing Jo ever wrote.
+
+**A third invented turn:** In this invented turn the opponent tries Beth's loneliness during long nights. The invented answer is that the family takes turns sleeping in the chair beside her bed so she never wakes alone.
+
+**The closing score:** In the book Beth dies peacefully in spring with her family around her and Jo writes a poem for her and grows into a deeper woman. The open need in the closing score belongs to every person who carries the knowledge of their own dying alone for months because they do not want to frighten anyone.
+
+### An evil genius and a speaker in a hospital family lounge:
+
+*An invented conversation in a hospital family lounge where a woman in her twenties has just been told that her illness is terminal and her sister is on the way*
+
+**The evil genius:** The woman's aunt. "Don't tell your sister yet. She's got her wedding in two months. Stay positive. Negative thoughts make illness worse. Just say the doctor said you're improving. Post something happy online so people don't worry. You'll ruin everyone's year if you say the word dying. It's just a little white lie."
+
+**The speaker:** The palliative care social worker who just finished meeting with the woman. "Don't tell your sister yet is a way of saying face this alone for two months while the person who loves you most plans a party. Stay positive turns your grief into a mistake you're making. And post something happy online asks you to perform health for strangers while your body is failing."
+
+**The evil genius:** "Look. You're smart. You know attitude is everything."
+
+**The speaker:** "Thank you and a smart person can see that a true feeling spoken aloud is not a bad attitude. Here's what I'm doing. I'm sitting with her when her sister walks in so she can say the heavy words with someone beside her. I'm setting up a family meeting with the palliative team tomorrow so everyone hears the same thing. I'm giving her the number for the hospice volunteers who visit at night. And if the fear gets too heavy tonight she can call or text 988 at any hour and talk to someone who will stay on the line with her."
+
+**The evil genius:** After a long pause. "When my mother was sick she made me promise not to tell my brother. She said he couldn't handle it. He found out at the funeral home. He didn't speak to me for six years. I keep telling everybody to stay positive because I don't know how to say I should have told him."
+
+**The speaker:** "A mother who made you promise and a brother who found out at the funeral home and six years of silence sounds so lonely and I'm sorry. You protect the people you love fiercely and you keep your promises and those are real gifts. You could sit with your niece while she tells her sister. And you could call your brother tonight and say I'm sorry I kept that secret."
+
+### Through Jo's side:
+
+Here is a possibility drawn from what the book shows of Jo: she may be a fierce and restless young woman who has fought for what she loves her whole life and who cannot imagine surrendering her gentlest sister without a battle. A guess about her dry eyes is that her grief is too deep and too angry for tears because she wants to fight and not to weep. Another guess is that her refusal to call Beth's death best is a loyalty to life itself because she loves the world too much to call any loss good. The library gives Jo the caring reading because her rebellion and her silence are both love. The book shows Jo nursing Beth through her last months with devotion and writing a poem called My Beth that shows how much her sister changed her.
+
+### A bench by the shore with the Skin Horse:
+
+*An invented crossover where the Skin Horse from The Velveteen Rabbit sits on a warm rock beside Beth*
+
+The Skin Horse is a very old toy from another story in this library who lived longer than any other toy in the nursery and who explained to a velveteen rabbit that a toy turns Real when it is loved for a long time and that being Real can hurt.
+
+The old horse with his seams showing and most of his hair loved off lies down on the warm rock beside Beth and says "You were the one who cared for the broken dolls." Beth smiles and says she loved them all even the ones with no heads. The Skin Horse nods slowly. "When you love something for a long time it turns Real. I am Real because a boy loved me long ago. You made a whole shelf of dolls Real." Beth asks whether being Real hurts. The Skin Horse is quiet. "Sometimes. When you are Real you don't mind being hurt. But you do mind leaving the ones who made you Real." Beth says she will be homesick for her family even in heaven. The Skin Horse rests his worn head against her hand. "That's because they made you Real. And you made them Real too. That doesn't wear off. Not even in heaven."
+
+### The same beach on a phone screen:
+
+The beach has a modern twin in a young woman with a terminal diagnosis who keeps posting bright photos of sunsets and smoothies so her followers think she is thriving while lying awake each night with her phone open to a message to her sister that she types and deletes. Her sister may like every photo and comment so happy for you while the truth sits unsent in a draft. The library names the screen version plainly because a feed can hide a dying person's truth behind pictures of health which means the people who love her may be the last to know. The nearest better behavior is to send the draft or call and say I need to tell you something painful and I want you to know before anyone else because the person she loves deserves the chance to hold her. A person afraid of upsetting her family can rehearse with a chatbot the first words she wants to say.
+
+### The emotional family on the rocks:
+
+*An invented scene among Jo's feelings after Beth falls asleep in her lap*
+
+Grief has walked into the cove like a cold tide and sits on the wet rocks with water rising around her ankles. Anger stands on the highest rock shaking her fist at the sky and shouting that nineteen is too young. Fear clutches the rosy shells Beth dropped and counts them over and over as if she could hold her sister by holding the shells. Love has been holding Beth's head in her lap the whole afternoon and says the plan is to take Beth home and tell Father and Mother gently and to sit beside her every day and play the piano for her when she is too weak to play and to write to Amy tonight. Anger says it isn't fair and Love says no it isn't and that Anger can stay with her as long as she needs because Beth isn't asking anyone to stop being angry. Grief lets the tide rise to her knees and does not move. The little gray sand bird sits on the warm stone and watches over all of them.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees Beth too weak to hold a shell might predict that she knows she is dying. A reader who sees Jo search her cheeks for color might predict that Jo is about to learn the truth.
+
+**An alternative route:** In a gentler invented branch Beth tells her mother in the autumn and the whole family shares the fear from the start so Beth never faces a single night of it alone.
+
+**What really happens:** Beth lies so motionless on the rocks that Jo thinks she is asleep and Jo studies her thin cheeks and the shells slipping from her weak hands and tightens her arms around her and Beth looks up tenderly and says she is glad Jo knows and Jo cannot cry and Beth comforts her and says she has known for a long while and is used to it and it is best and Jo refuses to call it best and asks why Beth bore it alone and Beth says she did not want to frighten anyone and Jo confesses she left home thinking Beth loved Laurie and Beth is amazed and says he is like a brother and that losing her health is like the tide and Jo cries that nineteen is too young and she will fight and Beth sobs that she tries to be willing and asks Jo to tell their parents and stand by them and says she never planned a future like the others and is not afraid but will be homesick for them even in heaven and a little sand bird hops close and Beth names each sister as a bird and hopes to see Amy again.
+
+**Comparing the energies:** The gentle branch is shared and lamplit and gentle because a family who knew from the autumn would have carried the fear together. The real route is sun-warmed and salt-quiet and aching without end because a sister who carried her dying alone for months finally laid it in the arms of the sister who could not cry.
+
+### Rosy shells on a windowsill:
+
+Long after that summer the March house stands quiet with the piano closed. I picture a row of tiny rosy shells lined up on the windowsill of the room Beth and Jo once shared beside a small carved gray bird because Jo carried the shells home in her pocket that day and kept them in a line where the morning sun could warm them the way the rocks had warmed her sister.
+
+Source: Little Women by Louisa May Alcott (1868–1869) Part Second chapter 36 from Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514 with a local copy in [the source texts folder](../source-texts/little-women.txt).
 
 
 ---
