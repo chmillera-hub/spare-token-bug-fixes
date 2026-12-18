@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [They Told Me You Weren’t Coming](literary-deep-dives/they-told-me-you-werent-coming.md) for five readings on hopeful longing and the people who get to explain your absence for you. When a railroad goes broke, a judge makes it give the passengers back all the time they spent waiting for trains. Eddie has eleven hours and nine minutes to find out what happened to thirty-seven friends.
+Start with [I Have Never Called Anybody Buddy in My Life](literary-deep-dives/i-have-never-called-anybody-buddy-in-my-life.md) for five readings on social awkwardness. In the third picture a man asks a woman if he can kiss her. She’s been in love with him for the better part of a year. In the fourth picture they look like a couple who’ve come down to identify a body.
+
+[They Told Me You Weren’t Coming](literary-deep-dives/they-told-me-you-werent-coming.md) brings together five readings on hopeful longing and the people who get to explain your absence for you. When a railroad goes broke, a judge makes it give the passengers back all the time they spent waiting for trains. Eddie has eleven hours and nine minutes to find out what happened to thirty-seven friends.
 
 [I Was Hoping You’d Ask](literary-deep-dives/i-was-hoping-youd-ask.md) brings together five readings on hopeful longing. You’d love to get more than half the human connection you want. You’re getting less than a tenth. How do you ask again? For Mel’s fiftieth birthday her brother makes an eleven-minute movie of her asking people out to eat. Nobody goes. Then a woman writes to ask how much he’d charge her for the rest of her sentence.
 

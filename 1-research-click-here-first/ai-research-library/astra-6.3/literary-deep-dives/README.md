@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[I Have Never Called Anybody Buddy in My Life](i-have-never-called-anybody-buddy-in-my-life.md) follows a desperate change of subject in *Alice’s Adventures in Wonderland*, two people hiding behind the same curtain in *Little Women* and an apology that makes things worse in *Jane Eyre*. In *Three Men in a Boat* a guest finds an extra place to laugh. In *Sense and Sensibility* a woman misses her chance to shake hands. Back at the roller rink, somebody’s been telling a very private story.
+
 [They Told Me You Weren’t Coming](they-told-me-you-werent-coming.md) follows two friends passing in a corridor in *A Little Princess*, a man persuaded to doubt what he saw at a dance in *Pride and Prejudice* and a father hiding from his son in *Les Misérables*. In *Moby-Dick* a man names four places he’d like to be with his friend. In *North and South* a mill owner faces the loss of two or three people he’s just begun to know.
 
 [I Was Hoping You’d Ask](i-was-hoping-youd-ask.md) follows five bids for company in *Anne of Green Gables*, “An Unfinished Story,” *Wuthering Heights*, *The Mayor of Casterbridge* and *Little Women*. An echo can say it loves you. Ask it to say that again. A girl forbidden to send a letter is told what might happen if she did. He’d write back. And two men having some of the best conversations of their lives disagree about how much less lonely they’ve become.
