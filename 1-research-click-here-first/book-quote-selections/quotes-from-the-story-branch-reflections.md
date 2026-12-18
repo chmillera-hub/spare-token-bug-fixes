@@ -4924,3 +4924,143 @@ Quotes from public domain books that the AI research library revisited with a se
 > resolved to wait calmly and see what the future would bring.
 
 > and Toto followed and lay down beside her.
+
+## Les Misérables by Victor Hugo · Not a single chair of any sort:
+
+### Volume V Book Eighth chapter III · The ground-floor room on the Rue des Filles-du-Calvaire:
+
+> This was the last time.
+
+> after having lost Cosette wholly in one day, he was afterwards obliged to lose her again in detail.
+
+> The eye eventually becomes accustomed to the light of a cellar.
+
+> His whole life was concentrated in that one hour.
+
+> He seated himself in silence, and waited an hour.
+
+> When it is the heart which is slipping, one does not halt on the downward slope.
+
+> It alleviated his wounds.
+
+> One is needed all the year in this cellar.
+
+> This fire lighted once more encouraged him, however.
+
+> Moreover, Jean Valjean began vaguely to surmise that he was being shown the door.
+
+> The armchairs had disappeared. There was not a single chair of any sort.
+
+> He did not say: “Adieu, Cosette.” But he had not the strength to say: “Adieu, Madame.”
+
+> They were not to worry about him. They were not to think of him.
+
+## Shirley by Charlotte Brontë · Had he but seen me:
+
+### Chapter XI · The gate of Fieldhead and the rectory breakfast table:
+
+> where there was only the bed of thorns and the night of grief to anticipate,
+
+> She felt this night and prospect mournfully lovely.
+
+> she had watched for his lamp long, and had not seen it.
+
+> Neither had seen her.
+
+> "Oh, had he but been alone! had he but seen me!" was her cry.
+
+> He _does_, he _must_, love me a little.
+
+> Thus, in the utter sickness of longing and disappointment, she went home.
+
+> She has her meals, her liberty, a good house to live in, and good clothes to wear, as usual.
+
+> A doctor could do me no good. I merely want change of air and scene.
+
+> "There speaks the woman!" cried he, "the very woman!
+
+> Sympathizing was the word on Caroline's lips, but it was not uttered.
+
+> "What with? My doll?" asked Caroline to herself as she quitted the room.
+
+## The Four Million by O. Henry · Yet not all was lost:
+
+### The Brief Début of Tildy · Bogle's Chop House on Eighth Avenue:
+
+> had never had an admirer.
+
+> They who sat at her tables spoke to her briefly with quotations from the bill of fare;
+
+> But deep below our freckles and hay-coloured hair the unhandsomest of us dream of a prince or a princess, not vicarious, but coming to us alone.
+
+> What bliss it must have been to have had a man follow one and black one’s eye for love!
+
+> For a few moments Tildy stood petrified.
+
+> “A gentleman insulted me to-day,” she said. “He hugged me around the waist and kissed me.”
+
+> she saw at last the towers of Romance rise above the horizon of the grey plain in which she had for so long travelled.
+
+> She bought ribbons, and arranged her hair like Aileen’s, and tightened her waist two inches.
+
+> and pressed the mustard spoon against her heart.
+
+> believe that I wouldn’t of done it if I’d known what I was doin’ and hadn’t of been drunk.”
+
+> and was sobbing her heart out
+
+> Yet not all was lost.
+
+> and Tildy’s red hand groped among the butter chips till it found the warm clasp of her friend’s.
+
+## Persuasion by Jane Austen · She had hardly anybody to love:
+
+### Chapter IV · Kellynch Hall across eight years:
+
+> for he had nothing to do, and she had hardly anybody to love;
+
+> A short period of exquisite felicity followed, and but a short one.
+
+> gave it all the negative of great astonishment, great coldness, great silence,
+
+> a state of most wearing, anxious, youth-killing dependence!
+
+> She was persuaded to believe the engagement a wrong thing:
+
+> He had left the country in consequence.
+
+> an early loss of bloom and spirits had been their lasting effect.
+
+> but she had been too dependent on time alone;
+
+> for the subject was never alluded to;
+
+> She had only navy lists and newspapers for her authority,
+
+> in favour of his constancy, she had no reason to believe him married.
+
+> How eloquent could Anne Elliot have been!
+
+> She had been forced into prudence in her youth, she learned romance as she grew older:
+
+## David Copperfield by Charles Dickens · Be gentle with me:
+
+### Chapter XXXII · Peggotty's kitchen in Yarmouth at night:
+
+> The tap was from a hand, and low down upon the door,
+
+> I am ill here, I am very ill.
+
+> They make a plaything of me, use me for their amusement, throw me away when they are tired, and wonder that I feel more than a toy horse or a wooden soldier!
+
+> I said, without consideration, what I thought.
+
+> I must live. I do no harm.
+
+> what is left for me to do but to make a jest of myself, them, and everything?
+
+> She might whistle for her bread and butter till she died of Air.
+
+> I can throw bubbles back.
+
+> If I am a plaything for you giants, be gentle with me.
