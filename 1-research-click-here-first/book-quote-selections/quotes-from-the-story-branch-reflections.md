@@ -3466,3 +3466,83 @@ Quotes from public domain books that the AI research library revisited with a se
 > “Aunt Polly, it ain’t fair. Somebody’s got to be glad to see Huck.”
 
 > Tom got more cuffs and kisses that day
+
+## Little Women by Louisa May Alcott · Really truly dear:
+
+### Part Second Chapter Thirty-Five · Heartache:
+
+> “No, Teddy. Please don’t!”
+
+> “I’ve loved you ever since I’ve known you, Jo, couldn’t help it, you’ve been so good to me.
+
+> They say no when they mean yes, and drive a man out of his wits just for the fun of it,”
+
+> “Really, truly, dear.”
+
+> Everyone expects it.
+
+> “I can’t say ‘yes’ truly, so I won’t say it at all.
+
+## Great Expectations by Charles Dickens · You are part of my existence:
+
+### Chapter XLIV:
+
+> “you know I love you. You know that I have loved you long and dearly.”
+
+> You address nothing in my breast, you touch nothing there.
+
+> “It is in the nature formed within me.
+
+> Do we part on this, you visionary boy—or man?”
+
+> You are part of my existence, part of myself.
+
+> part of the little good in me, part of the evil.
+
+## Antony and Cleopatra by William Shakespeare · There's beggary in the love that can be reckoned:
+
+### Act I Scenes I and III:
+
+> If it be love indeed, tell me how much.
+
+> There’s beggary in the love that can be reckoned.
+
+> Let Rome in Tiber melt, and the wide arch Of the ranged empire fall!
+
+> If you find him sad, Say I am dancing; if in mirth, report That I am sudden sick.
+
+> In time we hate that which we often fear.
+
+> Eternity was in our lips and eyes
+
+## As You Like It by William Shakespeare · Men have died from time to time but not for love:
+
+### Act IV Scene I:
+
+> Ay, of a snail, for though he comes slowly, he carries his house on his head
+
+> Then she puts you to entreaty, and there begins new matter.
+
+> Men have died from time to time and worms have eaten them, but not for love.
+
+> By this hand, it will not kill a fly.
+
+> men are April when they woo, December when they wed.
+
+> my affection hath an unknown bottom, like the Bay of Portugal.
+
+## Emma by Jane Austen · If I loved you less I might be able to talk about it more:
+
+### Volume III Chapter XIII:
+
+> “Oh! then, don’t speak it, don’t speak it,” she eagerly cried.
+
+> “Thank you,” said he, in an accent of deep mortification, and not another syllable followed.
+
+> Say ‘No,’ if it is to be said.
+
+> “If I loved you less, I might be able to talk about it more.
+
+> At present, I ask only to hear, once to hear your voice.”
+
+> Seldom, very seldom, does complete truth belong to any human disclosure
