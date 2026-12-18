@@ -84,6 +84,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - black-beauty-never-bite-or-kick-even-in-play.md
 - black-beauty-the-weary-cabman-waiting-on-his-box.md
 - black-beauty-they-are-not-fit-to-be-seen.md
+- black-beauty-why-will-they-sell-that-cursed-drink.md
 - bleak-house-a-talkin-to-us.md
 - bleak-house-always-writing-for-ma.md
 - bleak-house-he-wos-wery-good-to-me.md
@@ -96,6 +97,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - coming-home-from-service.md
 - coriolanus-in-hunger-for-bread.md
 - coriolanus-o-mother-mother-what-have-you-done.md
+- coriolanus-put-him-to-choler-straight.md
 - coriolanus-the-belly-and-the-members.md
 - cut-off-from-family.md
 - cymbeline-fear-no-more-the-heat-o-th-sun.md
@@ -200,6 +202,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - hamlet-i-have-lost-all-my-mirth.md
 - hamlet-in-my-hearts-core.md
 - hamlet-there-is-rosemary-for-remembrance.md
+- hamlet-we-heard-it-all.md
 - hard-times-aw-a-muddle.md
 - hard-times-girl-number-twenty-unable-to-define-a-horse.md
 - hard-times-how-yo-are-awlus-right.md
@@ -341,6 +344,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - nowhere-to-just-sit-together.md
 - nowhere-to-use-the-bathroom.md
 - oliver-twist-a-long-grace-over-the-short-commons.md
+- oliver-twist-do-not-make-me-steal.md
 - oliver-twist-give-the-paupers-exactly-what-they-dont-want.md
 - oliver-twist-none-relieved-him.md
 - oliver-twist-perhaps-she-has-sat-by-me.md
@@ -405,6 +409,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-comedy-of-errors-beg-thou-or-borrow.md
 - the-comedy-of-errors-not-know-my-voice.md
 - the-comedy-of-errors-the-great-wart-on-my-left-arm.md
+- the-comedy-of-errors-were-not-my-doors-lockd-up.md
 - the-counts-emotional-family-puts-on-a-play.md
 - the-creature-at-the-cottage-door.md
 - the-creature-who-stayed-until-the-grave.md
@@ -586,8 +591,13 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (34 pages):
+### Added 17 December 2026 (39 pages):
 
+- [We heard it all](hamlet-we-heard-it-all.md): a mega deep dive on Ophelia used as bait in Hamlet act 3 scene 1 while her father and the king hide to watch and on Hamlet denying his gifts and ordering her to a nunnery again and again and on her father telling her afterward that her account is not needed because they heard it all. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Do not make me steal](oliver-twist-do-not-make-me-steal.md): a mega deep dive on Bill Sikes forcing Oliver through a small window at gunpoint in Oliver Twist chapter 22 and on Oliver's secret resolve to run upstairs and warn the family before frightened servants shoot him in the dark. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Why will they sell that cursed drink](black-beauty-why-will-they-sell-that-cursed-drink.md): a mega deep dive on the groom Reuben Smith in Black Beauty chapters 25 and 26 who breaks his promise at an inn and whips Black Beauty at a gallop over sharp stones until the horse falls and the man dies and on his widow and six little ones losing their home to the workhouse. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Were not my doors lock'd up and I shut out](the-comedy-of-errors-were-not-my-doors-lockd-up.md): a mega deep dive on a husband in The Comedy of Errors act 4 scene 4 who was locked out of his own house and arrested for a debt he never owed and is then labeled mad and exorcised and bound and carried off to a dark room while a hidden twin makes every true story look like a lie. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Put him to choler straight](coriolanus-put-him-to-choler-straight.md): a mega deep dive on the tribunes in Coriolanus act 3 scene 3 who script a crowd to cry death on cue and plan to provoke a proud soldier's rage and on the soldier's banishment amid curses and thrown caps while the people's grievance about grain goes unanswered. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Where's thy conscience now](king-richard-iii-wheres-thy-conscience-now.md): a mega deep dive on two hired men in King Richard III act 1 scene 4 who argue over a sleeping prisoner until money silences one man's conscience and then hear the Duke of Clarence plead for evidence and mercy before one of them stabs him while the other refuses his share of the fee. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [As she is mine I may dispose of her](a-midsummer-nights-dream-i-may-dispose-of-her.md): a mega deep dive on a father in A Midsummer Night's Dream act 1 scene 1 asking the Duke of Athens to put his daughter Hermia to death if she will not marry the man he chose and on the duke giving her four days to choose death or a cloister or obedience while her lover plans an escape to a house beyond the law. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [A smart which nobody feels but yourself](jane-eyre-a-smart-which-nobody-feels.md): a mega deep dive on Helen Burns flogged on the neck at Lowood school in Jane Eyre chapter 6 for nails she could not wash in frozen water and on the evening argument by the fire where Helen defends silent endurance and Jane defends striking back. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -1900,6 +1910,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [We heard it all](hamlet-we-heard-it-all.md): a mega deep dive on Ophelia used as bait in Hamlet act 3 scene 1 while her father and the king hide to watch and on Hamlet denying his gifts and ordering her to a nunnery again and again and on her father telling her afterward that her account is not needed because they heard it all. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Do not make me steal](oliver-twist-do-not-make-me-steal.md): a mega deep dive on Bill Sikes forcing Oliver through a small window at gunpoint in Oliver Twist chapter 22 and on Oliver's secret resolve to run upstairs and warn the family before frightened servants shoot him in the dark. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Why will they sell that cursed drink](black-beauty-why-will-they-sell-that-cursed-drink.md): a mega deep dive on the groom Reuben Smith in Black Beauty chapters 25 and 26 who breaks his promise at an inn and whips Black Beauty at a gallop over sharp stones until the horse falls and the man dies and on his widow and six little ones losing their home to the workhouse. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Were not my doors lock'd up and I shut out](the-comedy-of-errors-were-not-my-doors-lockd-up.md): a mega deep dive on a husband in The Comedy of Errors act 4 scene 4 who was locked out of his own house and arrested for a debt he never owed and is then labeled mad and exorcised and bound and carried off to a dark room while a hidden twin makes every true story look like a lie. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
+- [Put him to choler straight](coriolanus-put-him-to-choler-straight.md): a mega deep dive on the tribunes in Coriolanus act 3 scene 3 who script a crowd to cry death on cue and plan to provoke a proud soldier's rage and on the soldier's banishment amid curses and thrown caps while the people's grievance about grain goes unanswered. Part of a seventh batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [Where's thy conscience now](king-richard-iii-wheres-thy-conscience-now.md): a mega deep dive on two hired men in King Richard III act 1 scene 4 who argue over a sleeping prisoner until money silences one man's conscience and then hear the Duke of Clarence plead for evidence and mercy before one of them stabs him while the other refuses his share of the fee. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [As she is mine I may dispose of her](a-midsummer-nights-dream-i-may-dispose-of-her.md): a mega deep dive on a father in A Midsummer Night's Dream act 1 scene 1 asking the Duke of Athens to put his daughter Hermia to death if she will not marry the man he chose and on the duke giving her four days to choose death or a cloister or obedience while her lover plans an escape to a house beyond the law. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
 - [A smart which nobody feels but yourself](jane-eyre-a-smart-which-nobody-feels.md): a mega deep dive on Helen Burns flogged on the neck at Lowood school in Jane Eyre chapter 6 for nails she could not wash in frozen water and on the evening argument by the fire where Helen defends silent endurance and Jane defends striking back. Part of a sixth batch on violent and disturbing passages that plays the flourishing game from the first draft so the page scores every person on food and shelter and deep conversation through the book's own turns and through invented turns where the opponent answers back.
@@ -2444,6 +2459,19 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, seventh batch on violent and disturbing passages played as flourishing games: a young woman used as bait and a boy pushed through a window at gunpoint and a groom's last ride and a husband bound as a madman and a soldier provoked into exile:
+
+- **Watching a person in secret is a form of control:** the king and Polonius in Hamlet hide to judge a private meeting and use Ophelia's loneliness as the disguise which means surveillance by people with power takes away the watched person's choice about what to share.
+- **Telling a person her account is not needed silences her twice:** Polonius tells Ophelia that they heard it all right after Hamlet's cruelty which means a person who has been hurt and then told her words are unnecessary loses both the comfort of being heard and the chance to say what the hurt meant.
+- **A boy's body chosen for its size is a body turned into a tool:** Fagin and Sikes bring Oliver because he fits a small window which means adults with power over a hungry boy can treat his small body as a key to someone else's house.
+- **Fear aimed into darkness can hit the person trying to help:** the servants in Chertsey shoot the one person in the house who planned to warn them which means violence used in fear and confusion lands on whoever stands in the dark.
+- **A home tied to a job punishes a whole family for one person's struggle:** Reuben Smith's wife and six little ones lose their cottage twice because the earl's household tied the family's roof to the man's employment which means separating a family's shelter from one worker's job protects the people who never touched the drink.
+- **The seller of the danger often stands closest to the moment it could be stopped:** the landlord of the White Lion warns Reuben at the door after pouring the drinks which means the person who profits from a danger often holds the earliest chance to refuse it.
+- **A label can turn every truthful witness into a symptom:** once the husband in The Comedy of Errors is called mad his servant's matching account is dismissed as humouring his frenzy which means a label of madness can close off the very testimony that would break the label.
+- **Assume everyone is telling the truth and ask how the truths fit together:** every contradiction in the Ephesus street comes from a hidden twin which means two true stories that seem impossible together may point to a missing fact nobody has looked for.
+- **A planned provocation is a weapon that leaves no bruise:** the tribunes in Coriolanus plan to say the one word that will break a proud man's temper which means a person who knows another's emotional wound and presses it on purpose owns the plan even when the provoked person owns the outburst.
+- **A crowd cheering an exile gains no bread from it:** the citizens of Rome throw their caps in the air at Coriolanus's banishment and the grain they rioted for never appears which means the defeat of an enemy is not the same as the meeting of a need.
 
 ## Mega deep dives, sixth batch on violent and disturbing passages played as flourishing games: hired killers arguing about conscience and a father asking for his daughter's death and a girl flogged for frozen water and a boy's coin under a boot and a lord beheaded for pleading well:
 
@@ -12218,6 +12246,317 @@ Source: Anna Sewell, Black Beauty (1877), chapters 10, 22 and 23, Project Gutenb
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/black-beauty-why-will-they-sell-that-cursed-drink.md
+
+# Why will they sell that cursed drink
+
+**Emotional energy:** Pounding and dark and then horribly quiet because a gifted groom who promised never to drink again spends an evening with old friends at an inn and rides a horse with a loose shoe at full gallop over freshly laid stones while cutting the horse with his whip until the shoe flies off and the horse falls on both knees and the man lies dead in the moonlight while a nightingale sings and his widow and six little ones lose their home and walk into the workhouse.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what the groom and his wife and his family and the horse needed and how a craving and a cottage tied to a job and an inn that sold the drink all led to a death and a family's eviction and what moves could have kept the family housed and the groom alive.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Anna Sewell's words apart from mine. The page names the whipping of the horse and the man's death plainly and does not dwell on wounds.
+
+1. [The passage](#the-passage)
+2. [He had one great fault](#he-had-one-great-fault)
+3. [A terror to his wife](#a-terror-to-his-wife)
+4. [York had hushed the matter up](#york-had-hushed-the-matter-up)
+5. [Turn out of the pretty cottage](#turn-out-of-the-pretty-cottage)
+6. [Never taste another drop](#never-taste-another-drop)
+7. [A nail in one of my front shoes](#a-nail-in-one-of-my-front-shoes)
+8. [Some old friends](#some-old-friends)
+9. [Have a care](#have-a-care)
+10. [Cutting into me with his whip](#cutting-into-me-with-his-whip)
+11. [Horses are used to bear their pain in silence](#horses-are-used-to-bear-their-pain-in-silence)
+12. [Who would have thought the black horse would have done that](#who-would-have-thought-the-black-horse-would-have-done-that)
+13. [She made believe she was not a bit anxious](#she-made-believe-she-was-not-a-bit-anxious)
+14. [Why will they sell that cursed drink](#why-will-they-sell-that-cursed-drink)
+15. [A rehearsal at the White Lion](#a-rehearsal-at-the-white-lion)
+16. [The flourishing game at Earlshall](#the-flourishing-game-at-earlshall)
+17. [An evil genius and a speaker at a bar](#an-evil-genius-and-a-speaker-at-a-bar)
+18. [Through Reuben's side](#through-reubens-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A shoe among the stones](#a-shoe-among-the-stones)
+
+---
+
+## The passage:
+
+**Anna Sewell · *Black Beauty* · Chapters 25 and 26 · Reuben Smith and How it Ended**
+
+Black Beauty is a horse who tells the story of his own life. He and his friend Ginger have been sold to the stables of an earl at Earlshall where the head coachman York has gone to London for a time. York has left the stables in the charge of a groom named Reuben Smith.
+
+[Read lines 2820–3009 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/black-beauty.txt#L2820-L3009) · [Project Gutenberg 271](https://www.gutenberg.org/ebooks/271)
+
+> Now I must say a little about Reuben Smith, who was left in charge of
+> the stables when York went to London. No one more thoroughly understood
+> his business than he did, and when he was all right there could not be
+> a more faithful or valuable man. He was gentle and very clever in his
+> management of horses, and could doctor them almost as well as a
+> farrier, for he had lived two years with a veterinary surgeon. He was a
+> first-rate driver; he could take a four-in-hand or a tandem as easily
+> as a pair. He was a handsome man, a good scholar, and had very pleasant
+> manners. I believe everybody liked him; certainly the horses did. The
+> only wonder was that he should be in an under situation and not in the
+> place of a head coachman like York; but he had one great fault and that
+> was the love of drink. He was not like some men, always at it; he used
+> to keep steady for weeks or months together, and then he would break
+> out and have a “bout” of it, as York called it, and be a disgrace to
+> himself, a terror to his wife, and a nuisance to all that had to do with
+> him. He was, however, so useful that two or three times York had hushed
+> the matter up and kept it from the earl's knowledge; but one night, when
+> Reuben had to drive a party home from a ball he was so drunk that he
+> could not hold the reins, and a gentleman of the party had to mount the
+> box and drive the ladies home. Of course, this could not be hidden, and
+> Reuben was at once dismissed; his poor wife and little children had to
+> turn out of the pretty cottage by the park gate and go where they could.
+> Old Max told me all this, for it happened a good while ago; but shortly
+> before Ginger and I came Smith had been taken back again. York had
+> interceded for him with the earl, who is very kind-hearted, and the man
+> had promised faithfully that he would never taste another drop as long
+> as he lived there. He had kept his promise so well that York thought he
+> might be safely trusted to fill his place while he was away, and he was
+> so clever and honest that no one else seemed so well fitted for it.
+
+*In April Smith drives a colonel to the town and is to ride Black Beauty home:*
+
+> We left the carriage at the maker's, and Smith rode me to the White
+> Lion, and ordered the hostler to feed me well, and have me ready for him
+> at four o'clock. A nail in one of my front shoes had started as I came
+> along, but the hostler did not notice it till just about four o'clock.
+> Smith did not come into the yard till five, and then he said he should
+> not leave till six, as he had met with some old friends. The man then
+> told him of the nail, and asked if he should have the shoe looked to.
+>
+> “No,” said Smith, “that will be all right till we get home.”
+>
+> He spoke in a very loud, offhand way, and I thought it very unlike him
+> not to see about the shoe, as he was generally wonderfully particular
+> about loose nails in our shoes. He did not come at six nor seven, nor
+> eight, and it was nearly nine o'clock before he called for me, and then
+> it was with a loud, rough voice. He seemed in a very bad temper, and
+> abused the hostler, though I could not tell what for.
+>
+> The landlord stood at the door and said, “Have a care, Mr. Smith!” but
+> he answered angrily with an oath; and almost before he was out of the
+> town he began to gallop, frequently giving me a sharp cut with his whip,
+> though I was going at full speed. The moon had not yet risen, and it was
+> very dark. The roads were stony, having been recently mended; going over
+> them at this pace, my shoe became looser, and as we neared the turnpike
+> gate it came off.
+>
+> If Smith had been in his right senses he would have been sensible of
+> something wrong in my pace, but he was too drunk to notice.
+>
+> Beyond the turnpike was a long piece of road, upon which fresh stones
+> had just been laid--large sharp stones, over which no horse could be
+> driven quickly without risk of danger. Over this road, with one shoe
+> gone, I was forced to gallop at my utmost speed, my rider meanwhile
+> cutting into me with his whip, and with wild curses urging me to go
+> still faster. Of course my shoeless foot suffered dreadfully; the hoof
+> was broken and split down to the very quick, and the inside was terribly
+> cut by the sharpness of the stones.
+>
+> This could not go on; no horse could keep his footing under such
+> circumstances; the pain was too great. I stumbled, and fell with
+> violence on both my knees. Smith was flung off by my fall, and, owing to
+> the speed I was going at, he must have fallen with great force. I soon
+> recovered my feet and limped to the side of the road, where it was free
+> from stones. The moon had just risen above the hedge, and by its light
+> I could see Smith lying a few yards beyond me. He did not rise; he made
+> one slight effort to do so, and then there was a heavy groan. I could
+> have groaned, too, for I was suffering intense pain both from my foot
+> and knees; but horses are used to bear their pain in silence. I uttered
+> no sound, but I stood there and listened. One more heavy groan from
+> Smith; but though he now lay in the full moonlight I could see no
+> motion. I could do nothing for him nor myself, but, oh! how I listened
+> for the sound of horse, or wheels, or footsteps! The road was not much
+> frequented, and at this time of the night we might stay for hours before
+> help came to us. I stood watching and listening. It was a calm, sweet
+> April night; there were no sounds but a few low notes of a nightingale,
+> and nothing moved but the white clouds near the moon and a brown owl
+> that flitted over the hedge. It made me think of the summer nights long
+> ago, when I used to lie beside my mother in the green pleasant meadow at
+> Farmer Grey's.
+
+*Near midnight help arrives:*
+
+> It must have been nearly midnight when I heard at a great distance the
+> sound of a horse's feet. Sometimes the sound died away, then it grew
+> clearer again and nearer. The road to Earlshall led through woods that
+> belonged to the earl; the sound came in that direction, and I hoped it
+> might be some one coming in search of us. As the sound came nearer and
+> nearer I was almost sure I could distinguish Ginger's step; a little
+> nearer still, and I could tell she was in the dog-cart. I neighed
+> loudly, and was overjoyed to hear an answering neigh from Ginger, and
+> men's voices. They came slowly over the stones, and stopped at the dark
+> figure that lay upon the ground.
+>
+> One of the men jumped out, and stooped down over it. “It is Reuben,” he
+> said, “and he does not stir!”
+>
+> The other man followed, and bent over him. “He's dead,” he said; “feel
+> how cold his hands are.”
+>
+> They raised him up, but there was no life, and his hair was soaked with
+> blood. They laid him down again, and came and looked at me. They soon
+> saw my cut knees.
+>
+> “Why, the horse has been down and thrown him! Who would have thought the
+> black horse would have done that? Nobody thought he could fall. Reuben
+> must have been lying here for hours! Odd, too, that the horse has not
+> moved from the place.”
+>
+> Robert then attempted to lead me forward. I made a step, but almost fell
+> again.
+>
+> “Halloo! he's bad in his foot as well as his knees. Look here--his hoof
+> is cut all to pieces; he might well come down, poor fellow! I tell you
+> what, Ned, I'm afraid it hasn't been all right with Reuben. Just think
+> of his riding a horse over these stones without a shoe! Why, if he had
+> been in his right senses he would just as soon have tried to ride him
+> over the moon. I'm afraid it has been the old thing over again. Poor
+> Susan! she looked awfully pale when she came to my house to ask if
+> he had not come home. She made believe she was not a bit anxious, and
+> talked of a lot of things that might have kept him. But for all that she
+> begged me to go and meet him. But what must we do? There's the horse to
+> get home as well as the body, and that will be no easy matter.”
+
+*After the inquest:*
+
+> As Smith's death had been so sudden, and no one was there to see it,
+> there was an inquest held. The landlord and hostler at the White Lion,
+> with several other people, gave evidence that he was intoxicated when he
+> started from the inn. The keeper of the toll-gate said he rode at a hard
+> gallop through the gate; and my shoe was picked up among the stones, so
+> that the case was quite plain to them, and I was cleared of all blame.
+>
+> Everybody pitied Susan. She was nearly out of her mind; she kept saying
+> over and over again, “Oh! he was so good--so good! It was all that
+> cursed drink; why will they sell that cursed drink? Oh Reuben, Reuben!”
+>  So she went on till after he was buried; and then, as she had no home or
+> relations, she, with her six little children, was obliged once more to
+> leave the pleasant home by the tall oak-trees, and go into that great
+> gloomy Union House.
+
+### He had one great fault:
+
+Black Beauty describes Reuben Smith as a man who understood his work better than anyone and who was gentle and clever with horses and a first-rate driver and a good scholar with pleasant manners and says everyone liked him. The book then names one great fault and the fault is the love of drink which means a man with every gift for his work carries a craving that can undo all of it. The word fault places the whole weight on Reuben's character and the page widens the frame because a craving for drink grows inside a life and a town and a trade that make drink easy to buy and painful to refuse. Reuben keeps steady for weeks or months and then breaks out in a bout which means the craving returns in waves that no single promise can hold back. A reader can feel the sadness in Beauty's description because a horse who loved this man watches him carry something too heavy to carry alone.
+
+### A terror to his wife:
+
+During his bouts Reuben becomes a disgrace to himself and a nuisance to everyone around him and a terror to his wife. The words a terror to his wife name a harm inside the home because a woman who lives in fear of her husband's drinking lives in fear inside the one place she should be safe. The book does not say what the terror looked like and the plain truth is that a wife frightened of her husband carries that fear into every meal and every night. Susan's needs are as real as Reuben's because she needs safety in her own home and food for six little ones and a listener for the fear she carries. The library's rules ask that harm be named down to the person it lands on and here the person is a wife who appears in the story mostly through what the drink did to her.
+
+### York had hushed the matter up:
+
+The head coachman York hushed up Reuben's bouts two or three times and kept them from the earl because Reuben was so useful. The cover was meant as kindness because York protected a skilled man's job and his family's home and the cover also left the craving untreated because nobody brought Reuben help while the bouts were hidden. A kindness that hides a danger can delay the day the danger is faced and can leave the person with the craving more alone than before. York's choice shows how people near someone with a craving often face an impossible trade because telling the employer could cost the whole family its roof and staying silent could cost a life. The pro-human answer to that trade is a third path where the employer's rules do not tie a family's home to one man's struggle and where a man can ask for help without losing his house.
+
+### Turn out of the pretty cottage:
+
+The night Reuben was too drunk to drive a party home from a ball the bout could not be hidden and Reuben was dismissed at once and his wife and little ones had to turn out of the pretty cottage by the park gate and go where they could. The sentence shows how shelter was tied to a job because the family's home belonged to the earl and disappeared the moment the earl dismissed the worker. The page names the eviction plainly because a wife and six young ones lost their roof for something none of them did. Go where they could is a quiet phrase for a frightening fact because a family turned out with no home waiting faces nights in borrowed corners or outdoors. The library's rules ask that the people who choose be named and here the earl's household chose a rule that punished a whole family for one man's craving.
+
+### Never taste another drop:
+
+York later interceded with the earl and the earl took Reuben back on Reuben's promise that he would never taste another drop as long as he lived there. The promise is the whole plan because nobody in the story offers Reuben anything beyond his own willpower to hold back the craving. Reuben keeps the promise so well that York trusts him to run the stables in his absence which means the plan works until the moment it does not. A promise made under the threat of losing a family's home is a promise made under enormous pressure and the pressure can make the next fall feel even more frightening to admit. A pro-human plan would have added companions and a safe place to talk about the craving and a rule that the family's home would stay theirs whatever happened because a man who knows his family is safe may find it easier to ask for help before the bout begins.
+
+### A nail in one of my front shoes:
+
+A nail in Beauty's front shoe works loose on the way to town and the hostler at the White Lion does not notice until almost four o'clock. When the hostler tells Smith about the nail Smith says the shoe will be all right till they get home which means a man known for his care about loose nails waves away a danger to the horse he is about to ride. The small neglect is the first sign that the bout has begun because a careful man stops being careful when the craving takes hold. Beauty notices how unlike Smith the answer is which means the horse sees the change in the man before anyone else does. A loose nail is a small thing that becomes a deadly thing on a dark road and the scene shows how a person's judgment can slip in exactly the moment it is most needed.
+
+### Some old friends:
+
+Smith arrives in the yard an hour late and says he will not leave until six because he has met some old friends and then he does not leave until nearly nine. The old friends are the setting of the bout because an evening of drinking with familiar people at an inn pulls a man back into a pattern he promised to leave. Friendship and drink are tangled together in the scene because the company that Reuben may have been missing arrived bundled with the thing that endangered him. A pro-human reading notices the need under the evening because a man who has kept a heavy promise for months may be lonely for the easy company of old friends. The plan that could have met that need was company without drink because friends who knew about the promise could have met him for a meal at a table where no glass was poured.
+
+### Have a care:
+
+As Smith rides out the landlord of the White Lion stands at the door and says "Have a care, Mr. Smith!" and Smith answers with an oath. The landlord's warning shows that the man who sold the drink saw the danger plainly and the warning arrives after the selling is done. The landlord had other moves available earlier in the evening because a landlord can stop serving a customer who is plainly drunk and can send a boy to Earlshall to say that the groom is in no state to ride. Susan's later question about why they sell the drink points straight at this doorway because the people who profit from the drink stand closest to the moment of danger. The page names the landlord's choice plainly because a warning shouted at a man already in the saddle does less than a refusal to pour the glass that put him there.
+
+### Cutting into me with his whip:
+
+Almost before they leave the town Smith begins to gallop and cuts Beauty with his whip though the horse is already going at full speed and over the freshly laid sharp stones beyond the turnpike Smith keeps whipping and cursing while the loose shoe flies off. Beauty's shoeless foot splits to the quick and is terribly cut by the stones and Beauty stumbles and falls on both knees. The page names the whipping plainly because a man drove a living creature at full speed over sharp stones with a missing shoe while striking it again and again. The whipping is violence against an animal that cannot speak and that has carried the man faithfully for months. A man who was gentle with horses when sober is cruel to a horse when drunk which shows how a craving can turn a person against the very creatures and people he loves.
+
+### Horses are used to bear their pain in silence:
+
+Beauty stands at the roadside in terrible pain and says that he could have groaned too but horses are used to bear their pain in silence and so he uttered no sound. The line describes a creature trained to hide pain because a horse that shows pain may be punished or sold. The library's rules hold that every reaction to pain is valid and the line also shows the cost of silence because a creature that cannot cry out cannot call for help. Beauty listens for hours for any sound of hooves or wheels or footsteps on a little-used road while Smith groans twice and then stops moving. A reader can feel the length of those hours because a hurt animal stands alone beside a dying man under a calm April sky with a nightingale singing and nothing to do but listen.
+
+### Who would have thought the black horse would have done that:
+
+Near midnight Ginger arrives pulling a dog-cart with two grooms and they find Reuben dead with his hair soaked in blood and one of them says that the horse must have thrown him and asks who would have thought the black horse would have done that. The first explanation blames the horse because the men see a fallen rider and a horse with cut knees and assume the horse stumbled on its own. The groom Robert then sees the split hoof and the missing shoe and says that it has not been all right with Reuben which means a closer look moves the blame from the horse to the drink. The moment shows how quickly blame can land on the creature with no voice because a horse cannot explain the whip and the stones and the loose shoe. The inquest later clears Beauty of all blame through the evidence of the landlord and the hostler and the toll-gate keeper which means witnesses who speak for a voiceless creature can protect it from a false charge.
+
+### She made believe she was not a bit anxious:
+
+Robert says that Susan looked awfully pale when she knocked at his house asking whether Reuben had returned home and that she made believe she was not a bit anxious and talked of things that might have kept him and then begged Robert to go and meet him. The scene shows a wife masking her fear in front of a neighbour because a woman who has lived through her husband's bouts before may be afraid to say out loud what she suspects. Susan's request for Robert to go and look is the bravest move in her part of the story because asking a neighbour to search the road means admitting that the danger may be real. The masking and the request arrive together because Susan protects her husband's name with her words and protects his life with her request. A pro-human reading honours both moves and notices that Susan reached out alone at night because nobody had built a way for her to ask for help sooner.
+
+### Why will they sell that cursed drink:
+
+Everyone pities Susan and Susan is nearly out of her mind and keeps saying that Reuben was so good and that it was all that cursed drink and asks why they will sell that cursed drink. The question names living people because the drink did not sell itself and someone at the White Lion poured every glass. Susan's grief is fully expressive because she cries out her husband's goodness and her rage at the drink in the same breath without hiding either one. After the burial Susan has no home and no relations and she and her six little ones are obliged once more to leave the pleasant home by the tall oak trees and go into the great gloomy Union House which was the workhouse where people with nowhere else to go were fed and lodged under harsh rules. The page names the outcome plainly because a widow lost her husband and her home in one week and the help offered to her family was a building known for separating families and working them long hours for thin food.
+
+### A rehearsal at the White Lion:
+
+*An invented rehearsal of the evening at the inn*
+
+In this invented version the landlord of the White Lion knows Reuben and knows about his promise because the earl's grooms have stopped at the inn for years. When Reuben's old friends order the second round the landlord brings a pot of tea and a plate of bread and cheese instead and says quietly that Reuben has a horse to ride home and a promise to keep. One of the old friends laughs and the landlord answers that he would rather lose a sale than sell a man his last ride. Reuben goes quiet and then says that he has been lonely since York left and that the stables feel empty at night. The friends stay and talk with him until six and then the hostler brings Beauty out with the loose nail mended and Reuben rides home at a walk with the moon rising behind him.
+
+### The flourishing game at Earlshall:
+
+A gifted groom with a craving for drink rides a horse home from an inn and the evening ends with the man dead and his family evicted which means the scene can be played as a flourishing game where the goal is that Reuben lives and his family keeps its home and food and that the horse is spared pain and that Susan has a listener for her fear and where the opponents are a craving that returns in waves and an inn that sells drink to a man plainly in danger and an employer's rule that ties a family's home to one man's job.
+
+**The opening score:** Food and shelter score well for the family at the start because Reuben is employed and the family lives in the cottage by the oak trees. Safety scores low because the craving has already cost the family one home and a promise is the whole plan holding it back. Deep conversation scores low for Reuben because the man who understood him best has gone to London and for Susan because her fear of the bouts has no listener in the story.
+
+**The book's first turn:** The craving's tool is a bout because Reuben breaks out of months of steadiness and drinks until he cannot hold the reins. York's answer is to hush the bouts up and the earl's household answers the bout that cannot be hidden with dismissal and eviction which means the family loses its roof. York's next answer is to intercede and the earl takes Reuben back on a promise.
+
+**The book's second turn:** The inn's tool is an evening of drink with old friends which means the craving returns with the company Reuben may have missed. The landlord's answer is a warning shouted at the door after the drinking is done. Reuben's own counter is violence against the horse because he gallops Beauty over sharp stones with a loose shoe while whipping him.
+
+**The book's third turn:** Beauty falls and Reuben dies on the road and Susan answers her fear by sending Robert to search which means help arrives too late for Reuben and in time for the horse. The inquest clears Beauty and the earl's household and the parish answer Susan's loss with the workhouse which means the family's final shelter is a building that separates families and works them for thin meals.
+
+**An invented turn:** In this invented turn Robert tells the earl's steward the morning after Reuben's death that Susan and the six little ones have nowhere to go and asks whether they can stay in the cottage through the summer. The steward's invented counter is that the cottage belongs to whoever drives the earl's horses and that a new groom is already hired which means the rule tying shelter to the job blocks the family again. Robert's invented answer is to ask the countess directly because the woman who runs the household may see a widow and six little ones differently from a steward who sees a vacancy.
+
+**The steward's invented counter and the answer:** The steward tells the countess that keeping the family would encourage every groom to drink which means the opponent turns a widow's need into a warning against her dead husband. The invented answer is a second roof outside the estate because Robert and the other grooms each give a little of their wages toward a room in the village for Susan and the little ones when the grooms have money to spare and the vicar's wife offers Susan paid sewing so the family can eat without entering the Union House.
+
+**A third invented turn:** In this invented turn the White Lion keeps serving the earl's grooms until they cannot ride which means the same danger waits for the next man. The invented answer is a conversation with the landlord led by the grooms themselves because men who lost a friend on that road can ask the landlord to send a boy with a message to the stables whenever one of them is in no state to ride.
+
+**The closing score:** In the book Reuben dies and Beauty's knees are scarred for life and he is sold away from Earlshall because a horse with broken knees no longer suits a fine household and Susan and her six little ones go into the Union House. The open needs in the closing score are Susan's home and her family's food and a listener for her grief because the book leaves her at the workhouse door and never returns to her story.
+
+### An evil genius and a speaker at a bar:
+
+*An invented conversation at a present-day bar where a delivery driver who has been sober for four months joins old friends after work*
+
+**The evil genius:** "One drink won't hurt. You've earned it. We haven't seen you in ages."
+
+**The speaker:** "One drink for him means the first step back into a pattern that already cost him his license once and almost cost his family their apartment. He has a delivery route tomorrow at six."
+
+**The evil genius:** "You're making it sound like a tragedy. We're just being friends."
+
+**The speaker:** "Being friends means wanting him here next month too. I am buying a round of sodas and food for the whole table and I am staying the whole evening because he told me he has been lonely since he stopped going out."
+
+**The evil genius:** "That's no fun."
+
+**The speaker:** "Then the fun can be the stories. He drove routes through three states last year and I want to hear every one of them. If he wants to talk about how the four months have gone I will listen and if he wants a ride home I have my car outside."
+
+### Through Reuben's side:
+
+Here is a possibility drawn from Beauty's account: Reuben may have been a man who loved horses and his work so much that the stables felt like home and who drank in bouts because something in his life pressed on him in ways the book never names. A guess about the evening at the White Lion is that months of keeping a promise alone wore him thin and that the old friends offered a warmth he had been missing since York left. His waving off of the loose nail suggests that the craving had already taken his judgment before he ordered his first glass. His whipping of the horse he loved suggests a man no longer himself because the gentle Reuben everyone describes would never have galloped a horse over sharp stones. None of these possibilities makes the whipping anything other than cruelty to a living creature and every possibility points to a man who needed company and help and a home his family could count on and who was given a promise and a warning instead.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears that Reuben kept his promise for months might predict that he will ride home sober. A reader who hears him wave away the loose nail and stay at the inn until nine might predict a disaster on the dark road.
+
+**An alternative route:** In a gentler invented branch the hostler refuses to bring Beauty out until the shoe is mended and the delay sends Reuben back into the inn where the landlord serves him supper and coffee and sends him home at a walk after midnight. Reuben arrives tired and ashamed and tells Susan the truth and the next week he asks York for help when York returns.
+
+**What really happens:** Reuben dies on the road and Beauty is led home lame and treated for months and the inquest clears the horse. Susan and her six little ones go into the Union House. Beauty's knees are scarred and the earl sells him and Beauty passes through a series of owners and is worked to exhaustion as a cab horse in London until an old groom who knew him in his youth recognizes him and brings him to a kind home for the rest of his life.
+
+**Comparing the energies:** The gentle branch is quiet and hopeful because a mended shoe and a slow ride give a man one more chance to ask for help. The real route is grim and moving because the book shows how one evening of drink spreads into a death and a lame horse and a widow's eviction and how the cost of a craving lands hardest on the people who never touched the glass.
+
+### A shoe among the stones:
+
+On the road beyond the turnpike gate the freshly laid stones shine in the April moonlight. Among them lies a single horseshoe that someone will pick up for the inquest and a few yards further on I picture a dark place on the stones marking where a man fell.
+
+Source: Black Beauty by Anna Sewell (1877) chapters 25 and 26 from Project Gutenberg ebook 271 at https://www.gutenberg.org/ebooks/271 with a local copy in [the source texts folder](../source-texts/black-beauty.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-a-talkin-to-us.md
 
 # A-talkin to us
@@ -13563,6 +13902,373 @@ Volumnia, Coriolanus's mother, faces a war from the inside. Her son, banished fr
 Coriolanus's cry, "O mother, what have you done?", is the sound of a man feeling his whole life's machinery of pride and vengeance stop. The play is bleak: peace costs him his life, at the hands of the men he'd allied with in his anger. But it leaves standing one of the oldest truths in the library: the people with the least official power, a mother, a wife, a child, can stop an army when everyone with a title has failed.
 
 Source: William Shakespeare, Coriolanus (about 1608), Act 5, Scene 3, with a reference to Act 5, Scene 6, Project Gutenberg ebook 1535 at https://www.gutenberg.org/ebooks/1535, with a local copy in [the source texts folder](../source-texts/coriolanus.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/coriolanus-put-him-to-choler-straight.md
+
+# Put him to choler straight
+
+**Emotional energy:** Tense and rehearsed and then explosive because two officials of the people stand in the empty marketplace drilling an official to make the crowd shout death or exile on cue and planning to provoke a proud soldier into rage the moment he arrives and the soldier walks in having promised his mother to speak mildly and holds his temper for a few lines until one word breaks him and the crowd roars for the cliff and he curses them as a pack of dogs and walks out of Rome forever while caps fly into the air.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what the hungry citizens and the soldier and the two tribunes needed and how a real grievance about grain was steered by plotting into a death sentence and an exile and what moves could have answered the hunger without a cliff or a banishment.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Shakespeare's words apart from mine. The page names the threat of execution and the curses plainly.
+
+1. [The passage](#the-passage)
+2. [The spoil was ne'er distributed](#the-spoil-was-neer-distributed)
+3. [A catalogue of all the voices](#a-catalogue-of-all-the-voices)
+4. [Enforce the present execution](#enforce-the-present-execution)
+5. [Put him to choler straight](#put-him-to-choler-straight)
+6. [Plant love among's](#plant-love-amongs)
+7. [Scratches with briars](#scratches-with-briars)
+8. [How Traitor](#how-traitor)
+9. [To th' rock](#to-th-rock)
+10. [But with a grain a day](#but-with-a-grain-a-day)
+11. [No more hearing](#no-more-hearing)
+12. [You common cry of curs](#you-common-cry-of-curs)
+13. [There is a world elsewhere](#there-is-a-world-elsewhere)
+14. [A rehearsal in the Forum](#a-rehearsal-in-the-forum)
+15. [The flourishing game in the Forum](#the-flourishing-game-in-the-forum)
+16. [An evil genius and a speaker after a staff meeting](#an-evil-genius-and-a-speaker-after-a-staff-meeting)
+17. [Through Sicinius's side](#through-siciniuss-side)
+18. [Prediction and alternative route](#prediction-and-alternative-route)
+19. [Caps in the air](#caps-in-the-air)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Coriolanus* · Act III Scene III · Rome · The Forum**
+
+Caius Martius is a fierce Roman soldier who earned the name Coriolanus by capturing the enemy city of Corioles. When the hungry citizens of Rome rioted over the price of grain Coriolanus scorned them and later argued in the Senate against giving the people grain from the public storehouse free of charge. The people now have two officials called tribunes named Sicinius and Brutus who speak for them. Coriolanus stood for consul and the citizens first gave him their votes and then took them back after the tribunes persuaded them. When Coriolanus raged against the people's power the tribunes ordered him thrown from the Tarpeian rock which is a cliff where traitors were put to death and a street fight followed. His friend Menenius arranged a hearing instead and his mother Volumnia made him promise to answer the tribunes mildly.
+
+[Read lines 3794–4078 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/coriolanus.txt#L3794-L4078) · [Project Gutenberg 1535](https://www.gutenberg.org/ebooks/1535)
+
+> Enter Sicinius and Brutus.
+>
+> BRUTUS.
+> In this point charge him home, that he affects
+> Tyrannical power. If he evade us there,
+> Enforce him with his envy to the people,
+> And that the spoil got on the Antiates
+> Was ne’er distributed.
+>
+> Enter an Aedile.
+>
+> What, will he come?
+>
+> AEDILE.
+> He’s coming.
+>
+> BRUTUS.
+> How accompanied?
+>
+> AEDILE.
+> With old Menenius, and those senators
+> That always favoured him.
+>
+> SICINIUS.
+> Have you a catalogue
+> Of all the voices that we have procured,
+> Set down by th’ poll?
+>
+> AEDILE.
+> I have. ’Tis ready.
+>
+> SICINIUS.
+> Have you collected them by tribes?
+>
+> AEDILE.
+> I have.
+>
+> SICINIUS.
+> Assemble presently the people hither;
+> And when they hear me say “It shall be so
+> I’ th’ right and strength o’ th’ commons,” be it either
+> For death, for fine, or banishment, then let them
+> If I say “Fine,” cry “Fine,” if “Death,” cry “Death,”
+> Insisting on the old prerogative
+> And power i’ th’ truth o’ th’ cause.
+>
+> AEDILE.
+> I shall inform them.
+>
+> BRUTUS.
+> And when such time they have begun to cry,
+> Let them not cease, but with a din confused
+> Enforce the present execution
+> Of what we chance to sentence.
+>
+> AEDILE.
+> Very well.
+>
+> SICINIUS.
+> Make them be strong and ready for this hint
+> When we shall hap to give’t them.
+>
+> BRUTUS.
+> Go about it.
+>
+> [_Exit Aedile._]
+>
+> Put him to choler straight. He hath been used
+> Ever to conquer and to have his worth
+> Of contradiction. Being once chafed, he cannot
+> Be reined again to temperance; then he speaks
+> What’s in his heart; and that is there which looks
+> With us to break his neck.
+
+*Coriolanus arrives and agrees to be judged. Menenius reminds the people of his wounds. Then:*
+
+> CORIOLANUS.
+> What is the matter,
+> That, being passed for consul with full voice,
+> I am so dishonoured that the very hour
+> You take it off again?
+>
+> SICINIUS.
+> Answer to us.
+>
+> CORIOLANUS.
+> Say then. ’Tis true, I ought so.
+>
+> SICINIUS.
+> We charge you that you have contrived to take
+> From Rome all seasoned office and to wind
+> Yourself into a power tyrannical,
+> For which you are a traitor to the people.
+>
+> CORIOLANUS.
+> How? Traitor?
+>
+> MENENIUS.
+> Nay, temperately! Your promise.
+>
+> CORIOLANUS.
+> The fires i’ th’ lowest hell fold in the people!
+> Call me their traitor? Thou injurious tribune!
+> Within thine eyes sat twenty thousand deaths,
+> In thy hands clutched as many millions, in
+> Thy lying tongue both numbers, I would say
+> “Thou liest” unto thee with a voice as free
+> As I do pray the gods.
+>
+> SICINIUS.
+> Mark you this, people?
+>
+> ALL PLEBEIANS.
+> To th’ rock, to th’ rock with him!
+>
+> SICINIUS.
+> Peace!
+> We need not put new matter to his charge.
+> What you have seen him do and heard him speak,
+> Beating your officers, cursing yourselves,
+> Opposing laws with strokes, and here defying
+> Those whose great power must try him—even this,
+> So criminal and in such capital kind,
+> Deserves th’ extremest death.
+
+*Brutus begins to mention Coriolanus's service to Rome and Coriolanus interrupts him:*
+
+> BRUTUS.
+> I talk of that that know it.
+>
+> CORIOLANUS.
+> You?
+>
+> MENENIUS.
+> Is this the promise that you made your mother?
+>
+> COMINIUS.
+> Know, I pray you—
+>
+> CORIOLANUS.
+> I’ll know no further.
+> Let them pronounce the steep Tarpeian death,
+> Vagabond exile, flaying, pent to linger
+> But with a grain a day, I would not buy
+> Their mercy at the price of one fair word,
+> Nor check my courage for what they can give,
+> To have’t with saying “Good morrow.”
+>
+> SICINIUS.
+> For that he has,
+> As much as in him lies, from time to time
+> Envied against the people, seeking means
+> To pluck away their power, as now at last
+> Given hostile strokes, and that not in the presence
+> Of dreaded justice, but on the ministers
+> That do distribute it, in the name o’ th’ people
+> And in the power of us the Tribunes, we,
+> Even from this instant, banish him our city
+> In peril of precipitation
+> From off the rock Tarpeian, never more
+> To enter our Rome gates. I’ th’ people’s name,
+> I say it shall be so.
+>
+> ALL PLEBEIANS.
+> It shall be so, it shall be so! Let him away!
+> He’s banished, and it shall be so.
+>
+> COMINIUS.
+> Hear me, my masters and my common friends—
+>
+> SICINIUS.
+> He’s sentenced. No more hearing.
+>
+> COMINIUS.
+> Let me speak.
+> I have been consul and can show for Rome
+> Her enemies’ marks upon me. I do love
+> My country’s good with a respect more tender,
+> More holy and profound, than mine own life,
+> My dear wife’s estimate, her womb’s increase,
+> And treasure of my loins. Then if I would
+> Speak that—
+>
+> SICINIUS.
+> We know your drift. Speak what?
+>
+> BRUTUS.
+> There’s no more to be said, but he is banished
+> As enemy to the people and his country.
+> It shall be so.
+>
+> ALL PLEBEIANS.
+> It shall be so, it shall be so!
+>
+> CORIOLANUS.
+> You common cry of curs, whose breath I hate
+> As reek o’ th’ rotten fens, whose loves I prize
+> As the dead carcasses of unburied men
+> That do corrupt my air, I banish you!
+> And here remain with your uncertainty;
+> Let every feeble rumour shake your hearts;
+> Your enemies, with nodding of their plumes,
+> Fan you into despair! Have the power still
+> To banish your defenders, till at length
+> Your ignorance—which finds not till it feels,
+> Making but reservation of yourselves,
+> Still your own foes—deliver you,
+> As most abated captives to some nation
+> That won you without blows! Despising
+> For you the city, thus I turn my back.
+> There is a world elsewhere.
+
+### The spoil was ne'er distributed:
+
+Brutus tells Sicinius to charge Coriolanus with seeking tyrannical power and with his hatred of the people and with the fact that the spoil taken from the Antiates was never distributed. The last charge points at food because spoils from a war could feed the families of the soldiers and citizens who fought it and Coriolanus kept them from being shared. The opening of the play shows citizens rioting because they are starving while the rich keep their storehouses full and Coriolanus argued that the people did not deserve grain for free. The people's grievance is real and the page honours it as a signal of a real need because families who cannot buy bread have every reason to demand that the food of the city be shared. The question the scene raises is whether the tribunes will use that grievance to feed people or to destroy a man and the next lines answer the question.
+
+### A catalogue of all the voices:
+
+Sicinius asks the official called the aedile whether he has a list of all the votes they have gathered by tribe and tells him to bring the people to the Forum and to instruct them that when Sicinius says it shall be so they must cry fine if he says fine and death if he says death. The plan turns the voice of the people into a script because the verdict is decided before the hearing and the crowd's cry is rehearsed in advance. The library's rules give no benefit of the doubt to people with power over others and the tribunes hold the power to command a crowd and are using it behind closed doors to fix a trial. A crowd that shouts what it has been told to shout is a crowd whose own judgment has been bypassed which means the people's representatives are using the people as a weapon. The scene shows how a real grievance can be captured by organizers who care more about defeating an enemy than about feeding the people who hold the grievance.
+
+### Enforce the present execution:
+
+Brutus adds that once the crowd begins to cry they must not stop and must with a confused din force the immediate execution of whatever sentence the tribunes happen to name. The instruction shows that the tribunes plan to use the noise of the crowd to prevent any second thought because a sentence carried out in a roar leaves no room for anyone to object. The words "Enforce the present execution" mean that a man could be thrown from a cliff the moment a crowd shouts loud enough which is a plan for a killing dressed as the people's will. The page names the plan plainly because two officials are arranging a crowd to demand a death before the accused man has said a word. A reader can feel the cold of the empty Forum in the minutes before the crowd arrives because the people who will shout death are being prepared like an instrument.
+
+### Put him to choler straight:
+
+Brutus says they should put Coriolanus to choler at once because he is used to winning and cannot bear contradiction and once angered he cannot be reined back to temperance and will speak what is in his heart and what is in his heart will break his neck. The plan is the clearest statement of strategy in the scene because Brutus intends to defeat Coriolanus by provoking the very temper everyone knows he struggles to control. A person whose anger is known to others can be steered into disaster by anyone willing to press the right spot and the tribunes plan to press that spot in front of the whole city. The plan treats a man's emotional wound as a tool for his destruction which is a cruelty that leaves no bruise. The plan also shows how the tribunes understand Coriolanus better than his friends do because they know that his pride is the one thing he cannot hold back when insulted.
+
+### Plant love among's:
+
+Menenius begs Coriolanus to be calm and Coriolanus answers that he will be calm like a stable servant who puts up with insults for a small coin and then prays that the gods keep Rome safe and fill the courts with worthy men and plant love among the Romans and fill the temples with peace and not the streets with war. The prayer is surprising because the proud soldier asks the gods for love among the people he scorns. The prayer may be sincere and may be the speech his mother rehearsed with him because Volumnia told him to answer mildly and a prayer for peace is the mildest thing he can say. A man trying to hold his temper while knowing the room is set against him is a man walking a narrow path with a cliff on either side. The page honours the prayer as a real attempt at peace because Coriolanus tries for a moment to speak as a citizen and not as a conqueror.
+
+### Scratches with briars:
+
+Menenius reminds the citizens of the wounds Coriolanus's body bears for Rome and says the scars are like graves in a churchyard and Coriolanus answers that they are scratches from briars and scars to move laughter. The answer is a refusal to let his wounds be used to win sympathy because Coriolanus earlier hated having to show his wounds to the citizens to win their votes. The refusal also shows a man who hides his pain behind contempt because wounds received in battle are real injuries and calling them scratches makes them sound like nothing. The library's rules hold that every reaction to pain is valid and the page notes that Coriolanus's way of meeting pain is to scorn it which leaves him with no way to ask anyone for care. A man who calls his own wounds a joke may find it impossible to see the wounds that hunger leaves on the people of his city.
+
+### How Traitor:
+
+Sicinius charges Coriolanus with plotting to take all the offices of Rome and make himself a tyrant and calls him a traitor to the people and Coriolanus answers "How? Traitor?" and Menenius cries out to him to be temperate and to remember his promise. The single word traitor is the provocation the tribunes planned because Brutus said the soldier could not bear contradiction and the word lands exactly where they aimed it. Coriolanus answers with a torrent of curses and calls on the fires of hell to fold in the people and calls Sicinius an injurious tribune with twenty thousand deaths in his eyes and a lying tongue which means the plan works within a breath. The page names the plan's success plainly because two men chose the word that would break a man's restraint and the word broke it. The scene shows that the person who loses his temper owns his words and the people who planned the provocation own the plan.
+
+### To th' rock:
+
+The citizens cry out together to take him to the rock and Sicinius says they need no new charge because the people have seen him beat their officers and curse them and resist the laws by force and defy the men who must judge him and that this deserves the extremest death. The crowd's cry follows the script exactly because the tribunes told the aedile to have the people ready to cry death when the hint was given. Sicinius lists real acts because Coriolanus did beat officers in the street fight and did curse the people and the list mixes those acts with the provocation the tribunes planned. The page names the cry plainly because a crowd demanded that a man be thrown off a cliff for losing his temper at a word chosen to make him lose it. Brutus begins to mention that Coriolanus served Rome well which means one tribune hesitates for a moment before the sentence is passed.
+
+### But with a grain a day:
+
+Coriolanus interrupts Brutus and says that they can pronounce the Tarpeian death or vagabond exile or flaying or being shut up to linger on a grain a day and that he would not buy their mercy at the price of one fair word. The list of punishments includes starvation because being shut away on a grain a day means a slow death by hunger which shows that withholding food was one of the tools of punishment in that world. The list shows Coriolanus naming every horror the people could inflict and choosing all of them over a single kind word. The pride in the line is enormous and the pride also hides a wound because a man who will not say good morning to save his life is a man who has decided that being needed by others is a defeat. The page notes the irony that the man who argued against giving the people grain names starvation as one of the punishments he is ready to face.
+
+### No more hearing:
+
+Sicinius pronounces the sentence of banishment and says Coriolanus will be thrown from the rock if he ever enters Rome again and the citizens cry that it shall be so and the general Cominius begs to be heard and Sicinius answers that Coriolanus is sentenced and there will be no more hearing. The phrase no more hearing ends the trial the moment the verdict is spoken which means the voice that might have offered another view is shut out by the man holding power. Cominius begins to say that he loves his country more than his own life and family and Sicinius cuts him off saying they know his drift which means the tribune dismisses a plea before it is made. The page names the silencing plainly because a fair hearing lets every witness speak and this hearing was designed to end in a shout. A reader can feel the door slam because the general who led Rome's armies is told his words are not needed.
+
+### You common cry of curs:
+
+Coriolanus answers the sentence by calling the people a common cry of curs whose breath he hates like the stink of rotten fens and whose love he values like unburied corpses and declares that he banishes them. The curse is contempt aimed at a whole people because Coriolanus describes hungry citizens as a pack of dogs and as rotting flesh. The page names the curse plainly as dehumanizing speech because a man compares people to animals and corpses to deny them any claim on his respect. Coriolanus also predicts that the people's ignorance will deliver them as captives to some enemy that wins them without blows which means his rage turns into a curse on the city's future. The curse shows the depth of the wound under the pride because a man who has lost his home in a single shout answers the loss by trying to make the people feel as abandoned as he does.
+
+### There is a world elsewhere:
+
+Coriolanus says that he turns his back on the city with contempt and that there is a world elsewhere and walks out of Rome with his friends. The line is proud and lonely at once because a man who has given his body to defend a city declares that the city can be replaced and leaves behind his mother and his wife and his young son. The aedile announces that the people's enemy is gone and the citizens shout that their enemy is banished and throw their caps in the air which means the crowd celebrates the exile as a victory. The celebration shows how a crowd can rejoice at the loss of a person without asking whether the loss will bring them a single loaf of bread. The play's next acts show that the world elsewhere is the camp of Rome's enemies which means the exile the crowd cheered becomes the danger that nearly destroys the city.
+
+### A rehearsal in the Forum:
+
+*An invented rehearsal of the moment the word traitor lands*
+
+In this invented version Coriolanus hears the word traitor and feels the heat rise and remembers his mother's word mildly. Coriolanus says nothing for a long moment and then says that he hears the charge and that he wants to ask the people a question before he answers it. Coriolanus asks the citizens how many of them have bread in their houses tonight and a few hands go up and many do not. Coriolanus says that he argued against free grain because he believed it would make the people weak and that he was wrong and that he will open his own storehouse to the families of every soldier who fought at Corioles. Sicinius says that a promise to avoid the cliff is easy to make and Coriolanus answers that the tribunes can hold the keys to his storehouse until the grain is delivered and asks for a week to prove it. The crowd murmurs and nobody cries death.
+
+### The flourishing game in the Forum:
+
+Hungry citizens and their tribunes and a proud soldier meet in the Forum for a hearing whose verdict has been rehearsed which means the scene can be played as a flourishing game where the goal is that the citizens get grain and a fair share of the city's wealth and that Coriolanus keeps his home and his life and that the city stays at peace and where the opponents are a soldier's contempt and pride and two tribunes who script a crowd and provoke a man's rage to destroy him.
+
+**The opening score:** Food scores low for the citizens because the play opened with a grain riot and the spoils of the war were never shared. Shelter scores well for Coriolanus because he lives in Rome with his mother and wife and son. Deep conversation scores nothing between the soldier and the people because each side speaks to the other through insults and scripted cries.
+
+**The book's first turn:** The tribunes' tool is a scripted verdict because they prepare the crowd to cry death or banishment on cue. The tribunes' second tool is provocation because they plan to call Coriolanus a traitor and break his temper in public. Coriolanus's answer is a prayer for peace and a promise to accept the people's judgment which means the soldier tries his mother's mild path for a few lines.
+
+**The book's second turn:** The word traitor lands and Coriolanus answers with curses which means the provocation works exactly as planned. The crowd answers with the rehearsed cry for the cliff and Sicinius lists the soldier's real violence alongside the planned provocation.
+
+**The book's third turn:** Coriolanus answers with pride and names every punishment including starvation and refuses to buy mercy with a kind word. The tribunes answer with banishment and cut off the general who tries to speak for him. Coriolanus answers with a curse on the whole people and walks out and the crowd throws its caps in the air.
+
+**An invented turn:** In this invented turn Coriolanus answers the word traitor with a question about bread as the rehearsal above imagines. The tribunes' invented counter is to tell the crowd that the offer of grain is a trick to buy his way back into power which means the opponents turn his gift into a new charge. The invented answer is to give the keys to his storehouse to the tribunes themselves because a gift placed in the hands of the people's own officials cannot be a trick to keep power for the giver.
+
+**The tribunes' invented counter and the answer:** The tribunes accept the keys and announce that the grain was taken by the people's victory and owes nothing to the soldier which means the opponents claim the gift while keeping the grudge alive. The invented answer is for Coriolanus to let them take the credit because the goal of the game is bread in the citizens' houses and a man who needs the credit for feeding the hungry has not yet let go of the pride that nearly killed him.
+
+**A third invented turn:** In this invented turn a group of citizens who believe the tribunes' rumor gather outside Coriolanus's house at night with stones which means the opponent's rumor turns into a threat of violence. The invented answer is distance first because Coriolanus takes his family to Menenius's house across the city and sends word through Menenius that he will meet any citizen in daylight in the Forum to answer any charge.
+
+**The closing score:** In the play Coriolanus goes over to Rome's enemies the Volscians and leads their army against Rome and the city that cheered his exile begs for mercy as he camps at its gates. His mother and wife and son kneel before him and plead and he spares Rome and the Volscians kill him for it. The open needs in the closing score are the citizens' grain and the soldier's place among his people because the play never shows the storehouses opened and never shows Coriolanus and the citizens speaking as equals.
+
+### An evil genius and a speaker after a staff meeting:
+
+*An invented conversation after a present-day staff meeting where workers plan how to remove a hot-tempered supervisor who cut their overtime*
+
+**The evil genius:** "We all know his temper. Let's say the one thing that sets him off while somebody films it. Give him enough rope and he'll hang himself."
+
+**The speaker:** "Give him enough rope means provoking a man into an outburst on purpose so we can get him fired. The overtime cut is real and the trap would leave the overtime cut in place and put a man out of work with a family to feed."
+
+**The evil genius:** "He doesn't care about our families. Why should we care about his?"
+
+**The speaker:** "I care about all of our families eating this month and the plan that does that is a written list of our hours and the pay we lost. Here is what I can do today because I can write that list and ask every person on this shift to sign it and I can request a meeting with him and the regional manager together."
+
+**The evil genius:** "And if he loses his temper at the meeting?"
+
+**The speaker:** "Then it happens because of the list and not because of a trap we set and the list will still be on the table. I can also share the number for the state labour office because the overtime rules may already be on our side."
+
+### Through Sicinius's side:
+
+Here is a possibility drawn from what the play shows of the tribunes: Sicinius may have grown up in a poor family that watched patricians like Coriolanus fill their storehouses while neighbours went hungry and may have grown to see the soldier as the face of everything that kept the people down. A guess about his scripted verdict is that a tribune who believes the people will be crushed if Coriolanus becomes consul feels justified in using any tool to stop him. His haste to cut off Cominius suggests a man afraid that one good speech could turn the crowd and undo the plan. His silence in the face of the people's hunger after the banishment suggests a man more focused on defeating an enemy than on feeding the citizens he speaks for. None of these possibilities makes the scripted cry for death anything other than a plan for a killing and every possibility shows an official who chose the destruction of one man over the grain that the people needed.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Coriolanus promise his mother to speak mildly might predict that he will hold his temper and survive the hearing. A reader who hears the tribunes plan to provoke him might predict that the plan will work and that he will be sentenced.
+
+**An alternative route:** In a gentler invented branch Menenius sees the aedile drilling the crowd and warns Coriolanus at the edge of the Forum that the tribunes will call him a traitor to break his temper. Coriolanus hears the word and answers that he knew the word was on its way and asks the people to judge him by what he does next and promises them grain and the crowd does not cry for the cliff.
+
+**What really happens:** Coriolanus leaves Rome and joins his old enemy Aufidius and the Volscians and leads an army to the gates of Rome. His old friends plead with him and he turns them away. His mother and wife and son kneel before him and his mother pleads for the city and he gives way and makes peace. Aufidius calls him a traitor to the Volscians and the Volscian conspirators kill him.
+
+**Comparing the energies:** The gentle branch is narrow and hopeful because a single warning lets a proud man walk into a trap with his eyes open. The real route is grand and tragic because a city that banished its defender nearly burns at his hands and the man who would not say one kind word to the people dies after giving way to his mother's words.
+
+### Caps in the air:
+
+The Forum empties slowly after the shouting. On the stones I picture a few caps lying where nobody caught them and in the houses around the Forum the same families who threw them sit down that night to the same thin bread as before.
+
+Source: Coriolanus by William Shakespeare (about 1608) act 3 scene 3 from Project Gutenberg ebook 1535 at https://www.gutenberg.org/ebooks/1535 with a local copy in [the source texts folder](../source-texts/coriolanus.txt).
 
 
 ---
@@ -24768,6 +25474,331 @@ Ophelia hands out her flowers at the top of this page because her father, Poloni
 **Prediction and alternative route:** A reader who heard Polonius cry "help, help, help!" might predict Hamlet pulling back the curtain to see who was there, and instead the sword went through first. An alternative route could have Hamlet say, "Who's there? Step out," hear the old man's frightened voice, and spend the night telling his mother what he knows about his father's murder, with Polonius listening openly from a chair. What really happened is that one blind thrust killed a father, drove his daughter into grief that no one tended and sent his son, Laertes, home swearing revenge, which ended with almost everyone in the royal court dead.
 
 Source: William Shakespeare, Hamlet (about 1600), Act 3, Scene 4, Act 4, Scenes 3, 5 and 7, and Act 5, Scene 1, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](../source-texts/hamlet.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hamlet-we-heard-it-all.md
+
+# We heard it all
+
+**Emotional energy:** Hushed and watchful and then cruel because a young woman is placed alone in a castle hallway with a prayer book as a prop while her father and the king hide to listen and the man she loves arrives and denies his own gifts and tells her he never loved her and orders her to a nunnery again and again and leaves her shattered on the floor and the two hidden men step out and tell her she need not say what happened because they heard it all.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what Ophelia and Hamlet and the two hidden men needed and how surveillance and verbal cruelty and a father's silencing left a young woman with no listener at all and what moves could have given her one.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Shakespeare's words apart from mine. The page names verbal cruelty and secret surveillance plainly as harms to a person's mind.
+
+1. [The passage](#the-passage)
+2. [Lawful espials](#lawful-espials)
+3. [Colour your loneliness](#colour-your-loneliness)
+4. [I never gave you aught](#i-never-gave-you-aught)
+5. [When givers prove unkind](#when-givers-prove-unkind)
+6. [I loved you not](#i-loved-you-not)
+7. [Get thee to a nunnery](#get-thee-to-a-nunnery)
+8. [Where's your father](#wheres-your-father)
+9. [One face and another](#one-face-and-another)
+10. [A noble mind o'erthrown](#a-noble-mind-oerthrown)
+11. [Madness in great ones must not unwatch'd go](#madness-in-great-ones-must-not-unwatchd-go)
+12. [We heard it all](#we-heard-it-all)
+13. [A rehearsal in the lobby](#a-rehearsal-in-the-lobby)
+14. [The flourishing game at Elsinore](#the-flourishing-game-at-elsinore)
+15. [An evil genius and a speaker in a break room](#an-evil-genius-and-a-speaker-in-a-break-room)
+16. [Through Ophelia's side](#through-ophelias-side)
+17. [Prediction and alternative route](#prediction-and-alternative-route)
+18. [Remembrances on the floor](#remembrances-on-the-floor)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Hamlet* · Act III Scene I · A room in the Castle**
+
+Hamlet is the Prince of Denmark and his father died two months ago. His uncle Claudius has taken the throne and married Hamlet's mother Gertrude and the ghost of Hamlet's father has told Hamlet that Claudius murdered him. Hamlet has begun acting wildly and nobody at court knows whether the wildness is grief or madness or a mask. Ophelia loves Hamlet and Hamlet once courted her with letters and gifts but Ophelia's father Polonius who is the king's chief counsellor ordered her to refuse Hamlet's letters and visits and Ophelia obeyed. Polonius believes Hamlet has gone mad for love of Ophelia and he and the king have arranged for Hamlet to meet her while they hide and watch.
+
+[Read lines 2805–3040 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/hamlet.txt#L2805-L3040) · [Project Gutenberg 1524](https://www.gutenberg.org/ebooks/1524)
+
+> Sweet Gertrude, leave us too,
+> For we have closely sent for Hamlet hither,
+> That he, as ’twere by accident, may here
+> Affront Ophelia.
+> Her father and myself, lawful espials,
+> Will so bestow ourselves that, seeing unseen,
+> We may of their encounter frankly judge,
+> And gather by him, as he is behav’d,
+> If’t be th’affliction of his love or no
+> That thus he suffers for.
+>
+> QUEEN.
+> I shall obey you.
+> And for your part, Ophelia, I do wish
+> That your good beauties be the happy cause
+> Of Hamlet’s wildness: so shall I hope your virtues
+> Will bring him to his wonted way again,
+> To both your honours.
+>
+> OPHELIA.
+> Madam, I wish it may.
+>
+> [_Exit Queen._]
+>
+> POLONIUS.
+> Ophelia, walk you here.—Gracious, so please you,
+> We will bestow ourselves.—[_To Ophelia._] Read on this book,
+> That show of such an exercise may colour
+> Your loneliness.—We are oft to blame in this,
+> ’Tis too much prov’d, that with devotion’s visage
+
+*The king and Polonius hide. Hamlet enters speaking alone about the weight of his sorrows and then sees Ophelia:*
+
+> The fair Ophelia! Nymph, in thy orisons
+> Be all my sins remember’d.
+>
+> OPHELIA.
+> Good my lord,
+> How does your honour for this many a day?
+>
+> HAMLET.
+> I humbly thank you; well, well, well.
+>
+> OPHELIA.
+> My lord, I have remembrances of yours
+> That I have longed long to re-deliver.
+> I pray you, now receive them.
+>
+> HAMLET.
+> No, not I.
+> I never gave you aught.
+>
+> OPHELIA.
+> My honour’d lord, you know right well you did,
+> And with them words of so sweet breath compos’d
+> As made the things more rich; their perfume lost,
+> Take these again; for to the noble mind
+> Rich gifts wax poor when givers prove unkind.
+> There, my lord.
+>
+> HAMLET.
+> Ha, ha! Are you honest?
+>
+> OPHELIA.
+> My lord?
+>
+> HAMLET.
+> Are you fair?
+>
+> OPHELIA.
+> What means your lordship?
+>
+> HAMLET.
+> That if you be honest and fair, your honesty should admit no discourse
+> to your beauty.
+>
+> OPHELIA.
+> Could beauty, my lord, have better commerce than with honesty?
+>
+> HAMLET.
+> Ay, truly; for the power of beauty will sooner transform honesty from
+> what it is to a bawd than the force of honesty can translate beauty
+> into his likeness. This was sometime a paradox, but now the time gives
+> it proof. I did love you once.
+>
+> OPHELIA.
+> Indeed, my lord, you made me believe so.
+>
+> HAMLET.
+> You should not have believed me; for virtue cannot so inoculate our old
+> stock but we shall relish of it. I loved you not.
+>
+> OPHELIA.
+> I was the more deceived.
+>
+> HAMLET.
+> Get thee to a nunnery. Why wouldst thou be a breeder of sinners? I am
+> myself indifferent honest; but yet I could accuse me of such things
+> that it were better my mother had not borne me. I am very proud,
+> revengeful, ambitious, with more offences at my beck than I have
+> thoughts to put them in, imagination to give them shape, or time to act
+> them in. What should such fellows as I do crawling between earth and
+> heaven? We are arrant knaves all, believe none of us. Go thy ways to a
+> nunnery. Where’s your father?
+>
+> OPHELIA.
+> At home, my lord.
+>
+> HAMLET.
+> Let the doors be shut upon him, that he may play the fool nowhere but
+> in’s own house. Farewell.
+>
+> OPHELIA.
+> O help him, you sweet heavens!
+>
+> HAMLET.
+> If thou dost marry, I’ll give thee this plague for thy dowry. Be thou
+> as chaste as ice, as pure as snow, thou shalt not escape calumny. Get
+> thee to a nunnery, go: farewell. Or if thou wilt needs marry, marry a
+> fool; for wise men know well enough what monsters you make of them. To
+> a nunnery, go; and quickly too. Farewell.
+
+*Ophelia is left alone and the hidden men return:*
+
+> O, what a noble mind is here o’erthrown!
+> The courtier’s, soldier’s, scholar’s, eye, tongue, sword,
+> Th’expectancy and rose of the fair state,
+> The glass of fashion and the mould of form,
+> Th’observ’d of all observers, quite, quite down!
+> And I, of ladies most deject and wretched,
+> That suck’d the honey of his music vows,
+> Now see that noble and most sovereign reason,
+> Like sweet bells jangled out of tune and harsh,
+> That unmatch’d form and feature of blown youth
+> Blasted with ecstasy. O woe is me,
+> T’have seen what I have seen, see what I see.
+>
+> Enter King and Polonius.
+>
+> KING.
+> Love? His affections do not that way tend,
+> Nor what he spake, though it lack’d form a little,
+> Was not like madness. There’s something in his soul
+> O’er which his melancholy sits on brood,
+> And I do doubt the hatch and the disclose
+> Will be some danger, which for to prevent,
+> I have in quick determination
+> Thus set it down: he shall with speed to England
+> For the demand of our neglected tribute:
+> Haply the seas and countries different,
+> With variable objects, shall expel
+> This something settled matter in his heart,
+> Whereon his brains still beating puts him thus
+> From fashion of himself. What think you on’t?
+>
+> POLONIUS.
+> It shall do well. But yet do I believe
+> The origin and commencement of his grief
+> Sprung from neglected love. How now, Ophelia?
+> You need not tell us what Lord Hamlet said,
+> We heard it all. My lord, do as you please,
+> But if you hold it fit, after the play,
+> Let his queen mother all alone entreat him
+> To show his grief, let her be round with him,
+> And I’ll be plac’d, so please you, in the ear
+> Of all their conference. If she find him not,
+> To England send him; or confine him where
+> Your wisdom best shall think.
+>
+> KING.
+> It shall be so.
+> Madness in great ones must not unwatch’d go.
+>
+> [_Exeunt._]
+
+### Lawful espials:
+
+The king tells the queen that he and Polonius will act as lawful espials which means two of the most powerful men in Denmark call their spying lawful because they are the ones doing it. The king explains that they will place themselves so that seeing unseen they may judge the meeting between Hamlet and Ophelia which means the most private conversation in the play will be overheard by the people with the most power over both young people. Hiding to watch a person is a form of control because the watched person cannot choose what to share and the watchers can use every word later. The library's rules give no benefit of the doubt to people with massive power over others and here the plan is spelled out in the king's own words before it happens. The queen hopes aloud that Ophelia's beauty is the cause of Hamlet's wildness and that her virtues will bring him back which means even the kindest adult in the room hands a young woman responsibility for curing a prince.
+
+### Colour your loneliness:
+
+Polonius gives Ophelia a book to read so that the show of prayer may colour her loneliness which means a father uses his daughter's real solitude as a disguise for his plan. The word loneliness is chilling in the line because Ophelia has been cut off from Hamlet by her father's order and now her isolation becomes the stage dressing for a trap. Polonius adds that people often sugar over the devil himself with a face of devotion and the king says in an aside that the speech lashes his own conscience like a whip. The aside shows that the king knows the difference between his pious face and his murderous deed and goes ahead with the spying anyway. The two men who arrange the trap both name the hypocrisy of the moment aloud which means neither one can claim to have missed what they were doing to the young woman holding the book.
+
+### I never gave you aught:
+
+Ophelia tells Hamlet she has gifts of his that she has long wanted to return and Hamlet answers that he never gave her anything. The denial is a small violence against her memory because a person told that gifts she holds in her hands were never given is being asked to doubt her own life. Ophelia answers that he knows right well he did and that the gifts arrived with words of such sweet breath that they made the things richer which means she holds onto her memory against his denial. A person who insists on the truth of her own experience when someone she loves denies it is making a brave nonviolent move because the easier path is to agree and to doubt herself. The scene never says why Hamlet denies the gifts and here is a possibility because Hamlet may suspect the meeting is a trap and may be speaking to the hidden listeners as much as to Ophelia.
+
+### When givers prove unkind:
+
+Ophelia says that to the noble mind rich gifts wax poor when givers prove unkind and holds the gifts out to him. The line names the hurt plainly because Ophelia tells Hamlet that his unkindness has drained the value from everything he once gave her. The line is also the most direct statement Ophelia makes about her own feelings in the whole play because almost every other line she speaks is spoken under her father's orders. A person who can say that someone's unkindness has hurt her is a person who trusts that the other person might hear it. Hamlet answers with laughter and with a question about whether she is chaste which means the young woman's plain statement of hurt is met with mockery and suspicion.
+
+### I loved you not:
+
+Hamlet says he did love her once and Ophelia answers that he made her believe so and Hamlet says she should not have believed him and then says he loved her not. The contradiction in two lines leaves Ophelia nowhere to stand because the man who once courted her first admits his love and then withdraws it and then tells her she was foolish to believe the admission. Ophelia answers that she was the more deceived which means she accepts the blame for having trusted him. The exchange shows how a person can be knocked off balance by someone who keeps changing the account of the past because each new version makes the listener doubt the version before. A reader can feel the floor tilt under Ophelia because the words she hoped for and the words she feared both arrive in the same breath.
+
+### Get thee to a nunnery:
+
+Hamlet orders Ophelia to a nunnery and asks why she would be a breeder of sinners and then accuses himself of being proud and revengeful and ambitious and says all men are arrant knaves and that she should believe none of them. The speech mixes contempt for Ophelia with contempt for himself because Hamlet sends her away from the world while describing the world as full of men like him. The order repeats five times before he leaves which means the command becomes a hammer striking the same spot over and over. The page names the speech plainly as verbal cruelty because a young woman who has done nothing but obey her father is told by the man she loves to shut herself away from marriage and love for life. Hamlet's own pain is real because his father was murdered and his mother married the murderer and the pain is aimed at the one person in the room who has no power over any of it.
+
+### Where's your father:
+
+In the middle of the tirade Hamlet asks Ophelia where her father is and Ophelia answers that he is at home. The answer is a lie because her father is hiding a few feet away and Ophelia has been placed in the position of lying to the man she loves by the father who arranged the trap. Here is a possibility since the play never says how Hamlet knows: Hamlet's question may be a test because he may have heard a movement behind the arras or guessed the trap from the way the meeting was arranged. Hamlet answers that the doors should be shut on Polonius so he can play the fool nowhere but in his own house which means Hamlet's cruelty sharpens after the lie. Ophelia prays to heaven to help Hamlet which means she answers his cruelty with concern for his mind and not for herself.
+
+### One face and another:
+
+Hamlet tells Ophelia that if she marries she will have calumny as her dowry however pure she is and tells her to marry a fool because wise men know what monsters women make of them. He then says he has heard of women's paintings and that God gave them one face and they make themselves another and that they make their wantonness into ignorance and he declares there will be no more marriages. The speech turns from Ophelia to all women which means Hamlet aims a lifetime of disgust at the gentlest woman in the play. The words about two faces fit the king and Polonius far better than Ophelia because the two hidden men are the ones wearing a pious face over a scheme. A pro-human reading names the cruelty and refuses its target because a young woman standing alone with a prayer book is not the person who painted over a murder.
+
+### A noble mind o'erthrown:
+
+Left alone Ophelia cries "O, what a noble mind is here o'erthrown!" and mourns the courtier and soldier and scholar Hamlet used to be. Ophelia's first words after the cruelty are grief for Hamlet's mind and not anger at Hamlet's words which means her care for him survives the attack on her. Ophelia then calls herself the most dejected and wretched of ladies who sucked the honey of his music vows and now sees his reason jangled like sweet bells out of tune. The speech is a fully expressive moment of grief because Ophelia names her own loss alongside his and the speech is spoken to an empty room because no one in the castle is there to hear it with care. The loneliness that her father told her to colour with a book has become the plain truth of the scene because the one person who loved her has just thrown her away and the two people listening are about to walk past her pain.
+
+### Madness in great ones must not unwatch'd go:
+
+The king steps out and says that Hamlet's affections do not tend toward love and that his words were not like madness and that something in his soul broods on a danger. The king decides at once to send Hamlet to England to collect a debt of tribute and hopes the sea will expel whatever is settled in Hamlet's heart. The king ends the scene by declaring that madness in great ones must not unwatched go which means the surveillance will continue and grow. The play reveals later that the king sends Hamlet to England with sealed letters ordering his death which means the decision made in this moment is the first step of a plan to kill the prince. The king's calm words about a sea voyage hide that plan entirely because the person with the most power in the room describes a death sentence as a change of scenery.
+
+### We heard it all:
+
+Polonius turns to his daughter and asks how she is and then tells her she need not tell them what Lord Hamlet said because they heard it all. The line closes the door on Ophelia's chance to speak because her father asks how she is and then answers his own question by telling her that her words are unnecessary. The library's rules hold that a person voicing emotional suffering deserves a listener at every moment and here a young woman who has just been verbally attacked is told by her father that her account is not needed. Polonius then turns back to the king and proposes a new scheme in which the queen will speak with Hamlet while Polonius hides to listen again which means the father moves straight from his daughter's pain to his next plan. The four words "We heard it all" may be the loneliest sentence in the play because they tell Ophelia that she was watched in her worst moment and will not be heard about it.
+
+### A rehearsal in the lobby:
+
+*An invented rehearsal of the moment after Hamlet leaves*
+
+In this invented version Polonius does not step out with the king. Polonius waits until the king has gone and then walks to his daughter and kneels beside her and says that he made a terrible mistake by using her as bait and that he heard every word and that he is sorry. Ophelia says that she lied to Hamlet because of him and that Hamlet knew and Polonius says that the lie was his and not hers. Polonius asks Ophelia what she needs and Ophelia says she needs to write to Hamlet once in her own words without anyone reading the letter and she needs her brother home from France. Polonius promises not to read the letter and to write to Laertes that night and asks whether she wants him to sit with her or leave her alone and Ophelia says to sit.
+
+### The flourishing game at Elsinore:
+
+A young woman is placed alone in a hallway as bait while the most powerful men in Denmark hide and listen which means the scene can be played as a flourishing game where the goal is that Ophelia keeps a safe home and a voice and a listener and that Hamlet's grief finds a person who can hold it without cruelty and where the opponents are a king who spies and plots in secret and a father who uses his daughter as a tool and a prince who aims his rage at the gentlest person in the room.
+
+**The opening score:** Food and shelter score well for Ophelia on the surface because she lives at court in her father's household. Deep conversation scores nothing because her father has forbidden her to speak with Hamlet and her brother is abroad and her mother is never mentioned. Safety for her mind scores low because her father is about to use her loneliness as a lure.
+
+**The book's first turn:** The king and Polonius use surveillance as their tool because they hide to watch a private meeting and hand Ophelia a book to make her solitude look natural. Ophelia's answer is obedience because she reads the book and waits where she is placed which means the person with the least power goes along with the plan.
+
+**The book's second turn:** Hamlet's tools are denial and contradiction and repeated commands because he denies his gifts and says he loved her and did not love her and orders her to a nunnery five times. Ophelia's answers are a defence of her memory and a plain statement of hurt and a prayer for Hamlet's mind which means she answers cruelty with truth and care. Hamlet's counter after her forced lie about her father is sharper contempt aimed at all women.
+
+**The book's third turn:** Polonius's tool is silencing because he tells Ophelia that her account is not needed since they heard it all. The king's tool is a sea voyage that hides a death warrant which means the opponent with the most power moves from spying to plotting a killing behind closed doors.
+
+**An invented turn:** In this invented turn Ophelia refuses the book and tells her father she will not be placed in the hallway as bait because she will not lie to Hamlet. Polonius's invented counter is a threat to send her to a convent if she disobeys which means the opponent uses her own shelter and future as leverage. Ophelia's invented answer is to ask the queen for a place among her ladies because a second household inside the castle gives Ophelia a roof that does not depend on her father's schemes.
+
+**Polonius's invented counter and the answer:** Polonius tells the queen that Ophelia is unstable and needs her father's close watch which means the opponent spreads a rumor about the daughter's mind to keep her under his control. The invented answer is a letter because Ophelia writes to her brother Laertes describing exactly what her father asked her to do and asks him to return because a witness from outside the court can challenge a father's story about his daughter.
+
+**A third invented turn:** In this invented turn Hamlet meets Ophelia alone without hidden listeners and repeats his cruelty because his grief and fear of the king have spilled onto everyone near him. The invented answer is distance first and then a plain statement because Ophelia steps back and says that his words hurt her and that she will talk with him whenever he can speak to her without contempt and then she leaves the room.
+
+**The closing score:** In the play Hamlet later kills Polonius by mistake while Polonius hides behind a curtain to spy again and Ophelia loses her father and loses her mind and dies before the play ends. The king's plot sends Hamlet toward death and the play ends with almost every person in the royal household dead. The open need in the closing score is a listener for Ophelia because every person in the castle watched her or used her or spoke at her and nobody ever asked her what she wanted and waited for the answer.
+
+### An evil genius and a speaker in a break room:
+
+*An invented conversation in a present-day workplace break room after a manager asks an employee to secretly record a coworker who has been struggling*
+
+**The evil genius:** "Just chat with her and keep your phone recording. We need to know what's going on in her head before we decide what to do. It's for her own good."
+
+**The speaker:** "For her own good means secretly recording a grieving coworker so the managers can decide whether to fire her. A friend who records her in secret is not a friend and the recording could cost her the job that pays her rent."
+
+**The evil genius:** "If you don't help you'll look like you're not a team player."
+
+**The speaker:** "I will not record her and I will tell her plainly that the managers are worried about her because a person deserves to know when she is being watched. I can also sit with her at lunch and ask how she is doing and listen to the answer without passing it upstairs."
+
+**The evil genius:** "What if she says something that gets her in trouble?"
+
+**The speaker:** "Then she said it to a person she trusted and that trust is worth more than the managers' information. If she needs time off I can show her the leave policy and help her fill in the form and I can cover two of her shifts this month because I have the hours to spare."
+
+### Through Ophelia's side:
+
+Here is a possibility since the play gives Ophelia few words of her own: Ophelia may have agreed to the trap because she hoped it would show her father that Hamlet's love was real and that the order to refuse Hamlet's letters had been a mistake. A guess about her lie about her father's location is that she felt trapped between two men she loved and chose the lie she had been told to tell. Her prayer for Hamlet's mind suggests a young woman whose first instinct when hurt is to worry about the person who hurt her. Her speech alone after he leaves suggests that she had nowhere else to put her grief except into the air of an empty room. The play gives her no mother and sends her brother abroad and makes her father a spy and the king a murderer which means Ophelia lives in a castle full of people and has no one to tell.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears the king's plan to send Hamlet to England might predict that the danger will pass once Hamlet leaves. A reader who hears Polonius tell Ophelia that her account is not needed might predict that Ophelia will be lost in the struggle between the men around her.
+
+**An alternative route:** In a gentler invented branch Ophelia meets Hamlet in a garden with no one hiding and returns his gifts and asks him plainly what has happened to him. Hamlet tells her about the ghost and about his fear of the king and Ophelia promises to keep the secret and the two sit together until the light goes.
+
+**What really happens:** Hamlet stages a play that shows a king being poisoned and watches Claudius flee the room. Polonius hides behind a curtain to spy on Hamlet and his mother and Hamlet stabs through the curtain and kills him. Hamlet is sent to England with sealed letters ordering his death and escapes. Ophelia loses her mind after her father's death and dies and her brother Laertes returns for revenge and the final duel leaves Hamlet and Laertes and the king and the queen all dead.
+
+**Comparing the energies:** The gentle branch is quiet and dangerous in its own way because a secret shared in a garden could put both young people in the king's sight all the same. The real route is crowded with deaths because every person in the castle chose watching and scheming over asking and listening and Ophelia's lost voice becomes one of the first casualties.
+
+### Remembrances on the floor:
+
+The hallway is empty now. On the floor where Ophelia stood I picture the small gifts she tried to return to Hamlet and the prayer book her father handed her as a prop lies closed beside them.
+
+Source: Hamlet by William Shakespeare (about 1600) act 3 scene 1 from Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524 with a local copy in [the source texts folder](../source-texts/hamlet.txt).
 
 
 ---
@@ -42370,6 +43401,268 @@ Source: Oliver Twist, by Charles Dickens (1838), chapters 2, 3, 6 and 7, quoted 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/oliver-twist-do-not-make-me-steal.md
+
+# Do not make me steal
+
+**Emotional energy:** Black and freezing and breathless because two housebreakers lift a small orphan over a garden wall at two in the morning and he understands for the first time what they mean to do and falls to his knees begging and one man threatens to blow his brains out and the other muffles his mouth and they push him through a tiny window with a pistol aimed at his back and he decides to run upstairs and warn the family and then a flash and a crash and the boy is bleeding in the dark.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what Oliver and the two housebreakers and the frightened household needed and how threats and a gun turned a hungry boy into a tool for a crime and what moves could have kept Oliver's mind and body safe.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. The page names the threats and the shooting plainly and does not dwell on the wound.
+
+1. [The passage](#the-passage)
+2. [Well-nigh mad with grief and terror](#well-nigh-mad-with-grief-and-terror)
+3. [Get up](#get-up)
+4. [Do not make me steal](#do-not-make-me-steal)
+5. [More genteel](#more-genteel)
+6. [Large enough to admit a boy of Oliver's size](#large-enough-to-admit-a-boy-of-olivers-size)
+7. [Within shot all the way](#within-shot-all-the-way)
+8. [One effort to dart upstairs](#one-effort-to-dart-upstairs)
+9. [Come back](#come-back)
+10. [A flash and a loud noise](#a-flash-and-a-loud-noise)
+11. [How the boy bleeds](#how-the-boy-bleeds)
+12. [A rehearsal on the lawn](#a-rehearsal-on-the-lawn)
+13. [The flourishing game at the house in Chertsey](#the-flourishing-game-at-the-house-in-chertsey)
+14. [An evil genius and a speaker in a parked car](#an-evil-genius-and-a-speaker-in-a-parked-car)
+15. [Through Sikes's side](#through-sikess-side)
+16. [Prediction and alternative route](#prediction-and-alternative-route)
+17. [A lantern on the scullery floor](#a-lantern-on-the-scullery-floor)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Oliver Twist* · Chapter XXII · The Burglary**
+
+Oliver Twist is an orphan raised in a workhouse who ran away to London and fell in with Fagin who trains boys to pick pockets. Oliver was arrested for a theft he did not commit and then taken in by a kind gentleman named Mr. Brownlow who fed him and nursed him and gave him new clothes. Fagin's associates Nancy and Bill Sikes seized Oliver in the street and brought him back. Fagin has lent Oliver to Sikes for a burglary at a house in Chertsey outside London because the way into the house runs through a window too small for a grown man. Sikes and his partner Toby Crackit have walked Oliver through the night and lifted him over the garden wall.
+
+[Read lines 7410–7530 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/oliver-twist.txt#L7410-L7530) · [Project Gutenberg 730](https://www.gutenberg.org/ebooks/730)
+
+> And now, for the first time, Oliver, well-nigh mad with grief and
+> terror, saw that housebreaking and robbery, if not murder, were the
+> objects of the expedition. He clasped his hands together, and
+> involuntarily uttered a subdued exclamation of horror. A mist came
+> before his eyes; the cold sweat stood upon his ashy face; his limbs
+> failed him; and he sank upon his knees.
+>
+> “Get up!” murmured Sikes, trembling with rage, and drawing the pistol
+> from his pocket; “Get up, or I’ll strew your brains upon the grass.”
+>
+> “Oh! for God’s sake let me go!” cried Oliver; “let me run away and die
+> in the fields. I will never come near London; never, never! Oh! pray
+> have mercy on me, and do not make me steal. For the love of all the
+> bright Angels that rest in Heaven, have mercy upon me!”
+>
+> The man to whom this appeal was made, swore a dreadful oath, and had
+> cocked the pistol, when Toby, striking it from his grasp, placed his
+> hand upon the boy’s mouth, and dragged him to the house.
+>
+> “Hush!” cried the man; “it won’t answer here. Say another word, and
+> I’ll do your business myself with a crack on the head. That makes no
+> noise, and is quite as certain, and more genteel. Here, Bill, wrench
+> the shutter open. He’s game enough now, I’ll engage. I’ve seen older
+> hands of his age took the same way, for a minute or two, on a cold
+> night.”
+>
+> Sikes, invoking terrific imprecations upon Fagin’s head for sending
+> Oliver on such an errand, plied the crowbar vigorously, but with little
+> noise. After some delay, and some assistance from Toby, the shutter to
+> which he had referred, swung open on its hinges.
+>
+> It was a little lattice window, about five feet and a half above the
+> ground, at the back of the house: which belonged to a scullery, or
+> small brewing-place, at the end of the passage. The aperture was so
+> small, that the inmates had probably not thought it worth while to
+> defend it more securely; but it was large enough to admit a boy of
+> Oliver’s size, nevertheless. A very brief exercise of Mr. Sikes’s art,
+> sufficed to overcome the fastening of the lattice; and it soon stood
+> wide open also.
+>
+> “Now listen, you young limb,” whispered Sikes, drawing a dark lantern
+> from his pocket, and throwing the glare full on Oliver’s face; “I’m a
+> going to put you through there. Take this light; go softly up the steps
+> straight afore you, and along the little hall, to the street door;
+> unfasten it, and let us in.”
+>
+> “There’s a bolt at the top, you won’t be able to reach,” interposed
+> Toby. “Stand upon one of the hall chairs. There are three there, Bill,
+> with a jolly large blue unicorn and gold pitchfork on ’em: which is the
+> old lady’s arms.”
+>
+> “Keep quiet, can’t you?” replied Sikes, with a threatening look. “The
+> room-door is open, is it?”
+>
+> “Wide,” replied Toby, after peeping in to satisfy himself. “The game of
+> that is, that they always leave it open with a catch, so that the dog,
+> who’s got a bed in here, may walk up and down the passage when he feels
+> wakeful. Ha! ha! Barney ’ticed him away tonight. So neat!”
+>
+> Although Mr. Crackit spoke in a scarcely audible whisper, and laughed
+> without noise, Sikes imperiously commanded him to be silent, and to get
+> to work. Toby complied, by first producing his lantern, and placing it
+> on the ground; then by planting himself firmly with his head against
+> the wall beneath the window, and his hands upon his knees, so as to
+> make a step of his back. This was no sooner done, than Sikes, mounting
+> upon him, put Oliver gently through the window with his feet first;
+> and, without leaving hold of his collar, planted him safely on the
+> floor inside.
+>
+> “Take this lantern,” said Sikes, looking into the room. “You see the
+> stairs afore you?”
+>
+> Oliver, more dead than alive, gasped out, “Yes.” Sikes, pointing to the
+> street-door with the pistol-barrel, briefly advised him to take notice
+> that he was within shot all the way; and that if he faltered, he would
+> fall dead that instant.
+>
+> “It’s done in a minute,” said Sikes, in the same low whisper. “Directly
+> I leave go of you, do your work. Hark!”
+>
+> “What’s that?” whispered the other man.
+>
+> They listened intently.
+>
+> “Nothing,” said Sikes, releasing his hold of Oliver. “Now!”
+>
+> In the short time he had had to collect his senses, the boy had firmly
+> resolved that, whether he died in the attempt or not, he would make one
+> effort to dart upstairs from the hall, and alarm the family. Filled
+> with this idea, he advanced at once, but stealthily.
+>
+> “Come back!” suddenly cried Sikes aloud. “Back! back!”
+>
+> Scared by the sudden breaking of the dead stillness of the place, and
+> by a loud cry which followed it, Oliver let his lantern fall, and knew
+> not whether to advance or fly.
+>
+> The cry was repeated—a light appeared—a vision of two terrified
+> half-dressed men at the top of the stairs swam before his eyes—a
+> flash—a loud noise—a smoke—a crash somewhere, but where he knew
+> not,—and he staggered back.
+>
+> Sikes had disappeared for an instant; but he was up again, and had him
+> by the collar before the smoke had cleared away. He fired his own
+> pistol after the men, who were already retreating; and dragged the boy
+> up.
+>
+> “Clasp your arm tighter,” said Sikes, as he drew him through the
+> window. “Give me a shawl here. They’ve hit him. Quick! How the boy
+> bleeds!”
+>
+> Then came the loud ringing of a bell, mingled with the noise of
+> fire-arms, and the shouts of men, and the sensation of being carried
+> over uneven ground at a rapid pace. And then, the noises grew confused
+> in the distance; and a cold deadly feeling crept over the boy’s heart;
+> and he saw or heard no more.
+
+### Well-nigh mad with grief and terror:
+
+Oliver understands for the first time that housebreaking and robbery and perhaps murder are the purpose of the journey and he clasps his hands and cries out in horror and sinks to his knees. The book describes a mist before his eyes and cold sweat on his ashy face and limbs that fail him which means the boy's body gives way under the weight of what he has realized. Oliver had been fed and cared for in Mr. Brownlow's house a few days earlier and the contrast between that warm room and this cold lawn at two in the morning shows how quickly a boy's shelter can be stolen along with his freedom. The terror is fully expressive because Oliver does not hide it from the men who hold him and the men answer the terror with more terror. A boy who collapses on a stranger's lawn is a boy whose every need at once has been taken away because he has no food and no roof and no friend within reach.
+
+### Get up:
+
+Sikes trembles with rage and draws his pistol and tells Oliver to get up or Sikes will strew his brains upon the grass. The threat is a death threat aimed at a small boy kneeling in the dark which means the man in charge answers a frightened boy's collapse with a gun. The page names the threat plainly because a grown man pointed a loaded weapon at a boy who had done nothing but fall to his knees. Sikes's own trembling shows how close to the edge the man is because a burglar who has brought a boy who might ruin the job feels his own fear turning into fury. The threat also shows the trap Oliver is in because the boy cannot run and cannot refuse and cannot even faint without risking his life.
+
+### Do not make me steal:
+
+Oliver begs for God's sake to be let go and says he would rather run away and die in the fields than steal and promises never to go near London again and pleads for mercy for the love of the bright angels. The plea is the plainest nonviolent move a person in Oliver's position can make because he names exactly what he refuses and asks for mercy in the same breath. The plea also shows how deep Oliver's refusal runs because a hungry boy who has known the workhouse would rather face the cold and hunger of the open fields than take part in a robbery. The words "do not make me steal" carry the whole moral weight of the novel because a boy pushed into crime by adults with guns asks the adults not to make him a thief. The plea reaches Toby Crackit enough to stop the gun and not enough to stop the burglary which means the plea saves Oliver's life for the moment and leaves him inside the crime.
+
+### More genteel:
+
+Toby strikes the pistol from Sikes's hand and claps his hand over Oliver's mouth and drags him toward the house and tells Oliver that another word will earn him a crack on the head which makes no noise and is quite as certain and more genteel. The exchange shows two men arguing about the method of hurting a boy and not about whether to hurt him which means Toby's interruption protects the job and not the boy. The word genteel turns a blow to a boy's skull into a matter of good manners and the library's rules ask that a euphemism like this be translated plainly so the translation is a blow to the head that could kill a small boy quietly. Toby adds that he has seen older boys go weak for a minute or two on a cold night which means the men treat a boy's terror as a passing chill. A reader can feel the cold hand over Oliver's mouth because the one sound Oliver is making is the sound of his conscience and the hand is there to silence it.
+
+### Large enough to admit a boy of Oliver's size:
+
+The window is a small lattice about five and a half feet from the ground at the back of the house and too small for a man and the household never thought it worth defending which means the boy was brought for his small body alone. Fagin and Sikes chose Oliver because his size makes him useful which means adults with power over a hungry boy treat his body as a tool that fits a gap. The page names the use plainly because a person's body being chosen for a crime because of its size is a person being turned into a thing. Sikes's partner reports that the household dog has been lured away and that the room door is left open with a catch which means the housebreakers have studied the household with care. A household asleep upstairs has no idea that a boy is about to be pushed through its scullery window at gunpoint.
+
+### Within shot all the way:
+
+Sikes puts Oliver through the window feet first and gives him a lantern and points to the street door with the pistol barrel and tells Oliver that he is within shot all the way and that if he falters he will fall dead that instant. The threat follows Oliver into the house because a boy walking down a dark passage knows that a gun is aimed at his back the whole time. The instruction to open the street door and let the men in turns Oliver into the key that unlocks a sleeping family's home which means the burglars use one person's fear to break another family's shelter. The page names the threat again because a boy told he will die if he hesitates is a boy under constant threat of death. Sikes whispers that it will be done in a minute and that Oliver must do his work as soon as Sikes lets go of his collar which means the man treats the most frightening minute of a boy's life as a short errand.
+
+### One effort to dart upstairs:
+
+In the short time he has Oliver firmly resolves that whether he dies in the attempt or not he will make one effort to dart upstairs and alarm the family. The resolve is the bravest move in the passage because a boy with a gun at his back decides to warn the people he has been sent to rob. Oliver's plan is a nonviolent move in its purest form because Oliver will strike no one and will steal nothing and will simply tell the family the truth. The plan also carries every risk because Sikes has promised to shoot him if he falters and a boy running toward the stairs instead of the door is a boy disobeying a man with a pistol. A pro-human reading honours the plan and also names the painful truth beneath it because the plan puts the boy's life between two dangers and nobody in the scene stands beside him.
+
+### Come back:
+
+Sikes suddenly cries out aloud for Oliver to return and the cry breaks the silence and Oliver drops his lantern and does not know whether to go forward or flee. Here is a possibility since the book does not explain the cry: Sikes may have seen Oliver turn toward the stairs and guessed the boy's plan or may have heard the household waking and panicked. The cry wakes the household and ruins the burglary which means Sikes's own fear raises the alarm that Oliver planned to raise. The boy stands frozen in a dark passage between a gun behind him and frightened people above him which means every adult in the scene is now a danger to him. A reader can feel the moment stop because the dropped lantern leaves Oliver in darkness and the next thing he sees is a flash.
+
+### A flash and a loud noise:
+
+Two terrified half-dressed men appear at the top of the stairs and there is a flash and a loud noise and smoke and a crash and Oliver staggers back which means the household servants shoot into the dark at a small figure in the passage. The men at the top of the stairs are frightened servants protecting their employer's home and their fear is real because they wake to the sounds of a break-in at night. The shot lands on the one person in the house who meant to warn them which means fear aimed into darkness hits the person who was trying to help. The page names the shooting plainly because a boy was shot inside a house by people who could not see whom they were aiming at. The scene shows how violence in the dark can land on anyone because a household defending itself and a burglar threatening a boy both reached for guns and the boy stood between the barrels.
+
+### How the boy bleeds:
+
+Sikes rises through the smoke and seizes Oliver by the collar and fires his own pistol after the retreating servants and drags the boy back through the window and calls for a shawl because they have hit him and cries out how the boy bleeds. The cry is the first moment of anything like concern from Sikes in the passage which means the man who threatened to shoot the boy sounds alarmed when someone else does. Bells ring and firearms sound and men shout and Oliver feels himself carried over rough ground and then a cold deadly feeling creeps over his heart and he sees and hears no more. The chapter ends with a wounded boy unconscious and in the hands of the men who brought him which means Oliver's safety now rests on whatever the fleeing men decide to do with him. In the next chapters the men abandon Oliver in a ditch to save themselves which means abandonment follows the violence.
+
+### A rehearsal on the lawn:
+
+*An invented rehearsal of the moment Oliver kneels*
+
+In this invented version Toby Crackit kneels beside Oliver instead of grabbing him and says quietly to Sikes that a boy this frightened will ruin the job and get them all caught. Toby says the window can wait for another night and another way and Sikes swears and argues and then puts the pistol away because the risk of a screaming boy outweighs the prize of one silver service. Toby asks Oliver where he was living before Nancy and Sikes took him and Oliver names Mr. Brownlow and the street in Pentonville. Toby says nothing for a long time and then tells Oliver to walk to the coaching inn in the town at dawn and ask for the London coach and gives him a shilling for the fare. Oliver walks away across the dark field toward the lights of the town and the two men climb back over the wall.
+
+### The flourishing game at the house in Chertsey:
+
+A small orphan is forced at gunpoint into a stranger's house to help two housebreakers rob a sleeping family which means the scene can be played as a flourishing game where the goal is that Oliver returns to a safe home with food and people who care for him and that the sleeping family keeps its home safe and that nobody is shot and where the opponents are a gang leader who sends a boy to do the dangerous part and a housebreaker with a pistol and the fear of armed servants in the dark.
+
+**The opening score:** Food and shelter score nothing for Oliver because he has been stolen from Mr. Brownlow's house and walked all night with no meal. Safety scores nothing because a man holds a pistol over him. Deep conversation scores nothing because the one person who cared for him is miles away and believes Oliver ran off with his money.
+
+**The book's first turn:** Fagin's tool is a loan of a boy because Fagin lends Oliver to Sikes from a distance and never goes near the danger himself. Sikes's tool is a death threat because Sikes draws his pistol when Oliver kneels. Oliver's answer is a plea to be let go even if the cost is dying in the fields.
+
+**The book's second turn:** Toby's counter is a hand over the mouth and a threat of a quieter blow because Toby wants the job done without noise. Sikes's next tool is the gun at Oliver's back all the way down the passage. Oliver's answer is a secret resolve to run upstairs and warn the family which means the boy plans a nonviolent rescue of the people he was sent to rob.
+
+**The book's third turn:** Sikes cries out and wakes the household and the servants shoot into the dark and hit Oliver. Sikes drags Oliver away and then he and Toby leave the wounded boy in a ditch when the chase closes in. Oliver's answer the next morning is to crawl back to the very house where he was shot because the house is the nearest door and the household takes him in.
+
+**An invented turn:** In this invented turn Oliver reaches the stairs before Sikes cries out and calls up softly to the servants that men are breaking in and that he was forced in at gunpoint. The servants' invented counter is fear because they cannot see who is speaking and they raise their gun toward the voice. Oliver's invented answer is to set the lantern on the floor in front of his own face and hold up his empty hands because a frightened person with a gun needs to see a small boy with nothing in his hands before the frightened person can lower the gun.
+
+**Sikes's invented counter and the answer:** Sikes hears the boy's warning and fires through the window to frighten the household which means the opponent turns violence on everyone to save himself. The invented answer is distance first because the servants pull Oliver up the stairs and bolt a bedroom door behind the whole household and wait for help from the town instead of chasing armed men into the garden in the dark.
+
+**A third invented turn:** In this invented turn the officers from the town arrive at dawn and want to take Oliver to the magistrate as one of the burglars which means armed agents threaten to put a frightened boy in a cell. The invented answer is the household's own testimony because the servants say the boy warned them and the lady of the house says she will keep the boy in her care until his story can be checked with the gentleman in Pentonville.
+
+**The closing score:** In the book Oliver crawls back to the house in the morning and the lady of the house Mrs. Maylie and her niece Rose take him in and their doctor nurses him and persuades the frightened servants to doubt their own identification so the Bow Street officers leave without the boy. Oliver gains food and a bed and kind people who listen to his whole story which means the house he was forced to rob becomes the home that saves him. The open needs in the closing score belong to every other boy in Fagin's den because the book shows those boys training to steal and nobody yet offering them a door.
+
+### An evil genius and a speaker in a parked car:
+
+*An invented conversation in a present-day parked car outside a house where an older teenager is being pressured to help with a break-in*
+
+**The evil genius:** "You're small enough to get through the back window. Just let us in and you'll get a cut. Nobody gets hurt if you do it quick."
+
+**The speaker:** "Small enough means you need a fourteen-year-old's body to break into a family's home. Nobody gets hurt means you hope the family stays asleep and you hope nobody inside has a gun."
+
+**The evil genius:** "You owe us. Where else are you going to sleep tonight?"
+
+**The speaker:** "His bed tonight should not depend on breaking into someone else's home. I am taking him to my sister's house right now and he can sleep on her couch for as long as he needs. He told me he wants to go back to school so tomorrow I am calling the school counsellor about the shelter program for students."
+
+**The evil genius:** "He'll be back. He has nowhere else."
+
+**The speaker:** "He has two places now and I am working on a third. If he wants to talk tonight about how he ended up in this car I will stay up with him and listen to all of it."
+
+### Through Sikes's side:
+
+Here is a possibility drawn from what the book shows of Sikes: Sikes may have grown up in the same streets as the boys Fagin trains and learned violence as the language that kept him fed and feared. A guess about his trembling rage on the lawn is that a man who lives by burglary knows that one frightened boy can send him to the gallows and his fear of the rope turns into fury at the boy. His cry about how the boy bleeds suggests a flicker of something more than calculation in a man who rarely shows it. His choice to leave Oliver in a ditch suggests that whatever flicker there was gave way to the plain arithmetic of escape. None of these possibilities makes the gun at a boy's head anything other than a death threat and every possibility shows a man whose every need for food and safety had been answered by violence for so long that violence was the one tool he reached for.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Oliver's resolve to warn the family might predict that he will reach the stairs and save the household. A reader who hears Sikes promise to shoot him might predict that Sikes will kill the boy the moment he turns the wrong way.
+
+**An alternative route:** In a gentler invented branch the dog that the gang lured away returns early and barks and the household wakes before the window is opened. Sikes and Toby run and Oliver hides in the shrubbery until morning and knocks at the kitchen door and tells the cook everything.
+
+**What really happens:** Sikes and Toby carry the wounded Oliver away and then leave him in a ditch when the pursuit closes in. Oliver wakes at dawn soaked and cold and crawls back to the house and the household takes him in and the doctor protects him from the officers. Oliver recovers in the care of Mrs. Maylie and Rose and later his true parentage is discovered and he is adopted by Mr. Brownlow while Sikes kills Nancy and dies fleeing a mob and Fagin is hanged.
+
+**Comparing the energies:** The gentle branch is lucky and short because a dog's bark does the work that a boy's courage had to do. The real route is terrifying and turns on a hinge of grace because the house a boy was forced to break into becomes the house that takes him in and the people he planned to warn become the people who protect him.
+
+### A lantern on the scullery floor:
+
+The scullery window stands open and the night air moves through it. On the floor of the passage inside lies a small lantern where a frightened boy dropped it and beside the lantern on the stone I picture a few drops of blood marking the place where he stood.
+
+Source: Oliver Twist by Charles Dickens (1838) chapter 22 from Project Gutenberg ebook 730 at https://www.gutenberg.org/ebooks/730 with a local copy in [the source texts folder](../source-texts/oliver-twist.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/oliver-twist-give-the-paupers-exactly-what-they-dont-want.md
 
 # Give the paupers exactly what they don't want
@@ -49782,6 +51075,344 @@ Shakespeare's The Comedy of Errors (about 1594) is built on two pairs of identic
 **Prediction and alternative route:** A reader might predict that Nell would be shamed or punished in the end, since the play treats her as a punchline. What really happens is gentler: when the twins finally meet in Act 5, Dromio of Syracuse tells his brother about "a fat friend" who fed him and says, "She now shall be my sister, not my wife," which still contains a jab, and also welcomes her into his family. Then his twin looks at him and says, "Methinks you are my glass, and not my brother. / I see by you I am a sweet-faced youth," discovering his own face is lovely by seeing it on someone else. An alternative route would let Dromio of Syracuse turn the same mirror on Nell, saying to her face, "I mocked you because I was scared, and you fed me and knew my wart and loved it anyway," and then sit down at her kitchen table to eat with her as family. The play ends with the two servants choosing to walk "hand in hand, not one before another," and that line points toward the only cure for the disgust slide, which is refusing to let anyone stand lower than anyone else.
 
 Source: William Shakespeare, The Comedy of Errors (about 1594), Act 3, Scene 2, Act 4, Scene 4, and Act 5, Scene 1, Project Gutenberg ebook 1504 at https://www.gutenberg.org/ebooks/1504, with a local copy in [the source texts folder](../source-texts/the-comedy-of-errors.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-comedy-of-errors-were-not-my-doors-lockd-up.md
+
+# Were not my doors lock'd up and I shut out
+
+**Emotional energy:** Frantic and absurd and then frightening because a husband who was locked out of his own house at dinner and arrested for a debt he never owed stands in the street insisting he is sane while his wife hires a schoolmaster to cast out his devils and the household argues over two true stories that cannot both be true and the husband beats his servant and threatens his wife's eyes and the crowd binds both men and carries them off to be laid in a dark room.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. The library's rules ask that a violent or disturbing passage be read through a radically nonviolent and pro-human lens so this page does not stop at telling anyone to calm down. Each section follows what the husband and the wife and the servant and the officer needed and how a hidden twin and a label of madness turned a family quarrel into binding and confinement and what moves could have untangled the two truths before anyone was tied up.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Shakespeare's words apart from mine. The page names the beatings and the binding plainly and takes the farce seriously because the harms inside the farce happen to real bodies.
+
+1. [The passage](#the-passage)
+2. [Wilt thou still talk](#wilt-thou-still-talk)
+3. [Is not your husband mad](#is-not-your-husband-mad)
+4. [You are a conjurer](#you-are-a-conjurer)
+5. [Let it feel your ear](#let-it-feel-your-ear)
+6. [I charge thee Satan](#i-charge-thee-satan)
+7. [I am not mad](#i-am-not-mad)
+8. [Din'd at home](#dind-at-home)
+9. [Were not my doors lock'd up](#were-not-my-doors-lockd-up)
+10. [My bones bear witness](#my-bones-bear-witness)
+11. [Humours well his frenzy](#humours-well-his-frenzy)
+12. [Some dark room](#some-dark-room)
+13. [I'll pluck out these false eyes](#ill-pluck-out-these-false-eyes)
+14. [The debt he owes will be requir'd of me](#the-debt-he-owes-will-be-requird-of-me)
+15. [A rehearsal in the street](#a-rehearsal-in-the-street)
+16. [The flourishing game in the streets of Ephesus](#the-flourishing-game-in-the-streets-of-ephesus)
+17. [An evil genius and a speaker in a family kitchen](#an-evil-genius-and-a-speaker-in-a-family-kitchen)
+18. [Through Adriana's side](#through-adrianas-side)
+19. [Prediction and alternative route](#prediction-and-alternative-route)
+20. [A coil of rope](#a-coil-of-rope)
+
+---
+
+## The passage:
+
+**William Shakespeare · *The Comedy of Errors* · Act IV Scene IV · Ephesus · A street**
+
+Long ago a shipwreck separated a merchant's family because twin brothers both named Antipholus were split apart along with their twin servants both named Dromio. One master and servant grew up in Syracuse and the other pair grew up in Ephesus where Antipholus of Ephesus married a woman named Adriana. Today Antipholus of Syracuse and his Dromio have arrived in Ephesus searching for the lost brother and nobody in the city knows that a second pair of twins walks the streets. Adriana mistook the visiting twin for her husband and gave him dinner at home and locked her real husband out of his own house. A goldsmith gave the visitor a gold chain meant for the husband and then had the husband arrested for not paying for it. The husband sent his servant Dromio of Ephesus to buy a rope to punish the household and sent the other Dromio for bail money and now the servant with the rope stands before him under arrest while Adriana arrives with her sister Luciana and a courtesan and a schoolmaster named Doctor Pinch who claims to cast out devils.
+
+[Read lines 2182–2372 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-comedy-of-errors.txt#L2182-L2372) · [Project Gutenberg 1504](https://www.gutenberg.org/ebooks/1504)
+
+> ANTIPHOLUS OF EPHESUS.
+> Wilt thou still talk?
+>
+>  [_Beats him._]
+>
+> COURTESAN.
+> How say you now? Is not your husband mad?
+>
+> ADRIANA.
+> His incivility confirms no less.
+> Good Doctor Pinch, you are a conjurer;
+> Establish him in his true sense again,
+> And I will please you what you will demand.
+>
+> LUCIANA.
+> Alas, how fiery and how sharp he looks!
+>
+> COURTESAN.
+> Mark how he trembles in his ecstasy.
+>
+> PINCH.
+> Give me your hand, and let me feel your pulse.
+>
+> ANTIPHOLUS OF EPHESUS.
+> There is my hand, and let it feel your ear.
+>
+> PINCH.
+> I charge thee, Satan, hous’d within this man,
+> To yield possession to my holy prayers,
+> And to thy state of darkness hie thee straight.
+> I conjure thee by all the saints in heaven.
+>
+> ANTIPHOLUS OF EPHESUS.
+> Peace, doting wizard, peace; I am not mad.
+>
+> ADRIANA.
+> O, that thou wert not, poor distressed soul!
+
+*Antipholus accuses his wife of feasting with a stranger while he was shut out. Then:*
+
+> ADRIANA.
+> O husband, God doth know you din’d at home,
+> Where would you had remain’d until this time,
+> Free from these slanders and this open shame.
+>
+> ANTIPHOLUS OF EPHESUS.
+> Din’d at home? Thou villain, what sayest thou?
+>
+> DROMIO OF EPHESUS.
+> Sir, sooth to say, you did not dine at home.
+>
+> ANTIPHOLUS OF EPHESUS.
+> Were not my doors lock’d up and I shut out?
+>
+> DROMIO OF EPHESUS.
+> Perdy, your doors were lock’d, and you shut out.
+>
+> ANTIPHOLUS OF EPHESUS.
+> And did not she herself revile me there?
+>
+> DROMIO OF EPHESUS.
+> Sans fable, she herself revil’d you there.
+>
+> ANTIPHOLUS OF EPHESUS.
+> Did not her kitchen-maid rail, taunt, and scorn me?
+>
+> DROMIO OF EPHESUS.
+> Certes, she did, the kitchen-vestal scorn’d you.
+>
+> ANTIPHOLUS OF EPHESUS.
+> And did not I in rage depart from thence?
+>
+> DROMIO OF EPHESUS.
+> In verity, you did; my bones bear witness,
+> That since have felt the vigour of his rage.
+>
+> ADRIANA.
+> Is’t good to soothe him in these contraries?
+>
+> PINCH.
+> It is no shame; the fellow finds his vein,
+> And yielding to him, humours well his frenzy.
+>
+> ANTIPHOLUS OF EPHESUS.
+> Thou hast suborn’d the goldsmith to arrest me.
+>
+> ADRIANA.
+> Alas! I sent you money to redeem you
+> By Dromio here, who came in haste for it.
+>
+> DROMIO OF EPHESUS.
+> Money by me? Heart and goodwill you might,
+> But surely, master, not a rag of money.
+>
+> ANTIPHOLUS OF EPHESUS.
+> Went’st not thou to her for a purse of ducats?
+>
+> ADRIANA.
+> He came to me, and I deliver’d it.
+>
+> LUCIANA.
+> And I am witness with her that she did.
+>
+> DROMIO OF EPHESUS.
+> God and the rope-maker bear me witness
+> That I was sent for nothing but a rope.
+>
+> PINCH.
+> Mistress, both man and master is possess’d,
+> I know it by their pale and deadly looks.
+> They must be bound and laid in some dark room.
+
+*The argument goes on until the husband turns on his wife:*
+
+> ADRIANA.
+> Dissembling villain, thou speak’st false in both.
+>
+> ANTIPHOLUS OF EPHESUS.
+> Dissembling harlot, thou art false in all,
+> And art confederate with a damned pack
+> To make a loathsome abject scorn of me.
+> But with these nails I’ll pluck out these false eyes
+> That would behold in me this shameful sport.
+>
+>  [_Enter three or four, and offer to bind him. He strives. _]
+>
+> ADRIANA.
+> O, bind him, bind him; let him not come near me.
+>
+> PINCH.
+> More company; the fiend is strong within him.
+>
+> LUCIANA.
+> Ay me, poor man, how pale and wan he looks!
+>
+> ANTIPHOLUS OF EPHESUS.
+> What, will you murder me? Thou jailer, thou,
+> I am thy prisoner. Wilt thou suffer them
+> To make a rescue?
+>
+> OFFICER.
+> Masters, let him go.
+> He is my prisoner, and you shall not have him.
+>
+> PINCH.
+> Go, bind this man, for he is frantic too.
+>
+> ADRIANA.
+> What wilt thou do, thou peevish officer?
+> Hast thou delight to see a wretched man
+> Do outrage and displeasure to himself?
+>
+> OFFICER.
+> He is my prisoner. If I let him go,
+> The debt he owes will be requir’d of me.
+>
+> ADRIANA.
+> I will discharge thee ere I go from thee;
+> Bear me forthwith unto his creditor,
+> And knowing how the debt grows, I will pay it.
+> Good master doctor, see him safe convey’d
+> Home to my house. O most unhappy day!
+>
+> ANTIPHOLUS OF EPHESUS.
+> O most unhappy strumpet!
+>
+> DROMIO OF EPHESUS.
+> Master, I am here enter’d in bond for you.
+>
+> ANTIPHOLUS OF EPHESUS.
+> Out on thee, villain! wherefore dost thou mad me?
+>
+> DROMIO OF EPHESUS.
+> Will you be bound for nothing? Be mad, good master; cry, “the devil”.
+>
+> LUCIANA.
+> God help, poor souls, how idly do they talk!
+
+### Wilt thou still talk:
+
+The passage opens with Antipholus of Ephesus asking his servant whether he will keep talking and then beating him. The beating is one of many in the play because both masters strike both servants again and again whenever a message goes wrong which means the servants' bodies carry the cost of every mistake the twins create. The page names the beating plainly because a man with power over a servant's food and lodging strikes the servant for words the servant cannot help. The play's audience has laughed at these beatings for four hundred years and the laughter does not change what a fist does to a person's body. Dromio's job is to carry messages between people who keep receiving the wrong ones and the person who carries the confusion is the person who gets hit for it.
+
+### Is not your husband mad:
+
+The courtesan asks Adriana whether her husband is not mad and Adriana answers that his incivility confirms it which means two women watching a man strike his servant decide that the violence proves madness. The label arrives before anyone asks what has happened to him today and the label then shapes everything that follows. A person who is labeled mad loses the power to be believed because everything the person says next can be read as a symptom. The courtesan has her own reason to want the label because the husband owes her a ring and a madman's debts may be easier to collect from his wife. The scene shows how a label can spread through a crowd in seconds because each person who hears it finds new evidence for it in the next thing the labeled person does.
+
+### You are a conjurer:
+
+Adriana turns to Doctor Pinch and calls him a conjurer and asks him to restore her husband to his true senses and promises to pay whatever he demands. The request shows how frightened Adriana is because a wife offers a stranger unlimited money to fix a husband she no longer understands. Pinch is described in the cast as a schoolmaster which means the man hired to judge a person's mind has no training in caring for minds and claims a power to cast out devils. A person who offers to cure someone's mind for any price is a person whose power grows with the fear of the people paying him. The library's rules ask that the people who choose be named and here Adriana chooses to hire Pinch and Pinch chooses to accept the role of judge over a man he has never met.
+
+### Let it feel your ear:
+
+Pinch asks to feel the husband's pulse and the husband offers his hand and tells Pinch to let the hand feel Pinch's ear which means a man under examination answers with a threat to strike the examiner. The threat is understandable and the threat is also violence because a man who feels trapped and disbelieved reaches for his fists. The scene shows the loop that a label can create because the husband's anger at being called mad becomes more proof that he is mad. A person who is not believed often grows angrier and the anger then gets read as the very thing the person denies. The pro-human move for the husband would have been distance and a plain account of his day and the pro-human move for everyone else would have been to stop and ask what he believed had happened before reaching for the pulse.
+
+### I charge thee Satan:
+
+Pinch begins an exorcism and charges Satan housed within the husband to yield to his holy prayers and to fly back to his state of darkness. The exorcism treats a man's distress as possession which means the household now believes that something evil lives inside the husband and must be driven out. The page names the danger plainly because a person treated as possessed can be bound and confined and harmed in the name of driving the evil out and the next lines of the scene do exactly that. The play uses the exorcism for laughter and the laughter sits on top of a real history in which people in distress were chained and beaten by those who claimed to be curing them. A pro-human reading refuses the frame of possession because a man who is angry and confused about his day is a person with a story to tell and not a vessel for a devil.
+
+### I am not mad:
+
+The husband calls Pinch a doting wizard and says "I am not mad" and Adriana answers that she wishes he were not and calls him a poor distressed soul. The exchange shows two people who both believe they are being reasonable because the husband knows he is sane and the wife sees his anger and his strange stories and grieves for him. Adriana's pity is real and her pity becomes part of the trap because a wife who sees her husband as a poor distressed soul has stopped seeing him as a person whose account might be true. The husband's plea is the most important line in the scene because a person saying plainly that he is not mad is giving the people around him a chance to check his story. Nobody in the street takes that chance because the label has already decided what his words mean.
+
+### Din'd at home:
+
+Adriana tells her husband that God knows he dined at home and the husband cries out at the idea and Dromio of Ephesus swears that his master did not dine at home and that the doors were locked against him. The scene presents two true stories that cannot both be true because Adriana did dine with a man she believed was her husband and the husband was locked out of his own house by his own household. The barrier in the scene is environmental in a strange way because a hidden twin is the cause of every contradiction and nobody in the street knows the twin exists. Each person in the argument tells the truth as that person lived it and each person concludes that the other side is lying or mad. A pro-human reading notices that the fastest way out of such a knot is to assume that everyone is telling the truth and to ask how all the truths could fit together.
+
+### Were not my doors lock'd up:
+
+The husband asks "Were not my doors lock'd up and I shut out?" and Dromio confirms that the doors were locked and that they were shut out. The question names a harm to shelter because a man was barred from his own home at dinner time while a stranger ate at his table. The husband also asks whether his wife herself reviled him there and whether the kitchen maid taunted and scorned him and Dromio confirms each one which means the husband was locked out and mocked from inside his own house. Being locked out of one's own home is a deep wound because the one place a person should be able to enter freely became a place that turned him away. The husband's rage through the rest of the day grows from that locked door because a man who has lost his place at his own table in front of his neighbours feels the ground removed from under him.
+
+### My bones bear witness:
+
+Dromio confirms that his master left the house in a rage and says that his bones bear witness because they have since felt the vigour of that rage. The line is a joke and the joke is also testimony because a servant's body carries the record of every blow his master struck that day. Dromio's role in the argument is to confirm his master's story while showing on his body what his master did with his anger. A pro-human reading takes the joke seriously because a person whose bones bear witness to someone else's rage is a person who has been beaten. The scene shows how a household's confusion lands on the people with the least power because the twins and the wife argue about locked doors while the servants absorb the blows.
+
+### Humours well his frenzy:
+
+Adriana asks whether it is good to soothe her husband in his contradictions and Pinch answers that it is no shame because the servant finds his master's vein and humours his frenzy. The exchange turns the servant's truthful confirmation into another symptom because Pinch reads Dromio's agreement as a madman's servant going along with his master. Once a person is labeled mad every witness who agrees with that person can be dismissed as humouring the madness which means the label closes off the testimony that could have broken it. The library's rules ask that a person's own account be honoured and here two men tell the same story of a locked door and both are written off. A reader can feel the walls close in because the truth is being spoken aloud in the street and the people with the power to act have decided that the truth is a sickness.
+
+### Some dark room:
+
+Pinch declares that both master and servant are possessed and that he knows it by their pale and deadly looks and that they must be bound and laid in some dark room. The order is a sentence of confinement given by a man with no authority except the fear of the people who hired him. A dark room also appears as the treatment for madness in Twelfth Night and in As You Like It which suggests the play draws on a real practice of shutting distressed people away from light and company. The page names the confinement plainly because two men are about to be tied up and shut in darkness on the word of a schoolmaster. Confinement in the dark cuts a person off from every source of help because a man who cannot see and cannot move and cannot speak to anyone has lost every move except waiting.
+
+### I'll pluck out these false eyes:
+
+The husband calls his wife a dissembling harlot and says she is false in everything and part of a damned pack making a scorn of him and threatens to pluck out her false eyes with his nails. The threat is violence aimed at his wife's body and the page names it plainly because a man threatened to blind his wife in the street. The threat also shows the depth of his despair because a man who has been locked out and arrested and labeled mad now believes his wife is plotting against him. Adriana cries for him to be bound and kept away from her which means the threat of violence turns the household's fear into action. Three or four people step in to bind him and he struggles which means the confinement begins with force applied to a man's body while he fights to stay free.
+
+### The debt he owes will be requir'd of me:
+
+The officer who arrested the husband for the goldsmith's debt refuses to let the crowd take his prisoner because if he lets the prisoner go the debt will be required of him. The officer's line shows a man whose own livelihood depends on holding the prisoner because an officer who loses a debtor may have to pay the debt himself. Adriana answers that she will go with the officer to the creditor and pay the debt herself which means the wife chooses to spend her money to free her husband from arrest even while she believes he is mad. The officer's need and the wife's money meet in a plain transaction which shows how quickly a dispute can settle when someone with the means simply pays what is owed. The husband is carried home bound while his wife goes to pay a debt he never owed which means the household's money solves the arrest while the household's fear creates a prison.
+
+### A rehearsal in the street:
+
+*An invented rehearsal of the moment Adriana arrives with Pinch*
+
+In this invented version Luciana stops her sister before Pinch begins and says that the servant's story and her brother-in-law's story agree exactly about the locked door. Luciana asks her brother-in-law to tell the whole day from the beginning while nobody touches him and the husband tells about the locked door and the goldsmith and the chain he never received. Adriana says that she dined with him at noon and the husband says he was standing outside the door at noon and Luciana says slowly that either one of them is lying or there are two of him. The goldsmith in the crowd says he gave the chain to a man who looked exactly like the husband and wore different clothes and the crowd falls silent. Adriana sends Pinch home with a coin for his trouble and asks her husband to walk with her to the harbour where travellers from Syracuse arrived that morning.
+
+### The flourishing game in the streets of Ephesus:
+
+A husband locked out of his home and arrested for a debt he never owed faces a household that believes he is mad which means the scene can be played as a flourishing game where the goal is that the husband keeps his home and his freedom and his wife's trust and that the servants stop being beaten and that everyone's truth is heard and where the opponents are a hidden twin who makes every true story look like a lie and a man who claims to cast out devils and the husband's own violence when he is not believed.
+
+**The opening score:** Food and shelter score low for the husband today because he was locked out of his own house at dinner and now stands under arrest in the street. Safety scores low for the servants because both masters have beaten both Dromios all day. Deep conversation scores nothing between husband and wife because each believes the other is lying or mad.
+
+**The book's first turn:** The hidden twin is the environmental barrier because every meeting with the visitor creates a contradiction that the husband cannot explain. The husband's answer to the contradictions is anger and blows aimed at his servant. The household's counter is a label because the courtesan and Adriana decide the violence proves madness.
+
+**The book's second turn:** Adriana's next move is to hire Pinch and offer him any price which means fear buys a man with no training a role as judge. Pinch's tool is exorcism and then confinement because he declares both men possessed and orders them bound in a dark room. The husband's answer is a plain claim of sanity and then a threat to blind his wife which means the man under the label answers with words and then with violence.
+
+**The book's third turn:** The crowd's tool is force because three or four people bind the husband and his servant. The officer's counter is his own need because he refuses to release a prisoner whose debt would fall on him. Adriana's answer is to pay the debt and send her husband home bound which means money settles the arrest and leaves the confinement in place.
+
+**An invented turn:** In this invented turn Luciana asks her brother-in-law to tell the whole day before anyone touches him as the rehearsal above imagines. Pinch's invented counter is to warn the household that a madman's stories are spun by the devil to deceive the listeners which means the man who claims to cure the mind tells the family not to listen. Luciana's invented answer is to ask the goldsmith and the officer and the courtesan to each tell what they saw because four witnesses who each saw a piece of the day can be laid side by side until the pieces form a picture.
+
+**Pinch's invented counter and the answer:** Pinch insists that the men must be bound before the devil spreads and the crowd begins to move toward the husband which means the opponent turns a crowd's fear into force. The invented answer is distance first because the husband steps back and lowers his hands and says he will walk home with his wife freely if she will walk beside him and listen to the whole day at the table. Adriana takes his arm and the crowd parts.
+
+**A third invented turn:** In this invented turn the husband reaches home and finds that the servants inside believe he is mad and refuse to open the door which means the household's fear blocks his shelter a second time. The invented answer is the wife's own key because Adriana unlocks the door herself and tells the servants plainly that her husband is walking in and that nobody will be beaten tonight.
+
+**The closing score:** In the play the husband and his servant break free and beat the maids and tie up Pinch and singe off his beard with burning brands which means the men who were bound turn the binding back on the man who ordered it. The twins finally meet at a priory where an abbess has sheltered the visiting brother and the abbess turns out to be their long-lost mother and the duke pardons their father who was to die at sunset for entering Ephesus from Syracuse. The open needs in the closing score are the servants' bodies and Pinch's own because the play ends with a family feast and never asks the maids or the servants or the singed schoolmaster how they are.
+
+### An evil genius and a speaker in a family kitchen:
+
+*An invented conversation in a present-day family kitchen after an adult son walks in shouting that he was locked out of his apartment and arrested for a debt he says he never owed*
+
+**The evil genius:** "He's out of his mind. Call someone to take him away for a few days. It's for his own good and ours."
+
+**The speaker:** "Take him away for a few days could mean officers at the door and a locked ward and restraints if he fights. He is angry and his story sounds strange and that does not yet mean his story is false."
+
+**The evil genius:** "He threatened to throw the phone at his sister. You want to wait until someone gets hurt?"
+
+**The speaker:** "The threat is real and his sister should step into the next room right now with the door closed. I will sit across the table from him with space between us and ask him to tell the whole day from the beginning and I will write down every name he gives me."
+
+**The evil genius:** "And then what?"
+
+**The speaker:** "Then I will call the building manager and the court clerk with him sitting beside me because if his story is true the people who locked him out and arrested him can explain why. If his story does not hold up and he is in danger of hurting himself or anyone else I will read the crisis line's policy with him first so he knows exactly what happens when he calls and I will stay on the call beside him."
+
+### Through Adriana's side:
+
+Here is a possibility drawn from Adriana's own words earlier in the play: Adriana has complained that her husband neglects her and spends his time away from home and she may have felt lonely in her marriage for a long time before this day. A guess about her choice to hire Pinch is that a lonely wife who sees her husband behaving wildly reaches for the most powerful-sounding help she can find because her fear for him has nowhere else to go. Her decision to pay the debt herself suggests that she loves him even while she believes he is mad. Her cry to bind him and keep him away from her followed right after he threatened to put out her eyes which means her fear for her own body was well founded in that moment. The abbess later blames Adriana's jealous nagging for driving her husband mad and a pro-human reading refuses that blame because a lonely wife voicing her hurt is not the cause of a confusion created by a hidden twin.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who watches the husband bound and carried home might predict that he will be kept in the dark room until the confusion is solved by someone else. A reader who hears his threats against his wife might predict that he will break free and turn his rage on the people who bound him.
+
+**An alternative route:** In a gentler invented branch the visiting Antipholus walks around the corner at the very moment Pinch begins the exorcism and everyone in the street sees two identical men facing each other. Pinch drops his book and Adriana laughs and cries at once and the twin brothers embrace in front of a stunned crowd.
+
+**What really happens:** The husband and his servant break free from the dark room and beat the maids and bind Pinch and burn off his beard. The husband runs to the duke for justice while the visiting twin takes sanctuary in a priory and the abbess refuses to give him up. When both twins stand in front of the duke at once the confusion dissolves and the abbess reveals that she is their mother Emilia and the duke spares their father without ransom and the whole family goes in to a feast.
+
+**Comparing the energies:** The gentle branch is joyful and fast because the hidden twin steps into the light before anyone is bound. The real route is wild and funny and cruel underneath because the play reaches its happy ending after beatings and binding and burning and not before and leaves the people at the bottom of the household to carry the bruises.
+
+### A coil of rope:
+
+On the street where the crowd bound the two men I picture the rope that Dromio of Ephesus bought that morning on his master's orders lying in a coil on the stones. The rope was meant to punish the household and the day ended with the man who sent for it tied up himself.
+
+Source: The Comedy of Errors by William Shakespeare (about 1594) act 4 scene 4 from Project Gutenberg ebook 1504 at https://www.gutenberg.org/ebooks/1504 with a local copy in [the source texts folder](../source-texts/the-comedy-of-errors.txt).
 
 
 ---

@@ -2684,3 +2684,55 @@ Quotes from public domain books that the AI research library revisited with a se
 > Great men have reaching hands; oft have I struck Those that I never saw, and struck them dead.
 
 > I feel remorse in myself with his words, but I’ll bridle it.
+
+## Hamlet by William Shakespeare · We heard it all:
+
+### Act III Scene I:
+
+> Rich gifts wax poor when givers prove unkind.
+
+> O, what a noble mind is here o’erthrown!
+
+> You need not tell us what Lord Hamlet said, We heard it all.
+
+> Madness in great ones must not unwatch’d go.
+
+## Oliver Twist by Charles Dickens · Do not make me steal:
+
+### Chapter XXII · The Burglary:
+
+> Oh! pray have mercy on me, and do not make me steal.
+
+> That makes no noise, and is quite as certain, and more genteel.
+
+> he would make one effort to dart upstairs from the hall, and alarm the family.
+
+## Black Beauty by Anna Sewell · Why will they sell that cursed drink:
+
+### Chapters 25 and 26 · Reuben Smith and How it Ended:
+
+> “Have a care, Mr. Smith!”
+
+> horses are used to bear their pain in silence
+
+> “Oh! he was so good--so good! It was all that cursed drink; why will they sell that cursed drink? Oh Reuben, Reuben!”
+
+## The Comedy of Errors by William Shakespeare · Were not my doors lock'd up and I shut out:
+
+### Act IV Scene IV:
+
+> Peace, doting wizard, peace; I am not mad.
+
+> Were not my doors lock’d up and I shut out?
+
+> They must be bound and laid in some dark room.
+
+## Coriolanus by William Shakespeare · Put him to choler straight:
+
+### Act III Scene III:
+
+> Put him to choler straight.
+
+> He’s sentenced. No more hearing.
+
+> There is a world elsewhere.

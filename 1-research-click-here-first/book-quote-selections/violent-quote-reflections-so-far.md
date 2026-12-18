@@ -1980,3 +1980,43 @@ King Henry VI Part 2 by William Shakespeare · act 4 scene 7. The full page is [
 > Great men have reaching hands; oft have I struck Those that I never saw, and struck them dead.
 
 The page reads a crowd of hungry rebels condemning a lord before he speaks and naming a real law that hanged poor men who could not read. The page names Lord Saye's own admission of harm done at a distance and Jack Cade's choice to overrule his own remorse and imagines a hearing where the rebels' demands for bread and fair law travel back to the king with the lord's signature beside theirs.
+
+## 59. We heard it all:
+
+Hamlet by William Shakespeare · act 3 scene 1. The full page is [hamlet-we-heard-it-all.md](../ai-research-library/opus-5.5/hamlet-we-heard-it-all.md).
+
+> You need not tell us what Lord Hamlet said, We heard it all.
+
+The page reads a young woman placed alone as bait while her father and the king hide to watch and names Hamlet's repeated orders to a nunnery as verbal cruelty aimed at the gentlest person in the castle. The page follows how her father silences her account afterward and imagines a father who kneels beside her and asks what she needs and waits for the answer.
+
+## 60. Do not make me steal:
+
+Oliver Twist by Charles Dickens · chapter 22. The full page is [oliver-twist-do-not-make-me-steal.md](../ai-research-library/opus-5.5/oliver-twist-do-not-make-me-steal.md).
+
+> Oh! pray have mercy on me, and do not make me steal.
+
+The page reads a small orphan forced through a window at gunpoint and names the death threats and the shooting plainly. The page honours Oliver's secret resolve to warn the family as the bravest nonviolent move in the scene and follows how the house he was forced to rob became the home that saved him.
+
+## 61. Why will they sell that cursed drink:
+
+Black Beauty by Anna Sewell · chapters 25 and 26. The full page is [black-beauty-why-will-they-sell-that-cursed-drink.md](../ai-research-library/opus-5.5/black-beauty-why-will-they-sell-that-cursed-drink.md).
+
+> “Oh! he was so good--so good! It was all that cursed drink; why will they sell that cursed drink? Oh Reuben, Reuben!”
+
+The page reads a gifted groom's broken promise and his whipping of a horse over sharp stones and his death on the road and names the eviction of his widow and six little ones into the workhouse. The page follows the people who could have changed the night such as the landlord who sold the drink and the household that tied a family's roof to one man's job.
+
+## 62. Were not my doors lock'd up and I shut out:
+
+The Comedy of Errors by William Shakespeare · act 4 scene 4. The full page is [the-comedy-of-errors-were-not-my-doors-lockd-up.md](../ai-research-library/opus-5.5/the-comedy-of-errors-were-not-my-doors-lockd-up.md).
+
+> Were not my doors lock’d up and I shut out?
+
+The page reads a husband locked out of his own house and labeled mad and exorcised and bound and names the beatings of the servants and the husband's threat against his wife plainly. The page imagines a sister who asks everyone to assume they are telling the truth and lays their stories side by side until the hidden twin appears.
+
+## 63. Put him to choler straight:
+
+Coriolanus by William Shakespeare · act 3 scene 3. The full page is [coriolanus-put-him-to-choler-straight.md](../ai-research-library/opus-5.5/coriolanus-put-him-to-choler-straight.md).
+
+> Put him to choler straight.
+
+The page reads two tribunes who script a crowd to cry death on cue and plan to provoke a proud soldier's rage and names the cry for the cliff and the soldier's curses plainly. The page follows how a real grievance about grain was steered into an exile that fed nobody and imagines the soldier answering the word traitor with a question about bread.
