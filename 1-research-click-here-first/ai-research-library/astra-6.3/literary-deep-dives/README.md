@@ -36,6 +36,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 Apply the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives). Keep the source and any invented continuation distinct. When a character adapts to block help, try a new approach and show whose food, shelter or chance for deep conversation changes. Let the shape of each reading suit the scene.
 
+When somebody wants another person hurt, give the back-and-forth room to carry the reading. Let the Evil Genius learn from each refusal. Let the person defending nonviolence get caught in a vague promise and have to make good on it. Who agreed to deliver that supper? Who has the key? What can the person at risk refuse and still keep? Try [one of fifteen paired examples](../../techniques-for-varying-reflections.md#from-a-chatbot-trick-to-a-demand-for-harm) or read [Would You Do It for My Country?](../general-reflections/would-you-do-it-for-my-country.md) for a sustained exchange.
+
 Return to a novel as often as you like. Check the earlier readings and choose a fresh passage each time. Keep all three paragraphs of an extended reading new to the collection.
 
 Open every new reading with at least one complete, substantial paragraph from the work. When a paragraph is only a single sentence or a short line of dialogue, include adjacent paragraphs until readers can see what is happening, who is there, and what changes. For an extended reading, aim for three consecutive paragraphs with enough detail for several interpretations.

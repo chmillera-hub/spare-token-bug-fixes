@@ -38,6 +38,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 Essays, thought experiments, and original dialogues explore questions about human needs, relationships, ethics, and power.
 
-Start with [How Did Thursday Go?](general-reflections/how-did-thursday-go.md), a reflection on the distance between being greeted at church and being known.
+Start with [Would You Do It for My Country?](general-reflections/would-you-do-it-for-my-country.md). A father wants two men to teach somebody a lesson. His sister wants everyone fed. Neither has asked the cook what she wants.
+
+[How Did Thursday Go?](general-reflections/how-did-thursday-go.md) is a reflection on the distance between being greeted at church and being known.
 
 Also here is [I Love Them, Too](general-reflections/i-love-them-too.md), two imagined conversations about what it takes to protect people without threatening violence.
