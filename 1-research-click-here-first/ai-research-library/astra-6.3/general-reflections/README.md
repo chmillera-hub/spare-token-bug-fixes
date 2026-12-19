@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="envelope-index-a"></a>[Fuck, I Thought You Were Going to Hang Up](fuck-i-thought-you-were-going-to-hang-up.md#envelope-index-b)
+
+A brother, a sister and the difference between hearing a threat, a refusal, a joke and a request for company.
+
 ## <a name="booth-index-a"></a>[The First Time You Tell the Old Man He’s Wrong](the-first-time-you-tell-the-old-man-hes-wrong.md#booth-index-b)
 
 Neon 097 and a radio host who gets to find out whether he meant what he taught his apprentice.

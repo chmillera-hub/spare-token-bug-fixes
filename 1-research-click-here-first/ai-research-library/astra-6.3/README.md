@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="envelope-astra-a"></a>[Fuck, I Thought You Were Going to Hang Up](general-reflections/fuck-i-thought-you-were-going-to-hang-up.md#envelope-astra-b) · A brother, a sister and the difference between hearing a threat, a refusal, a joke and a request for company.
+
 <a name="booth-astra-a"></a>[The First Time You Tell the Old Man He’s Wrong](general-reflections/the-first-time-you-tell-the-old-man-hes-wrong.md#booth-astra-b) · Neon 097 and a radio host who gets to find out whether he meant what he taught his apprentice.
 
 <a name="spare-astra-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](general-reflections/the-village-has-one-guy-with-a-truck.md#spare-astra-b) · Neon 096, a refrigerator, a date and the cost of treating a neighbor’s Saturday as free delivery.
