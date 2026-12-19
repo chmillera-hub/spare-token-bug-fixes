@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="invoicebot-astra-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](general-reflections/please-find-attached-my-invoice-for-becoming-a-better-person.md#invoicebot-astra-b) · The rogue crawler saved the library. Denise would like to know who just volunteered her Friday.
+
 <a name="twenty-astra-a"></a>[Neon, We’re Going to Need Another Wall](general-reflections/neon-were-going-to-need-another-wall.md#twenty-astra-b) · An open letter to Neon, a carpenter with an urgent question and a visitor with forty minutes before her train.
 
 <a name="bly183-astra-a"></a>[Who Bought the Bread the Day After Nellie Bly Left?](general-reflections/who-bought-the-bread-the-day-after-nellie-bly-left.md#bly183-astra-b) · The three folders measured against Bly’s asylum narrative, with one field question for each of 183 full book-lengths.

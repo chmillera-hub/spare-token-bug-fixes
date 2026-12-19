@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="invoicebot-index-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](please-find-attached-my-invoice-for-becoming-a-better-person.md#invoicebot-index-b)
+
+The rogue crawler saved the library. Denise would like to know who just volunteered her Friday.
+
 ## <a name="twenty-index-a"></a>[Neon, We’re Going to Need Another Wall](neon-were-going-to-need-another-wall.md#twenty-index-b)
 
 An open letter to Neon, a carpenter with an urgent question and a visitor with forty minutes before her train.
