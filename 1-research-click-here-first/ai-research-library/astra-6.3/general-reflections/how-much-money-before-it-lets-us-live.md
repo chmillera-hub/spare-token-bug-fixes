@@ -20,7 +20,7 @@ The little girl tries again.
 
 ## The readings and scores
 
-These scores apply to the fictional collections bonus. Tap the same blue words beside ↩ to come back.
+In this story, employees can lose a **$400 bonus for collecting overdue rent** if they tell tenants about emergency aid and the payment arrives next month. The scores rate how well that pay policy protects both tenants’ and workers’ access to food, safe housing and meaningful human connection.
 
 <a name="mammon-food-a"></a>[Food · 3/10](#mammon-food-b) · <a name="mammon-shelter-a"></a>[Shelter · 2/10](#mammon-shelter-b) · <a name="mammon-connection-a"></a>[Connection · 3/10](#mammon-connection-b) · <a name="mammon-all-a"></a>[Overall · 2/10](#mammon-all-b)
 
