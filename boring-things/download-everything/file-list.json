@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
- "file_count": 4044,
- "total_bytes": 482814751,
+ "file_count": 4047,
+ "total_bytes": 482857940,
  "files": [
   {
    "path": ".gitignore",
@@ -429,6 +429,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/096 Beyond the Wage Cage - What Men Can Actually Build Become and Love Outside Extractive Labor.md",
+   "title": "096 Beyond the Wage Cage: What Men Can Actually Build, Become, and Love Outside Extractive Labor",
+   "bytes": 11280,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/096%20Beyond%20the%20Wage%20Cage%20-%20What%20Men%20Can%20Actually%20Build%20Become%20and%20Love%20Outside%20Extractive%20Labor.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/096%20Beyond%20the%20Wage%20Cage%20-%20What%20Men%20Can%20Actually%20Build%20Become%20and%20Love%20Outside%20Extractive%20Labor.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/097 The Key Under the Pillow - Iron John the Missing Village and the Reclamation of Human Vitality.md",
+   "title": "097 The Key Under the Pillow: Iron John, the Missing Village, and the Reclamation of Human Vitality",
+   "bytes": 9928,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/097%20The%20Key%20Under%20the%20Pillow%20-%20Iron%20John%20the%20Missing%20Village%20and%20the%20Reclamation%20of%20Human%20Vitality.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/097%20The%20Key%20Under%20the%20Pillow%20-%20Iron%20John%20the%20Missing%20Village%20and%20the%20Reclamation%20of%20Human%20Vitality.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/098 The Nellie Bly Equation - What Multiple Books Worth of Open-Source Witness Can Do.md",
@@ -2278,7 +2296,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 721486,
+   "bytes": 722183,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -4375,7 +4393,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md",
    "title": "General reflections:",
-   "bytes": 16439,
+   "bytes": 17116,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md",
@@ -4614,6 +4632,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/walking-into-the-gemini-neon-folder-as-a-stranger.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/walking-into-the-gemini-neon-folder-as-a-stranger.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/what-a-man-can-build-besides-someone-elses-profit.md",
+   "title": "What a man can build besides someone else's profit",
+   "bytes": 18336,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/what-a-man-can-build-besides-someone-elses-profit.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/what-a-man-can-build-besides-someone-elses-profit.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/what-more-aura-means-for-a-page.md",
@@ -5311,7 +5338,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 406114,
+   "bytes": 406811,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -6517,7 +6544,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 262991,
+   "bytes": 263307,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -7273,7 +7300,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 19226240,
+   "bytes": 19227498,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
