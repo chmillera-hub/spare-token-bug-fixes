@@ -592,6 +592,8 @@ He thanks her.
 
 And she means it.
 
+Next in the series · <a name="paid-next-a"></a>[The Bill Is Paid. Why Are You Still Calling the Police?](the-bill-is-paid.md#paid-next-b)
+
 ---
 
 <a name="menu-index-b"></a>↩ [If I Pay for It, What Will Your Objection Be Then?](README.md#menu-index-a)
