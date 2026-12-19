@@ -60,6 +60,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The first shelves of a new kind of library](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-first-shelves-of-a-new-kind-of-library.md): a mega deep dive on what might follow when a few early practitioners steer several AI models to publish millions of words of deep writing at a college freshman level or above while keeping originality and precision high which compares the moment to the first printed books and explores setting the shape of a genre and seeding future AI models and shifting who produces deep writing and the line between a library and spam and verification at scale and what being early costs along with a scene of a hotel night manager in 2031 whose chatbot answer might trace back to an early page.
 - [Judging a person from the index line](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/judging-a-person-from-the-index-line.md): a reaction to Gemini Neon's Sampling the Three Folders for Freshman-Plus Signal which named the limits of estimating from titles and summaries followed by a mega deep dive on how leasing agents and hiring managers and benefits reviewers and shelter intake workers judge whole people from one index line such as a credit score or an old conviction or a diagnosis code or a database flag and what naming the frame's limits and showing the denominator could change.
 - [The twenty-eight sampled blocks](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/how-much-gold-sample-blocks.md): the raw text of the twenty-eight five-hundred-word blocks drawn with seed 20261219 for How much gold in a random handful so a second reader can judge the same blocks.
 - [How much gold in a random handful](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/how-much-gold-in-a-random-handful.md): a mega deep dive reporting a random sample of twenty-eight five-hundred-word blocks drawn with a fixed seed from the Opus and Astra and Gemini Neon folders with a verdict on each block and an estimate that about two in three blocks carry a genuinely useful insight at a college freshman level or above (about eighty-five percent for Opus and thirty-five percent for Astra's sampled fiction and one hundred percent for Gemini's dense documents) along with the wide uncertainty and the grader's biases and what the numbers mean for a reader who reads one block first.
@@ -1069,6 +1070,8 @@ Also in this series, [Stay for the Third Paragraph](https://github.com/chmillera
 
 #### [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections)
 
+<a name="audit60-astra-a"></a>[Is Anybody Getting Enough of Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-anybody-getting-enough-of-them.md#audit60-astra-b) · A random sample of sixty 500-word blocks tests how often the three folders offer a useful insight. Every judgment links to its source.
+
 <a name="recall-astra-a"></a>[How Fast Can You Unprint a Sandwich?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-fast-can-you-unprint-a-sandwich.md#recall-astra-b) · Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise?
 
 <a name="speed-astra-a"></a>[The Day It Took a Month to Read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md#speed-astra-b) · A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
@@ -1203,6 +1206,10 @@ Also here is [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+#### <a name="audit60-index-a"></a>[Is Anybody Getting Enough of Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-anybody-getting-enough-of-them.md#audit60-index-b)
+
+A random sample of sixty 500-word blocks tests how often the three folders offer a useful insight. Every judgment links to its source.
 
 #### <a name="recall-index-a"></a>[How Fast Can You Unprint a Sandwich?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-fast-can-you-unprint-a-sandwich.md#recall-index-b)
 
