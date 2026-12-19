@@ -6264,3 +6264,60 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > “Nothing. I thank you for the question. I thank you even more for the tone of the question. But there is nothing.”
 
+
+## Moby-Dick by Herman Melville · The man's a human being just as I am:
+
+### Chapter 3 The Spouter-Inn · A shared bed in New Bedford:
+
+> “Who-e debel you?”—he at last said—“you no speak-e, dam-me, I kill-e.”
+
+> “You gettee in,” he added, motioning to me with his tomahawk, and throwing the clothes to one side.
+
+> the man’s a human being just as I am: he has just as much reason to fear me, as I have to be afraid of him.
+
+> I turned in, and never slept better in my life.
+
+## Jane Eyre by Charlotte Brontë · Do you know Mr. Rochester:
+
+### Chapter XII · The lane between Thornfield Hall and Hay:
+
+> “Can I do anything?” I asked again.
+
+> “I cannot think of leaving you, sir, at so late an hour, in this solitary lane, till I see you are fit to mount your horse.”
+
+> “Do you know Mr. Rochester?”
+
+> “No, I have never seen him.”
+
+> “I am the governess.”
+
+## North and South by Elizabeth Gaskell · Mr. Thornton I believe:
+
+### Chapter VII · A hotel sitting room in Milton:
+
+> “Mr. Thornton, I believe!” said Margaret
+
+> Her quiet coldness of demeanour he interpreted into contemptuousness
+
+> He never went on with any subject, but gave little, short, abrupt answers.
+
+## Wuthering Heights by Emily Brontë · Walk in:
+
+### Chapter I · The gate and main room of Wuthering Heights:
+
+> The “walk in” was uttered with closed teeth, and expressed the sentiment, “Go to the Deuce!”
+
+> I felt interested in a man who seemed more exaggeratedly reserved than myself.
+
+> Guests are so exceedingly rare in this house that I and my dogs, I am willing to own, hardly know how to receive them.
+
+## Pride and Prejudice by Jane Austen · She is tolerable:
+
+### Chapter III · The assembly room at Meryton:
+
+> You know how I detest it, unless I am particularly acquainted with my partner.
+
+> “She is tolerable: but not handsome enough to tempt _me_;
+
+> She told the story, however, with great spirit among her friends;
+

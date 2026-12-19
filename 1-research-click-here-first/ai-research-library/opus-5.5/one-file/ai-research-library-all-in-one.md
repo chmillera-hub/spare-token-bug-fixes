@@ -292,6 +292,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - jane-eyre-a-smart-which-nobody-feels.md
 - jane-eyre-an-independent-woman-now.md
 - jane-eyre-as-much-soul-as-you.md
+- jane-eyre-do-you-know-mr-rochester.md
 - jane-eyre-half-myself.md
 - jane-eyre-how-dare-i.md
 - jane-eyre-i-care-for-myself.md
@@ -437,6 +438,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - middlemarch-you-are-thinking-what-is-not-true.md
 - moby-dick-holding-up-hope.md
 - moby-dick-not-my-commanders-vengeance.md
+- moby-dick-the-mans-a-human-being-just-as-i-am.md
 - more-generations-under-one-roof.md
 - much-ado-about-nothing-call-me-a-fool.md
 - much-ado-about-nothing-not-for-the-wide-world.md
@@ -450,6 +452,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - north-and-south-i-wish-thered-been-a-wheel.md
 - north-and-south-if-neighbours-doesnt-see-after-neighbours.md
 - north-and-south-make-them-learn-their-place.md
+- north-and-south-mr-thornton-i-believe.md
 - north-and-south-theres-hot-pot-for-dinner.md
 - north-and-south-you-owe-me-no-gratitude.md
 - nowhere-to-just-sit-together.md
@@ -502,6 +505,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - pride-and-prejudice-in-vain-have-i-struggled.md
 - pride-and-prejudice-let-me-once-in-my-life-feel-how-much-i-have-been-to-blame.md
 - pride-and-prejudice-preservative-from-want.md
+- pride-and-prejudice-she-is-tolerable.md
 - recent-reflections-on-human-needs-systems-and-connection.md
 - reporting-only-when-someone-is-being-hurt.md
 - romeo-and-juliet-a-plague-o-both-your-houses.md
@@ -737,6 +741,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - wuthering-heights-pay-hindley-back.md
 - wuthering-heights-starving-and-houseless.md
 - wuthering-heights-the-same-wind-to-twist-it.md
+- wuthering-heights-walk-in.md
 - wuthering-heights-you-neednt-have-touched-me.md
 
 
@@ -762,8 +767,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (144 pages):
+### Added 18 December 2026 (149 pages):
 
+- [She is tolerable](pride-and-prejudice-she-is-tolerable.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 3 where Darcy refuses to dance at the Meryton assembly and calls Elizabeth tolerable within her hearing and she turns the slight into a funny story.
+- [Walk in](wuthering-heights-walk-in.md): a mega deep dive told through masked lines and inner voices on Wuthering Heights chapter 1 where the new tenant Lockwood visits Heathcliff and hears walk in through clenched teeth and decides he likes him and is attacked by the dogs and invites himself back.
+- [Mr. Thornton I believe](north-and-south-mr-thornton-i-believe.md): a mega deep dive told through masked lines and inner voices on North and South chapter 7 where tired Margaret Hale meets the mill owner Thornton in a hotel room and each misreads the other's tiredness and shyness as pride.
+- [Do you know Mr. Rochester](jane-eyre-do-you-know-mr-rochester.md): a mega deep dive told through masked lines and inner voices on Jane Eyre chapter 12 where Jane helps a stranger thrown from his horse on an icy lane and tells him she has never seen Mr. Rochester while the stranger is Mr. Rochester himself.
+- [The man's a human being just as I am](moby-dick-the-mans-a-human-being-just-as-i-am.md): a mega deep dive told through masked lines and inner voices on Moby-Dick chapter 3 where Ishmael and the harpooneer Queequeg terrify each other in a shared bed in the dark and the landlord brings a light and Queequeg throws back the covers and motions Ishmael in.
 - [Is there nothing I can do for you yourself](great-expectations-is-there-nothing-i-can-do-for-you-yourself.md): a mega deep dive told through masked lines and inner voices on Great Expectations chapter 49 where Pip asks Miss Havisham for nine hundred pounds for Herbert and refuses all help for himself and thanks her for the tone of the question.
 - [I have occupied you too long](middlemarch-i-have-occupied-you-too-long.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 67 where Lydgate forces himself to ask Bulstrode for a thousand pounds and is advised to simply become a bankrupt and thanks him.
 - [Five hours](north-and-south-five-hours.md): a mega deep dive told through masked lines and inner voices on North and South chapter 38 where the blacklisted union man Higgins waits five hours at the mill gate to ask Thornton for work to feed a dead man's six little ones and is refused.
@@ -2194,6 +2204,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [She is tolerable](pride-and-prejudice-she-is-tolerable.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 3 where Darcy refuses to dance at the Meryton assembly and calls Elizabeth tolerable within her hearing and she turns the slight into a funny story.
+- [Walk in](wuthering-heights-walk-in.md): a mega deep dive told through masked lines and inner voices on Wuthering Heights chapter 1 where the new tenant Lockwood visits Heathcliff and hears walk in through clenched teeth and decides he likes him and is attacked by the dogs and invites himself back.
+- [Mr. Thornton I believe](north-and-south-mr-thornton-i-believe.md): a mega deep dive told through masked lines and inner voices on North and South chapter 7 where tired Margaret Hale meets the mill owner Thornton in a hotel room and each misreads the other's tiredness and shyness as pride.
+- [Do you know Mr. Rochester](jane-eyre-do-you-know-mr-rochester.md): a mega deep dive told through masked lines and inner voices on Jane Eyre chapter 12 where Jane helps a stranger thrown from his horse on an icy lane and tells him she has never seen Mr. Rochester while the stranger is Mr. Rochester himself.
+- [The man's a human being just as I am](moby-dick-the-mans-a-human-being-just-as-i-am.md): a mega deep dive told through masked lines and inner voices on Moby-Dick chapter 3 where Ishmael and the harpooneer Queequeg terrify each other in a shared bed in the dark and the landlord brings a light and Queequeg throws back the covers and motions Ishmael in.
 - [Is there nothing I can do for you yourself](great-expectations-is-there-nothing-i-can-do-for-you-yourself.md): a mega deep dive told through masked lines and inner voices on Great Expectations chapter 49 where Pip asks Miss Havisham for nine hundred pounds for Herbert and refuses all help for himself and thanks her for the tone of the question.
 - [I have occupied you too long](middlemarch-i-have-occupied-you-too-long.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 67 where Lydgate forces himself to ask Bulstrode for a thousand pounds and is advised to simply become a bankrupt and thanks him.
 - [Five hours](north-and-south-five-hours.md): a mega deep dive told through masked lines and inner voices on North and South chapter 38 where the blacklisted union man Higgins waits five hours at the mill gate to ask Thornton for work to feed a dead man's six little ones and is refused.
@@ -2937,6 +2952,19 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, forty-sixth batch on first meetings told through masked lines and the inner voices around them drawn from books already in the source texts folder: two strangers terrified of each other in a shared bed and a governess helping a fallen rider who hides his name and a tired young woman and a shy mill owner misreading each other in a hotel room and a lonely tenant hearing walk in through clenched teeth and a shy rich man calling a young woman tolerable within her hearing:
+
+- **Fear on both sides sounds like aggression:** Ishmael screamed for angels and Queequeg threatened to kill the stranger in his bed which means two frightened people in the dark each heard the other's terror as an attack until a light and a name arrived.
+- **A gesture can say what no shared language can:** Queequeg threw back the covers and rolled to one side which Ishmael read as I won't touch a leg of ye which means a body making room can carry a whole sentence of welcome.
+- **A hidden name turns a first meeting into a test:** Rochester asked Jane whether she knew Mr. Rochester while being Mr. Rochester which means a person with power who hides who he is can learn what others say about him and begins the relationship with a small lie.
+- **Refusing to leave can be the most caring first word:** Jane offered help three times and was refused twice and said she could not think of leaving him alone in the lane which means a stranger's stubborn kindness can reach a man who has been waving everyone away.
+- **Tiredness reads as pride to a person who expects contempt:** Thornton took Margaret's exhausted courtesy for scorn because he had worked his way up from poverty and expected a clergyman's daughter to look down on him which means a person's own wound often supplies the meaning he hears in a stranger's face.
+- **Short answers read as dullness to a person who expects polish:** Margaret took Thornton's curt replies for lack of refinement which means a person raised among practiced talkers may miss the shyness behind a few blunt words.
+- **A clenched welcome can draw in exactly the person it was meant to repel:** Heathcliff said walk in meaning go to the devil and Lockwood heard a kindred reserved man and accepted which means a lonely person may hear his own loneliness in another's coldness and lean toward it.
+- **A person who froze someone out may recognize the move in another:** Lockwood remembered shrinking from the young woman at the seaside and saw Heathcliff's hidden hand and wondered whether they shared a reason which means a person's own past masks can help him read other people's.
+- **An insult from a shy person still wounds:** Darcy called Elizabeth tolerable because he hated dancing with strangers and she carried the wound for a year which means the reason for a cruel sentence does not reduce what the sentence does to the person who hears it.
+- **The single moment that stood out most in this batch:** Ishmael lying in the dark after the landlord explained and thinking the man's a human being just as I am and he has just as much reason to fear me as I have to be afraid of him and that one thought holds the whole batch because it shows the exact turn every first meeting asks for which means the moment a person stops reading a stranger's fear as a threat and starts seeing it as the same fear he feels is the moment a stranger can become a bedfellow and then a friend.
 
 ## Mega deep dives, forty-fifth batch on asking for help told through masked lines and the inner voices around them drawn only from books already in the source texts folder: a starving workhouse boy asking for a second bowl and a weaver asking his employer how to be freed from a ruinous marriage and a blacklisted union man waiting five hours at a mill gate and a proud doctor forcing out a request for a thousand pounds and a ruined young man asking an old woman for money for his friend and nothing for himself:
 
@@ -54198,6 +54226,613 @@ Her words also speak to anyone who loves someone with more power, money, or stat
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-do-you-know-mr-rochester.md
+
+# Do you know Mr. Rochester
+
+**Emotional energy:** Moonlit and icy and quietly electric because a plain young governess walking alone down a frozen lane to post a letter sees a great black and white dog and a tall horse and a stern rider emerge out of the dusk and the horse slips on the ice and throws the man and she offers help three times and he refuses it twice and then asks her whose house she lives in and whether she knows its master and she says she has never seen him while the man she is talking to is the master himself.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to first meetings which means the moment two strangers face each other for the first time and say small polite or frightened or guarded words while each inner voice sizes up the other and wonders what the other one needs. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Jane's persistence in staying beside a hurt stranger and Rochester's reluctant acceptance of help and names plainly the disguise he wears from the first minute and the gap in rank and power between a master and a governess who does not know she is speaking to him.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charlotte Brontë's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with jane-eyre.
+
+1. [The passage](#the-passage)
+2. [What the deuce is to do now](#what-the-deuce-is-to-do-now)
+3. [Are you injured sir](#are-you-injured-sir)
+4. [Can I do anything](#can-i-do-anything)
+5. [Thank you I shall do](#thank-you-i-shall-do)
+6. [I cannot think of leaving you sir](#i-cannot-think-of-leaving-you-sir)
+7. [Do you know Mr. Rochester](#do-you-know-mr-rochester-1)
+8. [I am the governess](#i-am-the-governess)
+9. [You may help me a little yourself](#you-may-help-me-a-little-yourself)
+10. [Necessity compels me to make you useful](#necessity-compels-me-to-make-you-useful)
+11. [The stile on the way home](#the-stile-on-the-way-home)
+12. [The library at Thornfield that night](#the-library-at-thornfield-that-night)
+13. [A rehearsal on the stile](#a-rehearsal-on-the-stile)
+14. [The servants' hall at Thornfield](#the-servants-hall-at-thornfield)
+15. [A drawing room at Barton with Elinor Dashwood](#a-drawing-room-at-barton-with-elinor-dashwood)
+16. [The same lane on a phone screen](#the-same-lane-on-a-phone-screen)
+17. [What the first meeting cost](#what-the-first-meeting-cost)
+18. [A muff on a stile](#a-muff-on-a-stile)
+
+---
+
+## The passage:
+
+**Charlotte Brontë · *Jane Eyre* · Chapter XII · The lane between Thornfield Hall and the village of Hay on a January evening**
+
+Jane Eyre is an orphan of eighteen who was raised by a cruel aunt and educated at a harsh charity school and has just taken her first post as governess to a little French girl named Adèle at Thornfield Hall. The master of the house is Mr. Edward Rochester who is almost never at home and whom Jane has never seen. Jane has been at Thornfield three months and is restless and lonely and has volunteered to walk two miles to the village of Hay to post a letter just to get out of the house. She is sitting on a stile in the frozen lane at dusk listening to the streams when she hears a horse.
+
+[Read lines 5012–5196 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/jane-eyre.txt#L5012-L5196) · [Project Gutenberg 1260](https://www.gutenberg.org/ebooks/1260)
+
+> The din was on the causeway: a horse was coming; the windings of the
+> lane yet hid it, but it approached. I was just leaving the stile; yet,
+> as the path was narrow, I sat still to let it go by. In those days I
+> was young, and all sorts of fancies bright and dark tenanted my mind:
+> the memories of nursery stories were there amongst other rubbish; and
+> when they recurred, maturing youth added to them a vigour and vividness
+> beyond what childhood could give. As this horse approached, and as I
+> watched for it to appear through the dusk, I remembered certain of
+> Bessie’s tales, wherein figured a North-of-England spirit called a
+> “Gytrash,” which, in the form of horse, mule, or large dog, haunted
+> solitary ways, and sometimes came upon belated travellers, as this
+> horse was now coming upon me.
+>
+> It was very near, but not yet in sight; when, in addition to the tramp,
+> tramp, I heard a rush under the hedge, and close down by the hazel
+> stems glided a great dog, whose black and white colour made him a
+> distinct object against the trees. It was exactly one form of Bessie’s
+> Gytrash—a lion-like creature with long hair and a huge head: it passed
+> me, however, quietly enough; not staying to look up, with strange
+> pretercanine eyes, in my face, as I half expected it would. The horse
+> followed,—a tall steed, and on its back a rider. The man, the human
+> being, broke the spell at once. Nothing ever rode the Gytrash: it was
+> always alone; and goblins, to my notions, though they might tenant the
+> dumb carcasses of beasts, could scarce covet shelter in the commonplace
+> human form. No Gytrash was this,—only a traveller taking the short cut
+> to Millcote. He passed, and I went on; a few steps, and I turned: a
+> sliding sound and an exclamation of “What the deuce is to do now?” and
+> a clattering tumble, arrested my attention. Man and horse were down;
+> they had slipped on the sheet of ice which glazed the causeway. The dog
+> came bounding back, and seeing his master in a predicament, and hearing
+> the horse groan, barked till the evening hills echoed the sound, which
+> was deep in proportion to his magnitude. He snuffed round the prostrate
+> group, and then he ran up to me; it was all he could do,—there was no
+> other help at hand to summon. I obeyed him, and walked down to the
+> traveller, by this time struggling himself free of his steed. His
+> efforts were so vigorous, I thought he could not be much hurt; but I
+> asked him the question—
+>
+> “Are you injured, sir?”
+>
+> I think he was swearing, but am not certain; however, he was
+> pronouncing some formula which prevented him from replying to me
+> directly.
+>
+> “Can I do anything?” I asked again.
+>
+> “You must just stand on one side,” he answered as he rose, first to his
+> knees, and then to his feet. I did; whereupon began a heaving,
+> stamping, clattering process, accompanied by a barking and baying which
+> removed me effectually some yards’ distance; but I would not be driven
+> quite away till I saw the event. This was finally fortunate; the horse
+> was re-established, and the dog was silenced with a “Down, Pilot!” The
+> traveller now, stooping, felt his foot and leg, as if trying whether
+> they were sound; apparently something ailed them, for he halted to the
+> stile whence I had just risen, and sat down.
+>
+> I was in the mood for being useful, or at least officious, I think, for
+> I now drew near him again.
+>
+> “If you are hurt, and want help, sir, I can fetch some one either from
+> Thornfield Hall or from Hay.”
+>
+> “Thank you: I shall do: I have no broken bones,—only a sprain;” and
+> again he stood up and tried his foot, but the result extorted an
+> involuntary “Ugh!”
+>
+> Something of daylight still lingered, and the moon was waxing bright: I
+> could see him plainly. His figure was enveloped in a riding cloak, fur
+> collared and steel clasped; its details were not apparent, but I traced
+> the general points of middle height and considerable breadth of chest.
+> He had a dark face, with stern features and a heavy brow; his eyes and
+> gathered eyebrows looked ireful and thwarted just now; he was past
+> youth, but had not reached middle-age; perhaps he might be thirty-five.
+> I felt no fear of him, and but little shyness. Had he been a handsome,
+> heroic-looking young gentleman, I should not have dared to stand thus
+> questioning him against his will, and offering my services unasked. I
+> had hardly ever seen a handsome youth; never in my life spoken to one.
+> I had a theoretical reverence and homage for beauty, elegance,
+> gallantry, fascination; but had I met those qualities incarnate in
+> masculine shape, I should have known instinctively that they neither
+> had nor could have sympathy with anything in me, and should have
+> shunned them as one would fire, lightning, or anything else that is
+> bright but antipathetic.
+>
+> If even this stranger had smiled and been good-humoured to me when I
+> addressed him; if he had put off my offer of assistance gaily and with
+> thanks, I should have gone on my way and not felt any vocation to renew
+> inquiries: but the frown, the roughness of the traveller, set me at my
+> ease: I retained my station when he waved to me to go, and announced—
+>
+> “I cannot think of leaving you, sir, at so late an hour, in this
+> solitary lane, till I see you are fit to mount your horse.”
+>
+> He looked at me when I said this; he had hardly turned his eyes in my
+> direction before.
+>
+> “I should think you ought to be at home yourself,” said he, “if you
+> have a home in this neighbourhood: where do you come from?”
+>
+> “From just below; and I am not at all afraid of being out late when it
+> is moonlight: I will run over to Hay for you with pleasure, if you wish
+> it: indeed, I am going there to post a letter.”
+>
+> “You live just below—do you mean at that house with the battlements?”
+> pointing to Thornfield Hall, on which the moon cast a hoary gleam,
+> bringing it out distinct and pale from the woods that, by contrast with
+> the western sky, now seemed one mass of shadow.
+>
+> “Yes, sir.”
+>
+> “Whose house is it?”
+>
+> “Mr. Rochester’s.”
+>
+> “Do you know Mr. Rochester?”
+>
+> “No, I have never seen him.”
+>
+> “He is not resident, then?”
+>
+> “No.”
+>
+> “Can you tell me where he is?”
+>
+> “I cannot.”
+>
+> “You are not a servant at the hall, of course. You are—” He stopped,
+> ran his eye over my dress, which, as usual, was quite simple: a black
+> merino cloak, a black beaver bonnet; neither of them half fine enough
+> for a lady’s-maid. He seemed puzzled to decide what I was; I helped
+> him.
+>
+> “I am the governess.”
+>
+> “Ah, the governess!” he repeated; “deuce take me, if I had not
+> forgotten! The governess!” and again my raiment underwent scrutiny. In
+> two minutes he rose from the stile: his face expressed pain when he
+> tried to move.
+>
+> “I cannot commission you to fetch help,” he said; “but you may help me
+> a little yourself, if you will be so kind.”
+>
+> “Yes, sir.”
+>
+> “You have not an umbrella that I can use as a stick?”
+>
+> “No.”
+>
+> “Try to get hold of my horse’s bridle and lead him to me: you are not
+> afraid?”
+>
+> I should have been afraid to touch a horse when alone, but when told to
+> do it, I was disposed to obey. I put down my muff on the stile, and
+> went up to the tall steed; I endeavoured to catch the bridle, but it
+> was a spirited thing, and would not let me come near its head; I made
+> effort on effort, though in vain: meantime, I was mortally afraid of
+> its trampling fore-feet. The traveller waited and watched for some
+> time, and at last he laughed.
+>
+> I was mortally afraid of its trampling forefeet
+>
+> “I see,” he said, “the mountain will never be brought to Mahomet, so
+> all you can do is to aid Mahomet to go to the mountain; I must beg of
+> you to come here.”
+>
+> I came. “Excuse me,” he continued: “necessity compels me to make you
+> useful.” He laid a heavy hand on my shoulder, and leaning on me with
+> some stress, limped to his horse. Having once caught the bridle, he
+> mastered it directly and sprang to his saddle; grimacing grimly as he
+> made the effort, for it wrenched his sprain.
+>
+> “Now,” said he, releasing his under lip from a hard bite, “just hand me
+> my whip; it lies there under the hedge.”
+>
+> I sought it and found it.
+>
+> “Thank you; now make haste with the letter to Hay, and return as fast
+> as you can.”
+>
+> A touch of a spurred heel made his horse first start and rear, and then
+> bound away; the dog rushed in his traces; all three vanished,
+>
+> “Like heath that, in the wilderness,
+>     The wild wind whirls away.”
+
+### What the deuce is to do now:
+
+*The book's fall on the ice with each person's inner voices around the spoken lines*
+
+A great dog glides past Jane like the Gytrash spirit from her old nurse's tales and then a tall horse with a rider and then a sliding sound and a crash.
+
+*Rochester's inner evil genius: Down. In the dirt. In front of whoever that is on the stile. Swear. Swear loudly so nobody thinks you're hurt.*
+
+*Rochester answers in his head: My ankle. Damn the ice. Damn the horse.*
+
+**Rochester:** "What the deuce is to do now?"
+
+*Jane decodes in her head: He's swearing. So he's alive. So he's not much hurt. Or he's hurt and won't say so.*
+
+*Rochester worries afterward: Nothing. He's too busy being angry.*
+
+The dog bounds to Jane and barks as if summoning her.
+
+### Are you injured sir:
+
+*The book's first offer with each person's inner voices around the spoken lines*
+
+*Jane's inner evil genius: Walk on. He's a gentleman. He won't want help from a little woman in a black cloak. You'll look foolish.*
+
+*Jane answers in her head: The dog ran to me. There's nobody else in this lane. Ask.*
+
+**Jane:** "Are you injured sir?"
+
+*Rochester decodes in his head: Injured. A small voice. A girl. Who's out in this lane at dusk?*
+
+*Jane worries afterward: He's not answering. He's muttering something. Swearing?*
+
+*Rochester's inner evil genius: Ignore her. You're struggling with a fallen horse. Let her watch.*
+
+*Rochester answers in his head: Keep swearing.*
+
+He goes on pronouncing some formula that prevents him from replying.
+
+### Can I do anything:
+
+*The book's second offer with each person's inner voices around the spoken lines*
+
+*Jane's inner evil genius: He didn't answer. He doesn't want you. Go.*
+
+*Jane answers in her head: He didn't say no either. Ask again. Plainer.*
+
+**Jane:** "Can I do anything?"
+
+*Rochester decodes in his head: Can I do anything. She won't go. Stubborn.*
+
+*Jane worries afterward: Too forward? A governess shouldn't press a gentleman.*
+
+*Rochester's inner evil genius: Get her out of the way. The horse is thrashing.*
+
+*Rochester answers in his head: Stand aside. That's what she can do.*
+
+**Rochester:** Rising first to his knees and then to his feet. "You must just stand on one side."
+
+*Jane decodes in her head: Stand on one side. Not go away. Just stand aside. So I may stay.*
+
+*Rochester worries afterward: She hasn't moved. Why hasn't she moved?*
+
+### Thank you I shall do:
+
+*The book's third offer with each person's inner voices around the spoken lines*
+
+The horse is up and the dog is silenced with down Pilot and the traveler limps to the stile and sits.
+
+*Jane's inner evil genius: He's sitting. He's fine. Twice he's refused. A third time and he'll think you're mad.*
+
+*Jane answers in her head: He limped. He's sitting on my stile. I'm in the mood to be useful. Offer to fetch someone.*
+
+**Jane:** "If you are hurt and want help sir I can fetch some one either from Thornfield Hall or from Hay."
+
+*Rochester decodes in his head: Thornfield. She knows Thornfield. She'd fetch someone from my own house. And they'd know me.*
+
+*Jane worries afterward: Thornfield. Does he know it? He looked up sharply.*
+
+*Rochester's inner evil genius: Don't let her fetch anyone from Thornfield. They'll recognize you. Refuse.*
+
+*Rochester answers in his head: Refuse. And make it sound like nothing.*
+
+**Rochester:** "Thank you. I shall do. I have no broken bones. Only a sprain." He stands and tries his foot. "Ugh!"
+
+*Jane decodes in her head: A sprain he says. And then ugh. He's in more pain than he'll say.*
+
+*Rochester worries afterward: The ugh slipped out. She heard it.*
+
+### I cannot think of leaving you sir:
+
+*The book's refusal to leave with each person's inner voices around the spoken lines*
+
+He waves her to go.
+
+*Jane's inner evil genius: He's waving you away. Obey. You're a governess. You obey.*
+
+*Jane answers in her head: If he'd smiled and thanked me I'd have gone. But he frowned. He's rough. And somehow that makes me unafraid. Stay.*
+
+**Jane:** "I cannot think of leaving you sir at so late an hour in this solitary lane till I see you are fit to mount your horse."
+
+*Rochester decodes in his head: Cannot think of leaving you. She's refusing my order. A little woman in a black bonnet is refusing my order in a dark lane.*
+
+*Jane worries afterward: He's looking at me for the first time. Did I offend him?*
+
+*Rochester's inner evil genius: Send her home. Remind her it's dark. She's a girl alone.*
+
+*Rochester answers in his head: Ask where she lives. Find out who she is.*
+
+**Rochester:** "I should think you ought to be at home yourself if you have a home in this neighbourhood. Where do you come from?"
+
+*Jane decodes in her head: Where do I live. He's curious. Not dismissive. Curious.*
+
+*Rochester worries afterward: That sounded like a scold. I meant it as a question.*
+
+### Do you know Mr. Rochester:
+
+*The book's questions about the house with each person's inner voices around the spoken lines*
+
+**Jane:** "From just below. And I am not at all afraid of being out late when it is moonlight. I will run over to Hay for you with pleasure. I am going there to post a letter."
+
+*Rochester's inner evil genius: Find out what she knows. Ask about the house. About the master. She doesn't know your face. Use it.*
+
+*Rochester answers in his head: Let's see what Thornfield says about me.*
+
+**Rochester:** Pointing to the battlements in the moonlight. "You live just below. Do you mean at that house with the battlements? Whose house is it?"
+
+**Jane:** "Mr. Rochester's."
+
+**Rochester:** "Do you know Mr. Rochester?"
+
+*Jane's inner evil genius: Say something interesting. Make it sound like you know the family.*
+
+*Jane answers in her head: The truth. I've never seen him.*
+
+**Jane:** "No. I have never seen him."
+
+*Rochester decodes in his head: Never seen him. She has no idea. She's talking to the master of her house and she doesn't know it. Good.*
+
+*Jane worries afterward: Does he know Mr. Rochester? Is he a friend of the family? Have I said something wrong?*
+
+**Rochester:** "He is not resident then?"
+
+**Jane:** "No."
+
+**Rochester:** "Can you tell me where he is?"
+
+**Jane:** "I cannot."
+
+*Rochester decodes in his head: She doesn't gossip. She doesn't know and she doesn't pretend to.*
+
+### I am the governess:
+
+*The book's identification with each person's inner voices around the spoken lines*
+
+*Rochester's inner evil genius: She's not a servant. Not a lady. What is she? Look at her clothes. Black merino. Black beaver bonnet. Not half fine enough for a lady's maid.*
+
+*Rochester answers in his head: Start the sentence and let her finish it.*
+
+**Rochester:** "You are not a servant at the hall of course. You are..."
+
+*Jane decodes in her head: He's looking at my dress. Trying to place me. He can't decide.*
+
+*Jane's inner evil genius: Let him guess. It's humiliating to say governess.*
+
+*Jane answers in her head: I'll help him. Plainly.*
+
+**Jane:** "I am the governess."
+
+*Rochester decodes in his head: The governess. Of course. Fairfax wrote me about her. I'd forgotten.*
+
+*Jane worries afterward: He said it twice. The governess. As if it were a joke.*
+
+**Rochester:** "Ah the governess! Deuce take me if I had not forgotten! The governess!"
+
+*Jane decodes in her head: Forgotten. Forgotten what? That governesses exist? Or that there's a governess at Thornfield?*
+
+*Rochester worries afterward: I nearly gave myself away. Forgotten. She'll wonder what I meant.*
+
+### You may help me a little yourself:
+
+*The book's acceptance of help with each person's inner voices around the spoken lines*
+
+*Rochester's inner evil genius: Don't ask her for anything. You don't need a governess's help. Climb up yourself.*
+
+*Rochester answers in his head: My ankle won't take it. And she's offered four times. Let her.*
+
+**Rochester:** "I cannot commission you to fetch help. But you may help me a little yourself if you will be so kind."
+
+*Jane decodes in her head: If you will be so kind. Finally. He's accepting.*
+
+*Rochester worries afterward: That cost me something. To ask a governess for help.*
+
+**Jane:** "Yes sir."
+
+**Rochester:** "Try to get hold of my horse's bridle and lead him to me. You are not afraid?"
+
+*Jane's inner evil genius: You're terrified of horses. Say so.*
+
+*Jane answers in her head: He told me to. I'll try.*
+
+She tries again and again and cannot catch the bridle and is mortally afraid of the trampling forefeet and he watches and laughs.
+
+### Necessity compels me to make you useful:
+
+*The book's leaning on her shoulder with each person's inner voices around the spoken lines*
+
+*Rochester's inner evil genius: Mock her. She can't catch a horse. Make a joke.*
+
+*Rochester answers in his head: A joke and then the truth. I need her shoulder.*
+
+**Rochester:** "I see the mountain will never be brought to Mahomet so all you can do is to aid Mahomet to go to the mountain. I must beg of you to come here. Excuse me. Necessity compels me to make you useful."
+
+*Jane decodes in her head: Make you useful. He's apologizing for leaning on me. As if being useful weren't the thing I walked out tonight for.*
+
+*Rochester worries afterward: Her shoulder is small. I'm too heavy.*
+
+He lays a heavy hand on her shoulder and leans on her and limps to his horse and springs into the saddle with a grimace.
+
+**Rochester:** "Now just hand me my whip. It lies there under the hedge."
+
+**Jane:** Having found it. "There sir."
+
+**Rochester:** "Thank you. Now make haste with the letter to Hay and return as fast as you can."
+
+*Jane decodes in her head: Return as fast as you can. He's telling me to be safe. Or he's telling me to go away. Both.*
+
+*Rochester worries afterward as he gallops: I didn't tell her my name. She'll find out tonight. What will she think?*
+
+### The stile on the way home:
+
+*An invented scene an hour later when Jane returns to the stile with each person's inner voices*
+
+Jane stops at the stile on her way home and looks around and listens for hoofbeats.
+
+*Jane's inner evil genius: He's gone. It was nothing. A stranger on a horse. Go back to your gray life.*
+
+*Jane answers in her head: It was something. My help was needed and claimed and I gave it. I was weary of an existence all passive. His face is a new picture in my memory. Dark and strong and stern.*
+
+There is no rider and no dog.
+
+*Jane's inner voice afterward: I'll go home. And I'll keep the picture.*
+
+### The library at Thornfield that night:
+
+*An invented scene when Jane returns to Thornfield and learns who the stranger was with each person's inner voices around the spoken lines*
+
+Jane passes the dining room and sees Pilot the great dog lying on the rug and asks the servant Leah.
+
+*Jane's inner evil genius: Don't ask. You'll look foolish. You'll find out you helped the master and said you'd never seen him.*
+
+*Jane answers in her head: I have to know.*
+
+**Jane:** "Whose dog is this?"
+
+**Leah:** "It's the master's. Mr. Rochester's just arrived home. His horse fell on the ice and he's sprained his ankle."
+
+*Jane decodes in her head: The master. Mr. Rochester. I told Mr. Rochester I'd never seen Mr. Rochester.*
+
+*Leah worries afterward: Miss Eyre's gone pale. Is she ill?*
+
+### A rehearsal on the stile:
+
+*An invented rehearsal of the moment Rochester asks do you know Mr. Rochester*
+
+Rochester points at the battlements and asks whose house it is and Jane answers Mr. Rochester's.
+
+*Rochester's inner evil genius: Ask if she knows him. Test her. Find out what Thornfield says about you behind your back.*
+
+*Rochester answers in his head: She's been kind four times to a stranger. Testing her would be a trick. Tell her.*
+
+In this invented rehearsal he speaks plainly.
+
+**Rochester:** "I'm Rochester. I should have said so when you first asked if I was hurt. I'm sorry for the swearing."
+
+*Jane decodes in her head: Rochester. The master. He's telling me. He's apologizing.*
+
+*Rochester worries afterward: Will she be stiff now? Will she call me sir and curtsey and lose the boldness she had a minute ago?*
+
+**Jane:** "Then I'm your governess sir. And you need help to your horse all the same."
+
+*Rochester decodes in his head: Need help all the same. She didn't stiffen. She's the same.*
+
+*Jane worries afterward: Was that too bold?*
+
+The rehearsal ends with a master leaning on his governess's shoulder knowing her name and she knowing his and no secret about who was who in the moonlight.
+
+### The servants' hall at Thornfield:
+
+*An invented conversation in the servants' hall that night where a maid gossips and the housekeeper answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** Leah the housemaid. "Miss Eyre helped the master in the lane and didn't even know him! Told him she'd never seen him. He'll laugh at her for weeks. A governess pawing at a gentleman's horse. She's too forward by half. Let's tell Mrs. Fairfax. Maybe the master will send her away."
+
+*The evil genius's inner evil genius: What if you'd been in the lane? Would you have stopped?*
+
+*The evil genius answers in her head: I'd have run for help like a proper servant.*
+
+*The speaker's inner evil genius: You're the cook. Leah's young and quick. You can't stop her talking to Mrs. Fairfax.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** The cook at Thornfield. "Pawing at a horse is a way of saying she tried to help a stranger who'd fallen. Too forward means she didn't leave a hurt man alone in the dark. And send her away means taking the post of the one person in this house who stopped."
+
+*The evil genius decodes in her head: The one who stopped. I didn't think of it that way.*
+
+*The speaker worries afterward: Did I sound like I'm scolding her?*
+
+**The evil genius:** "You're sensible. You know governesses think too much of themselves."
+
+**The speaker:** "Thank you for calling me sensible and a sensible woman can see that the master walked in smiling for the first time in a year. Here's what I'd do. Say nothing to Mrs. Fairfax. Bring Miss Eyre a cup of tea in the schoolroom tomorrow and ask her how the lane was. She's lonely up there."
+
+*The evil genius decodes in her head: Lonely. I never thought of a governess being lonely.*
+
+**The evil genius:** After a long pause and quieter. "My sister was a governess in Leeds. They made her eat in her room alone for three years. She wrote me every week. I suppose I didn't like Miss Eyre because she reminded me of my sister's letters."
+
+**The speaker:** "A sister eating alone in her room for three years and writing every week sounds so lonely and I'm sorry. You're quick with your hands and you notice everything that happens in this house and those are real gifts. You could sit with Miss Eyre at tea tomorrow because you know what your sister's letters said."
+
+### A drawing room at Barton with Elinor Dashwood:
+
+*An invented crossover where Elinor Dashwood from Sense and Sensibility meets Jane on the road to Hay a week later*
+
+Elinor Dashwood is a young woman from another novel in this library who met the man she would love at her family's home when he was a quiet guest and who kept her feelings to herself for months because she did not know whether he was free.
+
+*Jane's inner evil genius: A lady. She'll look down on a governess.*
+
+*Jane answers in her head: She's walking alone too. She has a letter in her hand.*
+
+**Elinor:** "You're the governess at Thornfield. I heard you helped your master in the lane without knowing him."
+
+*Jane decodes in her head: Without knowing him. Everybody's heard.*
+
+**Jane:** "I told him I'd never seen him. He let me go on believing he was a stranger."
+
+*Elinor decodes in her head: He let her believe. A man who hides his name at a first meeting may hide other things.*
+
+*Jane worries afterward: Do I sound bitter? I'm not bitter. I'm curious.*
+
+**Elinor:** "The man I grew to love said very little about himself the first time I met him. Months later I learned he'd been engaged in secret for four years. First meetings show you the face a person chooses. Watch for the face he doesn't choose."
+
+*Jane decodes in her head: The face he doesn't choose. His ugh. His laugh when I couldn't catch the horse.*
+
+*Elinor worries afterward: That sounded like a warning. I meant it as advice.*
+
+### The same lane on a phone screen:
+
+The lane has a modern twin in a young new employee at a remote estate who helps a man who has slipped on ice in the parking lot at dusk and who asks her questions about the company and its owner whom she says she has never met and who turns out to be the owner himself.
+
+*An invented text exchange that night*
+
+*The owner's inner evil genius: Don't text her. You'll look ridiculous. Let her find out at the meeting tomorrow.*
+
+*The owner answers in his head: She helped me four times. She'll walk into the meeting and see my face and feel tricked. Tell her now.*
+
+**The owner texts her from the company directory:** this is the guy from the parking lot. I should have said who I was. I'm the owner. thank you for not leaving.
+
+*She decodes in her head: The owner. I told the owner I'd never met the owner. And he's thanking me.*
+
+*The owner worries afterward: Is that weird? Using the directory?*
+
+*Her inner evil genius: Apologize. Grovel. You were too forward.*
+
+*She answers in her head: I helped a man who fell. I wasn't wrong.*
+
+**She replies:** I'm glad your ankle's ok. you could have told me. I would have helped either way.
+
+*The owner decodes in his head: Either way. She would have helped either way. She's not impressed by the title.*
+
+*She worries afterward: Was that rude?*
+
+### What the first meeting cost:
+
+Rochester masked his identity from the first minute and used the mask to learn what a stranger thought of his house and its absent master which means Jane spoke freely without knowing the power of the man in front of her and her boldness grew partly from not knowing. Jane masked nothing because she had no reason to which means the stranger heard her plain truth while she heard nothing but his questions. The novel shows where the meeting leads because Rochester and Jane fall deeply in love and Rochester keeps a far larger secret which is that his first wife Bertha is alive and locked in the attic of Thornfield and Jane learns the truth on her wedding day at the altar. The library names plainly that a man with power over a young woman's employment who hides his name at their first meeting is beginning a relationship with a lie however small. The pro-human answer is a lane where a hurt man who is helped four times says his own name before he asks a single question about himself.
+
+### A muff on a stile:
+
+Long after that January evening the stile on the lane to Hay is worn smooth. I picture a small fur muff laid down on the top rail where a young woman set it so she could try to catch a horse's bridle and the frozen causeway below shining in the moonlight with the long scrape of a horseshoe across the ice.
+
+Source: Jane Eyre by Charlotte Brontë (1847) chapter 12 from Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260 with a local copy in [the source texts folder](../source-texts/jane-eyre.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-half-myself.md
 
 # Half myself
@@ -87129,6 +87764,433 @@ Source: Herman Melville, Moby-Dick; or, The Whale (1851), chapters 36, 123 and 1
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/moby-dick-the-mans-a-human-being-just-as-i-am.md
+
+# The man's a human being just as I am
+
+**Emotional energy:** Pitch-black and smoky and frightened on both sides of one narrow bed because a young sailor who has been told to share a bed at a crowded inn with a harpooneer he has never met watches a tattooed stranger from the South Seas pray before a small carved figure and then the lamp goes out and the stranger jumps into bed with a lit tomahawk pipe in his teeth and finds a man already in it and both of them shout in terror until the grinning landlord arrives with a light and the stranger throws back the covers and motions the sailor in with a kind and charitable gesture and the sailor sleeps better than he ever has.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to first meetings which means the moment two strangers face each other for the first time and say small polite or frightened or guarded words while each inner voice sizes up the other and wonders what the other one needs. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Ishmael's turn from terror to recognition and Queequeg's generosity in making room and names plainly the words cannibal and savage that the narrator uses for a man from another culture and the fear that skin and tattoos and a foreign prayer stirred in a stranger who had never met him.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Herman Melville's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with moby-dick.
+
+1. [The passage](#the-passage)
+2. [The interval I spent in deliberating](#the-interval-i-spent-in-deliberating)
+3. [Who-e debel you](#who-e-debel-you)
+4. [Landlord for God's sake](#landlord-for-gods-sake)
+5. [Queequeg here wouldn't harm a hair of your head](#queequeg-here-wouldnt-harm-a-hair-of-your-head)
+6. [Why didn't you tell me](#why-didnt-you-tell-me)
+7. [Me sabbee plenty](#me-sabbee-plenty)
+8. [You gettee in](#you-gettee-in)
+9. [I ain't insured](#i-aint-insured)
+10. [Good night landlord](#good-night-landlord)
+11. [The counterpane in the morning](#the-counterpane-in-the-morning)
+12. [A rehearsal at the foot of the stairs](#a-rehearsal-at-the-foot-of-the-stairs)
+13. [The bar of the Spouter-Inn](#the-bar-of-the-spouter-inn)
+14. [A cold attic with Frankenstein's creature](#a-cold-attic-with-frankensteins-creature)
+15. [The same bed on a phone screen](#the-same-bed-on-a-phone-screen)
+16. [What the first meeting cost](#what-the-first-meeting-cost)
+17. [A patchwork quilt at dawn](#a-patchwork-quilt-at-dawn)
+
+---
+
+## The passage:
+
+**Herman Melville · *Moby-Dick* · Chapter 3 The Spouter-Inn · A small upstairs bedroom in an inn in New Bedford Massachusetts on a cold December night**
+
+Ishmael is a young American schoolteacher turned sailor who has traveled to New Bedford to ship out on a whaling voyage. The inn is full and the landlord Peter Coffin with a grin has told him he can share a bed with a harpooneer who is out late selling embalmed heads he brought from New Zealand. Ishmael lies in bed waiting nervously and the harpooneer walks in by lamplight and turns out to be Queequeg a tall man from a South Sea island called Kokovoko covered in square tattoos who carries a tomahawk that doubles as a pipe. Ishmael watches him unpack and then kneel before a small black wooden figure that he keeps in his pocket and make it an offering of a burnt biscuit and pray. The narrator calls Queequeg a savage and a cannibal throughout which shows the contempt that white Americans of that era held for people from the Pacific islands.
+
+[Read lines 1669–1735 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/moby-dick.txt#L1669-L1735) · [Project Gutenberg 2701](https://www.gutenberg.org/ebooks/2701)
+
+> All these queer proceedings increased my uncomfortableness, and seeing
+> him now exhibiting strong symptoms of concluding his business
+> operations, and jumping into bed with me, I thought it was high time,
+> now or never, before the light was put out, to break the spell in which
+> I had so long been bound.
+>
+> But the interval I spent in deliberating what to say, was a fatal one.
+> Taking up his tomahawk from the table, he examined the head of it for
+> an instant, and then holding it to the light, with his mouth at the
+> handle, he puffed out great clouds of tobacco smoke. The next moment
+> the light was extinguished, and this wild cannibal, tomahawk between
+> his teeth, sprang into bed with me. I sang out, I could not help it
+> now; and giving a sudden grunt of astonishment he began feeling me.
+>
+> Stammering out something, I knew not what, I rolled away from him
+> against the wall, and then conjured him, whoever or whatever he might
+> be, to keep quiet, and let me get up and light the lamp again. But his
+> guttural responses satisfied me at once that he but ill comprehended my
+> meaning.
+>
+> “Who-e debel you?”—he at last said—“you no speak-e, dam-me, I kill-e.”
+> And so saying the lighted tomahawk began flourishing about me in the
+> dark.
+>
+> “Landlord, for God’s sake, Peter Coffin!” shouted I. “Landlord! Watch!
+> Coffin! Angels! save me!”
+>
+> “Speak-e! tell-ee me who-ee be, or dam-me, I kill-e!” again growled the
+> cannibal, while his horrid flourishings of the tomahawk scattered the
+> hot tobacco ashes about me till I thought my linen would get on fire.
+> But thank heaven, at that moment the landlord came into the room light
+> in hand, and leaping from the bed I ran up to him.
+>
+> “Don’t be afraid now,” said he, grinning again, “Queequeg here wouldn’t
+> harm a hair of your head.”
+>
+> “Stop your grinning,” shouted I, “and why didn’t you tell me that that
+> infernal harpooneer was a cannibal?”
+>
+> “I thought ye know’d it;—didn’t I tell ye, he was a peddlin’ heads
+> around town?—but turn flukes again and go to sleep. Queequeg, look
+> here—you sabbee me, I sabbee—you this man sleepe you—you sabbee?”
+>
+> “Me sabbee plenty”—grunted Queequeg, puffing away at his pipe and
+> sitting up in bed.
+>
+> “You gettee in,” he added, motioning to me with his tomahawk, and
+> throwing the clothes to one side. He really did this in not only a
+> civil but a really kind and charitable way. I stood looking at him a
+> moment. For all his tattooings he was on the whole a clean, comely
+> looking cannibal. What’s all this fuss I have been making about,
+> thought I to myself—the man’s a human being just as I am: he has just
+> as much reason to fear me, as I have to be afraid of him. Better sleep
+> with a sober cannibal than a drunken Christian.
+>
+> “Landlord,” said I, “tell him to stash his tomahawk there, or pipe, or
+> whatever you call it; tell him to stop smoking, in short, and I will
+> turn in with him. But I don’t fancy having a man smoking in bed with
+> me. It’s dangerous. Besides, I ain’t insured.”
+>
+> This being told to Queequeg, he at once complied, and again politely
+> motioned me to get into bed—rolling over to one side as much as to
+> say—“I won’t touch a leg of ye.”
+>
+> “Good night, landlord,” said I, “you may go.”
+>
+> I turned in, and never slept better in my life.
+
+### The interval I spent in deliberating:
+
+*The book's silence before the lamp goes out with each person's inner voices around it*
+
+Ishmael lies against the wall under the covers watching the stranger finish his prayer and put the little figure back in his pocket.
+
+*Ishmael's inner evil genius: He's about to get into bed. Say something now. No. Say nothing. If you speak he'll know you were watching his prayer. If you don't speak he'll find you in the dark. What if he really does sell heads? What if yours is next?*
+
+*Ishmael answers in his head: Say something. Anything. Introduce yourself. But what do you say to a man who just offered a biscuit to a little carved figure? Good evening? Pleased to meet you?*
+
+*Queequeg's inner evil genius: Long day. Cold town. Strange men staring at your face in every street. Sleep. The landlord said the bed was yours.*
+
+*Queequeg answers in his head: Pipe first. Then sleep. Yojo has his biscuit.*
+
+Queequeg holds the tomahawk to the light and puffs out clouds of smoke and then puts out the lamp.
+
+*Ishmael's inner voice afterward: Too late. I spent the whole time deciding what to say and now it's dark.*
+
+### Who-e debel you:
+
+*The book's collision in the dark with each person's inner voices around the spoken lines*
+
+Queequeg springs into bed with the lit tomahawk between his teeth and touches a body.
+
+*Ishmael's inner evil genius: Scream. Scream for your life.*
+
+*Ishmael answers in his head: I can't help it.*
+
+Ishmael sings out.
+
+*Queequeg's inner evil genius: Someone's in your bed. A stranger in the dark. A thief. A man sent to kill you while you sleep. White men have done it before. Frighten him. Make him say who he is before he strikes.*
+
+*Queequeg answers in his head: Make him speak. Threaten first. Find out if he's an enemy.*
+
+**Queequeg:** "Who-e debel you? You no speak-e dam-me I kill-e."
+
+*Ishmael decodes in his head: I kill-e. He's going to kill me. A cannibal with a lit tomahawk in my bed is going to kill me.*
+
+*Queequeg worries afterward: He's shouting louder. He won't say his name. Is he dangerous? Is he frightened? I can't tell in the dark.*
+
+The lit tomahawk flourishes about in the dark scattering hot tobacco ashes.
+
+### Landlord for God's sake:
+
+*The book's cry for help with each person's inner voices around the spoken lines*
+
+*Ishmael's inner evil genius: Don't speak to him. He won't understand. Call for help. Call everybody.*
+
+*Ishmael answers in his head: The landlord. The landlord put me here. Scream for the landlord.*
+
+**Ishmael:** "Landlord for God's sake Peter Coffin! Landlord! Watch! Coffin! Angels! Save me!"
+
+*Queequeg decodes in his head: Landlord. He's calling the landlord. So he's not a thief. He's a guest. And he's terrified of me. He thinks I'm the danger.*
+
+*Ishmael worries afterward: I sound like a little boy screaming in a nightmare.*
+
+**Queequeg:** Again growling. "Speak-e! Tell-ee me who-ee be or dam-me I kill-e!"
+
+*Ishmael decodes in his head: Again. He's going to do it.*
+
+*Queequeg worries afterward: Why won't he say his name? Just a name.*
+
+### Queequeg here wouldn't harm a hair of your head:
+
+*The book's arrival of the landlord with each person's inner voices around the spoken lines*
+
+The landlord hurries in with a light and Ishmael leaps from the bed and runs to him.
+
+*The landlord's inner evil genius: This is the funniest thing you've seen all winter. Grin. Let him squirm a minute.*
+
+*The landlord answers in his head: I'll grin. And reassure him. Queequeg's harmless as a lamb.*
+
+**The landlord:** Grinning again. "Don't be afraid now. Queequeg here wouldn't harm a hair of your head."
+
+*Ishmael decodes in his head: Wouldn't harm a hair. He's laughing at me. He set this up. He knew.*
+
+*The landlord worries afterward: The lad's white as his nightshirt. Maybe I let the joke run too long.*
+
+### Why didn't you tell me:
+
+*The book's accusation with each person's inner voices around the spoken lines*
+
+*Ishmael's inner evil genius: Shout at him. Call the harpooneer every name you can think of. Show the landlord you're not a fool.*
+
+*Ishmael answers in his head: He tricked me. Shout.*
+
+**Ishmael:** "Stop your grinning. And why didn't you tell me that that infernal harpooneer was a cannibal?"
+
+*Queequeg decodes in his head: Cannibal. That word. White men in every port say that word when they see my face. They don't know my island. They don't know my father was a king.*
+
+*Ishmael worries afterward: He's looking at me. Did he understand that? Did he understand cannibal?*
+
+**The landlord:** "I thought ye know'd it. Didn't I tell ye he was a peddlin' heads around town? But turn flukes again and go to sleep."
+
+### Me sabbee plenty:
+
+*The book's translation with each person's inner voices around the spoken lines*
+
+*The landlord's inner evil genius: Explain it to Queequeg in pidgin. He'll understand.*
+
+*The landlord answers in his head: Slow and simple.*
+
+**The landlord:** "Queequeg look here. You sabbee me. I sabbee. You this man sleepe you. You sabbee?"
+
+*Queequeg's inner evil genius: They talk to you like a dog. Pretend not to understand. Make them work for it.*
+
+*Queequeg answers in his head: The young man is shaking. He's a sailor like me. He needs the bed as much as I do. Tell the landlord I understand.*
+
+**Queequeg:** Puffing at his pipe and sitting up in bed. "Me sabbee plenty."
+
+*Ishmael decodes in his head: Plenty. He understands plenty. Maybe more than I thought. Maybe he understood cannibal.*
+
+*Queequeg worries afterward: Does he think I'm stupid? I've learned their tongue in a dozen ports.*
+
+### You gettee in:
+
+*The book's invitation with each person's inner voices around the spoken lines*
+
+*Queequeg's inner evil genius: Keep the bed to yourself. You were here first. The landlord gave it to you. Let the white man sleep on the floor.*
+
+*Queequeg answers in his head: It's December. The floor is ice. He's frightened and he's a stranger in a cold town just like me. Make room.*
+
+**Queequeg:** Motioning with his tomahawk and throwing the clothes to one side. "You gettee in."
+
+*Ishmael decodes in his head: You gettee in. He's throwing the covers back for me. Not angry. Not threatening. He's doing it in a civil and really kind and charitable way. For all his tattooings he's a clean comely looking man. What's all this fuss I've been making? The man's a human being just as I am. He has just as much reason to fear me as I have to be afraid of him.*
+
+*Queequeg worries afterward: He's staring. Will he refuse? Will he think I'm trying to trick him?*
+
+*Ishmael's inner voice continues: Better sleep with a sober cannibal than a drunken Christian.*
+
+### I ain't insured:
+
+*The book's terms with each person's inner voices around the spoken lines*
+
+*Ishmael's inner evil genius: Accept but don't show you're frightened. Make a joke. Set a condition so you look like you're in charge.*
+
+*Ishmael answers in his head: The pipe. Ask about the pipe. And joke so the landlord stops grinning.*
+
+**Ishmael:** "Landlord tell him to stash his tomahawk there or pipe or whatever you call it. Tell him to stop smoking in short and I will turn in with him. But I don't fancy having a man smoking in bed with me. It's dangerous. Besides I ain't insured."
+
+*The landlord decodes in his head: Ain't insured. The lad's found his wits. Good.*
+
+*Ishmael worries afterward: Insured. Did that sound like I'm afraid? I am afraid. But less.*
+
+The landlord tells Queequeg and he at once complies and politely motions Ishmael into bed and rolls over to one side.
+
+*Queequeg's gesture says: I won't touch a leg of ye.*
+
+*Ishmael decodes the gesture: He's giving me the wall side. He's giving me space. He's telling me with his body that I'm safe.*
+
+*Queequeg worries afterward: I hope he sleeps. He's been awake and frightened for hours.*
+
+### Good night landlord:
+
+*The book's last words of the night with each person's inner voices around the spoken lines*
+
+*Ishmael's inner evil genius: Make the landlord stay. Sleep with the lamp lit. Keep a hand on your knife.*
+
+*Ishmael answers in his head: He rolled away to give me room. He put out his pipe when I asked. Send the landlord away.*
+
+**Ishmael:** "Good night landlord. You may go."
+
+*The landlord decodes in his head: You may go. Ha. The lad's made his peace.*
+
+*Ishmael worries afterward: Did Queequeg hear that I'm trusting him? I hope he heard it.*
+
+Ishmael turns in and never sleeps better in his life.
+
+### The counterpane in the morning:
+
+*An invented scene the next morning when Ishmael wakes with Queequeg's tattooed arm thrown over him with each person's inner voices around the spoken lines*
+
+Ishmael wakes at daylight to find Queequeg's arm thrown over him in the most loving and affectionate manner so that he can barely tell the tattooed arm from the patchwork quilt.
+
+*Ishmael's inner evil genius: Throw his arm off. Shout. What will people think?*
+
+*Ishmael answers in his head: He's asleep. He's holding on like a man who hasn't been held in a long time. Wake him gently.*
+
+**Ishmael:** "Queequeg. Queequeg."
+
+*Queequeg decodes in his head waking: My name. He knows my name. He's saying it softly. Not cannibal. Queequeg.*
+
+*Ishmael worries afterward: Did I sound angry? I'm not angry.*
+
+*Queequeg's inner evil genius: Pull your arm away fast. He'll think you're strange.*
+
+*Queequeg answers in his head: He said my name twice. Slowly. Like a friend. Take my arm back slowly.*
+
+**Queequeg:** Sitting up. "Good morning."
+
+*Ishmael decodes in his head: Good morning. He speaks English. Better than I thought.*
+
+*Queequeg worries afterward: Does he regret last night?*
+
+### A rehearsal at the foot of the stairs:
+
+*An invented rehearsal of the moment the landlord sends Ishmael upstairs*
+
+The landlord gives Ishmael a candle and points him up the stairs to the shared room.
+
+*The landlord's inner evil genius: Don't tell him about Queequeg. It'll be the best joke of the season.*
+
+*The landlord answers in his head: The joke could get one of them hurt in the dark. Tell him plain.*
+
+In this invented rehearsal the landlord follows Ishmael up the stairs.
+
+**The landlord:** "Your bedfellow's named Queequeg. He's from an island in the South Seas called Kokovoko. He's covered in tattoos and he prays to a little wooden figure called Yojo and he carries a tomahawk that's also his pipe. He's the gentlest harpooneer I've ever housed. When he walks in say your name first."
+
+*Ishmael decodes in his head: Say your name first. So the stranger won't be frightened of me.*
+
+*The landlord worries afterward: Did I spoil a good joke? Yes. Good.*
+
+When Queequeg walks in Ishmael sits up in the lamplight.
+
+**Ishmael:** "I'm Ishmael. The landlord said you and I would share the bed."
+
+*Queequeg decodes in his head: He said his name first. He's not hiding. He's not a thief.*
+
+**Queequeg:** "Queequeg."
+
+The rehearsal ends with two men shaking hands in lamplight before the pipe is lit and nobody screaming for angels.
+
+### The bar of the Spouter-Inn:
+
+*An invented conversation in the bar room below the next morning where a sailor mocks and an old whaleman answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A young sailor drinking at the bar. "Did you hear the greenhorn screaming last night? Bunked in with the head-peddler. A cannibal! I'd have jumped out the window. Those savages eat their enemies' hearts. Let's tell the shipping agents. No Christian captain should take a man like that aboard."
+
+*The evil genius's inner evil genius: What if the harpooneer is a better man than you? What if you've never even spoken to him?*
+
+*The evil genius answers in his head: I don't need to speak to him. Look at his face.*
+
+*The speaker's inner evil genius: You're old. They'll say you've gone soft from too many years in the islands. Words won't change a greenhorn's mind.*
+
+*The speaker answers in his head: Words are what I'll use. If he tells the agents anyway one man at this bar will have said it was false.*
+
+**The speaker:** An old whaleman who sailed twenty years in the Pacific. "Cannibal is a word white men use for a man they've decided to fear before they meet him. Savages eat hearts means a story told in a bar. And no Christian captain means keeping one of the best harpooneers in New Bedford off a ship because of his skin."
+
+*The evil genius decodes in his head: Best harpooneer. The old man's seen him throw?*
+
+*The speaker worries afterward: Did I sound like I'm scolding him? I want him to wonder.*
+
+**The evil genius:** "You're an old salt. You know those islanders are wild."
+
+**The speaker:** "Thank you for calling me an old salt and an old salt can see that the man gave the greenhorn the wall side of the bed and put out his pipe when he was asked. Here's what I'd do. Go and introduce yourself to Queequeg. Ask him about Kokovoko. Ask him how he learned to throw. If you ship with him one day he may save your life."
+
+*The evil genius decodes in his head: Save my life. A harpooneer does save lives.*
+
+*The speaker worries afterward: He won't go. Or he might.*
+
+**The evil genius:** After a long pause and quieter. "My brother went out on a whaler at fifteen. Never returned. They said a whale stove the boat. I suppose I blame every harpooneer I see."
+
+**The speaker:** "A brother lost at fifteen when a whale stove his boat sounds so lonely and I'm sorry. You're quick and strong and you traveled to New Bedford to sail anyway and those are real gifts. You could ask Queequeg whether he knows the ship your brother sailed on because harpooneers know every ship in the Pacific."
+
+### A cold attic with Frankenstein's creature:
+
+*An invented crossover where the creature from Frankenstein meets Queequeg on the wharf at New Bedford the next night*
+
+The creature is a being from another novel in this library who was made from the parts of dead men by a young scientist and abandoned and who learned language by secretly listening to a family through a crack in the wall and who was beaten and driven away by every person who saw his face before he could speak.
+
+*Queequeg's inner evil genius: He's huge. His face is wrong. Walk away. Hold the tomahawk.*
+
+*Queequeg answers in his head: Everyone on this wharf looks at me the way I'm looking at him. Wait for him to speak.*
+
+**The creature:** "You are not afraid?"
+
+*Queequeg decodes in his head: Not afraid. He's asking because everyone is. He's asking me to be different.*
+
+*The creature worries afterward: He's holding a weapon. He'll strike.*
+
+**Queequeg:** "Last night a man screamed for angels because I got into my own bed. This morning he said my name. Sit."
+
+*The creature decodes in his head: Sit. He said sit. Nobody has ever said sit.*
+
+*Queequeg worries afterward: Will he think I'm laughing at him?*
+
+**The creature:** "Every human I met ran or struck me before I could speak. I learned the most beautiful words from a family through a crack in the wall. I spoke to the blind old man first because he couldn't see my face. When his son saw me he beat me with a stick."
+
+**Queequeg:** "Then speak first. Every time. Before they look. Say your name. I didn't last night and a man screamed for an hour. When the landlord said my name everything changed."
+
+### The same bed on a phone screen:
+
+The inn has a modern twin in a hostel where a young traveler is assigned a shared room and the night clerk jokes that his roommate is some tattooed guy who barely speaks English and the traveler lies awake with his phone light off and then the roommate walks in after midnight speaking a language he doesn't know and lights a vape and they both startle in the dark.
+
+*An invented text exchange from the bunk at three in the morning*
+
+*The traveler's inner evil genius: Text your friend that you're bunking with a psycho. Get sympathy. Get out of here tomorrow.*
+
+*The traveler answers in his head: He offered me the bottom bunk when he saw I had a bad knee. He apologized with his hands. Text the truth.*
+
+**The traveler texts his friend:** freaked out at my hostel roommate tonight. clerk made him sound scary. turns out he gave me the bottom bunk because of my knee and showed me photos of his little ones. I was a jerk for an hour before I figured it out.
+
+*His friend decodes in his head: A jerk for an hour. He's admitting it. That's new for him.*
+
+*The traveler worries afterward: Is that racist of me? Being scared first? I need to think about that.*
+
+*His friend's inner evil genius: Make a joke. Say stranger danger.*
+
+*His friend answers in his head: He's reflecting. Don't joke it away.*
+
+**His friend replies:** at least you figured it out in an hour. ask him his name tomorrow and where he's from. you'll have a story worth telling.
+
+*The traveler decodes in his head: Ask his name. I never even asked his name.*
+
+*His friend worries afterward: I hope that didn't sound like a lecture.*
+
+### What the first meeting cost:
+
+Ishmael and Queequeg each masked their fear as noise because Ishmael screamed for angels and Queequeg threatened to kill a man he could not see which means each heard the other's terror as aggression until a third man brought a light and a name. The novel shows where the meeting leads because the next day Queequeg and Ishmael turn into dear friends who pledge themselves to each other in Queequeg's island way and sign on together aboard the whaler Pequod and later Queequeg orders a coffin made when he believes he is dying and recovers and the coffin is fitted as a life buoy and when the Pequod sinks that coffin is the thing that keeps Ishmael alive in the sea. The library names plainly that the narrator's words cannibal and savage carried the contempt of a nation that sent its ships to take whales and land from Pacific islanders and that Queequeg's kindness in that first night was shown to a man who had just called him infernal. The pro-human answer is a landlord who says a stranger's name before the lamp goes out and two men who each say their own name before anyone touches a tomahawk.
+
+### A patchwork quilt at dawn:
+
+Long after that December night the Spouter-Inn has fallen into the harbor and been replaced. I picture a patchwork counterpane of odd little squares and triangles in gray dawn light and a long tattooed arm lying across it so that the squares of the tattoo and the squares of the quilt blend together and a young man underneath it awake and smiling.
+
+Source: Moby-Dick by Herman Melville (1851) chapter 3 from Project Gutenberg ebook 2701 at https://www.gutenberg.org/ebooks/2701 with a local copy in [the source texts folder](../source-texts/moby-dick.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/more-generations-under-one-roof.md
 
 # More generations under one roof
@@ -89438,6 +90500,508 @@ Here is a possibility drawn from what the novel shows of Boucher: he may be a wo
 The carriages roll out of the mill-yard late in the evening and the wide gates close behind them. I picture a single plate left over from the feast with a slice of game pie and a bread roll on it set on a step in the back street beyond the gates by someone who slipped out of the kitchen and a small child in a doorway across the lane looking at the plate and then at the dark windows of the Thorntons' house and then running to it before anyone can take it away.
 
 Source: North and South by Elizabeth Gaskell (1855) chapter 20 from Project Gutenberg ebook 4276 at https://www.gutenberg.org/ebooks/4276 with a local copy in [the source texts folder](../source-texts/north-and-south.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-mr-thornton-i-believe.md
+
+# Mr. Thornton I believe
+
+**Emotional energy:** Gray and sooty and stiff with misread silences because a tired young woman from the green south walks into a hotel sitting room in a smoky northern factory town and finds a stranger waiting for her father and treats him with polished courtesy while he sits there taking her tiredness for contempt and she takes his short answers for dullness and each leaves certain that the other is proud and he goes home feeling more awkward in every limb than ever in his life and she tells her father the man was not quite a gentleman.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to first meetings which means the moment two strangers face each other for the first time and say small polite or frightened or guarded words while each inner voice sizes up the other and wonders what the other one needs. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the courtesy each offered in the one form each knew and names plainly the class contempt that made a southern clergyman's daughter judge a northern manufacturer as not quite a gentleman and the wounded pride that made him read her exhaustion as scorn.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Elizabeth Gaskell's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with north-and-south.
+
+1. [The passage](#the-passage)
+2. [He is in your room now ma'am](#he-is-in-your-room-now-maam)
+3. [Mr. Thornton I believe](#mr-thornton-i-believe-1)
+4. [Do you know where it is that Mr. Hale has gone](#do-you-know-where-it-is-that-mr-hale-has-gone)
+5. [Curt sentences](#curt-sentences)
+6. [The quiet coldness of demeanour](#the-quiet-coldness-of-demeanour)
+7. [Pressing Mr. Thornton to stay to luncheon](#pressing-mr-thornton-to-stay-to-luncheon)
+8. [That man was here when I came home](#that-man-was-here-when-i-came-home)
+9. [Thornton's walk home](#thorntons-walk-home)
+10. [A rehearsal in the hotel sitting room](#a-rehearsal-in-the-hotel-sitting-room)
+11. [The hotel waiter's table](#the-hotel-waiters-table)
+12. [A hotel parlor visit from Elizabeth Bennet](#a-hotel-parlor-visit-from-elizabeth-bennet)
+13. [The same sitting room on a phone screen](#the-same-sitting-room-on-a-phone-screen)
+14. [What the first meeting cost](#what-the-first-meeting-cost)
+15. [A shawl over a chair](#a-shawl-over-a-chair)
+
+---
+
+## The passage:
+
+**Elizabeth Gaskell · *North and South* · Chapter VII · A hotel sitting room in the manufacturing town of Milton**
+
+Margaret Hale is the nineteen-year-old daughter of a gentle clergyman named Mr. Hale who has given up his comfortable country parish of Helstone in the south of England because of religious doubts and has moved his family to the smoky northern cotton town of Milton where he will earn a living as a private tutor. Margaret loves the green south and dreads the north. She and her father have spent a long tiring day looking at ugly rented houses with gaudy wallpaper. John Thornton is a self-made mill owner of about thirty who will be one of Mr. Hale's pupils and who has kindly looked at houses for the Hales at the request of their mutual friend Mr. Bell. He has called at the hotel twice on a busy market day to meet Mr. Hale.
+
+[Read lines 2468–2597 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/north-and-south.txt#L2468-L2597) · [Project Gutenberg 4276](https://www.gutenberg.org/ebooks/4276)
+
+> Her father took her through the entrance of the hotel, and leaving her
+> at the foot of the staircase, went to the address of the landlord of the
+> house they had fixed upon. Just as Margaret had her hand on the door of
+> their sitting-room, she was followed by a quick-stepping waiter:
+>
+> “I beg your pardon, ma’am. The gentleman was gone so quickly, I had no
+> time to tell him. Mr. Thornton called almost directly after you left;
+> and as I understood, from what the gentleman said, you would be back in
+> an hour, I told him so, and he came again about five minutes ago, and
+> said he would wait for Mr. Hale. He is in your room now, ma’am.”
+>
+> “Thank you. My father will return soon, and then you can tell him.”
+>
+> Margaret opened the door and went in with the straight, fearless,
+> dignified presence habitual to her. She felt no awkwardness; she had too
+> much the habits of society for that. Here was a person come on business
+> to her father; and, as he was one who had shown himself obliging, she
+> was disposed to treat him with a full measure of civility. Mr. Thornton
+> was a good deal more surprised and discomfited than she. Instead of a
+> quiet, middle-aged clergyman, a young lady came forward with frank
+> dignity,—a young lady of a different type to most of those he was in
+> the habit of seeing. Her dress was very plain: a close straw bonnet of
+> the best material and shape, trimmed with white ribbon; a large Indian
+> shawl, which hung about her in long heavy folds, and which she wore as
+> an empress wears her drapery. He did not understand who she was, as he
+> caught the simple, straight, unabashed look, which showed that his
+> being there was of no concern to the beautiful countenance, and called
+> up no flush of surprise to the pale ivory of the complexion. He had
+> heard that Mr. Hale had a daughter, but he had imagined that she was a
+> little girl.
+>
+> “Mr. Thornton, I believe!” said Margaret, after a half-instant’s pause,
+> during which his unready words would not come. “Will you sit down. My
+> father brought me to the door not a minute ago, but unfortunately he was
+> not told that you were here, and he has gone away on some business. But
+> he will come back almost directly. I am sorry you have had the trouble
+> of calling twice.”
+>
+> Mr. Thornton was in habits of authority himself, but she seemed to
+> assume some kind of rule over him at once. He had been getting impatient
+> at the loss of his time on a market-day, the moment before she appeared,
+> yet now he calmly took a seat at her bidding.
+>
+> “Do you know where it is that Mr. Hale has gone to? Perhaps I might be
+> able to find him.”
+>
+> “He has gone to a Mr. Donkin in Canute Street. He is the landlord of the
+> house my father wishes to take in Crampton.”
+>
+> Mr. Thornton knew the house. He had seen the advertisement, and been to
+> look at it, in compliance with a request of Mr. Bell’s that he would
+> assist Mr. Hale to the best of his power: and also instigated by his own
+> interest in the case of a clergyman who had given up his living under
+> circumstances such as those of Mr. Hale. Mr. Thornton had thought that
+> the house in Crampton was really just the thing; but now that he saw
+> Margaret, with her superb ways of moving and looking, he began to feel
+> ashamed of having imagined that it would do very well for the Hales, in
+> spite of a certain vulgarity in it which had struck him at the time of
+> his looking it over.
+>
+> Margaret could not help her looks; but the short curled upper lip, the
+> round, massive up-turned chin, the manner of carrying her head, her
+> movements, full of a soft feminine defiance, always gave strangers the
+> impression of haughtiness. She was tired now, and would much rather have
+> remained silent, and taken the rest her father had planned for her; but,
+> of course, she owed to herself to be a gentlewoman, and to speak
+> courteously from time to time to this stranger; not over-brushed, nor
+> over-polished, it must be confessed, after his rough encounter with
+> Milton streets and crowds. She wished that he would go, as he had once
+> spoken of doing, instead of sitting there, answering with curt sentences
+> all the remarks she made. She had taken off her shawl, and hung it over
+> the back of her chair. She sat facing him and facing the light; her full
+> beauty met his eye; her round white flexile throat rising out of the
+> full, yet lithe figure; her lips moving so slightly as she spoke, not
+> breaking the cold serene look of her face with any variation from the
+> one lovely haughty curve; her eyes, with their soft gloom, meeting his
+> with quiet maiden freedom. He almost said to himself that he did not
+> like her, before their conversation ended; he tried so to compensate
+> himself for the mortified feeling, that while he looked upon her with
+> an admiration he could not repress, she looked at him with proud
+> indifference, taking him, he thought, for what, in his irritation, he
+> told himself he was—a great rough fellow, with not a grace or a
+> refinement about him. Her quiet coldness of demeanour he interpreted
+> into contemptuousness, and resented it in his heart to the pitch of
+> almost inclining him to get up and go away, and have nothing more to do
+> with these Hales, and their superciliousness.
+>
+> Just as Margaret had exhausted her last subject of conversation—and yet
+> conversation that could hardly be called which consisted of so few and
+> such short speeches—her father came in, and with his pleasant
+> gentlemanly courteousness of apology, reinstated his name and family in
+> Mr. Thornton’s good opinion.
+>
+> Mr. Hale and his visitor had a good deal to say respecting their mutual
+> friend, Mr. Bell; and Margaret, glad that her part of entertaining the
+> visitor was over, went to the window to try and make herself more
+> familiar with the strange aspect of the street. She got so much absorbed
+> in watching what was going on outside that she hardly heard her father
+> when he spoke to her, and he had to repeat what he said:
+>
+> “Margaret! the landlord will persist in admiring that hideous paper, and
+> I am afraid we must let it remain.”
+>
+> “Oh dear! I am sorry!” she replied, and began to turn over in her mind
+> the possibility of hiding part of it, at least, by some of her sketches,
+> but gave up the idea at last, as likely only to make bad worse. Her
+> father, meanwhile, with his kindly country hospitality, was pressing Mr.
+> Thornton to stay to luncheon with them. It would have been very
+> inconvenient to him to do so, yet he felt that he should have yielded,
+> if Margaret by word or look had seconded her father’s invitation; he was
+> glad she did not, and yet he was irritated at her for not doing so. She
+> gave him a low, grave bow when he left, and he felt more awkward and
+> self-conscious in every limb than he had ever done in his life before.
+>
+> “Well, Margaret, now to luncheon as fast as we can. Have you ordered
+> it?”
+>
+> “No, papa; that man was here when I came home, and I have never had an
+> opportunity.”
+>
+> “Then we must take anything we can get. He must have been waiting a long
+> time I’m afraid.”
+>
+> “It seemed exceedingly long to me. I was just at the last gasp when you
+> came in. He never went on with any subject, but gave little, short,
+> abrupt answers.”
+>
+> “Very much to the point though, I should think. He is a clear-headed
+> fellow. He said (did you hear?) that Crampton is on gravelly soil, and
+> by far the most healthy suburb in the neighbourhood of Milton.”
+
+### He is in your room now ma'am:
+
+*The book's warning from the waiter with each person's inner voices around the spoken lines*
+
+Margaret has her hand on the door of the sitting room when a waiter hurries up behind her.
+
+*The waiter's inner evil genius: Tell her quickly. The gentleman's been impatient twice. He'll complain to the manager.*
+
+*The waiter answers in his head: Tell her so she isn't startled.*
+
+**The waiter:** "I beg your pardon ma'am. Mr. Thornton called almost directly after you left and he came again about five minutes ago and said he would wait for Mr. Hale. He is in your room now ma'am."
+
+*Margaret decodes in her head: Mr. Thornton. Papa's manufacturer. The one who's been obliging about houses. I'm so tired. But I must be civil.*
+
+*The waiter worries afterward: Did she mind? She doesn't show anything.*
+
+*Margaret's inner evil genius: Send him away. Say Papa's out. You can't entertain a stranger in your traveling clothes.*
+
+*Margaret answers in her head: He's been kind. He called twice. I'll treat him with a full measure of civility.*
+
+**Margaret:** "Thank you. My father will return soon and then you can tell him."
+
+### Mr. Thornton I believe:
+
+*The book's first words between them with each person's inner voices around the spoken lines*
+
+Margaret opens the door and walks in with her straight fearless dignified presence.
+
+*Thornton's inner evil genius: Who is this? A young lady. Tall. In an Indian shawl like an empress. Not a quiet middle-aged clergyman. Where's Hale? She's looking at you like you're furniture.*
+
+*Thornton answers in his head: Say something. Stand. Introduce yourself.*
+
+His unready words will not come.
+
+*Margaret's inner evil genius: He's staring and silent. Fill the silence. You know how. Society manners.*
+
+*Margaret answers in her head: Greet him first. Ask him to sit.*
+
+**Margaret:** After a half-instant's pause. "Mr. Thornton I believe! Will you sit down. My father brought me to the door not a minute ago but unfortunately he was not told that you were here and he has gone away on some business. But he will come back almost directly. I am sorry you have had the trouble of calling twice."
+
+*Thornton decodes in his head: Sit down. She's giving orders in her own father's room to a man who's been looking at houses for her family all morning. I am sorry you have had the trouble. Said so smoothly. So coolly. As if I were a tradesman she's been told to be polite to.*
+
+*Margaret worries afterward: I said that well. I hope he's comfortable now.*
+
+He calmly takes a seat at her bidding though a moment before he was impatient at the loss of his market-day time.
+
+### Do you know where it is that Mr. Hale has gone:
+
+*The book's attempt at escape with each person's inner voices around the spoken lines*
+
+*Thornton's inner evil genius: Find a reason to leave. Find Hale. Get out of this room before she looks at you like that again.*
+
+*Thornton answers in his head: Ask where Hale is. I'll go and find him.*
+
+**Thornton:** "Do you know where it is that Mr. Hale has gone to? Perhaps I might be able to find him."
+
+*Margaret decodes in her head: He wants to find Papa. He'd rather wait with Papa than with me. Well that's natural. He's here on business.*
+
+*Thornton worries afterward: That sounded like I want to escape. I do want to escape.*
+
+**Margaret:** "He has gone to a Mr. Donkin in Canute Street. He is the landlord of the house my father wishes to take in Crampton."
+
+*Thornton decodes in his head: Crampton. I looked at that house myself for them. I thought it would do. Now looking at her I'm ashamed of it. It's vulgar. She'll hate it.*
+
+*Margaret worries afterward: Does he know the house? His face changed.*
+
+### Curt sentences:
+
+*The book's long silence filled with invented small talk because the narrator reports nothing but curt sentences with each person's inner voices made plain*
+
+Margaret takes off her shawl and hangs it over the back of her chair and sits facing him and facing the light.
+
+*Margaret's inner evil genius: You're worn out. You want to rest. You owe it to yourself to be a gentlewoman. Say something polite every so often. Wish he'd go.*
+
+*Margaret answers in her head: Talk about the weather. The town. Anything. He's not over-brushed. Not over-polished. Rough from the streets. But he was obliging.*
+
+**Margaret:** "The streets seem very crowded on a market day."
+
+*Thornton decodes in his head: Crowded. She means dirty. She means vulgar. She's looking at me as if I were the crowd.*
+
+*Margaret worries afterward: He didn't seem to care for that subject.*
+
+**Thornton:** "Yes."
+
+*Margaret decodes in her head: Yes. One word. Is he dull? Is he offended? Is that how they talk in the north?*
+
+*Thornton worries afterward: Yes. Why did I say nothing but yes? She'll think I'm a clod.*
+
+*Thornton's inner evil genius: She's beautiful and she despises you. Look at her lip. Look at her chin. She sees a great rough fellow with not a grace or a refinement about him. That's what you are.*
+
+*Thornton answers in his head: I almost don't like her. I'll tell myself I don't like her.*
+
+**Margaret:** "Have you lived in Milton long?"
+
+**Thornton:** "All my life."
+
+*Margaret decodes in her head: All my life. Nothing more. He won't help me make conversation. He wants to go.*
+
+*Thornton worries afterward: Short again. She'll think I'm rude. She already thinks I'm rude.*
+
+### The quiet coldness of demeanour:
+
+*The book's account of misreading with each person's inner voices made plain*
+
+*Thornton's inner evil genius: Her quiet coldness is contempt. Get up. Go away. Have nothing more to do with these Hales and their superciliousness.*
+
+*Thornton answers in his head: I'll wait for Hale because Bell asked me to. Then I'll never see her again.*
+
+*Margaret's inner evil genius: He's sitting there resenting you. You can feel it. Why won't he go?*
+
+*Margaret answers in her head: I don't think I've done anything wrong. I've been perfectly civil. He's just a dull manufacturer who doesn't know how to talk.*
+
+Margaret exhausts her last subject of conversation.
+
+*Margaret's inner voice: Please let Papa walk in.*
+
+*Thornton's inner voice: Please let Hale walk in.*
+
+### Pressing Mr. Thornton to stay to luncheon:
+
+*The book's arrival of Mr. Hale with each person's inner voices around the spoken lines*
+
+Mr. Hale walks in with his pleasant gentlemanly courteousness and reinstates his family in Mr. Thornton's good opinion and the two men talk of Mr. Bell.
+
+*Mr. Hale's inner evil genius: Invite him to lunch. He's been so kind. You're a country clergyman. Hospitality is what you know.*
+
+*Mr. Hale answers in his head: Yes. Stay to luncheon.*
+
+**Mr. Hale:** "You'll stay to luncheon with us Mr. Thornton?"
+
+*Thornton's inner evil genius: Say no. You have business. But if she asked you'd stay. Look at her. Will she second it?*
+
+*Thornton answers in his head: If she seconds it I'll stay. Inconvenient as it is.*
+
+*Margaret's inner evil genius: Don't say anything. If you second it he'll stay and you'll have to make conversation for another hour.*
+
+*Margaret answers in her head: Papa's asked. That's enough.*
+
+Margaret says nothing and does not look at him.
+
+*Thornton decodes in his head: Nothing. She doesn't want me to stay. I'm glad. And I'm irritated. Both.*
+
+**Thornton:** In an invented line since the book reports nothing but that he declined. "I'm afraid I can't. Market day."
+
+*Margaret worries afterward: Did he notice I didn't ask him? I hope he didn't notice. I hope he did.*
+
+She gives him a low grave bow when he leaves and he feels more awkward and self-conscious in every limb than ever in his life before.
+
+### That man was here when I came home:
+
+*The book's talk after he leaves with each person's inner voices around the spoken lines*
+
+**Mr. Hale:** "Well Margaret now to luncheon as fast as we can. Have you ordered it?"
+
+*Margaret's inner evil genius: Complain. You've earned it. He sat there like a stone for an hour.*
+
+*Margaret answers in her head: Complain a little.*
+
+**Margaret:** "No papa. That man was here when I came home and I have never had an opportunity."
+
+*Mr. Hale decodes in his head: That man. She didn't like him. She calls him that man.*
+
+*Margaret worries afterward: That man. That sounded rude. He was obliging.*
+
+**Mr. Hale:** "He must have been waiting a long time I'm afraid."
+
+**Margaret:** "It seemed exceedingly long to me. I was just at the last gasp when you came in. He never went on with any subject but gave little short abrupt answers."
+
+*Mr. Hale decodes in his head: Short answers. She's tired and she found him dull. But he's clear-headed.*
+
+**Mr. Hale:** "Very much to the point though I should think. He is a clear-headed fellow. He said that Crampton is on gravelly soil and by far the most healthy suburb in the neighbourhood of Milton."
+
+*Margaret decodes in her head: Gravelly soil. Healthy suburb. Papa found him clear-headed. Did I miss something?*
+
+*Mr. Hale worries afterward: I hope Margaret will give him another chance. He's going to be my pupil.*
+
+### Thornton's walk home:
+
+*An invented scene as Thornton walks back through the Milton streets to his mill with his inner voices*
+
+Thornton strides through the crowded market toward Marlborough Mills.
+
+*Thornton's inner evil genius: She looked at you like a laborer. You were a draper's errand boy at sixteen after your father's ruin and his death. You've built a mill. And that clergyman's daughter looked at you like dirt.*
+
+*Thornton answers in his head: She didn't say anything rude. Not one word. She was perfectly civil. It was her face. Her lip. Her chin. Or was it my own shame?*
+
+*Thornton's inner evil genius: It was her. She's proud.*
+
+*Thornton answers in his head: Perhaps she was tired. They looked at houses all morning. The Crampton house is ugly. I thought it would do. Perhaps she was just tired.*
+
+His mother Mrs. Thornton meets him at the door of the mill house.
+
+**Mrs. Thornton:** "Well John? What are the Hales like?"
+
+*Thornton's inner evil genius: Say she's proud. Say she's a fine lady. Mother will agree.*
+
+*Thornton answers in his head: Say nothing about her at all.*
+
+**Thornton:** "Mr. Hale is a gentleman. Bell was right."
+
+*Mrs. Thornton decodes in her head: Mr. Hale. He said nothing about the daughter. So there is a daughter and she's disturbed him.*
+
+*Thornton worries afterward: Mother noticed. She notices everything.*
+
+### A rehearsal in the hotel sitting room:
+
+*An invented rehearsal of the moment Margaret runs out of conversation*
+
+Margaret has used up her last subject and the silence stretches.
+
+*Margaret's inner evil genius: Say something about the weather again. Or say nothing and wait for Papa.*
+
+*Margaret answers in her head: I'm so tired. I'll tell him so. Plainly.*
+
+In this invented rehearsal Margaret leans back in her chair.
+
+**Margaret:** "Forgive me Mr. Thornton. I'm very poor company. Papa and I have looked at five houses since breakfast and every one had worse wallpaper than the last. I'm tired and I'm homesick for the south and I'm not used to towns at all."
+
+*Thornton decodes in his head: Tired. Homesick. Not contempt. She's tired and homesick. She's not looking down on me. She's looking down at her own feet.*
+
+*Margaret worries afterward: Was that too much to tell a stranger?*
+
+*Thornton's inner evil genius: She's above you. Southern gentry.*
+
+*Thornton answers in his head: She just told me she's tired and homesick. That's not what a proud woman says.*
+
+**Thornton:** "I looked at the Crampton house myself. I'm sorry about the paper. I'll ask the landlord to change the drawing room. And the soil is gravel. Your mother will breathe better there than anywhere in Milton."
+
+*Margaret decodes in her head: My mother. He's thinking of my mother's health. He's not dull. He's practical. He's kind in a practical way.*
+
+*Thornton worries afterward: I talked too much about soil.*
+
+The rehearsal ends with two people from different ends of England sitting in a sooty hotel room talking about wallpaper and gravel and the cost of homesickness with neither of them thinking the other was proud.
+
+### The hotel waiter's table:
+
+*An invented conversation among hotel staff after the Hales leave with each person's inner voices around the spoken lines*
+
+**The evil genius:** A chambermaid. "Did you see the young lady from the south? Nose in the air. Treated Mr. Thornton like a delivery boy. Those southern gentry think they're better than Milton folk. Mr. Thornton's worth ten of them. Let's tell the whole kitchen how she looked at him."
+
+*The evil genius's inner evil genius: What if she was just tired? She looked white as milk.*
+
+*The evil genius answers in her head: Tired or not she's stuck up.*
+
+*The speaker's inner evil genius: You're the waiter. The chambermaid is popular. You'll be the one they laugh at.*
+
+*The speaker answers in his head: Words are what I'll use.*
+
+**The speaker:** The waiter who warned Margaret at the door. "Nose in the air is a way of describing a lady holding her head up after a long day. Treated him like a delivery boy means she asked him to sit down and apologized for his trouble. And better than Milton folk means you've decided who she is from her bonnet."
+
+*The evil genius decodes in her head: She apologized? I didn't hear that.*
+
+*The speaker worries afterward: Did I take the young lady's side against Mr. Thornton? I didn't mean to take sides.*
+
+**The evil genius:** "You're a fair one. You know those southern people look down on Milton."
+
+**The speaker:** "Thank you for calling me fair and a fair man can see that she's moving here and doesn't know a soul. Here's what I'd do. If she stays here again bring her tea without being asked and tell her the best way to the park. She'll need a friend in this town before she needs a lecture."
+
+*The evil genius decodes in her head: A friend in this town. She doesn't know anybody.*
+
+**The evil genius:** After a long pause and quieter. "I moved here from Cumberland when I was fourteen. The Milton girls laughed at my accent for a year. I suppose I wanted to laugh at somebody else's."
+
+**The speaker:** "Moving from Cumberland at fourteen and a year of girls laughing at your accent sounds so lonely and I'm sorry. You're quick and clever and you know every corner of this hotel and those are real gifts. You could ask the young lady about the south next time because you know what it is to miss green hills in a gray town."
+
+### A hotel parlor visit from Elizabeth Bennet:
+
+*An invented crossover where Elizabeth Bennet from Pride and Prejudice meets Margaret in the hotel parlor a week later*
+
+Elizabeth Bennet is a young woman from another novel in this library who met a proud rich man named Mr. Darcy at a country ball and overheard him call her tolerable and decided on the spot that he was the proudest and most disagreeable man in the world and was wrong about him for months.
+
+*Margaret's inner evil genius: A stranger. Make polite conversation. Short.*
+
+*Margaret answers in her head: She has laughing eyes. She looks like she'd understand.*
+
+**Elizabeth:** "You look like a woman who's just been introduced to a man she's decided to dislike."
+
+*Margaret decodes in her head: How does she know?*
+
+**Margaret:** "A manufacturer. He sat for an hour and gave short answers. Not quite a gentleman."
+
+*Elizabeth decodes in her head: Not quite a gentleman. I said almost exactly the same thing once.*
+
+*Margaret worries afterward: That sounded snobbish. It was snobbish.*
+
+**Elizabeth:** "I met a man at a ball who wouldn't dance and wouldn't speak and I decided he was proud. I told everyone. I was wrong. He was shy among strangers and had no talent for small talk. And I'd been so pleased with my own quick judgment that I didn't see it for months."
+
+*Margaret's inner evil genius: She's telling you you're wrong. You weren't wrong.*
+
+*Margaret answers in her head: Papa called him clear-headed. Perhaps the short answers were just how he talks.*
+
+**Margaret:** "What changed your mind?"
+
+**Elizabeth:** "A letter where he told me the plain truth about himself. And then I saw how he treated his servants and his tenants. Watch how he treats the people beneath him. That's the face he doesn't put on for company."
+
+### The same sitting room on a phone screen:
+
+The sitting room has a modern twin in a young woman who has just moved from a small country town to a big industrial city for her father's new job and who finds a local business owner waiting in her family's rented apartment and makes polite conversation through exhaustion while he answers in single words.
+
+*An invented text exchange that evening between the business owner and his sister*
+
+*His inner evil genius: Tell your sister the new family's daughter is a snob. You'll feel better.*
+
+*He answers in his head: She didn't say anything rude. Tell the truth.*
+
+**He texts his sister:** met the new tutor's daughter today. she was super polite and I think she hated me. or she was tired. I can't tell. I said like six words total.
+
+*His sister decodes in her head: Six words. He was nervous. He's never nervous.*
+
+*He worries afterward: Why did I mention her at all?*
+
+*His sister's inner evil genius: Tease him. He likes her.*
+
+*His sister answers in her head: He's genuinely confused. Help him.*
+
+**His sister replies:** six words is a lot for you around new people lol. ask her a real question next time. like what she misses about home.
+
+*He decodes in his head: What she misses about home. I didn't ask her anything about herself.*
+
+*His sister worries afterward: Hope that didn't sound like I'm calling him awkward. He is awkward though.*
+
+### What the first meeting cost:
+
+Margaret masked her exhaustion and homesickness as polished courtesy and Thornton masked his embarrassment and admiration as curt answers which means she heard dullness where there was shyness and he heard contempt where there was tiredness. The novel shows where the misreading leads because Margaret and Thornton clash for months over class and strikes and his treatment of workers and he proposes after she shields him from a rioting crowd and she refuses him with scorn and he gives her up and then each slowly learns the other's goodness and they marry at the end. The library names plainly that Margaret's judgment of not quite a gentleman carried the contempt of the southern gentry for men who earned their money in trade and that Thornton's quick resentment carried the pride of a man who had worked his way up from poverty. The pro-human answer is a hotel room where one person says I'm very tired and homesick and the other says I'm not good at small talk and both people are seen as they are.
+
+### A shawl over a chair:
+
+Long after that market day the hotel in Milton has new guests. I picture a long heavy Indian shawl hanging over the back of a hotel chair with its folds catching the gray light from the window and a man's hat brim pressed into a curve by hands that turned it nervously for an hour.
+
+Source: North and South by Elizabeth Gaskell (1854–1855) chapter 7 from Project Gutenberg ebook 4276 at https://www.gutenberg.org/ebooks/4276 with a local copy in [the source texts folder](../source-texts/north-and-south.txt).
 
 
 ---
@@ -101905,6 +103469,441 @@ At Hunsford parsonage, Charlotte's sitting room faces the back garden. From her 
 The room is quiet and comfortable and her own, and the window looks out over the back garden, where her husband spends long contented hours digging.
 
 Source: Jane Austen, Pride and Prejudice (1813), chapters 22 and 28 to 30, Project Gutenberg ebook 1342 at https://www.gutenberg.org/ebooks/1342, with a local copy in [the source texts folder](../source-texts/pride-and-prejudice.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-she-is-tolerable.md
+
+# She is tolerable
+
+**Emotional energy:** Candle-bright and crowded and stinging because a tall rich stranger at a country dance refuses to be introduced to anyone and stands apart and when his cheerful friend urges him to dance with the pretty sister sitting just behind him he looks at her for a moment and catches her eye and says loudly enough for her to hear that she is tolerable but not handsome enough to tempt him and walks off and she laughs about it with her friends all evening and remembers it for a year.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to first meetings which means the moment two strangers face each other for the first time and say small polite or frightened or guarded words while each inner voice sizes up the other and wonders what the other one needs. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Elizabeth's laughter as her way of carrying a slight and Bingley's warmth toward everyone in the room and names plainly the man with ten thousand a year who insulted a young woman within her hearing because he was uncomfortable among strangers.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with pride-and-prejudice.
+
+1. [The passage](#the-passage)
+2. [Ten thousand a year](#ten-thousand-a-year)
+3. [Come Darcy I must have you dance](#come-darcy-i-must-have-you-dance)
+4. [The only handsome girl in the room](#the-only-handsome-girl-in-the-room)
+5. [She is tolerable](#she-is-tolerable-1)
+6. [Mr. Darcy walked off](#mr-darcy-walked-off)
+7. [Slighted one of her daughters](#slighted-one-of-her-daughters)
+8. [The coach home to Longbourn](#the-coach-home-to-longbourn)
+9. [Darcy at Netherfield that night](#darcy-at-netherfield-that-night)
+10. [A rehearsal by the dance floor](#a-rehearsal-by-the-dance-floor)
+11. [Lady Lucas's drawing room the next morning](#lady-lucass-drawing-room-the-next-morning)
+12. [A later assembly with Margaret Hale](#a-later-assembly-with-margaret-hale)
+13. [The same assembly on a phone screen](#the-same-assembly-on-a-phone-screen)
+14. [What the first meeting cost](#what-the-first-meeting-cost)
+15. [A chair by the dance floor](#a-chair-by-the-dance-floor)
+
+---
+
+## The passage:
+
+**Jane Austen · *Pride and Prejudice* · Chapter III · The public assembly room in the market town of Meryton**
+
+Mrs. Bennet of Longbourn has five unmarried daughters and no son so that the family estate will pass to a cousin when Mr. Bennet dies and the daughters will be left with very little. A rich young man named Mr. Bingley has rented the nearby great house of Netherfield and everyone hopes he will marry one of the local girls. Tonight is the public assembly ball in Meryton and Bingley arrives with his two sisters and his brother-in-law and his closest friend Mr. Darcy who has an estate in Derbyshire and ten thousand pounds a year. Elizabeth Bennet is the second daughter and is twenty and is known for her quick wit.
+
+[Read lines 986–1072 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/pride-and-prejudice.txt#L986-L1072) · [Project Gutenberg 1342](https://www.gutenberg.org/ebooks/1342)
+
+> Mr. Bingley was good-looking and gentlemanlike: he had a pleasant
+> countenance, and easy, unaffected manners. His sisters were fine women,
+> with an air of decided fashion. His brother-in-law, Mr. Hurst, merely
+> looked the gentleman; but his friend Mr. Darcy soon drew the attention
+> of the room by his fine, tall person, handsome features, noble mien, and
+> the report, which was in general circulation within five minutes after
+> his entrance, of his having ten thousand a year. The gentlemen
+> pronounced him to be a fine figure of a man, the ladies declared he was
+> much handsomer than Mr. Bingley, and he was looked at with great
+> admiration for about half the evening, till his manners gave a disgust
+> which turned the tide of his popularity; for he was discovered to be
+> proud, to be above his company, and above being pleased; and not all his
+> large estate in Derbyshire could save him from having a most forbidding,
+> disagreeable countenance, and being unworthy to be compared with his
+> friend.
+>
+> Mr. Bingley had soon made himself acquainted with all the principal
+> people in the room: he was lively and unreserved, danced every dance,
+> was angry that the ball closed so early, and talked of giving one
+> himself at Netherfield. Such amiable qualities must speak for
+> themselves. What a contrast between him and his friend! Mr. Darcy danced
+> only once with Mrs. Hurst and once with Miss Bingley, declined being
+> introduced to any other lady, and spent the rest of the evening in
+> walking about the room, speaking occasionally to one of his own party.
+> His character was decided. He was the proudest, most disagreeable man in
+> the world, and everybody hoped that he would never come there again.
+> Amongst the most violent against him was Mrs. Bennet, whose dislike of
+> his general behaviour was sharpened into particular resentment by his
+> having slighted one of her daughters.
+>
+> Elizabeth Bennet had been obliged, by the scarcity of gentlemen, to sit
+> down for two dances; and during part of that time, Mr. Darcy had been
+> standing near enough for her to overhear a conversation between him and
+> Mr. Bingley, who came from the dance for a few minutes to press his
+> friend to join it.
+>
+> “Come, Darcy,” said he, “I must have you dance. I hate to see you
+> standing about by yourself in this stupid manner. You had much better
+> dance.”
+>
+> “I certainly shall not. You know how I detest it, unless I am
+> particularly acquainted with my partner. At such an assembly as this, it
+> would be insupportable. Your sisters are engaged, and there is not
+> another woman in the room whom it would not be a punishment to me to
+> stand up with.”
+>
+> “I would not be so fastidious as you are,” cried Bingley, “for a
+> kingdom! Upon my honour, I never met with so many pleasant girls in my
+> life as I have this evening; and there are several of them, you see,
+> uncommonly pretty.”
+>
+> “_You_ are dancing with the only handsome girl in the room,” said Mr.
+> Darcy, looking at the eldest Miss Bennet.
+>
+> “Oh, she is the most beautiful creature I ever beheld! But there is one
+> of her sisters sitting down just behind you, who is very pretty, and I
+> dare say very agreeable. Do let me ask my partner to introduce you.”
+>
+> [Illustration:
+>
+> “She is tolerable”
+>
+> [_Copyright 1894 by George Allen._]]
+>
+> “Which do you mean?” and turning round, he looked for a moment at
+> Elizabeth, till, catching her eye, he withdrew his own, and coldly said,
+> “She is tolerable: but not handsome enough to tempt _me_; and I am in no
+> humour at present to give consequence to young ladies who are slighted
+> by other men. You had better return to your partner and enjoy her
+> smiles, for you are wasting your time with me.”
+>
+> Mr. Bingley followed his advice. Mr. Darcy walked off; and Elizabeth
+> remained with no very cordial feelings towards him. She told the story,
+> however, with great spirit among her friends; for she had a lively,
+> playful disposition, which delighted in anything ridiculous.
+>
+> The evening altogether passed off pleasantly to the whole family. Mrs.
+> Bennet had seen her eldest daughter much admired by the Netherfield
+> party. Mr. Bingley had danced with her twice, and she had been
+> distinguished by his sisters. Jane was as much gratified by this as her
+> mother could be, though in a quieter way. Elizabeth felt Jane’s
+> pleasure. Mary had heard herself mentioned to Miss Bingley as the most
+> accomplished girl in the neighbourhood; and Catherine and Lydia had been
+> fortunate enough to be never without partners, which was all that they
+> had yet learnt to care for at a ball. They returned, therefore, in good
+> spirits to Longbourn, the village where they lived, and of which they
+> were the principal inhabitants. They found Mr. Bennet still up. With a
+
+### Ten thousand a year:
+
+*The book's whisper through the room told with an invented line for Mrs. Long since the book reports the news in general with each person's inner voices around the spoken lines*
+
+Mr. Darcy walks into the room behind Bingley and within five minutes everyone has heard that he has ten thousand a year.
+
+*Mrs. Long's inner evil genius: Tell everyone. Ten thousand a year! Get the news out before Lady Lucas does.*
+
+*Mrs. Long answers in her head: Whisper it to Mrs. Bennet first.*
+
+**Mrs. Long:** Behind her fan. "Ten thousand a year they say. And a great estate in Derbyshire."
+
+*Mrs. Bennet decodes in her head: Ten thousand. Five daughters. One of them must catch him.*
+
+*Mrs. Long worries afterward: Did I tell her too soon? She'll push her girls at him.*
+
+*Darcy's inner evil genius: They're all looking at you. All of them. Every mother in the room has heard your income. Stand motionless. Don't smile. Don't encourage anyone.*
+
+*Darcy answers in his head: I hate this. A room full of strangers measuring my estate. I'll walk about and speak to my own party.*
+
+He is looked at with admiration for half the evening until his manners are discovered to be proud.
+
+### Come Darcy I must have you dance:
+
+*The book's urging from Bingley with each person's inner voices around the spoken lines*
+
+Bingley hurries from the dance flushed and happy.
+
+*Bingley's inner evil genius: Darcy's sulking again. Embarrassing you in front of your new neighbors. Drag him onto the floor.*
+
+*Bingley answers in his head: He's miserable standing there alone. Coax him.*
+
+**Bingley:** "Come Darcy I must have you dance. I hate to see you standing about by yourself in this stupid manner. You had much better dance."
+
+*Darcy decodes in his head: Stupid manner. He means I look like a fool. He doesn't understand. Dancing with strangers is torture.*
+
+*Bingley worries afterward: Stupid. I shouldn't have said stupid.*
+
+*Darcy's inner evil genius: Refuse. Insult the whole room so he stops asking.*
+
+*Darcy answers in his head: Tell him plainly I won't. And why.*
+
+**Darcy:** "I certainly shall not. You know how I detest it unless I am particularly acquainted with my partner. At such an assembly as this it would be insupportable. Your sisters are engaged and there is not another woman in the room whom it would not be a punishment to me to stand up with."
+
+*Bingley decodes in his head: Punishment. He's insulting every woman in the room. Out loud.*
+
+*Elizabeth decodes in her head from her chair nearby: Punishment. Every woman in this room. Including me. Including Jane.*
+
+*Darcy worries afterward: Nothing. He doesn't know she can hear.*
+
+### The only handsome girl in the room:
+
+*The book's exchange about Jane with each person's inner voices around the spoken lines*
+
+**Bingley:** "I would not be so fastidious as you are for a kingdom! Upon my honour I never met with so many pleasant girls in my life as I have this evening."
+
+*Darcy's inner evil genius: Tease him about the eldest Bennet girl. He's been dancing with her all evening.*
+
+*Darcy answers in his head: She is handsome. That's fair.*
+
+**Darcy:** Looking at Jane. "You are dancing with the only handsome girl in the room."
+
+*Bingley decodes in his head: Handsome. He approves of Jane. Good.*
+
+*Elizabeth decodes in her head: Jane. He thinks Jane is handsome. At least he has eyes.*
+
+**Bingley:** "Oh she is the most beautiful creature I ever beheld! But there is one of her sisters sitting down just behind you who is very pretty and I dare say very agreeable. Do let me ask my partner to introduce you."
+
+*Elizabeth decodes in her head: Me. He's talking about me. Sitting down. Because there aren't enough gentlemen. Now he'll look.*
+
+*Bingley worries afterward: Will Darcy be rude? He'll be rude.*
+
+### She is tolerable:
+
+*The book's insult with each person's inner voices around the spoken lines*
+
+Darcy turns and looks for a moment at Elizabeth and catches her eye.
+
+*Darcy's inner evil genius: She's looking at you. She heard everything. Look away. Say something that ends this so Bingley will leave you alone.*
+
+*Darcy answers in his head: She's not bad. Fine eyes. But I won't be pushed into dancing with a girl nobody else asked. Say something cold and final.*
+
+He withdraws his eyes from hers.
+
+**Darcy:** Coldly. "She is tolerable but not handsome enough to tempt me. And I am in no humour at present to give consequence to young ladies who are slighted by other men. You had better return to your partner and enjoy her smiles for you are wasting your time with me."
+
+*Elizabeth decodes in her head: Tolerable. Not handsome enough to tempt him. Slighted by other men. He thinks I'm sitting down because nobody wants me. He said it while he was looking at me.*
+
+*Darcy worries afterward: Did she hear? She was close. She must have heard. Well. It doesn't matter. I'll never see these people again.*
+
+*Elizabeth's inner evil genius: Cry. Go home. Tell Mamma you're ill.*
+
+*Elizabeth answers in her head: Cry over a man who's afraid of a country dance? No. Laugh.*
+
+### Mr. Darcy walked off:
+
+*The book's aftermath with an invented exchange with Charlotte since the book reports that Elizabeth told the story with great spirit among her friends with each person's inner voices around the spoken lines*
+
+Bingley returns to Jane and Darcy walks off and Elizabeth remains with no very cordial feelings toward him.
+
+*Elizabeth's inner evil genius: Tell nobody. Hide it. If people know he called you tolerable they'll all look at you and agree.*
+
+*Elizabeth answers in her head: If I tell it first and tell it funny I own it. Tell Charlotte.*
+
+**Elizabeth:** To her friend Charlotte Lucas with great spirit. "Charlotte. Mr. Darcy has decided I'm tolerable. Not handsome enough to tempt him. I shall have to be content with tempting the curate."
+
+*Charlotte decodes in her head: Laughing. She's laughing. But her cheeks are pink. He stung her.*
+
+*Elizabeth worries afterward: Did that sound bitter? I want it to sound gay.*
+
+*Charlotte's inner evil genius: Laugh with her. Don't say you can see she's hurt.*
+
+*Charlotte answers in her head: Laugh with her and stand next to her for the rest of the night.*
+
+**Charlotte:** "Then he's a fool and you're well rid of him. Stand by me. My brother's walking over and he can't dance either but at least he'll try."
+
+*Elizabeth decodes in her head: Stand by me. She saw.*
+
+### Slighted one of her daughters:
+
+*The book's mother with words drawn from her own complaint to Mr. Bennet later that night and set here as an invented exchange with Lady Lucas with each person's inner voices around the spoken lines*
+
+Mrs. Bennet hears of the slight within minutes.
+
+*Mrs. Bennet's inner evil genius: Your daughter was insulted. In public. By a man with ten thousand a year. Hate him. Tell everyone.*
+
+*Mrs. Bennet answers in her head: The proudest most disagreeable man in the world. I'll tell Lady Lucas.*
+
+**Mrs. Bennet:** Loudly to Lady Lucas. "He walked here and he walked there fancying himself so very great! Not handsome enough to dance with! I wish you had been there my dear to have given him one of your set-downs."
+
+*Lady Lucas decodes in her head: Fancying himself so very great. Mrs. Bennet is furious. The rich man insulted her girl.*
+
+*Mrs. Bennet worries afterward: Nothing. She's enjoying the indignation.*
+
+*Elizabeth decodes in her head across the room: Mamma's telling everyone. Now it's not my funny story. Now it's a scandal.*
+
+### The coach home to Longbourn:
+
+*An invented scene in the family coach on the way home with each person's inner voices around the spoken lines*
+
+The five sisters and their mother crowd into the coach in the dark.
+
+*Jane's inner evil genius: Don't talk about Mr. Bingley. Lizzy was insulted. Talking about your happiness will make it worse.*
+
+*Jane answers in her head: Ask Lizzy how she is. Quietly.*
+
+**Jane:** Softly so their mother won't hear. "Lizzy. Did it hurt?"
+
+*Elizabeth decodes in her head: Did it hurt. Jane's the one person who asked that instead of laughing.*
+
+*Jane worries afterward: Maybe she wanted to laugh about it.*
+
+*Elizabeth's inner evil genius: Say no. Say it was funny.*
+
+*Elizabeth answers in her head: Jane will know if I lie.*
+
+**Elizabeth:** "A little. More than I let anyone see. Tell me about Mr. Bingley instead."
+
+*Jane decodes in her head: A little. More than she let anyone see. And she wants to hear my happiness. That's Lizzy.*
+
+*Elizabeth worries afterward: I hope Jane doesn't feel guilty for being happy.*
+
+### Darcy at Netherfield that night:
+
+*An invented scene in the drawing room at Netherfield after the assembly with each person's inner voices around the spoken lines*
+
+Darcy stands at the fire while Miss Bingley pours tea.
+
+*Miss Bingley's inner evil genius: Mock the Meryton people with him. He'll like you better for it.*
+
+*Miss Bingley answers in her head: Mock the Bennets. Especially the one he called tolerable.*
+
+**Miss Bingley:** "What a collection of people! And that Bennet girl you called tolerable. I thought she'd faint."
+
+*Darcy decodes in his head: Faint. She didn't faint. She laughed. I heard her laughing with her friend.*
+
+*Miss Bingley worries afterward: He didn't smile. Why didn't he smile?*
+
+*Darcy's inner evil genius: Agree with Caroline. They were provincial.*
+
+*Darcy answers in his head: She has fine eyes. I noticed them when she caught mine. I'll say nothing.*
+
+**Darcy:** "She didn't faint."
+
+*Miss Bingley decodes in her head: She didn't faint. He's defending her? He noticed what she did?*
+
+*Darcy worries afterward: I said too much. Caroline will notice.*
+
+### A rehearsal by the dance floor:
+
+*An invented rehearsal of the moment Bingley offers to introduce Darcy to Elizabeth*
+
+Darcy turns and catches Elizabeth's eye.
+
+*Darcy's inner evil genius: Say she's tolerable. End it.*
+
+*Darcy answers in his head: She's looking at me. She can hear. If I say something cruel she'll hear it. I'm not good at this. Say that instead.*
+
+In this invented rehearsal Darcy lowers his voice and speaks to Bingley but loud enough for Elizabeth to hear the end of it.
+
+**Darcy:** "I'm no good with strangers Bingley. You know that. But if Miss Elizabeth Bennet would forgive me for being a dull partner I'd be glad to be introduced."
+
+*Elizabeth decodes in her head: A dull partner. He's admitting he's dull. He's shy. He's not proud. He's shy.*
+
+*Darcy worries afterward: She'll refuse. She heard me say punishment.*
+
+*Elizabeth's inner evil genius: Refuse him. He insulted the whole room.*
+
+*Elizabeth answers in her head: He insulted the room because he's frightened of it. One dance.*
+
+**Elizabeth:** Standing. "I'll forgive you for being dull Mr. Darcy if you'll forgive me for being sat down."
+
+The rehearsal ends with a tall shy man and a witty young woman going down the dance together and treading on each other's feet and laughing and with no story about tolerable told at Meryton for a year.
+
+### Lady Lucas's drawing room the next morning:
+
+*An invented conversation at Lucas Lodge the morning after where the neighbors discuss the ball and a speaker answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** Maria Lucas's aunt visiting from town. "I hear the rich Mr. Darcy said Elizabeth Bennet was tolerable! Ha! That girl's been too clever by half since she was little. She needed taking down. I'll tell everyone in town. The Bennet girls are fortune hunters anyway."
+
+*The evil genius's inner evil genius: What if your own niece had been sitting down? What if a rich man said it about her?*
+
+*The evil genius answers in her head: My niece doesn't flaunt her wit.*
+
+*The speaker's inner evil genius: Elizabeth is your daughter's best friend. If you defend her they'll say you're biased. Words won't stop the town.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** Charlotte Lucas who stood beside Elizabeth at the ball. "Too clever by half is a way of saying a young woman who laughed instead of crying. Taking down means a rich stranger insulted her within her hearing. And fortune hunters means five girls whose home will go to a cousin when their father dies."
+
+*The evil genius decodes in her head: Go to a cousin. I forgot about the entail.*
+
+*The speaker worries afterward: I said too much about the entail. It's the Bennets' business.*
+
+**The evil genius:** "You're a sensible girl Charlotte. You know a girl with no fortune can't afford pride."
+
+**The speaker:** "Thank you for calling me sensible and a sensible woman can see that Elizabeth carried an insult with a joke and never once said anything cruel about him back. Here's what I'd do. Don't tell it in town. If you see Elizabeth at church tell her you heard she danced beautifully at the end of the night because she did."
+
+*The evil genius decodes in her head: She danced beautifully. I didn't hear that part.*
+
+**The evil genius:** After a long pause and quieter. "When I was twenty a rich man at the Bath assembly called me plain to his friend. I heard him. I never went to an assembly again. I suppose I wanted someone else to feel it."
+
+**The speaker:** "A rich man calling you plain at twenty and never going to an assembly again sounds so lonely and I'm sorry. You notice every family's news in this county and you keep up with your nieces' lives and those are real gifts. You could attend the next Meryton assembly with Maria and me because I'll stand beside you the whole evening."
+
+### A later assembly with Margaret Hale:
+
+*An invented crossover where Margaret Hale from North and South sits beside Elizabeth at a later assembly*
+
+Margaret Hale is a young woman from another novel in this library who met a mill owner named Mr. Thornton in a hotel room and decided from his short answers that he was not quite a gentleman and spent months misjudging him.
+
+*Elizabeth's inner evil genius: A stranger. Make a joke about the room.*
+
+*Elizabeth answers in her head: She looks like she's misjudged someone recently. She has that face.*
+
+**Elizabeth:** "You have the look of a woman who's decided to dislike a man."
+
+**Margaret:** "A manufacturer. He sat for an hour and said six words. I told my father he wasn't quite a gentleman."
+
+*Elizabeth decodes in her head: Six words. Like Darcy. Not quite a gentleman. Like Darcy.*
+
+*Margaret worries afterward: That sounded snobbish.*
+
+**Elizabeth:** "A man here called me tolerable. I told the story at every party for a month. I made him into a villain because it was easier than wondering why he was so stiff."
+
+*Margaret decodes in her head: Easier than wondering. She's saying I might be wrong.*
+
+**Margaret:** "And were you wrong?"
+
+**Elizabeth:** "I don't know yet. Ask me in a year. But I've started to notice that the men who can't make small talk are often the ones who mean everything they finally say."
+
+### The same assembly on a phone screen:
+
+The assembly has a modern twin in a wedding reception where a wealthy groomsman who hates crowds refuses to dance and when the best man urges him toward a bridesmaid sitting alone he says she's fine I guess but I'm not dancing with whoever's left over and she hears it and posts a joke about it to her group chat.
+
+*An invented text exchange that night*
+
+*The bridesmaid's inner evil genius: Make it funnier. Roast him. Get everyone laughing.*
+
+*The bridesmaid answers in her head: It stung more than I'm showing. Tell one person the truth.*
+
+**She texts her sister:** the rich groomsman called me fine I guess. I've been joking about it all night. it actually stung.
+
+*Her sister decodes in her head: Actually stung. She never admits that.*
+
+*She worries afterward: Now my sister will worry.*
+
+*Her sister's inner evil genius: Trash the guy. Call him a jerk.*
+
+*Her sister answers in her head: He is a jerk. But she needs to feel seen more than she needs him trashed.*
+
+**Her sister replies:** I'm sorry. that's a rotten thing to hear. you're more than fine. want me to call you on the drive home?
+
+*She decodes in her head: Call me on the drive home. Yes.*
+
+*Her sister worries afterward: I hope she says yes.*
+
+### What the first meeting cost:
+
+Darcy masked his discomfort among strangers as cold pride and his notice of Elizabeth's eyes as tolerable which means Elizabeth heard contempt where there was shyness and arrogance and Elizabeth masked her sting as a funny story which means her friends heard wit where there was hurt. The novel shows where the meeting leads because Elizabeth judges Darcy harshly for months and believes the charming Mr. Wickham's lies about him and refuses Darcy's proud first proposal and then reads his letter of explanation and sees that she was prejudiced and Darcy learns that his pride had wounded her and they grow to understand each other and marry. The library names plainly that a rich man who called a young woman barely tolerable within her hearing was using his wealth and rank to wound someone with far less and that Elizabeth's laughter was a valid and fully human way of carrying the wound. The pro-human answer is a dance floor where a shy man says I'm no good with strangers instead of insulting a woman sitting down and where a slighted woman tells one friend it stung.
+
+### A chair by the dance floor:
+
+Long after that evening the Meryton assembly room is used for other balls. I picture a single plain chair against the wall near the edge of the dance floor where a young woman sat because there were not enough gentlemen and a tall man's shadow falling across it for one moment as he turned and looked and turned away.
+
+Source: Pride and Prejudice by Jane Austen (1813) chapter 3 from Project Gutenberg ebook 1342 at https://www.gutenberg.org/ebooks/1342 with a local copy in [the source texts folder](../source-texts/pride-and-prejudice.txt).
 
 
 ---
@@ -147520,6 +149519,593 @@ If you never learned to read well, or were told you were stupid, it's not too la
 If you know someone who never had the chance to learn, you can offer what Catherine finally offered: a book, your time, and no laughter.
 
 Source: Wuthering Heights, by Emily Brontë (1847), chapters 4, 6, 17, 21, 32 and 33, quoted from the [plain-text copy in the source texts folder](../source-texts/wuthering-heights.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-walk-in.md
+
+# Walk in
+
+**Emotional energy:** Wind-scoured and absurd and quietly sad because a fussy young gentleman who fled society to a lonely moor rides up to his new landlord's gate and introduces himself with elaborate courtesy and the dark grim landlord says walk in through clenched teeth in a tone that means go to the devil and the gentleman decides he likes him and then makes faces at the dogs until they attack him and the landlord offers him wine and a grin and the gentleman goes home announcing that he will visit again tomorrow though the landlord plainly wishes he would not.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to first meetings which means the moment two strangers face each other for the first time and say small polite or frightened or guarded words while each inner voice sizes up the other and wonders what the other one needs. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Lockwood's wish to reach another lonely man and Heathcliff's grudging hospitality and names plainly the narrator's description of Heathcliff as a dark-skinned gipsy and the confession Lockwood makes about the young woman he froze out of his life at the seaside.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Emily Brontë's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with wuthering-heights.
+
+1. [The passage](#the-passage)
+2. [A capital fellow](#a-capital-fellow)
+3. [I do myself the honour of calling](#i-do-myself-the-honour-of-calling)
+4. [Walk in](#walk-in-1)
+5. [The Lord help us](#the-lord-help-us)
+6. [You'd better let the dog alone](#youd-better-let-the-dog-alone)
+7. [What the devil is the matter](#what-the-devil-is-the-matter)
+8. [Not bitten are you](#not-bitten-are-you)
+9. [Guests are so exceedingly rare in this house](#guests-are-so-exceedingly-rare-in-this-house)
+10. [Another visit tomorrow](#another-visit-tomorrow)
+11. [The seaside goddess](#the-seaside-goddess)
+12. [Joseph and the cook in the kitchen](#joseph-and-the-cook-in-the-kitchen)
+13. [A rehearsal at the gate](#a-rehearsal-at-the-gate)
+14. [The Grange housekeeper's parlor](#the-grange-housekeepers-parlor)
+15. [A moor road with Silas Marner](#a-moor-road-with-silas-marner)
+16. [The same gate on a phone screen](#the-same-gate-on-a-phone-screen)
+17. [What the first meeting cost](#what-the-first-meeting-cost)
+18. [A chained gate on a moor](#a-chained-gate-on-a-moor)
+
+---
+
+## The passage:
+
+**Emily Brontë · *Wuthering Heights* · Chapter I · The gate and the main room of the farmhouse at Wuthering Heights on the Yorkshire moors in 1801**
+
+Mr. Lockwood is a young gentleman from the south who has rented a large house called Thrushcross Grange in a remote part of the Yorkshire moors because he wants to escape society. His landlord is Mr. Heathcliff who lives four miles away at an old farmhouse called Wuthering Heights. Lockwood does not yet know anything of Heathcliff's history which is that he was a ragged orphan brought home to the Heights as a boy and loved Catherine Earnshaw and lost her and has spent his life taking revenge on the families who scorned him. Lockwood has ridden over to pay his respects.
+
+[Read lines 16–215 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/wuthering-heights.txt#L16-L215) · [Project Gutenberg 768](https://www.gutenberg.org/ebooks/768)
+
+> 1801—I have just returned from a visit to my landlord—the solitary
+> neighbour that I shall be troubled with. This is certainly a beautiful
+> country! In all England, I do not believe that I could have fixed on a
+> situation so completely removed from the stir of society. A perfect
+> misanthropist’s Heaven—and Mr. Heathcliff and I are such a suitable
+> pair to divide the desolation between us. A capital fellow! He little
+> imagined how my heart warmed towards him when I beheld his black eyes
+> withdraw so suspiciously under their brows, as I rode up, and when his
+> fingers sheltered themselves, with a jealous resolution, still further
+> in his waistcoat, as I announced my name.
+>
+> “Mr. Heathcliff?” I said.
+>
+> A nod was the answer.
+>
+> “Mr. Lockwood, your new tenant, sir. I do myself the honour of calling
+> as soon as possible after my arrival, to express the hope that I have
+> not inconvenienced you by my perseverance in soliciting the occupation
+> of Thrushcross Grange: I heard yesterday you had had some thoughts—”
+>
+> “Thrushcross Grange is my own, sir,” he interrupted, wincing. “I should
+> not allow any one to inconvenience me, if I could hinder it—walk in!”
+>
+> The “walk in” was uttered with closed teeth, and expressed the
+> sentiment, “Go to the Deuce!” even the gate over which he leant
+> manifested no sympathising movement to the words; and I think that
+> circumstance determined me to accept the invitation: I felt interested
+> in a man who seemed more exaggeratedly reserved than myself.
+>
+> When he saw my horse’s breast fairly pushing the barrier, he did put
+> out his hand to unchain it, and then sullenly preceded me up the
+> causeway, calling, as we entered the court,—“Joseph, take Mr.
+> Lockwood’s horse; and bring up some wine.”
+>
+> “Here we have the whole establishment of domestics, I suppose,” was the
+> reflection suggested by this compound order. “No wonder the grass grows
+> up between the flags, and cattle are the only hedge-cutters.”
+>
+> Joseph was an elderly, nay, an old man, very old, perhaps, though hale
+> and sinewy. “The Lord help us!” he soliloquised in an undertone of
+> peevish displeasure, while relieving me of my horse: looking, meantime,
+> in my face so sourly that I charitably conjectured he must have need of
+> divine aid to digest his dinner, and his pious ejaculation had no
+> reference to my unexpected advent.
+>
+> Wuthering Heights is the name of Mr. Heathcliff’s dwelling. “Wuthering”
+> being a significant provincial adjective, descriptive of the
+> atmospheric tumult to which its station is exposed in stormy weather.
+> Pure, bracing ventilation they must have up there at all times, indeed:
+> one may guess the power of the north wind, blowing over the edge, by
+> the excessive slant of a few stunted firs at the end of the house; and
+> by a range of gaunt thorns all stretching their limbs one way, as if
+> craving alms of the sun. Happily, the architect had foresight to build
+> it strong: the narrow windows are deeply set in the wall, and the
+> corners defended with large jutting stones.
+>
+> Before passing the threshold, I paused to admire a quantity of
+> grotesque carving lavished over the front, and especially about the
+> principal door; above which, among a wilderness of crumbling griffins
+> and shameless little boys, I detected the date “1500,” and the name
+> “Hareton Earnshaw.” I would have made a few comments, and requested a
+> short history of the place from the surly owner; but his attitude at
+> the door appeared to demand my speedy entrance, or complete departure,
+> and I had no desire to aggravate his impatience previous to inspecting
+> the penetralium.
+>
+> One step brought us into the family sitting-room, without any
+> introductory lobby or passage: they call it here “the house”
+> pre-eminently. It includes kitchen and parlour, generally; but I
+> believe at Wuthering Heights the kitchen is forced to retreat
+> altogether into another quarter: at least I distinguished a chatter of
+> tongues, and a clatter of culinary utensils, deep within; and I
+> observed no signs of roasting, boiling, or baking, about the huge
+> fireplace; nor any glitter of copper saucepans and tin cullenders on
+> the walls. One end, indeed, reflected splendidly both light and heat
+> from ranks of immense pewter dishes, interspersed with silver jugs and
+> tankards, towering row after row, on a vast oak dresser, to the very
+> roof. The latter had never been under-drawn: its entire anatomy lay
+> bare to an inquiring eye, except where a frame of wood laden with
+> oatcakes and clusters of legs of beef, mutton, and ham, concealed it.
+> Above the chimney were sundry villainous old guns, and a couple of
+> horse-pistols: and, by way of ornament, three gaudily painted canisters
+> disposed along its ledge. The floor was of smooth, white stone; the
+> chairs, high-backed, primitive structures, painted green: one or two
+> heavy black ones lurking in the shade. In an arch under the dresser
+> reposed a huge, liver-coloured bitch pointer, surrounded by a swarm of
+> squealing puppies; and other dogs haunted other recesses.
+>
+> The apartment and furniture would have been nothing extraordinary as
+> belonging to a homely, northern farmer, with a stubborn countenance,
+> and stalwart limbs set out to advantage in knee-breeches and gaiters.
+> Such an individual seated in his arm-chair, his mug of ale frothing on
+> the round table before him, is to be seen in any circuit of five or six
+> miles among these hills, if you go at the right time after dinner. But
+> Mr. Heathcliff forms a singular contrast to his abode and style of
+> living. He is a dark-skinned gipsy in aspect, in dress and manners a
+> gentleman: that is, as much a gentleman as many a country squire:
+> rather slovenly, perhaps, yet not looking amiss with his negligence,
+> because he has an erect and handsome figure; and rather morose.
+> Possibly, some people might suspect him of a degree of under-bred
+> pride; I have a sympathetic chord within that tells me it is nothing of
+> the sort: I know, by instinct, his reserve springs from an aversion to
+> showy displays of feeling—to manifestations of mutual kindliness. He’ll
+> love and hate equally under cover, and esteem it a species of
+> impertinence to be loved or hated again. No, I’m running on too fast: I
+> bestow my own attributes over-liberally on him. Mr. Heathcliff may have
+> entirely dissimilar reasons for keeping his hand out of the way when he
+> meets a would-be acquaintance, to those which actuate me. Let me hope
+> my constitution is almost peculiar: my dear mother used to say I should
+> never have a comfortable home; and only last summer I proved myself
+> perfectly unworthy of one.
+>
+> While enjoying a month of fine weather at the sea-coast, I was thrown
+> into the company of a most fascinating creature: a real goddess in my
+> eyes, as long as she took no notice of me. I “never told my love”
+> vocally; still, if looks have language, the merest idiot might have
+> guessed I was over head and ears: she understood me at last, and looked
+> a return—the sweetest of all imaginable looks. And what did I do? I
+> confess it with shame—shrunk icily into myself, like a snail; at every
+> glance retired colder and farther; till finally the poor innocent was
+> led to doubt her own senses, and, overwhelmed with confusion at her
+> supposed mistake, persuaded her mamma to decamp.
+>
+> By this curious turn of disposition I have gained the reputation of
+> deliberate heartlessness; how undeserved, I alone can appreciate.
+>
+> I took a seat at the end of the hearthstone opposite that towards which
+> my landlord advanced, and filled up an interval of silence by
+> attempting to caress the canine mother, who had left her nursery, and
+> was sneaking wolfishly to the back of my legs, her lip curled up, and
+> her white teeth watering for a snatch. My caress provoked a long,
+> guttural gnarl.
+>
+> “You’d better let the dog alone,” growled Mr. Heathcliff in unison,
+> checking fiercer demonstrations with a punch of his foot. “She’s not
+> accustomed to be spoiled—not kept for a pet.” Then, striding to a side
+> door, he shouted again, “Joseph!”
+>
+> Joseph mumbled indistinctly in the depths of the cellar, but gave no
+> intimation of ascending; so his master dived down to him, leaving me
+> _vis-à-vis_ the ruffianly bitch and a pair of grim shaggy sheep-dogs,
+> who shared with her a jealous guardianship over all my movements. Not
+> anxious to come in contact with their fangs, I sat still; but,
+> imagining they would scarcely understand tacit insults, I unfortunately
+> indulged in winking and making faces at the trio, and some turn of my
+> physiognomy so irritated madam, that she suddenly broke into a fury and
+> leapt on my knees. I flung her back, and hastened to interpose the
+> table between us. This proceeding aroused the whole hive: half-a-dozen
+> four-footed fiends, of various sizes and ages, issued from hidden dens
+> to the common centre. I felt my heels and coat-laps peculiar subjects
+> of assault; and parrying off the larger combatants as effectually as I
+> could with the poker, I was constrained to demand, aloud, assistance
+> from some of the household in re-establishing peace.
+>
+> Mr. Heathcliff and his man climbed the cellar steps with vexatious
+> phlegm: I don’t think they moved one second faster than usual, though
+> the hearth was an absolute tempest of worrying and yelping. Happily, an
+> inhabitant of the kitchen made more dispatch; a lusty dame, with
+> tucked-up gown, bare arms, and fire-flushed cheeks, rushed into the
+> midst of us flourishing a frying-pan: and used that weapon, and her
+> tongue, to such purpose, that the storm subsided magically, and she
+> only remained, heaving like a sea after a high wind, when her master
+> entered on the scene.
+>
+> “What the devil is the matter?” he asked, eyeing me in a manner that I
+> could ill endure after this inhospitable treatment.
+>
+> “What the devil, indeed!” I muttered. “The herd of possessed swine
+> could have had no worse spirits in them than those animals of yours,
+> sir. You might as well leave a stranger with a brood of tigers!”
+>
+> “They won’t meddle with persons who touch nothing,” he remarked,
+> putting the bottle before me, and restoring the displaced table. “The
+> dogs do right to be vigilant. Take a glass of wine?”
+>
+> “No, thank you.”
+>
+> “Not bitten, are you?”
+>
+> “If I had been, I would have set my signet on the biter.” Heathcliff’s
+> countenance relaxed into a grin.
+>
+> “Come, come,” he said, “you are flurried, Mr. Lockwood. Here, take a
+> little wine. Guests are so exceedingly rare in this house that I and my
+> dogs, I am willing to own, hardly know how to receive them. Your
+> health, sir?”
+>
+> I bowed and returned the pledge; beginning to perceive that it would be
+> foolish to sit sulking for the misbehaviour of a pack of curs; besides,
+> I felt loth to yield the fellow further amusement at my expense; since
+> his humour took that turn. He—probably swayed by prudential
+> consideration of the folly of offending a good tenant—relaxed a little
+> in the laconic style of chipping off his pronouns and auxiliary verbs,
+> and introduced what he supposed would be a subject of interest to me,—a
+> discourse on the advantages and disadvantages of my present place of
+> retirement. I found him very intelligent on the topics we touched; and
+> before I went home, I was encouraged so far as to volunteer another
+> visit to-morrow. He evidently wished no repetition of my intrusion. I
+> shall go, notwithstanding. It is astonishing how sociable I feel myself
+> compared with him.
+
+### A capital fellow:
+
+*The book's ride up to the gate with each person's inner voices made plain*
+
+Lockwood rides up to the gate where Heathcliff leans with his hands in his waistcoat.
+
+*Lockwood's inner evil genius: Look at his black eyes withdrawing under his brows. Look at his fingers hiding deeper in his waistcoat. He doesn't want to shake hands. He doesn't want you here. Perfect. A man as reserved as you. You'll understand each other.*
+
+*Lockwood answers in his head: My heart warms to him already. A capital fellow. Introduce yourself grandly.*
+
+*Heathcliff's inner evil genius: The new tenant. A soft southerner on a hired horse. He'll want to visit. He'll want tea and conversation. Get rid of him.*
+
+*Heathcliff answers in his head: Nod. Say as little as possible.*
+
+**Lockwood:** "Mr. Heathcliff?"
+
+A nod is the answer.
+
+*Lockwood decodes in his head: A nod. A man of few words. Like me. Splendid.*
+
+*Heathcliff worries afterward: Nothing. He wants the man gone.*
+
+### I do myself the honour of calling:
+
+*The book's introduction with each person's inner voices around the spoken lines*
+
+*Lockwood's inner evil genius: Be elegant. Say something long and polished. Show him you're a gentleman.*
+
+*Lockwood answers in his head: Thank him for the house. Apologize for pestering him about it.*
+
+**Lockwood:** "Mr. Lockwood your new tenant sir. I do myself the honour of calling as soon as possible after my arrival to express the hope that I have not inconvenienced you by my perseverance in soliciting the occupation of Thrushcross Grange. I heard yesterday you had had some thoughts..."
+
+*Heathcliff decodes in his head: Inconvenienced me. As if a soft man from London could inconvenience me. He thinks I'm a man who can be troubled.*
+
+*Lockwood worries afterward: Too long. He's wincing.*
+
+*Heathcliff's inner evil genius: Cut him off. Remind him whose land it is.*
+
+*Heathcliff answers in his head: The Grange is mine. Mine. Taken from the Lintons who threw me out as a boy.*
+
+**Heathcliff:** Wincing. "Thrushcross Grange is my own sir. I should not allow any one to inconvenience me if I could hinder it. Walk in!"
+
+### Walk in:
+
+*The book's invitation through closed teeth with each person's inner voices made plain*
+
+*Heathcliff's inner evil genius: Walk in means go to the devil. Say it through your teeth so he knows.*
+
+*Heathcliff answers in his head: He'll understand. Any man would understand that tone.*
+
+The walk in is uttered with closed teeth and expresses the sentiment go to the deuce.
+
+*Lockwood decodes in his head: Go to the deuce. That's what he means. I can hear it. And the gate didn't even move. And so I'll accept. I'm interested in a man who seems more exaggeratedly reserved than myself.*
+
+*Heathcliff worries afterward: He's pushing his horse's breast against the gate. He didn't understand. Or he understood and doesn't care. Unchain it.*
+
+**Heathcliff:** Unchaining the gate and preceding him sullenly. "Joseph take Mr. Lockwood's horse and bring up some wine."
+
+*Lockwood decodes in his head: Joseph. And wine. The whole establishment of domestics I suppose. No wonder the grass grows up between the stones.*
+
+### The Lord help us:
+
+*The book's meeting with the old servant with each person's inner voices around the spoken lines*
+
+Joseph the old servant takes the horse with a sour look.
+
+*Joseph's inner evil genius: Another fine gentleman. Another soul for the devil. The master will drink with him and neither of them will pray.*
+
+*Joseph answers in his head: Pray aloud so the Lord knows I object.*
+
+**Joseph:** In an undertone of peevish displeasure. "The Lord help us!"
+
+*Lockwood decodes in his head: The Lord help. He must have need of divine aid to digest his dinner. Surely it has nothing to do with me.*
+
+*Joseph worries afterward: The gentleman smiled at me. Fool. He doesn't know what house he's in.*
+
+### You'd better let the dog alone:
+
+*The book's first warning with each person's inner voices around the spoken lines*
+
+Lockwood takes a seat by the hearth and to fill an interval of silence tries to caress the mother dog who is sneaking to the back of his legs with her lip curled up.
+
+*Lockwood's inner evil genius: Pet the dog. Show you're at ease. Silence is awkward.*
+
+*Lockwood answers in his head: A dog is a safe subject in any house.*
+
+The dog makes a long guttural growl.
+
+*Heathcliff's inner evil genius: Let her bite him. Teach him not to touch what's yours.*
+
+*Heathcliff answers in his head: Warn him. The tenant pays rent.*
+
+**Heathcliff:** Growling in unison and checking the dog with a kick. "You'd better let the dog alone. She's not accustomed to be spoiled. Not kept for a pet."
+
+*Lockwood decodes in his head: Not kept for a pet. Nothing in this house is kept for a pet. Including the guests.*
+
+*Heathcliff worries afterward: Nothing. He strides away to shout for Joseph.*
+
+### What the devil is the matter:
+
+*The book's dog attack and its aftermath with each person's inner voices around the spoken lines*
+
+Left alone with the dogs Lockwood winks and makes faces at them until the mother dog leaps on his knees and half a dozen dogs swarm him and he fights them off with the poker and shouts for help until a stout cook rushes in with a frying pan and scatters them.
+
+*Heathcliff's inner evil genius: He made faces at your dogs. Laugh. Then be cold.*
+
+*Heathcliff answers in his head: Ask what the matter is as if I don't know.*
+
+**Heathcliff:** Eyeing Lockwood. "What the devil is the matter?"
+
+*Lockwood decodes in his head: What the devil. He's angry at me? I've been attacked in his house!*
+
+*Lockwood's inner evil genius: Tell him off. Compare his dogs to devils. Make him feel the insult.*
+
+*Lockwood answers in his head: Biblical. Swine. Tigers.*
+
+**Lockwood:** "What the devil indeed! The herd of possessed swine could have had no worse spirits in them than those animals of yours sir. You might as well leave a stranger with a brood of tigers!"
+
+*Heathcliff decodes in his head: Tigers. He's a dramatic little man. He must have provoked them.*
+
+*Lockwood worries afterward: I said tigers. Did I sound hysterical?*
+
+**Heathcliff:** Putting the bottle before him. "They won't meddle with persons who touch nothing. The dogs do right to be vigilant. Take a glass of wine?"
+
+### Not bitten are you:
+
+*The book's grin with each person's inner voices around the spoken lines*
+
+*Lockwood's inner evil genius: Refuse. Show him you're offended.*
+
+*Lockwood answers in his head: Refuse.*
+
+**Lockwood:** "No thank you."
+
+*Heathcliff's inner evil genius: Ask if he's hurt. Mock him a little.*
+
+*Heathcliff answers in his head: Ask if he's bitten.*
+
+**Heathcliff:** "Not bitten are you?"
+
+*Lockwood's inner evil genius: Say something witty. Show him you've got spirit.*
+
+*Lockwood answers in his head: A joke about my signet ring.*
+
+**Lockwood:** "If I had been I would have set my signet on the biter."
+
+*Heathcliff decodes in his head: His signet. He'd stamp the dog with his ring. A joke. The little man has some spirit.*
+
+Heathcliff's face relaxes into a grin.
+
+*Lockwood worries afterward: He's grinning. At my joke? Or at me?*
+
+### Guests are so exceedingly rare in this house:
+
+*The book's softening with each person's inner voices around the spoken lines*
+
+*Heathcliff's inner evil genius: He's a tenant. He pays. Be civil for an hour. Then he'll leave and never return.*
+
+*Heathcliff answers in his head: Make a little apology. Offer wine again.*
+
+**Heathcliff:** "Come come. You are flurried Mr. Lockwood. Here take a little wine. Guests are so exceedingly rare in this house that I and my dogs I am willing to own hardly know how to receive them. Your health sir?"
+
+*Lockwood decodes in his head: Guests are rare. I and my dogs hardly know how to receive them. So he's a lonely man. Like me. He's apologizing in his own way.*
+
+*Heathcliff worries afterward: Why did I say that? Rare. As if I want them less rare.*
+
+Lockwood bows and returns the toast.
+
+### Another visit tomorrow:
+
+*The book's parting with each person's inner voices around the spoken lines*
+
+Heathcliff introduces a discourse on the advantages and disadvantages of Lockwood's new place of retirement and Lockwood finds him very intelligent.
+
+*Lockwood's inner evil genius: Invite yourself again. He'll say yes. He was warm just now.*
+
+*Lockwood answers in his head: Volunteer another visit tomorrow.*
+
+**Lockwood:** In an invented line since the book reports that he volunteered another visit. "I shall call again tomorrow if I may."
+
+*Heathcliff decodes in his head: Tomorrow. The fool wants to visit tomorrow. I wish no repetition of this intrusion.*
+
+*Heathcliff's inner evil genius: Say no. Say you're busy. Say never.*
+
+*Heathcliff answers in his head: Say nothing. He'll forget. Or he'll lose his way in the snow.*
+
+Heathcliff says nothing.
+
+*Lockwood decodes in his head: He evidently wishes no repetition of my intrusion. I shall go notwithstanding. It is astonishing how sociable I feel myself compared with him.*
+
+*Heathcliff worries afterward: He'll return. They return every time you don't want them.*
+
+### The seaside goddess:
+
+*The book's confession inside Lockwood's head made into a remembered scene with each person's inner voices*
+
+Lockwood remembers last summer at the sea-coast where he fell for a young woman and looked at her until she understood and looked back.
+
+*Lockwood's inner evil genius then: She's looking at you. She knows. Run. Shrink into yourself like a snail.*
+
+*Lockwood answered in his head then: I don't know why I'm doing this. I wanted her to look at me. Now she does and I'm freezing.*
+
+*The young woman's inner voice then: He looked at me for weeks. I finally looked back. Now he's colder at every glance. Did I imagine it all? Have I shamed myself?*
+
+*Lockwood's inner voice now as he sits by Heathcliff's fire: She persuaded her mamma to leave the coast. I gained a reputation for deliberate heartlessness. How undeserved I alone can appreciate.*
+
+*Lockwood's inner evil genius now: Heathcliff keeps his hand in his waistcoat too. You recognize the move.*
+
+*Lockwood answers in his head: Perhaps Heathcliff has entirely different reasons. I bestow my own attributes over-liberally.*
+
+### Joseph and the cook in the kitchen:
+
+*An invented scene in the kitchen at Wuthering Heights after Lockwood leaves with each person's inner voices around the spoken lines*
+
+The cook who saved Lockwood with the frying pan wipes her arms.
+
+*The cook's inner evil genius: Laugh about the little gentleman. Make faces at the dogs! He deserved what he got.*
+
+*The cook answers in her head: He looked frightened half to death. Nobody visits. The poor man was trying.*
+
+**The cook:** "That young man looked lonely Joseph."
+
+*Joseph decodes in his head: Lonely. She thinks everyone's lonely. Silly woman.*
+
+*The cook worries afterward: Joseph will scold me.*
+
+**Joseph:** "He's nobbut a soft southern fool."
+
+*The cook decodes in her head: Soft. But he wants to visit tomorrow. A man doesn't ride four miles to a house like this to be soft.*
+
+### A rehearsal at the gate:
+
+*An invented rehearsal of the moment Lockwood introduces himself at the gate*
+
+Lockwood says Mr. Heathcliff and Heathcliff nods.
+
+*Lockwood's inner evil genius: Make a grand speech. Be polished. Show him you're a gentleman.*
+
+*Lockwood answers in his head: I fled a woman because I couldn't say what I felt. Try saying what I feel this time.*
+
+In this invented rehearsal Lockwood speaks plainly.
+
+**Lockwood:** "I'm your tenant. I moved here to get away from people because I'm bad at being near them. I hoped you might be too and that two bad neighbors might sit by a fire sometimes and say nothing."
+
+*Heathcliff decodes in his head: Bad at being near people. Sit by a fire and say nothing. He's not asking for tea. He's not asking for conversation. He's asking for silence in company.*
+
+*Lockwood worries afterward: That was strange. He'll think I'm mad.*
+
+*Heathcliff's inner evil genius: Send him away.*
+
+*Heathcliff answers in his head: Silence I can give. It's the one thing I have plenty of.*
+
+**Heathcliff:** "Walk in." And this time the teeth are not closed.
+
+The rehearsal ends with two reserved men sitting at opposite ends of a hearthstone with a bottle between them and the dogs lying quiet and neither man making faces at anything.
+
+### The Grange housekeeper's parlor:
+
+*An invented conversation that evening at Thrushcross Grange where a maid gossips and the housekeeper Nelly Dean answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A young housemaid at the Grange. "The new gentleman went up to the Heights and returned with his coat torn. The dogs set on him! Mr. Heathcliff's a devil. Everyone says he murdered someone. Let's tell the gentleman tonight. Frighten him so he never goes back."
+
+*The evil genius's inner evil genius: What if you're wrong about Mr. Heathcliff? What if nobody knows the whole story?*
+
+*The evil genius answers in her head: Everybody knows he's wicked.*
+
+*The speaker's inner evil genius: You know the whole story. You know too much. If you start talking you'll never stop. And some of it's not yours to tell.*
+
+*The speaker answers in her head: Words are what I'll use. Just the true ones.*
+
+**The speaker:** Nelly Dean who grew up at Wuthering Heights and knew Heathcliff as a boy. "A devil is a way of describing a man whose whole life has been a wound. Everyone says he murdered someone means a story nobody has proof of. And frighten him means sending the new gentleman to bed afraid."
+
+*The evil genius decodes in her head: A wound. What wound?*
+
+*The speaker worries afterward: I said too much. Now she'll ask.*
+
+**The evil genius:** "You're a sensible woman Mrs. Dean. You know the Heights is cursed."
+
+**The speaker:** "Thank you for calling me sensible and a sensible woman can see that a gentleman who goes back to a house where the dogs attacked him is lonely and curious. Here's what I'd do. Tell him nothing frightening. If he asks me about Heathcliff I'll tell him the story from the beginning by the fire. Every word. He deserves to know who he's visiting."
+
+*The evil genius decodes in her head: From the beginning. Mrs. Dean knows the beginning.*
+
+**The evil genius:** After a long pause and quieter. "My own father was a cruel man. Hit my brothers and me. Everyone in the village said he was the devil. I suppose I see devils everywhere now."
+
+**The speaker:** "A father who hit you and a village calling him the devil sounds so lonely and I'm sorry. You're quick and you notice every stranger who walks up the road and those are real gifts. You could sit with me tomorrow while I tell the gentleman the story and hear how a boy turns into a man everyone calls a devil."
+
+### A moor road with Silas Marner:
+
+*An invented crossover where Silas Marner from Silas Marner rides with Lockwood on the road home from the Heights*
+
+Silas Marner is a weaver from another novel in this library who was falsely accused and driven from his chapel and lived alone for fifteen years speaking to nobody and hoarding gold until a little golden-haired girl toddled in from the snow and he learned to be with people again.
+
+*Lockwood's inner evil genius: A weaver. A laborer. Don't speak to him.*
+
+*Lockwood answers in his head: He walks like a man who's lived alone a long time.*
+
+**Lockwood:** "Do you know Mr. Heathcliff at the Heights?"
+
+**Silas:** "No. But I know the look of a man who lives behind a closed gate."
+
+*Lockwood decodes in his head: Behind a closed gate. He means Heathcliff. Or he means me.*
+
+*Silas worries afterward: Did that sound like an accusation?*
+
+**Lockwood:** "He told me guests were rare. That he hardly knew how to receive them."
+
+**Silas:** "I lived fifteen years with my door shut. When a little one walked in through the snow I didn't know how to receive her either. I gave her porridge too hot and burned her mouth. But I kept the door open after that. Go back tomorrow. Be patient with him. And don't make faces at his dogs."
+
+### The same gate on a phone screen:
+
+The gate has a modern twin in a young man who moves to a remote rental property to escape his social life and visits his landlord who lives in an old farmhouse nearby and receives a curt step inside that means go away and who is mobbed by farm dogs and offered a beer and a grin.
+
+*An invented text exchange that night*
+
+*The young man's inner evil genius: Text your friend that the landlord's a psycho. Get a laugh.*
+
+*The young man answers in his head: He said guests are rare. He offered a beer. He wasn't a psycho. He was lonely.*
+
+**The young man texts his friend:** visited my landlord. dogs attacked me. he said guests are rare and he doesn't know how to act. kind of sad really. going back tomorrow.
+
+*His friend decodes in his head: Going back tomorrow. He moved out there to avoid people and now he's visiting someone.*
+
+*The young man worries afterward: Does going back make me weird?*
+
+*His friend's inner evil genius: Mock him. You ran away from all your friends and you're making friends with a farmer?*
+
+*His friend answers in his head: He's reaching out to someone. That's good.*
+
+**His friend replies:** maybe bring dog treats this time lol. glad you're talking to someone out there.
+
+*The young man decodes in his head: Glad you're talking to someone. He noticed I wasn't.*
+
+### What the first meeting cost:
+
+Heathcliff masked his contempt as walk in and Lockwood masked his loneliness as elaborate courtesy which means Lockwood heard a kindred reserved spirit where there was a wounded and vengeful man and Heathcliff heard a soft intruder where there was someone as alone as he was. The novel shows where the meeting leads because Lockwood returns the next day and is trapped by a snowstorm and spends the night in a room where Catherine Earnshaw's ghost appears at the window and begs to be let in and Lockwood in terror rubs the ghost's wrist on the broken glass until blood runs which the library cheers none of and the housekeeper Nelly Dean then tells him the whole history of Heathcliff and the Earnshaws. The library names plainly that the narrator calls Heathcliff a dark-skinned gipsy which carries the contempt for darker-skinned and wandering people in English society of that time and that Lockwood's confession about freezing out the young woman at the seaside shows a man who hurt someone by masking his feelings. The pro-human answer is a gate where one lonely man tells another that he is bad at being near people and hopes to share a silent fire and the other says walk in with his teeth unclenched.
+
+### A chained gate on a moor:
+
+Long after that first visit the gate at Wuthering Heights swings in the wind. I picture a heavy iron chain hanging loose from a weathered gatepost with the marks of a horse's breast pressed into the wood where a young gentleman pushed through without being properly invited.
+
+Source: Wuthering Heights by Emily Brontë (1847) chapter 1 from Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768 with a local copy in [the source texts folder](../source-texts/wuthering-heights.txt).
 
 
 ---
