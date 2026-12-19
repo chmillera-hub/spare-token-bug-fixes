@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="moon-astra-a"></a>[How Much Did You Get for the Moon?](general-reflections/how-much-did-you-get-for-the-moon.md#moon-astra-b) · Ada wants her brother to see two moons in a bowl of soup. He sees a way to make Friday’s rent. What happens to the next thing she wants to show him?
+
 <a name="riverone-astra-a"></a>[The River Filed One Complaint](general-reflections/the-river-filed-one-complaint.md#riverone-astra-b) · A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph?
 
 <a name="boil-astra-a"></a>[The Machine That Forgot Dickens](general-reflections/the-machine-that-forgot-dickens.md#boil-astra-b) · Three books go into the pot. A folding chair, a Friday audit and a man who hates cards test what comes out.

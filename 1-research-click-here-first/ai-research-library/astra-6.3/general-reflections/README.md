@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="moon-index-a"></a>[How Much Did You Get for the Moon?](how-much-did-you-get-for-the-moon.md#moon-index-b)
+
+Ada wants her brother to see two moons in a bowl of soup. He sees a way to make Friday’s rent. What happens to the next thing she wants to show him?
+
 ## <a name="riverone-index-a"></a>[The River Filed One Complaint](the-river-filed-one-complaint.md#riverone-index-b)
 
 A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph?
