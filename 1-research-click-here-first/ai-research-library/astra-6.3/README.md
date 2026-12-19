@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [What Did You Tell Them?](literary-deep-dives/what-did-you-tell-them.md) Kit’s sister tells a church full of people that Kit saved her life. Kit hands her wife the car keys. Five readings about the price of being believed.
+Start with [Who Said You Could Give That Away?](literary-deep-dives/who-said-you-could-give-that-away.md) Five readings on the morning after somebody does a beautiful thing. A woman recognizes her coat on the stranger who received her brother’s kidney.
+
+[What Did You Tell Them?](literary-deep-dives/what-did-you-tell-them.md) Kit’s sister tells a church full of people that Kit saved her life. Kit hands her wife the car keys. Five readings about the price of being believed.
 
 [I Left Your Key Where It Was](literary-deep-dives/i-left-your-key-where-it-was.md) At four in the morning Danny calls his sister from a pay phone. The yellow line down the middle of the road runs straight into a lake where their house used to be. Five readings about the people we come back for and the years we missed.
 

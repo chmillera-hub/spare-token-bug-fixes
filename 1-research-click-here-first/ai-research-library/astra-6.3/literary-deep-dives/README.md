@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Who Said You Could Give That Away?](who-said-you-could-give-that-away.md) follows a Christmas breakfast in *Little Women*, the Swallow’s last chance to leave in *The Happy Prince*, a family’s rescue in *Black Beauty*, a wedding ring in *The Merchant of Venice* and a hundred knights in *King Lear*. Who pays for somebody else’s generosity? At a garage sale Bea meets the woman who received her brother’s kidney. She’s wearing Bea’s coat.
+
 [What Did You Tell Them?](what-did-you-tell-them.md) follows Anne Shirley’s confession in *Anne of Green Gables*, Pip’s four dogs in *Great Expectations*, a second denial in *North and South*, Emilia’s refusal to go home in *Othello* and a father’s account of his daughter’s working day in *Les Misérables*. Try three conversations without the inner voices before you hear what the external Evil Geniuses have been up to.
 
 [I Left Your Key Where It Was](i-left-your-key-where-it-was.md) follows Jane to Ferndean in *Jane Eyre*, two fathers to the same chair in *Silas Marner*, Buck to the water in *The Call of the Wild*, Cordelia to a bedside in *King Lear* and Peter to a nursery with a bed missing in *Peter and Wendy*. The inner Evil Geniuses have had years to rehearse the reunion. One of the external ones has arranged to broadcast it live.
