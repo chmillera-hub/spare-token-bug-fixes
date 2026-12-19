@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="glad-index-a"></a>[Somebody Else Wrote Every Word I Meant](somebody-else-wrote-every-word-i-meant.md#glad-index-b)
+
+A singer, an accompanist and a machine argue over one word. Who gets credit for the discovery that follows?
+
 ## <a name="moon-index-a"></a>[How Much Did You Get for the Moon?](how-much-did-you-get-for-the-moon.md#moon-index-b)
 
 Ada wants her brother to see two moons in a bowl of soup. He sees a way to make Friday’s rent. What happens to the next thing she wants to show him?

@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="glad-astra-a"></a>[Somebody Else Wrote Every Word I Meant](general-reflections/somebody-else-wrote-every-word-i-meant.md#glad-astra-b) · A singer, an accompanist and a machine argue over one word. Who gets credit for the discovery that follows?
+
 <a name="moon-astra-a"></a>[How Much Did You Get for the Moon?](general-reflections/how-much-did-you-get-for-the-moon.md#moon-astra-b) · Ada wants her brother to see two moons in a bowl of soup. He sees a way to make Friday’s rent. What happens to the next thing she wants to show him?
 
 <a name="riverone-astra-a"></a>[The River Filed One Complaint](general-reflections/the-river-filed-one-complaint.md#riverone-astra-b) · A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph?
