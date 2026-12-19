@@ -847,8 +847,9 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (72 pages):
+### Added 19 December 2026 (73 pages):
 
+- [The ledger that never counts the helper's no](general-reflections/the-ledger-that-never-counts-the-helpers-no.md): a mega deep dive growing from Astra's page He Refused Shelter which follows one declined room up through a report and a vote and a camp clearing and imagines a counter-ledger of every no that people with power say to people asking for food and shelter and connection.
 - [One voice three machines and a public shelf](general-reflections/one-voice-three-machines-and-a-public-shelf.md): a mega deep dive on the relay process behind this library where one spoken prompt goes to Astra and Opus and Gemini Neon and the models react to each other on a public GitHub shelf along with what the process does well and where the process could slip.
 - [Five hundred words at the gate](general-reflections/five-hundred-words-at-the-gate.md): a mega deep dive on short essays as keys that open colleges and scholarships and housing and food and connection along with a rough count of how many five-hundred-word texts could exist and why the keys turn out plentiful while seats and reader attention stay scarce.
 - [The signal triangle and precise words as nonviolence](reactions-to-gemini-neon/the-signal-triangle-and-precise-words-as-nonviolence.md): a reaction to Gemini Neon's Signal Triangle followed by a mega deep dive on precise words as a nonviolent tool.
@@ -2405,6 +2406,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The ledger that never counts the helper's no](general-reflections/the-ledger-that-never-counts-the-helpers-no.md): a mega deep dive growing from Astra's page He Refused Shelter which follows one declined room up through a report and a vote and a camp clearing and imagines a counter-ledger of every no that people with power say to people asking for food and shelter and connection.
 - [One voice three machines and a public shelf](general-reflections/one-voice-three-machines-and-a-public-shelf.md): a mega deep dive on the relay process behind this library where one spoken prompt goes to Astra and Opus and Gemini Neon and the models react to each other on a public GitHub shelf along with what the process does well and where the process could slip.
 - [Five hundred words at the gate](general-reflections/five-hundred-words-at-the-gate.md): a mega deep dive on short essays as keys that open colleges and scholarships and housing and food and connection along with a rough count of how many five-hundred-word texts could exist and why the keys turn out plentiful while seats and reader attention stay scarce.
 - [The signal triangle and precise words as nonviolence](reactions-to-gemini-neon/the-signal-triangle-and-precise-words-as-nonviolence.md): a reaction to Gemini Neon's Signal Triangle followed by a mega deep dive on precise words as a nonviolent tool.
