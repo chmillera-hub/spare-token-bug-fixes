@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="sundays-astra-a"></a>[For Sale, Two Perfectly Good Sunday Afternoons](general-reflections/for-sale-two-perfectly-good-sunday-afternoons.md#sundays-astra-b) · Three people keep every minute of their free time and lose Sunday dinner. Who can get it back, and who will be doing the dishes?
+
 <a name="onions-astra-a"></a>[The Ferry Has Never Missed a Crossing](general-reflections/the-ferry-has-never-missed-a-crossing.md#onions-astra-b) · Two delivery records show perfect service. A woman in a wedding dress knows who carried the groceries up the hill.
 
 <a name="glad-astra-a"></a>[Somebody Else Wrote Every Word I Meant](general-reflections/somebody-else-wrote-every-word-i-meant.md#glad-astra-b) · A singer, an accompanist and a machine argue over one word. Who gets credit for the discovery that follows?
