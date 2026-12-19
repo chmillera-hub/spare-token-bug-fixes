@@ -26,6 +26,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - a-few-drops-in-an-empty-connection-bar.md
 - a-floor-that-does-not-end-at-eighteen.md
 - a-free-lawyer-in-eviction-court-keeps-families-housed.md
+- a-gift-that-lands-years-later.md
 - a-hospital-bill-is-never-a-reason-to-stay-outside.md
 - a-house-instead-of-a-locked-ward.md
 - a-human-sacrifice-for-a-pig-and-the-closed-case-scoreboard.md
@@ -271,6 +272,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - hard-times-girl-number-twenty-unable-to-define-a-horse.md
 - hard-times-how-yo-are-awlus-right.md
 - hard-times-i-only-want-a-glimpse.md
+- hard-times-ill-tak-two-pound.md
 - hard-times-show-me-the-law-to-help-me.md
 - hard-times-the-garden-that-should-have-bloomed.md
 - hard-times-the-life-of-solitude-among-a-familiar-crowd.md
@@ -393,6 +395,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - little-dorrit-the-child-of-the-marshalsea.md
 - little-dorrit-why-do-you-keep-it-there.md
 - little-lord-fauntleroy-a-very-big-house-for-just-two-people.md
+- little-lord-fauntleroy-im-very-glad-to-see-you.md
 - little-lord-fauntleroy-they-werent-beggars.md
 - little-lord-fauntleroy-wear-it-when-ye-get-among-the-swells.md
 - little-lord-fauntleroy-you-always-make-it-all-right.md
@@ -515,6 +518,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - polite-cruelty-and-the-money-changers-tables.md
 - pollyanna-crutches-that-came-in-a-missionary-barrel.md
 - pollyanna-if-ye-has-a-home-ye-has-folks.md
+- pollyanna-much-nicer-than-you-look.md
 - pollyanna-rather-see-jimmy-bean-grow-than-just-a-report.md
 - pollyanna-somebody-might-give-me-a-new-nightdress.md
 - pollyanna-well-why-should-she.md
@@ -524,11 +528,13 @@ This file joins every page of the AI research library at https://github.com/chmi
 - pride-and-prejudice-can-i-speak-plainer.md
 - pride-and-prejudice-elizabeth-was-in-agonies.md
 - pride-and-prejudice-in-vain-have-i-struggled.md
+- pride-and-prejudice-introducing-him-to-her-friends.md
 - pride-and-prejudice-let-me-once-in-my-life-feel-how-much-i-have-been-to-blame.md
 - pride-and-prejudice-preservative-from-want.md
 - pride-and-prejudice-she-is-tolerable.md
 - recent-reflections-on-human-needs-systems-and-connection.md
 - reporting-only-when-someone-is-being-hurt.md
+- restoring-faith-in-humanity-one-stranger-at-a-time.md
 - romeo-and-juliet-a-plague-o-both-your-houses.md
 - romeo-and-juliet-hang-beg-starve-die-in-the-streets.md
 - romeo-and-juliet-no-world-without-verona-walls.md
@@ -717,6 +723,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - through-the-looking-glass-never-jam-to-day.md
 - through-the-looking-glass-which-is-to-be-master.md
 - timon-of-athens-mouth-friends.md
+- timon-of-athens-one-honest-man.md
 - timon-of-athens-we-are-fellows-still.md
 - touch-starvation-and-why-affectionate-touch-matters.md
 - treasure-island-blacker-than-darkness.md
@@ -792,8 +799,15 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (174 pages):
+### Added 18 December 2026 (181 pages):
 
+- [Introducing him to her friends](pride-and-prejudice-introducing-him-to-her-friends.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 43 where Elizabeth braces for Mr. Darcy to flee from her merchant uncle on the grounds of Pemberley and Darcy instead asks to be introduced and walks beside Mr. Gardiner talking trout and invites him to fish there as often as he chooses while Elizabeth asks herself in silence why he is so altered.
+- [I'm very glad to see you](little-lord-fauntleroy-im-very-glad-to-see-you.md): a mega deep dive told through masked lines and inner voices on Little Lord Fauntleroy chapter 5 where Cedric walks into the dim library with the great mastiff Dougal beside him and shakes hands with the fierce old Earl whom all his relations hate and says he is very glad to see him and thanks him for the money that fed Bridget's family and the dog lays its head on the boy's knee.
+- [Much nicer than you look](pollyanna-much-nicer-than-you-look.md): a mega deep dive told through masked lines and inner voices on Pollyanna chapter 9 where Pollyanna keeps greeting a scowling rich man who has spoken to nobody in years and tells him she greets him because he never looks at the sun and that she is sure he is much nicer than he looks until he greets her first and Nancy cannot believe John Pendleton spoke.
+- [I'll tak two pound](hard-times-ill-tak-two-pound.md): a mega deep dive told through masked lines and inner voices on Hard Times book 2 chapter 6 where Louisa who was raised to see mill workers as ants or beetles climbs into the fired weaver Stephen Blackpool's single room for the first time and asks for credit for her ignorance and offers a banknote and Stephen takes two pounds as a loan so her kindness can land without shaming him.
+- [One honest man](timon-of-athens-one-honest-man.md): a mega deep dive told through masked lines and inner voices on Timon of Athens act 4 scene 3 where the steward Flavius finds his ruined master living on roots outside a cave cursing all mankind and weeps and asks to serve him with his own last coins and Timon proclaims one honest man and then sends him away with gold and a curse.
+- [Restoring faith in humanity one stranger at a time](restoring-faith-in-humanity-one-stranger-at-a-time.md): a reflection on a person who quietly restores other people's faith in humanity without arguing with their hate and on a man in a laundromat at eleven at night handed quarters by a stranger who asks nothing back and on how one warm memory can tilt a hurt person's next choices toward care and a best guess that one restorer might soften twenty thousand lives.
+- [A gift that lands years later in someone else's discovery](a-gift-that-lands-years-later.md): a reflection on a person who looks average at everything measurable and whose gift is raising the odds of breakthroughs in other people's minds through deep unhurried conversation and on why that gift stays invisible and a best guess at its size and on the danger that such people get evicted for having no traceable output.
 - [Nought can hurt her now](north-and-south-nought-can-hurt-her-now.md): a mega deep dive told through masked lines and inner voices on North and South chapter 28 where Margaret stands with Nicholas Higgins beside his daughter Bessy's body and tells him her last words were keep my father from drink and refuses to let him go to the gin-shop and takes him home to tea with her father.
 - [Don't give way so](mary-barton-dont-give-way-so.md): a mega deep dive told through masked lines and inner voices on Mary Barton chapter 7 where both of the Wilson twins die of fever in one night and their brother Jem walks in from the night shift with oranges in his pocket and Mary lays her hand on his arm and says don't give way so I cannot bear to see you.
 - [How did she die](wuthering-heights-how-did-she-die.md): a mega deep dive told through masked lines and inner voices on Wuthering Heights chapter 16 where Nelly finds Heathcliff under an ash tree at sunrise and he tells her Catherine is dead before she can speak and asks how she died and answers Nelly's gentle prayer with may she wake in torment and haunt me then.
@@ -2254,6 +2268,13 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Introducing him to her friends](pride-and-prejudice-introducing-him-to-her-friends.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 43 where Elizabeth braces for Mr. Darcy to flee from her merchant uncle on the grounds of Pemberley and Darcy instead asks to be introduced and walks beside Mr. Gardiner talking trout and invites him to fish there as often as he chooses while Elizabeth asks herself in silence why he is so altered.
+- [I'm very glad to see you](little-lord-fauntleroy-im-very-glad-to-see-you.md): a mega deep dive told through masked lines and inner voices on Little Lord Fauntleroy chapter 5 where Cedric walks into the dim library with the great mastiff Dougal beside him and shakes hands with the fierce old Earl whom all his relations hate and says he is very glad to see him and thanks him for the money that fed Bridget's family and the dog lays its head on the boy's knee.
+- [Much nicer than you look](pollyanna-much-nicer-than-you-look.md): a mega deep dive told through masked lines and inner voices on Pollyanna chapter 9 where Pollyanna keeps greeting a scowling rich man who has spoken to nobody in years and tells him she greets him because he never looks at the sun and that she is sure he is much nicer than he looks until he greets her first and Nancy cannot believe John Pendleton spoke.
+- [I'll tak two pound](hard-times-ill-tak-two-pound.md): a mega deep dive told through masked lines and inner voices on Hard Times book 2 chapter 6 where Louisa who was raised to see mill workers as ants or beetles climbs into the fired weaver Stephen Blackpool's single room for the first time and asks for credit for her ignorance and offers a banknote and Stephen takes two pounds as a loan so her kindness can land without shaming him.
+- [One honest man](timon-of-athens-one-honest-man.md): a mega deep dive told through masked lines and inner voices on Timon of Athens act 4 scene 3 where the steward Flavius finds his ruined master living on roots outside a cave cursing all mankind and weeps and asks to serve him with his own last coins and Timon proclaims one honest man and then sends him away with gold and a curse.
+- [Restoring faith in humanity one stranger at a time](restoring-faith-in-humanity-one-stranger-at-a-time.md): a reflection on a person who quietly restores other people's faith in humanity without arguing with their hate and on a man in a laundromat at eleven at night handed quarters by a stranger who asks nothing back and on how one warm memory can tilt a hurt person's next choices toward care and a best guess that one restorer might soften twenty thousand lives.
+- [A gift that lands years later in someone else's discovery](a-gift-that-lands-years-later.md): a reflection on a person who looks average at everything measurable and whose gift is raising the odds of breakthroughs in other people's minds through deep unhurried conversation and on why that gift stays invisible and a best guess at its size and on the danger that such people get evicted for having no traceable output.
 - [Nought can hurt her now](north-and-south-nought-can-hurt-her-now.md): a mega deep dive told through masked lines and inner voices on North and South chapter 28 where Margaret stands with Nicholas Higgins beside his daughter Bessy's body and tells him her last words were keep my father from drink and refuses to let him go to the gin-shop and takes him home to tea with her father.
 - [Don't give way so](mary-barton-dont-give-way-so.md): a mega deep dive told through masked lines and inner voices on Mary Barton chapter 7 where both of the Wilson twins die of fever in one night and their brother Jem walks in from the night shift with oranges in his pocket and Mary lays her hand on his arm and says don't give way so I cannot bear to see you.
 - [How did she die](wuthering-heights-how-did-she-die.md): a mega deep dive told through masked lines and inner voices on Wuthering Heights chapter 16 where Nelly finds Heathcliff under an ash tree at sunrise and he tells her Catherine is dead before she can speak and asks how she died and answers Nelly's gentle prayer with may she wake in torment and haunt me then.
@@ -3027,6 +3048,19 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, fifty-second batch on faith in people restored told through masked lines and the inner voices around them drawn from books already in the source texts folder: a ruined lord cursing all mankind outside a cave and a rich young wife climbing into a fired weaver's room and a girl greeting a scowling man on a gravel road and a boy shaking hands with a grandfather everyone hates and a proud gentleman asking to meet a merchant on his own riverbank:
+
+- **Hatred can work like a locked door against every knock:** Timon told his weeping steward I have forgot all men and I never had honest man about me which means a person betrayed by many may refuse to recognize anyone at all so no one can betray him again and the friends who were kind get shut out with the rest.
+- **One unmasked kindness can crack a total hatred:** Timon proclaimed one honest man and admitted how fain he would have hated all mankind which means a single person who arrives with wet eyes and asks for nothing can spoil a hatred that felt complete and the hurt person may be angry and relieved at once.
+- **The plainest proof of love for an abandoned person is care about food and a bed:** Flavius answered Timon's suspicion by naming care of your food and living and Louisa asked Stephen how he would travel which means asking whether someone is eating and where they will sleep reaches deeper than any speech about loyalty.
+- **Admitting clumsiness can build more trust than polish:** Louisa asked for credit for being in ignorance how to speak to the people in Stephen's room which means a person crossing into a life she has never seen can name her ignorance out loud and the naming opens a door that stiff correctness would keep shut.
+- **A gift can be reshaped into a bond between equals:** Stephen took two pounds as a loan instead of the whole note as a gift which means a person in need can turn charity into a promise of future meeting so both people keep their dignity and have a reason to see each other again.
+- **A greeting with a reason is care and not chatter:** Pollyanna told John Pendleton she greeted him because he never looked at the sun and told him he was much nicer than he looked which means a sincere greeting aimed at a specific lonely person on a public road can offer him a picture of himself to grow into while leaving him free to walk on.
+- **A welcome offered without knowing a reputation can reach what the reputation buried:** Cedric told the Earl whom every relation hated that he was very glad to see him and thanked him for kindness the Earl never intended which means a person who has been loved steadily can carry that love into the coldest room and hand a bitter man a better version of himself.
+- **Choosing not to leave can be the first step out of contempt:** Darcy learned Elizabeth's companions were her merchant uncle and aunt and turned back and talked trout and offered his stream which means a proud person can begin to change simply by staying beside the people he once called low and sharing something he owns.
+- **The person who told the hard truth may be the last to believe it worked:** Elizabeth kept asking why Darcy was so altered and could not believe her reproofs at Hunsford had done it which means a person who speaks a painful truth may never expect to be heard and deserves to learn that the words landed.
+- **The single moment that stood out most in this batch:** Timon staring into his steward's face and saying surely this man was born of woman and then forgive my general and exceptless rashness you perpetual sober gods I do proclaim one honest man mistake me not but one and that moment holds the whole batch because a man who hates every human alive finds he cannot hate the one who walked out of the trees weeping and he guards the crack in his hatred by insisting there is no more than one.
 
 ## Mega deep dives, fifty-first batch on grief told through masked lines and the inner voices around them drawn from books already in the source texts folder: a prince told by his mother that all that lives must die and a boy told of his mother's death in three careful steps and a man under an ash tree begging his dead love to haunt him and a young woman telling a grieving brother don't give way so and a young woman refusing a grieving father the gin-shop and taking him home to tea:
 
@@ -7989,6 +8023,54 @@ Some people say a lawyer fixes everything, so a city can pass a right to counsel
 - Law360 coverage of New York City representation rates (2025): https://www.law360.com/articles/2387139
 - Washington University public health news on right to counsel research (2026): https://publichealth.washu.edu/news/right-to-counsel-program-reduces-likelihood-of-eviction/
 - Philadelphia right to counsel fiscal year 2025 report: https://www.phila.gov/media/20260209111502/RTC-Report-FY2025vf.pdf
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/a-gift-that-lands-years-later.md
+
+# A gift that lands years later in someone else's discovery
+
+**Emotional energy:** Wondering and tender with a quiet ache because a person who looks average at every measurable thing might be planting the courage for breakthroughs in other people's minds and might never see a single one of those breakthroughs bloom.
+
+This page imagines a kind of person whose superpower is not skill at any one thing. The person might be average at chess and average by every metric at work and might hold an average understanding of the world. The gift sits somewhere else. Something in the way this person listens and talks might raise the odds that the people around them reach a rare and important idea years later. Almost nothing in the moment would show that anything happened because the payoff arrives five or ten years down the line inside somebody else's notebook or workshop. The person who got the spark would likely remember the moment the idea clicked and forget the long talk on a bench years earlier.
+
+## The short answer:
+
+A person with this kind of gift could shape human discovery as much as many famous inventors did because a major breakthrough often depends on one mind feeling safe enough to chase a strange idea for years. This person might be the one who gave somebody that safety during a single unhurried conversation. Almost nobody would notice the contribution since the payoff surfaces late and under another name.
+
+## How the spark might travel:
+
+Picture two people on a cold metal bench outside a grocery store in February with their breath fogging between them. One of them admits a half-formed question such as why the old railroad bridge downtown hums in the wind. The listener does not laugh or change the subject or correct anything. Instead the listener leans in and asks what the hum sounds like and what the wondering feels like in the chest so the person who wondered walks home with warm cheeks and a new courage to keep the question alive. Ten years later the person who wondered might be an engineer who notices a vibration pattern nobody else bothered to chase. The repair she designs might keep a bridge standing through a storm while nobody in the room traces the repair back to a bench outside a grocery store and that includes her.
+
+Several behaviors might give this kind of person an outsized effect on the odds of a breakthrough because each behavior removes a different obstacle that usually kills a new idea before anyone tests the idea:
+
+- **Curiosity in place of a joke or a nod:** a strange idea survives one more day when a listener answers with curiosity and many breakthroughs need exactly those extra days because a new idea looks wrong to most people until years of evidence pile up behind the idea.
+- **Carrying pieces between worlds:** a person who talks deeply with a nurse on Monday and a welder on Wednesday and a bus driver on Friday carries pieces of each conversation into the next one which means the welder might hear about a nurse's trick for keeping thin tubing from kinking and try the same trick on a hydraulic hose problem welders had struggled with for years.
+- **Average as part of the gift:** being average at chess and average at work might be part of the superpower rather than a contradiction because a person with no expert turf to defend can ask the naive questions experts stopped asking long ago and people rarely feel a need to compete with a listener who is not trying to win anything.
+- **Lowering the cost of a strange thought:** people often hold back their strangest thoughts because voicing a strange thought risks mockery so a listener who gives full warm attention lowers that risk enough that someone might speak a thought aloud for the first time. Hearing the thought aloud can be the moment the thought turns into a plan someone can test.
+
+## Why the impact stays invisible:
+
+The usual mover and shaker makes loud visible moves such as founding a company or winning an election. This quieter mover works more like the fungal threads under a forest floor that carry sugar and water between trees so every hiker on the trail sees nothing but leaves even though many trees depend on the threads underground. The people who got sparked might go on to spark others which means a chain of living people could carry pieces of one bench conversation into labs and kitchens and hospitals across a continent. Managers who design workplace metrics count what one person produced in one quarter so a contribution that surfaces a decade later in a stranger's work registers as zero on every scoreboard the person with this gift will ever face.
+
+Faint signs might show up for anyone who watches closely. A friend might say months later "I keep thinking about what you said" and an old acquaintance might reach out after five years to say a career change started during one long talk. Moments like those could be the rare visible tips of a much larger network running underground. The person living this archetype might carry a quiet ache because a gardener who plants thousands of seeds and never sees a single sprout could start to believe the seeds were dead the whole time while the sprouts grow tall in cities the gardener will never visit.
+
+## A best guess at the size of the impact:
+
+Rough numbers help here because a guess with numbers gives people something concrete to test and argue with. A person who has deep conversations most days might have around fifteen thousand deep conversations across a lifetime. If even one conversation in a thousand gave someone the courage or the missing piece for a major idea then the person would have helped spark around fifteen breakthroughs which could rival the lifetime output of many celebrated inventors. The number could run higher because each sparked person might spark others in turn. The number could run lower in some lives because the odds for each conversation depend heavily on who the listener happens to meet. So the archetype probably looks less like a lone genius and more like a multiplier sitting quietly inside hundreds of other people's genius.
+
+People with this gift might be more common than anyone currently counts because the people who build today's measurements reward traceable individual output. A person whose gift shows up late and in someone else's name looks ordinary on every one of those measurements.
+
+## The danger and what could protect these people:
+
+Landlords and grocery store owners require money and employers pay for traceable output. So a person whose gift shows up a decade late and in someone else's name could end up evicted by armed deputies and sleeping in the cold while other people sell the breakthroughs that person helped spark and grow rich.
+
+A best guess is that when people spend every waking hour working two or three jobs to keep a roof overhead fewer people have unhurried hours for deep conversation. That means people with this gift get fewer chances to spark anyone and the human pace of discovery could slow without anyone knowing why. If people who hold money guaranteed everyone food and shelter then a person with this gift could keep having deep conversations for a whole lifetime since nobody would demand quarterly proof of output before handing over a meal and a warm bed.
+
+## A faith that keeps pouring:
+
+A person living this archetype is doing something close to faith because the person keeps pouring full attention into others without proof that the attention ever lands. The proof might exist the whole time in a bridge that held through a storm or a medicine a nurse gave a sick person in time or a song a stranger wrote after a long talk on a cold bench.
 
 
 ---
@@ -53610,6 +53692,553 @@ Source: Hard Times by Charles Dickens (1854) Book the First chapter 12 from Proj
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hard-times-ill-tak-two-pound.md
+
+# I'll tak two pound
+
+**Emotional energy:** Hushed and humbling and tender because a rich young wife who was raised to see mill workers as numbers climbs a narrow stair into a fired weaver's single room for the first time in her life and stumbles over her own questions and offers a banknote and the weaver covers his face with his hand and then takes two pounds as a loan so her kindness can land without shaming him and both of them walk away with their picture of the other side changed.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to faith in people restored which means the moment a person who has given up on people meets someone whose plain warmth cracks the belief while each inner voice weighs whether the warmth can be trusted. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Louisa's clumsy first steps and Stephen's pride and names plainly that a mill owner fired Stephen for speaking his mind and that every other owner in town would refuse him work which means a man was being pushed toward hunger and the road for one conversation.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with hard-times.
+
+1. [The passage](#the-passage)
+2. [Waiting to be addressed](#waiting-to-be-addressed)
+3. [Like ants or beetles](#like-ants-or-beetles)
+4. [I should like to be serviceable to you](#i-should-like-to-be-serviceable-to-you)
+5. [Being in ignorance how to speak to you as I ought](#being-in-ignorance-how-to-speak-to-you-as-i-ought)
+6. [He is sacrificed alike](#he-is-sacrificed-alike)
+7. [She were th' Angel o' my life](#she-were-th-angel-o-my-life)
+8. [What will you do](#what-will-you-do)
+9. [Afoot my kind ledy afoot](#afoot-my-kind-ledy-afoot)
+10. [Will you entreat him to take it](#will-you-entreat-him-to-take-it)
+11. ['Tis for him to know his heart](#tis-for-him-to-know-his-heart)
+12. [I'll tak two pound](#ill-tak-two-pound-1)
+13. [A grace in it](#a-grace-in-it)
+14. [The old woman in the corner](#the-old-woman-in-the-corner)
+15. [A rehearsal on the narrow stair](#a-rehearsal-on-the-narrow-stair)
+16. [The gentlemen's club in Coketown](#the-gentlemens-club-in-coketown)
+17. [Margaret Hale on the stair](#margaret-hale-on-the-stair)
+18. [The same room on a phone screen](#the-same-room-on-a-phone-screen)
+19. [What the visit cost](#what-the-visit-cost)
+20. [Two pounds on a deal table](#two-pounds-on-a-deal-table)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Hard Times* · Book II Chapter VI · Stephen Blackpool's lodging in Coketown**
+
+Coketown is a smoky mill town where the factory owners call their workers Hands. Louisa Gradgrind was raised by her father on facts and figures alone and was never allowed to wonder or imagine. To please her father she married Josiah Bounderby who is a banker and mill owner thirty years older than she is and who boasts that he rose from the gutter. Stephen Blackpool is a power-loom weaver with a stooped back and a gentle face. He is trapped in a ruinous marriage to a wife who drinks and he loves Rachael who is a steady factory worker he can never marry. Stephen promised Rachael he would stay out of trouble so he refused to join the new union and his fellow weavers stopped speaking to him. That same evening Bounderby called Stephen in to inform on the union and when Stephen refused and spoke plainly about the misery of the workers Bounderby fired him. Louisa sat in the room and heard everything. Now Stephen has gone home to his single upstairs room where Rachael is sitting with a mysterious old woman named Mrs. Pegler who has hidden herself in a corner. Louisa arrives with her younger brother Tom who works in Bounderby's bank and has secretly run up gambling debts.
+
+[Read lines 6177–6308 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/hard-times.txt#L6177-L6308) · [Project Gutenberg 786](https://www.gutenberg.org/ebooks/786)
+
+> Rachael had risen, and stood apart with her shawl and bonnet in her hand,
+> when Stephen, himself profoundly astonished by this visit, put the candle
+> on the table.  Then he too stood, with his doubled hand upon the table
+> near it, waiting to be addressed.
+>
+> For the first time in her life Louisa had come into one of the dwellings
+> of the Coketown Hands; for the first time in her life she was face to
+> face with anything like individuality in connection with them.  She knew
+> of their existence by hundreds and by thousands.  She knew what results
+> in work a given number of them would produce in a given space of time.
+> She knew them in crowds passing to and from their nests, like ants or
+> beetles.  But she knew from her reading infinitely more of the ways of
+> toiling insects than of these toiling men and women.
+>
+> Something to be worked so much and paid so much, and there ended;
+> something to be infallibly settled by laws of supply and demand;
+> something that blundered against those laws, and floundered into
+> difficulty; something that was a little pinched when wheat was dear, and
+> over-ate itself when wheat was cheap; something that increased at such a
+> rate of percentage, and yielded such another percentage of crime, and
+> such another percentage of pauperism; something wholesale, of which vast
+> fortunes were made; something that occasionally rose like a sea, and did
+> some harm and waste (chiefly to itself), and fell again; this she knew
+> the Coketown Hands to be.  But, she had scarcely thought more of
+> separating them into units, than of separating the sea itself into its
+> component drops.
+>
+> She stood for some moments looking round the room.  From the few chairs,
+> the few books, the common prints, and the bed, she glanced to the two
+> women, and to Stephen.
+>
+> ‘I have come to speak to you, in consequence of what passed just now.  I
+> should like to be serviceable to you, if you will let me.  Is this your
+> wife?’
+>
+> Rachael raised her eyes, and they sufficiently answered no, and dropped
+> again.
+>
+> ‘I remember,’ said Louisa, reddening at her mistake; ‘I recollect, now,
+> to have heard your domestic misfortunes spoken of, though I was not
+> attending to the particulars at the time.  It was not my meaning to ask a
+> question that would give pain to any one here.  If I should ask any other
+> question that may happen to have that result, give me credit, if you
+> please, for being in ignorance how to speak to you as I ought.’
+>
+> As Stephen had but a little while ago instinctively addressed himself to
+> her, so she now instinctively addressed herself to Rachael.  Her manner
+> was short and abrupt, yet faltering and timid.
+>
+> ‘He has told you what has passed between himself and my husband?  You
+> would be his first resource, I think.’
+>
+> ‘I have heard the end of it, young lady,’ said Rachael.
+>
+> ‘Did I understand, that, being rejected by one employer, he would
+> probably be rejected by all?  I thought he said as much?’
+>
+> ‘The chances are very small, young lady—next to nothing—for a man who
+> gets a bad name among them.’
+>
+> ‘What shall I understand that you mean by a bad name?’
+>
+> ‘The name of being troublesome.’
+>
+> ‘Then, by the prejudices of his own class, and by the prejudices of the
+> other, he is sacrificed alike?  Are the two so deeply separated in this
+> town, that there is no place whatever for an honest workman between
+> them?’
+>
+> Rachael shook her head in silence.
+>
+> ‘He fell into suspicion,’ said Louisa, ‘with his fellow-weavers,
+> because—he had made a promise not to be one of them.  I think it must
+> have been to you that he made that promise.  Might I ask you why he made
+> it?’
+>
+> Rachael burst into tears.  ‘I didn’t seek it of him, poor lad.  I prayed
+> him to avoid trouble for his own good, little thinking he’d come to it
+> through me.  But I know he’d die a hundred deaths, ere ever he’d break
+> his word.  I know that of him well.’
+>
+> Stephen had remained quietly attentive, in his usual thoughtful attitude,
+> with his hand at his chin.  He now spoke in a voice rather less steady
+> than usual.
+>
+> ‘No one, excepting myseln, can ever know what honour, an’ what love, an’
+> respect, I bear to Rachael, or wi’ what cause.  When I passed that
+> promess, I towd her true, she were th’ Angel o’ my life.  ’Twere a solemn
+> promess.  ’Tis gone fro’ me, for ever.’
+>
+> Louisa turned her head to him, and bent it with a deference that was new
+> in her.  She looked from him to Rachael, and her features softened.
+> ‘What will you do?’ she asked him.  And her voice had softened too.
+>
+> ‘Weel, ma’am,’ said Stephen, making the best of it, with a smile; ‘when I
+> ha finished off, I mun quit this part, and try another.  Fortnet or
+> misfortnet, a man can but try; there’s nowt to be done wi’out tryin’—cept
+> laying down and dying.’
+>
+> ‘How will you travel?’
+>
+> ‘Afoot, my kind ledy, afoot.’
+>
+> Louisa coloured, and a purse appeared in her hand.  The rustling of a
+> bank-note was audible, as she unfolded one and laid it on the table.
+>
+> ‘Rachael, will you tell him—for you know how, without offence—that this
+> is freely his, to help him on his way?  Will you entreat him to take it?’
+>
+> ‘I canna do that, young lady,’ she answered, turning her head aside.
+> ‘Bless you for thinking o’ the poor lad wi’ such tenderness.  But ’tis
+> for him to know his heart, and what is right according to it.’
+>
+> Louisa looked, in part incredulous, in part frightened, in part overcome
+> with quick sympathy, when this man of so much self-command, who had been
+> so plain and steady through the late interview, lost his composure in a
+> moment, and now stood with his hand before his face.  She stretched out
+> hers, as if she would have touched him; then checked herself, and
+> remained still.
+>
+> ‘Not e’en Rachael,’ said Stephen, when he stood again with his face
+> uncovered, ‘could mak sitch a kind offerin, by onny words, kinder.  T’
+> show that I’m not a man wi’out reason and gratitude, I’ll tak two pound.
+> I’ll borrow ’t for t’ pay ’t back.  ’Twill be the sweetest work as ever I
+> ha done, that puts it in my power t’ acknowledge once more my lastin
+> thankfulness for this present action.’
+>
+> She was fain to take up the note again, and to substitute the much
+> smaller sum he had named.  He was neither courtly, nor handsome, nor
+> picturesque, in any respect; and yet his manner of accepting it, and of
+> expressing his thanks without more words, had a grace in it that Lord
+> Chesterfield could not have taught his son in a century.
+
+### Waiting to be addressed:
+
+*The book's arrival with each person's inner voices made plain*
+
+Stephen carries the candle up the narrow stair and Louisa follows in her silk with Tom behind her. Rachael stands with her shawl and bonnet in her hand. Stephen sets the candle on the table and rests his doubled fist beside it.
+
+*Stephen's inner evil genius: The master's wife. In your room. She's here to finish what he started. She'll tell the landlady you're trouble so you lose the room too.*
+
+*Stephen answers in his head: Wait. Let her speak first. A man can wait.*
+
+*Rachael's inner evil genius: A lady in Stephen's room at night. The street will talk by morning. They'll say worse about you than they already do.*
+
+*Rachael answers in her head: Stand apart. Hold your bonnet. Let her see you're decent.*
+
+The library names this plainly because Stephen stands waiting to be addressed in his own room which means a lifetime of being spoken at by masters has taught him to wait for permission to speak even under his own roof.
+
+### Like ants or beetles:
+
+*The book's turning point in Louisa's mind with her inner voices made plain*
+
+Louisa has never been inside a worker's home. She knew the Hands by hundreds and thousands. She knew how much work a given number of them would produce in a given time. She knew them passing in crowds to and from their nests like ants or beetles.
+
+*Louisa's inner evil genius: Look at the room as a fact. Count it. Three chairs. A few books. Cheap prints. One bed. Average lodging for a Hand. Write it down and leave.*
+
+*Louisa answers in her head: There are three people here and one of them is crying already in her eyes. I don't know how to count that.*
+
+She looks at the few chairs and the few books and the common prints and the bed and then at the two women and at Stephen.
+
+*Louisa's inner voice: I never thought of them as one and one and one. I thought of the sea. Not the drops.*
+
+The library names this plainly because Louisa was taught to see mill workers the way people look at insects which means a whole class of people with names and loves and promises was reduced in her mind to percentages of work and crime and pauperism and that reduction is the first step toward treating people as things that can be cut off from food and shelter without anyone feeling the cut.
+
+### I should like to be serviceable to you:
+
+*The book's first words with each person's inner voices around the spoken lines*
+
+*Louisa's inner evil genius: Speak like your father. Cold and correct. Feelings are not facts.*
+
+*Louisa answers in her head: I want to help him. I don't know any words for that except the stiff ones.*
+
+**Louisa:** "I have come to speak to you in consequence of what passed just now. I should like to be serviceable to you if you will let me. Is this your wife?"
+
+*Stephen decodes in his head: Serviceable. If I will let her. She's asking permission. No master's wife ever asked a Hand's permission.*
+
+*Rachael decodes the last question: Is this your wife. She thinks I'm his wife. The whole street knows I'm not and never can be.*
+
+Rachael raises her eyes and they say no and drop again.
+
+*Louisa worries afterward: That was the wrong question. I hurt her. I don't even know how I hurt her.*
+
+### Being in ignorance how to speak to you as I ought:
+
+*The book's apology with each person's inner voices around the spoken lines*
+
+*Louisa's inner evil genius: Pretend you didn't make a mistake. Ladies never apologize to workers.*
+
+*Louisa answers in her head: I heard about his wife once and didn't listen. Say so. Say I don't know how to talk to them.*
+
+**Louisa:** Reddening. "I remember. I recollect now to have heard your domestic misfortunes spoken of though I was not attending to the particulars at the time. It was not my meaning to ask a question that would give pain to any one here. If I should ask any other question that may happen to have that result give me credit if you please for being in ignorance how to speak to you as I ought."
+
+*Rachael decodes in her head: Give me credit for being in ignorance. She's telling the room she doesn't know how. A lady admitting she doesn't know something.*
+
+*Stephen decodes in his head: She wasn't attending at the time. She's sorry she didn't listen. That's more than her husband ever said.*
+
+*Louisa worries afterward: Did that sound like an excuse? I meant it as a door.*
+
+The library names this plainly because Louisa asks for credit for her ignorance instead of pretending to know which means a person crossing into an unfamiliar life can name her clumsiness out loud and that naming can open more trust than polish ever could.
+
+### He is sacrificed alike:
+
+*The book's questions to Rachael with each person's inner voices around the spoken lines*
+
+Louisa turns to Rachael. Her manner is short and abrupt and faltering and timid all at once.
+
+*Louisa's inner evil genius: Ask her. Not him. Women talk to women. You can hide behind her.*
+
+*Louisa answers in her head: She'll know. She knows him.*
+
+**Louisa:** "He has told you what has passed between himself and my husband? You would be his first resource I think."
+
+**Rachael:** "I have heard the end of it young lady."
+
+**Louisa:** "Did I understand that being rejected by one employer he would probably be rejected by all?"
+
+**Rachael:** "The chances are very small young lady. Next to nothing. For a man who gets a bad name among them."
+
+**Louisa:** "What shall I understand that you mean by a bad name?"
+
+**Rachael:** "The name of being troublesome."
+
+*Louisa decodes in her head: Troublesome. My husband fired him for speaking and now every mill in the town will shut its gate on him. And the weavers won't speak to him either.*
+
+**Louisa:** "Then by the prejudices of his own class and by the prejudices of the other he is sacrificed alike?"
+
+Rachael shakes her head in silence.
+
+*Rachael worries afterward: Should I have said more? I'm afraid if I say more I'll weep.*
+
+The library names this plainly because a man with a bad name among the mill owners has next to no chance of work in any mill in Coketown which means a word passed between owners over dinner can push a worker out onto the road with no wages and no roof and no way to eat. The library also names plainly that the weavers shunned Stephen for keeping his promise which means Stephen lost his connection on both sides at once.
+
+### She were th' Angel o' my life:
+
+*The book's promise with each person's inner voices around the spoken lines*
+
+*Louisa's inner evil genius: Ask why he made the promise. You need the facts.*
+
+*Louisa answers in her head: Ask gently. It's hers. The promise is hers.*
+
+**Louisa:** "He fell into suspicion with his fellow-weavers because he had made a promise not to be one of them. I think it must have been to you that he made that promise. Might I ask you why he made it?"
+
+Rachael bursts into tears.
+
+**Rachael:** "I didn't seek it of him poor lad. I prayed him to avoid trouble for his own good little thinking he'd come to it through me. But I know he'd die a hundred deaths ere ever he'd break his word."
+
+*Stephen's inner evil genius: Stay quiet. Don't let the lady see how much she is to you. They'll use it.*
+
+*Stephen answers in his head: She's crying because she thinks she ruined me. Tell them both the truth.*
+
+**Stephen:** In a voice less steady than usual. "No one excepting myseln can ever know what honour an' what love an' respect I bear to Rachael or wi' what cause. When I passed that promess I towd her true she were th' Angel o' my life. 'Twere a solemn promess. 'Tis gone fro' me for ever."
+
+*Rachael decodes in her head: Th' Angel o' his life. He said it in front of a lady. He's not ashamed of me.*
+
+*Stephen worries afterward: Did I shame her saying it before strangers? She's a good woman and she can't be my wife.*
+
+The library names this plainly because Stephen speaks his love for Rachael aloud in front of a rich stranger which means a man with almost nothing left can hold the one connection he has with open pride and that open pride is a kind of unmasking few people risk.
+
+### What will you do:
+
+*The book's softening with each person's inner voices around the spoken lines*
+
+Louisa turns her head to Stephen and bends it with a deference that is new in her. Her face softens and her voice softens too.
+
+*Louisa's inner evil genius: Calculate his prospects. Distance to the next town. Wages in other districts.*
+
+*Louisa answers in her head: Ask him. Ask him like a person.*
+
+**Louisa:** "What will you do?"
+
+*Stephen decodes in his head: What will you do. She's asking me. Not telling me. Not my master telling me what I'm to do.*
+
+**Stephen:** Making the best of it with a smile. "Weel ma'am when I ha finished off I mun quit this part and try another. Fortnet or misfortnet a man can but try. There's nowt to be done wi'out tryin' 'cept laying down and dying."
+
+*Louisa decodes in her head: Laying down and dying. He said it with a smile. He means it as the other choice.*
+
+*Stephen worries afterward: Did I frighten her with the dying? I meant a man must keep going.*
+
+The library names this plainly because Stephen names lying down and dying as the one alternative to walking away in search of work which means a man fired and blacklisted faces a plain choice between the road and death and his smile while saying so is a mask over that terror.
+
+### Afoot my kind ledy afoot:
+
+*The book's question about the journey with each person's inner voices around the spoken lines*
+
+**Louisa:** "How will you travel?"
+
+*Stephen's inner evil genius: Tell her the coach. Save your pride.*
+
+*Stephen answers in his head: She asked plainly. Answer plainly. And call her kind. She is.*
+
+**Stephen:** "Afoot my kind ledy afoot."
+
+*Louisa decodes in her head: Afoot. Miles and miles on foot with a stooped back. And he called me kind. Nobody calls me kind. They call me cold.*
+
+*Stephen worries afterward: Did kind sound like I'm begging?*
+
+### Will you entreat him to take it:
+
+*The book's offer with each person's inner voices around the spoken lines*
+
+Louisa colours and a purse appears in her hand. A banknote rustles as she unfolds it and lays it on the table.
+
+*Louisa's inner evil genius: Hand it to him directly. It's a fact. Money solves the problem.*
+
+*Louisa answers in her head: He'll be ashamed to take it from me. Ask her. She'll know the right words.*
+
+**Louisa:** "Rachael will you tell him for you know how without offence that this is freely his to help him on his way? Will you entreat him to take it?"
+
+*Rachael decodes in her head: Without offence. She knows it might hurt him. She's asking me to carry it so it won't.*
+
+### 'Tis for him to know his heart:
+
+*The book's refusal to persuade with each person's inner voices around the spoken lines*
+
+*Rachael's inner evil genius: Tell him to take it. He'll be on the road with nothing. Think of him with no bread.*
+
+*Rachael answers in her head: It's his to choose. If I push him he'll take it for my sake and hate himself for it.*
+
+**Rachael:** Turning her head aside. "I canna do that young lady. Bless you for thinking o' the poor lad wi' such tenderness. But 'tis for him to know his heart and what is right according to it."
+
+*Louisa decodes in her head: For him to know his heart. She won't decide for him. She's protecting something in him I can't see.*
+
+*Rachael worries afterward: What if he refuses and walks out of town hungry because of my no?*
+
+The library names this plainly because Rachael refuses to push Stephen toward the money even though he is about to walk the roads with nothing which means a person who loves someone can protect his dignity by leaving the choice in his own hands.
+
+### I'll tak two pound:
+
+*The book's acceptance with each person's inner voices around the spoken lines*
+
+Stephen has stood steady through the whole interview with the master and through this one. Now he loses his composure in a moment and stands with his hand before his face.
+
+*Louisa's inner evil genius: Look away. A man crying in front of you. Leave.*
+
+*Louisa answers in her head: Touch his arm. No. I don't have the right. Stay where you are.*
+
+She stretches out her hand as if she would touch him and then checks herself and keeps her hand at her side.
+
+*Stephen's inner evil genius: Take nowt. You're not a beggar. The master fired you and now his wife pays you off. Take it and you're bought.*
+
+*Stephen answers in his head: She's not paying me off. She's crying inside. Take some. Take it as a loan. Give her the joy of helping and keep my pride whole.*
+
+**Stephen:** Uncovering his face. "Not e'en Rachael could mak sitch a kind offerin by onny words kinder. T' show that I'm not a man wi'out reason and gratitude I'll tak two pound. I'll borrow 't for t' pay 't back. 'Twill be the sweetest work as ever I ha done that puts it in my power t' acknowledge once more my lastin thankfulness for this present action."
+
+*Louisa decodes in her head: Two pounds. Not the whole note. He's taking a part so I can give and he can repay. He's turned my charity into a bond between two people.*
+
+*Stephen worries afterward: Did she understand? I didn't take the whole note because I wanted to pay her back. I wanted there to be a reason to see her face again someday and say thank you.*
+
+The library names this plainly because Stephen takes two pounds as a loan instead of the whole note as a gift which means a person in need can shape an offer of help into something that keeps both people equal and the borrowing turns into a promise of future connection.
+
+### A grace in it:
+
+*The book's narrator with each person's inner voices made plain*
+
+Louisa takes up the note and puts down two gold coins instead. The narrator says Stephen was neither courtly nor handsome nor picturesque and yet his way of accepting and thanking had a grace in it that a famous teacher of manners could not have taught his own son in a century.
+
+*Louisa's inner voice: I walked up here to help a Hand. I'm leaving having been taught manners by one.*
+
+*Tom's inner evil genius: Your sister's soft. Good. The weaver trusts her now. He'll trust you. He'll wait outside the bank if you ask him to.*
+
+Tom has been sitting on the bed swinging his leg and sucking his walking stick. He gets up quickly.
+
+The library names this plainly because the book shows Tom in the next lines drawing Stephen onto the stairs and telling him to loiter outside the bank for several nights which is the first step in Tom's plan to make Stephen look guilty of a robbery Tom himself commits which means the warmest moment in Stephen's life in Coketown happens in the same room as the coldest betrayal and the betrayer used the warmth as cover.
+
+### The old woman in the corner:
+
+*An invented scene inside the book's room where Mrs. Pegler hidden in her corner watches the whole visit with her inner voices made plain*
+
+Mrs. Pegler is an old woman who visits Coketown once a year to look at Bounderby's house from the street. She begged to be hidden when she heard the name Bounderby on the stair.
+
+*Mrs. Pegler's inner evil genius: Keep your face to the wall. If the lady sees you she'll tell him. He'll know you were here.*
+
+*Mrs. Pegler answers in her head: That's his wife. Kinder than I dared hope. She gave the weaver gold.*
+
+After the visit Rachael brings the old woman a cup of tea.
+
+**Mrs. Pegler:** "She seemed a kind young lady. Is she happy do you think?"
+
+*Rachael decodes in her head: Is she happy. Why does a stranger care whether the master's wife is happy?*
+
+**Rachael:** "I don't know. She looked as though nobody had ever asked her."
+
+*Mrs. Pegler worries afterward: I asked too much. Rachael will wonder.*
+
+### A rehearsal on the narrow stair:
+
+*An invented rehearsal of Louisa's first moment in the room*
+
+Louisa stands in the doorway with the candle light on the few chairs and the bed.
+
+*Louisa's inner evil genius: Ask if this is his wife. Get the facts in order.*
+
+*Louisa answers in her head: Ask their names. I don't know her name.*
+
+In this invented rehearsal she says something different.
+
+**Louisa:** "I'm Louisa. I was in the room when my husband dismissed you and I couldn't stay silent all the way home. May I sit? And may I know your name?"
+
+*Rachael decodes in her head: May I know your name. A lady asking a weaver woman her name.*
+
+**Rachael:** "Rachael."
+
+**Louisa:** "Rachael. Tell me what Stephen will need on the road. I don't know anything about roads."
+
+*Stephen worries afterward: She's asking Rachael like a friend. If the street sees this they'll call it a scandal. Let them.*
+
+The rehearsal ends with three people sitting on two chairs and the edge of a bed in a narrow room with a candle between them while a rich woman writes on a scrap of paper the things a weaver will need to walk forty miles: boots mended and bread and a letter of character and the name of a lodging house that does not turn away Hands.
+
+### The gentlemen's club in Coketown:
+
+*An invented conversation at a club where a mill owner sneers at the visit and a speaker answers over three turns with each person's inner voices around the spoken lines*
+
+**The evil genius:** A mill owner by the fire with a glass in his hand. "I hear Bounderby's wife went up into a Hand's room at night with a purse. Ridiculous. Give them a sovereign and they'll want turtle soup and venison with a gold spoon. That weaver's a troublemaker. Let him tramp till he learns his place. A few weeks on the road will settle him."
+
+*The evil genius's inner evil genius: What if somebody asks how you'd fare on the road? You've never walked further than your carriage.*
+
+*The evil genius answers in his head: Laugh. Nobody questions a man who laughs.*
+
+*The speaker's inner evil genius: You keep the club's accounts. He could have you dismissed tomorrow.*
+
+*The speaker answers in her head: Words. Calm words.*
+
+**The speaker:** A housekeeper setting down a tray. "Let him tramp till he learns his place means you're picturing a man with no wages walking miles with no bed so he'll fear speaking his mind. A few weeks on the road will settle him means hunger and cold until he obeys. Two pounds is what Mrs. Bounderby gave and he insisted on borrowing it."
+
+*The evil genius decodes in his head: Borrowing. A Hand who borrows. Change ground.*
+
+**The evil genius:** Second tactic. "It isn't kindness. It's sentiment. She'll ruin discipline in every mill. The Hands will think the masters' wives are soft touches."
+
+**The speaker:** "She asked his name and asked what he would do and he answered her. If a mill owner's wife learning a weaver's name ruins discipline then discipline was built on never knowing each other. The owners in this club could each give one man work instead of all of you shutting the gate on him."
+
+*The evil genius decodes in his head: Give one man work. In my mill? He spoke against Bounderby.*
+
+**The evil genius:** Third tactic and lower. "If I hire him the others will call me a traitor at the next dinner. I can't afford that."
+
+**The speaker:** "Then you're afraid of a bad name too just like he is. So you know how it feels. You could hire him quietly as a night watchman at the warehouse where no owner dines. Or you could write him a character letter so a mill in another town takes him. A letter costs you a sheet of paper."
+
+*The evil genius worries afterward: She's right that I'm afraid. How did she see it?*
+
+**The evil genius:** After a long pause. "My father was a Hand. He was turned off for coughing at the loom. I was nine. I swore nobody would see where I started."
+
+**The speaker:** "A boy of nine watching his father turned off for coughing must have been so frightened and so alone and I'm sorry. You know better than anyone in this room what Stephen is walking into. You own a mill and a warehouse and a pen and any one of them could keep a man off the road this winter."
+
+*The speaker worries afterward: Did I say too much about his father? He gave me something precious. Let it rest.*
+
+### Margaret Hale on the stair:
+
+*An invented crossover where Margaret Hale from North and South meets Louisa on the narrow stair*
+
+Margaret Hale is a young woman from another novel in this library who moved from a quiet country parish to a smoky mill town and visited the home of a weaver named Nicholas Higgins and his dying daughter Bessy and learned to call the mill workers by their names.
+
+*Louisa's inner evil genius: Another lady. She'll judge you for being here. Or for being so late.*
+
+*Louisa answers in her head: Her shawl is wet from the rain. She's been visiting someone too.*
+
+**Margaret:** "You've been with the weaver who was turned off? I heard in the street."
+
+**Louisa:** "I gave him money. He took two pounds and no more. I don't understand why."
+
+*Margaret's inner evil genius: Tell her she did it wrong. Tell her money insults them.*
+
+*Margaret answers in her head: She didn't do it wrong. She did something no one taught her.*
+
+**Margaret:** "When I first visited the Higgins house I thought I was bringing help. Bessy taught me she wanted someone to talk to about heaven and her father wanted someone to argue with. Two pounds borrowed is a man saying I want to see you again as an equal."
+
+*Louisa decodes in her head: To see me again. As an equal.*
+
+*Margaret worries afterward: Did I sound like I know more than she does? I was just as lost my first time.*
+
+### The same room on a phone screen:
+
+The room has a modern twin in a regional manager who has spent years looking at warehouse pickers as rows in a productivity dashboard and who watched a picker get fired on a video call for questioning a quota and who drives to his apartment on a Saturday because she can't stop thinking about his face.
+
+*An invented exchange at his apartment door*
+
+*Her inner evil genius: Say it's company policy. Say you're just checking.*
+
+*She answers in her head: Tell him I don't know how to do this.*
+
+**She says:** "I'm sorry to show up. I don't know the right way to say this. I saw what happened on the call and I don't think you deserved it. I brought a gift card for groceries."
+
+*He decodes in his head: She doesn't know the right way. A manager admitting she doesn't know.*
+
+*His inner evil genius: Take nothing from them. They fired you.*
+
+**He says:** "I'll take fifty and I'll pay it back when I find work. And can you write me a reference?"
+
+*She decodes in her head: Pay it back. A reference. He wants something he can stand on.*
+
+*She worries afterward: Will HR fire me for the reference? Then I'll write it anyway.*
+
+### What the visit cost:
+
+Louisa masked her compassion behind stiff phrases like I should like to be serviceable to you and masked her confusion behind a request for credit for her ignorance and Stephen masked his fear of the road behind a smile and the words a man can but try and masked his pride and his gratitude together inside the words I'll tak two pound. Rachael refused to mask Stephen's choice for him. The novel shows where the visit leads because Tom uses the trust built that night to make Stephen look like a bank robber and Stephen falls into an abandoned mine shaft on his way back to clear his name and dies after being pulled out while Louisa's whole frozen upbringing cracks open and she flees her husband. The flourishing game in this room runs like this: Stephen is losing food and shelter through a blacklist and has lost connection with the weavers while Bounderby and every owner who shuts the gate are the opponents and the first pro-human move is Louisa climbing the stairs and the second is Louisa asking what he will do and the third is Stephen turning a gift into a loan so the bond can last. The library names plainly that a fired man's survival hung on two pounds and a stranger's conscience which means the town's owners built a world where a single word over dinner could send a man to the road. The pro-human answer is a rich woman who learns a weaver's name and a weaver who teaches her how to give without shaming.
+
+### Two pounds on a deal table:
+
+Long after that night the room above the street in Coketown has another tenant. I picture a plain deal table with a candle burned down to a stub and two gold coins sitting beside a folded banknote that nobody took and a stooped man's cap on the chair and a woman's bonnet on the bed and the smoke of the mills drifting past a small window into the dark.
+
+Source: Hard Times by Charles Dickens (1854) book 2 chapter 6 from Project Gutenberg ebook 786 at https://www.gutenberg.org/ebooks/786 with a local copy in [the source texts folder](../source-texts/hard-times.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hard-times-show-me-the-law-to-help-me.md
 
 # Show me the law to help me
@@ -80594,6 +81223,548 @@ If you're the one kept away from someone you love by another person's choice, li
 ## Source:
 
 Frances Hodgson Burnett, *Little Lord Fauntleroy*, chapters 2 and 5. Project Gutenberg ebook 479. The full text is in [source-texts/little-lord-fauntleroy.txt](../source-texts/little-lord-fauntleroy.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-lord-fauntleroy-im-very-glad-to-see-you.md
+
+# I'm very glad to see you
+
+**Emotional energy:** Bright and disarming with a cold old ache underneath because a fierce old earl whose whole family hates him waits in a huge dim library to inspect the grandson he expects to despise and the little boy walks straight up with a giant dog beside him and shakes his hand and says he is very glad to see him and thanks him for kindnesses the earl never meant as kindness and the earl sits speechless while the dog lays its head on the boy's knee.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to faith in people restored which means the moment a person who has given up on people meets someone whose plain warmth cracks the belief while each inner voice weighs whether the warmth can be trusted. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Cedric's open heart and the Earl's buried longing and names plainly that the Earl has cut his grandson off from his mother by refusing to let her live in the castle and spent his life quarreling with his relatives and turning them out of his house.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Frances Hodgson Burnett's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with little-lord-fauntleroy.
+
+1. [The passage](#the-passage)
+2. [Dougal come back sir](#dougal-come-back-sir)
+3. [No more fear than there was unkindness](#no-more-fear-than-there-was-unkindness)
+4. [His deep fierce eyes](#his-deep-fierce-eyes)
+5. [Are you the Earl](#are-you-the-earl)
+6. [I'm very glad to see you](#im-very-glad-to-see-you-1)
+7. [Glad to see me are you](#glad-to-see-me-are-you)
+8. [I used to lie in my berth in the ship and wonder](#i-used-to-lie-in-my-berth-in-the-ship-and-wonder)
+9. [You are disappointed I suppose](#you-are-disappointed-i-suppose)
+10. [They all hated him cordially](#they-all-hated-him-cordially)
+11. [Any boy would love his grandfather](#any-boy-would-love-his-grandfather)
+12. [I have been kind to you have I](#i-have-been-kind-to-you-have-i)
+13. [Bridget and the apple-woman and Dick](#bridget-and-the-apple-woman-and-dick)
+14. [That made it all right](#that-made-it-all-right)
+15. [One of the things you did for yourself](#one-of-the-things-you-did-for-yourself)
+16. [The library after midnight](#the-library-after-midnight)
+17. [A rehearsal in the great chair](#a-rehearsal-in-the-great-chair)
+18. [The tap room of the Dorincourt Arms](#the-tap-room-of-the-dorincourt-arms)
+19. [An old man from the Alps in the library](#an-old-man-from-the-alps-in-the-library)
+20. [The same library on a phone screen](#the-same-library-on-a-phone-screen)
+21. [What the meeting cost](#what-the-meeting-cost)
+22. [A dog's head on a velvet knee](#a-dogs-head-on-a-velvet-knee)
+
+---
+
+## The passage:
+
+**Frances Hodgson Burnett · *Little Lord Fauntleroy* · Chapter V · The library at Dorincourt Castle in England**
+
+Cedric Errol is a curly-haired boy of seven who lived with his widowed mother in a small house on a side street in New York. His friends there were a grocer named Mr. Hobbs and a bootblack named Dick and an apple-woman on the corner. Cedric's father was the youngest son of the Earl of Dorincourt and the Earl disowned him for marrying an American woman and never forgave him. After Cedric's father and both of his uncles died Cedric became the heir to the earldom and the Earl sent his lawyer Mr. Havisham to bring the boy to England. The Earl is a proud and gouty old man with a ferocious temper whom nearly everyone fears. He has refused to let Cedric's mother live in the castle and has put her in a cottage near the gates so the boy will be parted from her. Before the voyage Mr. Havisham gave Cedric money on the Earl's orders to spend as he liked and Cedric gave it away to friends in trouble. The Earl expects a vulgar little American and plans to make the boy proud and cold like himself. Now Cedric has walked into the great dim library for the first time with an enormous mastiff named Dougal rising from beside the Earl's chair.
+
+[Read lines 2082–2192 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-lord-fauntleroy.txt#L2082-L2192) · [Project Gutenberg 479](https://www.gutenberg.org/ebooks/479)
+
+> Then the person in the chair spoke. “Dougal,” he called, “come back,
+> sir.”
+>
+> But there was no more fear in little Lord Fauntleroy's heart than there
+> was unkindness--he had been a brave little fellow all his life. He put
+> his hand on the big dog's collar in the most natural way in the world,
+> and they strayed forward together, Dougal sniffing as he went.
+>
+> And then the Earl looked up. What Cedric saw was a large old man with
+> shaggy white hair and eyebrows, and a nose like an eagle's beak between
+> his deep, fierce eyes. What the Earl saw was a graceful, childish figure
+> in a black velvet suit, with a lace collar, and with love-locks waving
+> about the handsome, manly little face, whose eyes met his with a look of
+> innocent good-fellowship. If the Castle was like the palace in a fairy
+> story, it must be owned that little Lord Fauntleroy was himself rather
+> like a small copy of the fairy prince, though he was not at all aware
+> of the fact, and perhaps was rather a sturdy young model of a fairy.
+> But there was a sudden glow of triumph and exultation in the fiery old
+> Earl's heart as he saw what a strong, beautiful boy this grandson was,
+> and how unhesitatingly he looked up as he stood with his hand on the big
+> dog's neck. It pleased the grim old nobleman that the child should show
+> no shyness or fear, either of the dog or of himself.
+>
+> Cedric looked at him just as he had looked at the woman at the lodge and
+> at the housekeeper, and came quite close to him.
+>
+> “Are you the Earl?” he said. “I'm your grandson, you know, that Mr.
+> Havisham brought. I'm Lord Fauntleroy.”
+>
+> He held out his hand because he thought it must be the polite and proper
+> thing to do even with earls. “I hope you are very well,” he continued,
+> with the utmost friendliness. “I'm very glad to see you.”
+>
+> The Earl shook hands with him, with a curious gleam in his eyes; just at
+> first, he was so astonished that he scarcely knew what to say. He stared
+> at the picturesque little apparition from under his shaggy brows, and
+> took it all in from head to foot.
+>
+> “Glad to see me, are you?” he said.
+>
+> “Yes,” answered Lord Fauntleroy, “very.”
+>
+> There was a chair near him, and he sat down on it; it was a high-backed,
+> rather tall chair, and his feet did not touch the floor when he had
+> settled himself in it, but he seemed to be quite comfortable as he sat
+> there, and regarded his august relative intently but modestly.
+>
+> “I've kept wondering what you would look like,” he remarked. “I used to
+> lie in my berth in the ship and wonder if you would be anything like my
+> father.”
+>
+> “Am I?” asked the Earl.
+>
+> “Well,” Cedric replied, “I was very young when he died, and I may not
+> remember exactly how he looked, but I don't think you are like him.”
+>
+> “You are disappointed, I suppose?” suggested his grandfather.
+>
+> “Oh, no,” responded Cedric politely. “Of course you would like any one
+> to look like your father; but of course you would enjoy the way your
+> grandfather looked, even if he wasn't like your father. You know how it
+> is yourself about admiring your relations.”
+>
+> The Earl leaned back in his chair and stared. He could not be said to
+> know how it was about admiring his relations. He had employed most of
+> his noble leisure in quarreling violently with them, in turning them out
+> of his house, and applying abusive epithets to them; and they all hated
+> him cordially.
+>
+> “Any boy would love his grandfather,” continued Lord Fauntleroy,
+> “especially one that had been as kind to him as you have been.”
+>
+> Another queer gleam came into the old nobleman's eyes.
+>
+> “Oh!” he said, “I have been kind to you, have I?”
+>
+> “Yes,” answered Lord Fauntleroy brightly; “I'm ever so much obliged to
+> you about Bridget, and the apple-woman, and Dick.”
+>
+> “Bridget!” exclaimed the Earl. “Dick! The apple-woman!”
+>
+> “Yes!” explained Cedric; “the ones you gave me all that money for--the
+> money you told Mr. Havisham to give me if I wanted it.”
+>
+> “Ha!” ejaculated his lordship. “That's it, is it? The money you were
+> to spend as you liked. What did you buy with it? I should like to hear
+> something about that.”
+>
+> He drew his shaggy eyebrows together and looked at the child sharply. He
+> was secretly curious to know in what way the lad had indulged himself.
+>
+> “Oh!” said Lord Fauntleroy, “perhaps you didn't know about Dick and the
+> apple-woman and Bridget. I forgot you lived such a long way off from
+> them. They were particular friends of mine. And you see Michael had the
+> fever----”
+>
+> “Who's Michael?” asked the Earl.
+>
+> “Michael is Bridget's husband, and they were in great trouble. When a
+> man is sick and can't work and has twelve children, you know how it is.
+> And Michael has always been a sober man. And Bridget used to come to our
+> house and cry. And the evening Mr. Havisham was there, she was in the
+> kitchen crying, because they had almost nothing to eat and couldn't pay
+> the rent; and I went in to see her, and Mr. Havisham sent for me and he
+> said you had given him some money for me. And I ran as fast as I could
+> into the kitchen and gave it to Bridget; and that made it all right; and
+> Bridget could scarcely believe her eyes. That's why I'm so obliged to
+> you.”
+>
+> “Oh!” said the Earl in his deep voice, “that was one of the things you
+> did for yourself, was it? What else?”
+
+### Dougal come back sir:
+
+*The book's first words with each person's inner voices around the spoken line*
+
+The huge dog marches toward the boy with a heavy step.
+
+*The Earl's inner evil genius: Let the dog frighten him. A boy who cries at a dog isn't worth the name. Watch him run behind the lawyer.*
+
+*The Earl answers in his head: Call the dog. No. Wait. Call it.*
+
+**The Earl:** "Dougal. Come back sir."
+
+*Cedric decodes in his head: Come back sir. The voice called the dog sir. He must like the dog very much.*
+
+*The Earl worries afterward: Why did I call him off? I wanted to see the boy run.*
+
+The library names this plainly because the Earl calls the dog back while his evil genius wants the boy frightened which means a man who has spent years making people afraid can feel an older protective instinct stir before his pride decides anything.
+
+### No more fear than there was unkindness:
+
+*The book's dog and boy with Cedric's inner voices made plain*
+
+Cedric has no more fear in his heart than he has unkindness. He puts his hand on the big dog's collar in the most natural way in the world and they walk forward together with Dougal sniffing as he goes.
+
+*Cedric's inner evil genius: It's the biggest dog you've ever seen. Its head is as high as your chest. Run.*
+
+*Cedric answers in his head: It's sniffing me. Dogs sniff people they want to know. Hold its collar like a friend.*
+
+The library names this plainly because Cedric walks into a dim room full of strangers with no fear and no unkindness which means a person who has been loved steadily all his life can carry that love into the coldest room and treat every creature there as a possible friend.
+
+### His deep fierce eyes:
+
+*The book's two pictures with each person's inner voices made plain*
+
+The Earl looks up. Cedric sees a large old man with shaggy white hair and eyebrows and a nose like an eagle's beak between his deep fierce eyes. The Earl sees a graceful little figure in black velvet with a lace collar and love-locks and eyes that meet his with a look of innocent good-fellowship.
+
+*Cedric's inner voice: Big eyebrows like a bush. An eagle nose. He looks fierce. He must be tired from his foot.*
+
+*The Earl's inner evil genius: Find the flaw. The American vulgarity. The coward. The whiner.*
+
+*The Earl answers in his head: There's none. He's strong. He's beautiful. He's not afraid of me. Something hot rises in my chest. Triumph. That's all it is. Triumph.*
+
+The library names this plainly because the Earl calls the warmth in his chest triumph and exultation which means a man who has hated for decades may have no words but pride and triumph for a feeling that might be joy and love at finding his own grandson strong and fearless.
+
+### Are you the Earl:
+
+*The book's greeting with each person's inner voices around the spoken lines*
+
+Cedric looks at the Earl just as he looked at the woman at the lodge gate and at the housekeeper and walks quite close.
+
+*Cedric's inner evil genius: He's an earl. You should bow. You should wait for him to speak.*
+
+*Cedric answers in his head: He's my grandfather. Tell him who I am.*
+
+**Cedric:** "Are you the Earl? I'm your grandson you know that Mr. Havisham brought. I'm Lord Fauntleroy."
+
+*The Earl decodes in his head: Your grandson you know. He's telling me as if I might not know. As if I might be glad to know.*
+
+*Cedric worries afterward: Was that the proper way to say it? Mr. Havisham didn't tell me what to say.*
+
+### I'm very glad to see you:
+
+*The book's handshake with each person's inner voices around the spoken lines*
+
+Cedric holds out his hand because he thinks shaking hands must be the polite and proper thing to do even with earls.
+
+*Cedric's inner evil genius: He might not take your hand. Earls might not shake hands with boys.*
+
+*Cedric answers in his head: Hold it out anyway. Say I'm glad. I am glad.*
+
+**Cedric:** With the utmost friendliness. "I hope you are very well. I'm very glad to see you."
+
+*The Earl's inner evil genius: Glad. Nobody in England has been glad to see you in twenty years. He's been coached. Havisham coached him.*
+
+*The Earl answers in his head: Havisham couldn't coach that face.*
+
+The Earl shakes his hand with a curious gleam in his eyes. At first he is so astonished that he scarcely knows what to say.
+
+*Cedric worries afterward: He's not saying anything. Did I say it wrong?*
+
+The library names this plainly because Cedric says he is very glad to see a man whom nearly everyone fears and dislikes which means a sincere welcome offered without any knowledge of a person's reputation can reach the part of that person that the reputation has buried.
+
+### Glad to see me are you:
+
+*The book's test with each person's inner voices around the spoken lines*
+
+*The Earl's inner evil genius: Make him repeat it. People lie once. Make him lie twice and watch his eyes.*
+
+*The Earl answers in his head: Ask. I want to hear it again.*
+
+**The Earl:** "Glad to see me are you?"
+
+*Cedric decodes in his head: He's asking if I'm really glad. Maybe nobody is glad to see him because of his foot. Gout hurts.*
+
+**Cedric:** "Yes. Very."
+
+*The Earl decodes in his head: Very. No flinch. No glance at Havisham. Very.*
+
+*Cedric worries afterward: Should I have said more? Very is all I had.*
+
+The library names this plainly because the Earl asks the boy to repeat his gladness which means a person long without welcome can test a welcome by asking for it twice and the plain second yes can land deeper than the first.
+
+### I used to lie in my berth in the ship and wonder:
+
+*The book's chair and the confession with each person's inner voices around the spoken lines*
+
+Cedric sits down in a tall chair near the Earl. His feet do not touch the floor. He looks at his grandfather intently but modestly.
+
+*Cedric's inner evil genius: Don't tell him you wondered. He'll think you're silly.*
+
+*Cedric answers in his head: Tell him. He should know I thought about him on the ship.*
+
+**Cedric:** "I've kept wondering what you would look like. I used to lie in my berth in the ship and wonder if you would be anything like my father."
+
+*The Earl decodes in his head: Like my father. Like Cedric. The son I threw out. The son I never answered.*
+
+**The Earl:** "Am I?"
+
+*Cedric worries afterward: Did mentioning Father make him sad? His face went strange.*
+
+The library names this plainly because Cedric spent the voyage wondering whether his grandfather would look like his dead father which means a boy who lost his father carried that loss across an ocean hoping to find a piece of him in an old man who had cut that father off.
+
+### You are disappointed I suppose:
+
+*The book's question about likeness with each person's inner voices around the spoken lines*
+
+**Cedric:** "Well I was very young when he died and I may not remember exactly how he looked but I don't think you are like him."
+
+*The Earl's inner evil genius: There it is. Disappointment. Make him say it. Everyone ends up disappointed in you. Better to hear it now.*
+
+*The Earl answers in his head: Ask. Get it over with.*
+
+**The Earl:** "You are disappointed I suppose?"
+
+*Cedric decodes in his head: He thinks I'm disappointed. He thinks I wanted him to be someone else.*
+
+**Cedric:** Politely. "Oh no. Of course you would like any one to look like your father. But of course you would enjoy the way your grandfather looked even if he wasn't like your father. You know how it is yourself about admiring your relations."
+
+*The Earl decodes in his head: You know how it is about admiring your relations. I don't. I have never admired a relation in my life.*
+
+*Cedric worries afterward: Was that too much talking? Dearest says I talk a lot.*
+
+The library names this plainly because the Earl braces for disappointment and Cedric answers that he enjoys his grandfather as he is which means a person expecting to be found wanting can be met with simple acceptance and the acceptance can leave him with nothing to fight.
+
+### They all hated him cordially:
+
+*The book's narrator with the Earl's inner voices made plain*
+
+The Earl leans back in his chair and stares. The narrator explains that he could not be said to know how it was about admiring his relations because he had spent most of his leisure quarreling violently with them and turning them out of his house and calling them abusive names and they all hated him cordially.
+
+*The Earl's inner evil genius: They deserved it. Every one of them. Weak sons. Grasping cousins. You were right to throw them out.*
+
+*The Earl answers in his head: Then why is this boy in front of me the first relation in years who wanted to see me?*
+
+The library names this plainly because the Earl turned his relatives out of his house and called them abusive names for decades which means he lived surrounded by people he had driven into hatred and his loneliness in that huge castle was built by his own temper while the hurt underneath the temper went unnamed.
+
+### Any boy would love his grandfather:
+
+*The book's declaration with each person's inner voices around the spoken lines*
+
+*Cedric's inner evil genius: He's quiet. Maybe he doesn't want you to love him. Be careful.*
+
+*Cedric answers in his head: Tell him. Any boy would. And he was kind to me.*
+
+**Cedric:** "Any boy would love his grandfather especially one that had been as kind to him as you have been."
+
+*The Earl decodes in his head: Love. Kind. He thinks I've been kind. What did I do? Nothing. I sent money to buy him.*
+
+Another queer gleam shows in the old nobleman's eyes.
+
+*Cedric worries afterward: He's looking at me oddly again. Maybe earls don't say love.*
+
+The library names this plainly because Cedric offers love to the Earl on the evidence of a kindness the Earl never intended which means a boy's generous reading of an adult's actions can hand the adult a better version of himself and the adult then has to decide whether to grow into that version or crush it.
+
+### I have been kind to you have I:
+
+*The book's puzzled answer with each person's inner voices around the spoken lines*
+
+*The Earl's inner evil genius: Correct him. Tell him the money was to make him your creature. Tell him kindness had nothing to do with it.*
+
+*The Earl answers in his head: I want to hear what he thinks I did.*
+
+**The Earl:** "Oh! I have been kind to you have I?"
+
+**Cedric:** Brightly. "Yes. I'm ever so much obliged to you about Bridget and the apple-woman and Dick."
+
+*The Earl decodes in his head: Bridget. Dick. The apple-woman. Who are these people? What has he done with my money?*
+
+### Bridget and the apple-woman and Dick:
+
+*The book's account with each person's inner voices around the spoken lines*
+
+**The Earl:** "Bridget! Dick! The apple-woman!"
+
+**Cedric:** "Yes! The ones you gave me all that money for. The money you told Mr. Havisham to give me if I wanted it."
+
+*The Earl's inner evil genius: He wasted it. Some low hangers-on. Find out how vulgar he is.*
+
+*The Earl answers in his head: Ask what he bought. I'm curious.*
+
+**The Earl:** "Ha! That's it is it? The money you were to spend as you liked. What did you buy with it? I should like to hear something about that."
+
+He draws his shaggy eyebrows together and looks at the boy sharply. He is secretly curious to know how the boy indulged himself.
+
+*Cedric decodes in his head: He wants to hear about my friends. He's interested.*
+
+### That made it all right:
+
+*The book's story of Bridget with each person's inner voices around the spoken lines*
+
+**Cedric:** "Oh! Perhaps you didn't know about Dick and the apple-woman and Bridget. I forgot you lived such a long way off from them. They were particular friends of mine. And you see Michael had the fever."
+
+**The Earl:** "Who's Michael?"
+
+**Cedric:** "Michael is Bridget's husband and they were in great trouble. When a man is sick and can't work and has twelve children you know how it is. And Michael has always been a sober man. And Bridget used to come to our house and cry. And the evening Mr. Havisham was there she was in the kitchen crying because they had almost nothing to eat and couldn't pay the rent. And I went in to see her and Mr. Havisham sent for me and he said you had given him some money for me. And I ran as fast as I could into the kitchen and gave it to Bridget. And that made it all right. And Bridget could scarcely believe her eyes. That's why I'm so obliged to you."
+
+*The Earl decodes in his head: Almost nothing to eat. Couldn't pay the rent. He ran to the kitchen with my money. He gave away the bribe before he'd even seen the castle.*
+
+*Cedric worries afterward: Did I spend it wrong? He said I could spend it as I liked.*
+
+The library names this plainly because Bridget's family had almost nothing to eat and could not pay the rent while Michael lay sick with fever which means a family of fourteen was one missed payment from being put out on the street by a landlord and Cedric's few dollars stood between them and that street. The library also names plainly that the Earl sent the money to win the boy's loyalty and the boy turned it into food and a roof for strangers which means the same coins can be a hook or a gift depending on the heart of the hand that passes them on.
+
+### One of the things you did for yourself:
+
+*The book's dry question with each person's inner voices around the spoken lines*
+
+*The Earl's inner evil genius: Mock it. Charity to drunkards' wives. He'll grow out of it in a year at Dorincourt.*
+
+*The Earl answers in his head: He gave it all away. I don't know a single man who would. Ask what else.*
+
+**The Earl:** In his deep voice. "Oh! That was one of the things you did for yourself was it? What else?"
+
+*Cedric decodes in his head: For myself. He means the things I did with the money. What else. He wants to hear about Dick.*
+
+Dougal has been sitting by the tall chair looking up at the boy as if interested. Dougal is not a dog who makes friends rashly. Now the great dog deliberately lays its huge lion-like head on the boy's black velvet knee.
+
+*The Earl's inner voice: Dougal. He never does that. Not for anyone. Not for me.*
+
+*The Earl worries afterward: The dog chose him in ten minutes. The dog sees something I'm trying not to see.*
+
+The library names this plainly because the Earl calls the gift to Bridget a thing the boy did for himself which means the Earl can hide his astonishment inside dry sarcasm while the dog at his feet openly shows the trust the Earl is not yet ready to show.
+
+### The library after midnight:
+
+*An invented scene that night where the Earl sits alone in the library with Dougal with his inner voices around the spoken lines*
+
+The fire has burned low. The castle is silent. The Earl sits in his great chair with his bandaged foot on a stool and Dougal stretched across the hearth.
+
+*The Earl's inner evil genius: He'll be ruined in a year. He'll learn what everyone learns. Gratitude is a coin and coins run out.*
+
+*The Earl answers in his head: He thinks I'm kind. Nobody has thought I'm kind since his father was a boy.*
+
+**The Earl:** Aloud to the dog. "He gave it to a woman crying in a kitchen Dougal. All of it."
+
+Dougal lifts his head and thumps his tail once on the rug.
+
+*The Earl decodes the thump: Even the dog agrees.*
+
+**The Earl:** "His father would have done the same. I called it weakness."
+
+*The Earl worries afterward: Weakness. Was it? I've lived forty years being strong and I'm sitting alone talking to a dog.*
+
+### A rehearsal in the great chair:
+
+*An invented rehearsal of the moment the Earl asks are you disappointed*
+
+The Earl leans forward with his question ready.
+
+*The Earl's inner evil genius: Ask if he's disappointed. Brace for it.*
+
+*The Earl answers in his head: Tell him the truth. Tell him I was afraid of this meeting.*
+
+In this invented rehearsal he says something different.
+
+**The Earl:** "I've been afraid you'd be disappointed. I'm a cross old man with a bad foot. Your father and I quarreled and I never made it right. I don't know how to be a grandfather."
+
+*Cedric decodes in his head: Afraid. He was afraid of me. He quarreled with Father and never made it right.*
+
+**Cedric:** "You could make it right with Dearest. She's at the cottage by the gate. She'd walk up for tea if you asked."
+
+*The Earl worries afterward: The mother. He goes straight to the mother. I made sure she couldn't live here.*
+
+The rehearsal ends with an old man in a great carved chair and a small boy in black velvet sitting knee to knee in a dim library while the old man writes a short note on heavy paper inviting a woman he has never met to tea and the dog watches the pen move.
+
+### The tap room of the Dorincourt Arms:
+
+*An invented conversation at the village inn where a tenant farmer sneers about the new heir and a speaker answers over three turns with each person's inner voices around the spoken lines*
+
+**The evil genius:** A tenant farmer with a tankard. "The old devil's got himself a little American lordling. Mark my words he'll turn the boy into another tyrant. If the old Earl had any decency he'd have died twenty years back and saved every tenant on this estate a world of trouble. Somebody ought to see he goes sooner."
+
+*The evil genius's inner evil genius: What if the steward hears? You're behind on rent.*
+
+*The evil genius answers in his head: Drink and talk louder. Everyone here hates him.*
+
+*The speaker's inner evil genius: You're the innkeeper's wife. Half these men owe your husband money. Keep quiet.*
+
+*The speaker answers in her head: Plain words. That's all.*
+
+**The speaker:** Wiping a table. "Somebody ought to see he goes sooner is a way of wishing an old man dead without saying the word. I've heard the boy already asked the steward about a tenant who's behind on his rent and asked whether the Earl could let him stay."
+
+*The evil genius decodes in his head: Asked about a tenant. Which tenant? Change course.*
+
+**The evil genius:** Second tactic. "So the boy's soft now. Give him a year in that castle. They'll squeeze the kindness out of him the way they squeezed it out of his grandfather."
+
+**The speaker:** "Maybe kindness got squeezed out of the old man by losing three sons and driving off everyone who might have loved him. A boy who walks straight up to him and says he's glad to see him might put something back. You could send the boy word yourself about your own rent and let him carry it."
+
+*The evil genius decodes in his head: Send word to the boy. Ask a little boy to carry my trouble to the Earl.*
+
+**The evil genius:** Third tactic and quieter. "I'd sooner be put out than beg."
+
+**The speaker:** "Asking isn't begging. You've farmed that land thirty years and you know what a bad harvest does. Write down the year and the rain and the price of wheat and let the boy hand it over. If the steward turns you out anyway my husband has a room over the stable for a winter."
+
+*The speaker worries afterward: I offered the stable room without asking my husband. He'll grumble. He'll agree.*
+
+**The evil genius:** After a long pause. "My father was turned out of a cottage on this estate when I was eight. The old Earl rode past and didn't look down. I've hated him every day since."
+
+**The speaker:** "A boy of eight watching his father turned out while a rich man rode past without looking down must have felt so small and so alone and I'm sorry. You've wanted him to look down for forty years. The boy looks at everyone. Let him look at you."
+
+### An old man from the Alps in the library:
+
+*An invented crossover where the old grandfather from Heidi meets the Earl of Dorincourt*
+
+The old grandfather from Heidi is a man from another book in this library whom the villagers called Alm-Uncle and feared for his temper and who lived alone on a mountain for years refusing to go down to church until his small granddaughter was left on his doorstep and slowly brought him back among people.
+
+*The Earl's inner evil genius: A peasant in a goatskin. Send him out.*
+
+*The Earl answers in his head: He has my eyebrows. And my scowl.*
+
+**Alm-Uncle:** "They tell me you have a grandchild new in the house. So did I. I didn't want her either."
+
+**The Earl:** "And now?"
+
+*Alm-Uncle's inner evil genius: Don't tell him you went to church. He'll laugh.*
+
+*Alm-Uncle answers in his head: Tell him. He needs to hear it from an old man.*
+
+**Alm-Uncle:** "She made me go down the mountain. I walked into the village church after years and every head turned. I shook hands with the pastor I'd shouted at. I thought I'd die of it. I didn't."
+
+*The Earl decodes in his head: Shook hands with the man he shouted at.*
+
+**The Earl:** "The boy wants me to ask his mother to tea."
+
+*Alm-Uncle worries afterward: Will he do it or will he cling to his pride?*
+
+**Alm-Uncle:** "Then ask her. It's a shorter walk than down a mountain."
+
+### The same library on a phone screen:
+
+The library has a modern twin in a grandfather who cut off his son for marrying someone he disapproved of and has lived alone for years leaving angry comments online and who gets a message request from a grandson he has never met.
+
+*An invented message exchange*
+
+*The grandson's inner evil genius: He hated Dad. He'll hate you. Don't send it.*
+
+*The grandson answers in his head: Dad's gone. He's the one grandfather I have. Send it.*
+
+**The grandson writes:** hi. I'm your grandson. I'm really glad to finally get to talk to you. thank you for the birthday card you sent when I was little. mom kept it.
+
+*The grandfather decodes in his head: The card. I sent one card fifteen years ago and never another. They kept it.*
+
+*His inner evil genius: They want money.*
+
+**The grandfather writes back:** I didn't think anyone kept that.
+
+*The grandson decodes in his head: He's surprised. He thought nobody cared.*
+
+**The grandson writes:** mom and I did. can I call you sunday?
+
+*The grandson worries afterward: Too fast?*
+
+**The grandfather writes:** yes. after church.
+
+### What the meeting cost:
+
+The Earl masked his joy as triumph and masked his longing as the test glad to see me are you and masked his dread of disappointing the boy as you are disappointed I suppose and masked his astonishment at the boy's generosity as the dry remark that the gift was one of the things he did for himself. Cedric masked nothing because he thanked his grandfather for kindness he believed in. The novel shows where the meeting leads because the Earl slowly softens and lets the boy help a tenant behind on his rent and repair a village of crumbling cottages and finally goes to the cottage by the gates and meets Cedric's mother and asks her to live at the castle. The flourishing game in this library runs like this: Bridget's family had almost no food and no rent while the Earl had a castle and no one who loved him and the Earl's own pride worked as the opponent and the first pro-human move is Cedric's handshake and the second is his thanks and the third is his story of feeding a family which teaches the Earl what his money could do. The library names plainly that the Earl separated a boy from his mother out of contempt which means the warmest meeting in the book happens inside a cruelty that the boy does not yet understand. The pro-human answer is a boy who walks up with his hand out and a dog who lays its head on his knee and an old man who has to decide what to do with being loved.
+
+### A dog's head on a velvet knee:
+
+Long after that evening the library at Dorincourt holds new books and new chairs. I picture a tall carved chair by a low fire with a pair of small feet dangling above the rug and a great mastiff's head resting on a black velvet knee and an old man's bandaged foot on a stool beside them and his hand half lifted as if he might reach over and touch the boy's curls.
+
+Source: Little Lord Fauntleroy by Frances Hodgson Burnett (1886) chapter 5 from Project Gutenberg ebook 479 at https://www.gutenberg.org/ebooks/479 with a local copy in [the source texts folder](../source-texts/little-lord-fauntleroy.txt).
 
 
 ---
@@ -110127,6 +111298,546 @@ Source: Pollyanna, by Eleanor H. Porter (1913), chapters 11, 12 and 27, quoted f
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pollyanna-much-nicer-than-you-look.md
+
+# Much nicer than you look
+
+**Emotional energy:** Sunlit and stubborn and quietly moving because an orphaned girl keeps calling good morning to a scowling rich man who has spoken to nobody in years and his scowl fights his twitching mouth until one afternoon he greets her first and admits he knows the sun is shining while the maid who watches cannot believe the man said a word.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to faith in people restored which means the moment a person who has given up on people meets someone whose plain warmth cracks the belief while each inner voice weighs whether the warmth can be trusted. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the Man's scowl as a wall built for a reason and honors Pollyanna's greetings as sincere speech on a public road that leaves the Man free to walk on and names plainly the town gossip that calls a lonely man crazy.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Eleanor H. Porter's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with pollyanna.
+
+1. [The passage](#the-passage)
+2. [It isn't so nice to-day is it](#it-isnt-so-nice-to-day-is-it)
+3. [His eyes on the ground](#his-eyes-on-the-ground)
+4. [I'm so glad it isn't yesterday](#im-so-glad-it-isnt-yesterday)
+5. [I've got something besides the weather to think of](#ive-got-something-besides-the-weather-to-think-of)
+6. [That's why I told you](#thats-why-i-told-you)
+7. [Why don't you find some one your own age to talk to](#why-dont-you-find-some-one-your-own-age-to-talk-to)
+8. [I'm sure you're much nicer than you look](#im-sure-youre-much-nicer-than-you-look)
+9. [I know the sun is shining to-day](#i-know-the-sun-is-shining-to-day)
+10. [I saw it in your eyes](#i-saw-it-in-your-eyes)
+11. [Did that man speak to you](#did-that-man-speak-to-you)
+12. [I did my part of the introducing](#i-did-my-part-of-the-introducing)
+13. [He lives all by himself in the big house](#he-lives-all-by-himself-in-the-big-house)
+14. [Somethin' cheap](#somethin-cheap)
+15. [The hotel dining room](#the-hotel-dining-room)
+16. [A rehearsal on the road](#a-rehearsal-on-the-road)
+17. [The porch of the general store](#the-porch-of-the-general-store)
+18. [A reformed miser on the hotel steps](#a-reformed-miser-on-the-hotel-steps)
+19. [The same road on a phone screen](#the-same-road-on-a-phone-screen)
+20. [What the greetings cost](#what-the-greetings-cost)
+21. [A black coat on a sunny road](#a-black-coat-on-a-sunny-road)
+
+---
+
+## The passage:
+
+**Eleanor H. Porter · *Pollyanna* · Chapter IX · A road in the small town of Beldingsville**
+
+Pollyanna Whittier is the orphaned daughter of a poor minister in the West. After her father died she was sent across the country to live with her stern rich Aunt Polly in a big house in a small town in Vermont. Before Pollyanna arrived she had been raised partly by the women of her father's church sewing circle which was called the Ladies' Aid. Her father taught her a game of finding something to be glad about in everything and the game began when she hoped for a doll from a barrel of donated goods and found a small pair of crutches instead and her father told her she could be glad she did not need them. Nancy is Aunt Polly's young maid and Pollyanna's first friend in the house. On her walks around town Pollyanna has been greeting a tall man in a long black coat who strides along alone with his eyes on the ground. The first time she said isn't this a lovely day he grunted and nothing more. She calls him the Man.
+
+[Read lines 2067–2168 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/pollyanna.txt#L2067-L2168) · [Project Gutenberg 1450](https://www.gutenberg.org/ebooks/1450)
+
+> It rained the next time Pollyanna saw the Man. She greeted him, however,
+> with a bright smile.
+>
+> “It isn't so nice to-day, is it?” she called blithesomely. “I'm glad it
+> doesn't rain always, anyhow!”
+>
+> The man did not even grunt this time, nor turn his head. Pollyanna
+> decided that of course he did not hear her. The next time, therefore
+> (which happened to be the following day), she spoke up louder. She
+> thought it particularly necessary to do this, anyway, for the Man
+> was striding along, his hands behind his back, and his eyes on the
+> ground--which seemed, to Pollyanna, preposterous in the face of the
+> glorious sunshine and the freshly-washed morning air: Pollyanna, as a
+> special treat, was on a morning errand to-day.
+>
+> “How do you do?” she chirped. “I'm so glad it isn't yesterday, aren't
+> you?”
+>
+> The man stopped abruptly. There was an angry scowl on his face.
+>
+> “See here, little girl, we might just as well settle this thing right
+> now, once for all,” he began testily. “I've got something besides
+> the weather to think of. I don't know whether the sun shines or not.”
+>  Pollyanna beamed joyously.
+>
+> “No, sir; I thought you didn't. That's why I told you.”
+>
+> “Yes; well--Eh? What?” he broke off sharply, in sudden understanding of
+> her words.
+>
+> “I say, that's why I told you--so you would notice it, you know--that
+> the sun shines, and all that. I knew you'd be glad it did if you
+> only stopped to think of it--and you didn't look a bit as if you WERE
+> thinking of it!”
+>
+> “Well, of all the--” ejaculated the man, with an oddly impotent gesture.
+> He started forward again, but after the second step he turned back,
+> still frowning.
+>
+> “See here, why don't you find some one your own age to talk to?”
+>
+> “I'd like to, sir, but there aren't any 'round here, Nancy says. Still,
+> I don't mind so very much. I like old folks just as well, maybe better,
+> sometimes--being used to the Ladies' Aid, so.”
+>
+> “Humph! The Ladies' Aid, indeed! Is that what you took me for?” The
+> man's lips were threatening to smile, but the scowl above them was still
+> trying to hold them grimly stern.
+>
+> Pollyanna laughed gleefully.
+>
+> “Oh, no, sir. You don't look a mite like a Ladies' Aider--not but that
+> you're just as good, of course--maybe better,” she added in hurried
+> politeness. “You see, I'm sure you're much nicer than you look!”
+>
+> The man made a queer noise in his throat.
+>
+> “Well, of all the--” he ejaculated again, as he turned and strode on as
+> before.
+>
+> The next time Pollyanna met the Man, his eyes were gazing straight
+> into hers, with a quizzical directness that made his face look really
+> pleasant, Pollyanna thought.
+>
+> “Good afternoon,” he greeted her a little stiffly. “Perhaps I'd better
+> say right away that I KNOW the sun is shining to-day.”
+>
+> “But you don't have to tell me,” nodded Pollyanna, brightly. “I KNEW you
+> knew it just as soon as I saw you.”
+>
+> “Oh, you did, did you?”
+>
+> “Yes, sir; I saw it in your eyes, you know, and in your smile.”
+>
+> “Humph!” grunted the man, as he passed on.
+>
+> The Man always spoke to Pollyanna after this, and frequently he spoke
+> first, though usually he said little but “good afternoon.” Even that,
+> however, was a great surprise to Nancy, who chanced to be with Pollyanna
+> one day when the greeting was given.
+>
+> “Sakes alive, Miss Pollyanna,” she gasped, “did that man SPEAK TO YOU?”
+>
+> “Why, yes, he always does--now,” smiled Pollyanna.
+>
+> “'He always does'! Goodness! Do you know who--he--is?” demanded Nancy.
+>
+> Pollyanna frowned and shook her head.
+>
+> “I reckon he forgot to tell me one day. You see, I did my part of the
+> introducing, but he didn't.”
+>
+> Nancy's eyes widened.
+>
+> “But he never speaks ter anybody, child--he hain't for years, I guess,
+> except when he just has to, for business, and all that. He's John
+> Pendleton. He lives all by himself in the big house on Pendleton Hill.
+> He won't even have any one 'round ter cook for him--comes down ter the
+> hotel for his meals three times a day. I know Sally Miner, who waits on
+> him, and she says he hardly opens his head enough ter tell what he
+> wants ter eat. She has ter guess it more'n half the time--only it'll be
+> somethin' CHEAP! She knows that without no tellin'.”
+
+### It isn't so nice to-day is it:
+
+*The book's rainy greeting with each person's inner voices around the spoken line*
+
+Rain drips from the brim of the Man's hat. Pollyanna is splashing along the other way with a bright smile.
+
+*Pollyanna's inner evil genius: He grunted last time. He doesn't like you. Nobody here likes you much. Walk past.*
+
+*Pollyanna answers in her head: Maybe he just didn't hear. Father said everybody likes to be spoken to really.*
+
+**Pollyanna:** "It isn't so nice to-day is it? I'm glad it doesn't rain every day anyhow!"
+
+*The Man's inner evil genius: That girl again. Don't turn. Don't grunt. Give her nothing and she'll stop.*
+
+*The Man answers in his head: Nothing. Keep walking.*
+
+He does not grunt this time or turn his head.
+
+*Pollyanna decodes the silence: He didn't hear me. I'll say it louder next time.*
+
+The library names this plainly because Pollyanna reads the Man's silence as deafness and not as rejection which means a person who has been loved can offer a caring reading of a cold response and that caring reading keeps a door open that a hurt reading would have shut.
+
+### His eyes on the ground:
+
+*The book's next morning with each person's inner voices made plain*
+
+The next day the sun is out and the morning air is freshly washed. The Man strides along with his hands behind his back and his eyes on the ground.
+
+*Pollyanna's inner voice: Eyes on the ground in all this sunshine. That's preposterous. He's missing the whole sky.*
+
+*The Man's inner voice: Gravel. Boots. The hotel at noon. The hill at night. The same walk every day for years so nothing surprises me.*
+
+The library names this plainly because the Man walks the same road every day with his eyes on the ground which means a person living alone for years can shrink the world down to a path short enough that nothing on the path can hurt him and short enough that nothing on the path can reach him either.
+
+### I'm so glad it isn't yesterday:
+
+*The book's louder greeting with each person's inner voices around the spoken line*
+
+*Pollyanna's inner evil genius: Twice now. He'll think you're a pest.*
+
+*Pollyanna answers in her head: Louder. He needs to hear it.*
+
+**Pollyanna:** Chirping. "How do you do? I'm so glad it isn't yesterday aren't you?"
+
+The Man stops abruptly. An angry scowl crosses his face.
+
+*The Man's inner evil genius: Settle this. Now. Once for all. Make her afraid so she stays away.*
+
+*The Man answers in his head: She's a little girl. Don't frighten her. Just stop it.*
+
+*Pollyanna worries afterward: He stopped. Is he angry? Did I do it wrong?*
+
+### I've got something besides the weather to think of:
+
+*The book's first full answer with each person's inner voices around the spoken lines*
+
+**The Man:** Testily. "See here little girl. We might just as well settle this thing right now once for all. I've got something besides the weather to think of. I don't know whether the sun shines or not."
+
+*Pollyanna decodes in her head: He doesn't know whether the sun shines. He just said so. That's exactly what I thought.*
+
+*The Man worries afterward: That was rude. She's half my height. And I told her the truth without meaning to. I don't know whether the sun shines. I haven't known in years.*
+
+The library names this plainly because the Man admits he does not know whether the sun shines which means a person deep in loneliness can say the plainest truth about his life while trying to push someone away and the person who listens to the words and not the scowl hears a confession.
+
+### That's why I told you:
+
+*The book's turning point with each person's inner voices around the spoken lines*
+
+Pollyanna beams joyously.
+
+*Pollyanna's inner evil genius: He's cross. Say sorry and run.*
+
+*Pollyanna answers in her head: He just told me I was right. Tell him that's the reason.*
+
+**Pollyanna:** "No sir. I thought you didn't. That's why I told you."
+
+*The Man decodes in his head: Yes well. Eh? What? She told me because I didn't know. She wasn't chattering. She was telling me on purpose.*
+
+**The Man:** Breaking off sharply in sudden understanding. "Yes well. Eh? What?"
+
+**Pollyanna:** "I say that's why I told you so you would notice it you know. That the sun shines and all that. I knew you'd be glad it did if you only stopped to think of it. And you didn't look a bit as if you were thinking of it!"
+
+*The Man decodes in his head: Glad if I stopped to think of it. She thinks I'm a man who'd be glad. She's decided I'm somebody who could be glad.*
+
+**The Man:** With an oddly helpless gesture. "Well of all the..."
+
+*Pollyanna worries afterward: He didn't finish. What was the end of the sentence?*
+
+The library names this plainly because Pollyanna greets the Man on purpose because she sees he is missing the sun which means her greetings are not chatter but care aimed at a specific person whose eyes are on the ground.
+
+### Why don't you find some one your own age to talk to:
+
+*The book's second stop with each person's inner voices around the spoken lines*
+
+He starts forward and after two steps turns back frowning.
+
+*The Man's inner evil genius: Send her to someone else. Anyone else. Before she gets into the gap.*
+
+*The Man answers in his head: Ask why a girl her age is talking to an old man on the road.*
+
+**The Man:** "See here. Why don't you find some one your own age to talk to?"
+
+*Pollyanna decodes in her head: Some one my own age. He thinks I'd rather. He doesn't know there aren't any.*
+
+**Pollyanna:** "I'd like to sir but there aren't any 'round here Nancy says. Still I don't mind so very much. I like old folks just as well. Maybe better sometimes. Being used to the Ladies' Aid so."
+
+*The Man decodes in his head: No one her age. She's lonely too. And she doesn't mind. She likes old folks.*
+
+*Pollyanna worries afterward: Was that sad? I didn't mean it to sound sad.*
+
+The library names this plainly because Pollyanna has nobody her own age in the whole neighborhood which means the girl greeting the lonely man is lonely herself and her greeting is one lonely person reaching toward another across the gap of fifty years.
+
+### I'm sure you're much nicer than you look:
+
+*The book's laughter with each person's inner voices around the spoken lines*
+
+**The Man:** "Humph! The Ladies' Aid indeed! Is that what you took me for?"
+
+His lips are threatening to smile but the scowl above them is trying to hold them grimly stern.
+
+*The Man's inner evil genius: Don't smile. If you smile she'll think she's won. Then she'll want more.*
+
+*The Man answers in his head: My mouth won't listen.*
+
+Pollyanna laughs gleefully.
+
+*Pollyanna's inner evil genius: You laughed at him. Now say something that won't hurt.*
+
+*Pollyanna answers in her head: Tell him the truth. He's nicer than he looks. I can tell.*
+
+**Pollyanna:** "Oh no sir. You don't look a mite like a Ladies' Aider. Not but that you're just as good of course. Maybe better. You see I'm sure you're much nicer than you look!"
+
+*The Man decodes in his head: Much nicer than I look. Nobody has said I'm nice in twenty years. They say crazy. They say cross. She says nicer than I look.*
+
+The Man makes a queer noise in his throat.
+
+**The Man:** "Well of all the..."
+
+He turns and strides on as before.
+
+*Pollyanna worries afterward: Was nicer than you look an insult? It sounded like an insult after I said it. I meant it as the best thing.*
+
+The library names this plainly because Pollyanna tells the Man he is much nicer than he looks which means she offers him a picture of himself he can grow into while gently naming that his face is a mask and the strange noise in his throat may be the sound of a man hearing something he had stopped hoping anyone would say.
+
+### I know the sun is shining to-day:
+
+*The book's next meeting with each person's inner voices around the spoken lines*
+
+The next time they meet the Man is looking straight into her eyes with a quizzical directness that makes his face look really pleasant.
+
+*The Man's inner evil genius: You're going to speak first? After years? She'll tell the whole town.*
+
+*The Man answers in his head: Beat her to it. Say I know about the sun. Then she won't need to tell me.*
+
+**The Man:** A little stiffly. "Good afternoon. Perhaps I'd better say right away that I know the sun is shining to-day."
+
+*Pollyanna decodes in his voice: He spoke first. He said good afternoon. And he made a joke about the sun. That's him telling me he heard me.*
+
+*The Man worries afterward: That sounded foolish. A grown man announcing the weather to a girl.*
+
+### I saw it in your eyes:
+
+*The book's gift back with each person's inner voices around the spoken lines*
+
+*Pollyanna's inner evil genius: Tell him he's right. Thank him for noticing.*
+
+*Pollyanna answers in her head: He didn't need to tell me. I could see it.*
+
+**Pollyanna:** Nodding brightly. "But you don't have to tell me. I knew you knew it just as soon as I saw you."
+
+**The Man:** "Oh you did did you?"
+
+**Pollyanna:** "Yes sir. I saw it in your eyes you know and in your smile."
+
+*The Man decodes in his head: In my smile. I smiled. When did I smile?*
+
+**The Man:** "Humph!"
+
+He grunts and passes on.
+
+*Pollyanna worries afterward: Did I embarrass him about the smile?*
+
+The library names this plainly because Pollyanna tells the Man she can see the sun in his eyes and in his smile which means a person who has been noticed can be shown his own change through someone else's eyes and that showing can feel like being caught and like being welcomed at once.
+
+### Did that man speak to you:
+
+*The book's maid with each person's inner voices around the spoken lines*
+
+After that the Man speaks to Pollyanna whenever they meet and often he speaks first though usually he says little but good afternoon. One day Nancy is walking beside Pollyanna when the greeting is given.
+
+*Nancy's inner evil genius: He's dangerous. A rich man who talks to nobody and now talks to a little girl. Pull her away.*
+
+*Nancy answers in her head: Ask her. Ask her first.*
+
+**Nancy:** Gasping. "Sakes alive Miss Pollyanna. Did that man speak to you?"
+
+**Pollyanna:** Smiling. "Why yes he always does now."
+
+*Nancy decodes in her head: Does now. Now. Something changed and I missed it.*
+
+*Pollyanna worries afterward: Is it bad that he speaks to me? Nancy looks scared.*
+
+The library names this plainly because Nancy's first reaction to the Man's greeting is alarm which means a person who has watched someone withdraw for years may read the withdrawn person's first warmth as a danger sign and a protective worry for a little girl can be kind and can also keep a lonely man in his box if nobody asks what changed.
+
+### I did my part of the introducing:
+
+*The book's question with each person's inner voices around the spoken lines*
+
+**Nancy:** "He always does! Goodness! Do you know who he is?"
+
+Pollyanna frowns and shakes her head.
+
+*Pollyanna's inner evil genius: You don't know his name. That's rude. You should have asked.*
+
+*Pollyanna answers in her head: I told him mine. He didn't tell me his. He must have forgotten.*
+
+**Pollyanna:** "I reckon he forgot to tell me one day. You see I did my part of the introducing but he didn't."
+
+*Nancy decodes in her head: She thinks he forgot. She thinks a man who hasn't spoken to anybody in years just forgot his manners.*
+
+*Pollyanna worries afterward: Should I have asked him straight out? Maybe he'd have said.*
+
+### He lives all by himself in the big house:
+
+*The book's gossip with each person's inner voices around the spoken lines*
+
+*Nancy's inner evil genius: Tell her everything. The whole town knows. She should be warned.*
+
+*Nancy answers in her head: Tell her how alone he is. She should know that part.*
+
+**Nancy:** "But he never speaks ter anybody child. He hain't for years I guess except when he just has to for business and all that. He's John Pendleton. He lives all by himself in the big house on Pendleton Hill. He won't even have any one 'round ter cook for him. Comes down ter the hotel for his meals three times a day."
+
+*Pollyanna decodes in her head: All by himself in a big house. Nobody to cook. He eats at the hotel three times a day so he never sits at a table with anyone he knows.*
+
+*Nancy worries afterward: Did I make him sound sad? I meant to make him sound strange.*
+
+The library names this plainly because John Pendleton lives alone in a big house and will not let anyone cook for him which means a man with plenty of money has chosen a life with no one in his kitchen and no one at his table and his choice may be a guard against ever being refused again.
+
+### Somethin' cheap:
+
+*The book's waitress through Nancy's report with each person's inner voices made plain*
+
+**Nancy:** "I know Sally Miner who waits on him and she says he hardly opens his head enough ter tell what he wants ter eat. She has ter guess it more'n half the time. Only it'll be somethin' cheap! She knows that without no tellin'."
+
+*Pollyanna decodes in her head: Something cheap. You have to look for cheap things when you're poor. Is he poor?*
+
+*Nancy's inner voice: He's the richest man in town and he eats like a pauper. Folks say he's saving it. Folks say worse.*
+
+The library names this plainly because a waitress has to guess what a man wants to eat because he barely speaks which means his loneliness has reached even the smallest exchange of the day and the waitress quietly carries the work of reading him.
+
+### The hotel dining room:
+
+*An invented scene a week later in the hotel dining room where John Pendleton speaks to the waitress with each person's inner voices around the spoken lines*
+
+Sally Miner sets down a plate of beans and fish balls in front of John Pendleton without asking. She has guessed his order for six years.
+
+*Pendleton's inner evil genius: Say nothing. Eat. Pay. Leave. The same as yesterday.*
+
+*Pendleton answers in his head: The girl would say something. She'd say something about the sun.*
+
+**Pendleton:** Gruffly. "Thank you. The beans are good today."
+
+*Sally decodes in her head: Thank you. The beans are good. Six years. He's never said a whole sentence.*
+
+**Sally:** "They're best on Tuesdays Mr. Pendleton. Cook does them with molasses."
+
+*Pendleton worries afterward: She'll tell everyone I spoke. Let her.*
+
+**Pendleton:** "Then I'll have them on Tuesdays."
+
+*Sally decodes in her head: He's telling me his order. I don't have to guess anymore. Something cracked.*
+
+### A rehearsal on the road:
+
+*An invented rehearsal of the morning the Man stops with an angry scowl*
+
+The Man stops abruptly on the sunny road and the words see here little girl are ready behind his teeth.
+
+*The Man's inner evil genius: Settle it. Tell her to leave you alone.*
+
+*The Man answers in his head: Tell her why my eyes are on the ground.*
+
+In this invented rehearsal he says something different.
+
+**The Man:** "I've been carrying a heavy thing in my head for a long time and I forgot to look up. I'm not good at talking anymore. But you can keep saying good morning if you like."
+
+*Pollyanna decodes in her head: A heavy thing. He forgot to look up. I can keep saying good morning.*
+
+**Pollyanna:** "I'm glad you told me. I'll say it every day. You don't have to say it back until you want to."
+
+*The Man worries afterward: Did I tell a little girl too much? I told her more than I've told anyone in this town in years.*
+
+The rehearsal ends with a tall man in a black coat and a small girl in a faded dress standing in a puddle of sunlight on a gravel road while he lifts his eyes for the first time that day and squints at the sky as if he had never seen it before.
+
+### The porch of the general store:
+
+*An invented conversation on the porch of the general store where a woman gossips about Pendleton and a speaker answers over three turns with each person's inner voices around the spoken lines*
+
+**The evil genius:** A woman with a basket of eggs. "That Pendleton girl business is a scandal waiting to happen. A crazy old miser with a skeleton in his closet chatting with a minister's orphan. Somebody ought to put a stop to it before somebody settles it the rough way."
+
+*The evil genius's inner evil genius: What if they ask what you know? You know nothing.*
+
+*The evil genius answers in her head: Everybody knows. That's enough.*
+
+*The speaker's inner evil genius: She sits on every committee in town. She'll freeze you out of the church supper.*
+
+*The speaker answers in his head: Calm words. Nothing more.*
+
+**The speaker:** The storekeeper sweeping the steps. "Crazy and skeleton in his closet are names people give a man they've never talked to. Before somebody settles it the rough way sounds like you're picturing men marching up the hill. What I've seen is a man saying good afternoon to a little girl on a public road in daylight with Nancy right beside her."
+
+*The evil genius decodes in her head: He's seen it. With Nancy. Change course.*
+
+**The evil genius:** Second tactic. "Well he's rich and he hoards it. He won't spend a penny in this town. A man like that doesn't deserve a kind word."
+
+**The speaker:** "Maybe he eats beans because something emptied him out years ago and money stopped meaning anything. A man who eats alone three times a day might need kind words more than anybody on this street. I'd sit with him at the hotel myself if he'd have me."
+
+*The evil genius decodes in her head: Emptied out. Sit with him. The storekeeper would sit with him.*
+
+**The evil genius:** Third tactic and quieter. "He'd never have you. He's turned away everybody who ever knocked on that door."
+
+**The speaker:** "Then the girl found the one door he left open which is the road. Plenty of people could say good afternoon on that road. You walk past him every Thursday on your way to the post office. You could say it too and ask nothing back."
+
+*The speaker worries afterward: Too pushy? She has a sharp tongue and a soft spot she hides.*
+
+**The evil genius:** After a long pause. "My husband stopped speaking to me the last ten years of his life. He'd sit at the table and read the paper and not look up. I suppose I've hated every quiet man since."
+
+**The speaker:** "Ten years across a table from a man who wouldn't look up sounds so lonely and I'm sorry. You know what silence costs. That's why a good afternoon from you would mean something on that road. And there's a pot of coffee on my stove every morning if you'd like to sit a while and talk about him."
+
+*The speaker worries afterward: Did I open something she'll regret? Let her decide.*
+
+### A reformed miser on the hotel steps:
+
+*An invented crossover where Ebenezer Scrooge from A Christmas Carol meets John Pendleton on the hotel steps*
+
+Ebenezer Scrooge is a man from another book in this library who spent most of his life hoarding money in a cold counting-house and refusing every invitation until one Christmas Eve he was shown his own lonely future and woke up laughing and spent the rest of his life sending turkeys and raising wages and having dinner with his nephew.
+
+*Pendleton's inner evil genius: A stranger on the steps. He'll want money. Every stranger does.*
+
+*Pendleton answers in his head: He's grinning at me. Nobody grins at me.*
+
+**Scrooge:** "You eat alone three times a day. I know the look. I ate gruel by a tiny fire for twenty years."
+
+**Pendleton:** "And now?"
+
+*Scrooge's inner evil genius: Don't preach. He'll bolt.*
+
+*Scrooge answers in his head: Tell him what I'd tell my old self.*
+
+**Scrooge:** "Now I dine with my nephew and his wife and her sisters and the whole table plays games till midnight. The first step was walking into his house and asking will you let me in. I was terrified he'd say no."
+
+*Pendleton decodes in his head: Terrified he'd say no. Somebody said no to me once. I never asked again.*
+
+**Pendleton:** "A girl says good afternoon to me on the road."
+
+*Scrooge worries afterward: Did I push him? He went pale.*
+
+**Scrooge:** "Then answer her every single time. That's the whole first step."
+
+### The same road on a phone screen:
+
+The road has a modern twin in a man who posts grumpy one-line comments under every cheerful post in a neighborhood group and a woman who answers each one with a short warm reply that ignores the grumpiness and says something kind about the view from his street.
+
+*An invented exchange in the comments*
+
+*His inner evil genius: She's mocking you. Nobody's that nice.*
+
+*He answers in his head: She's done it twenty times. Mockers get bored.*
+
+**He comments:** fine. the sunset was decent tonight.
+
+*She decodes in her head: Decent. From him that's a hymn.*
+
+**She replies:** I saw it from my balcony too. glad you looked up.
+
+*She worries afterward: Is glad you looked up too much? Will he think I'm laughing at him?*
+
+**He replies a day later:** I used to paint sunsets. haven't in years.
+
+*She decodes in her head: Used to paint. That's the heavy thing. He's showing me the door.*
+
+### What the greetings cost:
+
+John Pendleton masked his loneliness as I've got something besides the weather to think of and masked his first warmth as a gruff joke about knowing the sun was shining and Nancy masked her worry for Pollyanna as alarm about a dangerous man and the town masked its own distance from Pendleton as stories about craziness and skeletons. Pollyanna masked nothing because she greeted him on purpose since his eyes were on the ground. The novel shows where the greetings lead because Pendleton later breaks his leg in the woods and Pollyanna finds him and fetches help and he reveals that he once loved Pollyanna's dead mother and was refused and has lived alone in grief ever since and he asks Pollyanna to live with him. The flourishing game on this road runs like this: Pendleton has food and a mansion and almost no human connection while the town's gossip and his own fear work as opponents and the first pro-human move is a greeting with no hook in it and the second is a plain reason for the greeting and the third is telling him he is nicer than he looks. The pro-human answer is a girl who calls good morning on a public road and lets the man walk on as often as he likes until one afternoon he speaks first.
+
+### A black coat on a sunny road:
+
+Long after that summer the road in Beldingsville is paved. I picture a long gravel road on a bright washed morning with a tall man in a black coat stopped in the middle of it with his hat tipped back and his face turned up to the sun while a small figure in a faded dress waves from far down the road.
+
+Source: Pollyanna by Eleanor H. Porter (1913) chapter 9 from Project Gutenberg ebook 1450 at https://www.gutenberg.org/ebooks/1450 with a local copy in [the source texts folder](../source-texts/pollyanna.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pollyanna-rather-see-jimmy-bean-grow-than-just-a-report.md
 
 # Rather see Jimmy Bean grow than just a report
@@ -112749,6 +114460,466 @@ Source: Pride and Prejudice by Jane Austen (1813) chapter 34 from Project Gutenb
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-introducing-him-to-her-friends.md
+
+# Introducing him to her friends
+
+**Emotional energy:** Startled and warm and sly with a blush running under it because a young woman who wrote off a rich man as a snob meets him by a river on his own estate and braces for him to flee from her uncle who works in trade and instead he asks to be introduced and walks beside her uncle talking trout and offers him fishing tackle and she keeps asking herself in silence why he is so altered.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to faith in people restored which means the moment a person who has given up on people meets someone whose plain warmth cracks the belief while each inner voice weighs whether the warmth can be trusted. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Elizabeth's wariness as earned by Darcy's earlier insults and honors Darcy's change without pretending the insults were small and names plainly the snobbery that ranked a merchant uncle as a disgrace and the law that would take the Bennet daughters' home from them when their father died.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with pride-and-prejudice.
+
+1. [The passage](#the-passage)
+2. [It was ten miles round](#it-was-ten-miles-round)
+3. [Seldom able to indulge the taste](#seldom-able-to-indulge-the-taste)
+4. [The sight of Mr. Darcy approaching them](#the-sight-of-mr-darcy-approaching-them)
+5. [He would probably strike into some other path](#he-would-probably-strike-into-some-other-path)
+6. [He had lost none of his recent civility](#he-had-lost-none-of-his-recent-civility)
+7. [Delightful and charming](#delightful-and-charming)
+8. [The honour of introducing him to her friends](#the-honour-of-introducing-him-to-her-friends)
+9. [He takes them now for people of fashion](#he-takes-them-now-for-people-of-fashion)
+10. [Such disgraceful companions](#such-disgraceful-companions)
+11. [He sustained it with fortitude](#he-sustained-it-with-fortitude)
+12. [Relations for whom there was no need to blush](#relations-for-whom-there-was-no-need-to-blush)
+13. [To fish there as often as he chose](#to-fish-there-as-often-as-he-chose)
+14. [Why is he so altered](#why-is-he-so-altered)
+15. [The riverbank at dawn](#the-riverbank-at-dawn)
+16. [A rehearsal by the bridge](#a-rehearsal-by-the-bridge)
+17. [The drawing room at Pemberley](#the-drawing-room-at-pemberley)
+18. [A navy captain's sweetheart on the path](#a-navy-captains-sweetheart-on-the-path)
+19. [The same path on a phone screen](#the-same-path-on-a-phone-screen)
+20. [What the civility cost](#what-the-civility-cost)
+21. [A fishing rod against a stone wall](#a-fishing-rod-against-a-stone-wall)
+
+---
+
+## The passage:
+
+**Jane Austen · *Pride and Prejudice* · Chapter XLIII · The grounds of Pemberley in Derbyshire**
+
+Elizabeth Bennet is the clever second daughter in a family of five girls. Her father's house and land are entailed which means the law passes them to a distant male cousin when he dies so his wife and daughters could be left without a home. Mr. Darcy is a very rich and proud gentleman who owns the great estate of Pemberley. At their first meeting he called Elizabeth tolerable and not handsome enough to tempt him. Months later he proposed to her while telling her how much the inferiority of her family and their low connections offended him and she refused him to his face. Among those low connections are her mother's brother Mr. Gardiner who is a merchant in London living within sight of his own warehouses and his wife Mrs. Gardiner who is Elizabeth's favorite aunt. Elizabeth is touring Derbyshire with the Gardiners and agreed to see Pemberley after hearing that Darcy was away. The housekeeper praised him as the best master and the kindest brother in the world. Then Darcy appeared without warning on the lawn and spoke to her with startling gentleness before they parted in confusion. Now the three are walking the grounds.
+
+[Read lines 9615–9690 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/pride-and-prejudice.txt#L9615-L9690) · [Project Gutenberg 1342](https://www.gutenberg.org/ebooks/1342)
+
+> They entered the woods, and, bidding adieu to the river for a while,
+> ascended some of the higher grounds; whence, in spots where the opening
+> of the trees gave the eye power to wander, were many charming views of
+> the valley, the opposite hills, with the long range of woods
+> overspreading many, and occasionally part of the stream. Mr. Gardiner
+> expressed a wish of going round the whole park, but feared it might be
+> beyond a walk. With a triumphant smile, they were told, that it was ten
+> miles round. It settled the matter; and they pursued the accustomed
+> circuit; which brought them again, after some time, in a descent among
+> hanging woods, to the edge of the water, and one of its narrowest parts.
+> They crossed it by a simple bridge, in character with the general air of
+> the scene: it was a spot less adorned than any they had yet visited; and
+> the valley, here contracted into a glen, allowed room only for the
+> stream, and a narrow walk amidst the rough coppice-wood which bordered
+> it. Elizabeth longed to explore its windings; but when they had crossed
+> the bridge, and perceived their distance from the house, Mrs. Gardiner,
+> who was not a great walker, could go no farther, and thought only of
+> returning to the carriage as quickly as possible. Her niece was,
+> therefore, obliged to submit, and they took their way towards the house
+> on the opposite side of the river, in the nearest direction; but their
+> progress was slow, for Mr. Gardiner, though seldom able to indulge the
+> taste, was very fond of fishing, and was so much engaged in watching the
+> occasional appearance of some trout in the water, and talking to the man
+> about them, that he advanced but little. Whilst wandering on in this
+> slow manner, they were again surprised, and Elizabeth’s astonishment was
+> quite equal to what it had been at first, by the sight of Mr. Darcy
+> approaching them, and at no great distance. The walk being here less
+> sheltered than on the other side, allowed them to see him before they
+> met. Elizabeth, however astonished, was at least more prepared for an
+> interview than before, and resolved to appear and to speak with
+> calmness, if he really intended to meet them. For a few moments, indeed,
+> she felt that he would probably strike into some other path. The idea
+> lasted while a turning in the walk concealed him from their view; the
+> turning past, he was immediately before them. With a glance she saw that
+> he had lost none of his recent civility; and, to imitate his politeness,
+> she began as they met to admire the beauty of the place; but she had not
+> got beyond the words “delightful,” and “charming,” when some unlucky
+> recollections obtruded, and she fancied that praise of Pemberley from
+> her might be mischievously construed. Her colour changed, and she said
+> no more.
+>
+> Mrs. Gardiner was standing a little behind; and on her pausing, he asked
+> her if she would do him the honour of introducing him to her friends.
+> This was a stroke of civility for which she was quite unprepared; and
+> she could hardly suppress a smile at his being now seeking the
+> acquaintance of some of those very people, against whom his pride had
+> revolted, in his offer to herself. “What will be his surprise,” thought
+> she, “when he knows who they are! He takes them now for people of
+> fashion.”
+>
+> The introduction, however, was immediately made; and as she named their
+> relationship to herself, she stole a sly look at him, to see how he bore
+> it; and was not without the expectation of his decamping as fast as he
+> could from such disgraceful companions. That he was _surprised_ by the
+> connection was evident: he sustained it, however, with fortitude: and,
+> so far from going away, turned back with them, and entered into
+> conversation with Mr. Gardiner. Elizabeth could not but be pleased,
+> could not but triumph. It was consoling that he should know she had some
+> relations for whom there was no need to blush. She listened most
+> attentively to all that passed between them, and gloried in every
+> expression, every sentence of her uncle, which marked his intelligence,
+> his taste, or his good manners.
+>
+> The conversation soon turned upon fishing; and she heard Mr. Darcy
+> invite him, with the greatest civility, to fish there as often as he
+> chose, while he continued in the neighbourhood, offering at the same
+> time to supply him with fishing tackle, and pointing out those parts of
+> the stream where there was usually most sport. Mrs. Gardiner, who was
+> walking arm in arm with Elizabeth, gave her a look expressive of her
+> wonder. Elizabeth said nothing, but it gratified her exceedingly; the
+> compliment must be all for herself. Her astonishment, however, was
+> extreme; and continually was she repeating, “Why is he so altered? From
+> what can it proceed? It cannot be for _me_, it cannot be for _my_ sake
+> that his manners are thus softened. My reproofs at Hunsford could not
+> work such a change as this. It is impossible that he should still love
+> me.”
+
+### It was ten miles round:
+
+*The book's walk with each person's inner voices made plain*
+
+Mr. Gardiner wishes to walk around the whole park. A gardener tells them with a triumphant smile that the park is ten miles round.
+
+*Elizabeth's inner evil genius: Ten miles. All his. And he offered you this and you threw it back in his face at Hunsford. Fool.*
+
+*Elizabeth answers in her head: I didn't refuse a park. I refused a man who insulted my family while he asked me to marry him.*
+
+*Mr. Gardiner's inner voice: Ten miles of woods and water. A man could fish here a whole summer and never cast in the same pool twice.*
+
+The library names this plainly because a single man owns ten miles of land while the Bennet daughters may lose the roof over their heads when their father dies which means the people walking this path stand on opposite sides of a gulf where one side holds more land than a person can walk in a day and the other side could be pushed out of the one house it has.
+
+### Seldom able to indulge the taste:
+
+*The book's uncle with each person's inner voices made plain*
+
+Mrs. Gardiner is not a great walker and wants to return to the carriage. They take the nearest path but progress is slow because Mr. Gardiner is very fond of fishing and seldom able to indulge the taste and he keeps stopping to watch the trout and talk to the gardener about them.
+
+*Mrs. Gardiner's inner evil genius: Hurry him. Elizabeth is pale. Something happened on the lawn.*
+
+*Mrs. Gardiner answers in her head: Let him watch his trout. He works six days a week in the city. He hasn't held a rod in a year.*
+
+The library names this plainly because Mr. Gardiner loves fishing and seldom gets the chance which means a man who works long hours in the city near his warehouses has little time for the thing he loves and his delight at a trout stream shows a whole hidden life his rank-minded critics never bother to see.
+
+### The sight of Mr. Darcy approaching them:
+
+*The book's second meeting with each person's inner voices made plain*
+
+While they wander slowly Elizabeth sees Mr. Darcy walking toward them at no great distance.
+
+*Elizabeth's inner evil genius: Again. He's following you. Or he's here to see if you're spying on his house. Either way he'll be cold now that he's had time to remember Hunsford.*
+
+*Elizabeth answers in her head: Be calm. Speak calmly. If he meets the three of you I'll be ready this time.*
+
+*Darcy's inner evil genius: Turn back. She refused you. She called you ungentlemanly. And she's with the people you insulted.*
+
+*Darcy answers in his head: She's here. On my land. I behaved like a brute at Hunsford. I won't waste this.*
+
+The library names this plainly because Darcy walks toward a woman who refused him and the relatives he once called low which means a person who was told the plain truth about his pride can choose to walk toward the people he looked down on instead of hiding behind ten miles of woods.
+
+### He would probably strike into some other path:
+
+*The book's turning in the walk with Elizabeth's inner voices made plain*
+
+A turn in the walk hides him for a moment.
+
+*Elizabeth's inner evil genius: He'll strike into some other path. Of course he will. He has a hundred paths. He'll take the one away from you.*
+
+*Elizabeth answers in her head: Let him. Then I'll know.*
+
+The turning passes and he is right in front of them.
+
+*Elizabeth's inner voice: He didn't turn away.*
+
+The library names this plainly because Elizabeth expects Darcy to take another path which means a person who was wounded by someone's contempt may predict that person's next contempt in advance as a way of bracing for the blow.
+
+### He had lost none of his recent civility:
+
+*The book's greeting with each person's inner voices made plain*
+
+*Elizabeth's inner evil genius: Look at his face. The cold look from the ballroom. It'll be there.*
+
+*Elizabeth answers in her head: It isn't. He's as civil as he was on the lawn. Do the same. Admire the place.*
+
+With a glance she sees that he has lost none of his recent civility and to match his politeness she begins to admire the beauty of the place.
+
+*Darcy's inner voice: She's speaking. She's looking at the woods. She's not looking away from me.*
+
+The library names this plainly because Elizabeth answers Darcy's civility with her own which means a person can meet unexpected warmth with warmth even before trusting it and that small matching can keep a fragile door from swinging shut.
+
+### Delightful and charming:
+
+*The book's broken praise with each person's inner voices around the spoken words*
+
+*Elizabeth's inner evil genius: Praise Pemberley and he'll think you regret refusing it. He'll think you're angling for the house.*
+
+*Elizabeth answers in her head: Say something. Anything.*
+
+**Elizabeth:** "Delightful. Charming."
+
+She stops. Her colour changes and she says no more.
+
+*Darcy decodes in his head: Delightful. Charming. She stopped. She blushed. Is she thinking of what I offered her? Is she thinking of what I said?*
+
+*Elizabeth worries afterward: He'll think I want his house. That's the last thing I want him to think.*
+
+The library names this plainly because Elizabeth stops praising Pemberley in case her praise sounds like regret for refusing the house which means a woman refusing a rich man can be haunted afterward by the fear that every kind word will be read as greed and that fear can silence her plain delight in a beautiful place.
+
+### The honour of introducing him to her friends:
+
+*The book's request with each person's inner voices around the spoken lines*
+
+Mrs. Gardiner has stopped a little behind. When Elizabeth falls silent Darcy turns to her.
+
+*Darcy's inner evil genius: Don't ask who they are. They'll be her mother's tradesman relations. Bow and move on.*
+
+*Darcy answers in his head: Ask. Whoever they are. Ask like a gentleman. That's what she said I failed to be.*
+
+**Darcy:** "Would you do me the honour of introducing me to your friends?"
+
+*Elizabeth decodes in her head: The honour. Introducing him. To the very people his pride revolted against in his proposal. He doesn't know who they are.*
+
+*Darcy worries afterward: Did I sound stiff? I meant it.*
+
+The library names this plainly because Darcy asks to meet Elizabeth's companions before he knows their rank which means a proud man practicing humility might start by asking a plain question and then has to live with whatever answer arrives.
+
+### He takes them now for people of fashion:
+
+*The book's private joke with Elizabeth's inner voices made plain*
+
+Elizabeth can barely suppress a smile.
+
+*Elizabeth's inner evil genius: Wait till he hears. He'll freeze. He'll make an excuse. You'll have the satisfaction of watching his pride beat his manners.*
+
+*Elizabeth answers in her head: What will be his surprise when he knows who they are! He takes them now for people of fashion.*
+
+The library names this plainly because Elizabeth half hopes to watch Darcy's snobbery return which means a person who has been insulted can feel a sly wish to see the insulter prove her right because being right about his contempt hurts less than hoping and being let down again.
+
+### Such disgraceful companions:
+
+*The book's introduction with each person's inner voices around the spoken lines*
+
+*Elizabeth's inner evil genius: Say it plainly. My uncle Mr. Gardiner of Gracechurch Street. In trade. Watch him run.*
+
+*Elizabeth answers in her head: Name them. Name the relationship. Steal a look.*
+
+**Elizabeth:** "My aunt and uncle Mr. and Mrs. Gardiner."
+
+She steals a sly look at him to see how he bears it. She half expects him to decamp as fast as he can from such disgraceful companions.
+
+*Darcy decodes in his head: Her uncle. The merchant. The one I called a low connection in my proposal. She's watching my face.*
+
+*Elizabeth worries afterward: Was that cruel of me? To set a trap for his pride with my own family as the bait?*
+
+The library names this plainly because the narrator calls the Gardiners disgraceful companions in the voice of Elizabeth's guess at Darcy's view which means a whole class of hardworking people were ranked as shameful company by the families who lived off land and rents and the Gardiners are among the kindest and wisest people in the book.
+
+### He sustained it with fortitude:
+
+*The book's answer with each person's inner voices around the spoken lines*
+
+*Darcy's inner evil genius: A merchant. From the city. Bow and walk back to the house. No one would blame you.*
+
+*Darcy answers in his head: She'd blame me. And she'd be right. Turn around and walk with him.*
+
+That he is surprised by the connection is evident. He sustains it with fortitude. Far from going away he turns back with them and enters into conversation with Mr. Gardiner.
+
+**Darcy:** In an invented line drawn from the book's report. "Do you know the country here Mr. Gardiner?"
+
+*Mr. Gardiner decodes in his head: A great man asking a merchant about the country. He means to talk. Answer him plainly.*
+
+*Darcy worries afterward: Did she see me hesitate? I hesitated for a breath.*
+
+The library names this plainly because Darcy is surprised and stays which means changing a lifetime of contempt can start with nothing more heroic than choosing not to leave and talking with the person in front of him.
+
+### Relations for whom there was no need to blush:
+
+*The book's pride in her uncle with Elizabeth's inner voices made plain*
+
+Elizabeth listens to every word between them. She glories in every sentence of her uncle's that shows his intelligence and his taste and his good manners.
+
+*Elizabeth's inner evil genius: Prove it to him. Prove your family isn't all like your mother and your silly sisters.*
+
+*Elizabeth answers in her head: I don't need to prove anything. Uncle is himself. Let Darcy hear him.*
+
+*Elizabeth's inner voice: Relations for whom there was no need to blush. Some of mine shame me in company. Not these.*
+
+The library names this plainly because Elizabeth feels relief that Darcy sees relations she need not blush for which means even a woman who scorns snobbery can carry shame about some of her own family because she has absorbed the same ranking she resents. Her mother and younger sisters are loud and silly and that is not a crime and the shame Elizabeth feels about them is a wound the world's ranking put into her.
+
+### To fish there as often as he chose:
+
+*The book's invitation with each person's inner voices around the spoken lines*
+
+The conversation turns to fishing.
+
+*Darcy's inner evil genius: Don't offer more. One conversation is enough humility for one day.*
+
+*Darcy answers in his head: He loves fishing. I have miles of stream. Offer it to him.*
+
+**Darcy:** In an invented line drawn from the book's report. "You must fish here as often as you like while you stay in the neighbourhood. I'll send down tackle and show you where the trout lie."
+
+*Mr. Gardiner decodes in his head: As often as I like. Tackle. A man who owns ten miles of water offering a merchant from Gracechurch Street the best pools.*
+
+*Mrs. Gardiner decodes in her head: Elizabeth. That look. This isn't for my husband's sake.*
+
+Mrs. Gardiner gives Elizabeth a look of wonder. Elizabeth says nothing but it pleases her exceedingly.
+
+*Darcy worries afterward: Too much? Will she think I'm buying her good opinion with trout?*
+
+The library names this plainly because Darcy offers his stream and his tackle to a merchant he once despised which means a person who owns plenty can share the thing he owns with someone of lower rank as a plain gift of pleasure and the gift costs him nothing but his pride.
+
+### Why is he so altered:
+
+*The book's private questions with Elizabeth's inner voices made plain*
+
+*Elizabeth's inner evil genius: It's for you. He's showing off. It's a trick to win you back. Men like him don't change.*
+
+*Elizabeth answers in her head: Why is he so altered? From what can it proceed? It cannot be for me. It cannot be for my sake. My reproofs at Hunsford could not work such a change as this. It is impossible that he should still love me.*
+
+*Elizabeth's inner voice: And if it isn't for me then he really has changed. That's worse. That means I was wrong about him in some things.*
+
+The library names this plainly because Elizabeth cannot believe her own sharp words at Hunsford changed Darcy which means a person who tells someone a painful truth may never expect the truth to be heard and may be the last to believe her words did their work.
+
+### The riverbank at dawn:
+
+*An invented scene the next morning at the trout stream with each person's inner voices around the spoken lines*
+
+Mr. Gardiner stands at the edge of a pool in the mist with a borrowed rod. Darcy walks down the bank with a basket of flies.
+
+*Mr. Gardiner's inner evil genius: He's here to watch you make a fool of yourself. A city man on a country stream.*
+
+*Mr. Gardiner answers in his head: He's carrying flies. Nobody carries flies to mock.*
+
+**Mr. Gardiner:** "I've lost two already on the willow. Your trout are wiser than mine in the Thames."
+
+*Darcy decodes in his head: Lost two. He's laughing at himself. No pretending.*
+
+**Darcy:** "I lost a dozen my first summer. My father laughed until he sat down in the grass."
+
+*Mr. Gardiner decodes in his head: His father laughed. He's telling me something about himself. A great man telling a merchant about his father.*
+
+*Darcy worries afterward: Why did I tell him that? I never speak of my father.*
+
+**Mr. Gardiner:** "Then you'll show me the cast your father taught you. And I'll tell you how my wife caught more fish than I did on the wedding trip."
+
+### A rehearsal by the bridge:
+
+*An invented rehearsal of the moment Elizabeth names her uncle and aunt*
+
+Elizabeth stands on the path with the names ready.
+
+*Elizabeth's inner evil genius: Say it slyly. Watch him squirm.*
+
+*Elizabeth answers in her head: Say it with pride. Not as a trap.*
+
+In this invented rehearsal she says something different.
+
+**Elizabeth:** "These are my aunt and uncle Mr. and Mrs. Gardiner. My uncle is a merchant in London. They're two of the people I love best in the world."
+
+*Darcy decodes in his head: People she loves best. A merchant. She's telling me before I can sneer. She's giving me the chance not to.*
+
+**Darcy:** "Then I'm very glad to know them."
+
+*Elizabeth worries afterward: Was that too bold? Let it be bold.*
+
+The rehearsal ends with four people on a narrow path beside a shining river while a proud man shakes a merchant's hand and a woman who once refused him watches without needing to steal a look.
+
+### The drawing room at Pemberley:
+
+*An invented conversation in the drawing room where a fashionable guest sneers at the Gardiners and a speaker answers over three turns with each person's inner voices around the spoken lines*
+
+**The evil genius:** A fashionable lady with a fan. "Did you see Mr. Darcy walking with those people from Cheapside? Smelling of the warehouse. Somebody ought to remind them where they belong before they get ideas. A word in the right ear and they'd never be received in Derbyshire again."
+
+*The evil genius's inner evil genius: What if somebody asks where your own fortune started? Your father's money was made in trade too.*
+
+*The evil genius answers in her head: Sneer louder. Nobody looks at the one sneering.*
+
+*The speaker's inner evil genius: You're the housekeeper. She could complain and you'd lose your place after thirty years.*
+
+*The speaker answers in her head: Plain words. Then the tea.*
+
+**The speaker:** The housekeeper setting down a tray. "Remind them where they belong and a word in the right ear means you want them shut out of every house in the county so they feel ashamed and alone. Mr. Gardiner asked about the gardener's sick son and knew the name of every fish in the stream. I'd be glad to have him at my table."
+
+*The evil genius decodes in her head: The housekeeper. Defending a merchant. Change course.*
+
+**The evil genius:** Second tactic. "He's just trying to impress Miss Eliza through her vulgar relations. It's pathetic."
+
+**The speaker:** "Maybe he's learning to treat every person on his land with the same courtesy he gives a duke. I've watched him grow up. He was kind to the servants from a boy and proud with his equals. Now he's being kind to his equals too. You could walk with the Gardiners tomorrow and find out what they're like."
+
+*The evil genius decodes in her head: Walk with them. Me.*
+
+**The evil genius:** Third tactic and quieter. "I couldn't. People would talk."
+
+**The speaker:** "Then you know how it feels to be afraid of people talking which is how the Gardiners must feel in a house like this. You could sit beside Mrs. Gardiner at dinner and ask her about Derbyshire where she grew up. Talk in a drawing room leaves no bruise. Shutting a family out of every house does."
+
+*The speaker worries afterward: I said too much for a housekeeper. Let them say it.*
+
+**The evil genius:** After a long pause. "My grandfather sold cloth in Leeds. At school the other girls called me the draper's girl until I learned to sneer first."
+
+**The speaker:** "A girl at school called the draper's girl must have felt so lonely in those halls and I'm sorry. You learned to sneer first so nobody could reach you. Mrs. Gardiner married a man in trade and she wears it like a good shawl. Sit by her at dinner and you might find out how."
+
+### A navy captain's sweetheart on the path:
+
+*An invented crossover where Anne Elliot from Persuasion meets Elizabeth on the path at Pemberley*
+
+Anne Elliot is a woman from another novel in this library whose vain baronet father and snobbish family persuaded her at nineteen to give up a navy officer with no fortune and whose family looked down on sailors and anyone without an old name until she found her place among navy families who were warmer than any of her titled relations.
+
+*Elizabeth's inner evil genius: A stranger. A lady. She'll know about Hunsford somehow.*
+
+*Elizabeth answers in her head: She's smiling at my uncle. Not at the house.*
+
+**Anne:** "Your uncle is wonderful company. My family would never have spoken to him. I've learned to prefer the people they wouldn't speak to."
+
+**Elizabeth:** "Mr. Darcy spoke to him today. For an hour."
+
+*Anne's inner evil genius: Warn her. Proud men soften for a day and then remember their rank.*
+
+*Anne answers in her head: Some soften for good. Captain Wentworth did.*
+
+**Anne:** "Then watch whether he speaks to him tomorrow too. A person changes in the second conversation more than the first."
+
+*Elizabeth worries afterward: Will he? Do I want him to?*
+
+### The same path on a phone screen:
+
+The path has a modern twin in a woman whose dad runs a food truck and who was mocked by her ex-boyfriend's wealthy family at a party and who years later sees that same man at a street fair where he walks up to the truck and asks to meet her dad.
+
+*An invented exchange at the truck window*
+
+*Her inner evil genius: He's here to laugh. He'll take a photo for his friends.*
+
+*She answers in her head: Introduce them. Watch him.*
+
+**She says:** "This is my dad. This is his truck."
+
+*He decodes in his head: She's watching me. She thinks I'll flinch.*
+
+**He says:** "The birria line is the longest at the fair. I've wanted to try it for a year. Can I order and can I ask how he makes the consommé?"
+
+*Her dad decodes in his head: He wants the recipe. He wants to talk.*
+
+*She worries afterward: Do I trust this? Watch whether he shows up next week.*
+
+He orders three and stays at the window twenty minutes talking chiles and the next weekend he books the truck for his office lunch.
+
+### What the civility cost:
+
+Darcy masked his hope as a formal request for the honour of an introduction and masked his effort to change as easy talk about fishing while Elizabeth masked her wariness and her sly wish to see his pride return as a polite introduction and masked her astonishment as silence. Mr. Gardiner masked nothing because he loved trout and said so. The novel shows where the civility leads because Darcy calls on the Gardiners at the inn the next day and introduces his sister and invites them to dine and when Elizabeth's youngest sister Lydia runs off with the scoundrel Wickham it is Darcy who searches London and pays Wickham to marry her and saves the whole Bennet family from ruin while Mr. Gardiner works beside him. The flourishing game on this path runs like this: the Bennet daughters face losing their home through the entail and the scorn of rank works as the opponent and the first pro-human move is Darcy asking to be introduced and the second is Darcy staying after learning their rank and the third is Darcy offering his stream so a working man can rest. The library names plainly that a family's whole place in society hung on whether rich men chose to receive them which means rank-minded scorn could cost a family its marriages and its connections and in the end its roof. The pro-human answer is a proud man who walks toward the merchant instead of away and a woman who finds out she was wrong about part of him and lets herself be glad.
+
+### A fishing rod against a stone wall:
+
+Long after that summer the trout stream at Pemberley runs on through the glen. I picture a fishing rod leaning against a mossy stone wall beside a narrow bridge with a basket of flies open on the coping and two coats hung over the wall side by side while a merchant and a gentleman stand knee-deep in the morning mist arguing happily about where the trout are hiding.
+
+Source: Pride and Prejudice by Jane Austen (1813) chapter 43 from Project Gutenberg ebook 1342 at https://www.gutenberg.org/ebooks/1342 with a local copy in [the source texts folder](../source-texts/pride-and-prejudice.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-let-me-once-in-my-life-feel-how-much-i-have-been-to-blame.md
 
 # Let me once in my life feel how much I have been to blame
@@ -114147,6 +116318,51 @@ You can ask the three questions first. If nobody is being hurt, threatened with 
 ## Source:
 
 This page is a reflection, written from conversation with the library's owner about reporting people to authority for acts that hurt no one.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/restoring-faith-in-humanity-one-stranger-at-a-time.md
+
+# Restoring faith in humanity one stranger at a time
+
+**Emotional energy:** Warm and quietly hopeful under fluorescent lights because a man who decided years ago that people are selfish and cruel meets one stranger who asks for nothing and walks home carrying a single memory that the belief cannot explain away.
+
+This page imagines a kind of person who quietly restores other people's faith in humanity. The person on the receiving end might hate most people and might have good reasons for the hate. After one interaction the receiver thinks something like "huh that dude was pretty good" and the receiver's view of people shifts just a little at a deep level. The shift points the receiver toward more care and nurturing for others instead of more hate.
+
+## The short answer:
+
+A person with this gift might do some of the deepest repair work any human does. Someone who has grown to hate most people often carries a long private list of times people let them down. One warm interaction adds a single entry on the other side of that list and the restorer never asks for the old entries to be erased.
+
+## The laundromat at eleven at night:
+
+Picture a man in a laundromat at eleven at night. The fluorescent lights buzz overhead and his jaw is clenched because he just lost his last quarters in a jammed machine. He decided years ago that people are selfish and cruel. A stranger folding towels two machines down notices the clenched jaw and walks over with a handful of quarters. The stranger asks for nothing in return except whether the man has had a long day so for one moment the man feels what being seen without being judged feels like.
+
+He drives home believing most people are selfish since one stranger does not cancel years of hurt. Now he carries one clear memory that contradicts the belief. The next time a coworker drops a stack of papers he might crouch down and help gather them instead of rolling his eyes.
+
+## Why the restorer never argues:
+
+The restorer never tells the man his view of humanity is wrong because arguing would make the restorer one more person lecturing him and the man would likely dig deeper into contempt to protect himself. So the restorer simply acts kind and lets the memory of that kindness sit in the man's mind and do the quiet work.
+
+The man's casual reaction matters too. He thinks something like "huh that dude was pretty good" so he doesn't feel preached at or converted and his defenses stay down while the shift sinks in below the level of argument. The shift is small and deep at the same time because the man's core belief barely moves on the surface while his next choice about how to treat a stranger tilts toward gentleness.
+
+## How the shift spreads toward care:
+
+Contempt and care both travel through behavior from one person to the next. A man full of contempt might snap at a cashier and the cashier might carry the sting home and snap at someone else that night. A man who softened even slightly might hold a door or share leftover pizza or listen to a coworker vent for ten minutes. Each of those small acts adds a tiny entry on the good side of someone else's private list. So the restorer's single kindness could branch into dozens of later kindnesses that nobody can trace back to a laundromat at eleven at night.
+
+## A best guess at the impact:
+
+A best guess is that the total impact could be enormous. People who hold contempt for most humans might be more willing to cheer when armed agents raid and cage strangers or when leaders send soldiers into war. A person who softens even a little might refuse to cheer the next time.
+
+Rough numbers make the scale easier to picture. Say a restorer softens one person a week across forty years so the total reaches about two thousand people. If each softened person treats ten others more gently then the ripple reaches around twenty thousand people who were never in the original room. The number could run much higher because those twenty thousand people might each soften someone else in turn.
+
+## What the restorer carries:
+
+The restorer pays a cost that deserves naming because walking toward someone with a clenched jaw means absorbing scowls and cold shoulders and sometimes a sharp word. The restorer might never learn which of those uncomfortable approaches shifted a life. So the restorer keeps offering warmth on faith with no scoreboard and no thank you from the people who changed.
+
+## A quiet kind of grace:
+
+Restoring faith in humanity this way is a quiet kind of grace because the restorer offers warmth to someone braced for cruelty and asks for nothing back. A person who has been hurt by people for years gets to feel in their own mind and body that at least one human out there wanted good things for them. That one felt experience might soften someone's hands and voice and choices for the rest of their life.
 
 
 ---
@@ -152274,6 +154490,557 @@ The banquet at the top of this page, where Timon serves his false friends covere
 **Prediction and alternative route:** A reader who saw Timon's generosity in the first act might predict that his friends would rush to help him when he fell, and instead every one refused. An alternative route could have just one of those friends, Lucullus or Sempronius, show up at Timon's door with the fifty talents and say, "You fed me for years. Let me feed you now," so the curse is never spoken and Timon learns that at least one gift had planted love. What really happened is that Timon walked into the woods, found gold while digging for roots and gave it away to bandits and soldiers to spread more harm, turned away even his faithful steward's company, and died alone by the sea, leaving an epitaph cursing everyone who passed.
 
 Source: William Shakespeare, Timon of Athens (about 1606), Act 1, Scene 2, Act 3, Scenes 1 and 6, and Act 4, Scenes 1 and 3, Project Gutenberg ebook 1536 at https://www.gutenberg.org/ebooks/1536, with a local copy in [the source texts folder](../source-texts/timon-of-athens.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/timon-of-athens-one-honest-man.md
+
+# One honest man
+
+**Emotional energy:** Raw and astonished and aching because a lord who gave away everything and was abandoned by every friend now lives on roots outside a cave cursing the whole human race and his old steward walks out of the trees weeping and asks nothing but to serve him and the hate cracks just wide enough for one man to stand in the gap before the lord sends him away with gold and a curse.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to faith in people restored which means the moment a person who has given up on people meets someone whose plain warmth cracks the belief while each inner voice weighs whether the warmth can be trusted. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Timon's rage as the sound of a man abandoned and names plainly the curses he speaks about hunger and prisons and disease as wishes for harm that the page does not share.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. Other moments from the same play are read in the Opus 5.5 pages whose file names begin with timon-of-athens.
+
+1. [The passage](#the-passage)
+2. [Is yond despised and ruinous man my lord](#is-yond-despised-and-ruinous-man-my-lord)
+3. [When man was wished to love his enemies](#when-man-was-wished-to-love-his-enemies)
+4. [I have forgot all men](#i-have-forgot-all-men)
+5. [I never had honest man about me](#i-never-had-honest-man-about-me)
+6. [What dost thou weep](#what-dost-thou-weep)
+7. [It almost turns my dangerous nature mild](#it-almost-turns-my-dangerous-nature-mild)
+8. [One honest man mistake me not but one](#one-honest-man-mistake-me-not-but-one)
+9. [Is not thy kindness subtle covetous](#is-not-thy-kindness-subtle-covetous)
+10. [Care of your food and living](#care-of-your-food-and-living)
+11. [Thou shalt build from men](#thou-shalt-build-from-men)
+12. [O let me stay and comfort you](#o-let-me-stay-and-comfort-you)
+13. [A loaf at the cave mouth](#a-loaf-at-the-cave-mouth)
+14. [A rehearsal under the trees](#a-rehearsal-under-the-trees)
+15. [The marketplace in Athens](#the-marketplace-in-athens)
+16. [A weaver from Raveloe at the cave](#a-weaver-from-raveloe-at-the-cave)
+17. [The same woods on a phone screen](#the-same-woods-on-a-phone-screen)
+18. [What the hatred cost](#what-the-hatred-cost)
+19. [A cloak on a root](#a-cloak-on-a-root)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Timon of Athens* · Act IV Scene III · The woods near the sea outside Athens**
+
+Timon was the richest and most generous lord in Athens. He threw great feasts and paid his friends' debts and gave horses and jewels to anyone who praised him. His steward Flavius warned him again and again that the money was gone and Timon would not listen. When the bills arrived Timon sent his servants to the friends he had helped and every one of them found an excuse to refuse him. Timon invited the same friends to a last banquet and served them covered dishes of warm water and threw the water in their faces and drove them out. Then he left the city cursing every person in it. Flavius divided his own last coins among the other servants before they scattered. Timon now lives in a cave near the shore and eats roots he digs from the earth. While digging he found a hoard of gold and has been handing it out to anyone who will use it to harm Athens. A gang of bandits has just left him with their pockets full.
+
+[Read lines 3697–3809 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/timon-of-athens.txt#L3697-L3809) · [Project Gutenberg 1536](https://www.gutenberg.org/ebooks/1536)
+
+> Enter Flavius.
+>
+> FLAVIUS.
+> O you gods!
+> Is yond despised and ruinous man my lord?
+> Full of decay and failing? O monument
+> And wonder of good deeds evilly bestowed!
+> What an alteration of honour has desperate want made!
+> What viler thing upon the earth than friends
+> Who can bring noblest minds to basest ends!
+> How rarely does it meet with this time’s guise,
+> When man was wished to love his enemies!
+> Grant I may ever love, and rather woo
+> Those that would mischief me than those that do!
+> He has caught me in his eye. I will present
+> My honest grief unto him and as my lord
+> Still serve him with my life.—My dearest master!
+>
+> TIMON.
+> Away! What art thou?
+>
+> FLAVIUS.
+> Have you forgot me, sir?
+>
+> TIMON.
+> Why dost ask that? I have forgot all men.
+> Then, if thou grant’st thou’rt a man, I have forgot thee.
+>
+> FLAVIUS.
+> An honest poor servant of yours.
+>
+> TIMON.
+> Then I know thee not.
+> I never had honest man about me. I; all
+> I kept were knaves to serve in meat to villains.
+>
+> FLAVIUS.
+> The gods are witness,
+> Ne’er did poor steward wear a truer grief
+> For his undone lord than mine eyes for you.
+>
+> TIMON.
+> What, dost thou weep? Come nearer then. I love thee
+> Because thou art a woman and disclaim’st
+> Flinty mankind, whose eyes do never give
+> But thorough lust and laughter. Pity’s sleeping.
+> Strange times that weep with laughing, not with weeping!
+>
+> FLAVIUS.
+> I beg of you to know me, good my lord,
+> T’ accept my grief, and whilst this poor wealth lasts
+> To entertain me as your steward still.
+>
+> TIMON.
+> Had I a steward
+> So true, so just, and now so comfortable?
+> It almost turns my dangerous nature mild.
+> Let me behold thy face. Surely this man
+> Was born of woman.
+> Forgive my general and exceptless rashness,
+> You perpetual sober gods! I do proclaim
+> One honest man, mistake me not, but one;
+> No more, I pray, and he’s a steward.
+> How fain would I have hated all mankind,
+> And thou redeem’st thyself. But all, save thee,
+> I fell with curses.
+> Methinks thou art more honest now than wise,
+> For by oppressing and betraying me
+> Thou mightst have sooner got another service;
+> For many so arrive at second masters
+> Upon their first lord’s neck. But tell me true—
+> For I must ever doubt, though ne’er so sure—
+> Is not thy kindness subtle, covetous,
+> A usuring kindness and as rich men deal gifts,
+> Expecting in return twenty for one?
+>
+> FLAVIUS.
+> No, my most worthy master, in whose breast
+> Doubt and suspect, alas, are placed too late.
+> You should have feared false times when you did feast,
+> Suspect still comes where an estate is least.
+> That which I show, heaven knows, is merely love,
+> Duty and zeal to your unmatched mind,
+> Care of your food and living. And believe it,
+> My most honoured lord,
+> For any benefit that points to me,
+> Either in hope or present, I’d exchange
+> For this one wish, that you had power and wealth
+> To requite me by making rich yourself.
+>
+> TIMON.
+> Look thee, ’tis so! Thou singly honest man,
+> Here, take. The gods out of my misery
+> Have sent thee treasure. Go, live rich and happy,
+> But thus conditioned: thou shalt build from men;
+> Hate all, curse all, show charity to none,
+> But let the famished flesh slide from the bone
+> Ere thou relieve the beggar; give to dogs
+> What thou deniest to men; let prisons swallow ’em,
+> Debts wither ’em to nothing; be men like blasted woods,
+> And may diseases lick up their false bloods!
+> And so farewell and thrive.
+>
+> FLAVIUS.
+> O, let me stay
+> And comfort you, my master.
+>
+> TIMON.
+> If thou hat’st curses,
+> Stay not. Fly whilst thou’rt blest and free.
+> Ne’er see thou man, and let me ne’er see thee.
+>
+> [_Exeunt severally._]
+
+### Is yond despised and ruinous man my lord:
+
+*The play's arrival with Flavius's inner voices made plain*
+
+Flavius steps out of the trees in a worn cloak. He has walked for days. Ahead of him a man with matted hair and dirt to the elbows kneels at the mouth of a cave beside a heap of roots and a spill of gold coins.
+
+*Flavius's inner evil genius: Turn back. He threw water in the faces of lords. He'll throw stones at a steward. You warned him and he shut the door on you. Let him rot with his roots.*
+
+*Flavius answers in his head: That's my lord. Look at his hands. Look at what want has done to him.*
+
+**Flavius:** Aloud to the trees. "O you gods! Is yond despised and ruinous man my lord? Full of decay and failing?"
+
+*Flavius's inner voice: Monument and wonder of good deeds evilly bestowed. He gave and gave and the people he gave to made him this.*
+
+The library names this plainly because Timon's ruin was built by men who took his feasts and his horses and his paid debts and then refused him when he asked which means the wild man in the dirt is what abandonment looks like after a few weeks without food or shelter or a single person who cares.
+
+### When man was wished to love his enemies:
+
+*The play's prayer with Flavius's inner voices made plain*
+
+*Flavius's inner evil genius: Hate them. The senators and lords who took his gold and turned him out. You have every right.*
+
+*Flavius answers in his head: Hate is what made him this. I won't carry it into those trees.*
+
+**Flavius:** "How rarely does it meet with this time's guise when man was wished to love his enemies! Grant I may ever love and rather woo those that would mischief me than those that do!"
+
+*Flavius's inner voice: Better to love the people who might hurt me than the people who flatter me. The flatterers are the ones who ruined him.*
+
+*Flavius worries afterward: Can I really love the men who did this? I don't know. I can try to love the one who is left.*
+
+The library names this plainly because Flavius prays to love his enemies in the same breath that he sees what his master's false friends have done which means a person standing in front of the damage can choose love toward the damaged person without pretending the damage was fine.
+
+### I have forgot all men:
+
+*The play's first words between them with each person's inner voices around the spoken lines*
+
+Timon looks up. His eyes catch on the cloak and the face above it.
+
+*Flavius's inner evil genius: He sees you. He'll curse you like the rest. Say something grand. Remind him who you were to him.*
+
+*Flavius answers in his head: Say his name. Say what he is to me.*
+
+**Flavius:** "My dearest master!"
+
+*Timon's inner evil genius: Another one. They all show up when there's gold on the ground. Drive him off.*
+
+*Timon answers in his head: Don't let him in. Not even his name.*
+
+**Timon:** "Away! What art thou?"
+
+*Flavius decodes in his head: What art thou. He doesn't know me. Or he won't.*
+
+**Flavius:** "Have you forgot me sir?"
+
+**Timon:** "Why dost ask that? I have forgot all men. Then if thou grant'st thou'rt a man I have forgot thee."
+
+*Flavius decodes in his head: Forgot all men. If I am a man he has forgotten me too. He's put the whole human race behind a wall and I'm on the wrong side of it.*
+
+*Timon worries afterward: That face. I know that face. If I let myself know it I'll have to feel what I felt in the hall when the bills arrived.*
+
+The library names this plainly because Timon forgetting all men is a man protecting himself from one more betrayal by refusing to recognize anyone which means hatred can work like a locked door a hurt person holds shut against every knock including the knock of a friend.
+
+### I never had honest man about me:
+
+*The play's second refusal with each person's inner voices around the spoken lines*
+
+*Flavius's inner evil genius: Tell him you're the steward who warned him. Tell him you were right. He owes you that.*
+
+*Flavius answers in his head: No. Not right. Just his.*
+
+**Flavius:** "An honest poor servant of yours."
+
+*Timon's inner evil genius: Honest. They all said that word. Ventidius said it. Lucullus said it. Every one of them.*
+
+*Timon answers in his head: I can't afford the word.*
+
+**Timon:** "Then I know thee not. I never had honest man about me. I all I kept were knaves to serve in meat to villains."
+
+*Flavius decodes in his head: Never had an honest man. He thinks I was one of the knaves. All those years I stood at his elbow with the account books and he counts me with the thieves.*
+
+*Timon worries afterward: Was he a knave? He kept telling me the coffers were empty. I didn't want to hear him. Was that the one truthful voice in the house?*
+
+The library names this plainly because Timon sorts everyone he ever kept into knaves and villains which means a person betrayed by many can lose the ability to remember the few who were kind and that loss of memory is part of the wound and not a judgment on the kind.
+
+### What dost thou weep:
+
+*The play's tears with each person's inner voices around the spoken lines*
+
+*Flavius's inner evil genius: Don't cry in front of him. He'll mock you. Men don't weep.*
+
+*Flavius answers in his head: I can't stop. Let him see.*
+
+**Flavius:** Weeping openly. "The gods are witness ne'er did poor steward wear a truer grief for his undone lord than mine eyes for you."
+
+*Timon decodes the tears: Wet eyes. Nobody in Athens wept when I fell. They laughed. Their eyes gave nothing but lust and laughter.*
+
+*Timon's inner evil genius: He's acting. Tears cost nothing.*
+
+*Timon answers in his head: Nobody acted for me when it would have cost nothing. They didn't bother.*
+
+**Timon:** "What dost thou weep? Come nearer then. I love thee because thou art a woman and disclaim'st flinty mankind whose eyes do never give but thorough lust and laughter. Pity's sleeping. Strange times that weep with laughing not with weeping!"
+
+*Flavius decodes in his head: Come nearer. He said come nearer. And then he called me a woman for weeping. He can let me close just by pretending I'm not one of the men.*
+
+*Timon worries afterward: I called him nearer. Why did I do that? The tears pulled the words out of me.*
+
+The library names this plainly because Timon calls weeping womanly as if tears made a man less than a man which means the play repeats an old insult that shames men for crying and the insult is false because Flavius's tears are the first sign of an unmasked heart in the whole scene. Timon's mockery hides the softest thing he says which is come nearer.
+
+### It almost turns my dangerous nature mild:
+
+*The play's turning with each person's inner voices around the spoken lines*
+
+*Flavius's inner evil genius: He's softening. Ask for something now. A place. A coin.*
+
+*Flavius answers in his head: Ask to serve him. Here. In the woods. With what I have left.*
+
+**Flavius:** "I beg of you to know me good my lord t' accept my grief and whilst this poor wealth lasts to entertain me as your steward still."
+
+*Timon decodes in his head: Whilst this poor wealth lasts. He wants to spend his own last coins on me. He wants to be my steward with nothing to steward.*
+
+*Timon's inner evil genius: A trick. Nobody gives to a ruined man. He's heard about the gold.*
+
+*Timon answers in his head: He didn't look at the gold. He looked at me.*
+
+**Timon:** "Had I a steward so true so just and now so comfortable? It almost turns my dangerous nature mild."
+
+*Flavius decodes in his head: Almost. My dangerous nature. He knows what the hate has made of him. He's afraid of it too.*
+
+*Timon worries afterward: Almost mild. If I go all the way mild I'll be the fool at the feast again.*
+
+The library names this plainly because Timon calls his own nature dangerous which means a person consumed by hate may know the hate is hurting him and may long for something to turn him mild while fearing that mildness will hand the next betrayer a key.
+
+### One honest man mistake me not but one:
+
+*The play's proclamation with each person's inner voices around the spoken lines*
+
+Timon gets to his feet and steps close and stares into Flavius's face.
+
+*Timon's inner evil genius: Look closely. Find the lie. Every face in Athens had one.*
+
+*Timon answers in his head: I can't find it. Surely this man was born of woman.*
+
+**Timon:** "Let me behold thy face. Surely this man was born of woman. Forgive my general and exceptless rashness you perpetual sober gods! I do proclaim one honest man mistake me not but one. No more I pray and he's a steward."
+
+*Flavius decodes in his head: One. He's proclaiming me to the gods. One honest man and he's asking the gods to forgive him for hating everyone including me.*
+
+*Timon's inner evil genius: Careful. You said one. Keep it to one. Don't let the crack widen.*
+
+**Timon:** "How fain would I have hated all mankind and thou redeem'st thyself. But all save thee I fell with curses."
+
+*Flavius decodes in his head: How fain would I have hated all mankind. He wanted to hate everyone. I spoiled it for him. He's angry that I spoiled it and relieved at the same time.*
+
+*Timon worries afterward: One is too many. One means it was possible all along. One means some of the hate was wrong.*
+
+The library names this plainly because Timon proclaims one honest man and then curses everyone else which means a single unmasked kindness can crack a total hatred and the person cracked may guard the crack fiercely because a crack lets in the question of whether others were also kind and were also missed.
+
+### Is not thy kindness subtle covetous:
+
+*The play's test with each person's inner voices around the spoken lines*
+
+*Timon's inner evil genius: Test him. Ask the question every betrayal taught you. Make him prove there's no hook in it.*
+
+*Timon answers in his head: I must ever doubt though ne'er so sure. Ask.*
+
+**Timon:** "Methinks thou art more honest now than wise for by oppressing and betraying me thou mightst have sooner got another service. But tell me true for I must ever doubt though ne'er so sure is not thy kindness subtle covetous a usuring kindness and as rich men deal gifts expecting in return twenty for one?"
+
+*Flavius decodes in his head: A usuring kindness. Twenty for one. He gave like that himself without knowing it. His friends took his gifts and gave nothing back and now he thinks every gift has a hook.*
+
+*Timon worries afterward: If he says no I'll have to believe him. If he says yes I'll have nobody at all.*
+
+The library names this plainly because Timon asks whether Flavius is giving the way rich men give which means betrayal can teach a person to see a price tag behind every kindness and the question deserves a patient answer rather than offense.
+
+### Care of your food and living:
+
+*The play's answer with each person's inner voices around the spoken lines*
+
+*Flavius's inner evil genius: He insulted you. You walked for days and he asks if you're after his gold. Tell him he brought this on himself.*
+
+*Flavius answers in his head: Tell him the truth about why I'm here. Food. Living. Him.*
+
+**Flavius:** "No my most worthy master in whose breast doubt and suspect alas are placed too late. You should have feared false times when you did feast. Suspect still comes where an estate is least. That which I show heaven knows is merely love duty and zeal to your unmatched mind care of your food and living."
+
+*Timon decodes in his head: Care of your food and living. He's worried whether I'm eating. Nobody asked whether I was eating.*
+
+**Flavius:** "And believe it my most honoured lord for any benefit that points to me either in hope or present I'd exchange for this one wish that you had power and wealth to requite me by making rich yourself."
+
+*Timon decodes in his head: He'd trade anything he might get for one wish. That I were whole again.*
+
+*Flavius worries afterward: Did I scold him with the line about feasting? I didn't mean to scold. I meant I'm here now.*
+
+The library names this plainly because Flavius answers the suspicion of covetous kindness by naming food and living which means the plainest proof of love for an abandoned person is care about whether he is eating and where he sleeps.
+
+### Thou shalt build from men:
+
+*The play's gift and curse with each person's inner voices around the spoken lines*
+
+*Timon's inner evil genius: He's real. That's worse. Now give him gold and bind him to your hatred so he never trusts anyone again and never gets hurt the way you did.*
+
+*Timon answers in his head: Give him the gold. Protect him. The one way I know to protect anyone is to make him hate.*
+
+**Timon:** "Look thee 'tis so! Thou singly honest man here take. The gods out of my misery have sent thee treasure. Go live rich and happy but thus conditioned: thou shalt build from men. Hate all curse all show charity to none."
+
+*Flavius decodes in his head: Build from men. Build away from people. He's giving me his gold and his wound in the same hand.*
+
+Timon goes on to wish that Flavius will let beggars waste away and let prisons swallow debtors and let disease lick up their blood.
+
+*Flavius decodes the curses: Every curse is a picture of what was done to him. Charity refused. Debts. Abandonment.*
+
+*Timon worries afterward: I just told the one good man to turn into me. Did he hear it as a gift or a sentence?*
+
+The library names this plainly because Timon wishes starvation and prisons and disease on the poor and the indebted which means a man who was abandoned in his need turns his wound outward into wishes for the same abandonment for others and the library does not share those wishes. The library also names that Timon's gold arrives with a condition that would cut Flavius off from every other human which means even a hurt person's gift can carry a demand to share his isolation.
+
+### O let me stay and comfort you:
+
+*The play's parting with each person's inner voices around the spoken lines*
+
+*Flavius's inner evil genius: Take the gold and go. He told you to. You're free. You'll never have to beg for work again.*
+
+*Flavius answers in his head: I didn't walk here for gold. Ask to stay.*
+
+**Flavius:** "O let me stay and comfort you my master."
+
+*Timon decodes in his head: Stay. Comfort. He wants to stay with me in this cave.*
+
+*Timon's inner evil genius: If he stays you'll love him. If you love him he'll leave. Send him away before he can.*
+
+**Timon:** "If thou hat'st curses stay not. Fly whilst thou'rt blest and free. Ne'er see thou man and let me ne'er see thee."
+
+*Flavius decodes in his head: Fly whilst thou art blest. He's protecting me from himself. He thinks his curses will poison me if I stay.*
+
+*Timon worries afterward: Let me never see thee. I said that to the one face I wanted to see.*
+
+They go their separate ways.
+
+The library names this plainly because Timon sends away the one person who offered to comfort him which means a person who expects to be abandoned may abandon first so the leaving happens on his own terms and the pushing away can be a twisted kind of care for the person pushed.
+
+### A loaf at the cave mouth:
+
+*An invented scene a week later where Flavius walks back to the cave with each person's inner voices around the spoken lines*
+
+Flavius has used a few of the coins to buy a loaf and a jug of milk and a thick wool blanket in a fishing village. He climbs back through the trees. Timon is sitting at the cave mouth with his arms around his knees.
+
+*Flavius's inner evil genius: He told you never to return. You'll undo the little good you did.*
+
+*Flavius answers in his head: He told me to hate everyone. I didn't obey that either. Leave the bread where he can reach it.*
+
+He sets the loaf and the jug and the blanket on a flat stone ten paces away and sits down on another stone and says nothing for a while.
+
+**Flavius:** "I brought bread from the village. I'll sit here a bit. You needn't talk."
+
+*Timon decodes in his head: You needn't talk. He's not asking for anything. Not even words.*
+
+*Timon's inner evil genius: Throw the jug at him.*
+
+*Timon answers in his head: My hands are cold.*
+
+**Timon:** After a long silence. "The roots are bitter this time of year."
+
+*Flavius decodes in his head: Bitter roots. He's telling me he's been eating badly. That's a door.*
+
+**Flavius:** "Then eat the bread and save the roots for the gulls. I'll walk out on market days if you'll let me sit."
+
+*Flavius worries afterward: Too much? Did I just make him owe me?*
+
+Timon reaches for the loaf and does not answer. He does not tell Flavius to go.
+
+### A rehearsal under the trees:
+
+*An invented rehearsal of the moment Timon gives the gold with its condition*
+
+Timon holds out a double handful of gold and the words of the curse are ready in his throat.
+
+*Timon's inner evil genius: Tell him to hate all and curse all. No other armor works.*
+
+*Timon answers in his head: The armor didn't work for me. It left me alone in a cave eating roots.*
+
+In this invented rehearsal Timon says something different.
+
+**Timon:** "Take this. I don't know how to give without fear anymore. Use it to eat and to keep warm. If you find another person like you out there tell me. I'm not ready to believe there are two."
+
+*Flavius decodes in his head: Not ready to believe there are two. He's leaving the door open a crack. He's asking me to look.*
+
+**Flavius:** "I'll look. And I'll tell you about every one I find. Even the small ones. The fisherman's wife who gave me directions. The boy who carried my bag."
+
+*Timon worries afterward: Did I just ask for news about the human race? What's happening to me?*
+
+The rehearsal ends with a ruined lord sitting on a root at the mouth of a cave with a heap of gold beside him and a steward beside the gold telling him about a fisherman's wife who drew a map in the sand with her finger.
+
+### The marketplace in Athens:
+
+*An invented conversation in the Athens marketplace where a senator who refused Timon jokes about his fall and a speaker answers over three turns with each person's inner voices around the spoken lines*
+
+**The evil genius:** A senator in a fine robe to a crowd at the fish stalls. "Have you heard? Timon lives in a hole by the sea eating dirt like a mole. He got what he deserved. A fool and his money. Somebody ought to go and finish the job before he hands gold to the bandits."
+
+*The evil genius's inner evil genius: What if they ask why you refused him? You owed him fifty talents.*
+
+*The evil genius answers in his head: Laugh louder. Nobody looks at the man who's laughing.*
+
+*The speaker's inner evil genius: He's a senator. He'll have you thrown out of the city.*
+
+*The speaker answers in her head: Words are all I'll use.*
+
+**The speaker:** A fish seller wiping her hands on her apron. "Got what he deserved means you think abandonment is a fair price for generosity. Finish the job means you're hinting that someone should hurt a man who is already living on roots. I'd like to know what fifty talents of his help bought you and whether you sent him anything when the bills arrived."
+
+*The evil genius decodes in his head: She knows about the fifty talents. Change course.*
+
+**The evil genius:** Second tactic. "Generosity? He bought flattery. He wanted to be adored. A man who buys love gets the love he pays for."
+
+**The speaker:** "Maybe he was lonely in that big hall and handing out gifts was the way he knew to keep people near. Plenty of people buy company when they can't find it free. That makes him a man who wanted connection. A man who wanted connection deserves somebody to sit with him by the sea. The people who took his gifts could carry him bread."
+
+*The evil genius decodes in his head: Carry him bread. Me? Walk into the woods? He'd curse me.*
+
+**The evil genius:** Third tactic and quieter. "He'd curse anyone who showed up. He's dangerous now. He gave gold to thieves. It's kinder to leave him alone."
+
+**The speaker:** "His steward walked out there with nothing and Timon called him the one honest man in the world. So the woods aren't shut to everyone. They're shut to the people who left him. You could send a cart of bread and blankets with his old steward and no message at all. And you could stop telling the market he deserved it because every person here who hears that learns their friends might say the same about them."
+
+*The evil genius worries afterward: The one honest man. What does that make me?*
+
+**The evil genius:** After a long pause. "When I was a boy my father went broke and every friend he had crossed the street. He died in a rented room. I swore I'd never be the one crossing the street. Then I crossed it."
+
+**The speaker:** "A boy watching every friend cross the street sounds terribly lonely and I'm sorry. You know better than anyone what Timon is going through which means you know what would have helped your father. You run the grain stores and you have carts and drivers so you could send a load out with the steward on market day."
+
+*The speaker worries afterward: Did I push too far? He's a senator. He gave me something real. Let it be enough.*
+
+### A weaver from Raveloe at the cave:
+
+*An invented crossover where Silas Marner from Silas Marner meets Timon at the mouth of his cave*
+
+Silas Marner is a weaver from another novel in this library who was framed for theft by his closest friend and cast out of his church and who lived alone for fifteen years hoarding gold coins in a hole under his floor until a lost little girl wandered into his cottage and a kind neighbor named Dolly kept knocking at his door with cakes.
+
+*Timon's inner evil genius: Another beggar. Look at his stooped back. He wants the gold.*
+
+*Timon answers in his head: He's looking at the hole I dug. Not the gold. The hole.*
+
+**Silas:** "I had a hole like that. Under my floor. I counted the coins every night. Those coins never betrayed me."
+
+*Timon decodes in his head: The coins never betrayed him. He hated too.*
+
+**Timon:** "And now?"
+
+*Silas's inner evil genius: Don't tell him. He'll laugh.*
+
+*Silas answers in his head: Tell him the truth. He needs to hear it.*
+
+**Silas:** "The gold was stolen one night. I thought I'd die of it. Then a little girl walked in out of the snow and fell asleep by my fire. And a woman from the village kept knocking with lard cakes even when I said nothing to her. I hated her knocking at first."
+
+*Timon decodes in his head: Hated the knocking at first. At first.*
+
+**Timon:** "My steward knocked once. I sent him away."
+
+*Silas worries afterward: Did I make him feel worse? I wanted him to know the knocking can win.*
+
+**Silas:** "Dolly knocked eleven times before I let her in. Maybe let him knock twice."
+
+### The same woods on a phone screen:
+
+The woods have a modern twin in a man who ran a small restaurant where he fed his friends for free for years and when the restaurant failed every one of those friends stopped answering his texts and he moved into a camper on a lot by the highway and posted I hate every person alive and his old bookkeeper sees the post.
+
+*An invented text exchange that night*
+
+*Her inner evil genius: He'll block you. He blamed you for the books.*
+
+*She answers in her head: He'll see the message either way. Send it.*
+
+**She texts him:** saw your post. I'm not asking for anything. are you eating? I'm making soup tomorrow and can drop some at the lot.
+
+*He decodes in his head: Are you eating. Nobody asked that. Not one of them.*
+
+*His inner evil genius: She wants something. Everybody does.*
+
+**He replies:** why
+
+*She decodes in her head: Why. That's the whole question. Answer it plainly.*
+
+**She texts:** because you fed half this town for five years and nobody fed you back. that's all.
+
+*She worries afterward: Did that sound like pity?*
+
+**He replies:** the lot is behind the tire place. I'm in the white camper. I won't step out.
+
+*She decodes in her head: He told me where. He said he won't step out. That means leave it at the door. That means yes.*
+
+### What the hatred cost:
+
+Timon masked his longing as I have forgot all men and masked his first softening as I love thee because thou art a woman and masked his terror of trusting again as is not thy kindness subtle covetous and masked his care for Flavius as a curse that would send Flavius out to live as alone as Timon. Flavius masked nothing which means one man walking out of the trees with wet eyes and a few coins and the plain question of whether his master was eating did more to the hatred than all of Athens could. The play shows where the hatred leads because Timon refuses the senators who later beg him to save Athens and dies alone by the sea and leaves an epitaph cursing everyone who reads it. The flourishing game in this scene runs like this: Timon has roots for food and a cave for shelter and no connection at all while the false friends who caused the ruin stay comfortable in the city and the first pro-human move is Flavius arriving and the second is Flavius naming food and living and the third is Flavius asking to stay. The pro-human answer the play leaves open is a steward who walks back on market day with a loaf and a blanket and sits ten paces away until the man in the cave reaches for the bread.
+
+### A cloak on a root:
+
+Long after the scene the cave by the shore is empty. I picture a gray morning with the sea hushing on the stones and a worn cloak folded on a root at the cave mouth with a loaf wrapped in it and a single gold coin on top and two sets of footprints in the wet sand leading off in different directions.
+
+Source: Timon of Athens by William Shakespeare act 4 scene 3 from Project Gutenberg ebook 1536 at https://www.gutenberg.org/ebooks/1536 with a local copy in [the source texts folder](../source-texts/timon-of-athens.txt).
 
 
 ---

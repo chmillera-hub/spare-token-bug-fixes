@@ -6626,3 +6626,62 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > “I should m’appen ha’ cleaned mysel’, first.”
 
+## Timon of Athens by William Shakespeare · One honest man:
+
+### Act IV Scene III · The woods near the sea outside Athens:
+
+> Why dost ask that? I have forgot all men.
+
+> It almost turns my dangerous nature mild.
+
+> I do proclaim One honest man, mistake me not, but one;
+
+> Care of your food and living.
+
+## Hard Times by Charles Dickens · I'll tak two pound:
+
+### Book II Chapter VI · Stephen Blackpool's lodging in Coketown:
+
+> She knew them in crowds passing to and from their nests, like ants or beetles.
+
+> give me credit, if you please, for being in ignorance how to speak to you as I ought.
+
+> ‘Afoot, my kind ledy, afoot.’
+
+> I’ll tak two pound. I’ll borrow ’t for t’ pay ’t back.
+
+## Pollyanna by Eleanor H. Porter · Much nicer than you look:
+
+### Chapter IX · A road in Beldingsville:
+
+> I don't know whether the sun shines or not.
+
+> “No, sir; I thought you didn't. That's why I told you.”
+
+> You see, I'm sure you're much nicer than you look!”
+
+> “Perhaps I'd better say right away that I KNOW the sun is shining to-day.”
+
+## Little Lord Fauntleroy by Frances Hodgson Burnett · I'm very glad to see you:
+
+### Chapter V · The library at Dorincourt Castle:
+
+> “I hope you are very well,” he continued, with the utmost friendliness. “I'm very glad to see you.”
+
+> “Glad to see me, are you?” he said.
+
+> “Any boy would love his grandfather,” continued Lord Fauntleroy, “especially one that had been as kind to him as you have been.”
+
+> deliberately laid its huge, lion-like head on the boy's black-velvet knee.
+
+## Pride and Prejudice by Jane Austen · Introducing him to her friends:
+
+### Chapter XLIII · The grounds of Pemberley:
+
+> he asked her if she would do him the honour of introducing him to her friends.
+
+> he sustained it, however, with fortitude: and, so far from going away, turned back with them,
+
+> to fish there as often as he chose,
+
+> “Why is he so altered? From what can it proceed?
