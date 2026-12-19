@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="edwin-index-a"></a>[The Highest-Ranking Person in the Room](the-highest-ranking-person-in-the-room.md#edwin-index-b)
+
+A retirement dinner asks who deserves our admiration and whether a percentage can capture a Christlike commitment to nonviolence.
+
 ## <a name="rink-index-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](how-much-aura-did-i-lose.md#rink-index-b)
 
 A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?

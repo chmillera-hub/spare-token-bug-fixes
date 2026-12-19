@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="edwin-astra-a"></a>[The Highest-Ranking Person in the Room](general-reflections/the-highest-ranking-person-in-the-room.md#edwin-astra-b) · A retirement dinner asks who deserves our admiration and whether a percentage can capture a Christlike commitment to nonviolence.
+
 <a name="rink-astra-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](general-reflections/how-much-aura-did-i-lose.md#rink-astra-b) · A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
 
 <a name="deecoat-astra-a"></a>[The Nine O’Clock Gun Went Off at Seven](general-reflections/the-nine-oclock-gun-went-off-at-seven.md#deecoat-astra-b) · A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement.
