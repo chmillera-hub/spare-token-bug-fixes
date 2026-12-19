@@ -1,6 +1,8 @@
 # FCI McKean · Meals and cleanup
 
-[Legal sources](../README.md) · [Prison visit reading](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#lunch-at-mckean)
+<a name="back-visits-lunch-at-mckean-13-mckean"></a>[↩ McKean meals](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#go-visits-lunch-at-mckean-13-mckean)
+
+[Legal sources](../README.md) · <a name="go-mckean-opening-4-lunch-at-mckean"></a>[Prison visit reading](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#back-mckean-opening-4-lunch-at-mckean)
 
 Federal Bureau of Prisons · FCI McKean, Bradford, Pennsylvania  
 Institution Supplement MCK 5267.09 f · Visiting Regulations · August 25, 2025

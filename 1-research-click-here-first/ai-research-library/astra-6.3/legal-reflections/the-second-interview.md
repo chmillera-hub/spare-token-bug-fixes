@@ -1,27 +1,33 @@
 # The second interview
 
+<a name="back-shelters-in-an-imagined-life-2-snap"></a>[↩ Previous reading](two-keys-for-three-people.md#go-shelters-in-an-imagined-life-2-snap) · <a name="back-index-five-readings-2-snap"></a>[↩ Reading list](README.md#go-index-five-readings-2-snap)
+
 What happens to a household’s grocery money when someone misses a SNAP renewal interview? **7 CFR § 273.14** sets out who has to act next. We follow a cashier who misses the call while serving a customer and has little time left to reschedule.
 
-> [**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p18) If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
+> <a name="go-snap-opening-8-p18"></a>[**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-opening-8-p18) If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
 
 <a name="context-intro-r7-273-14-18"></a>[7 CFR § 273.14 · full context](#return-context-intro-r7-273-14-18)
 
-[All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+<a name="go-snap-opening-5-the-second-interview-scores"></a>[All scores](README.md#back-snap-opening-5-the-second-interview-scores) · <a name="go-snap-opening-5-how-to-read-the-scores"></a>[Scoring guide](README.md#back-snap-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-<a name="quick-scores"></a>**[4/10](#score-overall) · SNAP renewal**  
-[Food 5](#score-food) · [Shelter 4](#score-shelter) · [Connection 4](#score-connection)
+<a name="quick-scores"></a>**<a name="jump-overall"></a>[4/10](#from-top-overall) · SNAP renewal**  
+<a name="jump-food"></a>[Food 5](#from-top-food) · <a name="jump-shelter"></a>[Shelter 4](#from-top-shelter) · <a name="jump-connection"></a>[Connection 4](#from-top-connection)
 
-[Objections and evidence](#what-could-go-wrong) · [Regulation](#in-the-rule) · [Imagined scene](#in-an-imagined-life)
+<a name="go-snap-opening-2-what-could-go-wrong"></a>[Objections and evidence](#back-snap-opening-2-what-could-go-wrong) · <a name="go-snap-opening-2-in-the-rule"></a>[Regulation](#back-snap-opening-2-in-the-rule) · <a name="go-snap-opening-2-in-an-imagined-life"></a>[Imagined scene](#back-snap-opening-2-in-an-imagined-life)
+
+Section ends · <a name="back-end-food"></a>[↩ Food](#end-food) · <a name="back-end-shelter"></a>[↩ Shelter](#end-shelter) · <a name="back-end-connection"></a>[↩ Connection](#end-connection) · <a name="back-end-overall"></a>[↩ Overall](#end-overall)
+
+Tap a link, then tap its matching ↩ label to come back.
 
 ## Why these scores
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food · 5/10** · [↑ All scores](README.md#the-second-interview-scores)
+<a name="score-food"></a>**Food · 5/10** · <a name="from-top-food"></a>[↩ Scores](#jump-food) · <a name="index-food"></a>[↩ Index](README.md#at-2-food)
 
 How much room does an eligible household have to recover before its grocery budget runs out?
 
-> [**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p18) (iii) State agencies shall schedule interviews so that the household has at least 10 days after the interview in which to provide verification before the certification period expires. If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
+> <a name="go-snap-food-8-p18"></a>[**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-food-8-p18) (iii) State agencies shall schedule interviews so that the household has at least 10 days after the interview in which to provide verification before the certification period expires. If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
 
 <a name="context-food-r7-273-14-18"></a>[7 CFR § 273.14 · full context](#return-context-food-r7-273-14-18)
 
@@ -33,15 +39,15 @@ How much room does an eligible household have to recover before its grocery budg
 
 **Toward 10** · Schedule early, put the second-interview request first on the notice and offer staffed callbacks. Test whether a missed call is resolved before expiration. Where a gap remains, arrange authorized emergency food support and pursue any needed authority for a bridge.
 
-[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+<a name="end-food"></a>[↑ Scores](#back-end-food) · <a name="go-snap-food-2-what-could-go-wrong"></a>[Objections](#back-snap-food-2-what-could-go-wrong)
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter · 4/10** · [↑ All scores](README.md#the-second-interview-scores)
+<a name="score-shelter"></a>**Safe shelter · 4/10** · <a name="from-top-shelter"></a>[↩ Scores](#jump-shelter) · <a name="index-shelter"></a>[↩ Index](README.md#at-2-shelter)
 
 Indirect effect. Who has to find time to make another appointment, and could doing so cost a shift needed for rent?
 
-> [**↑ 13**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p13) (J) Notice that the household is responsible for rescheduling a missed interview and for providing required verification information.
+> <a name="go-snap-shelter-8-p13"></a>[**↑ 13**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-shelter-8-p13) (J) Notice that the household is responsible for rescheduling a missed interview and for providing required verification information.
 
 <a name="context-shelter-r7-273-14-13"></a>[7 CFR § 273.14 · full context](#return-context-shelter-r7-273-14-13)
 
@@ -53,15 +59,15 @@ Indirect effect. Who has to find time to make another appointment, and could doi
 
 **Toward 10** · Offer time windows outside common shifts with paid staff coverage. Ask a voluntary sample how much work they missed and whether a gap affected rent. A longer phone queue shifts costs back onto the household.
 
-[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+<a name="end-shelter"></a>[↑ Scores](#back-end-shelter) · <a name="go-snap-shelter-2-what-could-go-wrong"></a>[Objections](#back-snap-shelter-2-what-could-go-wrong)
 
 ---
 
-<a name="score-connection"></a>**Deep human connection · 4/10** · [↑ All scores](README.md#the-second-interview-scores)
+<a name="score-connection"></a>**Deep human connection · 4/10** · <a name="from-top-connection"></a>[↩ Scores](#jump-connection) · <a name="index-connection"></a>[↩ Index](README.md#at-2-connection)
 
 Indirect effect. Can someone help with the interview, and what happens to their time together if they have to?
 
-> [**↑ 16**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p16) As part of the recertification process, the State agency must conduct an interview with a member of the household or its authorized representative at least once every 12 months for households certified for 12 months or less.
+> <a name="go-snap-connection-8-p16"></a>[**↑ 16**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-connection-8-p16) As part of the recertification process, the State agency must conduct an interview with a member of the household or its authorized representative at least once every 12 months for households certified for 12 months or less.
 
 <a name="context-connection-r7-273-14-16"></a>[7 CFR § 273.14 · full context](#return-context-connection-r7-273-14-16)
 
@@ -73,15 +79,17 @@ Indirect effect. Can someone help with the interview, and what happens to their 
 
 **Toward 10** · Offer private scheduling and accessible interpretation. Check how often applicants need unpaid help or cancel caregiving. Never make a relative the only practical way to finish the process.
 
-[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+<a name="end-connection"></a>[↑ Scores](#back-end-connection) · <a name="go-snap-connection-2-what-could-go-wrong"></a>[Objections](#back-snap-connection-2-what-could-go-wrong)
 
 ---
 
-<a name="score-overall"></a>**Overall · 4/10** · [↑ All scores](README.md#the-second-interview-scores)
+<a name="back-index-five-readings-2-score-overall"></a>[↩ Reading list](README.md#go-index-five-readings-2-score-overall)
+
+<a name="score-overall"></a>**Overall · 4/10** · <a name="from-top-overall"></a>[↩ Scores](#jump-overall) · <a name="index-overall"></a>[↩ Index](README.md#at-2-overall)
 
 Does the second chance work when the first thing the household sees is a denial?
 
-> [**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p18) If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
+> <a name="go-snap-overall-8-p18"></a>[**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-overall-8-p18) If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
 
 <a name="context-overall-r7-273-14-18"></a>[7 CFR § 273.14 · full context](#return-context-overall-r7-273-14-18)
 
@@ -93,11 +101,13 @@ Does the second chance work when the first thing the household sees is a denial?
 
 **Toward 10** · Pilot earlier interviews with reserved second slots. Compare gaps among eligible households, mistaken approvals, missed shifts and overtime against the old schedule. Include people whose cases closed. A survey of successful renewals alone would hide the failure.
 
-[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+<a name="end-overall"></a>[↑ Scores](#back-end-overall) · <a name="go-snap-overall-2-what-could-go-wrong"></a>[Objections](#back-snap-overall-2-what-could-go-wrong)
 
 ---
 
 ## What could go wrong?
+
+<a name="back-snap-opening-2-what-could-go-wrong"></a>[↩ Opening](#go-snap-opening-2-what-could-go-wrong) · <a name="back-snap-food-2-what-could-go-wrong"></a>[↩ Food](#go-snap-food-2-what-could-go-wrong) · <a name="back-snap-shelter-2-what-could-go-wrong"></a>[↩ Shelter](#go-snap-shelter-2-what-could-go-wrong) · <a name="back-snap-connection-2-what-could-go-wrong"></a>[↩ Connection](#go-snap-connection-2-what-could-go-wrong) · <a name="back-snap-overall-2-what-could-go-wrong"></a>[↩ Overall](#go-snap-overall-2-what-could-go-wrong)
 
 **What if somebody conceals income? What if earlier interviews overwhelm staff?**
 
@@ -107,9 +117,11 @@ Stagger the first appointments and reserve paid time for follow-up. If queues gr
 
 **What would move the four?** Fewer eligible households losing benefits with stable accuracy, manageable workloads and fewer missed shifts would raise it. Repeated gaps after one failed call, especially among people using interpreters or shared phones, would lower it.
 
-[↑ Score summary](README.md#score-summary) · [Read the scene](#in-an-imagined-life)
+<a name="go-snap-what-could-go-wrong-5-the-second-interview-scores"></a>[↑ Score summary](README.md#back-snap-what-could-go-wrong-5-the-second-interview-scores) · <a name="go-snap-what-could-go-wrong-2-in-an-imagined-life"></a>[Read the scene](#back-snap-what-could-go-wrong-2-in-an-imagined-life)
 
 ## In the rule
+
+<a name="back-snap-opening-2-in-the-rule"></a>[↩ Opening](#go-snap-opening-2-in-the-rule) · <a name="back-27314-opening-2-in-the-rule"></a>[↩ 273.14](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#go-27314-opening-2-in-the-rule)
 
 2025 annual edition · Tap ↩ beside the words you came from to jump back to that exact link. Tap ↑ to see the complete section. The blue number there returns to this reading.
 
@@ -118,7 +130,7 @@ Stagger the first appointments and reserve paid time for follow-up. If queues gr
 <a name="return-read-shelter-r7-273-14-13"></a>[↩ household must reschedule](#read-shelter-r7-273-14-13)  
 <a name="return-context-shelter-r7-273-14-13"></a>[↩ Shelter](#context-shelter-r7-273-14-13)
 
-[**↑ 13**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p13) (J) Notice that the household is responsible for rescheduling a missed interview and for providing required verification information.
+<a name="source-r7-273-14-13"></a>[**↑ 13**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p13) (J) Notice that the household is responsible for rescheduling a missed interview and for providing required verification information.
 
 ---
 
@@ -127,13 +139,13 @@ Stagger the first appointments and reserve paid time for follow-up. If queues gr
 <a name="return-read-connection-r7-273-14-16"></a>[↩ authorized representation and some interview flexibility](#read-connection-r7-273-14-16)  
 <a name="return-context-connection-r7-273-14-16"></a>[↩ Connection](#context-connection-r7-273-14-16)
 
-[**↑ 16**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p16) (3) Interview. As part of the recertification process, the State agency must conduct an interview with a member of the household or its authorized representative at least once every 12 months for households certified for 12 months or less. The provisions of § 273.2(e) also apply to interviews for recertification. The State agency may choose not to interview the household at interim recertifications within the 12-month period. The requirement for an interview once every 12 months may be waived in accordance with § 273.2(e)(2).
+<a name="source-r7-273-14-16"></a>[**↑ 16**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p16) (3) Interview. As part of the recertification process, the State agency must conduct an interview with a member of the household or its authorized representative at least once every 12 months for households certified for 12 months or less. The provisions of § 273.2(e) also apply to interviews for recertification. The State agency may choose not to interview the household at interim recertifications within the 12-month period. The requirement for an interview once every 12 months may be waived in accordance with § 273.2(e)(2).
 
 ---
 
 <a name="r7-273-14-17"></a>**7 CFR § 273.14**
 
-[**↑ 17**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p17) (ii) If a household receives PA/GA and will be recertified for SNAP benefits more than once in a 12-month period, the State agency may choose to conduct a face-to-face interview with that household only once during that period. At any other recertification during that year period, the State agency may interview the household by telephone, conduct a home visit, or recertify the household by mail.
+<a name="source-r7-273-14-17"></a>[**↑ 17**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p17) (ii) If a household receives PA/GA and will be recertified for SNAP benefits more than once in a 12-month period, the State agency may choose to conduct a face-to-face interview with that household only once during that period. At any other recertification during that year period, the State agency may interview the household by telephone, conduct a home visit, or recertify the household by mail.
 
 ---
 
@@ -142,9 +154,11 @@ Stagger the first appointments and reserve paid time for follow-up. If queues gr
 <a name="return-read-food-r7-273-14-18"></a>[↩ interview rule](#read-food-r7-273-14-18)  
 <a name="return-context-intro-r7-273-14-18"></a>[↩ Opening](#context-intro-r7-273-14-18) · <a name="return-context-food-r7-273-14-18"></a>[↩ Food](#context-food-r7-273-14-18) · <a name="return-context-overall-r7-273-14-18"></a>[↩ Overall](#context-overall-r7-273-14-18)
 
-[**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p18) (iii) State agencies shall schedule interviews so that the household has at least 10 days after the interview in which to provide verification before the certification period expires. If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
+<a name="source-r7-273-14-18"></a>[**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p18) (iii) State agencies shall schedule interviews so that the household has at least 10 days after the interview in which to provide verification before the certification period expires. If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
 
 ## In an imagined life
+
+<a name="back-snap-opening-2-in-an-imagined-life"></a>[↩ Opening](#go-snap-opening-2-in-an-imagined-life) · <a name="back-snap-what-could-go-wrong-2-in-an-imagined-life"></a>[↩ Objections](#go-snap-what-could-go-wrong-2-in-an-imagined-life)
 
 **The second interview**
 
@@ -164,4 +178,4 @@ The regulation makes the household responsible for requesting a new interview an
 
 **Try to break it.** Move every appointment earlier, leave staffing unchanged and create an enormous callback queue. Count the time people spend on hold, the workers’ overtime and gaps in food access. Then test a funded callback system with a choice of times and an unmistakable route to a second interview. Check payment continuity as well as accuracy. A second appointment alone promises neither eligibility nor uninterrupted benefits.
 
-[Back to the scores](README.md) · [Next reading](if-available.md)
+<a name="go-snap-in-an-imagined-life-5-the-second-interview-scores"></a>[Back to the scores](README.md#back-snap-in-an-imagined-life-5-the-second-interview-scores) · <a name="go-snap-in-an-imagined-life-3-repairs"></a>[Next reading](if-available.md#back-snap-in-an-imagined-life-3-repairs)
