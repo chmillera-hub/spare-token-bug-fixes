@@ -4,11 +4,11 @@
 
 The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) guide these reflections. Follow food, shelter, and deep, meaningful, emotionally and spiritually expansive human connection and conversation through the scene. When someone blocks a way forward, test how a nonviolent response holds up as the situation changes.
 
-**Publication practice.** Treat nonpersonal prompts as requests for a Mega Deep Dive and publish it here when ready, even when they sound like casual questions, feedback on the writing or formatting requests. Answer or apply the request itself too. Closely related prompts can share an essay. Develop the transferable idea in fresh prose and fictional examples. Keep private topics, personal details and chat transcripts out of the repository. Honor requests to keep something in chat or skip publication.
+**Publication practice.** Treat general topics, including themes raised in private conversations, as requests for a Mega Deep Dive and publish it here when ready, even when they sound like casual questions, feedback on the writing or formatting requests. Answer or apply the request itself too. Closely related prompts can share an essay. Develop the transferable idea in fresh prose and fictional examples. For personal prompts, take only a broad societal theme and write a standalone essay from scratch. Keep the conversation, personal details, distinctive phrasing, analogies, incidents and their sequence private. Do not mention the speaker or the prompt, or retell the original story with altered details. Choose independent examples and settings. If the theme itself would identify someone, broaden it further or keep it private. Honor requests to keep something in chat or skip publication.
 
 **Gemini Neon attachments.** When public Gemini Neon reflections arrive with no accompanying message, check Gemini Neon for existing copies, including alternate filenames. Add missing originals there unchanged. For each document, publish one Astra Mega Deep Dive with an unhinged reader reaction and an original exploration of a distinct implication for nonviolent, pro-human behavior. Link to the source, keep the chat reply short and respect the privacy exclusions above. This applies to recognizable Gemini writing, never to arbitrary or private attachments.
 
-**GitHub deep dives.** Default to a Mega Deep Dive in Markdown and keep the chat reply brief. Give each section a fresh question, a consequential choice or evidence that changes the reading. Cut repetition. Use phone-friendly Markdown without tables. Continue to keep private topics out of public uploads.
+**GitHub deep dives.** Default to a Mega Deep Dive in Markdown and keep the chat reply brief. Give each section a fresh question, a consequential choice or evidence that changes the reading. Cut repetition. Use phone-friendly Markdown without tables. Keep all private material out of public uploads.
 
 **Tier lists.** Lead with Tier 1 (9–10/10), then Tier 2 (7–8), Tier 3 (5–6), Tier 4 (3–4) and Tier 5 (1–2). In scenarios involving power, consider who can afford to step down or transfer authority so someone else can change a harmful rule. Compare that with changing the rule in office. Check actual resources, relationships, who controls the budget afterward and whose needs are still unmet. Never presume the least secure worker should resign first.
 
@@ -137,6 +137,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 [Who does the rule take care of?](legal-reflections/README.md) follows five rules from the lunch line to a prison visiting room. Read the [full legal texts](../legal-sources/) beside the library’s [book texts](../source-texts/).
 
 ## [General Reflections](general-reflections/)
+
+<a name="ride17-astra-a"></a>[The Bridge Saved Us Seventeen Minutes](general-reflections/the-bridge-saved-us-seventeen-minutes.md#ride17-astra-b) · A ferry closes, two friends disappear and a woman gets her mornings back. What makes it possible to meet again by choice?
 
 <a name="agnes-astra-a"></a>[Can You Afford to Be Disliked by a Saint?](general-reflections/can-you-afford-to-be-disliked-by-a-saint.md#agnes-astra-b) · A town honors the woman who rescued Roy. Can he ask for some distance from her and still belong to the town?
 
