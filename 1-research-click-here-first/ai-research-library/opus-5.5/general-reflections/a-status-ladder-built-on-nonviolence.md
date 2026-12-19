@@ -66,6 +66,8 @@ Waking hours make the clearest measure because sleep restores everyone and belon
 
 The ladder also measures what fills the hours rather than the job title. A pastor who spends most of the week managing building renovations and fundraising galas might stand lower than a laundromat attendant who spends the day listening to lonely customers. A doctor who rushes patients through seven-minute visits and lectures them about cost might stand lower than a home health aide who sits with a dying man for an hour after her shift ends.
 
+A person whose illness or grief or caregiving leaves few waking hours to give might be measured better by the share of available energy that goes to care than by a count of hours and the Opus page [The climb measured by capacity](../reactions-to-gemini-neon/the-climb-measured-by-capacity.md) works through that measure.
+
 Work can count toward the ladder. A nurse's shift and a cook's shift at a soup kitchen and a teacher's day listening to students all count as active pro-human hours when the work protects people's needs and refuses force. Work that requires force pulls the other way. A guard whose job requires grabbing people who sleep in lobbies spends those hours on the ground even if the guard dislikes the task. A guard who refuses the grab and calls a warming center climbs.
 
 ## What active pro-human behavior looks like:

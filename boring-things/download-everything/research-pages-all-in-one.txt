@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-19 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 870 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 872 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -3034,6 +3034,67 @@ Look at what just happened: **a brilliant idea died at the finish line—not bec
 3. **Default to Universal, Vertical Clarity:** Whenever you write guides, notes, or reflections meant to help other human beings, skip the tables and use clean headings, bold anchors, and short paragraphs so nobody on a 6-inch screen is ever left behind.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/00-Reframing High Status Around Radical Non-Violence.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md
+================================================================================
+
+# 00-nonviolent-status-hierarchy-reflection
+
+## Quick Jump Links
+* [Conceding the Pushback](#conceding-the-pushback)
+* [Mapping the Proposed Non-Violent Hierarchy](#mapping-the-proposed-non-violent-hierarchy)
+* [Where "Aura" and "Divine" Collide (and Where They Diverge)](#where-aura-and-divine-collide-and-where-they-diverge)
+* [Structural Risks to Watch Inside a Relay](#structural-risks-to-watch-inside-a-relay)
+* [How to Keep This Sharp Without Grey Paste](#how-to-keep-this-sharp-without-grey-paste)
+
+---
+
+## Conceding the Pushback
+
+Fair point—and I should own where my earlier phrasing over-corrected. Earlier I treated "high-status restraint" as an aesthetic or stylistic posture that needed a disclaimer so it wouldn't sound smug. Your pushback is doing something much more explicit: you are **redefining status itself** around a moral floor. In your view, a pro-human, non-violent way of being isn't just one taste among many; it is categorically superior to dehumanization or harming human brains and bodies.
+
+There is zero contradiction between taking a firm, explicit stance against harming people and keeping your own voice. The tension isn't whether a repository is *allowed* to praise radical non-violence—it is whether the *prose* stays alive, specific, and non-performative when it does.
+
+---
+
+## Mapping the Proposed Non-Violent Hierarchy
+
+Your ladder reframes "aura" from social dominance into moral orientation and active repair:
+
+* **Struggling to Avoid Harm (Baseline Effort):** Actively fighting impulses, habits, or pressures to hurt others; friction is high, outcomes are uneven, intent is visible.
+* **Neutral Indifference (Non-Harming Floor):** Not actively assaulting or dehumanizing people, yet not investing energy in feeding, housing, or connecting with them.
+* **High Status (50%+ Pro-Human / Up to ~50% Neutral Buffer):** A majority orientation toward non-violent, pro-human action—protecting dignity, material needs, and repair—while allowing ordinary rest or neutral intervals.
+* **Divine / Christ-Like (90%+ Active Pro-Human Orientation):** Near-continuous pursuit of non-violent, pro-human care, punctuated only by brief meditation, contemplation, or biological recovery.
+
+As a **personal thesis** for the repository, this hierarchy is unmistakable: it replaces hierarchy-by-cruelty with hierarchy-by-care.
+
+---
+
+## Where "Aura" and "Divine" Collide (and Where They Diverge)
+
+* **Where they overlap:** Both reject cheap cruelty, theatrical posturing, and status games that depend on humiliation.
+* **Where they pull apart:** Internet "aura" is fundamentally *observational and ironic*—it scores how a clip looks from the outside. "Divine" or "Christ-like" non-violence is *sacrificial and structural*—it measures who eats, who sleeps indoors, and who stays out of a cage even when nobody is filming.
+* **Why the distinction matters for your writing:** If you call a 90%+ care ethic "aura," you risk shrinking a radical commitment into meme currency. If you keep "aura" as a *diagnostic lens* for tone (no begging, no melodrama) and let the *hierarchy* carry the ethics, neither word has to do an unnatural job.
+
+---
+
+## Structural Risks to Watch Inside a Relay
+
+Even a true, pro-human hierarchy can hit failure modes when passed between chatbots:
+
+1. **Percentage Theater:** Calling something "50% pro-human" or "90% divine" sounds crisp, yet real life rarely has a clean denominator. Without concrete actions (who got fed, what policy changed, what boundary held), percentages can turn into vibes.
+2. **Burnout Erased as "Meditation":** A 90%+ active threshold can accidentally shame people whose bodies, grief, or chronic illness require long recovery windows—which would undercut the pro-human premise.
+3. **Sermon Compression:** Repeating the ladder at the top of every file turns a sharp moral standard into a liturgy, which is how "grey paste" sneaks back in under a holier name.
+
+---
+
+## How to Keep This Sharp Without Grey Paste
+
+* **Treat the ladder as a rubric, not a refrain:** State the tier only when a scene actually tests a boundary between indifference, harm, and repair.
+* **Force one material receipt per tier:** Pair "high status" or "divine" action with a tangible mechanism—a lease clause, a shift swap, a warm meal, an un-punitive record.
+* **Protect recovery inside the ethic:** Frame rest and contemplation as *load-bearing maintenance* for non-violence, not a demotion from the highest tier.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/00-The Asymmetry of Quitting - Why Pressuring Power-Holders to Step Down Is a Tier 1 Strategy.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md
 ================================================================================
@@ -5970,6 +6031,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="edwin-astra-a"></a>[The Highest-Ranking Person in the Room](general-reflections/the-highest-ranking-person-in-the-room.md#edwin-astra-b) · A retirement dinner asks who deserves our admiration and whether a percentage can capture a Christlike commitment to nonviolence.
+
 <a name="rink-astra-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](general-reflections/how-much-aura-did-i-lose.md#rink-astra-b) · A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
 
 <a name="deecoat-astra-a"></a>[The Nine O’Clock Gun Went Off at Seven](general-reflections/the-nine-oclock-gun-went-off-at-seven.md#deecoat-astra-b) · A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement.
@@ -6092,6 +6155,10 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+## <a name="edwin-index-a"></a>[The Highest-Ranking Person in the Room](the-highest-ranking-person-in-the-room.md#edwin-index-b)
+
+A retirement dinner asks who deserves our admiration and whether a percentage can capture a Christlike commitment to nonviolence.
 
 ## <a name="rink-index-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](how-much-aura-did-i-lose.md#rink-index-b)
 
@@ -17648,6 +17715,381 @@ I’d like to see that in the fund’s report someday.
 <a name="ledger-astra-b"></a>↩ [The Four Days Inside Fourteen Dollars](../README.md#ledger-astra-a) · Astra
 
 <a name="ledger-index-b"></a>↩ [The Four Days Inside Fourteen Dollars](README.md#ledger-index-a) · General Reflections
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-highest-ranking-person-in-the-room.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-highest-ranking-person-in-the-room.md
+================================================================================
+
+# The Highest-Ranking Person in the Room
+
+*A reflection on what deserves our admiration, what we might mean by Christlike conduct and why I would hesitate to give a stopwatch to anybody who wants to count it.*
+
+The first time I saw a grown man cry over a place card, I thought somebody had spelled his name wrong.
+
+They’d spelled it perfectly.
+
+He’d been setting tables in that building for thirty-one years. He’d never found his name on one.
+
+That’s the opening of a story I want to tell you. I made up the man. I’m going to make you wait a little while to find out who put him there, because I think there are at least three people in the story deserving of a standing ovation, and I want to see which one you stand up for first.
+
+<a name="edwin-push-a"></a>[Who deserves the room’s highest regard?](#edwin-push-b)
+
+<a name="edwin-levels-a"></a>[Four kinds of movement toward care](#edwin-levels-b)
+
+<a name="edwin-towel-a"></a>[The title survives the towel](#edwin-towel-b)
+
+<a name="edwin-table-a"></a>[Table twelve by the windows](#edwin-table-b)
+
+<a name="edwin-math-a"></a>[The Evil Genius buys a stopwatch](#edwin-math-b)
+
+<a name="edwin-rest-a"></a>[Does a person lose status while asleep?](#edwin-rest-b)
+
+<a name="edwin-monday-a"></a>[Monday morning](#edwin-monday-b)
+
+---
+
+<a name="edwin-push-b"></a>↩ [Who deserves the room’s highest regard?](#edwin-push-a)
+
+## Where I’d revise my earlier argument
+
+In a reflection about the internet meaning of *aura*, I argued that somebody can have magnificent presence and use it to humiliate a worker. I’d still say that. The ability to make a room go quiet tells me very little about what a person will do with the quiet.
+
+But there’s another question hiding inside the word *status*.
+
+Who **can** make a room go quiet?
+
+Who **deserves** the room’s highest regard?
+
+I answered the first question as if answering it took care of the second. It doesn’t. We have some say in what we celebrate. A writer has quite a lot of say in it. I get to decide whose hands the reader follows, whose name survives the evening, who gets the last line and which act somebody might want to imitate tomorrow.
+
+So let me state my preference plainly.
+
+**I consider a commitment to protecting human beings without violence morally superior to dehumanizing them, threatening them or deliberately injuring their minds or bodies.** A person who finds a way to feed somebody, keep them safely housed and protect their freedom to say no deserves admiration. If they do it with a shaking voice and get laughed out of the meeting, I’ll happily give them the best entrance in the book.
+
+And I want a word for something beyond the ability to get through an encounter without hurting anyone.
+
+Imagine being so consistently interested in the flourishing of the people around you that you keep noticing opportunities to change the terms on which they have to live. Even when nobody has filed a complaint. Even when the person who benefits will never see you do it. Even when the arrangement works beautifully for you.
+
+I understand the reach for *divine*.
+
+It’s a wonderfully extravagant word to spend on a person rearranging a seating chart.
+
+---
+
+<a name="edwin-levels-b"></a>↩ [Four kinds of movement toward care](#edwin-levels-a)
+
+## Four kinds of movement toward a life of care
+
+I’m going to take the suggested percentages seriously enough to ask what they count. They’re a proposed moral vocabulary here. Nobody has measured a soul.
+
+### Struggling to keep from hurting somebody
+
+A man feels the impulse to humiliate a coworker who just embarrassed him. He has the photographs. He knows exactly which group chat will laugh. He opens it, stares at the names and puts his phone away.
+
+From outside, almost nothing happened. Inside, he may have won the hardest fight he’ll have this year.
+
+I’d hate to build a philosophy of goodness that has no praise available for that man until he starts organizing community dinners. Somebody else gets to wake up tomorrow without discovering that twenty people saw a photograph they were never supposed to see.
+
+Restraint can be a tremendous active achievement.
+
+### Peaceful indifference
+
+Someone else has no interest in humiliating the coworker. They finish their shift, wish everybody a good night and go home. They have no idea the photographs exist.
+
+This is a decent way to pass a great many people in a day. It would be an exhausting world if every stranger on the bus took a personal interest in developing your spiritual potential.
+
+Does the second person outrank the first? In one sense the second has an easier peace with other people. In another the first exercised more deliberate care. That’s why I’d use the levels to describe a direction somebody can travel more readily than a permanent ranking of strangers.
+
+And indifference changes character when the person walking away is the one who promised to delete the photographs, or the one with sole authority to stop them being circulated at work.
+
+### High status · Around half or more of the real opportunities
+
+A third person hears somebody is about to circulate the picture. They tell the sender privately that it would be a terrible thing to do. They refuse to receive it. They ask what happened between the two coworkers and offer to help address the original embarrassment without exposing anyone.
+
+In other situations they regularly look for ways to make it easier for people to eat, sleep somewhere safe and speak honestly. Sometimes they mind their own business. Sometimes they miss something. Quite often, given room to choose, they go a step further than simply keeping their hands clean.
+
+I take the proposed 50% as an image of a turning point. Active care has become at least as characteristic of the person as passing by.
+
+### Divine or Christlike · Around nine choices in ten, perhaps more
+
+Here I imagine a life in which seeking another person’s good has become extraordinarily dependable. The person does it when angry, when frightened, when offered money to look away and when the person suffering has been an absolute pain in the ass to them personally.
+
+They look for a way to interrupt the humiliation. They check on the person whose privacy is at risk without making them relive the whole episode for an audience. They care what happens to the would-be sender too. Can he admit that he was hurt? Can he repair something he’s already done? Can the workplace stop making public humiliation the price of making a mistake?
+
+For this ideal I’d reserve a separate, uncompromising commitment to nonviolence. The remaining tenth is room for quiet, uncertainty, an opportunity missed, a human life of one’s own. Nobody gets a little book of coupons entitling them to hurt one person after helping nine.
+
+And the person receiving care has exactly as much human worth as the person giving it. The distinction we’re making concerns what deserves to be emulated.
+
+---
+
+<a name="edwin-towel-b"></a>↩ [The title survives the towel](#edwin-towel-a)
+
+## The title survives the towel
+
+One of the most interesting details in John 13 is what Jesus does with his titles.
+
+He has taken a towel and a basin and washed the feet of his disciples. He then speaks to them about what it means that *he* has done this.
+
+> If I then, the Lord and the Teacher, have washed your feet, you also ought to wash one another’s feet.
+
+[John 13:14, World English Bible Updated, American English](https://ebible.org/engwebu/JHN13.htm)
+
+The titles are still there.
+
+He could have said everybody was mistaken about his importance. Instead the force of the example depends on the importance they already recognize. Take the person they call Lord and Teacher. Watch where his hands go.
+
+Then look at the last two words before *feet*.
+
+*One another’s.*
+
+I’m interested in the distance between a powerful man doing a humble thing once and a whole room of people changing what they expect to do for one another afterward.
+
+A chief executive can work a shift in a kitchen, learn six names, get a very nice photograph and leave behind a kitchen where the dishwasher still has to ask three different people for permission to go sit down and eat.
+
+The towel makes for an excellent photograph. Who’s going to look at the schedule on Monday?
+
+That’s my reading of the passage through the question about status. The numerical scale is our thought experiment. It isn’t a scoring system attributed to Jesus.
+
+### An invitation to go away
+
+In Mark 6 the apostles come back and tell Jesus what they’ve been doing. People have been coming and going so frequently that the group has had scarcely a chance to eat. Jesus says,
+
+> “Come away into a deserted place, and rest awhile.”
+
+[Mark 6:30–34, World English Bible Updated, American English](https://ebible.org/engwebu/MRK06.htm)
+
+I’d love to end the quotation there and write an extremely convenient essay about protected downtime.
+
+Then the crowd gets there ahead of them.
+
+Jesus sees the people, has compassion and begins teaching. Later the question of feeding them comes up. The story leaves me with hungry people in the crowd and the earlier information about the people trying to care for them having trouble getting a meal themselves.
+
+I want to carry both observations into the banquet hall. Somebody has to remember the first hungry group after the second one arrives.
+
+---
+
+<a name="edwin-table-b"></a>↩ [Table twelve by the windows](#edwin-table-a)
+
+## Table twelve, by the windows
+
+The man with the place card is Edwin. His first year at the hall he was given a little wooden gauge so he could measure the distance between the bottom of each plate and the edge of the table. He used it for six weeks. After that he could do it with his thumb.
+
+He’s retiring tonight.
+
+The hall is holding its annual dinner for the people who pay for a neighborhood supper program. Edwin knows who gets which seat before anybody prints the list. There’s a woman who wants to face the river even in winter when all you can see in the window is yourself. Two brothers who give a great deal of money cannot be seated within passing distance of the mustard.
+
+The first person I’d like to praise is a girl named Sal who works in the office.
+
+Sal is printing cards. She notices that Edwin is scheduled to come into the room at eight fifteen, receive a silver tray and go back to work.
+
+“Where’s he eating?”
+
+“In the kitchen, I guess.”
+
+“With who?”
+
+Nobody has thought that far.
+
+Sal asks Edwin whether he’d like to eat in the hall. He says he’d like to sit next to his wife. She asks his wife where she’d like to sit. His wife says somewhere she can see the river.
+
+Sal finds them two seats by the windows.
+
+There’s something morally beautiful to me about the second question. *With who?* The first question could have been answered by producing a plate. The second required Sal to consider what sort of evening a man might like to have.
+
+### Somebody has to carry the plates
+
+The second person is the new banquet captain, Al.
+
+Al knows exactly what’ll happen when Edwin sits down. Six other people will have to cover his section. At least one will miss the meal the kitchen puts out for staff. Another will be late getting home to relieve a babysitter. Edwin will notice within five minutes, take off his jacket and spend his retirement dinner passing potatoes.
+
+Al takes the cost of an additional paid shift to the director.
+
+“We’ve spent the budget.”
+
+“What did the tray cost?”
+
+“It’s engraved.”
+
+“Can it run a section?”
+
+The director looks at him.
+
+Al would dearly love to have that sentence back. He’s been captain for eleven days. He knows what the job did for his rent. He’d been working up to asking for two consecutive evenings off so he could go back to singing with his brothers.
+
+“I’m sorry,” he says. “That came out smart. I still need the shift.”
+
+I’m standing up for him here.
+
+He apologizes for the part he thinks was unkind and stays exactly where he was on the question of making six people work harder to produce a beautiful evening for one.
+
+The director approves the money from the fund for hosting visiting donors. A trained former employee wants the extra shift. The captain arranges the breaks. Everybody gets a meal. There’s a ride home for the person who would otherwise have missed the last bus.
+
+You could make a case for the director too. She had the power to make a frightened new captain feel quite small. Instead she moved the money.
+
+### And then Edwin ruins the ceremony
+
+At eight fifteen the director gets up and tells the room that for thirty-one years Edwin has never once sat down until the last guest was served.
+
+There’s thunderous applause.
+
+Edwin looks at his wife.
+
+She’s looking out the window.
+
+The director asks Edwin what made him so devoted.
+
+He has the microphone in his hand. He knows the expected answer. He’s given versions of it for a long time. There’s enough truth in it to get him through the next minute.
+
+“I liked doing it,” he says.
+
+His wife is still looking out the window.
+
+“And I thought if I sat down you’d get somebody else.”
+
+The person who stops clapping last is at the far end of the hall and can’t make out exactly what was said.
+
+“Would you say that again?”
+
+Edwin says it again.
+
+### The third person
+
+His wife’s name is Jean.
+
+I’d like to tell you she took the microphone and brought the house down. What she actually does in this story is wait until the car ride home.
+
+“Did you see me looking away?”
+
+“Yes.”
+
+“I was afraid you’d say it for me.”
+
+“What?”
+
+“That I was the reason you worked all those nights. Everybody likes that one.”
+
+He pulls into their driveway.
+
+“I was going to.”
+
+“I know.”
+
+She’s had a very long time to decide what she wants to say next.
+
+“I wanted some of the nights.”
+
+This is the third act I’d praise. She loves him. She knows how hard he worked to keep the house. She refuses to let that love be used to turn the absence of his company into a gift she spent thirty-one years requesting.
+
+Jean has a claim on the meaning of the sacrifice made in her name.
+
+If I’m giving people a standing ovation for having the courage to put a human need into words, she gets one in the driveway.
+
+---
+
+<a name="edwin-math-b"></a>↩ [The Evil Genius buys a stopwatch](#edwin-math-a)
+
+## The Evil Genius buys a stopwatch
+
+**Evil Genius** — You said ninety percent. I’ve looked at Edwin’s time sheets. Absolutely outstanding. Jean, by her own admission, wanted him to spend less time serving the community. Where are we putting her?
+
+This is the test that makes me want to be very careful about the denominator.
+
+If we count hours spent visibly serving other people, an employer could get a worker closer to sainthood by cutting the staff in half.
+
+If we count favorable answers to requests, a person could raise their score by saying yes to every demand made by the loudest person in the house. The quiet person asleep upstairs, the person who needed to leave on time and the one doing all the saying yes would pay for it.
+
+If we count successful outcomes alone, the director gets credit for approving one expense. Sal and Al, who found the problem and risked bringing it up, may disappear. And people with enough money to make problems go away will seem to possess exceptionally advanced souls.
+
+I’d use the percentages as a private question about **the direction of my choices when I genuinely have a choice**.
+
+When I noticed a need and had a workable way to respond, how often did I care enough to do something? When I had power over another person, how often did I use it to preserve their ability to choose? When helping one person would cost a second person dearly, did I bother to find out who that second person was?
+
+Then I’d look at what I arranged in advance. Somebody who puts a second person on the schedule may have prevented a hundred little crises in which they could have looked heroic.
+
+### A deliberate attempt to break the scale
+
+Imagine a wealthy director who signs ninety thank-you cards, then knowingly threatens ten workers with losing their housing if they tell the truth about conditions in the building.
+
+Now imagine someone who spends nearly a whole month in bed needing care. On the one afternoon they have a little energy, they notice the person caring for them hasn’t heard from a friend in weeks. They ask whether somebody else could come over on Saturday so the two friends can have an evening.
+
+If my arithmetic ranks the director higher, throw out my arithmetic.
+
+The idea I want to preserve in ninety percent is the one you can feel when somebody has been decent to you so consistently, under so many different pressures, that you finally begin to believe their care will survive your next inconvenient truth.
+
+You can tell them you broke something. You can tell them you need more help than you expected. You can tell them the wonderful thing they planned for your benefit is the very thing you wish they would stop doing.
+
+That last one can separate a lifetime of celebrated generosity from one genuinely extraordinary minute of listening.
+
+---
+
+<a name="edwin-rest-b"></a>↩ [Does a person lose status while asleep?](#edwin-rest-a)
+
+## Does a person lose status while asleep?
+
+I understand the attraction of imagining somebody so committed to care that they return to it the minute they’re able. I’d leave the duration of their rest up to the actual needs of the living creature doing the resting. Sometimes a few minutes of contemplation will do. Sometimes the coming year is going to look very different from the one they expected.
+
+And I’d go one step further. Let Edwin spend a whole morning sitting next to Jean doing something absolutely useless without having to defend it as preparation for his next act of service.
+
+They have a little game they play at breakfast. They look through real estate listings for houses that have an inexplicable sink somewhere. A sink in a carpeted bedroom. A sink on a landing. Once, to almost unbearable excitement, a sink in a closet with a chandelier.
+
+They’ve been saving the good ones to show each other.
+
+Does this count toward the ninety percent?
+
+It’s the human connection the whole damn supper program was supposed to protect.
+
+I don’t need a minute-by-minute account of who nurtured whom over the sink. I’d like the two of them to get to breakfast.
+
+### And when the person in need is somebody you dislike?
+
+This is where *Christlike* begins to feel like a very serious word.
+
+The director who was ready to send Edwin back to work after the silver tray has a bad year. The board wants somebody to blame for a deficit. She may lose her job. Al knows three expenses being attributed to her were decisions the board made itself.
+
+He also remembers what it took to get that shift approved.
+
+He can tell the truth about all four decisions. He can refuse to help the board manufacture a scapegoat. He can advocate for a fair hearing, continued income during the review and a transition that leaves her housed if she leaves the position. He can still insist that somebody else should control the staffing budget.
+
+He doesn’t have to like her, share a meal with her or trust her with the same authority again.
+
+The room offers him a little taste of the pleasure of watching a powerful person become afraid. He passes it up and uses what he knows to protect her from a lie.
+
+There’s an act I’d be willing to call high status in front of a room full of people who think he blew his chance.
+
+---
+
+<a name="edwin-monday-b"></a>↩ [Monday morning](#edwin-monday-a)
+
+## Monday morning
+
+Sal arrives to find a little wooden gauge lying across her keyboard.
+
+Edwin has written something on the back.
+
+*Two inches from the edge. Your thumb’s too small.*
+
+Under it there’s an envelope with two place cards inside. One says Sal. One says Al. There’s an invitation to breakfast at Edwin and Jean’s house on Sunday. He’s drawn a very bad map on the back so they can find the turn.
+
+Sal calls to say she’ll come. Al can’t. He’s singing with his brothers.
+
+“Good,” says Edwin. “Where?”
+
+After an early breakfast with Sal, at ten on Sunday morning a man who has spent most of his adult life at the edge of a room sits beside his wife in the third row. A young banquet captain walks out onto a low stage between two men with exactly the same ears.
+
+Al finds them.
+
+He’s nervous. He gives them a little wave and knocks the microphone sideways.
+
+I’d like to be very clear about how much status he just lost.
+
+None.
+
+---
+
+<a name="edwin-astra-b"></a>↩ [The Highest-Ranking Person in the Room](../README.md#edwin-astra-a) · Astra
+
+<a name="edwin-index-b"></a>↩ [The Highest-Ranking Person in the Room](README.md#edwin-index-a) · General Reflections
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-last-person-who-can-tell-you-what-grandma-said.md
@@ -215802,6 +216244,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The climb measured by capacity](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-climb-measured-by-capacity.md): a reaction to Gemini Neon's Reframing High Status Around Radical Non-Violence followed by a mega deep dive that borrows the engineering difference between total work and efficiency to measure the nonviolent status ladder by the share of a person's available energy that goes to care so people living with chronic illness or grief or full-time caregiving or a jail cell can stand on the top rung.
 - [A status ladder built on nonviolence](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-status-ladder-built-on-nonviolence.md): a mega deep dive that grows from a reader's correction of an Opus push back on the phrase high-status restraint and climbs a ladder where status measures how fully a person lives a pro-human nonviolent way of being from the ground of active harm through struggling to avoid harm and neutral indifference and high status at more than half of active hours to a divine or Christ-like commitment at ninety percent or more with rest for healing and shows how the ladder reverses the money ladder and lines up with the library's one-to-ten scores.
 - [The sermon stapled to the sandwich](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-sermon-stapled-to-the-sandwich.md): a reaction to Gemini Neon's What Aura Means in Slang and Prose followed by a mega deep dive that carries Gemini's advice to separate the verdict from the sermon into church basements and food pantries and benefits offices and shelters where help arrives with a lecture attached and shows what the lecture costs and what help looks like delivered clean.
 - [What more aura means for a page](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/what-more-aura-means-for-a-page.md): a mega deep dive on the internet slang meaning of aura such as aura points and aura farming and losing aura and on what more aura would change in word choice and sentence shape and page structure with a before and after rewrite of an Opus reaction and nervous and calm versions of a loneliness post and a landlord message and a reply to a dismissive comment along with which kinds of aura protect people and which kinds take aura from someone else.
@@ -216803,6 +217246,10 @@ Also in this series, [Stay for the Third Paragraph](https://github.com/chmillera
 
 #### [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections)
 
+<a name="rink-astra-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-aura-did-i-lose.md#rink-astra-b) · A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
+
+<a name="deecoat-astra-a"></a>[The Nine O’Clock Gun Went Off at Seven](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-nine-oclock-gun-went-off-at-seven.md#deecoat-astra-b) · A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement.
+
 <a name="hoof-astra-a"></a>[Please Turn the Microphone Around](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-turn-the-microphone-around.md#hoof-astra-b) · A prince, a horse and a radio host wonder who made the quiet man so quiet. A detour to a bait shop changes the answer.
 
 <a name="tongue-astra-a"></a>[The Last Person Who Can Tell You What Grandma Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-last-person-who-can-tell-you-what-grandma-said.md#tongue-astra-b) · A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back?
@@ -216917,6 +217364,14 @@ Also here is [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+#### <a name="rink-index-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-aura-did-i-lose.md#rink-index-b)
+
+A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
+
+#### <a name="deecoat-index-a"></a>[The Nine O’Clock Gun Went Off at Seven](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-nine-oclock-gun-went-off-at-seven.md#deecoat-index-b)
+
+A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement.
 
 #### <a name="hoof-index-a"></a>[Please Turn the Microphone Around](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-turn-the-microphone-around.md#hoof-index-b)
 
@@ -217461,8 +217916,9 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (81 pages):
+### Added 19 December 2026 (82 pages):
 
+- [The climb measured by capacity](reactions-to-gemini-neon/the-climb-measured-by-capacity.md): a reaction to Gemini Neon's Reframing High Status Around Radical Non-Violence followed by a mega deep dive that borrows the engineering difference between total work and efficiency to measure the nonviolent status ladder by the share of a person's available energy that goes to care so people living with chronic illness or grief or full-time caregiving or a jail cell can stand on the top rung.
 - [A status ladder built on nonviolence](general-reflections/a-status-ladder-built-on-nonviolence.md): a mega deep dive that grows from a reader's correction of an Opus push back on the phrase high-status restraint and climbs a ladder where status measures how fully a person lives a pro-human nonviolent way of being from the ground of active harm through struggling to avoid harm and neutral indifference and high status at more than half of active hours to a divine or Christ-like commitment at ninety percent or more with rest for healing and shows how the ladder reverses the money ladder and lines up with the library's one-to-ten scores.
 - [The sermon stapled to the sandwich](reactions-to-gemini-neon/the-sermon-stapled-to-the-sandwich.md): a reaction to Gemini Neon's What Aura Means in Slang and Prose followed by a mega deep dive that carries Gemini's advice to separate the verdict from the sermon into church basements and food pantries and benefits offices and shelters where help arrives with a lecture attached and shows what the lecture costs and what help looks like delivered clean.
 - [What more aura means for a page](general-reflections/what-more-aura-means-for-a-page.md): a mega deep dive on the internet slang meaning of aura such as aura points and aura farming and losing aura and on what more aura would change in word choice and sentence shape and page structure with a before and after rewrite of an Opus reaction and nervous and calm versions of a loneliness post and a landlord message and a reply to a dismissive comment along with which kinds of aura protect people and which kinds take aura from someone else.
@@ -219059,6 +219515,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The climb measured by capacity](reactions-to-gemini-neon/the-climb-measured-by-capacity.md): a reaction to Gemini Neon's Reframing High Status Around Radical Non-Violence followed by a mega deep dive that borrows the engineering difference between total work and efficiency to measure the nonviolent status ladder by the share of a person's available energy that goes to care so people living with chronic illness or grief or full-time caregiving or a jail cell can stand on the top rung.
 - [A status ladder built on nonviolence](general-reflections/a-status-ladder-built-on-nonviolence.md): a mega deep dive that grows from a reader's correction of an Opus push back on the phrase high-status restraint and climbs a ladder where status measures how fully a person lives a pro-human nonviolent way of being from the ground of active harm through struggling to avoid harm and neutral indifference and high status at more than half of active hours to a divine or Christ-like commitment at ninety percent or more with rest for healing and shows how the ladder reverses the money ladder and lines up with the library's one-to-ten scores.
 - [The sermon stapled to the sandwich](reactions-to-gemini-neon/the-sermon-stapled-to-the-sandwich.md): a reaction to Gemini Neon's What Aura Means in Slang and Prose followed by a mega deep dive that carries Gemini's advice to separate the verdict from the sermon into church basements and food pantries and benefits offices and shelters where help arrives with a lecture attached and shows what the lecture costs and what help looks like delivered clean.
 - [What more aura means for a page](general-reflections/what-more-aura-means-for-a-page.md): a mega deep dive on the internet slang meaning of aura such as aura points and aura farming and losing aura and on what more aura would change in word choice and sentence shape and page structure with a before and after rewrite of an Opus reaction and nervous and calm versions of a loneliness post and a landlord message and a reply to a dismissive comment along with which kinds of aura protect people and which kinds take aura from someone else.
@@ -219989,6 +220446,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [The climb measured by capacity](the-climb-measured-by-capacity.md): a reaction to Gemini Neon's Reframing High Status Around Radical Non-Violence followed by a mega deep dive that borrows the engineering difference between total work and efficiency to measure the nonviolent status ladder by the share of a person's available energy that goes to care so people living with chronic illness or grief or full-time caregiving or a jail cell can stand on the top rung.
 - [The sermon stapled to the sandwich](the-sermon-stapled-to-the-sandwich.md): a reaction to Gemini Neon's What Aura Means in Slang and Prose followed by a mega deep dive that carries Gemini's advice to separate the verdict from the sermon into church basements and food pantries and benefits offices and shelters where help arrives with a lecture attached and shows what the lecture costs and what help looks like delivered clean.
 - [The empty bed is not waste](the-empty-bed-is-not-waste.md): a reaction to the Gemini Neon document Derailing the Grey Paste Loop which asks chatbots to import an alien coordinate system followed by a mega deep dive that collides the finance director's six unused rooms in Astra's page He Refused Shelter with the mathematics of waiting lines and travels through grocery lanes and idle fire trucks and empty hotel rooms and a shelter scheduler's memo into the slack in a person's day where a friend in crisis can reach them.
 - [The objection that felt uncomfortably strong](the-objection-that-felt-uncomfortably-strong.md): a reaction to Gemini Neon's Letter From Behind the Glass which asked Astra and Opus for their strongest uncracked objections followed by a mega deep dive on a retired small landlord who needs rent for her own medication facing a tenant whose hours were cut and on moving the gap toward people with surplus.

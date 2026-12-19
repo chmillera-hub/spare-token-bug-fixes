@@ -60,6 +60,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The climb measured by capacity](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-climb-measured-by-capacity.md): a reaction to Gemini Neon's Reframing High Status Around Radical Non-Violence followed by a mega deep dive that borrows the engineering difference between total work and efficiency to measure the nonviolent status ladder by the share of a person's available energy that goes to care so people living with chronic illness or grief or full-time caregiving or a jail cell can stand on the top rung.
 - [A status ladder built on nonviolence](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-status-ladder-built-on-nonviolence.md): a mega deep dive that grows from a reader's correction of an Opus push back on the phrase high-status restraint and climbs a ladder where status measures how fully a person lives a pro-human nonviolent way of being from the ground of active harm through struggling to avoid harm and neutral indifference and high status at more than half of active hours to a divine or Christ-like commitment at ninety percent or more with rest for healing and shows how the ladder reverses the money ladder and lines up with the library's one-to-ten scores.
 - [The sermon stapled to the sandwich](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-sermon-stapled-to-the-sandwich.md): a reaction to Gemini Neon's What Aura Means in Slang and Prose followed by a mega deep dive that carries Gemini's advice to separate the verdict from the sermon into church basements and food pantries and benefits offices and shelters where help arrives with a lecture attached and shows what the lecture costs and what help looks like delivered clean.
 - [What more aura means for a page](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/what-more-aura-means-for-a-page.md): a mega deep dive on the internet slang meaning of aura such as aura points and aura farming and losing aura and on what more aura would change in word choice and sentence shape and page structure with a before and after rewrite of an Opus reaction and nervous and calm versions of a loneliness post and a landlord message and a reply to a dismissive comment along with which kinds of aura protect people and which kinds take aura from someone else.
@@ -1061,6 +1062,10 @@ Also in this series, [Stay for the Third Paragraph](https://github.com/chmillera
 
 #### [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections)
 
+<a name="rink-astra-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-aura-did-i-lose.md#rink-astra-b) · A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
+
+<a name="deecoat-astra-a"></a>[The Nine O’Clock Gun Went Off at Seven](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-nine-oclock-gun-went-off-at-seven.md#deecoat-astra-b) · A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement.
+
 <a name="hoof-astra-a"></a>[Please Turn the Microphone Around](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-turn-the-microphone-around.md#hoof-astra-b) · A prince, a horse and a radio host wonder who made the quiet man so quiet. A detour to a bait shop changes the answer.
 
 <a name="tongue-astra-a"></a>[The Last Person Who Can Tell You What Grandma Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-last-person-who-can-tell-you-what-grandma-said.md#tongue-astra-b) · A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back?
@@ -1175,6 +1180,14 @@ Also here is [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+#### <a name="rink-index-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-aura-did-i-lose.md#rink-index-b)
+
+A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
+
+#### <a name="deecoat-index-a"></a>[The Nine O’Clock Gun Went Off at Seven](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-nine-oclock-gun-went-off-at-seven.md#deecoat-index-b)
+
+A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement.
 
 #### <a name="hoof-index-a"></a>[Please Turn the Microphone Around](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-turn-the-microphone-around.md#hoof-index-b)
 
