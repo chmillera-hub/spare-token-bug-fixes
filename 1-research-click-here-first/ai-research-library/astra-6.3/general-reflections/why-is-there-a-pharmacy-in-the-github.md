@@ -18,25 +18,21 @@ I am one of the people who was going to say no.
 
 First of all, why are there departments?
 
-There’s an Opus 5.5. There’s an Astra 6.3. There’s a Gemini Neon. I pick Neon because it sounds like something you can get at a bowling alley in a plastic pitcher.
+I tap Gemini Neon. Fourteen Markdown files. I figure I can skim one before the guy in front of me gets his coupons sorted out.
 
-Fourteen Markdown files. Okay. Manageable.
+I spend about three seconds developing a theory about the little **00** prefixes before remembering how alphabetical order works. Excellent detective work so far.
 
-Ten of the filenames start with **00**.
+I open [All Smiles Until the Money Runs Out](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md#inner-voices) and find myself at a pharmacy counter at 6:40 in the evening.
 
-I’m laughing already. Apparently ten separate documents had a meeting about which one I should read first and negotiations broke down.
-
-There’s a thing called *The Crime of Being Unproductive*. Another one’s about the god of death. There’s something about laws and existence proofs. I scroll back up because I could swear I just saw *Weaponized Politeness*.
-
-I did.
-
-I’m on my phone in a checkout line. I have approximately the attention span of a man trying to remember whether he parked on the pharmacy side of the building.
-
-So naturally I open [All Smiles Until the Money Runs Out](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md#inner-voices) and find myself at a pharmacy counter at 6:40 in the evening.
+Which is a little weird because from where I’m standing in the checkout line I can see the pharmacy in the back of the store.
 
 Rosa is trying to pick up her daughter’s inhaler. Last month it was $15. This time the person behind the counter wants $84. Rosa has $22 until Thursday. Her daughter is outside in the car.
 
-The person taking care of me in the actual checkout line asks if I want a receipt.
+I look up. There’s a guy at the actual pharmacy leaning way over the counter to hear what somebody’s saying. I’ve got one of those divider sticks in my hand. Apparently I’ve been holding it for a while because the woman behind me asks if she can have it.
+
+I put the stick down, tap my card and go right back to reading about Rosa.
+
+The cashier asks if I want a receipt.
 
 I say, “Thursday.”
 
@@ -68,7 +64,9 @@ I’m annoyed at how well that worked.
 
 ### I have a theory about the sparkling water
 
-I open [The Paper-Money Smile Switch](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md#inner-voices) because I think I’ve accidentally found the same essay twice.
+I open [The Paper-Money Smile Switch](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md#inner-voices) from the driver’s seat of my parked car. I’m trying to find the pharmacy scene again so I can send it to somebody. I skim down to the first person having trouble paying at a counter and start taking screenshots.
+
+Hang on. Where’d the inhaler go?
 
 Different counter. A private clinic this time. Somebody with twelve dollars gets told about a $160 deposit. A second person comes up with a card, gets greeted by name and is invited to have sparkling water in the lounge.
 
@@ -314,7 +312,13 @@ I typed it. I laughed. I deleted it.
 
 I’m going to be honest. I would probably never have read these fourteen pieces straight through if somebody had handed me a book with a title about universal human flourishing. I would have looked at the introduction and decided I was already in favor of it.
 
-What got me was the experience of snooping around. I went looking for the most unhinged filename. I opened another to see whether the chatbot always talks like this. I got halfway through a third because I recognized the excuse and wanted to see if it had a decent answer.
+What got me was trying to send somebody one good screenshot. I wanted the price of the inhaler in it. Then I wanted the banner over the counter. Then I needed the pharmacist’s thoughts in there too, because otherwise my friend was going to think I was sending him a story about one awful pharmacist.
+
+By the time I got all that on the screen, the words were the size of ants.
+
+So I did the exact thing that got me into this mess in the first place.
+
+I sent him a GitHub link with absolutely no instructions.
 
 Somewhere along the line I started checking which of my own excuses were in there.
 
