@@ -2,22 +2,80 @@
 
 [All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-**[8/10](#score-overall) · Family shelters**  
+<a name="quick-scores"></a>**[8/10](#score-overall) · Family shelters**  
 [Food 6](#score-food) · [Shelter 9](#score-shelter) · [Connection 9](#score-connection)
+
+[Objections and evidence](#what-could-go-wrong) · [Regulation](#in-the-rule) · [Imagined scene](#in-an-imagined-life)
 
 ## Why these scores
 
-<a name="score-food"></a>**Food · 6/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)  
-Keeping a household together can preserve shared meals.
+The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-shelter"></a>**Safe shelter · 9/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)  
-A specific ground for turning away a family is removed.
+<a name="score-food"></a>**Food** · [↑ All scores](README.md#two-keys-for-three-people-scores)
 
-<a name="score-connection"></a>**Deep human connection · 9/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)  
-A teenager can stay with family without having to offer to disappear.
+**1/10** · A shelter feeds two family members and turns the teenager away. His mother gives him her supper outside and goes hungry herself.
 
-<a name="score-overall"></a>**Overall · 8/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)  
-The protection is substantial within its scope. Capacity and individual safety still matter.
+**10/10** · Everyone arriving together can eat that evening, even if the kitchen has closed or another site will house them. The transfer site knows about food allergies before they leave.
+
+**Why 6/10?** The [age protection](#r24-576-102-39) can keep a teenager with the household that shares food. Six reflects a real indirect benefit. The paragraph makes no promise about a late supper.
+
+**Toward 10** · Keep suitable late meals at intake. Before a transfer, ask who has eaten and confirm what food is available at the destination. Replenish emergency supplies without taking portions from current residents.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+<a name="score-shelter"></a>**Safe shelter** · [↑ All scores](README.md#two-keys-for-three-people-scores)
+
+**1/10** · A mother must choose between sending her sixteen-year-old outside alone and having the whole family sleep in a parking lot, even though there is room for them.
+
+**10/10** · A family can reach safe beds together tonight. If the first site is full, staff confirm a suitable placement and transport, with private space and appropriate help for anyone in danger.
+
+**Why 9/10?** The [covered shelters](#r24-576-102-39) cannot deny a family admission on the basis of a child’s age under eighteen. Nine is for closing that precise route to exclusion. It would overstate the evidence to give a nine to the availability of beds across a city.
+
+**Toward 10** · Fund overflow agreements with accessible rooms. Confirm the last bed before departure and give the first site responsibility for a failed handoff. Check where each member slept, including anyone recorded as having left voluntarily.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+<a name="score-connection"></a>**Deep human connection** · [↑ All scores](README.md#two-keys-for-three-people-scores)
+
+**1/10** · A teenager learns the family can get inside only if he pretends to have somewhere else to go. Nobody speaks to him alone, and the siblings lose touch.
+
+**10/10** · Family members can stay together by choice, talk in private and keep familiar routines. A child afraid of someone in the household can ask for separate protection without costing everyone a bed.
+
+**Why 9/10?** [Keeping age out of the admission decision](#r24-576-102-39) directly protects sibling and caregiver bonds. Nine recognizes a strong defense against forced separation. The paragraph cannot establish that staying together feels safe to every member.
+
+**Toward 10** · Offer each person a confidential check-in with trained staff. Explain any limits on confidentiality first. Provide safe options for those requesting distance and let willing family members keep contact where safe.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+<a name="score-overall"></a>**Overall** · [↑ All scores](README.md#two-keys-for-three-people-scores)
+
+**1/10** · A teenager disappears from the intake record, his mother gives up dinner and a younger child believes she has to choose who gets a bed.
+
+**10/10** · The household eats and sleeps safely. Its members can stay connected on terms they choose. Other residents retain privacy and the next family has a credible route to help.
+
+**Why 8/10?** Two nines describe a strong safeguard against one form of exclusion. Eight overall leaves room for a full shelter, a missed meal or danger within the household. Any one of those can undo the benefit on the night it matters.
+
+**Toward 10** · Review every unsuccessful placement with the receiving site on the next shift. Keep a count of people as well as households. Use repeated failures to decide where to pay for overflow beds, meals and transport.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+## What could go wrong?
+
+**What if another resident is afraid to share sleeping space with a teenage boy?**
+
+A promise of privacy deserves an actual door, partition or suitable alternative. Ask what would make the arrangement safe without making anyone disclose trauma to strangers. If someone reports a specific threat, assess that conduct promptly and arrange protection. A blanket age cutoff could send a child into the street while leaving the source of danger untouched.
+
+**What would move the eight?** Confirmed safe arrivals, full meals and voluntary contact across difficult nights would move it up. I’d move it down if admission figures improved because teenagers quietly disappeared before staff counted the family.
+
+[↑ Score summary](README.md#score-summary) · [Read the scene](#in-an-imagined-life)
 
 ## In the rule
 

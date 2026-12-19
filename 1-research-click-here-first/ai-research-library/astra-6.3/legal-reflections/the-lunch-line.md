@@ -2,22 +2,80 @@
 
 [All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-**[8/10](#score-overall) · School meals**  
+<a name="quick-scores"></a>**[8/10](#score-overall) · School meals**  
 [Food 9](#score-food) · [Shelter 6](#score-shelter) · [Connection 8](#score-connection)
+
+[Objections and evidence](#what-could-go-wrong) · [Regulation](#in-the-rule) · [Imagined scene](#in-an-imagined-life)
 
 ## Why these scores
 
-<a name="score-food"></a>**Food · 9/10** · [↑ All scores](README.md#the-lunch-line-scores)  
-The rule removes a reason a hungry child might skip lunch.
+The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-shelter"></a>**Safe shelter · 6/10** · [↑ All scores](README.md#the-lunch-line-scores)  
-A meal can ease pressure on rent indirectly.
+<a name="score-food"></a>**Food** · [↑ All scores](README.md#the-lunch-line-scores)
 
-<a name="score-connection"></a>**Deep human connection · 8/10** · [↑ All scores](README.md#the-lunch-line-scores)  
-Friends can keep talking without a public sorting by income.
+**1/10** · Children who qualify must announce their family’s income in line and work through lunch for food. A child who fears ridicule regularly goes hungry.
 
-<a name="score-overall"></a>**Overall · 8/10** · [↑ All scores](README.md#the-lunch-line-scores)  
-A strong safeguard for dignity where meals are offered. Access to a meal in the first place remains a separate question.
+**10/10** · Every eligible child can eat a suitable meal with the same choices and time as classmates. A broken scanner or missing record never costs a meal.
+
+**Why 9/10?** The [identification safeguard](#r7-245-8-3), [ban on compulsory work](#r7-245-8-4) and [equal choice](#r7-245-8-6) remove several predictable barriers at once. Nine reflects strong protection at the counter. This section alone gives the cashier no fallback plan for an account error.
+
+**Toward 10** · Have the district fund a serve-first procedure and settle discrepancies privately afterward. Test it with the network offline. Count meals missed and trays replaced, including those involving dietary needs.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+<a name="score-shelter"></a>**Safe shelter** · [↑ All scores](README.md#the-lunch-line-scores)
+
+**1/10** · An account error repeatedly forces a parent to leave paid shifts and buy replacement lunches. On rent day the family has to choose between paying the landlord and feeding the children.
+
+**10/10** · An error costs the household no wages, fees or replacement meals. Even a family staying temporarily with friends can resolve it remotely without losing money set aside for housing.
+
+**Why 6/10?** The [shared service rules](#r7-245-8-5) help a family rely on school meals without stigma. That can spare grocery money. The housing benefit depends on the meal actually reaching the child, and this provision says little about the family’s housing costs. That earns a modest six.
+
+**Toward 10** · Give parents a choice of callback times and a way to contest mistakes without leaving work. Review unresolved charges and lost shifts privately. Correct billing errors before another payment cycle.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+<a name="score-connection"></a>**Deep human connection** · [↑ All scores](README.md#the-lunch-line-scores)
+
+**1/10** · A separate queue publicly identifies poor children. One child stops sitting with friends because every lunch begins with questions about money.
+
+**10/10** · Friends can walk in together, pick their food and finish a difficult conversation. A child who prefers a quieter space can choose it without disclosing family finances.
+
+**Why 8/10?** [Equal entrances, lines, places and times](#r7-245-8-5) protect a surprisingly large part of the social life of lunch. Eight leaves room for less visible barriers such as a distinctive register tone and adults discussing accounts within earshot.
+
+**Toward 10** · Test registers with fictional accounts, remove audible status signals and ask children privately where classmates can tell who receives assistance. Offer quiet seating to anyone and check that staff never steer subsidized children there.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+<a name="score-overall"></a>**Overall** · [↑ All scores](README.md#the-lunch-line-scores)
+
+**1/10** · The district balances its meal accounts by humiliating children, shifting costs to families and making cashiers turn hungry pupils away.
+
+**10/10** · Meals continue through errors. Children retain dignity, parents keep paid hours, workers get paid time to reconcile accounts and the public can audit spending without identifying children.
+
+**Why 8/10?** The strongest protections operate where food and belonging meet. Their direct reach justifies eight even though the shelter benefit is indirect. I reserve ten for a system that also works on a bad day at the register.
+
+**Toward 10** · Start with a funded fallback meal and confidential reconciliation. Have a supervisor review every missed meal that day. Check whether mistakes move from the counter into threatening letters home or unpaid staff work.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+## What could go wrong?
+
+**What if a family reports the same error every week?**
+
+Keep the child’s lunch separate from the investigation. Assign an adult to check duplicate accounts, data entry and eligibility through the appropriate existing process. A recurring discrepancy deserves attention. Having the child explain it in front of a queue supplies poor evidence and creates a new cost.
+
+**What would move the eight?** I’d raise it if children report that they can eat with friends through outages and adults resolve disputes without sacrificing wages. I’d lower it if children can still identify recipients or begin skipping lunch, even with one perfectly integrated line.
+
+[↑ Score summary](README.md#score-summary) · [Read the scene](#in-an-imagined-life)
 
 ## In the rule
 

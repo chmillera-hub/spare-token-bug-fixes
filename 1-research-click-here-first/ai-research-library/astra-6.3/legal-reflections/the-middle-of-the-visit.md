@@ -2,22 +2,84 @@
 
 [All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-**[4/10](#score-overall) · Prison visits**  
+<a name="quick-scores"></a>**[4/10](#score-overall) · Prison visits**  
 [Food 5](#score-food) · [Shelter 5](#score-shelter) · [Connection 4](#score-connection)
+
+[Objections and evidence](#what-could-go-wrong) · [Regulation](#in-the-rule) · [Imagined scene](#in-an-imagined-life)
 
 ## Why these scores
 
-<a name="score-food"></a>**Food · 5/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)  
-The rule offers no direct food provision. Travel can strain a visitor’s budget.
+The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-shelter"></a>**Safe shelter · 5/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)  
-Housing effects are indirect and uncertain.
+<a name="score-food"></a>**Food** · [↑ All scores](README.md#the-middle-of-the-visit-scores)
 
-<a name="score-connection"></a>**Deep human connection · 4/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)  
-A visiting floor protects time, but distance, cost and restrictions can leave it unusable.
+**1/10** · A grandmother spends the week’s grocery money getting a child to a federal prison. The visit is canceled at the gate. They go home hungry and must pay again to rebook.
 
-<a name="score-overall"></a>**Overall · 4/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)  
-The central aim here is maintaining relationships. That gives the connection score particular weight. This judgment concerns visitation under confinement.
+**10/10** · The family can eat on the road and at home, even after a cancellation. An advance travel allowance covers meals, and a child with a food allergy can eat safely during a long visit.
+
+**Why 5/10?** The [travel exception](#r28-540-43-1) lets a warden take distance into account in local guidelines. These sections leave the cost of feeding a family on the road unaddressed. Five marks an indirect effect with uncertain reach. We need evidence about missed meals to assess the burden.
+
+**Toward 10** · The Bureau could fund meals before departure and cover canceled trips without requiring a second application. Offer a paper option. If families still skip meals, ask who had to pay first and change that step.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+<a name="score-shelter"></a>**Safe shelter** · [↑ All scores](README.md#the-middle-of-the-visit-scores)
+
+**1/10** · A visitor has to take two unpaid weekdays and book a hotel every month. After a date changes, she loses the deposit, falls behind on rent and sleeps in her car on the next trip.
+
+**10/10** · She can choose a confirmed day off, make the round trip safely or use prepaid lodging. A transferred prisoner’s family gets a new plan before committing money. Staying in touch never takes the rent.
+
+**Why 5/10?** The [hours provision](#r28-540-43-1) allows flexibility for distance. It provides no housing budget or guarantee that a visit will fit a work schedule. Five records how little these provisions tell us about actual housing effects.
+
+**Toward 10** · Offer weekend rotations and advance confirmations. Have the institution carry cancellation costs. Check whether weekend staffing repeatedly costs the same officers time with their families. Fund relief shifts and rotate them before expanding slots.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+<a name="score-connection"></a>**Deep human connection** · [↑ All scores](README.md#the-middle-of-the-visit-scores)
+
+**1/10** · A father gets a slot his daughter can never reach. Calls cost more than her household can spare. Months pass. He learns about a death in the family from a returned letter.
+
+**10/10** · They can choose regular, affordable time together, including an evening when a loss occurs. They can talk quietly about grief or faith, request a safe consensual hug and end a visit freely. Someone without family can choose a community visitor or decline.
+
+**Why 4/10?** The [minimum](#r28-540-43-1) is four hours per month, a floor rather than a cap. The [contact rule](#r28-540-51-14) ordinarily places embraces at the beginning and end of contact visits. That earns credit above one. The floor measures time allowed. It can be met while a willing family spends zero minutes together. That central gap puts the design below five.
+
+**Toward 10** · Offer a choice of recurring slots, funded travel, optional calls and prompt replacement dates. Pilot a way to request contact during a visit subject to consent and safety review. Track how long willing pairs go without speaking, and let either person decline without explanation to the other.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+<a name="score-overall"></a>**Overall** · [↑ All scores](README.md#the-middle-of-the-visit-scores)
+
+**1/10** · The agency reports full compliance. A child goes hungry on a wasted trip, her caregiver risks eviction, and a person who has asked for no contact keeps getting pressured to arrange a reunion.
+
+**10/10** · Every willing pair has a safe, usable way to stay close. Nobody has to trade housing or food for access. A person at risk can refuse contact privately. Staff can respond to a genuine threat without abandoning other families.
+
+**Why 4/10?** I give connection the greatest weight because [the stated purpose](#r28-540-40-1) includes closer relationships. The rules protect a real opportunity and recognize security concerns. They leave the hardest part of creating usable contact to families with very different resources. Two uncertain fives cannot lift that central four.
+
+**Toward 10** · Start with canceled visits. Assign one coordinator to offer a replacement, recover costs and record whether contact actually happened. Review repeat failures by distance, disability and income with voluntary, confidential feedback. Expand only if usable contact improves without worsening safety or waiting times for others.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+## What could go wrong?
+
+**What if a visitor is being pressured, or a particular visit creates a real danger?**
+
+Imagine a daughter accepts every invitation because she fears what will happen to her mother if she declines. A dashboard rewarding completed visits could turn coercion into a success story.
+
+Give her a private way to refuse. Keep the reason confidential within the limits of safety obligations. Never send a volunteer to persuade her. A separate offer of company for the incarcerated person can remain open without involving her.
+
+If staff identify a concrete safety risk, protect the person at risk first. Document the specific concern, arrange independent review and consider safe options only where contact is wanted and lawful. A canceled visit for safety and a canceled visit because the bus arrived late need different remedies.
+
+**What would move the four?** I’d move it up if willing families across distances regularly use the time, report room for honest conversation and retain the ability to say no. I’d move it down if nominal slots repeatedly yield no contact, or if refusing a visit brings retaliation. Never score a freely declined visit as a failure.
+
+[↑ Score summary](README.md#score-summary) · [Read the scene](#in-an-imagined-life)
 
 ## In the rule
 

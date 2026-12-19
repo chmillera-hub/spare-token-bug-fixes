@@ -2,22 +2,82 @@
 
 [All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-**[4/10](#score-overall) · SNAP renewal**  
+<a name="quick-scores"></a>**[4/10](#score-overall) · SNAP renewal**  
 [Food 5](#score-food) · [Shelter 4](#score-shelter) · [Connection 4](#score-connection)
+
+[Objections and evidence](#what-could-go-wrong) · [Regulation](#in-the-rule) · [Imagined scene](#in-an-imagined-life)
 
 ## Why these scores
 
-<a name="score-food"></a>**Food · 5/10** · [↑ All scores](README.md#the-second-interview-scores)  
-Verification serves a purpose and a route back exists, yet timing can interrupt access.
+The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-shelter"></a>**Safe shelter · 4/10** · [↑ All scores](README.md#the-second-interview-scores)  
-A gap can send rent money to the grocery store.
+<a name="score-food"></a>**Food** · [↑ All scores](README.md#the-second-interview-scores)
 
-<a name="score-connection"></a>**Deep human connection · 4/10** · [↑ All scores](README.md#the-second-interview-scores)  
-Scheduling conflicts and repeated emergency requests can crowd out friendship.
+**1/10** · One missed call closes an eligible household’s case with no notice or second chance. Food runs out before a fresh application is processed.
 
-<a name="score-overall"></a>**Overall · 4/10** · [↑ All scores](README.md#the-second-interview-scores)  
-This score covers recertification interviews. The underlying food assistance has a different purpose and merits its own review.
+**10/10** · Households can verify eligibility through an accessible interview and recover from a missed call before food runs out. Agency errors are corrected in time for the next grocery trip.
+
+**Why 5/10?** The [interview rule](#r7-273-14-18) provides verification time and a second interview on request. A missed-interview notice can accompany a denial. [Research on interview timing](https://www.nber.org/papers/w27311) found lower recertification with later appointments. Five reflects a real safeguard that can still leave too little room to recover.
+
+**Toward 10** · Schedule early, put the second-interview request first on the notice and offer staffed callbacks. Test whether a missed call is resolved before expiration. Where a gap remains, arrange authorized emergency food support and pursue any needed authority for a bridge.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+<a name="score-shelter"></a>**Safe shelter** · [↑ All scores](README.md#the-second-interview-scores)
+
+**1/10** · A worker loses wages waiting on hold, then buys groceries with rent money during a gap. Late fees accumulate until the household loses its room.
+
+**10/10** · The interview costs no paid shift. If agency delay threatens the grocery budget, a funded backup protects the rent before it falls due.
+
+**Why 4/10?** The [household must reschedule](#r7-273-14-13). A person who cannot take calls at work may face both lost earnings and food expenses. Four is a judgment about that exposure. The timing study did not measure eviction.
+
+**Toward 10** · Offer time windows outside common shifts with paid staff coverage. Ask a voluntary sample how much work they missed and whether a gap affected rent. A longer phone queue shifts costs back onto the household.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+<a name="score-connection"></a>**Deep human connection** · [↑ All scores](README.md#the-second-interview-scores)
+
+**1/10** · Every renewal forces a caregiver to cancel the only afternoon she spends with her sister. Their calls become a recurring request for grocery money.
+
+**10/10** · The caregiver can keep that afternoon. She can invite a trusted representative if she wants one, with a private route available if that person controls her money.
+
+**Why 4/10?** The rule allows [authorized representation and some interview flexibility](#r7-273-14-16). The work of recovering from a missed call can still displace scarce time together. Four reflects a plausible burden on people with little schedule control. Direct evidence about friendship is missing.
+
+**Toward 10** · Offer private scheduling and accessible interpretation. Check how often applicants need unpaid help or cancel caregiving. Never make a relative the only practical way to finish the process.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+<a name="score-overall"></a>**Overall** · [↑ All scores](README.md#the-second-interview-scores)
+
+**1/10** · The office looks efficient because unresolved households vanish from the rolls. Eligible children go hungry, rent slips and exhausted staff handle repeat applications.
+
+**10/10** · Eligible people keep food through renewal, changes in eligibility are handled accurately, and a missed appointment is recoverable without sacrificing rent, relationships or staff welfare.
+
+**Why 4/10?** Food earns five because a second chance exists. Overall I give four because recovering from a miss depends on the same household finding more time, often when its options are shrinking. I’d revise that judgment if local evidence showed reliable recovery.
+
+**Toward 10** · Pilot earlier interviews with reserved second slots. Compare gaps among eligible households, mistaken approvals, missed shifts and overtime against the old schedule. Include people whose cases closed. A survey of successful renewals alone would hide the failure.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+## What could go wrong?
+
+**What if somebody conceals income? What if earlier interviews overwhelm staff?**
+
+Treat a documented discrepancy and a missed call as different leads. Have a trained reviewer check the information, let the household correct errors and follow the applicable eligibility process. A proposal to extend coverage through a disputed period needs funding and legal authority. It should include a clear rule about repayment so a temporary lifeline cannot quietly become debt.
+
+Stagger the first appointments and reserve paid time for follow-up. If queues grow, expand coverage before widening the pilot. Calling earlier in the month helps little if the first free worker picks up after the deadline.
+
+**What would move the four?** Fewer eligible households losing benefits with stable accuracy, manageable workloads and fewer missed shifts would raise it. Repeated gaps after one failed call, especially among people using interpreters or shared phones, would lower it.
+
+[↑ Score summary](README.md#score-summary) · [Read the scene](#in-an-imagined-life)
 
 ## In the rule
 

@@ -2,22 +2,82 @@
 
 [All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-**[6/10](#score-overall) · Public housing repairs**  
+<a name="quick-scores"></a>**[6/10](#score-overall) · Public housing repairs**  
 [Food 6](#score-food) · [Shelter 7](#score-shelter) · [Connection 6](#score-connection)
+
+[Objections and evidence](#what-could-go-wrong) · [Regulation](#in-the-rule) · [Imagined scene](#in-an-imagined-life)
 
 ## Why these scores
 
-<a name="score-food"></a>**Food · 6/10** · [↑ All scores](README.md#if-available-scores)  
-Repairs can restore a working kitchen. Interim meals are unresolved.
+The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-shelter"></a>**Safe shelter · 7/10** · [↑ All scores](README.md#if-available-scores)  
-The landlord has duties, but another unit may be unavailable.
+<a name="score-food"></a>**Food** · [↑ All scores](README.md#if-available-scores)
 
-<a name="score-connection"></a>**Deep human connection · 6/10** · [↑ All scores](README.md#if-available-scores)  
-Repairs can preserve community ties. Relocation can interrupt care.
+**1/10** · The stove is unusable for a week. The family pays full rent, loses refrigerated food and eats one cold meal a day to afford repairs.
 
-<a name="score-overall"></a>**Overall · 6/10** · [↑ All scores](README.md#if-available-scores)  
-The protection depends heavily on local repair capacity and the availability of safe alternatives.
+**10/10** · Before the next meal the household has safe cooking access or suitable prepared food. Spoiled groceries are replaced, including food needed for a restricted diet.
+
+**Why 6/10?** A [repair duty](#r24-966-4-71) can restore a kitchen. Six recognizes that concrete benefit. A reasonable repair timeline can still span several dinners, and this paragraph supplies no interim meal plan.
+
+**Toward 10** · Have dispatch ask whether anyone can cook and store food safely. Arrange meal delivery or a unit with a usable kitchen. Check again at the next mealtime, including for neighbors affected by the same damage.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+<a name="score-shelter"></a>**Safe shelter** · [↑ All scores](README.md#if-available-scores)
+
+**1/10** · A family reports a dangerous ceiling. Management keeps collecting full rent while everyone sleeps beneath it because no unit is free.
+
+**10/10** · The hazard is assessed immediately. Everyone has safe accessible lodging that night, a documented repair plan and a checked route home. Nobody must accept an unsafe room to avoid losing financial relief.
+
+**Why 7/10?** The [repair duty](#r24-966-4-71), [conditional relocation offer](#r24-966-4-72) and [rent provisions](#r24-966-4-73) have real value. Seven leaves a substantial gap where safe lodging is unavailable. Rent relief has exceptions and cannot itself unlock a room.
+
+**Toward 10** · Contract for emergency rooms and transport, including accessible units. Assign a named contact until residents confirm safe arrival. Escalate any night without safe accommodation to a supervisor with spending authority.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+<a name="score-connection"></a>**Deep human connection** · [↑ All scores](README.md#if-available-scores)
+
+**1/10** · An older resident is sent across town with no reachable phone or bus route. Her daily caregiver cannot get there. She eats alone and misses the conversations that helped her endure a recent death.
+
+**10/10** · She chooses a safe placement that preserves care and visits. If distance is unavoidable, staff fund accessible transport and help maintain chosen routines and spiritual community.
+
+**Why 6/10?** [Alternative housing](#r24-966-4-72) can preserve stability during repairs. Six gives modest credit because the text does not say how a resident will reach a caregiver or keep a community nearby.
+
+**Toward 10** · Ask privately who needs to remain reachable and what help is welcome. Confirm actual travel arrangements. Protect the location of anyone who needs privacy from a former partner or relative.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+<a name="score-overall"></a>**Overall** · [↑ All scores](README.md#if-available-scores)
+
+**1/10** · A household pays rent on dangerous rooms, loses its food and loses access to care. A rushed worker gets hurt and the leak spreads downstairs.
+
+**10/10** · Everyone affected gets through the repair safely, fed and connected. Crews have enough staff, the neighbor’s unit is checked and the family returns to a verified repair.
+
+**Why 6/10?** Seven for housing reflects a real duty. Six overall reflects the time between reporting and repair, when several needs can fail together. A later credit on the rent cannot recover those nights.
+
+**Toward 10** · Run a weekend exercise with no vacant units and two damaged kitchens. Require an actual available room, meal provider, safe transport and rested crew for each household. Budget for whatever fails before the next call.
+
+[↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
+
+---
+
+## What could go wrong?
+
+**What if a guest caused the damage, or the tenant refuses the room?**
+
+The regulation assigns reasonable repair costs to the tenant for specified damage and describes exceptions to rent relief. Keep records of cause and cost. In the proposed response, arrange protection for occupants and neighbors while responsibility is resolved. Children and downstairs tenants have no control over how quickly adults settle a dispute.
+
+A tenant who declines a room might have found that the bathroom is inaccessible. Record the reason, seek a workable alternative and arrange prompt review before drawing conclusions about the refusal. The proposed safety net would need funding beyond what this paragraph promises.
+
+**What would move the six?** Verified safe nights and continuity of meals and care through full-capacity weekends would raise it. Repeated cases closed at the moment a room was offered, with no check that anyone could use it, would lower it.
+
+[↑ Score summary](README.md#score-summary) · [Read the scene](#in-an-imagined-life)
 
 ## In the rule
 
