@@ -136,6 +136,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - david-copperfield-if-you-please-aunt-i-am-your-nephew.md
 - david-copperfield-is-it-lonely-down-stairs.md
 - david-copperfield-no-advice-no-counsel-no-encouragement.md
+- david-copperfield-take-care-of-him-he-bites.md
 - david-copperfield-that-mans-been-a-waitin-for-a-answer.md
 - david-copperfield-the-kings-bench-prison.md
 - david-copperfield-the-meekest-of-the-meek.md
@@ -316,6 +317,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - king-henry-iv-part-1-food-for-powder.md
 - king-henry-iv-part-1-robbd-me-of-my-youth.md
 - king-henry-iv-part-1-what-is-honour-a-word.md
+- king-henry-iv-part-2-i-know-thee-not-old-man.md
 - king-henry-iv-part-2-smoky-cribs.md
 - king-henry-v-for-pax-of-little-price.md
 - king-henry-v-if-you-can-mock-a-leek.md
@@ -415,6 +417,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - middlemarch-a-pledge-to-do-i-know-not-what.md
 - middlemarch-all-eyes-avoided-meeting-other-eyes.md
 - middlemarch-anterooms-and-winding-passages.md
+- middlemarch-he-rose-and-gave-his-arm.md
 - middlemarch-i-cant-keep-my-word.md
 - middlemarch-i-will-learn-what-everything-costs.md
 - middlemarch-look-up-nicholas.md
@@ -566,6 +569,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-master-list-of-excuses-for-keeping-the-door-shut.md
 - the-mayor-of-casterbridge-a-joke-is-a-joke.md
 - the-mayor-of-casterbridge-the-mainstay-and-the-terror.md
+- the-mayor-of-casterbridge-tis-as-true-as-the-light.md
 - the-mayor-of-casterbridge-you-cannot-in-honour-refuse-me.md
 - the-menu-of-thirty-to-fifty-distractions.md
 - the-merchant-of-venice-hath-not-a-jew-eyes.md
@@ -718,6 +722,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - wuthering-heights-pay-hindley-back.md
 - wuthering-heights-starving-and-houseless.md
 - wuthering-heights-the-same-wind-to-twist-it.md
+- wuthering-heights-you-neednt-have-touched-me.md
 
 
 ---
@@ -742,8 +747,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (124 pages):
+### Added 18 December 2026 (129 pages):
 
+- [I know thee not old man](king-henry-iv-part-2-i-know-thee-not-old-man.md): a mega deep dive on King Henry IV Part 2 act 5 scene 5 where old Falstaff stands sweating in his travel clothes outside the abbey and calls the newly crowned king his sweet boy and the king says I know thee not old man and mocks his white hair and banishes him on pain of death while granting a pension and the judge has him carried to the Fleet prison.
+- ['Tis as true as the light](the-mayor-of-casterbridge-tis-as-true-as-the-light.md): a mega deep dive on The Mayor of Casterbridge chapter 28 where an old poor woman arrested for a nuisance by the church tells the whole court that the magistrate judging her once sold his wife and baby to a sailor and Henchard confirms it is as true as the light and leaves her to the other magistrate so he will not take revenge.
+- [You needn't have touched me](wuthering-heights-you-neednt-have-touched-me.md): a mega deep dive on Wuthering Heights chapter 7 where Catherine returns home dressed as a lady and laughs at how dark and dirty her friend Heathcliff looks while her brother mocks him as a servant and the boy snatches his hand away and runs into the cold and the next morning wishes he had light hair and a fair skin.
+- [Take care of him He bites](david-copperfield-take-care-of-him-he-bites.md): a mega deep dive on David Copperfield chapter 5 where a small boy sent away to school is made to wear a placard on his back saying take care of him he bites and dreads every boy who will read it and begins to fear that he is a wild boy who bites.
+- [He rose and gave his arm](middlemarch-he-rose-and-gave-his-arm.md): a mega deep dive on Middlemarch chapter 71 where a banker's hidden past is thrown at him in a crowded town meeting and every man in the room turns his eyes on him and the young doctor whom the town suspects of taking his bribe stands up and gives him his arm because he cannot watch a man sink beside him for want of help.
 - [She could not charm him](jane-eyre-she-could-not-charm-him.md): a mega deep dive on Jane Eyre chapter 18 where Jane sits unseen in the drawing room watching Mr. Rochester be courted by Blanche Ingram who scorns her and pushes little Adèle away and Jane insists she is not jealous because her rival cannot reach his heart and sees exactly how his heart could be won by sitting quietly beside him with inner evil genius voices in every conversation.
 - [The green-ey'd monster](othello-the-green-eyd-monster.md): a mega deep dive on Othello act 3 scene 3 where Iago answers his general with echoes and pauses until Othello begs to hear his thoughts and then warns him against jealousy in words that plant it and Othello says she had eyes and chose me before Iago reminds him that Desdemona deceived her father with inner evil genius voices in every conversation.
 - [Four years you have been engaged](sense-and-sensibility-four-years-you-have-been-engaged.md): a mega deep dive on Sense and Sensibility chapter 22 where Lucy Steele confides to Elinor Dashwood on a country path that she has been secretly engaged to Edward Ferrars for four years and hands her his miniature while Elinor keeps her voice steady and her heart breaks with inner evil genius voices in every conversation.
@@ -2152,6 +2162,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [I know thee not old man](king-henry-iv-part-2-i-know-thee-not-old-man.md): a mega deep dive on King Henry IV Part 2 act 5 scene 5 where old Falstaff stands sweating in his travel clothes outside the abbey and calls the newly crowned king his sweet boy and the king says I know thee not old man and mocks his white hair and banishes him on pain of death while granting a pension and the judge has him carried to the Fleet prison.
+- ['Tis as true as the light](the-mayor-of-casterbridge-tis-as-true-as-the-light.md): a mega deep dive on The Mayor of Casterbridge chapter 28 where an old poor woman arrested for a nuisance by the church tells the whole court that the magistrate judging her once sold his wife and baby to a sailor and Henchard confirms it is as true as the light and leaves her to the other magistrate so he will not take revenge.
+- [You needn't have touched me](wuthering-heights-you-neednt-have-touched-me.md): a mega deep dive on Wuthering Heights chapter 7 where Catherine returns home dressed as a lady and laughs at how dark and dirty her friend Heathcliff looks while her brother mocks him as a servant and the boy snatches his hand away and runs into the cold and the next morning wishes he had light hair and a fair skin.
+- [Take care of him He bites](david-copperfield-take-care-of-him-he-bites.md): a mega deep dive on David Copperfield chapter 5 where a small boy sent away to school is made to wear a placard on his back saying take care of him he bites and dreads every boy who will read it and begins to fear that he is a wild boy who bites.
+- [He rose and gave his arm](middlemarch-he-rose-and-gave-his-arm.md): a mega deep dive on Middlemarch chapter 71 where a banker's hidden past is thrown at him in a crowded town meeting and every man in the room turns his eyes on him and the young doctor whom the town suspects of taking his bribe stands up and gives him his arm because he cannot watch a man sink beside him for want of help.
 - [She could not charm him](jane-eyre-she-could-not-charm-him.md): a mega deep dive on Jane Eyre chapter 18 where Jane sits unseen in the drawing room watching Mr. Rochester be courted by Blanche Ingram who scorns her and pushes little Adèle away and Jane insists she is not jealous because her rival cannot reach his heart and sees exactly how his heart could be won by sitting quietly beside him with inner evil genius voices in every conversation.
 - [The green-ey'd monster](othello-the-green-eyd-monster.md): a mega deep dive on Othello act 3 scene 3 where Iago answers his general with echoes and pauses until Othello begs to hear his thoughts and then warns him against jealousy in words that plant it and Othello says she had eyes and chose me before Iago reminds him that Desdemona deceived her father with inner evil genius voices in every conversation.
 - [Four years you have been engaged](sense-and-sensibility-four-years-you-have-been-engaged.md): a mega deep dive on Sense and Sensibility chapter 22 where Lucy Steele confides to Elinor Dashwood on a country path that she has been secretly engaged to Edward Ferrars for four years and hands her his miniature while Elinor keeps her voice steady and her heart breaks with inner evil genius voices in every conversation.
@@ -2875,6 +2890,19 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, forty-second batch on public shame with every character carrying a little inner evil genius drawn only from books already in the source texts folder: a banker exposed at a town meeting and helped from the room by the one man who had most reason to walk away and a small boy forced to wear a placard saying he bites and a dark-skinned orphan laughed at by his dearest friend on her homecoming and a magistrate exposed by the poor old woman he was judging and an old knight disowned in the street by the young king he loved:
+
+- **The person with the most to lose can be the one who stands up:** Lydgate knew the town believed Bulstrode had bribed him and he rose and gave Bulstrode his arm anyway because he could not see a man sink beside him for want of help which means kindness in a shaming room can cost the kind person his own name.
+- **A label on the back teaches a boy to fear himself:** David wore a placard saying he bites and began to dread that he was a wild boy who did bite which means public shame does not stay on the outside of a person but walks into how he sees himself.
+- **The laugh that wounds most is the laugh of the one person a boy trusted:** Hindley had mocked Heathcliff for months but it was Catherine's laugh and her glance at her dress that made him snatch his hand away and say she need not have touched him which means scorn from a friend lands where scorn from an enemy cannot reach.
+- **Shame about skin is taught by the people watching:** Heathcliff wished for light hair and a fair skin the morning after being laughed at which means a boy who wishes his own body away learned that wish from the eyes around him and not from anything wrong in his body.
+- **A poor person on trial can turn the court around:** the old furmity woman arrested for a nuisance by the church told the court that the man judging her once sold his wife which means the people the powerful punish for small things often know the larger things the powerful hide.
+- **Telling the truth in public can be the first decent act in twenty years:** Henchard could have let the clerk call the story concocted and instead said it was as true as the light which means a man can lose his name and keep his soul in the same sentence.
+- **Refusing revenge means stepping away from your own power:** Henchard left the woman to the other magistrate to keep out of any temptation to treat her harshly which means the safest thing a powerful person can do while angry is hand the decision to someone who is not.
+- **A public rejection is a performance with a living prop:** King Henry V mocked Falstaff's white hair and belly in front of the procession to show the lords he had changed which means the crowd learned something about the king while the old man in the street lost everything.
+- **Food and shelter can be tucked inside a cruelty:** the same speech that banished Falstaff on pain of death granted him enough to live on so poverty would not force him to evil which means a powerful person can meet a body's needs and break a heart in one breath and the second does not cancel the first.
+- **The single moment that stood out most in this batch:** Falstaff rode all night without changing his clothes and stood sweating in the street and said I speak to thee my heart to a young man who had just sent a judge to silence him which means the most exposed a person can be in public is not when he is caught doing wrong but when he is caught loving someone who has decided not to love him back.
 
 ## Mega deep dives, forty-first batch on jealousy and envy with every character carrying a little inner evil genius drawn only from books already in the source texts folder: a youngest sister left home from the theater who burns her older sister's only copy of years of stories and a king who watches his wife give his friend her hand and feels his heart dance not for joy and a poor young woman who confides her secret engagement to the woman who loves the same man and an ensign passed over for promotion who plants jealousy in his general with echoes and pauses and a governess who sits unseen in a drawing room watching the man she loves be courted by a woman who scorns her:
 
@@ -27618,6 +27646,467 @@ If you're an adult who sees a child eating alone, or not eating, you can do the 
 *Afterward:* David's stepfather sent a ten-year-old to work alone in London with no one to advise or comfort him, and in Jalen's story the plant's managers chose an overnight sanitation shift where workers spread across a football-field floor can't hear each other speak for eight hours, then go home to sleep through every daylight hour others share. Night-shift work can cut a young person off from the whole waking world, and the pride of finally being "independent" can make loneliness feel like failure. Mr. Haskins in the locker room saying "you're eating with us," Miss Dolores's bathrobe hug and grits, and a mother saying "I'd rather you be lonely and tell me than lonely and lie" show the counsel and consolation David never got.
 
 Source: David Copperfield, by Charles Dickens (1850), chapter 11, quoted from the [plain-text copy in the source texts folder](../source-texts/david-copperfield.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-take-care-of-him-he-bites.md
+
+# Take care of him he bites
+
+**Emotional energy:** Damp and echoing and shrinking because a frightened boy arrives alone at an empty boarding school in the holidays and finds a beautifully lettered card on a desk warning about a dog that bites and climbs on the desk to look for the dog and learns that the card is meant for him and the poor schoolmaster ties it to his back like a knapsack and for weeks the boy walks the bare playground imagining every servant and tradesman and every absent boy whose name is carved on the old door reading it aloud.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to public shame which means the moment a person is humiliated in front of others and the people who pile on or stand beside him or walk away. Following the library's rule on inner voices every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors David's terror and the schoolmaster's reluctant sorrow and names plainly the beating that preceded the bite and the label that turned a frightened boy into a dangerous animal in his own eyes.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with david-copperfield.
+
+1. [The passage](#the-passage)
+2. [A pasteboard placard beautifully written](#a-pasteboard-placard-beautifully-written)
+3. [Take care of him He bites](#take-care-of-him-he-bites-1)
+4. [Apprehensive of at least a great dog underneath](#apprehensive-of-at-least-a-great-dog-underneath)
+5. [I’m looking for the dog](#im-looking-for-the-dog)
+6. [That’s not a dog That’s a boy](#thats-not-a-dog-thats-a-boy)
+7. [My instructions are Copperfield to put this placard on your back](#my-instructions-are-copperfield-to-put-this-placard-on-your-back)
+8. [I am sorry to make such a beginning with you but I must do it](#i-am-sorry-to-make-such-a-beginning-with-you-but-i-must-do-it)
+9. [On my shoulders like a knapsack](#on-my-shoulders-like-a-knapsack)
+10. [I had the consolation of carrying it](#i-had-the-consolation-of-carrying-it)
+11. [What I suffered from that placard nobody can imagine](#what-i-suffered-from-that-placard-nobody-can-imagine)
+12. [Wherever my back was there I imagined somebody always to be](#wherever-my-back-was-there-i-imagined-somebody-always-to-be)
+13. [That cruel man with the wooden leg](#that-cruel-man-with-the-wooden-leg)
+14. [Show that badge conspicuous or I’ll report you](#show-that-badge-conspicuous-or-ill-report-you)
+15. [The servants read it and the butcher read it and the baker read it](#the-servants-read-it-and-the-butcher-read-it-and-the-baker-read-it)
+16. [I positively began to have a dread of myself as a kind of wild boy who did bite](#i-positively-began-to-have-a-dread-of-myself-as-a-kind-of-wild-boy-who-did-bite)
+17. [An old door in this playground on which the boys had a custom of carving their names](#an-old-door-in-this-playground-on-which-the-boys-had-a-custom-of-carving-their-names)
+18. [In what tone and with what emphasis HE would read](#in-what-tone-and-with-what-emphasis-he-would-read)
+19. [A certain J. Steerforth who cut his name very deep and very often](#a-certain-j-steerforth-who-cut-his-name-very-deep-and-very-often)
+20. [One Tommy Traddles who I dreaded would make game of it](#one-tommy-traddles-who-i-dreaded-would-make-game-of-it)
+21. [George Demple who I fancied would sing it](#george-demple-who-i-fancied-would-sing-it)
+22. [A little shrinking creature](#a-little-shrinking-creature)
+23. [Send me to Coventry by general acclamation](#send-me-to-coventry-by-general-acclamation)
+24. [The groves of deserted bedsteads](#the-groves-of-deserted-bedsteads)
+25. [Dreaming night after night of being with my mother as she used to be](#dreaming-night-after-night-of-being-with-my-mother-as-she-used-to-be)
+26. [Nothing on but my little night-shirt and that placard](#nothing-on-but-my-little-night-shirt-and-that-placard)
+27. [From the placard to the body](#from-the-placard-to-the-body)
+28. [The same schoolroom with every inner evil genius speaking](#the-same-schoolroom-with-every-inner-evil-genius-speaking)
+29. [A rehearsal on the day of the cane](#a-rehearsal-on-the-day-of-the-cane)
+30. [The almshouse on the way](#the-almshouse-on-the-way)
+31. [Keeping every need in view](#keeping-every-need-in-view)
+32. [The flourishing game in the Salem House playground](#the-flourishing-game-in-the-salem-house-playground)
+33. [Through Mr. Mell's side](#through-mr-mells-side)
+34. [An attic window with Sara Crewe](#an-attic-window-with-sara-crewe)
+35. [The same schoolroom on a phone screen](#the-same-schoolroom-on-a-phone-screen)
+36. [Mr. Mell and David that first night](#mr-mell-and-david-that-first-night)
+37. [The emotional family in the empty playground](#the-emotional-family-in-the-empty-playground)
+38. [Prediction and alternative route](#prediction-and-alternative-route)
+39. [A carved door in the rain](#a-carved-door-in-the-rain)
+
+---
+
+## The passage:
+
+**Charles Dickens · *David Copperfield* · Chapter 5 I Am Sent Away from Home · The empty schoolroom and playground of Salem House near London**
+
+David Copperfield's widowed mother married Mr. Murdstone who made David's lessons a torment and one day took him upstairs to beat him with a cane and David in terror bit the hand that held him and Mr. Murdstone beat him savagely and locked him in his room for five days. Then David was sent away to Salem House a cheap boarding school run by a harsh headmaster while the other boys are away on holiday. He has been brought there by a poor and gentle young schoolmaster named Mr. Mell who stopped on the way to visit his mother in an almshouse and played the flute for her. Now Mr. Mell has gone upstairs and David creeps alone through the empty ink-splashed schoolroom.
+
+[Read lines 3520–3588 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/david-copperfield.txt#L3520-L3588) · [Project Gutenberg 766](https://www.gutenberg.org/ebooks/766)
+
+> Mr. Mell having left me while he took his irreparable boots upstairs, I
+> went softly to the upper end of the room, observing all this as I crept
+> along. Suddenly I came upon a pasteboard placard, beautifully written,
+> which was lying on the desk, and bore these words: ‘TAKE CARE OF HIM. HE
+> BITES.’
+>
+> I got upon the desk immediately, apprehensive of at least a great dog
+> underneath. But, though I looked all round with anxious eyes, I could
+> see nothing of him. I was still engaged in peering about, when Mr. Mell
+> came back, and asked me what I did up there?
+>
+> ‘I beg your pardon, sir,’ says I, ‘if you please, I’m looking for the
+> dog.’
+>
+> ‘Dog?’ he says. ‘What dog?’
+>
+> ‘Isn’t it a dog, sir?’
+>
+> ‘Isn’t what a dog?’
+>
+> ‘That’s to be taken care of, sir; that bites.’
+>
+> ‘No, Copperfield,’ says he, gravely, ‘that’s not a dog. That’s a boy.
+> My instructions are, Copperfield, to put this placard on your back. I am
+> sorry to make such a beginning with you, but I must do it.’ With that he
+> took me down, and tied the placard, which was neatly constructed for
+> the purpose, on my shoulders like a knapsack; and wherever I went,
+> afterwards, I had the consolation of carrying it.
+>
+> What I suffered from that placard, nobody can imagine. Whether it was
+> possible for people to see me or not, I always fancied that somebody was
+> reading it. It was no relief to turn round and find nobody; for wherever
+> my back was, there I imagined somebody always to be. That cruel man with
+> the wooden leg aggravated my sufferings. He was in authority; and if he
+> ever saw me leaning against a tree, or a wall, or the house, he roared
+> out from his lodge door in a stupendous voice, ‘Hallo, you sir! You
+> Copperfield! Show that badge conspicuous, or I’ll report you!’ The
+> playground was a bare gravelled yard, open to all the back of the house
+> and the offices; and I knew that the servants read it, and the butcher
+> read it, and the baker read it; that everybody, in a word, who came
+> backwards and forwards to the house, of a morning when I was ordered to
+> walk there, read that I was to be taken care of, for I bit, I recollect
+> that I positively began to have a dread of myself, as a kind of wild boy
+> who did bite.
+>
+> There was an old door in this playground, on which the boys had a
+> custom of carving their names. It was completely covered with such
+> inscriptions. In my dread of the end of the vacation and their coming
+> back, I could not read a boy’s name, without inquiring in what tone and
+> with what emphasis HE would read, ‘Take care of him. He bites.’ There
+> was one boy--a certain J. Steerforth--who cut his name very deep and
+> very often, who, I conceived, would read it in a rather strong voice,
+> and afterwards pull my hair. There was another boy, one Tommy Traddles,
+> who I dreaded would make game of it, and pretend to be dreadfully
+> frightened of me. There was a third, George Demple, who I fancied would
+> sing it. I have looked, a little shrinking creature, at that door, until
+> the owners of all the names--there were five-and-forty of them in the
+> school then, Mr. Mell said--seemed to send me to Coventry by general
+> acclamation, and to cry out, each in his own way, ‘Take care of him. He
+> bites!’
+>
+> It was the same with the places at the desks and forms. It was the same
+> with the groves of deserted bedsteads I peeped at, on my way to, and
+> when I was in, my own bed. I remember dreaming night after night, of
+> being with my mother as she used to be, or of going to a party at Mr.
+> Peggotty’s, or of travelling outside the stage-coach, or of dining again
+> with my unfortunate friend the waiter, and in all these circumstances
+> making people scream and stare, by the unhappy disclosure that I had
+> nothing on but my little night-shirt, and that placard.
+
+### A pasteboard placard beautifully written:
+
+David creeps to the upper end of the room and suddenly finds a pasteboard placard beautifully written lying on the desk. The words show care spent on a cruel object because someone lettered it handsomely. The library names the beauty plainly because a sign made with skill and care to shame a boy shows that the adults who made it took the time to do it well. The library also names that the placard was waiting for him before he arrived which means his shame was planned. A pasteboard placard beautifully written is cruelty in fine handwriting.
+
+### Take care of him He bites:
+
+The placard bears the words take care of him he bites. The words are the title of this page because they label a boy as a danger. The library names the label plainly because calling a frightened boy someone who bites turns his one act of panic into his whole identity. The library also names that the bite was David's answer to being beaten with a cane which means the label tells half the story. Take care of him he bites is a boy's worst moment written on a card for strangers to read.
+
+### Apprehensive of at least a great dog underneath:
+
+David climbs onto the desk at once afraid that a great dog is underneath and looks all around for it. The words show David's innocence because he cannot imagine the sign is about him. The library honors the innocence because a boy who thinks a warning about biting must be about a dog has not yet learned to see himself as dangerous. The library also names that climbing onto the desk shows his fear of animals which makes the truth ahead crueler. Apprehensive of at least a great dog underneath is a boy fleeing from the label meant for him.
+
+### I’m looking for the dog:
+
+Mr. Mell returns and asks what David is doing up there and David says politely that he is looking for the dog. The words show David's politeness and confusion because he explains himself carefully. The library honors the politeness because a frightened boy who begs a stranger's pardon while standing on a desk is trying his best to behave. The library also names that the exchange that follows has the shape of a joke and the weight of a wound. I'm looking for the dog is a boy searching for the danger he is about to be told he is.
+
+### That’s not a dog That’s a boy:
+
+Mr. Mell says gravely that it is not a dog but a boy. The words reveal the truth because the sign means David. The library names the moment plainly because a boy who learns that a warning about a biting animal is about him is being told that grown-ups see him as a beast. The library also names that Mr. Mell says it gravely which shows he takes no pleasure in it. That's not a dog that's a boy is the moment a boy learns what the adults have decided he is.
+
+### My instructions are Copperfield to put this placard on your back:
+
+Mr. Mell says his instructions are to put the placard on David's back. The words show Mr. Mell following orders because the headmaster or Mr. Murdstone arranged the punishment. The library names plainly that the instructions were sent by Mr. Murdstone who held power over David and from the headmaster who held power over the school which means two men with power chose to shame a boy in a place where he had no one. The library also names that Mr. Mell owns the hands that tie the card even while he dislikes the order. My instructions are is a gentle man carrying out a cruel man's plan.
+
+### I am sorry to make such a beginning with you but I must do it:
+
+Mr. Mell says he is sorry to make such a beginning with David but he must do it. The words show Mr. Mell's regret because he apologizes before he acts. The library honors the apology because a person who says sorry while carrying out a cruelty is showing that his heart objects. The library also names that I must do it hides the truth that Mr. Mell is poor and his mother lives in an almshouse which means refusing the order could cost him his post and his mother's support. I am sorry to make such a beginning is an apology from a man whose bread depends on obeying.
+
+### On my shoulders like a knapsack:
+
+Mr. Mell lifts David down and ties the placard which was neatly made for the purpose onto his shoulders like a knapsack. The words show the sign fastened to David's body because it rides on his back. The library names plainly that tying a sign to a person's body forces him to carry his shame wherever he goes. The library also names that neatly constructed for the purpose shows that someone designed the sign to be worn. On my shoulders like a knapsack is shame strapped on like luggage.
+
+### I had the consolation of carrying it:
+
+David says wryly that wherever he went afterward he had the consolation of carrying it. The words show the grown David's bitter humor because he calls the burden a consolation. The library honors the humor because a man who can joke about a boyhood wound has survived it. The library also names that the joke covers a boy who carried the sign everywhere for weeks. I had the consolation of carrying it is grief remembered through a crooked smile.
+
+### What I suffered from that placard nobody can imagine:
+
+David says nobody can imagine what he suffered from that placard. The words name the size of the pain because he believes it is beyond telling. The library honors the claim because a person who says nobody can imagine his suffering is telling the reader how alone he felt. The library also names that public shame often feels unspeakable because it attacks a person's sense of who he is. What I suffered from that placard nobody can imagine is a wound too large for words.
+
+### Wherever my back was there I imagined somebody always to be:
+
+David says it was no relief to turn around and find nobody because wherever his back was he imagined somebody reading it. The words show the shame moving inside his mind because he feels watched even when he is alone. The library names plainly that a person who feels watched even in an empty yard has been taught to carry the eyes of others inside himself. The library also names that this is how public shame harms the mind long after the crowd is gone. Wherever my back was there I imagined somebody is a boy haunted by readers who are not there.
+
+### That cruel man with the wooden leg:
+
+David says the cruel man with the wooden leg made his sufferings worse because he was in authority and roared from his lodge whenever David leaned against a tree or wall. The words show an adult enforcing the shame because he will not let David hide the sign. The library names the man plainly as someone with authority who chose to add to a boy's misery. The library also names that David's habit of leaning against walls was his attempt to cover his back. That cruel man with the wooden leg is a guard posted over a boy's shame.
+
+### Show that badge conspicuous or I’ll report you:
+
+The man roars hallo you sir you Copperfield show that badge conspicuous or I'll report you. The words show the threat behind the shame because hiding the sign would bring more punishment. The library names the threat plainly because a boy who must display his own label or be reported to a headmaster who canes boys is being forced to take part in his own humiliation. The library also names that badge is a word for something worn with pride which makes the roar a mockery. Show that badge conspicuous is a guard forcing a boy to wear his shame face out.
+
+### The servants read it and the butcher read it and the baker read it:
+
+David knows that the servants and the butcher and the baker and everyone who passed in and out read that he was to be taken care of because he bit. The words show the shame spreading beyond the school because tradesmen see it. The library names plainly that a boy labeled in front of the people who bring the town's bread and meat is having his name spread through the neighborhood. The library also names that the repetition of read it shows how David counted every pair of eyes. The servants read it and the butcher read it is a boy's shame delivered with the groceries.
+
+### I positively began to have a dread of myself as a kind of wild boy who did bite:
+
+David says he positively began to dread himself as a kind of wild boy who did bite. The words show the label turning into his belief because he begins to fear himself. The library names this plainly as the deepest harm of the placard because a boy who learns to see himself as dangerous carries that picture into every new friendship. The library also names that a boy who bit once in terror is not a biting boy which is exactly what the sign hid. A dread of myself as a kind of wild boy is a label crawling inside a boy's mind.
+
+### An old door in this playground on which the boys had a custom of carving their names:
+
+There is an old door in the playground covered with the names the boys have carved. The words show the absent boys present in their names because the door holds them all. The library honors the door as a record of belonging because boys who carve their names together are marking a place as theirs. The library also names that David is not on the door which shows he does not yet belong. An old door on which the boys carved their names is a community David fears before he meets it.
+
+### In what tone and with what emphasis HE would read:
+
+David says he could not read a boy's name without wondering in what tone and with what emphasis that boy would read take care of him he bites. The words show David imagining each boy's mockery because he rehearses every possible humiliation. The library honors the rehearsal as a way a frightened mind prepares for pain. The library also names that the imagined voices are crueler than most real boys would be which shows how shame writes the worst script. In what tone and with what emphasis HE would read is a boy rehearsing forty-five humiliations.
+
+### A certain J. Steerforth who cut his name very deep and very often:
+
+David imagines that one boy J. Steerforth who cut his name very deep and very often would read it in a strong voice and then pull his hair. The words show David guessing at a boy's character from his carving because the deep letters look bold. The library names the guess plainly because a boy who reads strength in deeply cut letters is already afraid of the boy he will later adore. The library also names that Steerforth will in fact take David under his wing and later betray his friends. A certain J. Steerforth who cut his name very deep is a frightened boy meeting his future hero in a carving.
+
+### One Tommy Traddles who I dreaded would make game of it:
+
+David dreads that a boy named Tommy Traddles will make fun of the placard and pretend to be terrified of him. The words show David imagining a joke at his expense because a joking boy might mock. The library honors the dread and also names that Traddles will be the first boy to see the placard and will make a game of it in a way that helps David by making the other boys laugh with him. The library also names that Traddles grows into David's most loyal lifelong friend. One Tommy Traddles who I dreaded is the future best friend imagined as a tormentor.
+
+### George Demple who I fancied would sing it:
+
+David imagines that a third boy George Demple would sing the words. The words show the shame turned into music in David's mind because he pictures it as a song. The library names plainly that a boy who imagines his label being sung is expecting to be mocked for weeks. The library also names that the specific names show how much time David spent alone with the door. George Demple who I fancied would sing it is a boy hearing his shame as a chorus.
+
+### A little shrinking creature:
+
+David says he looked at that door as a little shrinking creature until all forty-five names seemed to cry out together. The words show David making himself small because fear shrinks him. The library honors the image because a person who feels himself shrinking under imagined eyes is describing shame from the inside. The library also names that the grown David calls himself a creature which shows how deeply the label once took hold. A little shrinking creature is a boy made small by a card on his back.
+
+### Send me to Coventry by general acclamation:
+
+David says the names seemed to send him to Coventry by general acclamation which means to shun him by unanimous agreement. The words show David imagining total rejection because every boy agrees to ignore him. The library names plainly that being shunned by everyone is one of the most painful experiences a person can have because it cuts off every chance of connection. The library also names that the shunning is imagined and that its pain is real. Send me to Coventry by general acclamation is loneliness voted on by forty-five boys who have not yet arrived.
+
+### The groves of deserted bedsteads:
+
+David says it was the same with the places at the desks and the groves of empty bedsteads he passed on the way to his own bed. The words show the shame filling every room because empty places remind him of the boys who will return. The library honors the image of groves because rows of empty beds look like a forest of absent strangers. The library also names that a boy sleeping alone in a dormitory of empty beds is a lonely boy in the dark. The groves of deserted bedsteads is an empty school full of imagined judges.
+
+### Dreaming night after night of being with my mother as she used to be:
+
+David says he dreamed night after night of being with his mother as she used to be or at a party at Mr. Peggotty's or riding on a stagecoach. The words show David's longing for home because his dreams return to happier days. The library honors the dreams because a boy who dreams of his mother as she used to be is longing for the time before Mr. Murdstone. The library also names that as she used to be means she has changed under her new husband's control. Dreaming night after night of being with my mother as she used to be is a boy's heart running home every night.
+
+### Nothing on but my little night-shirt and that placard:
+
+David says that in every dream he made people scream and stare by revealing that he had nothing on but his little night-shirt and that placard. The words show the shame entering his dreams because even sleep exposes him. The library names plainly that a boy whose dreams turn every happy scene into a scene of exposure is carrying shame into the deepest part of his mind. The library also names that the night-shirt image joins the shame of the label with the shame of nakedness. Nothing on but my little night-shirt and that placard is shame that follows a boy into sleep.
+
+### From the placard to the body:
+
+The full chain from the placard to the body runs like this: a stepfather who controlled a widow's house beat her son with a cane over lessons and when the terrified boy bit his hand the stepfather beat him again and locked him alone for five days and then sent him to a cheap school with a sign tied to his back calling him a biter which means a boy whose body had been beaten was then marked as the dangerous one and walked alone for weeks in a bare yard under a guard who roared at him to show the sign. The novel shows where the chain leads because the headmaster Mr. Creakle canes the boys when term begins and David's mother dies months later and Mr. Murdstone sends David to wash bottles in a London warehouse at ten years old. The library gives no benefit of the doubt to Mr. Murdstone or to the headmaster because they held power over a boy's body and future and chose a label and a cane. The pro-human answer is a home where a boy who bites in terror is asked what frightened him and where no adult ties a sign to a boy's back.
+
+### The same schoolroom with every inner evil genius speaking:
+
+*An invented replay of the scene in the schoolroom with each person's little inner evil genius whispering and each person answering it*
+
+David creeps up to the desk and reads the card.
+
+*David's inner evil genius: There's a dog here. A dog that bites. What if it's under the desk? What if it jumps at you?*
+
+*David answers in his head: Climb up. Look around. Be brave.*
+
+Mr. Mell walks back in with his old boots in his hand.
+
+*Mr. Mell's inner evil genius: Tie it on him and say nothing. It's your instructions. If you complain Mr. Creakle will dismiss you and your mother will lose the few shillings you send her. What if he cries? Don't look at his face.*
+
+*Mr. Mell answers in his head: He's a little boy standing on a desk looking for a dog. I'll tell him the truth gently. I'll say sorry.*
+
+**Mr. Mell:** "That's not a dog Copperfield. That's a boy. My instructions are to put this placard on your back. I am sorry to make such a beginning with you but I must do it."
+
+*David's inner evil genius: You're the dog. You're the thing that bites. They all know. Mr. Murdstone told them. You're bad. You're wild.*
+
+*David answers in his head: I bit him because he was hurting me. I didn't mean to. I was frightened.* The voice is louder than the answer.
+
+The man with the wooden leg watches from his lodge.
+
+*Tungay's inner evil genius: Make the boy show it. Roar at him. Mr. Creakle will like you for it. What if the boy hides it and you get blamed?*
+
+*Tungay does not answer the voice. He roars.*
+
+**Tungay:** "Hallo you sir! You Copperfield! Show that badge conspicuous or I'll report you!"
+
+Later David stands before the carved door.
+
+*David's inner evil genius: Steerforth will laugh. Traddles will pretend to be scared. Demple will sing it. Every boy will send you to Coventry. Nobody will ever be your friend here.*
+
+*David answers in his head: I don't know them yet. Maybe one of them won't laugh. Maybe one of them was beaten too.*
+
+That night in his bed among the empty bedsteads Mr. Mell pauses at the door with a candle.
+
+*Mr. Mell's inner evil genius: Go to bed. You did your duty.*
+
+*Mr. Mell answers in his head: He's crying. I'll sit with him for a minute and play something soft.*
+
+### A rehearsal on the day of the cane:
+
+*An invented rehearsal of the morning Mr. Murdstone took David upstairs with the cane*
+
+David's mother stands at the foot of the stairs while Mr. Murdstone leads her son up by the arm with the cane in his other hand.
+
+*Clara Copperfield's inner evil genius: Say nothing. Edward knows best. He says firmness is good for boys. What if he turns his anger on you? What if Miss Murdstone tells him you're weak?*
+
+*Clara answers in her head: That's my little boy. He's crying for me. I'm his mother before I'm anyone's wife.*
+
+In this invented rehearsal Clara climbs the stairs and stands in the doorway.
+
+**Clara:** "Edward. Put down the cane. David is my son. He will not be beaten in this house."
+
+*Mr. Murdstone's inner evil genius: Order her downstairs. Show her who governs this house.*
+
+*Mr. Murdstone answers in his head: The servants are listening. Peggotty is at the bottom of the stairs.* He hesitates.
+
+**Peggotty:** From the landing. "Master Davy can do his lessons with me in the kitchen. I'll hear them every morning."
+
+The rehearsal ends with David reciting his lessons at the kitchen table to Peggotty with his mother sewing nearby and with no bite and no locked room and no beautifully lettered card waiting on a desk at Salem House because there was nothing to write on it.
+
+### The almshouse on the way:
+
+*An invented conversation at the almshouse earlier that day where Mr. Mell's mother sits by the fire and another old woman sits beside her while David dozes in the corner*
+
+**The evil genius:** The other old woman who knows the school's ways. "So that's the biter. Mr. Creakle's had a card made for him. You tie it on tight Charles and you watch him. Boys like that need breaking early or they turn vicious. Do it for the school's good name."
+
+*The evil genius's inner evil genius: What if the boy hears you? What if he's just a frightened little thing like your grandson was?*
+
+*The evil genius answers in her head: My grandson turned bad. Better break this one before he does.*
+
+**The speaker:** Mr. Mell's old mother warming her hands. "Tie it on tight is a way of saying make his shame hurt as much as possible. Boys like that need breaking talks about a little boy like a horse. And the school's good name doesn't need a little boy labeled like a dog."
+
+*The speaker's inner evil genius: Charles needs his post. If you say anything he might say it to Mr. Creakle and lose his place and you'll lose your shillings. You're an old woman in an almshouse. What if your words just make trouble for your son?*
+
+*The speaker answers in her head: My words won't go to Mr. Creakle. They'll go to my son and to this little boy asleep in the corner. That's who needs them.*
+
+**The evil genius:** "You're a wise woman. You know boys need a firm hand."
+
+**The speaker:** "Thank you for calling me wise and a wise woman can see that this little boy has had too firm a hand already. Look at how he flinches when a door bangs. Charles. If you must tie that card on him tell him it's not true. Tell him he's not a dog. Sit with him at night. Play him a tune on your flute. And find out who hurt him first."
+
+*Mr. Mell's inner evil genius: Your mother doesn't understand Mr. Creakle.*
+
+*Mr. Mell answers in his head: My mother understands everything she needs to.*
+
+**The evil genius:** After a long pause and quieter. "My grandson was sent to a school like that. They beat him every week. He walked home and never spoke to me again. I suppose I told myself he was born bad so I wouldn't have to think about the school."
+
+**The speaker:** "A grandson beaten every week and a boy who stopped speaking and a grandmother telling herself he was born bad sounds so lonely and I'm sorry. You notice every boy who passes this road and you remember them all and those are real gifts. You could write to your grandson and tell him you know now what the school did."
+
+### Keeping every need in view:
+
+The passage shows how one card on a boy's back can hold the needs of many people. David needed safety from beating and someone to ask why he bit and his mother's protection and friends at school who would not judge him by a label and freedom from the fear of himself and Mr. Mell needed his post to support his mother and a way to obey without wounding and his mother needed her son's shillings and the boys returning to school needed to learn whether a label tells the truth. When Mr. Murdstone and the headmaster answered a boy's terror with a cane and a placard every one of these needs was twisted toward shame which means loneliness entered through a sign that told forty-five strangers to beware of a frightened boy. A pro-human school would keep every need on the table by asking every new boy what happened to him and by never letting any adult write a label for another person's back.
+
+### The flourishing game in the Salem House playground:
+
+A boy arrives at an empty school and has a placard calling him a biter tied to his back which means the passage can be played as a flourishing game where the goal is that David and Mr. Mell and the returning boys keep food and a safe home and deep conversation. The opponents are the label and the guard who enforces it and the voice in David's head that begins to believe it.
+
+**The opening score:** Food and shelter score thin for David at a cheap school where he drinks tea from a tin pot. Deep conversation scores near zero because the one adult present is a kind schoolmaster under orders.
+
+**The book's first turn:** The opponent's tool is the placard on the desk. Mr. Mell answers by apologizing as he ties it on.
+
+**The book's second turn:** The opponent's tool is the guard's roar. David answers by keeping his back to walls when he can and doing his lessons without disgrace.
+
+**The book's third turn:** The opponent's tool is the dread of the returning boys. David has no answer yet which means deep conversation stays near zero until the boys arrive and Traddles turns the placard into a game and Steerforth calls it a jolly shame.
+
+**An invented turn:** In this invented turn Mr. Mell sits on David's bed the first night and plays his flute softly and says he does not believe the card. The invented answer is that David sleeps through without the night-shirt dream.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the headmaster's arrival and his cane. The invented answer is that Mr. Mell tells Mr. Creakle plainly that the boy has been good for weeks and asks that the placard be removed.
+
+**A third invented turn:** In this invented turn the opponent tries David's own fear of himself. The invented answer is that Traddles asks David why he bit and David tells him and Traddles says he would have bitten too.
+
+**The closing score:** In the book the boys arrive and Traddles introduces the placard to everyone as a joke and Steerforth calls it a shame and the placard is eventually taken off and Traddles turns into David's friend for life. The open need in the closing score belongs to every person wearing a label for the worst moment of a frightened day.
+
+### Through Mr. Mell's side:
+
+Mr. Mell was a poor young schoolmaster at Salem House whose mother lived in an almshouse and who spent his spare money on her and played the flute for her on the way to the school. The novel shows him telling David gravely that the placard was for a boy and saying he was sorry to make such a beginning and then tying it on because he had instructions. The library honors his sorrow because a man who apologizes to a frightened boy before carrying out an order is showing that his heart refuses the cruelty his hands perform. The library names plainly that his poverty and his mother's dependence on him gave him strong reasons to obey and that the hands that tied the card were his all the same. The novel shows that Mr. Mell was later humiliated in front of the whole school by Steerforth and dismissed by Mr. Creakle which shows how little protection a poor man had in that school.
+
+### An attic window with Sara Crewe:
+
+*An invented crossover where Sara Crewe from A Little Princess sits with David at the schoolroom window one rainy afternoon*
+
+Sara Crewe is a girl from another novel in this library who was the richest pupil at a London boarding school until her father died penniless and the headmistress made her a ragged servant in the attic and mocked her in front of the girls who once envied her.
+
+**Sara:** "What does your card say?"
+
+**David:** He turns so she can't see it. "I don't want to tell you."
+
+*David's inner evil genius: She'll laugh. Girls laugh at everything. She'll tell everyone.*
+
+*David answers in his head: She's wearing a dress that's too short and her shoes have holes. She's not laughing at anyone.*
+
+**David:** "It says take care of him he bites. I bit my stepfather when he was caning me."
+
+**Sara:** "My headmistress stood me in front of the whole school and said I wasn't a princess any longer and must work for my keep. The girls who used to beg to sit next to me looked at the floor."
+
+*Sara's inner evil genius: Don't tell him what you do in the attic. He'll think you're mad.*
+
+*Sara answers in her head: He needs it more than I need to look sensible.*
+
+**Sara:** "Do you know what I did? I pretended I was a princess anyway. Inside. When Miss Minchin was cruel I would think a princess would answer politely and I'd answer politely. And it made her furious because she couldn't touch the princess."
+
+**David:** "But I really did bite."
+
+**Sara:** "Once. When someone was hurting you. That's a thing you did. It's not what you are. The card is wrong about what you are."
+
+*David's inner evil genius: She doesn't know. You're wild.*
+
+*David answers out loud:* "What if the other boys believe the card?"
+
+**Sara:** "Then show them a boy who reads them stories. That's what I did. The little ones climbed up to the attic at night to hear my stories and they forgot what Miss Minchin said about me."
+
+### The same schoolroom on a phone screen:
+
+The schoolroom has a modern twin in a boy who transfers to a new school after a fight at his old one where he hit back at an older boy who was beating him and who finds on his first day that someone has posted the video of the fight in the new school's group chat with the caption watch out he's a psycho. He may walk the hallways feeling every phone that lights up is replaying it. The library names the screen version plainly because a phone can tie a label to a person's back before he walks through the door and let every stranger read it. The nearest better behavior is for the boy to tell one adult at the new school what really happened at the old one and for any classmate who sees the caption to message the boy directly and say I heard what happened do you want to sit with me at lunch. A young person unsure how to approach someone everybody is talking about can rehearse with a chatbot several ways to say hello without asking about the video.
+
+*An invented text exchange on that phone*
+
+**A classmate texts the new boy:** hey I'm in your science class. I saw what people posted. I don't care. do you want to sit with my friends and me at lunch? they play cards and so do I.
+
+*The classmate's inner evil genius before he sent it: Everyone will think you're friends with the psycho. What if he actually is dangerous?*
+
+*The classmate answers in his head: He looked scared all morning. Scared people sit alone if nobody asks.*
+
+**The new boy replies:** the guy in the video was hitting me first. nobody posted that part. yeah I'll sit with you.
+
+*The new boy's inner evil genius before he replied: It's a trap. They want to film you again.*
+
+*The new boy answers in his head: He said science class. He used his real name. I'll try.*
+
+### Mr. Mell and David that first night:
+
+*An invented conversation in the empty dormitory on David's first night when Mr. Mell brings a candle*
+
+**Mr. Mell:** "Are you awake Copperfield?"
+
+*David's inner evil genius: Pretend to sleep. He'll scold you for crying.*
+
+*David answers in his head: He said sorry this afternoon. Maybe he won't scold.*
+
+**David:** "Yes sir."
+
+**Mr. Mell:** He sits on the next empty bed. "I want to tell you something. I don't believe that card. I've seen you all day. You said I beg your pardon when you were looking for a dog. A boy who bites doesn't beg pardon."
+
+*Mr. Mell's inner evil genius: Careful. If Mr. Creakle hears you undermined the punishment you'll lose your post.*
+
+*Mr. Mell answers in his head: Mr. Creakle is away on holiday. And this boy needs to hear it from a grown man tonight.*
+
+**David:** "Mr. Murdstone was hurting me. With the cane. I didn't mean to bite. It just happened."
+
+**Mr. Mell:** "I believe you. Would you like me to play something on my flute? It's what I play for my mother when she can't sleep."
+
+*David's inner evil genius: The flute sounds terrible. You'll laugh and he'll be hurt.*
+
+*David answers in his head: It's the kindest thing anyone has offered me in weeks.*
+
+**David:** "Yes please sir."
+
+### The emotional family in the empty playground:
+
+*An invented scene among David's feelings as he stands with his back against the playground wall*
+
+Shame stands right behind David reading the placard aloud over and over in Mr. Murdstone's voice. Fear crouches by the old carved door imagining forty-five boys laughing. Grief sits on the cracked flagstones holding a picture of his mother as she used to be before the wedding. Anger remembers the cane falling and the taste of Mr. Murdstone's hand and says he was right to bite. Confusion asks whether he is a wild boy after all. Love is small but it remembers Peggotty's arms and Mr. Mell's sorry and says the plan is to keep his back to the wall when the wooden-legged man isn't looking and to do his lessons well and to tell the first kind boy who asks the truth about the cane and to remember that biting once in terror is not the same as being a biter. Shame says everyone will believe the card. Love says the card was written by the man who held the cane.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees the placard waiting on the desk might predict a cruel welcome. A reader who hears David dread each name on the door might predict that the boys will torment him.
+
+**An alternative route:** In a gentler invented branch David's mother climbs the stairs and stops the cane and Peggotty hears his lessons in the kitchen and no placard is ever made.
+
+**What really happens:** David finds a beautifully written placard saying take care of him he bites and climbs on the desk looking for the dog and tells Mr. Mell he is looking for the dog and Mr. Mell says gravely it is not a dog but a boy and that his instructions are to put it on David's back and that he is sorry to begin this way and ties it on like a knapsack and David suffers more than anyone can imagine and feels someone reading it behind him every minute and the wooden-legged man roars at him to show the badge and the servants and butcher and baker read it and David begins to dread himself as a wild boy who bites and studies the names carved on the old door imagining how Steerforth and Traddles and Demple will read it and feels the whole school sending him to Coventry and dreams every night of happy places where he stands in his night-shirt and the placard.
+
+**Comparing the energies:** The gentle branch is warm and kitchen-bright and early because a mother who climbed the stairs could have kept her son from both the cane and the card. The real route is damp and echoing and shrinking because a frightened boy who bit once in terror walked an empty yard for weeks wearing a sign that told every stranger he was dangerous until he half believed it himself.
+
+### A carved door in the rain:
+
+Long after that holiday the old playground door at Salem House is covered with more names. I picture among them a small and careful carving that says D. Copperfield cut later in the term beside a name cut very deep and another cut by a boy who made the others laugh with him instead of at him.
+
+Source: David Copperfield by Charles Dickens (1850) chapter 5 from Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766 with a local copy in [the source texts folder](../source-texts/david-copperfield.txt).
 
 
 ---
@@ -56548,6 +57037,619 @@ Source: King Henry IV Part 1 by William Shakespeare (around 1597) act 5 scenes 1
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-2-i-know-thee-not-old-man.md
+
+# I know thee not old man
+
+**Emotional energy:** Trumpet-loud and sweaty and joyful and then frozen because an old fat knight rides all night without changing his clothes to stand in the street outside Westminster Abbey and cheer his young drinking companion who has just been crowned king and calls out to him as my sweet boy in front of the whole procession and the new king tells his chief judge to speak to that vain man and then says I know thee not old man and mocks his white hair and his belly and banishes him on pain of death and rides on while the old man turns to the friend he borrowed a thousand pounds from and insists that the king will send for him in private tonight.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to public shame which means the moment a person is humiliated in front of others and the people who pile on or stand beside him or walk away. Following the library's rule on inner voices every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Falstaff's love for the young man and the pension the king grants so his old friends will not be pushed into crime by poverty and names plainly the death threat and the prison cell and the public mockery of an old man's body by the most powerful man in England.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. Other moments from the same history plays are read in the Opus 5.5 pages whose file names begin with king-henry-iv.
+
+1. [The passage](#the-passage)
+2. [Stand here by me Master Robert Shallow](#stand-here-by-me-master-robert-shallow)
+3. [This poor show doth better](#this-poor-show-doth-better)
+4. [It shows my earnestness of affection](#it-shows-my-earnestness-of-affection)
+5. [Sweating with desire to see him](#sweating-with-desire-to-see-him)
+6. [Is in base durance and contagious prison](#is-in-base-durance-and-contagious-prison)
+7. [I will deliver her](#i-will-deliver-her)
+8. [God save thy Grace King Hal my royal Hal](#god-save-thy-grace-king-hal-my-royal-hal)
+9. [God save thee my sweet boy](#god-save-thee-my-sweet-boy)
+10. [My Lord Chief Justice speak to that vain man](#my-lord-chief-justice-speak-to-that-vain-man)
+11. [Have you your wits](#have-you-your-wits)
+12. [My King My Jove I speak to thee my heart](#my-king-my-jove-i-speak-to-thee-my-heart)
+13. [I know thee not old man](#i-know-thee-not-old-man-1)
+14. [How ill white hairs becomes a fool and jester](#how-ill-white-hairs-becomes-a-fool-and-jester)
+15. [I have long dreamt of such a kind of man](#i-have-long-dreamt-of-such-a-kind-of-man)
+16. [But being awaked I do despise my dream](#but-being-awaked-i-do-despise-my-dream)
+17. [Make less thy body hence and more thy grace](#make-less-thy-body-hence-and-more-thy-grace)
+18. [Reply not to me with a fool-born jest](#reply-not-to-me-with-a-fool-born-jest)
+19. [Presume not that I am the thing I was](#presume-not-that-i-am-the-thing-i-was)
+20. [I have turn’d away my former self](#i-have-turnd-away-my-former-self)
+21. [The tutor and the feeder of my riots](#the-tutor-and-the-feeder-of-my-riots)
+22. [Till then I banish thee on pain of death](#till-then-i-banish-thee-on-pain-of-death)
+23. [That lack of means enforce you not to evils](#that-lack-of-means-enforce-you-not-to-evils)
+24. [Master Shallow I owe you a thousand pounds](#master-shallow-i-owe-you-a-thousand-pounds)
+25. [Let me have home with me](#let-me-have-home-with-me)
+26. [He must seem thus to the world](#he-must-seem-thus-to-the-world)
+27. [Stuff me out with straw](#stuff-me-out-with-straw)
+28. [This that you heard was but a colour](#this-that-you-heard-was-but-a-colour)
+29. [A colour that I fear you will die in](#a-colour-that-i-fear-you-will-die-in)
+30. [Fear no colours Go with me to dinner](#fear-no-colours-go-with-me-to-dinner)
+31. [Go carry Sir John Falstaff to the Fleet](#go-carry-sir-john-falstaff-to-the-fleet)
+32. [I cannot now speak I will hear you soon](#i-cannot-now-speak-i-will-hear-you-soon)
+33. [Si fortuna me tormenta spero me contenta](#si-fortuna-me-tormenta-spero-me-contenta)
+34. [I like this fair proceeding of the King’s](#i-like-this-fair-proceeding-of-the-kings)
+35. [From the crown to the body](#from-the-crown-to-the-body)
+36. [The same abbey street with every inner evil genius speaking](#the-same-abbey-street-with-every-inner-evil-genius-speaking)
+37. [A rehearsal in a tavern back room](#a-rehearsal-in-a-tavern-back-room)
+38. [The street after the procession](#the-street-after-the-procession)
+39. [Keeping every need in view](#keeping-every-need-in-view)
+40. [The flourishing game on coronation day](#the-flourishing-game-on-coronation-day)
+41. [Through the king's side](#through-the-kings-side)
+42. [A prison visit from Joe Gargery](#a-prison-visit-from-joe-gargery)
+43. [The same street on a phone screen](#the-same-street-on-a-phone-screen)
+44. [Falstaff and the Lord Chief Justice in the Fleet](#falstaff-and-the-lord-chief-justice-in-the-fleet)
+45. [The emotional family in the abbey street](#the-emotional-family-in-the-abbey-street)
+46. [Prediction and alternative route](#prediction-and-alternative-route)
+47. [A sweat-stained coat on a prison peg](#a-sweat-stained-coat-on-a-prison-peg)
+
+---
+
+## The passage:
+
+**William Shakespeare · *King Henry IV Part 2* · Act V Scene V · A public place near Westminster Abbey on the day of the coronation**
+
+Sir John Falstaff is an old fat knight who spent years drinking and joking and robbing travelers on the highway with young Prince Hal the son of King Henry IV in the taverns of Eastcheap. Hal often promised in private that he would one day throw off these companions and Falstaff often told Hal that to banish plump Jack would be to banish all the world. Now the old king has died and Hal has been crowned King Henry V and Falstaff hearing the news has ridden all night from the country with his friends Pistol and Bardolph and with Justice Shallow from whom he has borrowed a thousand pounds on the promise that the new king will reward them. Doll Tearsheet a woman Falstaff cares for has just been arrested after a man was beaten to death in a tavern brawl.
+
+[Read lines 4981–5149 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-iv-part-2.txt#L4981-L5149) · [Project Gutenberg 1518](https://www.gutenberg.org/ebooks/1518)
+
+> Stand here by me, Master Robert Shallow. I will make the King do you
+> grace. I will leer upon him as he comes by, and do but mark the
+> countenance that he will give me.
+>
+> PISTOL.
+> God bless thy lungs, good knight!
+>
+> FALSTAFF.
+> Come here, Pistol, stand behind me. O, if I had had time to have made
+> new liveries, I would have bestowed the thousand pound I borrowed of
+> you. But ’tis no matter, this poor show doth better. This doth infer
+> the zeal I had to see him.
+>
+> SHALLOW.
+> It doth so.
+>
+> FALSTAFF.
+> It shows my earnestness of affection—
+>
+> SHALLOW.
+> It doth so.
+>
+> FALSTAFF.
+> My devotion—
+>
+> SHALLOW.
+> It doth, it doth, it doth.
+>
+> FALSTAFF.
+> As it were, to ride day and night, and not to deliberate, not to
+> remember, not to have patience to shift me—
+>
+> SHALLOW.
+> It is best, certain.
+>
+> FALSTAFF.
+> But to stand stained with travel, and sweating with desire to see him,
+> thinking of nothing else, putting all affairs else in oblivion, as if
+> there were nothing else to be done but to see him.
+>
+> PISTOL.
+> ’Tis _semper idem_, for _obsque hoc nihil est;_ ’tis all in every part.
+>
+> SHALLOW.
+> ’Tis so, indeed.
+>
+> PISTOL.
+> My knight, I will inflame thy noble liver,
+> And make thee rage.
+> Thy Doll, and Helen of thy noble thoughts,
+> Is in base durance and contagious prison,
+> Haled thither
+> By most mechanical and dirty hand.
+> Rouse up revenge from ebon den with fell Alecto’s snake,
+> For Doll is in. Pistol speaks nought but truth.
+>
+> FALSTAFF.
+> I will deliver her.
+>
+>  [_Shouts within. The trumpets sound._]
+>
+> PISTOL.
+> There roar’d the sea, and trumpet-clangor sounds.
+>
+> Enter the King and his train, the Lord Chief Justice among them.
+>
+> FALSTAFF.
+> God save thy Grace, King Hal, my royal Hal!
+>
+> PISTOL.
+> The heavens thee guard and keep, most royal imp of fame!
+>
+> FALSTAFF.
+> God save thee, my sweet boy!
+>
+> KING.
+> My Lord Chief Justice, speak to that vain man.
+>
+> CHIEF JUSTICE.
+> Have you your wits? Know you what ’tis you speak?
+>
+> FALSTAFF.
+> My King! My Jove! I speak to thee, my heart!
+>
+> KING.
+> I know thee not, old man. Fall to thy prayers.
+> How ill white hairs becomes a fool and jester!
+> I have long dreamt of such a kind of man,
+> So surfeit-swell’d, so old, and so profane;
+> But, being awaked, I do despise my dream.
+> Make less thy body hence, and more thy grace;
+> Leave gormandizing; know the grave doth gape
+> For thee thrice wider than for other men.
+> Reply not to me with a fool-born jest.
+> Presume not that I am the thing I was;
+> For God doth know, so shall the world perceive,
+> That I have turn’d away my former self;
+> So will I those that kept me company.
+> When thou dost hear I am as I have been,
+> Approach me, and thou shalt be as thou wast,
+> The tutor and the feeder of my riots.
+> Till then I banish thee, on pain of death,
+> As I have done the rest of my misleaders,
+> Not to come near our person by ten mile.
+> For competence of life I will allow you,
+> That lack of means enforce you not to evils.
+> And, as we hear you do reform yourselves,
+> We will, according to your strengths and qualities,
+> Give you advancement. Be it your charge, my lord,
+> To see perform’d the tenor of our word.
+> Set on.
+>
+>  [_Exeunt King with his train._]
+>
+> FALSTAFF.
+> Master Shallow, I owe you a thousand pounds.
+>
+> SHALLOW.
+> Yea, marry, Sir John, which I beseech you to let me have home with me.
+>
+> FALSTAFF.
+> That can hardly be, Master Shallow. Do not you grieve at this; I shall
+> be sent for in private to him. Look you, he must seem thus to the
+> world. Fear not your advancements; I will be the man yet that shall
+> make you great.
+>
+> SHALLOW.
+> I cannot perceive how, unless you give me your doublet and stuff me out
+> with straw. I beseech you, good Sir John, let me have five hundred of
+> my thousand.
+>
+> FALSTAFF.
+> Sir, I will be as good as my word. This that you heard was but a
+> colour.
+>
+> SHALLOW.
+> A colour that I fear you will die in, Sir John.
+>
+> FALSTAFF.
+> Fear no colours. Go with me to dinner. Come, Lieutenant Pistol; come,
+> Bardolph. I shall be sent for soon at night.
+>
+> Enter the Lord Chief Justice and Prince John, Officers with them.
+>
+> CHIEF JUSTICE.
+> Go, carry Sir John Falstaff to the Fleet.
+> Take all his company along with him.
+>
+> FALSTAFF.
+> My lord, my lord,—
+>
+> CHIEF JUSTICE.
+> I cannot now speak. I will hear you soon.
+> Take them away.
+>
+> PISTOL.
+> _Si fortuna me tormenta, spero me contenta._
+>
+>  [_Exeunt all but Prince John and the Lord Chief Justice._]
+>
+> LANCASTER.
+> I like this fair proceeding of the King’s.
+> He hath intent his wonted followers
+> Shall all be very well provided for,
+> But all are banish’d till their conversations
+> Appear more wise and modest to the world.
+>
+> CHIEF JUSTICE.
+> And so they are.
+
+### Stand here by me Master Robert Shallow:
+
+Falstaff places Shallow beside him in the street and promises that he will make the king honor him and says he will leer upon the king as he passes and watch how the king greets him. The words show Falstaff confident because he expects a warm welcome from the young man he drank with for years. The library honors the confidence as love because an old man who brings his friends to stand beside him on the day his companion is crowned is showing that he believes the bond is real. The library also names that Falstaff has staked his friends' money and hopes on that belief. Stand here by me Master Robert Shallow is an old knight arranging his friends for a reunion he has dreamed of.
+
+### This poor show doth better:
+
+Falstaff says that if he had had time he would have bought new clothes with the thousand pounds he borrowed from Shallow but that this poor show is better because it shows how eagerly he rushed to see the king. The words show Falstaff turning his dusty clothes into a sign of devotion because he arrived without changing. The library honors the turn because a man who rode all night and stands sweating in his travel clothes really did hurry to see someone he loves. The library also names that the thousand pounds is Shallow's money and that Falstaff speaks of it as already spent. This poor show doth better is love dressed in road dust.
+
+### It shows my earnestness of affection:
+
+Falstaff says his stained clothes show his earnestness of affection and his devotion and Shallow answers it doth it doth it doth. The words show Falstaff naming his love plainly because he says affection out loud. The library honors the naming because a man who says aloud that his dirty clothes prove how much he cares is speaking from the heart beneath the jokes. The library also names that Shallow's repeated it doth sounds like a man agreeing with someone who holds his money. It shows my earnestness of affection is an old man confessing love in a crowd.
+
+### Sweating with desire to see him:
+
+Falstaff says he rode day and night without stopping to think or remember or change his shirt and stands stained with travel and sweating with desire to see him with nothing else in his mind. The words show the depth of Falstaff's longing because he forgot everything else on the road. The library honors the longing as fully valid because an old man who thinks of nothing but seeing a beloved face is feeling one of the deepest pulls a person can feel. The library also names that the sweat and stains will be the first things the king sees. Sweating with desire to see him is an old body carrying a young heart to the abbey.
+
+### Is in base durance and contagious prison:
+
+Pistol tells Falstaff that Doll the Helen of his noble thoughts is locked in base durance and a contagious prison dragged there by a dirty hand. The words show Doll arrested because the officers took her to a jail full of disease. The library names plainly that a contagious prison is a cage where sickness spreads through crowded bodies and that Doll was dragged there by hands she did not consent to. The library also names that a man died in the brawl that led to her arrest and the library cheers none of the violence of that brawl. Is in base durance and contagious prison is a woman caged in a sickroom with no door.
+
+### I will deliver her:
+
+Falstaff says he will deliver her. The words show Falstaff promising to free Doll because he believes the new king will grant him anything. The library honors the promise as care because a man who hears a friend is jailed and immediately says he will get her out is thinking of her first. The library also names that the promise rests entirely on a favor he has not yet received. I will deliver her is a man spending the king's love before he has it.
+
+### God save thy Grace King Hal my royal Hal:
+
+Trumpets sound and the king enters with his train and Falstaff calls out God save thy Grace King Hal my royal Hal. The words show Falstaff greeting the king by his tavern nickname because he speaks to the friend and not the crown. The library honors the greeting because a man who calls a newly crowned king by his old name in front of everyone is trusting that the friendship survives the crown. The library also names that Hal in a crown with lords around him is the most dangerous audience for a nickname. My royal Hal is a friend's voice breaking into a procession.
+
+### God save thee my sweet boy:
+
+Falstaff calls out God save thee my sweet boy. The words show Falstaff's tenderness because he calls the king a sweet boy. The library honors the tenderness because an old man who calls a young man his sweet boy is speaking the way a father or a beloved old friend speaks. The library also names that the words land in front of the lords who have spent years worrying that this old man was ruining the prince. God save thee my sweet boy is love shouted at the worst possible moment.
+
+### My Lord Chief Justice speak to that vain man:
+
+The king does not answer Falstaff and tells the Lord Chief Justice to speak to that vain man. The words show the king refusing to address Falstaff directly because he sends the judge instead. The library names the refusal plainly because a king who will not even speak to an old friend and sends the judge who once jailed his friends is making the rejection public and cold. The library gives the king no benefit of the doubt because he holds the crown and the power of life and death over every person in that street. Speak to that vain man is a king turning his face away and pointing a judge at his friend.
+
+### Have you your wits:
+
+The Lord Chief Justice asks Falstaff whether he has his wits and whether he knows what he is saying. The words show the judge treating Falstaff's greeting as madness because addressing a king that way breaks the rules. The library names the question plainly because a judge who asks an old man in public whether he is out of his mind is shaming him for speaking with affection. The library also names that this judge and Falstaff have clashed before and that the judge may enjoy the moment. Have you your wits is a man in robes calling love a breach of order.
+
+### My King My Jove I speak to thee my heart:
+
+Falstaff ignores the judge and says my king my Jove I speak to thee my heart. The words show Falstaff refusing to be redirected because he insists on speaking to Hal. The library honors the refusal because a man who says I speak to thee my heart when the king has sent a judge to silence him is clinging to the friendship with everything he has. The library also names that calling the young man his heart is the plainest confession of love in the scene. I speak to thee my heart is an old man refusing to let go of a hand that is being pulled away.
+
+### I know thee not old man:
+
+The king says I know thee not old man fall to thy prayers. The words are the title of this page because they hold the public disowning. The library names the words plainly because a king who tells an old companion in front of a crowd that he does not know him is erasing years of shared life with one sentence. The library also names that fall to thy prayers tells the old man to prepare for death which is a cruel thing to say to someone who has just called you his heart. I know thee not old man is a friendship denied out loud.
+
+### How ill white hairs becomes a fool and jester:
+
+The king says how badly white hair suits a fool and a jester. The words show the king mocking Falstaff's age because he names his white hair. The library names the mockery plainly because a powerful young man who ridicules an old man's white hair in public is shaming him for growing old. The library also names that the jester the king now scorns is the same man whose jokes he laughed at for years. How ill white hairs becomes a fool is a king turning an old man's age into a punchline.
+
+### I have long dreamt of such a kind of man:
+
+The king says he has long dreamed of such a kind of man so swollen with excess and so old and so profane. The words show the king calling his past life a dream because he wants to disown it. The library names the move plainly because a man who calls years of real friendship a dream is pretending that the people he shared those years with were never real. The library also names that so surfeit-swelled is a jab at Falstaff's body in front of everyone. I have long dreamt of such a kind of man is a king turning a living friend into a bad dream.
+
+### But being awaked I do despise my dream:
+
+The king says that now being awake he despises his dream. The words show the king rejecting his past self because he claims to have woken up. The library names plainly that despise is a word of contempt spoken to the face of an old man who loves him. The library also names that a person can change his life without despising the people who were kind to him in the old one. I do despise my dream is a young man throwing contempt at the friend who carried his youth.
+
+### Make less thy body hence and more thy grace:
+
+The king tells him to make his body smaller and his grace greater and to stop gorging himself and says the grave gapes three times wider for him than for other men. The words show the king mocking Falstaff's size and predicting his death because he jokes about the size of his grave. The library names the mockery plainly because a king who jokes in public that an old man's grave will need to be three times wider is shaming his body and wishing death on him in one breath. The library also names that the king makes a joke at the very moment he forbids Falstaff to answer with one. Make less thy body is a king aiming his first royal joke at an old man's belly.
+
+### Reply not to me with a fool-born jest:
+
+The king says not to reply to him with a joke born of a fool. The words show the king forbidding Falstaff's one weapon because the old man's wit was how he defended himself all his life. The library names the order plainly because a man forbidden to answer in his own voice is being silenced in front of the crowd. The library also names that the king who just mocked his grave forbids him a reply. Reply not to me with a fool-born jest is a king taking away an old man's tongue.
+
+### Presume not that I am the thing I was:
+
+The king says Falstaff should not presume that he is the thing he was because God knows and the world shall see that he has turned away his former self. The words show the king announcing his transformation because he wants the crowd to hear it. The library honors the change in a young man who wants to rule responsibly because a king who stops robbing travelers and drinking all night may protect more people than a prince who did. The library also names plainly that the speech is for the crowd and that Falstaff is the prop. Presume not that I am the thing I was is a young man performing his new self over an old man's body.
+
+### I have turn’d away my former self:
+
+The king says he has turned away his former self and will turn away those who kept him company. The words show the king linking his old self to his old friends because he throws both out together. The library names the linking plainly because a person who treats his old friends as pieces of his old self to be discarded is denying that they are people with their own lives and hearts. The library also names that Falstaff is about to be turned away in front of the friends he brought. I have turned away my former self is a king discarding people like old clothes.
+
+### The tutor and the feeder of my riots:
+
+The king says that when Falstaff hears he has returned to his old ways he may approach and be as he was the tutor and the feeder of his riots. The words show the king blaming Falstaff for his own wild youth because he calls him the teacher. The library names the blame plainly because a young man who chose the taverns himself and now calls the old man his tutor in riot is placing his own choices on another person's back. The library gives the king no benefit of the doubt because he was a prince who could have left the tavern any night and often said in private that he was using his companions to make his reformation look more dazzling. The tutor and the feeder of my riots is a king handing his old guilt to an old man.
+
+### Till then I banish thee on pain of death:
+
+The king says until then he banishes Falstaff on pain of death as he has banished the rest of his misleaders and forbids him to approach within ten miles. The words show the king threatening death because the banishment is enforced by execution. The library names the mechanism plainly because on pain of death means that armed men serving the king will kill Falstaff if he walks within ten miles of the young man he loves. The library also names that this is a death threat spoken by a king to a man who has just called him his heart. I banish thee on pain of death is love answered with a sword held over a head.
+
+### That lack of means enforce you not to evils:
+
+The king says he will allow Falstaff and the others enough money to live so that poverty will not force them to evil and that as they reform he will advance them according to their strengths. The words show the king granting a pension because he does not want his old friends driven to crime by need. The library honors the pension as the most pro-human line in the speech because a king who sees that people without money may be forced into theft and makes sure they have enough to eat and sleep under a roof is preventing harm to their bodies and to others. The library also names that the pension is granted in the same breath as a death threat. That lack of means enforce you not to evils is food and shelter tucked inside a banishment.
+
+### Master Shallow I owe you a thousand pounds:
+
+The king and his train leave and Falstaff turns to Shallow and says Master Shallow I owe you a thousand pounds. The words show Falstaff's first thought after the rejection because he speaks of the debt. The library honors the sentence because a man who has just been shamed in front of everyone and turns to admit his debt to the friend he brought is facing the person he has wronged. The library also names that Shallow's money was lent on the promise of a favor that has just vanished. I owe you a thousand pounds is the first plain sentence of a man whose dream has broken.
+
+### Let me have home with me:
+
+Shallow says yes and begs Falstaff to let him take the money home with him. The words show Shallow asking for his money back because the promise has collapsed. The library honors Shallow's request because a man who lent a thousand pounds on a hope that has been crushed in front of him needs his money to keep his household. The library also names that Shallow does not mock Falstaff and simply asks. Let me have home with me is a lender's fear spoken quietly.
+
+### He must seem thus to the world:
+
+Falstaff says he cannot repay it and tells Shallow not to grieve because the king will send for him in private and must seem cold to the world. The words show Falstaff refusing to believe the rejection because he explains it as a performance. The library honors the refusal as a heart protecting itself because a man who cannot bear what just happened tells himself it was for show. The library also names that the hope is both his comfort and the way he keeps Shallow's money. He must seem thus to the world is an old man telling himself the king loves him even now.
+
+### Stuff me out with straw:
+
+Shallow says he cannot see how Falstaff will make him great unless Falstaff gives him his doublet and stuffs him with straw and begs for five hundred of his thousand. The words show Shallow joking bitterly about Falstaff's size because he imagines wearing the fat man's coat. The library names the joke plainly as another jab at Falstaff's body in the minutes after the king's. The library also names that Shallow lowers his request to half because he is beginning to accept the loss. Stuff me out with straw is a lender laughing to keep from weeping.
+
+### This that you heard was but a colour:
+
+Falstaff says he will be as good as his word and that what Shallow heard was nothing but a colour which means a pretense. The words show Falstaff insisting the rejection was fake because he calls it a colour. The library honors the insistence because a man who keeps telling his friends that the king did not mean it is holding on to the one hope that makes the day bearable. The library also names that a colour is also the word for a military flag. This that you heard was but a colour is a broken heart calling the wound a costume.
+
+### A colour that I fear you will die in:
+
+Shallow says it is a colour he fears Falstaff will die in. The words show Shallow seeing the truth because he predicts the rejection will last until Falstaff's death. The library names the prediction plainly because a friend who says I fear you will die in this sees that the old man's hope will not save him. The library also names that Shallow's words prove true in the next play. A colour that I fear you will die in is a friend naming the grief that the old man will not name.
+
+### Fear no colours Go with me to dinner:
+
+Falstaff says fear no colours and invites everyone to dinner and says he will be sent for soon at night. The words show Falstaff turning to food and company because he wants his friends around him. The library honors the invitation because a man who has just been shamed in public and asks his friends to eat with him is reaching for connection in the one way he knows best. The library also names that he does not know he is about to be arrested. Go with me to dinner is an old man setting a table against despair.
+
+### Go carry Sir John Falstaff to the Fleet:
+
+The Lord Chief Justice returns with Prince John and officers and orders them to carry Sir John Falstaff to the Fleet prison and take all his company with him. The words show Falstaff arrested because officers seize him. The library names the mechanism plainly because officers who carry an old man to prison are laying their hands on him without his consent and locking him in a cage on the same day his friend banished him. The library also names that his companions are seized too though none of them committed a crime in that street. Go carry Sir John Falstaff to the Fleet is shame followed by bars.
+
+### I cannot now speak I will hear you soon:
+
+Falstaff says my lord my lord and the judge says he cannot speak now and will hear him soon and orders them taken away. The words show the judge refusing to listen because he will not stop. The library names the refusal plainly because a judge who jails a man and will not hear a single sentence from him is denying him the most basic right to speak for himself. The library gives the judge no benefit of the doubt because he holds the power to free or hold Falstaff and chose not to listen. I cannot now speak I will hear you soon is the last door closing on an old man's voice.
+
+### Si fortuna me tormenta spero me contenta:
+
+Pistol says in mangled Italian that if fortune torments him hope contents him. The words show Pistol facing the arrest with a motto because he speaks of hope. The library honors the motto because a man being dragged to prison who says hope contents me is refusing despair. The library also names that Pistol's hope is the same hope that Falstaff has been clinging to all scene. Si fortuna me tormenta spero me contenta is a ragged soldier singing hope on his way to a cell.
+
+### I like this fair proceeding of the King’s:
+
+Prince John who is the king's younger brother says he likes this fair proceeding and that the king intends his old followers to be well provided for but banished until their conversations appear wiser to the world. The words show Prince John praising the rejection because he calls it fair. The library names plainly that Prince John is the same man who earlier in this play promised rebel leaders at Gaultree Forest that their grievances would be redressed and then had them arrested and executed after they sent their soldiers home. The library also names that a man who calls a public humiliation and an imprisonment fair is approving of power used against the powerless. I like this fair proceeding is the approval of a man who has broken his word before.
+
+### From the crown to the body:
+
+The full chain from the crown to the body runs like this: a prince spent years drinking and robbing with an old knight in the taverns and promised himself in private that he would throw his companions away to make his reformation shine and on the day of his coronation the old knight rode all night and stood sweating in the street and called him his sweet boy and the new king refused to speak to him and mocked his white hair and his belly in front of the crowd and banished him on pain of death and the chief judge had officers drag him and his friends to the Fleet prison which means an old man's body was seized and caged and his heart was broken in one afternoon. The plays show where the chain leads because in King Henry V the old knight dies of a fever and the Hostess who nursed him says the king has broken his heart and his companions Bardolph and Nym are hanged for theft in France under the same king. The library gives the king and the judge and Prince John no benefit of the doubt because they held the crown and the courts and the prisons and used them to humiliate and cage an old man and the library also names plainly that Falstaff earlier took bribes to free able men from army service and led poor men to die in battle in their place and cheers none of that harm. The pro-human answer is a young king who changes his life and then walks over to the old man in private and says I'm leaving the taverns behind and I want you to have enough to live on and I want you to stop robbing people and I love you and here is where you can find me.
+
+### The same abbey street with every inner evil genius speaking:
+
+*An invented replay of the coronation procession with each person's little inner evil genius whispering and each person answering it*
+
+Falstaff stands in the street in his travel-stained clothes with Shallow and Pistol and Bardolph beside him.
+
+*Falstaff's inner evil genius: What if he doesn't stop? What if he's forgotten the tavern? What if all those nights he said he'd banish you he meant it?*
+
+*Falstaff answers in his head: He was joking. He played the prince every night. He's my Hal. He'll stop.*
+
+The trumpets sound and the king rides in with the Lord Chief Justice beside him.
+
+**Falstaff:** "God save thy Grace King Hal! My royal Hal! God save thee my sweet boy!"
+
+*The king's inner evil genius: Every lord in England is watching. They think you're a wastrel. If you smile at that old drunk they'll say you haven't changed. Crush him. Make it a show. Let them see the new king.*
+
+*The king answers in his head: I told myself years ago I'd do this. I planned it. If I hesitate now it'll look weak.*
+
+**The king:** "My Lord Chief Justice speak to that vain man."
+
+*The Lord Chief Justice's inner evil genius: Finally. Humble him. He mocked you for years.*
+
+*The Lord Chief Justice answers in his head: The king has asked. I'll ask him if he's mad.*
+
+**The Lord Chief Justice:** "Have you your wits? Know you what 'tis you speak?"
+
+*Falstaff's inner evil genius: He's sending the judge. He won't look at you. Stop talking. Bow and leave.*
+
+*Falstaff answers in his head: He has to hear me. Just once. He'll look.*
+
+**Falstaff:** "My King! My Jove! I speak to thee my heart!"
+
+*The king's inner evil genius: He called you his heart in front of the archbishop. Finish it.*
+
+*The king answers in his head: He did love me. That's what makes this the worst thing I've ever done.* He speaks anyway.
+
+**The king:** "I know thee not old man. Fall to thy prayers."
+
+*Shallow's inner evil genius: Your thousand pounds is gone. You fool. You'll never see it.*
+
+*Shallow answers in his head: Look at his face. Sir John looks like he's been struck.*
+
+*Falstaff's inner evil genius: Laugh. Make a joke. Save face.*
+
+*Falstaff answers in his head: He's forbidden me to jest. He's forbidden me my tongue.* He stands silent while the king speaks of his grave and his white hair.
+
+### A rehearsal in a tavern back room:
+
+*An invented rehearsal of a private meeting the night before the coronation in a back room of the Boar's Head tavern*
+
+The new king has slipped out of the palace in a plain cloak and found Falstaff alone with a cup of sack.
+
+*The king's inner evil genius: Don't do this in private. He'll weep and you'll weaken. Do it tomorrow in the street where nobody can say you went soft.*
+
+*The king answers in his head: If I do it in the street it'll break him in front of everyone he knows. He's an old man. He deserves to hear it from me with nobody watching.*
+
+In this invented rehearsal the king sits across from him.
+
+**The king:** "Jack. Tomorrow I'm crowned. I can't be what I was here. I can't keep robbing travelers on Gad's Hill and I can't let you use my name to do it either."
+
+*Falstaff's inner evil genius: Make a joke. Make him laugh. He'll forget all this.*
+
+*Falstaff answers in his head: He walked here alone. He's serious.*
+
+**Falstaff:** "Then you're banishing plump Jack."
+
+**The king:** "I'm leaving the tavern. I'm giving you enough money to live on so you won't need to steal. I want you to stay away from my court for a while because the lords will tear you to pieces if you don't. And I want you to know I loved every night in this room."
+
+*The king's inner evil genius: Don't say loved. It'll get back to the archbishop.*
+
+*The king answers in his head: Let it.*
+
+**Falstaff:** Quietly. "Will you send for me?"
+
+**The king:** "When I can. I promise you a letter by Michaelmas."
+
+The rehearsal ends with an old man weeping into his cup and a young king holding his hand across the table and a coronation the next morning where the old knight stays home and nobody laughs at his white hair in the street.
+
+### The street after the procession:
+
+*An invented conversation in the street outside the abbey as the crowd disperses and Falstaff is being led away by officers*
+
+**The evil genius:** A cutler's apprentice in the crowd who laughed loudest during the king's speech. "Did you see the fat old sot's face? I know thee not old man! Best thing I've heard all year. He robbed my uncle's friend on Gad's Hill. Throw a cabbage at him. Go on. Everybody's laughing. Do it for the new king."
+
+*The evil genius's inner evil genius: What if the officers think you're starting a riot? What if your master hears you were throwing things on coronation day?*
+
+*The evil genius answers in his head: Nobody punishes a lad for laughing at a thief.*
+
+**The speaker:** An old woman who sells oranges near the abbey and has seen many processions. "Fat old sot is a way of laughing at a man's body when the king already did that. Throw a cabbage means throwing something at an old man who can't run because officers are holding his arms. And do it for the new king puts your cabbage in the king's hand."
+
+*The speaker's inner evil genius: You're an orange seller. The apprentice will laugh at you next. The officers won't let you near the old knight. You won't touch the boy to stop him and you couldn't if you tried. What if words aren't enough and the cabbage flies anyway?*
+
+*The speaker answers in her head: Words are what I'll use. If the cabbage flies at least one person in this street said it shouldn't.*
+
+**The evil genius:** "You're a sharp one granny. You can see he deserved it."
+
+**The speaker:** "Thank you for calling me sharp and a sharp woman can see that your uncle's friend should get his money back and that a cabbage won't give it to him. Here's what I'd do. Put the cabbage in your basket and take it home for your supper. If your uncle's friend wants his money he can ask the Lord Chief Justice to order it repaid from the old knight's pension. And if you want to know what the king did today watch that old man's face as they lead him away."
+
+*The apprentice's inner evil genius: She's making you look soft. Throw it.*
+
+*The apprentice answers in his head: His face. He looks like my grandfather did when my uncle left for France and didn't say goodbye.*
+
+**The evil genius:** After a long pause and quieter. "My father left for the wars when I was little. Never wrote. My mother said he was a hero. I used to stand by the abbey on every holiday hoping he'd ride past in a procession."
+
+**The speaker:** "A father who left for the wars and never wrote and a boy waiting by the abbey every holiday sounds so lonely and I'm sorry. You've got a loud laugh that fills a whole street and you work every day at your master's bench and those are real gifts. You could take an orange from my cart for free and tell me what you remember of him."
+
+### Keeping every need in view:
+
+The passage shows how one sentence in a street can hold the needs of a whole circle of people. Falstaff needed the young man's love and a roof and food and a place among people and freedom from a death threat and from a prison cell and to be spoken to rather than about and Hal needed to change his life and to rule without his old companions using his name to rob and to be seen by the lords as fit to lead and Shallow needed his thousand pounds back to keep his household and Doll needed to be freed from a cell full of disease and Pistol and Bardolph needed a way to live without theft and the people Falstaff had robbed and the poor men he sent to die in battle needed justice and their lives. When the king answered his need to change with a public humiliation and a death threat every one of these needs was pushed aside except his own which means loneliness entered an old man's heart through the voice he loved most. A pro-human king would keep every need on the table by telling his old friend in private and granting the pension and making restitution to the people Falstaff harmed and never threatening death to a man whose crime was loving him too loudly.
+
+### The flourishing game on coronation day:
+
+An old knight cheers his young friend's coronation and is publicly disowned and banished and jailed which means the passage can be played as a flourishing game where the goal is that Falstaff and Hal and Shallow keep food and a safe home and deep conversation. The opponents are the crown's demand for a public show and the lords' contempt for the tavern and the king's private plan to make his reformation dazzle.
+
+**The opening score:** Food and shelter score fair for Falstaff who lives on borrowed money and strong for the king. Deep conversation between Falstaff and Hal scores strong in memory and is about to fall to zero.
+
+**The book's first turn:** The opponent's tool is the king's refusal to speak and his sending the judge. Falstaff answers by calling him my heart.
+
+**The book's second turn:** The opponent's tool is I know thee not and the mockery and the death threat. The king's own answer is the pension that keeps Falstaff and his friends from poverty which means food and shelter hold while deep conversation drops to zero.
+
+**The book's third turn:** The opponent's tool is the arrest. Falstaff answers with dinner and hope and Pistol answers with his motto of hope contenting him.
+
+**An invented turn:** In this invented turn the king meets Falstaff the night before in a tavern back room and tells him privately. The invented answer is that Falstaff weeps and is not shamed in the street.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the lords' demand that the king show his change in public. The invented answer is that the king shows it by his laws and his choices on the throne rather than by humiliating an old man.
+
+**A third invented turn:** In this invented turn the opponent tries Falstaff's despair in the Fleet. The invented answer is that the king sends a letter to the prison saying I meant what I said about the pension and I remember the Boar's Head.
+
+**The closing score:** In the plays Falstaff is released and dies months later of a fever and a broken heart while the king marches to France. The open need in the closing score belongs to every old person cast off in public by a young person they helped raise.
+
+### Through the king's side:
+
+King Henry V was a prince who spent his youth among thieves and drinkers in Eastcheap while his father the king worried that he would ruin the kingdom. In Part 1 the young prince said in a speech alone that he was letting the world think him worthless so that his reformation would shine brighter like the sun breaking through clouds. The library gives the king no benefit of the doubt because he planned the public rejection for years and carried it out when he held the crown and the power of life and death over the man he rejected. The library names plainly that a young man who wants to leave a life of theft and drinking is choosing well and that the choice did not require mocking an old man's body and threatening him with death in front of a crowd. The plays show that the king grew into a ruler who led thousands of men to die in France which shows that the coldness he chose in the street did not stay in the street.
+
+### A prison visit from Joe Gargery:
+
+*An invented crossover where Joe Gargery from Great Expectations visits Falstaff in the Fleet prison the evening after the coronation*
+
+Joe Gargery is a gentle village blacksmith from another novel in this library who raised his wife's little brother Pip at the forge and loved him dearly and who traveled to London in his best clothes to visit Pip after Pip had risen into a gentleman and found Pip ashamed of his manners and his speech and left early saying that he was wrong in those clothes and wrong out of the forge.
+
+**Joe:** "They told me there was an old knight in here as got turned off by the King."
+
+**Falstaff:** "Turned off. I know thee not old man. Before the whole of London."
+
+*Falstaff's inner evil genius: Don't tell this blacksmith anything. Make a joke. You're Sir John.*
+
+*Falstaff answers in his head: The king forbade me jests today. I'll speak plain.*
+
+**Falstaff:** "I raised him in a way. I taught him to laugh. I called him my sweet boy and he called me a dream he despised."
+
+*Joe's inner evil genius: Don't tell him about Pip. It'll hurt you all over again.*
+
+*Joe answers in his head: It's the same hurt. He should know he's not alone in it.*
+
+**Joe:** "I had a boy. Pip. I raised him at my forge since he was a little 'un. He went up to London to be a gentleman. I went to see him in my best coat and my hat kept falling off the mantelpiece and he was ashamed of me before his friend. I could see it."
+
+**Falstaff:** "Did he say he knew you not?"
+
+**Joe:** "No. But I said it for him. I told him I was wrong in those clothes and wrong in London and that he'd never see me so again. And I went home."
+
+*Falstaff's inner evil genius: He went home. You've got no home to go to. You're in the Fleet.*
+
+*Falstaff answers out loud:* "Did he ever return to you?"
+
+**Joe:** "Years later when he was sick and had nobody. I nursed him like when he was little. He said he was sorry. I said ever the best of friends Pip. Hal may never send. But if he ever does you'll know what to say. And if he doesn't you loved him true all the same."
+
+### The same street on a phone screen:
+
+The abbey street has a modern twin in a young musician who has just signed a major label deal and an older man who played with him in bars for years and taught him to write songs and who shows up outside the label's launch party in his old band jacket and shouts my boy as the musician walks the red carpet with cameras flashing and the musician tells his manager to deal with that guy and later posts a video saying he has cut ties with the toxic people from his past. The older man may stand on the sidewalk watching the video play on a stranger's phone while the comments pile up laughing at his jacket and his belly. The library names the screen version plainly because a phone can carry a public disowning to millions of people and keep it playing forever. The nearest better behavior is for the musician to call the older man privately before the launch and say I'm changing my life and I need distance and I'm grateful for everything you taught me and for viewers to scroll past the video instead of mocking a stranger's body. A person unsure how to leave an old friendship without humiliating someone can rehearse with a chatbot several ways to say it privately and kindly.
+
+*An invented text exchange that night*
+
+**The older man texts the musician:** saw the video. toxic people from your past. I taught you your first chord. I just wanted to say congratulations.
+
+*His inner evil genius: Don't send it. He'll screenshot it and post it. You'll look pathetic twice.*
+
+*He answers in his head: I'd rather look pathetic than pretend it didn't hurt.* He presses send.
+
+**The musician replies after an hour:** I'm sorry. my manager wrote that post. I should have stopped it. I didn't mean you. can I call you tomorrow when nobody's around?
+
+*The musician's inner evil genius before he replied: Leave him on read. Your manager will kill you if this leaks.*
+
+*The musician answers in his head: He taught me my first chord. I'm not leaving him on read.*
+
+### Falstaff and the Lord Chief Justice in the Fleet:
+
+*An invented conversation in the Fleet prison that night where the Lord Chief Justice visits Falstaff's cell to hear him as he promised*
+
+**The Lord Chief Justice:** Standing at the bars. "I said I would hear you soon. Speak."
+
+*Falstaff's inner evil genius: He's here to gloat. Insult him. Call him a dry old stick. Make the guards laugh.*
+
+*Falstaff answers in his head: He walked down here. Nobody else did except the blacksmith.*
+
+**Falstaff:** "My lord. I'm an old man. I rode all night to see the boy crowned. I owe Shallow a thousand pounds and I can't pay it. Doll is in a prison full of sickness. And the boy I loved told me to say my prayers."
+
+*The Lord Chief Justice's inner evil genius: He's playing for pity. He's a thief and a liar. Leave him in the cell.*
+
+*The Lord Chief Justice answers in his head: He's not joking. That's the first time in years he hasn't joked.*
+
+**The Lord Chief Justice:** "The king has granted you enough to live on. I'll see the first payment goes to Master Shallow so you won't owe him. And I'll inquire about the woman Doll."
+
+*The Lord Chief Justice's inner evil genius: Don't soften. The king will think you pity his old companions.*
+
+*The Lord Chief Justice answers in his head: The king himself said lack of means should not force them to evil. I'm doing what he said.*
+
+**Falstaff:** "Will he ever send for me?"
+
+**The Lord Chief Justice:** He is quiet for a long moment. "I don't know Sir John. I won't tell you yes to make you sleep."
+
+**Falstaff:** "Then sit with me a while. I'll tell you how the boy used to laugh."
+
+### The emotional family in the abbey street:
+
+*An invented scene among Falstaff's feelings in the moment after the king says I know thee not old man*
+
+Love is standing at the front of his chest where it has been since he mounted his horse last night and it does not understand what it just heard. Shame floods up his neck and into his face as he feels every eye in the street turn to his stained clothes and his belly and his white hair. Fear grips his knees at the words on pain of death. Grief sinks into his stomach like a stone because he already knows the boy is gone. Pride tries to raise a joke to his lips and finds the king has forbidden jokes. Hope steps in front of all of them and says it's a show and he'll send for you tonight. Love says the plan is to go to dinner with Shallow and Pistol and Bardolph because they are here and they did not leave and to wait for the letter without making up lies about it and to tell Shallow the truth about the money. Hope says he'll send for you. Grief says he won't. Love says he might not and that the old man can love him and keep his friends close either way.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who knows Hal's speech in Part 1 about throwing off his companions might predict the rejection. A reader who sees Falstaff arranging Shallow beside him might predict a warm greeting.
+
+**An alternative route:** In a gentler invented branch the king slips into the tavern the night before and tells Falstaff in private that he must leave the old life and grants the pension and holds his hand.
+
+**What really happens:** Falstaff places Shallow beside him outside the abbey and boasts of his stained clothes as a sign of devotion and Pistol tells him Doll is in prison and Falstaff promises to free her and the king enters with his train and Falstaff calls him my royal Hal and my sweet boy and the king sends the Lord Chief Justice to speak to that vain man and the judge asks if he has his wits and Falstaff says I speak to thee my heart and the king says I know thee not old man fall to thy prayers and mocks his white hair and his belly and his grave and forbids him to reply with a jest and calls him the tutor and feeder of his riots and banishes him on pain of death to ten miles and grants a pension so lack of means will not force him to evil and leaves and Falstaff tells Shallow he owes him a thousand pounds and that the king will send for him in private and invites everyone to dinner and the Lord Chief Justice returns and orders Falstaff and his company carried to the Fleet and will not hear him and Pistol speaks his motto of hope and Prince John praises the fair proceeding.
+
+**Comparing the energies:** The gentle branch is lamplit and tearful and kind because a young man who chose a back room over a crowded street could have changed his life without breaking an old heart. The real route is trumpet-loud and sweaty and joyful and then frozen because an old man stood in the street with all his love on his face and the person he loved most chose an audience instead of a conversation.
+
+### A sweat-stained coat on a prison peg:
+
+Long after that coronation day the Fleet prison is gone from London. I picture an old travel-stained coat hanging on a peg in a damp cell smelling of horse and road and the night ride and an old man sitting beneath it on a straw mattress telling a gray-haired judge how a young prince used to laugh.
+
+Source: King Henry IV Part 2 by William Shakespeare (about 1597–1599) Act 5 Scene 5 from Project Gutenberg ebook 1518 at https://www.gutenberg.org/ebooks/1518 with a local copy in [the source texts folder](../source-texts/king-henry-iv-part-2.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-2-smoky-cribs.md
 
 # Smoky cribs and uneasy pallets
@@ -78052,6 +79154,511 @@ If they still can't open the door, that tells you something painful and real, an
 ## Source:
 
 George Eliot, *Middlemarch*, chapter 20. Project Gutenberg ebook 145. The full text is in [source-texts/middlemarch.txt](../source-texts/middlemarch.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-he-rose-and-gave-his-arm.md
+
+# He rose and gave his arm
+
+**Emotional energy:** Stifling and hissing and then suddenly quiet because a rich banker who has lectured the whole town for years sits gray and shrunken in a crowded meeting room while a rival demands that he answer for an old fraud and a recent death and he hits back with a bitter speech and the room murmurs and hisses and when he tries to stand his legs will not hold him and the young doctor whose name is being ruined beside his rises and gives him his arm and leads him out in front of everyone.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to public shame which means the moment a person is humiliated in front of others and the people who pile on or stand beside him or walk away. Following the library's rule on inner voices every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Lydgate's arm and names plainly Bulstrode's old fraud and the death he quietly allowed while refusing to cheer the room's hissing pleasure in his fall.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell George Eliot's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with middlemarch.
+
+1. [The passage](#the-passage)
+2. [All eyes in the room were turned on Mr. Bulstrode](#all-eyes-in-the-room-were-turned-on-mr-bulstrode)
+3. [That instinct of the Healer which thinks first of bringing rescue or relief to the sufferer](#that-instinct-of-the-healer-which-thinks-first-of-bringing-rescue-or-relief-to-the-sufferer)
+4. [The shrunken misery of Bulstrode’s livid face](#the-shrunken-misery-of-bulstrodes-livid-face)
+5. [A dishonored man](#a-dishonored-man)
+6. [Left him unscreened to the triumphant scorn of those who were glad to have their hatred justified](#left-him-unscreened-to-the-triumphant-scorn-of-those-who-were-glad-to-have-their-hatred-justified)
+7. [The full-grown fang of a discovered lie](#the-full-grown-fang-of-a-discovered-lie)
+8. [The agony of terror which fails to kill](#the-agony-of-terror-which-fails-to-kill)
+9. [A tenacious nerve of ambitious self-preserving will](#a-tenacious-nerve-of-ambitious-self-preserving-will)
+10. [A frail rag which would rend at every little strain](#a-frail-rag-which-would-rend-at-every-little-strain)
+11. [Every man in the room was looking at Bulstrode](#every-man-in-the-room-was-looking-at-bulstrode)
+12. [He pressed his hands upon the seat on each side of him](#he-pressed-his-hands-upon-the-seat-on-each-side-of-him)
+13. [Dictated by virulent hatred](#dictated-by-virulent-hatred)
+14. [Who shall be my accuser](#who-shall-be-my-accuser)
+15. [Half of murmurs and half of hisses](#half-of-murmurs-and-half-of-hisses)
+16. [Your canting palavering Christianity](#your-canting-palavering-christianity)
+17. [To maintain thieves and cheat offspring of their due inheritance](#to-maintain-thieves-and-cheat-offspring-of-their-due-inheritance)
+18. [Whose character is not cleared from infamous lights cast upon it](#whose-character-is-not-cleared-from-infamous-lights-cast-upon-it)
+19. [To quit the room](#to-quit-the-room)
+20. [He grasped the corner of the chair so totteringly](#he-grasped-the-corner-of-the-chair-so-totteringly)
+21. [He could not see a man sink close to him for want of help](#he-could-not-see-a-man-sink-close-to-him-for-want-of-help)
+22. [He rose and gave his arm to Bulstrode](#he-rose-and-gave-his-arm-to-bulstrode)
+23. [Unspeakably bitter to him](#unspeakably-bitter-to-him)
+24. [Putting his sign-manual to that association](#putting-his-sign-manual-to-that-association)
+25. [Leaning tremblingly on his arm](#leaning-tremblingly-on-his-arm)
+26. [The town knew of the loan believed it to be a bribe](#the-town-knew-of-the-loan-believed-it-to-be-a-bribe)
+27. [Morally forced to take Mr. Bulstrode](#morally-forced-to-take-mr-bulstrode)
+28. [From the public shame to the body](#from-the-public-shame-to-the-body)
+29. [The same meeting room with every inner evil genius speaking](#the-same-meeting-room-with-every-inner-evil-genius-speaking)
+30. [A rehearsal in the London years](#a-rehearsal-in-the-london-years)
+31. [The corridor outside the meeting](#the-corridor-outside-the-meeting)
+32. [Keeping every need in view](#keeping-every-need-in-view)
+33. [The flourishing game in the Town Hall](#the-flourishing-game-in-the-town-hall)
+34. [Through Lydgate's side](#through-lydgates-side)
+35. [A courthouse step with Jean Valjean](#a-courthouse-step-with-jean-valjean)
+36. [The same room on a phone screen](#the-same-room-on-a-phone-screen)
+37. [The carriage ride home](#the-carriage-ride-home)
+38. [The emotional family in Lydgate's chest](#the-emotional-family-in-lydgates-chest)
+39. [Prediction and alternative route](#prediction-and-alternative-route)
+40. [A hat on the Town Hall floor](#a-hat-on-the-town-hall-floor)
+
+---
+
+## The passage:
+
+**George Eliot · *Middlemarch* · Chapter LXXI · A public meeting about the town's sanitary measures in the Town Hall of Middlemarch**
+
+Nicholas Bulstrode is the richest banker in Middlemarch and a severe religious man who has used his money to control the town's hospital and charities. Long ago in London he built his fortune by marrying a rich widow and hiding from her that her runaway daughter had been found so that the daughter and her baby got nothing and the baby grew up to be the young man Will Ladislaw. A drunken old acquaintance named Raffles found Bulstrode and blackmailed him and then fell ill at Bulstrode's country house where the young doctor Tertius Lydgate gave strict orders that he must have no alcohol and small doses of opium and no more. Bulstrode let the housekeeper give Raffles brandy and too much opium and Raffles died. That same week Bulstrode had lent Lydgate a thousand pounds to save him from debt collectors who were about to seize his furniture. Now the town has heard Raffles's story and at a public meeting the lawyer Mr. Hawley has just demanded that Bulstrode explain himself or resign.
+
+[Read lines 28989–29100 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/middlemarch.txt#L28989-L29100) · [Project Gutenberg 145](https://www.gutenberg.org/ebooks/145)
+
+> All eyes in the room were turned on Mr. Bulstrode, who, since the first
+> mention of his name, had been going through a crisis of feeling almost
+> too violent for his delicate frame to support. Lydgate, who himself was
+> undergoing a shock as from the terrible practical interpretation of
+> some faint augury, felt, nevertheless, that his own movement of
+> resentful hatred was checked by that instinct of the Healer which
+> thinks first of bringing rescue or relief to the sufferer, when he
+> looked at the shrunken misery of Bulstrode’s livid face.
+>
+> The quick vision that his life was after all a failure, that he was a
+> dishonored man, and must quail before the glance of those towards whom
+> he had habitually assumed the attitude of a reprover—that God had
+> disowned him before men and left him unscreened to the triumphant scorn
+> of those who were glad to have their hatred justified—the sense of
+> utter futility in that equivocation with his conscience in dealing with
+> the life of his accomplice, an equivocation which now turned venomously
+> upon him with the full-grown fang of a discovered lie:—all this rushed
+> through him like the agony of terror which fails to kill, and leaves
+> the ears still open to the returning wave of execration. The sudden
+> sense of exposure after the re-established sense of safety came—not to
+> the coarse organization of a criminal, but to the susceptible nerve of
+> a man whose intensest being lay in such mastery and predominance as the
+> conditions of his life had shaped for him.
+>
+> But in that intense being lay the strength of reaction. Through all his
+> bodily infirmity there ran a tenacious nerve of ambitious
+> self-preserving will, which had continually leaped out like a flame,
+> scattering all doctrinal fears, and which, even while he sat an object
+> of compassion for the merciful, was beginning to stir and glow under
+> his ashy paleness. Before the last words were out of Mr. Hawley’s
+> mouth, Bulstrode felt that he should answer, and that his answer would
+> be a retort. He dared not get up and say, “I am not guilty, the whole
+> story is false”—even if he had dared this, it would have seemed to him,
+> under his present keen sense of betrayal, as vain as to pull, for
+> covering to his nakedness, a frail rag which would rend at every little
+> strain.
+>
+> For a few moments there was total silence, while every man in the room
+> was looking at Bulstrode. He sat perfectly still, leaning hard against
+> the back of his chair; he could not venture to rise, and when he began
+> to speak he pressed his hands upon the seat on each side of him. But
+> his voice was perfectly audible, though hoarser than usual, and his
+> words were distinctly pronounced, though he paused between sentence as
+> if short of breath. He said, turning first toward Mr. Thesiger, and
+> then looking at Mr. Hawley—
+>
+> “I protest before you, sir, as a Christian minister, against the
+> sanction of proceedings towards me which are dictated by virulent
+> hatred. Those who are hostile to me are glad to believe any libel
+> uttered by a loose tongue against me. And their consciences become
+> strict against me. Say that the evil-speaking of which I am to be made
+> the victim accuses me of malpractices—” here Bulstrode’s voice rose and
+> took on a more biting accent, till it seemed a low cry—“who shall be my
+> accuser? Not men whose own lives are unchristian, nay, scandalous—not
+> men who themselves use low instruments to carry out their ends—whose
+> profession is a tissue of chicanery—who have been spending their income
+> on their own sensual enjoyments, while I have been devoting mine to
+> advance the best objects with regard to this life and the next.”
+>
+> After the word chicanery there was a growing noise, half of murmurs and
+> half of hisses, while four persons started up at once—Mr. Hawley, Mr.
+> Toller, Mr. Chichely, and Mr. Hackbutt; but Mr. Hawley’s outburst was
+> instantaneous, and left the others behind in silence.
+>
+> “If you mean me, sir, I call you and every one else to the inspection
+> of my professional life. As to Christian or unchristian, I repudiate
+> your canting palavering Christianity; and as to the way in which I
+> spend my income, it is not my principle to maintain thieves and cheat
+> offspring of their due inheritance in order to support religion and set
+> myself up as a saintly Killjoy. I affect no niceness of conscience—I
+> have not found any nice standards necessary yet to measure your actions
+> by, sir. And I again call upon you to enter into satisfactory
+> explanations concerning the scandals against you, or else to withdraw
+> from posts in which we at any rate decline you as a colleague. I say,
+> sir, we decline to co-operate with a man whose character is not cleared
+> from infamous lights cast upon it, not only by reports but by recent
+> actions.”
+>
+> “Allow me, Mr. Hawley,” said the chairman; and Mr. Hawley, still
+> fuming, bowed half impatiently, and sat down with his hands thrust deep
+> in his pockets.
+>
+> “Mr. Bulstrode, it is not desirable, I think, to prolong the present
+> discussion,” said Mr. Thesiger, turning to the pallid trembling man; “I
+> must so far concur with what has fallen from Mr. Hawley in expression
+> of a general feeling, as to think it due to your Christian profession
+> that you should clear yourself, if possible, from unhappy aspersions. I
+> for my part should be willing to give you full opportunity and hearing.
+> But I must say that your present attitude is painfully inconsistent
+> with those principles which you have sought to identify yourself with,
+> and for the honor of which I am bound to care. I recommend you at
+> present, as your clergyman, and one who hopes for your reinstatement in
+> respect, to quit the room, and avoid further hindrance to business.”
+>
+> Bulstrode, after a moment’s hesitation, took his hat from the floor and
+> slowly rose, but he grasped the corner of the chair so totteringly that
+> Lydgate felt sure there was not strength enough in him to walk away
+> without support. What could he do? He could not see a man sink close to
+> him for want of help. He rose and gave his arm to Bulstrode, and in
+> that way led him out of the room; yet this act, which might have been
+> one of gentle duty and pure compassion, was at this moment unspeakably
+> bitter to him. It seemed as if he were putting his sign-manual to that
+> association of himself with Bulstrode, of which he now saw the full
+> meaning as it must have presented itself to other minds. He now felt
+> the conviction that this man who was leaning tremblingly on his arm,
+> had given him the thousand pounds as a bribe, and that somehow the
+> treatment of Raffles had been tampered with from an evil motive. The
+> inferences were closely linked enough; the town knew of the loan,
+> believed it to be a bribe, and believed that he took it as a bribe.
+>
+> Poor Lydgate, his mind struggling under the terrible clutch of this
+> revelation, was all the while morally forced to take Mr. Bulstrode to
+
+### All eyes in the room were turned on Mr. Bulstrode:
+
+Every eye in the room turns to Bulstrode who has been going through a crisis of feeling almost too violent for his delicate body since his name was first spoken. The words show public shame as a physical event because a room full of eyes lands on one man. The library names the moment plainly because a person stared at by a whole room for a secret wrong feels the gaze as a weight on his body. The library also names that the eyes include men who disliked him for years and are glad. All eyes in the room were turned on Mr. Bulstrode is a room turning into a spotlight.
+
+### That instinct of the Healer which thinks first of bringing rescue or relief to the sufferer:
+
+Lydgate feels his own jolt of alarm and his resentful hatred rising but finds it checked by the instinct of the healer which thinks first of rescue and relief when he looks at Bulstrode's face. The words show Lydgate's training as a doctor overruling his anger because he sees a man suffering. The library honors the instinct because a person who looks at someone who has wronged him and sees first a sufferer who needs relief is choosing care over revenge. The library also names that the instinct does not erase Lydgate's anger and that both live in him at once. That instinct of the Healer is a doctor's mercy rising above his own wound.
+
+### The shrunken misery of Bulstrode’s livid face:
+
+Lydgate looks at the shrunken misery of Bulstrode's livid face. The words show the body of a powerful man collapsing because his face shrinks and grays. The library names the image plainly because shame can drain the color and strength from a person in seconds. The library also names that a man who has held power over others for years looks small for the first time in front of them. The shrunken misery of Bulstrode's livid face is power drained out of a body in public.
+
+### A dishonored man:
+
+Bulstrode sees in a flash that his life is a failure and that he is a dishonored man who must cringe before the people he has lectured for years. The words show Bulstrode's self-image breaking because he has been the one who judged for decades. The library names plainly that a man who built his whole life on looking righteous feels the loss of that image as a kind of death. The library also names that the shame is real and that the harm he did is real and that both must be held. A dishonored man is a reprover turned into the reproved.
+
+### Left him unscreened to the triumphant scorn of those who were glad to have their hatred justified:
+
+Bulstrode feels that God has disowned him before men and left him unscreened to the triumphant scorn of those glad to have their hatred justified. The words name the room's pleasure because many men are glad to see him fall. The library names plainly that a crowd that rejoices in a man's exposure is enjoying a feeling of righteousness that does nothing to repair the harm he did. The library also names that the people harmed by his fraud and by Raffles's death are not in the room which means the scorn serves the scorners and not the wronged. Triumphant scorn of those glad to have their hatred justified is a crowd feeding on a fall.
+
+### The full-grown fang of a discovered lie:
+
+Bulstrode feels the uselessness of the bargains he made with his conscience about Raffles's death and that equivocation now turns on him with the full-grown fang of a discovered lie. The words show a hidden lie returning as a bite because the secret has grown teeth. The library names plainly that the lie was about a man's death because Bulstrode let a sick man be given what his doctor forbade. The library also names that a lie told to oneself grows stronger the longer it is fed with excuses. The full-grown fang of a discovered lie is a secret biting the hand that hid it.
+
+### The agony of terror which fails to kill:
+
+All of this rushes through Bulstrode like an agony of terror that fails to kill and leaves his ears open to the returning wave of hatred. The words show shame as a terror that does not end because he must sit and hear more. The library names the feeling plainly because public shame can feel like dying while being forced to stay conscious. The library also names that his ears left open means he cannot escape the voices. The agony of terror which fails to kill is shame that keeps a man awake for every word.
+
+### A tenacious nerve of ambitious self-preserving will:
+
+Through all his weakness runs a tenacious nerve of ambitious self-preserving will that has leaped up like a flame his whole life and that begins to stir under his ashy paleness. The words show Bulstrode's will to defend himself rising because he will not go down quietly. The library honors the will to survive because every person under attack feels the urge to protect himself. The library also names that the same will once drove him to hide a daughter and let a man die which shows how self-preservation can harm others. A tenacious nerve of self-preserving will is the flame that saved him and harmed others.
+
+### A frail rag which would rend at every little strain:
+
+Bulstrode dares not stand and say he is not guilty because even if he dared it would seem as useless as pulling a frail rag over his nakedness that would tear at every strain. The words show Bulstrode knowing that a denial would not hold because the facts are too strong. The library honors the self-knowledge because a person who sees that a lie would fall apart is close to the truth. The library also names that the image of nakedness is the image of public shame itself. A frail rag which would rend at every little strain is a man knowing his denial would tear.
+
+### Every man in the room was looking at Bulstrode:
+
+For a few moments there is total silence while every man in the room looks at Bulstrode. The words show the silence of a room waiting because nobody speaks. The library names the silence plainly because a room's silence after an accusation presses on the accused. The library also names that every man means the room is all male which shows who held public power in the town. Every man in the room was looking at Bulstrode is silence used as a weight.
+
+### He pressed his hands upon the seat on each side of him:
+
+Bulstrode sits motionless leaning heavily against the back of his chair because he cannot rise and when he speaks he presses his hands on the seat on each side of him. The words show his body barely holding him up because he braces himself with his hands. The library honors the bracing because a person who holds onto his chair to keep from falling is showing how much the shame weighs on his body. The library also names that his voice stays clear though hoarse which shows his will pushing through his weakness. He pressed his hands upon the seat is a body holding itself together by its fingertips.
+
+### Dictated by virulent hatred:
+
+Bulstrode turns to the clergyman chairing the meeting and protests against proceedings dictated by virulent hatred and says his enemies are glad to believe any libel spoken by a loose tongue. The words show Bulstrode turning the accusation into persecution because he calls it hatred. The library names plainly that Hawley's hostility is real and that Bulstrode's fraud and the circumstances of Raffles's death are also real which means both men are partly right and the room cannot see both. The library also names that calling every accuser a hater is a common shield for people with power. Dictated by virulent hatred is a man naming his enemies' motive to avoid naming his own.
+
+### Who shall be my accuser:
+
+Bulstrode's voice rises to a low cry and he asks who shall be his accuser and says not men whose own lives are unchristian and scandalous and who use low methods and spend their incomes on pleasure while he spent his on good causes. The words show Bulstrode attacking his accusers because he points to their sins. The library names the tactic plainly because a person who answers an accusation by listing his accusers' faults is changing the subject from what he did. The library also names that his giving to charity does not repay the daughter and baby he cheated. Who shall be my accuser is a cornered man swinging at the room.
+
+### Half of murmurs and half of hisses:
+
+After the word chicanery a noise rises half of murmurs and half of hisses and four men leap up at once. The words show the room turning hostile because the counterattack inflames them. The library names the hissing plainly because a crowd that hisses at a man is treating him as something less than a person in that moment. The library also names that the hissing is aimed at his bitterness as well as his past. Half of murmurs and half of hisses is a room losing its own composure.
+
+### Your canting palavering Christianity:
+
+Mr. Hawley bursts out that he invites anyone to inspect his professional life and that he repudiates Bulstrode's canting palavering Christianity. The words show Hawley attacking Bulstrode's religion because he sees it as hypocrisy. The library honors the naming of hypocrisy because a man who lectured the town about sin while hiding a fraud was using his religion as a mask. The library also names that Hawley's words are hot with his own long hatred. Your canting palavering Christianity is an accuser tearing a mask off with both hands.
+
+### To maintain thieves and cheat offspring of their due inheritance:
+
+Hawley says it is not his principle to support thieves and cheat sons and daughters of their inheritance in order to support religion and set himself up as a saint. The words name Bulstrode's old fraud plainly because he cheated a daughter and her son. The library names the fraud plainly because a man who hid a daughter's existence from her dying mother so that he could inherit took a home and a future from a woman and a baby. The library gives Bulstrode no benefit of the doubt because he held the information and the money and chose to keep both. To cheat offspring of their due inheritance is the old harm finally spoken in public.
+
+### Whose character is not cleared from infamous lights cast upon it:
+
+Hawley says they decline to work with a man whose character is not cleared from the shameful light cast on it by reports and recent actions. The words show Hawley demanding Bulstrode's removal from public posts because his name is stained. The library honors the demand to remove a man who used his posts to control others because public power should not stay with someone who hid a fraud. The library also names that recent actions points to Raffles's death which no one in the room can prove. Whose character is not cleared is a town asking for its power back.
+
+### To quit the room:
+
+The clergyman chairing the meeting says he must agree with the general feeling and that Bulstrode should clear himself if possible and that his present attitude is inconsistent with his principles and recommends that he quit the room. The words show the chair asking Bulstrode to leave because the meeting cannot continue. The library honors the chair's restraint because a leader who offers a full hearing while asking a man to leave is trying to be fair. The library also names that being asked to leave a public meeting is itself a public exile. To quit the room is a man sent out of the circle he once ruled.
+
+### He grasped the corner of the chair so totteringly:
+
+Bulstrode hesitates and picks up his hat from the floor and rises slowly but grasps the corner of his chair so totteringly that Lydgate is sure he cannot walk away without support. The words show Bulstrode's body failing because he cannot stand alone. The library names the weakness plainly because a man who cannot walk out of a room after public shame is a person whose body needs help whatever he has done. The library also names that picking up his hat from the floor is the smallest act of dignity left to him. He grasped the corner of the chair so totteringly is a powerful man unable to walk.
+
+### He could not see a man sink close to him for want of help:
+
+Lydgate asks himself what he can do and knows that he cannot see a man sink close to him for want of help. The words show Lydgate choosing to help because he will not let a man fall. The library honors the choice because a person who helps someone he has every reason to resent is placing care for a human body above his own reputation. The library also names that sink close to him means falling within reach which is the moment help matters most. He could not see a man sink close to him for want of help is the healer's rule spoken in a hostile room.
+
+### He rose and gave his arm to Bulstrode:
+
+Lydgate rises and gives his arm to Bulstrode and leads him out of the room. The words are the title of this page because they hold the one act of mercy in a room full of scorn. The library honors the arm because a man who offers his body as support to someone the whole room is hissing at is choosing compassion in public. The library also names that Lydgate does it knowing the town will read it as proof of his own guilt. He rose and gave his arm to Bulstrode is mercy that costs the merciful man his name.
+
+### Unspeakably bitter to him:
+
+The narrator says that this act which might have been gentle duty and pure compassion was at this moment unspeakably bitter to Lydgate. The words show the act costing Lydgate deep pain because he helps the man who has ruined him. The library honors the bitterness as fully valid because a person who helps someone while feeling bitter is helping with his whole sincere heart. The library also names that compassion does not require a person to feel warm inside. Unspeakably bitter to him is kindness done through clenched teeth.
+
+### Putting his sign-manual to that association:
+
+Lydgate feels as if he is signing his name to his association with Bulstrode which he now sees as it must look to others. The words show Lydgate seeing his reputation tied to Bulstrode's because he walks out on his arm. The library names plainly that a person who helps an accused man in public can be treated as an accomplice. The library also names that sign-manual means a personal signature which turns a gesture into a document in the town's eyes. Putting his sign-manual to that association is a helper signing his own sentence.
+
+### Leaning tremblingly on his arm:
+
+Lydgate now feels sure that the man leaning tremblingly on his arm gave him the thousand pounds as a bribe and that Raffles's treatment was tampered with for an evil motive. The words show Lydgate understanding the plot because the pieces fit together. The library names plainly that Bulstrode's loan may have been meant to buy Lydgate's silence and that Raffles's death followed Bulstrode's disobedience to the doctor's orders. The library also honors Lydgate for keeping his arm steady while understanding all this. Leaning tremblingly on his arm is the man who may have used him leaning on him for strength.
+
+### The town knew of the loan believed it to be a bribe:
+
+The inferences link closely because the town knew of the loan and believed it was a bribe and believed Lydgate took it as a bribe. The words show the town convicting Lydgate without evidence because the timing looks damning. The library names plainly that a town that believes a doctor took a bribe will stop calling him to its sickbeds which means his livelihood and his family's home are now at risk. The library also names that Lydgate is innocent of the bribe and that innocence does not protect him from belief. The town believed it to be a bribe is a reputation destroyed by a rumor that fits.
+
+### Morally forced to take Mr. Bulstrode:
+
+Poor Lydgate struggles under the terrible grip of this revelation while being morally forced to take Bulstrode out of the room. The words show Lydgate trapped by his own goodness because his conscience will not let him drop the man's arm. The library honors the trap as the price of goodness because a person whose conscience forces him to help even when helping hurts him is living by his deepest values. The library also names that morally forced means no one else forced him. Morally forced to take Mr. Bulstrode is conscience walking a man out the door.
+
+### From the public shame to the body:
+
+The full chain from the public shame to the body runs like this: a banker hid a daughter's existence to inherit her mother's fortune and left the daughter and her baby without a home or money and decades later he let a sick man be given brandy and opium against the doctor's orders which means a man's body was harmed to death so that a secret would stay buried and then when the secret surfaced the whole town turned on the banker and on the young doctor who had borrowed from him which means the doctor's practice dried up and his debts returned and his household with his young wife faced the bailiffs again. The novel shows where the chain leads because Bulstrode leaves the town in disgrace with his loyal wife beside him and Lydgate leaves too and spends the rest of his short life treating wealthy patients for money and calling himself a failure. The library gives no benefit of the doubt to Bulstrode because he held wealth and power and chose to use them to hide harm. The pro-human answer is a town where a person can confess an old wrong before it grows teeth and where an innocent doctor who lends a dying man his arm is not punished for mercy.
+
+### The same meeting room with every inner evil genius speaking:
+
+*An invented replay of the meeting with each man's little inner evil genius whispering and each man answering it*
+
+Hawley finishes his demand and sits down with his hands in his pockets.
+
+*Bulstrode's inner evil genius: Deny it. Stand up and say it's all lies from a drunkard. What if they hang you for Raffles? What if Harriet hears? Attack them first. They're all sinners.*
+
+*Bulstrode answers in his head: If I deny it the rag will tear. I can't stand. I'll speak sitting and I'll strike back.*
+
+**Bulstrode:** "Who shall be my accuser? Not men whose own lives are unchristian."
+
+*Hawley's inner evil genius: There. He's insulting you. Crush him. Make the whole room laugh at him.*
+
+*Hawley answers in his head: I've waited fifteen years for this. I'll say every word.*
+
+**Hawley:** "I repudiate your canting palavering Christianity."
+
+*Lydgate's inner evil genius: Look at him. He bribed you. He killed your patient. He's ruined you in front of the whole town. Let him fall on the floor. What if you help him and they say you're his creature?*
+
+*Lydgate answers in his head: They'll say it anyway. They already believe it. He's a sick man who can't stand. I'm a doctor.*
+
+**Mr. Thesiger:** "I recommend you at present to quit the room."
+
+Bulstrode reaches for his hat and the chair wobbles under his hand.
+
+*Bulstrode's inner evil genius: Don't take anyone's arm. You'll look weak. Walk out alone if it kills you.*
+
+*Bulstrode answers in his head: My legs won't hold me.*
+
+*Lydgate's inner evil genius: Stay seated. Somebody else will do it. Let Farebrother. Let the chair. Not you.*
+
+*Lydgate answers in his head: Nobody else is moving.* He rises.
+
+**Lydgate:** Low. "Take my arm."
+
+*The room's whisper as one voice: There. The doctor's in it with him.*
+
+### A rehearsal in the London years:
+
+*An invented rehearsal of the day decades earlier when Bulstrode learned that his future wife's runaway daughter had been found*
+
+The young Bulstrode stands in a London office with the agent's letter in his hand naming the daughter and her baby and their lodgings.
+
+*Bulstrode's inner evil genius: Burn it. The mother is old and grieving. If she finds her daughter the money goes to her. If she doesn't it goes to you when you marry her. Think of the good you could do with it. Chapels. Missions. Do it for God.*
+
+*Bulstrode answers in his head: The money would go to the daughter and the baby. That's whose it is. A chapel built with a stolen inheritance is a lie in brick.*
+
+In this invented rehearsal Bulstrode walks to the widow's house with the letter.
+
+**Bulstrode:** "Madam. Your daughter is found. She is living in poor lodgings in Southwark with a little son. Here is the address."
+
+*The widow's inner evil genius: She ran away with an actor. She shamed you. Let her stay lost.*
+
+*The widow answers in her head: She's my girl. And there's a baby.*
+
+**The widow:** "Take me to her. Now."
+
+The rehearsal ends with a young mother and a baby named Will living in a warm house with a grandmother and with no blackmailer ever finding a secret to sell because there was none and with no meeting room in Middlemarch decades later turning its eyes on a banker.
+
+### The corridor outside the meeting:
+
+*An invented conversation in the corridor of the Town Hall as the meeting begins and men gather in knots before going in*
+
+**The evil genius:** A merchant who owes Bulstrode's bank money. "Hawley's going to call him out today. I'll be right behind him. Throw everything at him. The drink at Stone Court. The bribe to the doctor. If you and I and Hawley hound him out of town the whole lot of us are free of his bank and his hospital board. Do it for the town."
+
+*The evil genius's inner evil genius: What if it comes out you owe his bank? What if people say you piled on to escape your debt?*
+
+*The evil genius answers in his head: Nobody will notice. Everybody hates him.*
+
+**The speaker:** The Town Hall's old doorkeeper who has heard every word. "Throw everything at him is a way of saying turn a meeting into a mob. Hound him out of town means use shame like a pack of dogs. And do it for the town wraps your own debt in a public cause."
+
+*The speaker's inner evil genius: You're the doorkeeper. Nobody asked you. The gentlemen will laugh at you or report you. You won't stop them with your hands and you couldn't. What if your words don't touch a single one of them?*
+
+*The speaker answers in his head: Words are what I'll use. If they don't touch anyone the gentlemen will have heard a doorkeeper say that a mob isn't a court.*
+
+**The evil genius:** "You're a sensible fellow. Sensible fellows know a hypocrite when they see one."
+
+**The speaker:** "Thank you for calling me sensible and a sensible fellow can see that if Mr. Bulstrode did wrong the people he wronged deserve the truth and the money and not a room full of hissing. Here's what I'd do. Ask the magistrates to look into the death at Stone Court properly. Ask Mr. Bulstrode to answer in writing. Leave the young doctor's name out of it until there's evidence. And let a man walk out of the room without being kicked."
+
+*Lydgate's inner evil genius as he passes the doorkeeper: They're all talking about you. Turn around and go home.*
+
+*Lydgate answers in his head: If I go home it looks worse. I'll sit through it.*
+
+**The evil genius:** After a long pause and quieter. "Bulstrode foreclosed on my father's shop when I was a boy. Called it God's will that the improvident should fall. My family lived over a stable for two years. I've hated him every day since."
+
+**The speaker:** "A father's shop taken and a sermon about God's will and two years over a stable sounds so lonely and I'm sorry. You remember exactly what that bank did to families like yours and you've built your own business back and those are real gifts. You could tell the magistrates about your father's shop plainly instead of shouting it in a hall."
+
+### Keeping every need in view:
+
+The passage shows how a public shaming can hold the needs of many people at once. Bulstrode needed to confess and to make restitution and to leave the meeting without collapsing and Lydgate needed his innocence known and his practice and his household's furniture and his wife's trust and the daughter and baby Bulstrode cheated long ago needed their inheritance and Raffles needed a doctor's orders followed and the town needed its hospital and charities run by trustworthy hands and the men who hissed needed a way to name their old wounds without turning into a mob. When the town answered a secret with a hissing room every one of these needs except one was lost which means loneliness entered through a crowd that could see a sinner and could not see the innocent man beside him. A pro-human town would keep every need on the table by investigating harm calmly and by protecting the helper who offers a fallen man his arm.
+
+### The flourishing game in the Town Hall:
+
+A banker is publicly accused and a young doctor gives him his arm which means the passage can be played as a flourishing game where the goal is that Bulstrode and Lydgate and the people they affect keep food and a safe home and deep conversation. The opponents are the old secret and the room's appetite for scorn and the rumor that ties the doctor to the banker.
+
+**The opening score:** Food and shelter score strong for Bulstrode and shaky for Lydgate who was nearly evicted weeks ago. Deep conversation between Bulstrode and anyone in the room scores zero because he has lived behind a mask.
+
+**The book's first turn:** The opponent's tool is Hawley's public demand. Bulstrode answers with a bitter counterattack that makes the room hiss.
+
+**The book's second turn:** The opponent's tool is Bulstrode's failing body. Lydgate answers by rising and giving him his arm.
+
+**The book's third turn:** The opponent's tool is the town's belief in the bribe. Lydgate has no answer in that room which means his food and shelter begin to fall as his patients turn away.
+
+**An invented turn:** In this invented turn Lydgate writes a plain letter to the newspaper explaining the loan and his treatment of Raffles. The invented answer is that a few patients return because the doctor told the truth in public.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Bulstrode's silence about the brandy. The invented answer is that Bulstrode tells his wife everything that night and writes a full confession to the magistrates and clears Lydgate's name.
+
+**A third invented turn:** In this invented turn the opponent tries the old cheated inheritance. The invented answer is that Bulstrode offers Will Ladislaw the money his mother should have had and Will refuses it but asks that it go to the hospital for the poor.
+
+**The closing score:** In the book Dorothea Brooke believes in Lydgate and pays his debt to Bulstrode and Bulstrode leaves town with his faithful wife and Lydgate leaves too. The open need in the closing score belongs to every person who has helped someone fall and been treated as if he pushed.
+
+### Through Lydgate's side:
+
+Tertius Lydgate was a brilliant young doctor who moved to Middlemarch to reform medicine and was trapped by debts after his marriage and accepted a thousand pounds from Bulstrode at the moment debt collectors were inventorying his furniture. The novel shows him treating Raffles carefully and suspecting nothing until the meeting when he understands that his patient's death and his loan look to the whole town like a bribe. The library honors his choice to give Bulstrode his arm because a man who helps the person ruining him walk out of a room is choosing compassion at the cost of his own name. The library names plainly that his debt and the town's rumor threatened his household's home and food and that his innocence did not save his practice. The novel shows that Dorothea was the one person who asked him what happened and believed him which shows how much one listener can mean to a person under public shame.
+
+### A courthouse step with Jean Valjean:
+
+*An invented crossover where Jean Valjean from Les Misérables sits beside Bulstrode on the steps of the Town Hall after Lydgate leaves him there*
+
+Jean Valjean is a former convict from another novel in this library who rose to be a respected mayor under a false name and who stood up in a crowded courtroom and named himself so that an innocent old man would not be sent to chains in his place.
+
+**Valjean:** "They hissed at you."
+
+**Bulstrode:** "They have hated me for years. They were glad."
+
+*Bulstrode's inner evil genius: Don't speak to this stranger. He looks like a vagabond. What if he spreads it further?*
+
+*Bulstrode answers in his head: Everything is already spread. And he sat down beside me when no one else would.*
+
+**Valjean:** "I was a mayor too. Respected. Rich. I hid my name for years. One day a stranger was about to be chained for life because the court thought he was me. I stood up and told them who I was."
+
+**Bulstrode:** "Why?"
+
+**Valjean:** "Because his chains would have been mine. And because the secret had been eating me every night."
+
+*Valjean's inner evil genius: Don't tell him it was easy. It wasn't. Don't tell him it saved you. It sent you back to the galleys.*
+
+*Valjean answers in his head: Tell him what it cost and what it gave.*
+
+**Valjean:** "It cost me my freedom. It gave me back my soul."
+
+*Bulstrode's inner evil genius: You're not a convict. You did nothing that bad. A drunkard died. An inheritance went astray.*
+
+*Bulstrode answers out loud:* "A man died in my house. I didn't stop the housekeeper giving him brandy."
+
+**Valjean:** "Then tell it to the magistrates yourself. And tell the young doctor you're sorry for what his name is paying. You can't take back the hissing. You can take back the lie."
+
+### The same room on a phone screen:
+
+The room has a modern twin in a town council member who is exposed online when an old fraud surfaces in a local news story and whose name trends in the town's social media group within an hour with hundreds of furious comments and a photo of him leaving city hall shaking. A young staffer who once got a loan from him is tagged in the comments as his accomplice. The library names the screen version plainly because a phone can turn a town meeting into an endless hissing room that follows a person and his helpers home. The nearest better behavior is for commenters to ask for an investigation and leave the staffer's name out until there is evidence and for the council member to publish a plain account himself instead of attacking his critics. A person unsure how to speak about someone accused without joining a pile-on can rehearse with a chatbot several ways to ask for facts.
+
+*An invented text exchange that night*
+
+**The staffer texts a friend:** I helped him walk to his car because he was shaking. now 40 people are saying I'm in on it. I didn't know anything about the old stuff.
+
+*The staffer's inner evil genius: Delete your account. Hide. What if your boss fires you?*
+
+*The staffer answers in his head: I didn't do anything. I'll tell the truth to the people who matter.* He presses send.
+
+**The friend replies:** I believe you. write down exactly what happened with the loan and send it to your boss tomorrow before anyone else does. and don't read the comments tonight.
+
+*The friend's inner evil genius before sending: Tell him he shouldn't have helped the guy.*
+
+*The friend answers in her head: Helping a shaking man to his car is the best thing anyone in that building did today.*
+
+### The carriage ride home:
+
+*An invented conversation in Bulstrode's carriage after Lydgate helps him into it*
+
+**Bulstrode:** Gasping. "Thank you Mr. Lydgate."
+
+*Lydgate's inner evil genius: Say nothing. Or tell him what he's done to you. Make him feel it.*
+
+*Lydgate answers in his head: I'll ask him one question. I need to hear it from him.*
+
+**Lydgate:** "Did you let Mrs. Abel give him brandy?"
+
+*Bulstrode's inner evil genius: Deny it. He can't prove anything. If you confess he'll go to the magistrates.*
+
+*Bulstrode answers in his head: He gave me his arm when no one else would. He deserves one true answer.*
+
+**Bulstrode:** He is silent a long time. "I gave her the key to the wine cellar. I told myself I had forgotten your orders."
+
+**Lydgate:** He looks out of the window. "And the thousand pounds?"
+
+**Bulstrode:** "I lent it the day after I let her have the key. I don't know anymore whether I meant it as kindness or as a hand over your mouth."
+
+*Lydgate's inner evil genius: Strike him. Open the carriage door and leave him in the road.*
+
+*Lydgate answers in his head: My hands are for healing. I'll go to the magistrates tomorrow with the truth and let them do their work.*
+
+**Lydgate:** "Then you'll tell the magistrates that I followed my orders and knew nothing. In writing."
+
+**Bulstrode:** "I will. Tonight."
+
+### The emotional family in Lydgate's chest:
+
+*An invented scene among Lydgate's feelings as he walks Bulstrode out of the room*
+
+Rage marches beside Lydgate with fists clenched saying this man bribed him and killed his patient and ruined him. Shame hangs its head knowing the whole room now believes he took a bribe. Fear counts the patients who will stop calling and the bailiffs who will return for the furniture and his wife's face when she hears. Pity walks on Bulstrode's other side seeing a trembling old man with a gray face who cannot stand. Pride tells Lydgate to drop the arm and walk out alone. Love for his calling as a healer holds the arm steady and says the plan is to get this sick man to his carriage without falling and to ask him one true question and to write the truth to the magistrates and to find someone in this town who will listen to his side. Rage says Bulstrode deserves to fall. Love says a fall in the corridor would break a hip and that a doctor does not decide which bodies deserve to break. Pride goes quiet and Fear keeps counting.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees every eye on Bulstrode might predict that he will collapse or deny everything. A reader who knows Lydgate's resentment might predict that he will leave Bulstrode to fall.
+
+**An alternative route:** In a gentler invented branch the young Bulstrode carries the agent's letter to the widow and her daughter and grandson are found and no secret is left to be sold.
+
+**What really happens:** Every eye turns on Bulstrode and Lydgate's hatred is checked by the healer's instinct when he sees Bulstrode's shrunken face and Bulstrode feels himself a dishonored man exposed to triumphant scorn and bitten by his own discovered lie and feels terror that fails to kill and then his self-preserving will rises and he dares not deny it and sits bracing himself while every man stares and protests against virulent hatred and asks who shall be his accuser and attacks the morals of the room and the room murmurs and hisses and Hawley repudiates his canting Christianity and names the cheated inheritance and demands that he leave his posts and the chair asks him to quit the room and Bulstrode rises and totters and Lydgate who cannot see a man sink for want of help rises and gives him his arm and leads him out feeling it as bitter as signing his name to the bribe the town believes he took.
+
+**Comparing the energies:** The gentle branch is quiet and early and clean because a young man who delivered one letter would have spared a family and a town decades of harm. The real route is stifling and hissing and then suddenly quiet because the one person in the room with every reason to let Bulstrode fall was the one who stood up and held him.
+
+### A hat on the Town Hall floor:
+
+Long after that meeting the Town Hall of Middlemarch fills with other men and other votes. I picture a black hat lying on the floor beside a chair where a shaking man reached down to pick it up and the arm that was offered to him a moment later by the one man who had reason to refuse.
+
+Source: Middlemarch by George Eliot (1871–1872) chapter 71 from Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145 with a local copy in [the source texts folder](../source-texts/middlemarch.txt).
 
 
 ---
@@ -108540,6 +110147,552 @@ Source: The Mayor of Casterbridge by Thomas Hardy (1886) chapter 29 from Project
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-tis-as-true-as-the-light.md
+
+# 'Tis as true as the light
+
+**Emotional energy:** Dusty and comic and then suddenly stark because a proud former mayor sitting as a magistrate in the big chair listens with impatience to a constable's fussy testimony against a ragged old woman arrested for a nuisance by the church and when he asks if she has anything to say she twinkles and tells the whole court that twenty years ago at a country fair she watched him sell his wife and baby to a sailor for five guineas and the room turns to stare and his face goes gray as ashes and he says it is as true as the light and leaves the bench.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to public shame which means the moment a person is humiliated in front of others and the people who pile on or stand beside him or walk away. Following the library's rule on inner voices every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Henchard's choice to tell the truth and refuse revenge and names plainly the sale of a woman and a baby as human beings treated like property and the arrest of a poor old woman for a bodily need.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Thomas Hardy's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with the-mayor-of-casterbridge.
+
+1. [The passage](#the-passage)
+2. [There was one case only](#there-was-one-case-only)
+3. [An old woman of mottled countenance](#an-old-woman-of-mottled-countenance)
+4. [As if she had reminded him indistinctly of somebody](#as-if-she-had-reminded-him-indistinctly-of-somebody)
+5. [Disorderly female and nuisance](#disorderly-female-and-nuisance)
+6. [By the church sir of all the horrible places in the world](#by-the-church-sir-of-all-the-horrible-places-in-the-world)
+7. [Still careful not to outrun the clerk’s penmanship](#still-careful-not-to-outrun-the-clerks-penmanship)
+8. [Is not sound testimony](#is-not-sound-testimony)
+9. [She was wambling about quite dangerous to the thoroughfare](#she-was-wambling-about-quite-dangerous-to-the-thoroughfare)
+10. [Put away that dee lantern](#put-away-that-dee-lantern)
+11. [I was not capable enough to hear what I said](#i-was-not-capable-enough-to-hear-what-i-said)
+12. [The old woman had appeared in court so many more times than the magistrates themselves](#the-old-woman-had-appeared-in-court-so-many-more-times-than-the-magistrates-themselves)
+13. [Say the words out like a man](#say-the-words-out-like-a-man)
+14. [With a twinkle in her eye](#with-a-twinkle-in-her-eye)
+15. [Twenty years ago or thereabout I was selling of furmity in a tent at Weydon Fair](#twenty-years-ago-or-thereabout-i-was-selling-of-furmity-in-a-tent-at-weydon-fair)
+16. [Henchard stared and quite forgot what was evidence and what was not](#henchard-stared-and-quite-forgot-what-was-evidence-and-what-was-not)
+17. [A man and a woman with a little child came into my tent](#a-man-and-a-woman-with-a-little-child-came-into-my-tent)
+18. [I used to season my furmity with rum for them who asked for’t](#i-used-to-season-my-furmity-with-rum-for-them-who-asked-fort)
+19. [Offered to sell her to the highest bidder](#offered-to-sell-her-to-the-highest-bidder)
+20. [A sailor came in and bid five guineas](#a-sailor-came-in-and-bid-five-guineas)
+21. [The man who sold his wife in that fashion is the man sitting there in the great big chair](#the-man-who-sold-his-wife-in-that-fashion-is-the-man-sitting-there-in-the-great-big-chair)
+22. [Everybody looked at Henchard](#everybody-looked-at-henchard)
+23. [As if it had been powdered over with ashes](#as-if-it-had-been-powdered-over-with-ashes)
+24. [He’s no better than I and has no right to sit there in judgment upon me](#hes-no-better-than-i-and-has-no-right-to-sit-there-in-judgment-upon-me)
+25. [’Tis a concocted story](#tis-a-concocted-story)
+26. [’Tis as true as the light](#tis-as-true-as-the-light-1)
+27. [It does prove that I’m no better than she](#it-does-prove-that-im-no-better-than-she)
+28. [To keep out of any temptation to treat her hard for her revenge I’ll leave her to you](#to-keep-out-of-any-temptation-to-treat-her-hard-for-her-revenge-ill-leave-her-to-you)
+29. [The sensation in the court was indescribably great](#the-sensation-in-the-court-was-indescribably-great)
+30. [She knew a queer thing or two about their great local man](#she-knew-a-queer-thing-or-two-about-their-great-local-man)
+31. [From the exposed secret to the body](#from-the-exposed-secret-to-the-body)
+32. [The same courtroom with every inner evil genius speaking](#the-same-courtroom-with-every-inner-evil-genius-speaking)
+33. [A rehearsal in the furmity tent](#a-rehearsal-in-the-furmity-tent)
+34. [The lane where she lodged](#the-lane-where-she-lodged)
+35. [Keeping every need in view](#keeping-every-need-in-view)
+36. [The flourishing game in the petty sessions](#the-flourishing-game-in-the-petty-sessions)
+37. [Through the furmity woman's side](#through-the-furmity-womans-side)
+38. [A heath road with Godfrey Cass](#a-heath-road-with-godfrey-cass)
+39. [The same courtroom on a phone screen](#the-same-courtroom-on-a-phone-screen)
+40. [Henchard and Elizabeth-Jane that evening](#henchard-and-elizabeth-jane-that-evening)
+41. [The emotional family on the bench](#the-emotional-family-on-the-bench)
+42. [Prediction and alternative route](#prediction-and-alternative-route)
+43. [An empty big chair](#an-empty-big-chair)
+
+---
+
+## The passage:
+
+**Thomas Hardy · *The Mayor of Casterbridge* · Chapter XXVIII · The petty sessions court in the Town Hall of Casterbridge**
+
+Twenty years ago Michael Henchard was a young hay-trusser walking the roads with his wife Susan and their baby daughter and at Weydon Fair he drank furmity laced with rum in a tent until he quarreled with his wife and offered to sell her and a sailor paid five guineas and led her and the baby away. The next morning Henchard swore an oath to drink nothing for twenty-one years and he worked his way up to be a rich corn merchant and the mayor of Casterbridge. Susan returned with her grown daughter years later and Henchard remarried her quietly and kept the sale secret and Susan has since died. Now his fortunes are slipping and his term as mayor is over but he sits as a magistrate for the year and this morning he takes the big chair because the current mayor is absent.
+
+[Read lines 7828–7958 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-mayor-of-casterbridge.txt#L7828-L7958) · [Project Gutenberg 143](https://www.gutenberg.org/ebooks/143)
+
+> There was one case only, and the offender stood before him. She was an
+> old woman of mottled countenance, attired in a shawl of that nameless
+> tertiary hue which comes, but cannot be made—a hue neither tawny,
+> russet, hazel, nor ash; a sticky black bonnet that seemed to have been
+> worn in the country of the Psalmist where the clouds drop fatness; and
+> an apron that had been white in time so comparatively recent as still
+> to contrast visibly with the rest of her clothes. The steeped aspect of
+> the woman as a whole showed her to be no native of the country-side or
+> even of a country-town.
+>
+> She looked cursorily at Henchard and the second magistrate, and
+> Henchard looked at her, with a momentary pause, as if she had reminded
+> him indistinctly of somebody or something which passed from his mind as
+> quickly as it had come. “Well, and what has she been doing?” he said,
+> looking down at the charge sheet.
+>
+> “She is charged, sir, with the offence of disorderly female and
+> nuisance,” whispered Stubberd.
+>
+> “Where did she do that?” said the other magistrate.
+>
+> “By the church, sir, of all the horrible places in the world!—I caught
+> her in the act, your worship.”
+>
+> “Stand back then,” said Henchard, “and let’s hear what you’ve got to
+> say.”
+>
+> Stubberd was sworn in, the magistrate’s clerk dipped his pen, Henchard
+> being no note-taker himself, and the constable began—
+>
+> “Hearing a’ illegal noise I went down the street at twenty-five minutes
+> past eleven P.M. on the night of the fifth instinct, Hannah Dominy.
+> When I had—
+>
+> “Don’t go so fast, Stubberd,” said the clerk.
+>
+> The constable waited, with his eyes on the clerk’s pen, till the latter
+> stopped scratching and said, “yes.” Stubberd continued: “When I had
+> proceeded to the spot I saw defendant at another spot, namely, the
+> gutter.” He paused, watching the point of the clerk’s pen again.
+>
+> “Gutter, yes, Stubberd.”
+>
+> “Spot measuring twelve feet nine inches or thereabouts from where I—”
+> Still careful not to outrun the clerk’s penmanship Stubberd pulled up
+> again; for having got his evidence by heart it was immaterial to him
+> whereabouts he broke off.
+>
+> “I object to that,” spoke up the old woman, “‘spot measuring twelve
+> feet nine or thereabouts from where I,’ is not sound testimony!”
+>
+> The magistrates consulted, and the second one said that the bench was
+> of opinion that twelve feet nine inches from a man on his oath was
+> admissible.
+>
+> Stubberd, with a suppressed gaze of victorious rectitude at the old
+> woman, continued: “Was standing myself. She was wambling about quite
+> dangerous to the thoroughfare and when I approached to draw near she
+> committed the nuisance, and insulted me.”
+>
+> “‘Insulted me.’ ...Yes, what did she say?”
+>
+> “She said, ‘Put away that dee lantern,’ she says.”
+>
+> “Yes.”
+>
+> “Says she, ‘Dost hear, old turmit-head? Put away that dee lantern. I
+> have floored fellows a dee sight finer-looking than a dee fool like
+> thee, you son of a bee, dee me if I haint,’ she says.
+>
+> “I object to that conversation!” interposed the old woman. “I was not
+> capable enough to hear what I said, and what is said out of my hearing
+> is not evidence.”
+>
+> There was another stoppage for consultation, a book was referred to,
+> and finally Stubberd was allowed to go on again. The truth was that the
+> old woman had appeared in court so many more times than the magistrates
+> themselves, that they were obliged to keep a sharp look-out upon their
+> procedure. However, when Stubberd had rambled on a little further
+> Henchard broke out impatiently, “Come—we don’t want to hear any more of
+> them cust dees and bees! Say the words out like a man, and don’t be so
+> modest, Stubberd; or else leave it alone!” Turning to the woman, “Now
+> then, have you any questions to ask him, or anything to say?”
+>
+> “Yes,” she replied with a twinkle in her eye; and the clerk dipped his
+> pen.
+>
+> “Twenty years ago or thereabout I was selling of furmity in a tent at
+> Weydon Fair——”
+>
+> “‘Twenty years ago’—well, that’s beginning at the beginning; suppose
+> you go back to the Creation!” said the clerk, not without satire.
+>
+> But Henchard stared, and quite forgot what was evidence and what was
+> not.
+>
+> “A man and a woman with a little child came into my tent,” the woman
+> continued. “They sat down and had a basin apiece. Ah, Lord’s my life! I
+> was of a more respectable station in the world then than I am now,
+> being a land smuggler in a large way of business; and I used to season
+> my furmity with rum for them who asked for’t. I did it for the man; and
+> then he had more and more; till at last he quarrelled with his wife,
+> and offered to sell her to the highest bidder. A sailor came in and bid
+> five guineas, and paid the money, and led her away. And the man who
+> sold his wife in that fashion is the man sitting there in the great big
+> chair.” The speaker concluded by nodding her head at Henchard and
+> folding her arms.
+>
+> Everybody looked at Henchard. His face seemed strange, and in tint as
+> if it had been powdered over with ashes. “We don’t want to hear your
+> life and adventures,” said the second magistrate sharply, filling the
+> pause which followed. “You’ve been asked if you’ve anything to say
+> bearing on the case.”
+>
+> “That bears on the case. It proves that he’s no better than I, and has
+> no right to sit there in judgment upon me.”
+>
+> “’Tis a concocted story,” said the clerk. “So hold your tongue!”
+>
+> “No—’tis true.” The words came from Henchard. “’Tis as true as the
+> light,” he said slowly. “And upon my soul it does prove that I’m no
+> better than she! And to keep out of any temptation to treat her hard
+> for her revenge, I’ll leave her to you.”
+>
+> The sensation in the court was indescribably great. Henchard left the
+> chair, and came out, passing through a group of people on the steps and
+> outside that was much larger than usual; for it seemed that the old
+> furmity dealer had mysteriously hinted to the denizens of the lane in
+> which she had been lodging since her arrival, that she knew a queer
+> thing or two about their great local man Mr. Henchard, if she chose to
+
+### There was one case only:
+
+There is a single case and the offender stands before him. The words show a small morning in court because a single minor offense is on the list. The library names plainly that a small case in the eyes of the court can be the whole day of a poor person's life. The library also names that the smallness makes the revelation ahead more startling. There was one case only is an ordinary morning about to break open.
+
+### An old woman of mottled countenance:
+
+The offender is an old woman with a blotched face in a shawl of no nameable color and a sticky black bonnet and an apron that was white not long ago and her soaked look shows she is not from the country. The words show the woman's poverty because her clothes are worn and stained. The library honors the description as a picture of a person whose life has worn her down. The library also names that the narrator's comic tone about her clothes shows a real woman who has slept rough. An old woman of mottled countenance is a life written in a ruined shawl.
+
+### As if she had reminded him indistinctly of somebody:
+
+She glances at Henchard and he looks at her with a moment's pause as if she reminded him vaguely of someone and the thought passes. The words show Henchard almost recognizing her because twenty years have changed them both. The library names the moment plainly because a man who half recognizes the witness to his worst act and lets the thought go is holding a secret so deep that he no longer looks for it. The library also names that the pause is the last moment of his safety. As if she had reminded him indistinctly of somebody is a buried memory brushing past.
+
+### Disorderly female and nuisance:
+
+The constable Stubberd whispers that she is charged with being a disorderly female and a nuisance. The words name the charge in official language because the court uses polite words for what she did. The library names the mechanism plainly because an old poor woman arrested by a constable for relieving herself in the street is being caged for a bodily need that the town gave her nowhere to meet. The library also names that disorderly female is a label that punishes poverty as if it were a crime. Disorderly female and nuisance is a body's need written up as an offense.
+
+### By the church sir of all the horrible places in the world:
+
+Stubberd says he caught her in the act by the church of all the horrible places in the world. The words show the constable's outrage because the location offends him. The library names plainly that the constable's horror at the place shows more concern for the church wall than for the old woman who had no toilet. The library also names that a person sleeping rough has no private place for her body. By the church of all the horrible places is a constable shocked by where a poor woman's body had to go.
+
+### Still careful not to outrun the clerk’s penmanship:
+
+Stubberd gives his memorized evidence slowly pausing whenever the clerk's pen stops so he will not outrun the writing. The words show the comedy of official procedure because the constable recites by heart. The library honors the comedy because the narrator uses it to show how ridiculous the court's ritual looks beside a poor woman's life. The library also names that procedure moving at the pace of a pen is how power records a person's small mistakes in detail. Still careful not to outrun the clerk's penmanship is the law moving at the speed of ink.
+
+### Is not sound testimony:
+
+The old woman objects that the constable's measurement of twelve feet nine inches is not sound testimony and the magistrates confer and allow it. The words show the old woman knowing the court's rules because she objects like a lawyer. The library honors her skill because a poor woman who has learned to defend herself in court has had to fight the system often. The library also names that the magistrates side with the constable which shows who the court believes. Is not sound testimony is a ragged woman arguing law with the men who judge her.
+
+### She was wambling about quite dangerous to the thoroughfare:
+
+Stubberd says she was wandering about dangerously in the road and when he approached she committed the nuisance and insulted him. The words show the constable describing her as a danger because she staggered. The library names plainly that an old woman staggering in the street at night may be drunk or ill or worn out from walking and that each of those calls for care rather than a cell. The library also names that dangerous to the thoroughfare treats her as a hazard to traffic rather than a person in trouble. Wambling about quite dangerous is a poor woman's night described as a threat.
+
+### Put away that dee lantern:
+
+The constable reports that she told him to put away that dee lantern and called him a turnip head and said she had knocked down finer fellows than him. The words show the old woman's defiance because she mocked the constable's light in her face. The library honors her anger as a person's reaction to being blinded and seized at night. The library also names that her threat to knock him down was words and that the constable's arrest was hands. Put away that dee lantern is an old woman shouting at the light in her eyes.
+
+### I was not capable enough to hear what I said:
+
+The woman objects that she was not capable enough to hear what she said and that what is said out of her hearing is not evidence. The words show the old woman's wit because she turns her drunkenness into a legal argument. The library honors the wit because a person who makes the court laugh at its own rules is keeping her dignity with her mind. The library also names that the joke admits she was too drunk or tired to know herself. I was not capable enough to hear what I said is defiance wearing a lawyer's wig.
+
+### The old woman had appeared in court so many more times than the magistrates themselves:
+
+The narrator says the old woman had appeared in court so many more times than the magistrates that they had to watch their procedure carefully. The words show how often she has been arrested because she knows the court better than the judges. The library names plainly that a woman arrested again and again has been caught in a cycle where poverty leads to arrest and arrest leads to more poverty. The library also names that her expertise shows a life spent being processed by men with power. The old woman had appeared in court so many more times is a lifetime of arrests turned into a skill.
+
+### Say the words out like a man:
+
+Henchard grows impatient and tells Stubberd to stop with all his cursed dees and bees and to say the words out like a man or leave it alone and then turns to the woman and asks if she has any questions or anything to say. The words show Henchard's rough directness because he cuts through the fussing. The library honors his impatience with empty procedure because a magistrate who wants the plain truth is closer to fairness than one who wants ritual. The library also names that like a man ranks plain speech by gender which the library does not. Say the words out like a man is a blunt judge demanding plainness he is about to receive.
+
+### With a twinkle in her eye:
+
+The woman says yes she has something to say with a twinkle in her eye and the clerk dips his pen. The words show the woman preparing her revelation because she has been waiting for this moment. The library names the twinkle plainly as the look of a person who knows she holds power over the powerful for once. The library also names that she has hinted to her neighbors in the lane that she knows something about the great man which is why a crowd has gathered. With a twinkle in her eye is a poor woman about to turn the court around.
+
+### Twenty years ago or thereabout I was selling of furmity in a tent at Weydon Fair:
+
+The woman says that twenty years ago or so she was selling furmity in a tent at Weydon Fair. The words begin the story because she reaches back two decades. The library honors her memory because a woman who remembers one sale in one tent twenty years ago saw something terrible enough to keep. The library also names that the clerk mocks her for starting so far back which shows how the powerful dismiss old memories from poor people. Twenty years ago I was selling of furmity in a tent is a witness opening the past.
+
+### Henchard stared and quite forgot what was evidence and what was not:
+
+The clerk jokes that she might as well go back to the Creation but Henchard stares and forgets what is evidence and what is not. The words show Henchard recognizing her because the words Weydon Fair strike him. The library honors the stare because a man whose whole body stops at the name of a place is feeling his secret rise. The library also names that forgetting the rules of evidence means the magistrate has turned back into a man. Henchard stared and quite forgot what was evidence is a judge losing his robes in a single breath.
+
+### A man and a woman with a little child came into my tent:
+
+The woman says a man and a woman with a little girl walked into her tent and sat and had a basin each. The words show the family as it was because they shared a simple meal. The library honors the picture because a young family sitting down to eat together is the ordinary scene that was about to be destroyed. The library also names that the little girl is Henchard's own baby daughter who later died. A man and a woman with a little child is a family's last meal together.
+
+### I used to season my furmity with rum for them who asked for’t:
+
+The woman says she was more respectable then being a smuggler in a large way and seasoned her furmity with rum for those who asked and did it for the man and he had more and more. The words show her part in the harm because she sold him the drink. The library names plainly that a woman who sold rum hidden in porridge to a man who kept asking helped fuel his drunkenness. The library also names that she admits it plainly which is its own courage. I used to season my furmity with rum is a witness confessing her own share.
+
+### Offered to sell her to the highest bidder:
+
+The woman says the man quarreled with his wife and offered to sell her to the highest bidder. The words name the act plainly because a husband offered his wife for sale. The library names the act plainly as treating a woman as property because a man who auctions his wife in a tent is denying that she is a person with her own will. The library also names that the drink does not erase the choice because he made the offer more than once that night. Offered to sell her to the highest bidder is a woman priced like livestock.
+
+### A sailor came in and bid five guineas:
+
+The woman says a sailor walked in and bid five guineas and paid the money and led her away. The words show the sale completed because money changed hands and the wife left. The library names plainly that a woman and her baby were led away by a stranger because her husband sold them which means she lost her home and her husband in one night. The library also names that the sailor later cared for them well and that this does not undo the sale. A sailor came in and bid five guineas is the price of a wife and daughter.
+
+### The man who sold his wife in that fashion is the man sitting there in the great big chair:
+
+The woman nods at Henchard and folds her arms and says the man who sold his wife in that fashion is the man sitting in the great big chair. The words name the judge as the offender because she points at the bench. The library honors the revelation as the turning of power because a poor woman arrested for a small offense exposes the great wrong of the man judging her. The library also names that her folded arms show a woman who knows she has won this round. The man sitting there in the great big chair is the judge put on trial by the accused.
+
+### Everybody looked at Henchard:
+
+Everybody looks at Henchard. The words show public shame arriving because every eye turns. The library names the moment plainly because a man who sits in the place of judgment and suddenly feels every eye on him as the accused is experiencing exposure in its purest form. The library also names that the room includes the crowd from the lane who gathered to see this. Everybody looked at Henchard is a whole court turning on its chair.
+
+### As if it had been powdered over with ashes:
+
+His face looks strange and its color seems powdered over with ashes. The words show the shame in his skin because he turns gray. The library honors the image because ashes are the color of fire gone out which fits a man whose pride has just burned down. The library also names that ashes in old stories are worn by people in mourning and repentance. As if it had been powdered over with ashes is a proud face going gray.
+
+### He’s no better than I and has no right to sit there in judgment upon me:
+
+The second magistrate says they do not want her life story but just what bears on the case and she says it bears on the case because it proves he is no better than she and has no right to judge her. The words show the woman's argument because she claims equality with the judge. The library honors the argument because a person who says that a man who did worse has no right to punish her is naming the hypocrisy of power. The library also names that her claim is about the judge's standing and does not excuse her own drinking or smuggling. No better than I is a poor woman leveling the bench.
+
+### ’Tis a concocted story:
+
+The clerk says it is a made-up story and tells her to hold her tongue. The words show the clerk protecting the magistrate because he dismisses her. The library names the dismissal plainly because officials who call a poor woman's testimony a lie without hearing more are protecting the powerful man in the chair. The library also names that the clerk's hold your tongue is the court's usual answer to people like her. 'Tis a concocted story is an official covering for a judge.
+
+### ’Tis as true as the light:
+
+Henchard says no it is true as true as the light. The words are the title of this page because they hold Henchard's choice to confirm his shame. The library honors the choice because a man who could have let the clerk's denial stand and chose instead to say it is true in front of the whole town is telling the truth at the cost of his name. The library also names that as true as the light means beyond any shadow of doubt. 'Tis as true as the light is a proud man standing in his own disgrace.
+
+### It does prove that I’m no better than she:
+
+Henchard says slowly that upon his soul it does prove he is no better than she. The words show Henchard accepting her argument because he agrees that he has no right to judge her. The library honors the agreement because a man who admits that his wrong was worse than the offense of the poor woman before him is humbling himself in public. The library also names that he does not try to explain the drink or his youth. It does prove that I'm no better than she is a judge stepping down to stand beside the accused.
+
+### To keep out of any temptation to treat her hard for her revenge I’ll leave her to you:
+
+Henchard says that to keep himself out of any temptation to treat her harshly in revenge he will leave her to the other magistrate. The words show Henchard refusing to judge her because he does not trust himself. The library honors the refusal as the most pro-human act in the scene because a man who removes himself from power over someone who has just humiliated him is protecting her from his own anger. The library also names that many men in that chair would have punished her severely. I'll leave her to you is a proud man refusing to use his power for revenge.
+
+### The sensation in the court was indescribably great:
+
+The sensation in the court is indescribably great and Henchard leaves the chair and walks out through a group on the steps much larger than usual. The words show the court overwhelmed because the town's great man has confessed. The library names plainly that a man who walks out through a crowd that has gathered to see his shame is walking a gauntlet of eyes. The library also names that the crowd is larger than usual because the woman spread hints in her lane. The sensation in the court was indescribably great is a whole town gasping at once.
+
+### She knew a queer thing or two about their great local man:
+
+The old furmity woman had hinted to her neighbors in the lane where she lodged that she knew a strange thing or two about their great local man and this is why they gathered. The words show the shame planned and spread in advance because she told people to attend. The library names plainly that a woman who invited a crowd to watch a man's exposure wanted an audience for his fall. The library also names that her neighbors in Mixen Lane were the poorest people in town and that seeing the great man humbled gave them a rare taste of power. A queer thing or two about their great local man is gossip turned into a public event.
+
+### From the exposed secret to the body:
+
+The full chain from the exposed secret to the body runs like this: a young laborer drank rum hidden in porridge sold by a woman who profited from it and in his drunkenness sold his wife and baby to a stranger which means a mother and baby lost their home and husband in one night and walked away with a man they did not know and the baby later died and twenty years later a poor old woman who slept rough was arrested by a constable for relieving herself by a church because no one in town gave her a place to go and she exposed the man who judged her. The novel shows where the chain leads because the story spreads through Casterbridge and Henchard's business collapses and he goes bankrupt and loses his house and returns to drink when his oath expires and dies alone in a hut on the heath having asked that no one mourn him. The library gives no benefit of the doubt to the man who sold his wife because he chose the sale and the library names plainly that the court that arrested the old woman answered her poverty with a charge. The pro-human answer is a fair where no one sells rum in a family's porridge and a husband who quarrels with his wife walks away to cool down and a town where an old woman with nowhere to go has a bed and a toilet instead of a charge sheet.
+
+### The same courtroom with every inner evil genius speaking:
+
+*An invented replay of the court session with each person's little inner evil genius whispering and each person answering it*
+
+Henchard sits in the big chair glancing out the window toward Lucetta's house.
+
+*Henchard's inner evil genius: Get this over with. A drunken old hag pissing by the church. Fine her and be done. What if Lucetta is watching from her window?*
+
+*Henchard answers in his head: Hear the case. She has the right to speak.*
+
+The old woman looks at Henchard.
+
+*The furmity woman's inner evil genius: It's him. The hay-trusser from Weydon. He sold his wife in your tent. Tell them. Shame him the way they've shamed you in this court twenty times. What if they jail you longer for it?*
+
+*The furmity woman answers in her head: They'll jail me whatever I say. At least this time somebody else will feel what it's like to be stared at.*
+
+**Stubberd:** "She committed the nuisance and insulted me."
+
+**Henchard:** "Say the words out like a man or leave it alone. Now then. Have you anything to say?"
+
+**The furmity woman:** With a twinkle. "Twenty years ago I was selling furmity in a tent at Weydon Fair."
+
+*Henchard's inner evil genius: Stop her. Tell the clerk she's out of order. You're the magistrate. Shut her mouth.*
+
+*Henchard answers in his head: It's her. The woman with the rum. My God.* He says nothing and stares.
+
+**The furmity woman:** "The man who sold his wife in that fashion is the man sitting there in the great big chair."
+
+*The clerk's inner evil genius: Protect him. Call it a lie. He's a magistrate.*
+
+*The clerk answers in his head: A drunken old woman against the former mayor. Nobody will believe her.*
+
+**The clerk:** "'Tis a concocted story. Hold your tongue."
+
+*Henchard's inner evil genius: Let it stand. The clerk has saved you. Nod. Move on. Fine her a shilling.*
+
+*Henchard answers in his head: If I let the clerk call her a liar I'll have lied twice in my life about the same thing. I'm done lying about Susan.*
+
+**Henchard:** "No. 'Tis true. 'Tis as true as the light. And upon my soul it does prove that I'm no better than she."
+
+*Henchard's inner evil genius: Then punish her. Make her pay for this. Thirty days.*
+
+*Henchard answers in his head: That's exactly what I'd want to do. That's why I won't.*
+
+**Henchard:** "And to keep out of any temptation to treat her hard for her revenge I'll leave her to you."
+
+### A rehearsal in the furmity tent:
+
+*An invented rehearsal of the night twenty years earlier when the young Henchard first offered to sell his wife*
+
+Henchard sits with his third basin of rum-laced furmity and his wife Susan holds the baby beside him.
+
+*Henchard's inner evil genius: Say it again. You've said it twice. If anybody bids you'll be free. No wife no baby no chains. A man could rise without them.*
+
+*Henchard answers in his head: Susan's eyes. She's looking at me like I'm a stranger. That's my baby.*
+
+In this invented rehearsal Henchard pushes the basin away.
+
+**Henchard:** "Take this away. Woman. No more rum in my porridge."
+
+*The furmity woman's inner evil genius: He's paying good money. Give him another.*
+
+*The furmity woman answers in her head: That wife looks frightened. I'll keep the rum under the counter.*
+
+**Henchard:** He turns to Susan. "I'm sorry. I'm drunk and I'm talking like a fool. Let's walk out into the air."
+
+**Susan:** "Michael. You frightened me."
+
+**Henchard:** "I frightened myself."
+
+The rehearsal ends with a young family walking out of the tent into the evening with the baby asleep on her father's shoulder and with no sailor and no five guineas and with an old woman twenty years later in a Casterbridge court with no secret to tell and a magistrate who could simply ask her whether she has a bed tonight.
+
+### The lane where she lodged:
+
+*An invented conversation in Mixen Lane the night before the court session where the furmity woman tells her secret over a jug of beer*
+
+**The evil genius:** A lodger in the same house who hates Henchard for dismissing him from his yard. "You know something about Henchard? Then tell it in court tomorrow. I'll fetch half the lane to watch. Strip him bare. He fines poor folk every week and sends them to jail. Let him see how it feels. Do it for the whole lane."
+
+*The evil genius's inner evil genius: What if she's lying and you look a fool? What if Henchard takes it out on everyone in the lane?*
+
+*The evil genius answers in his head: He can't hurt the lane more than he has.*
+
+**The speaker:** An old woman of the lane who washes clothes for a living. "Strip him bare is a way of turning a court into a bear-baiting. Fetch half the lane to watch means making a crowd out of one woman's secret. And do it for the whole lane puts a whole street's anger on one old woman's tongue."
+
+*The speaker's inner evil genius: You live in Mixen Lane. You know what the magistrates do to people like you. Why defend one of them? What if the lane turns on you for spoiling the fun? You won't stop them with your hands. You can't stop a crowd. Words are all you have.*
+
+*The speaker answers in her head: Words are what I'll use. If the crowd goes anyway somebody will remember that one woman in the lane said it was wrong.*
+
+**The evil genius:** "You're a clever one Granny. You know the rich never pay."
+
+**The speaker:** "Thank you for calling me clever and a clever woman can see that if he sold his wife the people who need to know are his stepdaughter and whoever he means to marry and not a crowd at the Town Hall. Here's what I'd do. Tell the truth if the court asks you. Don't fetch a crowd. And ask the magistrates tomorrow where an old woman is meant to relieve herself when the inns turn her away because that's the real case."
+
+*The furmity woman's inner evil genius: Fetch the crowd. You've been stared at all your life. Let them stare at him.*
+
+*The furmity woman answers in her head: I'll tell the truth if they ask. I won't promise not to enjoy it.*
+
+**The evil genius:** After a long pause and quieter. "My mother was sold at a fair once. I was born a year after. I never knew which man was my father. Nobody ever asked her what she wanted."
+
+**The speaker:** "A mother sold at a fair and a son who never knew his father and a woman nobody asked sounds so lonely and I'm sorry. You notice when the rich get away with things and you're quick to stand up for this lane and those are real gifts. You could tell me about your mother tonight while I finish the ironing."
+
+### Keeping every need in view:
+
+The passage shows how one court session can hold the needs of people across twenty years. The old woman needed a bed and food and a toilet and a way out of the cycle of arrests and to be heard as a person and not a nuisance and Henchard needed to tell the truth and to stop living in fear of his secret and to be judged fairly himself and the long-dead Susan needed to have been treated as a person and not property and the baby needed a father who did not sell her and Elizabeth-Jane needed to hear the truth about her mother from the man who knew it and the people of the lane needed a court that saw their poverty and not their offenses. When Henchard answered his drunken quarrel with a sale and the town answered the old woman's poverty with a charge every one of these needs was harmed which means loneliness entered through a tent and a courtroom alike. A pro-human town would keep every need on the table by treating the old woman's case as a question of shelter and by letting a man confess an old wrong to the people it hurt before a crowd learns it.
+
+### The flourishing game in the petty sessions:
+
+A poor old woman on trial exposes the magistrate as the man who sold his wife which means the passage can be played as a flourishing game where the goal is that the furmity woman and Henchard and Elizabeth-Jane keep food and a safe home and deep conversation. The opponents are the old secret and the court's habit of punishing poverty and the crowd's appetite for a great man's fall.
+
+**The opening score:** Food and shelter score near zero for the old woman who sleeps rough and drinks and fair for Henchard whose business is failing. Deep conversation between Henchard and anyone about the sale scores zero because he has told no one.
+
+**The book's first turn:** The opponent's tool is the constable's charge. The woman answers with legal objections and wit.
+
+**The book's second turn:** The opponent's tool is the court's power over her. The woman answers by exposing the judge which turns the room's eyes on him.
+
+**The book's third turn:** The opponent's tool is the clerk's denial that would protect Henchard. Henchard answers by confirming the truth and refusing to judge her which means deep conversation about the sale jumps from zero to public in one moment.
+
+**An invented turn:** In this invented turn Henchard walks straight from the court to Elizabeth-Jane and tells her the whole story before the town does. The invented answer is that she hears it first from him and asks what her mother said that night.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the town's gossip ruining his credit. The invented answer is that Henchard tells his creditors plainly that the story is true and that his debts are separate and asks for time.
+
+**A third invented turn:** In this invented turn the opponent tries the old woman's next arrest. The invented answer is that the second magistrate dismisses her charge and sends her to the parish with a note asking that she be given a bed.
+
+**The closing score:** In the book the story spreads and Henchard's fortunes collapse and he goes bankrupt and drinks again and dies alone on the heath while the old woman vanishes from the story. The open need in the closing score belongs to every poor person arrested for a bodily need in a town that gave them nowhere to go.
+
+### Through the furmity woman's side:
+
+The furmity woman was a seller of hot porridge at country fairs who secretly laced it with rum for those who asked and who saw a young husband sell his wife in her tent and twenty years later had fallen into poverty and drink and was arrested again and again. The novel shows her defending herself skillfully in court and waiting with a twinkle until she could expose the magistrate as the wife-seller. The library honors her courage because a poor old woman who tells the truth about a powerful man in his own court is risking more punishment to speak. The library names plainly that she sold rum to a man who kept drinking and admitted it and that her arrest for a nuisance was the town punishing her for having no home. The novel shows that she had told her neighbors to gather and watch which shows how a person shamed many times may want to see someone else shamed for once.
+
+### A heath road with Godfrey Cass:
+
+*An invented crossover where Godfrey Cass from Silas Marner walks beside Henchard on the road out of Casterbridge that afternoon*
+
+Godfrey Cass is a squire's son from another novel in this library who secretly married a poor woman and let her die in the snow with their baby and kept his daughter unclaimed for sixteen years before confessing to his wife in their parlor.
+
+**Godfrey:** "The whole town is talking. You told them it was true."
+
+**Henchard:** "As true as the light. I sold my wife and my baby for five guineas. I was drunk. That's no excuse."
+
+*Henchard's inner evil genius: Don't talk to this gentleman. He'll despise you.*
+
+*Henchard answers in his head: He looks at me like a man who knows.*
+
+**Godfrey:** "I hid a wife and a daughter. My wife died in the snow trying to bring the baby to me. I let another man raise my daughter for sixteen years. I told my second wife in the parlor with the door shut. Nobody else knows."
+
+*Godfrey's inner evil genius: Don't tell him. You'll have two men's secrets on this road.*
+
+*Godfrey answers in his head: He told a whole court. I can tell one man.*
+
+**Henchard:** "Which was worse? Telling her or the town knowing?"
+
+**Godfrey:** "Telling her. Because she said if I'd told her years ago she'd have taken the girl in. All my hiding was for nothing. Worse than nothing."
+
+*Henchard's inner evil genius: Your stepdaughter will hate you now.*
+
+*Henchard answers out loud:* "Elizabeth-Jane will hear it in the street."
+
+**Godfrey:** "Then go home and tell her yourself before the street does. Don't let her learn it from a crowd. I let my daughter learn I was her father when she was grown and she chose the weaver who raised her. She had every right."
+
+### The same courtroom on a phone screen:
+
+The courtroom has a modern twin in a city judge who sits on a minor case and the defendant an older woman arrested for public urination who sleeps in a doorway posts a long video from outside the courthouse saying that twenty years ago she watched this judge sell his own wife and baby for cash at a fair while drunk and the video spreads through the city in an hour. He may sit in his chambers refreshing the comments while his phone fills with messages from people who know his family. The library names the screen version plainly because a phone can turn a poor woman's revenge into a citywide spectacle and can also carry the judge's chance to tell the truth himself. The nearest better behavior is for the judge to post a plain statement that the story is true and that he will step aside from her case and for viewers to ask why a woman sleeping in a doorway was charged at all. A person unsure how to answer a true accusation can rehearse with a chatbot several ways to say it is true without excuses.
+
+*An invented text exchange that afternoon*
+
+**The judge texts his adult daughter:** there's a video going around about me. it's true. I did something terrible when you were a baby. I need to tell you before you see it. can I call you now?
+
+*His inner evil genius: Say it's a lie. Say she's a drunk with a grudge. Your daughter will never speak to you again.*
+
+*He answers in his head: She's my daughter. She deserves it from me first.* He presses send.
+
+**His daughter replies:** I saw it. call me. I'm not hanging up.
+
+*Her inner evil genius before she replied: Block him. Never speak to him again.*
+
+*She answers in her head: I want to hear it in his voice. Then I'll decide.*
+
+### Henchard and Elizabeth-Jane that evening:
+
+*An invented conversation in Henchard's house that evening where Elizabeth-Jane waits for him in the parlor*
+
+**Elizabeth-Jane:** Standing as he walks in. "Father. They're saying things in the market."
+
+*Henchard's inner evil genius: Tell her it's gossip. Tell her to stay home and not listen. She'll leave you if she knows.*
+
+*Henchard answers in his head: She'll hear it tomorrow in every shop. She'll hear it tonight from me.*
+
+**Henchard:** He sits down heavily. "It's true. At Weydon Fair. Before you were born. I was drunk and I sold your mother to a sailor for five guineas. She took a baby with her."
+
+*Elizabeth-Jane's inner evil genius: He sold Mother. Run out of the house. Never forgive him.*
+
+*Elizabeth-Jane answers in her head: Mother never told me. Mother returned to him. I want to know why.*
+
+**Elizabeth-Jane:** She sits slowly. "Mother returned to you."
+
+**Henchard:** "She did. And I married her again. And I never once said I was sorry out loud. I'm saying it now to you because I can't say it to her."
+
+*Henchard's inner evil genius: Don't tell her about the baby. Don't tell her she isn't yours.*
+
+*Henchard answers in his head: Not tonight. One truth tonight. I'll ask her when she wants the rest.*
+
+**Elizabeth-Jane:** "I need to walk by myself for a while. I'll be back for supper."
+
+**Henchard:** "I'll keep it warm."
+
+### The emotional family on the bench:
+
+*An invented scene among Henchard's feelings in the moment after the old woman points at him*
+
+Shame turns his face to ashes and makes every eye in the court feel like a hand on his skin. Fear grabs his collar and says his business and his name and Lucetta's regard will all be gone by nightfall. Pride sits up straight in the big chair and tells him the clerk has already called it a lie and he can let it stand. Anger stares at the old woman and wants to give her thirty days. Grief kneels at the back of his mind holding Susan's face as she looked when the sailor led her out of the tent. Love for the truth he has been hiding for twenty years says the plan is to say it is true as the light and to give the woman to the other magistrate so his anger cannot touch her and to walk out through the crowd without looking down and to tell Elizabeth-Jane before nightfall. Pride says he'll be ruined. Love says he has been ruined inside for twenty years and that the truth costs a name and saves a soul. Anger loosens its grip on the old woman.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees Henchard pause at the old woman's face might predict that she knows him. A reader who hears the clerk call her story concocted might predict that Henchard will let the denial stand.
+
+**An alternative route:** In a gentler invented branch the young Henchard pushes away his third basin of rum-laced porridge and apologizes to Susan and walks out of the tent with his family.
+
+**What really happens:** An old ragged woman is charged with being disorderly and committing a nuisance by the church and Henchard half recognizes her and the constable recites his evidence at the pace of the clerk's pen and she objects to his testimony like a lawyer and he reports her insults about his lantern and she says she was not capable of hearing herself and Henchard tells the constable to speak plainly and asks her if she has anything to say and she twinkles and says twenty years ago she sold furmity at Weydon Fair and a man and woman with a little girl walked in and she laced his porridge with rum and he quarreled and sold his wife to a sailor for five guineas and that the man is sitting in the big chair and everybody looks at Henchard whose face turns to ashes and she says it proves he has no right to judge her and the clerk calls it a concocted story and Henchard says it is true as the light and that he is no better than she and leaves her to the other magistrate so he will not treat her harshly in revenge and walks out through a large crowd.
+
+**Comparing the energies:** The gentle branch is evening-cool and quiet and whole because a young man who pushed away one basin could have kept his wife and baby. The real route is dusty and comic and then suddenly stark because a man who rose to the highest chair in town was pulled down by the one witness to his lowest hour and chose in that moment to tell the truth and refuse revenge.
+
+### An empty big chair:
+
+Long after that morning the petty sessions room in the Casterbridge Town Hall has other magistrates in the big chair. I picture the chair empty for a moment after a gray-faced man rose from it and walked out through the crowd and an old woman in a sticky black bonnet standing before it with her arms folded.
+
+Source: The Mayor of Casterbridge by Thomas Hardy (1886) chapter 28 from Project Gutenberg ebook 143 at https://www.gutenberg.org/ebooks/143 with a local copy in [the source texts folder](../source-texts/the-mayor-of-casterbridge.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-you-cannot-in-honour-refuse-me.md
 
 # You cannot in honour refuse me
@@ -137316,3 +139469,596 @@ If you never learned to read well, or were told you were stupid, it's not too la
 If you know someone who never had the chance to learn, you can offer what Catherine finally offered: a book, your time, and no laughter.
 
 Source: Wuthering Heights, by Emily Brontë (1847), chapters 4, 6, 17, 21, 32 and 33, quoted from the [plain-text copy in the source texts folder](../source-texts/wuthering-heights.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-you-neednt-have-touched-me.md
+
+# You needn't have touched me
+
+**Emotional energy:** Firelit and festive and suddenly scalding because a girl returns home for Christmas transformed into a young lady in silk and ringlets and looks around for the dirty dark-skinned boy who was her dearest friend and kisses him and then laughs and says how black and cross he looks and that he is so dirty while her brother mocks him as a servant and the boy snatches his hand away and runs out into the cold and does not eat and the next morning asks the housekeeper to make him decent because he wants to be good and wishes aloud that he had light hair and fair skin.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to public shame which means the moment a person is humiliated in front of others and the people who pile on or stand beside him or walk away. Following the library's rule on inner voices every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the bond between two young friends and Nelly's effort to repair the boy's wounds and names plainly the brother who degraded an orphan to a servant and the scorn for his dark skin that made him wish to be someone else.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Emily Brontë's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with wuthering-heights.
+
+1. [The passage](#the-passage)
+2. [Her manners much improved](#her-manners-much-improved)
+3. [There lighted from a handsome black pony a very dignified person](#there-lighted-from-a-handsome-black-pony-a-very-dignified-person)
+4. [You look like a lady now](#you-look-like-a-lady-now)
+5. [Heathcliff was hard to discover at first](#heathcliff-was-hard-to-discover-at-first)
+6. [He might well skulk behind the settle](#he-might-well-skulk-behind-the-settle)
+7. [Is Heathcliff not here](#is-heathcliff-not-here)
+8. [You may come and wish Miss Catherine welcome like the other servants](#you-may-come-and-wish-miss-catherine-welcome-like-the-other-servants)
+9. [Burst into a laugh](#burst-into-a-laugh)
+10. [How very black and cross you look](#how-very-black-and-cross-you-look)
+11. [Have you forgotten me](#have-you-forgotten-me)
+12. [Shame and pride threw double gloom over his countenance](#shame-and-pride-threw-double-gloom-over-his-countenance)
+13. [Once in a way that is permitted](#once-in-a-way-that-is-permitted)
+14. [I shall not stand to be laughed at I shall not bear it](#i-shall-not-stand-to-be-laughed-at-i-shall-not-bear-it)
+15. [I did not mean to laugh at you](#i-did-not-mean-to-laugh-at-you)
+16. [If you wash your face and brush your hair it will be all right but you are so dirty](#if-you-wash-your-face-and-brush-your-hair-it-will-be-all-right-but-you-are-so-dirty)
+17. [You needn’t have touched me](#you-neednt-have-touched-me-1)
+18. [I shall be as dirty as I please](#i-shall-be-as-dirty-as-i-please)
+19. [Amid the merriment of the master and mistress](#amid-the-merriment-of-the-master-and-mistress)
+20. [That naughty swearing boy](#that-naughty-swearing-boy)
+21. [From singing I changed my mind to crying](#from-singing-i-changed-my-mind-to-crying)
+22. [More sense in endeavouring to repair some of his wrongs than shedding tears over them](#more-sense-in-endeavouring-to-repair-some-of-his-wrongs-than-shedding-tears-over-them)
+23. [Let me dress you smart before Miss Cathy comes out](#let-me-dress-you-smart-before-miss-cathy-comes-out)
+24. [His cake and cheese remained on the table all night for the fairies](#his-cake-and-cheese-remained-on-the-table-all-night-for-the-fairies)
+25. [Nelly make me decent I’m going to be good](#nelly-make-me-decent-im-going-to-be-good)
+26. [Did she say she was grieved](#did-she-say-she-was-grieved)
+27. [I had more reason to cry than she](#i-had-more-reason-to-cry-than-she)
+28. [A proud heart and an empty stomach](#a-proud-heart-and-an-empty-stomach)
+29. [If I knocked him down twenty times that wouldn’t make him less handsome or me more so](#if-i-knocked-him-down-twenty-times-that-wouldnt-make-him-less-handsome-or-me-more-so)
+30. [I wish I had light hair and a fair skin](#i-wish-i-had-light-hair-and-a-fair-skin)
+31. [From the laugh to the body](#from-the-laugh-to-the-body)
+32. [The same house-place with every inner evil genius speaking](#the-same-house-place-with-every-inner-evil-genius-speaking)
+33. [A rehearsal at the doorway](#a-rehearsal-at-the-doorway)
+34. [The stable at dusk](#the-stable-at-dusk)
+35. [Keeping every need in view](#keeping-every-need-in-view)
+36. [The flourishing game at Christmas at the Heights](#the-flourishing-game-at-christmas-at-the-heights)
+37. [Through Hindley's side](#through-hindleys-side)
+38. [A stile on the moor with Pip](#a-stile-on-the-moor-with-pip)
+39. [The same doorway on a phone screen](#the-same-doorway-on-a-phone-screen)
+40. [Nelly and Heathcliff at the looking glass](#nelly-and-heathcliff-at-the-looking-glass)
+41. [The emotional family behind the settle](#the-emotional-family-behind-the-settle)
+42. [Prediction and alternative route](#prediction-and-alternative-route)
+43. [An untouched supper on the kitchen table](#an-untouched-supper-on-the-kitchen-table)
+
+---
+
+## The passage:
+
+**Emily Brontë · *Wuthering Heights* · Chapter VII · The kitchen and house-place of Wuthering Heights on Christmas Eve**
+
+Heathcliff was a ragged dark-skinned orphan whom old Mr. Earnshaw found starving in the streets of Liverpool and carried home to the farmhouse called Wuthering Heights where he grew up beside Earnshaw's daughter Catherine and the two of them grew inseparable. Earnshaw's son Hindley hated the boy and when the old man died Hindley took over as master and made Heathcliff work in the fields like a hired laborer and took away his lessons and let him run filthy. One night Heathcliff and Catherine ran to peep through the windows of the rich Linton family's house at Thrushcross Grange and a dog seized Catherine's ankle and the Lintons took her in and sent Heathcliff away as unfit for a decent house. The housekeeper Nelly Dean tells this story years later.
+
+[Read lines 1781–1951 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/wuthering-heights.txt#L1781-L1951) · [Project Gutenberg 768](https://www.gutenberg.org/ebooks/768)
+
+> Cathy stayed at Thrushcross Grange five weeks: till Christmas. By that
+> time her ankle was thoroughly cured, and her manners much improved. The
+> mistress visited her often in the interval, and commenced her plan of
+> reform by trying to raise her self-respect with fine clothes and
+> flattery, which she took readily; so that, instead of a wild, hatless
+> little savage jumping into the house, and rushing to squeeze us all
+> breathless, there lighted from a handsome black pony a very dignified
+> person, with brown ringlets falling from the cover of a feathered
+> beaver, and a long cloth habit, which she was obliged to hold up with
+> both hands that she might sail in. Hindley lifted her from her horse,
+> exclaiming delightedly, “Why, Cathy, you are quite a beauty! I should
+> scarcely have known you: you look like a lady now. Isabella Linton is
+> not to be compared with her, is she, Frances?” “Isabella has not her
+> natural advantages,” replied his wife: “but she must mind and not grow
+> wild again here. Ellen, help Miss Catherine off with her things—Stay,
+> dear, you will disarrange your curls—let me untie your hat.”
+>
+> I removed the habit, and there shone forth beneath a grand plaid silk
+> frock, white trousers, and burnished shoes; and, while her eyes
+> sparkled joyfully when the dogs came bounding up to welcome her, she
+> dared hardly touch them lest they should fawn upon her splendid
+> garments. She kissed me gently: I was all flour making the Christmas
+> cake, and it would not have done to give me a hug; and then she looked
+> round for Heathcliff. Mr. and Mrs. Earnshaw watched anxiously their
+> meeting; thinking it would enable them to judge, in some measure, what
+> grounds they had for hoping to succeed in separating the two friends.
+>
+> Heathcliff was hard to discover, at first. If he were careless, and
+> uncared for, before Catherine’s absence, he had been ten times more so
+> since. Nobody but I even did him the kindness to call him a dirty boy,
+> and bid him wash himself, once a week; and children of his age seldom
+> have a natural pleasure in soap and water. Therefore, not to mention
+> his clothes, which had seen three months’ service in mire and dust, and
+> his thick uncombed hair, the surface of his face and hands was dismally
+> beclouded. He might well skulk behind the settle, on beholding such a
+> bright, graceful damsel enter the house, instead of a rough-headed
+> counterpart of himself, as he expected. “Is Heathcliff not here?” she
+> demanded, pulling off her gloves, and displaying fingers wonderfully
+> whitened with doing nothing and staying indoors.
+>
+> “Heathcliff, you may come forward,” cried Mr. Hindley, enjoying his
+> discomfiture, and gratified to see what a forbidding young blackguard
+> he would be compelled to present himself. “You may come and wish Miss
+> Catherine welcome, like the other servants.”
+>
+> Cathy, catching a glimpse of her friend in his concealment, flew to
+> embrace him; she bestowed seven or eight kisses on his cheek within the
+> second, and then stopped, and drawing back, burst into a laugh,
+> exclaiming, “Why, how very black and cross you look! and how—how funny
+> and grim! But that’s because I’m used to Edgar and Isabella Linton.
+> Well, Heathcliff, have you forgotten me?”
+>
+> She had some reason to put the question, for shame and pride threw
+> double gloom over his countenance, and kept him immovable.
+>
+> “Shake hands, Heathcliff,” said Mr. Earnshaw, condescendingly; “once in
+> a way, that is permitted.”
+>
+> “I shall not,” replied the boy, finding his tongue at last; “I shall
+> not stand to be laughed at. I shall not bear it!”
+>
+> And he would have broken from the circle, but Miss Cathy seized him
+> again.
+>
+> “I did not mean to laugh at you,” she said; “I could not hinder myself:
+> Heathcliff, shake hands at least! What are you sulky for? It was only
+> that you looked odd. If you wash your face and brush your hair, it will
+> be all right: but you are so dirty!”
+>
+> She gazed concernedly at the dusky fingers she held in her own, and
+> also at her dress; which she feared had gained no embellishment from
+> its contact with his.
+>
+> “You needn’t have touched me!” he answered, following her eye and
+> snatching away his hand. “I shall be as dirty as I please: and I like
+> to be dirty, and I will be dirty.”
+>
+> With that he dashed headforemost out of the room, amid the merriment of
+> the master and mistress, and to the serious disturbance of Catherine;
+> who could not comprehend how her remarks should have produced such an
+> exhibition of bad temper.
+>
+> After playing lady’s-maid to the new-comer, and putting my cakes in the
+> oven, and making the house and kitchen cheerful with great fires,
+> befitting Christmas-eve, I prepared to sit down and amuse myself by
+> singing carols, all alone; regardless of Joseph’s affirmations that he
+> considered the merry tunes I chose as next door to songs. He had
+> retired to private prayer in his chamber, and Mr. and Mrs. Earnshaw
+> were engaging Missy’s attention by sundry gay trifles bought for her to
+> present to the little Lintons, as an acknowledgment of their kindness.
+> They had invited them to spend the morrow at Wuthering Heights, and the
+> invitation had been accepted, on one condition: Mrs. Linton begged that
+> her darlings might be kept carefully apart from that “naughty swearing
+> boy.”
+>
+> Under these circumstances I remained solitary. I smelt the rich scent
+> of the heating spices; and admired the shining kitchen utensils, the
+> polished clock, decked in holly, the silver mugs ranged on a tray ready
+> to be filled with mulled ale for supper; and above all, the speckless
+> purity of my particular care—the scoured and well-swept floor. I gave
+> due inward applause to every object, and then I remembered how old
+> Earnshaw used to come in when all was tidied, and call me a cant lass,
+> and slip a shilling into my hand as a Christmas-box; and from that I
+> went on to think of his fondness for Heathcliff, and his dread lest he
+> should suffer neglect after death had removed him: and that naturally
+> led me to consider the poor lad’s situation now, and from singing I
+> changed my mind to crying. It struck me soon, however, there would be
+> more sense in endeavouring to repair some of his wrongs than shedding
+> tears over them: I got up and walked into the court to seek him. He was
+> not far; I found him smoothing the glossy coat of the new pony in the
+> stable, and feeding the other beasts, according to custom.
+>
+> “Make haste, Heathcliff!” I said, “the kitchen is so comfortable; and
+> Joseph is upstairs: make haste, and let me dress you smart before Miss
+> Cathy comes out, and then you can sit together, with the whole hearth
+> to yourselves, and have a long chatter till bedtime.”
+>
+> He proceeded with his task, and never turned his head towards me.
+>
+> “Come—are you coming?” I continued. “There’s a little cake for each of
+> you, nearly enough; and you’ll need half-an-hour’s donning.”
+>
+> I waited five minutes, but getting no answer left him. Catherine supped
+> with her brother and sister-in-law: Joseph and I joined at an
+> unsociable meal, seasoned with reproofs on one side and sauciness on
+> the other. His cake and cheese remained on the table all night for the
+> fairies. He managed to continue work till nine o’clock, and then
+> marched dumb and dour to his chamber. Cathy sat up late, having a world
+> of things to order for the reception of her new friends: she came into
+> the kitchen once to speak to her old one; but he was gone, and she only
+> stayed to ask what was the matter with him, and then went back. In the
+> morning he rose early; and, as it was a holiday, carried his ill-humour
+> on to the moors; not re-appearing till the family were departed for
+> church. Fasting and reflection seemed to have brought him to a better
+> spirit. He hung about me for a while, and having screwed up his
+> courage, exclaimed abruptly—“Nelly, make me decent, I’m going to be
+> good.”
+>
+> “High time, Heathcliff,” I said; “you _have_ grieved Catherine: she’s
+> sorry she ever came home, I daresay! It looks as if you envied her,
+> because she is more thought of than you.”
+>
+> The notion of _envying_ Catherine was incomprehensible to him, but the
+> notion of grieving her he understood clearly enough.
+>
+> “Did she say she was grieved?” he inquired, looking very serious.
+>
+> “She cried when I told her you were off again this morning.”
+>
+> “Well, _I_ cried last night,” he returned, “and I had more reason to
+> cry than she.”
+>
+> “Yes: you had the reason of going to bed with a proud heart and an
+> empty stomach,” said I. “Proud people breed sad sorrows for themselves.
+> But, if you be ashamed of your touchiness, you must ask pardon, mind,
+> when she comes in. You must go up and offer to kiss her, and say—you
+> know best what to say; only do it heartily, and not as if you thought
+> her converted into a stranger by her grand dress. And now, though I
+> have dinner to get ready, I’ll steal time to arrange you so that Edgar
+> Linton shall look quite a doll beside you: and that he does. You are
+> younger, and yet, I’ll be bound, you are taller and twice as broad
+> across the shoulders; you could knock him down in a twinkling; don’t
+> you feel that you could?”
+>
+> Heathcliff’s face brightened a moment; then it was overcast afresh, and
+> he sighed.
+>
+> “But, Nelly, if I knocked him down twenty times, that wouldn’t make him
+> less handsome or me more so. I wish I had light hair and a fair skin,
+> and was dressed and behaved as well, and had a chance of being as rich
+> as he will be!”
+
+### Her manners much improved:
+
+Catherine stays at Thrushcross Grange five weeks until Christmas and her ankle heals and her manners are much improved because Mrs. Linton dresses her in fine clothes and flatters her. The words show Catherine reshaped by the rich family because they teach her to be a lady. The library names plainly that the reform was a lesson in rank which teaches a girl that fine clothes and manners make a person worth more. The library also names that the same lesson teaches her that a ragged friend is worth less. Her manners much improved is a girl learning a new scale for measuring people.
+
+### There lighted from a handsome black pony a very dignified person:
+
+Instead of a wild hatless girl rushing in to squeeze everyone breathless there steps from a handsome black pony a very dignified person with brown ringlets under a feathered hat. The words show the transformation as a spectacle because the household watches her arrive. The library honors the beauty of the arrival and names that the old Catherine who rushed in and hugged everyone breathless is the girl Heathcliff loves. The library also names that her dignity holds her apart from the people who knew her before. A very dignified person is a wild girl dressed as a stranger.
+
+### You look like a lady now:
+
+Hindley lifts her down and cries that she is quite a beauty and that he would hardly have known her and that she looks like a lady now. The words show Hindley praising the change because he wants her to rise in rank. The library names plainly that Hindley's praise of his sister's new ladyhood is tied to his plan to separate her from Heathcliff. The library also names that hardly have known you is the very fear Heathcliff carries. You look like a lady now is a brother celebrating the distance between his sister and her friend.
+
+### Heathcliff was hard to discover at first:
+
+Nelly says Heathcliff was difficult to find because if he was careless and uncared for before Catherine left he was ten times more so since and nobody but Nelly even bothered to call him a dirty boy and tell him to wash. The words show the boy's neglect because no one has cared for him in five weeks. The library names plainly that a boy left uncared for by the master of the house is a boy whose body and clothes and hair go untended because no adult provides for him. The library also names that Nelly's dirty boy was the one form of attention he received. Heathcliff was hard to discover is a neglected boy hiding his neglect.
+
+### He might well skulk behind the settle:
+
+Nelly says his clothes had seen three months of mud and his hair was uncombed and his face and hands darkened with dirt and he might well hide behind the settle when such a bright graceful young lady entered instead of the rough counterpart of himself he expected. The words show Heathcliff hiding because he sees the gap between them at once. The library honors the hiding because a boy who shrinks behind a bench when his best friend arrives looking like a stranger is protecting himself from her eyes. The library also names that he expected his counterpart which means he expected the girl who was like him. He might well skulk behind the settle is a boy hiding from the friend he waited five weeks to see.
+
+### Is Heathcliff not here:
+
+Catherine pulls off her gloves showing fingers whitened by staying indoors and asks whether Heathcliff is not here. The words show Catherine looking for him first because he is the one she wants. The library honors the question because a girl who asks for her friend before anything else has not forgotten him under the silk. The library also names that her whitened fingers mark the change that is about to wound him. Is Heathcliff not here is a girl reaching for her friend through a new costume.
+
+### You may come and wish Miss Catherine welcome like the other servants:
+
+Hindley enjoying the boy's discomfort calls that Heathcliff may come forward and welcome Miss Catherine like the other servants. The words show Hindley humiliating the boy in front of everyone because he names him a servant. The library names the humiliation plainly because a master who calls an orphan raised as a son a servant in front of the girl he loves is using rank to wound him. The library gives Hindley no benefit of the doubt because he holds the farm and the power over Heathcliff's food and bed and work. Like the other servants is a brother using the word that will hurt most.
+
+### Burst into a laugh:
+
+Catherine flies to embrace him and then draws back and bursts into a laugh. The words show Catherine's two selves meeting because the old girl hugs and the new lady laughs. The library names the laugh plainly because a laugh from the one person whose love a boy counts on lands heavier than any insult from an enemy. The library also names that the laugh may be surprise more than scorn and that it wounds either way. Burst into a laugh is the sound that breaks a boy's welcome.
+
+### How very black and cross you look:
+
+Catherine exclaims how very black and cross he looks and how funny and grim and says it is because she is used to Edgar and Isabella Linton. The words show Catherine comparing Heathcliff to the fair Linton brother and sister because her eyes have been trained at the Grange. The library names plainly that black here refers to his dirt and to his dark skin and that the comparison with the fair Lintons carries the contempt for darker people that ran through English society. The library also names that Catherine does not intend cruelty and that her words land as cruelty because of who is listening. How very black and cross you look is a girl seeing her friend through someone else's eyes.
+
+### Have you forgotten me:
+
+Catherine asks whether he has forgotten her. The words show Catherine missing him because she wants the old greeting. The library honors the question because a girl who asks her friend whether he has forgotten her is showing that she wants him even now. The library also names that she has the question backward because he is the one who feels forgotten. Have you forgotten me is a friend asking the wrong person the right question.
+
+### Shame and pride threw double gloom over his countenance:
+
+Nelly says shame and pride threw a double gloom over his face and kept him motionless. The words name the two feelings holding him motionless because shame makes him want to hide and pride makes him refuse to bend. The library honors both feelings as fully human because a boy who feels shame at being laughed at and pride that will not let him show it is protecting a heart that has been wounded too often. The library also names that motionless is the posture of a person who does not know which way is safe. Shame and pride threw double gloom is a boy frozen between two hurts.
+
+### Once in a way that is permitted:
+
+Mr. Earnshaw which means Hindley says condescendingly that Heathcliff may shake hands because once in a while that is permitted. The words show Hindley granting the boy a favor because he frames touch as a privilege. The library names the condescension plainly because a master who permits a servant to shake hands with his sister is reminding everyone that the boy is beneath her. The library also names that the word permitted turns friendship into a rule enforced by the man in charge. Once in a way that is permitted is a master rationing a boy's friendship.
+
+### I shall not stand to be laughed at I shall not bear it:
+
+Heathcliff finds his tongue and says he will not stand to be laughed at and will not bear it. The words show Heathcliff refusing the humiliation because he will not stay and be mocked. The library honors the refusal because a boy who says I will not be laughed at is protecting his dignity with the one set of words he has. The library also names that saying it aloud is braver than silent sulking. I shall not stand to be laughed at is a wounded boy drawing a line.
+
+### I did not mean to laugh at you:
+
+Catherine seizes him again and says she did not mean to laugh at him and could not help herself and asks him to shake hands at least and says it was nothing but that he looked odd. The words show Catherine trying to repair the moment because she grabs him and explains. The library honors her attempt because a friend who holds on and says I didn't mean it is reaching across the hurt. The library also names that it was only that you looked odd which is her own phrase adds a smaller second wound. I did not mean to laugh at you is an apology that trips over itself.
+
+### If you wash your face and brush your hair it will be all right but you are so dirty:
+
+Catherine says that if he washes and brushes his hair it will be all right but that he is so dirty and she looks at his dark fingers in hers and at her dress afraid it has been soiled. The words show Catherine caring more for her dress than for his feelings in this instant because she checks her silk. The library names the glance plainly because a girl who looks at her dress after holding her friend's hand is showing him that his touch now stains. The library also names that the boy's dirt grows from Hindley's neglect and from field work he was forced into. You are so dirty is a girl blaming a boy for the neglect that others chose for him.
+
+### You needn’t have touched me:
+
+Heathcliff follows her eyes and snatches his hand away and says she need not have touched him. The words are the title of this page because they hold the boy's whole wound. The library honors the words because a boy who pulls his hand away when his friend looks at her dress is protecting himself from the shame of being something that soils. The library also names that the sentence pushes away the one person who reached for him which shows how shame makes people reject the touch they need. You needn't have touched me is a boy refusing the hand he longed for.
+
+### I shall be as dirty as I please:
+
+Heathcliff says he will be as dirty as he pleases and likes to be dirty and will be dirty. The words show Heathcliff turning shame into defiance because he claims the dirt as a choice. The library honors the defiance as a survival move because a person who cannot escape a label sometimes grabs it and wears it as armor. The library also names that the armor will harden into the man he grows into. I shall be as dirty as I please is shame put on like a shield.
+
+### Amid the merriment of the master and mistress:
+
+Heathcliff dashes headfirst out of the room amid the merriment of Hindley and his wife and to Catherine's serious distress since she cannot understand how her remarks produced such bad temper. The words show the adults laughing at a fleeing boy because they enjoy his humiliation. The library names the laughter plainly because adults who laugh as a wounded orphan runs from the room are taking pleasure in a boy's pain. The library also names that Catherine is distressed and confused which shows she loves him even now. Amid the merriment of the master and mistress is a boy's flight greeted with laughter.
+
+### That naughty swearing boy:
+
+The Lintons have been invited for the next day on the condition that Mrs. Linton's darlings be kept away from that naughty swearing boy. The words show Heathcliff excluded in advance because the rich family has already decided what he is. The library names plainly that a family that requires an orphan to be kept away from their little ones is spreading his humiliation into the next day before he has done anything. The library also names that the boy has no say in the condition. That naughty swearing boy is a label sent ahead by the people who turned him out of their house.
+
+### From singing I changed my mind to crying:
+
+Nelly alone in the bright kitchen remembers old Mr. Earnshaw who loved Heathcliff and feared he would be neglected after his death and thinking of the boy's situation she turns from singing carols to crying. The words show Nelly feeling the boy's pain because she remembers who loved him. The library honors her tears as fully valid because a housekeeper who weeps for a neglected boy in the middle of Christmas preparations is grieving for him when no one else will. The library also names that old Earnshaw's fear proved true. From singing I changed my mind to crying is a kitchen turning sorrowful for one absent boy.
+
+### More sense in endeavouring to repair some of his wrongs than shedding tears over them:
+
+Nelly decides there would be more sense in trying to repair some of his wrongs than in crying over them and goes out to find him. The words show Nelly turning grief into action because she seeks the boy. The library honors the turn because a person who stops crying to go and help is giving the hurt person something better than sympathy. The library also names that repair is the right word because his wrongs were done to him by others. More sense in endeavouring to repair some of his wrongs is compassion getting up from the chair.
+
+### Let me dress you smart before Miss Cathy comes out:
+
+Nelly finds him grooming the new pony in the stable and urges him to let her dress him smart so he and Catherine can sit together by the hearth and talk till bedtime and says there is a little cake for each of them. The words show Nelly offering a way back because she promises the old closeness. The library honors the offer because a person who offers to clean a boy up and bring him to his friend's side is trying to repair the scene. The library also names that he does not turn his head which shows how deep the wound is. Let me dress you smart is a housekeeper holding out a door the boy cannot yet walk through.
+
+### His cake and cheese remained on the table all night for the fairies:
+
+Heathcliff does not answer and Nelly leaves him and his cake and cheese stay on the table all night and he works till nine and marches dumb to his room. The words show the boy refusing food because shame has closed his throat. The library names plainly that a boy who goes to bed without eating after being humiliated is harming his own body because shame has taken his appetite. The library also names that Catherine walked to the kitchen to look for him and found him gone. His cake and cheese remained on the table is a supper left uneaten by a boy too hurt to sit down.
+
+### Nelly make me decent I’m going to be good:
+
+The next morning after a day on the moors Heathcliff hangs about Nelly and screws up his courage and says Nelly make me decent I'm going to be good. The words show the boy returning because fasting and reflection have softened him. The library honors the courage because a boy who asks for help to make himself presentable after being laughed at is choosing to try again. The library also names that going to be good shows he has absorbed the idea that being clean means being good. Nelly make me decent I'm going to be good is a wounded boy asking for a second chance.
+
+### Did she say she was grieved:
+
+Nelly tells him he has grieved Catherine and that it looks as if he envied her and he cannot understand envy but understands grief and asks whether she said she was grieved and Nelly says she cried when she heard he had run off again. The words show Heathcliff caring most about Catherine's pain because grief is what reaches him. The library honors the question because a boy who forgets his own hurt the moment he hears his friend is sad is showing how much he loves her. The library also names that Nelly's word envy misreads him. Did she say she was grieved is love checking on the friend who wounded it.
+
+### I had more reason to cry than she:
+
+Heathcliff says that he cried last night and had more reason to cry than she did. The words show the boy naming his own grief because he wants it counted. The library honors the claim because a boy who says I cried and I had more reason is asking that his pain be seen alongside hers. The library also names that he is right because he was the one mocked and called a servant and laughed at. I had more reason to cry than she is a boy insisting that his tears matter.
+
+### A proud heart and an empty stomach:
+
+Nelly says he had reason enough in going to bed with a proud heart and an empty stomach and that proud people breed sad sorrows for themselves and that he must ask pardon. The words show Nelly gently scolding him because she thinks his pride hurt him. The library names plainly that the empty stomach was a real harm to his body and that his pride was a response to being humiliated. The library also names that asking the humiliated boy to apologize first places the burden on the person who was hurt. A proud heart and an empty stomach is a boy hungry in body and wounded in heart.
+
+### If I knocked him down twenty times that wouldn’t make him less handsome or me more so:
+
+Nelly encourages him by saying he is taller and broader than Edgar Linton and could knock him down and Heathcliff brightens and then sighs and says knocking him down twenty times would not make Edgar less handsome or him more so. The words show Heathcliff seeing that violence would not change his standing because the problem is how people see him. The library honors his insight because a boy who rejects fighting as useless for the thing he really wants is wiser than the adult who offered it. The library also names plainly that Nelly's suggestion of knocking another boy down was an offer of violence that the library does not cheer. If I knocked him down twenty times is a boy refusing a fist as the answer to scorn.
+
+### I wish I had light hair and a fair skin:
+
+Heathcliff says he wishes he had light hair and a fair skin and was dressed and behaved as well as Edgar and had a chance of being as rich as he will be. The words show the deepest wound because the boy wishes to change his own body. The library names plainly that a dark-skinned boy who wishes for fair skin after being laughed at has been taught by the people around him that his body is wrong. The library also names that the wish includes wealth and manners which shows how rank and color and money were tangled together in the scorn he received. I wish I had light hair and a fair skin is the cruelest lesson a boy can learn from a laugh.
+
+### From the laugh to the body:
+
+The full chain from the laugh to the body runs like this: an orphan found starving in a city street was raised as a son until his protector died and then the new master who held the farm made him a laborer and took away his schooling and let him go filthy and when his dearest friend returned dressed as a lady the master mocked him as a servant and the friend laughed at how dark and dirty he looked which means a boy fled into the cold and went to bed without eating and learned to wish his own skin were a different color. The novel shows where the chain leads because Heathcliff grows into a man who spends his life taking revenge on Hindley and the Lintons and their sons and daughters by seizing their property and cruelly mistreating Hindley's son and marrying Edgar's sister out of spite and causing harm to the bodies and minds of a whole second generation. The library gives Hindley no benefit of the doubt because he held power over the boy's food and work and schooling and used it to degrade him and the library cheers none of the harm Heathcliff later does. The pro-human answer is a farmhouse where an orphan raised as a son keeps his place at the table and his lessons and where a friend who returns changed is helped to see her old companion with her old eyes.
+
+### The same house-place with every inner evil genius speaking:
+
+*An invented replay of Catherine's homecoming with each person's little inner evil genius whispering and each person answering it*
+
+Catherine sweeps in with her feathered hat and Heathcliff crouches behind the settle.
+
+*Heathcliff's inner evil genius: Look at her. She's one of them now. She'll laugh at you. Stay hidden. What if she doesn't even ask for you? What if she's forgotten?*
+
+*Heathcliff answers in his head: She'll ask. She's Cathy. She'll ask.*
+
+**Catherine:** "Is Heathcliff not here?"
+
+*Hindley's inner evil genius: Make him step out looking like a stable boy. Let her see what he is. Call him a servant.*
+
+*Hindley doesn't answer the voice. He grins.*
+
+**Hindley:** "Heathcliff you may come forward. You may come and wish Miss Catherine welcome like the other servants."
+
+*Catherine's inner evil genius: He's filthy. Look at his face. Edgar would never look like that. What if Mrs. Linton saw you hugging him?*
+
+*Catherine answers in her head: It's Heathcliff. I missed him. I'll hug him first.* She runs to him and kisses his cheek and then she sees his face and something in her laughs before she can stop it.
+
+**Catherine:** "Why how very black and cross you look!"
+
+*Heathcliff's inner evil genius: There. She laughed. She thinks you're dirt. They all do. Hit something. Run.*
+
+*Heathcliff answers in his head: She laughed. Don't cry in front of Hindley. Don't move.*
+
+**Mr. Earnshaw:** Condescending. "Shake hands Heathcliff. Once in a way that is permitted."
+
+**Heathcliff:** "I shall not. I shall not stand to be laughed at."
+
+*Catherine's inner evil genius: He's sulking. He's embarrassing you in front of everyone.*
+
+*Catherine answers in her head: I hurt him. I didn't mean to. I'll hold on.*
+
+**Catherine:** She grabs his hand. "I didn't mean to laugh. But you are so dirty!" Her eyes drop to her silk dress.
+
+*Heathcliff's inner evil genius: She's looking at her dress. You've soiled her. Let go before she pulls away.*
+
+*Heathcliff answers in his head: I'll let go first.*
+
+**Heathcliff:** "You needn't have touched me!"
+
+*Nelly's inner evil genius: Stay out of it. The master will scold you. Finish the cake.*
+
+*Nelly answers in her head: When the cakes are in the oven I'll go to that boy.*
+
+### A rehearsal at the doorway:
+
+*An invented rehearsal of the moment Catherine draws back from her embrace*
+
+Catherine has kissed Heathcliff's cheek and drawn back and feels the laugh rising.
+
+*Catherine's inner evil genius: Laugh. He looks ridiculous. Edgar and Isabella would laugh.*
+
+*Catherine answers in her head: Edgar and Isabella aren't here. Heathcliff is. And he's looking at me like he's waiting to be hit.*
+
+In this invented rehearsal Catherine swallows the laugh and takes both his hands.
+
+**Catherine:** "I missed you every single day. They made me wear these clothes and sit without moving and I hated it. Walk to the kitchen with me. I'll change out of this silly frock and you and I will sit by the fire and I'll tell you everything about the Lintons and you tell me everything about the moors."
+
+*Hindley's inner evil genius: She's ruining your plan. Order him to the stable.*
+
+*Hindley answers in his head: Frances is watching. If I shout at Christmas she'll scold me.*
+
+*Heathcliff's inner evil genius: It's a trick. She'll laugh later.*
+
+*Heathcliff answers in his head: She's holding both my hands. She doesn't care about the dress.*
+
+**Heathcliff:** "Your hands are white."
+
+**Catherine:** "They'll be brown again by Easter. Hurry."
+
+The rehearsal ends with two friends sitting on the hearthrug with cake and cheese telling each other five weeks of stories while Nelly sings carols over the oven and with no wish for fair skin spoken anywhere in the house.
+
+### The stable at dusk:
+
+*An invented conversation in the stable that evening where Heathcliff grooms the pony and Hindley's farmhand Joseph and a passing carter are present*
+
+**The evil genius:** A carter who has stopped to water his horses and heard the laughter. "So the dark little foundling got laughed out of the house. Serves him right. Master Hindley says he's a beggar's whelp. You should have hit that Linton boy last summer when you had the chance lad. Show them what you're made of. Do it for your pride."
+
+*The evil genius's inner evil genius: What if the boy actually does it and gets thrown off the farm? What if you were laughed at once and nobody stood up for you?*
+
+*The evil genius answers in his head: Nobody stood up for me. He'll learn the same way.*
+
+**The speaker:** An old shepherd who has worked the Heights for forty years and stands by the stable door. "Dark little foundling is a way of calling a boy dirt because of his skin and his birth. Serves him right blames the boy for being mocked. And hit the Linton boy for your pride would get him thrown off the one farm he knows."
+
+*The speaker's inner evil genius: You're an old shepherd. The master will dismiss you for meddling. The lad won't listen. You won't touch the carter and you couldn't stop him talking. What if words aren't enough and the lad grows up hating everyone anyway?*
+
+*The speaker answers in his head: Words are what I'll use. If he grows up hating everyone he'll at least remember one old man in a stable who didn't.*
+
+**The evil genius:** "You're a sensible old man. You know a beggar's whelp can't be made into a gentleman."
+
+**The speaker:** "Thank you for calling me sensible and a sensible man can see that this lad reads better than Master Hindley did at his age and handles a horse better than any man on this moor. Here's what I'd do lad. Eat your supper. It's on the kitchen table. Tomorrow go to Nelly and let her help you wash and then sit with Miss Cathy and tell her it hurt when she laughed. And climb up to my fold on the high pasture any evening you like. I'll teach you to read the weather."
+
+*Heathcliff's inner evil genius: Nobody wants you. The shepherd's just being kind because he's old.*
+
+*Heathcliff answers in his head: He said I read better than Hindley.*
+
+**The evil genius:** After a long pause and quieter. "I was a foundling. They called me workhouse whelp at every farm I worked. I never had a Miss Cathy to laugh at me. I never had anyone at all."
+
+**The speaker:** "A foundling and workhouse whelp at every farm and nobody at all sounds so lonely and I'm sorry. You know every road across these moors and you've kept yourself alive on your own for forty years and those are real gifts. You could share the bread in your saddlebag with this lad tonight because he hasn't eaten."
+
+### Keeping every need in view:
+
+The passage shows how one laugh at a homecoming can hold the needs of a whole household. Heathcliff needed his place as a son and his lessons and clean clothes and food and his friend's eyes unchanged and freedom from scorn for his skin and Catherine needed to love her friend without being punished for it and to be herself between the Grange and the Heights and Hindley needed to grieve his father without punishing the boy his father loved and Nelly needed the power to protect a boy she could do nothing more for than wash and comfort and the Lintons' son and daughter needed to learn that a dark-skinned orphan was a boy like them. When Hindley answered his jealousy of his father's love by degrading Heathcliff every one of these needs was twisted which means loneliness entered through a laugh from the one friend the boy had. A pro-human household would keep every need on the table by keeping an orphan at the family table and by teaching every young person that skin and clothes do not measure a person.
+
+### The flourishing game at Christmas at the Heights:
+
+A girl returns transformed and laughs at her ragged friend while her brother mocks him as a servant which means the passage can be played as a flourishing game where the goal is that Heathcliff and Catherine and Nelly keep food and a safe home and deep conversation. The opponents are Hindley's degradation of the boy and the Lintons' lessons in rank and the scorn for the boy's dark skin.
+
+**The opening score:** Food and shelter score thin for Heathcliff who works as a laborer and sleeps uncared for and strong for Catherine. Deep conversation between the two friends scores strong in memory and is about to fall.
+
+**The book's first turn:** The opponent's tool is Hindley calling him a servant. Catherine answers by running to embrace him.
+
+**The book's second turn:** The opponent's tool is Catherine's laugh and her glance at her dress. Heathcliff answers by snatching his hand away and running out which means deep conversation drops to zero and he goes to bed without supper.
+
+**The book's third turn:** The opponent's tool is the boy's shame. Nelly answers by going to the stable and the next morning helping him wash and telling him Catherine cried which brings him back toward her.
+
+**An invented turn:** In this invented turn Catherine sneaks to Heathcliff's garret that night with his cake and cheese and sits on the floor outside his door saying she is sorry until he opens it. The invented answer is that the two eat together at midnight.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Mrs. Linton's condition that the naughty swearing boy be kept away from her son and daughter. The invented answer is that Catherine tells the Lintons that Heathcliff will be at the table or she will not be.
+
+**A third invented turn:** In this invented turn the opponent tries Heathcliff's wish for fair skin. The invented answer is that Nelly tells him plainly that his skin is not the problem and that the people who laughed are the ones who learned wrong.
+
+**The closing score:** In the book Heathcliff is washed and brightened and then Edgar Linton mocks his hair and Heathcliff throws hot applesauce in his face and Hindley beats him and locks him in the garret. The open need in the closing score belongs to every young person laughed at by the friend they loved most in front of the people who already scorned them.
+
+### Through Hindley's side:
+
+Hindley Earnshaw was the son of the house who watched his father bring home a ragged orphan from Liverpool and love him more than his own son. The novel shows Hindley jealous and resentful as a boy and sent away to college and returning at his father's death with a wife to take over as master of the Heights and immediately reducing Heathcliff to a laborer and forbidding his lessons. The library gives Hindley no benefit of the doubt because he held the farm and the power over the boy's food and bed and schooling and used it to degrade him and then mocked him in front of everyone. The library names plainly that Hindley's jealousy of his father's love was a real wound and that the wound did not make his cruelty less harmful. The novel shows that Hindley later drank himself into ruin after his wife died and lost the Heights to the boy he had degraded which shows how harm returns to the house that starts it.
+
+### A stile on the moor with Pip:
+
+*An invented crossover where Pip from Great Expectations sits with Heathcliff on a stile on the moor the morning after Christmas Eve*
+
+Pip is a blacksmith's apprentice from another novel in this library who as a small boy was brought to play at a rich old woman's house where a proud girl named Estella laughed at his coarse hands and thick boots and called him a common laboring boy and he went outside and kicked the wall and cried.
+
+**Pip:** "You look like I felt behind the brewery."
+
+**Heathcliff:** "What happened behind the brewery?"
+
+*Heathcliff's inner evil genius: Don't tell him anything. He'll laugh too.*
+
+*Heathcliff answers in his head: His hands are black from a forge. He won't laugh at dirt.*
+
+**Pip:** "A girl looked at my hands and said how coarse they were and how thick my boots were. She called me a common laboring boy. She gave me bread and meat on the ground like a dog. I went behind the brewery and kicked the wall and pulled my own hair and cried."
+
+**Heathcliff:** "Cathy laughed. She said I was so dirty. She looked at her dress after she touched me."
+
+*Pip's inner evil genius: Don't tell him what you did after. You spent years ashamed of Joe because of her.*
+
+*Pip answers in his head: That's exactly what he needs to hear.*
+
+**Pip:** "After that I was ashamed of my hands and my boots and my home and even of Joe who raised me and loved me more than anyone. I spent years trying to be a gentleman so she wouldn't laugh. And I hurt the people who never laughed at me."
+
+**Heathcliff:** "I told Nelly I wish I had light hair and fair skin."
+
+**Pip:** "I wished I had soft hands. It's the same wish. It's their eyes you and I are wishing away."
+
+*Heathcliff's inner evil genius: He's soft. You'll make them pay instead.*
+
+*Heathcliff answers out loud:* "I'll make them sorry."
+
+**Pip:** "I thought that too. Making them sorry turned me into someone Joe didn't recognize. Go and eat your breakfast and tell her it hurt. If she's the friend you think she is she'll hear it."
+
+### The same doorway on a phone screen:
+
+The doorway has a modern twin in a teenager whose best friend spends a summer at an expensive camp and posts photos with polished new friends and who returns home and at a party laughs at his secondhand jacket in front of them and says you look so rough and checks her phone where the new friends are watching on a video call. He may walk out of the party and sit on the curb and type I wish I looked like them and delete it. The library names the screen version plainly because a phone can bring a wealthy crowd's eyes into a friend's homecoming and make one laugh feel like it was broadcast. The nearest better behavior is for the friend to put the phone away and say I'm sorry I said that and sit on the curb beside him and for him to tell her plainly that it hurt. A young person unsure how to say that a friend's laugh hurt can rehearse with a chatbot several ways to say it without ending the friendship.
+
+*An invented text exchange that night*
+
+**He texts her:** you laughed at my jacket in front of your camp friends. it really hurt. you and I have been friends since first grade.
+
+*His inner evil genius: Don't send it. She'll screenshot it to them. They'll all laugh again.*
+
+*He answers in his head: If she's my friend she'll answer. If she isn't I'd rather know.* He presses send.
+
+**She replies:** I'm so sorry. I don't even know why I said it. I was showing off. can I stop by tomorrow? I'll leave my phone at home.
+
+*Her inner evil genius before she sent it: Make a joke. Say he's too sensitive.*
+
+*She answers in her head: He's never once laughed at me. I'll just say sorry.*
+
+### Nelly and Heathcliff at the looking glass:
+
+*An invented conversation as Nelly washes and combs Heathcliff the next morning*
+
+**Nelly:** Scrubbing his ears. "There. You're near enough a prince. Taller than Edgar Linton already."
+
+*Heathcliff's inner evil genius: She's lying to make you feel better. Look in the glass. You're dark and they're fair and that's that.*
+
+*Heathcliff answers in his head: She's scrubbing like she cares how I look. Nobody else does.*
+
+**Heathcliff:** "I wish I had light hair and a fair skin."
+
+*Nelly's inner evil genius: Tell him he could knock the Linton boy down. Boys like that.*
+
+*Nelly answers in her head: Knocking anyone down won't change a thing about his face. I said it once and he was right to sigh.*
+
+**Nelly:** She sets down the comb and looks at him in the glass. "Heathcliff. There's nothing wrong with your hair or your skin. The ones who laughed were taught wrong at the Grange. Your face is handsome and your eyes are clever. What you need is your lessons back and a place at the table and that's not your fault that you lost them."
+
+**Heathcliff:** "Then whose fault is it?"
+
+**Nelly:** She hesitates and then says it plainly. "The master's. And I'm going to tell him so after Christmas."
+
+*Nelly's inner evil genius: He'll dismiss you.*
+
+*Nelly answers in her head: He won't dismiss the woman who runs his kitchen. And if he does I'll have said it.*
+
+### The emotional family behind the settle:
+
+*An invented scene among Heathcliff's feelings as he hides behind the settle when Catherine arrives*
+
+Longing peers over the top of the settle at the girl in silk and wants to run to her. Shame looks down at his muddy hands and torn sleeves and whispers that she will see what he has turned into in five weeks. Fear crouches low remembering the Lintons' dog and the Lintons' faces and the word unfit. Pride stiffens his spine and says he will not crawl to anyone. Anger grips the edge of the settle at the sound of Hindley's servants. Love sits closest to his heart and says the plan is to stand up and let her see him as he is and to hold her hand if she reaches for it and to tell her the truth if she laughs which is that it hurts. Shame says she will laugh. Love says she might and that a friend who laughs can be told it hurt. When the laugh bursts out Pride and Anger grab his hand away before Love can speak.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees Catherine arrive in silk and ringlets might predict that she has changed toward Heathcliff. A reader who hears Hindley call him a servant might predict a humiliation.
+
+**An alternative route:** In a gentler invented branch Catherine swallows her laugh and takes both of Heathcliff's hands and they sit together by the kitchen fire telling five weeks of stories.
+
+**What really happens:** Catherine returns from the Grange with healed ankle and improved manners in a feathered hat and silk and Hindley praises her as a lady and Heathcliff long neglected and filthy hides behind the settle and Catherine asks for him and Hindley calls him to welcome her like the other servants and Catherine kisses him and laughs and says how black and cross he looks and asks if he has forgotten her and he stands frozen in shame and pride and Hindley permits a handshake and Heathcliff refuses to be laughed at and Catherine says she didn't mean it but he is so dirty and looks at her dress and he snatches his hand away and says she need not have touched him and that he will be as dirty as he pleases and runs out amid the master's laughter and Nelly cries and then goes to help him and he will not eat and the next morning he asks Nelly to make him decent and hears Catherine cried and says he cried more and wishes he had light hair and a fair skin.
+
+**Comparing the energies:** The gentle branch is warm and hearthside and whole because a girl who swallowed one laugh could have kept her friend's hand in hers. The real route is firelit and festive and suddenly scalding because the one person a neglected boy trusted looked at him with a rich family's eyes for one second and he learned to wish away his own face.
+
+### An untouched supper on the kitchen table:
+
+Long after that Christmas Eve the kitchen at Wuthering Heights is cold. I picture a little cake and a wedge of cheese left on the deal table all night beside a candle burned down to nothing and a girl's footprints at the kitchen door where she looked in once for her friend and found him gone.
+
+Source: Wuthering Heights by Emily Brontë (1847) chapter 7 from Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768 with a local copy in [the source texts folder](../source-texts/wuthering-heights.txt).

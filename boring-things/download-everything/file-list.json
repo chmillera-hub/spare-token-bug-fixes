@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3721,
- "total_bytes": 469358110,
+ "file_count": 3727,
+ "total_bytes": 470051502,
  "files": [
   {
    "path": ".gitignore",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 19454,
+   "bytes": 19754,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -388,7 +388,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
    "title": "Literary Deep Dives",
-   "bytes": 26751,
+   "bytes": 27219,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
@@ -636,6 +636,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-youd-ask.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-youd-ask.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-waiting-for-you-to-stop.md",
+   "title": "I Was Waiting for You to Stop",
+   "bytes": 167788,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-waiting-for-you-to-stop.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-waiting-for-you-to-stop.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-that-part-of-the-show.md",
@@ -928,7 +937,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 643538,
+   "bytes": 645506,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -2096,6 +2105,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-no-advice-no-counsel-no-encouragement.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-take-care-of-him-he-bites.md",
+   "title": "Take care of him he bites",
+   "bytes": 44873,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-take-care-of-him-he-bites.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-take-care-of-him-he-bites.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-that-mans-been-a-waitin-for-a-answer.md",
    "title": "That man's been a-waitin' for a answer",
    "bytes": 12798,
@@ -2170,7 +2188,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 427733,
+   "bytes": 431245,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -3412,7 +3430,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 341519,
+   "bytes": 343487,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -3732,6 +3750,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-what-is-honour-a-word.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-1-what-is-honour-a-word.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-2-i-know-thee-not-old-man.md",
+   "title": "I know thee not old man",
+   "bytes": 54455,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-2-i-know-thee-not-old-man.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-2-i-know-thee-not-old-man.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/king-henry-iv-part-2-smoky-cribs.md",
@@ -4384,7 +4411,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 228923,
+   "bytes": 229820,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -4632,6 +4659,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-anterooms-and-winding-passages.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-anterooms-and-winding-passages.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-he-rose-and-gave-his-arm.md",
+   "title": "He rose and gave his arm",
+   "bytes": 49553,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-he-rose-and-gave-his-arm.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-he-rose-and-gave-his-arm.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-i-cant-keep-my-word.md",
@@ -4969,7 +5005,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 16080357,
+   "bytes": 16339341,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -6000,6 +6036,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-the-mainstay-and-the-terror.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-the-mainstay-and-the-terror.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-tis-as-true-as-the-light.md",
+   "title": "'Tis as true as the light",
+   "bytes": 51249,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-tis-as-true-as-the-light.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-tis-as-true-as-the-light.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-you-cannot-in-honour-refuse-me.md",
@@ -7368,6 +7413,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-the-same-wind-to-twist-it.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-the-same-wind-to-twist-it.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-you-neednt-have-touched-me.md",
+   "title": "You needn't have touched me",
+   "bytes": 55583,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-you-neednt-have-touched-me.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-you-neednt-have-touched-me.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -8794,7 +8848,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 251539,
+   "bytes": 253333,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",

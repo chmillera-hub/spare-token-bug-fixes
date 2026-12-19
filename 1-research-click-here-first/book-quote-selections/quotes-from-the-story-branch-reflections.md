@@ -6008,3 +6008,70 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > It seems to me that she might, by merely sitting quietly at his side, saying little and looking less, get nigher his heart.
 
+
+## Middlemarch by George Eliot · He rose and gave his arm:
+
+### Chapter LXXI · A public meeting in the Town Hall of Middlemarch:
+
+> All eyes in the room were turned on Mr. Bulstrode
+
+> the full-grown fang of a discovered lie
+
+> who shall be my accuser?
+
+> He could not see a man sink close to him for want of help
+
+> He rose and gave his arm to Bulstrode
+
+## David Copperfield by Charles Dickens · Take care of him He bites:
+
+### Chapter 5 I Am Sent Away from Home · The schoolroom and playground of Salem House:
+
+> TAKE CARE OF HIM. HE BITES.
+
+> that’s not a dog. That’s a boy.
+
+> What I suffered from that placard, nobody can imagine.
+
+> I positively began to have a dread of myself, as a kind of wild boy who did bite.
+
+## Wuthering Heights by Emily Brontë · You needn't have touched me:
+
+### Chapter VII · The house-place of Wuthering Heights on Christmas Eve:
+
+> Is Heathcliff not here?
+
+> You needn’t have touched me!
+
+> I shall be as dirty as I please
+
+> Nelly, make me decent, I’m going to be good.
+
+> I wish I had light hair and a fair skin
+
+## The Mayor of Casterbridge by Thomas Hardy · 'Tis as true as the light:
+
+### Chapter XXVIII · The petty sessions court in the Town Hall of Casterbridge:
+
+> Everybody looked at Henchard.
+
+> ’Tis as true as the light
+
+> it does prove that I’m no better than she
+
+> to keep out of any temptation to treat her hard for her revenge, I’ll leave her to you
+
+## King Henry IV Part 2 by William Shakespeare · I know thee not old man:
+
+### Act V Scene V · A public place near Westminster Abbey:
+
+> God save thee, my sweet boy!
+
+> My King! My Jove! I speak to thee, my heart!
+
+> I know thee not, old man. Fall to thy prayers.
+
+> That lack of means enforce you not to evils.
+
+> A colour that I fear you will die in, Sir John.
+
