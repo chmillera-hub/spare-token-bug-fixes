@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Did Anybody Ask for Me?](literary-deep-dives/did-anybody-ask-for-me.md) Five readings about the wish to find out who thinks of you when you’re gone. A former waitress hears a familiar voice on a late-night radio show recorded two years ago.
+Start with [What I Nearly Said](literary-deep-dives/what-i-nearly-said.md) Five readings in which the emotions speak for themselves. Two people closing a planetarium discover what each of them had been saving up to say over dinner.
+
+[Did Anybody Ask for Me?](literary-deep-dives/did-anybody-ask-for-me.md) Five readings about the wish to find out who thinks of you when you’re gone. A former waitress hears a familiar voice on a late-night radio show recorded two years ago.
 
 [Who Came Down With You?](literary-deep-dives/who-came-down-with-you.md) Five readings about fear. A woman comes to the night desk with a bruised ankle. On the monitor behind her she’s just getting out of the pool.
 

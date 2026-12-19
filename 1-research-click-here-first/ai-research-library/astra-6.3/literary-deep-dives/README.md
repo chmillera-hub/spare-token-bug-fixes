@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[What I Nearly Said](what-i-nearly-said.md) gives Embarrassment, Disgust, Sadness, Curiosity and their companions a voice in *Emma*, *Jane Eyre*, *Pride and Prejudice*, *Little Women* and *The Secret Garden*. Two people who have eaten together every Thursday for eleven months finally get around to discussing a parking ticket, a letter and a very good reason to stay quiet.
+
 [Did Anybody Ask for Me?](did-anybody-ask-for-me.md) follows Huck at his own funeral in *The Adventures of Tom Sawyer*, a house that misses Mole in *The Wind in the Willows*, a dress in *Anne of Green Gables*, a sailor’s private timetable in *Persuasion* and a second animal at the edge of the wood in *The Velveteen Rabbit*. In a sold lunchroom a woman finds out what happened to the pause in her impersonation of a regular.
 
 [Who Came Down With You?](who-came-down-with-you.md) follows a vanishing crew in *Dracula*, an uninvited reader in *The Woman in White*, a knock in *Macbeth*, a lost matchbox in *The Time Machine* and a boy left in open water in *Moby-Dick*. At two in the morning a hotel clerk sees her sister twice.
