@@ -4,7 +4,7 @@ Can a shelter take a mother and her young daughter but turn the family away beca
 
 > [**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
-[24 CFR § 576.102 · full context](#r24-576-102-39)
+<a name="context-intro-r24-576-102-39"></a>[24 CFR § 576.102 · full context](#return-context-intro-r24-576-102-39)
 
 [All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
@@ -23,13 +23,13 @@ Indirect effect. Does keeping a household together make it easier to share suppe
 
 > [**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
-[24 CFR § 576.102 · full context](#r24-576-102-39)
+<a name="context-food-r24-576-102-39"></a>[24 CFR § 576.102 · full context](#return-context-food-r24-576-102-39)
 
 **1/10** · A shelter feeds two family members and turns the teenager away. His mother gives him her supper outside and goes hungry herself.
 
 **10/10** · Everyone arriving together can eat that evening, even if the kitchen has closed or another site will house them. The transfer site knows about food allergies before they leave.
 
-**Why 6/10?** The [age protection](#r24-576-102-39) can keep a teenager with the household that shares food. Six reflects a real indirect benefit. The paragraph makes no promise about a late supper.
+**Why 6/10?** The <a name="read-food-r24-576-102-39"></a>[age protection](#return-read-food-r24-576-102-39) can keep a teenager with the household that shares food. Six reflects a real indirect benefit. The paragraph makes no promise about a late supper.
 
 **Toward 10** · Keep suitable late meals at intake. Before a transfer, ask who has eaten and confirm what food is available at the destination. Replenish emergency supplies without taking portions from current residents.
 
@@ -43,13 +43,13 @@ Can a shelter use a teenager’s age to exclude the family, and what if every be
 
 > [**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
-[24 CFR § 576.102 · full context](#r24-576-102-39)
+<a name="context-shelter-r24-576-102-39"></a>[24 CFR § 576.102 · full context](#return-context-shelter-r24-576-102-39)
 
 **1/10** · A mother must choose between sending her sixteen-year-old outside alone and having the whole family sleep in a parking lot, even though there is room for them.
 
 **10/10** · A family can reach safe beds together tonight. If the first site is full, staff confirm a suitable placement and transport, with private space and appropriate help for anyone in danger.
 
-**Why 9/10?** The [covered shelters](#r24-576-102-39) cannot deny a family admission on the basis of a child’s age under eighteen. Nine is for closing that precise route to exclusion. It would overstate the evidence to give a nine to the availability of beds across a city.
+**Why 9/10?** The <a name="read-shelter-r24-576-102-39"></a>[covered shelters](#return-read-shelter-r24-576-102-39) cannot deny a family admission on the basis of a child’s age under eighteen. Nine is for closing that precise route to exclusion. It would overstate the evidence to give a nine to the availability of beds across a city.
 
 **Toward 10** · Fund overflow agreements with accessible rooms. Confirm the last bed before departure and give the first site responsibility for a failed handoff. Check where each member slept, including anyone recorded as having left voluntarily.
 
@@ -63,13 +63,13 @@ Can siblings stay together without one of them feeling obliged to disappear?
 
 > [**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
-[24 CFR § 576.102 · full context](#r24-576-102-39)
+<a name="context-connection-r24-576-102-39"></a>[24 CFR § 576.102 · full context](#return-context-connection-r24-576-102-39)
 
 **1/10** · A teenager learns the family can get inside only if he pretends to have somewhere else to go. Nobody speaks to him alone, and the siblings lose touch.
 
 **10/10** · Family members can stay together by choice, talk in private and keep familiar routines. A child afraid of someone in the household can ask for separate protection without costing everyone a bed.
 
-**Why 9/10?** [Keeping age out of the admission decision](#r24-576-102-39) directly protects sibling and caregiver bonds. Nine recognizes a strong defense against forced separation. The paragraph cannot establish that staying together feels safe to every member.
+**Why 9/10?** <a name="read-connection-r24-576-102-39"></a>[Keeping age out of the admission decision](#return-read-connection-r24-576-102-39) directly protects sibling and caregiver bonds. Nine recognizes a strong defense against forced separation. The paragraph cannot establish that staying together feels safe to every member.
 
 **Toward 10** · Offer each person a confidential check-in with trained staff. Explain any limits on confidentiality first. Provide safe options for those requesting distance and let willing family members keep contact where safe.
 
@@ -83,7 +83,7 @@ How far does protection against one reason for exclusion go toward a safe night 
 
 > [**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
-[24 CFR § 576.102 · full context](#r24-576-102-39)
+<a name="context-overall-r24-576-102-39"></a>[24 CFR § 576.102 · full context](#return-context-overall-r24-576-102-39)
 
 **1/10** · A teenager disappears from the intake record, his mother gives up dinner and a younger child believes she has to choose who gets a bed.
 
@@ -109,9 +109,12 @@ A promise of privacy deserves an actual door, partition or suitable alternative.
 
 ## In the rule
 
-2025 annual edition · Tap ↑ to see the complete section. The blue number there returns to this reading.
+2025 annual edition · Tap ↩ beside the words you came from to jump back to that exact link. Tap ↑ to see the complete section. The blue number there returns to this reading.
 
 <a name="r24-576-102-39"></a>**24 CFR § 576.102**
+
+<a name="return-read-food-r24-576-102-39"></a>[↩ age protection](#read-food-r24-576-102-39) · <a name="return-read-shelter-r24-576-102-39"></a>[↩ covered shelters](#read-shelter-r24-576-102-39) · <a name="return-read-connection-r24-576-102-39"></a>[↩ Keeping age out of the admission decision](#read-connection-r24-576-102-39)  
+<a name="return-context-intro-r24-576-102-39"></a>[↩ Opening](#context-intro-r24-576-102-39) · <a name="return-context-food-r24-576-102-39"></a>[↩ Food](#context-food-r24-576-102-39) · <a name="return-context-shelter-r24-576-102-39"></a>[↩ Shelter](#context-shelter-r24-576-102-39) · <a name="return-context-connection-r24-576-102-39"></a>[↩ Connection](#context-connection-r24-576-102-39) · <a name="return-context-overall-r24-576-102-39"></a>[↩ Overall](#context-overall-r24-576-102-39)
 
 [**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 

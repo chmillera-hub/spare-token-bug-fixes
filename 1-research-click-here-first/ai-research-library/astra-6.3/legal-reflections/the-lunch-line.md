@@ -4,7 +4,7 @@ Can a school make children who receive free or reduced-price meals stand in a di
 
 > [**↑ 5**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p5) (d) The children shall not be required to use a separate dining area, go through a separate serving line, enter the dining area through a separate entrance or consume their meals or milk at a different time;
 
-[7 CFR § 245.8 · full context](#r7-245-8-5)
+<a name="context-intro-r7-245-8-5"></a>[7 CFR § 245.8 · full context](#return-context-intro-r7-245-8-5)
 
 [All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
@@ -23,17 +23,17 @@ Can an eligible pupil get the same lunch without working for it?
 
 > [**↑ 4**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p4) (c) The children shall not be required to work for their meals or milk;
 
-[7 CFR § 245.8 · full context](#r7-245-8-4)
+<a name="context-food-r7-245-8-4"></a>[7 CFR § 245.8 · full context](#return-context-food-r7-245-8-4)
 
 > [**↑ 6**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p6) (e) When more than one lunch or breakfast or type of milk is offered which meets the requirements prescribed in § 210.10, § 220.8 or the definition of Milk in § 215.2 of this chapter, the children shall have the same choice of meals or milk that is available to those children who pay the full price for their meal or milk.
 
-[7 CFR § 245.8 · full context](#r7-245-8-6)
+<a name="context-food-r7-245-8-6"></a>[7 CFR § 245.8 · full context](#return-context-food-r7-245-8-6)
 
 **1/10** · Children who qualify must announce their family’s income in line and work through lunch for food. A child who fears ridicule regularly goes hungry.
 
 **10/10** · Every eligible child can eat a suitable meal with the same choices and time as classmates. A broken scanner or missing record never costs a meal.
 
-**Why 9/10?** The [identification safeguard](#r7-245-8-3), [ban on compulsory work](#r7-245-8-4) and [equal choice](#r7-245-8-6) remove several predictable barriers at once. Nine reflects strong protection at the counter. This section alone gives the cashier no fallback plan for an account error.
+**Why 9/10?** The <a name="read-food-r7-245-8-3"></a>[identification safeguard](#return-read-food-r7-245-8-3), <a name="read-food-r7-245-8-4"></a>[ban on compulsory work](#return-read-food-r7-245-8-4) and <a name="read-food-r7-245-8-6"></a>[equal choice](#return-read-food-r7-245-8-6) remove several predictable barriers at once. Nine reflects strong protection at the counter. This section alone gives the cashier no fallback plan for an account error.
 
 **Toward 10** · Have the district fund a serve-first procedure and settle discrepancies privately afterward. Test it with the network offline. Count meals missed and trays replaced, including those involving dietary needs.
 
@@ -47,13 +47,13 @@ Indirect effect. The rule concerns meals. The question is whether reliable lunch
 
 > [**↑ 4**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p4) (c) The children shall not be required to work for their meals or milk;
 
-[7 CFR § 245.8 · full context](#r7-245-8-4)
+<a name="context-shelter-r7-245-8-4"></a>[7 CFR § 245.8 · full context](#return-context-shelter-r7-245-8-4)
 
 **1/10** · An account error repeatedly forces a parent to leave paid shifts and buy replacement lunches. On rent day the family has to choose between paying the landlord and feeding the children.
 
 **10/10** · An error costs the household no wages, fees or replacement meals. Even a family staying temporarily with friends can resolve it remotely without losing money set aside for housing.
 
-**Why 6/10?** The [shared service rules](#r7-245-8-5) help a family rely on school meals without stigma. That can spare grocery money. The housing benefit depends on the meal actually reaching the child, and this provision says little about the family’s housing costs. That earns a modest six.
+**Why 6/10?** The <a name="read-shelter-r7-245-8-5"></a>[shared service rules](#return-read-shelter-r7-245-8-5) help a family rely on school meals without stigma. That can spare grocery money. The housing benefit depends on the meal actually reaching the child, and this provision says little about the family’s housing costs. That earns a modest six.
 
 **Toward 10** · Give parents a choice of callback times and a way to contest mistakes without leaving work. Review unresolved charges and lost shifts privately. Correct billing errors before another payment cycle.
 
@@ -67,17 +67,17 @@ Can friends stay together through the line without a public signal about who pay
 
 > [**↑ 3**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p3) (b) There shall be no overt identification of any of the children by the use of special tokens or tickets or by any other means;
 
-[7 CFR § 245.8 · full context](#r7-245-8-3)
+<a name="context-connection-r7-245-8-3"></a>[7 CFR § 245.8 · full context](#return-context-connection-r7-245-8-3)
 
 > [**↑ 5**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p5) (d) The children shall not be required to use a separate dining area, go through a separate serving line, enter the dining area through a separate entrance or consume their meals or milk at a different time;
 
-[7 CFR § 245.8 · full context](#r7-245-8-5)
+<a name="context-connection-r7-245-8-5"></a>[7 CFR § 245.8 · full context](#return-context-connection-r7-245-8-5)
 
 **1/10** · A separate queue publicly identifies poor children. One child stops sitting with friends because every lunch begins with questions about money.
 
 **10/10** · Friends can walk in together, pick their food and finish a difficult conversation. A child who prefers a quieter space can choose it without disclosing family finances.
 
-**Why 8/10?** [Equal entrances, lines, places and times](#r7-245-8-5) protect a surprisingly large part of the social life of lunch. Eight leaves room for less visible barriers such as a distinctive register tone and adults discussing accounts within earshot.
+**Why 8/10?** <a name="read-connection-r7-245-8-5"></a>[Equal entrances, lines, places and times](#return-read-connection-r7-245-8-5) protect a surprisingly large part of the social life of lunch. Eight leaves room for less visible barriers such as a distinctive register tone and adults discussing accounts within earshot.
 
 **Toward 10** · Test registers with fictional accounts, remove audible status signals and ask children privately where classmates can tell who receives assistance. Offer quiet seating to anyone and check that staff never steer subsidized children there.
 
@@ -91,11 +91,11 @@ How much dignity and choice does this protect across the entire lunch period?
 
 > [**↑ 3**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p3) (b) There shall be no overt identification of any of the children by the use of special tokens or tickets or by any other means;
 
-[7 CFR § 245.8 · full context](#r7-245-8-3)
+<a name="context-overall-r7-245-8-3"></a>[7 CFR § 245.8 · full context](#return-context-overall-r7-245-8-3)
 
 > [**↑ 5**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p5) (d) The children shall not be required to use a separate dining area, go through a separate serving line, enter the dining area through a separate entrance or consume their meals or milk at a different time;
 
-[7 CFR § 245.8 · full context](#r7-245-8-5)
+<a name="context-overall-r7-245-8-5"></a>[7 CFR § 245.8 · full context](#return-context-overall-r7-245-8-5)
 
 **1/10** · The district balances its meal accounts by humiliating children, shifting costs to families and making cashiers turn hungry pupils away.
 
@@ -121,7 +121,7 @@ Keep the child’s lunch separate from the investigation. Assign an adult to che
 
 ## In the rule
 
-2025 annual edition · Tap ↑ to see the complete section. The blue number there returns to this reading.
+2025 annual edition · Tap ↩ beside the words you came from to jump back to that exact link. Tap ↑ to see the complete section. The blue number there returns to this reading.
 
 <a name="r7-245-8-1"></a>**7 CFR § 245.8**
 
@@ -137,11 +137,17 @@ Keep the child’s lunch separate from the investigation. Assign an adult to che
 
 <a name="r7-245-8-3"></a>**7 CFR § 245.8**
 
+<a name="return-read-food-r7-245-8-3"></a>[↩ identification safeguard](#read-food-r7-245-8-3)  
+<a name="return-context-connection-r7-245-8-3"></a>[↩ Connection](#context-connection-r7-245-8-3) · <a name="return-context-overall-r7-245-8-3"></a>[↩ Overall](#context-overall-r7-245-8-3)
+
 [**↑ 3**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p3) (b) There shall be no overt identification of any of the children by the use of special tokens or tickets or by any other means;
 
 ---
 
 <a name="r7-245-8-4"></a>**7 CFR § 245.8**
+
+<a name="return-read-food-r7-245-8-4"></a>[↩ ban on compulsory work](#read-food-r7-245-8-4)  
+<a name="return-context-food-r7-245-8-4"></a>[↩ Food](#context-food-r7-245-8-4) · <a name="return-context-shelter-r7-245-8-4"></a>[↩ Shelter](#context-shelter-r7-245-8-4)
 
 [**↑ 4**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p4) (c) The children shall not be required to work for their meals or milk;
 
@@ -149,11 +155,17 @@ Keep the child’s lunch separate from the investigation. Assign an adult to che
 
 <a name="r7-245-8-5"></a>**7 CFR § 245.8**
 
+<a name="return-read-shelter-r7-245-8-5"></a>[↩ shared service rules](#read-shelter-r7-245-8-5) · <a name="return-read-connection-r7-245-8-5"></a>[↩ Equal entrances, lines, places and times](#read-connection-r7-245-8-5)  
+<a name="return-context-intro-r7-245-8-5"></a>[↩ Opening](#context-intro-r7-245-8-5) · <a name="return-context-connection-r7-245-8-5"></a>[↩ Connection](#context-connection-r7-245-8-5) · <a name="return-context-overall-r7-245-8-5"></a>[↩ Overall](#context-overall-r7-245-8-5)
+
 [**↑ 5**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p5) (d) The children shall not be required to use a separate dining area, go through a separate serving line, enter the dining area through a separate entrance or consume their meals or milk at a different time;
 
 ---
 
 <a name="r7-245-8-6"></a>**7 CFR § 245.8**
+
+<a name="return-read-food-r7-245-8-6"></a>[↩ equal choice](#read-food-r7-245-8-6)  
+<a name="return-context-food-r7-245-8-6"></a>[↩ Food](#context-food-r7-245-8-6)
 
 [**↑ 6**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p6) (e) When more than one lunch or breakfast or type of milk is offered which meets the requirements prescribed in § 210.10, § 220.8 or the definition of Milk in § 215.2 of this chapter, the children shall have the same choice of meals or milk that is available to those children who pay the full price for their meal or milk.
 

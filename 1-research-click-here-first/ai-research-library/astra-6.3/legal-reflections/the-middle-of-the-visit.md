@@ -6,7 +6,7 @@ The scores assess **28 CFR §§ 540.40, 540.43 and 540.51** on visiting time, su
 
 > [**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
 
-[28 CFR § 540.43 · full context](#r28-540-43-1)
+<a name="context-intro-r28-540-43-1"></a>[28 CFR § 540.43 · full context](#return-context-intro-r28-540-43-1)
 
 [All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
@@ -25,13 +25,13 @@ Indirect effect. Travel can consume grocery money. This score covers the cost of
 
 > [**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#p1) Exceptions may be made to any local guideline when indicated by special circumstances, such as distance the visitor must travel, frequency of the inmate's visits, or health problems of the inmate or visitor.
 
-[28 CFR § 540.43 · full context](#r28-540-43-1)
+<a name="context-food-r28-540-43-1"></a>[28 CFR § 540.43 · full context](#return-context-food-r28-540-43-1)
 
 **1/10** · A grandmother spends the week’s grocery money getting a child to a federal prison. The visit is canceled at the gate. They go home hungry and must pay again to rebook.
 
 **10/10** · The family can eat on the road and at home, even after a cancellation. An advance travel allowance covers meals, and a child with a food allergy can eat safely during a long visit.
 
-**Why 5/10?** The [travel exception](#r28-540-43-1) lets a warden take distance into account in local guidelines. These sections leave the cost of feeding a family on the road unaddressed. Five marks an indirect effect with uncertain reach. We need evidence about missed meals to assess the burden.
+**Why 5/10?** The <a name="read-food-r28-540-43-1"></a>[travel exception](#return-read-food-r28-540-43-1) lets a warden take distance into account in local guidelines. These sections leave the cost of feeding a family on the road unaddressed. Five marks an indirect effect with uncertain reach. We need evidence about missed meals to assess the burden.
 
 **Toward 10** · The Bureau could fund meals before departure and cover canceled trips without requiring a second application. Offer a paper option. If families still skip meals, ask who had to pay first and change that step.
 
@@ -45,13 +45,13 @@ Indirect effect. Does the visiting schedule let a family make the trip without l
 
 > [**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
 
-[28 CFR § 540.43 · full context](#r28-540-43-1)
+<a name="context-shelter-r28-540-43-1"></a>[28 CFR § 540.43 · full context](#return-context-shelter-r28-540-43-1)
 
 **1/10** · A visitor has to take two unpaid weekdays and book a hotel every month. After a date changes, she loses the deposit, falls behind on rent and sleeps in her car on the next trip.
 
 **10/10** · She can choose a confirmed day off, make the round trip safely or use prepaid lodging. A transferred prisoner’s family gets a new plan before committing money. Staying in touch never takes the rent.
 
-**Why 5/10?** A monthly minimum leaves the day and hour of a visit open. The [same provision](#r28-540-43-1) allows exceptions to local guidelines for travel distance. It provides no housing budget or guarantee that a visit will fit a work schedule. Five records how little these provisions tell us about actual housing effects.
+**Why 5/10?** A monthly minimum leaves the day and hour of a visit open. The <a name="read-shelter-r28-540-43-1"></a>[same provision](#return-read-shelter-r28-540-43-1) allows exceptions to local guidelines for travel distance. It provides no housing budget or guarantee that a visit will fit a work schedule. Five records how little these provisions tell us about actual housing effects.
 
 **Toward 10** · Offer weekend rotations and advance confirmations. Have the institution carry cancellation costs. Check whether weekend staffing repeatedly costs the same officers time with their families. Fund relief shifts and rotate them before expanding slots.
 
@@ -65,17 +65,17 @@ Can a child have time with a parent and ask for comfort when she needs it?
 
 > [**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
 
-[28 CFR § 540.43 · full context](#r28-540-43-1)
+<a name="context-connection-r28-540-43-1"></a>[28 CFR § 540.43 · full context](#return-context-connection-r28-540-43-1)
 
 > [**↑ 14**](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p14) (2) Staff shall permit limited physical contact, such as handshaking, embracing, and kissing, between an inmate and a visitor, unless there is clear and convincing evidence that such contact would jeopardize the safety or security of the institution. Where contact visiting is provided, handshaking, embracing, and kissing are ordinarily permitted within the bounds of good taste and only at the beginning and at the end of the visit.
 
-[28 CFR § 540.51 · full context](#r28-540-51-14)
+<a name="context-connection-r28-540-51-14"></a>[28 CFR § 540.51 · full context](#return-context-connection-r28-540-51-14)
 
 **1/10** · A father gets a slot his daughter can never reach. Calls cost more than her household can spare. Months pass. He learns about a death in the family from a returned letter.
 
 **10/10** · They can choose regular, affordable time together, including an evening when a loss occurs. They can talk quietly about grief or faith, request a safe consensual hug and end a visit freely. Someone without family can choose a community visitor or decline.
 
-**Why 4/10?** The [minimum](#r28-540-43-1) is four hours per month, a floor rather than a cap. The [contact rule](#r28-540-51-14) ordinarily places embraces at the beginning and end of contact visits. That earns credit above one. The floor measures time allowed. It can be met while a willing family spends zero minutes together. That central gap puts the design below five.
+**Why 4/10?** The <a name="read-connection-r28-540-43-1"></a>[minimum](#return-read-connection-r28-540-43-1) is four hours per month, a floor rather than a cap. The <a name="read-connection-r28-540-51-14"></a>[contact rule](#return-read-connection-r28-540-51-14) ordinarily places embraces at the beginning and end of contact visits. That earns credit above one. The floor measures time allowed. It can be met while a willing family spends zero minutes together. That central gap puts the design below five.
 
 **Toward 10** · Offer a choice of recurring slots, funded travel, optional calls and prompt replacement dates. Pilot a way to request contact during a visit subject to consent and safety review. Track how long willing pairs go without speaking, and let either person decline without explanation to the other.
 
@@ -89,11 +89,11 @@ Can people use the time in a way that serves the Bureau’s stated purpose, even
 
 > [**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#p1) The Bureau of Prisons encourages visiting by family, friends, and community groups to maintain the morale of the inmate and to develop closer relationships between the inmate and family members or others in the community.
 
-[28 CFR § 540.40 · full context](#r28-540-40-1)
+<a name="context-overall-r28-540-40-1"></a>[28 CFR § 540.40 · full context](#return-context-overall-r28-540-40-1)
 
 > [**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
 
-[28 CFR § 540.43 · full context](#r28-540-43-1)
+<a name="context-overall-r28-540-43-1"></a>[28 CFR § 540.43 · full context](#return-context-overall-r28-540-43-1)
 
 **1/10** · The agency reports full compliance. A child goes hungry on a wasted trip, her caregiver risks eviction, and a person who has asked for no contact keeps getting pressured to arrange a reunion.
 
@@ -101,7 +101,7 @@ Can people use the time in a way that serves the Bureau’s stated purpose, even
 
 [See the meal and cleanup example](#lunch-at-mckean)
 
-**Why 4/10?** I give connection the greatest weight because [the stated purpose](#r28-540-40-1) includes closer relationships. The rules protect a real opportunity and recognize security concerns. They leave the hardest part of creating usable contact to families with very different resources. Two uncertain fives cannot lift that central four.
+**Why 4/10?** I give connection the greatest weight because <a name="read-overall-r28-540-40-1"></a>[the stated purpose](#return-read-overall-r28-540-40-1) includes closer relationships. The rules protect a real opportunity and recognize security concerns. They leave the hardest part of creating usable contact to families with very different resources. Two uncertain fives cannot lift that central four.
 
 **Toward 10** · Start with canceled visits. Assign one coordinator to offer a replacement, recover costs and record whether contact actually happened. Review repeat failures by distance, disability and income with voluntary, confidential feedback. Expand only if usable contact improves without worsening safety or waiting times for others.
 
@@ -168,15 +168,21 @@ If staff identify a concrete safety risk, protect the person at risk first. Docu
 
 ## In the rule
 
-2025 annual edition · Tap ↑ to see the complete section. The blue number there returns to this reading.
+2025 annual edition · Tap ↩ beside the words you came from to jump back to that exact link. Tap ↑ to see the complete section. The blue number there returns to this reading.
 
 <a name="r28-540-40-1"></a>**28 CFR § 540.40**
+
+<a name="return-read-overall-r28-540-40-1"></a>[↩ the stated purpose](#read-overall-r28-540-40-1)  
+<a name="return-context-overall-r28-540-40-1"></a>[↩ Overall](#context-overall-r28-540-40-1)
 
 [**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#p1) The Bureau of Prisons encourages visiting by family, friends, and community groups to maintain the morale of the inmate and to develop closer relationships between the inmate and family members or others in the community. The Warden shall develop procedures consistent with this rule to permit inmate visiting. The Warden may restrict inmate visiting when necessary to ensure the security and good order of the institution.
 
 ---
 
 <a name="r28-540-43-1"></a>**28 CFR § 540.43**
+
+<a name="return-read-food-r28-540-43-1"></a>[↩ travel exception](#read-food-r28-540-43-1) · <a name="return-read-shelter-r28-540-43-1"></a>[↩ same provision](#read-shelter-r28-540-43-1) · <a name="return-read-connection-r28-540-43-1"></a>[↩ minimum](#read-connection-r28-540-43-1)  
+<a name="return-context-intro-r28-540-43-1"></a>[↩ Opening](#context-intro-r28-540-43-1) · <a name="return-context-food-r28-540-43-1"></a>[↩ Food](#context-food-r28-540-43-1) · <a name="return-context-shelter-r28-540-43-1"></a>[↩ Shelter](#context-shelter-r28-540-43-1) · <a name="return-context-connection-r28-540-43-1"></a>[↩ Connection](#context-connection-r28-540-43-1) · <a name="return-context-overall-r28-540-43-1"></a>[↩ Overall](#context-overall-r28-540-43-1)
 
 [**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#p1) The Warden shall allow each inmate a minimum of four hours visiting time per month. The Warden may limit the length or frequency of visits only to avoid chronic overcrowding. The Warden may establish a guideline for the maximum number of persons who may visit an inmate at one time, to prevent overcrowding in the visiting room or unusual difficulty in supervising a visit. Exceptions may be made to any local guideline when indicated by special circumstances, such as distance the visitor must travel, frequency of the inmate's visits, or health problems of the inmate or visitor.
 
@@ -195,6 +201,9 @@ If staff identify a concrete safety risk, protect the person at risk first. Docu
 ---
 
 <a name="r28-540-51-14"></a>**28 CFR § 540.51**
+
+<a name="return-read-connection-r28-540-51-14"></a>[↩ contact rule](#read-connection-r28-540-51-14)  
+<a name="return-context-connection-r28-540-51-14"></a>[↩ Connection](#context-connection-r28-540-51-14)
 
 [**↑ 14**](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p14) (2) Staff shall permit limited physical contact, such as handshaking, embracing, and kissing, between an inmate and a visitor, unless there is clear and convincing evidence that such contact would jeopardize the safety or security of the institution. Where contact visiting is provided, handshaking, embracing, and kissing are ordinarily permitted within the bounds of good taste and only at the beginning and at the end of the visit. The staff may limit physical contact to minimize opportunity for the introduction of contraband and to maintain the orderly operation of the visiting area.
 

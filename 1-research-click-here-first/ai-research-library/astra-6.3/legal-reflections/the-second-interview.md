@@ -4,7 +4,7 @@ What happens to a household’s grocery money when someone misses a SNAP renewal
 
 > [**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p18) If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
 
-[7 CFR § 273.14 · full context](#r7-273-14-18)
+<a name="context-intro-r7-273-14-18"></a>[7 CFR § 273.14 · full context](#return-context-intro-r7-273-14-18)
 
 [All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
@@ -23,13 +23,13 @@ How much room does an eligible household have to recover before its grocery budg
 
 > [**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p18) (iii) State agencies shall schedule interviews so that the household has at least 10 days after the interview in which to provide verification before the certification period expires. If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
 
-[7 CFR § 273.14 · full context](#r7-273-14-18)
+<a name="context-food-r7-273-14-18"></a>[7 CFR § 273.14 · full context](#return-context-food-r7-273-14-18)
 
 **1/10** · One missed call closes an eligible household’s case with no notice or second chance. Food runs out before a fresh application is processed.
 
 **10/10** · Households can verify eligibility through an accessible interview and recover from a missed call before food runs out. Agency errors are corrected in time for the next grocery trip.
 
-**Why 5/10?** The [interview rule](#r7-273-14-18) provides verification time and a second interview on request. A missed-interview notice can accompany a denial. [Research on interview timing](https://www.nber.org/papers/w27311) found lower recertification with later appointments. Five reflects a real safeguard that can still leave too little room to recover.
+**Why 5/10?** The <a name="read-food-r7-273-14-18"></a>[interview rule](#return-read-food-r7-273-14-18) provides verification time and a second interview on request. A missed-interview notice can accompany a denial. [Research on interview timing](https://www.nber.org/papers/w27311) found lower recertification with later appointments. Five reflects a real safeguard that can still leave too little room to recover.
 
 **Toward 10** · Schedule early, put the second-interview request first on the notice and offer staffed callbacks. Test whether a missed call is resolved before expiration. Where a gap remains, arrange authorized emergency food support and pursue any needed authority for a bridge.
 
@@ -43,13 +43,13 @@ Indirect effect. Who has to find time to make another appointment, and could doi
 
 > [**↑ 13**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p13) (J) Notice that the household is responsible for rescheduling a missed interview and for providing required verification information.
 
-[7 CFR § 273.14 · full context](#r7-273-14-13)
+<a name="context-shelter-r7-273-14-13"></a>[7 CFR § 273.14 · full context](#return-context-shelter-r7-273-14-13)
 
 **1/10** · A worker loses wages waiting on hold, then buys groceries with rent money during a gap. Late fees accumulate until the household loses its room.
 
 **10/10** · The interview costs no paid shift. If agency delay threatens the grocery budget, a funded backup protects the rent before it falls due.
 
-**Why 4/10?** The [household must reschedule](#r7-273-14-13). A person who cannot take calls at work may face both lost earnings and food expenses. Four is a judgment about that exposure. The timing study did not measure eviction.
+**Why 4/10?** The <a name="read-shelter-r7-273-14-13"></a>[household must reschedule](#return-read-shelter-r7-273-14-13). A person who cannot take calls at work may face both lost earnings and food expenses. Four is a judgment about that exposure. The timing study did not measure eviction.
 
 **Toward 10** · Offer time windows outside common shifts with paid staff coverage. Ask a voluntary sample how much work they missed and whether a gap affected rent. A longer phone queue shifts costs back onto the household.
 
@@ -63,13 +63,13 @@ Indirect effect. Can someone help with the interview, and what happens to their 
 
 > [**↑ 16**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p16) As part of the recertification process, the State agency must conduct an interview with a member of the household or its authorized representative at least once every 12 months for households certified for 12 months or less.
 
-[7 CFR § 273.14 · full context](#r7-273-14-16)
+<a name="context-connection-r7-273-14-16"></a>[7 CFR § 273.14 · full context](#return-context-connection-r7-273-14-16)
 
 **1/10** · Every renewal forces a caregiver to cancel the only afternoon she spends with her sister. Their calls become a recurring request for grocery money.
 
 **10/10** · The caregiver can keep that afternoon. She can invite a trusted representative if she wants one, with a private route available if that person controls her money.
 
-**Why 4/10?** The rule allows [authorized representation and some interview flexibility](#r7-273-14-16). The work of recovering from a missed call can still displace scarce time together. Four reflects a plausible burden on people with little schedule control. Direct evidence about friendship is missing.
+**Why 4/10?** The rule allows <a name="read-connection-r7-273-14-16"></a>[authorized representation and some interview flexibility](#return-read-connection-r7-273-14-16). The work of recovering from a missed call can still displace scarce time together. Four reflects a plausible burden on people with little schedule control. Direct evidence about friendship is missing.
 
 **Toward 10** · Offer private scheduling and accessible interpretation. Check how often applicants need unpaid help or cancel caregiving. Never make a relative the only practical way to finish the process.
 
@@ -83,7 +83,7 @@ Does the second chance work when the first thing the household sees is a denial?
 
 > [**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p18) If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
 
-[7 CFR § 273.14 · full context](#r7-273-14-18)
+<a name="context-overall-r7-273-14-18"></a>[7 CFR § 273.14 · full context](#return-context-overall-r7-273-14-18)
 
 **1/10** · The office looks efficient because unresolved households vanish from the rolls. Eligible children go hungry, rent slips and exhausted staff handle repeat applications.
 
@@ -111,15 +111,21 @@ Stagger the first appointments and reserve paid time for follow-up. If queues gr
 
 ## In the rule
 
-2025 annual edition · Tap ↑ to see the complete section. The blue number there returns to this reading.
+2025 annual edition · Tap ↩ beside the words you came from to jump back to that exact link. Tap ↑ to see the complete section. The blue number there returns to this reading.
 
 <a name="r7-273-14-13"></a>**7 CFR § 273.14**
+
+<a name="return-read-shelter-r7-273-14-13"></a>[↩ household must reschedule](#read-shelter-r7-273-14-13)  
+<a name="return-context-shelter-r7-273-14-13"></a>[↩ Shelter](#context-shelter-r7-273-14-13)
 
 [**↑ 13**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p13) (J) Notice that the household is responsible for rescheduling a missed interview and for providing required verification information.
 
 ---
 
 <a name="r7-273-14-16"></a>**7 CFR § 273.14**
+
+<a name="return-read-connection-r7-273-14-16"></a>[↩ authorized representation and some interview flexibility](#read-connection-r7-273-14-16)  
+<a name="return-context-connection-r7-273-14-16"></a>[↩ Connection](#context-connection-r7-273-14-16)
 
 [**↑ 16**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p16) (3) Interview. As part of the recertification process, the State agency must conduct an interview with a member of the household or its authorized representative at least once every 12 months for households certified for 12 months or less. The provisions of § 273.2(e) also apply to interviews for recertification. The State agency may choose not to interview the household at interim recertifications within the 12-month period. The requirement for an interview once every 12 months may be waived in accordance with § 273.2(e)(2).
 
@@ -132,6 +138,9 @@ Stagger the first appointments and reserve paid time for follow-up. If queues gr
 ---
 
 <a name="r7-273-14-18"></a>**7 CFR § 273.14**
+
+<a name="return-read-food-r7-273-14-18"></a>[↩ interview rule](#read-food-r7-273-14-18)  
+<a name="return-context-intro-r7-273-14-18"></a>[↩ Opening](#context-intro-r7-273-14-18) · <a name="return-context-food-r7-273-14-18"></a>[↩ Food](#context-food-r7-273-14-18) · <a name="return-context-overall-r7-273-14-18"></a>[↩ Overall](#context-overall-r7-273-14-18)
 
 [**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p18) (iii) State agencies shall schedule interviews so that the household has at least 10 days after the interview in which to provide verification before the certification period expires. If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
 
