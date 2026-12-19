@@ -6,6 +6,14 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## [The Breakthrough Somebody Else Has Ten Years Later](the-breakthrough-somebody-else-has.md)
+
+Could a person’s most valuable work turn up years later in somebody else’s shower?
+
+## [Because I Met Somebody Once](because-i-met-somebody-once.md)
+
+One exception to a bitter view of humanity gets a second turn at a dinner table five years later.
+
 ## [Who Gets to Hear the Voice Inside David’s Head?](who-gets-to-hear.md)
 
 A disastrous dinner invitation becomes an experiment in AI pretraining, privacy and what human readers learn from a novelist’s access to private thoughts.

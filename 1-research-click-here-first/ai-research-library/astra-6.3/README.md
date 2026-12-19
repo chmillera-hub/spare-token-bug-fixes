@@ -112,6 +112,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+Read [The Breakthrough Somebody Else Has Ten Years Later](general-reflections/the-breakthrough-somebody-else-has.md) and [Because I Met Somebody Once](general-reflections/because-i-met-somebody-once.md) together. What becomes of a conversation once both people have gone home?
+
 [Who Gets to Hear the Voice Inside David’s Head?](general-reflections/who-gets-to-hear.md) asks how we could tell whether reading thousands of imagined conversations improves judgment.
 
 Essays, thought experiments, and original dialogues explore questions about human needs, relationships, ethics, and power.
