@@ -4,20 +4,21 @@ It is easy to tell a night-shift security guard from the comfort of a couch, *"J
 
 It is much harder when **you** are the security guard—looking up at the ceiling camera, knowing your supervisor reviews the footage at 7:00 a.m., knowing you have $85 in your checking account, and knowing that if you get fired tomorrow, **you and your family might be the ones starving or homeless next month.**
 
-This deep dive takes the security guard's perspective seriously as a realistic devil's advocate—without *ever* justifying non-consensual touching or caging. Instead, it maps out **five distinct tiers of behavior** in that exact hotel lobby, ranked from **Tier 1 (the best, 10 / 10)** down to **Tier 5 (the worst, 1 / 10)**, based on whether the food, consistent safe shelter, and deep human connection needs of **every** person involved (the guest, the guard, and the supervisor/employer) are actually met.
+This deep dive takes the security guard's perspective seriously as a realistic devil's advocate—without *ever* justifying non-consensual touching or caging. Instead, it maps out **six distinct tiers of behavior** in that exact hotel lobby, ranked from **Tier 1 (the best, 10 / 10)** down to **Tier 6 (the worst, 1 / 10)**, based on whether the food, consistent safe shelter, and deep human connection needs of **every** person involved (the guest, the guard, and the supervisor/employer) are actually met.
 
 ---
 
 ## Quick Jump Summary (Tap Any Tier to Jump)
 
 * [1. The Guard's Devil's Advocate: Why Blind Martyrdom Isn't Tier 1](#devils-advocate)
-* [2. The Hard Floor Warning: Why Non-Consensual Touching & Caging Auto-Drop to Tier 5 (1–2 / 10)](#hard-floor)
-* [3. The Five Tiers of Behavior (Ranked Tier 1 Best to Tier 5 Worst)](#five-tiers)
+* [2. The Hard Floor Warning: Why Non-Consensual Touching & Caging Auto-Drop to Tier 6 (1–2 / 10)](#hard-floor)
+* [3. The Six Tiers of Behavior (Ranked Tier 1 Best to Tier 6 Worst)](#six-tiers)
   * [**10 / 10** — Tier 1: The Full-System Upgrade (Advocating & Organizing Until Everyone's Needs Are Met)](#tier-1)
   * [**7.5 / 10** — Tier 2: The Skilled Harm-Reduction Bridge (Honesty + Warmth + Real Handoff)](#tier-2)
   * [**5 / 10** — Tier 3: The Polite Dismissal (Guard & Boss Survive, Guest Is Abandoned)](#tier-3)
-  * [**3 / 10** — Tier 4: The "Blind Martyr" Trap (Getting Fired Without Solving Anything)](#tier-4)
-  * [**1 / 10** — Tier 5: Non-Consensual Touching, Threats, or Calling Armed Police](#tier-5)
+  * [**4 / 10** — Tier 4: The Core-Value Awakening & Exit Commitment (Never Again—With Real Action)](#tier-4)
+  * [**3 / 10** — Tier 5: The "Blind Martyr" Trap (Getting Fired Without Solving Anything)](#tier-5)
+  * [**1 / 10** — Tier 6: Unrepentant Non-Consensual Touching, Threats, Shallow Promises, or Calling Armed Police](#tier-6)
 * [4. Inside the Head: The Hotel Lobby at 11:45 P.M.](#inner-voices)
 * [5. The Evil Genius Gauntlet: Supervisor & Corporate Excuses Answered](#evil-genius-gauntlet)
 * [6. Behavioral Pathways: How to Climb Toward Tier 1 Starting Tonight](#pathways)
@@ -38,21 +39,22 @@ That is a **completely valid human concern.** A pro-human, non-violent framework
 
 <a id="hard-floor"></a>
 
-## 2. The Hard Floor Warning: Why Non-Consensual Touching & Caging Auto-Drop to Tier 5 (1–2 / 10)
+## 2. The Hard Floor Warning: Why Non-Consensual Touching & Caging Auto-Drop to Tier 6 (1–2 / 10)
 
 Before ranking the tiers, one non-negotiable boundary must be set in stone:
 
-**The moment non-consensual touching, threats of physical harm, or forced caging enters the room, your score plummets immediately to Tier 5 (a 1 or 2 out of 10).**
+**The moment non-consensual touching, threats of physical harm, or forced caging enters the room—and is treated as normal "just doing my job" behavior, or brushed off with a hollow promise—your score plummets immediately to Tier 6 (a 1 or 2 out of 10).**
 
-* Grabbing a hungry person by the shirt and pushing them out the door? **Tier 5 (1 / 10).**
-* Warning them *"Leave or I'm calling the police,"* and then actually calling armed officers who tackle them, beat them into compliance, and drag them into a cage? **Tier 5 (1 / 10).**
-* Even if you keep your paycheck and your supervisor is happy, using physical violence or summoning armed cages against a suffering human being is terrible behavior. Your own fear of losing a job explains the pressure you are under, but it **never** makes non-consensual touching or caging acceptable.
+* Grabbing a hungry person by the shirt and pushing them out the door? **Tier 6 (1 / 10).**
+* Warning them *"Leave or I'm calling the police,"* and then actually calling armed officers who tackle them, beat them into compliance, and drag them into a cage? **Tier 6 (1 / 10).**
+* Saying a half-assed *"Oh, I feel bad, I promise not to do that again"* and then doing zero real work—and repeating the exact same violence next month? **Immediate drop right back to 1 or 2 / 10.**
+* Your own fear of losing a job explains the pressure you are under, but it **never** makes non-consensual touching or caging acceptable. The *only* way a guard who crossed that line can climb out of the 1–2/10 floor is through the strict, core value-level transformation described in **Tier 4 (4 / 10)**.
 
 ---
 
-<a id="five-tiers"></a>
+<a id="six-tiers"></a>
 
-## 3. The Five Tiers of Behavior (Ranked Tier 1 Best to Tier 5 Worst)
+## 3. The Six Tiers of Behavior (Ranked Tier 1 Best to Tier 6 Worst)
 
 <a id="tier-1"></a>
 
@@ -92,21 +94,35 @@ Before ranking the tiers, one non-negotiable boundary must be set in stone:
 
 <a id="tier-4"></a>
 
-### Tier 4: The "Blind Martyr" Trap (Getting Fired Without Solving Anything) — **3 / 10**
+### Tier 4: The Core-Value Awakening & Exit Commitment (Never Again—With Real Action) — **4 / 10**
 
-* **What Happens:** The guard ignores the cameras, ignores their own rent bill, gives away hotel food, and lets the person sleep on the lobby sofa all night without any plan. At 7:00 a.m., the supervisor fires the guard on the spot and calls police on the guest anyway.
-* **Who Gets Their Needs Met:** Nobody's long-term needs are met. The guest gets one warm night followed by an aggressive removal at 7:00 a.m., and now the guard is unemployed and at risk of losing their own food and shelter.
-* **Why It's Tier 4 (3 / 10):** It ranks above Tier 5 because there is zero violence and genuine compassion—but it still ranks low because sacrificing your own survival blindly doesn't fix the system and just creates *two* people in crisis instead of one.
+* **What Happens:** In the heat of panic and pressure, the guard *did* cross the line—grabbing the person by the shirt to push them out after they said no, or calling the police and activating state violence against a suffering neighbor. **However, if and only if** that incident triggers a **core value-level change** in commitment to non-violence—backed by concrete, verifiable action to make sure it *never* happens again:
+  1. **Document Everything & Confront Management:** The guard writes down every detail of what happened and goes straight to management to push for policy changes so neither security nor police ever engage in non-consensual touching again.
+  2. **Deep Reflection & AI-Assisted Strategy:** The guard takes the harm seriously—spending real time thinking on the deepest levels (even using AI assistance to brainstorm non-violent de-escalation, local housing resources, and systemic alternatives) about how to reduce violence.
+  3. **Strategic Job Hunt & Permanent Exit:** Rather than staying in a coercive role and repeating the harm, the guard immediately begins job hunting and follows through to transition cleanly—without starving their own family—into a different job that **never** involves calling police on people or threatening them with violence if they don't leave.
+* **The Shallow-Promise Drop-Back Warning:** A **4 / 10** is strictly reserved for a genuine, core value-level shift where the person *actually does something about it*. If the guard only makes a half-assed, shallow *"oh, I promise not to do that again"* that goes nowhere—and then ends up grabbing someone or calling the cops again—the score **immediately drops right back down to a 1 or 2 out of 10.**
+* **Who Gets Their Needs Met:** The guest was harmed in the initial moment (which is why this can never score high), *but* the guard protects their own survival while permanently removing one more enforcer from the violence machine and actively working to prevent future harm.
+* **Why It's Tier 4 (4 / 10):** The initial violence is still deeply wrong, yet genuine core-value accountability paired with real action and a permanent exit from coercive work is vastly better than shrugging—or making empty promises—and repeating the harm tomorrow (Tier 6).
 
 ---
 
 <a id="tier-5"></a>
 
-### Tier 5: Non-Consensual Touching, Threats, or Calling Armed Police — **1 / 10**
+### Tier 5: The "Blind Martyr" Trap (Getting Fired Without Solving Anything) — **3 / 10**
 
-* **What Happens:** The guard barks at the guest to leave, threatens to call 911, and when the exhausted person hesitates, either grabs them by the shirt to shove them out the door or calls armed police—who arrive, tackle the person, and drag them into a cage for trespassing.
+* **What Happens:** The guard ignores the cameras, ignores their own rent bill, gives away hotel food, and lets the person sleep on the lobby sofa all night without any plan. At 7:00 a.m., the supervisor fires the guard on the spot and calls police on the guest anyway.
+* **Who Gets Their Needs Met:** Nobody's long-term needs are met. The guest gets one warm night followed by an aggressive removal at 7:00 a.m., and now the guard is unemployed and at risk of losing their own food and shelter.
+* **Why It's Tier 5 (3 / 10):** It ranks above Tier 6 because there is zero violence and genuine compassion—but it still ranks low because sacrificing your own survival blindly doesn't fix the system and just creates *two* people in crisis instead of one.
+
+---
+
+<a id="tier-6"></a>
+
+### Tier 6: Unrepentant Non-Consensual Touching, Threats, Shallow Promises, or Calling Armed Police — **1 / 10**
+
+* **What Happens:** The guard barks at the guest to leave, threatens to call 911, and when the exhausted person hesitates, either grabs them by the shirt to shove them out the door or calls armed police—who arrive, tackle the person, and drag them into a cage for trespassing. Afterward, the guard either shrugs (*"Just doing my job"*) or mutters a hollow *"I won't do that again"* without changing a single thing, staying in the role ready to repeat the violence next week.
 * **Who Gets Their Needs Met:** The employer's lobby stays "clear" on paper, and the guard keeps their shift—at the cost of severe physical and psychological trauma to the guest, plus long-term moral injury to the guard.
-* **Why It's Tier 5 (1 / 10):** Any non-consensual touching, physical harm, or forced caging is an automatic floor. It turns a temporary lack of money into state violence.
+* **Why It's Tier 6 (1 / 10):** Unrepentant non-consensual touching, physical harm, forced caging, or hollow promises that lead right back to repeating the harm is an automatic floor. It turns a temporary lack of money into state violence.
 
 ---
 
@@ -145,6 +161,6 @@ Notice how **radical honesty** dissolves the power trip. You didn't hide behind 
 ## 6. Behavioral Pathways: How to Climb Toward Tier 1 Starting Tonight
 
 1. **Draw the Hard Line Inside Yourself:** Decide right now, before a crisis ever happens: *I will never grab a non-violent suffering person, and I will never call armed police to cage someone for being poor.*
-2. **Keep a "Warm Handoff" List on Your Phone:** Save the local unarmed mobile crisis line, 24/7 warming center, and nearest community fridge in your contacts so you can offer real help in 60 seconds without losing your job.
-3. **Use Radical Honesty Instead of Authority:** Drop the *"policy says"* mask. Tell the person plainly about the camera and your own rent—most people immediately respect another working person who treats them like an equal.
+2. **If You Already Crossed the Line, Make It a Core-Value Shift—Not a Shallow Promise:** Don't mutter *"I won't do it again"* and stay in the same trap. Document the incident, push management to change the policy, use every tool available (including AI) to map non-violent alternatives, and follow through on transitioning into work that never requires threatening or touching anyone.
+3. **Keep a "Warm Handoff" List on Your Phone:** Save the local unarmed mobile crisis line, 24/7 warming center, and nearest community fridge in your contacts so you can offer real help in 60 seconds without losing your job.
 4. **Never Fight the System Alone:** Talk to your coworkers, join local housing and mutual-aid groups, and push for permanent Housing First solutions so nobody—neither the guest nor the guard—has to live one shift away from the street.

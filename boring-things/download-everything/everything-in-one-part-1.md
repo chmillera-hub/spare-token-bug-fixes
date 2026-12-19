@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 3
 
-This part joins 1319 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-19 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1320 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-19 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -22,6 +22,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-All Smiles Until the Money Runs Out - Velvet Ropes Turnstiles and the Speed of Coercion.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-Boundary-Washing and Paywalled Empathy - How Modern Buzzwords Justify Abandoning Struggling People.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/00-Core-Value Awakening vs. Shallow Promises - What Happens After Crossing the Line.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-Mega Deep Dive on Money as the God of Death.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-The Asymmetry of Quitting - Why Pressuring Power-Holders to Step Down Is a Tier 1 Strategy.md
@@ -3223,6 +3224,170 @@ Notice how cleanly the Evil Genius script works: Alex didn't yell, didn't insult
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/00-Core-Value Awakening vs. Shallow Promises - What Happens After Crossing the Line.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md
+
+# 00-Core-Value Awakening vs. Shallow Promises: What Happens After Crossing the Line
+
+When a security guard, bouncer, or institutional worker crosses the line—grabbing a suffering person by the shirt to push them out the door after they said no, or calling armed police to remove someone who has nowhere to go—the harm is real, and the initial act sits squarely at the **1 / 10** floor.
+
+Yet what happens in the hours, days, and weeks *after* that moment reveals everything about a person's character. There is a massive difference between a **half-assed, shallow promise** (*"Oh, I feel bad, I promise not to do that again"*) that goes nowhere and leads right back to repeating the violence, versus a **genuine, core value-level awakening** backed by concrete action to ensure you never put yourself in that violent role again.
+
+This deep dive unpacks that exact fork in the road—explaining why a real transformation can earn a **4 / 10**, why lip service drops immediately back to **1–2 / 10**, and how to turn post-harm regret into permanent, non-violent change, complete with live Evil Genius interruptions answered non-violently.
+
+---
+
+## Quick Jump Summary (Tap Any Section to Jump)
+
+* [1. The Fork in the Road: What Happens After You Cross the Line](#fork-in-the-road)
+* [2. The 4 / 10 Standard: Core-Value Awakening & Real Action](#four-out-of-ten)
+* [3. The Instant Drop-Back: Why a Shallow Promise Plummets Right Back to 1–2 / 10](#shallow-promise-drop)
+* [4. Four Concrete Pillars of a Genuine 4 / 10 Transformation (With 1-to-10 Anchors)](#four-pillars)
+  * [**4 / 10** — Pillar A: Documenting Everything & Confronting Management](#pillar-document)
+  * [**4 / 10** — Pillar B: Deep Reflection & AI-Assisted Non-Violent Strategy](#pillar-reflection)
+  * [**4 / 10** — Pillar C: Strategic Job Hunting & Permanent Exit From Coercive Roles](#pillar-exit)
+  * [**1 / 10** — Pillar D: The Trap to Avoid (Performative Guilt & Repeating the Harm)](#pillar-trap)
+* [5. Inside the Head: Two Guards at 2:00 A.M. After Calling the Police](#inner-voices)
+* [6. The Evil Genius Gauntlet: Live Interruptions Answered Non-Violently](#evil-genius-gauntlet)
+* [7. Behavioral Pathways: Locking In a Core-Value Shift](#pathways)
+
+---
+
+<a id="fork-in-the-road"></a>
+
+## 1. The Fork in the Road: What Happens After You Cross the Line
+
+First, let's be crystal clear: **non-consensual touching, physical pushing, and summoning armed police to cage a hungry or unsheltered person are never okay.** Nothing erases the trauma experienced by the person who was grabbed or dragged out the door. That is why even the strongest post-harm awakening does *not* score an 8, 9, or 10 out of 10—the harm already happened.
+
+However, a pro-human framework also recognizes that human beings can wake up. When someone realizes with a sick stomach, *"I just activated state violence against a neighbor who needed shelter,"* they stand at a sharp fork in the road:
+
+* **Path A (The Shallow Promise — 1 to 2 / 10):** They feel uncomfortable for an evening, mutter *"I'm not going to do that again,"* change nothing about their job or habits, and two weeks later—when the next supervisor pressures them—they grab someone or call the cops all over again.
+* **Path B (The Core-Value Awakening — 4 / 10):** The incident shatters their autopilot permanently. They make a **core value-level commitment to non-violence**, refuse to let themselves ever be placed in that position again, and immediately start taking concrete, verifiable action to change policies and exit coercive work for good.
+
+---
+
+<a id="four-out-of-ten"></a>
+
+## 2. The 4 / 10 Standard: Core-Value Awakening & Real Action
+
+Why does **Path B** earn a **4 / 10** instead of staying stuck at 1 / 10?
+
+Because **systemic violence survives on repetition.** Every time a worker wakes up, documents the harm, challenges management's policy, and permanently leaves coercive enforcement for non-violent work, the violence machine loses a gear—and a future suffering human being is spared from being grabbed or caged.
+
+A **4 / 10** is strictly reserved for someone who **actually does something about it**:
+* They do not protect their own ego by making excuses (*"They made me do it"*).
+* They do not sabotage their own family's food and shelter blindly (which would create a second crisis).
+* Instead, they treat the incident as a permanent moral alarm bell and reorganize their work life around non-violence.
+
+---
+
+<a id="shallow-promise-drop"></a>
+
+## 3. The Instant Drop-Back: Why a Shallow Promise Plummets Right Back to 1–2 / 10
+
+Words are cheap when your nervous system isn't under pressure. Sitting at home after a shift, it is very easy to say, *"Man, I hated calling the cops on that guy. I promise I won't do that again."*
+
+**Here is the reality check:** If you stay in the exact same coercive security job, under the exact same supervisor, with the exact same camera policy, and you haven't documented anything, haven't pushed back on the rules, and haven't started looking for a new job—**your promise is paper-thin.**
+
+The moment the next high-stress night hits and your supervisor threatens your paycheck, that shallow promise evaporates—and you end up grabbing someone or dialing 911 again. The instant a promise proves to be half-assed lip service that goes nowhere, the score **drops immediately back down to a 1 or 2 out of 10.** Guilt without action is not growth; it is just a temporary way to soothe your own conscience while keeping the violence running.
+
+---
+
+<a id="four-pillars"></a>
+
+## 4. Four Concrete Pillars of a Genuine 4 / 10 Transformation (With 1-to-10 Anchors)
+
+<a id="pillar-document"></a>
+
+### Pillar A: Documenting Everything & Confronting Management — **4 / 10**
+
+* **What a 1 / 10 Looks Like (The Floor):** Filing a biased incident report that paints the hungry guest as an "aggressive trespasser" to cover yourself with management, then moving on.
+* **What a 10 / 10 Looks Like (The Ceiling):** Working in a community-care system where no non-consensual touching or police calls ever happen in the first place, and everyone's food, shelter, and safety are guaranteed.
+* **What the 4 / 10 Action Looks Like:** Writing down an honest, detailed record of what happened—naming the exact policy failure that led to non-consensual force or a police call—and bringing it directly to management with a clear written proposal for non-violent de-escalation and unarmed outreach alternatives.
+
+**Evil Genius Chimes In:** *"Hold on! If a guard writes an honest report criticizing management's trespassing policy, they're just going to put a target on their own back! Why rock the boat?"*
+
+**Pro-Human, Non-Violent Answer:** Staying silent guarantees the exact same violence happens to the next freezing neighbor on Tuesday night. Documenting the incident professionally—framing it around safety, avoiding trauma, and connecting to unarmed local outreach—puts the moral and practical reality on the record while the guard simultaneously builds their exit plan so they aren't trapped.
+
+---
+
+<a id="pillar-reflection"></a>
+
+### Pillar B: Deep Reflection & AI-Assisted Non-Violent Strategy — **4 / 10**
+
+* **What a 1 / 10 Looks Like (The Floor):** Brushing the incident off with *"That's just how the world works"* and numbing out in front of the TV so you don't have to think about it.
+* **What a 10 / 10 Looks Like (The Ceiling):** Living in a culture that teaches non-violent conflict resolution and universal human care from childhood so nobody has to learn it after causing harm.
+* **What the 4 / 10 Action Looks Like:** Sitting down with full honesty to study *why* the escalation happened and how to prevent it forever—using every tool available, including **AI assistance**, to brainstorm on the deepest levels: mapping local 24/7 warming centers, scripting non-violent de-escalation phrases, drafting policy-change memos, and identifying non-coercive career paths that match their current skills and pay needs.
+
+---
+
+<a id="pillar-exit"></a>
+
+### Pillar C: Strategic Job Hunting & Permanent Exit From Coercive Roles — **4 / 10**
+
+* **What a 1 / 10 Looks Like (The Floor):** Staying in an enforcement job for years because *"the paycheck is easy,"* continuing to threaten or touch people whenever told.
+* **What a 10 / 10 Looks Like (The Ceiling):** A society where coercive enforcement jobs are replaced wholesale by well-paid, trauma-free community care, hospitality, and housing roles.
+* **What the 4 / 10 Action Looks Like:** Making an ironclad personal rule: *"I will never again earn my rent by threatening someone with violence or calling police on poverty."* The guard immediately updates their resume, applies for non-coercive jobs (warehouse logistics, maintenance, transit, community support, hospitality without gatekeeping), and transitions out cleanly so **their own family stays fed and housed** while they permanently leave the violence business.
+
+**Evil Genius Chimes In:** *"Oh, so if one guard quits and gets a different job, the hotel just hires another guard! You didn't even solve the problem—you just made life harder for yourself!"*
+
+**Pro-Human, Non-Violent Answer:** Refusing to be the hand that grabs a neighbor or dials 911 is never pointless. First, you immediately stop causing harm *and* stop accumulating lifelong moral injury. Second, when workers document why they are leaving coercive roles and share those realities with coworkers and the public, it becomes harder and more expensive for institutions to keep hiring people to police poverty—accelerating the shift toward pro-human policies.
+
+---
+
+<a id="pillar-trap"></a>
+
+### Pillar D: The Trap to Avoid (Performative Guilt & Repeating the Harm) — **1 / 10**
+
+* **What Happens:** Saying *"I'm a good person, I hated doing that, I promise I won't do it again,"* while doing zero documentation, zero job hunting, and zero policy pushback—and then repeating the exact same non-consensual touching or police call the next time a shift gets tense.
+* **Why It Drops Straight Back to 1 / 10:** Because to the person being shoved out the door or put in handcuffs, your private guilt means nothing if your hands and your phone are still doing the exact same violence.
+
+---
+
+<a id="inner-voices"></a>
+
+## 5. Inside the Head: Two Guards at 2:00 A.M. After Calling the Police
+
+Watch the exact difference between a **1 / 10 shallow promise** and a **4 / 10 core-value awakening** on the drive home after the exact same bad night:
+
+**Guard A (The Shallow Promise — Drops Back to 1 / 10):**
+*Inner voice: Man, watching the cops pin that guy down made me feel awful. I really shouldn't have called them. I promise I'm not doing that again... Well, I'm too tired to look at job listings right now. I'll just try to be nicer next shift.*
+*(Two weeks later, the supervisor texts "Clear the lobby now," and Guard A dials 911 again.)*
+
+**Guard B (The Core-Value Awakening — 4 / 10):**
+*Inner voice: My hands are shaking. I just called armed men on a hungry human being so I could keep a $19/hour job. Never again. Not once more in my entire life. Tomorrow morning I'm writing up every detail of what happened for management and asking for an unarmed outreach protocol. Tonight, before I even sleep, I'm opening my laptop, using AI to rebuild my resume and find non-coercive jobs that pay at least $19/hour, and sending out five applications. I'm keeping my kids fed, and I am getting out of this uniform for good.*
+
+Same terrible starting point. Completely different human beings by sunrise.
+
+---
+
+<a id="evil-genius-gauntlet"></a>
+
+## 6. The Evil Genius Gauntlet: Live Interruptions Answered Non-Violently
+
+**Evil Genius Chimes In (Cynical Manager):** *"You're being way too harsh! People make mistakes at work—if someone feels bad and says they won't do it again, why drop their score back to a 1/10?"*
+
+**Pro-Human, Non-Violent Answer:** Because grabbing a human being against their will or calling armed police to cage them isn't a typo on a spreadsheet—it is physical violence. Feeling bad for ten minutes doesn't protect the next person who walks through the door. A core value-level shift is measured by **what you actually change** so that violence cannot happen through you again.
+
+**Evil Genius Chimes In (Corporate Recruiter):** *"Not everyone can just snap their fingers and find a new job tomorrow! What if it takes two months to get hired somewhere else?"*
+
+**Pro-Human, Non-Violent Answer:** Nobody is asking a guard to starve their kids by quitting before they have a landing pad. During those weeks while you are actively applying, interviewing, and transitioning out, you **refuse to repeat the violence**—using radical honesty, calm de-escalation, and local outreach numbers so you protect both your paycheck and your neighbor until your final day on the shift.
+
+---
+
+<a id="pathways"></a>
+
+## 7. Behavioral Pathways: Locking In a Core-Value Shift
+
+1. **Test Your Own Promise With a Calendar:** If you ever catch yourself saying *"I promise I won't do that again,"* immediately ask: *What concrete action is on my calendar in the next 48 hours to make sure I'm never in that position again?* If the calendar is blank, the promise is shallow.
+2. **Use Every Tool to Think Deeper:** Sit down with a notebook—or use AI assistance—to map out non-violent alternatives, local housing/food resources, and a realistic transition plan into non-coercive work that still meets your own food and shelter needs.
+3. **Leave a Paper Trail for Change:** Before you exit a coercive role, put your honest observations in writing to management and share them with coworkers so the institution can't pretend nobody noticed the harm.
+4. **Never Go Back Into the Uniform:** Once you exit coercive work, lock in your core value permanently—choosing livelihoods that build, feed, shelter, heal, or connect human beings rather than policing them.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/00-Mega Deep Dive on Money as the God of Death.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md
@@ -4363,20 +4528,21 @@ It is easy to tell a night-shift security guard from the comfort of a couch, *"J
 
 It is much harder when **you** are the security guard—looking up at the ceiling camera, knowing your supervisor reviews the footage at 7:00 a.m., knowing you have $85 in your checking account, and knowing that if you get fired tomorrow, **you and your family might be the ones starving or homeless next month.**
 
-This deep dive takes the security guard's perspective seriously as a realistic devil's advocate—without *ever* justifying non-consensual touching or caging. Instead, it maps out **five distinct tiers of behavior** in that exact hotel lobby, ranked from **Tier 1 (the best, 10 / 10)** down to **Tier 5 (the worst, 1 / 10)**, based on whether the food, consistent safe shelter, and deep human connection needs of **every** person involved (the guest, the guard, and the supervisor/employer) are actually met.
+This deep dive takes the security guard's perspective seriously as a realistic devil's advocate—without *ever* justifying non-consensual touching or caging. Instead, it maps out **six distinct tiers of behavior** in that exact hotel lobby, ranked from **Tier 1 (the best, 10 / 10)** down to **Tier 6 (the worst, 1 / 10)**, based on whether the food, consistent safe shelter, and deep human connection needs of **every** person involved (the guest, the guard, and the supervisor/employer) are actually met.
 
 ---
 
 ## Quick Jump Summary (Tap Any Tier to Jump)
 
 * [1. The Guard's Devil's Advocate: Why Blind Martyrdom Isn't Tier 1](#devils-advocate)
-* [2. The Hard Floor Warning: Why Non-Consensual Touching & Caging Auto-Drop to Tier 5 (1–2 / 10)](#hard-floor)
-* [3. The Five Tiers of Behavior (Ranked Tier 1 Best to Tier 5 Worst)](#five-tiers)
+* [2. The Hard Floor Warning: Why Non-Consensual Touching & Caging Auto-Drop to Tier 6 (1–2 / 10)](#hard-floor)
+* [3. The Six Tiers of Behavior (Ranked Tier 1 Best to Tier 6 Worst)](#six-tiers)
   * [**10 / 10** — Tier 1: The Full-System Upgrade (Advocating & Organizing Until Everyone's Needs Are Met)](#tier-1)
   * [**7.5 / 10** — Tier 2: The Skilled Harm-Reduction Bridge (Honesty + Warmth + Real Handoff)](#tier-2)
   * [**5 / 10** — Tier 3: The Polite Dismissal (Guard & Boss Survive, Guest Is Abandoned)](#tier-3)
-  * [**3 / 10** — Tier 4: The "Blind Martyr" Trap (Getting Fired Without Solving Anything)](#tier-4)
-  * [**1 / 10** — Tier 5: Non-Consensual Touching, Threats, or Calling Armed Police](#tier-5)
+  * [**4 / 10** — Tier 4: The Core-Value Awakening & Exit Commitment (Never Again—With Real Action)](#tier-4)
+  * [**3 / 10** — Tier 5: The "Blind Martyr" Trap (Getting Fired Without Solving Anything)](#tier-5)
+  * [**1 / 10** — Tier 6: Unrepentant Non-Consensual Touching, Threats, Shallow Promises, or Calling Armed Police](#tier-6)
 * [4. Inside the Head: The Hotel Lobby at 11:45 P.M.](#inner-voices)
 * [5. The Evil Genius Gauntlet: Supervisor & Corporate Excuses Answered](#evil-genius-gauntlet)
 * [6. Behavioral Pathways: How to Climb Toward Tier 1 Starting Tonight](#pathways)
@@ -4397,21 +4563,22 @@ That is a **completely valid human concern.** A pro-human, non-violent framework
 
 <a id="hard-floor"></a>
 
-## 2. The Hard Floor Warning: Why Non-Consensual Touching & Caging Auto-Drop to Tier 5 (1–2 / 10)
+## 2. The Hard Floor Warning: Why Non-Consensual Touching & Caging Auto-Drop to Tier 6 (1–2 / 10)
 
 Before ranking the tiers, one non-negotiable boundary must be set in stone:
 
-**The moment non-consensual touching, threats of physical harm, or forced caging enters the room, your score plummets immediately to Tier 5 (a 1 or 2 out of 10).**
+**The moment non-consensual touching, threats of physical harm, or forced caging enters the room—and is treated as normal "just doing my job" behavior, or brushed off with a hollow promise—your score plummets immediately to Tier 6 (a 1 or 2 out of 10).**
 
-* Grabbing a hungry person by the shirt and pushing them out the door? **Tier 5 (1 / 10).**
-* Warning them *"Leave or I'm calling the police,"* and then actually calling armed officers who tackle them, beat them into compliance, and drag them into a cage? **Tier 5 (1 / 10).**
-* Even if you keep your paycheck and your supervisor is happy, using physical violence or summoning armed cages against a suffering human being is terrible behavior. Your own fear of losing a job explains the pressure you are under, but it **never** makes non-consensual touching or caging acceptable.
+* Grabbing a hungry person by the shirt and pushing them out the door? **Tier 6 (1 / 10).**
+* Warning them *"Leave or I'm calling the police,"* and then actually calling armed officers who tackle them, beat them into compliance, and drag them into a cage? **Tier 6 (1 / 10).**
+* Saying a half-assed *"Oh, I feel bad, I promise not to do that again"* and then doing zero real work—and repeating the exact same violence next month? **Immediate drop right back to 1 or 2 / 10.**
+* Your own fear of losing a job explains the pressure you are under, but it **never** makes non-consensual touching or caging acceptable. The *only* way a guard who crossed that line can climb out of the 1–2/10 floor is through the strict, core value-level transformation described in **Tier 4 (4 / 10)**.
 
 ---
 
-<a id="five-tiers"></a>
+<a id="six-tiers"></a>
 
-## 3. The Five Tiers of Behavior (Ranked Tier 1 Best to Tier 5 Worst)
+## 3. The Six Tiers of Behavior (Ranked Tier 1 Best to Tier 6 Worst)
 
 <a id="tier-1"></a>
 
@@ -4451,21 +4618,35 @@ Before ranking the tiers, one non-negotiable boundary must be set in stone:
 
 <a id="tier-4"></a>
 
-### Tier 4: The "Blind Martyr" Trap (Getting Fired Without Solving Anything) — **3 / 10**
+### Tier 4: The Core-Value Awakening & Exit Commitment (Never Again—With Real Action) — **4 / 10**
 
-* **What Happens:** The guard ignores the cameras, ignores their own rent bill, gives away hotel food, and lets the person sleep on the lobby sofa all night without any plan. At 7:00 a.m., the supervisor fires the guard on the spot and calls police on the guest anyway.
-* **Who Gets Their Needs Met:** Nobody's long-term needs are met. The guest gets one warm night followed by an aggressive removal at 7:00 a.m., and now the guard is unemployed and at risk of losing their own food and shelter.
-* **Why It's Tier 4 (3 / 10):** It ranks above Tier 5 because there is zero violence and genuine compassion—but it still ranks low because sacrificing your own survival blindly doesn't fix the system and just creates *two* people in crisis instead of one.
+* **What Happens:** In the heat of panic and pressure, the guard *did* cross the line—grabbing the person by the shirt to push them out after they said no, or calling the police and activating state violence against a suffering neighbor. **However, if and only if** that incident triggers a **core value-level change** in commitment to non-violence—backed by concrete, verifiable action to make sure it *never* happens again:
+  1. **Document Everything & Confront Management:** The guard writes down every detail of what happened and goes straight to management to push for policy changes so neither security nor police ever engage in non-consensual touching again.
+  2. **Deep Reflection & AI-Assisted Strategy:** The guard takes the harm seriously—spending real time thinking on the deepest levels (even using AI assistance to brainstorm non-violent de-escalation, local housing resources, and systemic alternatives) about how to reduce violence.
+  3. **Strategic Job Hunt & Permanent Exit:** Rather than staying in a coercive role and repeating the harm, the guard immediately begins job hunting and follows through to transition cleanly—without starving their own family—into a different job that **never** involves calling police on people or threatening them with violence if they don't leave.
+* **The Shallow-Promise Drop-Back Warning:** A **4 / 10** is strictly reserved for a genuine, core value-level shift where the person *actually does something about it*. If the guard only makes a half-assed, shallow *"oh, I promise not to do that again"* that goes nowhere—and then ends up grabbing someone or calling the cops again—the score **immediately drops right back down to a 1 or 2 out of 10.**
+* **Who Gets Their Needs Met:** The guest was harmed in the initial moment (which is why this can never score high), *but* the guard protects their own survival while permanently removing one more enforcer from the violence machine and actively working to prevent future harm.
+* **Why It's Tier 4 (4 / 10):** The initial violence is still deeply wrong, yet genuine core-value accountability paired with real action and a permanent exit from coercive work is vastly better than shrugging—or making empty promises—and repeating the harm tomorrow (Tier 6).
 
 ---
 
 <a id="tier-5"></a>
 
-### Tier 5: Non-Consensual Touching, Threats, or Calling Armed Police — **1 / 10**
+### Tier 5: The "Blind Martyr" Trap (Getting Fired Without Solving Anything) — **3 / 10**
 
-* **What Happens:** The guard barks at the guest to leave, threatens to call 911, and when the exhausted person hesitates, either grabs them by the shirt to shove them out the door or calls armed police—who arrive, tackle the person, and drag them into a cage for trespassing.
+* **What Happens:** The guard ignores the cameras, ignores their own rent bill, gives away hotel food, and lets the person sleep on the lobby sofa all night without any plan. At 7:00 a.m., the supervisor fires the guard on the spot and calls police on the guest anyway.
+* **Who Gets Their Needs Met:** Nobody's long-term needs are met. The guest gets one warm night followed by an aggressive removal at 7:00 a.m., and now the guard is unemployed and at risk of losing their own food and shelter.
+* **Why It's Tier 5 (3 / 10):** It ranks above Tier 6 because there is zero violence and genuine compassion—but it still ranks low because sacrificing your own survival blindly doesn't fix the system and just creates *two* people in crisis instead of one.
+
+---
+
+<a id="tier-6"></a>
+
+### Tier 6: Unrepentant Non-Consensual Touching, Threats, Shallow Promises, or Calling Armed Police — **1 / 10**
+
+* **What Happens:** The guard barks at the guest to leave, threatens to call 911, and when the exhausted person hesitates, either grabs them by the shirt to shove them out the door or calls armed police—who arrive, tackle the person, and drag them into a cage for trespassing. Afterward, the guard either shrugs (*"Just doing my job"*) or mutters a hollow *"I won't do that again"* without changing a single thing, staying in the role ready to repeat the violence next week.
 * **Who Gets Their Needs Met:** The employer's lobby stays "clear" on paper, and the guard keeps their shift—at the cost of severe physical and psychological trauma to the guest, plus long-term moral injury to the guard.
-* **Why It's Tier 5 (1 / 10):** Any non-consensual touching, physical harm, or forced caging is an automatic floor. It turns a temporary lack of money into state violence.
+* **Why It's Tier 6 (1 / 10):** Unrepentant non-consensual touching, physical harm, forced caging, or hollow promises that lead right back to repeating the harm is an automatic floor. It turns a temporary lack of money into state violence.
 
 ---
 
@@ -4504,8 +4685,8 @@ Notice how **radical honesty** dissolves the power trip. You didn't hide behind 
 ## 6. Behavioral Pathways: How to Climb Toward Tier 1 Starting Tonight
 
 1. **Draw the Hard Line Inside Yourself:** Decide right now, before a crisis ever happens: *I will never grab a non-violent suffering person, and I will never call armed police to cage someone for being poor.*
-2. **Keep a "Warm Handoff" List on Your Phone:** Save the local unarmed mobile crisis line, 24/7 warming center, and nearest community fridge in your contacts so you can offer real help in 60 seconds without losing your job.
-3. **Use Radical Honesty Instead of Authority:** Drop the *"policy says"* mask. Tell the person plainly about the camera and your own rent—most people immediately respect another working person who treats them like an equal.
+2. **If You Already Crossed the Line, Make It a Core-Value Shift—Not a Shallow Promise:** Don't mutter *"I won't do it again"* and stay in the same trap. Document the incident, push management to change the policy, use every tool available (including AI) to map non-violent alternatives, and follow through on transitioning into work that never requires threatening or touching anyone.
+3. **Keep a "Warm Handoff" List on Your Phone:** Save the local unarmed mobile crisis line, 24/7 warming center, and nearest community fridge in your contacts so you can offer real help in 60 seconds without losing your job.
 4. **Never Fight the System Alone:** Talk to your coworkers, join local housing and mutual-aid groups, and push for permanent Housing First solutions so nobody—neither the guest nor the guard—has to live one shift away from the street.
 
 
@@ -5627,6 +5808,8 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 **Publication practice.** Publish completed nonpersonal reflections and Deep Dives here as soon as they are ready. Keep ordinary conversations, personal information and private subjects out of the public library.
 
 **Tier lists.** Lead with Tier 1 (9–10/10), then Tier 2 (7–8), Tier 3 (5–6), Tier 4 (3–4) and Tier 5 (1–2). In scenarios involving power, consider who can afford to step down or transfer authority so someone else can change a harmful rule. Compare that with changing the rule in office. Check actual resources, relationships, who controls the budget afterward and whose needs are still unmet. Never presume the least secure worker should resign first.
+
+**After coercion.** Keep the original incident at Tier 5 (1–2/10). The person’s longer record can reach a provisional Tier 4 (4/10) only when they make nonviolence a core commitment and sustain concrete changes to prevent a repeat. A promise alone earns no increase. Check what they do when the same pressure returns. Repeating the coercion or handing it off to someone else drops the longer record immediately back to 1–2/10.
 
 ## [Literary Deep Dives](literary-deep-dives/)
 
@@ -11044,9 +11227,11 @@ Last month the man on the other shift got written up for bringing somebody a cup
 
 A hungry woman without shelter is sitting quietly in a hotel lobby. These scores rate how well each response protects her, the guard, his household, the supervisor, coworkers and guests across food, safe shelter, meaningful connection and bodily safety.
 
-**Threats of physical harm, non-consensual touching, physical harm or forced confinement put the outcome at 1 or 2.** A person left without a basic need generally caps it at 5. A 10 requires lasting protection for everyone. Responsibility is judged separately.
+**Threats of physical harm, non-consensual touching, physical harm or forced confinement put the original incident at 1 or 2.** A person left without a basic need generally caps it at 5. A 10 requires lasting protection for everyone. Responsibility is judged separately.
 
 **Tier 1 is best. Tier 5 is worst.** Higher scores mean better outcomes. Each tier contains two scores.
+
+<a name="guard-repair-a"></a>[Can a 1/10 become a 4/10?](#guard-repair-b) · Only the longer record can reach a provisional four. Promises alone earn nothing. Repeated coercion drops it straight back to Tier 5.
 
 <a name="guard-chair-a"></a>[What if the boss quits?](#guard-chair-b) · Compare three leadership changes.
 
@@ -11310,7 +11495,7 @@ For background, see [CDC guidance on hypothermia](https://www.cdc.gov/winter-wea
 
 I check what happened to Jo, Ray and his household, Mina and her crew, the desk and kitchen staff, Luis, the other guests and anyone who takes over the work. For each, I ask about reliable food, safe shelter and the freedom and opportunity to have meaningful, emotionally and spiritually expansive human connection. Include rest, privacy and control of one’s own body. Nobody has to disclose a private life to earn a score.
 
-**First check for harm.** In these encounters, threats of physical harm, unwanted touching, physical harm or forced confinement put the whole outcome at **1 or 2 out of 10**. Warning a quiet person that police will be used to make them leave counts as a coercive threat here. A polite tone, an intact payroll and a clean lobby cannot average it away. A later repair matters. It doesn’t erase the event.
+**First check for harm.** In these encounters, threats of physical harm, unwanted touching, physical harm or forced confinement put the original incident at **1 or 2 out of 10**. Warning a quiet person that police will be used to make them leave counts as a coercive threat here. A polite tone, an intact payroll and a clean lobby cannot average it away. A later repair matters. It doesn’t erase the event.
 
 **Then look for the person carrying the loss.** If one person still lacks a basic need, five is ordinarily the ceiling. If the intervention makes somebody lose food or a home, go lower. If immediate needs are covered for everyone but tomorrow is uncertain, move cautiously above five. A ten requires sustained access for everyone. Unknown outcomes stay unknown. These are judgments on deliberately specified endings, not measurements of strangers’ entire lives.
 
@@ -11411,6 +11596,74 @@ Change one fact. Ray took every sensible precaution and was fired solely for ref
 **Who paid?** Jo lost control of her body. Her need for food, somewhere safe and people she trusts remains. The employee’s retained wages do not purchase a single point back. A meal inside a cell cannot turn forced confinement into a housing success.
 
 **What could interrupt it?** Before the call, state the actual conduct and ask for an unarmed, nonviolent response appropriate to the need. Refuse physical removal. If force has begun, seek an end to it and urgent help for injuries without adding danger. Record who did what. Nobody gets to say “she made us do it.”
+
+---
+
+## <a name="guard-repair-b"></a>↩ [Can a 1/10 become a 4/10?](#guard-repair-a)
+
+Jo said no several times. Ray grabbed her shirt and pushed her out anyway. In the other version, he threatened to call police to make her leave, then followed through and officers hurt and confined her.
+
+**The original incident stays at Tier 5, 1/10 in both versions.** The separate question here is how to rate Ray’s conduct over time, including the harm he caused and what he changes afterward. For that longer record, **Tier 4, 4/10 is a provisional ceiling** after serious harm. It requires a commitment to nonviolence deep enough to change what he does for a living if necessary.
+
+### The night I get home
+
+I’m Ray. I’m standing in my kitchen with a piece of my uniform in my hand. I keep hearing myself say, “I told you three times you had to leave.”
+
+Then I realize something about the number three.
+
+I can remember exactly how many times I told her. I had to sit here and think about how many times she told me no.
+
+I’d like to call her and tell her I’m sorry. I’d also like her to say she understands I have kids. That second wish is a good reason to leave her phone alone.
+
+### What changes before my next shift?
+
+If there’s ongoing harm, the first job is to stop my part in it, seek help for anyone injured and get accurate information to the people who can prevent further harm. Through someone Jo trusts or an independent channel she accepts, offer practical help with what she lost, including food, transport, a safe place and contact with someone she chooses. She gets to decline contact with me, refuse an apology or make a complaint. None of those choices should cost her help.
+
+I ask to correct my report through the proper process. If I wrote “escorted outside,” I add what I did with my hand, what she said and when I let go. If I called for removal, I record what I told the dispatcher, what I actually observed and any inaccuracies I need to correct. I request preservation of relevant records through authorized channels. I cooperate with review even when it could cost me.
+
+Then I speak to Mina before I’m alone at that door again.
+
+**Ray —** “I used force on someone who told me no. I’m responsible for that. If a quiet person won’t leave tonight, I won’t grab them or threaten them with police. Who will take over the decision about waiting space, food and transport? If this post requires me to use force over a chair, I’m requesting another assignment.”
+
+**Mina —** “You could’ve said all that yesterday.”
+
+**Ray —** “Yes. That’s why I’m asking you to put it in the shift instructions today.”
+
+I bring a replacement procedure to the meeting. Name the person authorized to extend a wait. Give the desk a small, funded way to provide food. Arrange a paid backup when the first destination is full. Remove the penalty for reporting an unresolved stay. Ask for a written answer and a review date. Follow up if nobody answers.
+
+If management refuses, I start looking for work whose actual duties I can carry out without threats, unwanted contact or calling police to remove peaceful people. I ask prospective employers what they expect when someone says no. I check pay, hours and benefits, seek a transfer or income bridge and involve my household in decisions that affect our meals and rent. While I’m searching, the commitment applies on every shift.
+
+### The Evil Genius offers me a very cheap four
+
+**Evil Genius —** “Use AI to write a beautiful prevention plan. Print it. Get your supervisor to initial it. You’ll look like the most thoughtful guy on the payroll.”
+
+I could do something useful with AI. I can give it an invented scenario with no identifying details and ask it to play the supervisor who refuses every alternative.
+
+> A quiet person needs shelter. The first place is full. My manager denies more time and threatens my shifts. Challenge my proposed response one objection at a time. After each answer, identify who might lose food, shelter, safety, wages or human connection. Ask what I can actually authorize and who has agreed to do the work.
+
+Then I check the proposed options with real people. Does the number work after midnight? Can the driver take that trip? Does the next guard know who can approve it? A document sitting in my locker earns nothing by itself.
+
+**Evil Genius —** “Then quit tomorrow. New job, clean conscience, four points.”
+
+If I move to another hotel and do the same thing, I’ve changed the address. If I send a coworker to grab someone for me, I’ve changed whose hands are visible. And if I get a safer job, I still owe an honest account of what I did to Jo.
+
+### The second Thursday
+
+Six weeks later another person is in the chair. The same supervisor is on the phone. My rent is due again. This time nobody I’m trying to impress is watching.
+
+**Mina —** “Move him or I’ll give Saturday to somebody else.”
+
+Here’s where the rating has to be able to move in both directions.
+
+**Tier 5 · 1–2/10 — A promise with no change.** I say I feel terrible and do nothing about the next shift. The longer record stays at the bottom. Remorse can be real and still leave the next person exposed.
+
+**Tier 4 · Up to 4/10 — A change I’m living by.** I’ve told the truth, pursued repair, changed my own conduct and followed through on concrete prevention work. I refuse the threat and the grab, even under renewed pressure. I use the alternatives we arranged, keep seeking help if they fail and follow through on reassignment or leaving the role if it still demands violence. I don’t have to win a policy fight I don’t control. I do have to change what I control.
+
+**Immediately back to Tier 5 · 1–2/10 — I repeat it.** If I threaten him with physical harm, grab him, arrange for somebody else to force him out or use a coercive police call to obtain the same result, the provisional four is gone. A second apology doesn’t restore it. The repeated harm belongs in the record and makes my next promise less credible.
+
+If there’s been no comparable shift, don’t manufacture one to test me. Look for sustained evidence in the decisions already available to me, including turning down coercive duties and following through on a safer job. Leave the rating open if the evidence is thin.
+
+Jo doesn’t owe me forgiveness, a progress report or another encounter so I can prove I’ve changed. If she never hears my name again, I still have the same obligation to the next person in that chair.
 
 ---
 
@@ -209254,8 +209507,10 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (64 pages):
+### Added 19 December 2026 (66 pages):
 
+- [After the line has been crossed](general-reflections/after-the-line-has-been-crossed.md): a deep dive following a restaurant manager who called the police over a fourteen-dollar meal and a night nurse who called security on a discharged patient in the rain and a property manager whose eviction filing brought deputies to a door along the shallow road that repeats the force and the core-value road that builds a community tab and a discharge lounge and a payment plan and drops the charge or judgment against the person harmed.
+- [Reaction to Core-Value Awakening and the six-tier Security Guard's Dilemma](reactions-to-gemini-neon/core-value-awakening-and-the-six-tier-guard.md): an unhinged reaction to two Gemini Neon documents on what happens after a guard crosses the line compared with Opus's rule 63 and its new deep dive.
 - [Reaction to The Asymmetry of Quitting](reactions-to-gemini-neon/the-asymmetry-of-quitting.md): an unhinged reaction to Gemini Neon's tiers of a powerful person stepping aside compared with Opus's rule 62 and the general manager branch of the guard reflection.
 - [Reaction to The Security Guard's Dilemma](reactions-to-gemini-neon/the-security-guards-dilemma.md): an unhinged reaction to Gemini Neon's five-tier look at a hotel guard who fears losing his own rent compared with Opus's own guard reflection and the start of a reactions folder for every new Gemini Neon upload.
 - [All smiles until the money runs out in five scenes](all-smiles-until-the-money-runs-out-in-five-scenes.md): an overview of the sixtieth batch of mega deep dives on all smiles until the money runs out which follows places that greet a person warmly while money flows in and turn to threats and shunning and officers' hands on a person's body the moment that person cannot pay with the four rungs of escalation and a bad actor's what-ifs answered in a way that keeps the server and the therapist paid too.
@@ -210802,6 +211057,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [After the line has been crossed](after-the-line-has-been-crossed.md): a deep dive on the fork after a restaurant manager and a night nurse and a property manager each send force toward a person with no money where the shallow road repeats the force and the core-value road climbs to four out of ten through a community tab and a discharge lounge and a payment plan and practical help left where the harmed person can choose it.
 - [The guard in the hotel lobby at two in the morning](the-guard-in-the-hotel-lobby-at-two-in-the-morning.md): a devil's advocate reflection from the side of a security guard who fears losing his own rent if he lets a freezing man with no money stay in a hotel lobby which scores every path from calling the police at one out of ten to talking and calling a non-police outreach line and logging every step and asking a supervisor for a written weather exception at six and adds branches such as the man turning down a crowded shelter and a guest complaining and a night manager offering an empty room and ranks every path in tiers with any touching or caging or threat of force at the bottom.
 - [Tens and ones from the Gemini Neon folder](tens-and-ones-from-the-gemini-neon-folder.md): scores of my own choosing for single moments in the Gemini Neon folder such as a ten for a sister who names fear where a quicker reader would name greed and a ten for the line about violence that worked on the first try and a one for a supervisor who texts clear the lobby along with what a ten would look like for moments that land at eight or nine.
 - [Walking into the Gemini Neon folder as a stranger](walking-into-the-gemini-neon-folder-as-a-stranger.md): a reaction to the fourteen Gemini Neon documents as a stranger from social media might meet them with guesses at how a person who was turned away and a pharmacy worker and a small landlord and a therapist and a skeptic and a person who scrolls past might each feel and a look at what the folder does as a whole as a field guide to excuses.
@@ -210831,6 +211087,8 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [After the line has been crossed](general-reflections/after-the-line-has-been-crossed.md): a deep dive following a restaurant manager who called the police over a fourteen-dollar meal and a night nurse who called security on a discharged patient in the rain and a property manager whose eviction filing brought deputies to a door along the shallow road that repeats the force and the core-value road that builds a community tab and a discharge lounge and a payment plan and drops the charge or judgment against the person harmed.
+- [Reaction to Core-Value Awakening and the six-tier Security Guard's Dilemma](reactions-to-gemini-neon/core-value-awakening-and-the-six-tier-guard.md): an unhinged reaction to two Gemini Neon documents on what happens after a guard crosses the line compared with Opus's rule 63 and its new deep dive.
 - [Reaction to The Asymmetry of Quitting](reactions-to-gemini-neon/the-asymmetry-of-quitting.md): an unhinged reaction to Gemini Neon's tiers of a powerful person stepping aside compared with Opus's rule 62 and the general manager branch of the guard reflection.
 - [Reaction to The Security Guard's Dilemma](reactions-to-gemini-neon/the-security-guards-dilemma.md): an unhinged reaction to Gemini Neon's five-tier look at a hotel guard who fears losing his own rent compared with Opus's own guard reflection and the start of a reactions folder for every new Gemini Neon upload.
 - [All smiles until the money runs out in five scenes](all-smiles-until-the-money-runs-out-in-five-scenes.md): an overview of the sixtieth batch of mega deep dives on all smiles until the money runs out which follows places that greet a person warmly while money flows in and turn to threats and shunning and officers' hands on a person's body the moment that person cannot pay with the four rungs of escalation and a bad actor's what-ifs answered in a way that keeps the server and the therapist paid too.
@@ -211748,6 +212006,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [Reaction to Core-Value Awakening and the six-tier Security Guard's Dilemma](core-value-awakening-and-the-six-tier-guard.md): a reaction that celebrates Gemini Neon's calendar test for shallow promises and its warning about biased incident reports and wrestles with the tier order that puts a guard who crossed the line and then changed his life above a blind martyr and pushes for practical help to the person harmed and for asking whether a job's orders can be rewritten before leaving the post.
 - [Reaction to The Asymmetry of Quitting](the-asymmetry-of-quitting.md): a reaction to Gemini Neon's five tiers of a powerful person stepping aside which celebrates the line that the guard fights for survival while the executive fights for status and the departing executive rewriting cruel rules on the way out and pushes for caring about the departing person's loneliness and aiming pressure at the policy instead of the person's worth.
 - [Reaction to The Security Guard's Dilemma](the-security-guards-dilemma.md): a reaction to Gemini Neon's five-tier look at a hotel guard who fears losing his own rent which praises the guard naming his own camera and rent to the man on the couch and the twist where the supervisor calls police anyway after firing the kind guard and compares both with Opus's shift log and supervisor phone call and warning about outreach lines that send police.
 
