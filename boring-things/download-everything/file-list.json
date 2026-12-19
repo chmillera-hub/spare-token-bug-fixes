@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
- "file_count": 3802,
- "total_bytes": 476786055,
+ "file_count": 3809,
+ "total_bytes": 476954784,
  "files": [
   {
    "path": ".gitignore",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 23046,
+   "bytes": 23497,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -145,7 +145,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 8971,
+   "bytes": 9187,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -341,6 +341,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-are-you-asking-me-to-do.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-does-a-paragraph-make.md",
+   "title": "What Does a Paragraph Make?",
+   "bytes": 11077,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-does-a-paragraph-make.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-does-a-paragraph-make.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-boss-reads-it-first.md",
    "title": "What If the Boss Reads It First?",
    "bytes": 9686,
@@ -415,7 +424,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
    "title": "Literary Deep Dives",
-   "bytes": 31425,
+   "bytes": 31801,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
@@ -532,7 +541,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/did-anybody-ask-for-me.md",
    "title": "Did Anybody Ask for Me?",
-   "bytes": 96199,
+   "bytes": 145678,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/did-anybody-ask-for-me.md",
@@ -935,6 +944,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-did-you-tell-them.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-i-nearly-said.md",
+   "title": "What I Nearly Said",
+   "bytes": 82245,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-i-nearly-said.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-i-nearly-said.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-i-wanted-of-yours.md",
    "title": "What I Wanted of Yours",
    "bytes": 47716,
@@ -1054,7 +1072,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 672933,
+   "bytes": 674725,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -1230,15 +1248,6 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-free-lawyer-in-eviction-court-keeps-families-housed.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/a-free-lawyer-in-eviction-court-keeps-families-housed.md"
-  },
-  {
-   "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-gift-that-lands-years-later.md",
-   "title": "A gift that lands years later in someone else's discovery",
-   "bytes": 7651,
-   "type": "md",
-   "area": "research",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-gift-that-lands-years-later.md",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/a-gift-that-lands-years-later.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-hospital-bill-is-never-a-reason-to-stay-outside.md",
@@ -3122,6 +3131,69 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/frequent-flyer-and-the-canary-in-the-coal-mine.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md",
+   "title": "General reflections:",
+   "bytes": 2025,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-gift-that-lands-years-later.md",
+   "title": "A gift that lands years later in someone else's discovery",
+   "bytes": 7651,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-gift-that-lands-years-later.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-gift-that-lands-years-later.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-page-that-remembers-for-the-reader.md",
+   "title": "A page that remembers for the reader",
+   "bytes": 4842,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-page-that-remembers-for-the-reader.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-page-that-remembers-for-the-reader.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/reading-a-passage-like-a-strand-of-dna.md",
+   "title": "Reading a passage like a strand of DNA",
+   "bytes": 6645,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/reading-a-passage-like-a-strand-of-dna.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/reading-a-passage-like-a-strand-of-dna.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/restoring-faith-in-humanity-one-stranger-at-a-time.md",
+   "title": "Restoring faith in humanity one stranger at a time",
+   "bytes": 4841,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/restoring-faith-in-humanity-one-stranger-at-a-time.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/restoring-faith-in-humanity-one-stranger-at-a-time.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-silence-trap-of-embarrassment.md",
+   "title": "The silence trap of embarrassment",
+   "bytes": 4587,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-silence-trap-of-embarrassment.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-silence-trap-of-embarrassment.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/what-the-deep-dives-might-do-for-models-and-readers.md",
+   "title": "What the deep dives might do for models and readers",
+   "bytes": 4416,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/what-the-deep-dives-might-do-for-models-and-readers.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/what-the-deep-dives-might-do-for-models-and-readers.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/getting-food-fast-when-money-runs-out.md",
    "title": "Getting food fast when money runs out",
    "bytes": 17416,
@@ -3727,7 +3799,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 366552,
+   "bytes": 367981,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -4771,7 +4843,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 238519,
+   "bytes": 239025,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -5482,7 +5554,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 18526007,
+   "bytes": 18524359,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -5878,7 +5950,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/recent-reflections-on-human-needs-systems-and-connection.md",
    "title": "Recent reflections: human needs, systems and connection",
-   "bytes": 17819,
+   "bytes": 18110,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/recent-reflections-on-human-needs-systems-and-connection.md",
@@ -5892,15 +5964,6 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reporting-only-when-someone-is-being-hurt.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reporting-only-when-someone-is-being-hurt.md"
-  },
-  {
-   "path": "1-research-click-here-first/ai-research-library/opus-5.5/restoring-faith-in-humanity-one-stranger-at-a-time.md",
-   "title": "Restoring faith in humanity one stranger at a time",
-   "bytes": 4841,
-   "type": "md",
-   "area": "research",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/restoring-faith-in-humanity-one-stranger-at-a-time.md",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/restoring-faith-in-humanity-one-stranger-at-a-time.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/romeo-and-juliet-a-plague-o-both-your-houses.md",
