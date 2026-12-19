@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
- "file_count": 3869,
- "total_bytes": 478115852,
+ "file_count": 3876,
+ "total_bytes": 478263812,
  "files": [
   {
    "path": ".gitignore",
@@ -172,7 +172,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 24204,
+   "bytes": 24388,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -181,7 +181,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 9851,
+   "bytes": 10103,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -249,6 +249,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-thursday-go.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-thursday-go.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md",
+   "title": "How Did You Manage to Have a Nice Afternoon?",
+   "bytes": 31262,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-of-that-was-just-quoting-the-books.md",
@@ -424,7 +433,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md",
    "title": "The Money Ran Out. When Did the Conversation End?",
-   "bytes": 10876,
+   "bytes": 11054,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md",
@@ -541,7 +550,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md",
    "title": "Who Gets Paid When You Fail?",
-   "bytes": 42642,
+   "bytes": 42870,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md",
@@ -1459,7 +1468,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 682229,
+   "bytes": 684063,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -2791,7 +2800,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 472513,
+   "bytes": 474675,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -4022,6 +4031,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/hard-times-turtle-soup-and-venison-with-a-gold-spoon.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/hard-times-turtle-soup-and-venison.md",
+   "title": "Turtle soup and venison with a gold spoon",
+   "bytes": 15280,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/hard-times-turtle-soup-and-venison.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/hard-times-turtle-soup-and-venison.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/hard-times-unless-i-knew-who-had-got-the-money.md",
    "title": "Unless I knew who had got the money",
    "bytes": 14671,
@@ -4204,7 +4222,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 372927,
+   "bytes": 374761,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -5147,6 +5165,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-one-glassy-kiss.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-paid-to-squeeze.md",
+   "title": "Paid to squeeze and must squeeze to pay",
+   "bytes": 23602,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-paid-to-squeeze.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-paid-to-squeeze.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-she-might-lead-him-on.md",
    "title": "She might lead him on",
    "bytes": 47906,
@@ -5383,7 +5410,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 242180,
+   "bytes": 243018,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -5865,6 +5892,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/no-way-to-get-there.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/no-way-to-get-there.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-a-piece-o-masters-humbug.md",
+   "title": "A piece o' masters' humbug",
+   "bytes": 18653,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-a-piece-o-masters-humbug.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-a-piece-o-masters-humbug.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-five-hours.md",
@@ -7127,6 +7163,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-he-had-to-drink-to-stay-in-them.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-he-was-deeply-pained.md",
+   "title": "He was deeply pained",
+   "bytes": 20073,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-he-was-deeply-pained.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-he-was-deeply-pained.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-i-will-work-harder.md",
    "title": "I will work harder",
    "bytes": 7433,
@@ -7269,6 +7314,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-merchant-of-venice-the-quality-of-mercy.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-merchant-of-venice-the-quality-of-mercy.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-money-excuse-in-five-scenes.md",
+   "title": "The money excuse in five scenes",
+   "bytes": 6735,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-money-excuse-in-five-scenes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-money-excuse-in-five-scenes.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-nearest-weapon-false-accusations-and-the-labels-that-answer-them.md",
@@ -8412,6 +8466,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/uncle-toms-cabin-hunter-and-catcher-for-other-folks.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/uncle-toms-cabin-hunter-and-catcher-for-other-folks.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/uncle-toms-cabin-i-cant-help-myself.md",
+   "title": "I can't help myself",
+   "bytes": 24845,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/uncle-toms-cabin-i-cant-help-myself.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/uncle-toms-cabin-i-cant-help-myself.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/uncle-toms-cabin-i-spect-i-growd.md",

@@ -281,6 +281,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - hard-times-the-person-i-most-like-to-feed.md
 - hard-times-there-is-no-hope.md
 - hard-times-turtle-soup-and-venison-with-a-gold-spoon.md
+- hard-times-turtle-soup-and-venison.md
 - hard-times-unless-i-knew-who-had-got-the-money.md
 - hard-times-what-does-it-matter.md
 - hate-posts-from-a-room-with-food-and-a-roof.md
@@ -390,6 +391,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - little-dorrit-it-was-nobodys-weakness.md
 - little-dorrit-nothing-for-the-spent-toiler-to-do.md
 - little-dorrit-one-glassy-kiss.md
+- little-dorrit-paid-to-squeeze.md
 - little-dorrit-she-might-lead-him-on.md
 - little-dorrit-struck-into-the-conversation-like-a-clock.md
 - little-dorrit-such-a-evnly-place.md
@@ -469,6 +471,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - naming-a-feeling-out-loud-calms-the-body.md
 - no-secrets-amongst-us.md
 - no-way-to-get-there.md
+- north-and-south-a-piece-o-masters-humbug.md
 - north-and-south-five-hours.md
 - north-and-south-hushed-up-to-sleep-by-its-mothers-lullaby.md
 - north-and-south-i-told-a-lie.md
@@ -608,6 +611,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md
 - the-hidden-weapon-behind-use-the-system.md
 - the-jungle-he-had-to-drink-to-stay-in-them.md
+- the-jungle-he-was-deeply-pained.md
 - the-jungle-i-will-work-harder.md
 - the-jungle-their-home.md
 - the-jungle-they-were-simply-not-counting-him-at-all.md
@@ -624,6 +628,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-merchant-of-venice-hath-not-a-jew-eyes.md
 - the-merchant-of-venice-i-know-not-why-i-am-so-sad.md
 - the-merchant-of-venice-the-quality-of-mercy.md
+- the-money-excuse-in-five-scenes.md
 - the-nearest-weapon-false-accusations-and-the-labels-that-answer-them.md
 - the-people-of-the-abyss-carrying-the-banner.md
 - the-people-of-the-abyss-go-and-get-a-bed.md
@@ -751,6 +756,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - two-thousand-dollars-and-not-a-penny-more.md
 - uncle-toms-cabin-a-warm-supper-and-a-bed.md
 - uncle-toms-cabin-hunter-and-catcher-for-other-folks.md
+- uncle-toms-cabin-i-cant-help-myself.md
 - uncle-toms-cabin-i-spect-i-growd.md
 - uncle-toms-cabin-my-soul-aint-yours.md
 - uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md
@@ -811,8 +817,14 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (26 pages):
+### Added 19 December 2026 (32 pages):
 
+- [The money excuse in five scenes](the-money-excuse-in-five-scenes.md): an overview of the fifty-fifth batch of mega deep dives on the money excuse naming five disguises of one sentence: necessity and market weather and inflating a need into a luxury and hiring someone else to say no and sympathy in place of action.
+- [I can't help myself](uncle-toms-cabin-i-cant-help-myself.md): a mega deep dive on Uncle Tom's Cabin chapter 5 where Mr. Shelby tells his wife he sold Tom and the small boy Harry to pay a mortgage and asks for credit for not selling Harry's mother. Part of the fifty-fifth batch on the money excuse.
+- [A piece o' masters' humbug](north-and-south-a-piece-o-masters-humbug.md): a mega deep dive on North and South chapter 17 where the weaver Nicholas Higgins names the masters' state of trade sentence as a bogeyman held up to frighten hungry people. Part of the fifty-fifth batch on the money excuse.
+- [Turtle soup and venison with a gold spoon](hard-times-turtle-soup-and-venison.md): a mega deep dive on Hard Times Book the Second chapter 2 where Bounderby refuses clean air and safer mills and better food by pretending every worker wants a feast. Part of the fifty-fifth batch on the money excuse.
+- [Paid to squeeze and must squeeze to pay](little-dorrit-paid-to-squeeze.md): a mega deep dive on Little Dorrit Book the Second chapter 32 where a kind-faced landlord orders his collector to squeeze poor tenants again and forbids his daughter from visiting a man in debtors' prison. Part of the fifty-fifth batch on the money excuse.
+- [He was deeply pained](the-jungle-he-was-deeply-pained.md): a mega deep dive on The Jungle chapter 6 where an immigrant family discovers hidden interest in their house deed and the agent offers sorrow and changes nothing. Part of the fifty-fifth batch on the money excuse.
 - [There is no money](general-reflections/there-is-no-money.md): a commentary on how often the money excuse is used to withhold food and shelter and human connection and how the excuse turns a moral choice into arithmetic and hides who chose and makes the person in need fade behind a budget line along with words a person can say when told there is no money and words a person can say when the budget really is out of reach.
 - [Con artist logic in the law](legal-reflections/con-artist-logic-in-the-law.md): an overview reflection on how a street con works step by step and how the same steps show up in rules that move money and security from people with little to people with much with a Wisconsin example of license suspensions for unpaid fines.
 - [Civil asset forfeiture](legal-reflections/civil-asset-forfeiture.md): a legal reflection scoring federal civil forfeiture at 2 out of 10 because officers can take cash and cars from people never charged and the seizing agency can receive part of the money.
@@ -2317,6 +2329,12 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The money excuse in five scenes](the-money-excuse-in-five-scenes.md): an overview of the fifty-fifth batch of mega deep dives on the money excuse naming five disguises of one sentence: necessity and market weather and inflating a need into a luxury and hiring someone else to say no and sympathy in place of action.
+- [I can't help myself](uncle-toms-cabin-i-cant-help-myself.md): a mega deep dive on Uncle Tom's Cabin chapter 5 where Mr. Shelby tells his wife he sold Tom and the small boy Harry to pay a mortgage and asks for credit for not selling Harry's mother. Part of the fifty-fifth batch on the money excuse.
+- [A piece o' masters' humbug](north-and-south-a-piece-o-masters-humbug.md): a mega deep dive on North and South chapter 17 where the weaver Nicholas Higgins names the masters' state of trade sentence as a bogeyman held up to frighten hungry people. Part of the fifty-fifth batch on the money excuse.
+- [Turtle soup and venison with a gold spoon](hard-times-turtle-soup-and-venison.md): a mega deep dive on Hard Times Book the Second chapter 2 where Bounderby refuses clean air and safer mills and better food by pretending every worker wants a feast. Part of the fifty-fifth batch on the money excuse.
+- [Paid to squeeze and must squeeze to pay](little-dorrit-paid-to-squeeze.md): a mega deep dive on Little Dorrit Book the Second chapter 32 where a kind-faced landlord orders his collector to squeeze poor tenants again and forbids his daughter from visiting a man in debtors' prison. Part of the fifty-fifth batch on the money excuse.
+- [He was deeply pained](the-jungle-he-was-deeply-pained.md): a mega deep dive on The Jungle chapter 6 where an immigrant family discovers hidden interest in their house deed and the agent offers sorrow and changes nothing. Part of the fifty-fifth batch on the money excuse.
 - [There is no money](general-reflections/there-is-no-money.md): a commentary on how often the money excuse is used to withhold food and shelter and human connection and how the excuse turns a moral choice into arithmetic and hides who chose and makes the person in need fade behind a budget line along with words a person can say when told there is no money and words a person can say when the budget really is out of reach.
 - [Con artist logic in the law](legal-reflections/con-artist-logic-in-the-law.md): an overview reflection on how a street con works step by step and how the same steps show up in rules that move money and security from people with little to people with much with a Wisconsin example of license suspensions for unpaid fines.
 - [Civil asset forfeiture](legal-reflections/civil-asset-forfeiture.md): a legal reflection scoring federal civil forfeiture at 2 out of 10 because officers can take cash and cars from people never charged and the seizing agency can receive part of the money.
@@ -3128,6 +3146,16 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, fifty-fifth batch on the money excuse told through masked lines and the inner voices around them drawn from books already in the source texts folder: a plantation owner telling his wife he sold two people to pay a mortgage and a weaver naming the masters' state of trade as a bogeyman and a mill owner refusing every improvement with a joke about gold spoons and a kind-faced landlord ordering his collector to squeeze tenants again and an agent telling an immigrant family he is deeply pained about the interest he hid:
+
+- **The money excuse moves the choice out of the speaker's hand:** Mr. Shelby said my business lies so and every one does it every day and I can't help myself which means a person can describe a choice as weather until the person no longer feels like the one choosing.
+- **People who hear the excuse every day can name the trick:** Higgins called the state of trade a bogeyman the masters walk forward to frighten hungry people which means the people paying for the excuse often see through it long before the people saying it.
+- **Turning a need into a luxury makes refusal sound sensible:** Bounderby said every worker wants turtle soup with a gold spoon which means a person can refuse bread by pretending the request was for a feast.
+- **A hired voice lets the chooser keep a kind face:** Casby made Pancks carry every squeeze and every unkind message which means the person who profits from cruelty may never be the person tenants see.
+- **Sorrow without action is the money excuse in mourning clothes:** the agent said he was deeply pained and changed nothing which means a person can display feeling as a substitute for repair.
+- **Self-congratulation follows the excuse:** Mr. Shelby asked for credit and Casby laughed at his own phrase which means the comfort a person feels after saying no can be a sign of a conscience being put to sleep rather than a sign of wisdom.
+- **Saying I decided breaks the spell:** in every rehearsed gentler route the turning point was a person saying I decided in place of the money decided which means a small change in grammar can put a choice back where a heart can reach it.
 
 ## Mega deep dives, fifty-fourth batch on confession told through masked lines and the inner voices around them drawn from books already in the source texts folder: a young woman telling her sister at night that she is engaged to the man everyone thinks she hates and a young woman telling her godfather about a lie she told to save her brother and a young heiress telling her fiancé her heart has changed and a painter telling his young friend that he worshipped him and a young widow telling the one man she trusts about the wish in her heart when her husband drowned:
 
@@ -57530,6 +57558,245 @@ Source: Hard Times, by Charles Dickens (1854), Book 1, Chapter 11, and Book 2, C
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hard-times-turtle-soup-and-venison.md
+
+# Turtle soup and venison with a gold spoon
+
+**Emotional energy:** Smoke-choked and self-satisfied because a rich mill owner sits down uninvited in a gentleman's hotel room and explains in three breaths that the smoke is healthy and the mill work is the best paid in the world and every worker secretly wants a gold spoon so none of them will get anything more.
+
+This mega deep dive reads a scene from Book the Second chapter two of Charles Dickens's novel Hard Times (1854) and belongs to the fifty-fifth batch of mega deep dives which follows the money excuse. The money excuse means the moment a person justifies hunger or homelessness or a family torn apart by saying there is no money and then walks away feeling blameless. In this scene the banker and mill owner Josiah Bounderby introduces himself to James Harthouse a bored young gentleman sent to Coketown to enter politics. Bounderby refuses every improvement to the town and the mills in a single speech and the self-satisfaction pours off him while Harthouse agrees with everything because agreeing costs him nothing.
+
+Bounderby calls the workers Hands which is the word mill owners used for workers and which treats a person as the part of the body that runs a machine. The page names that label plainly because the money excuse works best on people who have already been reduced to a body part.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 4942 to line 4982 of [hard-times.txt](../source-texts/hard-times.txt#L4942-L4982) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** ‘My name, sir,’ said his visitor, ‘is Josiah Bounderby, of Coketown.’
+>
+> <a name="p2"></a>**[2](#l2)** Mr. James Harthouse was very happy indeed (though he scarcely looked so)
+> to have a pleasure he had long expected.
+>
+> <a name="p3"></a>**[3](#l3)** ‘Coketown, sir,’ said Bounderby, obstinately taking a chair, ‘is not the
+> kind of place you have been accustomed to.  Therefore, if you will allow
+> me—or whether you will or not, for I am a plain man—I’ll tell you
+> something about it before we go any further.’
+>
+> <a name="p4"></a>**[4](#l4)** Mr. Harthouse would be charmed.
+>
+> <a name="p5"></a>**[5](#l5)** ‘Don’t be too sure of that,’ said Bounderby.  ‘I don’t promise it.  First
+> of all, you see our smoke.  That’s meat and drink to us.  It’s the
+> healthiest thing in the world in all respects, and particularly for the
+> lungs.  If you are one of those who want us to consume it, I differ from
+> you.  We are not going to wear the bottoms of our boilers out any faster
+> than we wear ’em out now, for all the humbugging sentiment in Great
+> Britain and Ireland.’
+>
+> <a name="p6"></a>**[6](#l6)** By way of ‘going in’ to the fullest extent, Mr. Harthouse rejoined, ‘Mr.
+> Bounderby, I assure you I am entirely and completely of your way of
+> thinking.  On conviction.’
+>
+> <a name="p7"></a>**[7](#l7)** ‘I am glad to hear it,’ said Bounderby.  ‘Now, you have heard a lot of
+> talk about the work in our mills, no doubt.  You have?  Very good.  I’ll
+> state the fact of it to you.  It’s the pleasantest work there is, and
+> it’s the lightest work there is, and it’s the best-paid work there is.
+> More than that, we couldn’t improve the mills themselves, unless we laid
+> down Turkey carpets on the floors.  Which we’re not a-going to do.’
+>
+> <a name="p8"></a>**[8](#l8)** ‘Mr. Bounderby, perfectly right.’
+>
+> <a name="p9"></a>**[9](#l9)** ‘Lastly,’ said Bounderby, ‘as to our Hands.  There’s not a Hand in this
+> town, sir, man, woman, or child, but has one ultimate object in life.
+> That object is, to be fed on turtle soup and venison with a gold spoon.
+> Now, they’re not a-going—none of ’em—ever to be fed on turtle soup and
+> venison with a gold spoon.  And now you know the place.’
+>
+> <a name="p10"></a>**[10](#l10)** Mr. Harthouse professed himself in the highest degree instructed and
+> refreshed, by this condensed epitome of the whole Coketown question.
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Bounderby's inner evil genius:* This gentleman went to fine schools and speaks with a fine voice. He will look down on you.
+
+*Bounderby answers in thought:* Then I will say my name the way a cannon fires so he knows a self-made man has walked in.
+
+[**↑ 1**](#p1) ‘My name, sir,’ said his visitor, ‘is Josiah Bounderby, of Coketown.’
+
+*Harthouse's inner voice decoding the line:* Josiah Bounderby of Coketown. He said the town as if the town were his surname. Perhaps the town is.
+
+---
+
+<a name="l2"></a>*Harthouse's inner evil genius:* Look delighted. Delighted costs nothing and this man has money and votes.
+
+*Harthouse answers in thought:* Delighted it is although my face refuses to cooperate.
+
+[**↑ 2**](#p2) Mr. James Harthouse was very happy indeed (though he scarcely looked so) to have a pleasure he had long expected.
+
+*Bounderby's inner voice decoding the look:* He scarcely looks happy. Good. A man who looks bored will be easier to impress.
+
+---
+
+<a name="l3"></a>*Bounderby's inner evil genius:* Ask whether he wants to hear about the town. He might say no.
+
+*Bounderby answers in thought:* Do not ask. A plain man tells. A plain man takes the chair before he is offered one.
+
+[**↑ 3**](#p3) ‘Coketown, sir,’ said Bounderby, obstinately taking a chair, ‘is not the kind of place you have been accustomed to.  Therefore, if you will allow me—or whether you will or not, for I am a plain man—I’ll tell you something about it before we go any further.’
+
+*Harthouse's inner voice decoding the line:* Whether you will or not. He announced that my consent does not matter. I have met dukes with more manners.
+
+---
+
+<a name="l4"></a>*Harthouse's inner evil genius:* Say charmed and let him talk himself out.
+
+[**↑ 4**](#p4) Mr. Harthouse would be charmed.
+
+*Bounderby's inner voice decoding the reply:* Charmed. He is charmed already and I have not started.
+
+---
+
+<a name="l5"></a>*Bounderby's inner evil genius:* Someone will tell him the smoke poisons the workers. Get ahead of it. Call the smoke healthy.
+
+*Bounderby answers in thought:* Meat and drink to us. Healthy for the lungs. If I say the smoke is good then cleaning the smoke turns into waste and waste costs money.
+
+[**↑ 5**](#p5) ‘Don’t be too sure of that,’ said Bounderby.  ‘I don’t promise it.  First of all, you see our smoke.  That’s meat and drink to us.  It’s the healthiest thing in the world in all respects, and particularly for the lungs.  If you are one of those who want us to consume it, I differ from you.  We are not going to wear the bottoms of our boilers out any faster than we wear ’em out now, for all the humbugging sentiment in Great Britain and Ireland.’
+
+*Harthouse's inner voice decoding the line:* Healthy for the lungs. The man is standing in a town whose people cough black into their handkerchiefs and he calls the smoke medicine. He does not want to wear out his boilers. The workers' lungs wear out for free.
+
+*Bounderby's inner voice afterward:* Humbugging sentiment. I named the people who care about lungs as humbugs before he could side with them.
+
+---
+
+<a name="l6"></a>*Harthouse's inner evil genius:* Agree completely. Your political career needs this man's friends.
+
+*Harthouse answers in thought:* On conviction I will say. I have no convictions but the phrase sounds grand.
+
+[**↑ 6**](#p6) By way of ‘going in’ to the fullest extent, Mr. Harthouse rejoined, ‘Mr. Bounderby, I assure you I am entirely and completely of your way of thinking.  On conviction.’
+
+*Bounderby's inner voice decoding the line:* Completely of my way of thinking. A gentleman agrees with me. My reasons must be sound.
+
+---
+
+<a name="l7"></a>*Bounderby's inner evil genius:* He will have heard about the mills. Hours and heat and hurt fingers. Turn every complaint upside down before he can ask.
+
+*Bounderby answers in thought:* Pleasantest and lightest and best paid. And the mills cannot be improved unless I lay Turkey carpets on the floors. Make any improvement sound like a luxury and every improvement disappears.
+
+[**↑ 7**](#p7) ‘I am glad to hear it,’ said Bounderby.  ‘Now, you have heard a lot of talk about the work in our mills, no doubt.  You have?  Very good.  I’ll state the fact of it to you.  It’s the pleasantest work there is, and it’s the lightest work there is, and it’s the best-paid work there is. More than that, we couldn’t improve the mills themselves, unless we laid down Turkey carpets on the floors.  Which we’re not a-going to do.’
+
+*Harthouse's inner voice decoding the line:* Turkey carpets. He turned safer machines and shorter hours and fresh air into carpets. Once every request is a carpet every request is ridiculous.
+
+*Bounderby's inner voice afterward:* Which we're not a-going to do. I closed the door and locked the door with a joke.
+
+---
+
+<a name="l8"></a>*Harthouse's inner evil genius:* Perfectly right. Two words and the man is happy.
+
+[**↑ 8**](#p8) ‘Mr. Bounderby, perfectly right.’
+
+*Bounderby's inner voice decoding the reply:* Perfectly right. I knew it.
+
+---
+
+<a name="l9"></a>*Bounderby's inner evil genius:* Finish with the Hands. Tell him what they want and then tell him they will never get it so he never wastes a thought on them.
+
+*Bounderby answers in thought:* Turtle soup and venison with a gold spoon. Every Hand in the mills wants a feast they will never get. If they want a feast then wanting decent bread sounds greedy too.
+
+[**↑ 9**](#p9) ‘Lastly,’ said Bounderby, ‘as to our Hands.  There’s not a Hand in this town, sir, man, woman, or child, but has one ultimate object in life. That object is, to be fed on turtle soup and venison with a gold spoon. Now, they’re not a-going—none of ’em—ever to be fed on turtle soup and venison with a gold spoon.  And now you know the place.’
+
+*Harthouse's inner voice decoding the line:* Every Hand wants a gold spoon. He has never asked a Hand what the Hand wants. He invented a greedy wish and refused the invented wish so he never has to hear the real one.
+
+*Bounderby's inner voice afterward:* And now you know the place. The whole town in three facts and every fact ends with no.
+
+---
+
+<a name="l10"></a>*Harthouse's inner evil genius:* Call it refreshing. He will love you for it.
+
+*Harthouse answers in thought:* Instructed and refreshed. I learned that this man refuses everything and I feel refreshed because refusing costs me nothing either.
+
+[**↑ 10**](#p10) Mr. Harthouse professed himself in the highest degree instructed and refreshed, by this condensed epitome of the whole Coketown question.
+
+*Bounderby's inner voice decoding the reply:* Refreshed. A gentleman refreshed by my plain talk. I will tell the bank tomorrow.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**The money excuse under a bright light:**
+
+Bounderby never says the word money in this speech and the money excuse runs through every line. Smoke control would wear out the boilers faster. Mill improvements would mean Turkey carpets. Better food for workers would mean turtle soup. Each real need gets swapped for a luxury so refusing the luxury sounds sensible and refusing costs Bounderby nothing. Harthouse agrees and both men walk away feeling clever while the people who breathe the smoke and work the machines never enter the room.
+
+**A gentler route rehearsed:**
+
+*Bounderby's inner evil genius:* If you admit the smoke hurts lungs the workers will demand you fix it.
+
+*Bounderby answers in thought:* If the smoke hurts lungs then fixing it keeps my workers alive to run my looms. A dead weaver runs no loom.
+
+"Mr. Harthouse the smoke is bad for the lungs and I intend to fit the chimneys with better furnaces this year. The mills run hot and the hours run long so I am trying a ten hour day at my second mill. And the Hands want what any man wants which is enough meat on the table and a dry roof and time to sit with their families."
+
+*Harthouse's inner voice decoding the line:* He named three needs with no jokes. I have nothing clever to say back.
+
+*Bounderby's inner voice afterward:* That was the first time I said what the Hands want without inventing a gold spoon.
+
+**A talk with the evil genius of money:**
+
+*The evil genius of money:* Every penny spent on the Hands is a penny off your bank balance.
+
+*Bounderby:* Every penny I spend on the Hands buys a Hand who returns tomorrow.
+
+*The evil genius of money:* Give them an inch and they will want a gold spoon.
+
+*Bounderby:* I invented the gold spoon. Not one of them ever asked me for a gold spoon.
+
+**A crossover with Nicholas Higgins:**
+
+Nicholas Higgins from North and South walks into Bounderby's bank.
+
+*Higgins's inner evil genius:* He will throw you out. You are a striker from another town.
+
+*Higgins answers in thought:* Then he throws me out after hearing one sentence.
+
+"Mr. Bounderby I hear yo' tell gentlemen that every Hand wants turtle soup. I've never met a weaver who asked for turtle soup. Weavers ask for enough bread and a wage that lets a family keep it."
+
+*Bounderby's inner voice decoding the line:* Enough bread. A smaller wish than I claimed. Smaller wishes are tougher to laugh at.
+
+*Higgins's inner voice afterward:* He did not answer. A man who has no joke ready has to think.
+
+**A text exchange:**
+
+A city council member texts a staff member after a public hearing about winter shelter beds.
+
+Council member: How many showed up?
+
+Staff: About 40. Several asked for overnight warming centers.
+
+Council member: People want more every time. If the city opens warming centers they'll want hotel rooms next.
+
+*The staff member's inner evil genius:* Agree and keep your job.
+
+*The staff member answers in thought:* Nobody asked for a hotel room. A woman asked for a place to sit out of the snow.
+
+Staff: Nobody asked for hotels. They asked for a heated room with chairs between 10 pm and 6 am.
+
+*The council member's inner voice decoding the line:* A heated room with chairs. That is cheaper than I pictured.
+
+**What the money excuse cost:**
+
+The people of Coketown will keep breathing smoke and coughing black and working long hours beside machines that can crush a hand. Stephen Blackpool will be cast out by Bounderby and later fall into an abandoned mine shaft and die. Bounderby will keep his bank and his town house and his story of the self-made man until the story itself falls apart.
+
+**Closing image:**
+
+A man in a gentleman's chair announcing that the smoke outside the window is healthy while the gentleman nods and the window glass turns grey.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hard-times-unless-i-knew-who-had-got-the-money.md
 
 # Unless I knew who had got the money
@@ -80864,6 +81131,412 @@ Source: Little Dorrit by Charles Dickens (1857) book 1 chapter 3 from Project Gu
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-paid-to-squeeze.md
+
+# Paid to squeeze and must squeeze to pay
+
+**Emotional energy:** Sherry-cool and sun-scorched because a smiling landlord sips a golden drink in the shade and tells his sweating rent collector to wring more money from a yard of tenants who were wrung dry that very morning and then forbids his own daughter from visiting a man in debtors' prison because the man should pay his debts.
+
+This mega deep dive reads a scene from Book the Second chapter thirty-two of Charles Dickens's novel Little Dorrit (1857) and belongs to the fifty-fifth batch of mega deep dives which follows the money excuse. The money excuse means the moment a person justifies hunger or homelessness or a family torn apart by saying there is no money and then walks away feeling blameless. In this scene Christopher Casby whom everyone calls the Patriarch because of his long white hair and his kindly face orders his rent collector Mr Pancks to squeeze the poor tenants of Bleeding Heart Yard for more. Casby takes the money and lets Pancks take the blame so the tenants believe Casby is kind and Pancks is cruel. In the same breath Casby objects to his daughter Flora visiting Arthur Clennam who is locked in the Marshalsea debtors' prison and says the man should pay his debts and come out.
+
+This scene shows the money excuse with a second trick inside it. The person who wants the money hides behind the person who collects it so the tenants never see who chose.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 35611 to line 35698 of [little-dorrit.txt](../source-texts/little-dorrit.txt#L35611-L35698) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** The Dock of the Steam-Tug, Pancks, had a leaden roof, which, frying in
+> the very hot sunshine, may have heated the vessel. Be that as it
+> may, one glowing Saturday evening, on being hailed by the lumbering
+> bottle-green ship, the Tug instantly came working out of the Dock in a
+> highly heated condition.
+>
+> <a name="p2"></a>**[2](#l2)** ‘Mr Pancks,’ was the Patriarchal remark, ‘you have been remiss, you have
+> been remiss, sir.’
+>
+> <a name="p3"></a>**[3](#l3)** ‘What do you mean by that?’ was the short rejoinder.
+>
+> <a name="p4"></a>**[4](#l4)** The Patriarchal state, always a state of calmness and composure, was
+> so particularly serene that evening as to be provoking. Everybody else
+> within the bills of mortality was hot; but the Patriarch was perfectly
+> cool. Everybody was thirsty, and the Patriarch was drinking. There was
+> a fragrance of limes or lemons about him; and he made a drink of golden
+> sherry, which shone in a large tumbler as if he were drinking the
+> evening sunshine. This was bad, but not the worst. The worst was, that
+> with his big blue eyes, and his polished head, and his long white hair,
+> and his bottle-green legs stretched out before him, terminating in his
+> easy shoes easily crossed at the instep, he had a radiant appearance
+> of having in his extensive benevolence made the drink for the human
+> species, while he himself wanted nothing but his own milk of human
+> kindness.
+>
+> <a name="p5"></a>**[5](#l5)** Wherefore, Mr Pancks said, ‘What do you mean by that?’ and put his hair
+> up with both hands, in a highly portentous manner.
+>
+> <a name="p6"></a>**[6](#l6)** ‘I mean, Mr Pancks, that you must be sharper with the people, sharper
+> with the people, much sharper with the people, sir. You don’t squeeze
+> them. You don’t squeeze them. Your receipts are not up to the mark. You
+> must squeeze them, sir, or our connection will not continue to be as
+> satisfactory as I could wish it to be to all parties. All parties.’
+>
+> <a name="p7"></a>**[7](#l7)** ‘_Don’t_ I squeeze ‘em?’ retorted Mr Pancks. ‘What else am I made for?’
+>
+> <a name="p8"></a>**[8](#l8)** ‘You are made for nothing else, Mr Pancks. You are made to do your
+> duty, but you don’t do your duty. You are paid to squeeze, and you
+> must squeeze to pay.’ The Patriarch so much surprised himself by this
+> brilliant turn, after Dr Johnson, which he had not in the least
+> expected or intended, that he laughed aloud; and repeated with great
+> satisfaction, as he twirled his thumbs and nodded at his youthful
+> portrait, ‘Paid to squeeze, sir, and must squeeze to pay.’
+>
+> <a name="p9"></a>**[9](#l9)** ‘Oh,’ said Pancks. ‘Anything more?’
+>
+> <a name="p10"></a>**[10](#l10)** ‘Yes, sir, yes, sir. Something more. You will please, Mr Pancks, to
+> squeeze the Yard again, the first thing on Monday morning.’
+>
+> <a name="p11"></a>**[11](#l11)** ‘Oh!’ said Pancks. ‘Ain’t that too soon? I squeezed it dry to-day.’
+>
+> <a name="p12"></a>**[12](#l12)** ‘Nonsense, sir. Not near the mark, not near the mark.’
+>
+> <a name="p13"></a>**[13](#l13)** ‘Oh!’ said Pancks, watching him as he benevolently gulped down a good
+> draught of his mixture. ‘Anything more?’
+>
+> <a name="p14"></a>**[14](#l14)** ‘Yes, sir, yes, sir, something more. I am not at all pleased, Mr Pancks,
+> with my daughter; not at all pleased. Besides calling much too often
+> to inquire for Mrs Clennam, Mrs Clennam, who is not just now in
+> circumstances that are by any means calculated to--to be satisfactory to
+> all parties, she goes, Mr Pancks, unless I am much deceived, to inquire
+> for Mr Clennam in jail. In jail.’
+>
+> <a name="p15"></a>**[15](#l15)** ‘He’s laid up, you know,’ said Pancks. ‘Perhaps it’s kind.’
+>
+> <a name="p16"></a>**[16](#l16)** ‘Pooh, pooh, Mr Pancks. She has nothing to do with that, nothing to do
+> with that. I can’t allow it. Let him pay his debts and come out, come
+> out; pay his debts, and come out.’
+>
+> <a name="p17"></a>**[17](#l17)** Although Mr Pancks’s hair was standing up like strong wire, he gave it
+> another double-handed impulse in the perpendicular direction, and smiled
+> at his proprietor in a most hideous manner.
+>
+> <a name="p18"></a>**[18](#l18)** ‘You will please to mention to my daughter, Mr Pancks, that I can’t
+> allow it, can’t allow it,’ said the Patriarch blandly.
+>
+> <a name="p19"></a>**[19](#l19)** ‘Oh!’ said Pancks. ‘You couldn’t mention it yourself?’
+>
+> <a name="p20"></a>**[20](#l20)** ‘No, sir, no; you are paid to mention it,’ the blundering old booby
+> could not resist the temptation of trying it again, ‘and you must
+> mention it to pay, mention it to pay.’
+>
+> <a name="p21"></a>**[21](#l21)** ‘Oh!’ said Pancks. ‘Anything more?’
+>
+> <a name="p22"></a>**[22](#l22)** ‘Yes, sir. It appears to me, Mr Pancks, that you yourself are too often
+> and too much in that direction, that direction. I recommend you, Mr
+> Pancks, to dismiss from your attention both your own losses and other
+> people’s losses, and to mind your business, mind your business.’
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Pancks's inner evil genius:* The roof of your little office is frying in the sun and so are you. Keep your head down and collect your wage.
+
+*Pancks answers in thought:* My head has been down for years. Today my head is hot.
+
+[**↑ 1**](#p1) The Dock of the Steam-Tug, Pancks, had a leaden roof, which, frying in the very hot sunshine, may have heated the vessel. Be that as it may, one glowing Saturday evening, on being hailed by the lumbering bottle-green ship, the Tug instantly came working out of the Dock in a highly heated condition.
+
+*Casby's inner voice watching Pancks approach:* My steam-tug is puffing. A puffing tug works without rest and a tug that never rests brings in rent.
+
+---
+
+<a name="l2"></a>*Casby's inner evil genius:* Receipts are low. Scold him gently so he squeezes more and you keep your kind face.
+
+*Casby answers in thought:* Remiss is a soft word with a sharp edge. I will say remiss twice.
+
+[**↑ 2**](#p2) ‘Mr Pancks,’ was the Patriarchal remark, ‘you have been remiss, you have been remiss, sir.’
+
+*Pancks's inner voice decoding the line:* Remiss. I squeezed every family in the Yard this week. He means I left a drop in the cloth.
+
+---
+
+<a name="l3"></a>*Pancks's inner evil genius:* Swallow it. He pays you.
+
+*Pancks answers in thought:* I will ask what he means and make him say it plainly.
+
+[**↑ 3**](#p3) ‘What do you mean by that?’ was the short rejoinder.
+
+*Casby's inner voice decoding the line:* Short. He is short with me. The heat makes him rude.
+
+---
+
+<a name="l4"></a>*Casby's inner voice:* A cool drink on a hot evening. The world is warm and I am refreshed. A man who looks this kind must be kind.
+
+[**↑ 4**](#p4) The Patriarchal state, always a state of calmness and composure, was so particularly serene that evening as to be provoking. Everybody else within the bills of mortality was hot; but the Patriarch was perfectly cool. Everybody was thirsty, and the Patriarch was drinking. There was a fragrance of limes or lemons about him; and he made a drink of golden sherry, which shone in a large tumbler as if he were drinking the evening sunshine. This was bad, but not the worst. The worst was, that with his big blue eyes, and his polished head, and his long white hair, and his bottle-green legs stretched out before him, terminating in his easy shoes easily crossed at the instep, he had a radiant appearance of having in his extensive benevolence made the drink for the human species, while he himself wanted nothing but his own milk of human kindness.
+
+*Pancks's inner voice watching him drink:* Everybody in the Yard is thirsty and he drinks the evening sunshine. He looks as if he invented kindness and kept all of it for himself.
+
+---
+
+<a name="l5"></a>*Pancks's inner evil genius:* Your hair is standing up. You look like a madman. Smooth it down.
+
+*Pancks answers in thought:* Let it stand. My hair can say what my mouth may not.
+
+[**↑ 5**](#p5) Wherefore, Mr Pancks said, ‘What do you mean by that?’ and put his hair up with both hands, in a highly portentous manner.
+
+*Casby's inner voice decoding the gesture:* He pushes his hair up. A nervous habit. Nervous men squeeze well.
+
+---
+
+<a name="l6"></a>*Casby's inner evil genius:* Say squeeze. Say it many times. Repetition makes an order sound like a law of nature.
+
+*Casby answers in thought:* Sharper with the people. Squeeze them. Satisfactory to all parties. The words will float off me and land on Pancks.
+
+[**↑ 6**](#p6) ‘I mean, Mr Pancks, that you must be sharper with the people, sharper with the people, much sharper with the people, sir. You don’t squeeze them. You don’t squeeze them. Your receipts are not up to the mark. You must squeeze them, sir, or our connection will not continue to be as satisfactory as I could wish it to be to all parties. All parties.’
+
+*Pancks's inner voice decoding the line:* Satisfactory to all parties. The tenants are a party too. Ask the widow on the third floor how satisfied she felt when I took her last shillings.
+
+*Casby's inner voice afterward:* All parties. I said all parties and I meant me.
+
+---
+
+<a name="l7"></a>*Pancks's inner evil genius:* Agree and go home.
+
+*Pancks answers in thought:* I will say the true thing in the form of a question. What else am I made for.
+
+[**↑ 7**](#p7) ‘_Don’t_ I squeeze ‘em?’ retorted Mr Pancks. ‘What else am I made for?’
+
+*Casby's inner voice decoding the line:* What else am I made for. He knows his purpose. Good.
+
+---
+
+<a name="l8"></a>*Casby's inner evil genius:* Make a clever phrase. Clever phrases make cruelty sound wise.
+
+*Casby answers in thought:* Paid to squeeze and must squeeze to pay. Oh that is good. I am clever this evening.
+
+[**↑ 8**](#p8) ‘You are made for nothing else, Mr Pancks. You are made to do your duty, but you don’t do your duty. You are paid to squeeze, and you must squeeze to pay.’ The Patriarch so much surprised himself by this brilliant turn, after Dr Johnson, which he had not in the least expected or intended, that he laughed aloud; and repeated with great satisfaction, as he twirled his thumbs and nodded at his youthful portrait, ‘Paid to squeeze, sir, and must squeeze to pay.’
+
+*Pancks's inner voice decoding the line:* He laughed at his own sentence. He is patting himself on the back for turning my work and the tenants' hunger into a riddle.
+
+*Casby's inner voice afterward:* Paid to squeeze. I shall say it again at supper.
+
+---
+
+<a name="l9"></a>*Pancks's inner evil genius:* Hold your tongue.
+
+*Pancks answers in thought:* Anything more. Two words. Let him keep talking until he hears himself.
+
+[**↑ 9**](#p9) ‘Oh,’ said Pancks. ‘Anything more?’
+
+*Casby's inner voice decoding the line:* Anything more. Yes there is more.
+
+---
+
+<a name="l10"></a>*Casby's inner evil genius:* Monday morning. The tenants will have scraped together a few pence by Monday.
+
+[**↑ 10**](#p10) ‘Yes, sir, yes, sir. Something more. You will please, Mr Pancks, to squeeze the Yard again, the first thing on Monday morning.’
+
+*Pancks's inner voice decoding the line:* Squeeze the Yard again on Monday. They will have bought bread with whatever they found since Saturday.
+
+---
+
+<a name="l11"></a>*Pancks's inner evil genius:* Arguing gets you sacked.
+
+*Pancks answers in thought:* I squeezed it dry today. Let him hear the word dry.
+
+[**↑ 11**](#p11) ‘Oh!’ said Pancks. ‘Ain’t that too soon? I squeezed it dry to-day.’
+
+*Casby's inner voice decoding the line:* Too soon. Pancks has gone soft.
+
+---
+
+<a name="l12"></a>*Casby's inner evil genius:* Nonsense. Not near the mark. Never say what the mark is so the mark can never be reached.
+
+[**↑ 12**](#p12) ‘Nonsense, sir. Not near the mark, not near the mark.’
+
+*Pancks's inner voice decoding the line:* Not near the mark. He will never name the mark because a named mark could be met.
+
+---
+
+<a name="l13"></a>*Pancks's inner evil genius:* He is gulping his drink while you stand here sweating. Walk out.
+
+*Pancks answers in thought:* Anything more. Let him keep emptying himself.
+
+[**↑ 13**](#p13) ‘Oh!’ said Pancks, watching him as he benevolently gulped down a good draught of his mixture. ‘Anything more?’
+
+*Casby's inner voice:* More. Yes. My daughter.
+
+---
+
+<a name="l14"></a>*Casby's inner evil genius:* Flora visits the Clennams. Mrs Clennam's affairs are in trouble and Arthur Clennam sits in the Marshalsea. A daughter seen with ruined people lowers the family.
+
+*Casby answers in thought:* In jail. I will say in jail twice so Pancks hears the shame.
+
+[**↑ 14**](#p14) ‘Yes, sir, yes, sir, something more. I am not at all pleased, Mr Pancks, with my daughter; not at all pleased. Besides calling much too often to inquire for Mrs Clennam, Mrs Clennam, who is not just now in circumstances that are by any means calculated to--to be satisfactory to all parties, she goes, Mr Pancks, unless I am much deceived, to inquire for Mr Clennam in jail. In jail.’
+
+*Pancks's inner voice decoding the line:* In jail. Clennam is in jail for debt and lying sick and Flora brings him comfort. Her father wants the comfort stopped.
+
+---
+
+<a name="l15"></a>*Pancks's inner evil genius:* Clennam is no concern of yours.
+
+*Pancks answers in thought:* He is my friend and he is ill. Perhaps it is kind I will say. A small word for a large thing.
+
+[**↑ 15**](#p15) ‘He’s laid up, you know,’ said Pancks. ‘Perhaps it’s kind.’
+
+*Casby's inner voice decoding the line:* Kind. Kindness is for people who pay their debts.
+
+---
+
+<a name="l16"></a>*Casby's inner evil genius:* Say the money sentence. Let him pay his debts and come out. That sentence ends every objection.
+
+*Casby answers in thought:* Pay his debts and come out. If the man had money he would not be in jail. The sentence is perfect because it costs me nothing and makes the man's prison his own fault.
+
+[**↑ 16**](#p16) ‘Pooh, pooh, Mr Pancks. She has nothing to do with that, nothing to do with that. I can’t allow it. Let him pay his debts and come out, come out; pay his debts, and come out.’
+
+*Pancks's inner voice decoding the line:* Pay his debts and come out. A man in prison cannot earn. A man who cannot earn cannot pay. A man who cannot pay cannot come out. And the one friend who visits is told to stay away.
+
+*Casby's inner voice afterward:* I said I can't allow it. I allow myself everything every day.
+
+---
+
+<a name="l17"></a>*Pancks's inner evil genius:* Your face is twisting. Hide it.
+
+*Pancks answers in thought:* My hair is up and my smile is hideous and I will let both show.
+
+[**↑ 17**](#p17) Although Mr Pancks’s hair was standing up like strong wire, he gave it another double-handed impulse in the perpendicular direction, and smiled at his proprietor in a most hideous manner.
+
+*Casby's inner voice decoding the smile:* A hideous smile. The heat.
+
+---
+
+<a name="l18"></a>*Casby's inner evil genius:* Make Pancks tell Flora. If Pancks says it then Flora blames Pancks.
+
+[**↑ 18**](#p18) ‘You will please to mention to my daughter, Mr Pancks, that I can’t allow it, can’t allow it,’ said the Patriarch blandly.
+
+*Pancks's inner voice decoding the line:* He wants me to carry this message too. I carry every unkind word in this house so the master's face stays kind.
+
+---
+
+<a name="l19"></a>*Pancks's inner evil genius:* Do as you are told.
+
+*Pancks answers in thought:* I will ask the one question nobody asks. You couldn't mention it yourself.
+
+[**↑ 19**](#p19) ‘Oh!’ said Pancks. ‘You couldn’t mention it yourself?’
+
+*Casby's inner voice decoding the line:* Mention it myself. No. My face must stay kind.
+
+---
+
+<a name="l20"></a>*Casby's inner evil genius:* Your clever phrase worked once. Use it again.
+
+*Casby answers in thought:* Paid to mention it and must mention it to pay. Twice clever.
+
+[**↑ 20**](#p20) ‘No, sir, no; you are paid to mention it,’ the blundering old booby could not resist the temptation of trying it again, ‘and you must mention it to pay, mention it to pay.’
+
+*Pancks's inner voice decoding the line:* He used his joke again. A man who repeats his own joke is admiring himself in a mirror.
+
+---
+
+<a name="l21"></a>*Pancks's inner evil genius:* Leave before you say something you regret.
+
+*Pancks answers in thought:* Anything more. Let him finish. A man should hear his whole self.
+
+[**↑ 21**](#p21) ‘Oh!’ said Pancks. ‘Anything more?’
+
+*Casby's inner voice:* Something more. Pancks himself.
+
+---
+
+<a name="l22"></a>*Casby's inner evil genius:* Pancks visits Clennam too. Order him to forget his own losses and everyone else's losses.
+
+*Casby answers in thought:* Mind your business. Losses are other people's problems.
+
+[**↑ 22**](#p22) ‘Yes, sir. It appears to me, Mr Pancks, that you yourself are too often and too much in that direction, that direction. I recommend you, Mr Pancks, to dismiss from your attention both your own losses and other people’s losses, and to mind your business, mind your business.’
+
+*Pancks's inner voice decoding the line:* Dismiss from your attention other people's losses. He just told me to stop caring about anyone except his receipts. That is the whole philosophy in one sentence.
+
+*Casby's inner voice afterward:* Satisfactory to all parties.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**The money excuse under a bright light:**
+
+Casby uses the money excuse in two directions. Toward his tenants the excuse says receipts are not up to the mark which means every family must give more. Toward Arthur Clennam the excuse says let him pay his debts and come out which means a man locked in a prison for being poor deserves no visitors. Casby never touches a tenant and never sees a cell. He hires Pancks to carry the cruelty so the tenants learn to fear Pancks and bless Casby. The money excuse works best when the person who chose never has to look at the person who pays.
+
+**A gentler route rehearsed:**
+
+*Casby's inner evil genius:* If you lower rents the Yard will think you are soft.
+
+*Casby answers in thought:* The Yard already thinks I am kind. Being kind in fact costs less than I fear.
+
+"Mr Pancks the families in the Yard have paid all they can this month. Take no rent from anyone who is behind until the first of next month. And tell my daughter I am glad she visits Mr Clennam because a man in prison needs a friend more than a man outside."
+
+*Pancks's inner voice decoding the line:* He said glad. In twenty years he has never been glad about anything that cost him a penny.
+
+*Casby's inner voice afterward:* My receipts will be lower and my face will be truthful for once.
+
+**A talk with the evil genius of money:**
+
+*The evil genius of money:* Rent is owed. A debt is a debt.
+
+*Pancks:* A debt is a debt and a family is a family. When I take the last shilling the family eats nothing until Monday.
+
+*The evil genius of money:* Then the family should earn more.
+
+*Pancks:* The father in number seven works fourteen hours and earns what my master spends on sherry in a week.
+
+*The evil genius of money:* You are paid to squeeze.
+
+*Pancks:* I am paid to squeeze and I am done being paid for it.
+
+**A crossover with Mr. Shelby:**
+
+Mr. Shelby from Uncle Tom's Cabin meets Mr Casby at a gentlemen's club.
+
+*Shelby's inner evil genius:* Casby sends a man to collect his rents and keeps his hands clean. Ask how he does it.
+
+*Shelby answers in thought:* I sold two people with my own signature and I told my wife I could not help myself. Casby and I play the same game.
+
+Shelby asks "Mr Casby do you ever tell yourself you cannot help it?"
+
+*Casby's inner voice decoding the line:* Cannot help it. I never need to say that. I have Pancks.
+
+*Shelby's inner voice afterward:* He did not answer because he has never had to say the words out loud. His collector says them for him.
+
+**A text exchange:**
+
+A property manager texts a tenant on behalf of an owner who lives in another state.
+
+Manager: The owner says rent must be paid in full by Friday or the eviction filing goes in.
+
+Tenant: Can I talk to the owner? I've paid on time for 4 years and my hours got cut.
+
+*The manager's inner evil genius:* Say the owner doesn't talk to tenants. That's the policy.
+
+*The manager answers in thought:* The owner hides behind me and I hide behind the policy. Somebody has to put a name on this.
+
+Manager: I'll forward your message to the owner directly with your payment history. You deserve an answer from the person deciding.
+
+*The tenant's inner voice decoding the line:* The person deciding. For the first time someone admitted there is a person deciding.
+
+**What the money excuse cost:**
+
+The families of Bleeding Heart Yard will skip meals so the rent reaches Casby on Monday. Arthur Clennam will lie sick in the Marshalsea with fewer visitors. Pancks will carry years of tenants' hatred on his own shoulders so his master can keep a kind face. Casby will sip golden sherry in the shade.
+
+**Closing image:**
+
+A tumbler of golden sherry catching the last of the evening sun on a cool table while a sweating man with his hair standing up asks whether there is anything more.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-she-might-lead-him-on.md
 
 # She might lead him on
@@ -99866,6 +100539,267 @@ At one end sits the view that people should just figure out how to get places. T
 - University of Michigan on transportation insecurity and other hardships (2025): https://psc.isr.umich.edu/news/transportation-insecurity-americas-overlooked-hardship/
 - University of Michigan summary of the transportation insecurity study: https://isr.umich.edu/?p=24526
 - Washington Center for Equitable Growth on measuring transportation insecurity: https://www.equitablegrowth.org/?p=8713
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-a-piece-o-masters-humbug.md
+
+# A piece o' masters' humbug
+
+**Emotional energy:** Coal-smoke and clenched-jawed because a weaver sitting beside his dying daughter hears a kind young woman repeat the masters' favorite sentence about the state of trade and he answers that the sentence is a bogeyman held up to frighten hungry people into silence.
+
+This mega deep dive reads a scene from chapter seventeen of Elizabeth Gaskell's novel North and South (1855) and belongs to the fifty-fifth batch of mega deep dives which follows the money excuse. The money excuse means the moment a person justifies hunger or homelessness or a family torn apart by saying there is no money and then walks away feeling blameless. In this scene Margaret Hale visits the cotton weaver Nicholas Higgins and his daughter Bessy who is dying of a lung disease from the mill fluff. Margaret asks why the weavers are going on strike and when she offers the masters' explanation that the state of trade may not allow higher wages Higgins calls that explanation humbug which means a trick dressed up as a reason.
+
+This scene stands apart in the batch because the person naming the money excuse is the person the excuse is aimed at. Higgins hears the excuse so often that he can name exactly how the excuse works.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 5736 to line 5790 of [north-and-south.txt](../source-texts/north-and-south.txt#L5736-L5790) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** “But all this time you’ve not told me what you’re striking for,” said
+> Margaret, again.
+>
+> <a name="p2"></a>**[2](#l2)** “Why, yo see, there’s five or six masters who have set themselves again
+> paying the wages they’ve been paying these two years past, and
+> flourishing upon, and getting richer upon. And now they come to us, and
+> say we’re to take less. And we won’t. We’ll just clem them to death
+> first; and see who’ll work for ’em then. They’ll have killed the goose
+> that laid ’em the golden eggs, I reckon.”
+>
+> <a name="p3"></a>**[3](#l3)** “And so you plan dying, in order to be revenged upon them!”
+>
+> <a name="p4"></a>**[4](#l4)** “No,” said he, “I dunnot. I just look forward to the chance of dying at
+> my post sooner than yield. That’s what folk call fine and honourable in
+> a soldier, and why not in a poor weaver-chap?”
+>
+> <a name="p5"></a>**[5](#l5)** “But,” said Margaret, “a soldier dies in the cause of the Nation—in the
+> cause of others.”
+>
+> <a name="p6"></a>**[6](#l6)** He laughed grimly. “My lass,” said he, “yo’re but a young wench, but
+> don’t yo think I can keep three people—that’s Bessy, and Mary, and
+> me—on sixteen shillings a week? Dun yo think it’s for mysel’ I’m
+> striking work at this time? It is just as much in the cause of others as
+> yon soldier—only m’appen, the cause he dies for is just that of
+> somebody he never clapt eyes on, nor heerd on all his born days, while I
+> take up John Boucher’s cause, as lives next door but one, wi’ a sickly
+> wife, and eight childer, none on ’em factory age; and I don’t take up
+> his cause only, though he’s a poor good-for-nought, as can only manage
+> two looms at a time, but I take up th’ cause o’ justice. Why are we to
+> have less wage now, I ask, than two year ago?”
+>
+> <a name="p7"></a>**[7](#l7)** “Don’t ask me,” said Margaret; “I am very ignorant. Ask some of your
+> masters. Surely they will give you a reason for it. It is not merely an
+> arbitrary decision of theirs, come to without reason.”
+>
+> <a name="p8"></a>**[8](#l8)** “Yo’re just a foreigner, and nothing more,” said he, contemptuously.
+> “Much yo know about it. Ask th’ masters! They’d tell us to mind our own
+> business, and they’d mind theirs. Our business being, yo understand, to
+> take the bated wage, and be thankful; and their business to bate us down
+> to clemming point, to swell their profits. That’s what it is.”
+>
+> <a name="p9"></a>**[9](#l9)** “But,” said Margaret, determined not to give way, although she saw she
+> was irritating him, “the state of trade may be such as not to enable
+> them to give you the same remuneration.”
+>
+> <a name="p10"></a>**[10](#l10)** “State o’ trade! That’s just a piece o’ masters’ humbug. It’s rate o’
+> wages I was talking of. Th’ masters keep th’ state o’ trade in their own
+> hands; and just walk it forward like a black bug-a-boo, to frighten
+> naughty children with into being good. I’ll tell you it’s their
+> part,—their cue, as some folks call it,—to beat us down, to swell
+> their fortunes; and it’s ours to stand up and fight hard,—not for
+> ourselves alone, but for them round about us—for justice and fair play.
+> We help to make their profits, and we ought to help spend ’em. It’s not
+> that we want their brass so much this time, as we’ve done many a time
+> afore. We’n getten money laid by; and we’re resolved to stand and fall
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Margaret's inner evil genius:* Asking twice makes you look slow. He already changed the subject once so let the strike stay his private business.
+
+*Margaret answers in thought:* I asked once and he talked around my question. If I do not understand the strike I will repeat whatever the masters say at dinner parties so I will ask again.
+
+[**↑ 1**](#p1) “But all this time you’ve not told me what you’re striking for,” said Margaret, again.
+
+*Higgins's inner voice decoding the line:* Again. She wants the real reason and not the story the newspapers print. A lady asking twice is rarer than a raise.
+
+---
+
+<a name="l2"></a>*Higgins's inner evil genius:* She dines with masters. Anything you say will reach Thornton's table by Sunday.
+
+*Higgins answers in thought:* Let it reach his table. The truth costs me nothing that the masters have not already taken.
+
+[**↑ 2**](#p2) “Why, yo see, there’s five or six masters who have set themselves again paying the wages they’ve been paying these two years past, and flourishing upon, and getting richer upon. And now they come to us, and say we’re to take less. And we won’t. We’ll just clem them to death first; and see who’ll work for ’em then. They’ll have killed the goose that laid ’em the golden eggs, I reckon.”
+
+*Margaret's inner voice decoding the line:* Clem them to death first. He means starve. He would rather starve than take less which sounds like a man choosing death.
+
+*Higgins's inner voice afterward:* She heard the word death and missed the word goose. The masters need weavers as much as weavers need bread.
+
+---
+
+<a name="l3"></a>*Margaret's inner evil genius:* Tell him he is being proud and foolish. Someone ought to say so.
+
+*Margaret answers in thought:* Proud is unkind and I do not know his life. I will say what I see which is a man planning to die for revenge and let him correct me.
+
+[**↑ 3**](#p3) “And so you plan dying, in order to be revenged upon them!”
+
+*Higgins's inner voice decoding the line:* Revenge. She thinks I hate them. I do not hate them. I want what I earned.
+
+---
+
+<a name="l4"></a>*Higgins's inner evil genius:* Show her your temper. She called you vengeful in your own house.
+
+*Higgins answers in thought:* A soldier who dies at his post gets a statue. A weaver who dies at his post gets a pauper's grave. Make her see the two side by side.
+
+[**↑ 4**](#p4) “No,” said he, “I dunnot. I just look forward to the chance of dying at my post sooner than yield. That’s what folk call fine and honourable in a soldier, and why not in a poor weaver-chap?”
+
+*Margaret's inner voice decoding the line:* Fine and honourable in a soldier. He wants the same respect a soldier gets. I never thought of a loom as a post.
+
+---
+
+<a name="l5"></a>*Margaret's inner evil genius:* Defend the soldier. Soldiers die for the nation and this man fights over shillings.
+
+*Margaret answers in thought:* I will say what I believe and let him show me what I am missing because I believe he will.
+
+[**↑ 5**](#p5) “But,” said Margaret, “a soldier dies in the cause of the Nation—in the cause of others.”
+
+*Higgins's inner voice decoding the line:* The cause of others. She thinks a strike is selfish. She has never kept three people on sixteen shillings.
+
+---
+
+<a name="l6"></a>*Higgins's inner evil genius:* Mock her. She is a young wench who knows nothing about wages.
+
+*Higgins answers in thought:* Laugh if I must and then give her the numbers. Sixteen shillings and three mouths and Boucher's eight hungry little ones next door. Numbers a lady can carry home.
+
+[**↑ 6**](#p6) He laughed grimly. “My lass,” said he, “yo’re but a young wench, but don’t yo think I can keep three people—that’s Bessy, and Mary, and me—on sixteen shillings a week? Dun yo think it’s for mysel’ I’m striking work at this time? It is just as much in the cause of others as yon soldier—only m’appen, the cause he dies for is just that of somebody he never clapt eyes on, nor heerd on all his born days, while I take up John Boucher’s cause, as lives next door but one, wi’ a sickly wife, and eight childer, none on ’em factory age; and I don’t take up his cause only, though he’s a poor good-for-nought, as can only manage two looms at a time, but I take up th’ cause o’ justice. Why are we to have less wage now, I ask, than two year ago?”
+
+*Margaret's inner voice decoding the line:* John Boucher with a sick wife and eight to feed. Higgins is striking for a neighbor he calls good-for-nought. That is the cause of others.
+
+*Higgins's inner voice afterward:* I called Boucher good-for-nought and I meant that I love the poor fool anyway.
+
+---
+
+<a name="l7"></a>*Margaret's inner evil genius:* Say the masters must have a reason. Gentlemen do not decide without reasons.
+
+*Margaret answers in thought:* I believe they have a reason because I was raised to believe men in charge have reasons. I will say so and let him tell me if my belief is wrong.
+
+[**↑ 7**](#p7) “Don’t ask me,” said Margaret; “I am very ignorant. Ask some of your masters. Surely they will give you a reason for it. It is not merely an arbitrary decision of theirs, come to without reason.”
+
+*Higgins's inner voice decoding the line:* Ask the masters. She trusts the masters will explain. She has never stood outside a counting-house door waiting for an answer that never arrived.
+
+---
+
+<a name="l8"></a>*Higgins's inner evil genius:* Call her a foreigner. She is from the south and knows nothing about this town.
+
+*Higgins answers in thought:* Foreigner because she has never been told to mind her own business by the man who sets her wage. Say it plainly. Their business is to bate us down to clemming point.
+
+[**↑ 8**](#p8) “Yo’re just a foreigner, and nothing more,” said he, contemptuously. “Much yo know about it. Ask th’ masters! They’d tell us to mind our own business, and they’d mind theirs. Our business being, yo understand, to take the bated wage, and be thankful; and their business to bate us down to clemming point, to swell their profits. That’s what it is.”
+
+*Margaret's inner voice decoding the line:* Bate us down to clemming point. Lower wages until people go hungry. He says the masters do this on purpose to swell their profits.
+
+*Higgins's inner voice afterward:* Contemptuous. I sounded contemptuous. I am not contemptuous of her. I am contemptuous of the masters' answer spoken by her mouth.
+
+---
+
+<a name="l9"></a>*Margaret's inner evil genius:* He is getting angry. Stop now before he says something you cannot answer.
+
+*Margaret answers in thought:* If I stop now he will think I agree with him because I am afraid. I will offer the one reason I have heard so he can test the reason in front of me.
+
+[**↑ 9**](#p9) “But,” said Margaret, determined not to give way, although she saw she was irritating him, “the state of trade may be such as not to enable them to give you the same remuneration.”
+
+*Higgins's inner voice decoding the line:* The state of trade. There it is. The sentence every master says and every master's wife repeats.
+
+---
+
+<a name="l10"></a>*Higgins's inner evil genius:* Rage at her. Make her feel what it is to hear that sentence with an empty stomach.
+
+*Higgins answers in thought:* Not rage. Explain the trick. The masters keep the state of trade in their own hands and walk it forward like a bogeyman. Tell her the bogeyman's name and she will see it next time.
+
+[**↑ 10**](#p10) “State o’ trade! That’s just a piece o’ masters’ humbug. It’s rate o’ wages I was talking of. Th’ masters keep th’ state o’ trade in their own hands; and just walk it forward like a black bug-a-boo, to frighten naughty children with into being good. I’ll tell you it’s their part,—their cue, as some folks call it,—to beat us down, to swell their fortunes; and it’s ours to stand up and fight hard,—not for ourselves alone, but for them round about us—for justice and fair play. We help to make their profits, and we ought to help spend ’em. It’s not that we want their brass so much this time, as we’ve done many a time afore. We’n getten money laid by; and we’re resolved to stand and fall
+
+*Margaret's inner voice decoding the line:* A black bug-a-boo to frighten naughty children. He means the masters wave the state of trade at the workers the way a nurse frightens a small boy with a monster under the bed. The workers can never see the account books so they can never check whether the monster is real.
+
+*Higgins's inner voice afterward:* She went quiet. Either I lost her or she heard me. I will find out next time she visits whether she says state of trade.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**The money excuse under a bright light:**
+
+The state of trade is the money excuse wearing a business suit. The masters say the market will not allow higher wages and the market sounds like weather. Higgins sees the trick because the masters keep the account books closed and choose how much profit to keep and how much to pay. When the people who hold the books say trade is bad and refuse to show the books the sentence works as a bogeyman because nobody can check. Opening the books would turn the bogeyman back into a choice made by a person.
+
+**A gentler route rehearsed:**
+
+Mr. Thornton the mill owner meets Higgins at the mill gate.
+
+*Thornton's inner evil genius:* Show him the books and he will learn how much you keep for yourself.
+
+*Thornton answers in thought:* If the books show that trade is truly bad then he will believe me. If the books show I keep plenty then I owe him a better answer than a bogeyman.
+
+"Higgins I will show you this year's accounts. If trade is as bad as I say then you will see the numbers. If the numbers say I can pay what I paid last year then I will pay it."
+
+*Higgins's inner voice decoding the line:* Show me the accounts. No master has ever said that to me. He is either telling the truth or very sure the numbers help him and either way I will read them.
+
+*Thornton's inner voice afterward:* I just handed a weaver the right to judge my reasons. That feels dangerous and that also feels like the first fair thing I have said to him.
+
+**A talk with the evil genius of money:**
+
+*The evil genius of money speaking to Margaret:* Masters understand trade. You are a clergyman's daughter. Leave wages to the men who know.
+
+*Margaret:* The men who know never show what they know. A reason nobody may check is a reason nobody may trust.
+
+*The evil genius of money:* If wages rise the mill may close and everyone loses work.
+
+*Margaret:* Then open the books and let the workers see the danger with their own eyes. If the danger is real they will see it. If the danger is a bogeyman they will see that too.
+
+**A crossover with Bob Cratchit:**
+
+Bob Cratchit from A Christmas Carol meets Nicholas Higgins in a Coketown public house.
+
+*Cratchit's inner evil genius:* Say nothing about Scrooge. A clerk who complains loses his stool.
+
+*Cratchit answers in thought:* This man stood up to his masters out loud. I can at least tell him what fifteen shillings a week feels like.
+
+Cratchit says "My master told me for years that business would not allow more coal for the fire. Then one Christmas morning he raised my salary and bought the biggest turkey in the shop. The business had not changed. He had."
+
+*Higgins's inner voice decoding the line:* The business had not changed. Proof that the bogeyman shrinks the moment the master chooses differently.
+
+**A text exchange:**
+
+A home health aide texts the owner of the agency that employs her.
+
+Aide: My hours got cut to 28 a week. I can't make rent on that. Can I get back to 40?
+
+Owner: Sorry. Reimbursements are down. It's the market right now.
+
+*The aide's inner evil genius:* Ask for the numbers and you'll lose the 28 hours too.
+
+*The aide answers in thought:* My client eats because I show up. The market does not cook her eggs. I will ask.
+
+Aide: Can you show me what the reimbursement drop was? I want to understand.
+
+*The owner's inner voice decoding the line:* She wants numbers. The numbers show reimbursements dropped 3 percent and I cut her hours 30 percent.
+
+Owner: Let me see what I can do about getting you to 36.
+
+*The aide's inner voice afterward:* Asking for the numbers moved the market by eight hours.
+
+**What the money excuse cost:**
+
+Bessy Higgins will die young of lungs filled with cotton fluff from years at the mill. John Boucher's family will go without food during the strike and Boucher will be found drowned after the strike fails. Higgins will lose weeks of wages and nearly lose his place. The masters will keep their houses and their dinners and their state of trade.
+
+**Closing image:**
+
+A dying young woman lying on a settle in a weaver's front room listening to her father explain to a kind visitor that the reason given for their hunger is a bogeyman made of paper.
 
 
 ---
@@ -131847,6 +132781,303 @@ Source: The Jungle, by Upton Sinclair (1906), chapter 23, quoted from the [plain
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-he-was-deeply-pained.md
+
+# He was deeply pained
+
+**Emotional energy:** Floor-dropping and sleepless because an immigrant family that has scraped together every dollar to buy a small house learns from an old neighbor that the deed hides a monthly interest charge and the next morning the agent who sold them the house tells them he is deeply pained and changes nothing.
+
+This mega deep dive reads a scene from chapter six of Upton Sinclair's novel The Jungle (1906) and belongs to the fifty-fifth batch of mega deep dives which follows the money excuse. The money excuse means the moment a person justifies hunger or homelessness or a family torn apart by saying there is no money and then walks away feeling blameless. In this scene the Lithuanian family of Jurgis Rudkus living near the Chicago stockyards learns from their neighbor Grandmother Majauszkiene that the deed to their house includes seven percent interest on top of the twelve dollar monthly payment. The next morning the house agent tells them he assumed they understood and says he is deeply pained. That evening the family decides that the youngest boy Stanislovas will have to leave school and go to work.
+
+This scene shows the money excuse at its smoothest because the person taking the money never raises his voice. The agent's sorrow is the whole of what he gives.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 2682 to line 2756 of [the-jungle.txt](../source-texts/the-jungle.txt#L2682-L2756) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** And yet all these things were as nothing to what came a little later.
+> They had begun to question the old lady as to why one family had been
+> unable to pay, trying to show her by figures that it ought to have been
+> possible; and Grandmother Majauszkiene had disputed their figures—“You
+> say twelve dollars a month; but that does not include the interest.”
+>
+> <a name="p2"></a>**[2](#l2)** Then they stared at her. “Interest!” they cried.
+>
+> <a name="p3"></a>**[3](#l3)** “Interest on the money you still owe,” she answered.
+>
+> <a name="p4"></a>**[4](#l4)** “But we don’t have to pay any interest!” they exclaimed, three or four
+> at once. “We only have to pay twelve dollars each month.”
+>
+> <a name="p5"></a>**[5](#l5)** And for this she laughed at them. “You are like all the rest,” she
+> said; “they trick you and eat you alive. They never sell the houses
+> without interest. Get your deed, and see.”
+>
+> <a name="p6"></a>**[6](#l6)** Then, with a horrible sinking of the heart, Teta Elzbieta unlocked her
+> bureau and brought out the paper that had already caused them so many
+> agonies. Now they sat round, scarcely breathing, while the old lady,
+> who could read English, ran over it. “Yes,” she said, finally, “here it
+> is, of course: ‘With interest thereon monthly, at the rate of seven per
+> cent per annum.’”
+>
+> <a name="p7"></a>**[7](#l7)** And there followed a dead silence. “What does that mean?” asked Jurgis
+> finally, almost in a whisper.
+>
+> <a name="p8"></a>**[8](#l8)** “That means,” replied the other, “that you have to pay them seven
+> dollars next month, as well as the twelve dollars.”
+>
+> <a name="p9"></a>**[9](#l9)** Then again there was not a sound. It was sickening, like a nightmare,
+> in which suddenly something gives way beneath you, and you feel
+> yourself sinking, sinking, down into bottomless abysses. As if in a
+> flash of lightning they saw themselves—victims of a relentless fate,
+> cornered, trapped, in the grip of destruction. All the fair structure
+> of their hopes came crashing about their ears.—And all the time the old
+> woman was going on talking. They wished that she would be still; her
+> voice sounded like the croaking of some dismal raven. Jurgis sat with
+> his hands clenched and beads of perspiration on his forehead, and there
+> was a great lump in Ona’s throat, choking her. Then suddenly Teta
+> Elzbieta broke the silence with a wail, and Marija began to wring her
+> hands and sob, “_Ai! Ai! Beda man!_”
+>
+> <a name="p10"></a>**[10](#l10)** All their outcry did them no good, of course. There sat Grandmother
+> Majauszkiene, unrelenting, typifying fate. No, of course it was not
+> fair, but then fairness had nothing to do with it. And of course they
+> had not known it. They had not been intended to know it. But it was in
+> the deed, and that was all that was necessary, as they would find when
+> the time came.
+>
+> <a name="p11"></a>**[11](#l11)** Somehow or other they got rid of their guest, and then they passed a
+> night of lamentation. The children woke up and found out that something
+> was wrong, and they wailed and would not be comforted. In the morning,
+> of course, most of them had to go to work, the packing houses would not
+> stop for their sorrows; but by seven o’clock Ona and her stepmother
+> were standing at the door of the office of the agent. Yes, he told
+> them, when he came, it was quite true that they would have to pay
+> interest. And then Teta Elzbieta broke forth into protestations and
+> reproaches, so that the people outside stopped and peered in at the
+> window. The agent was as bland as ever. He was deeply pained, he said.
+> He had not told them, simply because he had supposed they would
+> understand that they had to pay interest upon their debt, as a matter
+> of course.
+>
+> <a name="p12"></a>**[12](#l12)** So they came away, and Ona went down to the yards, and at noontime saw
+> Jurgis and told him. Jurgis took it stolidly—he had made up his mind to
+> it by this time. It was part of fate; they would manage it somehow—he
+> made his usual answer, “I will work harder.” It would upset their plans
+> for a time; and it would perhaps be necessary for Ona to get work after
+> all. Then Ona added that Teta Elzbieta had decided that little
+> Stanislovas would have to work too. It was not fair to let Jurgis and
+> her support the family—the family would have to help as it could.
+> Previously Jurgis had scouted this idea, but now knit his brows and
+> nodded his head slowly—yes, perhaps it would be best; they would all
+> have to make some sacrifices now.
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Jurgis's inner evil genius:* Do not question the old woman. If her figures are right then your whole plan falls apart.
+
+*Jurgis answers in thought:* If her figures are right I need to know tonight and not on the day the agent knocks.
+
+[**↑ 1**](#p1) And yet all these things were as nothing to what came a little later. They had begun to question the old lady as to why one family had been unable to pay, trying to show her by figures that it ought to have been possible; and Grandmother Majauszkiene had disputed their figures—“You say twelve dollars a month; but that does not include the interest.”
+
+*Grandmother Majauszkiene's inner voice decoding their figures:* Twelve dollars a month. They count like people who trust the paper. I counted like that once.
+
+---
+
+<a name="l2"></a>*The family's shared inner voice:* Interest. A word nobody said when the agent smiled across his desk.
+
+[**↑ 2**](#p2) Then they stared at her. “Interest!” they cried.
+
+*Grandmother Majauszkiene's inner evil genius:* Tell them gently. They will hate you for the news.
+
+*Grandmother Majauszkiene answers in thought:* Gentle words will not change the number. Say it plain.
+
+---
+
+<a name="l3"></a>*Grandmother Majauszkiene's inner voice:* The money you still owe. They thought they owned the house already.
+
+[**↑ 3**](#p3) “Interest on the money you still owe,” she answered.
+
+*Teta Elzbieta's inner voice decoding the line:* Owe. Three hundred dollars went down and the debt is larger than the payment.
+
+---
+
+<a name="l4"></a>*The family's shared inner evil genius:* She is old and confused. Tell her she is wrong.
+
+*Jurgis answers in thought:* The promise was twelve dollars and nothing more. Say so and hope.
+
+[**↑ 4**](#p4) “But we don’t have to pay any interest!” they exclaimed, three or four at once. “We only have to pay twelve dollars each month.”
+
+*Grandmother Majauszkiene's inner voice decoding the line:* We only have to pay twelve. Every family who lost this house said those words to me.
+
+---
+
+<a name="l5"></a>*Grandmother Majauszkiene's inner evil genius:* Laugh. You have seen this four times. Crying wore out years ago.
+
+*Grandmother Majauszkiene answers in thought:* I will laugh and then I will tell them to read the paper because the paper will say what nobody said to their faces.
+
+[**↑ 5**](#p5) And for this she laughed at them. “You are like all the rest,” she said; “they trick you and eat you alive. They never sell the houses without interest. Get your deed, and see.”
+
+*Ona's inner voice decoding the line:* They trick you and eat you alive. She has watched this before. The house was sold to the family by people knowing it would be sold again.
+
+---
+
+<a name="l6"></a>*Teta Elzbieta's inner evil genius:* Leave the deed in the bureau. Do not open the drawer and the trouble stays inside.
+
+*Teta Elzbieta answers in thought:* The trouble is in the drawer whether I open it or not. Open it.
+
+[**↑ 6**](#p6) Then, with a horrible sinking of the heart, Teta Elzbieta unlocked her bureau and brought out the paper that had already caused them so many agonies. Now they sat round, scarcely breathing, while the old lady, who could read English, ran over it. “Yes,” she said, finally, “here it is, of course: ‘With interest thereon monthly, at the rate of seven per cent per annum.’”
+
+*Jurgis's inner voice decoding the words read aloud:* Seven per cent per annum. Words in English that nobody at the table could read at the signing.
+
+---
+
+<a name="l7"></a>*Jurgis's inner evil genius:* Do not ask what it means. If you ask then you know.
+
+*Jurgis answers in thought:* I will ask in a whisper because I cannot ask any louder.
+
+[**↑ 7**](#p7) And there followed a dead silence. “What does that mean?” asked Jurgis finally, almost in a whisper.
+
+*Grandmother Majauszkiene's inner voice decoding the whisper:* He asks like a man asking how long he has to live.
+
+---
+
+<a name="l8"></a>*Grandmother Majauszkiene's inner voice:* Seven dollars next month as well as the twelve. Say the number. Numbers are kinder than hope.
+
+[**↑ 8**](#p8) “That means,” replied the other, “that you have to pay them seven dollars next month, as well as the twelve dollars.”
+
+*Teta Elzbieta's inner voice decoding the line:* Seven dollars more. Seven dollars is a week of bread for the whole household.
+
+---
+
+<a name="l9"></a>*The family's shared inner voice:* The floor is gone. The house meant for raising the family belongs to the paper and not to the family.
+
+[**↑ 9**](#p9) Then again there was not a sound. It was sickening, like a nightmare, in which suddenly something gives way beneath you, and you feel yourself sinking, sinking, down into bottomless abysses. As if in a flash of lightning they saw themselves—victims of a relentless fate, cornered, trapped, in the grip of destruction. All the fair structure of their hopes came crashing about their ears.—And all the time the old woman was going on talking. They wished that she would be still; her voice sounded like the croaking of some dismal raven. Jurgis sat with his hands clenched and beads of perspiration on his forehead, and there was a great lump in Ona’s throat, choking her. Then suddenly Teta Elzbieta broke the silence with a wail, and Marija began to wring her hands and sob, “_Ai! Ai! Beda man!_”
+
+*Jurgis's inner evil genius:* Fight. Shout. Break something.
+
+*Jurgis answers in thought:* My hands are clenched and I will keep them clenched on my own knees. Breaking something feeds nobody.
+
+---
+
+<a name="l10"></a>*The narrator's voice as I hear it:* Not fair and not intended to be known and written in the deed. Three sentences that describe the money excuse better than any speech.
+
+[**↑ 10**](#p10) All their outcry did them no good, of course. There sat Grandmother Majauszkiene, unrelenting, typifying fate. No, of course it was not fair, but then fairness had nothing to do with it. And of course they had not known it. They had not been intended to know it. But it was in the deed, and that was all that was necessary, as they would find when the time came.
+
+*Grandmother Majauszkiene's inner voice afterward:* Unrelenting they think I am. I am the one person in this room who stopped hoping years ago.
+
+---
+
+<a name="l11"></a>*Ona's inner evil genius:* Go to the agent and he will laugh at you.
+
+*Ona answers in thought:* Go to the agent at seven in the morning before work so he has to look at two tired faces.
+
+[**↑ 11**](#p11) Somehow or other they got rid of their guest, and then they passed a night of lamentation. The children woke up and found out that something was wrong, and they wailed and would not be comforted. In the morning, of course, most of them had to go to work, the packing houses would not stop for their sorrows; but by seven o’clock Ona and her stepmother were standing at the door of the office of the agent. Yes, he told them, when he came, it was quite true that they would have to pay interest. And then Teta Elzbieta broke forth into protestations and reproaches, so that the people outside stopped and peered in at the window. The agent was as bland as ever. He was deeply pained, he said. He had not told them, simply because he had supposed they would understand that they had to pay interest upon their debt, as a matter of course.
+
+*The agent's inner voice decoding their faces:* Two women at my door at seven. Another family read their deed. Use the pained voice.
+
+*The agent's inner evil genius:* Say you are deeply pained. Say you assumed they knew. Sorrow costs nothing and sorrow closes the conversation.
+
+*The agent answers in thought:* Deeply pained. Of course they owe interest. Everyone owes interest. I did not lie. I merely did not say.
+
+*Teta Elzbieta's inner voice decoding the agent:* He is pained. His pain changes nothing. His pain is a handkerchief he waves while he takes the seven dollars.
+
+---
+
+<a name="l12"></a>*Jurgis's inner evil genius:* Rage at fate. Rage at the agent. Rage at Ona for telling you.
+
+*Jurgis answers in thought:* I will work harder. My answer to everything. Even when working more hours is exactly what the agent counts on.
+
+[**↑ 12**](#p12) So they came away, and Ona went down to the yards, and at noontime saw Jurgis and told him. Jurgis took it stolidly—he had made up his mind to it by this time. It was part of fate; they would manage it somehow—he made his usual answer, “I will work harder.” It would upset their plans for a time; and it would perhaps be necessary for Ona to get work after all. Then Ona added that Teta Elzbieta had decided that little Stanislovas would have to work too. It was not fair to let Jurgis and her support the family—the family would have to help as it could. Previously Jurgis had scouted this idea, but now knit his brows and nodded his head slowly—yes, perhaps it would be best; they would all have to make some sacrifices now.
+
+*Ona's inner voice decoding Jurgis:* He took it like a stone. And now little Stanislovas will leave school and go into the yards because the agent was deeply pained.
+
+*Teta Elzbieta's inner voice afterward:* I am sending my youngest son into the packing houses so the household can pay seven dollars to a man who said he was sorry.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**The money excuse under a bright light:**
+
+The agent never says there is no money. He says something smoother. He says he is deeply pained and he says he supposed the family understood. The money excuse here wears the face of sympathy. The agent shows feeling and changes nothing so the family walks away with a gesture of sorrow and a heavier debt while the agent walks back to his desk feeling like a decent man. Sorrow with no action is the money excuse dressed in mourning clothes.
+
+**A gentler route rehearsed:**
+
+*The agent's inner evil genius:* If you waive the interest the company will fire you.
+
+*The agent answers in thought:* If I hide the interest the family loses the house and the company sells the house again. I will tell the truth even if the truth costs me a commission.
+
+"Mrs. Elzbieta I should have told you about the interest before you signed. I did not tell you because I knew you would walk away. I will write to the company today and ask that your interest be waived for this year and I will put my name on the letter."
+
+*Teta Elzbieta's inner voice decoding the line:* He said I did not tell you because I knew. He admitted the trick. For the first time the trick has a face.
+
+*The agent's inner voice afterward:* My name on the letter. My name was on the trick from the start. Now my name is on the repair.
+
+**A talk with the evil genius of money:**
+
+*The evil genius of money:* The deed is legal. The family signed. Business is business.
+
+*The agent:* The family cannot read English and I knew they could not read English.
+
+*The evil genius of money:* That is their problem.
+
+*The agent:* That is my choice. I chose not to translate the sentence that would have saved them.
+
+*The evil genius of money:* Feeling pained is enough.
+
+*The agent:* Feeling pained is the cheapest thing I own.
+
+**A crossover with Mr Pancks:**
+
+Mr Pancks from Little Dorrit meets the agent on a Chicago street corner.
+
+*Pancks's inner evil genius:* This man does what you did for twenty years. Say nothing.
+
+*Pancks answers in thought:* I squeezed a whole Yard for a man with a kind face. Maybe this agent can hear what I learned too late.
+
+Pancks says "You're paid to squeeze. So was I. Did the family's faces at seven in the morning look satisfied to all parties?"
+
+*The agent's inner voice decoding the line:* Satisfied to all parties. The women's faces were grey.
+
+*Pancks's inner voice afterward:* He looked at his shoes. A man who looks at his shoes is a man who has a conscience to look past.
+
+**A text exchange:**
+
+A hospital billing office texts a patient.
+
+Billing: Your balance of $2400 is past due. Please pay to avoid collections.
+
+Patient: I was told my visit was covered. I can't pay this. I'm already behind on rent.
+
+Billing: Sorry for the confusion. Hands are tied on this end. The balance is valid.
+
+*The billing worker's inner evil genius:* Send the template and move to the next account.
+
+*The billing worker answers in thought:* Sorry for the confusion is the agent's line. Check whether she qualifies for charity care before saying the balance is valid.
+
+Billing: I checked your income. You may qualify for the hospital financial assistance program which can reduce or erase this balance. I'm sending you the form now.
+
+*The patient's inner voice decoding the line:* Reduce or erase. Ten minutes ago my hands were tied. Now there is a form.
+
+**What the money excuse cost:**
+
+Stanislovas will go to work in a lard-canning room at an age when he should be in school. Ona will take a job sewing covers on hams. The family will eventually lose the house and Grandmother Majauszkiene's warning will prove true. The agent will keep his commission and his pained expression.
+
+**Closing image:**
+
+A deed spread on a kitchen table under a lamp while a whole family sits around it scarcely breathing and an old woman's finger rests on seven words in a language none of them can read.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-i-will-work-harder.md
 
 # I will work harder
@@ -135746,6 +136977,55 @@ The Duke, the court, and Antonio held Shylock's fate after the trial turned. Peo
 If people with power over you are demanding you forgive or rise above harm they caused, you can say plainly what Shylock asked: "Why is this being demanded of me, when it was never shown to me?" A friend, a chatbot, a warmline, or an advocate can help you name what's happening. Your anger at that double standard makes sense, and it can be spoken without harming anyone.
 
 Source: William Shakespeare, The Merchant of Venice (about 1597), Act 4, Scene 1, Project Gutenberg ebook 1515 at https://www.gutenberg.org/ebooks/1515, with a local copy in [the source texts folder](../source-texts/the-merchant-of-venice.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-money-excuse-in-five-scenes.md
+
+# The money excuse in five scenes
+
+**Emotional energy:** Pocket-patting and door-closing because in five old books five comfortable people say five different sentences about money and each sentence lets the speaker walk away from someone who is hungry or homeless or cut off from family while feeling like a sensible person.
+
+This overview opens the fifty-fifth batch of mega deep dives which follows the money excuse. The money excuse means the moment a person justifies hunger or homelessness or a family torn apart or a person left alone by pointing at money and then stops thinking about the person in front of them. The author asked for this batch because people say "we don't have the money" and then walk off patting themselves on the back while a fellow human being pays for that sentence with an empty stomach or a cold night or years of silence. Money is an object made by people and has no stomach and no lungs and no heart. Every scene below shows a person ranking that object above a living person and then dressing the ranking in a sentence that sounds reasonable.
+
+## The five scenes:
+
+- [I can't help myself](uncle-toms-cabin-i-cant-help-myself.md) from Uncle Tom's Cabin where Mr. Shelby tells his wife he has sold Tom and the small boy Harry to pay a mortgage and asks her to give him some credit for not selling Harry's mother too.
+- [A piece o' masters' humbug](north-and-south-a-piece-o-masters-humbug.md) from North and South where the weaver Nicholas Higgins hears a kind visitor repeat that the state of trade may not allow higher wages and names that sentence as a bogeyman held up to frighten hungry people.
+- [Turtle soup and venison with a gold spoon](hard-times-turtle-soup-and-venison.md) from Hard Times where the mill owner Josiah Bounderby refuses cleaner air and safer mills and better food in one speech by pretending every worker secretly wants a feast.
+- [Paid to squeeze and must squeeze to pay](little-dorrit-paid-to-squeeze.md) from Little Dorrit where a landlord with a kind face orders his rent collector to squeeze poor tenants again on Monday and forbids his daughter from visiting a man in debtors' prison because the man should pay his debts.
+- [He was deeply pained](the-jungle-he-was-deeply-pained.md) from The Jungle where an immigrant family discovers hidden interest in their house deed and the agent who sold them the house says he is deeply pained and changes nothing.
+
+## Five disguises of one sentence:
+
+Each scene shows the same excuse wearing a different costume so a reader can spot the costume in daily life.
+
+**Necessity:** Mr. Shelby says I can't help myself and every one does it every day. The sentence makes the choice sound forced by circumstance so the person choosing never has to own the choice. Mr. Shelby owned the land and the house and the carriage and chose to keep those things while two people paid his debt with their whole lives.
+
+**Market weather:** The masters say the state of trade will not allow higher wages. The sentence makes a decision about profits sound like a storm nobody controls. Higgins sees through the costume because the masters keep the account books closed so nobody can check whether the storm is real.
+
+**Inflating the need into a luxury:** Bounderby says the workers want turtle soup and venison with a gold spoon and the mills could not improve without Turkey carpets. The sentence turns a request for clean air and enough bread into a request for a feast so refusing the request sounds sensible. Nobody in the mills ever asked for a gold spoon.
+
+**Hiring someone else to say no:** Casby sends Pancks to squeeze the tenants and to tell Flora to stop visiting a man in prison. The sentence paid to squeeze and must squeeze to pay lets the person who wants the money keep a kind face while a hired person carries the cruelty. The tenants learn to fear the collector and bless the landlord.
+
+**Sympathy in place of action:** The agent in The Jungle says he is deeply pained and supposed the family understood. The sentence offers a feeling and keeps the money so the family walks away with sorrow and a heavier debt while the agent walks back to his desk feeling decent.
+
+## What the brain does when the excuse is spoken:
+
+In every scene the speaker stops looking at a person and starts looking at a number. Before the sentence Mr. Shelby knew Tom had carried his sons on his shoulders. After the sentence Tom was the highest sum. Before the sentence the agent knew the family could not read English. After the sentence the family owed seven percent per annum. That switch is how the excuse dehumanizes. The number fills the speaker's attention and the person fades until the person is a line in a ledger. The speaker then feels relief because a line in a ledger cannot cry and cannot be hungry in front of the speaker.
+
+The self-congratulation follows the switch. Mr. Shelby asks for credit. Casby laughs at his own clever phrase and repeats it at supper. Harthouse feels refreshed. A person who has just ranked money above a human being often feels mature and responsible because the culture around that person praises tough choices and fiscal sense and being realistic. None of those words mention the stomach or the cold or the silence that the choice creates.
+
+## How each scene breaks the spell:
+
+Each page includes a gentler route rehearsed where the same person makes a different choice and names the choice as the person's own. Mr. Shelby says I am going to tell Haley no. Thornton offers to show his books. Bounderby names three plain needs without a joke. Casby lets the tenants skip a month. The agent puts his name on a letter asking for the interest to be waived. In every rehearsal the turning point is the same. The person stops saying the money decided and starts saying I decided. That small grammar change puts the choice back in a human hand where a human heart can reach it.
+
+Each page also includes a modern text exchange where someone answers the money excuse with a plain question such as asking to see the numbers or asking to speak to the person who decides or asking whether a program exists that nobody mentioned. In most of the exchanges the excuse shrinks the moment someone asks because the excuse depends on nobody checking.
+
+## Where to go next:
+
+The commentary [There is no money](general-reflections/there-is-no-money.md) gives words a person can say when told there is no money and words a person with little power can say to keep someone human while saying no. The [con artist logic overview](legal-reflections/con-artist-logic-in-the-law.md) shows where money already flows in public budgets and lists nonviolent behavioral pathways for moving a no from weather back to the named person who chose.
 
 
 ---
@@ -163702,6 +164982,352 @@ Mr. Symmes at the top of this page refused to be "hunter and catcher for other f
 ## Source:
 
 Harriet Beecher Stowe, Uncle Tom's Cabin (1852), chapter 7, "The Mother's Struggle," and chapter 40, "The Martyr," Project Gutenberg ebook 203 at https://www.gutenberg.org/ebooks/203, with a local copy in [the source texts folder](../source-texts/uncle-toms-cabin.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/uncle-toms-cabin-i-cant-help-myself.md
+
+# I can't help myself
+
+**Emotional energy:** Lamp-lit and sick-stomached because a man sits in his own warm bedroom holding his newspaper upside down while he works up the nerve to tell his wife that he has sold two human beings to pay a debt and then asks her to give him some credit for not selling a third.
+
+This mega deep dive reads a scene from chapter five of Harriet Beecher Stowe's novel Uncle Tom's Cabin (1852) and belongs to the fifty-fifth batch of mega deep dives which follows the money excuse. The money excuse means the moment a person justifies hunger or homelessness or a family torn apart by saying there is no money and then walks away feeling blameless. In this scene Mr. Shelby a Kentucky plantation owner tells his wife Emily that he has sold Uncle Tom and Harry the small son of an enslaved woman named Eliza to a slave trader named Haley because Haley holds a mortgage that could take everything. The scene shows the money excuse at its most naked because the thing being sold for money is a human being and the man selling repeats that he cannot help himself.
+
+The novel shows slavery plainly as people buying and selling other people and the Shelbys speak of Tom and Harry as property even while they speak of loving them. This page names that plainly because the money excuse in the scene works by treating a person as an asset on a balance sheet.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 1487 to line 1571 of [uncle-toms-cabin.txt](../source-texts/uncle-toms-cabin.txt#L1487-L1571) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** “It will have to come out,” said he, mentally; “as well now as ever.”
+>
+> <a name="p2"></a>**[2](#l2)** “I told Eliza,” said Mrs. Shelby, as she continued brushing her hair,
+> “that she was a little fool for her pains, and that you never had
+> anything to do with that sort of persons. Of course, I knew you never
+> meant to sell any of our people,—least of all, to such a fellow.”
+>
+> <a name="p3"></a>**[3](#l3)** “Well, Emily,” said her husband, “so I have always felt and said; but
+> the fact is that my business lies so that I cannot get on without. I
+> shall have to sell some of my hands.”
+>
+> <a name="p4"></a>**[4](#l4)** “To that creature? Impossible! Mr. Shelby, you cannot be serious.”
+>
+> <a name="p5"></a>**[5](#l5)** “I’m sorry to say that I am,” said Mr. Shelby. “I’ve agreed to sell
+> Tom.”
+>
+> <a name="p6"></a>**[6](#l6)** “What! our Tom?—that good, faithful creature!—been your faithful
+> servant from a boy! O, Mr. Shelby!—and you have promised him his
+> freedom, too,—you and I have spoken to him a hundred times of it. Well,
+> I can believe anything now,—I can believe _now_ that you could sell
+> little Harry, poor Eliza’s only child!” said Mrs. Shelby, in a tone
+> between grief and indignation.
+>
+> <a name="p7"></a>**[7](#l7)** “Well, since you must know all, it is so. I have agreed to sell Tom and
+> Harry both; and I don’t know why I am to be rated, as if I were a
+> monster, for doing what every one does every day.”
+>
+> <a name="p8"></a>**[8](#l8)** “But why, of all others, choose these?” said Mrs. Shelby. “Why sell
+> them, of all on the place, if you must sell at all?”
+>
+> <a name="p9"></a>**[9](#l9)** “Because they will bring the highest sum of any,—that’s why. I could
+> choose another, if you say so. The fellow made me a high bid on Eliza,
+> if that would suit you any better,” said Mr. Shelby.
+>
+> <a name="p10"></a>**[10](#l10)** “The wretch!” said Mrs. Shelby, vehemently.
+>
+> <a name="p11"></a>**[11](#l11)** “Well, I didn’t listen to it, a moment,—out of regard to your feelings,
+> I wouldn’t;—so give me some credit.”
+>
+> <a name="p12"></a>**[12](#l12)** “My dear,” said Mrs. Shelby, recollecting herself, “forgive me. I have
+> been hasty. I was surprised, and entirely unprepared for this;—but
+> surely you will allow me to intercede for these poor creatures. Tom is
+> a noble-hearted, faithful fellow, if he is black. I do believe, Mr.
+> Shelby, that if he were put to it, he would lay down his life for you.”
+>
+> <a name="p13"></a>**[13](#l13)** “I know it,—I dare say;—but what’s the use of all this?—I can’t help
+> myself.”
+>
+> <a name="p14"></a>**[14](#l14)** “Why not make a pecuniary sacrifice? I’m willing to bear my part of the
+> inconvenience. O, Mr. Shelby, I have tried—tried most faithfully, as a
+> Christian woman should—to do my duty to these poor, simple, dependent
+> creatures. I have cared for them, instructed them, watched over them,
+> and known all their little cares and joys, for years; and how can I
+> ever hold up my head again among them, if, for the sake of a little
+> paltry gain, we sell such a faithful, excellent, confiding creature
+> as poor Tom, and tear from him in a moment all we have taught him to
+> love and value? I have taught them the duties of the family, of parent
+> and child, and husband and wife; and how can I bear to have this open
+> acknowledgment that we care for no tie, no duty, no relation, however
+> sacred, compared with money? I have talked with Eliza about her boy—her
+> duty to him as a Christian mother, to watch over him, pray for him,
+> and bring him up in a Christian way; and now what can I say, if you
+> tear him away, and sell him, soul and body, to a profane, unprincipled
+> man, just to save a little money? I have told her that one soul is
+> worth more than all the money in the world; and how will she believe me
+> when she sees us turn round and sell her child?—sell him, perhaps, to
+> certain ruin of body and soul!”
+>
+> <a name="p15"></a>**[15](#l15)** “I’m sorry you feel so about it, Emily,—indeed I am,” said Mr. Shelby;
+> “and I respect your feelings, too, though I don’t pretend to share
+> them to their full extent; but I tell you now, solemnly, it’s of no
+> use—I can’t help myself. I didn’t mean to tell you this Emily; but,
+> in plain words, there is no choice between selling these two and
+> selling everything. Either they must go, or _all_ must. Haley has come
+> into possession of a mortgage, which, if I don’t clear off with him
+> directly, will take everything before it. I’ve raked, and scraped, and
+> borrowed, and all but begged,—and the price of these two was needed
+> to make up the balance, and I had to give them up. Haley fancied the
+> child; he agreed to settle the matter that way, and no other. I was in
+> his power, and _had_ to do it. If you feel so to have them sold, would
+> it be any better to have _all_ sold?”
+>
+> <a name="p16"></a>**[16](#l16)** Mrs. Shelby stood like one stricken. Finally, turning to her toilet,
+> she rested her face in her hands, and gave a sort of groan.
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Mr. Shelby's inner evil genius:* Say nothing tonight. She will cry and you will lose sleep and the papers are signed anyway so why ruin a pleasant evening.
+
+*Mr. Shelby answers in thought:* She will hear it from the servants by breakfast. Better she hears it from me so I can tell it my way and make the money the reason.
+
+[**↑ 1**](#p1) “It will have to come out,” said he, mentally; “as well now as ever.”
+
+*Mr. Shelby's inner voice afterward:* My way. Even in my own head I am already rehearsing the version where I am a victim of a mortgage.
+
+---
+
+<a name="l2"></a>*Mrs. Shelby's inner voice as she brushes her hair:* Eliza was shaking in the doorway. I told her she was silly because the man I married would never sell a person to a trader. Saying so out loud to him now will settle my own heart too.
+
+[**↑ 2**](#p2) “I told Eliza,” said Mrs. Shelby, as she continued brushing her hair, “that she was a little fool for her pains, and that you never had anything to do with that sort of persons. Of course, I knew you never meant to sell any of our people,—least of all, to such a fellow.”
+
+*Mr. Shelby's inner evil genius:* She just handed you the words that convict you. Agree with her and let the morning tell her.
+
+*Mr. Shelby answers in thought:* No. If I agree now she will never trust another word I say.
+
+---
+
+<a name="l3"></a>*Mr. Shelby's inner evil genius:* Start with business. Business sounds like weather. Nobody blames a man for the weather.
+
+*Mr. Shelby answers in thought:* Business it is. Say that business lies so that I cannot get on without selling. Let the business be the one who chose.
+
+[**↑ 3**](#p3) “Well, Emily,” said her husband, “so I have always felt and said; but the fact is that my business lies so that I cannot get on without. I shall have to sell some of my hands.”
+
+*Mrs. Shelby's inner voice decoding the line:* My business lies so. He spoke about his business as if his business were a stranger who walked in and gave orders. Who is the business if not my husband?
+
+*Mr. Shelby's inner voice afterward:* She did not flinch at the word business. Maybe the word did the work.
+
+---
+
+<a name="l4"></a>*Mrs. Shelby's inner voice:* To that creature. The trader smelled of tobacco and money at dinner. My husband cannot mean that man.
+
+[**↑ 4**](#p4) “To that creature? Impossible! Mr. Shelby, you cannot be serious.”
+
+*Mr. Shelby's inner evil genius:* She called Haley a creature. Remind her Haley is a businessman like you.
+
+*Mr. Shelby answers in thought:* If Haley is a creature then I am the man who sold to a creature. Say the plain sentence and be done.
+
+---
+
+<a name="l5"></a>*Mr. Shelby's inner evil genius:* Say sorry first. Sorry makes you sound like a man to whom something happened.
+
+*Mr. Shelby answers in thought:* Sorry and then Tom. The name hurts less if sorry goes first.
+
+[**↑ 5**](#p5) “I’m sorry to say that I am,” said Mr. Shelby. “I’ve agreed to sell Tom.”
+
+*Mrs. Shelby's inner voice decoding the line:* Sorry to say that I am. He is sorry to say it and not sorry to do it.
+
+---
+
+<a name="l6"></a>*Mrs. Shelby's inner voice:* Tom has carried my husband's sons on his shoulders. Tom was promised freedom by my husband and me a hundred times. If Tom can be sold then Harry can be sold and the floor of this house is not what I believed it was.
+
+[**↑ 6**](#p6) “What! our Tom?—that good, faithful creature!—been your faithful servant from a boy! O, Mr. Shelby!—and you have promised him his freedom, too,—you and I have spoken to him a hundred times of it. Well, I can believe anything now,—I can believe _now_ that you could sell little Harry, poor Eliza’s only child!” said Mrs. Shelby, in a tone between grief and indignation.
+
+*Mr. Shelby's inner voice decoding her words:* She remembers the promise. I had hoped she forgot the promise because I tried to forget it myself.
+
+---
+
+<a name="l7"></a>*Mr. Shelby's inner evil genius:* Everyone does it every day. Say that. Make her feel foolish for being shocked by something ordinary.
+
+*Mr. Shelby answers in thought:* Every one does it every day. If everyone does it then nobody chose it and I am a man doing an ordinary thing.
+
+[**↑ 7**](#p7) “Well, since you must know all, it is so. I have agreed to sell Tom and Harry both; and I don’t know why I am to be rated, as if I were a monster, for doing what every one does every day.”
+
+*Mrs. Shelby's inner voice decoding the line:* He asked why he should be rated as a monster. He did not ask whether Tom and Harry would be safe. His first worry is his own name.
+
+*Mr. Shelby's inner voice afterward:* I said monster before she could. If I name the word first then she cannot use it.
+
+---
+
+<a name="l8"></a>*Mrs. Shelby's inner voice:* Maybe there is a smaller cruelty hidden inside this one. Ask him why these two and maybe I can trade the choice for a gentler one.
+
+[**↑ 8**](#p8) “But why, of all others, choose these?” said Mrs. Shelby. “Why sell them, of all on the place, if you must sell at all?”
+
+*Mr. Shelby's inner evil genius:* Tell her the truth about price. Price is neutral. Price is arithmetic.
+
+---
+
+<a name="l9"></a>*Mr. Shelby answers in thought:* They bring the highest sum. That sentence sounds like a ledger and a ledger cannot be cruel.
+
+[**↑ 9**](#p9) “Because they will bring the highest sum of any,—that’s why. I could choose another, if you say so. The fellow made me a high bid on Eliza, if that would suit you any better,” said Mr. Shelby.
+
+*Mrs. Shelby's inner voice decoding the line:* A high bid on Eliza. He offered me a choice of which mother to break as if he were offering me a choice of bonnets.
+
+*Mr. Shelby's inner voice afterward:* Why did I mention Eliza? I wanted her to see that the trader asked for more and I gave less. I wanted her to see me as the brake on the trader.
+
+---
+
+<a name="l10"></a>*Mrs. Shelby's inner voice:* The word wretch is the whole of what I can say without screaming.
+
+[**↑ 10**](#p10) “The wretch!” said Mrs. Shelby, vehemently.
+
+*Mr. Shelby's inner voice decoding her word:* Wretch for Haley. Good. The anger landed on Haley and not on me.
+
+---
+
+<a name="l11"></a>*Mr. Shelby's inner evil genius:* Ask for credit. You refused one sale. A man who refuses one sale deserves thanks.
+
+*Mr. Shelby answers in thought:* Give me some credit. Yes. Let her thank me for the person I did not sell.
+
+[**↑ 11**](#p11) “Well, I didn’t listen to it, a moment,—out of regard to your feelings, I wouldn’t;—so give me some credit.”
+
+*Mrs. Shelby's inner voice decoding the line:* Give me some credit. He sold two people and wants a medal for not selling a third. He is patting himself on the back with the same hand that signed the bill of sale.
+
+*Mr. Shelby's inner voice afterward:* She went quiet. Maybe she sees it my way now.
+
+---
+
+<a name="l12"></a>*Mrs. Shelby's inner evil genius:* Shouting will make him dig in. Soften your voice or you lose your one chance to save them.
+
+*Mrs. Shelby answers in thought:* I will apologize for my tone so he can hear my plea. Tom would lay down his life for this man and this man needs to hear that said out loud.
+
+[**↑ 12**](#p12) “My dear,” said Mrs. Shelby, recollecting herself, “forgive me. I have been hasty. I was surprised, and entirely unprepared for this;—but surely you will allow me to intercede for these poor creatures. Tom is a noble-hearted, faithful fellow, if he is black. I do believe, Mr. Shelby, that if he were put to it, he would lay down his life for you.”
+
+*Mr. Shelby's inner voice decoding her words:* She praises Tom to make me feel the loss. I already feel the loss and feeling the loss does not change the mortgage.
+
+---
+
+<a name="l13"></a>*Mr. Shelby's inner evil genius:* Say it. The four words that end every argument. I can't help myself.
+
+*Mr. Shelby answers in thought:* I can't help myself. If I cannot help it then I am not the one doing it.
+
+[**↑ 13**](#p13) “I know it,—I dare say;—but what’s the use of all this?—I can’t help myself.”
+
+*Mrs. Shelby's inner voice decoding the line:* I can't help myself. He owns the land and the house and the carriage and he says he cannot help. He means he will not give up anything that belongs to him so two people must be given up in his place.
+
+*Mr. Shelby's inner voice afterward:* That sentence felt like a door closing. A door I closed and a door I can tell myself someone else shut.
+
+---
+
+<a name="l14"></a>*Mrs. Shelby's inner evil genius:* Offer to give something up and he will feel insulted. Wives do not tell husbands how to run money.
+
+*Mrs. Shelby answers in thought:* I will offer anyway because two souls are on the table and my pride is not. If there is a cost then let the cost fall on the people with the carriage and the silver and not on Tom and a small boy.
+
+[**↑ 14**](#p14) “Why not make a pecuniary sacrifice? I’m willing to bear my part of the inconvenience. O, Mr. Shelby, I have tried—tried most faithfully, as a Christian woman should—to do my duty to these poor, simple, dependent creatures. I have cared for them, instructed them, watched over them, and known all their little cares and joys, for years; and how can I ever hold up my head again among them, if, for the sake of a little paltry gain, we sell such a faithful, excellent, confiding creature as poor Tom, and tear from him in a moment all we have taught him to love and value? I have taught them the duties of the family, of parent and child, and husband and wife; and how can I bear to have this open acknowledgment that we care for no tie, no duty, no relation, however sacred, compared with money? I have talked with Eliza about her boy—her duty to him as a Christian mother, to watch over him, pray for him, and bring him up in a Christian way; and now what can I say, if you tear him away, and sell him, soul and body, to a profane, unprincipled man, just to save a little money? I have told her that one soul is worth more than all the money in the world; and how will she believe me when she sees us turn round and sell her child?—sell him, perhaps, to certain ruin of body and soul!”
+
+*Mr. Shelby's inner voice decoding her words:* A pecuniary sacrifice. She thinks the money is small because she never sees the account books. Or she thinks one soul is worth more than all the money in the world and she taught Eliza to believe it and now I am the man who proves her lesson false.
+
+---
+
+<a name="l15"></a>*Mr. Shelby's inner evil genius:* Now tell her the mortgage. The mortgage is the trump card. Once she hears the word everything she will stop asking.
+
+*Mr. Shelby answers in thought:* Either they go or all must go. That is the arithmetic and arithmetic does not answer to tears.
+
+[**↑ 15**](#p15) “I’m sorry you feel so about it, Emily,—indeed I am,” said Mr. Shelby; “and I respect your feelings, too, though I don’t pretend to share them to their full extent; but I tell you now, solemnly, it’s of no use—I can’t help myself. I didn’t mean to tell you this Emily; but, in plain words, there is no choice between selling these two and selling everything. Either they must go, or _all_ must. Haley has come into possession of a mortgage, which, if I don’t clear off with him directly, will take everything before it. I’ve raked, and scraped, and borrowed, and all but begged,—and the price of these two was needed to make up the balance, and I had to give them up. Haley fancied the child; he agreed to settle the matter that way, and no other. I was in his power, and _had_ to do it. If you feel so to have them sold, would it be any better to have _all_ sold?”
+
+*Mrs. Shelby's inner voice decoding the line:* Haley fancied the child. He sold a small boy because a trader fancied him. He says he was in Haley's power and I believe him and I also see that he chose to keep the house and the land and the life this house lives and let a small boy pay the bill.
+
+*Mr. Shelby's inner voice afterward:* I told her I raked and scraped and borrowed and all but begged. I did not tell her I never considered selling my own horses or the silver or the land that holds the cabins. Those losses would have touched my own body and my own name.
+
+---
+
+<a name="l16"></a>*Mrs. Shelby's inner voice:* My face is in my hands because I cannot look at the mirror. I believed kindness could make this place good. The money just showed me what this place is.
+
+[**↑ 16**](#p16) Mrs. Shelby stood like one stricken. Finally, turning to her toilet, she rested her face in her hands, and gave a sort of groan.
+
+*Mr. Shelby's inner voice decoding the groan:* She groans as if something died. I tell myself nothing died tonight because the papers were signed yesterday.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**The money excuse under a bright light:**
+
+Mr. Shelby's four favorite phrases in the scene are my business lies so and every one does it every day and give me some credit and I can't help myself. Each phrase moves the choice away from his own hand. The business chose and the custom chose and the mortgage chose and Haley chose and Mr. Shelby stood by. Yet the money was owed by Mr. Shelby and the land and the house and the carriage all belonged to Mr. Shelby. He chose to protect those things and let Tom and Harry pay his debt with their whole lives. The money excuse let him walk upstairs to a warm bed and ask his wife for credit.
+
+**A gentler route rehearsed:**
+
+*Mr. Shelby's inner evil genius:* If you sell the land you lose your place among the gentlemen of Kentucky.
+
+*Mr. Shelby answers in thought:* If I sell Tom I lose the man who carried my sons. A gentleman who sells the man who carried his sons is not a gentleman worth being.
+
+"Emily I owe Haley money and Haley wants Tom and Harry. I am going to tell Haley no. I will sell the bay horses and the silver and the east field and if that falls short I will sell this house before I sell a person."
+
+*Mrs. Shelby's inner voice decoding the line:* He said I am going to tell Haley no. For the first time tonight he put the choice in his own mouth.
+
+*Mr. Shelby's inner voice afterward:* She may lose her carriage and her parlor. She also keeps the right to look Eliza in the eye.
+
+**A talk with the evil genius of money:**
+
+*The evil genius of money:* Without the mortgage paid you lose everything. Everything means the house and the land and your good name and the life your sons expect.
+
+*Mr. Shelby:* Everything means my things. Tom and Harry are not my things even though the law calls them mine.
+
+*The evil genius of money:* The law calls them yours so the law says you may sell them.
+
+*Mr. Shelby:* The law also lets me sell the land. The law gives me a choice and the choice is mine to own.
+
+*The evil genius of money:* If you own the choice you cannot say you could not help yourself.
+
+*Mr. Shelby:* Yes. That is exactly why I keep saying I could not help myself.
+
+**A crossover with Ebenezer Scrooge:**
+
+Ebenezer Scrooge from A Christmas Carol after his night with the spirits sits across a tavern table from Mr. Shelby.
+
+*Scrooge's inner evil genius:* This man sold a small boy to pay a mortgage. You once told two gentlemen asking for charity that the poor should go to the workhouse and die if they liked. Who are you to judge?
+
+*Scrooge answers in thought:* I am the man who said the same words and learned what the words cost. That is exactly who should speak.
+
+Scrooge says "I used to say the money was the reason too. I said it so often I forgot there was a person on the other end of the sentence."
+
+*Mr. Shelby's inner voice decoding the line:* He is calling me a miser. I am no miser. I am a debtor.
+
+*Scrooge's inner voice afterward:* He heard a charge against his purse. I wanted him to hear a question about the small boy.
+
+**A text exchange:**
+
+A landlord texts a woman who rents an apartment with her two sons.
+
+Landlord: Rent is going up 400 a month in March. Nothing personal. Taxes went up and I can't help it.
+
+Tenant: That puts my sons and me on the street. Could you raise it 100 this year and talk again next year?
+
+*The landlord's inner evil genius:* Say no. Other tenants will pay more and she will find somewhere.
+
+*The landlord answers in thought:* She has lived here six years and never paid late. I own four buildings and she owns nothing.
+
+Landlord: I'll do 150 this year. That's the best I can do.
+
+*The tenant's inner voice decoding the line:* The best he can do. He can do more and chose 150. And yet a door was left open a crack.
+
+*The landlord's inner voice afterward:* I told her taxes went up. I did not tell her my own mortgage is paid off.
+
+**What the money excuse cost:**
+
+Tom will be carried south in chains in a trader's wagon and will lose the cabin and the wife and the family he loves and the freedom promised to him a hundred times. Harry's mother Eliza will run across a frozen river with Harry in her arms to keep him from the trader. Mrs. Shelby will lie awake with her face in her hands and her stomach clenched. Mr. Shelby will keep his house and his land and his warm bed and will tell himself for years that he could not help himself.
+
+**Closing image:**
+
+A newspaper held upside down on a lamp-lit table while the man holding it reads none of the words and rehearses a sentence that will let him sleep.
 
 
 ---
