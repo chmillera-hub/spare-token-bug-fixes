@@ -60,6 +60,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Struggle that grows and struggle that grinds](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/struggle-that-grows-and-struggle-that-grinds.md): a reaction to Gemini Neon's The Outsourcing of Interiority followed by a mega deep dive that separates struggle a person chooses with rest and company and a visible end which grows them like forged steel from struggle imposed by others without rest or end or support which wears them down like a paperclip flexed until it cracks and shows how praise for struggle can give cover to people who design three-hour holds and forty-page forms.
 - [When the inner life gets graded](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/when-the-inner-life-gets-graded.md): a mega deep dive on what happens when a person's private thoughts and sense of what they learned get turned into a scored task and when learning gets valued mainly for the paycheck it might lead to which uses a tire gauge that lets air out as it measures and explores why a person under pressure might hand off a question about their own mind and why understanding needs safe struggle and what the person asked to grade carries too.
 - [A principle under load](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-principle-under-load.md): a reaction to Gemini Neon's Distillation vs. Compression which warns that repeated wrapper might survive training better than the arguments (an Opus count shows the emotional energy label appearing about eight hundred seventy times against forty-six for the exact core phrase) followed by a mega deep dive that load-tests the principle of never putting hands on anyone without consent under money pressure and fear and exhaustion and authority and a crowd and someone else's safety with a worked example for each showing how the principle can flex without snapping.
 - [What survives the boiling](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/what-survives-the-boiling.md): a mega deep dive on what essence of a large library might survive when people use it as training data for an AI model which compares training to boiling forty gallons of maple sap into one gallon of syrup and explains that repeated patterns survive and specific details fade and that training keeps frequent patterns rather than choosing flourishing so the goodness has to be in the sap and which finds that the repetition a human reader calls grey paste might be what survives best while rare voices and single surprising ideas boil away first.
@@ -1074,6 +1075,10 @@ Also in this series, [Stay for the Third Paragraph](https://github.com/chmillera
 
 #### [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections)
 
+<a name="riverone-astra-a"></a>[The River Filed One Complaint](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-river-filed-one-complaint.md#riverone-astra-b) · A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph?
+
+<a name="boil-astra-a"></a>[The Machine That Forgot Dickens](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-that-forgot-dickens.md#boil-astra-b) · Three books go into the pot. A folding chair, a Friday audit and a man who hates cards test what comes out.
+
 <a name="typing-astra-a"></a>[I Was Still Typing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-still-typing.md#typing-astra-b) · Two sisters have twenty minutes for lunch. Three writers would love an hour of their time to discuss how important that lunch is.
 
 <a name="fire-astra-a"></a>[The Second Fire Exit Gets Zero Points for Originality](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-fire-exit.md#fire-astra-b) · Five passages from the earlier draw put Gemini Neon’s distinction between usefulness and originality to work.
@@ -1214,6 +1219,14 @@ Also here is [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+#### <a name="riverone-index-a"></a>[The River Filed One Complaint](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-river-filed-one-complaint.md#riverone-index-b)
+
+A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph?
+
+#### <a name="boil-index-a"></a>[The Machine That Forgot Dickens](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-that-forgot-dickens.md#boil-index-b)
+
+Three books go into the pot. A folding chair, a Friday audit and a man who hates cards test what comes out.
 
 #### <a name="typing-index-a"></a>[I Was Still Typing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-still-typing.md#typing-index-b)
 
