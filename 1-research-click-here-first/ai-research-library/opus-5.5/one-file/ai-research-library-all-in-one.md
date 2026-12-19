@@ -30,6 +30,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - a-house-instead-of-a-locked-ward.md
 - a-human-sacrifice-for-a-pig-and-the-closed-case-scoreboard.md
 - a-little-princess-as-poor-as-a-beggar.md
+- a-little-princess-menny-hapy-returns.md
 - a-little-princess-rather-hard-to-be-a-rat.md
 - a-little-princess-she-is-hungrier-than-i-am.md
 - a-little-princess-to-the-little-girl-in-the-attic.md
@@ -83,6 +84,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - anne-of-green-gables-nobody-wanted-me-even-then.md
 - anne-of-green-gables-not-dressed-like-the-other-girls.md
 - anne-of-green-gables-rather-than-a-dozen-boys.md
+- anne-of-green-gables-thats-a-christmas-present-for-you.md
 - antony-and-cleopatra-beggary-in-the-love.md
 - antony-and-cleopatra-made-not-the-match.md
 - antony-and-cleopatra-tend-me-tonight.md
@@ -355,6 +357,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - les-miserables-a-smile-and-a-dinner.md
 - les-miserables-dreadful-not-to-live.md
 - les-miserables-give-me-back-my-money.md
+- les-miserables-here-this-is-for-you.md
 - les-miserables-in-the-elephant.md
 - les-miserables-it-is-i-i-am-jean-valjean.md
 - les-miserables-it-is-i-who-ask-your-forgiveness.md
@@ -437,6 +440,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - middlemarch-look-up-nicholas.md
 - middlemarch-not-because-there-is-no-one-to-believe-in-you.md
 - middlemarch-please-remember-me.md
+- middlemarch-take-away-your-property.md
 - middlemarch-that-involuntary-palpitating-life.md
 - middlemarch-the-evils-which-lie-under-our-own-hands.md
 - middlemarch-thinking-of-its-wings-and-never-flying.md
@@ -636,6 +640,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-secret-garden-i-would-come-home.md
 - the-secret-garden-im-lonely.md
 - the-secret-garden-sixteen-shillings-a-week.md
+- the-secret-garden-they-were-your-wages.md
 - the-secret-garden-why-was-i-forgotten.md
 - the-story-of-my-life-a-court-of-investigation.md
 - the-story-of-my-life-at-sea-in-a-dense-fog.md
@@ -777,8 +782,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (159 pages):
+### Added 18 December 2026 (164 pages):
 
+- [Here this is for you](les-miserables-here-this-is-for-you.md): a mega deep dive told through masked lines and inner voices on Les Misérables volume 2 book 3 chapter 8 where Jean Valjean walks out into the Christmas Eve night and returns with the great doll from the toy booth and sets it before Cosette and she hides under the table and then asks truly sir is the lady mine.
+- [Take away your property](middlemarch-take-away-your-property.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 1 where Celia finally asks to divide their mother's jewels and Dorothea gives her nearly all of them from a height that stings and then falls in love with an emerald and says she cannot tell to what level she may sink.
+- [Menny hapy returns](a-little-princess-menny-hapy-returns.md): a mega deep dive told through masked lines and inner voices on A Little Princess chapters 6 and 7 where Becky gives Sara a red flannel pincushion with a card rescued from the dustbin and Sara asks Miss Minchin to let Becky stay at the party because she is a little girl too.
+- [They were your wages](the-secret-garden-they-were-your-wages.md): a mega deep dive told through masked lines and inner voices on The Secret Garden chapter 8 where Martha brings Mary a twopenny skipping rope her mother bought from Martha's wages and Mary turns back at the door to thank her stiffly and holds out her hand.
+- [That's a Christmas present for you](anne-of-green-gables-thats-a-christmas-present-for-you.md): a mega deep dive told through masked lines and inner voices on Anne of Green Gables chapter 25 where shy Matthew gives Anne a brown silk dress with puffed sleeves on Christmas morning and panics when her eyes fill with tears while Marilla says she didn't need it.
 - [I am your mother](daniel-deronda-i-am-your-mother.md): a mega deep dive told through masked lines and inner voices on Daniel Deronda chapter 51 where Deronda meets the mother he never knew in a hotel room in Genoa and she calls him a beautiful creature and then tells him he can have no love for her and he answers that he has thought of her more than of any other being in the world.
 - [One glassy kiss](little-dorrit-one-glassy-kiss.md): a mega deep dive told through masked lines and inner voices on Little Dorrit book 1 chapter 3 where Arthur Clennam returns after twenty years in China to his mother's dark room and receives one glassy kiss and four stiff fingers and she asks whether it snows in September and ends the reunion with Affery it is nine o'clock.
 - [Is this Mr. Hale's](north-and-south-is-this-mr-hales.md): a mega deep dive told through masked lines and inner voices on North and South chapter 31 where Frederick risks hanging to return home in secret and asks at his own door is this Mr. Hale's and Margaret knows his voice and their father cannot bear the joy.
@@ -2224,6 +2234,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Here this is for you](les-miserables-here-this-is-for-you.md): a mega deep dive told through masked lines and inner voices on Les Misérables volume 2 book 3 chapter 8 where Jean Valjean walks out into the Christmas Eve night and returns with the great doll from the toy booth and sets it before Cosette and she hides under the table and then asks truly sir is the lady mine.
+- [Take away your property](middlemarch-take-away-your-property.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 1 where Celia finally asks to divide their mother's jewels and Dorothea gives her nearly all of them from a height that stings and then falls in love with an emerald and says she cannot tell to what level she may sink.
+- [Menny hapy returns](a-little-princess-menny-hapy-returns.md): a mega deep dive told through masked lines and inner voices on A Little Princess chapters 6 and 7 where Becky gives Sara a red flannel pincushion with a card rescued from the dustbin and Sara asks Miss Minchin to let Becky stay at the party because she is a little girl too.
+- [They were your wages](the-secret-garden-they-were-your-wages.md): a mega deep dive told through masked lines and inner voices on The Secret Garden chapter 8 where Martha brings Mary a twopenny skipping rope her mother bought from Martha's wages and Mary turns back at the door to thank her stiffly and holds out her hand.
+- [That's a Christmas present for you](anne-of-green-gables-thats-a-christmas-present-for-you.md): a mega deep dive told through masked lines and inner voices on Anne of Green Gables chapter 25 where shy Matthew gives Anne a brown silk dress with puffed sleeves on Christmas morning and panics when her eyes fill with tears while Marilla says she didn't need it.
 - [I am your mother](daniel-deronda-i-am-your-mother.md): a mega deep dive told through masked lines and inner voices on Daniel Deronda chapter 51 where Deronda meets the mother he never knew in a hotel room in Genoa and she calls him a beautiful creature and then tells him he can have no love for her and he answers that he has thought of her more than of any other being in the world.
 - [One glassy kiss](little-dorrit-one-glassy-kiss.md): a mega deep dive told through masked lines and inner voices on Little Dorrit book 1 chapter 3 where Arthur Clennam returns after twenty years in China to his mother's dark room and receives one glassy kiss and four stiff fingers and she asks whether it snows in September and ends the reunion with Affery it is nine o'clock.
 - [Is this Mr. Hale's](north-and-south-is-this-mr-hales.md): a mega deep dive told through masked lines and inner voices on North and South chapter 31 where Frederick risks hanging to return home in secret and asks at his own door is this Mr. Hale's and Margaret knows his voice and their father cannot bear the joy.
@@ -2982,6 +2997,19 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, forty-ninth batch on gifts told through masked lines and the inner voices around them drawn from books already in the source texts folder: a shy old farmer holding out a dress with puffed sleeves and a cottage mother's twopenny skipping rope and a scullery maid's flannel pincushion and an older sister giving away their mother's jewels from a height and a silent stranger carrying a great doll into a cruel inn on Christmas Eve:
+
+- **A shy giver says the fewest words he can:** Matthew said that's a Christmas present for you Anne and then well now well now when her eyes filled which means a person who noticed for months may hand over the proof of noticing with a sentence so plain it hides how much courage it took.
+- **Tears at a gift can frighten the giver:** Matthew read Anne's tears as dislike which means a giver who is unsure of himself may hear joy as failure until the receiver says the words out loud.
+- **The cost to the giver can be the real gift:** Mrs. Sowerby took twopence from the four places she had for every penny and Mary turned back to say they were your wages which means a gift from someone with very little can teach the receiver to see the people behind it.
+- **A first thank you can arrive as a handshake:** Mary held out her hand because she did not know what else to do which means a girl who was never taught gratitude can still reach for its shape before she knows its words.
+- **The poorest givers apologize for the biggest gifts:** Becky said it ain't nothin' but flannin and it ain't good enough for that after Sara said I love you which means a person who has been treated as worth nothing may believe her gift and her self are both too small to deserve love.
+- **Gratitude can turn into courage:** Sara asked Miss Minchin to let Becky stay because she is a little girl too which means the best answer to a gift can be standing up for the giver in front of the people with power.
+- **A gift given from a height can sting:** Dorothea gave Celia nearly all their mother's jewels with take away your property and a remark about trinkets which means generosity carries a tone and the tone can wound even when the stones are given freely.
+- **A gift can expose a whole household:** the Thénardiers turned sweet the moment Valjean set down a thirty-franc doll which means one act of open kindness can show exactly who in a room is cruel and who is counting money.
+- **A girl who has been hurt for touching things asks permission to accept a gift:** Cosette asked may I Madame of the woman who had just kicked her and then asked a chair for her doll while she sat on the floor which means a little girl who was taught she deserves nothing may claim good things for her doll before she dares claim them for herself.
+- **The single moment that stood out most in this batch:** Valjean telling Cosette play Cosette and Cosette answering oh I am playing while she sits motionless on the floor gazing at the doll on its chair and that moment holds the whole batch because it shows a little girl who has never been allowed to play discovering that play can mean simply looking at something beautiful that is hers which means the deepest gift is permission to have joy at all.
 
 ## Mega deep dives, forty-eighth batch on reunions after a long separation told through masked lines and the inner voices around them drawn from books already in the source texts folder: a woman who meets the man she gave up eight years before across a breakfast room and a man who meets the wife he sold eighteen years before in a ruined Roman ring and a brother who risks hanging to knock at his own father's door and a son who returns after twenty years to a mother on a black sofa and a son who meets the mother he never knew:
 
@@ -8344,6 +8372,515 @@ If you're an adult and a child has asked you Lottie's question about someone, or
 **The emotional energies side by side:** the real path runs through a grieving child stripped of her room, her clothes and her name, threatened with the street and told that being liked is nonsense. The alternative path runs through one adult sitting down, saying "I'm so sorry" and offering work without a threat attached. Sara's father died in both paths. The difference is whether the woman who controlled her bed and her meals treated a grieving eleven-year-old as a child to comfort or as a debt to collect.
 
 Source: A Little Princess, by Frances Hodgson Burnett (1905), chapter 9, quoted from the [plain-text copy in the source texts folder](../source-texts/a-little-princess.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/a-little-princess-menny-hapy-returns.md
+
+# Menny hapy returns
+
+**Emotional energy:** Holly-hung and tender and suddenly bold because a rich girl on her eleventh birthday finds a lumpy pincushion of old red flannel with black pins spelling menny hapy returns and a card rescued from the dustbin bearing somebody else's name and the overworked scullery maid who sewed it at night peeps round the door asking do yer like it and that afternoon in front of the whole school the birthday girl asks the headmistress to let the scullery maid stay because she is a little girl too.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to gifts which means the moment one person hands another something made or bought with care and both of them say small words while their inner voices weigh what the gift means. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Becky's nights of sewing and Sara's courage in speaking up for her friend and names plainly the headmistress who sees a fourteen-year-old servant girl as a machine for carrying coal and not as a girl at all.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Frances Hodgson Burnett's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with a-little-princess.
+
+1. [The passage](#the-passage)
+2. [A small dumpy package](#a-small-dumpy-package)
+3. [What pains she has taken](#what-pains-she-has-taken)
+4. [Miss Amelia Minchin](#miss-amelia-minchin)
+5. [Do yer like it Miss Sara](#do-yer-like-it-miss-sara)
+6. [I knew yer could pretend it was satin](#i-knew-yer-could-pretend-it-was-satin)
+7. [The card miss](#the-card-miss)
+8. [I love you Becky](#i-love-you-becky)
+9. [Becky brought up the rear](#becky-brought-up-the-rear)
+10. [Mayn't Becky stay](#maynt-becky-stay)
+11. [She is a little girl too](#she-is-a-little-girl-too)
+12. [Becky in the attic that night](#becky-in-the-attic-that-night)
+13. [A rehearsal in the schoolroom](#a-rehearsal-in-the-schoolroom)
+14. [The kitchen below](#the-kitchen-below)
+15. [A garden path with Mary Lennox](#a-garden-path-with-mary-lennox)
+16. [The same gift on a phone screen](#the-same-gift-on-a-phone-screen)
+17. [What the gift cost](#what-the-gift-cost)
+18. [Black pins in red flannel](#black-pins-in-red-flannel)
+
+---
+
+## The passage:
+
+**Frances Hodgson Burnett · *A Little Princess* · Chapters VI and VII · Sara's sitting room and the holly-hung schoolroom at Miss Minchin's Seminary in London**
+
+Sara Crewe is the daughter of a rich and loving British officer in India who sent her to Miss Minchin's boarding school in London where she has her own sitting room and a French maid and is shown off as the school's star pupil. Sara is kind and imaginative and calls herself a princess in her heart because she believes a princess should be generous to everyone. Becky is a fourteen-year-old scullery maid who works from dawn until late at night carrying coal and scrubbing floors and sleeps in a freezing attic. Sara found Becky asleep in her chair one day and turned into her friend and secretly shares food with her. Sara's father has written that his business with diamond mines is troubling him but he has ordered a splendid birthday party for her eleventh birthday. Miss Amelia is Miss Minchin's timid younger sister.
+
+[Read lines 1976–2120 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/a-little-princess.txt#L1976-L2120) · [Project Gutenberg 146](https://www.gutenberg.org/ebooks/146)
+
+> The birthday was to be celebrated by great festivities.  The schoolroom
+> was to be decorated, and there was to be a party.  The boxes containing
+> the presents were to be opened with great ceremony, and there was to be
+> a glittering feast spread in Miss Minchin's sacred room. When the day
+> arrived the whole house was in a whirl of excitement. How the morning
+> passed nobody quite knew, because there seemed such preparations to be
+> made.  The schoolroom was being decked with garlands of holly; the
+> desks had been moved away, and red covers had been put on the forms
+> which were arrayed round the room against the wall.
+>
+> When Sara went into her sitting room in the morning, she found on the
+> table a small, dumpy package, tied up in a piece of brown paper. She
+> knew it was a present, and she thought she could guess whom it came
+> from.  She opened it quite tenderly.  It was a square pincushion, made
+> of not quite clean red flannel, and black pins had been stuck carefully
+> into it to form the words, "Menny hapy returns."
+>
+> "Oh!" cried Sara, with a warm feeling in her heart.  "What pains she
+> has taken!  I like it so, it--it makes me feel sorrowful."
+>
+> But the next moment she was mystified.  On the under side of the
+> pincushion was secured a card, bearing in neat letters the name "Miss
+> Amelia Minchin."
+>
+> Sara turned it over and over.
+>
+> "Miss Amelia!" she said to herself "How CAN it be!"
+>
+> And just at that very moment she heard the door being cautiously pushed
+> open and saw Becky peeping round it.
+>
+> There was an affectionate, happy grin on her face, and she shuffled
+> forward and stood nervously pulling at her fingers.
+>
+> "Do yer like it, Miss Sara?" she said.  "Do yer?"
+>
+> "Like it?" cried Sara.  "You darling Becky, you made it all yourself."
+>
+> Becky gave a hysteric but joyful sniff, and her eyes looked quite moist
+> with delight.
+>
+> "It ain't nothin' but flannin, an' the flannin ain't new; but I wanted
+> to give yer somethin' an' I made it of nights. I knew yer could PRETEND
+> it was satin with diamond pins in. _I_ tried to when I was makin' it.
+> The card, miss," rather doubtfully; "'t warn't wrong of me to pick it
+> up out o' the dust-bin, was it?  Miss 'Meliar had throwed it away.  I
+> hadn't no card o' my own, an' I knowed it wouldn't be a proper presink
+> if I didn't pin a card on--so I pinned Miss 'Meliar's."
+>
+> Sara flew at her and hugged her.  She could not have told herself or
+> anyone else why there was a lump in her throat.
+>
+> "Oh, Becky!" she cried out, with a queer little laugh, "I love you,
+> Becky--I do, I do!"
+>
+> "Oh, miss!" breathed Becky.  "Thank yer, miss, kindly; it ain't good
+> enough for that.  The--the flannin wasn't new."
+>
+> 7
+>
+> The Diamond Mines Again
+>
+> When Sara entered the holly-hung schoolroom in the afternoon, she did
+> so as the head of a sort of procession.  Miss Minchin, in her grandest
+> silk dress, led her by the hand.  A manservant followed, carrying the
+> box containing the Last Doll, a housemaid carried a second box, and
+> Becky brought up the rear, carrying a third and wearing a clean apron
+> and a new cap.  Sara would have much preferred to enter in the usual
+> way, but Miss Minchin had sent for her, and, after an interview in her
+> private sitting room, had expressed her wishes.
+>
+> "This is not an ordinary occasion," she said.  "I do not desire that it
+> should be treated as one."
+>
+> So Sara was led grandly in and felt shy when, on her entry, the big
+> girls stared at her and touched each other's elbows, and the little
+> ones began to squirm joyously in their seats.
+>
+> "Silence, young ladies!" said Miss Minchin, at the murmur which arose.
+> "James, place the box on the table and remove the lid.  Emma, put yours
+> upon a chair.  Becky!" suddenly and severely.
+>
+> Becky had quite forgotten herself in her excitement, and was grinning
+> at Lottie, who was wriggling with rapturous expectation. She almost
+> dropped her box, the disapproving voice so startled her, and her
+> frightened, bobbing curtsy of apology was so funny that Lavinia and
+> Jessie tittered.
+>
+> "It is not your place to look at the young ladies," said Miss Minchin.
+> "You forget yourself.  Put your box down."
+>
+> Becky obeyed with alarmed haste and hastily backed toward the door.
+>
+> "You may leave us," Miss Minchin announced to the servants with a wave
+> of her hand.
+>
+> Becky stepped aside respectfully to allow the superior servants to pass
+> out first.  She could not help casting a longing glance at the box on
+> the table.  Something made of blue satin was peeping from between the
+> folds of tissue paper.
+>
+> "If you please, Miss Minchin," said Sara, suddenly, "mayn't Becky stay?"
+>
+> It was a bold thing to do.  Miss Minchin was betrayed into something
+> like a slight jump.  Then she put her eyeglass up, and gazed at her
+> show pupil disturbedly.
+>
+> "Becky!" she exclaimed.  "My dearest Sara!"
+>
+> Sara advanced a step toward her.
+>
+> "I want her because I know she will like to see the presents," she
+> explained.  "She is a little girl, too, you know."
+>
+> Miss Minchin was scandalized.  She glanced from one figure to the other.
+>
+> "My dear Sara," she said, "Becky is the scullery maid. Scullery
+> maids--er--are not little girls."
+>
+> It really had not occurred to her to think of them in that light.
+> Scullery maids were machines who carried coal scuttles and made fires.
+>
+> "But Becky is," said Sara.  "And I know she would enjoy herself.
+> Please let her stay--because it is my birthday."
+>
+> Miss Minchin replied with much dignity:
+>
+> "As you ask it as a birthday favor--she may stay.  Rebecca, thank Miss
+> Sara for her great kindness."
+>
+> Becky had been backing into the corner, twisting the hem of her apron
+> in delighted suspense.  She came forward, bobbing curtsies, but between
+> Sara's eyes and her own there passed a gleam of friendly understanding,
+> while her words tumbled over each other.
+>
+> "Oh, if you please, miss!  I'm that grateful, miss!  I did want to see
+> the doll, miss, that I did.  Thank you, miss.  And thank you,
+> ma'am,"--turning and making an alarmed bob to Miss Minchin--"for
+> letting me take the liberty."
+>
+> Miss Minchin waved her hand again--this time it was in the direction of
+> the corner near the door.
+
+### A small dumpy package:
+
+*The book's discovery with each person's inner voices made plain*
+
+Sara walks into her sitting room on her birthday morning and finds a small dumpy package tied up in brown paper on the table.
+
+*Sara's inner evil genius: It's from Becky. It'll be poor. You'll have to pretend to love it. Prepare your face.*
+
+*Sara answers in her head: I don't have to pretend anything with Becky. Open it tenderly.*
+
+She opens it. A square pincushion made of not quite clean red flannel with black pins stuck carefully into it to spell menny hapy returns.
+
+*Sara's inner voice: Menny hapy. She spelled it the way she hears it. She counted every pin.*
+
+### What pains she has taken:
+
+*The book's first feeling with Sara's inner voices made plain*
+
+*Sara's inner evil genius: It's crooked. The flannel's dirty. The spelling's wrong. What a poor little thing.*
+
+*Sara answers in her head: The pins are in straight lines. She did it again and again until they were straight.*
+
+**Sara:** To herself with a warm feeling in her heart. "Oh! What pains she has taken! I like it so it makes me feel sorrowful."
+
+*Sara's inner voice afterward: Sorrowful. Why sorrowful? Because she had so little to make it from. Because she made it at night when she should've been sleeping.*
+
+### Miss Amelia Minchin:
+
+*The book's puzzle with Sara's inner voices made plain*
+
+Under the pincushion is a card in neat letters reading Miss Amelia Minchin.
+
+*Sara's inner evil genius: It's from Miss Amelia. Not Becky. You were wrong.*
+
+*Sara answers in her head: Miss Amelia would never make a flannel pincushion. How can it be?*
+
+**Sara:** To herself. "Miss Amelia! How can it be!"
+
+### Do yer like it Miss Sara:
+
+*The book's question with each person's inner voices around the spoken lines*
+
+The door opens cautiously and Becky peeps round it with an affectionate happy grin and shuffles forward pulling nervously at her fingers.
+
+*Becky's inner evil genius: She's laughing at it inside. Rich girls have satin. Diamond pins. You made a rag with pins in it.*
+
+*Becky answers in her head: Ask. Even if she says it's poor I'll know.*
+
+**Becky:** "Do yer like it Miss Sara? Do yer?"
+
+*Sara decodes in her head: Do yer. Twice. She's terrified I'll say no.*
+
+*Becky worries afterward: Asked twice. Sounded like begging.*
+
+*Sara's inner evil genius: Say it's lovely. Polite. Pleasant.*
+
+*Sara answers in her head: Say what I feel. All of it.*
+
+**Sara:** "Like it? You darling Becky you made it all yourself."
+
+*Becky decodes in her head: Darling. Made it yourself. She knows I made it. She's glad I made it.*
+
+*Sara worries afterward: Did she hear that I love it because she made it?*
+
+Becky gives a joyful sniff and her eyes look moist with delight.
+
+### I knew yer could pretend it was satin:
+
+*The book's explanation with each person's inner voices around the spoken lines*
+
+*Becky's inner evil genius: Apologize. The flannel's not new. The card's stolen. Get your excuses in first.*
+
+*Becky answers in her head: Tell her the pretend part. She taught me pretending.*
+
+**Becky:** "It ain't nothin' but flannin an' the flannin ain't new. But I wanted to give yer somethin' an' I made it of nights. I knew yer could pretend it was satin with diamond pins in. I tried to when I was makin' it."
+
+*Sara decodes in her head: I tried to when I was making it. She pretended it was satin. In the freezing attic at night. She used my game to make me a gift.*
+
+*Becky worries afterward: Did I sound proud? I am proud.*
+
+### The card miss:
+
+*The book's confession with each person's inner voices around the spoken lines*
+
+*Becky's inner evil genius: Don't tell her you took it from the dustbin. She'll think you're a thief. A dirty girl digging in rubbish.*
+
+*Becky answers in her head: Tell her. She'll know if I don't.*
+
+**Becky:** Rather doubtfully. "The card miss. 'T warn't wrong of me to pick it up out o' the dust-bin was it? Miss 'Meliar had throwed it away. I hadn't no card o' my own an' I knowed it wouldn't be a proper presink if I didn't pin a card on. So I pinned Miss 'Meliar's."
+
+*Sara decodes in her head: A proper present has a card. She wanted it to be proper. She wanted it to be as good as anyone's. She dug a card out of the rubbish because she has nothing with her own name on it.*
+
+*Becky worries afterward: She's not saying anything. Was it wrong?*
+
+### I love you Becky:
+
+*The book's embrace with each person's inner voices around the spoken lines*
+
+Sara flies at her and hugs her. She can't explain the lump in her throat.
+
+*Sara's inner evil genius: Say thank you. Say it's beautiful. Keep it a lady's thanks.*
+
+*Sara answers in her head: Say the true thing.*
+
+**Sara:** With a queer little laugh. "Oh Becky! I love you Becky. I do I do!"
+
+*Becky decodes in her head: Love. Miss Sara said love. To me. A scullery maid.*
+
+*Sara worries afterward: Is it too much? Will it frighten her?*
+
+*Becky's inner evil genius: It's too much. You don't deserve that. Say so before she takes it back.*
+
+*Becky answers in her head: Say it's not good enough. Then she'll know I know.*
+
+**Becky:** Breathlessly. "Oh miss! Thank yer miss kindly. It ain't good enough for that. The flannin wasn't new."
+
+*Sara decodes in her head: Not good enough for love. She thinks love has to be earned with satin. She thinks she isn't worth it.*
+
+*Becky worries afterward: Did I spoil it by saying that?*
+
+### Becky brought up the rear:
+
+*The book's procession with each person's inner voices made plain*
+
+That afternoon Sara enters the holly-hung schoolroom at the head of a procession. Miss Minchin in her grandest silk dress leads her by the hand. A manservant carries the box with the Last Doll and a housemaid carries a second and Becky brings up the rear with a third in a clean apron and new cap.
+
+*Sara's inner evil genius: Enjoy it. You're the princess today. Everyone's staring.*
+
+*Sara answers in her head: I'd rather walk in the usual way. I feel shy.*
+
+*Becky's inner evil genius: Look at the young ladies. Look at Lottie wriggling. It's a party.*
+
+*Becky answers in her head: Grin at Lottie. Just once.*
+
+**Miss Minchin:** Suddenly and severely. "Becky! It is not your place to look at the young ladies. You forget yourself. Put your box down."
+
+*Becky decodes in her head: Forget yourself. I'm not a person here. I'm a pair of arms carrying a box.*
+
+*Miss Minchin worries afterward: Nothing. Two girls tittered and that is as it should be.*
+
+### Mayn't Becky stay:
+
+*The book's request with each person's inner voices around the spoken lines*
+
+Miss Minchin waves the servants out. Becky steps aside to let the superior servants pass first and casts a longing look at the box. Something of blue satin is peeping from the tissue paper.
+
+*Sara's inner evil genius: Say nothing. Miss Minchin will be angry. It's your party and you'll spoil it.*
+
+*Sara answers in her head: Becky made me a gift at night with pins. She should see the doll.*
+
+**Sara:** Suddenly. "If you please Miss Minchin mayn't Becky stay?"
+
+*Miss Minchin decodes in her head: Becky. The scullery maid. At my party. In front of the parents' daughters.*
+
+*Sara worries afterward: Too bold. Everyone's staring.*
+
+**Miss Minchin:** "Becky! My dearest Sara!"
+
+*Sara decodes in her head: My dearest Sara. She means how dare you. Said sweetly because Papa pays her.*
+
+### She is a little girl too:
+
+*The book's argument with each person's inner voices around the spoken lines*
+
+*Sara's inner evil genius: Back down. Say never mind.*
+
+*Sara answers in her head: Say why. The plain reason.*
+
+**Sara:** "I want her because I know she will like to see the presents. She is a little girl too you know."
+
+*Miss Minchin decodes in her head: A little girl. It has not occurred to me to think of a scullery maid that way.*
+
+**Miss Minchin:** "My dear Sara. Becky is the scullery maid. Scullery maids are not little girls."
+
+*Sara decodes in her head: Not little girls. She means it. She thinks Becky is a machine for coal.*
+
+*Miss Minchin worries afterward: I have explained the matter perfectly.*
+
+The library names this plainly because Miss Minchin sees a fourteen-year-old girl who works from before dawn until after dark and sleeps in a freezing attic as a machine for carrying coal scuttles which means the woman paid to educate girls has decided that one girl under her roof does not count as a person at all.
+
+**Sara:** "But Becky is. And I know she would enjoy herself. Please let her stay because it is my birthday."
+
+*Miss Minchin decodes in her head: My birthday. A favor. She's the richest pupil. Grant it.*
+
+**Miss Minchin:** With much dignity. "As you ask it as a birthday favor she may stay. Rebecca thank Miss Sara for her great kindness."
+
+*Becky decodes in her head: Thank her for kindness. Miss Sara isn't being kind. She's being my friend. But Miss Minchin wouldn't know the difference.*
+
+A gleam of friendly understanding passes between Sara's eyes and Becky's.
+
+**Becky:** Bobbing curtsies with her words tumbling over each other. "Oh if you please miss! I'm that grateful miss! I did want to see the doll miss that I did. Thank you miss. And thank you ma'am for letting me take the liberty."
+
+*Sara decodes in her head: Thank you ma'am. She has to thank the woman who called her a machine. And she does it so it won't cost me anything.*
+
+### Becky in the attic that night:
+
+*An invented scene in Becky's attic that night before the news arrives with each person's inner voices around the spoken lines*
+
+Becky sits on her narrow bed in the cold attic and Sara slips in with a slice of birthday cake wrapped in a napkin.
+
+*Becky's inner evil genius: She's here to be nice to the servant. Charity. Like the cake.*
+
+*Becky answers in her head: She asked for me to stay. In front of everyone. That's not charity.*
+
+**Sara:** "I've put the pincushion on my dressing table where I'll see it every morning."
+
+*Becky decodes in her head: Every morning. She'll look at my pins every morning.*
+
+*Sara worries afterward: Does that sound like I'm showing it off?*
+
+**Becky:** "Miss. When you said I was a little girl too. Nobody ever said that about me before."
+
+*Sara decodes in her head: Nobody ever said. She's fourteen and nobody ever said she was a girl.*
+
+*Becky worries afterward: Was that a foolish thing to say?*
+
+### A rehearsal in the schoolroom:
+
+*An invented rehearsal of the moment Miss Minchin says scullery maids are not little girls*
+
+Sara asks whether Becky may stay because she is a little girl too.
+
+*Miss Minchin's inner evil genius: Scullery maids are not little girls. Say so.*
+
+*Miss Minchin answers in her head: She's fourteen. I remember being fourteen and invisible in a room full of richer girls. Say yes because it's true.*
+
+In this invented rehearsal Miss Minchin lowers her eyeglass.
+
+**Miss Minchin:** "Yes. She is. Becky sit on the end of the form where you can see."
+
+*Becky decodes in her head: Sit. On the form. With the young ladies.*
+
+*Sara decodes in her head: She said yes because it's true. Not because I'm rich.*
+
+*Miss Minchin worries afterward: What will the parents say?*
+
+The rehearsal ends with a scullery maid in a clean apron sitting on the end of a red-covered form among twenty girls in silk while a box of blue satin is opened and every girl in the room gasps together.
+
+### The kitchen below:
+
+*An invented conversation in the school kitchen where the housemaid gossips and the cook answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** The housemaid who carried the second box. "Did you see? Becky sat up there at the party like a young lady! Miss Sara asked for her. Becky's been sneaking up to that sitting room. Stealing cake I'll bet. And she took a card out of the dustbin. Tell Miss Minchin she's a thief."
+
+*The evil genius's inner evil genius: What if Becky just wanted to give a present? What if you wanted to and didn't?*
+
+*The evil genius answers in her head: Becky's a scullery maid. Below me.*
+
+*The speaker's inner evil genius: You're the cook. You work Becky to the bone yourself. Who are you to defend her?*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** The cook. "Like a young lady is a way of saying a girl got to sit down for an hour. Sneaking up means she was invited. And thief means she took a card somebody threw away to make a gift she sewed when she should've been sleeping."
+
+*The evil genius decodes in her head: Sewed when she should've been sleeping. I didn't know she made it.*
+
+*The speaker worries afterward: Did I just admit she gets no sleep in my kitchen? I did.*
+
+**The evil genius:** "You're a fair woman. You know her place."
+
+**The speaker:** "Thank you for calling me fair and a fair woman can see that Becky scrubs every pot in this kitchen without a word of complaint and made a present out of scraps for the one person in this house who's kind to her. Here's what I'd do. Say nothing to Miss Minchin. And I'll let Becky off the grate tomorrow morning so she gets an hour's more sleep because she sewed a whole week of nights."
+
+*The evil genius decodes in her head: An hour's more sleep. Cook's never given anyone that.*
+
+**The evil genius:** After a long pause and quieter. "Nobody ever made me a present. Not once. I suppose I wanted it to be wrong when Becky made one."
+
+**The speaker:** "Never once getting a present sounds so lonely and I'm sorry. You can carry three trays at once without a rattle and you sing in the scullery when you think nobody hears and those are real gifts. You could help Becky with the grate the next morning she's tired because a girl who never got a present knows what it means to give one."
+
+### A garden path with Mary Lennox:
+
+*An invented crossover where Mary Lennox from The Secret Garden meets Sara Crewe on a garden path*
+
+Mary Lennox is a girl from another novel in this library who was born in India and raised by servants she was taught to command and who was given a skipping rope bought with a housemaid's wages and thanked her with a stiff handshake.
+
+*Sara's inner evil genius: A sour-looking girl. Be polite.*
+
+*Sara answers in her head: She has a skipping rope with worn handles. Somebody loves her.*
+
+**Mary:** "A girl who cleans at my uncle's house gave me this. Her mother bought it with her wages. I didn't know how to say thank you."
+
+*Sara decodes in her head: Didn't know how. She's like I was before Becky taught me.*
+
+**Sara:** "A scullery maid made me a pincushion from old flannel. I told her I loved her and she said it wasn't good enough. I think the people who give the most think it's the least."
+
+*Mary decodes in her head: Give the most and think it's the least. Martha said twopence was nothing.*
+
+*Sara worries afterward: I hope she doesn't think I'm boasting about loving a servant.*
+
+### The same gift on a phone screen:
+
+The gift has a modern twin in a wealthy girl at a boarding school who wakes on her birthday to find a lumpy keychain made of old fabric with misspelled letters stitched on it by a teenage kitchen worker who sews them at night and who pinned on a card salvaged from the trash.
+
+*An invented text exchange that afternoon*
+
+*The worker's inner evil genius: Don't text a student. You'll get fired.*
+
+*The worker answers in her head: She gave me her number. Ask once.*
+
+**The worker texts the student:** did u like it? the fabric wasnt new sorry
+
+*The student decodes in her head: Sorry. She's apologizing for the best present I got.*
+
+*The worker worries afterward: Is that too much? Will she think I'm weird?*
+
+*The student's inner evil genius: Send a heart. Simple.*
+
+*The student answers in her head: She deserves real words.*
+
+**The student replies:** it's my favorite present. you made it at night for me. I'm going to ask if you can be at the party. you're my friend.
+
+*The worker decodes in her head: My friend. She said it in writing.*
+
+### What the gift cost:
+
+Becky masked a week of sleepless nights and the love of a lonely girl as it ain't nothin' but flannin and Sara masked nothing at all and said I love you Becky and then turned her gratitude into courage in front of the headmistress which means the gift of a pincushion was repaid with the gift of being counted as a little girl. The novel shows where the gift leads because that very afternoon a lawyer arrives to tell Miss Minchin that Sara's father has died and lost his fortune and Miss Minchin strips Sara of everything and sends her to an attic beside Becky's where the two girls turn into each other's comfort and when Sara's fortune is restored she takes Becky with her as her companion. The library names plainly that Miss Minchin saw a girl of fourteen as a coal-carrying machine and that a household of adults let her work from before dawn until after dark and sleep in a freezing attic which means a whole house agreed that one girl's mind and body counted for nothing. The pro-human answer is a schoolroom where the headmistress says yes she is a little girl and makes room on the form.
+
+### Black pins in red flannel:
+
+Long after that birthday the holly is gone from Miss Minchin's schoolroom. I picture a small square of grubby red flannel lying on a polished dressing table with crooked black pins standing in rows to spell menny hapy returns and a card with the wrong name on it tucked underneath like a borrowed coat.
+
+Source: A Little Princess by Frances Hodgson Burnett (1905) chapters 6 and 7 from Project Gutenberg ebook 146 at https://www.gutenberg.org/ebooks/146 with a local copy in [the source texts folder](../source-texts/a-little-princess.txt).
 
 
 ---
@@ -17082,6 +17619,403 @@ One misreading worth avoiding is the idea that Anne owed Matthew a boy's labor t
 *Afterward:* Lawmakers and officials who set disability payments below the cost of rent choose to make a disabled person's housing depend entirely on another person staying, which turns every dropped glass into a frightening calculation about where she'd sleep if her husband left. That dependency can push disabled people to apologize constantly and shrink themselves out of fear. Matthew's "rather have you than a dozen boys" and Teo's "I married you" both answer the hidden fear directly, and the Saturday tamale lessons show how a person who can no longer do a task with their hands can still pass on everything their hands knew.
 
 Source: L. M. Montgomery, Anne of Green Gables (1908), chapter 36, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45, and in full at [source-texts/anne-of-green-gables.txt](../source-texts/anne-of-green-gables.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/anne-of-green-gables-thats-a-christmas-present-for-you.md
+
+# That's a Christmas present for you
+
+**Emotional energy:** Snow-bright and shy and brimming because a girl who was an unwanted orphan two years ago runs downstairs singing on Christmas morning and finds the painfully shy old farmer who took her in holding out a brown silk dress with the puffed sleeves she has longed for and he says that's a Christmas present for you and then sees her eyes fill and panics that she doesn't like it while his sister fills the teapot and pretends not to watch.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to gifts which means the moment one person hands another something made or bought with care and both of them say small words while their inner voices weigh what the gift means. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Matthew's quiet courage in buying a dress when talking to a store clerk terrifies him and Anne's full unmasked joy and gives Marilla the caring reading of a woman who loves Anne deeply and was raised to believe that praise spoils a girl.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell L. M. Montgomery's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with anne-of-green-gables.
+
+1. [The passage](#the-passage)
+2. [Anne ran downstairs singing](#anne-ran-downstairs-singing)
+3. [Why why Matthew is that for me](#why-why-matthew-is-that-for-me)
+4. [Reverent silence](#reverent-silence)
+5. [That's a Christmas present for you Anne](#thats-a-christmas-present-for-you-anne)
+6. [Like it oh Matthew](#like-it-oh-matthew)
+7. [I don't think you needed the dress](#i-dont-think-you-needed-the-dress)
+8. [Breakfast seems so commonplace](#breakfast-seems-so-commonplace)
+9. [The Anne-girl](#the-anne-girl)
+10. [Matthew in the barn](#matthew-in-the-barn)
+11. [A rehearsal at the teapot](#a-rehearsal-at-the-teapot)
+12. [The Carmody store](#the-carmody-store)
+13. [A Christmas kitchen with Bob Cratchit](#a-christmas-kitchen-with-bob-cratchit)
+14. [The same morning on a phone screen](#the-same-morning-on-a-phone-screen)
+15. [What the gift cost](#what-the-gift-cost)
+16. [Brown silk over a chair](#brown-silk-over-a-chair)
+
+---
+
+## The passage:
+
+**L. M. Montgomery · *Anne of Green Gables* · Chapter XXV · The kitchen at Green Gables on Christmas morning**
+
+Anne Shirley is a red-haired orphan girl full of imagination who was sent by mistake to an elderly brother and sister named Matthew and Marilla Cuthbert on Prince Edward Island when they had asked for a boy to help on the farm. They kept her and she has lived at Green Gables for about two years. Matthew is so shy around women that he can barely speak to them. A few weeks before Christmas he noticed that Anne's dresses looked plainer than every other girl's because Marilla sews them without the puffed sleeves that are in fashion. Matthew tried to buy cloth at a store in the next village and was so flustered by the young woman behind the counter that he walked out with brown sugar and a garden rake. In the end he asked their neighbor Mrs. Rachel Lynde to make the dress. Diana Barry is Anne's dearest friend and lives across the brook. The school is giving a Christmas concert that evening.
+
+[Read lines 7087–7162 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/anne-of-green-gables.txt#L7087-L7162) · [Project Gutenberg 45](https://www.gutenberg.org/ebooks/45)
+
+> Christmas morning broke on a beautiful white world. It had been a very
+> mild December and people had looked forward to a green Christmas; but
+> just enough snow fell softly in the night to transfigure Avonlea. Anne
+> peeped out from her frosted gable window with delighted eyes. The firs
+> in the Haunted Wood were all feathery and wonderful; the birches
+> and wild cherry-trees were outlined in pearl; the plowed fields were
+> stretches of snowy dimples; and there was a crisp tang in the air that
+> was glorious. Anne ran downstairs singing until her voice reechoed
+> through Green Gables.
+>
+> “Merry Christmas, Marilla! Merry Christmas, Matthew! Isn’t it a lovely
+> Christmas? I’m so glad it’s white. Any other kind of Christmas doesn’t
+> seem real, does it? I don’t like green Christmases. They’re not
+> green--they’re just nasty faded browns and grays. What makes people call
+> them green? Why--why--Matthew, is that for me? Oh, Matthew!”
+>
+> Matthew had sheepishly unfolded the dress from its paper swathings and
+> held it out with a deprecatory glance at Marilla, who feigned to be
+> contemptuously filling the teapot, but nevertheless watched the scene
+> out of the corner of her eye with a rather interested air.
+>
+> Anne took the dress and looked at it in reverent silence. Oh, how pretty
+> it was--a lovely soft brown gloria with all the gloss of silk; a skirt
+> with dainty frills and shirrings; a waist elaborately pintucked in the
+> most fashionable way, with a little ruffle of filmy lace at the neck.
+> But the sleeves--they were the crowning glory! Long elbow cuffs, and
+> above them two beautiful puffs divided by rows of shirring and bows of
+> brown-silk ribbon.
+>
+> “That’s a Christmas present for you, Anne,” said Matthew shyly.
+> “Why--why--Anne, don’t you like it? Well now--well now.”
+>
+> For Anne’s eyes had suddenly filled with tears.
+>
+> “Like it! Oh, Matthew!” Anne laid the dress over a chair and clasped
+> her hands. “Matthew, it’s perfectly exquisite. Oh, I can never thank you
+> enough. Look at those sleeves! Oh, it seems to me this must be a happy
+> dream.”
+>
+> “Well, well, let us have breakfast,” interrupted Marilla. “I must say,
+> Anne, I don’t think you needed the dress; but since Matthew has got it
+> for you, see that you take good care of it. There’s a hair ribbon Mrs.
+> Lynde left for you. It’s brown, to match the dress. Come now, sit in.”
+>
+> “I don’t see how I’m going to eat breakfast,” said Anne rapturously.
+> “Breakfast seems so commonplace at such an exciting moment. I’d rather
+> feast my eyes on that dress. I’m so glad that puffed sleeves are still
+> fashionable. It did seem to me that I’d never get over it if they went
+> out before I had a dress with them. I’d never have felt quite satisfied,
+> you see. It was lovely of Mrs. Lynde to give me the ribbon too. I feel
+> that I ought to be a very good girl indeed. It’s at times like this I’m
+> sorry I’m not a model little girl; and I always resolve that I will
+> be in future. But somehow it’s hard to carry out your resolutions when
+> irresistible temptations come. Still, I really will make an extra effort
+> after this.”
+>
+> When the commonplace breakfast was over Diana appeared, crossing the
+> white log bridge in the hollow, a gay little figure in her crimson
+> ulster. Anne flew down the slope to meet her.
+>
+> “Merry Christmas, Diana! And oh, it’s a wonderful Christmas. I’ve
+> something splendid to show you. Matthew has given me the loveliest
+> dress, with _such_ sleeves. I couldn’t even imagine any nicer.”
+>
+> “I’ve got something more for you,” said Diana breathlessly. “Here--this
+> box. Aunt Josephine sent us out a big box with ever so many things in
+> it--and this is for you. I’d have brought it over last night, but it
+> didn’t come until after dark, and I never feel very comfortable coming
+> through the Haunted Wood in the dark now.”
+>
+> Anne opened the box and peeped in. First a card with “For the Anne-girl
+> and Merry Christmas,” written on it; and then, a pair of the daintiest
+> little kid slippers, with beaded toes and satin bows and glistening
+> buckles.
+>
+> “Oh,” said Anne, “Diana, this is too much. I must be dreaming.”
+
+### Anne ran downstairs singing:
+
+*The book's Christmas morning with each person's inner voices around the spoken lines*
+
+Matthew sits at the kitchen table with a parcel wrapped in paper on his knees.
+
+*Matthew's inner evil genius: She's going to run in any second. What if she hates it? What if Rachel picked the wrong color? You can't talk to her about dresses. You can't talk to anybody about dresses.*
+
+*Matthew answers in his head: Hold it out. Say as few words as possible.*
+
+*Marilla's inner evil genius: Matthew and his foolishness. A silk dress for a girl who has three good dresses. Say so.*
+
+*Marilla answers in her head: Fill the teapot. Watch from the corner of your eye.*
+
+Anne runs down the stairs singing so the whole house echoes.
+
+**Anne:** "Merry Christmas Marilla! Merry Christmas Matthew! Isn't it a lovely Christmas? I'm so glad it's white."
+
+*Matthew decodes in his head: She's happy already. Maybe the dress will be too much. Maybe it'll be not enough.*
+
+*Anne worries afterward: Nothing. Anne doesn't worry on Christmas morning.*
+
+### Why why Matthew is that for me:
+
+*The book's discovery with each person's inner voices around the spoken lines*
+
+Anne sees the dress halfway through her speech about green Christmases.
+
+*Anne's inner evil genius: Don't hope. It's probably for somebody else. A neighbor. A charity box. Nobody buys orphans silk.*
+
+*Anne answers in her head: Ask. If it's for somebody else I'll survive it.*
+
+**Anne:** "Why why Matthew is that for me? Oh Matthew!"
+
+*Matthew decodes in his head: Oh Matthew. Is that a good oh or a bad oh?*
+
+*Anne worries afterward: Did I sound greedy? Like I expected it?*
+
+Matthew unfolds the dress from its paper sheepishly and holds it out with a glance at Marilla.
+
+*Marilla decodes his glance: He's asking me not to spoil it. Forty years and he's never asked me for anything with his eyes like that.*
+
+### Reverent silence:
+
+*The book's silent look with each person's inner voices made plain*
+
+Anne takes the dress and looks at it without a word. Soft brown gloria with the gloss of silk. A skirt with dainty frills. A ruffle of filmy lace at the neck. And the sleeves. Two beautiful puffs divided by rows of shirring and bows of brown silk ribbon.
+
+*Anne's inner evil genius: Say something. He's waiting. Say thank you. Say it's lovely. Quickly or he'll think you don't care.*
+
+*Anne answers in her head: I can't speak. My throat won't open. The sleeves. He knew about the sleeves.*
+
+*Matthew's inner evil genius: She's silent. She's never silent. She hates it.*
+
+*Matthew answers in his head: Say something to fill the quiet. Something plain.*
+
+### That's a Christmas present for you Anne:
+
+*The book's shy speech with each person's inner voices around the spoken lines*
+
+**Matthew:** Shyly. "That's a Christmas present for you Anne."
+
+*Anne decodes in her head: For you. Not a hand-me-down. Not a charity. For me. Matthew went to a store. Matthew talked to a woman.*
+
+*Matthew worries afterward: Too plain? Should I have said Merry Christmas? Should I have said I picked it?*
+
+Anne's eyes fill with tears.
+
+*Matthew's inner evil genius: Tears. You've made her cry. Wrong color. Wrong size. You should never have gone near it.*
+
+*Matthew answers in his head: Ask. Ask if she likes it.*
+
+**Matthew:** "Why why Anne don't you like it? Well now. Well now."
+
+*Anne decodes in her head: Well now. He's frightened. He thinks I'm crying because it's wrong.*
+
+*Matthew worries afterward: Well now. I said well now twice. That's no comfort to anybody.*
+
+### Like it oh Matthew:
+
+*The book's joy with each person's inner voices around the spoken lines*
+
+*Anne's inner evil genius: Don't cry more. Explain. Use big words. Make him understand.*
+
+*Anne answers in her head: Say it plain. Then say the sleeves.*
+
+**Anne:** Laying the dress over a chair and clasping her hands. "Like it! Oh Matthew! Matthew it's perfectly exquisite. Oh I can never thank you enough. Look at those sleeves! Oh it seems to me this must be a happy dream."
+
+*Matthew decodes in his head: Exquisite. She likes it. She's crying because she likes it. Some people cry when they like things.*
+
+*Anne worries afterward: I can never thank you enough. Did that sound like I'll stop trying? I'll thank him every day.*
+
+*Matthew's inner voice afterward: Brown sugar and a rake. And then Rachel. And then this. Worth it.*
+
+### I don't think you needed the dress:
+
+*The book's interruption with each person's inner voices around the spoken lines*
+
+*Marilla's inner evil genius: Puncture it. Too much fuss over a dress. Vanity. You'll spoil her.*
+
+*Marilla answers in her head: Bring her down to earth. Gently. And tell her about Rachel's ribbon so she has more to be glad of.*
+
+**Marilla:** "Well well let us have breakfast. I must say Anne I don't think you needed the dress. But since Matthew has got it for you see that you take good care of it. There's a hair ribbon Mrs. Lynde left for you. It's brown to match the dress. Sit in now."
+
+*Anne decodes in her head: Didn't need it. Marilla's never wrong about what I need. But she told me about the ribbon. She wants me to have the ribbon.*
+
+*Matthew decodes in his head: Didn't need it. She's saying it because she has to say it. She watched the whole thing.*
+
+*Marilla worries afterward: Was that too sharp on Christmas morning? I meant take care of it because it's precious.*
+
+### Breakfast seems so commonplace:
+
+*The book's rapture with each person's inner voices around the spoken lines*
+
+*Anne's inner evil genius: Eat your breakfast like a good girl. Marilla wants you calm.*
+
+*Anne answers in her head: I can't be calm. Tell them so.*
+
+**Anne:** Rapturously. "I don't see how I'm going to eat breakfast. Breakfast seems so commonplace at such an exciting moment. I'd rather feast my eyes on that dress. I feel that I ought to be a very good girl indeed."
+
+*Marilla decodes in her head: A very good girl. She thinks she has to earn it. Matthew gave it for nothing and she thinks she owes goodness.*
+
+*Anne worries afterward: Did Marilla hear that I mean to try? I really will try.*
+
+### The Anne-girl:
+
+*The book's second gift with each person's inner voices around the spoken lines*
+
+After breakfast Diana crosses the white log bridge in her crimson coat and Anne flies down the slope.
+
+*Diana's inner evil genius: Don't say it was too much. Aunt Josephine's boxes are big every year. Say it casually.*
+
+*Diana answers in her head: Hand her the box. Watch her open it.*
+
+**Diana:** Breathlessly. "I've got something more for you. Here. This box. Aunt Josephine sent a big box with ever so many things in it and this is for you."
+
+Anne opens it. A card that says for the Anne-girl and Merry Christmas and a pair of dainty leather slippers with beaded toes and satin bows and glistening buckles.
+
+*Anne's inner evil genius: Two gifts. Too much. You haven't done anything to deserve two gifts. Somebody will take them back.*
+
+*Anne answers in her head: Say it's too much. It is.*
+
+**Anne:** "Oh Diana this is too much. I must be dreaming."
+
+*Diana decodes in her head: Too much. She means she's never had enough before. She doesn't know what to do with enough.*
+
+*Anne worries afterward: Did Diana hear that I'm grateful or that I'm afraid?*
+
+### Matthew in the barn:
+
+*An invented scene in the barn after breakfast with each person's inner voices around the spoken lines*
+
+Matthew gives the horse its hay. Anne slips into the barn in her old dress with her cheeks red from the cold.
+
+*Anne's inner evil genius: He'll be embarrassed if you thank him again. Leave him alone.*
+
+*Anne answers in her head: One more time. Short. So he knows it wasn't just words at breakfast.*
+
+**Anne:** "Matthew. Nobody ever gave me a present that somebody picked out just for me. The asylum gave everybody whatever was in the barrel."
+
+*Matthew's inner evil genius: Say it was nothing. Say Rachel did the work.*
+
+*Matthew answers in his head: Say the true part.*
+
+**Matthew:** Rubbing the horse's nose and not looking at her. "Well now. I noticed. That's all. I noticed you."
+
+*Anne decodes in her head: I noticed you. That's what the sleeves meant. He noticed me.*
+
+*Matthew worries afterward: Was that too much talking? That was more words than I've said to a female in a month.*
+
+### A rehearsal at the teapot:
+
+*An invented rehearsal of the moment Marilla says I don't think you needed the dress*
+
+Marilla watches Anne clasp her hands over the dress with her eyes full of tears.
+
+*Marilla's inner evil genius: Tell her she didn't need it. Keep her humble.*
+
+*Marilla answers in her head: She's never had a pretty thing in her life. Neither had I at her age. Let her have this one morning.*
+
+In this invented rehearsal Marilla sets down the teapot.
+
+**Marilla:** "It's a fine dress Anne. Matthew chose well. Mind you take good care of it."
+
+*Anne decodes in her head: Matthew chose well. Marilla is praising Matthew. She's glad.*
+
+*Matthew decodes in his head: Chose well. My sister said I chose well.*
+
+*Marilla worries afterward: Is that too soft? Will she get vain?*
+
+The rehearsal ends with three people at a breakfast table on a white Christmas where an old man hears his sister praise his shy choice and a girl hears that being cared for is allowed in that kitchen.
+
+### The Carmody store:
+
+*An invented conversation in the general store at Carmody where a customer gossips and the shop clerk Miss Harris answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A farmer's wife waiting at the counter. "Matthew Cuthbert walked in here last month and bought a garden rake in December and twenty pounds of brown sugar! The old bachelor's losing his wits. And now I hear he's had Rachel Lynde sew a silk dress for that orphan they took in. Spoiling a charity girl. She'll be uppity. Tell the sewing circle."
+
+*The evil genius's inner evil genius: What if he's just a kind old man? What if the girl had nothing pretty in her life?*
+
+*The evil genius answers in her head: Orphans should be grateful for plain.*
+
+*The speaker's inner evil genius: You laughed at him yourself when he bought the rake. Who are you to defend him?*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** Miss Lucilla Harris the shop clerk. "Losing his wits is a way of saying a shy man got flustered in front of a young woman. Spoiling a charity girl means a girl who lives in his house got a present at Christmas. And tell the sewing circle means making a kind old man the joke of three villages."
+
+*The evil genius decodes in her head: Flustered in front of a young woman. She means herself. She saw him go red.*
+
+*The speaker worries afterward: Did I make it sound like it was my fault? It was a little.*
+
+**The evil genius:** "You're a modern girl. You know old men are foolish."
+
+**The speaker:** "Thank you for calling me modern and a modern girl can see that Matthew Cuthbert walked into a store full of strangers when talking to them frightens him half to death all to buy something for a girl who needed it. Here's what I'd do. Say nothing at the sewing circle. And next time he's in I'll wait on him slowly and smile because I'm sorry I laughed."
+
+*The evil genius decodes in her head: Half to death. For a girl. I never thought of it that way.*
+
+**The evil genius:** After a long pause and quieter. "My father never gave me anything at Christmas. Said it would spoil me. I suppose I don't like hearing about girls who get spoiled."
+
+**The speaker:** "A father who gave you nothing at Christmas sounds so lonely and I'm sorry. You make the best butter in Carmody and you've raised four girls with good manners and those are real gifts. You could bring the Cuthbert girl a jar of your butter at New Year's because a woman who got nothing knows what something means."
+
+### A Christmas kitchen with Bob Cratchit:
+
+*An invented crossover where Bob Cratchit from A Christmas Carol meets Matthew Cuthbert in a dream that Christmas night*
+
+Bob Cratchit is a poor clerk from another novel in this library who makes very little money and walks home on Christmas Day to a family that celebrates a small goose and a tiny pudding as if they were a feast.
+
+*Matthew's inner evil genius: A city clerk in a muffler. Say nothing.*
+
+*Matthew answers in his head: He looks like a man who knows what a present costs.*
+
+**Bob:** "You look like a man who gave something today that cost him more than money."
+
+**Matthew:** "A dress. Had to talk to a woman at a store. Couldn't do it. Got a rake."
+
+*Bob decodes in his head: Couldn't do it. Got a rake. Ha. Poor fellow.*
+
+*Matthew worries afterward: Why did I tell a stranger about the rake?*
+
+**Bob:** "My boy Tim says God bless every one. My wife made a pudding like a speckled cannonball and I called it the greatest success since the wedding. The courage it took you to try is what your girl will remember. Not the rake."
+
+*Matthew decodes in his head: The courage it took. Nobody ever called me courageous.*
+
+### The same morning on a phone screen:
+
+The morning has a modern twin in a shy older man who fosters a girl who has been in many homes and who goes to a store and is too nervous to ask the young salesclerk for the jacket every other girl at school wears and walks out with a phone charger and later asks a neighbor to order it and on Christmas morning holds it out and says that's for you.
+
+*An invented text exchange that night*
+
+*The girl's inner evil genius: Text him something cool. Don't be weird.*
+
+*She answers in her head: He hates talking out loud. Text him the real thing.*
+
+**She texts him from her room:** I know you hate stores. thank you for going. nobody's ever picked something out just for me.
+
+*He decodes in his head: Picked something out just for me. She knows I picked it.*
+
+*She worries afterward: Is that too much? Will he feel weird?*
+
+*His inner evil genius: Send a thumbs up. That's enough.*
+
+*He answers in his head: She wrote real words. Write real words back.*
+
+**He replies:** I noticed. that's all. merry christmas kiddo.
+
+*She decodes in her head: I noticed. That's all. That's everything.*
+
+### What the gift cost:
+
+Matthew masked months of noticing and a terrifying store visit as that's a Christmas present for you and well now and Marilla masked her own tenderness as I don't think you needed the dress which means the gift arrived wrapped in a shy man's few words and a strict woman's warning while Anne alone said everything she felt. The novel shows where the gift leads because Anne wears the dress to the concert that night and is the bright star of the evening and Matthew is so proud he can barely keep from fidgeting and later when Anne grows into a young woman Matthew tells her he'd rather have her than a dozen boys. The library names plainly that a girl raised in an orphan asylum learned that pretty things were for other girls which means a dress with puffed sleeves carried the message that she belonged as fully as anyone. The pro-human answer is a barn where a shy man says I noticed you and a breakfast table where a strict woman says Matthew chose well.
+
+### Brown silk over a chair:
+
+Long after that morning the dress hangs in a closet at Green Gables. I picture a brown silk dress laid across the back of a kitchen chair with its puffed sleeves catching the white light from a snowy window and a girl standing in front of it with her hands clasped and her eyes wet and an old man at the table turning his hat round and round in his hands.
+
+Source: Anne of Green Gables by L. M. Montgomery (1908) chapter 25 from Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45 with a local copy in [the source texts folder](../source-texts/anne-of-green-gables.txt).
 
 
 ---
@@ -68599,6 +69533,476 @@ Source: Les Misérables by Victor Hugo (1862) volume 1 book 2 chapter 13 from Pr
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-here-this-is-for-you.md
+
+# Here this is for you
+
+**Emotional energy:** Firelit and terrified and slowly dawning because a little girl of eight who has been beaten and starved and worked like a servant in a village inn is screamed at for touching another girl's doll and a silent stranger in a yellow coat walks out into the Christmas Eve night and returns carrying the enormous doll from the toy booth across the street and sets it before her and says here this is for you and she hides under the table and does not dare breathe until at last she whispers truly sir is the lady mine.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to gifts which means the moment one person hands another something made or bought with care and both of them say small words while their inner voices weigh what the gift means. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Cosette's wonder and Jean Valjean's silent tenderness and names plainly the innkeepers who kick and starve a little girl in their care and who switch to sweetness the moment they smell money.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Victor Hugo's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with les-miserables.
+
+1. [The passage](#the-passage)
+2. [The man went straight to the street door](#the-man-went-straight-to-the-street-door)
+3. [Here this is for you](#here-this-is-for-you-1)
+4. [Who is that old fellow](#who-is-that-old-fellow)
+5. [Aren't you going to take your doll](#arent-you-going-to-take-your-doll)
+6. [May I Madame](#may-i-madame)
+7. [Truly sir is the lady mine](#truly-sir-is-the-lady-mine)
+8. [She stuck out her tongue](#she-stuck-out-her-tongue)
+9. [May I put her on a chair](#may-i-put-her-on-a-chair)
+10. [Play Cosette](#play-cosette)
+11. [Cosette under the stairs](#cosette-under-the-stairs)
+12. [A rehearsal at the hearth](#a-rehearsal-at-the-hearth)
+13. [The toy booth across the street](#the-toy-booth-across-the-street)
+14. [A sitting room with Sara Crewe](#a-sitting-room-with-sara-crewe)
+15. [The same gift on a phone screen](#the-same-gift-on-a-phone-screen)
+16. [What the gift cost](#what-the-gift-cost)
+17. [Pink muslin against rags](#pink-muslin-against-rags)
+
+---
+
+## The passage:
+
+**Victor Hugo · *Les Misérables* · Volume II Book Third Chapter VIII · The Thénardiers' inn at Montfermeil on Christmas Eve 1823** (translated by Isabel F. Hapgood)
+
+Cosette is a little girl of about eight whose young unmarried mother Fantine left her in the care of the innkeepers Thénardier and his wife in the village of Montfermeil years ago and sent them money every month. The Thénardiers took the money and dressed their own daughters Éponine and Azelma in pretty clothes while they made Cosette a barefoot servant who sweeps and fetches water and sleeps under the stairs and is beaten. Fantine has died. Jean Valjean is a former convict who changed his life after a bishop forgave him and who promised the dying Fantine he would find her daughter. Tonight he met Cosette in the dark woods struggling with a bucket of water bigger than she could carry and he carried it for her. At the inn he has watched Éponine and Azelma drop their doll to play with a kitten and watched Cosette pick up the doll in secret and watched Madame Thénardier scream at her for touching it.
+
+[Read lines 20995–21126 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/les-miserables.txt#L20995-L21126) · [Project Gutenberg 135](https://www.gutenberg.org/ebooks/135)
+
+> The man went straight to the street door, opened it, and stepped out.
+>
+> As soon as he had gone, the Thénardier profited by his absence to give
+> Cosette a hearty kick under the table, which made the child utter loud
+> cries.
+>
+> The door opened again, the man reappeared; he carried in both hands the
+> fabulous doll which we have mentioned, and which all the village brats
+> had been staring at ever since the morning, and he set it upright in
+> front of Cosette, saying:—
+>
+> “Here; this is for you.”
+>
+> It must be supposed that in the course of the hour and more which he
+> had spent there he had taken confused notice through his reverie of
+> that toy shop, lighted up by fire-pots and candles so splendidly that
+> it was visible like an illumination through the window of the
+> drinking-shop.
+>
+> Cosette raised her eyes; she gazed at the man approaching her with that
+> doll as she might have gazed at the sun; she heard the unprecedented
+> words, “It is for you”; she stared at him; she stared at the doll; then
+> she slowly retreated, and hid herself at the extreme end, under the
+> table in a corner of the wall.
+>
+> She no longer cried; she no longer wept; she had the appearance of no
+> longer daring to breathe.
+>
+> The Thénardier, Éponine, and Azelma were like statues also; the very
+> drinkers had paused; a solemn silence reigned through the whole room.
+>
+> Madame Thénardier, petrified and mute, recommenced her conjectures:
+> “Who is that old fellow? Is he a poor man? Is he a millionaire? Perhaps
+> he is both; that is to say, a thief.”
+>
+> The face of the male Thénardier presented that expressive fold which
+> accentuates the human countenance whenever the dominant instinct
+> appears there in all its bestial force. The tavern-keeper stared
+> alternately at the doll and at the traveller; he seemed to be scenting
+> out the man, as he would have scented out a bag of money. This did not
+> last longer than the space of a flash of lightning. He stepped up to
+> his wife and said to her in a low voice:—
+>
+> “That machine costs at least thirty francs. No nonsense. Down on your
+> belly before that man!”
+>
+> Gross natures have this in common with _naïve_ natures, that they
+> possess no transition state.
+>
+> “Well, Cosette,” said the Thénardier, in a voice that strove to be
+> sweet, and which was composed of the bitter honey of malicious women,
+> “aren’t you going to take your doll?”
+>
+> Cosette ventured to emerge from her hole.
+>
+> “The gentleman has given you a doll, my little Cosette,” said
+> Thénardier, with a caressing air. “Take it; it is yours.”
+>
+> Cosette gazed at the marvellous doll in a sort of terror. Her face was
+> still flooded with tears, but her eyes began to fill, like the sky at
+> daybreak, with strange beams of joy. What she felt at that moment was a
+> little like what she would have felt if she had been abruptly told,
+> “Little one, you are the Queen of France.”
+>
+> It seemed to her that if she touched that doll, lightning would dart
+> from it.
+>
+> This was true, up to a certain point, for she said to herself that the
+> Thénardier would scold and beat her.
+>
+> Nevertheless, the attraction carried the day. She ended by drawing near
+> and murmuring timidly as she turned towards Madame Thénardier:—
+>
+> “May I, Madame?”
+>
+> No words can render that air, at once despairing, terrified, and
+> ecstatic.
+>
+> “Pardi!” cried the Thénardier, “it is yours. The gentleman has given it
+> to you.”
+>
+> “Truly, sir?” said Cosette. “Is it true? Is the ‘lady’ mine?”
+>
+> The stranger’s eyes seemed to be full of tears. He appeared to have
+> reached that point of emotion where a man does not speak for fear lest
+> he should weep. He nodded to Cosette, and placed the “lady’s” hand in
+> her tiny hand.
+>
+> Cosette hastily withdrew her hand, as though that of the “lady”
+> scorched her, and began to stare at the floor. We are forced to add
+> that at that moment she stuck out her tongue immoderately. All at once
+> she wheeled round and seized the doll in a transport.
+>
+> “I shall call her Catherine,” she said.
+>
+> It was an odd moment when Cosette’s rags met and clasped the ribbons
+> and fresh pink muslins of the doll.
+>
+> “Madame,” she resumed, “may I put her on a chair?”
+>
+> “Yes, my child,” replied the Thénardier.
+>
+> It was now the turn of Éponine and Azelma to gaze at Cosette with envy.
+>
+> Cosette placed Catherine on a chair, then seated herself on the floor
+> in front of her, and remained motionless, without uttering a word, in
+> an attitude of contemplation.
+>
+> “Play, Cosette,” said the stranger.
+>
+> “Oh! I am playing,” returned the child.
+>
+> This stranger, this unknown individual, who had the air of a visit
+> which Providence was making on Cosette, was the person whom the
+> Thénardier hated worse than any one in the world at that moment.
+> However, it was necessary to control herself. Habituated as she was to
+> dissimulation through endeavoring to copy her husband in all his
+> actions, these emotions were more than she could endure. She made haste
+> to send her daughters to bed, then she asked the man’s _permission_ to
+> send Cosette off also; “for she has worked hard all day,” she added
+> with a maternal air. Cosette went off to bed, carrying Catherine in her
+> arms.
+
+### The man went straight to the street door:
+
+*The book's silent exit with each person's inner voices made plain*
+
+*Valjean's inner evil genius: Say something to the woman. Shout at her. She's screaming at a little girl for touching a doll. Grab her wrist.*
+
+*Valjean answers in his head: No shouting. No hands on anyone. Go across the street. The toy booth.*
+
+He walks straight to the door and steps out.
+
+*Madame Thénardier's inner evil genius: He's leaving. Good. Now kick the girl for the scene she made.*
+
+*Madame Thénardier answers in her head: Under the table. Where nobody sees.*
+
+The library names this plainly because the moment the stranger steps out Madame Thénardier kicks Cosette under the table with such force that the little girl cries out which means an adult with power over a starving girl's food and shelter chooses to hurt her body the instant there is no witness.
+
+### Here this is for you:
+
+*The book's gift with each person's inner voices around the spoken lines*
+
+The door opens and the man reappears carrying in both hands the fabulous doll that every little one in the village has stared at since morning. He sets it upright in front of Cosette.
+
+*Valjean's inner evil genius: Make a speech. Tell her she deserves it. Tell her the woman is cruel. Tell her who you are.*
+
+*Valjean answers in his head: If I speak more than five words I'll weep. Five words.*
+
+**Valjean:** "Here. This is for you."
+
+*Cosette decodes in her head: For you. Nobody has ever said for you. Things are for Éponine. Things are for Azelma. Is it a trick? Will she beat me if I touch it?*
+
+*Valjean worries afterward: Did she understand? She's not moving.*
+
+She stares at the man and the doll and then slowly backs away and hides under the table in the corner against the wall. She stops crying. She looks as if she does not dare breathe.
+
+*Valjean decodes her hiding: She's afraid of the gift. A gift has never been safe for her.*
+
+### Who is that old fellow:
+
+*The book's frozen room with each person's inner voices made plain*
+
+The room falls silent. Madame Thénardier and Éponine and Azelma stand like statues. Even the drinkers stop.
+
+*Madame Thénardier's inner evil genius: Who is he? A poor man? A millionaire? Both. A thief.*
+
+*Madame Thénardier answers in her head: Watch him. Find out.*
+
+*Thénardier's inner evil genius: Look at that doll. Thirty francs at least. A man who throws thirty francs at a beggar girl has more in his pocket. Scent it.*
+
+*Thénardier answers in his head: Make the wife sweet. Now.*
+
+**Thénardier:** Low to his wife. "That machine costs at least thirty francs. No nonsense. Down on your belly before that man!"
+
+*Madame Thénardier decodes in her head: Down on your belly. Money. Be sweet to the brat.*
+
+*Thénardier worries afterward: Will she manage it? She has a temper.*
+
+### Aren't you going to take your doll:
+
+*The book's sudden sweetness with each person's inner voices around the spoken lines*
+
+*Madame Thénardier's inner evil genius: You hate her. Smile anyway.*
+
+*Madame Thénardier answers in her head: Bitter honey.*
+
+**Madame Thénardier:** In a voice that strives to be sweet. "Well Cosette aren't you going to take your doll?"
+
+*Cosette decodes in her head: Well Cosette. Sweet. She's never been sweet. Sweet is more frightening than shouting.*
+
+*Madame Thénardier worries afterward: Did it sound sweet enough? Does he believe it?*
+
+Cosette ventures out of her hole.
+
+**Thénardier:** With a caressing air. "The gentleman has given you a doll my little Cosette. Take it. It is yours."
+
+*Cosette decodes in her head: My little Cosette. He never says my. Something has changed. The man changed it.*
+
+*Valjean decodes in his head: My little Cosette. The wolf has learned a lamb's voice in one minute.*
+
+### May I Madame:
+
+*The book's permission with each person's inner voices around the spoken lines*
+
+Cosette gazes at the doll in a kind of terror. Her face is wet with tears but her eyes begin to fill like the sky at daybreak with strange beams of joy.
+
+*Cosette's inner evil genius: If you touch it lightning will strike. She'll beat you later. She beats you later every time.*
+
+*Cosette answers in her head: Ask her. Then if she beats me it was allowed.*
+
+**Cosette:** Murmuring timidly to Madame Thénardier. "May I Madame?"
+
+*Madame Thénardier decodes in her head: May I. She asks me. Good. She knows who's mistress here.*
+
+*Valjean decodes in his head: May I Madame. A gift in her hands and she must ask permission from the woman who kicked her.*
+
+*Cosette worries afterward: Was it wrong to ask?*
+
+**Madame Thénardier:** "Pardi! It is yours. The gentleman has given it to you."
+
+### Truly sir is the lady mine:
+
+*The book's disbelief with each person's inner voices around the spoken lines*
+
+*Cosette's inner evil genius: Don't believe it. It's a game. They'll take it back.*
+
+*Cosette answers in her head: Ask him. He's the one who brought it.*
+
+**Cosette:** "Truly sir? Is it true? Is the lady mine?"
+
+*Valjean decodes in his head: The lady. She calls the doll a lady. She's never held a doll. She doesn't have a word for it.*
+
+*Cosette worries afterward: Did I sound greedy?*
+
+*Valjean's inner evil genius: Answer her. Say yes. Say it's yours forever.*
+
+*Valjean answers in his head: If I speak I'll weep. Nod.*
+
+His eyes are full of tears. He nods and places the lady's hand in her tiny hand.
+
+*Cosette decodes the nod: Yes. He said yes without words.*
+
+### She stuck out her tongue:
+
+*The book's overwhelm with each person's inner voices made plain*
+
+Cosette pulls her hand away as though the lady's hand scorched her and stares at the floor and sticks out her tongue.
+
+*Cosette's inner evil genius: Too much. Look away. It isn't yours.*
+
+*Cosette answers in her head: It is mine. He nodded.*
+
+All at once she wheels round and seizes the doll.
+
+**Cosette:** "I shall call her Catherine."
+
+*Valjean decodes in his head: Catherine. She named her. She believes it now.*
+
+*Cosette worries afterward: Can I name her? Is that allowed?*
+
+Cosette's rags clasp the ribbons and fresh pink muslin of the doll.
+
+### May I put her on a chair:
+
+*The book's second permission with each person's inner voices around the spoken lines*
+
+*Cosette's inner evil genius: Chairs are for the family. You sit on the floor.*
+
+*Cosette answers in her head: Ask for Catherine. Not for me.*
+
+**Cosette:** "Madame may I put her on a chair?"
+
+*Madame Thénardier decodes in her head: A chair. For the doll. She's asking for the doll what she'd never dare ask for herself.*
+
+**Madame Thénardier:** "Yes my child."
+
+*Valjean decodes in his head: She asks a chair for the doll and sits on the floor herself. She thinks a lady deserves a chair. She thinks she doesn't.*
+
+Éponine and Azelma gaze at Cosette with envy.
+
+### Play Cosette:
+
+*The book's last exchange with each person's inner voices around the spoken lines*
+
+Cosette puts Catherine on a chair and sits on the floor in front of her motionless without a word.
+
+*Valjean's inner evil genius: Leave her. She's happy.*
+
+*Valjean answers in his head: She's not playing. She doesn't know how. Tell her it's allowed.*
+
+**Valjean:** "Play Cosette."
+
+*Cosette decodes in her head: Play. He told me to play. Nobody tells me to play. They tell me to sweep.*
+
+**Cosette:** "Oh! I am playing."
+
+*Valjean decodes in his head: I am playing. Sitting motionless looking. That's what play is to a girl who's never been allowed it. Looking at something beautiful that's hers.*
+
+*Cosette worries afterward: Is this playing? Am I doing it right?*
+
+### Cosette under the stairs:
+
+*An invented scene that night under the staircase where Cosette sleeps with each person's inner voices around the spoken lines*
+
+Cosette lies on her straw pallet with Catherine in her arms. Valjean pauses on the stairs on his way to his room.
+
+*Cosette's inner evil genius: Hide the doll. They'll take her while you sleep.*
+
+*Cosette answers in her head: Hold her tight. Ask the man.*
+
+**Cosette:** Whispering. "Monsieur. Will Catherine be here in the morning?"
+
+*Valjean decodes in his head: Here in the morning. She expects everything good to vanish by dawn.*
+
+*Valjean's inner evil genius: Tell her the truth. That you're taking her away tomorrow. That her mother is dead.*
+
+*Valjean answers in his head: Not tonight. One promise tonight.*
+
+**Valjean:** "She'll be here. And so will I."
+
+*Cosette decodes in her head: So will I. He means he won't leave. Why does he care?*
+
+*Valjean worries afterward: Have I promised her more than one night?*
+
+### A rehearsal at the hearth:
+
+*An invented rehearsal of the moment Madame Thénardier screams at Cosette for touching the doll*
+
+Cosette picks up the abandoned doll and Madame Thénardier sees her.
+
+*Madame Thénardier's inner evil genius: Scream. Dirty hands. Frightful hands.*
+
+*Madame Thénardier answers in her head: She's eight. My girls dropped the doll. She's never held one. Let her hold it a minute.*
+
+In this invented rehearsal Madame Thénardier says nothing for a moment.
+
+**Madame Thénardier:** "Wash your hands first Cosette. Then hold her a while."
+
+*Cosette decodes in her head: Hold her. Wash first. She's letting me.*
+
+*Madame Thénardier worries afterward: Have I gone soft?*
+
+The rehearsal ends with a barefoot girl scrubbing her hands at the bucket she carried from the spring and then sitting by the fire with a borrowed doll in her lap while the stranger in the corner watches with dry eyes and no need to walk out into the night.
+
+### The toy booth across the street:
+
+*An invented conversation at the toy booth as the vendor packs up where a village woman gossips and the vendor answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A village woman who watched the stranger buy the doll. "That stranger paid full price for the big doll and carried it into the Thénardiers' for the slave girl! Who wastes thirty francs on a beggar? He must be mad. Or a thief. Or worse. Tell the mayor in the morning."
+
+*The evil genius's inner evil genius: What if he's just kind? What if somebody finally noticed that girl?*
+
+*The evil genius answers in her head: Men don't buy dolls for strange girls.*
+
+*The speaker's inner evil genius: You sold it to him. You'll lose custom if the village turns on him.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** The toy vendor. "Wastes thirty francs is a way of saying he spent money on a girl who's never had a toy. Slave girl means you've seen her carrying water in the dark every night for years and said nothing. And tell the mayor means bringing the gendarmes to a man whose crime is a doll."
+
+*The evil genius decodes in her head: Said nothing for years. She means me.*
+
+*The speaker worries afterward: Did I go too far? She buys ribbons from me.*
+
+**The evil genius:** "You're a shrewd woman. You know strangers aren't to be trusted."
+
+**The speaker:** "Thank you for calling me shrewd and a shrewd woman can see that the stranger carried Cosette's bucket all the way from the spring tonight because I saw him on the road. Here's what I'd do. Say nothing to the mayor. And next time you pass the inn bring Cosette a heel of bread because she's half starved and everybody here knows it."
+
+*The evil genius decodes in her head: Everybody here knows it. I know it.*
+
+**The evil genius:** After a long pause and quieter. "I was a servant girl at the château when I was nine. Nobody ever bought me a doll. I suppose I hated seeing it happen to someone else."
+
+**The speaker:** "A servant girl of nine with no doll sounds so lonely and I'm sorry. You knit the warmest stockings in Montfermeil and you sing at every wedding and those are real gifts. You could knit Cosette a pair of stockings because her feet are bare in December and you know exactly how cold that floor is."
+
+### A sitting room with Sara Crewe:
+
+*An invented crossover where Sara Crewe from A Little Princess meets Cosette in a dream*
+
+Sara Crewe is a girl from another novel in this library who received a doll called the Last Doll on the day she lost everything and who learned what it was to be a servant girl in a cold attic.
+
+*Cosette's inner evil genius: A rich girl. She'll want Catherine.*
+
+*Cosette answers in her head: She has kind eyes. Show her.*
+
+**Cosette:** "Her name is Catherine. A man gave her to me. I don't know why."
+
+*Sara decodes in her head: I don't know why. She doesn't know she deserved it.*
+
+*Cosette worries afterward: Will she laugh?*
+
+**Sara:** "When I lived in an attic I pretended my doll could hear me. Catherine can hear you. And the man gave her to you because he saw you. That's the reason."
+
+*Cosette decodes in her head: Because he saw me. Nobody sees me.*
+
+*Sara worries afterward: I hope I haven't promised her something the world won't keep.*
+
+### The same gift on a phone screen:
+
+The gift has a modern twin in a girl of eight who is a foster placement treated as unpaid help by the family keeping her and who is yelled at for touching their daughters' tablet and a social worker visiting that evening walks out to the store and walks back in with a tablet of her own and sets it on the table and says this is for you.
+
+*An invented text exchange the next day from the social worker to her supervisor*
+
+*Her inner evil genius: Don't mention the gift. You'll be written up for buying a client something.*
+
+*She answers in her head: Report all of it. The yelling. The kick I didn't see but heard. The gift.*
+
+**She texts her supervisor:** need emergency removal review for the girl at the Elm Street placement. heard her cry out after I left the room. she asked permission to touch a gift I gave her. she's terrified.
+
+*Her supervisor decodes in her head: Asked permission to touch a gift. That's a girl who's been hurt for touching things.*
+
+*She worries afterward: Will they move fast enough?*
+
+**Her supervisor replies:** on it tonight. bring her to the office in the morning. and the tablet.
+
+*She decodes in her head: And the tablet. She's letting the girl keep it.*
+
+### What the gift cost:
+
+Valjean masked overwhelming tenderness and grief as here this is for you and a silent nod because he feared he would weep and the Thénardiers masked their cruelty and greed as my little Cosette while Cosette masked her disbelief as truly sir is the lady mine and her terror as may I Madame which means a single doll laid bare the whole household in five minutes. The novel shows where the gift leads because Valjean pays the Thénardiers fifteen hundred francs the next morning and walks out of Montfermeil with Cosette holding his hand and Catherine in her arms and raises her in Paris as his own daughter with all the love he has. The library names plainly that two adults paid to care for a little girl starved her and beat her and kicked her under a table which means the money her mother sent from a factory and later from selling her own hair and teeth went to people who hurt the girl it was meant to feed. The pro-human answer is a hearth where a girl is told wash your hands and hold her a while and a stranger never needs to walk out into the dark.
+
+### Pink muslin against rags:
+
+Long after that night Catherine sits in a house in Paris. I picture a barefoot girl in rags sitting cross-legged on a tavern floor in the firelight with a tall doll in pink muslin and ribbons propped on a wooden chair in front of her and the girl sitting perfectly motionless gazing up at the doll the way someone gazes at the sunrise for the first time.
+
+Source: Les Misérables by Victor Hugo (1862) translated by Isabel F. Hapgood volume 2 book 3 chapter 8 from Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135 with a local copy in [the source texts folder](../source-texts/les-miserables.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-in-the-elephant.md
 
 # In the elephant
@@ -88785,6 +90189,557 @@ Will masked his love as a vow never to court and Dorothea masked her heartbreak 
 Long after that morning the library at Lowick is lined with a dead scholar's books. I picture a leather portfolio fastened with a strap and set briefly on the library table while a young man stands at the window and the gloves a young widow took off and laid on the sill beside him without noticing.
 
 Source: Middlemarch by George Eliot (1871–1872) chapter 62 from Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145 with a local copy in [the source texts folder](../source-texts/middlemarch.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-take-away-your-property.md
+
+# Take away your property
+
+**Emotional energy:** Bright and prickly and sisterly because a younger sister who has waited six months to ask about their dead mother's jewels finally raises the subject with a speech rehearsed in advance and her ardent older sister laughs and gives her nearly everything with a sweeping generosity that stings and then falls in love with an emerald in a sudden gleam of sun and when the younger sister asks whether she will wear it in company the older sister answers I cannot tell to what level I may sink.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to gifts which means the moment one person hands another something made or bought with care and both of them say small words while their inner voices weigh what the gift means. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Dorothea's generosity and her real thought for the miners who dig jewels out of the earth and Celia's plain wish for pretty things and names plainly the way a gift given from a height can wound the person receiving it.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell George Eliot's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with middlemarch.
+
+1. [The passage](#the-passage)
+2. [Suppose we looked at mamma's jewels to-day](#suppose-we-looked-at-mammas-jewels-to-day)
+3. [What a wonderful little almanac you are](#what-a-wonderful-little-almanac-you-are)
+4. [We should never wear them you know](#we-should-never-wear-them-you-know)
+5. [Surely there are women in heaven now who wore jewels](#surely-there-are-women-in-heaven-now-who-wore-jewels)
+6. [You would like to wear them](#you-would-like-to-wear-them)
+7. [There Celia you can wear that](#there-celia-you-can-wear-that)
+8. [O Dodo you must keep the cross yourself](#o-dodo-you-must-keep-the-cross-yourself)
+9. [Souls have complexions too](#souls-have-complexions-too)
+10. [There take away your property](#there-take-away-your-property)
+11. [It is strange how deeply colors seem to penetrate one](#it-is-strange-how-deeply-colors-seem-to-penetrate-one)
+12. [What miserable men find such things](#what-miserable-men-find-such-things)
+13. [I cannot tell to what level I may sink](#i-cannot-tell-to-what-level-i-may-sink)
+14. [The sisters at bedtime](#the-sisters-at-bedtime)
+15. [A rehearsal at the casket](#a-rehearsal-at-the-casket)
+16. [The housekeeper's room](#the-housekeepers-room)
+17. [A drawing room with Elinor Dashwood](#a-drawing-room-with-elinor-dashwood)
+18. [The same casket on a phone screen](#the-same-casket-on-a-phone-screen)
+19. [What the gift cost](#what-the-gift-cost)
+20. [Amethysts in a pier-glass](#amethysts-in-a-pier-glass)
+
+---
+
+## The passage:
+
+**George Eliot · *Middlemarch* · Chapter I · The sitting room between the sisters' bedrooms at Tipton Grange**
+
+Dorothea Brooke is a passionate and serious young woman of nineteen who longs to do great good in the world and who has a strict religious streak that makes her distrust ornaments and finery. Her sister Celia is a little younger and practical and calm and enjoys pretty things without guilt. Their parents died when they were small and they live with their kindly and scattered uncle Mr. Brooke at Tipton Grange. Six months ago he gave Dorothea their mother's jewels to divide and Dorothea locked them in a cabinet and forgot them. Dorothea has just returned from the school for little ones she started in the village and is drawing plans for better cottages for the poor farm laborers.
+
+[Read lines 357–508 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/middlemarch.txt#L357-L508) · [Project Gutenberg 145](https://www.gutenberg.org/ebooks/145)
+
+> “Dorothea, dear, if you don’t mind—if you are not very busy—suppose we
+> looked at mamma’s jewels to-day, and divided them? It is exactly six
+> months to-day since uncle gave them to you, and you have not looked at
+> them yet.”
+>
+> Celia’s face had the shadow of a pouting expression in it, the full
+> presence of the pout being kept back by an habitual awe of Dorothea and
+> principle; two associated facts which might show a mysterious
+> electricity if you touched them incautiously. To her relief, Dorothea’s
+> eyes were full of laughter as she looked up.
+>
+> “What a wonderful little almanac you are, Celia! Is it six calendar or
+> six lunar months?”
+>
+> “It is the last day of September now, and it was the first of April
+> when uncle gave them to you. You know, he said that he had forgotten
+> them till then. I believe you have never thought of them since you
+> locked them up in the cabinet here.”
+>
+> “Well, dear, we should never wear them, you know.” Dorothea spoke in a
+> full cordial tone, half caressing, half explanatory. She had her pencil
+> in her hand, and was making tiny side-plans on a margin.
+>
+> Celia colored, and looked very grave. “I think, dear, we are wanting in
+> respect to mamma’s memory, to put them by and take no notice of them.
+> And,” she added, after hesitating a little, with a rising sob of
+> mortification, “necklaces are quite usual now; and Madame Poincon, who
+> was stricter in some things even than you are, used to wear ornaments.
+> And Christians generally—surely there are women in heaven now who wore
+> jewels.” Celia was conscious of some mental strength when she really
+> applied herself to argument.
+>
+> “You would like to wear them?” exclaimed Dorothea, an air of astonished
+> discovery animating her whole person with a dramatic action which she
+> had caught from that very Madame Poincon who wore the ornaments. “Of
+> course, then, let us have them out. Why did you not tell me before? But
+> the keys, the keys!” She pressed her hands against the sides of her
+> head and seemed to despair of her memory.
+>
+> “They are here,” said Celia, with whom this explanation had been long
+> meditated and prearranged.
+>
+> “Pray open the large drawer of the cabinet and get out the jewel-box.”
+>
+> The casket was soon open before them, and the various jewels spread
+> out, making a bright parterre on the table. It was no great collection,
+> but a few of the ornaments were really of remarkable beauty, the finest
+> that was obvious at first being a necklace of purple amethysts set in
+> exquisite gold work, and a pearl cross with five brilliants in it.
+> Dorothea immediately took up the necklace and fastened it round her
+> sister’s neck, where it fitted almost as closely as a bracelet; but the
+> circle suited the Henrietta-Maria style of Celia’s head and neck, and
+> she could see that it did, in the pier-glass opposite.
+>
+> “There, Celia! you can wear that with your Indian muslin. But this
+> cross you must wear with your dark dresses.”
+>
+> Celia was trying not to smile with pleasure. “O Dodo, you must keep the
+> cross yourself.”
+>
+> “No, no, dear, no,” said Dorothea, putting up her hand with careless
+> deprecation.
+>
+> “Yes, indeed you must; it would suit you—in your black dress, now,”
+> said Celia, insistingly. “You _might_ wear that.”
+>
+> “Not for the world, not for the world. A cross is the last thing I
+> would wear as a trinket.” Dorothea shuddered slightly.
+>
+> “Then you will think it wicked in me to wear it,” said Celia, uneasily.
+>
+> “No, dear, no,” said Dorothea, stroking her sister’s cheek. “Souls have
+> complexions too: what will suit one will not suit another.”
+>
+> “But you might like to keep it for mamma’s sake.”
+>
+> “No, I have other things of mamma’s—her sandal-wood box which I am so
+> fond of—plenty of things. In fact, they are all yours, dear. We need
+> discuss them no longer. There—take away your property.”
+>
+> Celia felt a little hurt. There was a strong assumption of superiority
+> in this Puritanic toleration, hardly less trying to the blond flesh of
+> an unenthusiastic sister than a Puritanic persecution.
+>
+> “But how can I wear ornaments if you, who are the elder sister, will
+> never wear them?”
+>
+> “Nay, Celia, that is too much to ask, that I should wear trinkets to
+> keep you in countenance. If I were to put on such a necklace as that, I
+> should feel as if I had been pirouetting. The world would go round with
+> me, and I should not know how to walk.”
+>
+> Celia had unclasped the necklace and drawn it off. “It would be a
+> little tight for your neck; something to lie down and hang would suit
+> you better,” she said, with some satisfaction. The complete unfitness
+> of the necklace from all points of view for Dorothea, made Celia
+> happier in taking it. She was opening some ring-boxes, which disclosed
+> a fine emerald with diamonds, and just then the sun passing beyond a
+> cloud sent a bright gleam over the table.
+>
+> “How very beautiful these gems are!” said Dorothea, under a new current
+> of feeling, as sudden as the gleam. “It is strange how deeply colors
+> seem to penetrate one, like scent. I suppose that is the reason why
+> gems are used as spiritual emblems in the Revelation of St. John. They
+> look like fragments of heaven. I think that emerald is more beautiful
+> than any of them.”
+>
+> “And there is a bracelet to match it,” said Celia. “We did not notice
+> this at first.”
+>
+> “They are lovely,” said Dorothea, slipping the ring and bracelet on her
+> finely turned finger and wrist, and holding them towards the window on
+> a level with her eyes. All the while her thought was trying to justify
+> her delight in the colors by merging them in her mystic religious joy.
+>
+> “You _would_ like those, Dorothea,” said Celia, rather falteringly,
+> beginning to think with wonder that her sister showed some weakness,
+> and also that emeralds would suit her own complexion even better than
+> purple amethysts. “You must keep that ring and bracelet—if nothing
+> else. But see, these agates are very pretty and quiet.”
+>
+> “Yes! I will keep these—this ring and bracelet,” said Dorothea. Then,
+> letting her hand fall on the table, she said in another tone—“Yet what
+> miserable men find such things, and work at them, and sell them!” She
+> paused again, and Celia thought that her sister was going to renounce
+> the ornaments, as in consistency she ought to do.
+>
+> “Yes, dear, I will keep these,” said Dorothea, decidedly. “But take all
+> the rest away, and the casket.”
+>
+> She took up her pencil without removing the jewels, and still looking
+> at them. She thought of often having them by her, to feed her eye at
+> these little fountains of pure color.
+>
+> “Shall you wear them in company?” said Celia, who was watching her with
+> real curiosity as to what she would do.
+>
+> Dorothea glanced quickly at her sister. Across all her imaginative
+> adornment of those whom she loved, there darted now and then a keen
+> discernment, which was not without a scorching quality. If Miss Brooke
+> ever attained perfect meekness, it would not be for lack of inward
+> fire.
+>
+> “Perhaps,” she said, rather haughtily. “I cannot tell to what level I
+> may sink.”
+>
+> Celia blushed, and was unhappy: she saw that she had offended her
+> sister, and dared not say even anything pretty about the gift of the
+> ornaments which she put back into the box and carried away. Dorothea
+> too was unhappy, as she went on with her plan-drawing, questioning the
+> purity of her own feeling and speech in the scene which had ended with
+> that little explosion.
+
+### Suppose we looked at mamma's jewels to-day:
+
+*The book's opening request with each person's inner voices around the spoken lines*
+
+Celia has been watching her sister draw plans with a hesitating desire.
+
+*Celia's inner evil genius: Six months. She hasn't looked once. She thinks jewels are wicked. If you ask she'll lecture you. Don't ask.*
+
+*Celia answers in her head: Ask softly. If you don't mind. If you're not busy. Give her every way out so she can't be cross.*
+
+**Celia:** "Dorothea dear if you don't mind if you are not very busy suppose we looked at mamma's jewels to-day and divided them? It is exactly six months to-day since uncle gave them to you and you have not looked at them yet."
+
+*Dorothea decodes in her head: Exactly six months. To the day. She's been counting. She's wanted them all this time.*
+
+*Celia worries afterward: Did exactly six months sound like an accusation? It was one a little.*
+
+### What a wonderful little almanac you are:
+
+*The book's laughing reply with each person's inner voices around the spoken lines*
+
+*Dorothea's inner evil genius: Laugh at her. Six calendar months. Make it a joke so she feels silly for counting.*
+
+*Dorothea answers in her head: Tease her a little. She'll laugh too.*
+
+**Dorothea:** With her eyes full of laughter. "What a wonderful little almanac you are Celia! Is it six calendar or six lunar months?"
+
+*Celia decodes in her head: Almanac. She's laughing. That's better than a sermon. But she's laughing at me.*
+
+*Dorothea worries afterward: Nothing. Dorothea is drawing tiny side-plans on the margin.*
+
+**Celia:** "It is the last day of September now and it was the first of April when uncle gave them to you. I believe you have never thought of them since you locked them up in the cabinet here."
+
+*Dorothea decodes in her head: Never thought of them. True. I didn't think of them because I didn't think she did.*
+
+### We should never wear them you know:
+
+*The book's assumption with each person's inner voices around the spoken lines*
+
+*Dorothea's inner evil genius: Say what you both believe. Jewels are vanity. A Christian woman puts them away.*
+
+*Dorothea answers in her head: She agrees with me. She must.*
+
+**Dorothea:** In a full cordial tone half caressing half explanatory. "Well dear we should never wear them you know."
+
+*Celia decodes in her head: We should never. She's deciding for me. As if I'd agreed to her rules.*
+
+*Dorothea worries afterward: Nothing. She is sure.*
+
+### Surely there are women in heaven now who wore jewels:
+
+*The book's rehearsed argument with each person's inner voices around the spoken lines*
+
+Celia colors and looks very grave.
+
+*Celia's inner evil genius: She'll never understand that you want them because they're pretty. Use Mamma. Use religion. Use Madame Poincon. Use every argument she can't refuse.*
+
+*Celia answers in her head: Mamma first. Then the governess. Then heaven.*
+
+**Celia:** With a rising sob of mortification. "I think dear we are wanting in respect to mamma's memory to put them by and take no notice of them. And necklaces are quite usual now. And Madame Poincon who was stricter in some things even than you are used to wear ornaments. And Christians generally. Surely there are women in heaven now who wore jewels."
+
+*Dorothea decodes in her head: Mamma's memory. Madame Poincon. Women in heaven. That's three reasons too many. She wants to wear them. That's the real reason.*
+
+*Celia worries afterward: Did the heaven part sound clever? I thought it was clever.*
+
+### You would like to wear them:
+
+*The book's discovery with each person's inner voices around the spoken lines*
+
+*Dorothea's inner evil genius: Of course she does. She's shallow. You could have guessed.*
+
+*Dorothea answers in her head: I never guessed. I never asked. How did I not see?*
+
+**Dorothea:** With an air of astonished discovery. "You would like to wear them? Of course then let us have them out. Why did you not tell me before? But the keys the keys!"
+
+*Celia decodes in her head: Why didn't you tell me. Because you'd have looked at me exactly like that. Astonished. As if wanting pretty things was a discovery.*
+
+*Dorothea worries afterward: Have I been unkind all these months without knowing?*
+
+**Celia:** "They are here."
+
+*Dorothea decodes in her head: She had the keys ready. She planned this. Poor Celia. She had to plan to ask for her own mother's necklace.*
+
+### There Celia you can wear that:
+
+*The book's gift of the necklace with each person's inner voices around the spoken lines*
+
+The casket opens and the jewels spread across the table like a bright flower bed. Dorothea takes up a necklace of purple amethysts in gold work and fastens it round Celia's neck.
+
+*Dorothea's inner evil genius: Give her the best one. Be generous. Show her you're above wanting.*
+
+*Dorothea answers in her head: It suits her. Look. Give it gladly.*
+
+**Dorothea:** "There Celia! You can wear that with your Indian muslin. But this cross you must wear with your dark dresses."
+
+*Celia decodes in her head: Must wear. She's giving me orders about my own jewels. But the necklace is beautiful and I can see it suits me in the glass.*
+
+*Dorothea worries afterward: Did that sound like a command? I meant it to sound happy.*
+
+### O Dodo you must keep the cross yourself:
+
+*The book's offer back with each person's inner voices around the spoken lines*
+
+*Celia's inner evil genius: Take everything. She doesn't want them.*
+
+*Celia answers in her head: Give her the cross. She should have something of Mamma's. And she'd look well in it.*
+
+**Celia:** Trying not to smile with pleasure. "O Dodo you must keep the cross yourself."
+
+*Dorothea decodes in her head: Dodo. The baby name. She's offering me a gift back. She wants me to have something.*
+
+**Dorothea:** With careless deprecation. "No no dear no."
+
+**Celia:** Insistingly. "Yes indeed you must. It would suit you. In your black dress now. You might wear that."
+
+*Dorothea's inner evil genius: A cross as a trinket. Hanging the death of Christ on your neck to look pretty. Shudder.*
+
+*Dorothea answers in her head: Say no firmly.*
+
+**Dorothea:** Shuddering slightly. "Not for the world not for the world. A cross is the last thing I would wear as a trinket."
+
+*Celia decodes in her head: Trinket. She means I'll be wearing a trinket. She means I'm worse than her.*
+
+*Dorothea worries afterward: Nothing. Dorothea hasn't noticed the sting.*
+
+### Souls have complexions too:
+
+*The book's reassurance with each person's inner voices around the spoken lines*
+
+**Celia:** Uneasily. "Then you will think it wicked in me to wear it."
+
+*Dorothea's inner evil genius: Say yes a little. It is a little wicked.*
+
+*Dorothea answers in her head: She's hurt. Stroke her cheek. Find something kind.*
+
+**Dorothea:** Stroking her sister's cheek. "No dear no. Souls have complexions too. What will suit one will not suit another."
+
+*Celia decodes in her head: Souls have complexions. A pretty way to say my soul isn't as fine as hers.*
+
+*Dorothea worries afterward: That was kind. Wasn't it?*
+
+### There take away your property:
+
+*The book's sweeping gift with each person's inner voices around the spoken lines*
+
+**Celia:** "But you might like to keep it for mamma's sake."
+
+*Dorothea's inner evil genius: Keep nothing. Prove you need nothing. Give it all away.*
+
+*Dorothea answers in her head: I have mamma's sandal-wood box. That's enough. Give Celia everything.*
+
+**Dorothea:** "No I have other things of mamma's. Her sandal-wood box which I am so fond of. Plenty of things. In fact they are all yours dear. We need discuss them no longer. There take away your property."
+
+*Celia decodes in her head: Your property. Like a shopkeeper. She's giving me everything the way a queen gives alms. As if she's too good to want any of it.*
+
+*Dorothea worries afterward: Nothing yet. She thinks she has been generous.*
+
+Celia feels a little hurt. Puritanic toleration from above is nearly as trying as Puritanic persecution.
+
+The library names this plainly because Dorothea gives her sister the whole casket from a height of moral superiority which means a gift that costs the giver nothing she values can land on the receiver as a judgment instead of a present.
+
+### It is strange how deeply colors seem to penetrate one:
+
+*The book's emerald with each person's inner voices around the spoken lines*
+
+Celia opens a ring box with a fine emerald and diamonds. Just then the sun passes beyond a cloud and sends a bright gleam over the table.
+
+*Dorothea's inner evil genius: Don't look. It's vanity. You just gave all of them away.*
+
+*Dorothea answers in her head: It's like a fragment of heaven. Like the gems in the Revelation.*
+
+**Dorothea:** "How very beautiful these gems are! It is strange how deeply colors seem to penetrate one like scent. I think that emerald is more beautiful than any of them."
+
+*Celia decodes in her head: Beautiful. She wants it. Dodo wants something. So she's not a saint.*
+
+*Dorothea worries afterward: Is this weakness? Can I call it spiritual?*
+
+**Celia:** Rather falteringly. "You would like those Dorothea. You must keep that ring and bracelet if nothing else."
+
+*Dorothea decodes in her head: Keep them. Celia's offering me the emerald. And she'd look well in it herself.*
+
+### What miserable men find such things:
+
+*The book's turn with each person's inner voices around the spoken lines*
+
+*Dorothea's inner evil genius: Keep them. You love them. But remember the men in the mines. You can't love the stone without seeing the hands that dug it.*
+
+*Dorothea answers in her head: Say both.*
+
+**Dorothea:** "Yes! I will keep these. This ring and bracelet." Then in another tone. "Yet what miserable men find such things and work at them and sell them!"
+
+*Celia decodes in her head: Miserable men. She's going to give them back. Consistency. Now she'll renounce them like she ought.*
+
+**Dorothea:** Decidedly. "Yes dear I will keep these. But take all the rest away and the casket."
+
+*Celia decodes in her head: She's keeping them anyway. After saying that. She's inconsistent.*
+
+*Dorothea worries afterward: Is it wrong to love them and pity the miners at once?*
+
+### I cannot tell to what level I may sink:
+
+*The book's little explosion with each person's inner voices around the spoken lines*
+
+*Celia's inner evil genius: Ask her. Will she wear them in company? Catch her out.*
+
+*Celia answers in her head: I really want to know. Ask.*
+
+**Celia:** Watching her with real curiosity. "Shall you wear them in company?"
+
+*Dorothea decodes in her head: In company. She's testing me. She wants to see if I'm a hypocrite.*
+
+*Dorothea's inner evil genius: Scorch her. She's mocking you.*
+
+*Dorothea answers in her head: Answer with dignity.*
+
+**Dorothea:** Rather haughtily. "Perhaps. I cannot tell to what level I may sink."
+
+*Celia decodes in her head: Sink. Wearing jewels is sinking. Wearing my necklace is sinking. I've offended her.*
+
+*Dorothea worries afterward: Was that cruel? Was my feeling pure? I scorched her for asking a fair question.*
+
+Celia blushes and puts the jewels back in the box and carries it away. Dorothea goes on drawing and questions the purity of her own feeling.
+
+### The sisters at bedtime:
+
+*An invented scene that night in the sitting room between their bedrooms with each person's inner voices around the spoken lines*
+
+Celia sits brushing her hair with the amethyst necklace laid on the table beside her.
+
+*Dorothea's inner evil genius: She's preening. Let her be.*
+
+*Dorothea answers in her head: I hurt her. Go in.*
+
+**Dorothea:** From the doorway. "Kitty. The amethysts look lovely on you. I was sharp this afternoon."
+
+*Celia decodes in her head: Kitty. The pet name. She's sorry.*
+
+*Dorothea worries afterward: Is that enough?*
+
+*Celia's inner evil genius: Make her say more. Make her admit she's inconsistent.*
+
+*Celia answers in her head: She said lovely. That's enough.*
+
+**Celia:** "The emerald suits you Dodo. You should wear it to church."
+
+*Dorothea decodes in her head: Church. She's teasing me. She's forgiven me.*
+
+### A rehearsal at the casket:
+
+*An invented rehearsal of the moment Dorothea says take away your property*
+
+Dorothea says the jewels are all Celia's and they need discuss them no longer.
+
+*Dorothea's inner evil genius: There. Take away your property. Finish it.*
+
+*Dorothea answers in her head: She asked to divide them. Divide them. Let her choose too.*
+
+In this invented rehearsal Dorothea pushes the casket to the middle of the table.
+
+**Dorothea:** "Let's take turns choosing the way little girls do. You first. And I'll tell you which ones remind me of mamma."
+
+*Celia decodes in her head: Take turns. Like two little girls. She's sharing. Not giving from above.*
+
+*Dorothea worries afterward: Will she think I want them now?*
+
+**Celia:** "The amethysts. And you tell me about mamma wearing them."
+
+The rehearsal ends with two sisters leaning close together over a casket on a sunny afternoon taking turns choosing their mother's jewels while the older one tells the younger how their mother laughed when she wore the amethysts.
+
+### The housekeeper's room:
+
+*An invented conversation in the housekeeper's room at Tipton where a maid gossips and Tantripp Miss Brooke's maid answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A housemaid. "Miss Brooke gave Miss Celia every jewel in the house! Then kept the emeralds anyway after preaching! What a hypocrite. And she calls the servants to her Bible readings. Tell the Chettam servants."
+
+*The evil genius's inner evil genius: What if she just loved the color? What if a person can be serious and love something pretty too?*
+
+*The evil genius answers in her head: Saints don't wear emeralds.*
+
+*The speaker's inner evil genius: You're Miss Brooke's maid. They'll say you defend her because she pays your wages.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** Tantripp. "Gave every jewel is a way of saying she gave her sister nearly all of them. Hypocrite means a young woman fell in love with a green stone in the sun and pitied the men who dug it out. And tell the Chettam servants means making a nineteen-year-old girl the laughing-stock of the next estate."
+
+*The evil genius decodes in her head: Pitied the men who dug it. I didn't hear that part.*
+
+*The speaker worries afterward: Did I sound like I'm on Miss Brooke's side against Miss Celia? I love them both.*
+
+**The evil genius:** "You're a sharp woman. You see through people."
+
+**The speaker:** "Thank you for calling me sharp and a sharp woman can see that Miss Brooke spends her mornings at the village school and her afternoons drawing new cottages for the laborers so their roofs won't leak. Here's what I'd do. Say nothing at Freshitt. And help me carry Miss Celia's casket up so she can try every piece tonight because she's waited six months."
+
+*The evil genius decodes in her head: Cottages for the laborers. My father's a laborer.*
+
+**The evil genius:** After a long pause and quieter. "My mother had one brooch. My brother sold it when she died. I suppose I don't like seeing ladies with caskets full."
+
+**The speaker:** "A mother's one brooch sold by your brother sounds so lonely and I'm sorry. You're the quickest hand with an iron in this house and you remember every servant's birthday and those are real gifts. You could tell Miss Brooke about the brooch because she'd want to know and she might help you find it."
+
+### A drawing room with Elinor Dashwood:
+
+*An invented crossover where Elinor Dashwood from Sense and Sensibility meets Celia Brooke at a ball*
+
+Elinor Dashwood is a young woman from another novel in this library whose younger sister Marianne is passionate and scornful of ordinary manners and who often has to soothe the sting of her sister's ardent opinions.
+
+*Celia's inner evil genius: A stranger. Say nothing about Dodo.*
+
+*Celia answers in her head: She has the face of an elder sister who's careful.*
+
+**Celia:** "My sister gave me nearly all of mamma's jewels. Then told me she'd sink if she wore them."
+
+*Elinor decodes in her head: Sink. Marianne would say something like that.*
+
+**Elinor:** "My sister feels everything so strongly that she sometimes forgets others feel things in a quieter way. It isn't that she thinks less of you. She thinks loudly."
+
+*Celia decodes in her head: Thinks loudly. Dodo thinks loudly. That's it.*
+
+*Elinor worries afterward: I hope I didn't excuse a sting she has a right to feel.*
+
+### The same casket on a phone screen:
+
+The casket has a modern twin in two sisters whose mother died years ago and whose uncle handed the older sister a box of their mother's jewelry and the younger sister finally texts asking whether they could go through it and the older sister who disapproves of jewelry gives her almost everything and then keeps one ring.
+
+*An invented text exchange that night*
+
+*The older sister's inner evil genius: Text nothing. She'll think you're a hypocrite.*
+
+*She answers in her head: I was haughty. Say so.*
+
+**She texts her sister:** sorry I was snooty today. the necklace looks amazing on you. I'm keeping the green ring because it's the color of mom's eyes in that old photo.
+
+*The younger sister decodes in her head: Mom's eyes. That's why she kept it. Not vanity.*
+
+*The older sister worries afterward: Will she believe me?*
+
+*The younger sister's inner evil genius: Make her squirm a bit more.*
+
+*She answers in her head: She explained. That's enough.*
+
+**She replies:** I knew you'd fall for the green one. wear it saturday.
+
+*The older sister decodes in her head: Wear it Saturday. She wants me to wear it. She's not mocking me.*
+
+### What the gift cost:
+
+Celia masked six months of longing as respect to mamma's memory and Dorothea masked moral superiority as generosity and then masked her own sudden delight as spiritual emblems and finally masked her embarrassment as I cannot tell to what level I may sink which means a gift of jewels between loving sisters left both of them unhappy for the rest of the afternoon. The novel shows where the sisters' differences lead because Dorothea soon marries the dry elderly scholar Mr. Casaubon believing she will help his great work and finds herself lonely while Celia marries the kind Sir James Chettam and has a baby and lives contentedly and the sisters love each other through every turn. The library names plainly that a gift given from a height of judgment can sting as much as a refusal which means generosity carries a tone and the tone can matter as much as the stones. The pro-human answer is a casket on a sunny table where two sisters take turns choosing and talk about their mother.
+
+### Amethysts in a pier-glass:
+
+Long after that afternoon the jewel casket sits in Celia's dressing room at Freshitt Hall. I picture a young woman standing before a tall mirror with a close circle of purple amethysts at her throat trying not to smile while behind her in the glass her sister holds an emerald ring up to a window so the sun pours green light across her palm.
+
+Source: Middlemarch by George Eliot (1871–72) chapter 1 from Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145 with a local copy in [the source texts folder](../source-texts/middlemarch.txt).
 
 
 ---
@@ -130359,6 +132314,428 @@ The quote at the center of this section is the housemaid Martha's cheerful descr
 **The emotional energies side by side:** the real path runs through a poor mother feeding the master's son out of her own thin pot before anyone in the manor thinks to feed her children. The alternative path runs through one basket packed from a full storeroom and a few more shillings in a laborer's wage. Mrs Sowerby's generosity is the same in both paths. The difference is whether the people with full storerooms ever looked down the road at the cottage, or waited until the poorest family on the moor had already shared what little they had.
 
 Source: Frances Hodgson Burnett, The Secret Garden (1911), chapters 4 and 13, Project Gutenberg ebook 113 at https://www.gutenberg.org/ebooks/113, with the full novel in [source-texts/the-secret-garden.txt](../source-texts/the-secret-garden.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-secret-garden-they-were-your-wages.md
+
+# They were your wages
+
+**Emotional energy:** Stiff and surprised and slowly warming because a sour lonely girl who was raised by servants who obeyed her every command receives a twopenny skipping rope bought by a cottage mother with fourteen mouths to fill and learns how to skip and then turns back at the door and says stiffly they were your wages thank you and holds out her hand because she does not know what else to do and the young housemaid shakes it clumsily and laughs.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to gifts which means the moment one person hands another something made or bought with care and both of them say small words while their inner voices weigh what the gift means. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Mary's first stiff attempt to thank someone and Martha's open generosity and Mrs. Sowerby's decision to spend part of the family's food money on a stranger's girl and names plainly Martha's racist remark about people in India.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Frances Hodgson Burnett's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with the-secret-garden.
+
+1. [The passage](#the-passage)
+2. [I've brought thee a present](#ive-brought-thee-a-present)
+3. [Mother she began fumblin' in her pocket](#mother-she-began-fumblin-in-her-pocket)
+4. [What is it for](#what-is-it-for)
+5. [Skip and skip and skip](#skip-and-skip-and-skip)
+6. [Your mother is a kind woman](#your-mother-is-a-kind-woman)
+7. [Mary put on her coat and hat](#mary-put-on-her-coat-and-hat)
+8. [They were your wages](#they-were-your-wages-1)
+9. [Tha' art a queer old-womanish thing](#tha-art-a-queer-old-womanish-thing)
+10. [The Sowerby cottage that evening](#the-sowerby-cottage-that-evening)
+11. [A rehearsal at the door](#a-rehearsal-at-the-door)
+12. [The servants' hall](#the-servants-hall)
+13. [A rich girl's room with Sara Crewe](#a-rich-girls-room-with-sara-crewe)
+14. [The same gift on a phone screen](#the-same-gift-on-a-phone-screen)
+15. [What the gift cost](#what-the-gift-cost)
+16. [A rope over an arm](#a-rope-over-an-arm)
+
+---
+
+## The passage:
+
+**Frances Hodgson Burnett · *The Secret Garden* · Chapter VIII · Mary's room at Misselthwaite Manor**
+
+Mary Lennox is a ten-year-old girl who grew up in India neglected by her parents and served by Indian servants who were ordered to give her whatever she wanted so she never learned to thank anyone. After her parents died in a cholera outbreak she was sent to live with her uncle in a huge gloomy manor house on the Yorkshire moors where nobody pays attention to her. Martha Sowerby is a cheerful young Yorkshire housemaid who talks to Mary as an equal and tells her about her family in a cottage on the moor where her mother raises twelve little ones. Martha gives her wages to her mother every month. Martha has just returned from her day off at home.
+
+[Read lines 2179–2269 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-secret-garden.txt#L2179-L2269) · [Project Gutenberg 113](https://www.gutenberg.org/ebooks/113)
+
+> Presently Martha went out of the room and came back with something held
+> in her hands under her apron.
+>
+> “What does tha’ think,” she said, with a cheerful grin. “I’ve brought
+> thee a present.”
+>
+> “A present!” exclaimed Mistress Mary. How could a cottage full of
+> fourteen hungry people give anyone a present!
+>
+> “A man was drivin’ across the moor peddlin’,” Martha explained. “An’ he
+> stopped his cart at our door. He had pots an’ pans an’ odds an’ ends,
+> but mother had no money to buy anythin’. Just as he was goin’ away our
+> ’Lizabeth Ellen called out, ‘Mother, he’s got skippin’-ropes with red
+> an’ blue handles.’ An’ mother she calls out quite sudden, ‘Here, stop,
+> mister! How much are they?’ An’ he says ‘Tuppence’, an’ mother she
+> began fumblin’ in her pocket an’ she says to me, ‘Martha, tha’s brought
+> me thy wages like a good lass, an’ I’ve got four places to put every
+> penny, but I’m just goin’ to take tuppence out of it to buy that child
+> a skippin’-rope,’ an’ she bought one an’ here it is.”
+>
+> She brought it out from under her apron and exhibited it quite proudly.
+> It was a strong, slender rope with a striped red and blue handle at
+> each end, but Mary Lennox had never seen a skipping-rope before. She
+> gazed at it with a mystified expression.
+>
+> “What is it for?” she asked curiously.
+>
+> “For!” cried out Martha. “Does tha’ mean that they’ve not got
+> skippin’-ropes in India, for all they’ve got elephants and tigers and
+> camels! No wonder most of ’em’s black. This is what it’s for; just
+> watch me.”
+>
+> And she ran into the middle of the room and, taking a handle in each
+> hand, began to skip, and skip, and skip, while Mary turned in her chair
+> to stare at her, and the queer faces in the old portraits seemed to
+> stare at her, too, and wonder what on earth this common little cottager
+> had the impudence to be doing under their very noses. But Martha did
+> not even see them. The interest and curiosity in Mistress Mary’s face
+> delighted her, and she went on skipping and counted as she skipped
+> until she had reached a hundred.
+>
+> “I could skip longer than that,” she said when she stopped. “I’ve
+> skipped as much as five hundred when I was twelve, but I wasn’t as fat
+> then as I am now, an’ I was in practice.”
+>
+> Mary got up from her chair beginning to feel excited herself.
+>
+> “It looks nice,” she said. “Your mother is a kind woman. Do you think I
+> could ever skip like that?”
+>
+> “You just try it,” urged Martha, handing her the skipping-rope. “You
+> can’t skip a hundred at first, but if you practice you’ll mount up.
+> That’s what mother said. She says, ‘Nothin’ will do her more good than
+> skippin’ rope. It’s th’ sensiblest toy a child can have. Let her play
+> out in th’ fresh air skippin’ an’ it’ll stretch her legs an’ arms an’
+> give her some strength in ’em.’”
+>
+> It was plain that there was not a great deal of strength in Mistress
+> Mary’s arms and legs when she first began to skip. She was not very
+> clever at it, but she liked it so much that she did not want to stop.
+>
+> “Put on tha’ things and run an’ skip out o’ doors,” said Martha.
+> “Mother said I must tell you to keep out o’ doors as much as you could,
+> even when it rains a bit, so as tha’ wrap up warm.”
+>
+> Mary put on her coat and hat and took her skipping-rope over her arm.
+> She opened the door to go out, and then suddenly thought of something
+> and turned back rather slowly.
+>
+> “Martha,” she said, “they were your wages. It was your two-pence
+> really. Thank you.” She said it stiffly because she was not used to
+> thanking people or noticing that they did things for her. “Thank you,”
+> she said, and held out her hand because she did not know what else to
+> do.
+>
+> Martha gave her hand a clumsy little shake, as if she was not
+> accustomed to this sort of thing either. Then she laughed.
+>
+> “Eh! th’ art a queer, old-womanish thing,” she said. “If tha’d been our
+> ’Lizabeth Ellen tha’d have given me a kiss.”
+>
+> Mary looked stiffer than ever.
+>
+> “Do you want me to kiss you?”
+>
+> Martha laughed again.
+>
+> “Nay, not me,” she answered. “If tha’ was different, p’raps tha’d want
+> to thysel’. But tha’ isn’t. Run off outside an’ play with thy rope.”
+>
+> Mistress Mary felt a little awkward as she went out of the room.
+
+### I've brought thee a present:
+
+*The book's surprise with each person's inner voices around the spoken lines*
+
+Martha walks back into the room with something hidden under her apron.
+
+*Martha's inner evil genius: She'll sneer at it. She's from a rich house in India. Twopence. She'll think it's rubbish.*
+
+*Martha answers in her head: Mother bought it. Mother said give it. Show it proud.*
+
+**Martha:** With a cheerful grin. "What does tha' think. I've brought thee a present."
+
+*Mary decodes in her head: A present. From a cottage where fourteen people eat. How can they give anybody anything?*
+
+*Martha worries afterward: She's staring. Does she think I'm putting on airs?*
+
+### Mother she began fumblin' in her pocket:
+
+*The book's story of the purchase with each person's inner voices around the spoken lines*
+
+*Martha's inner evil genius: Don't tell her it was wages. It'll shame her. Or it'll shame you.*
+
+*Martha answers in her head: Tell the whole story. Mother's part is the best part.*
+
+**Martha:** "A man was drivin' across the moor peddlin'. Mother had no money to buy anythin'. Just as he was goin' away 'Lizabeth Ellen called out mother he's got skippin'-ropes with red an' blue handles. An' mother she calls out quite sudden here stop mister. An' she says to me Martha tha's brought me thy wages like a good lass an' I've got four places to put every penny but I'm just goin' to take tuppence out of it to buy that child a skippin'-rope."
+
+*Mary decodes in her head: Four places for every penny. Food. Rent. Shoes. And she took two of them for me. She's never seen me.*
+
+*Martha worries afterward: Did I make Mother sound poor? She is poor. But she's proud.*
+
+### What is it for:
+
+*The book's puzzlement with each person's inner voices around the spoken lines*
+
+She brings out a strong slender rope with a striped red and blue handle at each end. Mary has never seen one.
+
+*Mary's inner evil genius: Don't ask. Asking shows you don't know. Princesses don't ask servants things.*
+
+*Mary answers in her head: I want to know. Ask.*
+
+**Mary:** Curiously. "What is it for?"
+
+*Martha decodes in her head: She doesn't know. She's never had a skipping rope. A rich girl who never had a skipping rope.*
+
+*Mary worries afterward: She'll laugh at me.*
+
+**Martha:** "For! Does tha' mean that they've not got skippin'-ropes in India for all they've got elephants and tigers and camels! No wonder most of 'em's black."
+
+*Mary decodes in her head: Black. She thinks people in India are dark because they have no skipping ropes. That's foolish.*
+
+*Martha worries afterward: Nothing. She thinks she's made a joke.*
+
+The library names this plainly because Martha's remark treats the skin color of the people of India as a joke and a sign that they lack something which means a cheerful girl repeats a racist idea she learned in an English village without stopping to see the people she is talking about.
+
+### Skip and skip and skip:
+
+*The book's demonstration with each person's inner voices made plain*
+
+Martha runs to the middle of the room and skips and skips while the old portraits on the walls seem to stare.
+
+*Martha's inner evil genius: The portraits are staring. You're a common cottager skipping under the noses of lords and ladies.*
+
+*Martha answers in her head: I don't see them. I see Miss Mary's face.*
+
+*Mary's inner evil genius: She looks silly. Fat. Counting out loud. Don't smile.*
+
+*Mary answers in her head: I want to do that.*
+
+Martha counts to a hundred.
+
+**Martha:** "I could skip longer than that. I've skipped as much as five hundred when I was twelve but I wasn't as fat then as I am now an' I was in practice."
+
+*Mary decodes in her head: She laughs at herself. Nobody in India laughed at themselves.*
+
+### Your mother is a kind woman:
+
+*The book's first compliment with each person's inner voices around the spoken lines*
+
+Mary gets up from her chair beginning to feel excited.
+
+*Mary's inner evil genius: Say nothing about the mother. You've never praised anyone.*
+
+*Mary answers in her head: The mother took tuppence from four places. Say something.*
+
+**Mary:** "It looks nice. Your mother is a kind woman. Do you think I could ever skip like that?"
+
+*Martha decodes in her head: A kind woman. Miss Mary praised Mother. She's never praised anybody since she got here.*
+
+*Mary worries afterward: Was that right? Is that how people say things?*
+
+**Martha:** "You just try it. You can't skip a hundred at first but if you practice you'll mount up. That's what mother said."
+
+*Mary decodes in her head: That's what mother said. Martha's mother thinks about me. A woman on the moor thinks about what will make me strong.*
+
+### Mary put on her coat and hat:
+
+*The book's turning back with Mary's inner voices made plain*
+
+Mary puts on her coat and hat and takes the skipping rope over her arm. She opens the door and then stops.
+
+*Mary's inner evil genius: Go. Servants don't need thanks. In India nobody thanked the ayah. She was paid.*
+
+*Mary answers in her head: Martha wasn't paid for this. Martha's mother paid. With Martha's wages.*
+
+*Mary's inner evil genius: You don't know how to thank. You'll sound stupid.*
+
+*Mary answers in her head: I'll sound stiff. Say it anyway.*
+
+She turns back rather slowly.
+
+### They were your wages:
+
+*The book's stiff thanks with each person's inner voices around the spoken lines*
+
+**Mary:** Stiffly. "Martha. They were your wages. It was your two-pence really. Thank you."
+
+*Martha decodes in her head: Your wages. She understood. She knows I worked for it. She's thanking me as well as Mother.*
+
+*Mary worries afterward: That sounded wrong. Stiff. Like a lesson.*
+
+*Mary's inner evil genius: Say it again or do something. You don't know what to do.*
+
+*Mary answers in her head: Hold out a hand. People shake hands.*
+
+**Mary:** "Thank you." She holds out her hand because she does not know what else to do.
+
+*Martha decodes the hand: She's offering her hand to a housemaid. Like a gentleman closing a bargain. She doesn't know how to do it any other way.*
+
+Martha gives her hand a clumsy little shake as if she isn't used to this either. Then she laughs.
+
+### Tha' art a queer old-womanish thing:
+
+*The book's teasing with each person's inner voices around the spoken lines*
+
+*Martha's inner evil genius: Tell her a real girl would kiss you. Show her she's odd.*
+
+*Martha answers in her head: Tease her. Lightly. She'll laugh one day.*
+
+**Martha:** "Eh! Th' art a queer old-womanish thing. If tha'd been our 'Lizabeth Ellen tha'd have given me a kiss."
+
+*Mary decodes in her head: A kiss. Is that what she wants? Is that the right way? I did it wrong.*
+
+*Martha worries afterward: Have I hurt her? She's gone stiffer.*
+
+*Mary's inner evil genius: Offer the kiss. Do it properly. Get it right.*
+
+*Mary answers in her head: Ask. I don't know.*
+
+**Mary:** Stiffer than ever. "Do you want me to kiss you?"
+
+*Martha decodes in her head: She's asking permission. She'd do it if I said so. She's trying with her whole heart.*
+
+**Martha:** Laughing again. "Nay not me. If tha' was different p'raps tha'd want to thysel'. But tha' isn't. Run off outside an' play with thy rope."
+
+*Mary decodes in her head: If I was different. Maybe I'll be different one day.*
+
+*Martha worries afterward: Did that sound like she's not good enough? I meant she'll get there.*
+
+### The Sowerby cottage that evening:
+
+*An invented scene a week later in the cottage on the moor with each person's inner voices around the spoken lines*
+
+Martha sits by the fire on her next day off with her mother darning beside her.
+
+*Mrs. Sowerby's inner evil genius: Ask if the rich girl liked it. Twopence is twopence. If she sneered you'll be sorry.*
+
+*Mrs. Sowerby answers in her head: Ask gently.*
+
+**Mrs. Sowerby:** "Did th' little lass take to the rope?"
+
+*Martha's inner evil genius: Tell her the funny part. The handshake.*
+
+*Martha answers in her head: Tell her what Miss Mary said about the wages.*
+
+**Martha:** "She said thank you mother. She said they were my wages really. An' she said tha' was a kind woman."
+
+*Mrs. Sowerby decodes in her head: Kind woman. The lonely little thing noticed. That tuppence went to the right place.*
+
+*Martha worries afterward: Should I have told about the hand shaking? It was so funny.*
+
+### A rehearsal at the door:
+
+*An invented rehearsal of the moment Mary holds out her hand*
+
+Mary holds out her hand and Martha shakes it and laughs and says a real girl would give a kiss.
+
+*Martha's inner evil genius: Tease her. It's funny.*
+
+*Martha answers in her head: She's trying for the first time. Don't tease the first try.*
+
+In this invented rehearsal Martha holds onto Mary's hand a moment longer.
+
+**Martha:** "That's a proper Yorkshire thank you. A handshake's what my father gives the shepherd. I'll tell Mother tha' shook on it."
+
+*Mary decodes in her head: Proper. I did it properly. A handshake is a real thank you.*
+
+*Martha worries afterward: Will she think I'm laughing at her anyway?*
+
+**Mary:** "Will you tell her I'll skip a hundred?"
+
+*Martha decodes in her head: A hundred. She's promising Mother something. She wants to be the kind of girl Mother bought a rope for.*
+
+The rehearsal ends with a girl walking out into the cold garden with a red and blue rope over her arm and a handshake that was counted as enough.
+
+### The servants' hall:
+
+*An invented conversation in the servants' hall at Misselthwaite where a footman gossips and the housekeeper Mrs. Medlock answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A footman. "That sour little Indian miss is skipping round the gardens with a rope Martha's mother bought! Twopence from the Sowerbys. A rich girl taking charity off cottagers. Shameful. Let's tell the master when he's back."
+
+*The evil genius's inner evil genius: What if the girl needed it? Nobody here gives her a thing.*
+
+*The evil genius answers in his head: She's spoiled. She slapped her servants in India.*
+
+*The speaker's inner evil genius: You're the housekeeper. You've barely spoken to the girl since you brought her up from London. Who are you to defend her?*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** Mrs. Medlock. "Sour little miss is a way of saying a girl who lost both parents in a month and has nobody. Taking charity off cottagers means a mother on the moor did a kind thing. And tell the master means making him think his niece is a beggar when he's barely looked at her."
+
+*The evil genius decodes in his head: Lost both parents in a month. I forgot that.*
+
+*The speaker worries afterward: Did I just admit nobody here looks after her? I did.*
+
+**The evil genius:** "You're a strict woman. You keep her out of the way."
+
+**The speaker:** "Thank you for calling me strict and a strict woman can see that the girl's cheeks are pink for the first time since she arrived and she's out in the air instead of sulking in that room. Here's what I'd do. Say nothing to the master. And send a basket of the kitchen's leftover bread to the Sowerby cottage with Martha this week because that mother spent food money on the master's ward."
+
+*The evil genius decodes in his head: Food money. Twopence was food money.*
+
+**The evil genius:** After a long pause and quieter. "My mother used to buy me a bun at the fair with money she should've spent on candles. I suppose I don't like seeing other people's mothers spend on rich girls."
+
+**The speaker:** "A mother who gave up candles for a bun sounds so lonely and I'm sorry. You polish the silver brighter than anyone in this house and you whistle so cheerily in the cold yard and those are real gifts. You could carry the bread basket to the moor yourself on Sunday because you know what a mother's twopence weighs."
+
+### A rich girl's room with Sara Crewe:
+
+*An invented crossover where Sara Crewe from A Little Princess meets Mary Lennox on a garden path*
+
+Sara Crewe is a girl from another novel in this library who was born to a rich father in India and sent to a London boarding school and who received a red flannel pincushion from the scullery maid Becky that said many happy returns in black pins and loved it more than any gift.
+
+*Mary's inner evil genius: Another girl from India. Ignore her.*
+
+*Mary answers in her head: She has a kind face. Show her the rope.*
+
+**Mary:** "Martha's mother bought it. With Martha's wages. I said thank you and shook her hand and she laughed."
+
+*Sara decodes in her head: Shook her hand. She didn't know what else to do. I wouldn't have either once.*
+
+*Mary worries afterward: Will she laugh too?*
+
+**Sara:** "A girl who scrubs the floors at my school made me a pincushion out of old flannel. I told her I loved her. She said it wasn't good enough. Gifts from people who have very little are the biggest ones."
+
+*Mary decodes in her head: The biggest ones. Twopence is bigger than all the presents in India.*
+
+### The same gift on a phone screen:
+
+The gift has a modern twin in a girl who moved in with a distant uncle after losing her parents and who has never had to thank anyone and who is given a cheap jump rope by a young housekeeper whose mother bought it from a street vendor with money from the housekeeper's paycheck.
+
+*An invented text exchange that night*
+
+*The girl's inner evil genius: Don't text the housekeeper. She's staff.*
+
+*She answers in her head: I said thank you wrong today. Try again.*
+
+**She texts the housekeeper:** I skipped 40 today. tell your mom. I don't know how to say thank you right but I mean it.
+
+*The housekeeper decodes in her head: Don't know how to say it right. She's trying again. Mom will cry.*
+
+*The girl worries afterward: Is it weird to text her?*
+
+*The housekeeper's inner evil genius: Send a laugh emoji. Keep it light.*
+
+*The housekeeper answers in her head: She needs to hear she did it right.*
+
+**The housekeeper replies:** you said it right. mom says 100 by spring.
+
+*The girl decodes in her head: Said it right. Mom says. Her mom thinks about me.*
+
+### What the gift cost:
+
+Mrs. Sowerby turned twopence from her family's food money into a skipping rope and Martha masked her pride in her mother's generosity as a cheerful story while Mary masked a first rush of gratitude as they were your wages and a stiff handshake which means a gift crossed between a cottage and a manor and taught a girl the shape of thanks before she knew the words. The novel shows where the gift leads because Mary skips every day on the garden paths and grows strong and pink-cheeked and follows a robin to the key of a locked garden and with Martha's brother Dickon and her sick cousin Colin she brings the garden back to life. The library names plainly that a girl raised to command servants never learned to thank anyone which means the adults who placed her in that life left her lonely among people she could not see as equals. The pro-human answer is a doorway where a stiff handshake is called a proper thank you and a girl promises to skip a hundred for a woman she has never met.
+
+### A rope over an arm:
+
+Long after that morning the long corridors of Misselthwaite are full of voices. I picture a thin girl in a coat and hat standing in an open doorway with a red and blue skipping rope hanging over her arm and her hand held out stiffly toward a laughing plump housemaid who is wiping her own hand on her apron before she takes it.
+
+Source: The Secret Garden by Frances Hodgson Burnett (1911) chapter 8 from Project Gutenberg ebook 113 at https://www.gutenberg.org/ebooks/113 with a local copy in [the source texts folder](../source-texts/the-secret-garden.txt).
 
 
 ---

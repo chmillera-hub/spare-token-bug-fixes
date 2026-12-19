@@ -6443,3 +6443,64 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > I did not want affection. I had been stifled with it.
 
+
+## Anne of Green Gables by L. M. Montgomery · That's a Christmas present for you:
+
+### Chapter XXV · The kitchen at Green Gables on Christmas morning:
+
+> Why--why--Matthew, is that for me? Oh, Matthew!
+
+> “That’s a Christmas present for you, Anne,” said Matthew shyly.
+
+> “Like it! Oh, Matthew!”
+
+> “Oh,” said Anne, “Diana, this is too much. I must be dreaming.”
+
+## The Secret Garden by Frances Hodgson Burnett · They were your wages:
+
+### Chapter VIII · Mary's room at Misselthwaite Manor:
+
+> “What does tha’ think,” she said, with a cheerful grin. “I’ve brought thee a present.”
+
+> “What is it for?” she asked curiously.
+
+> “Martha,” she said, “they were your wages. It was your two-pence really. Thank you.”
+
+> held out her hand because she did not know what else to do.
+
+## A Little Princess by Frances Hodgson Burnett · Menny hapy returns:
+
+### Chapters VI and VII · Sara's sitting room and the schoolroom:
+
+> "Do yer like it, Miss Sara?" she said. "Do yer?"
+
+> I knew yer could PRETEND it was satin with diamond pins in.
+
+> "Oh, Becky!" she cried out, with a queer little laugh, "I love you, Becky--I do, I do!"
+
+> "She is a little girl, too, you know."
+
+## Middlemarch by George Eliot · Take away your property:
+
+### Chapter I · The sitting room at Tipton Grange:
+
+> “What a wonderful little almanac you are, Celia!
+
+> Souls have complexions too: what will suit one will not suit another.
+
+> take away your property.
+
+> “Perhaps,” she said, rather haughtily. “I cannot tell to what level I may sink.”
+
+## Les Misérables by Victor Hugo · Here this is for you:
+
+### Volume II Book Third Chapter VIII · The inn at Montfermeil on Christmas Eve:
+
+> “Here; this is for you.”
+
+> “May I, Madame?”
+
+> “Truly, sir?” said Cosette. “Is it true? Is the ‘lady’ mine?”
+
+> “Oh! I am playing,” returned the child.
+
