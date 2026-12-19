@@ -4,6 +4,8 @@
 
 The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) guide these reflections. Follow food, shelter, and deep, meaningful, emotionally and spiritually expansive human connection and conversation through the scene. When someone blocks a way forward, test how a nonviolent response holds up as the situation changes.
 
+**Publication practice.** Publish completed nonpersonal reflections and Deep Dives here as soon as they are ready. Keep ordinary conversations, personal information and private subjects out of the public library.
+
 ## [Literary Deep Dives](literary-deep-dives/)
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
@@ -127,6 +129,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 [Who does the rule take care of?](legal-reflections/README.md) follows five rules from the lunch line to a prison visiting room. Read the [full legal texts](../legal-sources/) beside the library’s [book texts](../source-texts/).
 
 ## [General Reflections](general-reflections/)
+
+<a name="booth-astra-a"></a>[I Was Here When You Didn’t Like Me](general-reflections/i-was-here-when-you-didnt-like-me.md#booth-astra-b) · Mega Deep Dive
 
 <a name="mammon-astra-a"></a>[How Much Money Do We Have to Give It Before It Lets Us Live?](general-reflections/how-much-money-before-it-lets-us-live.md#mammon-astra-b) · Mega Deep Dive
 

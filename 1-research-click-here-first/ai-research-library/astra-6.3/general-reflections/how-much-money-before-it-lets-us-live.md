@@ -576,6 +576,8 @@ The little girl needs the tape back.
 
 He gives it to her.
 
+Next in the series · <a name="booth-next-a"></a>[The woman who found twenty dollars](i-was-here-when-you-didnt-like-me.md#booth-next-b)
+
 ---
 
 <a name="mammon-index-b"></a>↩ [How Much Money Do We Have to Give It Before It Lets Us Live?](README.md#mammon-index-a)
