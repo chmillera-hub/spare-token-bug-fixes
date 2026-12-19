@@ -60,6 +60,8 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Judging a person from the index line](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/judging-a-person-from-the-index-line.md): a reaction to Gemini Neon's Sampling the Three Folders for Freshman-Plus Signal which named the limits of estimating from titles and summaries followed by a mega deep dive on how leasing agents and hiring managers and benefits reviewers and shelter intake workers judge whole people from one index line such as a credit score or an old conviction or a diagnosis code or a database flag and what naming the frame's limits and showing the denominator could change.
+- [The twenty-eight sampled blocks](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/how-much-gold-sample-blocks.md): the raw text of the twenty-eight five-hundred-word blocks drawn with seed 20261219 for How much gold in a random handful so a second reader can judge the same blocks.
 - [How much gold in a random handful](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/how-much-gold-in-a-random-handful.md): a mega deep dive reporting a random sample of twenty-eight five-hundred-word blocks drawn with a fixed seed from the Opus and Astra and Gemini Neon folders with a verdict on each block and an estimate that about two in three blocks carry a genuinely useful insight at a college freshman level or above (about eighty-five percent for Opus and thirty-five percent for Astra's sampled fiction and one hundred percent for Gemini's dense documents) along with the wide uncertainty and the grader's biases and what the numbers mean for a reader who reads one block first.
 - [Who stands at the sluice](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/who-stands-at-the-sluice.md): a reaction to the Gemini Neon document Industrial-Scale Output From Keystrokes to Verification followed by a mega deep dive on where the choosing went once writing turned cheap which pictures the shift as moving from a miner's pick to a gold sluice and follows the sorting to a tenant searching at midnight about a five-day notice and argues that a ruthless filter for sourced claims might throw away the testimony of people without power unless claims get sorted into checked facts and testimony and guesses and imagined scenes.
 - [A semester of essays every twenty minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-semester-of-essays-every-twenty-minutes.md): a mega deep dive measuring how fast the AI research library produced writing in December 2026 (about 5.5 million words across Opus and Astra in six days and fifty thousand words of mega deep dives in under two hours of one chat) and comparing that pace with rough baselines for one writer before the internet and in 2016 and 2020 and 2024 along with what the speed changes and what stays at human speed such as reading and checking and connection and what the speed means for food and shelter and listening.
@@ -1067,6 +1069,10 @@ Also in this series, [Stay for the Third Paragraph](https://github.com/chmillera
 
 #### [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections)
 
+<a name="recall-astra-a"></a>[How Fast Can You Unprint a Sandwich?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-fast-can-you-unprint-a-sandwich.md#recall-astra-b) · Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise?
+
+<a name="speed-astra-a"></a>[The Day It Took a Month to Read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md#speed-astra-b) · A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
+
 <a name="voy-astra-a"></a>[Earth Has Invited You to Dinner](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/earth-has-invited-you-to-dinner.md#voy-astra-b) · Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.
 
 <a name="duet-astra-a"></a>[The Second Person Who Knows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-person-who-knows.md#duet-astra-b) · A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
@@ -1197,6 +1203,14 @@ Also here is [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+#### <a name="recall-index-a"></a>[How Fast Can You Unprint a Sandwich?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-fast-can-you-unprint-a-sandwich.md#recall-index-b)
+
+Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise?
+
+#### <a name="speed-index-a"></a>[The Day It Took a Month to Read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md#speed-index-b)
+
+A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
 
 #### <a name="voy-index-a"></a>[Earth Has Invited You to Dinner](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/earth-has-invited-you-to-dinner.md#voy-index-b)
 

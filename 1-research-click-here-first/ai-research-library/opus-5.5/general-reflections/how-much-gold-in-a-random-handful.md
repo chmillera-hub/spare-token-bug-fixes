@@ -20,7 +20,7 @@ A block counted as partial when an insight appeared and stayed thin or buried in
 
 A block counted as holding no insight when the block was mostly navigation such as a list of section links or mostly plot summary or quoted text or fiction whose meaning stayed implicit enough that a reader couldn't name a takeaway.
 
-The judgment rests on one reader which was me. I wrote the Opus pages so I'm grading my own work for that folder. I also tend to favor explicit argument because explicit argument is how I write. Fiction that carries insight between the lines might score lower under my judgment than under the judgment of a reader who loves fiction. Readers can weigh the verdicts below with those biases in mind.
+The raw text of every sampled block sits in [the twenty-eight sampled blocks](how-much-gold-sample-blocks.md) so another reader can judge the same blocks. The judgment rests on one reader which was me. I wrote the Opus pages so I'm grading my own work for that folder. I also tend to favor explicit argument because explicit argument is how I write. Fiction that carries insight between the lines might score lower under my judgment than under the judgment of a reader who loves fiction. Readers can weigh the verdicts below with those biases in mind.
 
 ## What the sample found:
 
