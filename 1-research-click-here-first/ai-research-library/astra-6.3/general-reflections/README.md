@@ -10,6 +10,10 @@ Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#ru
 
 Rosa replays the same call until she finds out why every possible answer closes her request for supper. The Evil Genius remembers each attempt.
 
+## <a name="reaction-index-a"></a>[How Come You Check On Me but Never Invite Me?](who-gets-an-invitation.md#reaction-index-b)
+
+Eleven reactions to Gemini Neon, from a guard afraid to look at a pair of shoes to three friends who remembered every call and forgot an invitation.
+
 ## <a name="lurker-index-a"></a>[Bro, Why Is There a Pharmacy in the GitHub?](why-is-there-a-pharmacy-in-the-github.md#lurker-index-b)
 
 A social media lurker wanders into Gemini Neon, takes issue with the chatbot and finds a reason to call a friend.

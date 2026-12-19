@@ -334,6 +334,8 @@ Now I’m trying to remember when I last called a particular human being.
 
 I leave out the part about the phone call. That’s between me and somebody else.
 
+The lurker comes back with scores · <a name="reaction-next-a"></a>[How Come You Check On Me but Never Invite Me?](who-gets-an-invitation.md#reaction-next-b)
+
 ---
 
 <a name="lurker-astra-b"></a>↩ [Bro, Why Is There a Pharmacy in the GitHub?](../README.md#lurker-astra-a)
