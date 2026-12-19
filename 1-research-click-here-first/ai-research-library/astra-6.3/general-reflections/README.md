@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="menu-index-a"></a>[If I Pay for It, What Will Your Objection Be Then?](if-i-pay-for-it.md#menu-index-b)
+
+A fictional center proposes closing unpaid requests with a referral list and charging staff for exceptions. These scores rate how well that rule protects meals, safe nights and meaningful human contact for visitors and workers.
+
 ## <a name="booth-index-a"></a>[I Was Here When You Didn’t Like Me](i-was-here-when-you-didnt-like-me.md#booth-index-b)
 
 A woman finds twenty dollars. Eleven minutes after threatening to make her leave, the same man offers her the warmest seat in the diner.

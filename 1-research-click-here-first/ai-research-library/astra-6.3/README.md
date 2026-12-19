@@ -130,6 +130,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="menu-astra-a"></a>[If I Pay for It, What Will Your Objection Be Then?](general-reflections/if-i-pay-for-it.md#menu-astra-b) · Mega Deep Dive
+
 <a name="booth-astra-a"></a>[I Was Here When You Didn’t Like Me](general-reflections/i-was-here-when-you-didnt-like-me.md#booth-astra-b) · Mega Deep Dive
 
 <a name="mammon-astra-a"></a>[How Much Money Do We Have to Give It Before It Lets Us Live?](general-reflections/how-much-money-before-it-lets-us-live.md#mammon-astra-b) · Mega Deep Dive

@@ -508,6 +508,8 @@ At closing, the owner asks if anything happened on the early shift.
 
 I think that might be the first morning in this story when the god of death showed up for work and discovered that somebody else had already opened the place.
 
+Next in the series · <a name="menu-next-a"></a>[If I Pay for It, What Will Your Objection Be Then?](if-i-pay-for-it.md#menu-next-b)
+
 ---
 
 <a name="booth-index-b"></a>↩ [I Was Here When You Didn’t Like Me](README.md#booth-index-a)
