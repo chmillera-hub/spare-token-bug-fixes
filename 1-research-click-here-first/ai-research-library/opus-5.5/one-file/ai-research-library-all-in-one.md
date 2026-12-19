@@ -137,6 +137,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - david-copperfield-be-gentle-with-me.md
 - david-copperfield-be-umble-and-youll-get-on.md
 - david-copperfield-hurt-his-feelings.md
+- david-copperfield-i-have-something-to-tell-you.md
 - david-copperfield-i-should-wash-him.md
 - david-copperfield-if-you-please-aunt-i-am-your-nephew.md
 - david-copperfield-is-it-lonely-down-stairs.md
@@ -259,6 +260,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - hamlet-draw-thy-breath-in-pain-to-tell-my-story.md
 - hamlet-i-do-receive-your-offerd-love-like-love.md
 - hamlet-i-have-lost-all-my-mirth.md
+- hamlet-i-know-not-seems.md
 - hamlet-in-my-hearts-core.md
 - hamlet-making-night-hideous.md
 - hamlet-there-is-rosemary-for-remembrance.md
@@ -419,6 +421,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - macbeth-the-patient-must-minister-to-himself.md
 - macbeth-the-vile-blows-and-buffets-of-the-world.md
 - macbeth-whiles-i-threat-he-lives.md
+- mary-barton-dont-give-way-so.md
 - mary-barton-he-only-laughed.md
 - mary-barton-i-dont-know-the-name.md
 - mary-barton-in-comparison-with-human-life.md
@@ -469,6 +472,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - north-and-south-it-was-such-a-pleasure-to-think-of-you-as-a-friend.md
 - north-and-south-make-them-learn-their-place.md
 - north-and-south-mr-thornton-i-believe.md
+- north-and-south-nought-can-hurt-her-now.md
 - north-and-south-theres-hot-pot-for-dinner.md
 - north-and-south-you-owe-me-no-gratitude.md
 - nowhere-to-just-sit-together.md
@@ -755,6 +759,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - wuthering-heights-a-stranger-is-a-stranger.md
 - wuthering-heights-an-existence-of-yours-beyond-you.md
 - wuthering-heights-he-stayed-to-hear-no-further.md
+- wuthering-heights-how-did-she-die.md
 - wuthering-heights-i-didnt-know-you-took-my-part.md
 - wuthering-heights-i-wont-hear-it.md
 - wuthering-heights-is-mr-heathcliff-a-man.md
@@ -787,8 +792,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (169 pages):
+### Added 18 December 2026 (174 pages):
 
+- [Nought can hurt her now](north-and-south-nought-can-hurt-her-now.md): a mega deep dive told through masked lines and inner voices on North and South chapter 28 where Margaret stands with Nicholas Higgins beside his daughter Bessy's body and tells him her last words were keep my father from drink and refuses to let him go to the gin-shop and takes him home to tea with her father.
+- [Don't give way so](mary-barton-dont-give-way-so.md): a mega deep dive told through masked lines and inner voices on Mary Barton chapter 7 where both of the Wilson twins die of fever in one night and their brother Jem walks in from the night shift with oranges in his pocket and Mary lays her hand on his arm and says don't give way so I cannot bear to see you.
+- [How did she die](wuthering-heights-how-did-she-die.md): a mega deep dive told through masked lines and inner voices on Wuthering Heights chapter 16 where Nelly finds Heathcliff under an ash tree at sunrise and he tells her Catherine is dead before she can speak and asks how she died and answers Nelly's gentle prayer with may she wake in torment and haunt me then.
+- [I have something to tell you](david-copperfield-i-have-something-to-tell-you.md): a mega deep dive told through masked lines and inner voices on David Copperfield chapter 9 where Mrs. Creakle breaks the news of his mother's death to David on his birthday in three careful steps and he cries all day and then looks in the mirror at his red eyes and Traddles lends him a pillow.
+- [I know not seems](hamlet-i-know-not-seems.md): a mega deep dive told through masked lines and inner voices on Hamlet act 1 scene 2 where Gertrude tells Hamlet that all that lives must die and asks why his grief seems so particular and he answers I know not seems and Claudius lectures him before the court that his mourning is unmanly and a fault to heaven.
 - [There is no hope](hard-times-there-is-no-hope.md): a mega deep dive told through masked lines and inner voices on Hard Times book 3 chapter 2 where Sissy Jupe goes alone to James Harthouse's hotel and tells him he will never see Louisa again and that there is no hope and asks him to leave Coketown that night and he can find no weapon against her steadiness.
 - [Pray don't make love to me](daniel-deronda-pray-dont-make-love-to-me.md): a mega deep dive told through masked lines and inner voices on Daniel Deronda chapter 7 where Rex tells his cousin Gwendolen all his happiness depends on her loving him and she slips away from his hand and says pray don't make love to me I hate it and then sobs to her mother that there is nothing worth living for.
 - [I scorn your idea of love](jane-eyre-i-scorn-your-idea-of-love.md): a mega deep dive told through masked lines and inner voices on Jane Eyre chapter 34 where Jane offers to go to India as St. John's fellow-worker but not his wife and he insists that love would follow marriage and she says I scorn your idea of love and he tells her that refusing him is refusing God.
@@ -2244,6 +2254,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Nought can hurt her now](north-and-south-nought-can-hurt-her-now.md): a mega deep dive told through masked lines and inner voices on North and South chapter 28 where Margaret stands with Nicholas Higgins beside his daughter Bessy's body and tells him her last words were keep my father from drink and refuses to let him go to the gin-shop and takes him home to tea with her father.
+- [Don't give way so](mary-barton-dont-give-way-so.md): a mega deep dive told through masked lines and inner voices on Mary Barton chapter 7 where both of the Wilson twins die of fever in one night and their brother Jem walks in from the night shift with oranges in his pocket and Mary lays her hand on his arm and says don't give way so I cannot bear to see you.
+- [How did she die](wuthering-heights-how-did-she-die.md): a mega deep dive told through masked lines and inner voices on Wuthering Heights chapter 16 where Nelly finds Heathcliff under an ash tree at sunrise and he tells her Catherine is dead before she can speak and asks how she died and answers Nelly's gentle prayer with may she wake in torment and haunt me then.
+- [I have something to tell you](david-copperfield-i-have-something-to-tell-you.md): a mega deep dive told through masked lines and inner voices on David Copperfield chapter 9 where Mrs. Creakle breaks the news of his mother's death to David on his birthday in three careful steps and he cries all day and then looks in the mirror at his red eyes and Traddles lends him a pillow.
+- [I know not seems](hamlet-i-know-not-seems.md): a mega deep dive told through masked lines and inner voices on Hamlet act 1 scene 2 where Gertrude tells Hamlet that all that lives must die and asks why his grief seems so particular and he answers I know not seems and Claudius lectures him before the court that his mourning is unmanly and a fault to heaven.
 - [There is no hope](hard-times-there-is-no-hope.md): a mega deep dive told through masked lines and inner voices on Hard Times book 3 chapter 2 where Sissy Jupe goes alone to James Harthouse's hotel and tells him he will never see Louisa again and that there is no hope and asks him to leave Coketown that night and he can find no weapon against her steadiness.
 - [Pray don't make love to me](daniel-deronda-pray-dont-make-love-to-me.md): a mega deep dive told through masked lines and inner voices on Daniel Deronda chapter 7 where Rex tells his cousin Gwendolen all his happiness depends on her loving him and she slips away from his hand and says pray don't make love to me I hate it and then sobs to her mother that there is nothing worth living for.
 - [I scorn your idea of love](jane-eyre-i-scorn-your-idea-of-love.md): a mega deep dive told through masked lines and inner voices on Jane Eyre chapter 34 where Jane offers to go to India as St. John's fellow-worker but not his wife and he insists that love would follow marriage and she says I scorn your idea of love and he tells her that refusing him is refusing God.
@@ -3012,6 +3027,19 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, fifty-first batch on grief told through masked lines and the inner voices around them drawn from books already in the source texts folder: a prince told by his mother that all that lives must die and a boy told of his mother's death in three careful steps and a man under an ash tree begging his dead love to haunt him and a young woman telling a grieving brother don't give way so and a young woman refusing a grieving father the gin-shop and taking him home to tea:
+
+- **Comfort that asks grief to stop can close a door:** Gertrude told Hamlet all that lives must die and Mary told Jem don't give way so which means even loving words can ask a grieving person to hide the grief because watching it hurts the comforter.
+- **The person with the most to hide may push hardest against mourning:** Claudius lectured Hamlet before the court that his grief was unmanly and a fault to heaven while hiding that he had murdered Hamlet's father which means pressure on a grieving person to stop can serve the people who most need nobody to look closely.
+- **Grief can make a person stop other people's tears first:** Heathcliff told Nelly to put her handkerchief away and not snivel before him which means a person in the first shock may try to stop someone else's crying because those tears threaten to unlock his own.
+- **A sermon is a poor substitute for company:** Nelly told Heathcliff Catherine had gone to heaven where everyone could join her who left their evil ways which means a frightened comforter can reach for church words and the grieving person hears judgment where he needed someone to stand with him.
+- **Breaking news in steps can be kindness and fear at once:** Mrs. Creakle told David his mother was ill then very dangerously ill then dead which means a person delivering terrible news may build stairs down to it so neither of them has to fall at once.
+- **Grief arrives with strange feelings that do not make it false:** David looked in the mirror at his red eyes and felt distinguished walking in the playground and Jem felt joy at Mary's touch beside his brothers' bodies which means grief can arrive tangled with curiosity and pride and love and none of those feelings cancel the sorrow.
+- **The hands often comfort better than the words:** Mary's hand on Jem's arm and Traddles's pillow and Margaret standing in the Higgins doorway all said stay while some of the spoken words said stop which means what people do beside a grieving person can carry the truest comfort.
+- **A love can hold a person's whole self:** Heathcliff cried that he could not live without his life or his soul which means a grieving person may feel nothing of himself is left and that feeling deserves to be heard and held.
+- **A last wish can give comfort a shape:** Bessy's last words were keep my father from drink and Margaret refused the gin-shop and offered her own table which means a dying person's wish can tell the living exactly what kind of care to give.
+- **The single moment that stood out most in this batch:** Jem walking in from the night shift with two oranges in his jacket pocket for his little brothers and learning they had both died and quietly putting the oranges away in the cupboard before his body began to shake and that moment holds the whole batch because it shows love arriving an hour too late and being hidden away so it would not wound his mother which means grief often lives in the small things people carried for someone who is gone.
 
 ## Mega deep dives, fiftieth batch on saying no told through masked lines and the inner voices around them drawn from books already in the source texts folder: a young woman refusing a friend who holds her hand in a garden and an enslaved man refusing to whip a sick woman and a young woman refusing a cousin who calls her refusal a refusal of God and a proud young woman refusing love she cannot explain and a quiet girl refusing a powerful man on her friend's behalf:
 
@@ -28985,6 +29013,446 @@ Source: David Copperfield by Charles Dickens (1850) chapter 7 from Project Guten
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-i-have-something-to-tell-you.md
+
+# I have something to tell you
+
+**Emotional energy:** Foggy and frost-gray and hollowing because a boy on his tenth birthday at a cold harsh boarding school is called to the parlour expecting a hamper of cakes and finds the headmaster's wife holding an opened letter who leads him to the sofa and talks gently about how the world changes and people pass away and asks whether his mama was well when he left and then says she is very ill and then very dangerously ill until he knows and she says she is dead and he cries all day and then stands on a chair to look in the mirror at how red his eyes are.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to grief which means the words people say to someone who has just lost a person they love while their inner voices reveal what each of them can and cannot bear to hear. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors David's grief in every shape it takes including the strange pride he feels and Mrs. Creakle's real kindness and Traddles's gift of a pillow and names plainly the headmaster who keeps a cane beside his breakfast and the school where boys are beaten.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with david-copperfield.
+
+1. [The passage](#the-passage)
+2. [Don't hurry David](#dont-hurry-david)
+3. [But no hamper](#but-no-hamper)
+4. [I have something to tell you](#i-have-something-to-tell-you-1)
+5. [The world changes every day](#the-world-changes-every-day)
+6. [Was your mama well](#was-your-mama-well)
+7. [She is very ill](#she-is-very-ill)
+8. [She was very kind to me](#she-was-very-kind-to-me)
+9. [How red my eyes were](#how-red-my-eyes-were)
+10. [I felt distinguished](#i-felt-distinguished)
+11. [Traddles insisted on lending me his pillow](#traddles-insisted-on-lending-me-his-pillow)
+12. [Peggotty at the gate](#peggotty-at-the-gate)
+13. [A rehearsal in the parlour](#a-rehearsal-in-the-parlour)
+14. [The schoolroom](#the-schoolroom)
+15. [A doorway with Pip](#a-doorway-with-pip)
+16. [The same parlour on a phone screen](#the-same-parlour-on-a-phone-screen)
+17. [What the grief cost](#what-the-grief-cost)
+18. [A boy on a chair](#a-boy-on-a-chair)
+
+---
+
+## The passage:
+
+**Charles Dickens · *David Copperfield* · Chapter IX · The parlour and playground at Salem House school in March**
+
+David Copperfield is a small gentle boy whose father died before he was born. His loving mother Clara married a cold harsh man named Mr. Murdstone who beat David and sent him away to Salem House a boarding school run by Mr. Creakle who canes the boys every day and takes pleasure in it. At home on his last holiday David saw his mother holding his new baby half-brother and she seemed frail and frightened. Back at school his friends include the kind clumsy Tommy Traddles who is caned more than anyone and draws skeletons all over his slate. Mr. Sharp is one of the masters. Today is David's birthday.
+
+[Read lines 5441–5540 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/david-copperfield.txt#L5441-L5540) · [Project Gutenberg 766](https://www.gutenberg.org/ebooks/766)
+
+> How well I recollect the kind of day it was! I smell the fog that hung
+> about the place; I see the hoar frost, ghostly, through it; I feel my
+> rimy hair fall clammy on my cheek; I look along the dim perspective of
+> the schoolroom, with a sputtering candle here and there to light up the
+> foggy morning, and the breath of the boys wreathing and smoking in the
+> raw cold as they blow upon their fingers, and tap their feet upon the
+> floor. It was after breakfast, and we had been summoned in from the
+> playground, when Mr. Sharp entered and said:
+>
+> ‘David Copperfield is to go into the parlour.’
+>
+> I expected a hamper from Peggotty, and brightened at the order. Some
+> of the boys about me put in their claim not to be forgotten in the
+> distribution of the good things, as I got out of my seat with great
+> alacrity.
+>
+> ‘Don’t hurry, David,’ said Mr. Sharp. ‘There’s time enough, my boy,
+> don’t hurry.’
+>
+> I might have been surprised by the feeling tone in which he spoke, if I
+> had given it a thought; but I gave it none until afterwards. I hurried
+> away to the parlour; and there I found Mr. Creakle, sitting at his
+> breakfast with the cane and a newspaper before him, and Mrs. Creakle
+> with an opened letter in her hand. But no hamper.
+>
+> ‘David Copperfield,’ said Mrs. Creakle, leading me to a sofa, and
+> sitting down beside me. ‘I want to speak to you very particularly. I
+> have something to tell you, my child.’
+>
+> Mr. Creakle, at whom of course I looked, shook his head without looking
+> at me, and stopped up a sigh with a very large piece of buttered toast.
+>
+> ‘You are too young to know how the world changes every day,’ said Mrs.
+> Creakle, ‘and how the people in it pass away. But we all have to learn
+> it, David; some of us when we are young, some of us when we are old,
+> some of us at all times of our lives.’
+>
+> I looked at her earnestly.
+>
+> ‘When you came away from home at the end of the vacation,’ said Mrs.
+> Creakle, after a pause, ‘were they all well?’ After another pause, ‘Was
+> your mama well?’
+>
+> I trembled without distinctly knowing why, and still looked at her
+> earnestly, making no attempt to answer.
+>
+> ‘Because,’ said she, ‘I grieve to tell you that I hear this morning your
+> mama is very ill.’
+>
+> A mist rose between Mrs. Creakle and me, and her figure seemed to move
+> in it for an instant. Then I felt the burning tears run down my face,
+> and it was steady again.
+>
+> ‘She is very dangerously ill,’ she added.
+>
+> I knew all now.
+>
+> ‘She is dead.’
+>
+> There was no need to tell me so. I had already broken out into a
+> desolate cry, and felt an orphan in the wide world.
+>
+> She was very kind to me. She kept me there all day, and left me alone
+> sometimes; and I cried, and wore myself to sleep, and awoke and
+> cried again. When I could cry no more, I began to think; and then the
+> oppression on my breast was heaviest, and my grief a dull pain that
+> there was no ease for.
+>
+> And yet my thoughts were idle; not intent on the calamity that weighed
+> upon my heart, but idly loitering near it. I thought of our house shut
+> up and hushed. I thought of the little baby, who, Mrs. Creakle said, had
+> been pining away for some time, and who, they believed, would die too. I
+> thought of my father’s grave in the churchyard, by our house, and of my
+> mother lying there beneath the tree I knew so well. I stood upon a chair
+> when I was left alone, and looked into the glass to see how red my eyes
+> were, and how sorrowful my face. I considered, after some hours were
+> gone, if my tears were really hard to flow now, as they seemed to be,
+> what, in connexion with my loss, it would affect me most to think
+> of when I drew near home--for I was going home to the funeral. I am
+> sensible of having felt that a dignity attached to me among the rest of
+> the boys, and that I was important in my affliction.
+>
+> If ever child were stricken with sincere grief, I was. But I remember
+> that this importance was a kind of satisfaction to me, when I walked in
+> the playground that afternoon while the boys were in school. When I
+> saw them glancing at me out of the windows, as they went up to their
+> classes, I felt distinguished, and looked more melancholy, and walked
+> slower. When school was over, and they came out and spoke to me, I felt
+> it rather good in myself not to be proud to any of them, and to take
+> exactly the same notice of them all, as before.
+>
+> I was to go home next night; not by the mail, but by the heavy
+> night-coach, which was called the Farmer, and was principally used by
+> country-people travelling short intermediate distances upon the road. We
+> had no story-telling that evening, and Traddles insisted on lending me
+> his pillow. I don’t know what good he thought it would do me, for I
+> had one of my own: but it was all he had to lend, poor fellow, except a
+> sheet of letter-paper full of skeletons; and that he gave me at parting,
+> as a soother of my sorrows and a contribution to my peace of mind.
+
+### Don't hurry David:
+
+*The book's summons with each person's inner voices around the spoken lines*
+
+**Mr. Sharp:** "David Copperfield is to go into the parlour."
+
+*David's inner evil genius: A hamper! Peggotty's cakes! Run.*
+
+*David answers in his head: A hamper on my birthday. The boys will want some. I'll share.*
+
+*Mr. Sharp's inner evil genius: Tell him nothing. It isn't your place.*
+
+*Mr. Sharp answers in his head: Slow him down. Give him one more minute of not knowing.*
+
+**Mr. Sharp:** With a feeling tone. "Don't hurry David. There's time enough my boy. Don't hurry."
+
+*David decodes in his head: Don't hurry. Why would anyone say don't hurry about a hamper?*
+
+*Mr. Sharp worries afterward: Did my voice give it away? He didn't notice. Good. Or not good.*
+
+### But no hamper:
+
+*The book's parlour with each person's inner voices made plain*
+
+Mr. Creakle sits at his breakfast with the cane and a newspaper beside him. Mrs. Creakle holds an opened letter.
+
+*David's inner evil genius: No hamper. The cane. You've done something wrong.*
+
+*David answers in his head: Mrs. Creakle's face is soft. That's worse than the cane.*
+
+The library names this plainly because Mr. Creakle keeps the cane he beats boys with lying on his breakfast table even on the morning a boy is about to hear that his mother has died which means a man paid to care for young minds and bodies has made the threat of pain part of every room he sits in.
+
+### I have something to tell you:
+
+*The book's beginning with each person's inner voices around the spoken lines*
+
+*Mrs. Creakle's inner evil genius: Say it fast. Get it over with. Then back to breakfast.*
+
+*Mrs. Creakle answers in her head: Sit beside him. Lead him there slowly.*
+
+**Mrs. Creakle:** Leading him to a sofa and sitting beside him. "David Copperfield. I want to speak to you very particularly. I have something to tell you my child."
+
+*David decodes in his head: Very particularly. Sitting beside me. Nobody here sits beside me.*
+
+*Mrs. Creakle worries afterward: He's already frightened. Is there any good way?*
+
+Mr. Creakle shakes his head without looking at David and stops a sigh with a large piece of buttered toast.
+
+*David decodes the toast: He won't look at me. Something terrible.*
+
+### The world changes every day:
+
+*The book's preparation with each person's inner voices around the spoken lines*
+
+*Mrs. Creakle's inner evil genius: Give him a lesson. Philosophy. Life and death. It'll cushion the blow.*
+
+*Mrs. Creakle answers in her head: Talk of change. Of people passing away. He'll guess before I have to say it.*
+
+**Mrs. Creakle:** "You are too young to know how the world changes every day and how the people in it pass away. But we all have to learn it David. Some of us when we are young. Some of us when we are old. Some of us at all times of our lives."
+
+*David decodes in his head: Pass away. People pass away. Who?*
+
+*Mrs. Creakle worries afterward: Was that too much talk? He's just staring at me.*
+
+### Was your mama well:
+
+*The book's question with each person's inner voices around the spoken lines*
+
+*Mrs. Creakle's inner evil genius: Ask about all of them. Then about her. Lead him step by step.*
+
+*Mrs. Creakle answers in her head: Let him say mama first.*
+
+**Mrs. Creakle:** After a pause. "When you came away from home at the end of the vacation were they all well?" After another pause. "Was your mama well?"
+
+*David decodes in his head: Mama. She said mama. I'm trembling and I don't know why.*
+
+*David's inner evil genius: Say yes she was well. If you say she was well it'll be true.*
+
+*David answers in his head: I can't speak. I'll look at her.*
+
+He trembles and looks at her earnestly and makes no attempt to answer.
+
+### She is very ill:
+
+*The book's gradual news with each person's inner voices around the spoken lines*
+
+**Mrs. Creakle:** "Because I grieve to tell you that I hear this morning your mama is very ill."
+
+*David decodes in his head: Very ill.*
+
+A mist rises between them. Then the burning tears run down his face.
+
+**Mrs. Creakle:** "She is very dangerously ill."
+
+*David decodes in his head: I know all now.*
+
+*Mrs. Creakle worries afterward: He knows. I can see it. Should I have said it straight?*
+
+**Mrs. Creakle:** "She is dead."
+
+David has already broken out into a desolate cry and feels an orphan in the wide world.
+
+*Mrs. Creakle's inner voice afterward: Three steps. Ill. Dangerously ill. Dead. Was that kindness or cowardice?*
+
+### She was very kind to me:
+
+*The book's long day with David's inner voices made plain*
+
+She keeps him in the parlour all day and leaves him alone sometimes. He cries and wears himself to sleep and wakes and cries again.
+
+*David's inner evil genius: Stop crying. Boys don't cry. Mr. Creakle will cane you.*
+
+*David answers in his head: Mrs. Creakle let me stay. She's letting me cry.*
+
+When he can cry no more the grief settles into a dull pain on his chest with no ease for it.
+
+*David's inner voice: The house shut up and hushed. The baby who may die too. My father's grave under the tree. My mother lying there now.*
+
+### How red my eyes were:
+
+*The book's mirror with David's inner voices made plain*
+
+*David's inner evil genius: Look in the glass. See how sad you look. See how important you are.*
+
+*David answers in his head: I want to see. Is that wrong?*
+
+He stands on a chair and looks in the glass to see how red his eyes are and how sorrowful his face.
+
+*David's inner evil genius: The tears are slowing. Think of what will hurt most when you get home so they keep running.*
+
+*David answers in his head: Why am I trying to make myself cry? I am sad. I'm so sad.*
+
+The library names this plainly because a boy of ten in fresh grief looks at his own red eyes in a mirror and wonders whether his tears are slowing which means grief can arrive with strange feelings like curiosity and a wish to look the part and none of those feelings make the sorrow any less real.
+
+### I felt distinguished:
+
+*The book's playground with each person's inner voices around the spoken lines*
+
+David walks in the playground while the boys are in class and sees them glancing at him from the windows.
+
+*David's inner evil genius: They're watching. Look more melancholy. Walk slower. You're important now.*
+
+*David answers in his head: I feel distinguished. Is that terrible?*
+
+When school is over the boys walk out and speak to him.
+
+*David's inner evil genius: Be proud. They're beneath you today.*
+
+*David answers in his head: No. Treat them exactly as before. That's good of me.*
+
+*A boy decodes in his head: He's walking slow. Poor Copperfield. Don't know what to say.*
+
+*David worries afterward: Do they think I'm putting it on? I'm not. I'm not.*
+
+### Traddles insisted on lending me his pillow:
+
+*The book's gift with each person's inner voices around the spoken lines*
+
+That night there is no story-telling in the dormitory.
+
+*Traddles's inner evil genius: Say nothing. You'll say the wrong thing. You say the wrong thing every time and get caned.*
+
+*Traddles answers in his head: Give him something. My pillow. It's all I have.*
+
+**Traddles:** In an invented line drawn from the book's report. "Here Copperfield. Take my pillow. I insist."
+
+*David decodes in his head: His pillow. I have one of my own. But he wants to give me something and it's all he has.*
+
+*Traddles worries afterward: A pillow is a stupid present. He has one.*
+
+The next day at parting Traddles gives him a sheet of letter paper full of skeletons as a soother of his sorrows.
+
+*David decodes in his head: Skeletons. He draws them when he's caned. He's giving me the thing that comforts him.*
+
+### Peggotty at the gate:
+
+*An invented scene when David reaches home and finds Peggotty the family's devoted servant at the garden gate with each person's inner voices around the spoken lines*
+
+*Peggotty's inner evil genius: Don't cry in front of him. You have to be strong for him.*
+
+*Peggotty answers in her head: If I'm strong he'll think he has to be. Hold him and cry.*
+
+She holds him and cries. He cries with her.
+
+**Peggotty:** "Oh my Davy. Oh my dear boy."
+
+*David decodes in his head: My dear boy. She's crying too. I can cry here.*
+
+*Peggotty worries afterward: Have I made it worse? He's shaking.*
+
+**David:** "Peggotty. I looked in the mirror at school to see my red eyes. I felt important. Is that wicked?"
+
+*Peggotty decodes in her head: Is that wicked. He's ashamed of a feeling.*
+
+**Peggotty:** "No Davy. Grief's a stranger to everybody the first time. It makes folks do queer things. You loved her. That's what counts."
+
+*David decodes in his head: Queer things. Everybody does them. I'm not wicked.*
+
+### A rehearsal in the parlour:
+
+*An invented rehearsal of the moment Mrs. Creakle says you are too young to know how the world changes*
+
+Mrs. Creakle sits beside David on the sofa.
+
+*Mrs. Creakle's inner evil genius: Give him a lesson about the world.*
+
+*Mrs. Creakle answers in her head: He's a boy. He needs a hand. Not a lesson.*
+
+In this invented rehearsal she takes his hand before she speaks.
+
+**Mrs. Creakle:** "David. I have very sad news. Your mama has died. I'm so sorry. You can stay here with me all day and cry as much as you need."
+
+*David decodes in his head: As much as I need. Nobody will cane me for crying.*
+
+*Mrs. Creakle worries afterward: Was it too plain?*
+
+The rehearsal ends with a small boy crying into the sleeve of a woman who holds his hand all morning while the cane lies untouched on the breakfast table and the buttered toast goes cold.
+
+### The schoolroom:
+
+*An invented conversation in the schoolroom where a boy gossips and Traddles answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A bigger boy. "Copperfield's mother died and look at him strutting in the playground like a lord! Walking slow so the whole school sees. He's showing off. Let's call him Lord Orphan at supper."
+
+*The evil genius's inner evil genius: What if your mother died? What if you didn't know how to walk?*
+
+*The evil genius answers in his head: I'd not make a show of it.*
+
+*The speaker's inner evil genius: You're Traddles. Everyone laughs at you. You'll be the joke too.*
+
+*The speaker answers in his head: Words are what I'll use.*
+
+**The speaker:** Traddles. "Strutting is a way of saying a boy doesn't know where to put his feet the day his mother died. Showing off means he's alone in a playground. And Lord Orphan means making his mother's death into a joke for supper."
+
+*The evil genius decodes in his head: Doesn't know where to put his feet. I didn't think of it like that.*
+
+*The speaker worries afterward: Will he thump me? He might.*
+
+**The evil genius:** "You're a soft fellow Traddles. You cry when you're caned."
+
+**The speaker:** "Thank you for calling me soft and a soft fellow can see that Copperfield tells the dormitory stories every night and never once asked anything for it. Here's what I'd do. Don't call him anything at supper. And save him your piece of currant loaf because he won't eat but he might later."
+
+*The evil genius decodes in his head: Stories every night. He does tell good ones.*
+
+**The evil genius:** After a long pause and quieter. "My mother died when I was six. Nobody told me for a week. I suppose I'm angry Copperfield got told nicely."
+
+**The speaker:** "Not being told for a week sounds so lonely and I'm sorry. You're the fastest bowler at Salem House and you stood up to Mr. Tungay once and those are real gifts. You could sit with Copperfield at supper because you know what it's like."
+
+### A doorway with Pip:
+
+*An invented crossover where Pip from Great Expectations meets David Copperfield in a dream*
+
+Pip is a boy from another novel in this library whose parents and five little brothers died before he could remember them so that he made up their faces from the shapes of the letters on their tombstones.
+
+*David's inner evil genius: Another boy. He'll laugh at red eyes.*
+
+*David answers in his head: He's standing in a churchyard. He knows.*
+
+**David:** "I looked in the mirror to see if I looked sad enough. Is that wrong?"
+
+**Pip:** "I looked at my parents' gravestones and decided what they looked like from the letters. Square letters meant my father was square and stout. I didn't know any other way to know them. Grief finds whatever door it can."
+
+*David decodes in his head: Whatever door it can. The mirror was a door.*
+
+*Pip worries afterward: I hope that didn't sound strange.*
+
+### The same parlour on a phone screen:
+
+The parlour has a modern twin in a boy at a strict boarding school who is called to the counselor's office on his birthday expecting a care package and learns his mother has died and who then sits in his room scrolling his own photos to see how sad he looks.
+
+*An invented text exchange that night with his roommate*
+
+*The roommate's inner evil genius: Say nothing. You'll say something stupid.*
+
+*The roommate answers in his head: Send something. Anything.*
+
+**The roommate texts him:** I'm sorry man. you can have my hoodie. I know it's dumb. it's warm.
+
+*He decodes in his head: Hoodie. It's dumb. It's all he has to give.*
+
+*The roommate worries afterward: That's so stupid.*
+
+**He replies:** not dumb. thanks. can you sit with me.
+
+*The roommate decodes in his head: Sit with me. He wants me there. I can do that.*
+
+### What the grief cost:
+
+Mrs. Creakle masked the news of death in a lesson about the changing world and three careful steps while Mr. Creakle masked whatever he felt behind buttered toast and David masked nothing and cried until he could cry no more and then felt strange things he was ashamed of which means a boy's first great grief arrived in a room with a cane on the table and was softened by one woman's sofa and one friend's pillow. The novel shows where the grief leads because David goes home to find his baby half-brother also dead and buried with his mother and Mr. Murdstone takes him out of school and sends him at ten years old to work in a warehouse in London washing bottles for wages that barely bought his food and he runs away to his aunt Betsey Trotwood who takes him in. The library names plainly that a stepfather and a headmaster beat a grieving boy's body and then put him to work at ten which means the adults with power over David after his mother's death answered his grief with pain and labor instead of care. The pro-human answer is a parlour where a woman takes a boy's hand first and says cry as much as you need.
+
+### A boy on a chair:
+
+Long after that birthday Salem House is shut. I picture a small boy in a school jacket standing on a wooden chair in a dim parlour on a foggy March morning gazing into a tall mirror at his own swollen red eyes while behind him on the breakfast table a thin cane lies across an unread newspaper.
+
+Source: David Copperfield by Charles Dickens (1850) chapter 9 from Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766 with a local copy in [the source texts folder](../source-texts/david-copperfield.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-i-should-wash-him.md
 
 # I should wash him!
@@ -50075,6 +50543,430 @@ He's begged them, by the rights of their fellowship, the harmony of their youth 
 Hamlet's speech is often quoted for its beauty. Read in context, it's also a warning about how depression is too often met: with surveillance instead of company. The friends who should have stayed with him chose the King's errand. The library's answer is simple and specific: ask how someone is only if you're asking for them, and when they tell you, stay by the brook.
 
 Source: William Shakespeare, Hamlet (about 1600), Act 2, Scene 2, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](../source-texts/hamlet.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hamlet-i-know-not-seems.md
+
+# I know not seems
+
+**Emotional energy:** Gilded and crowded and choking because a young prince in black stands among the bright robes of a celebrating court two months after his father's death while his uncle who has taken the throne and married his mother asks why the clouds still hang on him and his mother tells him gently that all that lives must die and asks why it seems so particular to him and he answers seems madam nay it is I know not seems and his uncle lectures him before the whole court that his grief is unmanly and a fault to heaven.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to grief which means the words people say to someone who has just lost a person they love while their inner voices reveal what each of them can and cannot bear to hear. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Hamlet's grief as fully real and names plainly that a king who secretly murdered his brother is standing before the court telling the dead man's son that mourning is a sin.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. Other moments from the same play are read in the Opus 5.5 pages whose file names begin with hamlet.
+
+1. [The passage](#the-passage)
+2. [My cousin Hamlet and my son](#my-cousin-hamlet-and-my-son)
+3. [Why do the clouds still hang on you](#why-do-the-clouds-still-hang-on-you)
+4. [Cast thy nighted colour off](#cast-thy-nighted-colour-off)
+5. [Why seems it so particular with thee](#why-seems-it-so-particular-with-thee)
+6. [Seems madam nay it is](#seems-madam-nay-it-is)
+7. ['Tis unmanly grief](#tis-unmanly-grief)
+8. [Go not to Wittenberg](#go-not-to-wittenberg)
+9. [A loving and a fair reply](#a-loving-and-a-fair-reply)
+10. [Horatio at dusk](#horatio-at-dusk)
+11. [A rehearsal in the room of state](#a-rehearsal-in-the-room-of-state)
+12. [The guardroom](#the-guardroom)
+13. [A house in Manchester with Jem Wilson](#a-house-in-manchester-with-jem-wilson)
+14. [The same court on a phone screen](#the-same-court-on-a-phone-screen)
+15. [What the grief cost](#what-the-grief-cost)
+16. [Black among gold](#black-among-gold)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Hamlet* · Act I Scene II · A room of state in the castle at Elsinore**
+
+Hamlet is the young prince of Denmark and a university student at Wittenberg. About two months ago his father King Hamlet died suddenly and the court was told a serpent stung him as he slept in his orchard. Within a month his father's brother Claudius took the throne and married Hamlet's mother Queen Gertrude. The whole court is now dressed in bright colors and celebrating the new reign while Hamlet alone wears black mourning clothes. Nobody in this scene knows yet what the audience will learn soon from the dead king's ghost which is that Claudius murdered his brother by pouring poison in his ear. Claudius has just given Laertes permission to go back to France and now turns to Hamlet.
+
+[Read lines 499–589 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/hamlet.txt#L499-L589) · [Project Gutenberg 1524](https://www.gutenberg.org/ebooks/1524)
+
+> And thy best graces spend it at thy will!
+> But now, my cousin Hamlet, and my son—
+>
+> HAMLET.
+> [_Aside._] A little more than kin, and less than kind.
+>
+> KING.
+> How is it that the clouds still hang on you?
+>
+> HAMLET.
+> Not so, my lord, I am too much i’ the sun.
+>
+> QUEEN.
+> Good Hamlet, cast thy nighted colour off,
+> And let thine eye look like a friend on Denmark.
+> Do not for ever with thy vailed lids
+> Seek for thy noble father in the dust.
+> Thou know’st ’tis common, all that lives must die,
+> Passing through nature to eternity.
+>
+> HAMLET.
+> Ay, madam, it is common.
+>
+> QUEEN.
+> If it be,
+> Why seems it so particular with thee?
+>
+> HAMLET.
+> Seems, madam! Nay, it is; I know not seems.
+> ’Tis not alone my inky cloak, good mother,
+> Nor customary suits of solemn black,
+> Nor windy suspiration of forc’d breath,
+> No, nor the fruitful river in the eye,
+> Nor the dejected haviour of the visage,
+> Together with all forms, moods, shows of grief,
+> That can denote me truly. These indeed seem,
+> For they are actions that a man might play;
+> But I have that within which passeth show;
+> These but the trappings and the suits of woe.
+>
+> KING.
+> ’Tis sweet and commendable in your nature, Hamlet,
+> To give these mourning duties to your father;
+> But you must know, your father lost a father,
+> That father lost, lost his, and the survivor bound
+> In filial obligation, for some term
+> To do obsequious sorrow. But to persevere
+> In obstinate condolement is a course
+> Of impious stubbornness. ’Tis unmanly grief,
+> It shows a will most incorrect to heaven,
+> A heart unfortified, a mind impatient,
+> An understanding simple and unschool’d;
+> For what we know must be, and is as common
+> As any the most vulgar thing to sense,
+> Why should we in our peevish opposition
+> Take it to heart? Fie, ’tis a fault to heaven,
+> A fault against the dead, a fault to nature,
+> To reason most absurd, whose common theme
+> Is death of fathers, and who still hath cried,
+> From the first corse till he that died today,
+> ‘This must be so.’ We pray you throw to earth
+> This unprevailing woe, and think of us
+> As of a father; for let the world take note
+> You are the most immediate to our throne,
+> And with no less nobility of love
+> Than that which dearest father bears his son
+> Do I impart toward you. For your intent
+> In going back to school in Wittenberg,
+> It is most retrograde to our desire:
+> And we beseech you bend you to remain
+> Here in the cheer and comfort of our eye,
+> Our chiefest courtier, cousin, and our son.
+>
+> QUEEN.
+> Let not thy mother lose her prayers, Hamlet.
+> I pray thee stay with us; go not to Wittenberg.
+>
+> HAMLET.
+> I shall in all my best obey you, madam.
+>
+> KING.
+> Why, ’tis a loving and a fair reply.
+> Be as ourself in Denmark. Madam, come;
+> This gentle and unforc’d accord of Hamlet
+> Sits smiling to my heart; in grace whereof,
+> No jocund health that Denmark drinks today
+> But the great cannon to the clouds shall tell,
+> And the King’s rouse the heaven shall bruit again,
+> Re-speaking earthly thunder. Come away.
+>
+> [_Exeunt all but Hamlet._]
+
+### My cousin Hamlet and my son:
+
+*The book's address with each person's inner voices around the spoken lines*
+
+*Claudius's inner evil genius: Claim him in front of the court. Cousin and son. Two titles. The boy's black clothes are an accusation and everybody can see them. Cover them with family words.*
+
+*Claudius answers in his head: Say son warmly. Let the court hear me claim him.*
+
+**Claudius:** "But now my cousin Hamlet and my son."
+
+*Hamlet's inner evil genius: Answer aloud. Tell him he's no father of yours. Shame him before the court.*
+
+*Hamlet answers in his head: Not aloud. Say it to myself.*
+
+**Hamlet:** Aside. "A little more than kin and less than kind."
+
+*Claudius decodes the mutter: He said something. I didn't hear it. His lips curled.*
+
+*Hamlet worries afterward: Did anyone hear me? Did my mother?*
+
+### Why do the clouds still hang on you:
+
+*The book's question with each person's inner voices around the spoken lines*
+
+*Claudius's inner evil genius: Make his grief a mood. Clouds. Weather. Weather passes.*
+
+*Claudius answers in his head: Ask kindly so the court sees the kind uncle.*
+
+**Claudius:** "How is it that the clouds still hang on you?"
+
+*Hamlet's inner evil genius: Tell him the truth. My father is dead and you're on his throne and in his bed.*
+
+*Hamlet answers in his head: Pun. Make it a riddle he can't punish.*
+
+**Hamlet:** "Not so my lord. I am too much in the sun."
+
+*Claudius decodes in his head: Too much in the sun. Too much called son. He's mocking me. And I can't prove it.*
+
+*Hamlet worries afterward: Was that too sharp? Too clever? My mother is watching.*
+
+### Cast thy nighted colour off:
+
+*The book's mother's plea with each person's inner voices around the spoken lines*
+
+*Gertrude's inner evil genius: His black clothes shame you. Every courtier sees your son mourning while you wear wedding colors. Make him stop.*
+
+*Gertrude answers in her head: Coax him gently. He's my son and I love him. He can't grieve forever.*
+
+**Gertrude:** "Good Hamlet cast thy nighted colour off and let thine eye look like a friend on Denmark. Do not for ever with thy vailed lids seek for thy noble father in the dust. Thou know'st 'tis common. All that lives must die passing through nature to eternity."
+
+*Hamlet decodes in his head: Common. My father is common. She married his brother in a month and calls his death common.*
+
+*Gertrude worries afterward: Was that cruel? I meant it as comfort. Everybody dies.*
+
+*Hamlet's inner evil genius: Scream it. You married him a month later. Common!*
+
+*Hamlet answers in his head: Agree. Let her hear the knife in the agreeing.*
+
+**Hamlet:** "Ay madam it is common."
+
+*Gertrude decodes in her head: It is common. He agreed. Why does it sound like a blow?*
+
+### Why seems it so particular with thee:
+
+*The book's question about seeming with each person's inner voices around the spoken lines*
+
+*Gertrude's inner evil genius: Ask why he makes such a show. He's performing. Make him admit it.*
+
+*Gertrude answers in her head: Ask why he feels it so much more than everyone else.*
+
+**Gertrude:** "If it be why seems it so particular with thee?"
+
+*Hamlet decodes in his head: Seems. She thinks my grief is a performance. A costume. Because everyone else's grief was a costume.*
+
+*Gertrude worries afterward: Seems was the wrong word. I saw his face change.*
+
+### Seems madam nay it is:
+
+*The book's answer with each person's inner voices around the spoken lines*
+
+*Hamlet's inner evil genius: Mask it. Shrug. Say it's just mourning dress. Let them think you'll stop.*
+
+*Hamlet answers in his head: She said seems. I won't let that word stand. Tell her what's inside.*
+
+**Hamlet:** "Seems madam! Nay it is. I know not seems. 'Tis not alone my inky cloak good mother nor customary suits of solemn black nor windy suspiration of forced breath no nor the fruitful river in the eye nor the dejected haviour of the visage together with all forms moods shows of grief that can denote me truly. These indeed seem for they are actions that a man might play. But I have that within which passeth show. These but the trappings and the suits of woe."
+
+*Gertrude decodes in her head: That within which passeth show. He's telling me the black clothes are nothing compared to what's in him. He's telling me my grief was nothing but the clothes.*
+
+*Claudius decodes in his head: Actions that a man might play. He's talking about me. About the court's mourning. About my mourning.*
+
+*Hamlet worries afterward: I said too much. They'll watch me now. Did my mother understand that I'm not performing?*
+
+### 'Tis unmanly grief:
+
+*The book's lecture with each person's inner voices around the spoken lines*
+
+*Claudius's inner evil genius: Crush it. Sweet first. Then call it unmanly. Impious. A fault to heaven. Make the grief itself his crime so nobody asks why he grieves so deeply.*
+
+*Claudius answers in his head: Every father dies. Make that the lesson. Make the court nod.*
+
+**Claudius:** "'Tis sweet and commendable in your nature Hamlet to give these mourning duties to your father. But you must know your father lost a father. That father lost lost his. But to persevere in obstinate condolement is a course of impious stubbornness. 'Tis unmanly grief. It shows a will most incorrect to heaven. A heart unfortified. A mind impatient. An understanding simple and unschool'd."
+
+*Hamlet decodes in his head: Unmanly. Simple. Unschooled. He's calling my love for my father a defect. And he's doing it with every courtier listening.*
+
+*Claudius worries afterward: Did I say too much? Too many words. A guilty man talks too much.*
+
+The library names this plainly because the man lecturing Hamlet that grief is unmanly and a fault to heaven is the man who poured poison into his brother's ear which means the person with the most to hide uses his power over the whole court to make the dead king's son ashamed of mourning so that nobody looks too closely at how the king died.
+
+**Claudius:** "Fie 'tis a fault to heaven. A fault against the dead. A fault to nature. We pray you throw to earth this unprevailing woe and think of us as of a father."
+
+*Hamlet decodes in his head: Think of him as a father. Throw my father in the earth and take him instead.*
+
+*Claudius worries afterward: The word father. Twice. Did he flinch?*
+
+### Go not to Wittenberg:
+
+*The book's refusal of his leave with each person's inner voices around the spoken lines*
+
+*Claudius's inner evil genius: Keep him here where you can watch him. Call it love.*
+
+*Claudius answers in his head: Your intent in going back to school is most retrograde to our desire. Remain here.*
+
+*Gertrude's inner evil genius: Let him go. He'll heal at school.*
+
+*Gertrude answers in her head: Keep him. I can't lose him too.*
+
+**Gertrude:** "Let not thy mother lose her prayers Hamlet. I pray thee stay with us. Go not to Wittenberg."
+
+*Hamlet decodes in his head: Her prayers. She's asking for herself. She can't bear me gone.*
+
+*Gertrude worries afterward: Did I sound selfish?*
+
+*Hamlet's inner evil genius: Refuse. Go. Escape this rotten court.*
+
+*Hamlet answers in his head: For her. Stay. But I'll obey her and not him.*
+
+**Hamlet:** "I shall in all my best obey you madam."
+
+*Claudius decodes in his head: Obey you madam. Not me. He obeys his mother and gives me nothing.*
+
+*Gertrude decodes in her head: He'll stay. For me.*
+
+### A loving and a fair reply:
+
+*The book's celebration with each person's inner voices around the spoken lines*
+
+*Claudius's inner evil genius: Ignore the snub. Call it loving. Fire the cannons. Drown the black cloak in noise.*
+
+*Claudius answers in his head: Celebrate.*
+
+**Claudius:** "Why 'tis a loving and a fair reply. Be as ourself in Denmark. Madam come. This gentle and unforc'd accord of Hamlet sits smiling to my heart. No jocund health that Denmark drinks today but the great cannon to the clouds shall tell."
+
+*Hamlet decodes in his head: Unforced. Cannons. He'll fire cannons over my father's grave because I agreed to stay.*
+
+*Claudius worries afterward: Nothing he shows. He sweeps out with the court.*
+
+The court leaves. Hamlet stands alone in black.
+
+### Horatio at dusk:
+
+*An invented scene that evening on the castle walls before Horatio tells Hamlet about the ghost with each person's inner voices around the spoken lines*
+
+Horatio is Hamlet's friend from the university who traveled to Elsinore for the funeral.
+
+*Horatio's inner evil genius: Tell him to cheer up. Everyone else has.*
+
+*Horatio answers in his head: He's the one person here who is mourning. Mourn with him.*
+
+**Horatio:** "My lord. I came for your father's funeral."
+
+*Hamlet decodes in his head: Funeral. Not wedding. He said funeral.*
+
+**Hamlet:** "I think it was to see my mother's wedding."
+
+*Horatio decodes in his head: Bitter. He needs someone to say the grief is right.*
+
+**Horatio:** "He was a goodly king. I saw him once."
+
+*Hamlet decodes in his head: He was. Somebody in this castle remembers him as he was.*
+
+*Horatio worries afterward: Was that too little? I didn't know what else to say.*
+
+### A rehearsal in the room of state:
+
+*An invented rehearsal of the moment Gertrude says thou know'st 'tis common*
+
+Gertrude sees her son in black among the bright robes.
+
+*Gertrude's inner evil genius: Tell him all that lives must die. Make him stop shaming you.*
+
+*Gertrude answers in her head: He loved his father. I loved him too once. Let him see I remember.*
+
+In this invented rehearsal Gertrude crosses the room and takes Hamlet's hand.
+
+**Gertrude:** "You miss him. I see it. I miss him too some nights. Wear the black as long as you need."
+
+*Hamlet decodes in his head: She misses him. She's let me grieve. She's not ashamed of me.*
+
+*Gertrude worries afterward: Have I shamed my new husband in front of the court?*
+
+**Hamlet:** "Thank you mother. I'll stay."
+
+The rehearsal ends with a mother and son standing hand in hand at the edge of a bright court with one black sleeve and one gold one touching and a king watching from his throne without a lecture to give.
+
+### The guardroom:
+
+*An invented conversation in the guardroom where a young guard gossips and the old soldier Francisco answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A young guard who was in the hall. "The prince is wearing his black yet! Moping about like a girl. The king told him it was unmanly in front of everybody. He'll be mad soon. Let's put it about the town that he's touched in the head."
+
+*The evil genius's inner evil genius: What if he just loved his father? What if you'd grieve too?*
+
+*The evil genius answers in his head: Two months. Men get over things.*
+
+*The speaker's inner evil genius: You're a common soldier. Nobody listens to you about princes.*
+
+*The speaker answers in his head: Words are what I'll use.*
+
+**The speaker:** Francisco who stood watch the nights the old king lived. "Moping like a girl is a way of saying a son is grieving his father. Unmanly means a man is allowed to feel. And touched in the head means making a prince's grief into a story about madness so nobody listens to him."
+
+*The evil genius decodes in his head: So nobody listens to him. Why would that matter?*
+
+*The speaker worries afterward: Did I sound like a traitor to the king? I'm not. I just remember the old one.*
+
+**The evil genius:** "You're a steady man Francisco. You know a court has to move on."
+
+**The speaker:** "Thank you for calling me steady and a steady man can see that the prince is the one person in Elsinore wearing black for the king every man on this wall served. Here's what I'd do. Say nothing about madness in the town. And next time the prince walks the battlements salute him the way you'd have saluted his father because a grieving son notices who remembers."
+
+*The evil genius decodes in his head: Who remembers. I remember the old king giving me my first coin.*
+
+**The evil genius:** After a long pause and quieter. "My father died at sea when I was ten. My mother told me to stop crying at the funeral. I suppose I've been telling people to stop ever since."
+
+**The speaker:** "A boy of ten told to stop crying at his father's funeral sounds so lonely and I'm sorry. You've the sharpest eyes on this wall and you whistle the old marching songs true and those are real gifts. You could tell the prince about your father one night on the battlements because a son who lost his father knows what that cloak means."
+
+### A house in Manchester with Jem Wilson:
+
+*An invented crossover where Jem Wilson from Mary Barton meets Hamlet in a dream*
+
+Jem Wilson is a young factory worker from another novel in this library who walked home from a night shift to learn that both his little twin brothers had died of fever and who was told gently don't give way so because the person comforting him could not bear to see him cry.
+
+*Hamlet's inner evil genius: A workman. He knows nothing of a prince's grief.*
+
+*Hamlet answers in his head: His eyes are red. He's lost someone.*
+
+**Jem:** "My two little brothers died the same night. The lass I love told me don't give way so. I know she meant it kind."
+
+**Hamlet:** "My mother told me all that lives must die. She meant it kind too. Kind words that say stop grieving are a door closing all the same."
+
+*Jem decodes in his head: A door closing. That's what it felt like.*
+
+*Hamlet worries afterward: I hope I haven't turned him against her.*
+
+**Jem:** "She put her hand on my arm though. That door was open."
+
+*Hamlet decodes in his head: The hand was open. My mother never touched me.*
+
+### The same court on a phone screen:
+
+The court has a modern twin in a university student whose father died suddenly two months ago and whose mother has quickly married his uncle and at the wedding reception the uncle tells him in front of the whole family that it's time to stop moping and his mother says everyone loses a parent sweetheart.
+
+*An invented text exchange that night with his closest friend*
+
+*His inner evil genius: Text nothing. Everyone thinks you're being dramatic.*
+
+*He answers in his head: One person should know.*
+
+**He texts his friend:** they told me to stop grieving at the wedding. two months. I'm not okay and everyone here is acting like it's normal.
+
+*His friend decodes in his head: Not okay. Everyone acting normal. He's alone in a room full of family.*
+
+*He worries afterward: Do I sound crazy?*
+
+*His friend's inner evil genius: Tell him to look on the bright side.*
+
+*His friend answers in his head: He's had enough of that today.*
+
+**His friend replies:** two months is nothing. you're allowed to be wrecked. I'm driving up saturday. you and I can talk about your dad as much as you want.
+
+*He decodes in his head: Talk about my dad. Somebody wants to hear about him.*
+
+### What the grief cost:
+
+Gertrude masked her own discomfort and perhaps her guilt as all that lives must die and Claudius masked his murderer's dread as a lecture on unmanly grief and fatherly love while Hamlet masked his rage as puns and then dropped the mask and said I know not seems which means a son's grief was turned into a public fault by the very man who caused it. The play shows where the grief leads because that night Hamlet's friend Horatio tells him the old king's ghost has been seen on the battlements and the ghost reveals that Claudius murdered him and Hamlet puts on madness as a disguise and the court's refusal to let him grieve turns into part of a chain that ends with nearly everyone in the play dead. The library names plainly that the king who called grief a fault to heaven was hiding his own crime which means pressure on a grieving person to stop mourning can serve the people who have the most to hide. The pro-human answer is a court where a mother takes her son's hand and says wear the black as long as you need.
+
+### Black among gold:
+
+Long after that day the court at Elsinore has moved on to other feasts. I picture a great hall full of courtiers in crimson and gold with cannons booming outside and a single young man in black standing apart at the edge of the crowd with his eyes on the floor and his hands clenched at his sides as the bright robes sweep past him out of the room.
+
+Source: Hamlet by William Shakespeare (around 1600) act 1 scene 2 from Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524 with a local copy in [the source texts folder](../source-texts/hamlet.txt).
 
 
 ---
@@ -84886,6 +85778,545 @@ Source: William Shakespeare, Macbeth (about 1606), Acts 1, 2 and 5, Project Gute
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/mary-barton-dont-give-way-so.md
+
+# Don't give way so
+
+**Emotional energy:** Fevered and hushed and heartbreaking because a young woman steps into a poor Manchester house where one little twin boy is already dead on a board and the other is gasping in his mother's lap and she watches the old aunt take the dying boy from the mother's arms so he can let go and later when the boys' big brother walks in grimy from the night shift with two oranges in his jacket pocket and learns they are both gone and turns his face to the cupboard shaking she lays her hand on his arm and whispers oh Jem don't give way so I cannot bear to see you.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to grief which means the words people say to someone who has just lost a person they love while their inner voices reveal what each of them can and cannot bear to hear. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors every person's grief in that small house and names plainly the hunger and fever that killed two little boys in a city of rich mill owners and the narrator's choice to call the gentle slow-growing twins silly.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Elizabeth Gaskell's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with mary-barton.
+
+1. [The passage](#the-passage)
+2. [She stopped with her hand on the latch](#she-stopped-with-her-hand-on-the-latch)
+3. [God has taken him early](#god-has-taken-him-early)
+4. [Carried him upstairs as if afraid of wakening him](#carried-him-upstairs-as-if-afraid-of-wakening-him)
+5. [He cannot die while she's wishing him](#he-cannot-die-while-shes-wishing-him)
+6. [She was not wishing him](#she-was-not-wishing-him)
+7. [Then the mother lifted up her voice and wept](#then-the-mother-lifted-up-her-voice-and-wept)
+8. [I sometimes think the Lord is against planning](#i-sometimes-think-the-lord-is-against-planning)
+9. [Jem came in all grimed and dirty](#jem-came-in-all-grimed-and-dirty)
+10. [The oranges](#the-oranges)
+11. [Don't give way so](#dont-give-way-so-1)
+12. [A strange leap of joy](#a-strange-leap-of-joy)
+13. [Joe and Will](#joe-and-will)
+14. [A rehearsal at the cupboard](#a-rehearsal-at-the-cupboard)
+15. [The court outside](#the-court-outside)
+16. [A parlour sofa with David Copperfield](#a-parlour-sofa-with-david-copperfield)
+17. [The same house on a phone screen](#the-same-house-on-a-phone-screen)
+18. [What the grief cost](#what-the-grief-cost)
+19. [Two oranges on a shelf](#two-oranges-on-a-shelf)
+
+---
+
+## The passage:
+
+**Elizabeth Gaskell · *Mary Barton* · Chapter VII · The Wilsons' house in Ancoats in Manchester**
+
+Mary Barton is a pretty young seamstress in the mill town of Manchester during a terrible slump in the cotton trade in the 1840s when thousands of mill workers have no work and families go hungry. Her father John Barton is out of work. Mary has been secretly flattered by the attentions of Harry Carson the rich son of a mill owner and has been dreaming of turning into a lady. Jem Wilson is a steady young engineer at a foundry who has loved Mary since they were small. His parents George and Jane Wilson have twin boys Joe and Will who were always frail and slow to walk and talk. Alice Wilson is George's sister an old washerwoman and nurse who is called to every sickbed in the neighborhood and who longs to go home to the countryside where she grew up. A fever is sweeping through the poor streets. Mary has just learned that the twins are ill.
+
+[Read lines 3286–3444 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/mary-barton.txt#L3286-L3444) · [Project Gutenberg 2153](https://www.gutenberg.org/ebooks/2153)
+
+> She stopped with her hand on the latch of the Wilsons' door, to
+> still her beating heart, and listened to the hushed quiet within.
+> She opened the door softly: there sat Mrs. Wilson in the old
+> rocking-chair, with one sick, death-like boy lying on her knee,
+> crying without let or pause, but softly, gently, as fearing to
+> disturb the troubled, gasping child; while behind her, old Alice let
+> her fast-dropping tears fall down on the dead body of the other twin,
+> which she was laying out on a board, placed on a sort of sofa-settee
+> in a corner of the room. Over the child, which yet breathed, the
+> father bent, watching anxiously for some ground of hope, where hope
+> there was none. Mary stepped slowly and lightly across to Alice.
+>
+> "Ay, poor lad! God has taken him early, Mary."
+>
+> Mary could not speak; she did not know what to say; it was so much
+> worse than she expected. At last she ventured to whisper,
+>
+> "Is there any chance for the other one, think you?"
+>
+> Alice shook her head, and told with a look that she believed there
+> was none. She next endeavoured to lift the little body, and carry it
+> to its old accustomed bed in its parents' room. But earnest as the
+> father was in watching the yet-living, he had eyes and ears for all
+> that concerned the dead, and sprang gently up, and took his dead son
+> on his hard couch in his arms with tender strength, and carried him
+> upstairs as if afraid of wakening him.
+>
+> The other child gasped longer, louder, with more of effort.
+>
+> "We mun get him away from his mother. He cannot die while she's
+> wishing him."
+>
+> "Wishing him?" said Mary, in a tone of inquiry.
+>
+> "Ay; donno ye know what wishing means? There's none can die in the
+> arms of those who are wishing them sore to stay on earth. The soul o'
+> them as holds them won't let the dying soul go free; so it has a hard
+> struggle for the quiet of death. We mun get him away fra' his mother,
+> or he'll have a hard death, poor lile [20] fellow."
+>
+>    [Footnote 20: "Lile," a north-country word for "little."
+>                  "Wit _leil_ labour to live."--_Piers Ploughman._]
+>
+> So without circumlocution she went and offered to take the sinking
+> child. But the mother would not let him go, and looking in Alice's
+> face with brimming and imploring eyes, declared in earnest whispers,
+> that she was not wishing him, that she would fain have him released
+> from his suffering. Alice and Mary stood by with eyes fixed on the
+> poor child, whose struggles seemed to increase, till at last his
+> mother said with a choking voice,
+>
+> "May happen [21] yo'd better take him, Alice; I believe my heart's
+> wishing him a' this while, for I cannot, no, I cannot bring mysel to
+> let my two childer go in one day; I cannot help longing to keep him,
+> and yet he sha'not suffer longer for me."
+>
+>    [Footnote 21: "May happen," perhaps.]
+>
+> She bent down, and fondly, oh! with what passionate fondness, kissed
+> her child, and then gave him up to Alice, who took him with tender
+> care. Nature's struggles were soon exhausted, and he breathed his
+> little life away in peace.
+>
+> Then the mother lifted up her voice and wept. Her cries brought her
+> husband down to try with his aching heart to comfort hers. Again
+> Alice laid out the dead, Mary helping with reverent fear. The father
+> and mother carried him up-stairs to the bed, where his little brother
+> lay in calm repose.
+>
+> Mary and Alice drew near the fire, and stood in quiet sorrow for some
+> time. Then Alice broke the silence by saying,
+>
+> "It will be bad news for Jem, poor fellow, when he comes home."
+>
+> "Where is he?" asked Mary.
+>
+> "Working over-hours at th' shop. They'n getten a large order fra'
+> forrin parts; and yo' know, Jem mun work, though his heart's
+> well-nigh breaking for these poor laddies."
+>
+> Again they were silent in thought, and again Alice spoke first.
+>
+> "I sometimes think the Lord is against planning. Whene'er I plan
+> over-much, He is sure to send and mar all my plans, as if He would
+> ha' me put the future into His hands. Afore Christmas-time I was as
+> full as full could be, of going home for good and all; yo' han heard
+> how I've wished it this terrible long time. And a young lass from
+> behind Burton came into place in Manchester last Martinmas; so after
+> awhile, she had a Sunday out, and she comes to me, and tells me some
+> cousins o' mine bid her find me out, and say how glad they should be
+> to ha' me to bide wi' 'em, and look after th' childer, for they'n
+> getten a big farm, and she's a deal to do among th' cows. So many
+> a winter's night did I lie awake and think, that please God, come
+> summer, I'd bid George and his wife good bye, and go home at last.
+> Little did I think how God Almighty would baulk me, for not leaving
+> my days in His hands, who had led me through the wilderness hitherto.
+> Here's George out o' work, and more cast down than ever I seed him;
+> wanting every chip o' comfort he can get, e'en afore this last heavy
+> stroke; and now I'm thinking the Lord's finger points very clear to
+> my fit abiding place; and I'm sure if George and Jane can say 'His
+> will be done,' it's no more than what I'm beholden to do."
+>
+> So saying, she fell to tidying the room, removing as much as she
+> could every vestige of sickness; making up the fire, and setting on
+> the kettle for a cup of tea for her sister-in-law, whose low moans
+> and sobs were occasionally heard in the room below.
+>
+> Mary helped her in all these little offices. They were busy in this
+> way when the door was softly opened, and Jem came in, all grimed and
+> dirty from his night-work, his soiled apron wrapped round his middle,
+> in guise and apparel in which he would have been sorry at another
+> time to have been seen by Mary. But just now he hardly saw her; he
+> went straight up to Alice, and asked how the little chaps were. They
+> had been a shade better at dinner-time, and he had been working away
+> through the long afternoon, and far into the night, in the belief
+> that they had taken the turn. He had stolen out during the half-hour
+> allowed at the works for tea, to buy them an orange or two, which now
+> puffed out his jacket-pocket.
+>
+> He would make his aunt speak; he would not understand her shakes of
+> the head and fast coursing tears.
+>
+> "They're both gone," said she.
+>
+> "Dead!"
+>
+> "Ay! poor fellows. They took worse about two o'clock. Joe went first,
+> as easy as a lamb, and Will died harder like."
+>
+> "Both!"
+>
+> "Ay, lad! both. The Lord has ta'en them from some evil to come, or He
+> would na ha' made choice o' them. Ye may rest sure o' that."
+>
+> Jem went to the cupboard, and quietly extricated from his pocket
+> the oranges he had bought. But he stayed long there, and at last
+> his sturdy frame shook with his strong agony. The two women were
+> frightened, as women always are, on witnessing a man's overpowering
+> grief. They cried afresh in company. Mary's heart melted within her
+> as she witnessed Jem's sorrow, and she stepped gently up to the
+> corner where he stood, with his back turned to them, and putting her
+> hand softly on his arm, said,
+>
+> "Oh, Jem, don't give way so; I cannot bear to see you."
+>
+> Jem felt a strange leap of joy in his heart, and knew the power she
+> had of comforting him. He did not speak, as though fearing to destroy
+> by sound or motion the happiness of that moment, when her soft
+> hand's touch thrilled through his frame, and her silvery voice was
+> whispering tenderness in his ear. Yes! it might be very wrong; he
+> could almost hate himself for it; with death and woe so surrounding
+> him, it yet was happiness, was bliss, to be so spoken to by Mary.
+>
+> "Don't, Jem, please don't," whispered she again, believing that his
+> silence was only another form of grief.
+
+### She stopped with her hand on the latch:
+
+*The book's arrival with Mary's inner voices made plain*
+
+*Mary's inner evil genius: You've stayed away for weeks dreaming of Harry Carson. Now you rush over because it's a tragedy. They'll think you're a fair-weather friend.*
+
+*Mary answers in her head: They might. I'm here now. Open the door softly.*
+
+She opens the door. Mrs. Wilson sits in the old rocking chair with one sick boy on her knee crying softly so as not to disturb him. Old Alice is laying out the body of the other twin on a board in the corner. The father bends over the living boy watching for any sign of hope.
+
+*Mary's inner voice: It's worse than I expected. One is already gone.*
+
+### God has taken him early:
+
+*The book's greeting with each person's inner voices around the spoken lines*
+
+*Alice's inner evil genius: Say nothing. The girl is young. She'll faint.*
+
+*Alice answers in her head: Tell her plainly and gently. Give her the words she can't find.*
+
+**Alice:** "Ay poor lad! God has taken him early Mary."
+
+*Mary decodes in her head: God has taken him. Alice says it so simply. She's laid out a hundred bodies.*
+
+*Mary's inner evil genius: Say something comforting. Anything.*
+
+*Mary answers in her head: I don't know what to say. Ask the one thing I need to know.*
+
+**Mary:** Whispering. "Is there any chance for the other one think you?"
+
+*Alice decodes in her head: Any chance. She's hoping for the mother.*
+
+Alice shakes her head.
+
+*Mary worries afterward: Was it wrong to ask in front of them?*
+
+The library names this plainly because the twins are dying of a fever that spread through streets where hungry families were packed into damp crowded houses while the mill owners who had cut wages and shut the mills lived in large clean houses outside the city which means the choices of people with money about wages and housing put fever into the lungs of two little boys.
+
+### Carried him upstairs as if afraid of wakening him:
+
+*The book's father with each person's inner voices made plain*
+
+Alice tries to lift the little body to carry it upstairs. The father who has eyes for nothing but his living son springs gently up.
+
+*George's inner evil genius: Stay with the living one. The dead one is past help.*
+
+*George answers in his head: My Joe. I'll carry my Joe up myself.*
+
+He takes his dead son in his arms with tender strength and carries him upstairs as if afraid of waking him.
+
+*Alice decodes in her head: Afraid of waking him. He's carrying a sleeping boy in his heart.*
+
+### He cannot die while she's wishing him:
+
+*The book's old belief with each person's inner voices around the spoken lines*
+
+The other boy gasps longer and louder.
+
+*Alice's inner evil genius: Say nothing. The mother can't bear it.*
+
+*Alice answers in her head: He's suffering. The old folk say none can die in the arms of one who wishes them to stay. Tell Mary. Then ask the mother.*
+
+**Alice:** "We mun get him away from his mother. He cannot die while she's wishing him."
+
+**Mary:** "Wishing him?"
+
+**Alice:** "Ay. There's none can die in the arms of those who are wishing them sore to stay on earth. The soul o' them as holds them won't let the dying soul go free. We mun get him away fra' his mother or he'll have a hard death poor lile fellow."
+
+*Mary decodes in her head: Wishing him sore to stay. Her love is holding him in pain.*
+
+*Alice worries afterward: Is it cruel to say it in front of the girl?*
+
+### She was not wishing him:
+
+*The book's mother with each person's inner voices around the spoken lines*
+
+Alice offers to take the sinking boy.
+
+*Jane Wilson's inner evil genius: Don't let go. If you let go he'll die. Hold him. Hold him.*
+
+*Jane answers in her head: Tell Alice I'm not wishing him. I want his suffering over.*
+
+She looks into Alice's face with brimming imploring eyes and whispers that she is not wishing him and would gladly have him released from his suffering.
+
+*Alice decodes the whisper: She says she isn't wishing. Her arms say she is.*
+
+The boy struggles with more effort.
+
+*Jane's inner evil genius: Keep him.*
+
+*Jane answers in her head: Look at him. He's fighting because of me.*
+
+**Jane:** In a choking voice. "May happen you'd better take him Alice. I believe my heart's wishing him all this while for I cannot no I cannot bring mysel to let my two childer go in one day. I cannot help longing to keep him and yet he shall not suffer longer for me."
+
+*Alice decodes in her head: Let my two boys go in one day. She's giving him up so he can rest.*
+
+*Jane worries afterward: Have I killed him by letting go? Have I killed him by holding on?*
+
+She kisses him with passionate fondness and gives him to Alice. He breathes his little life away in peace.
+
+The library names this plainly because the narrator calls the twins helpless gentle silly little ones which means the novel itself puts a dismissive label on two slow-growing boys whose parents and brother loved them fully and whose lives mattered as much as any quick clever boy's.
+
+### Then the mother lifted up her voice and wept:
+
+*The book's lament with each person's inner voices made plain*
+
+Her cries bring her husband down to try to comfort her with his own aching heart. Alice lays out the second body with Mary helping in reverent fear. The parents carry him upstairs to lie beside his brother.
+
+*Mary's inner evil genius: Don't touch him. You're afraid. Let Alice do it.*
+
+*Mary answers in her head: Help. Even afraid.*
+
+### I sometimes think the Lord is against planning:
+
+*The book's quiet talk by the fire with each person's inner voices around the spoken lines*
+
+*Alice's inner evil genius: Your plan to go home to the countryside is dead. George is out of work. These boys are gone. You'll never see the fields again.*
+
+*Alice answers in her head: Say it to Mary. Say God's will. That's how I bear it.*
+
+**Alice:** "Afore Christmas-time I was as full as full could be of going home for good and all. And now I'm thinking the Lord's finger points very clear to my fit abiding place. And I'm sure if George and Jane can say His will be done it's no more than what I'm beholden to do."
+
+*Mary decodes in her head: She's giving up her dream of home. To stay and help. And calling it God's will so it won't hurt.*
+
+*Alice worries afterward: Did I sound like I'm complaining over the boys' bodies?*
+
+She tidies the room and makes up the fire and sets the kettle on for her sister-in-law.
+
+### Jem came in all grimed and dirty:
+
+*The book's arrival of Jem with each person's inner voices around the spoken lines*
+
+Jem walks in grimy from his night work with his soiled apron round his middle. He barely sees Mary. He goes straight to Alice.
+
+*Jem's inner evil genius: They were better at dinner. They've turned the corner. Ask how they are and hear good news.*
+
+*Jem answers in his head: Ask Aunt Alice.*
+
+**Jem:** In an invented line drawn from the book's report. "How are the little chaps?"
+
+*Alice's inner evil genius: Shake your head. Let him guess. Don't make him hear it.*
+
+*Alice answers in her head: He's making me speak. He has to hear it in words.*
+
+He won't understand her shakes of the head and her running tears.
+
+**Alice:** "They're both gone."
+
+**Jem:** "Dead!"
+
+**Alice:** "Ay! Poor fellows. They took worse about two o'clock. Joe went first as easy as a lamb and Will died harder like."
+
+**Jem:** "Both!"
+
+**Alice:** "Ay lad! Both. The Lord has taken them from some evil to come or He would not have made choice of them. You may rest sure of that."
+
+*Jem decodes in his head: From some evil to come. She's trying to make it make sense. It doesn't make sense.*
+
+*Alice worries afterward: Is that a comfort to him or a stone?*
+
+### The oranges:
+
+*The book's cupboard with each person's inner voices made plain*
+
+*Jem's inner evil genius: Throw the oranges. Smash them. You bought them on your tea break for boys who were already dying.*
+
+*Jem answers in his head: Put them in the cupboard. Quietly. Where Mother won't see them.*
+
+He goes to the cupboard and quietly takes from his pocket the oranges he bought. He stays there a long time with his back turned. At last his whole strong body shakes.
+
+The library names this plainly because Jem spent his short tea break buying oranges for two brothers who died while he was working overtime to keep the family fed which means a young man's love arrived in his jacket pocket an hour too late and he hid it in a cupboard so his mother would not have to see it.
+
+### Don't give way so:
+
+*The book's comfort with each person's inner voices around the spoken lines*
+
+The two women cry afresh.
+
+*Mary's inner evil genius: Stand back. Let him cry alone. Men don't want women watching.*
+
+*Mary answers in her head: My heart is melting. Go to him.*
+
+She steps up to the corner where he stands with his back to the room and puts her hand softly on his arm.
+
+*Mary's inner evil genius: Say something. Tell him to stop. You can't bear it.*
+
+*Mary answers in her head: I can't bear to see him like this. Tell him.*
+
+**Mary:** "Oh Jem don't give way so. I cannot bear to see you."
+
+*Jem decodes her hand: Mary's hand. On my arm. Here. Now.*
+
+*Jem decodes her words: Don't give way. She can't bear it. She's asking me to stop crying because my crying hurts her.*
+
+*Mary worries afterward: Was that wrong? I wanted to comfort him and I told him to stop.*
+
+The library names this plainly because Mary's words ask Jem to stop his grief because watching it hurts her which means even loving comfort can push a grieving person to hide his tears and the most comforting part of what she offered was her hand and not her words.
+
+### A strange leap of joy:
+
+*The book's secret joy with each person's inner voices made plain*
+
+*Jem's inner evil genius: Joy. Now. With your brothers dead upstairs. You're a monster.*
+
+*Jem answers in his head: Her hand. Her voice whispering in my ear. It's bliss. I almost hate myself for it.*
+
+He does not speak or move for fear of ending the moment.
+
+**Mary:** Whispering again. "Don't Jem please don't."
+
+*Mary decodes his stillness: He's grieving in silence now. My words worked.*
+
+*Jem worries afterward: She thinks I'm grieving. I am. And I'm happy. Both at once.*
+
+The library names this plainly because Jem feels joy at Mary's touch in the same moment as his deepest grief which means a grieving person can feel love and sorrow at once and neither feeling makes the other false.
+
+### Joe and Will:
+
+*An invented scene a week later at the twins' grave where Jem stands alone and Mary finds him with each person's inner voices around the spoken lines*
+
+*Mary's inner evil genius: Tell him again not to give way. Keep him steady.*
+
+*Mary answers in her head: Last time I told him to stop. This time let him.*
+
+**Mary:** "Jem. Tell me about them. What did Joe like best?"
+
+*Jem decodes in his head: Tell me about them. She wants to hear them.*
+
+**Jem:** "Joe liked the sound of the mill bell. Will liked to hold my thumb."
+
+He cries. Mary does not tell him to stop.
+
+*Mary worries afterward: Is this better? It looks worse. It feels better.*
+
+### A rehearsal at the cupboard:
+
+*An invented rehearsal of the moment Mary lays her hand on Jem's arm*
+
+Mary steps up to Jem as his shoulders shake at the cupboard.
+
+*Mary's inner evil genius: Tell him don't give way so.*
+
+*Mary answers in her head: That's for me. Not for him. Let him give way.*
+
+In this invented rehearsal she keeps her hand on his arm and says something different.
+
+**Mary:** "Oh Jem. You brought them oranges. Cry as long as you need. I'm here."
+
+*Jem decodes in his head: You brought them oranges. She saw. Cry as long as I need.*
+
+*Mary worries afterward: Can I bear to stand here while he cries?*
+
+He turns and cries on her shoulder and she bears it.
+
+The rehearsal ends with a young woman standing by a cupboard in a grieving house holding a sobbing young man while two oranges sit on the shelf beside them and nobody tells anyone to stop.
+
+### The court outside:
+
+*An invented conversation in the court outside where a neighbor gossips and old Job Legh answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A neighbor woman. "The Wilson twins both dead in one night! They were never right in the head anyway. Simple lads. Maybe it's a mercy. And Mary Barton running there all dressed up. She'll be after Jem now there's grief to play on. Let's tell her father she's been out late."
+
+*The evil genius's inner evil genius: What if your little ones were slow? What if somebody called their deaths a mercy?*
+
+*The evil genius answers in her head: Mine are strong.*
+
+*The speaker's inner evil genius: You're an old man who collects insects. Nobody listens.*
+
+*The speaker answers in his head: Words are what I'll use.*
+
+**The speaker:** Job Legh. "Never right in the head is a way of saying two boys learned slower than yours. A mercy means calling a little death good because the boys were different. And she'll be after Jem means turning a girl's kindness to a grieving family into a scheme."
+
+*The evil genius decodes in her head: Calling a death good because they were different. I did say that.*
+
+*The speaker worries afterward: Was I too sharp? She's lost little ones of her own.*
+
+**The evil genius:** "You're a learned man Job. You know the weak ones go first."
+
+**The speaker:** "Thank you for calling me learned and a learned man can see that the boys died because this street has been hungry all winter and the fever likes hungry streets. Here's what I'd do. Say nothing to John Barton about late nights. And bring the Wilsons a loaf from your baking because Jane won't think to eat for days."
+
+*The evil genius decodes in her head: Hungry all winter. Mine have been hungry too.*
+
+**The evil genius:** After a long pause and quieter. "My first little girl died at a year. The neighbors said it was a mercy she was sickly. I suppose I've been saying it about others since so it doesn't hurt that they said it to me."
+
+**The speaker:** "A little girl lost at a year and called a mercy sounds so lonely and I'm sorry. You've nursed half this court through the fever and you sing hymns to the babies in a voice like a bell and those are real gifts. You could carry the loaf to Jane yourself because you know what a mother hears when somebody says mercy."
+
+### A parlour sofa with David Copperfield:
+
+*An invented crossover where David Copperfield from David Copperfield meets Jem Wilson in a dream*
+
+David Copperfield is a boy from another novel in this library who learned on his tenth birthday that his mother had died and whose headmaster's wife kept him on her sofa all day and let him cry.
+
+*Jem's inner evil genius: A gentleman's boy. He'll not understand a foundry family.*
+
+*Jem answers in his head: His eyes are red. He's lost someone.*
+
+**Jem:** "My two little brothers died while I was at work. The girl I love told me don't give way so."
+
+**David:** "When my mother died a woman kept me on her sofa all day and left me alone sometimes and let me cry until I couldn't anymore. Nobody told me to stop. That was the kindest thing anybody did."
+
+*Jem decodes in his head: Let me cry until I couldn't anymore. Nobody told him to stop.*
+
+**Jem:** "Mary put her hand on my arm though. The hand didn't tell me to stop."
+
+*David decodes in his head: The hand didn't tell him to stop. The hand was the kind part.*
+
+*David worries afterward: I hope I haven't made him think less of her. She was trying.*
+
+### The same house on a phone screen:
+
+The house has a modern twin in a young factory worker who leaves his overtime shift with two snacks from the vending machine for his little twin brothers who have been in the hospital with a fever and gets a text from his aunt that both have died and when the girl he loves texts him please don't fall apart I can't stand seeing you like this.
+
+*An invented text exchange the next morning*
+
+*Her inner evil genius: Don't text. You said the wrong thing.*
+
+*She answers in her head: I told him to stop. Say sorry.*
+
+**She texts him:** I said don't fall apart last night. I'm sorry. fall apart all you want. I'll be there. tell me about joe and will when you're ready.
+
+*He decodes in his head: Fall apart all you want. Tell me about them.*
+
+*She worries afterward: Too late?*
+
+**He replies:** will used to hold my thumb. can you sit with mom today. she hasn't eaten.
+
+*She decodes in her head: Holding his thumb. And he's asking me for his mother. He trusts me.*
+
+### What the grief cost:
+
+Alice masked her own lost dream of home as the Lord is against planning and masked the boys' deaths as God's choice to spare them some evil to come while Jane masked her longing to keep her son as I am not wishing him until she could not and Mary masked her own pain at seeing Jem's grief as don't give way so which means in one fevered night a house full of people who loved each other comforted one another in words that softened grief by asking it to be quiet while the hands that lifted and held and touched said the truer thing. The novel shows where the grief leads because George Wilson dies soon after and Mary slowly realizes she loves Jem and not Harry Carson and when Harry Carson is shot dead Jem is charged with his murder and Mary must clear his name while protecting her father who is the real killer. The library names plainly that two little boys died of fever in a hungry winter while the mill owners who controlled wages and housing lived comfortably which means the deaths in this small house grew out of choices made in large houses far away. The pro-human answer is a cupboard where a young woman says cry as long as you need and holds a young man while he does.
+
+### Two oranges on a shelf:
+
+Long after that night the Wilsons' house in Ancoats has other tenants. I picture a narrow cupboard in a dim kitchen with its door half open and two bright oranges sitting side by side on a bare shelf while a young man in a grimy apron stands with his forehead pressed against the cupboard frame and a young woman's hand rests lightly on his arm.
+
+Source: Mary Barton by Elizabeth Gaskell (1848) chapter 7 from Project Gutenberg ebook 2153 at https://www.gutenberg.org/ebooks/2153 with a local copy in [the source texts folder](../source-texts/mary-barton.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/mary-barton-he-only-laughed.md
 
 # He only laughed
@@ -98681,6 +100112,479 @@ Margaret masked her exhaustion and homesickness as polished courtesy and Thornto
 Long after that market day the hotel in Milton has new guests. I picture a long heavy Indian shawl hanging over the back of a hotel chair with its folds catching the gray light from the window and a man's hat brim pressed into a curve by hands that turned it nervously for an hour.
 
 Source: North and South by Elizabeth Gaskell (1854–1855) chapter 7 from Project Gutenberg ebook 4276 at https://www.gutenberg.org/ebooks/4276 with a local copy in [the source texts folder](../source-texts/north-and-south.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-nought-can-hurt-her-now.md
+
+# Nought can hurt her now
+
+**Emotional energy:** Dim and raw and stubbornly tender because a young woman stands with a grieving weaver beside the body of his nineteen-year-old daughter who died from the cotton dust in her lungs and tells him her last words were keep my father from drink and he wails that nothing can hurt her now and that he must have a sup of drink to steady himself against sorrow and the young woman says no you shall not and then because she cannot think of anything else invites him home to take tea with her father.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to grief which means the words people say to someone who has just lost a person they love while their inner voices reveal what each of them can and cannot bear to hear. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Nicholas Higgins's grief and his love for his daughter and Margaret's brave improvised kindness and names plainly that Bessy died at nineteen from cotton fluff breathed in a carding room whose owners chose not to buy the wheel that would have cleared the air.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Elizabeth Gaskell's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with north-and-south.
+
+1. [The passage](#the-passage)
+2. [Keep my father fro' drink](#keep-my-father-fro-drink)
+3. [It canna hurt her now](#it-canna-hurt-her-now)
+4. [A sup o' drink just to steady me](#a-sup-o-drink-just-to-steady-me)
+5. [No you shall not](#no-you-shall-not)
+6. [Where have you been all day](#where-have-you-been-all-day)
+7. [I am sure you did not know](#i-am-sure-you-did-not-know)
+8. [Come home with me](#come-home-with-me)
+9. [Good-bye old wench](#good-bye-old-wench)
+10. [I'm going to take my tea wi' her father](#im-going-to-take-my-tea-wi-her-father)
+11. [I should m'appen ha' cleaned mysel' first](#i-should-mappen-ha-cleaned-mysel-first)
+12. [Margaret on the stairs](#margaret-on-the-stairs)
+13. [A rehearsal at the bedside](#a-rehearsal-at-the-bedside)
+14. [The court outside](#the-court-outside)
+15. [A Manchester kitchen with Alice Wilson](#a-manchester-kitchen-with-alice-wilson)
+16. [The same bedside on a phone screen](#the-same-bedside-on-a-phone-screen)
+17. [What the grief cost](#what-the-grief-cost)
+18. [A man stepping on the dark marks](#a-man-stepping-on-the-dark-marks)
+
+---
+
+## The passage:
+
+**Elizabeth Gaskell · *North and South* · Chapter XXVIII · The Higgins house in Milton and the walk to the Hales' house**
+
+Margaret Hale is a young woman from the south of England whose family moved to the northern mill town of Milton. She befriended Bessy Higgins a young mill worker of nineteen who was dying of a lung disease caused by the cotton fluff she breathed for years in a carding room and visited her often. Bessy's father Nicholas Higgins is a weaver and a leader in the workers' union who has been out on strike for weeks while a fellow striker named Boucher broke the union's peaceful plan by joining a riot. Bessy died this morning while her father was away at the union committee. Her younger sister Mary was with her and Bessy's last words to Mary were to keep their father from drink. Margaret arrived to find Higgins dazed and smelling of drink and set on going to the gin-shop and she stood in the doorway until he agreed to look at his daughter. Margaret's own mother is very ill at home.
+
+[Read lines 9575–9700 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/north-and-south.txt#L9575-L9700) · [Project Gutenberg 4276](https://www.gutenberg.org/ebooks/4276)
+
+> towards the stairs.
+>
+> She and he stood by the corpse.
+>
+> “Her last words to Mary were, ‘Keep my father fro’ drink.’”
+>
+> “It canna hurt her now,” muttered he. “Nought can hurt her now.” Then,
+> raising his voice to a wailing cry, he went on: “We may quarrel and fall
+> out—we may make peace and be friends—we may clem to skin and bone—and
+> nought o’ all our griefs will ever touch her more. Hoo’s had her portion
+> on ’em. What wi’ hard work first, and sickness at last, hoo’ led the
+> life of a dog. And to die without knowing one good piece o’ rejoicing in
+> all her days! Nay, wench, whatever hoo said, hoo can know nought about
+> it now, and I mun ha’ a sup o’ drink just to steady me again sorrow.”
+>
+> “No,” said Margaret, softening with his softened manner. “You shall not.
+> If her life has been what you say, at any rate she did not fear death as
+> some do. Oh, you should have heard her speak of the life to come—the
+> life hidden with God, that she is now gone to.”
+>
+> He shook his head, glancing sideways up at Margaret as he did so. His
+> pale haggard face struck her painfully.
+>
+> “You are sorely tried. Where have you been all day—not at work?”
+>
+> “Not at work, sure enough,” said he, with a short, grim laugh. “Not at
+> what you call work. I were at the Committee, till I were sickened out
+> wi’ trying to make fools hear reason. I were fetched to Boucher’s wife
+> afore seven this morning. She’s bed-fast, but she were raving and raging
+> to know where her dunner-headed brute of a chap was, as if I’d to keep
+> him—as if he were fit to be ruled by me. The d—d fool, who has put his
+> foot in all our plans! And I’ve walked my feet sore wi’ going about for
+> to see men who wouldn’t be seen, now the law is raised against us. And I
+> were sore-hearted, too, which is worse than sore-footed; and if I did
+> see a friend who ossed to treat me, I never knew hoo lay a-dying here.
+> Bess, lass, thou’d believe me, thou wouldst—wouldstn’t thou?” turning
+> to the poor dumb form with wild appeal.
+>
+> “I am sure,” said Margaret, “I am sure you did not know; it was quite
+> sudden. But, now, you see, it would be different; you do know; you do
+> see her lying there; you hear what she said with her last breath. You
+> will not go?”
+>
+> No answer. In fact, where was he to look for comfort?
+>
+> “Come home with me,” said she at last, with a bold venture, half
+> trembling at her own proposal as she made it. “At least you shall have
+> some comfortable food, which I’m sure you need.”
+>
+> “Yo’r father’s a parson?” asked he, with a sudden turn in his ideas.
+>
+> “He was,” said Margaret, shortly.
+>
+> “I’ll go and take a dish o’ tea with him, since yo’ve asked me. I’ve
+> many a thing I often wished to say to a parson, and I’m not particular
+> as to whether he’s preaching now, or not.”
+>
+> Margaret was perplexed; his drinking tea with her father, who would be
+> totally unprepared for his visitor—her mother so ill—seemed utterly
+> out of the question; and yet, if she drew back now, it would be worse
+> than ever—sure to drive him to the gin-shop. She thought that if she
+> could only get him to their own house, it was so great a step gained
+> that she would trust to the chapter of accidents for the next.
+>
+> “Good-bye, ou’d wench! We’ve parted company at last, we have! But
+> thou’st been a blessin’ to thy father ever sin’ thou wert born. Bless
+> thy white lips, lass,—they’ve a smile on ’em now! and I’m glad to see
+> it once again, though I’m lone and forlorn for evermore.”
+>
+> He stooped down and fondly kissed his daughter; covered up her face, and
+> turned to follow Margaret. She had hastily gone down stairs to tell
+> Mary of the arrangement; to say it was the only place she could think of
+> to keep him from the gin-palace; to urge Mary to come too, for her heart
+> smote her at the idea of leaving the poor affectionate girl alone. But
+> Mary had friends amongst the neighbours, she said, who would come in and
+> sit a bit with her; it was all right; but father—
+>
+> He was there by them or she would have spoken more. He had shaken off
+> his emotion, as if he was ashamed of having ever given way to it; and
+> had even o’erleaped himself so much that he assumed a sort of bitter
+> mirth, like the crackling of thorns under a pot.
+>
+> “I’m going to take my tea wi’ her father, I am.”
+>
+> But he slouched his cap low down over his brow as he went out into the
+> street, and looked neither to the right nor to the left, while he
+> tramped along by Margaret’s side; he feared being upset by the words,
+> still more the looks, of sympathising neighbours. So he and Margaret
+> walked in silence.
+>
+> As he got near the street in which he knew she lived, he looked down at
+> his clothes, his hands, his shoes.
+>
+> “I should m’appen ha’ cleaned mysel’, first.”
+>
+> It certainly would have been desirable, but Margaret assured him he
+> should be allowed to go into the yard, and have soap and towel provided;
+> she would not let him slip out of her hands just then.
+>
+> While he followed the house-servant along the passage, and through the
+> kitchen, stepping cautiously on every dark mark in the pattern of the
+> oil-cloth, in order to conceal his dirty foot-prints, Margaret ran
+> upstairs. She met Dixon on the landing.
+>
+> “How is mamma?—where is papa?”
+>
+> Missus was tired, and gone into her own room. She had wanted to go to
+> bed, but Dixon had persuaded her to lie down on the sofa, and have her
+> tea brought to her there; it would be better than getting restless by
+> being too long in bed.
+>
+> So far, so good. But where was Mr. Hale? In the drawing-room. Margaret
+> went in half breathless with the hurried story she had to tell. Of
+> course, she told it incompletely; and her father was rather “taken
+> aback” by the idea of the drunken weaver awaiting him in his quiet
+> study, with whom he was expected to drink tea, and on whose behalf
+> Margaret was anxiously pleading. The meek, kind-hearted Mr. Hale would
+> have readily tried to console him in his grief, but, unluckily, the
+> point Margaret dwelt upon most forcibly was the fact of his having been
+> drinking, and her having brought him home with her as a last expedient
+> to keep him from the gin-shop. One little event had come out of another
+> so naturally that Margaret was hardly conscious of what she had done,
+> till she saw the slight look of repugnance on her father’s face.
+>
+> “Oh, papa! he really is a man you will not dislike—if you won’t be
+> shocked to begin with.”
+
+### Keep my father fro' drink:
+
+*The book's message at the bedside with each person's inner voices around the spoken lines*
+
+Margaret and Higgins stand beside Bessy's body.
+
+*Margaret's inner evil genius: Don't tell him her last words. It'll sound like you're scolding a grieving man.*
+
+*Margaret answers in her head: They were her words. He has a right to them.*
+
+**Margaret:** "Her last words to Mary were keep my father fro' drink."
+
+*Higgins decodes in his head: Keep my father from drink. Her last breath was spent on me. On my weakness.*
+
+*Margaret worries afterward: Did that sound like an accusation? It was her love.*
+
+### It canna hurt her now:
+
+*The book's lament with each person's inner voices around the spoken lines*
+
+*Higgins's inner evil genius: Nothing matters now. She's gone. Drink. She can't see.*
+
+*Higgins answers in his head: She can't be hurt now. Say that. It's the one comfort.*
+
+**Higgins:** Muttering. "It canna hurt her now. Nought can hurt her now." Then raising his voice to a wailing cry. "We may quarrel and fall out. We may make peace and be friends. We may clem to skin and bone. And nought of all our griefs will ever touch her more. She's had her portion of them. What with hard work first and sickness at last she led the life of a dog. And to die without knowing one good piece of rejoicing in all her days!"
+
+*Margaret decodes in her head: The life of a dog. No rejoicing. He's grieving her whole life and not just her death.*
+
+*Higgins worries afterward: I've said she had no joy. Was that true? Did I give her none?*
+
+The library names this plainly because Bessy worked in a carding room breathing cotton fluff that filled her lungs and killed her at nineteen and the mill owners could have installed a wheel to clear the air but chose the cost of the wheel over the lungs of the girls which means a young woman's whole short life of heavy work and sickness grew out of choices made by people who never had to breathe that air.
+
+### A sup o' drink just to steady me:
+
+*The book's plea with each person's inner voices around the spoken lines*
+
+*Higgins's inner evil genius: Tell her you'll have one drink. Just one. You need it. Anyone would.*
+
+*Higgins answers in his head: Ask her to understand.*
+
+**Higgins:** "Nay wench whatever she said she can know nought about it now and I mun have a sup of drink just to steady me against sorrow."
+
+*Margaret decodes in her head: Steady me against sorrow. He wants the drink to stop the grief. And Bessy's last breath asked me to stop the drink.*
+
+*Higgins worries afterward: She'll think me a sot. Over my girl's body.*
+
+### No you shall not:
+
+*The book's refusal with each person's inner voices around the spoken lines*
+
+*Margaret's inner evil genius: Let him go. You're a parson's daughter. You have no right to stop a grown man.*
+
+*Margaret answers in her head: Bessy asked. Say no. And give him something better to hold.*
+
+**Margaret:** Softening as he softens. "No. You shall not. If her life has been what you say at any rate she did not fear death as some do. Oh you should have heard her speak of the life to come. The life hidden with God that she is now gone to."
+
+*Higgins decodes in his head: The life hidden with God. Bess believed that. I never could.*
+
+*Margaret worries afterward: Was that preaching? I meant it as her words. Her comfort.*
+
+He shakes his head and glances sideways up at her. His pale haggard face strikes her painfully.
+
+### Where have you been all day:
+
+*The book's question with each person's inner voices around the spoken lines*
+
+*Margaret's inner evil genius: Ask him why he wasn't here. Make him feel it.*
+
+*Margaret answers in her head: Ask gently. He's sorely tried.*
+
+**Margaret:** "You are sorely tried. Where have you been all day? Not at work?"
+
+*Higgins decodes in his head: Not at work. She knows there's no work. She's asking where I was when my lass died.*
+
+*Higgins's inner evil genius: Defend yourself. The committee. Boucher's wife. The law against the union. You had reasons.*
+
+*Higgins answers in his head: Tell her all of it. And then ask Bess.*
+
+**Higgins:** With a short grim laugh. "Not at work sure enough. I were at the Committee till I were sickened out wi' trying to make fools hear reason. I were fetched to Boucher's wife afore seven this morning. I've walked my feet sore going about to see men who wouldn't be seen now the law is raised against us. And I were sore-hearted too which is worse than sore-footed. And if I did see a friend who offered to treat me I never knew she lay a-dying here."
+
+*Margaret decodes in her head: Sore-hearted. He was carrying the whole strike and his daughter was dying alone.*
+
+**Higgins:** Turning to the silent form with wild appeal. "Bess lass thou'd believe me thou wouldst? Wouldstn't thou?"
+
+*Margaret decodes in her head: He's asking Bessy to forgive him. He's asking her body.*
+
+*Higgins worries afterward: She can't answer. She'll never answer again.*
+
+### I am sure you did not know:
+
+*The book's reassurance with each person's inner voices around the spoken lines*
+
+*Margaret's inner evil genius: Let him feel his guilt. It might keep him from the gin-shop.*
+
+*Margaret answers in her head: Lift the guilt. Then ask him to stay sober because he knows now.*
+
+**Margaret:** "I am sure. I am sure you did not know. It was quite sudden. But now you see it would be different. You do know. You do see her lying there. You hear what she said with her last breath. You will not go?"
+
+*Higgins decodes in his head: I am sure you did not know. She's forgiving me for Bess. And then asking me not to break Bess's last wish.*
+
+No answer. Where is he to look for comfort?
+
+*Margaret worries afterward: He hasn't answered. He'll go. What can I offer?*
+
+### Come home with me:
+
+*The book's invitation with each person's inner voices around the spoken lines*
+
+*Margaret's inner evil genius: You can't bring a drinking weaver into your house. Mamma is so ill. Papa will be shocked.*
+
+*Margaret answers in her head: If I don't take him somewhere he'll go to the gin-shop. Ask.*
+
+**Margaret:** Half trembling at her own proposal. "Come home with me. At least you shall have some comfortable food which I'm sure you need."
+
+*Higgins decodes in his head: Comfortable food. She knows I've not eaten. She's offering her own table.*
+
+*Margaret worries afterward: What have I done? Papa will be so taken aback.*
+
+**Higgins:** "Your father's a parson?"
+
+**Margaret:** Shortly. "He was."
+
+*Higgins decodes in his head: He was. Something happened there.*
+
+**Higgins:** "I'll go and take a dish of tea with him since you've asked me. I've many a thing I often wished to say to a parson and I'm not particular as to whether he's preaching now or not."
+
+*Margaret decodes in her head: Many a thing to say to a parson. He's going to argue with papa about God. Over tea. With mamma ill upstairs.*
+
+### Good-bye old wench:
+
+*The book's farewell with each person's inner voices around the spoken lines*
+
+*Higgins's inner evil genius: Go. Don't look back. You'll break.*
+
+*Higgins answers in his head: One look. One goodbye.*
+
+**Higgins:** "Good-bye old wench! We've parted company at last we have! But thou'st been a blessing to thy father ever since thou wert born. Bless thy white lips lass. They've a smile on them now! And I'm glad to see it once again though I'm lone and forlorn for evermore."
+
+*Margaret decodes in her head: A blessing ever since she was born. Lone and forlorn. He's said everything to her now. To her face.*
+
+*Higgins worries afterward: Did I say it right? Did she hear?*
+
+He stoops and kisses his daughter and covers her face.
+
+### I'm going to take my tea wi' her father:
+
+*The book's bitter mirth with each person's inner voices around the spoken lines*
+
+Downstairs Margaret tells Mary the plan. Mary says friends among the neighbors will sit with her.
+
+*Higgins's inner evil genius: Don't let them see you cried. Make it a joke.*
+
+*Higgins answers in his head: Crackle. Like thorns under a pot.*
+
+**Higgins:** With bitter mirth. "I'm going to take my tea wi' her father I am."
+
+*Mary decodes in her head: Bitter. He's joking so he won't cry in front of me.*
+
+*Higgins worries afterward: Mary. I'm leaving her. Is that wrong?*
+
+He slouches his cap low over his brow and walks through the street looking neither right nor left because he fears the sympathizing words and looks of the neighbors.
+
+### I should m'appen ha' cleaned mysel' first:
+
+*The book's arrival with each person's inner voices around the spoken lines*
+
+Near Margaret's street he looks down at his clothes and his hands and his shoes.
+
+*Higgins's inner evil genius: Turn back. You're filthy. A gentleman's house.*
+
+*Higgins answers in his head: Say it so she can decide.*
+
+**Higgins:** "I should m'appen have cleaned mysel' first."
+
+*Margaret decodes in her head: Cleaned himself. He's ashamed to walk into papa's house. He's worried about the floors on the day his daughter died.*
+
+**Margaret:** In an invented line drawn from the book's report. "You can wash in the yard. There's soap and a towel. Please walk in."
+
+*Higgins decodes in his head: Soap and a towel. She's not sending me off.*
+
+He steps carefully on every dark mark in the oil-cloth pattern so his dirty footprints won't show.
+
+### Margaret on the stairs:
+
+*An invented scene a moment later on the stairs where Margaret pauses before she tells her father with her inner voices made plain*
+
+*Margaret's inner evil genius: Tell papa the man's been drinking. That'll explain why you brought him.*
+
+*Margaret answers in her head: That'll make papa shrink from him. Tell papa he's grieving. Tell papa about Bessy first.*
+
+*Margaret's inner evil genius: There's no time. Mamma is ill. Papa will be shocked whatever you say.*
+
+*Margaret answers in her head: Then say the grief first and the drink after.*
+
+### A rehearsal at the bedside:
+
+*An invented rehearsal of the moment Margaret says no you shall not*
+
+Higgins says he must have a sup of drink to steady himself against sorrow.
+
+*Margaret's inner evil genius: Say no. Then say heaven.*
+
+*Margaret answers in her head: He needs something to steady him. Offer it before I refuse him the drink.*
+
+In this invented rehearsal Margaret takes his rough hand.
+
+**Margaret:** "You need steadying. I know. Hold my hand a while. Tell me about her when she was small. Then walk home with me for tea."
+
+*Higgins decodes in his head: Tell me about her. Somebody wants to hear about Bess.*
+
+*Margaret worries afterward: Will he pull away?*
+
+**Higgins:** "She were a bonny little thing. Used to sing on my shoulders going to the mill."
+
+The rehearsal ends with a weaver and a young woman sitting on the edge of a narrow bed beside a covered face while he talks about a little girl singing on his shoulders and the gin-shop stays shut in his mind.
+
+### The court outside:
+
+*An invented conversation in the court outside the Higgins house where a neighbor gossips and another striker's wife answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A neighbor. "Nicholas Higgins was off drinking with the committee men while Bessy lay dying! And now he's slouched off with that southern parson's girl. Fine union leader. Let's tell the men he's gone soft on the gentry."
+
+*The evil genius's inner evil genius: What if he was trying to keep food in every family on the street? What if he didn't know?*
+
+*The evil genius answers in her head: A father should know.*
+
+*The speaker's inner evil genius: You're Boucher's neighbor. The Higgins pair have no love for the Bouchers now.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** Another striker's wife. "Off drinking is a way of saying he walked the town all day trying to keep the strike together and a friend gave him a sup. Slouched off with the parson's girl means Miss Hale is taking him somewhere warm so he won't go to the gin-shop like Bessy begged. And gone soft on the gentry means turning a father's worst day into a quarrel about the union."
+
+*The evil genius decodes in her head: Like Bessy begged. I didn't know that.*
+
+*The speaker worries afterward: Did I sound like I'm defending the drink?*
+
+**The evil genius:** "You're a loyal woman. You know a union man doesn't go to tea with parsons."
+
+**The speaker:** "Thank you for calling me loyal and a loyal woman can see that Miss Hale sat with Bessy every week reading to her when the fluff had her coughing too much to talk. Here's what I'd do. Say nothing to the men. And go in to Mary now because she's alone with her sister's body and needs somebody to make the tea."
+
+*The evil genius decodes in her head: Mary's alone. I forgot Mary.*
+
+**The evil genius:** After a long pause and quieter. "My lad died of the fever last winter while my man was out at the beer-shop. I suppose I want every father to be as bad as mine was so it wasn't just my house."
+
+**The speaker:** "A little lad lost to fever while his father drank sounds so lonely and I'm sorry. You've the quickest hands at the loom on this street and you keep your step whitened even in the strike and those are real gifts. You could sit with Mary tonight because you know what a house feels like the night a little one dies."
+
+### A Manchester kitchen with Alice Wilson:
+
+*An invented crossover where Alice Wilson from Mary Barton meets Nicholas Higgins in a dream*
+
+Alice Wilson is an old washerwoman from another novel in this library who laid out the bodies of her two little twin nephews on the night they died of fever and helped their mother let the second one go.
+
+*Higgins's inner evil genius: An old washerwoman. She'll preach about God's will.*
+
+*Higgins answers in his head: She has the look of someone who's laid out the dead.*
+
+**Higgins:** "My lass died this morning. I wanted drink to steady me."
+
+**Alice:** "I laid out two little lads last winter. I said the Lord had taken them from some evil to come. I said it because I couldn't bear to say I didn't know why. Did anybody let you just sit?"
+
+*Higgins decodes in his head: Couldn't bear to say I didn't know why. She's admitting her comfort was a mask.*
+
+**Higgins:** "A young woman held the door and wouldn't let me pass. Then she asked me home."
+
+*Alice decodes in her head: Asked him home. That's better than any word I said.*
+
+*Alice worries afterward: I hope I didn't make him doubt God. He has enough to carry.*
+
+### The same bedside on a phone screen:
+
+The bedside has a modern twin in a young woman who visited a nineteen-year-old factory worker with a lung disease from the dust at her job and who arrives the morning the worker dies to find her father dazed and heading to the bar and stands in the doorway until he looks at his daughter.
+
+*An invented text exchange that night*
+
+*The father's inner evil genius: Text nothing. You're ashamed.*
+
+*He answers in his head: She took me home. Thank her.*
+
+**He texts the young woman:** thank you for today. I didn't drink. your dad and I argued about god for 3 hours. bess would have laughed.
+
+*She decodes in her head: Didn't drink. Argued about God. Bess would have laughed. He's alive tonight.*
+
+*He worries afterward: Is it weird to text her?*
+
+*Her inner evil genius: Reply with a short thumbs up.*
+
+*She answers in her head: He told me he didn't drink. That cost him. Say so.*
+
+**She replies:** I'm so glad. bess would be proud of you. stop by for tea tomorrow if you want. I'll be there.
+
+*He decodes in his head: Proud of me. Bess would be.*
+
+### What the grief cost:
+
+Higgins masked his grief as bitter mirth and a sup of drink and I'm going to take my tea wi' her father while Margaret masked her panic as a firm no and her improvised rescue as comfortable food which means a daughter's last wish was kept by a young woman who had no plan except to refuse the gin-shop and offer her own table. The novel shows where the grief leads because Higgins spends the evening arguing about God with Mr. Hale and the two men turn into real friends and Higgins stays sober and later takes in the little ones of a fellow striker after the man dies and eventually goes to work for the mill owner John Thornton and the two of them build a dining hall where the workers can eat together. The library names plainly that the owners of the carding room chose not to install a wheel to clear the cotton fluff which means Bessy's death at nineteen was the result of other people's choices about money and about whose lungs counted. The pro-human answer is a bedside where a young woman takes a grieving father's hand and says tell me about her when she was small.
+
+### A man stepping on the dark marks:
+
+Long after that evening the Hales' house in Milton has other people in it. I picture a big rough man in a slouched cap walking very carefully down a narrow kitchen passage placing each dirty boot on the dark squares of the oil-cloth so that nobody will see where he has stepped while a young woman runs ahead of him up the stairs.
+
+Source: North and South by Elizabeth Gaskell (1855) chapter 28 from Project Gutenberg ebook 4276 at https://www.gutenberg.org/ebooks/4276 with a local copy in [the source texts folder](../source-texts/north-and-south.txt).
 
 
 ---
@@ -157815,6 +159719,380 @@ The overheard conversation at the top of this page happens later in chapter 9, b
 **Prediction and alternative route:** A reader who saw Hindley carry his screaming son upstairs might predict a death on the stairs, and it was only Heathcliff's chance arrival that prevented one. An alternative route could have the doctor, Kenneth, who knew how far Hindley had fallen, visit that morning with Joseph the servant and sit with Hindley over breakfast while he was still sober, asking about Frances until the tears that had never flowed finally did, so that by evening there is no brandy on the dresser and Hareton sleeps in his own bed. What really happened is that Hindley went on drinking and gambling until he lost Wuthering Heights itself to Heathcliff and died young, and Hareton grew up under the man who had caught him, raised rough and unschooled as a kind of revenge on his father.
 
 Source: Emily Brontë, Wuthering Heights (1847), chapter 9, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](../source-texts/wuthering-heights.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-how-did-she-die.md
+
+# How did she die
+
+**Emotional energy:** Dew-soaked and sleepless and wild because a housekeeper walks out at sunrise to tell a man who has stood all night under an ash tree that the woman he loved has died and he speaks first and says she's dead and orders her to put away her handkerchief and then tries to sneer and cannot say the dead woman's name and trembles to his fingertips asking how did she die and when the housekeeper says gently may she wake as kindly in the other world he cries out may she wake in torment and begs the dead woman to haunt him.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to grief which means the words people say to someone who has just lost a person they love while their inner voices reveal what each of them can and cannot bear to hear. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the full ferocity of Heathcliff's grief as real love and Nelly's tears as real care and names plainly the moralizing comfort that turns a death into a warning about evil ways and the narrator's choice to call a grieving man a savage beast.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Emily Brontë's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with wuthering-heights.
+
+1. [The passage](#the-passage)
+2. [I wished yet feared to find him](#i-wished-yet-feared-to-find-him)
+3. [She's dead](#shes-dead)
+4. [Gone to heaven I hope](#gone-to-heaven-i-hope)
+5. [Did she die like a saint](#did-she-die-like-a-saint)
+6. [Quietly as a lamb](#quietly-as-a-lamb)
+7. [Did she ever mention me](#did-she-ever-mention-me)
+8. [May she wake in torment](#may-she-wake-in-torment)
+9. [Haunt me then](#haunt-me-then)
+10. [Nelly in the Grange kitchen](#nelly-in-the-grange-kitchen)
+11. [A rehearsal under the ash tree](#a-rehearsal-under-the-ash-tree)
+12. [The Grange stable](#the-grange-stable)
+13. [A castle hall with Hamlet](#a-castle-hall-with-hamlet)
+14. [The same park on a phone screen](#the-same-park-on-a-phone-screen)
+15. [What the grief cost](#what-the-grief-cost)
+16. [Two blackbirds and a man](#two-blackbirds-and-a-man)
+
+---
+
+## The passage:
+
+**Emily Brontë · *Wuthering Heights* · Chapter XVI · The park outside Thrushcross Grange at sunrise**
+
+Heathcliff was a dark-skinned orphan boy found on the streets of Liverpool and brought to the farmhouse called Wuthering Heights where he grew up beside Catherine Earnshaw and the two of them loved each other with a fierce bond. He was beaten and degraded by Catherine's brother Hindley and when Catherine said it would degrade her to marry him he ran away and returned years later rich and full of revenge. Catherine married the gentle wealthy Edgar Linton of Thrushcross Grange but never stopped loving Heathcliff. Yesterday Heathcliff forced his way in to see her as she lay very ill and they held each other and accused each other in a storm of love and despair. That night she gave birth two months early to a daughter and died two hours later without waking to her senses. Heathcliff waited all night among the larch trees in the park. Nelly Dean is the housekeeper who raised both of them and tells this story.
+
+[Read lines 6031–6103 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/wuthering-heights.txt#L6031-L6103) · [Project Gutenberg 768](https://www.gutenberg.org/ebooks/768)
+
+> The master looked asleep, and I ventured soon after sunrise to quit the
+> room and steal out to the pure refreshing air. The servants thought me
+> gone to shake off the drowsiness of my protracted watch; in reality, my
+> chief motive was seeing Mr. Heathcliff. If he had remained among the
+> larches all night, he would have heard nothing of the stir at the
+> Grange; unless, perhaps, he might catch the gallop of the messenger
+> going to Gimmerton. If he had come nearer, he would probably be aware,
+> from the lights flitting to and fro, and the opening and shutting of
+> the outer doors, that all was not right within. I wished, yet feared,
+> to find him. I felt the terrible news must be told, and I longed to get
+> it over; but _how_ to do it I did not know. He was there—at least, a
+> few yards further in the park; leant against an old ash-tree, his hat
+> off, and his hair soaked with the dew that had gathered on the budded
+> branches, and fell pattering round him. He had been standing a long
+> time in that position, for I saw a pair of ousels passing and repassing
+> scarcely three feet from him, busy in building their nest, and
+> regarding his proximity no more than that of a piece of timber. They
+> flew off at my approach, and he raised his eyes and spoke:—“She’s
+> dead!” he said; “I’ve not waited for you to learn that. Put your
+> handkerchief away—don’t snivel before me. Damn you all! she wants none
+> of _your_ tears!”
+>
+> I was weeping as much for him as her: we do sometimes pity creatures
+> that have none of the feeling either for themselves or others. When I
+> first looked into his face, I perceived that he had got intelligence of
+> the catastrophe; and a foolish notion struck me that his heart was
+> quelled and he prayed, because his lips moved and his gaze was bent on
+> the ground.
+>
+> “Yes, she’s dead!” I answered, checking my sobs and drying my cheeks.
+> “Gone to heaven, I hope; where we may, every one, join her, if we take
+> due warning and leave our evil ways to follow good!”
+>
+> “Did _she_ take due warning, then?” asked Heathcliff, attempting a
+> sneer. “Did she die like a saint? Come, give me a true history of the
+> event. How did—?”
+>
+> He endeavoured to pronounce the name, but could not manage it; and
+> compressing his mouth he held a silent combat with his inward agony,
+> defying, meanwhile, my sympathy with an unflinching, ferocious stare.
+> “How did she die?” he resumed, at last—fain, notwithstanding his
+> hardihood, to have a support behind him; for, after the struggle, he
+> trembled, in spite of himself, to his very finger-ends.
+>
+> “Poor wretch!” I thought; “you have a heart and nerves the same as your
+> brother men! Why should you be anxious to conceal them? Your pride
+> cannot blind God! You tempt him to wring them, till he forces a cry of
+> humiliation.”
+>
+> “Quietly as a lamb!” I answered, aloud. “She drew a sigh, and stretched
+> herself, like a child reviving, and sinking again to sleep; and five
+> minutes after I felt one little pulse at her heart, and nothing more!”
+>
+> “And—did she ever mention me?” he asked, hesitating, as if he dreaded
+> the answer to his question would introduce details that he could not
+> bear to hear.
+>
+> “Her senses never returned: she recognised nobody from the time you
+> left her,” I said. “She lies with a sweet smile on her face; and her
+> latest ideas wandered back to pleasant early days. Her life closed in a
+> gentle dream—may she wake as kindly in the other world!”
+>
+> “May she wake in torment!” he cried, with frightful vehemence, stamping
+> his foot, and groaning in a sudden paroxysm of ungovernable passion.
+> “Why, she’s a liar to the end! Where is she? Not _there_—not in
+> heaven—not perished—where? Oh! you said you cared nothing for my
+> sufferings! And I pray one prayer—I repeat it till my tongue
+> stiffens—Catherine Earnshaw, may you not rest as long as I am living;
+> you said I killed you—haunt me, then! The murdered _do_ haunt their
+> murderers, I believe. I know that ghosts _have_ wandered on earth. Be
+> with me always—take any form—drive me mad! only _do_ not leave me in
+> this abyss, where I cannot find you! Oh, God! it is unutterable! I
+> _cannot_ live without my life! I _cannot_ live without my soul!”
+
+### I wished yet feared to find him:
+
+*The book's walk with Nelly's inner voices made plain*
+
+Nelly slips out of the house at sunrise while the master sleeps.
+
+*Nelly's inner evil genius: Leave him. He'll learn it from the servants' gossip. He tormented her into her grave. He doesn't deserve to be told gently.*
+
+*Nelly answers in her head: I raised him. He was a little boy once crying in the stable. Someone must tell him and it should be me.*
+
+*Nelly's inner evil genius: How? There's no good way.*
+
+*Nelly answers in her head: I don't know how. Go anyway.*
+
+### She's dead:
+
+*The book's meeting under the ash tree with each person's inner voices around the spoken lines*
+
+He leans against an old ash tree with his hat off and his hair soaked with dew. Two blackbirds are building a nest three feet from him and take no more notice of him than of a piece of timber.
+
+*Heathcliff's inner evil genius: She's here to tell you. Don't let her. Say it first so she can't watch you hear it.*
+
+*Heathcliff answers in his head: Say it first.*
+
+**Heathcliff:** "She's dead! I've not waited for you to learn that. Put your handkerchief away. Don't snivel before me. Damn you all! She wants none of your tears!"
+
+*Nelly decodes in her head: She's dead. He knew. And he can't bear to see me cry because if I cry he'll have to.*
+
+*Heathcliff worries afterward: Her tears. If I'd let her weep I'd have broken.*
+
+The library names this plainly because Heathcliff orders Nelly to stop crying which means a person in the first blow of grief may try to stop other people's tears because their tears threaten to unlock his own.
+
+### Gone to heaven I hope:
+
+*The book's comfort with each person's inner voices around the spoken lines*
+
+Nelly is weeping as much for him as for Catherine.
+
+*Nelly's inner evil genius: Give him a sermon. Heaven and warning and evil ways. Maybe it'll soften him. Maybe it'll scare him.*
+
+*Nelly answers in her head: Say she's in heaven. It's what I'd want to hear.*
+
+**Nelly:** Checking her sobs and drying her cheeks. "Yes she's dead! Gone to heaven I hope. Where we may every one join her if we take due warning and leave our evil ways to follow good!"
+
+*Heathcliff decodes in his head: Evil ways. Due warning. She's preaching at me over Catherine's body.*
+
+*Nelly worries afterward: Was that cruel? I meant it as hope.*
+
+The library names this plainly because Nelly turns the news of Catherine's death into a warning about evil ways which means a person trying to comfort can slip into using a death as a lesson and the grieving person hears judgment where he needed nothing but company.
+
+### Did she die like a saint:
+
+*The book's sneer with each person's inner voices around the spoken lines*
+
+*Heathcliff's inner evil genius: Sneer. Mock heaven. Mock her saintliness. Don't let her see you need anything.*
+
+*Heathcliff answers in his head: Sneer. Then ask how.*
+
+**Heathcliff:** Attempting a sneer. "Did she take due warning then? Did she die like a saint? Give me a true history of the event. How did...?"
+
+He tries to say her name and cannot. He presses his mouth shut and holds a silent battle with his inner agony while he stares ferociously at Nelly.
+
+*Nelly decodes in her head: He can't say Catherine. He's never been unable to say her name.*
+
+*Heathcliff worries afterward: Did she see that I couldn't say it?*
+
+**Heathcliff:** At last trembling to his fingertips. "How did she die?"
+
+*Nelly decodes in her head: Trembling. He has a heart and nerves the same as any man. Why does he hide them?*
+
+### Quietly as a lamb:
+
+*The book's account with each person's inner voices around the spoken lines*
+
+*Nelly's inner evil genius: Tell him she suffered. Tell him she raved. He deserves to know what he did.*
+
+*Nelly answers in her head: Tell him she was gentle at the end. It's true.*
+
+**Nelly:** "Quietly as a lamb! She drew a sigh and stretched herself like a child reviving and sinking again to sleep. And five minutes after I felt one little pulse at her heart and nothing more!"
+
+*Heathcliff decodes in his head: Like a sleeper sinking back to sleep. Peaceful. Without me.*
+
+*Nelly worries afterward: Is peace a comfort or a knife to him?*
+
+### Did she ever mention me:
+
+*The book's question with each person's inner voices around the spoken lines*
+
+*Heathcliff's inner evil genius: Don't ask. If she didn't say your name you'll never survive it.*
+
+*Heathcliff answers in his head: I have to know.*
+
+**Heathcliff:** Hesitating. "And did she ever mention me?"
+
+*Nelly decodes in her head: Mention me. He's begging for his name in her last words.*
+
+*Nelly's inner evil genius: Say she called for you. It'll comfort him.*
+
+*Nelly answers in her head: It isn't true. Tell him what is.*
+
+**Nelly:** "Her senses never returned. She recognised nobody from the time you left her. She lies with a sweet smile on her face and her latest ideas wandered back to pleasant early days. Her life closed in a gentle dream. May she wake as kindly in the other world!"
+
+*Heathcliff decodes in his head: Recognised nobody. Not me. Pleasant early days. The days on the moor she and I had. Without me in the room. And she's sleeping sweetly while I stand here broken.*
+
+*Nelly worries afterward: Pleasant early days. Did that sound like she forgot him? She meant him. The early days were his.*
+
+### May she wake in torment:
+
+*The book's outburst with each person's inner voices around the spoken lines*
+
+*Heathcliff's inner evil genius: Curse her. She left you. She chose Linton. She died without your name.*
+
+*Heathcliff answers in his head: I don't want her at peace if peace means without me.*
+
+**Heathcliff:** With frightful vehemence stamping his foot and groaning. "May she wake in torment! Why she's a liar to the end! Where is she? Not there. Not in heaven. Not perished. Where?"
+
+*Nelly decodes in her head: Torment. He's cursing her. No. He's begging her not to leave him.*
+
+*Heathcliff worries afterward: I cursed her. Catherine.*
+
+### Haunt me then:
+
+*The book's prayer with each person's inner voices around the spoken lines*
+
+*Heathcliff's inner evil genius: Pray. Not to God. To her. Make her stay.*
+
+*Heathcliff answers in his head: Any form. Any torment. Just stay.*
+
+**Heathcliff:** "And I pray one prayer. I repeat it till my tongue stiffens. Catherine Earnshaw may you not rest as long as I am living. You said I killed you. Haunt me then! Be with me always. Take any form. Drive me mad! Only do not leave me in this abyss where I cannot find you! Oh God! It is unutterable! I cannot live without my life! I cannot live without my soul!"
+
+*Nelly decodes in her head: Haunt me. My life. My soul. He's saying she was the soul inside him and now he's an empty shell standing under a tree.*
+
+*Heathcliff worries afterward: Nothing he can name. Everything.*
+
+The library names this plainly because Heathcliff calls Catherine his life and his soul and begs her ghost to haunt him which means a love so total that the beloved held the lover's whole sense of self can leave a grieving person feeling there is nothing left of him at all and that feeling deserves to be heard and held instead of preached at. If a person reading this feels that their own life has gone with someone they lost the feeling is worth saying aloud to someone who can listen and a crisis line can be one such listener as long as the person reads the line's page first to learn what it does.
+
+### Nelly in the Grange kitchen:
+
+*An invented scene later that morning where Nelly sits by the kitchen fire with each person's inner voices made plain*
+
+*Nelly's inner evil genius: You preached at him. Evil ways. Due warning. On the morning she died.*
+
+*Nelly answers in her head: I did. I was frightened and I reached for church words.*
+
+*Nelly's inner evil genius: He's past help. Leave him.*
+
+*Nelly answers in her head: Take him something warm. He's been out all night in the dew.*
+
+### A rehearsal under the ash tree:
+
+*An invented rehearsal of the moment Nelly says gone to heaven I hope*
+
+Heathcliff says she's dead and orders her to put away her handkerchief.
+
+*Nelly's inner evil genius: Give him heaven and a warning.*
+
+*Nelly answers in her head: He doesn't need a sermon. He needs someone to stand by him.*
+
+In this invented rehearsal Nelly keeps her handkerchief in her hand and steps closer.
+
+**Nelly:** "Yes. She's gone. I'm crying for her and for you. I'll stand here with you as long as you like."
+
+*Heathcliff decodes in his head: For you. Nobody has cried for me since I was a boy.*
+
+*Nelly worries afterward: Will he strike out?*
+
+**Heathcliff:** After a long silence. "Did she say my name?"
+
+**Nelly:** "She smiled about the old days on the moor. Those were your days together."
+
+The rehearsal ends with a housekeeper and a broken man standing under a dripping ash tree while two blackbirds go on building their nest above them and neither one says a word about evil ways.
+
+### The Grange stable:
+
+*An invented conversation in the stable at Thrushcross Grange where a groom gossips and the old gardener answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A young groom. "Heathcliff's been howling in the park like an animal! Cursing the dead mistress. He killed her with his raging. He's a devil. Let's set the dogs on him if he walks near the house."
+
+*The evil genius's inner evil genius: What if he loved her? What if you'd howl too?*
+
+*The evil genius answers in his head: Devils don't love.*
+
+*The speaker's inner evil genius: You're the gardener. Mr. Linton hates Heathcliff. Defending him is disloyal.*
+
+*The speaker answers in his head: Words are what I'll use.*
+
+**The speaker:** The old gardener. "Howling like an animal is a way of saying a man is grieving louder than you're used to. Cursing the dead means he can't bear her to rest without him. And set the dogs on him means sending teeth into a man's body on the morning the woman he loved has died."
+
+*The evil genius decodes in his head: Teeth into his body. I hadn't pictured that.*
+
+*The speaker worries afterward: Mr. Linton will hear I spoke for him.*
+
+**The evil genius:** "You're a godly man. You know grief should be quiet."
+
+**The speaker:** "Thank you for calling me godly and a godly man can see that the master is sitting silent by her bed and Heathcliff is screaming under a tree and both of them loved her. Here's what I'd do. Leave the dogs chained. And put a can of hot tea on the park wall because a man who stood out all night in the dew is cold whether he's a devil or not."
+
+*The evil genius decodes in his head: Cold whether he's a devil or not.*
+
+**The evil genius:** After a long pause and quieter. "When my sister died I went out to the barn and screamed. My father whipped me for it. I suppose I don't like hearing a man allowed to scream."
+
+**The speaker:** "A boy whipped for screaming when his sister died sounds so lonely and I'm sorry. You're gentle with the young horses when nobody's watching and you know every bird's call on the moor and those are real gifts. You could carry the tea to the wall yourself because you know what a scream like that is for."
+
+### A castle hall with Hamlet:
+
+*An invented crossover where Hamlet from Hamlet meets Heathcliff in a dream*
+
+Hamlet is a young prince from another play in this library whose mother told him two months after his father died that all that lives must die and whose uncle told the whole court that his grief was unmanly.
+
+*Heathcliff's inner evil genius: A prince in black. He'll preach.*
+
+*Heathcliff answers in his head: He's wearing mourning nobody else wears. He knows.*
+
+**Hamlet:** "They told me my grief was a fault to heaven. That it was common."
+
+**Heathcliff:** "They told me she went to heaven and I should leave my evil ways. I told her to haunt me."
+
+*Hamlet decodes in his head: Haunt me. My father haunts me.*
+
+**Hamlet:** "The ones who tell you to stop grieving are often the ones who can't bear to feel it themselves. Grieve as loud as you must."
+
+*Heathcliff decodes in his head: As loud as you must. Nobody has said that.*
+
+*Hamlet worries afterward: I hope I haven't encouraged his rage.*
+
+### The same park on a phone screen:
+
+The park has a modern twin in a man whose first love married someone else and who learns by a text from her family's longtime housekeeper that she died overnight after giving birth and who replies with fury and then asks whether she said his name.
+
+*An invented text exchange at dawn*
+
+*The housekeeper's inner evil genius: Tell him she's in a better place. Tell him to change his ways.*
+
+*She answers in her head: Tell him the truth and stay with him.*
+
+**The housekeeper texts him:** she died around 2. it was peaceful. she didn't wake up. I'm so sorry. I know what she was to you.
+
+*He decodes in his head: I know what she was to you. Somebody knows.*
+
+*She worries afterward: Is peaceful a knife to him?*
+
+**He replies:** did she say my name
+
+*She decodes in her head: Did she say my name. He's begging.*
+
+**She replies:** she didn't speak. but she smiled like she was remembering being young. that was you. I'm here if you want to call.
+
+*He decodes in his head: That was you. She was remembering me.*
+
+### What the grief cost:
+
+Heathcliff masked his breaking as she's dead and don't snivel before me and a sneer about saints until the mask cracked into may she wake in torment and haunt me then while Nelly masked her fear and pity as a sermon about heaven and due warning and evil ways which means a man in the first hour of the worst loss of his life was handed a lesson when he needed someone to stand with him. The novel shows where the grief leads because Heathcliff spends the next eighteen years consumed by revenge against both families and finally grows wild and sleepless and dies in Catherine's old bedroom at Wuthering Heights with the window open as if he has gone to find her. The library names plainly that Nelly's comfort turned a death into a warning and that the narrator calls a grieving man a savage beast which means even the person who loves him most in the story pulls back from his grief and describes him as less than human. The pro-human answer is an ash tree where a housekeeper keeps crying and says I'll stand here with you as long as you like.
+
+### Two blackbirds and a man:
+
+Long after that morning the park at Thrushcross Grange is quiet. I picture a tall dark man leaning against the trunk of an old ash tree in the gray light of sunrise with his hat off and his hair dripping with dew while two blackbirds fly back and forth a few feet from his shoulder carrying twigs for their nest as if he were a fallen branch.
+
+Source: Wuthering Heights by Emily Brontë (1847) chapter 16 from Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768 with a local copy in [the source texts folder](../source-texts/wuthering-heights.txt).
 
 
 ---

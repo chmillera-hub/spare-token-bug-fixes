@@ -6565,3 +6565,64 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > ‘I will trust to you, sir,’ returned Sissy, ‘and you will trust to me.’
 
+
+## Hamlet by William Shakespeare · I know not seems:
+
+### Act I Scene II · A room of state in the castle at Elsinore:
+
+> How is it that the clouds still hang on you?
+
+> Thou know’st ’tis common, all that lives must die,
+
+> Seems, madam! Nay, it is; I know not seems.
+
+> But I have that within which passeth show;
+
+## David Copperfield by Charles Dickens · I have something to tell you:
+
+### Chapter IX · The parlour at Salem House:
+
+> ‘Don’t hurry, David,’ said Mr. Sharp.
+
+> ‘You are too young to know how the world changes every day,’ said Mrs. Creakle,
+
+> I had already broken out into a desolate cry, and felt an orphan in the wide world.
+
+> Traddles insisted on lending me his pillow.
+
+## Wuthering Heights by Emily Brontë · How did she die:
+
+### Chapter XVI · The park outside Thrushcross Grange at sunrise:
+
+> Put your handkerchief away—don’t snivel before me.
+
+> “How did she die?” he resumed,
+
+> “May she wake in torment!”
+
+> I _cannot_ live without my life! I _cannot_ live without my soul!
+
+## Mary Barton by Elizabeth Gaskell · Don't give way so:
+
+### Chapter VII · The Wilsons' house in Ancoats:
+
+> "Ay, poor lad! God has taken him early, Mary."
+
+> I cannot help longing to keep him, and yet he sha'not suffer longer for me.
+
+> Jem went to the cupboard, and quietly extricated from his pocket the oranges he had bought.
+
+> "Oh, Jem, don't give way so; I cannot bear to see you."
+
+## North and South by Elizabeth Gaskell · Nought can hurt her now:
+
+### Chapter XXVIII · The Higgins house in Milton:
+
+> “Her last words to Mary were, ‘Keep my father fro’ drink.’”
+
+> “It canna hurt her now,” muttered he. “Nought can hurt her now.”
+
+> “Come home with me,” said she at last,
+
+> “I should m’appen ha’ cleaned mysel’, first.”
+
