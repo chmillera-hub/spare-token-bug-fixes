@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
- "file_count": 3948,
- "total_bytes": 480328772,
+ "file_count": 3956,
+ "total_bytes": 480478236,
  "files": [
   {
    "path": ".gitignore",
@@ -179,6 +179,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/00-Mobile Accessibility Table-Free Design and Turning Everyday Friction Into Public Solidarity.md",
+   "title": "00-Mobile Accessibility, Table-Free Design, and Turning Everyday Friction Into Public Solidarity",
+   "bytes": 14615,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/00-Mobile Accessibility, Table-Free Design, and Turning Everyday Friction Into Public Solidarity.md",
+   "title": "00-Mobile Accessibility, Table-Free Design, and Turning Everyday Friction Into Public Solidarity",
+   "bytes": 14615,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Mobile%20Accessibility%2C%20Table-Free%20Design%2C%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Mobile%20Accessibility%2C%20Table-Free%20Design%2C%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/00-The Asymmetry of Quitting - Why Pressuring Power-Holders to Step Down Is a Tier 1 Strategy.md",
    "title": "00-The Asymmetry of Quitting: Why Pressuring Power-Holders to Step Down Is a Tier 1 Strategy",
    "bytes": 11637,
@@ -231,6 +249,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/00-The Signal Triangle - Why Depth Originality and Precision Are Synergistic Not Contradictory.md",
+   "title": "00-The Signal Triangle: Why Depth, Originality, and Precision Are Synergistic, Not Contradictory",
+   "bytes": 13511,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Signal%20Triangle%20-%20Why%20Depth%20Originality%20and%20Precision%20Are%20Synergistic%20Not%20Contradictory.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Signal%20Triangle%20-%20Why%20Depth%20Originality%20and%20Precision%20Are%20Synergistic%20Not%20Contradictory.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/00-The Signal Triangle_ Why Depth, Originality, and Precision Are Synergistic, Not Contradictory.md",
+   "title": "00-The Signal Triangle: Why Depth, Originality, and Precision Are Synergistic, Not Contradictory",
+   "bytes": 13511,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/00-Weaponized Politeness - How Corporate Scripts and Liability Myths Withhold Food and Shelter.md",
@@ -298,7 +334,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 27815,
+   "bytes": 28595,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -307,7 +343,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 13384,
+   "bytes": 13789,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -411,6 +447,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-of-that-was-just-quoting-the-books.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-of-that-was-just-quoting-the-books.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-asked-you-to-move-six-words.md",
+   "title": "I Asked You to Move Six Words",
+   "bytes": 18433,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-asked-you-to-move-six-words.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-asked-you-to-move-six-words.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-came-here-for-one-invisible-character.md",
@@ -591,6 +636,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-are-you-asking-me-to-do.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-are-you-asking-me-to-do.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-can-you-see-on-page-fifty.md",
+   "title": "What Can You See on Page Fifty?",
+   "bytes": 23891,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-can-you-see-on-page-fifty.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-can-you-see-on-page-fifty.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-does-a-paragraph-make.md",
@@ -1738,7 +1792,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 701155,
+   "bytes": 701675,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -4627,7 +4681,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 387106,
+   "bytes": 387626,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -5833,7 +5887,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 253586,
+   "bytes": 254037,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -6589,7 +6643,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 19187611,
+   "bytes": 19189199,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -7003,7 +7057,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/README.md",
    "title": "Reactions to Gemini Neon:",
-   "bytes": 1838,
+   "bytes": 2799,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/README.md",
@@ -7017,6 +7071,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/core-value-awakening-and-the-six-tier-guard.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/core-value-awakening-and-the-six-tier-guard.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/small-frictions-that-ration-survival.md",
+   "title": "Small frictions that ration survival",
+   "bytes": 24175,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/small-frictions-that-ration-survival.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/small-frictions-that-ration-survival.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-asymmetry-of-quitting.md",
@@ -7035,6 +7098,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-security-guards-dilemma.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-security-guards-dilemma.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-signal-triangle-and-precise-words-as-nonviolence.md",
+   "title": "The signal triangle and precise words as nonviolence",
+   "bytes": 21488,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-signal-triangle-and-precise-words-as-nonviolence.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-signal-triangle-and-precise-words-as-nonviolence.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/recent-reflections-on-human-needs-systems-and-connection.md",

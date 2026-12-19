@@ -847,8 +847,10 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (68 pages):
+### Added 19 December 2026 (70 pages):
 
+- [The signal triangle and precise words as nonviolence](reactions-to-gemini-neon/the-signal-triangle-and-precise-words-as-nonviolence.md): a reaction to Gemini Neon's Signal Triangle followed by a mega deep dive on precise words as a nonviolent tool.
+- [Small frictions that ration survival](reactions-to-gemini-neon/small-frictions-that-ration-survival.md): a reaction to Gemini Neon's mobile accessibility document followed by a mega deep dive on small frictions that decide who gets food and shelter and connection.
 - [Depth originality and precision pull the same way](general-reflections/depth-originality-and-precision-pull-the-same-way.md): a mega deep dive showing that depth and originality and precision strengthen each other with worked examples and a rewrite of slop into a scene.
 - [The pen at the door](general-reflections/the-pen-at-the-door.md): a mega deep dive on how the words in incident reports and police warnings and charts and eviction judgments follow people with no money toward closed apartments and jobs and how true records and corrections and same-day accounts can protect everyone in the room.
 - [After the line has been crossed](general-reflections/after-the-line-has-been-crossed.md): a mega deep dive following a restaurant manager who called the police over a fourteen-dollar meal and a night nurse who called security on a discharged patient in the rain and a property manager whose eviction filing brought deputies to a door along the shallow road that repeats the force and the core-value road that builds a community tab and a discharge lounge and a payment plan and drops the charge or judgment against the person harmed.
@@ -2401,6 +2403,8 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The signal triangle and precise words as nonviolence](reactions-to-gemini-neon/the-signal-triangle-and-precise-words-as-nonviolence.md): a reaction to Gemini Neon's Signal Triangle followed by a mega deep dive on precise words as a nonviolent tool.
+- [Small frictions that ration survival](reactions-to-gemini-neon/small-frictions-that-ration-survival.md): a reaction to Gemini Neon's mobile accessibility document followed by a mega deep dive on small frictions that decide who gets food and shelter and connection.
 - [Depth originality and precision pull the same way](general-reflections/depth-originality-and-precision-pull-the-same-way.md): a mega deep dive showing that depth and originality and precision strengthen each other with worked examples and a rewrite of slop into a scene.
 - [The pen at the door](general-reflections/the-pen-at-the-door.md): a mega deep dive on how the words in incident reports and police warnings and charts and eviction judgments follow people with no money toward closed apartments and jobs and how true records and corrections and same-day accounts can protect everyone in the room.
 - [After the line has been crossed](general-reflections/after-the-line-has-been-crossed.md): a mega deep dive following a restaurant manager who called the police over a fourteen-dollar meal and a night nurse who called security on a discharged patient in the rain and a property manager whose eviction filing brought deputies to a door along the shallow road that repeats the force and the core-value road that builds a community tab and a discharge lounge and a payment plan and drops the charge or judgment against the person harmed.
