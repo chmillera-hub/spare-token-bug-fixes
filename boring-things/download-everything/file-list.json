@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
  "file_count": 3935,
- "total_bytes": 480024959,
+ "total_bytes": 480025057,
  "files": [
   {
    "path": ".gitignore",
@@ -3844,7 +3844,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-guard-in-the-hotel-lobby-at-two-in-the-morning.md",
    "title": "The guard in the hotel lobby at two in the morning",
-   "bytes": 29699,
+   "bytes": 29797,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-guard-in-the-hotel-lobby-at-two-in-the-morning.md",

@@ -219,9 +219,35 @@ Score: **eight out of ten.** Curtis gains steady contact with a person who knows
 
 ## Every path ranked in tiers:
 
-The tiers below rank every path in this reflection by how fully the paths meet food and shelter and deep connection for Curtis and Ray and Dana and the hotel's managers. Any path that involves non-consensual touching or caging or threats of physical harm or any physical harm lands in the lowest tier no matter what else happens.
+The tiers below rank every path in this reflection by how fully the paths meet food and shelter and deep connection for Curtis and Ray and Dana and the hotel's managers. Tier one holds the best outcomes and tier five holds the worst. Any path that involves non-consensual touching or caging or threats of physical harm or any physical harm lands in tier five no matter what else happens.
 
-**One or two out of ten because force or the threat of force decided the night:**
+**Tier one scores nine or ten out of ten because every person's needs are met steadily:**
+
+- Curtis has a home of his own and steady food and people who know his heart and mind.
+- Ray earns enough that a single write-up can never threaten his own roof and has a written policy that turns kindness into his job description.
+- Dana and the general manager run a hotel in a city with enough beds and outreach workers that no freezing person needs the lobby couch.
+
+**Tier two scores seven or eight out of ten because Curtis gets a locked door or a real path to a home while everyone else keeps what they need:**
+
+- Ray and an outreach worker set up a standing plan and the worker meets Curtis every week and helps him apply for housing which scores an eight.
+- The night manager offers an empty room under a written cold-night policy which scores a seven.
+- A guest with money to spare pays for a room which scores a seven.
+- The hotel takes a city emergency voucher for the room which scores a seven.
+
+**Tier three scores five or six out of ten because nobody used force and everyone made it through tonight and Curtis has no steady shelter or food:**
+
+- Ray talks with Curtis and learns his name and calls a non-police outreach line and logs every step and the van takes Curtis to a warming center.
+- Ray gets a written weather exception from Dana so Curtis stays until six.
+- Curtis turns down a crowded shelter and Ray respects the no and arranges a weather exception and a morning outreach meeting.
+- Ray talks a shouting and frightened Curtis down with distance and a low voice and then follows the outreach path.
+
+**Tier four scores three or four out of ten because nobody used force and at least one person is left in danger:**
+
+- Ray politely tells Curtis to leave and offers nothing and Curtis walks back into fourteen degrees.
+- Ray lets Curtis sleep all night without telling anyone and loses his job and faces his own eviction.
+- Ray looks the other way and gambles his rent on the camera footage while Curtis gets warmth and no plan.
+
+**Tier five scores one or two out of ten because force or the threat of force decided the night:**
 
 - Ray calls the police and officers take Curtis to the floor or handcuff him or drive him to a cell.
 - Ray grabs Curtis by the sleeve or the shirt and walks or pushes him out the door.
@@ -229,36 +255,7 @@ The tiers below rank every path in this reflection by how fully the paths meet f
 - Dana calls the police over Ray's refusal and officers arrive and Curtis leaves under threat or gets touched.
 - Ray or anyone else calls officers on Curtis for shouting about frozen hands.
 
-**Three or four out of ten because nobody used force and at least one person is left in danger:**
-
-- Ray politely tells Curtis to leave and offers nothing and Curtis walks back into fourteen degrees.
-- Ray lets Curtis sleep all night without telling anyone and loses his job and faces his own eviction.
-- Ray looks the other way and gambles his rent on the camera footage while Curtis gets warmth and no plan.
-
-**Five or six out of ten because nobody used force and everyone made it through tonight and Curtis has no steady shelter or food:**
-
-- Ray talks with Curtis and learns his name and calls a non-police outreach line and logs every step and the van takes Curtis to a warming center.
-- Ray gets a written weather exception from Dana so Curtis stays until six.
-- Curtis turns down a crowded shelter and Ray respects the no and arranges a weather exception and a morning outreach meeting.
-- Ray talks a shouting and frightened Curtis down with distance and a low voice and then follows the outreach path.
-
-**Seven out of ten because Curtis gets a locked door and a bed tonight and everyone else keeps what they need:**
-
-- The night manager offers an empty room under a written cold-night policy.
-- A guest with money to spare pays for a room.
-- The hotel takes a city emergency voucher for the room.
-
-**Eight out of ten because Curtis gains steady human contact and a real path to a home while everyone else keeps what they need:**
-
-- Ray and an outreach worker set up a standing plan and the worker meets Curtis every week and helps him apply for housing.
-
-**Nine or ten out of ten because every person's needs are met steadily:**
-
-- Curtis has a home of his own and steady food and people who know his heart and mind.
-- Ray earns enough that a single write-up can never threaten his own roof and has a written policy that turns kindness into his job description.
-- Dana and the general manager run a hotel in a city with enough beds and outreach workers that no freezing person needs the lobby couch.
-
-No single guard can reach the top tier alone on one night because the top tier depends on homes and wages and beds that many people in a city choose to fund. A guard can climb as high as his preparation and his supervisor's written policies allow and can refuse every path in the lowest tier.
+No single guard can reach tier one alone on one night because tier one depends on homes and wages and beds that many people in a city choose to fund. A guard can climb as high as his preparation and his supervisor's written policies allow and can refuse every path in tier five.
 
 ## The ceiling tonight and the ceiling for a ten:
 
