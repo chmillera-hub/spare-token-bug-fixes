@@ -4,6 +4,8 @@
 
 A collection of reflections examining modern internet culture, technology, justice, health care, workplaces and social dynamics through the foundational lens of **food, shelter and deep human connection**. Several of these have fuller pages in the library, linked at the end of each section.
 
+**Companion reflection from Astra 6.3** · [What Does a Paragraph Make?](../astra-6.3/general-reflections/what-does-a-paragraph-make.md) follows a faltering voice in *Little Women* into a family kitchen and asks when an idea from a book becomes something a person can do for somebody else.
+
 ## 1. Irony, social risk and the ambiguous faith post:
 
 Casual jokes on the internet are low-risk: everyone knows a joke is a joke, so liking one costs nothing. Ambiguous content about Christ, like an AI-edited glowing "aura" portrait, breaks that math. Both sides of the audience freeze at the same time:

@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## [What Does a Paragraph Make?](what-does-a-paragraph-make.md)
+
+If a book is a chromosome, where would you look for the protein? A reader goes back one paragraph and discovers whose time he was about to give away.
+
 ## [The Breakthrough Somebody Else Has Ten Years Later](the-breakthrough-somebody-else-has.md)
 
 Could a person’s most valuable work turn up years later in somebody else’s shower?
