@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
- "file_count": 3866,
- "total_bytes": 478078490,
+ "file_count": 3869,
+ "total_bytes": 478115852,
  "files": [
   {
    "path": ".gitignore",
@@ -143,6 +143,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Mega Deep Dive on the Money Excuse Problem.md",
+   "title": "Mega Deep Dive: The Money Excuse Problem",
+   "bytes": 13451,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Recent Literary and Systems Reflections.md",
    "title": "Recent Reflections: Literary Deep Dives, Prose Energy, and Human-Centered Systems",
    "bytes": 21825,
@@ -172,7 +181,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 9645,
+   "bytes": 9851,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -413,6 +422,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md",
+   "title": "The Money Ran Out. When Did the Conversation End?",
+   "bytes": 10876,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-did-the-eleven-million-words-go.md",
    "title": "Where Did the Eleven Million Words Go?",
    "bytes": 7328,
@@ -469,7 +487,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md",
    "title": "Who does the rule take care of?",
-   "bytes": 12201,
+   "bytes": 12722,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md",
@@ -496,7 +514,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-middle-of-the-visit.md",
    "title": "The middle of the visit",
-   "bytes": 29804,
+   "bytes": 30233,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-middle-of-the-visit.md",
@@ -523,7 +541,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md",
    "title": "Who Gets Paid When You Fail?",
-   "bytes": 32389,
+   "bytes": 42642,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md",
@@ -1180,7 +1198,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/README.md",
    "title": "Legal sources",
-   "bytes": 6985,
+   "bytes": 7153,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/README.md",
@@ -1203,6 +1221,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-bullying-and-harassment.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-bullying-and-harassment.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/minnesota/241-252-2026.md",
+   "title": "Minnesota § 241.252 · Free communication (2026)",
+   "bytes": 1458,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/minnesota/241-252-2026.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/minnesota/241-252-2026.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-005-2026.md",

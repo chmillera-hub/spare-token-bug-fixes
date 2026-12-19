@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 3
 
-This part joins 1287 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-19 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1290 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-19 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -21,6 +21,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/Latest Reflections on Con-Artist Law and Existence Proofs.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/Mega Deep Dive on the Money Excuse Problem.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/Recent Literary and Systems Reflections.md
 - 1-research-click-here-first/ai-research-library/README.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/README.md
@@ -51,6 +52,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-does-a-paragraph-make.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-boss-reads-it-first.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-did-the-eleven-million-words-go.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-the-fire-goes.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hear.md
@@ -139,6 +141,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/legal-sources/README.md
 - 1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-appeal-and-reinstatement.md
 - 1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-bullying-and-harassment.md
+- 1-research-click-here-first/ai-research-library/legal-sources/minnesota/241-252-2026.md
 - 1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-005-2026.md
 - 1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-08-2016.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md
@@ -3246,6 +3249,180 @@ The sharpest wrinkle sits in the gap between cutting down a tree and reproducing
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Mega Deep Dive on the Money Excuse Problem.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md
+
+# Mega Deep Dive: The Money Excuse Problem
+
+How human beings use a nonhuman object called money to switch off their brains, justify extreme cruelty—starvation, homelessness, and existential isolation—and walk away patting themselves on the back.
+
+---
+
+## Quick Jump Summary (Tap Any Section to Jump)
+
+* [1. The Brain Turn-Off: How One Word Ends Empathy](#brain-turn-off)
+* [2. Serving a Nonhuman Object Over Living People](#nonhuman-object)
+* [3. The Self-Congratulatory Walk-Off ("Tough Choices")](#walk-off)
+* [4. Four Arenas of Casual Cruelty (With 1-to-10 Anchors)](#four-arenas)
+  * [**1 / 10** — Arena A: Starvation & Food Withholding](#arena-food)
+  * [**1 / 10** — Arena B: Homelessness & Empty Roofs](#arena-shelter)
+  * [**1 / 10** — Arena C: Existential Isolation & Paywalled Connection](#arena-connection)
+  * [**1.5 / 10** — Arena D: Institutional "Fiduciary Duty"](#arena-fiduciary)
+* [5. Inside the Head: The Inner Voices of the Money Excuse](#inner-voices)
+* [6. Getting Ahead of Criticisms ("What If Resources Really Are Limited?")](#criticisms)
+* [7. Behavioral Pathways: How to Interrupt the Brain Turn-Off](#pathways)
+
+---
+
+<a id="brain-turn-off"></a>
+
+## 1. The Brain Turn-Off: How One Word Ends Empathy
+
+Watch what happens to a person's face the moment the word **money** enters a conversation about human suffering.
+
+Before the word is spoken, they are looking at a real problem: a hungry child, a neighbor sleeping in the rain, an elderly resident who hasn't had a real conversation in three weeks, or a parent who cannot hear their kid's voice from jail. Their brain is naturally wired to ask human questions: *Are they okay? What do they need? How do we fix this?*
+
+Then someone says: **"Well, we don't have the money."**
+
+Instantly, a circuit breaker trips. The human questions vanish. The speaker stops looking at the person in pain and starts looking at an invisible spreadsheet. Instead of asking *"How do we keep this human being alive, warm, and connected?"*, their brain switches off and delivers a canned verdict: *"No money. Nothing I can do. Next."*
+
+This is the **Money Excuse Problem**: using a bookkeeping fiction as a universal permission slip to abandon another human being—and then feeling completely innocent about it.
+
+---
+
+<a id="nonhuman-object"></a>
+
+## 2. Serving a Nonhuman Object Over Living People
+
+Step back for ten seconds and look at the raw absurdity of what is actually happening:
+
+* **What a human being is:** A living, breathing, feeling consciousness with a nervous system, memories, hunger, fear, and a capacity for love and grief.
+* **What money is:** A nonhuman object. Paper, stamped metal, or glowing pixels in a bank database—an imaginary scoreboard that humans invented to help coordinate trade.
+
+Money cannot feel cold. Money cannot starve. Money cannot cry in the dark. Money does not love anyone. Yet in modern society, we routinely treat this nonhuman scoreboard as a supreme deity whose rules outrank human survival.
+
+When a grocery store locks edible food in a dumpster, when a landlord leaves an apartment vacant while people freeze on the sidewalk, or when a prison blocks a mother from speaking to her child over a $15 balance, a living human being is being sacrificed to protect a nonhuman object. Calling that "economics" does not make it rational; it is simply a polite way of saying we value pixels on a screen more than the person standing in front of us.
+
+---
+
+<a id="walk-off"></a>
+
+## 3. The Self-Congratulatory Walk-Off ("Tough Choices")
+
+The most disturbing part of the money excuse isn't just that people use it to justify cruelty—it's that **they walk away patting themselves on the back for it.**
+
+In politics, corporate management, and even everyday conversation, withholding care because of money is rarely treated as a moral failure. Instead, it gets dressed up in flattering costumes:
+
+* **"Being realistic"** — Translation: *I have stopped trying to imagine a way to help.*
+* **"Making the tough choices"** — Translation: *I chose to let someone else suffer so my budget looks tidy.*
+* **"Fiscal responsibility"** — Translation: *I protected the nonhuman scoreboard at the expense of living people.*
+* **"They need to make their own money"** — Translation: *If you can't win the scoreboard game, you don't deserve to eat, sleep safely, or be loved.*
+
+Because society rewards this language with promotions, applause, and respectability, a person can actively participate in starving, displacing, or isolating their neighbors and go home feeling like a mature, sensible adult.
+
+---
+
+<a id="four-arenas"></a>
+
+## 4. Four Arenas of Casual Cruelty (With 1-to-10 Anchors)
+
+<a id="arena-food"></a>
+
+### Arena A: Starvation & Food Withholding — Current Reality: **1 / 10**
+
+* **What a 1 / 10 Looks Like (The Floor):** Edible food is physically present—in school cafeterias, grocery stores, and farms—yet people are denied meals, shamed over lunch debt, or left hungry because they lack the right numbers in an account. The people withholding the food shrug and say *"it's not in the budget."*
+* **What a 10 / 10 Looks Like (The Ceiling):** Nourishment is treated as an unconditional human baseline, like breathable air. Schools feed every child automatically; surplus food flows seamlessly to neighborhood kitchens and fridges; no human being is ever told they must earn the right to calories.
+* **Why It Scores 1 / 10:** Hunger in wealthy nations is almost never a food shortage—it is a money-excuse shortage. Throwing away edible food while neighbors go hungry is a direct choice to serve the ledger over the body.
+* **How to Reach 10 / 10 (And Answer Criticisms):**
+  * *Criticism: "If we give food away for free, who pays the farmers and cooks?"* Pay farmers, grocers, and kitchen staff directly through public nutrition funds and community food cooperatives—the exact way we already pay firefighters without charging a burning house per gallon of water.
+
+---
+
+<a id="arena-shelter"></a>
+
+### Arena B: Homelessness & Empty Roofs — Current Reality: **1 / 10**
+
+* **What a 1 / 10 Looks Like (The Floor):** Cities have thousands of empty apartments and vacant buildings while people sleep in the snow. Landlords evict families over a single missed month's rent, and city councils claim *"we can't afford housing"* while spending millions on police sweeps and jail cells.
+* **What a 10 / 10 Looks Like (The Ceiling):** Safe, maintained shelter is guaranteed as a non-negotiable floor. Vacant properties are converted into community land trusts and low-barrier housing; a temporary drop in income triggers automatic rent relief rather than an eviction notice.
+* **Why It Scores 1 / 10:** Leaving a human being exposed to the elements while physical roofs sit empty nearby is pure nonhuman-object worship.
+* **How to Reach 10 / 10 (And Answer Criticisms):**
+  * *Criticism: "We can't just hand out houses—building and maintaining shelter costs money!"* Unmanaged homelessness already costs taxpayers tens of thousands of dollars per person per year in emergency-room visits, ambulance rides, jail stays, and police sweeps. Redirecting that exact money into Housing First apartments and maintenance is cheaper *and* keeps human beings alive.
+
+---
+
+<a id="arena-connection"></a>
+
+### Arena C: Existential Isolation & Paywalled Connection — Current Reality: **1 / 10**
+
+* **What a 1 / 10 Looks Like (The Floor):** Human connection is put behind a paywall or squeezed out of the schedule. Prisons charge families per minute to hear a loved one's voice; nursing homes understaff shifts so elders sit alone for days; low wages force parents to work two jobs so they never have the energy to talk with their children.
+* **What a 10 / 10 Looks Like (The Ceiling):** Time and tools for deep human conversation are protected as essential public health. Prison communication is 100% free; care facilities are staffed for unhurried human presence; workweeks leave every adult with real time and energy for family, friends, and community.
+* **Why It Scores 1 / 10:** Existential isolation literally shortens human lifespans and breaks nervous systems, yet institutions treat connection as an "optional luxury" the moment a budget gets tight.
+* **How to Reach 10 / 10 (And Answer Criticisms):**
+  * *Criticism: "Hiring more nurses, teachers, and making calls free is too expensive!"* Free VoIP prison calls cost fractions of a cent per minute once corporate kickbacks are banned. And chronic loneliness already drains billions from healthcare systems in preventable depression, heart disease, and crisis care. Paying for human presence upfront prevents far larger bills later.
+
+---
+
+<a id="arena-fiduciary"></a>
+
+### Arena D: Institutional "Fiduciary Duty" — Current Reality: **1.5 / 10**
+
+* **What a 1 / 10 Looks Like (The Floor):** Executives and boards claim they are *legally required* to maximize shareholder profit at all costs—using "fiduciary duty" as a shield to slash wages, hike rents, cut safety corners, and dump toxic waste, then patting themselves on the back for a strong quarterly report.
+* **What a 10 / 10 Looks Like (The Ceiling):** Corporate charters and institutional bylaws legally require a **Universal Human-Flourishing Duty**—meaning no decision is lawful if it enriches shareholders by starving, displacing, or isolating workers, customers, or neighbors.
+* **Why It Scores 1.5 / 10:** It gets a half-point above 1/10 only because a small number of benefit corporations (B-Corps) and worker cooperatives have begun writing human well-being into their legal charters.
+
+---
+
+<a id="inner-voices"></a>
+
+## 5. Inside the Head: The Inner Voices of the Money Excuse
+
+To see how casual this dehumanization is, listen to what happens inside a single ordinary meeting:
+
+**Scene: A county budget meeting about free jail phone calls.**
+
+*Official's inner autopilot: Say the magic words. "We don't have the money." Nobody can argue with math. You'll look responsible. You'll be home by six.*
+
+**Official:** "We sympathize with these families, truly. Unfortunately, the county simply doesn't have the money to absorb telecom costs right now. Our hands are tied."
+
+*Parent in the audience decodes it: "My hands are tied" means you just voted for a $2 million surveillance upgrade ten minutes ago, and you're telling me my kid's voice is worth less than a camera.*
+
+**Parent:** "You aren't out of money. You just spent two million on cameras. You're choosing cameras over letting my son hear his mother's voice. Don't call that math—call it your choice."
+
+Notice what happens the moment the parent refuses the money excuse: **the official can no longer walk away patting themselves on the back.** The brain turn-off is interrupted, and the human choice is back on the table.
+
+---
+
+<a id="criticisms"></a>
+
+## 6. Getting Ahead of Criticisms ("What If Resources Really Are Limited?")
+
+A fair criticism is: *"Wait—real physical limits exist! You can't magically conjure infinite food, houses, or doctors out of thin air."*
+
+That is completely true—and it is why distinguishing **real physical scarcity** from **the money excuse** matters so much:
+
+* **Real Physical Scarcity:** There is a drought, a storm wiped out a bridge, or a town genuinely has only three doctors. When physical scarcity is real, a 10/10 community opens the books, shares the burden fairly, and prioritizes the most vulnerable first (the way a family divides the last loaf of bread so the kids eat).
+* **The Money Excuse (Artificial Scarcity):** The food is in the store, the apartments are standing empty, the phone lines are already wired—and yet people are forced to suffer purely because they lack the nonhuman tokens required to unlock them.
+
+Calling out the money excuse is not pretending physical limits don't exist. It is refusing to let **artificial bookkeeping limits** kill, starve, or isolate human beings when the real physical resources are sitting right there.
+
+---
+
+<a id="pathways"></a>
+
+## 7. Behavioral Pathways: How to Interrupt the Brain Turn-Off
+
+When someone tries to shut down empathy and walk away behind *"we don't have the money,"* use these grounded moves to bring the human being back into the room:
+
+1. **Translate "No Money" Into "Low Priority":** Say calmly: *"When you say there's no money for food/shelter/connection, what you mean is that other line items were ranked higher. Let's look at what we're funding instead."*
+2. **Separate the Nonhuman Object from the Human Being:** Ask plainly: *"If money didn't exist tomorrow, do we have the physical food, the physical rooms, and the physical phone lines to meet this need?"* If the answer is yes, the problem is not scarcity—it is a broken rule.
+3. **Expose the Hidden Cost of Cruelty:** Point out what the institution is *already* paying to manage the fallout of its own stinginess—sweeps, turnover, emergency rooms, lawsuits, and broken trust.
+4. **Refuse to Let Them Walk Off Feeling Virtuous:** Never nod along when someone calls cruelty a "tough choice" or "just business." Name the human impact plainly—without screaming, without fog—so the moral anesthetic wears off.
+5. **Practice Immediate Care Anyway:** While fighting the structure, refuse to adopt its coldness. Share your table, pool mutual-aid funds, check on isolated neighbors, and remind the people being told *"you're not worth the cost"* that their humanity is not up for negotiation.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Recent Literary and Systems Reflections.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Recent%20Literary%20and%20Systems%20Reflections.md
@@ -3610,6 +3787,10 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+## <a name="fund-index-out"></a>[The Money Ran Out. When Did the Conversation End?](when-the-money-runs-out.md#fund-index-in)
+
+Who carries the loss after a budget refusal, and how often does anyone check?
 
 ## <a name="trace-3a"></a>[The Prototype Has a Complaint](the-prototype-has-a-complaint.md#trace-3b)
 
@@ -9372,6 +9553,147 @@ And somebody was willing to talk to him on the drive home.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md
+
+# The Money Ran Out. When Did the Conversation End?
+
+*Three imagined exchanges at the same desk.*
+
+“We’re out of money for rooms.”
+
+“Okay. Where do I sleep?”
+
+“I just told you. We’re out of money for rooms.”
+
+I keep coming back to that second answer. The person heard the first one. They understood every word. They took the room out of their plans. Now they’re trying to work out where their body is going to be for the next eight hours.
+
+The employee experiences the question as a refusal to accept reality. The person asking it may be the only one in the conversation trying to follow reality all the way to morning.
+
+<a name="fund-general-in"></a>↩ [When funding becomes a refusal](../legal-reflections/who-gets-paid-when-you-fail.md#fund-general-out)
+
+## How often?
+
+In a single 24-hour count on September 4, 2024, 1,741 U.S. domestic violence programs reported **14,095 requests they lacked the funding, staff or other resources to meet**. Sixty percent concerned housing. They also reported serving 79,088 people. Those numbers come from the [National Network to End Domestic Violence’s national summary, page 5](https://nnedv.org/wp-content/uploads/2025/05/19th%20Annual%20DV%20Counts%20Report%20-%20Full%20Report%20-%20FINAL.pdf#page=5).
+
+One person can make several requests. Someone who received food might still have needed a room. Dividing requests by people would give a misleading refusal rate. Multiplying one day by 365 would pretend we watched the other 364.
+
+[USDA’s 2024 household study](https://www.ers.usda.gov/publications/113622) found that 13.7% of U.S. households experienced food insecurity during the year. In 5.4% of all households, limited money or other resources disrupted eating and reduced someone’s intake. That narrower figure is about one household in nineteen.
+
+One count gets close to the desk where someone had to say no. The other gets inside the kitchen, including kitchens where nobody ever called an agency. Neither tells us how many officials were indifferent. Neither measures how often somebody heard “find the money yourself” and gave up asking. I couldn’t establish a national frequency for that exchange across food, shelter and meaningful conversation.
+
+I’d be very careful about deciding that the people who reported thousands of unmet requests were the people who didn’t give a shit. Somebody took the trouble to count the people their program couldn’t serve. That count may be what lets us question the people who wrote the budget.
+
+## “Then you’ll have to find the money.”
+
+Imagine a public agency with a finance department, access to contracts, a year to prepare a proposal and a meeting with the people who control the money. It comes away empty-handed.
+
+The agency turns to a woman with a bag of clothes, a nearly dead phone and forty minutes before the last bus.
+
+“Have you tried asking somebody?”
+
+**How did the hardest fundraising assignment in the building get handed to the person with the fewest resources and the shortest deadline?**
+
+Maybe she has tried. Maybe the one person who would pay is the person she left. A worker who can safely ask “Would you owe that person anything for the room?” might learn why the apparently available bed isn’t an option.
+
+The agency can say it exhausted its resources and still be considered responsible. When she says she exhausted hers, somebody may ask what she spent them on. I’d like to see the same curiosity travel back up the chain.
+
+## The meal that somebody else paid for
+
+“I can’t authorize another dinner. We’ve used the allowance.”
+
+“Can I have the one in the fridge?”
+
+“That’s tomorrow’s breakfast.”
+
+There might be exactly one meal. Giving it away twice on paper won’t produce another. Ask who else is depending on it. Ask the kitchen lead what safe food is actually available, whether an approved reserve or another kitchen can cover the shortage, and who can authorize a purchase tonight. Confirm transport and dietary needs before sending somebody across town.
+
+If somebody goes hungry, record the missed meal even if a sister buys groceries. With her consent, count what it cost her too. Otherwise the program learns that its allowance was sufficient precisely because somebody else went short to cover it.
+
+There’s another possibility worth distinguishing. Food exists, someone has authority to release it, and they withhold it to obtain work, payment or obedience. Ask for the exact condition in writing, seek immediate independent review and keep pursuing food while the decision is challenged. An empty kitchen and a locked kitchen require different interventions.
+
+## The repair that keeps getting cheaper on paper
+
+“The building needs a new heating system. We can’t afford one.”
+
+“Can my kids sleep somewhere warm while you figure that out?”
+
+An estimate for an entire building can be completely accurate and still tell us nothing about tonight’s options. Ask maintenance to assess the affected rooms, the housing manager to identify safe temporary accommodation and the budget holder to give a repair date or explain what decision is blocking one. Include transport, accessibility and whether people can stay together. Confirm that the destination can actually receive them.
+
+Count nights people spent elsewhere, work they missed and money they paid. Ask if the repair worked after they returned. Otherwise a family sleeping on relatives’ floors can make an unsafe building look remarkably economical.
+
+## The conversation you have to earn
+
+“I could call you after I get paid.”
+
+“Okay. It’s just that the funeral is tomorrow.”
+
+A call next Friday might be precious. There is one conversation it can never be. Nobody will ever again be able to ask, “What do you think we should say about him tomorrow?”
+
+That’s what disappears when a ledger treats ten minutes this week as interchangeable with ten minutes next week. A person loses a chance to help write the words their family will hear at a funeral. They lose a chance to give something.
+
+Where an institution controls the only available phone, making someone earn the use of it gives the institution extraordinary control over when that person gets to participate in family life. I’d protect a usable opportunity to speak without charging either person or requiring labor. I’d protect the other person’s freedom to decline just as carefully.
+
+<a name="fund-prison-out"></a>[What can we do before Tuesday’s call?](../legal-reflections/who-gets-paid-when-you-fail.md#fund-prison-in)
+
+## When does this become a human rights question?
+
+I use a moral test here. How much control did the institution take over a person’s ability to meet the need themselves? What danger did it know about? What choices remained open to it? Who could review the decision before the harm became irreversible?
+
+There are cases where courts have gone well beyond criticism. In [Brown v. Plata, 563 U.S. 493, especially page 530 (2011)](https://www.supremecourt.gov/opinions/boundvolumes/563BV.pdf#page=608), the U.S. Supreme Court upheld a population limit addressing unconstitutional prison medical and mental health care. The Court considered California’s inability or unwillingness to provide adequate resources without reducing overcrowding. The scope of confinement itself became part of the remedy.
+
+That decision concerned severe, documented conditions and a specific legal record. It doesn’t establish a general legal entitlement to a hotel room or a free call. It does raise a question for anyone designing a system that takes control of where people live, eat and sleep.
+
+**If you insist you cannot afford to care for everyone you’ve taken responsibility for, what are you willing to change about the power you exercise over them?**
+
+## What if the person saying no has nothing left either?
+
+A friend with $12 until Friday can say, “I can’t pay for your room.” They can decline a conversation they don’t have the capacity to have. Their food, safety and time matter too. Caring about somebody doesn’t give them a claim on your last dollar or your body.
+
+The responsibility changes when an office controls access, has paid staff and can put a proposal before a governing body. Even there, I don’t want the night worker paying for the room out of their wages. An arrangement that survives because the kindest employee is willing to go broke will eventually lose that employee.
+
+The person at the desk could say something smaller and much more credible.
+
+“I checked the three places we can pay for. They’re full. I can call the duty manager now. Is it safe to leave you a message? If the answer is still no at eight, I’ll tell you. You won’t have to come back and explain how you got here.”
+
+At eight, make the call even if there’s no good news. Repeating a promise and then vanishing teaches the person that next time they should spend those forty minutes somewhere else.
+
+## How would we find out how often money ends the conversation?
+
+For one month, sample requests across shifts, including abandoned calls and people turned away before intake. Ask a voluntary, private follow-up question where contact is safe. “After we told you we couldn’t pay, what happened next?” Let people answer without risking future help. Report unreachable people separately.
+
+Publish two numbers alongside the spending total.
+
+**How often was money cited?** Of all requests reviewed, how many met a stated funding barrier? Record other barriers too. Separate a documented exhausted fund, a rule restricting its use, an unverified claim and a decision to fund something else.
+
+**How often did responsibility end there?** Among those funding refusals, how many ended without an alternative the person could use, a responsible person pursuing review or an agreed follow-up? Then check actual outcomes separately. A conscientious worker can do everything available and still leave someone without shelter.
+
+Include the people who found their own solution. Ask what they gave up to get it. Publish aggregate results, suppress identifying details and let affected people challenge the account. Put repeated gaps before the body that voted on the money. Give its answer and the next decision date as much space as the original request.
+
+I imagine going back to the woman at the desk the following morning.
+
+“We found out why the money ran out.”
+
+“Okay.”
+
+“We also found out who made the decision.”
+
+“Okay.”
+
+“And we’re going to ask them to explain it.”
+
+She might be glad somebody finally did. She might also have a question for every single person who spent the night preparing that explanation.
+
+**“Did any of you find out where I slept?”**
+
+---
+
+<a name="fund-index-in"></a>↩ [The Money Ran Out. When Did the Conversation End?](README.md#fund-index-out)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-did-the-eleven-million-words-go.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-did-the-eleven-million-words-go.md
@@ -10907,6 +11229,8 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 A separate Mega Deep Dive with twelve linked scores. The bank practice and historical tax surplus rule each score 2/10 overall. The later Minnesota claims process scores 6/10.
 
+<a name="fund-read-out"></a>[Who pays for the call?](who-gets-paid-when-you-fail.md#fund-read-in) · A Minnesota comparison, a missed call and a route from the unit desk to the budget hearing.
+
 ## Score summary
 
 Tap a score. To return, tap the same blue text beside ↩. <a name="go-index-score-summary-4-lunch-at-mckean"></a>[Prison meals and cleanup](the-middle-of-the-visit.md#back-index-score-summary-4-lunch-at-mckean) · <a name="go-index-score-summary-4-one-wrapper-left-behind"></a>[Compare responses to litter](the-middle-of-the-visit.md#back-index-score-summary-4-one-wrapper-left-behind)
@@ -10951,6 +11275,8 @@ Each score runs from 1 to 10. A 1 means severe damage to access, 5 means mixed, 
 These are editorial judgments about design. Evidence about actual outcomes is identified separately. Consider everyone affected, including people who decline contact, workers, bystanders and whoever takes on a displaced burden. For deep connection ask whether people have time, privacy, trust and freedom to explore grief, love, belief and meaning with someone willing. A visit count alone cannot tell us that.
 
 ### What each reading should show
+
+When a remedy costs money, follow a refusal through the budget. Identify the decision maker, competing needs, authority to act, evidence of denial and a route to challenge it. Show who can help today, what happens if every option fails and who checks whether the person actually received food, safe shelter or wanted contact.
 
 Open with who is affected, what decision the rule controls and the key wording. Beside each rating repeat the shortest complete sentence or paragraph that supports it and link to the source. Name indirect effects and gaps explicitly. Separate local policy from national rules, and compare realistic alternatives with the harm each could create.
 
@@ -11584,6 +11910,8 @@ The officer has duties that remain even if visitors leave every table spotless. 
 
 <a name="back-visits-opening-4-what-could-go-wrong"></a>↩ [Objections and evidence](#go-visits-opening-4-what-could-go-wrong) · <a name="back-visits-food-4-what-could-go-wrong"></a>↩ [Food objections](#go-visits-food-4-what-could-go-wrong) · <a name="back-visits-shelter-4-what-could-go-wrong"></a>↩ [Shelter objections](#go-visits-shelter-4-what-could-go-wrong) · <a name="back-visits-connection-4-what-could-go-wrong"></a>↩ [Connection objections](#go-visits-connection-4-what-could-go-wrong) · <a name="back-visits-overall-4-what-could-go-wrong"></a>↩ [Overall objections](#go-visits-overall-4-what-could-go-wrong)
 
+**“They can always call.”** Can they? Check the price on both ends, a working phone, a time both people can use and whether either person wants that call. A family shouldn’t have to buy back a missed visit. See <a name="fund-visit-out"></a>[When a call costs money](who-gets-paid-when-you-fail.md#fund-visit-in) for a state comparison and a way to challenge a funding refusal. The federal visit scores here stay separate.
+
 **What if a visitor is being pressured, or a particular visit creates a real danger?**
 
 Imagine a daughter accepts every invitation because she fears what will happen to her mother if she declines. A dashboard rewarding completed visits could turn coercion into a success story.
@@ -12046,6 +12374,8 @@ Tap the same blue words beside ↩ to return.
 
 <a name="trace-49a"></a>[Letter · Food 6/10](#trace-49b) · <a name="trace-51a"></a>[Letter · Shelter 6/10](#trace-51b) · <a name="trace-53a"></a>[Letter · Connection 6/10](#trace-53b) · <a name="trace-55a"></a>[Letter · Overall 6/10](#trace-55b)
 
+<a name="fund-jump-out"></a>[The state said no](#fund-jump-in) · <a name="fund-now-out"></a>[Help on this shift](#fund-now-in) · <a name="fund-denial-out"></a>[Who refused the money?](#fund-denial-in) · <a name="fund-cost-out"></a>[What would you cut?](#fund-cost-in)
+
 <a name="trace-57a"></a>[The person who gets paid when you fail](#trace-57b)
 
 ## What I’m testing
@@ -12413,6 +12743,94 @@ The comparison I want most is between two offices with equally good records of m
 **Why 6/10?** Meaningful notice and claims procedures improve recovery. The destination of expired funds leaves a conflict worth checking.
 
 **Toward 10** — Consider independent custody through legislation. Audit failed contact, fraud, false denials and costs together.
+
+---
+
+## <a name="fund-jump-in"></a>↩ [The state said no](#fund-jump-out)
+
+<a name="fund-read-in"></a>↩ [Who pays for the call?](README.md#fund-read-out)
+
+*An imagined conversation in a prison where calls cost money.*
+
+“I asked for a call on Tuesday because that’s when my son comes home from his grandmother’s.”
+
+“We asked for money for calls. They turned us down.”
+
+“Okay. Who’s they?”
+
+“The state.”
+
+“Which person at the state?”
+
+“I don’t know.”
+
+“Then how come the state knows exactly which person here is going to miss a call?”
+
+That last question bothers me. The institution can identify the individual whose account is short down to the penny. Its ability to identify who made the decision seems to deteriorate rapidly as we travel in the opposite direction.
+
+### What a government has actually paid
+
+<a name="fund-extract-out"></a>[Who may be charged?](../../legal-sources/minnesota/241-252-2026.md#fund-extract-in) · Minnesota § 241.252, subd. 1(b)
+
+> To the extent that voice communication services are provided, which must not be limited beyond program participation and routine facility policies and procedures, neither the individual initiating the communication nor the individual receiving the communication must be charged for the service.
+
+Minnesota’s rule covers state facilities under its corrections commissioner. It gives us a comparison for the federal visit essay. It does not govern federal prisons. The statute also preserves no-contact restrictions, protects in-person visits subject to specified exceptions and requires reporting on contract negotiations, spending and use.
+
+The [Minnesota DOC’s 2024 performance report, page 61](https://mn.gov/doc/assets/2024%20DOC%20Performance%20Report%20Final%20Accessible_tcm1089-665169.pdf#page=61) reports $3.607 million paid to ViaPath for FY2024 calls. The report lists four cents per domestic minute and seventeen cents per international minute. These are historical figures.
+
+At that domestic rate, another 20 minutes would cost 80 cents in vendor minutes. Give 1,000 people that much extra time every day for 365 days and the same arithmetic yields $292,000. Both numbers deserve to be spoken aloud. Neither counts a new handset, interpretation, staffing or repairs. Neither establishes what a different prison would pay.
+
+The family paying a bill yesterday and the state paying it tomorrow can be buying exactly the same service. Ask how much new spending buys additional conversation and how much simply moves an existing expense off somebody’s grocery bill.
+
+### <a name="fund-now-in"></a>↩ [Help on this shift](#fund-now-out)
+
+<a name="fund-prison-in"></a>↩ [What can we do before Tuesday’s call?](../general-reflections/when-the-money-runs-out.md#fund-prison-out)
+
+These are proposed operating practices. Check local authority before promising a call.
+
+**At the desk.** “I have no money in my account. I need a call with someone who wants to hear from me. They’re available Tuesday between six and seven. Is there a no-charge option, an approved hardship call or a working phone I can reserve? If you can’t authorize one, who on this shift can review it?”
+
+Ask privately whether the obstacle is price, a blocked number, a broken device, a language or disability barrier, or a schedule. A deposit won’t repair a handset. A new handset won’t bring a night-shift worker home at noon.
+
+**Before the shift ends.** Have one staff member check the actual options, request a supervisor decision and give a time for an answer. Where authorized, reserve a replacement slot, use an approved staff-assisted call or offer another accessible channel the person wants. If the call is monitored, explain that before anyone shares sensitive information. Respect refusals and no-contact orders across every channel.
+
+**If every option fails.** Say plainly that the call hasn’t happened. Record the missed window, request priority for the next one and hand the request to a named colleague who accepts it. With permission and an approved route, let the family know the missed call was an access problem. A child may otherwise spend a week wondering why Dad didn’t call. A message about Dad still leaves the conversation owed.
+
+**If nobody is waiting outside.** Offer a voluntary peer conversation, a screened community correspondent or a spiritual care visitor of the person’s choosing, including secular choices. Ask whom they’d like to see again. A succession of strangers can require someone to spend every visit explaining the worst thing that ever happened to them.
+
+### <a name="fund-denial-in"></a>↩ [Who refused the money?](#fund-denial-out)
+
+**“We already asked.”** Ask for the dated proposal, amount, projected demand, recipient and written outcome. Was it refused, cut before submission, left off an agenda or funded but never implemented? Where records are public, ask for the relevant budget page, contract, invoices and vote. If there’s no record, describe the decision as unverified. Give the office a chance to correct the account.
+
+**“We can’t move that money.”** Ask the finance lead to identify the restriction and who can change it. A unit manager can change some schedules. Procurement can seek repair credits and compare bids. Agency leadership can submit a revised request. Where an appropriation is required, take the costed request to the relevant legislative budget committee or local governing body. Verify which body controls this facility before asking anyone to testify.
+
+**“They voted no.”** Here is a public question an advocate could put to the voting body, using only verified figures and no identifying family details.
+
+> Your vote left [number] people without a usable call last month. The agency requested [amount] for [minutes] minutes and [number] working phones. Which part of the estimate do you dispute? Will you fund a smaller trial, propose another way to reach those people, or explain which competing need you protected? When will you reconsider, and who is responsible for the missed calls until then?
+
+Use “After the vote, records show…” if causation is uncertain. Ask the clerk to record the reply. Publish the proposal, amendments, votes, unanswered questions and next meeting date together. If officials disagree over ownership, ask them to identify the decision each can make in writing. A family should be able to authorize an advocate to carry this work and then go home.
+
+**“Nobody will answer.”** Preserve dates and copies safely. Ask for the applicable grievance procedure, deadlines, a receipt and help filing in an accessible form. Keep urgent requests moving while review proceeds. For Minnesota state prisons, the [Ombuds complaint instructions](https://mn.gov/obfc/complaints/) and [prison form](https://mn.gov/obfc/assets/Complaint%20Form_tcm1157-687786.pdf) describe review after the DOC grievance process and limited exceptions when that process breaks down. An ombuds office can examine a complaint. It cannot be counted on to appropriate money or deliver tonight’s call.
+
+### <a name="fund-cost-in"></a>↩ [What would you cut?](#fund-cost-out)
+
+**“Would you cut meals or delay a roof repair?”** Show both consequences. Price a smaller expansion, test staggered access, recover credits for downtime and request additional funds. If the only available crew is making a sleeping area safe tonight, say which calls will be missed and reserve replacement time. Keep the repair and the missed conversations on the record. Don’t solve the dilemma by quietly feeding people less.
+
+**“Why shouldn’t they work for it?”** Imagine two people with the same need for a conversation. One has a paid assignment. The other is on the waiting list, disabled, ill or unwilling to take the offered job. Making contact depend on earnings gives whoever controls assignments power over family relationships. I’d guarantee usable contact regardless of the account balance, work assignment or willingness to work. Pay people for work on its own terms. A child has no control over either contract.
+
+**“Someone will monopolize the phone or harass an ex.”** Let recipients block calls and report abuse safely. Enforce specific restrictions and offer review of errors. Allocate busy periods fairly, rotate evening access and track failed connections. A person who declines a call owes no replacement relationship. Protect everyone else’s chance to speak.
+
+**“We made calls free. What else do you want?”** Count people who wanted contact and went a week without getting through. Separate broken equipment, missed schedules, declined calls and safety restrictions. Ask privately whether they had time to get past “Are you okay?” Check whether paid messaging costs rose or visits disappeared. Publish aggregate results with small groups protected. Never demand recordings of intimate conversations as proof that the money helped.
+
+### Bring that demand back to the bank and the county
+
+If the bank says immediate refunds are expensive, ask its operations lead to price pausing disputed charges against the cost of leaving rent payments exposed. Track days until usable funds return and whether low-balance accounts are closed. If the county says it cannot pursue returned envelopes, ask the board for the price of a second contact method, the value of unclaimed balances and a named official to review failed delivery before deadlines. Obtain authority for any extension that the statute does not permit staff to grant.
+
+In each case I want the cheapest workable protection tried while the larger request is pending. Where even that fails, the person with power owes a truthful account of who is still carrying the loss.
+
+<a name="fund-general-out"></a>[When funding becomes a refusal](../general-reflections/when-the-money-runs-out.md#fund-general-in)
+
+<a name="fund-visit-in"></a>↩ [When a call costs money](the-middle-of-the-visit.md#fund-visit-out)
 
 ---
 
@@ -195265,6 +195683,10 @@ This shared shelf keeps legal texts separate from the readings. Each file contai
 
 <a name="trace-10a"></a>[Minnesota § 282.005 · Initial sale (2026)](minnesota/282-005-2026.md#trace-10b)
 
+## Communications in Minnesota state facilities
+
+<a name="fund-law-out"></a>[Minnesota § 241.252 · Free communication (2026)](minnesota/241-252-2026.md#fund-law-in)
+
 ## Adding a source
 
 Keep one file per legal section and edition. Name the jurisdiction, official citation, revision date and public source. Preserve earlier editions when the law changes. Match local numbers to the source paragraphs in order and keep the official labels intact. Link each reading to the relevant paragraph and give readers a way back. Keep interpretation and scores in the readings. Use short paragraphs and stacked scores for phone screens.
@@ -195360,6 +195782,33 @@ Local paragraph numbers link to the reading where used. Parenthetical labels ins
 <a name="p3"></a>**[3](../../opus-5.5/legal-reflections/github-harassment-and-appeals-policy.md#r-github-bullying-and-harassment-3)** * Targeted personal attacks * Piling on to or orchestrating [disruptive](https://docs.github.com/en/site-policy/acceptable-use-policies/github-disrupting-the-experience-of-other-users) activity in a way that amounts to abuse * Following another user around the platform in a manner that causes intimidation * Making sexual advances or comments directed at another individual * Disingenuously participating in conversation in a way that instigates conflict or undermines sincere discussion * Creating alternative accounts specifically to evade moderation action taken by GitHub staff or users
 
 <a name="p4"></a>**[4](../../opus-5.5/legal-reflections/github-harassment-and-appeals-policy.md#r-github-bullying-and-harassment-4)** Please note, not all unwelcome conduct is necessarily considered harassment. For example, disagreeing with another user or downvoting their comments may not rise to the level of harassment on our platform. In addition, sharing criticism of public figures or projects, or topics of public interest, does not necessarily fall under this policy. However, we encourage you to be mindful in how you engage with other users and the platform, as this activity may still violate our restriction on disrupting the experience of other users.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/legal-sources/minnesota/241-252-2026.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/minnesota/241-252-2026.md
+
+# Minnesota § 241.252 · Free communication (2026)
+
+[Official Minnesota text](https://www.revisor.mn.gov/statutes/2026/cite/241.252)
+
+Selected provision with reading notes. Consult the original for all six subdivisions.
+
+## Subdivision 1(b)
+
+<a name="fund-extract-in"></a>↩ [Who may be charged?](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#fund-extract-out)
+
+> To the extent that voice communication services are provided, which must not be limited beyond program participation and routine facility policies and procedures, neither the individual initiating the communication nor the individual receiving the communication must be charged for the service.
+
+Subdivision 1(a) covers state adult and juvenile facilities under the corrections commissioner. Subdivision 2 preserves no-contact restrictions. Subdivision 3 addresses agency revenue and an exception for older contracts. Subdivision 4 protects visits subject to emergency or disaster exceptions. Subdivision 5 requires annual reporting. Subdivision 6 defines the services.
+
+## Historical cost record
+
+[2024 DOC report, PDF page 61](https://mn.gov/doc/assets/2024%20DOC%20Performance%20Report%20Final%20Accessible_tcm1089-665169.pdf#page=61) · FY2024 vendor payments totaled $3.607 million for phone calls. Rates in that passage describe the contract reported then.
+
+<a name="fund-law-in"></a>↩ [Minnesota § 241.252 · Free communication (2026)](../README.md#fund-law-out)
 
 
 ---
