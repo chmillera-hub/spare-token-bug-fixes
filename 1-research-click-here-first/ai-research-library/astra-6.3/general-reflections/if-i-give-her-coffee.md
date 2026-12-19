@@ -14,9 +14,11 @@ Last month the man on the other shift got written up for bringing somebody a cup
 
 A hungry woman without shelter is sitting quietly in a hotel lobby. These scores rate how well each response protects her, the guard, his household, the supervisor, coworkers and guests across food, safe shelter, meaningful connection and bodily safety.
 
-**Threats of physical harm, non-consensual touching, physical harm or forced confinement put the outcome at 1 or 2.** A person left without a basic need generally caps it at 5. A 10 requires lasting protection for everyone. Responsibility is judged separately.
+**Threats of physical harm, non-consensual touching, physical harm or forced confinement put the original incident at 1 or 2.** A person left without a basic need generally caps it at 5. A 10 requires lasting protection for everyone. Responsibility is judged separately.
 
 **Tier 1 is best. Tier 5 is worst.** Higher scores mean better outcomes. Each tier contains two scores.
+
+<a name="guard-repair-a"></a>[Can a 1/10 become a 4/10?](#guard-repair-b) · Only the longer record can reach a provisional four. Promises alone earn nothing. Repeated coercion drops it straight back to Tier 5.
 
 <a name="guard-chair-a"></a>[What if the boss quits?](#guard-chair-b) · Compare three leadership changes.
 
@@ -280,7 +282,7 @@ For background, see [CDC guidance on hypothermia](https://www.cdc.gov/winter-wea
 
 I check what happened to Jo, Ray and his household, Mina and her crew, the desk and kitchen staff, Luis, the other guests and anyone who takes over the work. For each, I ask about reliable food, safe shelter and the freedom and opportunity to have meaningful, emotionally and spiritually expansive human connection. Include rest, privacy and control of one’s own body. Nobody has to disclose a private life to earn a score.
 
-**First check for harm.** In these encounters, threats of physical harm, unwanted touching, physical harm or forced confinement put the whole outcome at **1 or 2 out of 10**. Warning a quiet person that police will be used to make them leave counts as a coercive threat here. A polite tone, an intact payroll and a clean lobby cannot average it away. A later repair matters. It doesn’t erase the event.
+**First check for harm.** In these encounters, threats of physical harm, unwanted touching, physical harm or forced confinement put the original incident at **1 or 2 out of 10**. Warning a quiet person that police will be used to make them leave counts as a coercive threat here. A polite tone, an intact payroll and a clean lobby cannot average it away. A later repair matters. It doesn’t erase the event.
 
 **Then look for the person carrying the loss.** If one person still lacks a basic need, five is ordinarily the ceiling. If the intervention makes somebody lose food or a home, go lower. If immediate needs are covered for everyone but tomorrow is uncertain, move cautiously above five. A ten requires sustained access for everyone. Unknown outcomes stay unknown. These are judgments on deliberately specified endings, not measurements of strangers’ entire lives.
 
@@ -381,6 +383,74 @@ Change one fact. Ray took every sensible precaution and was fired solely for ref
 **Who paid?** Jo lost control of her body. Her need for food, somewhere safe and people she trusts remains. The employee’s retained wages do not purchase a single point back. A meal inside a cell cannot turn forced confinement into a housing success.
 
 **What could interrupt it?** Before the call, state the actual conduct and ask for an unarmed, nonviolent response appropriate to the need. Refuse physical removal. If force has begun, seek an end to it and urgent help for injuries without adding danger. Record who did what. Nobody gets to say “she made us do it.”
+
+---
+
+## <a name="guard-repair-b"></a>↩ [Can a 1/10 become a 4/10?](#guard-repair-a)
+
+Jo said no several times. Ray grabbed her shirt and pushed her out anyway. In the other version, he threatened to call police to make her leave, then followed through and officers hurt and confined her.
+
+**The original incident stays at Tier 5, 1/10 in both versions.** The separate question here is how to rate Ray’s conduct over time, including the harm he caused and what he changes afterward. For that longer record, **Tier 4, 4/10 is a provisional ceiling** after serious harm. It requires a commitment to nonviolence deep enough to change what he does for a living if necessary.
+
+### The night I get home
+
+I’m Ray. I’m standing in my kitchen with a piece of my uniform in my hand. I keep hearing myself say, “I told you three times you had to leave.”
+
+Then I realize something about the number three.
+
+I can remember exactly how many times I told her. I had to sit here and think about how many times she told me no.
+
+I’d like to call her and tell her I’m sorry. I’d also like her to say she understands I have kids. That second wish is a good reason to leave her phone alone.
+
+### What changes before my next shift?
+
+If there’s ongoing harm, the first job is to stop my part in it, seek help for anyone injured and get accurate information to the people who can prevent further harm. Through someone Jo trusts or an independent channel she accepts, offer practical help with what she lost, including food, transport, a safe place and contact with someone she chooses. She gets to decline contact with me, refuse an apology or make a complaint. None of those choices should cost her help.
+
+I ask to correct my report through the proper process. If I wrote “escorted outside,” I add what I did with my hand, what she said and when I let go. If I called for removal, I record what I told the dispatcher, what I actually observed and any inaccuracies I need to correct. I request preservation of relevant records through authorized channels. I cooperate with review even when it could cost me.
+
+Then I speak to Mina before I’m alone at that door again.
+
+**Ray —** “I used force on someone who told me no. I’m responsible for that. If a quiet person won’t leave tonight, I won’t grab them or threaten them with police. Who will take over the decision about waiting space, food and transport? If this post requires me to use force over a chair, I’m requesting another assignment.”
+
+**Mina —** “You could’ve said all that yesterday.”
+
+**Ray —** “Yes. That’s why I’m asking you to put it in the shift instructions today.”
+
+I bring a replacement procedure to the meeting. Name the person authorized to extend a wait. Give the desk a small, funded way to provide food. Arrange a paid backup when the first destination is full. Remove the penalty for reporting an unresolved stay. Ask for a written answer and a review date. Follow up if nobody answers.
+
+If management refuses, I start looking for work whose actual duties I can carry out without threats, unwanted contact or calling police to remove peaceful people. I ask prospective employers what they expect when someone says no. I check pay, hours and benefits, seek a transfer or income bridge and involve my household in decisions that affect our meals and rent. While I’m searching, the commitment applies on every shift.
+
+### The Evil Genius offers me a very cheap four
+
+**Evil Genius —** “Use AI to write a beautiful prevention plan. Print it. Get your supervisor to initial it. You’ll look like the most thoughtful guy on the payroll.”
+
+I could do something useful with AI. I can give it an invented scenario with no identifying details and ask it to play the supervisor who refuses every alternative.
+
+> A quiet person needs shelter. The first place is full. My manager denies more time and threatens my shifts. Challenge my proposed response one objection at a time. After each answer, identify who might lose food, shelter, safety, wages or human connection. Ask what I can actually authorize and who has agreed to do the work.
+
+Then I check the proposed options with real people. Does the number work after midnight? Can the driver take that trip? Does the next guard know who can approve it? A document sitting in my locker earns nothing by itself.
+
+**Evil Genius —** “Then quit tomorrow. New job, clean conscience, four points.”
+
+If I move to another hotel and do the same thing, I’ve changed the address. If I send a coworker to grab someone for me, I’ve changed whose hands are visible. And if I get a safer job, I still owe an honest account of what I did to Jo.
+
+### The second Thursday
+
+Six weeks later another person is in the chair. The same supervisor is on the phone. My rent is due again. This time nobody I’m trying to impress is watching.
+
+**Mina —** “Move him or I’ll give Saturday to somebody else.”
+
+Here’s where the rating has to be able to move in both directions.
+
+**Tier 5 · 1–2/10 — A promise with no change.** I say I feel terrible and do nothing about the next shift. The longer record stays at the bottom. Remorse can be real and still leave the next person exposed.
+
+**Tier 4 · Up to 4/10 — A change I’m living by.** I’ve told the truth, pursued repair, changed my own conduct and followed through on concrete prevention work. I refuse the threat and the grab, even under renewed pressure. I use the alternatives we arranged, keep seeking help if they fail and follow through on reassignment or leaving the role if it still demands violence. I don’t have to win a policy fight I don’t control. I do have to change what I control.
+
+**Immediately back to Tier 5 · 1–2/10 — I repeat it.** If I threaten him with physical harm, grab him, arrange for somebody else to force him out or use a coercive police call to obtain the same result, the provisional four is gone. A second apology doesn’t restore it. The repeated harm belongs in the record and makes my next promise less credible.
+
+If there’s been no comparable shift, don’t manufacture one to test me. Look for sustained evidence in the decisions already available to me, including turning down coercive duties and following through on a safer job. Leave the rating open if the evidence is thin.
+
+Jo doesn’t owe me forgiveness, a progress report or another encounter so I can prove I’ve changed. If she never hears my name again, I still have the same obligation to the next person in that chair.
 
 ---
 
