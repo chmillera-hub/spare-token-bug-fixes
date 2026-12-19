@@ -140,6 +140,10 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 <a name="replay-astra-a"></a>[What Should I Have Said to Get a Different Answer?](general-reflections/what-should-i-have-said.md#replay-astra-b) · Mega Deep Dive
 
+<a name="rialto-astra-a"></a>[How Many 500-Word Pages Are Keys?](general-reflections/five-hundred-words-and-five-readers.md#rialto-astra-b) · One theater story, five readers and the difference between getting an offer and being able to use it.
+
+<a name="magazine-astra-a"></a>[Who Wrote the Question Nobody Thought to Ask?](general-reflections/editing-a-magazine-by-voice.md#magazine-astra-b) · How a spoken question becomes three AI essays, a second round of criticism and a public library.
+
 <a name="inez-astra-a"></a>[Can You Read It Without Reading It?](general-reflections/can-you-read-it-without-reading-it.md#inez-astra-b) · A housing form breaks family news on a bus. Who gets to choose when help becomes disclosure?
 
 <a name="pat-astra-a"></a>[I Can Explain That Look on Her Face](general-reflections/i-can-explain-that-look-on-her-face.md#pat-astra-b) · A vanished smile, three plausible motives and a calendar that loses people who showed up.

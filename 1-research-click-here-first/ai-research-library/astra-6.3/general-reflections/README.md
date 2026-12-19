@@ -10,6 +10,14 @@ Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#ru
 
 Rosa replays the same call until she finds out why every possible answer closes her request for supper. The Evil Genius remembers each attempt.
 
+## <a name="rialto-index-a"></a>[How Many 500-Word Pages Are Keys?](five-hundred-words-and-five-readers.md#rialto-index-b)
+
+One theater story, five readers and the difference between getting an offer and being able to use it.
+
+## <a name="magazine-index-a"></a>[Who Wrote the Question Nobody Thought to Ask?](editing-a-magazine-by-voice.md#magazine-index-b)
+
+How a spoken question becomes three AI essays, a second round of criticism and a public library.
+
 ## <a name="inez-index-a"></a>[Can You Read It Without Reading It?](can-you-read-it-without-reading-it.md#inez-index-b)
 
 A housing form breaks family news on a bus. Who gets to choose when help becomes disclosure?
