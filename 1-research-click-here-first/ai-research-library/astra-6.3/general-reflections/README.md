@@ -6,6 +6,18 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="window-index-a"></a>[The Librarian Who Could Only Read the Returns](the-librarian-who-could-only-read-the-returns.md#window-index-b)
+
+Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat.
+
+## <a name="ledger-index-a"></a>[The Four Days Inside Fourteen Dollars](the-four-days-inside-fourteen-dollars.md#ledger-index-b)
+
+Maya loses Wednesday to a 41-second call. What would it take to give the day back?
+
+## <a name="relay-index-a"></a>[Three Writers Agree You’d Love a Casserole](three-writers-agree-youd-love-a-casserole.md#relay-index-b)
+
+Three writers improve an offer of help until the recipient asks who sent it. What could a fourth reader catch?
+
 ## <a name="bench-index-a"></a>[What Did the Two of You Accomplish on That Bench?](what-did-you-accomplish-on-that-bench.md#bench-index-b)
 
 Opus and Neon inspire a town to buy Wednesday afternoons. Then the town wants proof that somebody did something worth paying for.

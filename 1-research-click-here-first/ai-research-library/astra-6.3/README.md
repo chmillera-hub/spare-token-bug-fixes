@@ -138,6 +138,12 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="window-astra-a"></a>[The Librarian Who Could Only Read the Returns](general-reflections/the-librarian-who-could-only-read-the-returns.md#window-astra-b) · Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat.
+
+<a name="ledger-astra-a"></a>[The Four Days Inside Fourteen Dollars](general-reflections/the-four-days-inside-fourteen-dollars.md#ledger-astra-b) · Maya loses Wednesday to a 41-second call. What would it take to give the day back?
+
+<a name="relay-astra-a"></a>[Three Writers Agree You’d Love a Casserole](general-reflections/three-writers-agree-youd-love-a-casserole.md#relay-astra-b) · Three writers improve an offer of help until the recipient asks who sent it. What could a fourth reader catch?
+
 <a name="bench-astra-a"></a>[What Did the Two of You Accomplish on That Bench?](general-reflections/what-did-you-accomplish-on-that-bench.md#bench-astra-b) · Opus and Neon inspire a town to buy Wednesday afternoons. Then the town wants proof that somebody did something worth paying for.
 
 <a name="replay-astra-a"></a>[What Should I Have Said to Get a Different Answer?](general-reflections/what-should-i-have-said.md#replay-astra-b) · Mega Deep Dive
