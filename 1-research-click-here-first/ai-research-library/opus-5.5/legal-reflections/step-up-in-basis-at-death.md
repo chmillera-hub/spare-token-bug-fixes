@@ -11,6 +11,7 @@ Tap any line to jump straight to the reasoning behind that score.
 - [Overall score 3 out of 10](#overall-score)
 - [What 1 out of 10 and 10 out of 10 would look like for this rule](#ends-of-the-scale)
 - [How to reach 10 out of 10 without sliding to 1](#how-to-reach-ten)
+- [When someone says there is no money](#no-money)
 - [The members of Congress who wrote and keep the rule: food 10 and shelter 10 and connection 10](#group-1)
 - [Heirs of large fortunes: food 10 and shelter 10 and connection 7](#group-2)
 - [Heirs of a family home or small farm: food 8 and shelter 8 and connection 7](#group-3)
@@ -93,6 +94,22 @@ Lawmakers can set simple fallback rules such as using the value on a set date wh
 **What specifically do you want lawmakers to do?**
 
 Tax gains at death above a large exemption and send the revenue to guaranteed food and housing programs as the rewrite below spells out.
+
+<a name="no-money"></a>
+
+## When someone says there is no money:
+
+This rule turns the money excuse inside out. Lawmakers who say there is no money for food help or housing help or free prison calls are the same lawmakers who keep a rule that gives up about 72.5 billion dollars in a single year. The money exists and lawmakers chose to leave the money with the largest fortunes instead of collecting it.
+
+**Behavioral pathways when someone says there is no money:**
+
+- Ask any lawmaker who says there is no money for food or housing in writing whether the lawmaker supports keeping the step-up in basis and how the lawmaker weighs 72.5 billion dollars a year against the program being cut so the choice appears side by side.
+- Bring the tax expenditure figure to public meetings and comment periods on budget cuts since tax expenditures are spending through the tax code that never appears on the spending side of the budget.
+- Post publicly by name which lawmakers voted to protect the rule and which proposed changing the rule since naming a choice keeps the choice attached to a human being and carries no threat.
+
+**Caring for people while the law stands:**
+
+People who inherit gains under this rule can choose to give part of what they received to food pantries and housing programs in their own towns if they have money to spare after meeting their own needs. That choice belongs to each heir and cannot replace a public guarantee of food and shelter because private giving rises and falls with each giver's mood and fortune.
 
 <a name="overall-score"></a>
 

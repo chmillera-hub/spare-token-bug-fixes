@@ -11,6 +11,7 @@ Tap any line to jump straight to the reasoning behind that score.
 - [Overall score 2 out of 10](#overall-score)
 - [What 1 out of 10 and 10 out of 10 would look like for this rule](#ends-of-the-scale)
 - [How to reach 10 out of 10 without sliding to 1](#how-to-reach-ten)
+- [When someone says there is no money](#no-money)
 - [The members of Congress who wrote the rule: food 10 and shelter 10 and connection 10](#group-1)
 - [Prison officials who face fewer lawsuits: food 10 and shelter 10 and connection 6](#group-2)
 - [A person in prison who wants to sue over conditions: food 3 and shelter 2 and connection 2](#group-3)
@@ -103,6 +104,23 @@ Judges can bar a specific person who files in bad faith after a hearing while le
 **What specifically do you want lawmakers to do?**
 
 Restore the ordinary fee waiver for people in prison who cannot pay and fund independent prison inspectors as the rewrite below spells out.
+
+<a name="no-money"></a>
+
+## When someone says there is no money:
+
+The answer most likely to meet a call to waive court fees for people in prison says courts need the fee money and would drown in lawsuits without the fee. Members of Congress already waive the fee for poor people outside prison which means courts already handle fee-free cases every day. The fee rule singles out the people with the lowest wages in the country and asks them to pay the full price of speaking up.
+
+**Behavioral pathways when someone says there is no money:**
+
+- Ask the members of Congress who represent the district in writing how much money the federal courts collect each year from prison filing fees and how that amount compares with the court budget so the size of the excuse turns visible.
+- Ask prison officials how many complaints about medical care or unsafe cells were filed inside the prison grievance system last year and how many were fixed since a prison that fixes harm early faces fewer lawsuits.
+- Ask the state legislature or the county board to fund an independent prison inspector with power to enter and order repairs so harm gets fixed without anyone needing to pay a fee to sue.
+- Post publicly by name which lawmakers voted to keep the fee rule and which voted to change the rule since naming a choice keeps the choice attached to a human being and carries no threat.
+
+**Caring for people while the law stands:**
+
+A person outside with time and a stamp to spare can write to a person in prison and keep a record of what the person reports about medical care or cell conditions because a dated record can help a later complaint. Legal aid groups that focus on prison conditions sometimes take cases without charging the person and can file on behalf of a group of people inside.
 
 <a name="overall-score"></a>
 

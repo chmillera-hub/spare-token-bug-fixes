@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
  "file_count": 3865,
- "total_bytes": 478037083,
+ "total_bytes": 478059686,
  "files": [
   {
    "path": ".gitignore",
@@ -1432,7 +1432,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 681147,
+   "bytes": 681803,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -4744,7 +4744,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/civil-asset-forfeiture.md",
    "title": "Civil asset forfeiture",
-   "bytes": 12629,
+   "bytes": 14709,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/civil-asset-forfeiture.md",
@@ -4753,7 +4753,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/con-artist-logic-in-the-law.md",
    "title": "Con artist logic in the law",
-   "bytes": 7189,
+   "bytes": 12025,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/con-artist-logic-in-the-law.md",
@@ -4816,7 +4816,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/prisoner-court-filing-fees.md",
    "title": "Court filing fees for people in prison",
-   "bytes": 11459,
+   "bytes": 13295,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/prisoner-court-filing-fees.md",
@@ -4843,7 +4843,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/step-up-in-basis-at-death.md",
    "title": "The step-up in basis at death",
-   "bytes": 9826,
+   "bytes": 11410,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/step-up-in-basis-at-death.md",
@@ -4852,7 +4852,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/student-loans-in-bankruptcy.md",
    "title": "Student loans in bankruptcy",
-   "bytes": 10465,
+   "bytes": 12154,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/student-loans-in-bankruptcy.md",
@@ -4861,7 +4861,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/thirteenth-amendment-punishment-clause.md",
    "title": "The Thirteenth Amendment punishment clause",
-   "bytes": 10032,
+   "bytes": 15286,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/thirteenth-amendment-punishment-clause.md",
@@ -5347,7 +5347,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 241292,
+   "bytes": 241933,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -6058,7 +6058,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 18522499,
+   "bytes": 18526526,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",

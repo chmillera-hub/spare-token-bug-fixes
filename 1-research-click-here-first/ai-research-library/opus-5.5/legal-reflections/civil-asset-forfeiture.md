@@ -11,6 +11,7 @@ Tap any line to jump straight to the reasoning behind that score.
 - [Overall score 2 out of 10](#overall-score)
 - [What 1 out of 10 and 10 out of 10 would look like for this rule](#ends-of-the-scale)
 - [How to reach 10 out of 10 without sliding to 1](#how-to-reach-ten)
+- [When someone says there is no money](#no-money)
 - [The members of Congress who wrote the rule: food 10 and shelter 10 and connection 10](#group-1)
 - [Police agencies that receive a share of the money: food 10 and shelter 10 and connection 5](#group-2)
 - [A person whose cash or car is seized without any charge: food 2 and shelter 3 and connection 3](#group-3)
@@ -107,6 +108,24 @@ Police budgets can be funded openly by city councils and state lawmakers so the 
 **What specifically do you want lawmakers to do?**
 
 Require a criminal conviction before any property is forfeited and send any forfeited money to a general public fund or to victims and never to the seizing agency as the rewrite below spells out.
+
+<a name="no-money"></a>
+
+## When someone says there is no money:
+
+The answer most likely to meet a call to end civil forfeiture says police budgets will fall and officers will lose training and equipment. That answer admits that some police budgets depend on taking money from people who were never charged which means the department has a money reason to keep seizing. Federal officials sent about 346 million dollars to state and local police agencies in fiscal year 2024 through forfeiture sharing.
+
+**Behavioral pathways when someone says there is no money:**
+
+- Ask the police chief and the city council in writing how much forfeiture money the department received last year and what the money bought since every equitable sharing payment is listed in public federal reports and local agencies must report how they spend the money.
+- Ask how many of the people whose property was seized were ever charged with a crime so the public can see whether the money was taken from convicted criminals or from people never charged.
+- Ask the city council to fund the department's equipment through the regular budget so the public sees the full cost and officers have no money reason to seize.
+- Speak at the council budget hearing with the exact forfeiture amount and the story of one person who lost rent money without a charge because a real person and a real amount are tougher to dismiss than a general complaint.
+- Ask the state legislator who represents the district whether the state requires a conviction before forfeiture and where forfeiture money goes so the legislator knows a voter is watching that law.
+
+**Caring for people while the law stands:**
+
+A person whose cash or car is seized can ask a legal aid office or a law school clinic for free help filing a claim before the deadline because many seizures turn final when the owner misses a deadline. Relatives and friends who have a little money to spare can help cover rent for the month of the seizure so the person avoids an eviction while the claim is pending.
 
 <a name="overall-score"></a>
 

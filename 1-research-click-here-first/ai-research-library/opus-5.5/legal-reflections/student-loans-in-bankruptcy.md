@@ -11,6 +11,7 @@ Tap any line to jump straight to the reasoning behind that score.
 - [Overall score 3 out of 10](#overall-score)
 - [What 1 out of 10 and 10 out of 10 would look like for this rule](#ends-of-the-scale)
 - [How to reach 10 out of 10 without sliding to 1](#how-to-reach-ten)
+- [When someone says there is no money](#no-money)
 - [The members of Congress who wrote the rule: food 10 and shelter 10 and connection 10](#group-1)
 - [Lenders and loan servicers: food 10 and shelter 10 and connection 7](#group-2)
 - [A borrower who cannot repay: food 3 and shelter 3 and connection 3](#group-3)
@@ -101,6 +102,22 @@ Public loans and public tuition funding can keep education open to every student
 **What specifically do you want lawmakers to do?**
 
 Restore normal bankruptcy treatment for student loans after a waiting period and protect Social Security and disability checks from any offset as the rewrite below spells out.
+
+<a name="no-money"></a>
+
+## When someone says there is no money:
+
+The answer most likely to meet a call to let student loans be erased in bankruptcy says taxpayers would lose billions of dollars. That answer treats the borrower's lifelong debt as the price of protecting the public budget while members of Congress give up about 72.5 billion dollars in a single year through the step-up in basis rule that mostly helps the wealthiest heirs. Money lost to a borrower's bankruptcy is a choice about which losses lawmakers accept and which losses they refuse.
+
+**Behavioral pathways when someone says there is no money:**
+
+- Ask the members of Congress who represent the district in writing which tax breaks they voted to keep and how much those breaks cost each year so the money excuse sits next to money given away.
+- Ask the loan servicer in writing for every option available including the bankruptcy attestation process since government lawyers can agree to a discharge and many borrowers never hear about that path.
+- Speak publicly with the exact numbers of one borrower's loan such as the amount borrowed and the amount owed today because a real ledger shows how interest grows long after the school is paid.
+
+**Caring for people while the law stands:**
+
+A borrower can ask a bankruptcy attorney or a legal aid office whether the attestation process fits the borrower's situation because some attorneys charge little or nothing for student loan cases. Relatives and friends who have a little money to spare can help a borrower whose wages are garnished cover groceries that month so the garnishment never empties the refrigerator.
 
 <a name="overall-score"></a>
 
