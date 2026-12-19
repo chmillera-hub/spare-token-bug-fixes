@@ -147,6 +147,119 @@ Ray tells the day guard and the weekend guard what he learned so the next freezi
 
 Ray can tell a city council member or a public comment session what he sees on his shift such as how many people walk into a hotel lobby on nights below freezing and how often every bed in the county is full. A guard describes the gap between beds and people from a place most council members never stand.
 
+## More ways the night might play out:
+
+**Curtis says no to the warming center:**
+
+Ray offers the outreach van and Curtis shakes his head. Curtis says somebody stole his boots at a shelter last winter and he won't sleep in a room full of strangers again.
+
+*Ray's inner evil genius:* He turned down help. Now you can put him out with a clear conscience.
+
+*Ray answers in thought:* He turned down one kind of help because a shelter cost him his boots. Saying no to a crowded room is his choice to make. Find what else exists.
+
+Ray calls Dana for a weather exception until six and hands Curtis a card with the address of a 24-hour laundromat and a diner that sells coffee for a dollar and the time of the first bus. Ray asks the outreach line whether a worker can meet Curtis at the hotel door at six to talk about options without a crowded room.
+
+Score: **five out of ten.** Nobody touches Curtis and nobody threatens him and Ray respects his no. Curtis stays warm until six and has a plan for the morning. Ray's job holds because the exception is in writing. The score stays at five because Curtis faces the next night with no bed he trusts.
+
+**A guest at the front desk complains:**
+
+A guest checking in late frowns at the couch and says the hotel should not let people like that sleep in the lobby.
+
+*Ray's inner evil genius:* The guest is paying. Get rid of the man before the guest posts a review.
+
+*Ray answers in thought:* The guest wants to feel safe. Tell the guest what's happening in plain words.
+
+"He walked in from fourteen degrees and I've called outreach. He's under a weather exception from my supervisor until six. You're safe and I'm right here all night."
+
+Sometimes a guest shrugs and goes upstairs. Sometimes a guest asks how much a room costs for the man and pays for one at the desk if the guest has money to spare.
+
+Score: **five out of ten when the guest goes upstairs and seven out of ten when the guest pays for a room.** A guest who pays for a room gives Curtis a locked door and a shower and a bed for one night while Ray and Dana and the hotel all keep what they need. The score cannot climb past seven because a stranger's one-night gift depends on luck and on that stranger having money to spare.
+
+**The night manager offers an empty room:**
+
+The hotel's night manager hears the conversation and checks the screen. Forty rooms sit empty on a slow January night. The general manager wrote a standing instruction last fall that allows one unsold room on nights below ten degrees to be offered to a person referred by security when shelters are full.
+
+Score: **seven out of ten.** Curtis sleeps behind a locked door. Ray followed a written instruction. Dana and the night manager followed the general manager's policy. The general manager gave up nothing that would have earned money that night. The score stays at seven because one room for one night does not give Curtis steady shelter and food tomorrow.
+
+**Curtis is shouting from cold and fear:**
+
+Curtis walks in yelling that his hands are burning and nobody will help him. Two guests step back toward the elevator.
+
+*Ray's inner evil genius:* He's aggressive. Call the police now before somebody gets hurt.
+
+*Ray answers in thought:* He's shouting about his hands. Frozen hands burn when they start to warm up. Give him space and speak low.
+
+Ray stays several steps back with his hands open and visible and speaks in a slow low voice.
+
+"Your hands are burning because they're warming up. You're safe in here. I'm Ray. I'm not calling the cops. Sit by the heater and I'll get you warm water to hold."
+
+Curtis's shouting slows as his hands thaw. Ray asks a guest to step around the far side of the lobby to the elevator and the guest does.
+
+Score: **six out of ten** if Ray keeps distance and talks Curtis down and then follows the outreach and documentation path. The score falls to **one or two out of ten** the moment Ray grabs Curtis or calls officers who put hands on him because shouting about burning hands is pain and fear and calls for space and warmth and not for force. If a person in the lobby ever swings a fist at someone the first move is distance such as Ray stepping back and guiding guests away and the second move is talking. Any force that follows drags the score to the floor even when the reason felt urgent in the moment.
+
+**Ray spends a few dollars of his own:**
+
+Ray buys a sandwich from the vending machine with five dollars from his own pocket.
+
+Score: **adds a little to whichever path Ray is on** if Ray has five dollars to spare after his own groceries and rent. If the five dollars would leave Ray short for his own food that week the gift moves danger from Curtis to Ray and the score does not rise.
+
+**The supervisor orders a police call and calls the police herself:**
+
+Dana refuses the exception and calls the police from her home phone when Ray says he won't physically remove anyone. Officers arrive.
+
+Ray can stand beside Curtis as a witness and say calmly to the officers that Curtis walked in from the cold and is willing to walk out on his own if given a minute to put his gloves on. Ray can write the full sequence in his log.
+
+Score: **one or two out of ten** if officers touch or handcuff or cage Curtis whatever Ray says as a witness. Ray's calm words might keep the officers' hands off Curtis and if Curtis walks out untouched the score sits at **two out of ten** because the threat of officers' force made him leave into fourteen degrees.
+
+**Curtis turns into a regular and gets connected:**
+
+Ray and the outreach team set up a standing plan so that when Curtis shows up on cold nights Ray calls the same outreach worker by name. The worker meets Curtis at the hotel the next morning and every week after that. Within two months the worker helps Curtis find his cousin and apply for a housing voucher.
+
+Score: **eight out of ten.** Curtis gains steady contact with a person who knows his story and a path to a home. Ray gains a protocol that protects his job and a night shift that doesn't end with a patrol car. Dana and the general manager gain a lobby where cold nights get handled without incidents. The score stops at eight because the housing voucher waitlist might take months and Curtis spends those months moving between warming centers and laundromats and Ray's wage leaves his own roof one write-up away from danger.
+
+## Every path ranked in tiers:
+
+The tiers below rank every path in this reflection by how fully the paths meet food and shelter and deep connection for Curtis and Ray and Dana and the hotel's managers. Any path that involves non-consensual touching or caging or threats of physical harm or any physical harm lands in the lowest tier no matter what else happens.
+
+**One or two out of ten because force or the threat of force decided the night:**
+
+- Ray calls the police and officers take Curtis to the floor or handcuff him or drive him to a cell.
+- Ray grabs Curtis by the sleeve or the shirt and walks or pushes him out the door.
+- Ray threatens to call the police and Curtis leaves into the cold to avoid officers' hands.
+- Dana calls the police over Ray's refusal and officers arrive and Curtis leaves under threat or gets touched.
+- Ray or anyone else calls officers on Curtis for shouting about frozen hands.
+
+**Three or four out of ten because nobody used force and at least one person is left in danger:**
+
+- Ray politely tells Curtis to leave and offers nothing and Curtis walks back into fourteen degrees.
+- Ray lets Curtis sleep all night without telling anyone and loses his job and faces his own eviction.
+- Ray looks the other way and gambles his rent on the camera footage while Curtis gets warmth and no plan.
+
+**Five or six out of ten because nobody used force and everyone made it through tonight and Curtis has no steady shelter or food:**
+
+- Ray talks with Curtis and learns his name and calls a non-police outreach line and logs every step and the van takes Curtis to a warming center.
+- Ray gets a written weather exception from Dana so Curtis stays until six.
+- Curtis turns down a crowded shelter and Ray respects the no and arranges a weather exception and a morning outreach meeting.
+- Ray talks a shouting and frightened Curtis down with distance and a low voice and then follows the outreach path.
+
+**Seven out of ten because Curtis gets a locked door and a bed tonight and everyone else keeps what they need:**
+
+- The night manager offers an empty room under a written cold-night policy.
+- A guest with money to spare pays for a room.
+- The hotel takes a city emergency voucher for the room.
+
+**Eight out of ten because Curtis gains steady human contact and a real path to a home while everyone else keeps what they need:**
+
+- Ray and an outreach worker set up a standing plan and the worker meets Curtis every week and helps him apply for housing.
+
+**Nine or ten out of ten because every person's needs are met steadily:**
+
+- Curtis has a home of his own and steady food and people who know his heart and mind.
+- Ray earns enough that a single write-up can never threaten his own roof and has a written policy that turns kindness into his job description.
+- Dana and the general manager run a hotel in a city with enough beds and outreach workers that no freezing person needs the lobby couch.
+
+No single guard can reach the top tier alone on one night because the top tier depends on homes and wages and beds that many people in a city choose to fund. A guard can climb as high as his preparation and his supervisor's written policies allow and can refuse every path in the lowest tier.
+
 ## The ceiling tonight and the ceiling for a ten:
 
 My best guess is that Ray can reach a six or a seven on a freezing night if he prepared the protocol and the outreach contacts in advance and if the beds exist. A seven would look like a voucher room for Curtis and a follow-up appointment with an outreach worker the next morning and Ray keeping his job and Dana avoiding an incident and the general manager earning the voucher payment.
