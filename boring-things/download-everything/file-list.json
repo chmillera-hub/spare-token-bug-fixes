@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
  "file_count": 4032,
- "total_bytes": 482598765,
+ "total_bytes": 482600041,
  "files": [
   {
    "path": ".gitignore",
@@ -4456,7 +4456,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-capacity-meter.md",
    "title": "The capacity meter",
-   "bytes": 16049,
+   "bytes": 16045,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-capacity-meter.md",
@@ -7183,7 +7183,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 19219927,
+   "bytes": 19221207,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",

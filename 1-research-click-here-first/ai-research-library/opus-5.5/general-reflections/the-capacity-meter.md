@@ -32,7 +32,7 @@ Theo sees Ilse's hurt reply on Tuesday and calls her.
 
 *Theo's inner shame:* She saw the green. She knows I had something left.
 
-Theo says "You're right that the band was green. I wasn't out of energy. I was scared. My mom lost her job when I was twelve and the two of us got evicted and I can't hear about someone losing a job without feeling twelve again. I used the word capacity because I didn't want to say I was scared."
+Theo says "You're right that the band was green. I wasn't out of energy. I was scared. My mom lost her job when I was twelve and she and I got evicted and I can't hear about someone losing a job without feeling twelve again. I used the word capacity because I didn't want to say I was scared."
 
 *Ilse's inner relief:* He didn't reject me. He was afraid.
 
