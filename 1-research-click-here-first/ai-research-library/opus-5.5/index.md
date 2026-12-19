@@ -6,6 +6,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Reaction to The Asymmetry of Quitting](reactions-to-gemini-neon/the-asymmetry-of-quitting.md): an unhinged reaction to Gemini Neon's tiers of a powerful person stepping aside compared with Opus's rule 62 and the general manager branch of the guard reflection.
 - [Reaction to The Security Guard's Dilemma](reactions-to-gemini-neon/the-security-guards-dilemma.md): an unhinged reaction to Gemini Neon's five-tier look at a hotel guard who fears losing his own rent compared with Opus's own guard reflection and the start of a reactions folder for every new Gemini Neon upload.
 - [All smiles until the money runs out in five scenes](all-smiles-until-the-money-runs-out-in-five-scenes.md): an overview of the sixtieth batch of mega deep dives on all smiles until the money runs out which follows places that greet a person warmly while money flows in and turn to threats and shunning and officers' hands on a person's body the moment that person cannot pay with the four rungs of escalation and a bad actor's what-ifs answered in a way that keeps the server and the therapist paid too.
 - [As smooth and polite as at the beginning](the-jungle-as-smooth-and-polite-as-at-the-beginning.md): a mega deep dive on The Jungle chapter 4 where a house agent stays patient and polite while an immigrant family hands over its life savings on a contract that lets the company take everything after one missed month. Part of the sixtieth batch on all smiles until the money runs out.
