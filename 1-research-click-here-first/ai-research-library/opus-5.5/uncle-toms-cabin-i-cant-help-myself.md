@@ -251,7 +251,7 @@ Every moment below carries one paragraph of the book in full after a small arrow
 
 [**↑ 15**](#p15) “I’m sorry you feel so about it, Emily,—indeed I am,” said Mr. Shelby; “and I respect your feelings, too, though I don’t pretend to share them to their full extent; but I tell you now, solemnly, it’s of no use—I can’t help myself. I didn’t mean to tell you this Emily; but, in plain words, there is no choice between selling these two and selling everything. Either they must go, or _all_ must. Haley has come into possession of a mortgage, which, if I don’t clear off with him directly, will take everything before it. I’ve raked, and scraped, and borrowed, and all but begged,—and the price of these two was needed to make up the balance, and I had to give them up. Haley fancied the child; he agreed to settle the matter that way, and no other. I was in his power, and _had_ to do it. If you feel so to have them sold, would it be any better to have _all_ sold?”
 
-*Mrs. Shelby's inner voice decoding the line:* Haley fancied the child. He sold a small boy because a trader fancied him. He says he was in Haley's power and I believe him and I also see that he chose to keep the house and the land and the life this house lives and let a small boy pay the bill.
+*Mrs. Shelby's inner voice decoding the line:* Haley fancied the boy. He sold a small boy because a trader fancied him. He says he was in Haley's power and I believe him and I also see that he chose to keep the house and the land and the life this house lives and let a small boy pay the bill.
 
 *Mr. Shelby's inner voice afterward:* I told her I raked and scraped and borrowed and all but begged. I did not tell her I never considered selling my own horses or the silver or the land that holds the cabins. Those losses would have touched my own body and my own name.
 
@@ -272,6 +272,24 @@ These parts are invented by me and are not in the book. They step outside the pa
 **The money excuse under a bright light:**
 
 Mr. Shelby's four favorite phrases in the scene are my business lies so and every one does it every day and give me some credit and I can't help myself. Each phrase moves the choice away from his own hand. The business chose and the custom chose and the mortgage chose and Haley chose and Mr. Shelby stood by. Yet the money was owed by Mr. Shelby and the land and the house and the carriage all belonged to Mr. Shelby. He chose to protect those things and let Tom and Harry pay his debt with their whole lives. The money excuse let him walk upstairs to a warm bed and ask his wife for credit.
+
+**The evil genius's what-ifs answered:**
+
+*Mr. Shelby's inner evil genius:* What if Haley takes the whole farm and your sons lose their inheritance?
+
+*Mr. Shelby answers:* My sons lose land and keep a father who did not sell a small boy for their inheritance. Land can be earned again and a boy taken south cannot be brought back.
+
+*Mr. Shelby's inner evil genius:* What if every gentleman in Kentucky laughs at you for choosing slaves over property?
+
+*Mr. Shelby answers:* Tom and Harry are people and not property no matter what the law says. A man who keeps his land by selling people trades his neighbors' good opinion for a debt to his own conscience.
+
+*Mr. Shelby's inner evil genius:* What if selling these two is gentler than selling everyone later?
+
+*Mr. Shelby answers:* Selling everyone later is a future I can prevent by selling the land now. A smaller cruelty today does not stop being cruelty because a larger one might arrive tomorrow.
+
+*Mr. Shelby's inner evil genius:* What if you truly cannot help yourself?
+
+*Mr. Shelby answers:* I own the land and the horses and the silver and the house. A man with that much to sell can help himself. I am choosing which things to keep.
 
 **A gentler route rehearsed:**
 

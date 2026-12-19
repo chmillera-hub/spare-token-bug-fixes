@@ -170,6 +170,24 @@ These parts are invented by me and are not in the book. They step outside the pa
 
 Bounderby never says the word money in this speech and the money excuse runs through every line. Smoke control would wear out the boilers faster. Mill improvements would mean Turkey carpets. Better food for workers would mean turtle soup. Each real need gets swapped for a luxury so refusing the luxury sounds sensible and refusing costs Bounderby nothing. Harthouse agrees and both men walk away feeling clever while the people who breathe the smoke and work the machines never enter the room.
 
+**The evil genius's what-ifs answered:**
+
+*Bounderby's inner evil genius:* What if cleaning the smoke wears out the boilers faster and costs a fortune?
+
+*Bounderby answers:* Then the cost of new boilers sits beside the cost of a town full of people coughing black. Boilers can be replaced and lungs cannot.
+
+*Bounderby's inner evil genius:* What if the Hands are never satisfied and want more every year?
+
+*Bounderby answers:* Then ask what they want and write the answer down. Nobody asked for a gold spoon. The Hands ask for clean air and safe machines and enough bread and those three things have an end.
+
+*Bounderby's inner evil genius:* What if improvements cut your profits and the bank suffers?
+
+*Bounderby answers:* Then my profits fall and my house stays warm and my table stays full. The Hands have no such cushion so the person with the cushion carries the cost.
+
+*Bounderby's inner evil genius:* What if being a self-made man means everyone else can make themselves too?
+
+*Bounderby answers:* I tell a story about lifting myself out of the gutter and the story is not true. A man who rose with help owes help to the people left in the smoke.
+
 **A gentler route rehearsed:**
 
 *Bounderby's inner evil genius:* If you admit the smoke hurts lungs the workers will demand you fix it.

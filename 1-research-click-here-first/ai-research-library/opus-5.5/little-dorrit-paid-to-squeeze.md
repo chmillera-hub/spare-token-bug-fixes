@@ -335,6 +335,24 @@ These parts are invented by me and are not in the book. They step outside the pa
 
 Casby uses the money excuse in two directions. Toward his tenants the excuse says receipts are not up to the mark which means every family must give more. Toward Arthur Clennam the excuse says let him pay his debts and come out which means a man locked in a prison for being poor deserves no visitors. Casby never touches a tenant and never sees a cell. He hires Pancks to carry the cruelty so the tenants learn to fear Pancks and bless Casby. The money excuse works best when the person who chose never has to look at the person who pays.
 
+**The evil genius's what-ifs answered:**
+
+*Casby's inner evil genius:* What if the tenants never pay if you stop squeezing?
+
+*Casby answers:* Then I learn how much the Yard can pay without skipping meals and set the rent there. A rent that empties the pantry every Monday gets collected in hunger.
+
+*Casby's inner evil genius:* What if your daughter's visits to a debtor stain the family name?
+
+*Casby answers:* A man in prison needs a friend more than a man outside. A family name that cannot survive a daughter's kindness is a name worth losing.
+
+*Casby's inner evil genius:* What if Pancks stops squeezing and you have to collect the rent yourself?
+
+*Casby answers:* Then I look the tenants in the eye and hear their reasons. Hiring a man to carry my cruelty does not make the cruelty his.
+
+*Pancks's inner evil genius:* What if you lose your place and starve yourself?
+
+*Pancks answers:* I can find other work as a clerk and earn less without squeezing a widow's last shilling. A smaller wage earned without harm costs me less than the wage I earn now.
+
 **A gentler route rehearsed:**
 
 *Casby's inner evil genius:* If you lower rents the Yard will think you are soft.

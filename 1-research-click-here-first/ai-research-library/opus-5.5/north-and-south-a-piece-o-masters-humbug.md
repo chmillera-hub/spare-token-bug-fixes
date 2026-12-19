@@ -190,6 +190,24 @@ These parts are invented by me and are not in the book. They step outside the pa
 
 The state of trade is the money excuse wearing a business suit. The masters say the market will not allow higher wages and the market sounds like weather. Higgins sees the trick because the masters keep the account books closed and choose how much profit to keep and how much to pay. When the people who hold the books say trade is bad and refuse to show the books the sentence works as a bogeyman because nobody can check. Opening the books would turn the bogeyman back into a choice made by a person.
 
+**The evil genius's what-ifs answered:**
+
+*The master's inner evil genius:* What if higher wages close the mill and everyone loses work?
+
+*The master answers:* Then open the books and show the weavers the danger. If the danger is real the weavers will see it with their own eyes and if the danger is a bogeyman the weavers will see that too.
+
+*The master's inner evil genius:* What if foreign mills undersell you?
+
+*The master answers:* Then cut the masters' own profits before cutting the bread of a man who keeps three people on sixteen shillings. The person with the most room to tighten tightens first.
+
+*The master's inner evil genius:* What if the weavers waste a raise on drink?
+
+*The master answers:* Then the weavers spend their own wages as they choose like every master spends his. A guess about what a hungry family might buy is no reason to keep the family hungry.
+
+*The master's inner evil genius:* What if showing the books gives away business secrets?
+
+*The master answers:* Then show the books to a weaver chosen by the weavers under a promise to keep the details private. A reason nobody may check is a reason nobody can trust.
+
 **A gentler route rehearsed:**
 
 Mr. Thornton the mill owner meets Higgins at the mill gate.

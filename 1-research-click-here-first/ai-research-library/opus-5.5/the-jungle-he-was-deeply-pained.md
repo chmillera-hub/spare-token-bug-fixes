@@ -224,6 +224,24 @@ These parts are invented by me and are not in the book. They step outside the pa
 
 The agent never says there is no money. He says something smoother. He says he is deeply pained and he says he supposed the family understood. The money excuse here wears the face of sympathy. The agent shows feeling and changes nothing so the family walks away with a gesture of sorrow and a heavier debt while the agent walks back to his desk feeling like a decent man. Sorrow with no action is the money excuse dressed in mourning clothes.
 
+**The evil genius's what-ifs answered:**
+
+*The agent's inner evil genius:* What if the company fires you for telling buyers about the interest?
+
+*The agent answers:* Then I find a job selling houses honestly to people who can read the terms. A commission built on a trick costs a family their home and costs me my sleep.
+
+*The agent's inner evil genius:* What if the family should have read the deed?
+
+*The agent answers:* The family could not read English and I knew they could not. A person who knows the other person cannot read the paper owes that person the words on the paper.
+
+*The agent's inner evil genius:* What if every agent does the same and you cannot change the trade alone?
+
+*The agent answers:* Then one family keeps its house because one agent told the truth. Changing the whole trade starts with one person refusing the trick.
+
+*The agent's inner evil genius:* What if your sympathy is enough?
+
+*The agent answers:* Sympathy with no action leaves the seven dollars in my company's pocket and the family's son in the packing house. A feeling that changes nothing is a feeling spent on myself.
+
 **A gentler route rehearsed:**
 
 *The agent's inner evil genius:* If you waive the interest the company will fire you.
